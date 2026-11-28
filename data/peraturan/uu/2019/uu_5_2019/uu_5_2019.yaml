@@ -79,3 +79,12 @@ bpk:
     skip: []
     reason: law first, then the attached agreement text
 uji_materi: null
+reparse_error: 'v20: new text has 1092 words, stored text 3626'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu5-2019bt.pdf + https://peraturan.go.id/files/uu5-2019pjl.pdf:
+    kept old text (new text has 1092 words, stored text 3626)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu5-2019bt.pdf
+  - https://peraturan.go.id/files/uu5-2019pjl.pdf

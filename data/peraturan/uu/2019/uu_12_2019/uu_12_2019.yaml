@@ -84,3 +84,10 @@ bpk:
     reason: the law with its Penjelasan, then the Lampiran in two parts; the second
       continues the Koreksi Lainnya notes of the first
 uji_materi: null
+typed_pdf:
+  outcome: scan
+  note: 'https://peraturan.go.id/files/UU12-2019BT.pdf: no text layer'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/UU12-2019BT.pdf
+  - https://peraturan.go.id/files/UU12-2019PJL.pdf
