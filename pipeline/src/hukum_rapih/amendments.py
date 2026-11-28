@@ -79,7 +79,7 @@ INSERTED = re.compile(
 DELETED = re.compile(PASAL + r"\s+(" + NUM + r")\s+dihapus")
 # A deletion of an ayat, huruf or angka is not one of the pasal ("Ketentuan huruf d Pasal 66
 # dihapus sehingga Pasal 66 berbunyi ...": UU 3/2020).
-SUBUNIT_BEFORE = re.compile(r"(?:ayat|huruf|angka)\s+\S+\s*$")
+SUBUNIT_BEFORE = re.compile(r"(?:ayat|huruf|angka|butir)\s+\S+\s*$")
 # Only the Penjelasan changes: "Ketentuan Pasal 5 tetap dengan perubahan penjelasan", "Ketentuan
 # Pasal 43 tetap, penjelasan Pasal 43 diubah" (UU 5/2018), "Ketentuan Pasal 71 tetap, dengan
 # perubahan penjelasan" (UU 8/2015), "huruf b, substansi tetap dan penjelasannya" (UU 41/2014).
@@ -93,10 +93,18 @@ HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah)\s+(?:BAB|Bab|Bagia
 # An old law with one change: Pasal 1 changes, Pasal 2 is the commencement ("Pasal 2 Undang-undang
 # ini mulai berlaku ...").
 COMMENCEMENT = re.compile(r"Pasal\s+2\s+(?:Undang|Peraturan|Penetapan)[\w\s-]{0,70}?\s+ini\s+mulai\s+berlaku")
+# After "Pasal n": a reference, not a heading ("Pasal 4 ayat (1)", "Pasal 5 dan Pasal 6", "Pasal
+# 21 Undang-undang No. 11 tahun 1966").
+NOT_HEADING = r"(?!\s+(?:ayat|huruf|angka|butir|dan|sampai|,|Undang-[Uu]ndang\s+(?:No\.?|Nomor)\s))"
 # An ayat number at the start of a word, not a reference ("pada ayat (1)").
 AYAT_LABEL = re.compile(r"(?:^|(?<=\s))(?<![Aa]yat\s)\((\d+[a-z]?)\)(?=\s)")
 QUOTES = "\"“”"
 LETTER_DIGIT = {"0": "O", "1": "I", "5": "S", "8": "B"}
+# An instruction that changes or adds, without saying which pasal is new: "mengubah dan/atau
+# menambah Pasal 1 Ayat (2) dan (3); ... Pasal 6A" (the UUD 1945), "Pasal 2, Pasal 3 ayat (2),
+# Pasal 9, Pasal 10, diubah dan ditambah" (UU 4/1978). Its pasal are all "diubah" here;
+# ``history.py`` tells the new ones apart by the text before.
+CHANGES_OR_ADDS = re.compile(r"dan/atau\s+(?:menambah|penambahan)|diubah\s+dan\s+ditambah")
 
 # The MPR's amendments of the UUD 1945 (2026-11-28: Perubahan Ketiga and Keempat).
 MPR_LEAD = re.compile(
@@ -186,9 +194,9 @@ def _listed(body: str) -> list[Instruction]:
         ends = list(re.finditer(r"Pasal\s+II\b(?!\s*(?:dan|,))", body))   # the last one: OCR
         end = ends[-1].start() if ends and ends[-1].start() > start.end() else len(body)  # reads 11 as II
         part, roman = body[start.end(): end], True
-    elif (own := re.match(r"(?:BAB\s+\S+\s+[^.]{0,80}\.\s+)?Pasal\s+1\s+", body)) and (
-            stop := COMMENCEMENT.search(body, own.end())):
-        part, roman = body[own.end(): stop.start()], False
+    elif (own := re.match(r"(?:BAB\s+\S+\s+[^.]{0,80}\.\s+)?Pasal\s+1\s+(?!\(1\))", body)) and (
+            stop := COMMENCEMENT.search(body, own.end())):  # not "Pasal 1 (1) ... (2) ...": two
+        part, roman = body[own.end(): stop.start()], False  # statements (UU 4/1967)
     else:
         return []
     part = part.strip()
@@ -199,6 +207,14 @@ def _listed(body: str) -> list[Instruction]:
         return []                               # an old law's list: wording we do not read yet
     if intro:
         part = part[intro.end():]
+    return _numbered_list(part)
+
+
+def _numbered_list(part: str) -> list[Instruction]:
+    """The numbered instructions of a list. A number skipped is an instruction not recognised
+    ("1. Pada Pasal 1 ayat (3) huruf b, perkataan ... dihapus": UU 5/1975 changes words): it
+    is kept, with no pasal, so the merged text is not taken as complete, and the text of the
+    instruction before it ends where it starts."""
     cuts: list[tuple[int, int]] = []           # (start incl. number, start of wording)
     header_end = 0                             # where the last instruction's header ends
     for m in HEAD.finditer(part):
@@ -215,11 +231,32 @@ def _listed(body: str) -> list[Instruction]:
         header_end = follows.start() if follows else len(part)    # characters (UU 3/2020: 1)
         if sentence := SENTENCE_END.search(part, m.end(), header_end):
             header_end = sentence.start()
-    out = []
-    for k, (_, at) in enumerate(cuts):
+    numbers = [_printed(part, start) for start, _ in cuts]
+    out: list[Instruction] = []
+    expected, done = 1, 0                      # the next number; where the text read so far ends
+    for k, (start, at) in enumerate(cuts):
+        n, after = numbers[k], numbers[k + 1] if k + 1 < len(cuts) else None
+        if n and n > expected:                 # expected .. n - 1 were not recognised
+            lost = _number_at(part, expected, done, start)
+            out.append(Instruction(len(out) + 1, part[done if lost is None else lost: start].strip()[:160]))
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
-        out.append(_instruction(k + 1, part[at:stop].strip()))
+        if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
+            stop = lost
+        out.append(_instruction(len(out) + 1, part[at:stop].strip()))
+        expected, done = (n or expected) + 1, stop
     return out
+
+
+def _printed(part: str, start: int) -> int | None:
+    """The number an instruction is printed with ("17.", OCR "l7."), if any."""
+    m = re.match(r"([0-9lI]{1,3})\s?[.,]\s", part[start:])
+    return int(re.sub(r"[lI]", "1", m[1])) if m else None
+
+
+def _number_at(part: str, number: int, lo: int, hi: int) -> int | None:
+    """Where the last instruction numbered ``number`` starts between ``lo`` and ``hi``."""
+    found = list(re.finditer(rf"(?<=\s){number}\s?\.\s", part[lo:hi]))
+    return lo + found[-1].start() if found else None
 
 
 def _is_change(text: str) -> bool:
@@ -257,8 +294,8 @@ def _instruction(n: int, chunk: str) -> Instruction:
         targets = [(x, kind) for x in _headings(content)]
     ayat = _named_ayat(head)
     found = _split_pasal(content, targets, ayat) if content and targets else []
-    if not found and len(targets) == 1 and not re.search(r"huruf|angka", head):
-        found = _unheaded(content, *targets[0])
+    if not found and len(targets) == 1 and not re.search(r"huruf|angka|butir", head):
+        found = _unheaded(content, *targets[0], ayat.get(targets[0][0], []))
     for p in found:
         if not (whole and _num(whole[1]) == p.num):
             _narrow(p, ayat.get(p.num, []))
@@ -287,7 +324,7 @@ def _headings(content: str) -> list[str]:
     after a sentence or after a heading's title ("PARTISIPASI MASYARAKAT Pasal 62"), never
     after a word that makes it a reference ("dalam Pasal 62"); each after the one before."""
     out: list[str] = []
-    for m in re.finditer(r"Pas[ai]l\s+(" + NUM + r")(?=\s)(?!\s+(?:ayat|huruf|angka|dan|sampai|,))", content):
+    for m in re.finditer(r"Pas[ai]l\s+(" + NUM + r")(?=\s)" + NOT_HEADING, content):
         before = content[: m.start()].split()[-1:]
         if before and not (before[0][-1] in ".:;" or before[0][0].isupper()):
             continue
@@ -297,13 +334,19 @@ def _headings(content: str) -> list[str]:
     return out
 
 
-def _unheaded(content: str, num: str, kind: str) -> list[NewPasal]:
+def _unheaded(content: str, num: str, kind: str, named: list[str]) -> list[NewPasal]:
     """The new wording of the one pasal an instruction names, printed without its heading:
     "Ketentuan Pasal 45 diganti dengan ketentuan yang berbunyi sebagai berikut: "Semua ..."" (UU
-    5/1975), or only its ayat. None when the text holds a pasal heading after all."""
+    5/1975), or only its ayat. The one ayat named may be printed without its number ("Pasal 41
+    ayat (1) ... diubah sehingga berbunyi sebagai berikut: "Pada tiap-tiap ..."": Perppu
+    36/1960). None when the text holds a pasal heading after all, or names several ayat but
+    numbers none."""
     text = _unquote(content)
     if not text or re.search(PASAL + r"\s+[0-9]", text[:12]):
         return []
+    if named and not AYAT_LABEL.search(text):
+        labels = list(dict.fromkeys(named))
+        return [NewPasal(num, kind, text, _ayat(labels[0], text), labels)] if len(labels) == 1 else []
     return [NewPasal(num, kind, text, lines(text))]
 
 
@@ -339,7 +382,7 @@ def _split_pasal(content: str, targets: list[tuple[str, str]],
     for num, kind in sorted(targets, key=lambda t: _key(t[0])):
         named = "|".join(re.escape(x) for x in (ayat or {}).get(num, []))
         one = rf"(?:\s+ayat\s+({named}))?" if named else ""
-        pat = re.compile(rf"Pas[ai]l\s+{_ocr(num)}{one}(?=\s)(?!\s+(?:ayat|huruf|angka|dan|,))")
+        pat = re.compile(rf"Pas[ai]l\s+{_ocr(num)}{one}(?=\s)" + NOT_HEADING)
         m = pat.search(content, pos)
         if m:
             found.append((m.start(), m.end(), num, kind, m.group(1) if named else None))

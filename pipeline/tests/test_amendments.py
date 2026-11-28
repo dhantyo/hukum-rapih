@@ -82,41 +82,47 @@ def read(text: str) -> list[tuple[str, str, str]]:
 
 def test_a_deleted_huruf_is_a_new_wording_of_its_pasal():         # UU 3/2020, instruction 51
     text = law("Beberapa ketentuan dalam Undang-Undang Nomor 4 Tahun 2009 diubah sebagai berikut: "
-               "50. Ketentuan Pasal 65 diubah sehingga berbunyi sebagai berikut: Pasal 65 Badan Usaha wajib. "
-               "51. Ketentuan huruf d Pasal 66 dihapus sehingga Pasal 66 berbunyi sebagai berikut: Pasal 66 "
+               "1. Ketentuan Pasal 65 diubah sehingga berbunyi sebagai berikut: Pasal 65 Badan Usaha wajib. "
+               "2. Ketentuan huruf d Pasal 66 dihapus sehingga Pasal 66 berbunyi sebagai berikut: Pasal 66 "
                "Kegiatan dikelompokkan sebagai berikut: a. logam; b. bukan logam; c. batuan; dan d. Dihapus. "
-               "52. Pasal 67 dihapus.")
+               "3. Pasal 67 dihapus.")
     assert [(n, k) for n, k, _ in read(text)] == [("65", "diubah"), ("66", "diubah"), ("67", "dihapus")]
     assert read(text)[1][2].startswith("Kegiatan dikelompokkan")
 
 
+def test_a_butir_printed_without_its_pasal_is_not_read():            # Perppu 3/2000
+    text = law('Ketentuan Pasal 1 butir 1 diubah, sehingga berbunyi sebagai berikut: "1. Ketentuan Pasal 199 '
+               'Undang-undang Nomor 25 Tahun 1997 mulai berlaku pada tanggal 1 Oktober 2002."')
+    assert read(text) == [("1", "diubah", "")]
+
+
 def test_the_pasal_named_after_sehingga_is_the_one_reworded():      # UU 10/2016, instruction 49
-    text = law("Beberapa ketentuan diubah sebagai berikut: 49. Ketentuan ayat (2) dihapus sehingga Pasal 166 "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Ketentuan ayat (2) dihapus sehingga Pasal 166 "
                "berbunyi sebagai berikut: Pasal 166 (1) Pendanaan dibebankan. (2) Dihapus. (3) Ketentuan lebih lanjut.")
     [p] = instructions(text)[0].pasal
     assert (p.num, p.kind, p.ayat) == ("166", "diubah", [])     # printed whole: all of it changes
 
 
 def test_where_a_pasal_goes_names_no_changed_pasal():                # UU 5/2010, instruction 5
-    text = law("Beberapa ketentuan diubah sebagai berikut: 5. Di antara Pasal 15 dan Bab VI disisipkan 1 (satu) "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Di antara Pasal 15 dan Bab VI disisipkan 1 (satu) "
                "pasal yakni Pasal 15A yang berbunyi sebagai berikut: Pasal 15A (1) Permohonan berdasarkan Pasal 15 "
                "Undang-Undang Nomor 22 Tahun 2002 diselesaikan. (2) Terhadap terpidana mati.")
     assert [(n, k, t[:14]) for n, k, t in read(text)] == [("15A", "disisipkan", "(1) Permohonan")]
 
 
 def test_an_inserted_pasal_ends_in_a_letter_even_when_printed_as_a_digit():  # UU 1/2025, UU 35/2014
-    text = law("Beberapa ketentuan diubah sebagai berikut: 11. Di antara Pasal 3L dan Pasal 4 disisipkan 3 (tiga) "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Di antara Pasal 3L dan Pasal 4 disisipkan 3 (tiga) "
                "pasal, yakni Pasal 3N, Pasal 30, dan Pasal 3P sehingga berbunyi sebagai berikut: Pasal 3N Satu. "
-               "Pasal 30 Dua. Pasal 3P Tiga. 62. Di antara Pasal 76H dan Pasal 77 disisipkan 1 (satu) pasal, yakni "
+               "Pasal 30 Dua. Pasal 3P Tiga. 2. Di antara Pasal 76H dan Pasal 77 disisipkan 1 (satu) pasal, yakni "
                "Pasal 761 sehingga berbunyi sebagai berikut: Pasal 761 Empat.")
     assert read(text) == [("3N", "disisipkan", "Satu."), ("3O", "disisipkan", "Dua."),
                           ("3P", "disisipkan", "Tiga."), ("76I", "disisipkan", "Empat.")]
 
 
 def test_a_list_of_inserted_pasal_ends_at_a_count_and_a_letter_may_stand_apart():  # UU 18/2025, UU 3/2015
-    text = law("Beberapa ketentuan diubah sebagai berikut: 23. Di antara Pasal 17 dan Pasal 18 disisipkan 1 (satu) "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Di antara Pasal 17 dan Pasal 18 disisipkan 1 (satu) "
                "pasal, yakni Pasal 17A dan 6 (enam) bab, yakni BAB VIA sampai BAB VIF sehingga berbunyi sebagai "
-               "berikut: Pasal 17A Satu. 14. Di antara Pasal 23 dan Pasal 24 disisipkan 2 (dua) pasal yakni Pasal 23A "
+               "berikut: Pasal 17A Satu. 2. Di antara Pasal 23 dan Pasal 24 disisipkan 2 (dua) pasal yakni Pasal 23A "
                "dan Pasal 23B sehingga berbunyi sebagai berikut: Pasal 23A Dua. Pasal 23 B (1) Tiga.")
     assert read(text) == [("17A", "disisipkan", "Satu."), ("23A", "disisipkan", "Dua."),
                           ("23B", "disisipkan", "(1) Tiga.")]
@@ -157,6 +163,24 @@ def test_an_old_list_is_not_read_in_part():                         # UU 21/1948
             'berbunyi sebagai berikut: g. "Ketua Majelis".\n\n'
             '  ART 3 -\n    Undang-undang ini mulai berlaku pada hari diundangkan.\n')   # UU 17/1961
     assert instructions(text) == []
+    text = ('BODY\n  ART 1 -\n    PARA (1)\n      Pasal 21 Undang-undang No. 11 tahun 1966 ditambah dengan ayat (2) '
+            'baru, yang berbunyi sebagai berikut: Dengan berlakunya Undang-undang ini maka tidak berlaku.\n\n'
+            '    PARA (2)\n      Ayat (2) Pasal 21 Undang-undang No. 11 tahun 1966 menjadi ayat (3).\n\n'
+            '  ART 2 -\n    Undang-undang ini mulai berlaku pada hari diundangkan.\n')   # UU 4/1967
+    assert instructions(text) == []
+
+
+def test_an_instruction_not_recognised_is_kept_unread():            # UU 5/1975
+    text = law('Beberapa ketentuan diubah sebagai berikut: 1. Pada Pasal 1 ayat (3) huruf b, perkataan "utusan" '
+               'dihapus. 2. Pasal 44 dihapus. 3. Ketentuan Pasal 45 diganti dengan ketentuan yang berbunyi sebagai '
+               'berikut: "Semua Anggota berakhir keanggotaannya". 4. Pada Pasal 46 kata "lama" diganti "baru". '
+               '5. Pasal 47 dihapus.')
+    found = instructions(text)
+    assert [(i.header[:14], [(p.num, p.kind, p.text) for p in i.pasal]) for i in found] == [
+        ("1. Pada Pasal ", []), ("Pasal 44 dihap", [("44", "dihapus", "")]),
+        ("Ketentuan Pasa", [("45", "diubah", "Semua Anggota berakhir keanggotaannya.")]),
+        ("4. Pada Pasal ", []), ("Pasal 47 dihap", [("47", "dihapus", "")])]
+    assert all(i.affects_wording for i in found)
 
 
 def test_a_long_header_is_one_instruction():                        # UU 3/2020, instruction 1
@@ -176,23 +200,23 @@ def test_the_colon_after_sebagai_berikut_may_be_missing():          # UU 19/2019
 
 
 def test_headings_and_the_penjelasan_are_not_pasal_wording():      # UU 1/2025, UU 5/2018
-    text = law("Beberapa ketentuan diubah sebagai berikut: 10. Setelah Bagian Kesatu ditambahkan 1 (satu) "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Setelah Bagian Kesatu ditambahkan 1 (satu) "
                "bagian, yakni Bagian Kedua sehingga berbunyi sebagai berikut: Bagian Kedua Organ "
-               "11. Di antara Pasal 3L dan Pasal 4 disisipkan 1 (satu) pasal, yakni Pasal 3M sehingga berbunyi "
-               "sebagai berikut: Pasal 3M Organ terdiri atas Menteri. 28. Ketentuan Pasal 43 tetap, penjelasan "
+               "2. Di antara Pasal 3L dan Pasal 4 disisipkan 1 (satu) pasal, yakni Pasal 3M sehingga berbunyi "
+               "sebagai berikut: Pasal 3M Organ terdiri atas Menteri. 3. Ketentuan Pasal 43 tetap, penjelasan "
                "Pasal 43 diubah sebagaimana tercantum dalam penjelasan pasal demi pasal.")
     found = instructions(text)
     assert [(i.pasal == [], i.affects_wording) for i in found] == [(True, False), (False, True), (True, False)]
-    text = law("Beberapa ketentuan diubah sebagai berikut: 3. Ketentuan Pasal 3 ayat (2) dan ayat (3) diubah, ayat (4) "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Ketentuan Pasal 3 ayat (2) dan ayat (3) diubah, ayat (4) "
                "tetap, dan penjelasan ayat (4) diubah, sehingga Pasal 3 berbunyi sebagai berikut: Pasal 3 (1) Satu. "
-               "(2) Dua. (3) Tiga. (4) Empat. 47. Ketentuan Pasal 71 tetap, dengan perubahan penjelasan Pasal 71 "
+               "(2) Dua. (3) Tiga. (4) Empat. 2. Ketentuan Pasal 71 tetap, dengan perubahan penjelasan Pasal 71 "
                "ayat (2), sehingga penjelasan Pasal 71 menjadi sebagaimana ditetapkan dalam penjelasan.")
     assert [(i.pasal[0].num if i.pasal else None, i.affects_wording) for i in instructions(text)] == [
         ("3", True), (None, False)]                     # UU 2/2010, UU 8/2015
 
 
 def test_a_chapter_with_its_pasal():                                # UU 2/2022, instruction 42
-    text = law("Beberapa ketentuan diubah sebagai berikut: 42. Ketentuan Bab VII diubah sehingga Bab VII berbunyi "
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Ketentuan Bab VII diubah sehingga Bab VII berbunyi "
                "sebagai berikut: BAB VII PARTISIPASI MASYARAKAT Pasal 62 (1) Masyarakat berhak memberi masukan. "
                "(2) Ketentuan sebagaimana dimaksud dalam Pasal 62 ayat (1) diatur. Pasal 63 Masyarakat wajib menjaga.")
     assert [(n, k, t[:15]) for n, k, t in read(text)] == [("62", "diubah", "(1) Masyarakat "),
@@ -209,6 +233,10 @@ def test_a_change_of_one_ayat_is_read_as_that_ayat():               # Perppu 5/2
                "diubah sehingga berbunyi sebagai berikut: Pasal 11 (1) Bank Indonesia dapat memberikan kredit. "
                "(2) Pemberian kredit wajib dijamin. (5) Dalam hal krisis.")
     assert instructions(text)[0].pasal[0].ayat == []    # the pasal printed whole
+    text = law('Pasal 41 ayat (1) Undang-undang Darurat No. 7 tahun 1955 diubah sehingga berbunyi sebagai berikut: '
+               '"Pada tiap-tiap Pengadilan Tinggi diadakan Pengadilan Tinggi Ekonomi".')
+    [p] = instructions(text)[0].pasal                   # Perppu 36/1960: the one ayat, unnumbered
+    assert (p.num, p.ayat, [(ln.num, ln.text[:12]) for ln in p.lines]) == ("41", ["(1)"], [("(1)", "Pada tiap-ti")])
     text = law("Pasal 2, Pasal 3 ayat (2), Pasal 9, diubah dan ditambah sehingga berbunyi sebagai berikut: Pasal 2 "
                "Tugas Dewan. Pasal 3 ayat (2) Jumlah Anggota 45 orang. Pasal 9 Sebelum memangku jabatannya.")
     assert [(p.num, p.ayat, p.lines[0].num) for p in instructions(text)[0].pasal] == [

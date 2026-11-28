@@ -77,8 +77,8 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     changes: list[dict] = []
     seen = missing = 0
     unreadable: list[str] = []
-    # the pasal the text has so far: a change to one it does not have yet inserts it, whatever
-    # the instruction calls it (the UUD's amendments "mengubah dan/atau menambah")
+    # the pasal the text has so far: where an instruction "changes or adds", one it does not have
+    # yet is inserted (``amendments.CHANGES_OR_ADDS``)
     has = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
     blind = False                                # an amending law whose changes we cannot read
     for by in by_ids:
@@ -112,8 +112,9 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                                                  "header": ins.header[:160],
                                                  "affects_wording": ins.affects_wording})
                     blind_here = blind_here or ins.affects_wording
+                either = bool(has) and amendments.CHANGES_OR_ADDS.search(ins.header)
                 for p in ins.pasal:
-                    kind = "disisipkan" if p.kind == "diubah" and has and p.num not in has else p.kind
+                    kind = "disisipkan" if either and p.kind == "diubah" and p.num not in has else p.kind
                     has.add(p.num)
                     wording = "none" if kind == "dihapus" else "read" if p.text else "unreadable"
                     changes.append({"pasal": p.num, "type": kind, "by": by,
