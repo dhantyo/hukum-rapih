@@ -198,3 +198,11 @@ history:
     instruction: 19
     point: uu_18_2016_2017-08-21
     wording: read
+reparse_error: 'v20: new text has 9588 words, stored text 14581'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu18-2016bt.pdf: kept old text (new text has
+    9588 words, stored text 14581)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu18-2016bt.pdf

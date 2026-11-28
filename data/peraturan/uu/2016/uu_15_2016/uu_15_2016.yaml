@@ -30,18 +30,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2016_2016-10-06.txt
   pasal_count: 2
-  parser_version: 18
-  pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 258bf7a08c4fe3b465c3140d94f5c4344c4fa530155f1eb77f998db69bad1ad0
-  ocr: true
-  ocr_engine: indra
-  ocr_fixed: 0
-  ocr_unknown: 4
+  parser_version: 20
+  pdf_source: peraturan.go.id
+  pdf_sha256: 217da78618aee22cc745b423397815a31c130fff7dd94523696f44567c92f2cc
+  extra_pdf_sha256:
+  - 38c02a4555bb04b22e94c279443a6cbd8fec29f2ca038565615a8e941eaf8c27
   checks:
-    version: 1
+    version: 2
     failed: []
-    word_coverage: 0.988
-    ocr_unknown_rate: 0.0023
+    word_coverage: 1.0
 pdf_sha256: 217da78618aee22cc745b423397815a31c130fff7dd94523696f44567c92f2cc
 tanggal_pengundangan: '2016-10-06'
 tanggal_berlaku: '2016-10-06'
@@ -61,9 +58,11 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-reparse_error: 'v20: new text has 396 words, stored text 1749'
 typed_pdf:
-  outcome: kept
-  note: 'https://peraturan.go.id/files/uu15-2016bt.pdf: kept old text (new text has
-    396 words, stored text 1749)'
+  outcome: replaced
+  note: 'https://peraturan.go.id/files/uu15-2016bt.pdf + https://peraturan.go.id/files/uu15-2016pjl.pdf:
+    2 pasal'
   parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu15-2016bt.pdf
+  - https://peraturan.go.id/files/uu15-2016pjl.pdf

@@ -28,18 +28,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2017_2017-08-08.txt
   pasal_count: 45
-  parser_version: 18
-  pdf_source: peraturan.bpk.go.id
-  pdf_sha256: b70fe6d39757ff8f3bd23be1a1b9ae3fa151c2ca771d09b5ff2a166569491b8c
-  ocr: true
-  ocr_engine: indra
-  ocr_fixed: 1
-  ocr_unknown: 6
+  parser_version: 20
+  pdf_source: peraturan.go.id
+  pdf_sha256: 8095da05cc8abf100c47719ddad8d99e787022a00bab516dbd02a6b87e9030c2
+  extra_pdf_sha256:
+  - 7fda5af8fc7230c11554821319c63680b1512b7cbe4edad727b347f3431746bc
   checks:
-    version: 1
+    version: 2
     failed: []
-    word_coverage: 0.994
-    ocr_unknown_rate: 0.0013
+    word_coverage: 1.0
 pdf_sha256: 8095da05cc8abf100c47719ddad8d99e787022a00bab516dbd02a6b87e9030c2
 tanggal_pengundangan: '2017-08-08'
 tanggal_berlaku: '2017-08-08'
@@ -81,3 +78,11 @@ bpk:
       url: null
       note: null
 uji_materi: null
+typed_pdf:
+  outcome: replaced
+  note: 'https://peraturan.go.id/files/uu6-2017bt.pdf + https://peraturan.go.id/files/uu6-2017pjl.pdf:
+    45 pasal'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu6-2017bt.pdf
+  - https://peraturan.go.id/files/uu6-2017pjl.pdf

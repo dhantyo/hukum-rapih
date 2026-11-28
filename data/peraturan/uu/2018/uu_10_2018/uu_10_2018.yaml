@@ -64,3 +64,11 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
+reparse_error: 'v20: new text has 550 words, stored text 949'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu10-2018bt.pdf: kept old text (new text has
+    550 words, stored text 949)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu10-2018bt.pdf

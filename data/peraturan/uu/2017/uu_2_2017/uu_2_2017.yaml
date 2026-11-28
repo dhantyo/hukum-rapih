@@ -82,3 +82,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37638/uu-no-18-tahun-1999
       note: null
 uji_materi: null
+typed_pdf:
+  outcome: unclear
+  note: no reading order in the names https://peraturan.go.id/files/LN11-2017%286018%29uu2-2017.pdf,
+    https://peraturan.go.id/files/TLN6018-2017+REVISI.pdf
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/LN11-2017%286018%29uu2-2017.pdf
+  - https://peraturan.go.id/files/TLN6018-2017+REVISI.pdf

@@ -28,18 +28,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_32_2014_2014-10-17.txt
   pasal_count: 74
-  parser_version: 18
-  pdf_source: peraturan.bpk.go.id
-  pdf_sha256: f994e2832a69f728d7d23cd61a206f3afe7336edffa98b434ecf9913ec89084b
-  ocr: true
-  ocr_engine: indra
-  ocr_fixed: 1
-  ocr_unknown: 41
+  parser_version: 20
+  pdf_source: peraturan.go.id
+  pdf_sha256: 58d94be61a0b5e120762da68f76f730443904e64ae7932a4ee28e44aaebd308f
+  extra_pdf_sha256:
+  - 327db8e4050c70016ca11646cb6b736135ffe68c39a84411d0c0a25243b1f4c8
   checks:
-    version: 1
+    version: 2
     failed: []
-    word_coverage: 0.9978
-    ocr_unknown_rate: 0.0041
+    word_coverage: 0.9999
 pdf_sha256: 58d94be61a0b5e120762da68f76f730443904e64ae7932a4ee28e44aaebd308f
 tanggal_pengundangan: '2014-10-17'
 tanggal_berlaku: '2014-10-17'
@@ -83,9 +80,11 @@ bpk:
       note: Mencabut ketentuan mengenai pembentukan badan koordinasi sebagaimana diatur
         dalam Pasal 24 ayat (3)
 uji_materi: null
-reparse_error: 'v20: new text has 6674 words, stored text 9881'
 typed_pdf:
-  outcome: kept
-  note: 'https://peraturan.go.id/files/uu32-2014bt.pdf: kept old text (new text has
-    6674 words, stored text 9881)'
+  outcome: replaced
+  note: 'https://peraturan.go.id/files/uu32-2014bt.pdf + https://peraturan.go.id/files/uu32-2014pjl.pdf:
+    74 pasal'
   parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu32-2014bt.pdf
+  - https://peraturan.go.id/files/uu32-2014pjl.pdf
