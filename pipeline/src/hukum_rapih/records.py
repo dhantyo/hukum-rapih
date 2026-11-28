@@ -94,9 +94,12 @@ class Bpk(_Model):
 class TypedPdf(_Model):
     """The last look of ``hukum-rapih typed-pdfs`` at peraturan.go.id for a law whose text was
     read with OCR (decision 0030)."""
-    outcome: Literal["replaced", "kept", "scan", "differs", "no_pdf"]
-    note: str                  # the conversion's note, or why the PDF was not used
+    outcome: Literal["replaced", "kept", "scan", "differs", "no_pdf", "unclear"]
+    note: str                  # the conversion's note, or why the PDFs were not used
     parser_version: int        # PARSER_VERSION of that look
+    # the law's PDFs on the site, in reading order (or as found, when "unclear"); missing on a
+    # look before 2026-11-28, which read the first PDF only
+    files: list[str] | None = None
 
 
 class Changes(_Model):

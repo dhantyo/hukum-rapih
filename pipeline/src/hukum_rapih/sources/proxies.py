@@ -89,7 +89,8 @@ class Rotating:
             try:
                 with client_for(proxy) as c:
                     r = c.get(url)
-            except httpx.HTTPError as e:
+            except Exception as e:  # noqa: BLE001 - a broken proxy fails in ways httpx does not wrap
+                # (socksio's ProtocolError on a malformed SOCKS5 reply ended run 46150453977)
                 print(f"{proxy or 'direct'} failed on {path}: {type(e).__name__}", file=sys.stderr)
             else:
                 if r.status_code == 200:
