@@ -5,7 +5,7 @@ import pytest
 from recfactory import make_record, make_version
 
 from hukum_rapih.sources import peraturan_bpk as bpk
-from hukum_rapih.sources.dharmasastra import copies as read_copies   # before conftest replaces it
+from hukum_rapih.sources.dharmasastra import copies as read_copies  # before conftest replaces it
 
 FIX = Path(__file__).parent / "fixtures" / "bpk"
 
