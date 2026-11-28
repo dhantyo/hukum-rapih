@@ -138,16 +138,12 @@ history:
     order: 1
     counts:
       diubah: 0
-      disisipkan: 0
+      disisipkan: 2
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_4_2009
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   - id: uu_30_2002_2015-02-18
     kind: gabungan
     date: '2015-02-18'
@@ -157,16 +153,12 @@ history:
     order: 2
     counts:
       diubah: 0
-      disisipkan: 0
+      disisipkan: 2
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_1_2015
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   - id: uu_30_2002_2015-05-25
     kind: gabungan
     date: '2015-05-25'
@@ -180,12 +172,8 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_10_2015
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   - id: uu_30_2002_2019-10-17
     kind: gabungan
     date: '2019-10-17'
@@ -198,16 +186,39 @@ history:
       disisipkan: 22
       dihapus: 3
     missing_before: 0
-    unreadable:
-    - '3'
+    unreadable: []
     not_applied:
     - by: uu_19_2019
       instruction: 25
       header: 'Di antara Bab V dan Bab VI disisipkan 1 (satu) bab yakni Bab VA yang
         berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   changes:
+  - pasal: 33A
+    type: disisipkan
+    by: perppu_4_2009
+    instruction: 1
+    point: uu_30_2002_2009-09-22
+    wording: read
+  - pasal: 33B
+    type: disisipkan
+    by: perppu_4_2009
+    instruction: 1
+    point: uu_30_2002_2009-09-22
+    wording: read
+  - pasal: 33A
+    type: disisipkan
+    by: perppu_1_2015
+    instruction: 1
+    point: uu_30_2002_2015-02-18
+    wording: read
+  - pasal: 33B
+    type: disisipkan
+    by: perppu_1_2015
+    instruction: 1
+    point: uu_30_2002_2015-02-18
+    wording: read
   - pasal: '1'
     type: diubah
     by: uu_19_2019
@@ -219,7 +230,7 @@ history:
     by: uu_19_2019
     instruction: 2
     point: uu_30_2002_2019-10-17
-    wording: unreadable
+    wording: read
   - pasal: '5'
     type: diubah
     by: uu_19_2019

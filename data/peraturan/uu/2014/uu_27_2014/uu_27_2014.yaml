@@ -82,8 +82,7 @@ history:
       disisipkan: 3
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - 23B
+    unreadable: []
     not_applied:
     - by: uu_3_2015
       instruction: 15
@@ -91,7 +90,7 @@ history:
         sehingga penjelasan Pasal 26 menjadi sebagaimana ditetapkan dalam penjelasan
         pasal demi p
       affects_wording: false
-    complete: false
+    complete: true
   changes:
   - pasal: '3'
     type: diubah
@@ -182,7 +181,7 @@ history:
     by: uu_3_2015
     instruction: 14
     point: uu_27_2014_2015-03-06
-    wording: unreadable
+    wording: read
   - pasal: 31A
     type: disisipkan
     by: uu_3_2015

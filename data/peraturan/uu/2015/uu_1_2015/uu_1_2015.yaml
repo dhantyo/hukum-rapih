@@ -142,13 +142,26 @@ history:
     - uu_8_2015
     order: 1
     counts:
-      diubah: 95
-      disisipkan: 7
+      diubah: 93
+      disisipkan: 8
       dihapus: 16
     missing_before: 0
-    unreadable:
-    - '71'
-    not_applied: []
+    unreadable: []
+    not_applied:
+    - by: uu_8_2015
+      instruction: 18
+      header: BAB V dihapus.
+      affects_wording: true
+    - by: uu_8_2015
+      instruction: 20
+      header: BAB VI dihapus.
+      affects_wording: true
+    - by: uu_8_2015
+      instruction: 49
+      header: Ketentuan Pasal 71 tetap, dengan perubahan penjelasan Pasal 71 ayat
+        (2), sehingga penjelasan Pasal 71 menjadi sebagaimana ditetapkan dalam penjelasan
+        pasal demi
+      affects_wording: false
     complete: false
   - id: uu_1_2015_2016-07-01
     kind: gabungan
@@ -158,17 +171,18 @@ history:
     - uu_10_2016
     order: 2
     counts:
-      diubah: 49
-      disisipkan: 27
+      diubah: 51
+      disisipkan: 25
       dihapus: 1
     missing_before: 0
-    unreadable:
-    - '20'
+    unreadable: []
     not_applied:
     - by: uu_10_2016
-      instruction: 49
-      header: 'Ketentuan ayat (2) dihapus sehingga Pasal 166 berbunyi sebagai berikut:'
-      affects_wording: true
+      instruction: 6
+      header: Ketentuan Pasal 20 tetap, dengan perubahan penjelasan Pasal 20 huruf
+        c, sehingga penjelasan Pasal 20 huruf c menjadi sebagaimana ditetapkan dalam
+        penjelasan pas
+      affects_wording: false
     complete: false
   - id: uu_1_2015_2020-05-04
     kind: gabungan
@@ -182,8 +196,7 @@ history:
       disisipkan: 2
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '20'
+    unreadable: []
     not_applied: []
     complete: false
   - id: uu_1_2015_2020-08-11
@@ -198,13 +211,8 @@ history:
       disisipkan: 0
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '20'
-    not_applied:
-    - by: uu_6_2020
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
+    unreadable: []
+    not_applied: []
     complete: false
   changes:
   - pasal: '1'
@@ -330,589 +338,583 @@ history:
   - pasal: '37'
     type: dihapus
     by: uu_8_2015
-    instruction: 18
+    instruction: 19
     point: uu_1_2015_2015-03-18
     wording: none
   - pasal: '38'
     type: dihapus
     by: uu_8_2015
-    instruction: 19
+    instruction: 21
     point: uu_1_2015_2015-03-18
     wording: none
   - pasal: '39'
     type: diubah
     by: uu_8_2015
-    instruction: 20
+    instruction: 22
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '40'
     type: diubah
     by: uu_8_2015
-    instruction: 21
+    instruction: 23
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '41'
     type: diubah
     by: uu_8_2015
-    instruction: 22
+    instruction: 24
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '42'
     type: diubah
     by: uu_8_2015
-    instruction: 23
+    instruction: 25
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '44'
     type: diubah
     by: uu_8_2015
-    instruction: 24
+    instruction: 26
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '45'
     type: diubah
     by: uu_8_2015
-    instruction: 25
+    instruction: 27
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '47'
     type: diubah
     by: uu_8_2015
-    instruction: 26
+    instruction: 28
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '48'
     type: diubah
     by: uu_8_2015
-    instruction: 27
+    instruction: 29
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '49'
     type: diubah
     by: uu_8_2015
-    instruction: 28
+    instruction: 30
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '50'
     type: diubah
     by: uu_8_2015
-    instruction: 29
+    instruction: 31
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '51'
     type: diubah
     by: uu_8_2015
-    instruction: 30
+    instruction: 32
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '52'
     type: diubah
     by: uu_8_2015
-    instruction: 31
+    instruction: 33
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '53'
     type: diubah
     by: uu_8_2015
-    instruction: 32
+    instruction: 34
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '54'
     type: diubah
     by: uu_8_2015
-    instruction: 33
+    instruction: 35
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '55'
     type: dihapus
     by: uu_8_2015
-    instruction: 34
+    instruction: 36
     point: uu_1_2015_2015-03-18
     wording: none
   - pasal: '57'
     type: diubah
     by: uu_8_2015
-    instruction: 35
+    instruction: 37
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '58'
     type: diubah
     by: uu_8_2015
-    instruction: 36
+    instruction: 38
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '59'
     type: diubah
     by: uu_8_2015
-    instruction: 37
+    instruction: 39
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '61'
     type: diubah
     by: uu_8_2015
-    instruction: 38
+    instruction: 40
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '63'
     type: diubah
     by: uu_8_2015
-    instruction: 39
+    instruction: 41
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '64'
     type: diubah
     by: uu_8_2015
-    instruction: 40
+    instruction: 42
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '65'
     type: diubah
     by: uu_8_2015
-    instruction: 41
+    instruction: 43
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '66'
     type: diubah
     by: uu_8_2015
-    instruction: 42
+    instruction: 44
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '67'
     type: diubah
     by: uu_8_2015
-    instruction: 43
+    instruction: 45
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '68'
-    type: diubah
+    type: disisipkan
     by: uu_8_2015
-    instruction: 44
+    instruction: 46
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '69'
     type: diubah
     by: uu_8_2015
-    instruction: 45
+    instruction: 47
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '70'
     type: diubah
     by: uu_8_2015
-    instruction: 46
-    point: uu_1_2015_2015-03-18
-    wording: read
-  - pasal: '71'
-    type: diubah
-    by: uu_8_2015
-    instruction: 47
-    point: uu_1_2015_2015-03-18
-    wording: unreadable
-  - pasal: '74'
-    type: diubah
-    by: uu_8_2015
     instruction: 48
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '75'
-    type: diubah
-    by: uu_8_2015
-    instruction: 49
-    point: uu_1_2015_2015-03-18
-    wording: read
-  - pasal: '76'
+  - pasal: '74'
     type: diubah
     by: uu_8_2015
     instruction: 50
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '87'
+  - pasal: '75'
     type: diubah
     by: uu_8_2015
     instruction: 51
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '89'
+  - pasal: '76'
     type: diubah
     by: uu_8_2015
     instruction: 52
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '90'
+  - pasal: '87'
     type: diubah
     by: uu_8_2015
     instruction: 53
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '91'
+  - pasal: '89'
     type: diubah
     by: uu_8_2015
     instruction: 54
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '94'
+  - pasal: '90'
     type: diubah
     by: uu_8_2015
     instruction: 55
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '95'
+  - pasal: '91'
     type: diubah
     by: uu_8_2015
     instruction: 56
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '98'
+  - pasal: '94'
     type: diubah
     by: uu_8_2015
     instruction: 57
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '100'
-    type: dihapus
+  - pasal: '95'
+    type: diubah
     by: uu_8_2015
     instruction: 58
     point: uu_1_2015_2015-03-18
-    wording: none
-  - pasal: '101'
-    type: dihapus
+    wording: read
+  - pasal: '98'
+    type: diubah
     by: uu_8_2015
     instruction: 59
     point: uu_1_2015_2015-03-18
-    wording: none
-  - pasal: '102'
+    wording: read
+  - pasal: '100'
     type: dihapus
     by: uu_8_2015
     instruction: 60
     point: uu_1_2015_2015-03-18
     wording: none
-  - pasal: '103'
-    type: diubah
+  - pasal: '101'
+    type: dihapus
     by: uu_8_2015
     instruction: 61
     point: uu_1_2015_2015-03-18
-    wording: read
-  - pasal: '104'
-    type: diubah
+    wording: none
+  - pasal: '102'
+    type: dihapus
     by: uu_8_2015
     instruction: 62
     point: uu_1_2015_2015-03-18
-    wording: read
-  - pasal: '105'
+    wording: none
+  - pasal: '103'
     type: diubah
     by: uu_8_2015
     instruction: 63
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '106'
+  - pasal: '104'
     type: diubah
     by: uu_8_2015
     instruction: 64
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '107'
+  - pasal: '105'
     type: diubah
     by: uu_8_2015
     instruction: 65
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '108'
+  - pasal: '106'
     type: diubah
     by: uu_8_2015
     instruction: 66
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '109'
+  - pasal: '107'
     type: diubah
     by: uu_8_2015
     instruction: 67
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '115'
+  - pasal: '108'
     type: diubah
     by: uu_8_2015
     instruction: 68
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '116'
+  - pasal: '109'
     type: diubah
     by: uu_8_2015
     instruction: 69
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '117'
+  - pasal: '115'
     type: diubah
     by: uu_8_2015
     instruction: 70
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '118'
+  - pasal: '116'
     type: diubah
     by: uu_8_2015
     instruction: 71
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '119'
+  - pasal: '117'
     type: diubah
     by: uu_8_2015
     instruction: 72
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '122'
+  - pasal: '118'
     type: diubah
     by: uu_8_2015
     instruction: 73
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '124'
+  - pasal: '119'
     type: diubah
     by: uu_8_2015
     instruction: 74
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '125'
+  - pasal: '122'
     type: diubah
     by: uu_8_2015
     instruction: 75
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '127'
+  - pasal: '124'
     type: diubah
     by: uu_8_2015
     instruction: 76
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '130'
+  - pasal: '125'
     type: diubah
     by: uu_8_2015
     instruction: 77
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '131'
+  - pasal: '127'
     type: diubah
     by: uu_8_2015
     instruction: 78
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '134'
+  - pasal: '130'
     type: diubah
     by: uu_8_2015
     instruction: 79
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '138'
+  - pasal: '131'
     type: diubah
     by: uu_8_2015
     instruction: 80
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '142'
+  - pasal: '134'
     type: diubah
     by: uu_8_2015
     instruction: 81
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '157'
+  - pasal: '138'
     type: diubah
     by: uu_8_2015
     instruction: 82
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '158'
+  - pasal: '142'
     type: diubah
     by: uu_8_2015
     instruction: 83
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '159'
-    type: dihapus
+  - pasal: '157'
+    type: diubah
     by: uu_8_2015
     instruction: 84
     point: uu_1_2015_2015-03-18
-    wording: none
-  - pasal: '160'
+    wording: read
+  - pasal: '158'
     type: diubah
     by: uu_8_2015
     instruction: 85
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: 160A
-    type: disisipkan
+  - pasal: '159'
+    type: dihapus
     by: uu_8_2015
     instruction: 86
     point: uu_1_2015_2015-03-18
-    wording: read
-  - pasal: '161'
+    wording: none
+  - pasal: '160'
     type: diubah
     by: uu_8_2015
     instruction: 87
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '162'
-    type: diubah
+  - pasal: 160A
+    type: disisipkan
     by: uu_8_2015
     instruction: 88
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '163'
+  - pasal: '161'
     type: diubah
     by: uu_8_2015
     instruction: 89
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '164'
+  - pasal: '162'
     type: diubah
     by: uu_8_2015
     instruction: 90
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '165'
+  - pasal: '163'
     type: diubah
     by: uu_8_2015
     instruction: 91
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '166'
+  - pasal: '164'
     type: diubah
     by: uu_8_2015
     instruction: 92
     point: uu_1_2015_2015-03-18
     wording: read
-  - pasal: '167'
-    type: dihapus
+  - pasal: '165'
+    type: diubah
     by: uu_8_2015
     instruction: 93
     point: uu_1_2015_2015-03-18
-    wording: none
-  - pasal: '168'
-    type: dihapus
+    wording: read
+  - pasal: '166'
+    type: diubah
     by: uu_8_2015
     instruction: 94
     point: uu_1_2015_2015-03-18
-    wording: none
-  - pasal: '169'
+    wording: read
+  - pasal: '167'
     type: dihapus
     by: uu_8_2015
     instruction: 95
     point: uu_1_2015_2015-03-18
     wording: none
-  - pasal: '170'
+  - pasal: '168'
     type: dihapus
     by: uu_8_2015
     instruction: 96
     point: uu_1_2015_2015-03-18
     wording: none
-  - pasal: '171'
+  - pasal: '169'
     type: dihapus
     by: uu_8_2015
     instruction: 97
     point: uu_1_2015_2015-03-18
     wording: none
-  - pasal: '172'
+  - pasal: '170'
     type: dihapus
     by: uu_8_2015
     instruction: 98
     point: uu_1_2015_2015-03-18
     wording: none
+  - pasal: '171'
+    type: dihapus
+    by: uu_8_2015
+    instruction: 99
+    point: uu_1_2015_2015-03-18
+    wording: none
+  - pasal: '172'
+    type: dihapus
+    by: uu_8_2015
+    instruction: 100
+    point: uu_1_2015_2015-03-18
+    wording: none
   - pasal: '173'
     type: diubah
     by: uu_8_2015
-    instruction: 99
+    instruction: 101
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '174'
     type: diubah
     by: uu_8_2015
-    instruction: 100
+    instruction: 102
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '175'
     type: dihapus
     by: uu_8_2015
-    instruction: 101
+    instruction: 103
     point: uu_1_2015_2015-03-18
     wording: none
   - pasal: '176'
     type: diubah
     by: uu_8_2015
-    instruction: 102
+    instruction: 104
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '184'
     type: diubah
     by: uu_8_2015
-    instruction: 103
+    instruction: 105
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '185'
     type: diubah
     by: uu_8_2015
-    instruction: 104
+    instruction: 106
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '189'
     type: diubah
     by: uu_8_2015
-    instruction: 105
+    instruction: 107
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '191'
     type: diubah
     by: uu_8_2015
-    instruction: 106
+    instruction: 108
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '192'
     type: dihapus
     by: uu_8_2015
-    instruction: 107
+    instruction: 109
     point: uu_1_2015_2015-03-18
     wording: none
   - pasal: '193'
     type: diubah
     by: uu_8_2015
-    instruction: 108
+    instruction: 110
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '195'
     type: diubah
     by: uu_8_2015
-    instruction: 109
+    instruction: 111
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '196'
     type: diubah
     by: uu_8_2015
-    instruction: 110
+    instruction: 112
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '197'
     type: diubah
     by: uu_8_2015
-    instruction: 111
+    instruction: 113
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '200'
     type: diubah
     by: uu_8_2015
-    instruction: 112
+    instruction: 114
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '201'
     type: diubah
     by: uu_8_2015
-    instruction: 113
+    instruction: 115
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '202'
     type: diubah
     by: uu_8_2015
-    instruction: 114
+    instruction: 116
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: 205A
     type: disisipkan
     by: uu_8_2015
-    instruction: 115
+    instruction: 117
     point: uu_1_2015_2015-03-18
     wording: read
   - pasal: '7'
@@ -945,12 +947,6 @@ history:
     instruction: 5
     point: uu_1_2015_2016-07-01
     wording: read
-  - pasal: '20'
-    type: diubah
-    by: uu_10_2016
-    instruction: 6
-    point: uu_1_2015_2016-07-01
-    wording: unreadable
   - pasal: '21'
     type: diubah
     by: uu_10_2016
@@ -1227,6 +1223,12 @@ history:
     instruction: 48
     point: uu_1_2015_2016-07-01
     wording: read
+  - pasal: '166'
+    type: diubah
+    by: uu_10_2016
+    instruction: 49
+    point: uu_1_2015_2016-07-01
+    wording: read
   - pasal: '173'
     type: diubah
     by: uu_10_2016
@@ -1264,7 +1266,7 @@ history:
     point: uu_1_2015_2016-07-01
     wording: read
   - pasal: 178H
-    type: disisipkan
+    type: diubah
     by: uu_10_2016
     instruction: 54
     point: uu_1_2015_2016-07-01
@@ -1312,7 +1314,7 @@ history:
     point: uu_1_2015_2016-07-01
     wording: read
   - pasal: 187D
-    type: disisipkan
+    type: diubah
     by: uu_10_2016
     instruction: 59
     point: uu_1_2015_2016-07-01

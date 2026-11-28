@@ -150,7 +150,7 @@ history:
     order: 1
     counts:
       diubah: 31
-      disisipkan: 0
+      disisipkan: 7
       dihapus: 2
     missing_before: 0
     unreadable: []
@@ -168,16 +168,12 @@ history:
     - perppu_5_2008
     order: 4
     counts:
-      diubah: 0
+      diubah: 1
       disisipkan: 0
       dihapus: 0
     missing_before: 2
     unreadable: []
-    not_applied:
-    - by: perppu_5_2008
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
+    not_applied: []
     complete: false
   changes:
   - pasal: '1'
@@ -258,123 +254,171 @@ history:
     instruction: 14
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '18'
-    type: diubah
+  - pasal: 17A
+    type: disisipkan
     by: uu_9_1994
     instruction: 15
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '20'
+  - pasal: 17B
+    type: disisipkan
+    by: uu_9_1994
+    instruction: 15
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: '18'
     type: diubah
     by: uu_9_1994
     instruction: 16
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '21'
+  - pasal: '20'
     type: diubah
     by: uu_9_1994
     instruction: 17
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '22'
+  - pasal: '21'
     type: diubah
     by: uu_9_1994
     instruction: 18
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '23'
+  - pasal: '22'
     type: diubah
     by: uu_9_1994
     instruction: 19
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '25'
+  - pasal: '23'
     type: diubah
     by: uu_9_1994
     instruction: 20
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '27'
+  - pasal: '25'
     type: diubah
     by: uu_9_1994
     instruction: 21
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '28'
+  - pasal: '27'
     type: diubah
     by: uu_9_1994
     instruction: 22
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '29'
-    type: diubah
+  - pasal: 27A
+    type: disisipkan
     by: uu_9_1994
     instruction: 23
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '31'
+  - pasal: '28'
     type: diubah
     by: uu_9_1994
     instruction: 24
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '32'
+  - pasal: '29'
     type: diubah
     by: uu_9_1994
     instruction: 25
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '34'
+  - pasal: '31'
     type: diubah
     by: uu_9_1994
     instruction: 26
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '35'
+  - pasal: '32'
     type: diubah
     by: uu_9_1994
     instruction: 27
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '38'
+  - pasal: '34'
     type: diubah
     by: uu_9_1994
     instruction: 28
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '39'
+  - pasal: '35'
     type: diubah
     by: uu_9_1994
     instruction: 29
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '41'
+  - pasal: '38'
     type: diubah
     by: uu_9_1994
     instruction: 30
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '42'
-    type: dihapus
+  - pasal: '39'
+    type: diubah
     by: uu_9_1994
     instruction: 31
     point: uu_6_1983_1995-01-01
-    wording: none
-  - pasal: '43'
+    wording: read
+  - pasal: '41'
     type: diubah
     by: uu_9_1994
     instruction: 32
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '44'
-    type: diubah
+  - pasal: 41A
+    type: disisipkan
     by: uu_9_1994
     instruction: 33
     point: uu_6_1983_1995-01-01
     wording: read
-  - pasal: '47'
+  - pasal: 41B
+    type: disisipkan
+    by: uu_9_1994
+    instruction: 33
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: '42'
     type: dihapus
     by: uu_9_1994
     instruction: 34
     point: uu_6_1983_1995-01-01
     wording: none
+  - pasal: '43'
+    type: diubah
+    by: uu_9_1994
+    instruction: 35
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_9_1994
+    instruction: 36
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: 44A
+    type: disisipkan
+    by: uu_9_1994
+    instruction: 37
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: 44B
+    type: disisipkan
+    by: uu_9_1994
+    instruction: 37
+    point: uu_6_1983_1995-01-01
+    wording: read
+  - pasal: '47'
+    type: dihapus
+    by: uu_9_1994
+    instruction: 38
+    point: uu_6_1983_1995-01-01
+    wording: none
+  - pasal: 37A
+    type: diubah
+    by: perppu_5_2008
+    instruction: 1
+    point: uu_6_1983_2009-01-01
+    wording: read

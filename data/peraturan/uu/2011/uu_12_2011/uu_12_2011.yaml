@@ -97,29 +97,28 @@ history:
     - uu_15_2019
     order: 1
     counts:
-      diubah: 13
+      diubah: 12
       disisipkan: 4
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '72'
+    unreadable: []
     not_applied:
     - by: uu_15_2019
-      instruction: 13
-      header: Penjelasan Pasal 72 diubah sebagaimana tercantum dalam penjelasan pasal
-        demi pasal.
+      instruction: 12
+      header: Ketentuan Pasal 72 tetap, Penjelasan Pasal 72 diubah sebagaimana tercantum
+        dalam penjelasan pasal demi pasal.
       affects_wording: false
     - by: uu_15_2019
-      instruction: 16
+      instruction: 15
       header: 'Di antara BAB X dan BAB XI disisipkan 1 (satu) bab, yakni BAB XA sehingga
         berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_15_2019
-      instruction: 18
+      instruction: 17
       header: 'Di antara BAB XII dan BAB XIII disisipkan 1 (satu) bab, yakni BAB XIIA
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_12_2011_2022-06-16
     kind: gabungan
     date: '2022-06-16'
@@ -142,7 +141,7 @@ history:
       instruction: 3
       header: 'Setelah Bagian Keenam Bab IV ditambahkan 1 (satu) bagian, yakni Bagian
         Ketujuh sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_13_2022
       instruction: 10
       header: Penjelasan Pasal 78 diubah sebagaimana tercantum dalam penjelasan.
@@ -231,40 +230,34 @@ history:
     instruction: 11
     point: uu_12_2011_2019-10-04
     wording: read
-  - pasal: '72'
-    type: diubah
-    by: uu_15_2019
-    instruction: 12
-    point: uu_12_2011_2019-10-04
-    wording: unreadable
   - pasal: '85'
     type: diubah
     by: uu_15_2019
-    instruction: 14
+    instruction: 13
     point: uu_12_2011_2019-10-04
     wording: read
   - pasal: '91'
     type: diubah
     by: uu_15_2019
-    instruction: 15
+    instruction: 14
     point: uu_12_2011_2019-10-04
     wording: read
   - pasal: 95A
     type: disisipkan
     by: uu_15_2019
-    instruction: 17
+    instruction: 16
     point: uu_12_2011_2019-10-04
     wording: read
   - pasal: 95B
     type: disisipkan
     by: uu_15_2019
-    instruction: 17
+    instruction: 16
     point: uu_12_2011_2019-10-04
     wording: read
   - pasal: 99A
     type: disisipkan
     by: uu_15_2019
-    instruction: 19
+    instruction: 18
     point: uu_12_2011_2019-10-04
     wording: read
   - pasal: '9'

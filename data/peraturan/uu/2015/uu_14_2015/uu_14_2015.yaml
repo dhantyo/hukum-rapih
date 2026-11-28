@@ -78,17 +78,13 @@ history:
     - uu_12_2016
     order: 1
     counts:
-      diubah: 16
+      diubah: 17
       disisipkan: 2
-      dihapus: 1
+      dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_12_2016
-      instruction: 18
-      header: Ketentuan ayat (2)
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   changes:
   - pasal: '3'
     type: diubah
@@ -193,14 +189,14 @@ history:
     point: uu_14_2015_2016-07-27
     wording: read
   - pasal: '37'
-    type: dihapus
+    type: diubah
     by: uu_12_2016
-    instruction: 19
+    instruction: 18
     point: uu_14_2015_2016-07-27
-    wording: none
+    wording: read
   - pasal: '40'
     type: diubah
     by: uu_12_2016
-    instruction: 20
+    instruction: 19
     point: uu_14_2015_2016-07-27
     wording: read

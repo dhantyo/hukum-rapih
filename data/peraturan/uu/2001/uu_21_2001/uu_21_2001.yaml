@@ -116,30 +116,26 @@ history:
     - uu_2_2021
     order: 2
     counts:
-      diubah: 18
+      diubah: 17
       disisipkan: 2
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '24'
+    unreadable: []
     not_applied:
     - by: uu_2_2021
       instruction: 4
-      header: Ketentuan Bagian Kedua
-      affects_wording: true
-    - by: uu_2_2021
-      instruction: 5
-      header: 'Bab V diubah sehingga berbunyi sebagai berikut:'
+      header: 'Ketentuan Bagian Kedua Bab V diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_2_2021
-      instruction: 9
-      header: Ketentuan Bagian Ketiga
-      affects_wording: true
-    - by: uu_2_2021
-      instruction: 10
-      header: 'Bab V diubah sehingga berbunyi sebagai berikut:'
+      instruction: 8
+      header: 'Ketentuan Bagian Ketiga Bab V diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    - by: uu_2_2021
+      instruction: 12
+      header: Ketentuan Pasal 24 tetap, penjelasan Pasal 24 ayat (1) diubah sebagaimana
+        tercantum dalam penjelasan pasal demi pasal.
+      affects_wording: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -174,102 +170,96 @@ history:
   - pasal: '6'
     type: diubah
     by: uu_2_2021
-    instruction: 6
+    instruction: 5
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: 6A
     type: disisipkan
     by: uu_2_2021
-    instruction: 7
+    instruction: 6
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_2_2021
-    instruction: 8
+    instruction: 7
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '11'
     type: diubah
     by: uu_2_2021
-    instruction: 11
+    instruction: 9
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '17'
     type: diubah
     by: uu_2_2021
-    instruction: 12
+    instruction: 10
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '20'
     type: diubah
     by: uu_2_2021
-    instruction: 13
+    instruction: 11
     point: uu_21_2001_2021-07-19
     wording: read
-  - pasal: '24'
-    type: diubah
-    by: uu_2_2021
-    instruction: 14
-    point: uu_21_2001_2021-07-19
-    wording: unreadable
   - pasal: '28'
     type: diubah
     by: uu_2_2021
-    instruction: 15
+    instruction: 13
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '34'
     type: diubah
     by: uu_2_2021
-    instruction: 16
+    instruction: 14
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '36'
     type: diubah
     by: uu_2_2021
-    instruction: 17
+    instruction: 15
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '38'
     type: diubah
     by: uu_2_2021
-    instruction: 18
+    instruction: 16
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '56'
     type: diubah
     by: uu_2_2021
-    instruction: 19
+    instruction: 17
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '59'
     type: diubah
     by: uu_2_2021
-    instruction: 20
+    instruction: 18
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '68'
     type: diubah
     by: uu_2_2021
-    instruction: 21
+    instruction: 19
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: 68A
     type: disisipkan
     by: uu_2_2021
-    instruction: 22
+    instruction: 20
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '75'
     type: diubah
     by: uu_2_2021
-    instruction: 23
+    instruction: 21
     point: uu_21_2001_2021-07-19
     wording: read
   - pasal: '76'
     type: diubah
     by: uu_2_2021
-    instruction: 24
+    instruction: 22
     point: uu_21_2001_2021-07-19
     wording: read

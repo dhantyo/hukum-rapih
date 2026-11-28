@@ -86,39 +86,20 @@ history:
     - uu_35_2014
     order: 1
     counts:
-      diubah: 51
+      diubah: 54
       disisipkan: 30
       dihapus: 1
     missing_before: 0
-    unreadable:
-    - '761'
+    unreadable: []
     not_applied:
     - by: uu_35_2014
-      instruction: 1
-      header: 'Ketentuan angka 7, angka 8, angka 12, angka 15, dan angka 17 diubah,
-        di antara angka 15 dan angka 16 disisipkan 1 (satu) angka, yakni angka 15a,
-        dan ditambah 1 '
-      affects_wording: true
-    - by: uu_35_2014
-      instruction: 3
-      header: 'Ketentuan ayat (1) dan ayat (2) diubah dan di antara ayat (1) dan ayat
-        (2) disisipkan 1 (satu) ayat, yakni ayat (1a) sehingga Pasal 9 berbunyi sebagai
-        berikut:'
-      affects_wording: true
-    - by: uu_35_2014
       instruction: 8
-      header: 'BAB IV diubah, sehingga berbunyi sebagai berikut:'
+      header: 'Bagian Kedua pada BAB IV diubah, sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_35_2014
       instruction: 14
-      header: 'BAB IV diubah, sehingga berbunyi sebagai berikut:'
+      header: 'Bagian Keempat pada BAB IV diubah, sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_35_2014
-      instruction: 20
-      header: Ketentuan ayat (1), ayat (2), dan ayat (5) diubah, di antara ayat (2)
-        dan ayat (3) disisipkan 1 (satu) ayat, yakni ayat (2a), dan di antara ayat
-        (4) dan ayat (5
-      affects_wording: true
     - by: uu_35_2014
       instruction: 52
       header: 'Di antara BAB IX dan BAB X disisipkan 1 (satu) bab, yakni BAB IXA sehingga
@@ -134,7 +115,7 @@ history:
       header: 'Di antara BAB XI dan BAB XII disisipkan 1 (satu) bab, yakni BAB XIA,
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_23_2002_2016-05-25
     kind: gabungan
     date: '2016-05-25'
@@ -147,10 +128,9 @@ history:
       disisipkan: 2
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '761'
+    unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   - id: uu_23_2002_2016-11-09
     kind: gabungan
     date: '2016-11-09'
@@ -163,19 +143,26 @@ history:
       disisipkan: 0
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '761'
-    not_applied:
-    - by: uu_17_2016
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    unreadable: []
+    not_applied: []
+    complete: true
   changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_35_2014
+    instruction: 1
+    point: uu_23_2002_2014-10-17
+    wording: read
   - pasal: '6'
     type: diubah
     by: uu_35_2014
     instruction: 2
+    point: uu_23_2002_2014-10-17
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_35_2014
+    instruction: 3
     point: uu_23_2002_2014-10-17
     wording: read
   - pasal: '12'
@@ -260,6 +247,12 @@ history:
     type: disisipkan
     by: uu_35_2014
     instruction: 19
+    point: uu_23_2002_2014-10-17
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_35_2014
+    instruction: 20
     point: uu_23_2002_2014-10-17
     wording: read
   - pasal: '41'
@@ -580,18 +573,18 @@ history:
     instruction: 62
     point: uu_23_2002_2014-10-17
     wording: read
+  - pasal: 76I
+    type: disisipkan
+    by: uu_35_2014
+    instruction: 62
+    point: uu_23_2002_2014-10-17
+    wording: read
   - pasal: 76J
     type: disisipkan
     by: uu_35_2014
     instruction: 62
     point: uu_23_2002_2014-10-17
     wording: read
-  - pasal: '761'
-    type: disisipkan
-    by: uu_35_2014
-    instruction: 62
-    point: uu_23_2002_2014-10-17
-    wording: unreadable
   - pasal: '77'
     type: diubah
     by: uu_35_2014

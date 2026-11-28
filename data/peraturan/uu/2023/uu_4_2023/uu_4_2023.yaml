@@ -254,7 +254,7 @@ history:
     order: 1
     counts:
       diubah: 154
-      disisipkan: 41
+      disisipkan: 40
       dihapus: 9
     missing_before: 0
     unreadable:
@@ -279,62 +279,54 @@ history:
       affects_wording: false
     - by: uu_4_2026
       instruction: 15
-      header: Judul Bagian Kedua dalam
+      header: 'Judul Bagian Kedua dalam BAB V, diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 16
-      header: 'BAB V, diubah sehingga berbunyi sebagai berikut:'
+      instruction: 26
+      header: 'Judul Bagian Ketiga dalam BAB V, diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 27
-      header: Judul Bagian Ketiga dalam
-      affects_wording: false
-    - by: uu_4_2026
-      instruction: 28
-      header: 'BAB V, diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_4_2026
-      instruction: 42
+      instruction: 40
       header: 'Di antara Bab XI dan Bab XII disisipkan 1 (satu) bab, yakni Bab XIA
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 69
+      instruction: 67
       header: 'Di antara Bab X dan Bab XI disisipkan 1 (satu) bab, yakni Bab XA sehingga
         berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 88
+      instruction: 84
       header: 'Di antara Bab IX dan Bab X disisipkan 1 (satu) bab, yakni Bab IXA sehingga
         berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 93
+      instruction: 89
       header: 'Di antara Bagian Kelima dan Bagian Keenam disisipkan 1 (satu) bagian,
         yakni Bagian Kelima A sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 106
+      instruction: 101
       header: 'Di antara Bagian Kesatu dan Bagian Kedua disisipkan 1 (satu) bagian,
         yakni Bagian Kesatu A sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 120
+      instruction: 112
       header: 'Di antara Paragraf 1 dan Paragraf 2 Bagian Kelima pada Bab V, disisipkan
         1 (satu) Paragraf yakni Paragraf 1A sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 122
+      instruction: 114
       header: 'Setelah Bagian Ketujuh pada Bab V ditambahkan 1 (satu) bagian, yakni
         Bagian Kedelapan sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_4_2026
-      instruction: 144
+      instruction: 135
       header: 'Di antara Bab XI dan Bab XII disisipkan 1 (satu) bab, yakni Bab XIA
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_4_2026
-      instruction: 151
+      instruction: 142
       header: 'Di antara Bab XVIII dan Bab XIX disisipkan 1 (satu) bab, yakni Bab
         XVIIIA sehingga berbunyi sebagai berikut:'
       affects_wording: false
@@ -445,485 +437,509 @@ history:
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 17
+    instruction: 16
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 24A
     type: disisipkan
     by: uu_4_2026
-    instruction: 18
+    instruction: 17
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '25'
     type: diubah
     by: uu_4_2026
-    instruction: 19
+    instruction: 18
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 19
+    instruction: 18
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '26'
     type: diubah
     by: uu_4_2026
-    instruction: 20
+    instruction: 19
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 20
+    instruction: 19
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 21
+    instruction: 20
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '27'
     type: diubah
     by: uu_4_2026
-    instruction: 22
+    instruction: 21
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '28'
     type: diubah
     by: uu_4_2026
-    instruction: 23
+    instruction: 22
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 23
+    instruction: 22
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '29'
     type: diubah
     by: uu_4_2026
-    instruction: 24
+    instruction: 23
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 24
+    instruction: 23
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '30'
     type: diubah
     by: uu_4_2026
-    instruction: 25
+    instruction: 24
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 25
+    instruction: 24
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 26
+    instruction: 25
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '31'
     type: diubah
     by: uu_4_2026
-    instruction: 29
+    instruction: 27
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 29
+    instruction: 27
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '63'
     type: diubah
     by: uu_4_2026
-    instruction: 30
+    instruction: 28
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 30
+    instruction: 28
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '65'
     type: diubah
     by: uu_4_2026
-    instruction: 31
+    instruction: 29
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 31
+    instruction: 29
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '67'
     type: diubah
     by: uu_4_2026
-    instruction: 32
+    instruction: 30
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 32
+    instruction: 30
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '69'
     type: diubah
     by: uu_4_2026
-    instruction: 33
+    instruction: 31
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 33
+    instruction: 31
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '71'
     type: diubah
     by: uu_4_2026
-    instruction: 34
+    instruction: 32
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 34
+    instruction: 32
     point: uu_4_2023_2026-06-17
     wording: unreadable
+  - pasal: '7'
+    type: diubah
+    by: uu_4_2026
+    instruction: 33
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
+  - pasal: '74'
+    type: diubah
+    by: uu_4_2026
+    instruction: 34
+    point: uu_4_2023_2026-06-17
+    wording: read
+  - pasal: '86'
+    type: diubah
+    by: uu_4_2026
+    instruction: 35
+    point: uu_4_2023_2026-06-17
+    wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
     instruction: 35
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: '74'
+  - pasal: '7'
     type: diubah
     by: uu_4_2026
     instruction: 36
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '86'
-    type: diubah
-    by: uu_4_2026
-    instruction: 37
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '7'
-    type: diubah
-    by: uu_4_2026
-    instruction: 37
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: '7'
-    type: diubah
-    by: uu_4_2026
-    instruction: 38
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 86A
     type: disisipkan
     by: uu_4_2026
-    instruction: 39
+    instruction: 37
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '87'
     type: diubah
     by: uu_4_2026
-    instruction: 40
+    instruction: 38
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 41
+    instruction: 39
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 90A
     type: disisipkan
     by: uu_4_2026
-    instruction: 43
+    instruction: 41
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 95A
     type: diubah
     by: uu_4_2026
-    instruction: 44
+    instruction: 42
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 44
+    instruction: 42
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '6'
     type: diubah
     by: uu_4_2026
-    instruction: 45
+    instruction: 43
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 45
+    instruction: 43
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 8B
     type: diubah
     by: uu_4_2026
-    instruction: 46
+    instruction: 44
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 46
+    instruction: 44
     point: uu_4_2023_2026-06-17
     wording: unreadable
+  - pasal: '8'
+    type: diubah
+    by: uu_4_2026
+    instruction: 45
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
+  - pasal: 8C
+    type: disisipkan
+    by: uu_4_2026
+    instruction: 46
+    point: uu_4_2023_2026-06-17
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_4_2026
+    instruction: 47
+    point: uu_4_2023_2026-06-17
+    wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
     instruction: 47
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: 8C
-    type: disisipkan
+  - pasal: '8'
+    type: diubah
     by: uu_4_2026
     instruction: 48
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '10'
-    type: diubah
-    by: uu_4_2026
-    instruction: 49
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '8'
-    type: diubah
-    by: uu_4_2026
-    instruction: 49
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: '8'
-    type: diubah
-    by: uu_4_2026
-    instruction: 50
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '11'
     type: diubah
     by: uu_4_2026
-    instruction: 51
+    instruction: 49
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '12'
     type: diubah
     by: uu_4_2026
-    instruction: 52
+    instruction: 50
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '13'
     type: diubah
     by: uu_4_2026
-    instruction: 53
+    instruction: 51
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '14'
     type: diubah
     by: uu_4_2026
-    instruction: 54
+    instruction: 52
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '17'
     type: diubah
     by: uu_4_2026
-    instruction: 55
+    instruction: 53
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 55
+    instruction: 53
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 56
+    instruction: 54
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '18'
     type: diubah
     by: uu_4_2026
-    instruction: 57
+    instruction: 55
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 21A
     type: disisipkan
     by: uu_4_2026
-    instruction: 58
+    instruction: 56
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '25'
     type: diubah
     by: uu_4_2026
-    instruction: 59
+    instruction: 57
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 59
+    instruction: 57
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '35'
     type: diubah
     by: uu_4_2026
-    instruction: 60
+    instruction: 58
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 60
+    instruction: 58
     point: uu_4_2023_2026-06-17
     wording: unreadable
+  - pasal: '8'
+    type: diubah
+    by: uu_4_2026
+    instruction: 59
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
+  - pasal: '36'
+    type: diubah
+    by: uu_4_2026
+    instruction: 60
+    point: uu_4_2023_2026-06-17
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_4_2026
+    instruction: 61
+    point: uu_4_2023_2026-06-17
+    wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
     instruction: 61
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: '36'
+  - pasal: '8'
     type: diubah
     by: uu_4_2026
     instruction: 62
     point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '37'
-    type: diubah
-    by: uu_4_2026
-    instruction: 63
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '8'
-    type: diubah
-    by: uu_4_2026
-    instruction: 63
-    point: uu_4_2023_2026-06-17
     wording: unreadable
+  - pasal: 37B
+    type: disisipkan
+    by: uu_4_2026
+    instruction: 63
+    point: uu_4_2023_2026-06-17
+    wording: read
   - pasal: '8'
     type: diubah
     by: uu_4_2026
     instruction: 64
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: 37B
-    type: disisipkan
-    by: uu_4_2026
-    instruction: 65
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '8'
-    type: diubah
-    by: uu_4_2026
-    instruction: 66
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
   - pasal: '41'
     type: diubah
     by: uu_4_2026
-    instruction: 67
+    instruction: 65
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '42'
     type: diubah
     by: uu_4_2026
-    instruction: 68
+    instruction: 66
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 47A
     type: disisipkan
     by: uu_4_2026
-    instruction: 70
+    instruction: 68
     point: uu_4_2023_2026-06-17
     wording: read
+  - pasal: '8'
+    type: dihapus
+    by: uu_4_2026
+    instruction: 69
+    point: uu_4_2023_2026-06-17
+    wording: none
   - pasal: 48B
     type: diubah
     by: uu_4_2026
-    instruction: 71
+    instruction: 69
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '8'
     type: dihapus
     by: uu_4_2026
-    instruction: 72
+    instruction: 70
     point: uu_4_2023_2026-06-17
     wording: none
   - pasal: '49'
     type: diubah
     by: uu_4_2026
-    instruction: 73
+    instruction: 70
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '8'
-    type: dihapus
-    by: uu_4_2026
-    instruction: 74
-    point: uu_4_2023_2026-06-17
-    wording: none
-  - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 75
+    instruction: 71
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '50'
     type: dihapus
     by: uu_4_2026
-    instruction: 76
+    instruction: 72
     point: uu_4_2023_2026-06-17
     wording: none
   - pasal: '51'
     type: dihapus
     by: uu_4_2026
-    instruction: 77
+    instruction: 73
     point: uu_4_2023_2026-06-17
     wording: none
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 78
+    instruction: 74
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '9'
     type: diubah
     by: uu_4_2026
-    instruction: 78
+    instruction: 74
     point: uu_4_2023_2026-06-17
     wording: unreadable
+  - pasal: '9'
+    type: diubah
+    by: uu_4_2026
+    instruction: 75
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
+  - pasal: 35E
+    type: disisipkan
+    by: uu_4_2026
+    instruction: 76
+    point: uu_4_2023_2026-06-17
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_4_2026
+    instruction: 77
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
+  - pasal: '39'
+    type: diubah
+    by: uu_4_2026
+    instruction: 78
+    point: uu_4_2023_2026-06-17
+    wording: read
   - pasal: '9'
     type: diubah
     by: uu_4_2026
     instruction: 79
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: 35E
-    type: disisipkan
+  - pasal: '43'
+    type: diubah
     by: uu_4_2026
     instruction: 80
     point: uu_4_2023_2026-06-17
@@ -934,633 +950,603 @@ history:
     instruction: 81
     point: uu_4_2023_2026-06-17
     wording: unreadable
-  - pasal: '39'
+  - pasal: '48'
     type: diubah
     by: uu_4_2026
     instruction: 82
     point: uu_4_2023_2026-06-17
     wording: read
-  - pasal: '9'
-    type: diubah
-    by: uu_4_2026
-    instruction: 83
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: '43'
-    type: diubah
-    by: uu_4_2026
-    instruction: 84
-    point: uu_4_2023_2026-06-17
-    wording: read
-  - pasal: '9'
-    type: diubah
-    by: uu_4_2026
-    instruction: 85
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: '48'
-    type: diubah
-    by: uu_4_2026
-    instruction: 86
-    point: uu_4_2023_2026-06-17
-    wording: read
   - pasal: '50'
     type: diubah
     by: uu_4_2026
-    instruction: 87
+    instruction: 83
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 57A
     type: disisipkan
     by: uu_4_2026
-    instruction: 89
+    instruction: 85
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '60'
     type: diubah
     by: uu_4_2026
-    instruction: 90
+    instruction: 86
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '9'
     type: diubah
     by: uu_4_2026
-    instruction: 90
+    instruction: 86
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '9'
     type: diubah
     by: uu_4_2026
-    instruction: 91
+    instruction: 87
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 60A
     type: disisipkan
     by: uu_4_2026
-    instruction: 92
+    instruction: 88
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 9A
     type: disisipkan
     by: uu_4_2026
-    instruction: 94
+    instruction: 90
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '1'
     type: diubah
     by: uu_4_2026
-    instruction: 95
+    instruction: 91
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '14'
     type: diubah
     by: uu_4_2026
-    instruction: 95
+    instruction: 91
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '7'
     type: diubah
     by: uu_4_2026
-    instruction: 96
+    instruction: 92
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '14'
     type: diubah
     by: uu_4_2026
-    instruction: 96
+    instruction: 92
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '14'
     type: diubah
     by: uu_4_2026
-    instruction: 97
+    instruction: 93
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 28B
     type: disisipkan
     by: uu_4_2026
-    instruction: 98
+    instruction: 94
     point: uu_4_2023_2026-06-17
     wording: read
-  - pasal: 37D
-    type: diubah
-    by: uu_4_2026
-    instruction: 99
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
   - pasal: '14'
     type: dihapus
     by: uu_4_2026
-    instruction: 100
+    instruction: 95
     point: uu_4_2023_2026-06-17
     wording: none
+  - pasal: 37D
+    type: diubah
+    by: uu_4_2026
+    instruction: 95
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
   - pasal: '1'
     type: diubah
     by: uu_4_2026
-    instruction: 101
+    instruction: 96
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '15'
     type: diubah
     by: uu_4_2026
-    instruction: 101
+    instruction: 96
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '15'
     type: diubah
     by: uu_4_2026
-    instruction: 102
+    instruction: 97
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 17B
     type: disisipkan
     by: uu_4_2026
-    instruction: 103
+    instruction: 98
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '20'
     type: diubah
     by: uu_4_2026
-    instruction: 104
+    instruction: 99
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '15'
     type: diubah
     by: uu_4_2026
-    instruction: 104
+    instruction: 99
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '15'
     type: diubah
     by: uu_4_2026
-    instruction: 105
+    instruction: 100
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 22A
     type: disisipkan
     by: uu_4_2026
-    instruction: 107
+    instruction: 102
     point: uu_4_2023_2026-06-17
     wording: read
-  - pasal: 67A
-    type: diubah
-    by: uu_4_2026
-    instruction: 108
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
   - pasal: '15'
     type: dihapus
     by: uu_4_2026
-    instruction: 109
+    instruction: 103
     point: uu_4_2023_2026-06-17
     wording: none
+  - pasal: 67A
+    type: diubah
+    by: uu_4_2026
+    instruction: 103
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
   - pasal: '22'
     type: diubah
     by: uu_4_2026
-    instruction: 110
+    instruction: 104
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '8'
     type: diubah
     by: uu_4_2026
-    instruction: 111
+    instruction: 105
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '22'
     type: dihapus
     by: uu_4_2026
-    instruction: 112
+    instruction: 106
     point: uu_4_2023_2026-06-17
     wording: none
   - pasal: '22'
     type: diubah
     by: uu_4_2026
-    instruction: 113
+    instruction: 107
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 8B
     type: disisipkan
     by: uu_4_2026
-    instruction: 114
+    instruction: 108
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 100A
     type: diubah
     by: uu_4_2026
-    instruction: 115
+    instruction: 109
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '22'
     type: diubah
     by: uu_4_2026
-    instruction: 115
+    instruction: 109
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '22'
     type: diubah
     by: uu_4_2026
-    instruction: 116
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: 100E
-    type: disisipkan
-    by: uu_4_2026
-    instruction: 117
+    instruction: 110
     point: uu_4_2023_2026-06-17
     wording: read
-  - pasal: '101'
-    type: diubah
-    by: uu_4_2026
-    instruction: 118
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
   - pasal: '22'
     type: dihapus
     by: uu_4_2026
-    instruction: 119
+    instruction: 111
     point: uu_4_2023_2026-06-17
     wording: none
+  - pasal: '101'
+    type: diubah
+    by: uu_4_2026
+    instruction: 111
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
   - pasal: 39A
     type: disisipkan
     by: uu_4_2026
-    instruction: 121
+    instruction: 113
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 50A
     type: disisipkan
     by: uu_4_2026
-    instruction: 123
+    instruction: 115
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '51'
     type: diubah
     by: uu_4_2026
-    instruction: 124
+    instruction: 116
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '52'
     type: diubah
     by: uu_4_2026
-    instruction: 125
+    instruction: 117
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '20'
     type: diubah
     by: uu_4_2026
-    instruction: 126
+    instruction: 118
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '53'
     type: diubah
     by: uu_4_2026
-    instruction: 127
+    instruction: 119
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '52'
     type: diubah
     by: uu_4_2026
-    instruction: 127
-    point: uu_4_2023_2026-06-17
-    wording: unreadable
-  - pasal: 72A
-    type: diubah
-    by: uu_4_2026
-    instruction: 128
+    instruction: 119
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: '52'
     type: dihapus
     by: uu_4_2026
-    instruction: 129
+    instruction: 120
     point: uu_4_2023_2026-06-17
     wording: none
+  - pasal: 72A
+    type: diubah
+    by: uu_4_2026
+    instruction: 120
+    point: uu_4_2023_2026-06-17
+    wording: unreadable
   - pasal: 52A
     type: disisipkan
     by: uu_4_2026
-    instruction: 130
+    instruction: 121
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '4'
     type: diubah
     by: uu_4_2026
-    instruction: 131
+    instruction: 122
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '79'
     type: diubah
     by: uu_4_2026
-    instruction: 132
+    instruction: 123
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '81'
     type: diubah
     by: uu_4_2026
-    instruction: 133
+    instruction: 124
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '83'
     type: diubah
     by: uu_4_2026
-    instruction: 134
+    instruction: 125
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '84'
     type: diubah
     by: uu_4_2026
-    instruction: 135
+    instruction: 126
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '90'
     type: diubah
     by: uu_4_2026
-    instruction: 136
+    instruction: 127
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90A
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90B
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90C
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90D
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90E
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 90F
     type: disisipkan
     by: uu_4_2026
-    instruction: 137
+    instruction: 128
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '91'
     type: diubah
     by: uu_4_2026
-    instruction: 138
+    instruction: 129
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 91A
     type: disisipkan
     by: uu_4_2026
-    instruction: 139
+    instruction: 130
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '93'
     type: diubah
     by: uu_4_2026
-    instruction: 140
+    instruction: 131
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '98'
     type: diubah
     by: uu_4_2026
-    instruction: 141
+    instruction: 132
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 101A
     type: disisipkan
     by: uu_4_2026
-    instruction: 142
+    instruction: 133
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 101B
     type: disisipkan
     by: uu_4_2026
-    instruction: 142
+    instruction: 133
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 101C
     type: disisipkan
     by: uu_4_2026
-    instruction: 142
+    instruction: 133
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '103'
     type: diubah
     by: uu_4_2026
-    instruction: 143
+    instruction: 134
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 132A
     type: disisipkan
     by: uu_4_2026
-    instruction: 145
+    instruction: 136
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '213'
     type: diubah
     by: uu_4_2026
-    instruction: 146
+    instruction: 137
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '215'
     type: diubah
     by: uu_4_2026
-    instruction: 147
+    instruction: 138
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '220'
     type: diubah
     by: uu_4_2026
-    instruction: 148
+    instruction: 139
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221A
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221B
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221C
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221D
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221E
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 221F
     type: disisipkan
     by: uu_4_2026
-    instruction: 149
+    instruction: 140
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '247'
     type: diubah
     by: uu_4_2026
-    instruction: 150
+    instruction: 141
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 248A
     type: disisipkan
     by: uu_4_2026
-    instruction: 152
+    instruction: 143
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '250'
     type: diubah
     by: uu_4_2026
-    instruction: 153
+    instruction: 144
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '251'
     type: diubah
     by: uu_4_2026
-    instruction: 154
+    instruction: 145
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 16C
     type: diubah
     by: uu_4_2026
-    instruction: 155
+    instruction: 146
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '276'
     type: diubah
     by: uu_4_2026
-    instruction: 155
+    instruction: 146
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 20B
     type: diubah
     by: uu_4_2026
-    instruction: 156
+    instruction: 147
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '276'
     type: diubah
     by: uu_4_2026
-    instruction: 156
+    instruction: 147
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 278A
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278B
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278C
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278D
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278E
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278F
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278G
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278H
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278J
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278K
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278L
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278M
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: 278N
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '2780'
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: read
   - pasal: '2781'
     type: diubah
     by: uu_4_2026
-    instruction: 157
+    instruction: 148
     point: uu_4_2023_2026-06-17
     wording: unreadable
   - pasal: 304A
     type: disisipkan
     by: uu_4_2026
-    instruction: 158
+    instruction: 149
     point: uu_4_2023_2026-06-17
     wording: read

@@ -98,16 +98,11 @@ history:
     - uu_18_2025
     order: 3
     counts:
-      diubah: 43
-      disisipkan: 39
+      diubah: 26
+      disisipkan: 57
       dihapus: 7
     missing_before: 2
-    unreadable:
-    - '110'
-    - '111'
-    - '170'
-    - '171'
-    - '175'
+    unreadable: []
     not_applied:
     - by: uu_18_2025
       instruction: 2
@@ -131,26 +126,38 @@ history:
       affects_wording: false
     - by: uu_18_2025
       instruction: 33
+      header: Bagian Ketiga BAB VII dihapus.
+      affects_wording: true
+    - by: uu_18_2025
+      instruction: 34
       header: 'Judul BAB VIII diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_18_2025
-      instruction: 37
+      instruction: 38
+      header: BAB XI dihapus.
+      affects_wording: true
+    - by: uu_18_2025
+      instruction: 39
       header: 'Judul Bab XII diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_18_2025
-      instruction: 38
+      instruction: 40
       header: Judul Bagian Kesatu Bab XII dihapus.
       affects_wording: false
     - by: uu_18_2025
-      instruction: 41
+      instruction: 43
       header: Judul Bagian Kedua Bab XII dihapus.
       affects_wording: false
     - by: uu_18_2025
-      instruction: 45
+      instruction: 47
       header: Judul Bagian Ketiga BAB XII dihapus.
       affects_wording: false
     - by: uu_18_2025
-      instruction: 52
+      instruction: 55
+      header: BAB XIV dihapus.
+      affects_wording: true
+    - by: uu_18_2025
+      instruction: 56
       header: Judul BAB XV dihapus.
       affects_wording: false
     complete: false
@@ -234,113 +241,113 @@ history:
     point: uu_10_2009_2025-10-29
     wording: none
   - pasal: 11A
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11B
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11C
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11D
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11E
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11F
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11G
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11H
-    type: diubah
+    type: disisipkan
+    by: uu_18_2025
+    instruction: 15
+    point: uu_10_2009_2025-10-29
+    wording: read
+  - pasal: 11I
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11J
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11K
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11L
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11M
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11N
-    type: diubah
+    type: disisipkan
+    by: uu_18_2025
+    instruction: 15
+    point: uu_10_2009_2025-10-29
+    wording: read
+  - pasal: 11O
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11P
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11Q
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 11R
-    type: diubah
+    type: disisipkan
     by: uu_18_2025
     instruction: 15
     point: uu_10_2009_2025-10-29
     wording: read
-  - pasal: '111'
-    type: diubah
-    by: uu_18_2025
-    instruction: 15
-    point: uu_10_2009_2025-10-29
-    wording: unreadable
-  - pasal: '110'
-    type: diubah
-    by: uu_18_2025
-    instruction: 15
-    point: uu_10_2009_2025-10-29
-    wording: unreadable
   - pasal: '12'
     type: diubah
     by: uu_18_2025
@@ -419,6 +426,12 @@ history:
     instruction: 23
     point: uu_10_2009_2025-10-29
     wording: read
+  - pasal: 17I
+    type: disisipkan
+    by: uu_18_2025
+    instruction: 23
+    point: uu_10_2009_2025-10-29
+    wording: read
   - pasal: 17J
     type: disisipkan
     by: uu_18_2025
@@ -449,6 +462,12 @@ history:
     instruction: 23
     point: uu_10_2009_2025-10-29
     wording: read
+  - pasal: 17O
+    type: disisipkan
+    by: uu_18_2025
+    instruction: 23
+    point: uu_10_2009_2025-10-29
+    wording: read
   - pasal: 17P
     type: disisipkan
     by: uu_18_2025
@@ -462,6 +481,12 @@ history:
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 17R
+    type: disisipkan
+    by: uu_18_2025
+    instruction: 23
+    point: uu_10_2009_2025-10-29
+    wording: read
+  - pasal: 17S
     type: disisipkan
     by: uu_18_2025
     instruction: 23
@@ -509,24 +534,6 @@ history:
     instruction: 23
     point: uu_10_2009_2025-10-29
     wording: read
-  - pasal: '171'
-    type: disisipkan
-    by: uu_18_2025
-    instruction: 23
-    point: uu_10_2009_2025-10-29
-    wording: unreadable
-  - pasal: '170'
-    type: disisipkan
-    by: uu_18_2025
-    instruction: 23
-    point: uu_10_2009_2025-10-29
-    wording: unreadable
-  - pasal: '175'
-    type: disisipkan
-    by: uu_18_2025
-    instruction: 23
-    point: uu_10_2009_2025-10-29
-    wording: unreadable
   - pasal: '18'
     type: dihapus
     by: uu_18_2025
@@ -578,114 +585,120 @@ history:
   - pasal: '28'
     type: diubah
     by: uu_18_2025
-    instruction: 34
+    instruction: 35
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 30A
     type: disisipkan
     by: uu_18_2025
-    instruction: 35
+    instruction: 36
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 30B
     type: disisipkan
     by: uu_18_2025
-    instruction: 35
+    instruction: 36
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 30C
     type: disisipkan
     by: uu_18_2025
-    instruction: 35
+    instruction: 36
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '31'
     type: diubah
     by: uu_18_2025
-    instruction: 36
+    instruction: 37
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '52'
     type: diubah
     by: uu_18_2025
-    instruction: 39
+    instruction: 41
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 52A
     type: disisipkan
     by: uu_18_2025
-    instruction: 40
+    instruction: 42
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 52B
     type: disisipkan
     by: uu_18_2025
-    instruction: 40
+    instruction: 42
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '53'
     type: diubah
     by: uu_18_2025
-    instruction: 42
+    instruction: 44
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 53A
     type: disisipkan
     by: uu_18_2025
-    instruction: 43
+    instruction: 45
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '55'
     type: diubah
     by: uu_18_2025
-    instruction: 44
+    instruction: 46
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 55A
     type: disisipkan
     by: uu_18_2025
-    instruction: 46
+    instruction: 48
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '57'
     type: diubah
     by: uu_18_2025
-    instruction: 47
+    instruction: 49
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: 57A
     type: disisipkan
     by: uu_18_2025
-    instruction: 48
+    instruction: 50
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '58'
     type: diubah
     by: uu_18_2025
-    instruction: 49
+    instruction: 51
+    point: uu_10_2009_2025-10-29
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_18_2025
+    instruction: 52
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '60'
     type: dihapus
     by: uu_18_2025
-    instruction: 50
+    instruction: 53
     point: uu_10_2009_2025-10-29
     wording: none
   - pasal: '61'
     type: diubah
     by: uu_18_2025
-    instruction: 51
+    instruction: 54
     point: uu_10_2009_2025-10-29
     wording: read
   - pasal: '66'
     type: dihapus
     by: uu_18_2025
-    instruction: 53
+    instruction: 57
     point: uu_10_2009_2025-10-29
     wording: none
   - pasal: '69'
     type: diubah
     by: uu_18_2025
-    instruction: 54
+    instruction: 58
     point: uu_10_2009_2025-10-29
     wording: read

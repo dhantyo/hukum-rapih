@@ -82,14 +82,13 @@ history:
     - uu_5_2010
     order: 1
     counts:
-      diubah: 4
+      diubah: 3
       disisipkan: 2
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - 15A
+    unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
   - pasal: '2'
     type: diubah
@@ -115,15 +114,9 @@ history:
     instruction: 4
     point: uu_22_2002_2010-08-23
     wording: read
-  - pasal: '15'
-    type: diubah
-    by: uu_5_2010
-    instruction: 5
-    point: uu_22_2002_2010-08-23
-    wording: read
   - pasal: 15A
     type: disisipkan
     by: uu_5_2010
     instruction: 5
     point: uu_22_2002_2010-08-23
-    wording: unreadable
+    wording: read

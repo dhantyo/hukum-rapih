@@ -87,13 +87,14 @@ history:
       disisipkan: 0
       dihapus: 0
     missing_before: 0
-    unreadable: []
+    unreadable:
+    - '1'
     not_applied: []
-    complete: true
+    complete: false
   changes:
-  - pasal: '199'
+  - pasal: '1'
     type: diubah
     by: perppu_3_2000
     instruction: 1
     point: uu_11_1998_2000-09-25
-    wording: read
+    wording: unreadable

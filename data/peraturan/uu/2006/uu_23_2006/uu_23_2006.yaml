@@ -89,23 +89,14 @@ history:
     - uu_24_2013
     order: 1
     counts:
-      diubah: 25
-      disisipkan: 4
+      diubah: 26
+      disisipkan: 7
       dihapus: 1
     missing_before: 0
-    unreadable: []
-    not_applied:
-    - by: uu_24_2013
-      instruction: 20
-      header: 'Di antara BAB VIII dan BAB IX disisipkan 1 (satu) BAB, yakni BAB VIIIA
-        sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_24_2013
-      instruction: 24
-      header: 'Di antara BAB IX dan BAB X disisipkan 1 (satu) BAB, yakni BAB IXA sehingga
-        berbunyi sebagai berikut:'
-      affects_wording: false
-    complete: true
+    unreadable:
+    - '64'
+    not_applied: []
+    complete: false
   changes:
   - pasal: '1'
     type: diubah
@@ -221,6 +212,12 @@ history:
     instruction: 19
     point: uu_23_2006_2013-12-24
     wording: read
+  - pasal: 83A
+    type: disisipkan
+    by: uu_24_2013
+    instruction: 20
+    point: uu_23_2006_2013-12-24
+    wording: read
   - pasal: '84'
     type: diubah
     by: uu_24_2013
@@ -239,6 +236,18 @@ history:
     instruction: 23
     point: uu_23_2006_2013-12-24
     wording: none
+  - pasal: 87A
+    type: disisipkan
+    by: uu_24_2013
+    instruction: 24
+    point: uu_23_2006_2013-12-24
+    wording: read
+  - pasal: 87B
+    type: disisipkan
+    by: uu_24_2013
+    instruction: 24
+    point: uu_23_2006_2013-12-24
+    wording: read
   - pasal: '94'
     type: diubah
     by: uu_24_2013
@@ -275,15 +284,21 @@ history:
     instruction: 29
     point: uu_23_2006_2013-12-24
     wording: read
-  - pasal: '102'
+  - pasal: '64'
     type: diubah
     by: uu_24_2013
     instruction: 30
+    point: uu_23_2006_2013-12-24
+    wording: unreadable
+  - pasal: '102'
+    type: diubah
+    by: uu_24_2013
+    instruction: 31
     point: uu_23_2006_2013-12-24
     wording: read
   - pasal: '103'
     type: diubah
     by: uu_24_2013
-    instruction: 31
+    instruction: 32
     point: uu_23_2006_2013-12-24
     wording: read

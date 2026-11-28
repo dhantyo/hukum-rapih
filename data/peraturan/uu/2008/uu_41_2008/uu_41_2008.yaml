@@ -71,8 +71,8 @@ history:
     - uu_26_2009
     order: 1
     counts:
-      diubah: 13
-      disisipkan: 0
+      diubah: 12
+      disisipkan: 2
       dihapus: 0
     missing_before: 0
     unreadable: []
@@ -116,13 +116,13 @@ history:
     point: uu_41_2008_2009-08-25
     wording: read
   - pasal: 11A
-    type: diubah
+    type: disisipkan
     by: uu_26_2009
     instruction: 7
     point: uu_41_2008_2009-08-25
     wording: read
   - pasal: 13A
-    type: diubah
+    type: disisipkan
     by: uu_26_2009
     instruction: 8
     point: uu_41_2008_2009-08-25
@@ -155,5 +155,11 @@ history:
     type: diubah
     by: uu_26_2009
     instruction: 13
+    point: uu_41_2008_2009-08-25
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_26_2009
+    instruction: 14
     point: uu_41_2008_2009-08-25
     wording: read

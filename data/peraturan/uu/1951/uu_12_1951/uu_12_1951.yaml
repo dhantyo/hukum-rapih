@@ -80,14 +80,16 @@ history:
     order: 1
     counts:
       diubah: 0
-      disisipkan: 0
+      disisipkan: 1
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_14_1960
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  changes: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: 5a
+    type: disisipkan
+    by: perppu_14_1960
+    instruction: 1
+    point: uu_12_1951_1960-04-07
+    wording: read

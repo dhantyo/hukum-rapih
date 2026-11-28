@@ -105,9 +105,9 @@ history:
     - uu_65_2024
     order: 3
     counts:
-      diubah: 32
+      diubah: 35
       disisipkan: 8
-      dihapus: 5
+      dihapus: 3
     missing_before: 2
     unreadable: []
     not_applied:
@@ -116,22 +116,14 @@ history:
       header: Penjelasan ayat (3) Pasal 14 diubah sebagaimana tercantum dalam penjelasan.
       affects_wording: false
     - by: uu_65_2024
-      instruction: 14
-      header: Ketentuan ayat (3)
-      affects_wording: true
+      instruction: 22
+      header: 'Di dalam Bab V ditambahkan 1 (satu) bagian, yakni Bagian Keempat sehingga
+        berbunyi sebagai berikut:'
+      affects_wording: false
     - by: uu_65_2024
       instruction: 27
       header: 'Bagian Kedua Bab VI diubah, sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_65_2024
-      instruction: 29
-      header: 'Ketentuan ayat (2), ayat (5), ayat (6), dan ayat (9) diubah dan ditambahkan
-        1 (satu) ayat, yakni ayat (10), sehingga Pasal 70 berbunyi sebagai berikut:'
-      affects_wording: true
-    - by: uu_65_2024
-      instruction: 48
-      header: Ketentuan ayat (1)
-      affects_wording: true
     complete: false
   changes:
   - pasal: '1'
@@ -207,51 +199,51 @@ history:
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '35'
-    type: dihapus
+    type: diubah
     by: uu_65_2024
-    instruction: 15
+    instruction: 14
     point: uu_13_2016_2024-10-28
-    wording: none
+    wording: read
   - pasal: '36'
     type: diubah
     by: uu_65_2024
-    instruction: 16
+    instruction: 15
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '39'
     type: diubah
     by: uu_65_2024
-    instruction: 17
+    instruction: 16
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '43'
     type: diubah
     by: uu_65_2024
-    instruction: 18
+    instruction: 17
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '46'
     type: diubah
     by: uu_65_2024
-    instruction: 19
+    instruction: 18
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '48'
     type: diubah
     by: uu_65_2024
-    instruction: 20
+    instruction: 19
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '54'
     type: diubah
     by: uu_65_2024
-    instruction: 21
+    instruction: 20
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: 55A
     type: disisipkan
     by: uu_65_2024
-    instruction: 22
+    instruction: 21
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: 63A
@@ -282,6 +274,12 @@ history:
     type: diubah
     by: uu_65_2024
     instruction: 28
+    point: uu_13_2016_2024-10-28
+    wording: read
+  - pasal: '70'
+    type: diubah
+    by: uu_65_2024
+    instruction: 29
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: 71A
@@ -393,15 +391,15 @@ history:
     point: uu_13_2016_2024-10-28
     wording: read
   - pasal: '134'
-    type: dihapus
+    type: diubah
     by: uu_65_2024
-    instruction: 49
+    instruction: 48
     point: uu_13_2016_2024-10-28
-    wording: none
+    wording: read
   - pasal: '167'
     type: diubah
     by: uu_65_2024
-    instruction: 50
+    instruction: 49
     point: uu_13_2016_2024-10-28
     wording: read
 typed_pdf:

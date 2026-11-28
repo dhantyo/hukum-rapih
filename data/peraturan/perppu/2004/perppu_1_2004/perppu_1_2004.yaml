@@ -17,6 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/42492/PP_Pengganti_UU_No_1_
 relationships:
   amends:
   - id: uu_41_1999
+    changes:
+      disisipkan:
+      - 83A
+      - 83B
   amended_by: []
   revokes: []
   revoked_by: []

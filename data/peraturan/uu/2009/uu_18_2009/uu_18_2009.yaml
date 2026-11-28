@@ -107,26 +107,23 @@ history:
     - uu_41_2014
     order: 1
     counts:
-      diubah: 23
-      disisipkan: 9
+      diubah: 16
+      disisipkan: 16
       dihapus: 1
     missing_before: 0
-    unreadable:
-    - '6'
+    unreadable: []
     not_applied:
     - by: uu_41_2014
+      instruction: 2
+      header: Ketentuan Pasal 6 ayat (2) huruf b, substansi tetap dan penjelasannya
+        tentang “inseminasi buatan” dihapus sehingga rumusan penjelasan Pasal 6 adalah
+        sebagaimana
+      affects_wording: false
+    - by: uu_41_2014
       instruction: 3
-      header: Penjelasan Pasal demi Pasal Angka 2 Undang-undang ini.
+      header: 'Judul Bagian Kesatu pada Bab IV diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_41_2014
-      instruction: 4
-      header: Judul Bagian Kesatu pada
-      affects_wording: false
-    - by: uu_41_2014
-      instruction: 5
-      header: 'Bab IV diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -134,195 +131,195 @@ history:
     instruction: 1
     point: uu_18_2009_2014-10-17
     wording: read
-  - pasal: '6'
-    type: diubah
-    by: uu_41_2014
-    instruction: 2
-    point: uu_18_2009_2014-10-17
-    wording: unreadable
   - pasal: '13'
     type: diubah
     by: uu_41_2014
-    instruction: 6
+    instruction: 4
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '15'
     type: diubah
     by: uu_41_2014
-    instruction: 7
+    instruction: 5
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '16'
     type: diubah
     by: uu_41_2014
-    instruction: 8
+    instruction: 6
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '18'
     type: diubah
     by: uu_41_2014
-    instruction: 9
+    instruction: 7
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '31'
     type: diubah
     by: uu_41_2014
-    instruction: 10
+    instruction: 8
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '32'
     type: diubah
     by: uu_41_2014
-    instruction: 11
+    instruction: 9
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '36'
     type: diubah
     by: uu_41_2014
-    instruction: 12
+    instruction: 10
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 36A
     type: disisipkan
     by: uu_41_2014
-    instruction: 13
+    instruction: 11
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 36B
     type: disisipkan
     by: uu_41_2014
-    instruction: 13
+    instruction: 11
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 36C
     type: disisipkan
     by: uu_41_2014
-    instruction: 13
+    instruction: 11
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 36D
     type: disisipkan
     by: uu_41_2014
-    instruction: 13
+    instruction: 11
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 36E
     type: disisipkan
     by: uu_41_2014
-    instruction: 13
+    instruction: 11
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '37'
     type: diubah
     by: uu_41_2014
-    instruction: 14
+    instruction: 12
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '41'
     type: diubah
     by: uu_41_2014
-    instruction: 15
+    instruction: 13
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 41A
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 16
+    instruction: 14
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 41B
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 16
+    instruction: 14
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '58'
     type: diubah
     by: uu_41_2014
-    instruction: 17
+    instruction: 15
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '59'
     type: diubah
     by: uu_41_2014
-    instruction: 18
+    instruction: 16
+    point: uu_18_2009_2014-10-17
+    wording: read
+  - pasal: '65'
+    type: diubah
+    by: uu_41_2014
+    instruction: 17
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 66A
     type: disisipkan
     by: uu_41_2014
-    instruction: 19
+    instruction: 18
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '68'
     type: diubah
     by: uu_41_2014
-    instruction: 20
+    instruction: 19
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 68A
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 21
+    instruction: 20
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 68B
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 21
+    instruction: 20
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 68C
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 21
+    instruction: 20
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 68D
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 21
+    instruction: 20
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 68E
-    type: diubah
+    type: disisipkan
     by: uu_41_2014
-    instruction: 21
+    instruction: 20
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '85'
     type: diubah
     by: uu_41_2014
-    instruction: 22
+    instruction: 21
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '86'
     type: diubah
     by: uu_41_2014
-    instruction: 23
+    instruction: 22
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 91A
     type: disisipkan
     by: uu_41_2014
-    instruction: 24
+    instruction: 23
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: 91B
     type: disisipkan
     by: uu_41_2014
-    instruction: 24
+    instruction: 23
     point: uu_18_2009_2014-10-17
     wording: read
   - pasal: '96'
     type: dihapus
     by: uu_41_2014
-    instruction: 25
+    instruction: 24
     point: uu_18_2009_2014-10-17
     wording: none
   - pasal: 96A
     type: disisipkan
     by: uu_41_2014
-    instruction: 26
+    instruction: 25
     point: uu_18_2009_2014-10-17
     wording: read

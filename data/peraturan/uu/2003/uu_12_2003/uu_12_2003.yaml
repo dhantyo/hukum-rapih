@@ -123,17 +123,13 @@ history:
     - perppu_1_2006
     order: 2
     counts:
-      diubah: 0
+      diubah: 1
       disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_1_2006
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   changes:
   - pasal: '45'
     type: diubah
@@ -146,4 +142,10 @@ history:
     by: perppu_2_2004
     instruction: 2
     point: uu_12_2003_2004-04-02
+    wording: read
+  - pasal: '144'
+    type: diubah
+    by: perppu_1_2006
+    instruction: 1
+    point: uu_12_2003_2006-03-07
     wording: read

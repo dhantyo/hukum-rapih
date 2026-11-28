@@ -103,16 +103,24 @@ history:
     - uud-perubahan_3_2001
     order: 3
     counts:
-      diubah: 0
-      disisipkan: 0
+      diubah: 8
+      disisipkan: 15
       dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied:
     - by: uud-perubahan_3_2001
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
+      instruction: 2
+      header: Bab VIIA
+      affects_wording: false
+    - by: uud-perubahan_3_2001
+      instruction: 3
+      header: Bab VIIB
+      affects_wording: false
+    - by: uud-perubahan_3_2001
+      instruction: 4
+      header: Bab VIIIA
+      affects_wording: false
     complete: false
   - id: uud_1945_2002-08-10
     kind: gabungan
@@ -122,15 +130,251 @@ history:
     - uud-perubahan_4_2002
     order: 4
     counts:
-      diubah: 0
-      disisipkan: 0
+      diubah: 11
+      disisipkan: 2
       dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied:
     - by: uud-perubahan_4_2002
-      instruction: null
-      header: teks perubahan belum dapat dibaca
+      instruction: 2
+      header: Bab XIII
+      affects_wording: false
+    - by: uud-perubahan_4_2002
+      instruction: 3
+      header: Aturan Peralihan Pasal I, II, dan III
       affects_wording: true
+    - by: uud-perubahan_4_2002
+      instruction: 4
+      header: Aturan Tambahan Pasal I dan II
+      affects_wording: true
+    - by: uud-perubahan_4_2002
+      instruction: 5
+      header: Pengubahan penomoran Pasal 3 ayat (3) dan ayat (4) Perubahan Ketiga
+        Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjadi Pasal 3 ayat
+        (2) dan ayat (
+      affects_wording: true
+    - by: uud-perubahan_4_2002
+      instruction: 6
+      header: Penghapusan judul Bab IV tentang Dewan Pertimbangan Agung dan penghapusan
+        substansi Pasal 16 serta penempatannya ke dalam Bab III tentang Kekuasaan
+        Pemerintahan
+      affects_wording: false
     complete: false
-  changes: []
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 6A
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 7A
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 7B
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 7C
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 22C
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 22D
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 22E
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 23A
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 23C
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 23E
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 23F
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 23G
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 24A
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 24B
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: 24C
+    type: disisipkan
+    by: uud-perubahan_3_2001
+    instruction: 1
+    point: uud_1945_2001-11-09
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: 6A
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: 23B
+    type: disisipkan
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: 23D
+    type: disisipkan
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uud-perubahan_4_2002
+    instruction: 1
+    point: uud_1945_2002-08-10
+    wording: read

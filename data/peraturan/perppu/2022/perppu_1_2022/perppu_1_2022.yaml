@@ -33,7 +33,8 @@ relationships:
   revokes: []
   revoked_by: []
   enacts: []
-  enacted_by: []
+  enacted_by:
+  - uu_7_2023
 versions:
 - id: perppu_1_2022_2022-12-12
   kind: asli

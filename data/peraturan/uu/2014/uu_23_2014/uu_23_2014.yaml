@@ -223,12 +223,8 @@ history:
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_2_2015
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   - id: uu_23_2014_2015-03-18
     kind: gabungan
     date: '2015-03-18'
@@ -237,17 +233,13 @@ history:
     - uu_9_2015
     order: 2
     counts:
-      diubah: 5
+      diubah: 6
       disisipkan: 0
-      dihapus: 1
+      dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_9_2015
-      instruction: 2
-      header: Ketentuan ayat (1) huruf f
-      affects_wording: true
-    complete: false
+    not_applied: []
+    complete: true
   changes:
   - pasal: '101'
     type: diubah
@@ -268,32 +260,32 @@ history:
     point: uu_23_2014_2015-03-18
     wording: read
   - pasal: '65'
-    type: dihapus
+    type: diubah
     by: uu_9_2015
-    instruction: 3
+    instruction: 2
     point: uu_23_2014_2015-03-18
-    wording: none
+    wording: read
   - pasal: '66'
     type: diubah
     by: uu_9_2015
-    instruction: 4
+    instruction: 3
     point: uu_23_2014_2015-03-18
     wording: read
   - pasal: '88'
     type: diubah
     by: uu_9_2015
-    instruction: 5
+    instruction: 4
     point: uu_23_2014_2015-03-18
     wording: read
   - pasal: '101'
     type: diubah
     by: uu_9_2015
-    instruction: 6
+    instruction: 5
     point: uu_23_2014_2015-03-18
     wording: read
   - pasal: '154'
     type: diubah
     by: uu_9_2015
-    instruction: 7
+    instruction: 6
     point: uu_23_2014_2015-03-18
     wording: read

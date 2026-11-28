@@ -123,31 +123,21 @@ history:
     - uu_8_2011
     order: 1
     counts:
-      diubah: 18
-      disisipkan: 9
+      diubah: 17
+      disisipkan: 11
       dihapus: 3
     missing_before: 0
-    unreadable:
-    - '35'
+    unreadable: []
     not_applied:
     - by: uu_8_2011
       instruction: 4
-      header: Judul Bagian Ketiga
+      header: 'Judul Bagian Ketiga Bab II diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_8_2011
-      instruction: 5
-      header: 'Bab II diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_8_2011
-      instruction: 9
+      instruction: 8
       header: 'Penjelasan Pasal 10 diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_8_2011
-      instruction: 14
-      header: 'Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA yang
-        berbunyi sebagai berikut:'
-      affects_wording: false
-    complete: false
+    complete: true
   - id: uu_24_2003_2013-10-17
     kind: gabungan
     date: '2013-10-17'
@@ -160,14 +150,13 @@ history:
       disisipkan: 3
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '35'
+    unreadable: []
     not_applied:
     - by: perppu_1_2013
       instruction: 6
       header: 'Judul Bab IVA diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    complete: true
   - id: uu_24_2003_2014-09-15
     kind: gabungan
     date: '2014-09-15'
@@ -180,14 +169,9 @@ history:
       disisipkan: 0
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '35'
-    not_applied:
-    - by: uu_4_2014
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
+    unreadable: []
+    not_applied: []
+    complete: true
   - id: uu_24_2003_2020-09-29
     kind: gabungan
     date: '2020-09-29'
@@ -196,42 +180,21 @@ history:
     - uu_7_2020
     order: 3
     counts:
-      diubah: 6
+      diubah: 10
       disisipkan: 0
-      dihapus: 9
+      dihapus: 3
     missing_before: 0
-    unreadable:
-    - '35'
+    unreadable: []
     not_applied:
     - by: uu_7_2020
-      instruction: 6
+      instruction: 5
       header: Judul Bagian Kedua Bab IV dihapus.
       affects_wording: false
     - by: uu_7_2020
-      instruction: 8
-      header: Judul Bagian Ketiga
+      instruction: 7
+      header: 'Judul Bagian Ketiga Bab IV diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_7_2020
-      instruction: 9
-      header: 'Bab IV diubah sehingga berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_7_2020
-      instruction: 10
-      header: Ketentuan huruf d ayat (1)
-      affects_wording: true
-    - by: uu_7_2020
-      instruction: 12
-      header: Ketentuan huruf b ayat (1) dan ayat (5)
-      affects_wording: true
-    - by: uu_7_2020
-      instruction: 18
-      header: Ketentuan ayat (2a)
-      affects_wording: true
-    - by: uu_7_2020
-      instruction: 20
-      header: Ketentuan ayat (2)
-      affects_wording: true
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -254,47 +217,59 @@ history:
   - pasal: '7'
     type: diubah
     by: uu_8_2011
-    instruction: 6
+    instruction: 5
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 7A
     type: disisipkan
     by: uu_8_2011
-    instruction: 7
+    instruction: 6
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 7B
     type: disisipkan
     by: uu_8_2011
-    instruction: 7
+    instruction: 6
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '8'
     type: diubah
     by: uu_8_2011
-    instruction: 8
+    instruction: 7
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '15'
     type: diubah
     by: uu_8_2011
-    instruction: 10
+    instruction: 9
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '16'
     type: dihapus
     by: uu_8_2011
-    instruction: 11
+    instruction: 10
     point: uu_24_2003_2011-07-20
     wording: none
   - pasal: '23'
     type: diubah
     by: uu_8_2011
-    instruction: 12
+    instruction: 11
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '26'
     type: diubah
+    by: uu_8_2011
+    instruction: 12
+    point: uu_24_2003_2011-07-20
+    wording: read
+  - pasal: 27A
+    type: disisipkan
+    by: uu_8_2011
+    instruction: 13
+    point: uu_24_2003_2011-07-20
+    wording: read
+  - pasal: 27B
+    type: disisipkan
     by: uu_8_2011
     instruction: 13
     point: uu_24_2003_2011-07-20
@@ -302,103 +277,97 @@ history:
   - pasal: '32'
     type: diubah
     by: uu_8_2011
-    instruction: 15
+    instruction: 14
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 33A
     type: disisipkan
     by: uu_8_2011
-    instruction: 16
+    instruction: 15
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '34'
     type: diubah
     by: uu_8_2011
-    instruction: 17
+    instruction: 16
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '35'
     type: diubah
     by: uu_8_2011
-    instruction: 18
+    instruction: 17
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 35A
     type: disisipkan
     by: uu_8_2011
-    instruction: 19
+    instruction: 18
     point: uu_24_2003_2011-07-20
     wording: read
-  - pasal: '35'
-    type: diubah
-    by: uu_8_2011
-    instruction: 19
-    point: uu_24_2003_2011-07-20
-    wording: unreadable
   - pasal: '41'
     type: diubah
     by: uu_8_2011
-    instruction: 20
+    instruction: 19
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 42A
     type: disisipkan
     by: uu_8_2011
-    instruction: 21
+    instruction: 20
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 45A
     type: disisipkan
     by: uu_8_2011
-    instruction: 22
+    instruction: 21
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 48A
     type: disisipkan
     by: uu_8_2011
-    instruction: 23
+    instruction: 22
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '50'
     type: dihapus
     by: uu_8_2011
-    instruction: 24
+    instruction: 23
     point: uu_24_2003_2011-07-20
     wording: none
   - pasal: 50A
     type: disisipkan
     by: uu_8_2011
-    instruction: 25
+    instruction: 24
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: 51A
     type: disisipkan
     by: uu_8_2011
-    instruction: 26
+    instruction: 25
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '57'
     type: diubah
     by: uu_8_2011
-    instruction: 27
+    instruction: 26
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '59'
     type: diubah
     by: uu_8_2011
-    instruction: 28
+    instruction: 27
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '60'
     type: diubah
     by: uu_8_2011
-    instruction: 29
+    instruction: 28
     point: uu_24_2003_2011-07-20
     wording: read
   - pasal: '65'
     type: dihapus
     by: uu_8_2011
-    instruction: 30
+    instruction: 29
     point: uu_24_2003_2011-07-20
     wording: none
   - pasal: '79'
@@ -466,88 +435,76 @@ history:
     by: uu_7_2020
     instruction: 1
     point: uu_24_2003_2020-09-29
-    wording: unreadable
-  - pasal: '4'
-    type: dihapus
-    by: uu_7_2020
-    instruction: 2
-    point: uu_24_2003_2020-09-29
-    wording: none
+    wording: read
   - pasal: 7A
     type: diubah
     by: uu_7_2020
-    instruction: 3
+    instruction: 2
     point: uu_24_2003_2020-09-29
     wording: read
   - pasal: '15'
     type: diubah
     by: uu_7_2020
-    instruction: 4
+    instruction: 3
     point: uu_24_2003_2020-09-29
     wording: read
   - pasal: '20'
     type: diubah
     by: uu_7_2020
-    instruction: 5
+    instruction: 4
     point: uu_24_2003_2020-09-29
     wording: read
   - pasal: '22'
     type: dihapus
     by: uu_7_2020
-    instruction: 7
+    instruction: 6
     point: uu_24_2003_2020-09-29
     wording: none
   - pasal: '23'
+    type: diubah
+    by: uu_7_2020
+    instruction: 8
+    point: uu_24_2003_2020-09-29
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_7_2020
+    instruction: 9
+    point: uu_24_2003_2020-09-29
+    wording: read
+  - pasal: 27A
+    type: diubah
+    by: uu_7_2020
+    instruction: 10
+    point: uu_24_2003_2020-09-29
+    wording: read
+  - pasal: 45A
     type: dihapus
     by: uu_7_2020
     instruction: 11
     point: uu_24_2003_2020-09-29
     wording: none
-  - pasal: '26'
+  - pasal: 50A
     type: dihapus
+    by: uu_7_2020
+    instruction: 12
+    point: uu_24_2003_2020-09-29
+    wording: none
+  - pasal: '57'
+    type: diubah
     by: uu_7_2020
     instruction: 13
     point: uu_24_2003_2020-09-29
-    wording: none
-  - pasal: 27A
+    wording: read
+  - pasal: '59'
     type: diubah
     by: uu_7_2020
     instruction: 14
     point: uu_24_2003_2020-09-29
-    wording: unreadable
-  - pasal: 27A
-    type: dihapus
-    by: uu_7_2020
-    instruction: 15
-    point: uu_24_2003_2020-09-29
-    wording: none
-  - pasal: 45A
-    type: dihapus
-    by: uu_7_2020
-    instruction: 16
-    point: uu_24_2003_2020-09-29
-    wording: none
-  - pasal: 50A
-    type: dihapus
-    by: uu_7_2020
-    instruction: 17
-    point: uu_24_2003_2020-09-29
-    wording: none
-  - pasal: '57'
-    type: dihapus
-    by: uu_7_2020
-    instruction: 19
-    point: uu_24_2003_2020-09-29
-    wording: none
-  - pasal: '59'
-    type: dihapus
-    by: uu_7_2020
-    instruction: 21
-    point: uu_24_2003_2020-09-29
-    wording: none
+    wording: read
   - pasal: '87'
     type: diubah
     by: uu_7_2020
-    instruction: 22
+    instruction: 15
     point: uu_24_2003_2020-09-29
     wording: read

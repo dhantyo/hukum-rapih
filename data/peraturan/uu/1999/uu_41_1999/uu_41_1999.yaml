@@ -108,14 +108,22 @@ history:
     order: 1
     counts:
       diubah: 0
-      disisipkan: 0
+      disisipkan: 2
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_1_2004
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  changes: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: 83A
+    type: disisipkan
+    by: perppu_1_2004
+    instruction: 1
+    point: uu_41_1999_2004-03-11
+    wording: read
+  - pasal: 83B
+    type: disisipkan
+    by: perppu_1_2004
+    instruction: 1
+    point: uu_41_1999_2004-03-11
+    wording: read

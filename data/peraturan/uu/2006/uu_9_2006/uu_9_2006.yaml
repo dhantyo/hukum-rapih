@@ -78,16 +78,11 @@ history:
     order: 1
     counts:
       diubah: 7
-      disisipkan: 3
+      disisipkan: 12
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_9_2011
-      instruction: 7
-      header: 'Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga
-        berbunyi sebagai berikut:'
-      affects_wording: false
+    not_applied: []
     complete: true
   changes:
   - pasal: '1'
@@ -124,6 +119,60 @@ history:
     type: diubah
     by: uu_9_2011
     instruction: 6
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37A
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37B
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37C
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37D
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37E
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37F
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37G
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: 37H
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
+    point: uu_9_2006_2011-08-08
+    wording: read
+  - pasal: '371'
+    type: disisipkan
+    by: uu_9_2011
+    instruction: 7
     point: uu_9_2006_2011-08-08
     wording: read
   - pasal: '40'

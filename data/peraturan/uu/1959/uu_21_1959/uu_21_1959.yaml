@@ -101,13 +101,15 @@ history:
     counts:
       diubah: 0
       disisipkan: 0
-      dihapus: 0
+      dihapus: 1
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_1_1964
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  changes: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: dihapus
+    by: perppu_1_1964
+    instruction: 1
+    point: uu_21_1959_1964-01-06
+    wording: none

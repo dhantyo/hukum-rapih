@@ -86,15 +86,17 @@ history:
     - perppu_15_1960
     order: 1
     counts:
-      diubah: 0
+      diubah: 1
       disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: perppu_15_1960
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  changes: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '18'
+    type: diubah
+    by: perppu_15_1960
+    instruction: 1
+    point: uu_78_1958_1960-04-07
+    wording: read

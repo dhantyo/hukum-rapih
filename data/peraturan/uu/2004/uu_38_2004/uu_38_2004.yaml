@@ -98,41 +98,26 @@ history:
     - uu_2_2022
     order: 2
     counts:
-      diubah: 27
-      disisipkan: 7
+      diubah: 41
+      disisipkan: 18
       dihapus: 5
     missing_before: 1
-    unreadable:
-    - '12'
-    - '47'
+    unreadable: []
     not_applied:
     - by: uu_2_2022
-      instruction: 23
-      header: Ketentuan Bagian Ketujuh
-      affects_wording: true
-    - by: uu_2_2022
-      instruction: 24
-      header: 'Bab IV diubah sehingga Bagian Ketujuh Bab IV berbunyi sebagai berikut:'
+      instruction: 10
+      header: Ketentuan Pasal 12 tetap, penjelasan Pasal 12 ayat (3) diubah sebagaimana
+        tercantum dalam penjelasan pasal demi pasal.
       affects_wording: false
     - by: uu_2_2022
-      instruction: 40
-      header: 'Di antara Bab V dan Bab VI disisipkan 1 (satu) Bab yakni Bab VA sehingga
-        Bab VA berbunyi sebagai berikut:'
+      instruction: 31
+      header: Ketentuan Pasal 47 tetap, penjelasan Pasal 47 ayat (2) dan ayat (3)
+        diubah sebagaimana tercantum dalam penjelasan pasal demi pasal.
       affects_wording: false
     - by: uu_2_2022
       instruction: 41
-      header: 'Di antara Bab VI dan Bab VII disisipkan 1 (satu) bab, yakni Bab VIA
-        sehingga Bab VIA berbunyi sebagai berikut:'
-      affects_wording: false
-    - by: uu_2_2022
-      instruction: 42
-      header: 'Ketentuan Bab VII diubah sehingga Bab VII berbunyi sebagai berikut:'
+      header: Bab VI dihapus.
       affects_wording: true
-    - by: uu_2_2022
-      instruction: 43
-      header: 'Di antara Bab VII dan Bab VIII disisipkan 1 (satu) bab, yakni Bab VIIA
-        sehingga Bab VIIA berbunyi sebagai berikut:'
-      affects_wording: false
     complete: false
   changes:
   - pasal: '1'
@@ -189,12 +174,6 @@ history:
     instruction: 9
     point: uu_38_2004_2022-01-12
     wording: read
-  - pasal: '12'
-    type: diubah
-    by: uu_2_2022
-    instruction: 10
-    point: uu_38_2004_2022-01-12
-    wording: unreadable
   - pasal: '13'
     type: diubah
     by: uu_2_2022
@@ -267,92 +246,182 @@ history:
     instruction: 22
     point: uu_38_2004_2022-01-12
     wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35A
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35B
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35C
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35D
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35E
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35F
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35G
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 35H
+    type: diubah
+    by: uu_2_2022
+    instruction: 23
+    point: uu_38_2004_2022-01-12
+    wording: read
   - pasal: '36'
     type: diubah
     by: uu_2_2022
-    instruction: 25
+    instruction: 24
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: '37'
     type: dihapus
     by: uu_2_2022
-    instruction: 26
+    instruction: 25
     point: uu_38_2004_2022-01-12
     wording: none
   - pasal: '38'
     type: dihapus
     by: uu_2_2022
-    instruction: 27
+    instruction: 26
     point: uu_38_2004_2022-01-12
     wording: none
   - pasal: '39'
     type: dihapus
     by: uu_2_2022
-    instruction: 28
+    instruction: 27
     point: uu_38_2004_2022-01-12
     wording: none
   - pasal: '40'
     type: dihapus
     by: uu_2_2022
-    instruction: 29
+    instruction: 28
     point: uu_38_2004_2022-01-12
     wording: none
   - pasal: '41'
     type: dihapus
     by: uu_2_2022
-    instruction: 30
+    instruction: 29
     point: uu_38_2004_2022-01-12
     wording: none
   - pasal: '43'
     type: diubah
     by: uu_2_2022
-    instruction: 31
+    instruction: 30
     point: uu_38_2004_2022-01-12
     wording: read
-  - pasal: '47'
-    type: diubah
-    by: uu_2_2022
-    instruction: 32
-    point: uu_38_2004_2022-01-12
-    wording: unreadable
   - pasal: '48'
     type: diubah
     by: uu_2_2022
-    instruction: 33
+    instruction: 32
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: '50'
     type: diubah
     by: uu_2_2022
-    instruction: 34
+    instruction: 33
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: 51A
     type: disisipkan
     by: uu_2_2022
-    instruction: 35
+    instruction: 34
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: 51B
     type: disisipkan
     by: uu_2_2022
-    instruction: 35
+    instruction: 34
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: '52'
     type: diubah
     by: uu_2_2022
-    instruction: 36
+    instruction: 35
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: 52A
     type: disisipkan
     by: uu_2_2022
-    instruction: 37
+    instruction: 36
     point: uu_38_2004_2022-01-12
     wording: read
   - pasal: '55'
     type: diubah
+    by: uu_2_2022
+    instruction: 37
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 56A
+    type: disisipkan
     by: uu_2_2022
     instruction: 38
     point: uu_38_2004_2022-01-12
@@ -363,9 +432,75 @@ history:
     instruction: 39
     point: uu_38_2004_2022-01-12
     wording: read
-  - pasal: 67A
+  - pasal: 57A
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 57B
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 57C
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 57D
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 57E
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 57F
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 40
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 61A
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 42
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 61B
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 42
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 61C
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 42
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_2_2022
+    instruction: 43
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 62A
     type: disisipkan
     by: uu_2_2022
     instruction: 44
+    point: uu_38_2004_2022-01-12
+    wording: read
+  - pasal: 67A
+    type: disisipkan
+    by: uu_2_2022
+    instruction: 45
     point: uu_38_2004_2022-01-12
     wording: read

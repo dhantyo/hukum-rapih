@@ -77,17 +77,35 @@ history:
     - uu_4_1978
     order: 1
     counts:
-      diubah: 0
+      diubah: 4
       disisipkan: 0
-      dihapus: 1
+      dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
-  - pasal: '11'
-    type: dihapus
+  - pasal: '2'
+    type: diubah
     by: uu_4_1978
-    instruction: null
+    instruction: 1
     point: uu_3_1967_1978-07-26
-    wording: none
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_4_1978
+    instruction: 1
+    point: uu_3_1967_1978-07-26
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_4_1978
+    instruction: 1
+    point: uu_3_1967_1978-07-26
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_4_1978
+    instruction: 1
+    point: uu_3_1967_1978-07-26
+    wording: read

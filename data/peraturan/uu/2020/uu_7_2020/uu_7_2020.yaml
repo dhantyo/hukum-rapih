@@ -21,19 +21,20 @@ relationships:
     order: 3
     changes:
       diubah:
+      - '4'
       - 7A
       - '15'
       - '20'
-      - '87'
-      dihapus:
-      - '4'
-      - '22'
       - '23'
       - '26'
-      - 45A
-      - 50A
+      - 27A
       - '57'
       - '59'
+      - '87'
+      dihapus:
+      - '22'
+      - 45A
+      - 50A
   amended_by: []
   revokes: []
   revoked_by: []

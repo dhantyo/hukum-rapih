@@ -129,25 +129,11 @@ history:
     - uu_1_2025
     order: 3
     counts:
-      diubah: 65
-      disisipkan: 112
+      diubah: 37
+      disisipkan: 140
       dihapus: 47
     missing_before: 2
-    unreadable:
-    - 3M
-    - 3N
-    - 3P
-    - 3Q
-    - 3R
-    - 3T
-    - 3U
-    - 3V
-    - 3W
-    - 3X
-    - 3Y
-    - '151'
-    - '431'
-    - '861'
+    unreadable: []
     not_applied:
     - by: uu_1_2025
       instruction: 2
@@ -168,12 +154,12 @@ history:
       instruction: 8
       header: 'Setelah Bab IC ditambahkan 1 (satu) bagian, yakni Bagian Kesatu sehingga
         berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 10
       header: 'Setelah Bagian Kesatu ditambahkan 1 (satu) bagian, yakni Bagian Kedua
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 12
       header: 'Di antara Bab IC dan Bab II disisipkan 1 (satu) bab, yakni Bab ID sehingga
@@ -183,17 +169,17 @@ history:
       instruction: 13
       header: 'Setelah Bab ID ditambahkan 1 (satu) bagian, yakni Bagian Kesatu sehingga
         berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 15
       header: 'Setelah Bagian Kesatu ditambahkan 1 (satu) bagian, yakni Bagian Kedua
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 17
       header: 'Setelah Bagian Kedua disisipkan 1 (satu) bagian, yakni Bagian Ketiga
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 19
       header: 'Di antara Bab ID dan Bab II disisipkan 1 (satu) bab, yakni Bab IE sehingga
@@ -208,17 +194,17 @@ history:
       instruction: 22
       header: 'Setelah Bab IF disisipkan 1 (satu) bagian, yakni Bagian Kesatu sehingga
         berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 24
       header: 'Setelah Bagian Kesatu disisipkan 1 (satu) bagian, yakni Bagian Kedua
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 26
       header: 'Setelah Bagian Kedua disisipkan 1 (satu) bagian, yakni Bagian Ketiga
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 28
       header: 'Di antara Bab IF dan Bab II disisipkan 1 (satu) bab, yakni Bab IG sehingga
@@ -267,12 +253,12 @@ history:
       instruction: 101
       header: 'Setelah Bab IIIB ditambahkan 1 (satu) bagian, yakni Bagian Kesatu sehingga
         berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 103
       header: 'Setelah Bagian Kesatu ditambahkan 1 (satu) bagian, yakni Bagian Kedua
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 105
       header: 'Bab IV diubah sehingga berbunyi sebagai berikut:'
@@ -298,7 +284,7 @@ history:
       instruction: 125
       header: 'Setelah Bagian Kedua ditambahkan 1 (satu) bagian, yakni Bagian Ketiga
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 127
       header: 'Di antara Bab VIII dan Bab IX disisipkan 1 (satu) bab, yakni Bab VIIIA
@@ -343,12 +329,12 @@ history:
       instruction: 150
       header: 'Setelah Bab VIIIB ditambahkan 1 (satu) bagian, yakni Bagian Kesatu
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 152
       header: 'Setelah Bagian Kesatu ditambahkan 1 (satu) bagian, yakni Bagian Kedua
         sehingga berbunyi sebagai berikut:'
-      affects_wording: true
+      affects_wording: false
     - by: uu_1_2025
       instruction: 154
       header: 'Di antara Bab VIIIB dan Bab IX disisipkan 1 (satu) bab, yakni Bab VIIIC
@@ -391,16 +377,7 @@ history:
       disisipkan: 5
       dihapus: 2
     missing_before: 2
-    unreadable:
-    - 3M
-    - 3P
-    - 3Q
-    - 3R
-    - 3T
-    - 3U
-    - 3V
-    - 3W
-    - '861'
+    unreadable: []
     not_applied:
     - by: uu_16_2025
       instruction: 30
@@ -486,6 +463,12 @@ history:
     instruction: 9
     point: uu_19_2003_2025-02-24
     wording: read
+  - pasal: 3I
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 9
+    point: uu_19_2003_2025-02-24
+    wording: read
   - pasal: 3J
     type: disisipkan
     by: uu_1_2025
@@ -504,102 +487,96 @@ history:
     instruction: 9
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '31'
+  - pasal: 3M
     type: disisipkan
     by: uu_1_2025
-    instruction: 9
+    instruction: 11
     point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3AA
-    type: diubah
+    wording: read
+  - pasal: 3N
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3O
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3P
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3Q
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3R
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3S
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3T
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3U
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3V
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3W
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3X
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 11
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 3Y
+    type: disisipkan
     by: uu_1_2025
     instruction: 11
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 3Z
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 11
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: 3M
-    type: diubah
+  - pasal: 3AA
+    type: disisipkan
     by: uu_1_2025
     instruction: 11
     point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3N
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: '30'
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3P
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3Q
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3R
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: '35'
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3T
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3U
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3V
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3W
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3X
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
-  - pasal: 3Y
-    type: diubah
-    by: uu_1_2025
-    instruction: 11
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
+    wording: read
   - pasal: 3AB
     type: disisipkan
     by: uu_1_2025
@@ -864,18 +841,18 @@ history:
     instruction: 46
     point: uu_19_2003_2025-02-24
     wording: read
+  - pasal: 15I
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 46
+    point: uu_19_2003_2025-02-24
+    wording: read
   - pasal: 15J
     type: disisipkan
     by: uu_1_2025
     instruction: 46
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '151'
-    type: disisipkan
-    by: uu_1_2025
-    instruction: 46
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
   - pasal: '16'
     type: dihapus
     by: uu_1_2025
@@ -996,7 +973,7 @@ history:
     instruction: 60
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '271'
+  - pasal: 27I
     type: disisipkan
     by: uu_1_2025
     instruction: 60
@@ -1081,83 +1058,83 @@ history:
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43A
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43B
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43C
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43D
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43E
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43F
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43G
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43H
-    type: diubah
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 76
+    point: uu_19_2003_2025-02-24
+    wording: read
+  - pasal: 43I
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43J
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43K
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43L
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 43M
-    type: diubah
+    type: disisipkan
     by: uu_1_2025
     instruction: 76
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '431'
-    type: diubah
-    by: uu_1_2025
-    instruction: 76
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
   - pasal: '44'
     type: dihapus
     by: uu_1_2025
@@ -1290,7 +1267,7 @@ history:
     instruction: 91
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '561'
+  - pasal: 56I
     type: disisipkan
     by: uu_1_2025
     instruction: 91
@@ -1380,6 +1357,12 @@ history:
     instruction: 104
     point: uu_19_2003_2025-02-24
     wording: read
+  - pasal: 62I
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 106
+    point: uu_19_2003_2025-02-24
+    wording: read
   - pasal: 62J
     type: disisipkan
     by: uu_1_2025
@@ -1393,12 +1376,6 @@ history:
     point: uu_19_2003_2025-02-24
     wording: read
   - pasal: 62L
-    type: disisipkan
-    by: uu_1_2025
-    instruction: 106
-    point: uu_19_2003_2025-02-24
-    wording: read
-  - pasal: '621'
     type: disisipkan
     by: uu_1_2025
     instruction: 106
@@ -1434,7 +1411,7 @@ history:
     instruction: 111
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '620'
+  - pasal: 62O
     type: disisipkan
     by: uu_1_2025
     instruction: 111
@@ -1650,6 +1627,12 @@ history:
     instruction: 153
     point: uu_19_2003_2025-02-24
     wording: read
+  - pasal: 86I
+    type: disisipkan
+    by: uu_1_2025
+    instruction: 153
+    point: uu_19_2003_2025-02-24
+    wording: read
   - pasal: 86J
     type: disisipkan
     by: uu_1_2025
@@ -1668,12 +1651,6 @@ history:
     instruction: 153
     point: uu_19_2003_2025-02-24
     wording: read
-  - pasal: '861'
-    type: disisipkan
-    by: uu_1_2025
-    instruction: 153
-    point: uu_19_2003_2025-02-24
-    wording: unreadable
   - pasal: 86M
     type: disisipkan
     by: uu_1_2025

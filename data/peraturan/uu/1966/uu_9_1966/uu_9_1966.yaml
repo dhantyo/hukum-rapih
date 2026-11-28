@@ -90,15 +90,17 @@ history:
     - uu_2_1967
     order: 1
     counts:
-      diubah: 0
+      diubah: 1
       disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []
-    not_applied:
-    - by: uu_2_1967
-      instruction: null
-      header: teks perubahan belum dapat dibaca
-      affects_wording: true
-    complete: false
-  changes: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_2_1967
+    instruction: 1
+    point: uu_9_1966_1967-01-10
+    wording: read

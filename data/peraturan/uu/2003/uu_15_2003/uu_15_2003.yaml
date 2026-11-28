@@ -88,23 +88,22 @@ history:
     - uu_5_2018
     order: 1
     counts:
-      diubah: 12
-      disisipkan: 14
+      diubah: 11
+      disisipkan: 23
       dihapus: 7
     missing_before: 0
-    unreadable:
-    - '43'
+    unreadable: []
     not_applied:
     - by: uu_5_2018
       instruction: 18
       header: 'Judul BAB VI diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_5_2018
-      instruction: 29
-      header: 'Di antara BAB VII dan BAB VIII ditambahkan 3 (tiga) BAB baru, yakni
-        BAB VIIA, BAB VIIB, dan BAB VIIC sehingga berbunyi sebagai berikut:'
+      instruction: 28
+      header: Ketentuan Pasal 43 tetap, penjelasan Pasal 43 diubah sebagaimana tercantum
+        dalam penjelasan pasal demi pasal.
       affects_wording: false
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -280,12 +279,60 @@ history:
     instruction: 27
     point: uu_15_2003_2018-06-22
     wording: none
-  - pasal: '43'
-    type: diubah
+  - pasal: 43A
+    type: disisipkan
     by: uu_5_2018
-    instruction: 28
+    instruction: 29
     point: uu_15_2003_2018-06-22
-    wording: unreadable
+    wording: read
+  - pasal: 43B
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43C
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43D
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43E
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43F
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43G
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: 43H
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
+  - pasal: '431'
+    type: disisipkan
+    by: uu_5_2018
+    instruction: 29
+    point: uu_15_2003_2018-06-22
+    wording: read
   - pasal: '46'
     type: dihapus
     by: uu_5_2018

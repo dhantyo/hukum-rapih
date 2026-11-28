@@ -125,11 +125,23 @@ history:
     order: 1
     counts:
       diubah: 14
-      disisipkan: 0
+      disisipkan: 7
       dihapus: 3
     missing_before: 0
     unreadable: []
-    not_applied: []
+    not_applied:
+    - by: uu_11_1994
+      instruction: 4
+      header: Menambah BAB baru di antara BAB II tentang Pengukuhan Pengusaha Kena
+        Pajak dan Bab II tentang Objek Pajak dan Kewajiban Pencatatan yang dijadikan
+        Bab IIA tentan
+      affects_wording: false
+    - by: uu_11_1994
+      instruction: 21
+      header: Menambah BAB baru di antara BAB V tentang Saat dan Tempat Pajak Terutang
+        dan Laporan Penghitungan Pajak dan BAB VI tentang Ketentuan Lain-lain, yang
+        dijadikan B
+      affects_wording: false
     complete: true
   - id: uu_8_1983_2010-04-01
     kind: gabungan
@@ -143,13 +155,8 @@ history:
       disisipkan: 4
       dihapus: 0
     missing_before: 1
-    unreadable:
-    - '11'
-    not_applied:
-    - by: uu_42_2009
-      instruction: 13
-      header: 'Penjelasan ayat (2) diubah sehingga Pasal 11 berbunyi sebagai berikut:'
-      affects_wording: false
+    unreadable: []
+    not_applied: []
     complete: false
   changes:
   - pasal: '1'
@@ -170,88 +177,130 @@ history:
     instruction: 3
     point: uu_8_1983_1995-01-01
     wording: none
-  - pasal: '4'
-    type: diubah
-    by: uu_11_1994
-    instruction: 4
-    point: uu_8_1983_1995-01-01
-    wording: read
-  - pasal: '5'
-    type: diubah
+  - pasal: 3A
+    type: disisipkan
     by: uu_11_1994
     instruction: 5
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '6'
+  - pasal: '4'
     type: diubah
     by: uu_11_1994
     instruction: 6
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '7'
-    type: diubah
+  - pasal: 4A
+    type: disisipkan
     by: uu_11_1994
     instruction: 7
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '8'
+  - pasal: '5'
     type: diubah
     by: uu_11_1994
     instruction: 8
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '9'
-    type: diubah
+  - pasal: 5A
+    type: disisipkan
     by: uu_11_1994
     instruction: 9
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '10'
+  - pasal: '6'
     type: diubah
     by: uu_11_1994
     instruction: 10
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '11'
+  - pasal: '7'
     type: diubah
     by: uu_11_1994
     instruction: 11
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '12'
+  - pasal: '8'
     type: diubah
     by: uu_11_1994
     instruction: 12
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '13'
+  - pasal: '9'
     type: diubah
     by: uu_11_1994
     instruction: 13
     point: uu_8_1983_1995-01-01
     wording: read
-  - pasal: '14'
+  - pasal: '10'
     type: diubah
     by: uu_11_1994
     instruction: 14
     point: uu_8_1983_1995-01-01
     wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_11_1994
+    instruction: 15
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_11_1994
+    instruction: 16
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_11_1994
+    instruction: 17
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_11_1994
+    instruction: 18
+    point: uu_8_1983_1995-01-01
+    wording: read
   - pasal: '15'
     type: dihapus
     by: uu_11_1994
-    instruction: 15
+    instruction: 19
     point: uu_8_1983_1995-01-01
     wording: none
   - pasal: '16'
     type: dihapus
     by: uu_11_1994
-    instruction: 16
+    instruction: 20
     point: uu_8_1983_1995-01-01
     wording: none
+  - pasal: 16A
+    type: disisipkan
+    by: uu_11_1994
+    instruction: 22
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: 16B
+    type: disisipkan
+    by: uu_11_1994
+    instruction: 22
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: 16C
+    type: disisipkan
+    by: uu_11_1994
+    instruction: 22
+    point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: 16D
+    type: disisipkan
+    by: uu_11_1994
+    instruction: 22
+    point: uu_8_1983_1995-01-01
+    wording: read
   - pasal: '17'
     type: diubah
     by: uu_11_1994
-    instruction: 17
+    instruction: 23
     point: uu_8_1983_1995-01-01
     wording: read
   - pasal: '1'
@@ -325,46 +374,46 @@ history:
     by: uu_42_2009
     instruction: 12
     point: uu_8_1983_2010-04-01
-    wording: unreadable
+    wording: read
   - pasal: '12'
     type: diubah
     by: uu_42_2009
-    instruction: 14
+    instruction: 13
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: '13'
     type: diubah
     by: uu_42_2009
-    instruction: 15
+    instruction: 14
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: 15A
     type: disisipkan
     by: uu_42_2009
-    instruction: 16
+    instruction: 15
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: 16B
     type: diubah
     by: uu_42_2009
-    instruction: 17
+    instruction: 16
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: 16D
     type: diubah
     by: uu_42_2009
-    instruction: 18
+    instruction: 17
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: 16E
     type: disisipkan
     by: uu_42_2009
-    instruction: 19
+    instruction: 18
     point: uu_8_1983_2010-04-01
     wording: read
   - pasal: 16F
     type: disisipkan
     by: uu_42_2009
-    instruction: 19
+    instruction: 18
     point: uu_8_1983_2010-04-01
     wording: read

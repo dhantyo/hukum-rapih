@@ -78,7 +78,7 @@ history:
     counts:
       diubah: 18
       disisipkan: 0
-      dihapus: 1
+      dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied: []
@@ -137,65 +137,59 @@ history:
     by: uu_8_2017
     instruction: 9
     point: uu_18_2016_2017-08-21
-    wording: unreadable
-  - pasal: '11'
-    type: dihapus
-    by: uu_8_2017
-    instruction: 10
-    point: uu_18_2016_2017-08-21
-    wording: none
+    wording: read
   - pasal: '12'
     type: diubah
     by: uu_8_2017
-    instruction: 11
+    instruction: 10
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '14'
     type: diubah
     by: uu_8_2017
-    instruction: 12
+    instruction: 11
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '16'
     type: diubah
     by: uu_8_2017
-    instruction: 13
+    instruction: 12
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '18'
     type: diubah
     by: uu_8_2017
-    instruction: 14
+    instruction: 13
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '21'
     type: diubah
     by: uu_8_2017
-    instruction: 15
+    instruction: 14
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '22'
     type: diubah
     by: uu_8_2017
-    instruction: 16
+    instruction: 15
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '31'
     type: diubah
     by: uu_8_2017
-    instruction: 17
+    instruction: 16
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '40'
     type: diubah
     by: uu_8_2017
-    instruction: 18
+    instruction: 17
     point: uu_18_2016_2017-08-21
     wording: read
   - pasal: '41'
     type: diubah
     by: uu_8_2017
-    instruction: 19
+    instruction: 18
     point: uu_18_2016_2017-08-21
     wording: read
 reparse_error: 'v20: new text has 9588 words, stored text 14581'

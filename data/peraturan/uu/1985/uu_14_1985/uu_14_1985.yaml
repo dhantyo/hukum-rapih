@@ -88,11 +88,12 @@ history:
     - uu_3_2009
     order: 2
     counts:
-      diubah: 11
-      disisipkan: 7
+      diubah: 12
+      disisipkan: 8
       dihapus: 1
     missing_before: 1
-    unreadable: []
+    unreadable:
+    - '31'
     not_applied: []
     complete: false
   changes:
@@ -156,57 +157,69 @@ history:
     instruction: 9
     point: uu_14_1985_2009-01-12
     wording: read
-  - pasal: 31A
+  - pasal: '31'
     type: diubah
     by: uu_3_2009
     instruction: 10
     point: uu_14_1985_2009-01-12
-    wording: read
-  - pasal: '32'
+    wording: unreadable
+  - pasal: 31A
     type: diubah
     by: uu_3_2009
     instruction: 11
     point: uu_14_1985_2009-01-12
     wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_3_2009
+    instruction: 12
+    point: uu_14_1985_2009-01-12
+    wording: read
   - pasal: 32A
     type: disisipkan
     by: uu_3_2009
-    instruction: 12
+    instruction: 13
     point: uu_14_1985_2009-01-12
     wording: read
   - pasal: 32B
     type: disisipkan
     by: uu_3_2009
-    instruction: 12
+    instruction: 13
     point: uu_14_1985_2009-01-12
     wording: read
   - pasal: '38'
     type: dihapus
     by: uu_3_2009
-    instruction: 13
+    instruction: 14
     point: uu_14_1985_2009-01-12
     wording: none
   - pasal: 80C
     type: diubah
     by: uu_3_2009
-    instruction: 14
+    instruction: 15
+    point: uu_14_1985_2009-01-12
+    wording: read
+  - pasal: 80D
+    type: disisipkan
+    by: uu_3_2009
+    instruction: 16
     point: uu_14_1985_2009-01-12
     wording: read
   - pasal: 81A
     type: diubah
     by: uu_3_2009
-    instruction: 15
+    instruction: 17
     point: uu_14_1985_2009-01-12
     wording: read
   - pasal: 81B
     type: disisipkan
     by: uu_3_2009
-    instruction: 16
+    instruction: 18
     point: uu_14_1985_2009-01-12
     wording: read
   - pasal: 81C
     type: disisipkan
     by: uu_3_2009
-    instruction: 16
+    instruction: 18
     point: uu_14_1985_2009-01-12
     wording: read

@@ -112,9 +112,9 @@ history:
     - uu_3_2020
     order: 1
     counts:
-      diubah: 77
-      disisipkan: 51
-      dihapus: 20
+      diubah: 78
+      disisipkan: 52
+      dihapus: 18
     missing_before: 0
     unreadable: []
     not_applied:
@@ -124,19 +124,11 @@ history:
         berbunyi sebagai berikut:'
       affects_wording: false
     - by: uu_3_2020
-      instruction: 51
-      header: Ketentuan huruf d
-      affects_wording: true
-    - by: uu_3_2020
-      instruction: 64
+      instruction: 63
       header: 'Di antara BAB XI dan BAB XII disisipkan 1 (satu) bab, yakni BAB XIA
         sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    - by: uu_3_2020
-      instruction: 113
-      header: Ketentuan ayat (1)
-      affects_wording: true
-    complete: false
+    complete: true
   - id: uu_4_2009_2025-03-19
     kind: gabungan
     date: '2025-03-19'
@@ -464,585 +456,585 @@ history:
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '66'
-    type: dihapus
+    type: diubah
     by: uu_3_2020
-    instruction: 52
+    instruction: 51
     point: uu_4_2009_2020-06-10
-    wording: none
+    wording: read
   - pasal: '67'
     type: diubah
     by: uu_3_2020
-    instruction: 53
+    instruction: 52
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '68'
     type: diubah
     by: uu_3_2020
-    instruction: 54
+    instruction: 53
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '70'
     type: diubah
     by: uu_3_2020
-    instruction: 55
+    instruction: 54
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 70A
     type: disisipkan
     by: uu_3_2020
-    instruction: 56
+    instruction: 55
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '72'
     type: diubah
     by: uu_3_2020
-    instruction: 57
+    instruction: 56
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '73'
     type: diubah
     by: uu_3_2020
-    instruction: 58
+    instruction: 57
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '75'
     type: diubah
     by: uu_3_2020
-    instruction: 59
+    instruction: 58
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '81'
     type: dihapus
     by: uu_3_2020
-    instruction: 60
+    instruction: 59
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '82'
     type: dihapus
     by: uu_3_2020
-    instruction: 61
+    instruction: 60
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '83'
     type: diubah
     by: uu_3_2020
-    instruction: 62
+    instruction: 61
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 83A
     type: disisipkan
     by: uu_3_2020
-    instruction: 63
+    instruction: 62
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 83B
     type: disisipkan
     by: uu_3_2020
-    instruction: 63
+    instruction: 62
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86A
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86B
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86C
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86D
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86E
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86F
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86G
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 86H
     type: disisipkan
     by: uu_3_2020
-    instruction: 65
+    instruction: 64
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 87A
     type: disisipkan
     by: uu_3_2020
-    instruction: 66
+    instruction: 65
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 87B
     type: disisipkan
     by: uu_3_2020
-    instruction: 66
+    instruction: 65
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 87C
     type: disisipkan
     by: uu_3_2020
-    instruction: 66
+    instruction: 65
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 87D
     type: disisipkan
     by: uu_3_2020
-    instruction: 66
+    instruction: 65
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '89'
     type: diubah
     by: uu_3_2020
-    instruction: 67
+    instruction: 66
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '91'
     type: diubah
     by: uu_3_2020
-    instruction: 68
+    instruction: 67
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '92'
     type: diubah
     by: uu_3_2020
-    instruction: 69
+    instruction: 68
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '93'
     type: diubah
     by: uu_3_2020
-    instruction: 70
+    instruction: 69
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 93A
     type: disisipkan
     by: uu_3_2020
-    instruction: 71
+    instruction: 70
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 93B
     type: disisipkan
     by: uu_3_2020
-    instruction: 71
+    instruction: 70
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 93C
     type: disisipkan
     by: uu_3_2020
-    instruction: 71
+    instruction: 70
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '96'
     type: diubah
     by: uu_3_2020
-    instruction: 72
+    instruction: 71
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '99'
     type: diubah
     by: uu_3_2020
-    instruction: 73
+    instruction: 72
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '100'
     type: diubah
     by: uu_3_2020
-    instruction: 74
+    instruction: 73
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '101'
     type: diubah
     by: uu_3_2020
-    instruction: 75
+    instruction: 74
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 101A
     type: disisipkan
     by: uu_3_2020
-    instruction: 76
+    instruction: 75
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '102'
     type: diubah
     by: uu_3_2020
-    instruction: 77
+    instruction: 76
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '103'
     type: diubah
     by: uu_3_2020
-    instruction: 78
+    instruction: 77
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '104'
     type: diubah
     by: uu_3_2020
-    instruction: 79
+    instruction: 78
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 104A
     type: disisipkan
     by: uu_3_2020
-    instruction: 80
+    instruction: 79
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 104B
     type: disisipkan
     by: uu_3_2020
-    instruction: 80
+    instruction: 79
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '105'
     type: diubah
     by: uu_3_2020
-    instruction: 81
+    instruction: 80
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '106'
     type: diubah
     by: uu_3_2020
-    instruction: 82
+    instruction: 81
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '108'
     type: diubah
     by: uu_3_2020
-    instruction: 83
+    instruction: 82
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '112'
     type: diubah
     by: uu_3_2020
-    instruction: 84
+    instruction: 83
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 112A
     type: disisipkan
     by: uu_3_2020
-    instruction: 85
+    instruction: 84
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '113'
     type: diubah
     by: uu_3_2020
-    instruction: 86
+    instruction: 85
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '114'
     type: diubah
     by: uu_3_2020
-    instruction: 87
+    instruction: 86
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '118'
     type: diubah
     by: uu_3_2020
-    instruction: 88
+    instruction: 87
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '119'
     type: diubah
     by: uu_3_2020
-    instruction: 89
+    instruction: 88
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '121'
     type: diubah
     by: uu_3_2020
-    instruction: 90
+    instruction: 89
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '122'
     type: diubah
     by: uu_3_2020
-    instruction: 91
+    instruction: 90
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '123'
     type: diubah
     by: uu_3_2020
-    instruction: 92
+    instruction: 91
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 123A
     type: disisipkan
     by: uu_3_2020
-    instruction: 93
+    instruction: 92
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 123B
     type: disisipkan
     by: uu_3_2020
-    instruction: 93
+    instruction: 92
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '124'
     type: diubah
     by: uu_3_2020
-    instruction: 94
+    instruction: 93
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '125'
     type: diubah
     by: uu_3_2020
-    instruction: 95
+    instruction: 94
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '128'
     type: diubah
     by: uu_3_2020
-    instruction: 96
+    instruction: 95
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '129'
     type: diubah
     by: uu_3_2020
-    instruction: 97
+    instruction: 96
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '133'
     type: diubah
     by: uu_3_2020
-    instruction: 98
+    instruction: 97
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 137A
     type: disisipkan
     by: uu_3_2020
-    instruction: 99
+    instruction: 98
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '139'
     type: diubah
     by: uu_3_2020
-    instruction: 100
+    instruction: 99
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '140'
     type: diubah
     by: uu_3_2020
-    instruction: 101
+    instruction: 100
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '141'
     type: diubah
     by: uu_3_2020
-    instruction: 102
+    instruction: 101
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 141A
     type: disisipkan
     by: uu_3_2020
-    instruction: 103
+    instruction: 102
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '142'
     type: dihapus
     by: uu_3_2020
-    instruction: 104
+    instruction: 103
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '143'
     type: dihapus
     by: uu_3_2020
-    instruction: 105
+    instruction: 104
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '145'
     type: diubah
     by: uu_3_2020
-    instruction: 106
+    instruction: 105
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '151'
     type: diubah
     by: uu_3_2020
-    instruction: 107
+    instruction: 106
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '152'
     type: dihapus
     by: uu_3_2020
-    instruction: 108
+    instruction: 107
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '156'
     type: diubah
     by: uu_3_2020
-    instruction: 109
+    instruction: 108
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '157'
     type: dihapus
     by: uu_3_2020
-    instruction: 110
+    instruction: 109
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '158'
     type: diubah
     by: uu_3_2020
-    instruction: 111
+    instruction: 110
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '159'
     type: diubah
     by: uu_3_2020
-    instruction: 112
+    instruction: 111
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '160'
-    type: dihapus
+    type: diubah
     by: uu_3_2020
-    instruction: 114
+    instruction: 112
     point: uu_4_2009_2020-06-10
-    wording: none
+    wording: read
   - pasal: '161'
     type: diubah
     by: uu_3_2020
-    instruction: 115
+    instruction: 113
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 161A
     type: disisipkan
     by: uu_3_2020
-    instruction: 116
+    instruction: 114
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 161B
     type: disisipkan
     by: uu_3_2020
-    instruction: 116
+    instruction: 114
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '162'
     type: diubah
     by: uu_3_2020
-    instruction: 117
+    instruction: 115
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '164'
     type: diubah
     by: uu_3_2020
-    instruction: 118
+    instruction: 116
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '165'
     type: dihapus
     by: uu_3_2020
-    instruction: 119
+    instruction: 117
     point: uu_4_2009_2020-06-10
     wording: none
   - pasal: '168'
     type: diubah
     by: uu_3_2020
-    instruction: 120
+    instruction: 118
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 169A
     type: disisipkan
     by: uu_3_2020
-    instruction: 121
+    instruction: 119
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 169B
     type: disisipkan
     by: uu_3_2020
-    instruction: 121
+    instruction: 119
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 169C
     type: disisipkan
     by: uu_3_2020
-    instruction: 121
+    instruction: 119
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 170A
-    type: diubah
+    type: disisipkan
     by: uu_3_2020
-    instruction: 122
+    instruction: 120
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 171A
     type: disisipkan
     by: uu_3_2020
-    instruction: 123
+    instruction: 121
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 172A
     type: disisipkan
     by: uu_3_2020
-    instruction: 124
+    instruction: 122
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 172B
     type: disisipkan
     by: uu_3_2020
-    instruction: 124
+    instruction: 122
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 172C
     type: disisipkan
     by: uu_3_2020
-    instruction: 124
+    instruction: 122
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 172D
     type: disisipkan
     by: uu_3_2020
-    instruction: 124
+    instruction: 122
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 172E
     type: disisipkan
     by: uu_3_2020
-    instruction: 124
+    instruction: 122
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 173A
     type: disisipkan
     by: uu_3_2020
-    instruction: 125
+    instruction: 123
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 173B
     type: disisipkan
     by: uu_3_2020
-    instruction: 125
+    instruction: 123
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: 173C
     type: disisipkan
     by: uu_3_2020
-    instruction: 125
+    instruction: 123
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '174'
     type: diubah
     by: uu_3_2020
-    instruction: 126
+    instruction: 124
     point: uu_4_2009_2020-06-10
     wording: read
   - pasal: '1'

@@ -104,24 +104,35 @@ history:
     - uu_5_1975
     order: 1
     counts:
-      diubah: 1
+      diubah: 2
       disisipkan: 0
       dihapus: 1
     missing_before: 0
-    unreadable:
-    - '45'
-    not_applied: []
+    unreadable: []
+    not_applied:
+    - by: uu_5_1975
+      instruction: 1
+      header: 1. Pada Pasal 1 ayat (3) huruf b, perkataan "tetapi tidak mendapat Wakil
+        di DPR" dihapus, dan kata "satu diganti dengan perkataan "sekurang-kurangnya
+        lima" sert
+      affects_wording: true
     complete: false
   changes:
   - pasal: '44'
     type: dihapus
     by: uu_5_1975
-    instruction: 1
+    instruction: 2
     point: uu_16_1969_1975-11-24
     wording: none
   - pasal: '45'
     type: diubah
     by: uu_5_1975
-    instruction: 1
+    instruction: 3
     point: uu_16_1969_1975-11-24
-    wording: unreadable
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_5_1975
+    instruction: 4
+    point: uu_16_1969_1975-11-24
+    wording: read

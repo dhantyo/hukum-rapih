@@ -93,264 +93,278 @@ history:
     - uu_11_2021
     order: 1
     counts:
-      diubah: 25
+      diubah: 23
       disisipkan: 16
       dihapus: 0
     missing_before: 0
-    unreadable:
-    - '31'
-    - '37'
+    unreadable: []
     not_applied:
     - by: uu_11_2021
-      instruction: 22
+      instruction: 1
+      header: Frasa Bagian Pertama Pengertian pada BAB I KETENTUAN UMUM dihapus.
+      affects_wording: false
+    - by: uu_11_2021
+      instruction: 3
+      header: Frasa Bagian Kedua Kedudukan pada BAB I KETENTUAN UMUM dihapus.
+      affects_wording: false
+    - by: uu_11_2021
+      instruction: 7
+      header: 'Bagian Pertama pada BAB II SUSUNAN KEJAKSAAN diubah sehingga berbunyi
+        sebagai berikut:'
+      affects_wording: false
+    - by: uu_11_2021
+      instruction: 25
       header: 'Judul Bagian Kelima Jabatan Fungsional dan Tenaga Ahli pada BAB II
         SUSUNAN KEJAKSAAN diubah, sehingga berbunyi sebagai berikut:'
       affects_wording: false
-    complete: false
+    - by: uu_11_2021
+      instruction: 27
+      header: 'Bagian Pertama pada BAB III TUGAS DAN WEWENANG diubah, sehingga berbunyi
+        sebagai berikut:'
+      affects_wording: false
+    - by: uu_11_2021
+      instruction: 29
+      header: Ketentuan Pasal 31 tetap, penjelasan Pasal 31 diubah sebagaimana tercantum
+        dalam penjelasan pasal demi pasal.
+      affects_wording: false
+    - by: uu_11_2021
+      instruction: 36
+      header: Ketentuan Pasal 37 tetap, penjelasan ayat (1) Pasal 37 diubah sebagaimana
+        tercantum dalam penjelasan pasal demi pasal.
+      affects_wording: false
+    complete: true
   changes:
   - pasal: '1'
-    type: diubah
-    by: uu_11_2021
-    instruction: 1
-    point: uu_16_2004_2021-12-31
-    wording: read
-  - pasal: '2'
     type: diubah
     by: uu_11_2021
     instruction: 2
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: '3'
-    type: diubah
-    by: uu_11_2021
-    instruction: 3
-    point: uu_16_2004_2021-12-31
-    wording: read
-  - pasal: '4'
+  - pasal: '2'
     type: diubah
     by: uu_11_2021
     instruction: 4
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: '6'
+  - pasal: '3'
     type: diubah
     by: uu_11_2021
     instruction: 5
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: '7'
+  - pasal: '4'
     type: diubah
     by: uu_11_2021
     instruction: 6
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: 7A
-    type: disisipkan
-    by: uu_11_2021
-    instruction: 7
-    point: uu_16_2004_2021-12-31
-    wording: read
-  - pasal: '8'
+  - pasal: '6'
     type: diubah
     by: uu_11_2021
     instruction: 8
     point: uu_16_2004_2021-12-31
     wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_11_2021
+    instruction: 9
+    point: uu_16_2004_2021-12-31
+    wording: read
+  - pasal: 7A
+    type: disisipkan
+    by: uu_11_2021
+    instruction: 10
+    point: uu_16_2004_2021-12-31
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_11_2021
+    instruction: 11
+    point: uu_16_2004_2021-12-31
+    wording: read
   - pasal: 8A
     type: disisipkan
     by: uu_11_2021
-    instruction: 9
+    instruction: 12
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 8B
     type: disisipkan
     by: uu_11_2021
-    instruction: 9
+    instruction: 12
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '9'
     type: diubah
     by: uu_11_2021
-    instruction: 10
+    instruction: 13
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 9A
     type: disisipkan
     by: uu_11_2021
-    instruction: 11
+    instruction: 14
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 9B
     type: disisipkan
     by: uu_11_2021
-    instruction: 11
+    instruction: 14
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '10'
     type: diubah
     by: uu_11_2021
-    instruction: 12
+    instruction: 15
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 11A
     type: disisipkan
     by: uu_11_2021
-    instruction: 13
+    instruction: 16
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '12'
     type: diubah
     by: uu_11_2021
-    instruction: 14
+    instruction: 17
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '13'
     type: diubah
     by: uu_11_2021
-    instruction: 15
+    instruction: 18
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '17'
     type: diubah
     by: uu_11_2021
-    instruction: 16
+    instruction: 19
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '18'
     type: diubah
     by: uu_11_2021
-    instruction: 17
+    instruction: 20
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '20'
     type: diubah
     by: uu_11_2021
-    instruction: 18
+    instruction: 21
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '22'
     type: diubah
     by: uu_11_2021
-    instruction: 19
+    instruction: 22
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '23'
     type: diubah
     by: uu_11_2021
-    instruction: 20
+    instruction: 23
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '24'
     type: diubah
     by: uu_11_2021
-    instruction: 21
+    instruction: 24
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '29'
     type: diubah
     by: uu_11_2021
-    instruction: 23
+    instruction: 26
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 30A
     type: disisipkan
     by: uu_11_2021
-    instruction: 24
+    instruction: 28
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 30B
     type: disisipkan
     by: uu_11_2021
-    instruction: 24
+    instruction: 28
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 30C
     type: disisipkan
     by: uu_11_2021
-    instruction: 24
+    instruction: 28
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: '31'
-    type: diubah
-    by: uu_11_2021
-    instruction: 25
-    point: uu_16_2004_2021-12-31
-    wording: unreadable
   - pasal: '33'
     type: diubah
     by: uu_11_2021
-    instruction: 26
+    instruction: 30
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '34'
     type: diubah
     by: uu_11_2021
-    instruction: 27
+    instruction: 31
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 34A
     type: disisipkan
     by: uu_11_2021
-    instruction: 28
+    instruction: 32
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 34B
     type: disisipkan
     by: uu_11_2021
-    instruction: 28
+    instruction: 32
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 34C
     type: disisipkan
     by: uu_11_2021
-    instruction: 28
+    instruction: 32
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '35'
     type: diubah
     by: uu_11_2021
-    instruction: 29
+    instruction: 33
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 35A
     type: disisipkan
     by: uu_11_2021
-    instruction: 30
+    instruction: 34
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 35B
     type: disisipkan
     by: uu_11_2021
-    instruction: 30
+    instruction: 34
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: '36'
     type: diubah
     by: uu_11_2021
-    instruction: 31
+    instruction: 35
     point: uu_16_2004_2021-12-31
     wording: read
-  - pasal: '37'
-    type: diubah
-    by: uu_11_2021
-    instruction: 32
-    point: uu_16_2004_2021-12-31
-    wording: unreadable
   - pasal: '39'
     type: diubah
     by: uu_11_2021
-    instruction: 33
+    instruction: 37
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 39A
     type: disisipkan
     by: uu_11_2021
-    instruction: 34
+    instruction: 38
     point: uu_16_2004_2021-12-31
     wording: read
   - pasal: 40A
     type: disisipkan
     by: uu_11_2021
-    instruction: 35
+    instruction: 39
     point: uu_16_2004_2021-12-31
     wording: read
