@@ -16,8 +16,10 @@ Date: 2026-11-28 · Decided by: the operator; change by Claude
   kept, scan, differs, no_pdf. A scan, another file and a page with no PDF are not looked at
   again; the rest are looked at again once `PARSER_REDO_BELOW` passes the look's parser. A law
   the site could not be reached for has no `typed_pdf` and is tried on the next run.
-- The BPK import leaves a typed text from peraturan.go.id alone (`text_current` in
-  `sources/peraturan_bpk.py`): BPK's PDF of such a law is the scan it replaced.
+- The BPK import leaves a typed text from peraturan.go.id alone when the record has a
+  `typed_pdf` (`text_current` in `sources/peraturan_bpk.py`): BPK's PDF of such a law is the scan
+  it replaced. A text from the earlier peraturan.go.id import has none and still goes to BPK's
+  PDF.
 - The site answers Indonesian IPs only, so requests go through free Indonesian proxies
   (`sources/proxies.py`): ProxyScrape's free list, each proxy tested against the site in
   parallel, then the working ones fastest first.

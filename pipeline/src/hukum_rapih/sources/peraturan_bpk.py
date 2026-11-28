@@ -277,9 +277,9 @@ def files_done(rec: dict) -> bool:
 
 def text_current(rec: dict) -> bool:
     """Nothing for the current parser to do: the text comes from BPK's PDF and a parser no
-    older than PARSER_REDO_BELOW, or from a typed PDF on peraturan.go.id, and the record is not
-    flagged; or the current parser was already tried on it (kept old text, parse error, or no
-    text: scanned and unreadable)."""
+    older than PARSER_REDO_BELOW, or from a typed PDF that `typed-pdfs` took from peraturan.go.id,
+    and the record is not flagged; or the current parser was already tried on it (kept old text,
+    parse error, or no text: scanned and unreadable)."""
     from ..pdf.structure import OCR_REDO_BELOW, PARSER_REDO_BELOW, PARSER_VERSION
     from .peraturan_go_id import SOURCE as GO_ID
 
@@ -291,11 +291,13 @@ def text_current(rec: dict) -> bool:
         #                                                  scripts/check_texts.py --flag): try again
     from ..pdf.extract import ocr_engine
 
+    # `typed-pdfs` looks only at laws whose BPK text was OCR'd: BPK's PDF of such a law is a scan,
+    # and `typed-pdfs` redoes the typed text when the parser moves on (decision 0030). A text from
+    # the earlier peraturan.go.id import has no `typed_pdf` and goes to BPK's PDF as before.
+    typed_by_us = bool(rec.get("typed_pdf"))
     texts = [v for v in rec.get("versions") or [] if v.get("text")]
     return bool(texts) and all(
-        # BPK's PDF of such a law is the scan its typed text replaced; `typed-pdfs` redoes the
-        # text when the parser moves on (decision 0030)
-        (v.get("pdf_source") == GO_ID and not v.get("ocr"))
+        (typed_by_us and v.get("pdf_source") == GO_ID and not v.get("ocr"))
         or ((v.get("parser_version") or 0) >= (OCR_REDO_BELOW if v.get("ocr") else PARSER_REDO_BELOW)
             and v.get("pdf_source") == SOURCE
             # a text another OCR engine read is redone with the current one
