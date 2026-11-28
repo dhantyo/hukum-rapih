@@ -115,6 +115,7 @@ def load_base(ref: str) -> None:
 
 def reparse(law: str, out: Path) -> dict:
     """Both parses of one law, written out; their numbers and the self-checks they fail."""
+    # imported here: the stored texts' numbers need neither PyMuPDF nor the mirror
     from collections import Counter
 
     from compare_reparse import pdfs_for, record_path
@@ -173,12 +174,12 @@ def reparse_report(args) -> list[str]:
     better = [r for r in read if r["better"]]
     (out / "results.json").write_text(json.dumps(results, indent=1), encoding="utf-8")
     lines = ["## Penjelasan read (decision 0021)", "",
-             f"Laws read from their PDFs: {len(read)} of {len(laws)} ({len(skipped)} skipped: not in the "
-             f"mirror or not readable). Text layer only, no OCR.", "",
+             (f"Laws read from their PDFs: {len(read)} of {len(laws)} ({len(skipped)} skipped: not in the "
+              f"mirror or not readable). Text layer only, no OCR."), "",
              *table({"stored, all": total(stored_all), "stored, laws read": total(stored_read),
                      args.base: total(base), "this tree": total(new)}), "",
-             f"Self-checks: the new text fails a check {args.base}'s passes in {len(worse)} laws, "
-             f"passes one it fails in {len(better)}.", ""]
+             (f"Self-checks: the new text fails a check {args.base}'s passes in {len(worse)} laws, "
+              f"passes one it fails in {len(better)}."), ""]
     lines += [f"- worse: {r['law']}: {', '.join(r['worse'])}" for r in worse]
     lines += [f"- better: {r['law']}: {', '.join(r['better'])}" for r in better[:args.limit]]
     return lines + ["", *changed(base, new, args.limit)]

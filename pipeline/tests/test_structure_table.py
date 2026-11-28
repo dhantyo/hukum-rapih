@@ -160,8 +160,8 @@ ENACTING_PERPPU = [("title", "", "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN
     ("S39", "Perppu 13/1959", S.CLOSING, {"last_pasal": 9, "blocks": CLOSED, "part": S.BODY},
      ["PENJELASAN ATAS PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG", "No. 13 TAHUN 1959", "tentang",
       "PERUBAHAN DAN TAMBAHAN", "Maksud peraturan ini ialah."],
-     [("penjelasan", "", "PENJELASAN ATAS PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG No. 13 TAHUN 1959 tentang "
-                         "PERUBAHAN DAN TAMBAHAN"), ("text", "", "Maksud peraturan ini ialah.")], [], S.PENJELASAN_UMUM),
+     [("penjelasan", "", ("PENJELASAN ATAS PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG No. 13 TAHUN 1959 tentang "
+                          "PERUBAHAN DAN TAMBAHAN")), ("text", "", "Maksud peraturan ini ialah.")], [], S.PENJELASAN_UMUM),
     ("G1", "UU 12/2011", S.LAMPIRAN, {"last_pasal": 2, "blocks": [("lampiran", "LAMPIRAN II")]},
      ["Disahkan di Jakarta", "pada tanggal"],
      [("closing", "", "Disahkan di Jakarta"), ("lampiran_text", "", "pada tanggal")], [], S.LAMPIRAN),

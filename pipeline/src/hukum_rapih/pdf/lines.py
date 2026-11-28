@@ -216,7 +216,7 @@ RULES = (
     # the State Secretary's attestation under an old law's Penjelasan: "Mengetahui:" / "Sekretaris Negara,"
     # and the name (2026-11-28: UU 30/1964, Perppu 8/1963)
     Rule(Kind.ATTESTATION, ("L25",), "UU 30/1964, Perppu 8/1963 (v21)",
-         "test_penjelasan::test_attestation_after_the_penjelasan_is_out_of_the_last_entry",
+         "test_line_classes::test_a_line_is_of_its_class_with_its_fields",
          _regex(r"^Mengetahui\s*(?::|,?$)")),
 )
 

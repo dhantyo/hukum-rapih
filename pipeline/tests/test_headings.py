@@ -129,5 +129,4 @@ def test_fatsal_numbered_in_words_is_a_pasal():                     # UU 1/1945'
                        "Didalam menjalankan Undang-Undang ini.", "Fatsal pertama.", "Komite Nasional Daerah.",
                        "Fatsal kedua.", "Badan executief."])
     assert [b.label for b in kinds(doc, "p_pasal")] == ["Pasal pertama", "Pasal kedua"]
-    assert "    ART pertama -
-      Komite Nasional Daerah." in to_bluebell(doc)
+    assert "    ART pertama -\n      Komite Nasional Daerah." in to_bluebell(doc)

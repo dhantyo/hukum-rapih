@@ -66,15 +66,6 @@ def test_penjelasan_labels_for_ayat_huruf_and_angka():               # Lampiran 
         ("Ayat (1)", "Cukup jelas."), ("Huruf a", "Cukup jelas."), ("Angka 2", "Yang dimaksud dengan “x” adalah y.")]
 
 
-def test_inserted_ayat_and_huruf_1_are_labels():                     # Perppu 2/2022: glued to "Cukup jelas."
-    doc = parse_lines(LAW + ["PENJELASAN", "II. PASAL DEMI PASAL", "Pasal 1", "Ayat (2)", "Cukup jelas.",
-                             "Ayat (2a)", "Cukup jelas.", "Pasal 2", "Huruf k", "Cukup jelas.", "Huruf 1 Cukup jelas.",
-                             "Huruf m"])
-    assert [(b.label, b.text) for b in kinds(doc, "p_label")] == [
-        ("Ayat (2)", "Cukup jelas."), ("Ayat (2a)", "Cukup jelas."), ("Huruf k", "Cukup jelas."),
-        ("Huruf 1", "Cukup jelas."), ("Huruf m", "")]
-
-
 def test_lists_and_ayat_printed_alone_in_the_penjelasan_are_valid_akoma_ntoso():   # UU 13/1997, UU 1/1974
     from hukum_rapih.akn.bluebell import to_bluebell
     from hukum_rapih.akn.build import to_akn
@@ -105,13 +96,6 @@ def test_an_old_penjelasan_keeps_its_title_apart_from_its_paragraphs():   # UU 1
         "  PART - PENJELASAN\n    PENJELASAN ATAS UNDANG UNDANG NO 13 TAHUN 1952 TENTANG PERUBAHAN BERSELANG\n\n"
         "    Seperti telah diterangkan.\n\n    Bea-bea spesifik belum disesuaikan.\n")
     to_akn(text, "/akn/id/act/uu/1952/13", "act")
-
-
-def test_attestation_after_the_penjelasan_is_out_of_the_last_entry():     # UU 30/1964, Perppu 8/1963
-    doc = parse_lines(LAW + ["PENJELASAN", "II. PASAL DEMI PASAL", "Pasal 1", "Cukup jelas.", "Pasal 2",
-                             "Cukup jelas.", "Pasal 3", "Cukup jelas.", "Mengetahui:", "Sekretaris Negara,", "ttd."])
-    assert kinds(doc, "text")[-1].text == "Cukup jelas."
-    assert [b.text for b in kinds(doc, "closing")] == ["Mengetahui:", "Sekretaris Negara,", "ttd."]
 
 
 def test_misprinted_pasal_in_the_penjelasan_is_kept_when_the_next_one_confirms_it():

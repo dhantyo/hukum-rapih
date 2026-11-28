@@ -16,8 +16,8 @@ Inputs, all local, nothing downloaded and no OCR run:
   random order that mostly runs front to back, so the rare orders the laws hardly contain (a
   certification inside a Lampiran, a closing line in the Penjelasan) are compared too.
 
-Both parsers get the same lines, so this compares ``parse_lines`` (pdf/structure.py and what it
-imports) and nothing before it. Exit status 1 if any document differs. Read-only.
+Both parsers get the same lines, so this compares ``parse_lines`` (pdf/structure.py and the line
+registry pdf/lines.py of each) and nothing before it. Exit status 1 if any document differs. Read-only.
 """
 
 from __future__ import annotations
