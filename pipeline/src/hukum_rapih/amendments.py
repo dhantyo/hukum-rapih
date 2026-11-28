@@ -271,36 +271,21 @@ def _instruction(n: int, chunk: str) -> Instruction:
     header, content = (chunk[: m.end()], chunk[m.end():]) if m else (chunk, "")
     ins = Instruction(n, header.strip())
     head, _, tail = header.partition("sehingga")
+    # "sehingga Pasal 166 berbunyi": the pasal whose wording follows, printed whole (UU 10/2016)
+    whole = re.match(r"\s*" + PASAL + r"\s+(" + NUM + r")\s+(?:berbunyi|menjadi)", tail)
+    whole_num = _num(whole[1]) if whole else None
     head = POSITION.sub(" ", head)
-    inserted: list[str] = []
-    for mm in INSERTED.finditer(head):
-        listed = re.findall(NUM + r"(?=[\s,.;:]|$)", re.sub(PASAL, " ", next(g for g in mm.groups() if g)))
-        inserted += [_number(x, inserted=True) for x in listed]
+    inserted = [_inserted(x) for mm in INSERTED.finditer(head) for x in
+                re.findall(NUM + r"(?=[\s,.;:]|$)", re.sub(PASAL, " ", next(g for g in mm.groups() if g)))]
     head = INSERTED.sub(" ", head)
     deleted = [_num(mm[1]) for mm in DELETED.finditer(head)
                if not SUBUNIT_BEFORE.search(head, 0, mm.start())]
-    # "sehingga Pasal 166 berbunyi": the pasal whose wording follows (UU 10/2016)
-    whole = re.match(r"\s*" + PASAL + r"\s+(" + NUM + r")\s+(?:berbunyi|menjadi)", tail)
-    named = [_num(x) for x in PASAL_RE.findall(head)] + ([_num(whole[1])] if whole else [])
-    changed = [x for x in dict.fromkeys(named)
-               if re.match(r"\d", x) and x not in inserted and x not in deleted]
-    if PENJELASAN_ONLY.search(head) or head.lstrip().startswith("Penjelasan"):
-        changed = []                            # only the Penjelasan changed
-    for x in deleted:
-        ins.pasal.append(NewPasal(x, "dihapus"))
-    targets = [(x, "diubah") for x in changed] + [(x, "disisipkan") for x in inserted]
+    ins.pasal = [NewPasal(x, "dihapus") for x in deleted]
+    targets = _targets(head, whole_num, inserted, deleted)
     if not targets and not deleted and HEADING.match(header):    # a BAB or Bagian with its pasal
         kind = "disisipkan" if re.search(r"disisip|ditambah", header) else "diubah"
         targets = [(x, kind) for x in _headings(content)]
-    ayat = _named_ayat(head)
-    found = _split_pasal(content, targets, ayat) if content and targets else []
-    if not found and len(targets) == 1 and not re.search(r"huruf|angka|butir", head):
-        found = _unheaded(content, *targets[0], ayat.get(targets[0][0], []))
-    for p in found:
-        if not (whole and _num(whole[1]) == p.num):
-            _narrow(p, ayat.get(p.num, []))
-    got = {p.num for p in found}
-    ins.pasal += found + [NewPasal(x, k) for x, k in targets if x not in got]   # text not found
+    ins.pasal += _wording(content, targets, head, whole_num)
     if not ins.pasal:                           # about the Penjelasan or a heading, not wording
         heading = HEADING.match(header) and not re.search(r"Pas[ai]l\s+[0-9]", content)
         ins.affects_wording = not (re.match(r"\s*(?:Penjelasan|Judul)\b", header)
@@ -308,13 +293,38 @@ def _instruction(n: int, chunk: str) -> Instruction:
     return ins
 
 
-def _number(raw: str, inserted: bool = False) -> str:
-    """A pasal number with OCR misreads of its digits read back ("4O" -> 40, "l3" -> 13). An
-    inserted pasal always carries a letter, so there a last 0, 1, 5 or 8 is the letter it looks
-    like (2026-11-28: UU 1/2025 prints "Pasal 3N, Pasal 30, Pasal 3P"; UU 35/2014 "Pasal 761",
-    after Pasal 76H)."""
+def _targets(head: str, whole_num: str | None, inserted: list[str],
+             deleted: list[str]) -> list[tuple[str, str]]:
+    """The pasal an instruction gives new wording: (number, diubah | disisipkan)."""
+    named = [_num(x) for x in PASAL_RE.findall(head)] + ([whole_num] if whole_num else [])
+    changed = [x for x in dict.fromkeys(named)
+               if re.match(r"\d", x) and x not in inserted and x not in deleted]
+    if PENJELASAN_ONLY.search(head) or head.lstrip().startswith("Penjelasan"):
+        changed = []                            # only the Penjelasan changed
+    return [(x, "diubah") for x in changed] + [(x, "disisipkan") for x in inserted]
+
+
+def _wording(content: str, targets: list[tuple[str, str]], head: str,
+             whole_num: str | None) -> list[NewPasal]:
+    """Each target with the new wording the quoted text gives it; no text where none is found."""
+    ayat = _named_ayat(head)
+    found = _split_pasal(content, targets, ayat) if content and targets else []
+    if not found and len(targets) == 1 and not re.search(r"huruf|angka|butir", head):
+        found = _unheaded(content, *targets[0], ayat.get(targets[0][0], []))
+    for p in found:
+        if p.num != whole_num:
+            _narrow(p, ayat.get(p.num, []))
+    got = {p.num for p in found}
+    return found + [NewPasal(x, k) for x, k in targets if x not in got]
+
+
+def _inserted(raw: str) -> str:
+    """The number of an inserted pasal, with OCR misreads of its digits read back ("4O" -> 40,
+    "l3" -> 13). An inserted pasal always carries a letter, so a last 0, 1, 5 or 8 is the letter
+    it looks like (2026-11-28: UU 1/2025 prints "Pasal 3N, Pasal 30, Pasal 3P"; UU 35/2014
+    "Pasal 761", after Pasal 76H)."""
     num = _num(raw)
-    if inserted and num.isdigit() and len(num) > 1 and num[-1] in LETTER_DIGIT:
+    if num.isdigit() and len(num) > 1 and num[-1] in LETTER_DIGIT:
         return num[:-1] + LETTER_DIGIT[num[-1]]
     return num
 
