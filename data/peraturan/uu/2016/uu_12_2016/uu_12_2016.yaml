@@ -54,18 +54,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_2016_2016-07-26.txt
   pasal_count: 2
-  parser_version: 18
-  pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 27e61adf12cb2268200c5f3aac6571cc2a86be8850e292717b1a9f58f1e8bd48
-  ocr: true
-  ocr_engine: indra
-  ocr_fixed: 3
-  ocr_unknown: 23
+  parser_version: 20
+  pdf_source: peraturan.go.id
+  pdf_sha256: 81b917b7656d89a08cf694163583fa4bf92a0d216d4727b64939241e33ef6002
+  extra_pdf_sha256:
+  - 6de447cb01750dddf2163f1c9db121a66b4c99241dfc3c4ff6ba2adaddbbef6c
   checks:
-    version: 1
+    version: 2
     failed: []
-    word_coverage: 0.9934
-    ocr_unknown_rate: 0.0022
+    word_coverage: 1.0
 pdf_sha256: 81b917b7656d89a08cf694163583fa4bf92a0d216d4727b64939241e33ef6002
 tanggal_pengundangan: '2016-07-27'
 tanggal_berlaku: '2016-07-27'
@@ -91,3 +88,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37505/uu-no-14-tahun-2015
       note: null
 uji_materi: null
+typed_pdf:
+  outcome: replaced
+  note: 'https://peraturan.go.id/files/uu12-2016bt.pdf + https://peraturan.go.id/files/uu12-2016pjl.pdf:
+    2 pasal'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu12-2016bt.pdf
+  - https://peraturan.go.id/files/uu12-2016pjl.pdf
