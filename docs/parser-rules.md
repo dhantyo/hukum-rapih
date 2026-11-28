@@ -16,10 +16,10 @@ of citations in the text (see [Citations](#citations)).
 | Layer | Rules | No test before | Tests added |
 |---|---:|---:|---:|
 | Page cleanup (`pdf/extract.py`, `pdf/edges.py`) | 26 | 2 | 2 |
-| Line classification (`pdf/lines.py`) | 25 | 8 | 8 |
-| Structure (`pdf/structure.py` `TABLE`) | 39 | 7 | 6 |
+| Line classification (`pdf/lines.py`) | 26 | 8 | 8 |
+| Structure (`pdf/structure.py` `TABLE`) | 40 | 7 | 6 |
 | Closing fields (`closing.py`) | 12 | 2 | 2 |
-| **All** | **102** | **19** | **18** |
+| **All** | **104** | **19** | **18** |
 
 S17's test pins what it does today, which is a defect ([Known gaps](#known-gaps), G4). Three
 more tests are `xfail(strict=True)`: they state what the rewrite must do and fail until it does.
@@ -71,13 +71,13 @@ in the law named where there is one, in `test_line_classes::test_a_line_is_of_it
 | L1 | `Pasal` alone on a line joined with the number below | | scans, UU 18/2025 (v5) | `JOIN_PASAL` | `test_headings::test_pasal_number_on_its_own_line` |
 | L2 | OCR letters for digits in a heading number: `Pasal S1`, `Pasal 1lA` | | UU 12/2022 (v12) | `REPAIRS` L2 | `test_headings::test_ocr_letters_for_digits_and_spaced_marks_in_headings` |
 | L3 | OCR specks around a Pasal heading dropped, but `Pasal 5,` and `Pasal 5;` stay: a reference broken onto its own line | yes | UU 135/2024, 29/2024, 11/2022 (v10-12) | `REPAIRS` L3 | `test_headings::test_ocr_speck_before_a_pasal_heading` |
-| L4 | A heading's full stop dropped: `Pasal 1.`, `BAB I.`, `BAGIAN II.`, `Fatsal pertama.` | | UU 25/1956, 6/1964 (v5), UU 1/1945 (v21) | `REPAIRS` L4 | `test_headings::test_headings_with_a_full_stop_and_old_numbering` |
+| L4 | A heading's full stop dropped: `Pasal 1.`, `BAB I.`, `BAGIAN II.` | | UU 25/1956, 6/1964 (v5) | `REPAIRS` L4 | `test_headings::test_headings_with_a_full_stop_and_old_numbering` |
 | L5 | `PasalI`, `PASAL 3`, `Pasal12` read as `Pasal N` | | OCR, UU 18/2025 (v7) | `REPAIRS` L5 | **new** `test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n` |
 | L6 | `BAB` + Roman number | | all | `Kind.BAB` | `test_headings::test_headings_with_a_full_stop_and_old_numbering` |
 | L7 | `Bab Pertama`, `Bab Kedua` … (ordinal in words) | | 1950s (v5) | `Kind.BAB`; `structure.ORDINAL` | **new** `test_headings::test_bab_numbered_in_words` |
 | L8 | `Bagian Kesatu`, `BAGIAN II` | | all; Roman in the 1950s (v5) | `Kind.BAGIAN` | **new** `test_headings::test_bagian_and_paragraf_have_one_title_line_and_need_a_bab` |
 | L9 | `Paragraf 1` | | all | `Kind.PARAGRAF` | **new** `test_headings::test_bagian_and_paragraf_have_one_title_line_and_need_a_bab` |
-| L10 | `Pasal` or `Fatsal` + Arabic number with an optional capital (`128A`), a Roman number or a number in words (`pertama`, `ke-tiga`), the whole line | | all; `Fatsal` in UU 1/1945's Penjelasan (v21) | `Kind.PASAL` | `test_structure::test_structure`, `test_headings::test_fatsal_numbered_in_words_is_a_pasal` |
+| L10 | `Pasal` + Arabic number with an optional capital (`128A`) or a Roman number, the whole line | | all | `Kind.PASAL` | `test_structure::test_structure` |
 | L11 | Ayat `(n)` at a line start | | all | `Kind.AYAT` | `test_structure::test_cross_reference_is_not_a_heading` |
 | L12 | List markers `a.` and `1.` at a line start | | all | `Kind.LIST_ITEM` | `test_structure::test_hyphen_join_and_nesting` |
 | L13 | Preamble labels `Menimbang`, `Mengingat`, `Menetapkan`, `MEMUTUSKAN`, `Dengan persetujuan (bersama)` | | all | `Kind.PREAMBLE` | `test_headings::test_preamble_lists_on_the_label_line_and_after_a_colon` |
@@ -93,6 +93,7 @@ in the law named where there is one, in `test_line_classes::test_a_line_is_of_it
 | L23 | `LAMPIRAN`, `LAMPIRAN I` … | | UU 14/2013 (v7) | `Kind.LAMPIRAN` | `test_penjelasan::test_lampiran_after_the_penjelasan` |
 | L24 | `Salinan sesuai dengan aslinya` starts the copy certification | | UU 14/2013, 2/2025 (v7) | `Kind.SALINAN` | `test_penjelasan::test_lampiran_after_the_penjelasan`, `test_penjelasan_after_the_copy_certification_is_kept` |
 | L25 | `Mengetahui:` (or `Mengetahui` alone) starts the State Secretary's attestation | | UU 30/1964, Perppu 8/1963 (v21) | `Kind.ATTESTATION` | `test_line_classes::test_a_line_is_of_its_class_with_its_fields` |
+| L26 | `Fatsal` + a number, in figures or words (`pertama`, `ke-tiga`), and a full stop, its explanation run in after it on the line (`Fatsal 2 dimaksudkan` is a reference) | | UU 1/1945 (v21) | `Kind.FATSAL` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
 
 ## Structure
 
@@ -131,7 +132,7 @@ column against the cells' ids.
 | S16 | After the last pasal a closing line opens the closing; every later line is a closing line as printed; the `Agar …` sentence joins until its full stop | | UU 4/2009, 25/1956 (v5) | `closing_opens`, `closing_sentence`, `closing_line`, `closing_in_salinan`; `settle` | `test_closing::test_closing_kept_line_by_line`, `test_old_closing_formula` |
 | S17 | A `RANCANGAN` line after the closing is not a closing line | | RUU drafts | `closing_gives_way` | **new** `test_structure_table::test_the_closing_lies_over_its_part_and_gives_way_to_it` (pins G4) |
 | S18 | The Penjelasan starts only after a pasal, once | | v1 | `penjelasan_opens`; `penjelasan_to_come` | partly: `test_penjelasan::test_penjelasan_quoted_in_a_lampiran_after_the_penjelasan_stays_in_the_lampiran` |
-| S19 | In the Penjelasan a pasal heading in sequence, or any later pasal of the law after a sentence end; `Fatsal pertama` is Pasal 1 (written `ART pertama`, as printed) | | UU 2/1962 (v13), UU 1/1945 (v21) | `p_pasal`; `p_pasal_follows`, `pasal_number`, `is_roman` | `test_penjelasan::test_penjelasan_may_skip_pasal` |
+| S19 | In the Penjelasan a pasal heading in sequence, or any later pasal of the law after a sentence end | | UU 2/1962 (v13) | `p_pasal`; `p_pasal_follows` | `test_penjelasan::test_penjelasan_may_skip_pasal` |
 | S20 | A misprinted pasal in the Penjelasan, confirmed by the next heading | | v13 | `p_pasal`; `misprinted` | **new** `test_penjelasan::test_misprinted_pasal_in_the_penjelasan_is_kept_when_the_next_one_confirms_it` |
 | S21 | An amending law's Penjelasan has `Pasal I`, `Pasal II`; Arabic pasal inside are labels | | UU 2/2025, 11-13/2022 (v8, v12) | `p_pasal_i`; `Context.amending_law` | `test_penjelasan::test_penjelasan_after_the_copy_certification_is_kept`; `test_amending_laws::test_amending_penjelasan_puts_angka_above_ayat` |
 | S22 | Penjelasan: a new paragraph where a line starts with a capital, or a number and a capital (`8. Seperti`), after a sentence end, in the Umum and under a pasal or label. The PDF gives lines, not paragraphs; this is the break the lines show | | v1; UU 24/1956, UU 27/1953 (v21) | `paragraph`, `text_after_heading`; `paragraph_starts`, `NUMBERED_PARAGRAPH_RE` | **new** `test_penjelasan::test_penjelasan_sections_with_the_numeral_on_its_own_line`; `test_structure_table::test_a_state_reads_its_lines` |
@@ -152,6 +153,7 @@ column against the cells' ids.
 | S37 | `Angka 1` in an amending law's Pasal demi Pasal, before any pasal, opens `Pasal I` (not printed; warned), so its labels nest as under a printed one | | 2026-11-28: UU 13/1997 | `implicit_pasal_i`; `open_p_pasal` | `test_structure_table::test_a_state_reads_its_lines` |
 | S38 | `Mengetahui:` in the Penjelasan opens the closing: the attestation lines stay as printed, out of the last entry | | 2026-11-28: UU 30/1964 and 19 other laws of the 1960s (`Cukup jelas. Mengetahui: Sekretaris Negara, …`) | `attestation_opens` | `test_structure_table::test_a_state_reads_its_lines` |
 | S39 | After the Penjelasan heading, its title is the lines in capitals (`No.`, `tentang` aside); the first other line starts a paragraph | | 2026-11-28: UU 13/1952, UU 1/1945 (gap G8): a Penjelasan without part headings was read whole into its heading | `text_after_heading`; `after_heading`, `title_line`, `TITLE_SMALL_RE` | `test_structure_table::test_a_state_reads_its_lines`, `test_penjelasan::test_an_old_penjelasan_keeps_its_title_apart_from_its_paragraphs` |
+| S40 | `Fatsal pertama. …` in sequence is the Penjelasan's pasal (written `ART pertama`, the number as printed), its run-in explanation the first paragraph | | 2026-11-28: UU 1/1945 | `fatsal`; `fatsal_follows`, `pasal_number` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
 
 ## How to add or change a rule
 

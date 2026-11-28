@@ -1,4 +1,4 @@
-"""What a single cleaned line is, read from its text alone: rules L1-L25 of
+"""What a single cleaned line is, read from its text alone: rules L1-L26 of
 ``docs/parser-rules.md`` ("Line classification").
 
 Two registries, each entry carrying its inventory ids, the law that caused it and its test:
@@ -40,6 +40,7 @@ class Kind(StrEnum):
     LAMPIRAN = "lampiran"
     SALINAN = "salinan"
     ATTESTATION = "attestation"
+    FATSAL = "fatsal"
 
 
 @dataclass(frozen=True)
@@ -95,7 +96,7 @@ PASAL_NUMBER_ALONE_RE = re.compile(r"^\d+[A-Z]?\.?$")
 OCR_DIGITS_RE = re.compile(r"^((?:PASAL|Pasal)\s*)([0-9SOolI|]*[0-9][0-9SOolI|]*)([A-Z]?\.?)$")
 # not "Pasal 5," or "Pasal 5;" without a space: a reference broken onto its own line
 SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(?:\s*[\'‘’`´.|:]{1,2}|\s+[^\w\s]{1,2})?$")
-HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL|Fatsal)\s+\S+?)\s*\.$")
+HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 
@@ -122,8 +123,7 @@ REPAIRS = (
            "test_headings::test_ocr_letters_for_digits_and_spaced_marks_in_headings", _ocr_digits),
     Repair(("L3",), "UU 135/2024, 29/2024, 11/2022 (v10-12): OCR specks, \"' Pasal 8\", 'Pasal 4 :'",
            "test_headings::test_ocr_speck_before_a_pasal_heading", _specks),
-    Repair(("L4",), "UU 25/1956, 6/1964 (v5), UU 1/1945 (v21): a heading's full stop, 'Pasal 1.', 'BAB I.', "
-           "'Fatsal pertama.'",
+    Repair(("L4",), "UU 25/1956, 6/1964 (v5): a heading's full stop, 'Pasal 1.', 'BAB I.'",
            "test_headings::test_headings_with_a_full_stop_and_old_numbering", _head_dot),
     Repair(("L5",), "UU 18/2025 (v7), OCR: 'PasalI', 'PASAL 3', 'Pasal12'",
            "test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n", _glued_pasal),
@@ -149,10 +149,10 @@ def normalise(lines: list[str]) -> list[str]:
     return out
 
 
-# --------------------------------------------------------------------------- classes (L6-L25)
+# --------------------------------------------------------------------------- classes (L6-L26)
 
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
-# a pasal numbered in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
+# a number in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
 ORDINAL_WORDS = r"[Pp]ertama|[Kk]esatu|[Kk]e-?(?:dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)"
 
 
@@ -166,9 +166,8 @@ RULES = (
     Rule(Kind.PARAGRAF, ("L9",), "all",
          "test_headings::test_bagian_and_paragraf_have_one_title_line_and_need_a_bab",
          _regex(r"^(?:Paragraf|PARAGRAF)\s+(\d+)$")),
-    Rule(Kind.PASAL, ("L10",), "all; 'Fatsal' and a number in words in UU 1/1945 (v21)",
-         "test_headings::test_fatsal_numbered_in_words_is_a_pasal",
-         _regex(rf"^(?:Pasal|Fatsal)\s+(\d+[A-Z]?|[IVXLC]+|{ORDINAL_WORDS})$")),
+    Rule(Kind.PASAL, ("L10",), "all", "test_structure::test_structure",
+         _regex(r"^Pasal\s+(\d+[A-Z]?|[IVXLC]+)$")),
     Rule(Kind.AYAT, ("L11",), "all", "test_structure::test_cross_reference_is_not_a_heading",
          _regex(r"^\((\d+)\)\s*(.*)$")),
     Rule(Kind.LIST_ITEM, ("L12",), "all", "test_structure::test_hyphen_join_and_nesting",
@@ -218,6 +217,10 @@ RULES = (
     Rule(Kind.ATTESTATION, ("L25",), "UU 30/1964, Perppu 8/1963 (v21)",
          "test_line_classes::test_a_line_is_of_its_class_with_its_fields",
          _regex(r"^Mengetahui\s*(?::|,?$)")),
+    # an old Penjelasan's pasal, its explanation run in after the full stop: "Fatsal pertama. Komite
+    # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
+    Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
+         _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
 )
 
 

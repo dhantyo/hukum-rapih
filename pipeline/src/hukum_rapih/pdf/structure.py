@@ -21,7 +21,7 @@ from pathlib import Path
 from .lines import Kind, Line, classify, normalise
 from .ocr_fix import Fixes
 
-PARSER_VERSION = 21  # 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama" is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
+PARSER_VERSION = 21  # 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
 #                    Penjelasan of amending laws (Pasal I/II), OCR '1. UMUM'.
 #                   7: amending laws keep quoted articles in Pasal I, white (hidden)
 #                    text dropped, salinan certification left out, MEMORI PENJELASAN;
@@ -149,10 +149,6 @@ def pasal_number(num: str) -> int:
     """'5', '5A', 'IV', or a number in words: 'pertama', 'ke-tiga' (UU 1/1945)."""
     return int(re.match(r"\d+", num)[0]) if num[0].isdigit() else heading_number(num.replace("-", ""))
 
-
-def is_roman(num: str) -> bool:
-    """An amending law's Pasal I, II: the number of a Pasal heading in Roman numerals."""
-    return bool(re.fullmatch(r"[IVXLC]+", num))
 
 
 # --------------------------------------------------------------------------- the machine
@@ -491,7 +487,7 @@ def take_pasal_1_as_i(ctx: Context, line: Line, view: View) -> int:
 
 def pasal_i_before_bab(ctx: Context, line: Line, view: View) -> bool:
     num = line.get(Kind.PASAL)[0]
-    return (is_roman(num) and pasal_number(num) == 1 and not ctx.last_bab
+    return (not num[0].isdigit() and pasal_number(num) == 1 and not ctx.last_bab
             and pasal_follows(ctx, line, view))
 
 
@@ -591,7 +587,7 @@ def take_part(ctx: Context, line: Line, view: View) -> int:
 def pasal_i_of_penjelasan(ctx: Context, line: Line, view: View) -> bool:
     """An amending law's Penjelasan explains Pasal I, Pasal II (S21)."""
     num = line.get(Kind.PASAL)[0]
-    return is_roman(num) and ctx.amending_law and roman(num) == ctx.p_last_pasal + 1
+    return not num[0].isdigit() and ctx.amending_law and roman(num) == ctx.p_last_pasal + 1
 
 
 def open_p_pasal(ctx: Context, n: int, label: str) -> None:
@@ -626,8 +622,8 @@ def p_pasal_follows(ctx: Context, line: Line, view: View) -> bool:
     next heading confirms (S20)."""
     num = line.get(Kind.PASAL)[0]
     n, last = pasal_number(num), ctx.p_last_pasal
-    skipped = last < n <= ctx.last_pasal and not is_roman(num) and after_sentence(view)
-    return bool((not is_roman(num) or last) and (
+    skipped = last < n <= ctx.last_pasal and num[0].isdigit() and after_sentence(view)
+    return bool((num[0].isdigit() or last) and (
         n == last + 1 or (num[-1].isalpha() and n == last) or skipped
         or (last and misprinted(view, n, last))))
 
@@ -638,6 +634,19 @@ def take_p_pasal(ctx: Context, line: Line, view: View) -> int:
     if last and n != last + 1 and next_heading(view) == last + 2:
         n = last + 1
     open_p_pasal(ctx, n, f"Pasal {num}")
+    return 1
+
+
+def fatsal_follows(ctx: Context, line: Line, view: View) -> bool:
+    """'Fatsal pertama.', 'Fatsal kedua.' … in sequence: an old Penjelasan's pasal (S40, UU 1/1945)."""
+    return pasal_number(line.get(Kind.FATSAL)[0]) == ctx.p_last_pasal + 1
+
+
+def take_fatsal(ctx: Context, line: Line, view: View) -> int:
+    """The pasal, then the explanation printed on the same line."""
+    num, text = line.get(Kind.FATSAL)
+    open_p_pasal(ctx, pasal_number(num), f"Pasal {num}")
+    append(ctx, text)
     return 1
 
 
@@ -873,6 +882,7 @@ TEXT = Cell("text", ("S11",), None, always, take_text)
 P_PASAL_I = Cell("p_pasal_i", ("S21",), Kind.PASAL, pasal_i_of_penjelasan, take_p_pasal_i,
                  State.PENJELASAN_PASAL_I)
 P_PASAL = Cell("p_pasal", ("S19", "S20"), Kind.PASAL, p_pasal_follows, take_p_pasal, p_part)
+FATSAL = Cell("fatsal", ("S40",), Kind.FATSAL, fatsal_follows, take_fatsal, State.PENJELASAN_PASAL)
 P_LABEL = Cell("p_label", ("S33",), Kind.PENJELASAN_LABEL, always, take_p_label)
 P_AYAT = Cell("p_ayat", ("S35",), Kind.AYAT, p_ayat_follows, take_p_ayat)
 P_ITEM = Cell("p_item", ("S36",), Kind.LIST_ITEM, p_item_follows, take_item)
@@ -941,7 +951,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS,
         Cell("part_numeral", ("S32",), Kind.PENJELASAN_PART, numeral_alone, skip),
         Cell("part", ("S32",), Kind.PENJELASAN_PART, always, take_part),
-        P_PASAL_I, P_PASAL,
+        P_PASAL_I, P_PASAL, FATSAL,
         Cell("implicit_pasal_i", ("S37",), Kind.PENJELASAN_LABEL, implicit_pasal_i, take_implicit_pasal_i,
              State.PENJELASAN_PASAL_I),
         P_ITEM, PARAGRAPH,
@@ -949,7 +959,7 @@ TABLE: dict[State, tuple[Cell, ...]] = {
     ),
     State.PENJELASAN_PASAL: (
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, P_PASAL_I, P_PASAL,
-        P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
+        FATSAL, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
     ),
     State.PENJELASAN_PASAL_I: (
         FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, P_PASAL_I,
