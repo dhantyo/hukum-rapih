@@ -183,6 +183,20 @@ def test_an_instruction_not_recognised_is_kept_unread():            # UU 5/1975
     assert all(i.affects_wording for i in found)
 
 
+def test_the_other_ways_an_instruction_starts():   # found by numbers skipped, 2026-11-28 (HEAD's comment)
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 79 diubah sehingga berbunyi sebagai berikut: "
+               "Pasal 79 Putusan. 2. Di antara ketentuan Pasal 80C dan Pasal 81 disisipkan 1 (satu) pasal, yakni "
+               "Pasal 80D yang berbunyi sebagai berikut: Pasal 80D Kode etik. 3. Menambah dua ketentuan baru di antara "
+               "Pasal 17 dan Pasal 18 yang dijadikan Pasal 17A dan Pasal 17B, yang masing-masing berbunyi sebagai "
+               "berikut: Pasal 17A Satu. Pasal 17B Dua. 4. Ketentuan Pasal 1 disempurnakan, sehingga berbunyi sebagai "
+               "berikut: Pasal 1 Pajak. 5. Mengubah judul Bab IV sehingga judul Bab IV berbunyi sebagai berikut: BAB IV "
+               "PIALANG BERJANGKA 6. Frasa Bagian Pertama Pengertian pada BAB I KETENTUAN UMUM dihapus. 7. Bab VI dihapus.")
+    assert [([(p.num, p.kind, p.text) for p in i.pasal], i.affects_wording) for i in instructions(text)] == [
+        ([("79", "diubah", "Putusan.")], True), ([("80D", "disisipkan", "Kode etik.")], True),
+        ([("17A", "disisipkan", "Satu."), ("17B", "disisipkan", "Dua.")], True), ([("1", "diubah", "Pajak.")], True),
+        ([], False), ([], False), ([], True)]           # a heading, a heading, a BAB with its pasal
+
+
 def test_a_long_header_is_one_instruction():                        # UU 3/2020, instruction 1
     angka = ", ".join(f"angka {k}" for k in range(1, 60))
     text = law(f"Beberapa ketentuan diubah sebagai berikut: 1. Ketentuan Pasal 1 {angka} diubah, angka 8 dihapus, "

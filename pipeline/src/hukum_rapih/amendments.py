@@ -39,22 +39,31 @@ PASAL_RE = re.compile(PASAL + r"\s+(" + NUM + r")(?=[\s,.;:\"”])")
 
 # The start of an amendment instruction, optionally numbered ("1. Ketentuan Pasal 4 ...",
 # "Di antara Pasal 27 dan Pasal 28 ...", "Pasal 9 dihapus."). Not the numbers themselves: OCR
-# loses them ("l." for "1.", "1 Ketentuan"), so the wording is what is matched.
+# loses them ("l." for "1.", "1 Ketentuan"), so the wording is what is matched. Found by the
+# numbers a list skipped (2026-11-28): "Pasal 79 diubah" (UU 8/2011), "Pasal 31 ayat (5) di
+# hapus" (UU 3/2009), "Di antara ketentuan Pasal 80C" (UU 3/2009), "Menambah dua ketentuan baru
+# ... yang dijadikan Pasal 17A" (UU 9/1994), "Mengubah judul Bab IV" (UU 10/2011), "Frasa
+# Bagian Pertama ... dihapus", "Bagian Pertama pada BAB II ... diubah" (UU 11/2021), "Di dalam
+# Bab V ditambahkan 1 (satu) bagian" (UU 65/2024), "Penjelasan huruf a Pasal 2" (UU 21/2023).
 _UNIT = r"(?:ayat|huruf|angka|" + PASAL + r"|BAB|Bab|Bagian|Paragraf|Penjelasan|Lampiran|[Jj]udul)"
+_CHANGED = r"di\s?(?:ubah|hapus)"
 HEAD = re.compile(
     r"(?:(?<=\s)[0-9lI]{1,3}\s?[.,]?\s+)?"
-    r"(?:Ketentuan\s+" + _UNIT + r"|(?:Di\s*antara|Antara)\s+" + _UNIT + r"|(?:Setelah|Sesudah)\s+"
-    + _UNIT + r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+dihapus"
-    r"|(?:Bagian\s+\S+\s+)?(?:BAB|Bab)\s+\S+\s+diubah"
-    r"|Judul\s+(?:BAB|Bab|Bagian|Paragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat))")
+    r"(?:Ketentuan\s+" + _UNIT + r"|(?:Di\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT
+    + r"|(?:Setelah|Sesudah)\s+" + _UNIT + r"|Di\s+dalam\s+(?:BAB|Bab|Bagian)"
+    r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+(?:ayat\s+\S+\s+)?" + _CHANGED
+    + r"|(?:Frasa\s+)?(?:(?:Bagian|Paragraf)\s+\S+(?:\s+\S+)?\s+(?:pada\s+)?)?(?:BAB|Bab)\s+\S+"
+    r"(?:\s+[A-Z][A-Z,/-]*)*\s+" + _CHANGED     # its title in capitals, never a quoted pasal
+    + r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:ketentuan|BAB|Bab|Bagian|Paragraf|" + PASAL + r")\b"
+    r"|Mengubah\s+judul|Judul\s+(?:BAB|Bab|Bagian|Paragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat|huruf|angka))")
 # An instruction's number, printed with a dot or comma ("17.", OCR "l7,"): a bare digit is not
 # one ("angka 1 Pasal 5 dihapus").
 NUMBERED = re.compile(r"[0-9lI]{1,3}\s?[.,]\s+")
 # A numbered instruction: what follows the introduction of a list.
 LISTED_HEAD = re.compile(r"\s*[0-9lI]{1,3}\s?[.,]\s+(?:Ketentuan|Di\s*antara|Setelah|" + PASAL + r"\s+\S+\s+dihapus)")
-VERB = re.compile(r"di(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)"
+VERB = re.compile(r"di\s?(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)|disempurnakan"
                   r"|tetap,?\s+(?:dengan\s+perubahan|(?:dan\s+)?penjelasan)"
-                  r"|harus\s+dibaca|menambah|perubahan\s+" + PASAL)
+                  r"|harus\s+dibaca|[Mm]enambah|[Mm]engubah|perubahan\s+" + PASAL)
 # "sebagai berikut:"; the colon may be missing before the pasal heading (2026-11-28: UU 19/2019,
 # "sehingga berbunyi sebagai berikut Pasal 3 Komisi ...").
 FOLLOWS = re.compile(r"(?:berbunyi\s+)?sebagai\s+berikut(?:\s*:|(?=\s+Pasal\s+[0-9]))")
@@ -63,7 +72,8 @@ FOLLOWS = re.compile(r"(?:berbunyi\s+)?sebagai\s+berikut(?:\s*:|(?=\s+Pasal\s+[0
 SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
 # Where a new pasal goes, which names no changed pasal: "Di antara Pasal 15 dan Bab VI",
 # "Diantara pasal 5 dan pasal 6", "Setelah Bab IC", "Sesudah pasal 1".
-POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+" + _UNIT + r"\s+\S+(?:\s+" + _UNIT + r"\s+\S+)?\s+dan\s+"
+POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+(?:ketentuan\s+)?" + _UNIT + r"\s+\S+(?:\s+" + _UNIT
+                      + r"\s+\S+)?\s+dan\s+"
                       + _UNIT + r"\s+\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
 # a list of pasal numbers; not a count ("Pasal 17A dan 6 (enam) bab": UU 18/2025)
 _ITEM = r"(?:" + PASAL + r"\s+)?" + NUM + r"(?!\s*\()"
@@ -76,7 +86,7 @@ INSERTED = re.compile(
     r"|(?:disisip|ditambah|menambah|diadakan)\w*\s+\S+\s+" + PASAL + r"(?:\s+lagi|\s+baru)?,?"
     r"(?:\s+(?:yakni|yaitu))?\s+(" + _LISTED + r")"
     r"|dijadikan\s+(" + _LISTED + r")")
-DELETED = re.compile(PASAL + r"\s+(" + NUM + r")\s+dihapus")
+DELETED = re.compile(PASAL + r"\s+(" + NUM + r")\s+di\s?hapus")
 # A deletion of an ayat, huruf or angka is not one of the pasal ("Ketentuan huruf d Pasal 66
 # dihapus sehingga Pasal 66 berbunyi ...": UU 3/2020).
 SUBUNIT_BEFORE = re.compile(r"(?:ayat|huruf|angka|butir)\s+\S+\s*$")
@@ -87,9 +97,11 @@ SUBUNIT_BEFORE = re.compile(r"(?:ayat|huruf|angka|butir)\s+\S+\s*$")
 PENJELASAN_ONLY = re.compile(r"(?:" + PASAL + r"\s+\S+|substansi)\s+tetap,?\s+(?:dengan\s+perubahan\s+|dan\s+)?"
                              r"[Pp]enjelasan")
 # A heading changed or put in: "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab", "Setelah
-# Bagian Kesatu ditambahkan 1 (satu) bagian", "Ketentuan Bagian Kedua Bab V diubah".
-HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
-                     r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b)")
+# Bagian Kesatu ditambahkan 1 (satu) bagian", "Ketentuan Bagian Kedua Bab V diubah", "Menambah
+# BAB baru", "Mengubah judul Bab IV", "Frasa Bagian Pertama Pengertian pada BAB I ... dihapus".
+HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah|Di\s+dalam)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
+                     r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b"
+                     r"|Menambah(?:kan)?\s+(?:\S+\s+)?(?:BAB|Bab|Bagian|Paragraf)\b|Mengubah\s+judul|Frasa\s)")
 # An old law with one change: Pasal 1 changes, Pasal 2 is the commencement ("Pasal 2 Undang-undang
 # ini mulai berlaku ...").
 COMMENCEMENT = re.compile(r"Pasal\s+2\s+(?:Undang|Peraturan|Penetapan)[\w\s-]{0,70}?\s+ini\s+mulai\s+berlaku")
@@ -238,7 +250,8 @@ def _numbered_list(part: str) -> list[Instruction]:
         n, after = numbers[k], numbers[k + 1] if k + 1 < len(cuts) else None
         if n and n > expected:                 # expected .. n - 1 were not recognised
             lost = _number_at(part, expected, done, start)
-            out.append(Instruction(len(out) + 1, part[done if lost is None else lost: start].strip()[:160]))
+            text = part[done if lost is None else lost: start].strip()[:160]
+            out.append(Instruction(len(out) + 1, text or f"nomor {expected} tidak ditemukan dalam teks"))
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
         if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
             stop = lost
@@ -255,7 +268,7 @@ def _printed(part: str, start: int) -> int | None:
 
 def _number_at(part: str, number: int, lo: int, hi: int) -> int | None:
     """Where the last instruction numbered ``number`` starts between ``lo`` and ``hi``."""
-    found = list(re.finditer(rf"(?<=\s){number}\s?\.\s", part[lo:hi]))
+    found = list(re.finditer(rf"(?<!\S){number}\s?\.\s", part[lo:hi]))
     return lo + found[-1].start() if found else None
 
 
@@ -283,7 +296,7 @@ def _instruction(n: int, chunk: str) -> Instruction:
     ins.pasal = [NewPasal(x, "dihapus") for x in deleted]
     targets = _targets(head, whole_num, inserted, deleted)
     if not targets and not deleted and HEADING.match(header):    # a BAB or Bagian with its pasal
-        kind = "disisipkan" if re.search(r"disisip|ditambah", header) else "diubah"
+        kind = "disisipkan" if re.search(r"disisip|ditambah|[Mm]enambah", header) else "diubah"
         targets = [(x, kind) for x in _headings(content)]
     ins.pasal += _wording(content, targets, head, whole_num)
     if not ins.pasal:                           # about the Penjelasan or a heading, not wording
