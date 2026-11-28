@@ -35,13 +35,17 @@ PARSER_VERSION = 21  # 21: the Penjelasan's structure (decision 0021): "(2)" pri
 # when the record is flagged (kept old text, parse error, no text). Raise it only for a fix
 # that changes laws which pass every check (2026-11-22: don't redo good work). 17: the
 # self-check gate (decision 0026) keeps a redone text only when no check gets worse, so the
-# v11 to v16 texts (about 1,900 on 2026-11-28, most v12) get v13 to v17's fixes.
-PARSER_REDO_BELOW = 17
+# v11 to v16 texts (about 1,900 on 2026-11-28, most v12) get v13 to v17's fixes. 20: v21's
+# Penjelasan structure changed 1,351 of 2,022 laws parsed from their PDFs, every number of
+# scripts/penjelasan_report.py stayed or fell, no self-check got worse and the words stayed the
+# same (2026-11-28), so the v17 to v19 texts (about 1,980) get it; the 141 v20 ones do not.
+PARSER_REDO_BELOW = 20
 # Same, for texts read with OCR (scanned pages) only: a fix that changes only scanned pages
 # redoes the ~330 OCR'd laws without the ~1,600 typed ones. 16: page header/footer by
 # position (2026-11-24: UU 100/2024 kept "RESIDEN REPUBlK INDONESIA" in its title). 18: the
-# gate, as for PARSER_REDO_BELOW (2026-11-28).
-OCR_REDO_BELOW = 18
+# gate, as for PARSER_REDO_BELOW (2026-11-28). 21: v21's Penjelasan structure, as above, for
+# the 300 OCR'd texts too (most from the 2020s; measured on their text layer).
+OCR_REDO_BELOW = 21
 
 ORDINAL = {"PERTAMA": 1, "KESATU": 1, "KEDUA": 2, "KETIGA": 3, "KEEMPAT": 4, "KELIMA": 5,
            "KEENAM": 6, "KETUJUH": 7, "KEDELAPAN": 8, "KESEMBILAN": 9, "KESEPULUH": 10}
