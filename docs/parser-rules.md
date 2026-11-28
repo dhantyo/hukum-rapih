@@ -235,7 +235,11 @@ some ayat in `test_corpus_collections.py`, the two `history.py` rules in `test_h
   (UU 21/1948, UU 17/1961, UU 4/1967).
 - A number skipped in a numbered list is an instruction not recognised (`Pada Pasal 1 ayat (3)
   huruf b, perkataan … dihapus`, UU 5/1975): it is kept with no pasal, so the merged text is
-  not complete, and the instruction before it ends where it starts (`_numbered_list`).
+  not complete, and the instruction before it ends where it starts (`_numbered_list`). A number
+  printed twice, or a list inside an instruction that starts again at 1, is not a gap. The
+  instruction starts these gaps showed (`Pasal 79 diubah`, `di hapus`, `Menambah dua ketentuan
+  baru … yang dijadikan`, `disempurnakan`, `Mengubah judul`, `Frasa Bagian …`) are listed with
+  their laws at `HEAD`.
 - Old wording: `ditambahkan satu pasal 5a`, `diadakan satu pasal lagi, yaitu pasal 1a`,
   `dijadikan Pasal 83A`, `Menyetujui perubahan pasal 2`; a quoted wording loses its quotation
   marks (`INSERTED`, `_unquote`). The colon after `sebagai berikut` may be missing (UU 19/2019).

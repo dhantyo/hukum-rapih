@@ -228,22 +228,7 @@ def _numbered_list(part: str) -> list[Instruction]:
     ("1. Pada Pasal 1 ayat (3) huruf b, perkataan ... dihapus": UU 5/1975 changes words): it
     is kept, with no pasal, so the merged text is not taken as complete, and the text of the
     instruction before it ends where it starts."""
-    cuts: list[tuple[int, int]] = []           # (start incl. number, start of wording)
-    header_end = 0                             # where the last instruction's header ends
-    for m in HEAD.finditer(part):
-        number = len(re.match(r"[0-9lI]{1,3}\s?[.,]?\s+|", part[m.start():])[0])
-        rest = part[m.start() + number: m.start() + 700]
-        stop = FOLLOWS.search(rest)
-        header = rest[: stop.start()] if stop else rest.split(". ")[0]
-        if not VERB.search(header) or (cuts and m.start() < cuts[-1][1] + 5):
-            continue
-        if m.start() < header_end and not NUMBERED.match(part, m.start()):
-            continue                            # "Pasal 66 dihapus" in "Ketentuan huruf d Pasal 66 dihapus"
-        cuts.append((m.start(), m.start() + number))
-        follows = FOLLOWS.search(part, m.end())             # a header may be longer than 700
-        header_end = follows.start() if follows else len(part)    # characters (UU 3/2020: 1)
-        if sentence := SENTENCE_END.search(part, m.end(), header_end):
-            header_end = sentence.start()
+    cuts = _cuts(part)
     numbers = [_printed(part, start) for start, _ in cuts]
     out: list[Instruction] = []
     expected, done = 1, 0                      # the next number; where the text read so far ends
@@ -261,6 +246,27 @@ def _numbered_list(part: str) -> list[Instruction]:
         # again at 1 (UU 4/2026) is not a gap
         expected, done = max(n or 0, expected) + 1, stop
     return out
+
+
+def _cuts(part: str) -> list[tuple[int, int]]:
+    """Where each instruction starts: (its number, its wording)."""
+    cuts: list[tuple[int, int]] = []
+    header_end = 0                             # where the last instruction's header ends
+    for m in HEAD.finditer(part):
+        number = len(re.match(r"[0-9lI]{1,3}\s?[.,]?\s+|", part[m.start():])[0])
+        rest = part[m.start() + number: m.start() + 700]
+        stop = FOLLOWS.search(rest)
+        header = rest[: stop.start()] if stop else rest.split(". ")[0]
+        if not VERB.search(header) or (cuts and m.start() < cuts[-1][1] + 5):
+            continue
+        if m.start() < header_end and not NUMBERED.match(part, m.start()):
+            continue                            # "Pasal 66 dihapus" in "Ketentuan huruf d Pasal 66 dihapus"
+        cuts.append((m.start(), m.start() + number))
+        follows = FOLLOWS.search(part, m.end())             # a header may be longer than 700
+        header_end = follows.start() if follows else len(part)    # characters (UU 3/2020: 1)
+        if sentence := SENTENCE_END.search(part, m.end(), header_end):
+            header_end = sentence.start()
+    return cuts
 
 
 def _printed(part: str, start: int) -> int | None:
