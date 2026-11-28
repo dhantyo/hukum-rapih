@@ -277,9 +277,11 @@ def files_done(rec: dict) -> bool:
 
 def text_current(rec: dict) -> bool:
     """Nothing for the current parser to do: the text comes from BPK's PDF and a parser no
-    older than PARSER_REDO_BELOW, and the record is not flagged; or the current parser was
-    already tried on it (kept old text, parse error, or no text: scanned and unreadable)."""
+    older than PARSER_REDO_BELOW, or from a typed PDF on peraturan.go.id, and the record is not
+    flagged; or the current parser was already tried on it (kept old text, parse error, or no
+    text: scanned and unreadable)."""
     from ..pdf.structure import OCR_REDO_BELOW, PARSER_REDO_BELOW, PARSER_VERSION
+    from .peraturan_go_id import SOURCE as GO_ID
 
     if (str(rec.get("reparse_error", "")).startswith(f"v{PARSER_VERSION}:")
             or rec.get("parser_version_tried") == PARSER_VERSION):
@@ -290,13 +292,16 @@ def text_current(rec: dict) -> bool:
     from ..pdf.extract import ocr_engine
 
     texts = [v for v in rec.get("versions") or [] if v.get("text")]
-    return bool(texts) and all((v.get("parser_version") or 0)
-                               >= (OCR_REDO_BELOW if v.get("ocr") else PARSER_REDO_BELOW)
-                               and v.get("pdf_source") == SOURCE
-                               # a text another OCR engine read is redone with the current one
-                               # (decision 0012: Tesseract -> Indra); typed texts are not
-                               and (not v.get("ocr") or v.get("ocr_engine", "tesseract") == ocr_engine())
-                               for v in texts)
+    return bool(texts) and all(
+        # BPK's PDF of such a law is the scan its typed text replaced; `typed-pdfs` redoes the
+        # text when the parser moves on (decision 0030)
+        (v.get("pdf_source") == GO_ID and not v.get("ocr"))
+        or ((v.get("parser_version") or 0) >= (OCR_REDO_BELOW if v.get("ocr") else PARSER_REDO_BELOW)
+            and v.get("pdf_source") == SOURCE
+            # a text another OCR engine read is redone with the current one
+            # (decision 0012: Tesseract -> Indra); typed texts are not
+            and (not v.get("ocr") or v.get("ocr_engine", "tesseract") == ocr_engine()))
+        for v in texts)
 
 
 def is_penjelasan(f: dict) -> bool:

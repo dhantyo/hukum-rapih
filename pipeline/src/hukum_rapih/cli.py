@@ -10,6 +10,7 @@
     import-pdf       record and convert hand-downloaded PDFs (uploads.py)
     manifest         print a manifest entry for a local file
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
+    typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     apply-answers    move the routine's merged answers onto their records (file_order.py)
 """
@@ -89,6 +90,12 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("reparse-bpk", help="re-convert texts from the BPK PDFs archived on archive.org")
     p.add_argument("--only", default="", help="comma-separated ids")
     p.add_argument("--limit", type=int, default=0)
+
+    p = sub.add_parser("typed-pdfs", help="for laws whose text was read with OCR: convert their "
+                       "PDF on peraturan.go.id, through Indonesian proxies, when it has a text layer")
+    p.add_argument("jenis", choices=["uu", "perppu"])
+    p.add_argument("--limit", type=int, default=0, help="stop after N laws tried, reached or not (0 = all)")
+    p.add_argument("--only", default="", help="comma-separated ids: just these")
 
     p = sub.add_parser("collect-queue", help="write queue/file-order/<id>.yaml for each law with "
                        "several BPK files and no order yet (downloads them from BPK)")
@@ -262,6 +269,36 @@ def main(argv: list[str] | None = None) -> int:
             if args.limit and done >= args.limit:
                 break
         print(f"done: {done} reparsed, {failed} failed")
+        return 0
+
+    if args.command == "typed-pdfs":
+        import httpx
+
+        from .sources import proxies
+        from .sources.peraturan_go_id import typed_pdfs
+
+        try:
+            route = proxies.route()
+        except httpx.HTTPError as e:
+            print(f"STOP proxy list not read: {type(e).__name__}: {e}")
+            return 1
+        if not route:
+            print("STOP no proxy reaches peraturan.go.id")
+            return 1
+        print("route: " + ("direct" if route == [None] else f"{len(route)} proxies"), flush=True)
+        only = {i.strip() for i in args.only.split(",") if i.strip()} or None
+        done = failed = 0
+        try:
+            for line in typed_pdfs(proxies.Rotating(route), args.jenis, args.data_dir, only):
+                print(line, flush=True)
+                done += line.startswith("ok")
+                failed += line.startswith("FAIL")
+                if args.limit and done + failed >= args.limit:   # a FAIL is tried again next batch
+                    break
+        except proxies.Blocked as e:
+            print(f"STOP peraturan.go.id refused us: {e}")
+            return 1
+        print(f"done: {done} looked at, {failed} not reached")
         return 0
 
     if args.command == "collect-queue":

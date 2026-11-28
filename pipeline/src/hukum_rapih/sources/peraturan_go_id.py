@@ -6,6 +6,9 @@ Writes, per regulation (docs/NAMING.md):
 and a manifest line in data/sources/manifests/peraturan.go.id.jsonl. PDFs are not kept.
 Already imported regulations are skipped, so runs resume. Nothing is uploaded to archive.org
 (decision 0014).
+
+``typed_pdfs`` (decision 0030): for laws whose BPK text was read with OCR, the site's PDF
+through Indonesian proxies (proxies.py), converted when it has a text layer.
 """
 
 from __future__ import annotations
@@ -23,10 +26,12 @@ from typing import NamedTuple
 import httpx
 
 from .. import USER_AGENT
-from ..manifest import entry_for_file, manifest_path
+from ..manifest import ManifestEntry, entry_for_file, manifest_path
 from ..records import load_record, save_record
+from .proxies import NotReached
 
 BASE = "https://peraturan.go.id"
+SOURCE = "peraturan.go.id"     # a text version's ``pdf_source`` for a PDF from here
 BULAN = {b: i for i, b in enumerate(
     ["januari", "februari", "maret", "april", "mei", "juni", "juli", "agustus", "september",
      "oktober", "november", "desember"], start=1)}
@@ -157,11 +162,15 @@ def convert(client: Client, rec: dict, folder: Path, data_dir: Path) -> str:
         entry = entry_for_file(pdf, url, None, rec["id"], pdf_path.rsplit("/", 1)[-1])
         if rec.get("pdf_sha256") != entry.sha256:          # new or changed upstream
             rec["pdf_sha256"] = entry.sha256
-            manifest = manifest_path(data_dir, url)
-            manifest.parent.mkdir(parents=True, exist_ok=True)
-            with manifest.open("a") as f:
-                f.write(json.dumps(entry.to_dict(), ensure_ascii=False) + "\n")
-        return convert_pdf(pdf, rec, folder, source="peraturan.go.id")
+            _append_to_manifest(data_dir, entry)
+        return convert_pdf(pdf, rec, folder, source=SOURCE)
+
+
+def _append_to_manifest(data_dir: Path, entry: ManifestEntry) -> None:
+    manifest = manifest_path(data_dir, entry.source_url)
+    manifest.parent.mkdir(parents=True, exist_ok=True)
+    with manifest.open("a") as f:
+        f.write(json.dumps(entry.to_dict(), ensure_ascii=False) + "\n")
 
 
 def convert_pdf(pdf: Path, rec: dict, folder: Path, source: str, extra: list[Path] | None = None) -> str:
@@ -326,3 +335,114 @@ def reparse(client: Client, jenis: str, data_dir: Path,
             rec["parser_version_tried"] = PARSER_VERSION
         save_record(record, rec)
         yield f"ok   {rec['id']}: reparsed, {note}"
+
+
+# ---- typed PDFs for laws whose BPK text was read with OCR (decision 0030) --------------------
+
+# A PDF whose pages that are not scans carry fewer characters than this, per page, is a scan:
+# the parser would OCR it again. Probe run 46144501940 (2026-11-28): the site's typed PDFs had
+# 1,008 to 1,904 characters a page, a scan 0.
+TYPED_CHARS_PER_PAGE = 100
+# Outcomes (``TypedPdf`` in records.py) that hold for the same PDF whatever the parser: the law
+# is not looked at again.
+FINAL = {"scan", "differs", "no_pdf"}
+
+
+class Recorded(NamedTuple):
+    """What data/sources/manifests/peraturan.go.id.jsonl holds on the site's PDFs."""
+    sha256: dict[str, str]     # PDF URL -> its sha256 (the last line wins)
+    url: dict[str, str]        # doc_id (a law's id) -> its PDF URL
+
+
+def recorded(data_dir: Path) -> Recorded:
+    path = manifest_path(data_dir, BASE)
+    sha, url = {}, {}
+    for line in path.read_text().splitlines() if path.exists() else []:
+        if line.strip():
+            e = json.loads(line)
+            sha[e["source_url"]] = e["sha256"]
+            if e.get("doc_id"):
+                url[e["doc_id"]] = e["source_url"]
+    return Recorded(sha, url)
+
+
+def wants_typed_pdf(rec: dict) -> bool:
+    """The law's text was read with OCR, or came from a typed PDF here, and the last look at the
+    site found no scan or other file and is older than PARSER_REDO_BELOW (or there was none)."""
+    from ..pdf.structure import PARSER_REDO_BELOW
+
+    look = rec.get("typed_pdf")
+    if look and (look["outcome"] in FINAL or look["parser_version"] >= PARSER_REDO_BELOW):
+        return False
+    return any(v.get("ocr") or v.get("pdf_source") == SOURCE
+               for v in rec.get("versions") or [] if v.get("text"))
+
+
+def known_pdf(rec: dict, known: Recorded) -> str | None:
+    """The law's PDF URL on the site, from its record or the manifest."""
+    urls = [rec.get("source_pdf_url"),
+            *(o.get("source_pdf_url") for o in rec.get("other_sources") or []),
+            known.url.get(rec["id"])]
+    return next((u for u in urls if u and u.startswith(BASE + "/")), None)
+
+
+def typed_chars_per_page(pdf: Path) -> float:
+    """Characters of the PDF's own text layer per page, on its pages that are not scans: the
+    parser OCRs a scanned page whatever text it carries (``is_scan`` in pdf/extract.py)."""
+    import pymupdf
+
+    from ..pdf.extract import is_scan
+
+    with pymupdf.open(pdf) as doc:
+        return sum(len(p.get_text().strip()) for p in doc if not is_scan(p)) / max(doc.page_count, 1)
+
+
+def typed_pdf(client, rec: dict, folder: Path, data_dir: Path, known: Recorded) -> tuple[str, str]:
+    """The law's PDF here, through ``client`` (a ``proxies.Rotating``), converted when it is the
+    file the manifest records (if it records one) and has a text layer; the self-check gate of
+    convert_pdf decides whether its text replaces the stored one. A file the manifest does not
+    know gets a line there. Returns (outcome, note); raises NotReached when the page or the PDF
+    could not be had."""
+    url = known_pdf(rec, known)
+    if url is None:
+        found = detail(client, f"/id/{rec['type']}-no-{rec['number']}-tahun-{rec['year']}").get("_pdf")
+        if found is None:
+            return "no_pdf", "its page on peraturan.go.id links no PDF"
+        url = BASE + found
+    content = client.get(url).content
+    if not content.startswith(b"%PDF"):
+        raise NotReached(f"{url}: not a PDF")
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = Path(tmp) / "doc.pdf"
+        pdf.write_bytes(content)
+        entry = entry_for_file(pdf, url, None, rec["id"], url.rsplit("/", 1)[-1])
+        want = known.sha256.get(url)
+        if want and want != entry.sha256:
+            return "differs", f"{url}: sha256 {entry.sha256[:12]}, recorded {want[:12]}"
+        if not want:
+            _append_to_manifest(data_dir, entry)
+        if typed_chars_per_page(pdf) < TYPED_CHARS_PER_PAGE:
+            return "scan", f"{url}: no text layer"
+        before = list(rec["versions"])
+        note = convert_pdf(pdf, rec, folder, source=SOURCE)
+    return ("replaced" if rec["versions"] != before else "kept"), f"{url}: {note}"
+
+
+def typed_pdfs(client, jenis: str, data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
+    """``typed_pdf`` for each record of ``jenis`` that ``wants_typed_pdf``, its outcome kept as
+    the record's ``typed_pdf``. A law whose PDF could not be had is tried again on the next run."""
+    from ..pdf.structure import PARSER_VERSION
+
+    known = recorded(data_dir)
+    for path in sorted((data_dir / "peraturan" / jenis).glob("*/*/*.yaml")):
+        rec = load_record(path)
+        if (only and rec["id"] not in only) or not wants_typed_pdf(rec):
+            continue
+        try:
+            outcome, note = typed_pdf(client, rec, path.parent, data_dir, known)
+        except NotReached as e:
+            yield f"FAIL {rec['id']}: {e}"
+            continue
+        rec["typed_pdf"] = {"outcome": outcome, "note": note, "parser_version": PARSER_VERSION}
+        save_record(path, rec)
+        yield f"ok   {rec['id']}: {outcome}; {note}"
