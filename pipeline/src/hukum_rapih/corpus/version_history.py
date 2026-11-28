@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from ..amendments import Line, merged_lines
 from .jstext import locale_key
 from .laws import Laws
 from .pasal import PASAL_NUMBER, collect_pasal
@@ -49,8 +50,11 @@ def compare_data(laws: Laws, base: Regulation, original: Document) -> dict[str, 
                 if p["kind"] == "dihapus":
                     state[p["num"]] = "d"
                 elif p["text"]:
-                    state[p["num"]] = [_line(line["num"], line["text"], line["indent"])
-                                       for line in p["lines"]]
+                    new = [Line(line["num"], line["text"], line["indent"]) for line in p["lines"]]
+                    before = state.get(p["num"])
+                    if p["ayat"] and isinstance(before, list):     # some ayat only
+                        new = merged_lines([Line(*line) for line in before], new, p["ayat"])
+                    state[p["num"]] = [_line(line.num, line.text, line.indent) for line in new]
                 else:
                     state[p["num"]] = "u"
                 changed_in.setdefault(p["num"], []).append(k + 1)

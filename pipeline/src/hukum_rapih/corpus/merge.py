@@ -7,11 +7,12 @@ keeps the previous text and is marked.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, replace
+from dataclasses import asdict, dataclass, replace
 
+from ..amendments import Line, merged_lines
 from .koleksi import Koleksi
 from .laws import Laws
-from .pasal import PASAL_NUMBER
+from .pasal import PASAL_NUMBER, collect_pasal
 from .reader_text import Document, Node
 from .regulations import cite_id
 from .write import UNDEFINED
@@ -121,7 +122,11 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
         elif change["wording"] != "read" or not (wording and wording["lines"]):
             kind = "unreadable"
         else:
-            children = lines_to_nodes(wording["lines"])
+            lines = [Line(**line) for line in wording["lines"]]
+            if found and wording["ayat"]:           # some ayat only: the others stay
+                old = [Line(x.num, x.text, x.indent) for x in collect_pasal([found])[0].lines]
+                lines = merged_lines(old, lines, wording["ayat"])
+            children = lines_to_nodes([asdict(line) for line in lines])
             kind = "disisipkan" if change["type"] == "disisipkan" or not found else "diubah"
             if found:
                 found["children"] = children
@@ -129,7 +134,7 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
                 _insert_article(body, everything, pasal, children)
         if kind == "unreadable":
             unreadable[pasal] = None
-        else:
+        elif not (wording or {}).get("ayat"):    # new wording of some ayat leaves the rest unread
             unreadable.pop(pasal, None)
         href = laws.href(by)
         notes.setdefault(pasal, []).append({

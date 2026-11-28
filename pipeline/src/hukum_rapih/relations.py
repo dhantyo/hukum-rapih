@@ -38,7 +38,8 @@ AMEND_RE = re.compile(
     r"(?:\s+DAN\s+MENAMBAH)?|MERUBAH)\s+(?:BEBERAPA\s+(?:PASAL|KETENTUAN)\s+(?:DALAM|DARI)\s+)?"
     + CITE)
 REVOKE_RE = re.compile(r"(?:PENCABUTAN|MENCABUT)\s+" + CITE)
-ENACT_RE = re.compile(r"^PENETAPAN\s+\"?" + CITE + r".*?(?:MENJADI|SEBAGAI)\s+UNDANG[\s-]*UNDANG",
+# "MENJADI UNDANG.UNDANG" as UU 7/2023's title prints it
+ENACT_RE = re.compile(r"^PENETAPAN\s+\"?" + CITE + r".*?(?:MENJADI|SEBAGAI)\s+UNDANG[\s.-]*UNDANG",
                       re.DOTALL)
 
 # Keppres 150/1959, the decree of 5 July 1959: "Menetapkan Undang-Undang Dasar 1945 berlaku lagi
@@ -211,7 +212,7 @@ def build(data_dir: Path) -> dict[str, int]:
         if found["amends"]:
             from . import amendments
 
-            changes = (amendments.changes(amendments.flatten(text))
+            changes = (amendments.changes(text)
                        or changes_in_text(text)) if text else {}
             for entry in found["amends"]:
                 # with one target, all instructions belong to it; with several we cannot tell

@@ -38,19 +38,11 @@ the original text and the amending laws' instructions (pipeline/src/hukum_rapih/
 
 from __future__ import annotations
 
-import re
 from pathlib import Path
 
 from . import amendments
 from .records import load_record, save_record
-
-# An instruction we could not split into pasal changes is taken to change pasal wording (so the
-# merged text at that point is not complete) unless it is clearly about the Penjelasan or a
-# heading: "Penjelasan Pasal 38 diubah", "Ketentuan Pasal 5 tetap dengan perubahan penjelasan",
-# "Judul BAB III diubah", "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab".
-NOT_WORDING = re.compile(r"^\s*(?:Penjelasan|Judul|Di\s*antara\s+(?:BAB|Bab|Bagian|Paragraf)\b"
-                         r"|(?:Bagian\s+\S+\s+)?(?:BAB|Bab)\s+\S+\s+diubah)"
-                         r"|tetap\s+dengan\s+perubahan\s+penjelasan")
+from .relations import _pasal_numbers
 
 DATE_FIELDS = ("tanggal_berlaku", "tanggal_pengundangan", "tanggal_penetapan")
 
@@ -85,16 +77,22 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     changes: list[dict] = []
     seen = missing = 0
     unreadable: list[str] = []
+    # the pasal the text has so far: a change to one it does not have yet inserts it, whatever
+    # the instruction calls it (the UUD's amendments "mengubah dan/atau menambah")
+    has = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
     blind = False                                # an amending law whose changes we cannot read
     for by in by_ids:
         amending = recs.get(by)
-        entry = next((a for a in ((amending or {}).get("relationships") or {}).get("amends") or []
-                      if a.get("id") == rec["id"]), None)
+        relationships = (amending or {}).get("relationships") or {}
+        entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
         order = (entry or {}).get("order") or seen + 1
         missing += max(0, order - seen - 1)
         seen = max(seen + 1, order)
-        found = amendments.instructions(amendments.flatten(_text(amending, folders[by]))) \
-            if amending else []
+        found = amendments.instructions(_text(amending, folders[by])) if amending else []
+        # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
+        # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
+        # of its own: the Perppu's are merged at the Perppu's point.
+        enacts = not found and any(e in by_ids for e in relationships.get("enacts") or [])
         when, when_basis = took_effect(amending) if amending else (None, None)
         point_id = f"{rec['id']}_{when}"
         if points[-1]["id"] == point_id and points[-1]["kind"] == "gabungan":
@@ -110,21 +108,22 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         if found:
             for ins in found:
                 if not ins.pasal:
-                    wording = not NOT_WORDING.search(ins.header)
                     point["not_applied"].append({"by": by, "instruction": ins.n,
                                                  "header": ins.header[:160],
-                                                 "affects_wording": wording})
-                    blind_here = blind_here or wording
+                                                 "affects_wording": ins.affects_wording})
+                    blind_here = blind_here or ins.affects_wording
                 for p in ins.pasal:
-                    wording = "none" if p.kind == "dihapus" else "read" if p.text else "unreadable"
-                    changes.append({"pasal": p.num, "type": p.kind, "by": by,
+                    kind = "disisipkan" if p.kind == "diubah" and has and p.num not in has else p.kind
+                    has.add(p.num)
+                    wording = "none" if kind == "dihapus" else "read" if p.text else "unreadable"
+                    changes.append({"pasal": p.num, "type": kind, "by": by,
                                     "instruction": ins.n, "point": point["id"], "wording": wording})
-                    point["counts"][p.kind] += 1
+                    point["counts"][kind] += 1
                     if wording == "unreadable" and p.num not in unreadable:
                         unreadable.append(p.num)
-                    elif wording != "unreadable" and p.num in unreadable:
+                    elif wording != "unreadable" and p.num in unreadable and not p.ayat:
                         unreadable.remove(p.num)       # a later amendment replaced it
-        else:
+        elif not enacts:
             # no readable instructions: what the title / relations know, without wording
             for kind, nums in ((entry or {}).get("changes") or {}).items():
                 for num in nums:
@@ -141,7 +140,7 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                                              "affects_wording": True})
         point["missing_before"] = missing
         point["unreadable"] = sorted(unreadable, key=amendments._key)
-        blind = blind or blind_here or not found
+        blind = blind or blind_here or not (found or enacts)
         point["complete"] = (missing == 0 and not unreadable and original is not None
                              and not blind)
     return {"points": points, "changes": changes}

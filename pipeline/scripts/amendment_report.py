@@ -21,6 +21,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
 
+from hukum_rapih.amendments import instructions
 from hukum_rapih.records import load_record
 
 DATA = HERE.parent.parent / "data"
@@ -69,13 +70,17 @@ def measure(history: dict) -> dict:
     }
 
 
-def histories(data_dir: Path) -> dict[str, dict]:
-    out = {}
+def histories(data_dir: Path) -> tuple[dict[str, dict], dict[str, Path]]:
+    """Every stored history, and where each law's latest text is."""
+    out, texts = {}, {}
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         rec = load_record(path)
         if rec.get("history"):
             out[rec["id"]] = rec["history"]
-    return out
+        versions = [v for v in rec.get("versions") or [] if v.get("text")]
+        if versions:
+            texts[rec["id"]] = path.parent / versions[-1]["text"]
+    return out, texts
 
 
 def total(laws: dict[str, dict]) -> dict[str, int]:
@@ -111,7 +116,7 @@ def report(laws: dict[str, dict], before: dict | None) -> list[str]:
     return lines
 
 
-def detail(data: dict[str, dict], laws: dict[str, dict]) -> list[str]:
+def detail(data: dict[str, dict], laws: dict[str, dict], texts: dict[str, Path]) -> list[str]:
     lines = ["", "### Not complete", "", "| Law | why | pasal not read | not applied (wording) |",
              "|---|---|---|---|"]
     lines += [f"| {k} | {m['why']} | {m['unreadable']} | {m['wording']} |"
@@ -125,13 +130,18 @@ def detail(data: dict[str, dict], laws: dict[str, dict]) -> list[str]:
                     header = n["header"].replace("|", "\\|")
                     lines.append(f"| {k} | {n['by']} | {n['instruction']} | {header} |")
     lines += ["", "### Changes whose wording could not be read", "",
-              "| Law | by | n | pasal |", "|---|---|---|---|"]
+              "| Law | by | n | pasal | instruction |", "|---|---|---|---|---|"]
+    read: dict[str, list] = {}                   # the amending laws' instructions, read once
     for k, h in data.items():
-        unread: dict[tuple[str, object], list[str]] = {}
+        unread: dict[tuple[str, int | None], list[str]] = {}
         for c in h["changes"]:
             if c["wording"] == "unreadable":
                 unread.setdefault((c["by"], c["instruction"]), []).append(c["pasal"])
-        lines += [f"| {k} | {by} | {n} | {', '.join(nums)} |" for (by, n), nums in unread.items()]
+        for (by, n), nums in unread.items():
+            if by not in read:
+                read[by] = instructions(texts[by].read_text()) if by in texts else []
+            header = read[by][n - 1].header[:150].replace("|", "\\|") if n and n <= len(read[by]) else "-"
+            lines.append(f"| {k} | {by} | {n} | {', '.join(nums)} | {header} |")
     return lines
 
 
@@ -143,10 +153,10 @@ def main() -> int:
     ap.add_argument("--detail", action="store_true")
     args = ap.parse_args()
 
-    data = histories(args.data_dir)
+    data, texts = histories(args.data_dir)
     laws = {k: measure(h) for k, h in data.items()}
     before = json.loads(args.against.read_text()) if args.against else None
-    lines = report(laws, before) + (detail(data, laws) if args.detail else [])
+    lines = report(laws, before) + (detail(data, laws, texts) if args.detail else [])
     print("\n".join(lines))
     if args.json:
         args.json.write_text(json.dumps({"totals": total(laws), "laws": laws}, indent=1))
