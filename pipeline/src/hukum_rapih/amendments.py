@@ -54,7 +54,7 @@ HEAD = re.compile(
     r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+(?:ayat\s+\S+\s+)?" + _CHANGED
     + r"|(?:Frasa\s+)?(?:(?:Bagian|Paragraf)\s+\S+(?:\s+\S+)?\s+(?:pada\s+)?)?(?:BAB|Bab)\s+\S+"
     r"(?:\s+[A-Z][A-Z,/-]*)*\s+" + _CHANGED     # its title in capitals, never a quoted pasal
-    + r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:ketentuan|BAB|Bab|Bagian|Paragraf|" + PASAL + r")\b"
+    + r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:ketentuan|BAB|[Bb]ab|[Bb]agian|[Pp]aragraf|" + PASAL + r")\b"
     r"|Mengubah\s+judul|Judul\s+(?:BAB|Bab|Bagian|Paragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat|huruf|angka))")
 # An instruction's number, printed with a dot or comma ("17.", OCR "l7,"): a bare digit is not
 # one ("angka 1 Pasal 5 dihapus").
@@ -64,9 +64,9 @@ LISTED_HEAD = re.compile(r"\s*[0-9lI]{1,3}\s?[.,]\s+(?:Ketentuan|Di\s*antara|Set
 VERB = re.compile(r"di\s?(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)|disempurnakan"
                   r"|tetap,?\s+(?:dengan\s+perubahan|(?:dan\s+)?penjelasan)"
                   r"|harus\s+dibaca|[Mm]enambah|[Mm]engubah|perubahan\s+" + PASAL)
-# "sebagai berikut:"; the colon may be missing before the pasal heading (2026-11-28: UU 19/2019,
-# "sehingga berbunyi sebagai berikut Pasal 3 Komisi ...").
-FOLLOWS = re.compile(r"(?:berbunyi\s+)?sebagai\s+berikut(?:\s*:|(?=\s+Pasal\s+[0-9]))")
+# "sebagai berikut:"; "berbunyi berikut:" (UU 9/1994); the colon may be missing before the pasal
+# heading (2026-11-28: UU 19/2019, "sehingga berbunyi sebagai berikut Pasal 3 Komisi ...").
+FOLLOWS = re.compile(r"(?:berbunyi\s+(?:sebagai\s+)?|sebagai\s+)berikut(?:\s*:|(?=\s+Pasal\s+[0-9]))")
 # Where an instruction's header ends at the latest: a full stop before a capital letter or the
 # next number ("2. Pasal 7 dihapus. 3. Di antara ...").
 SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
@@ -101,7 +101,8 @@ PENJELASAN_ONLY = re.compile(r"(?:" + PASAL + r"\s+\S+|substansi)\s+tetap,?\s+(?
 # BAB baru", "Mengubah judul Bab IV", "Frasa Bagian Pertama Pengertian pada BAB I ... dihapus".
 HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah|Di\s+dalam)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
                      r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b"
-                     r"|Menambah(?:kan)?\s+(?:\S+\s+)?(?:BAB|Bab|Bagian|Paragraf)\b|Mengubah\s+judul|Frasa\s)")
+                     r"|Menambah(?:kan)?\s+(?:\S+\s+){0,2}(?:BAB|[Bb]ab|[Bb]agian|[Pp]aragraf)\b|Mengubah\s+judul"
+                     r"|Frasa\s)")
 # An old law with one change: Pasal 1 changes, Pasal 2 is the commencement ("Pasal 2 Undang-undang
 # ini mulai berlaku ...").
 COMMENCEMENT = re.compile(r"Pasal\s+2\s+(?:Undang|Peraturan|Penetapan)[\w\s-]{0,70}?\s+ini\s+mulai\s+berlaku")
@@ -256,7 +257,9 @@ def _numbered_list(part: str) -> list[Instruction]:
         if n and after and after > n + 1 and (lost := _number_at(part, n + 1, at, stop)) is not None:
             stop = lost
         out.append(_instruction(len(out) + 1, part[at:stop].strip()))
-        expected, done = (n or expected) + 1, stop
+        # a number printed twice ("4. ... 4. ... 6.", UU 2/2018) or a list inside one that starts
+        # again at 1 (UU 4/2026) is not a gap
+        expected, done = max(n or 0, expected) + 1, stop
     return out
 
 

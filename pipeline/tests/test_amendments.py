@@ -181,6 +181,10 @@ def test_an_instruction_not_recognised_is_kept_unread():            # UU 5/1975
         ("Ketentuan Pasa", [("45", "diubah", "Semua Anggota berakhir keanggotaannya.")]),
         ("4. Pada Pasal ", []), ("Pasal 47 dihap", [("47", "dihapus", "")])]
     assert all(i.affects_wording for i in found)
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Pasal 3 dihapus. 2. Pasal 4 dihapus. 2. Pasal 5 dihapus. "
+               "4. Pasal 6 dihapus.")                   # UU 2/2018 prints "4." twice
+    assert [p.num for i in instructions(text) for p in i.pasal] == ["3", "4", "5", "6"]
+    assert all(i.pasal for i in instructions(text))
 
 
 def test_the_other_ways_an_instruction_starts():   # found by numbers skipped, 2026-11-28 (HEAD's comment)
@@ -195,6 +199,13 @@ def test_the_other_ways_an_instruction_starts():   # found by numbers skipped, 2
         ([("79", "diubah", "Putusan.")], True), ([("80D", "disisipkan", "Kode etik.")], True),
         ([("17A", "disisipkan", "Satu."), ("17B", "disisipkan", "Dua.")], True), ([("1", "diubah", "Pajak.")], True),
         ([], False), ([], False), ([], True)]           # a heading, a heading, a BAB with its pasal
+    text = law("Beberapa ketentuan diubah sebagai berikut: 1. Menambah 1 (satu) bagian dalam Bab IV, yakni Bagian "
+               "Ketiga sehingga berbunyi sebagai berikut: Bagian Ketiga Pedagang Berjangka Pasal 35A (1) Kegiatan "
+               "usaha. Pasal 35B Pedagang. 2. Menambah dua ketentuan baru di antara Pasal 44 dan Pasal 45 yang "
+               "dijadikan Pasal 44A, yang masing-masing berbunyi berikut: Pasal 44A Penyidik.")
+    assert [(n, k, t) for n, k, t in read(text)] == [     # UU 10/2011, UU 9/1994
+        ("35A", "disisipkan", "(1) Kegiatan usaha."), ("35B", "disisipkan", "Pedagang."),
+        ("44A", "disisipkan", "Penyidik.")]
 
 
 def test_a_long_header_is_one_instruction():                        # UU 3/2020, instruction 1
