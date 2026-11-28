@@ -179,14 +179,32 @@ def _front(w: Writer, blocks: list[Block]) -> None:
             w.para(1, b.text)
 
 
+def _rank(label: str, ranks: dict[str, int]) -> int:
+    """'(2)' printed without 'Ayat' is an ayat label too."""
+    return ranks["Ayat" if label.startswith("(") else label.split(" ", 1)[0]]
+
+
 def _penjelasan(w: Writer, blocks: list[Block]) -> None:
     w.line(0, "ATTACHMENT Penjelasan")
     head = blocks[0]
     level, open_labels, ranks = 1, [], RANK
+    lists = 0       # nesting of the open list, 0: none
     if head.text:
         w.line(1, "PART - PENJELASAN")
         w.para(2, head.text)
+        level = 2   # paragraphs before any part or pasal belong to the heading's part
     for b in blocks[1:]:
+        if b.kind == "item":
+            # a list in the explanation's prose: a block list (content, so paragraphs and more
+            # lists may follow it in any order), a nested one inside its item
+            d = level + 2 * (b.level - 1)
+            if b.level > lists:
+                w.line(d, "BLOCKLIST")
+            lists = b.level
+            w.line(d + 1, f"ITEM {num(b.label)}")
+            w.para(d + 2, b.text)
+            continue
+        lists = 0
         if b.kind == "umum":
             w.line(1, "PART I - UMUM")
             level = 2
@@ -200,7 +218,7 @@ def _penjelasan(w: Writer, blocks: list[Block]) -> None:
         elif b.kind == "p_label":
             # 'Ayat (1)' > 'Huruf a' > 'Angka 3': explanation headings within a Pasal, nested
             # under the closest open heading of a higher rank.
-            rank = ranks[b.label.split(" ", 1)[0]]
+            rank = _rank(b.label, ranks)
             while open_labels and open_labels[-1] >= rank:
                 open_labels.pop()
             d = 3 + len(open_labels)

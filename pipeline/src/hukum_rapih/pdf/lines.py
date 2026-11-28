@@ -1,4 +1,4 @@
-"""What a single cleaned line is, read from its text alone: rules L1-L24 of
+"""What a single cleaned line is, read from its text alone: rules L1-L25 of
 ``docs/parser-rules.md`` ("Line classification").
 
 Two registries, each entry carrying its inventory ids, the law that caused it and its test:
@@ -39,6 +39,7 @@ class Kind(StrEnum):
     CLOSING = "closing"
     LAMPIRAN = "lampiran"
     SALINAN = "salinan"
+    ATTESTATION = "attestation"
 
 
 @dataclass(frozen=True)
@@ -94,7 +95,7 @@ PASAL_NUMBER_ALONE_RE = re.compile(r"^\d+[A-Z]?\.?$")
 OCR_DIGITS_RE = re.compile(r"^((?:PASAL|Pasal)\s*)([0-9SOolI|]*[0-9][0-9SOolI|]*)([A-Z]?\.?)$")
 # not "Pasal 5," or "Pasal 5;" without a space: a reference broken onto its own line
 SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(?:\s*[\'‘’`´.|:]{1,2}|\s+[^\w\s]{1,2})?$")
-HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
+HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL|Fatsal)\s+\S+?)\s*\.$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 
@@ -121,7 +122,8 @@ REPAIRS = (
            "test_headings::test_ocr_letters_for_digits_and_spaced_marks_in_headings", _ocr_digits),
     Repair(("L3",), "UU 135/2024, 29/2024, 11/2022 (v10-12): OCR specks, \"' Pasal 8\", 'Pasal 4 :'",
            "test_headings::test_ocr_speck_before_a_pasal_heading", _specks),
-    Repair(("L4",), "UU 25/1956, 6/1964 (v5): a heading's full stop, 'Pasal 1.', 'BAB I.'",
+    Repair(("L4",), "UU 25/1956, 6/1964 (v5), UU 1/1945 (v21): a heading's full stop, 'Pasal 1.', 'BAB I.', "
+           "'Fatsal pertama.'",
            "test_headings::test_headings_with_a_full_stop_and_old_numbering", _head_dot),
     Repair(("L5",), "UU 18/2025 (v7), OCR: 'PasalI', 'PASAL 3', 'Pasal12'",
            "test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n", _glued_pasal),
@@ -147,9 +149,11 @@ def normalise(lines: list[str]) -> list[str]:
     return out
 
 
-# --------------------------------------------------------------------------- classes (L6-L24)
+# --------------------------------------------------------------------------- classes (L6-L25)
 
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
+# a pasal numbered in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
+ORDINAL_WORDS = r"[Pp]ertama|[Kk]esatu|[Kk]e-?(?:dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)"
 
 
 RULES = (
@@ -162,8 +166,9 @@ RULES = (
     Rule(Kind.PARAGRAF, ("L9",), "all",
          "test_headings::test_bagian_and_paragraf_have_one_title_line_and_need_a_bab",
          _regex(r"^(?:Paragraf|PARAGRAF)\s+(\d+)$")),
-    Rule(Kind.PASAL, ("L10",), "all", "test_structure::test_structure",
-         _regex(r"^Pasal\s+(\d+[A-Z]?|[IVXLC]+)$")),
+    Rule(Kind.PASAL, ("L10",), "all; 'Fatsal' and a number in words in UU 1/1945 (v21)",
+         "test_headings::test_fatsal_numbered_in_words_is_a_pasal",
+         _regex(rf"^(?:Pasal|Fatsal)\s+(\d+[A-Z]?|[IVXLC]+|{ORDINAL_WORDS})$")),
     Rule(Kind.AYAT, ("L11",), "all", "test_structure::test_cross_reference_is_not_a_heading",
          _regex(r"^\((\d+)\)\s*(.*)$")),
     Rule(Kind.LIST_ITEM, ("L12",), "all", "test_structure::test_hyphen_join_and_nesting",
@@ -190,9 +195,11 @@ RULES = (
                 _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM\.?$", lambda m: ("umum",)),
                 _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL\.?$",
                        lambda m: ("pasal_demi_pasal",)))),
-    Rule(Kind.PENJELASAN_LABEL, ("L20",), "all", "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
-         _first(_regex(r"^Ayat\s+\((\d+)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
-                _regex(r"^Huruf\s+([a-z])\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
+    # an inserted "Ayat (2a)"; "Huruf 1" printed for "Huruf l" (2026-11-28: Perppu 2/2022, UU 4/2026)
+    Rule(Kind.PENJELASAN_LABEL, ("L20",), "all; Perppu 2/2022 (v21)",
+         "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
+         _first(_regex(r"^Ayat\s+\((\d+[a-z]?)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
+                _regex(r"^Huruf\s+([a-z]|1(?=\s|$))\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
                 _regex(r"^Angka\s+(\d+)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
     # old spelling (Ejaan Lama) and OCR: "Djakarta, tanggal 23 Nopember 1945", "Disjahkan di"
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
@@ -206,6 +213,11 @@ RULES = (
     Rule(Kind.SALINAN, ("L24",), "UU 14/2013, 2/2025 (v7)",
          "test_penjelasan::test_penjelasan_after_the_copy_certification_is_kept",
          _regex(r"^Salinan sesuai dengan aslinya", flags=re.IGNORECASE)),
+    # the State Secretary's attestation under an old law's Penjelasan: "Mengetahui:" / "Sekretaris Negara,"
+    # and the name (2026-11-28: UU 30/1964, Perppu 8/1963)
+    Rule(Kind.ATTESTATION, ("L25",), "UU 30/1964, Perppu 8/1963 (v21)",
+         "test_penjelasan::test_attestation_after_the_penjelasan_is_out_of_the_last_entry",
+         _regex(r"^Mengetahui\s*(?::|,?$)")),
 )
 
 
