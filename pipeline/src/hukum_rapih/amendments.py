@@ -43,7 +43,7 @@ PASAL_RE = re.compile(PASAL + r"\s+(" + NUM + r")(?=[\s,.;:\"”])")
 _UNIT = r"(?:ayat|huruf|angka|" + PASAL + r"|BAB|Bab|Bagian|Paragraf|Penjelasan|Lampiran|[Jj]udul)"
 HEAD = re.compile(
     r"(?:(?<=\s)[0-9lI]{1,3}\s?[.,]?\s+)?"
-    r"(?:Ketentuan\s+" + _UNIT + r"|(?:[Dd]i\s*antara|Antara)\s+" + _UNIT + r"|(?:Setelah|Sesudah)\s+"
+    r"(?:Ketentuan\s+" + _UNIT + r"|(?:Di\s*antara|Antara)\s+" + _UNIT + r"|(?:Setelah|Sesudah)\s+"
     + _UNIT + r"|" + PASAL + r"\s+[0-9][0-9OIl]*[A-Z]{0,2}\s+dihapus"
     r"|(?:Bagian\s+\S+\s+)?(?:BAB|Bab)\s+\S+\s+diubah"
     r"|Judul\s+(?:BAB|Bab|Bagian|Paragraf)|Penjelasan\s+(?:[Uu]mum|Pas[ai]l|ayat))")
@@ -52,7 +52,8 @@ HEAD = re.compile(
 NUMBERED = re.compile(r"[0-9lI]{1,3}\s?[.,]\s+")
 # A numbered instruction: what follows the introduction of a list.
 LISTED_HEAD = re.compile(r"\s*[0-9lI]{1,3}\s?[.,]\s+(?:Ketentuan|Di\s*antara|Setelah|" + PASAL + r"\s+\S+\s+dihapus)")
-VERB = re.compile(r"di(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)|tetap\s+dengan\s+perubahan"
+VERB = re.compile(r"di(?:ubah|rubah|ganti|hapus|cabut|sisip|tambah)"
+                  r"|tetap,?\s+(?:dengan\s+perubahan|(?:dan\s+)?penjelasan)"
                   r"|harus\s+dibaca|menambah|perubahan\s+" + PASAL)
 # "sebagai berikut:"; the colon may be missing before the pasal heading (2026-11-28: UU 19/2019,
 # "sehingga berbunyi sebagai berikut Pasal 3 Komisi ...").
@@ -64,8 +65,9 @@ SENTENCE_END = re.compile(r"\.\s+(?=[A-Z0-9])")
 # "Diantara pasal 5 dan pasal 6", "Setelah Bab IC", "Sesudah pasal 1".
 POSITION = re.compile(r"(?:[Dd]i\s*antara|Antara)\s+" + _UNIT + r"\s+\S+(?:\s+" + _UNIT + r"\s+\S+)?\s+dan\s+"
                       + _UNIT + r"\s+\S+|(?:[Ss]etelah|[Ss]esudah)\s+" + _UNIT + r"\s+\S+")
-_LISTED = (r"(?:" + PASAL + r"\s+)?" + NUM + r"(?:(?:\s*,\s*(?:dan\s+)?|\s+dan\s+)(?:" + PASAL + r"\s+)?"
-           + NUM + r")*")
+# a list of pasal numbers; not a count ("Pasal 17A dan 6 (enam) bab": UU 18/2025)
+_ITEM = r"(?:" + PASAL + r"\s+)?" + NUM + r"(?!\s*\()"
+_LISTED = _ITEM + r"(?:(?:\s*,\s*(?:dan\s+)?|\s+dan\s+)" + _ITEM + r")*"
 # The pasal an instruction inserts: "disisipkan 2 (dua) pasal, yakni Pasal 27A dan Pasal 27B";
 # old laws "ditambahkan satu pasal 5a", "diadakan satu pasal lagi, yaitu pasal 1a baru",
 # "Menambah ketentuan baru ... yang dijadikan Pasal 83A dan Pasal 83B".
@@ -78,19 +80,19 @@ DELETED = re.compile(PASAL + r"\s+(" + NUM + r")\s+dihapus")
 # A deletion of an ayat, huruf or angka is not one of the pasal ("Ketentuan huruf d Pasal 66
 # dihapus sehingga Pasal 66 berbunyi ...": UU 3/2020).
 SUBUNIT_BEFORE = re.compile(r"(?:ayat|huruf|angka)\s+\S+\s*$")
-# "Ketentuan Pasal 5 tetap dengan perubahan penjelasan", "Ketentuan Pasal 43 tetap, penjelasan
-# Pasal 43 diubah" (UU 5/2018): only the Penjelasan changes.
-PENJELASAN_ONLY = re.compile(r"tetap(?:\s+dengan\s+perubahan|,)\s+(?:dan\s+)?[Pp]enjelasan")
-# An instruction about a heading or the Penjelasan, not pasal wording: "Penjelasan Pasal 38
-# diubah", "Judul BAB III diubah", "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab",
-# "Setelah Bagian Kesatu ditambahkan 1 (satu) bagian", "Ketentuan Bagian Kedua Bab V diubah".
-# One whose quoted text holds a pasal is about that pasal too.
+# Only the Penjelasan changes: "Ketentuan Pasal 5 tetap dengan perubahan penjelasan", "Ketentuan
+# Pasal 43 tetap, penjelasan Pasal 43 diubah" (UU 5/2018), "Ketentuan Pasal 71 tetap, dengan
+# perubahan penjelasan" (UU 8/2015), "huruf b, substansi tetap dan penjelasannya" (UU 41/2014).
+# Not "ayat (4) tetap, dan penjelasan ayat (4) diubah, sehingga Pasal 3 berbunyi" (UU 2/2010).
+PENJELASAN_ONLY = re.compile(r"(?:" + PASAL + r"\s+\S+|substansi)\s+tetap,?\s+(?:dengan\s+perubahan\s+|dan\s+)?"
+                             r"[Pp]enjelasan")
+# A heading changed or put in: "Di antara BAB IV dan BAB V disisipkan 1 (satu) bab", "Setelah
+# Bagian Kesatu ditambahkan 1 (satu) bagian", "Ketentuan Bagian Kedua Bab V diubah".
 HEADING = re.compile(r"^\s*(?:(?:Di\s*antara|Setelah|Sesudah)\s+(?:BAB|Bab|Bagian|Paragraf)\b"
                      r"|(?:Ketentuan\s+)?(?:BAB|Bab|Bagian|Paragraf)\b[^,;:]{0,80}?\s+diubah\b)")
-NOT_WORDING = re.compile(r"^\s*(?:Penjelasan|Judul)|" + PENJELASAN_ONLY.pattern + "|" + HEADING.pattern)
-# The commencement article that ends an old law's own Pasal 1 ("Pasal 2 Undang-undang ini mulai
-# berlaku ...").
-COMMENCEMENT = re.compile(r"Pasal\s+\d+\s+(?:Undang|Peraturan|Penetapan)[\w\s-]{0,70}?\s+ini\s+mulai\s+berlaku")
+# An old law with one change: Pasal 1 changes, Pasal 2 is the commencement ("Pasal 2 Undang-undang
+# ini mulai berlaku ...").
+COMMENCEMENT = re.compile(r"Pasal\s+2\s+(?:Undang|Peraturan|Penetapan)[\w\s-]{0,70}?\s+ini\s+mulai\s+berlaku")
 # An ayat number at the start of a word, not a reference ("pada ayat (1)").
 AYAT_LABEL = re.compile(r"(?:^|(?<=\s))(?<![Aa]yat\s)\((\d+[a-z]?)\)(?=\s)")
 QUOTES = "\"“”"
@@ -184,9 +186,9 @@ def _listed(body: str) -> list[Instruction]:
         ends = list(re.finditer(r"Pasal\s+II\b(?!\s*(?:dan|,))", body))   # the last one: OCR
         end = ends[-1].start() if ends and ends[-1].start() > start.end() else len(body)  # reads 11 as II
         part, roman = body[start.end(): end], True
-    elif own := re.match(r"(?:BAB\s+\S+\s+[^.]{0,80}\.\s+)?Pasal\s+1\s+", body):
-        stop = COMMENCEMENT.search(body, own.end())
-        part, roman = body[own.end(): stop.start() if stop else len(body)], False
+    elif (own := re.match(r"(?:BAB\s+\S+\s+[^.]{0,80}\.\s+)?Pasal\s+1\s+", body)) and (
+            stop := COMMENCEMENT.search(body, own.end())):
+        part, roman = body[own.end(): stop.start()], False
     else:
         return []
     part = part.strip()
@@ -209,8 +211,10 @@ def _listed(body: str) -> list[Instruction]:
         if m.start() < header_end and not NUMBERED.match(part, m.start()):
             continue                            # "Pasal 66 dihapus" in "Ketentuan huruf d Pasal 66 dihapus"
         cuts.append((m.start(), m.start() + number))
-        sentence = SENTENCE_END.search(header)
-        header_end = m.start() + number + (sentence.start() if sentence else len(header))
+        follows = FOLLOWS.search(part, m.end())             # a header may be longer than 700
+        header_end = follows.start() if follows else len(part)    # characters (UU 3/2020: 1)
+        if sentence := SENTENCE_END.search(part, m.end(), header_end):
+            header_end = sentence.start()
     out = []
     for k, (_, at) in enumerate(cuts):
         stop = cuts[k + 1][0] if k + 1 < len(cuts) else len(part)
@@ -251,17 +255,19 @@ def _instruction(n: int, chunk: str) -> Instruction:
     if not targets and not deleted and HEADING.match(header):    # a BAB or Bagian with its pasal
         kind = "disisipkan" if re.search(r"disisip|ditambah", header) else "diubah"
         targets = [(x, kind) for x in _headings(content)]
-    found = _split_pasal(content, targets) if content and targets else []
+    ayat = _named_ayat(head)
+    found = _split_pasal(content, targets, ayat) if content and targets else []
     if not found and len(targets) == 1 and not re.search(r"huruf|angka", head):
         found = _unheaded(content, *targets[0])
-    ayat = _named_ayat(head)
     for p in found:
         if not (whole and _num(whole[1]) == p.num):
             _narrow(p, ayat.get(p.num, []))
     got = {p.num for p in found}
     ins.pasal += found + [NewPasal(x, k) for x, k in targets if x not in got]   # text not found
-    if not ins.pasal:
-        ins.affects_wording = not (NOT_WORDING.search(header) and not re.search(r"Pas[ai]l\s+[0-9]", content))
+    if not ins.pasal:                           # about the Penjelasan or a heading, not wording
+        heading = HEADING.match(header) and not re.search(r"Pas[ai]l\s+[0-9]", content)
+        ins.affects_wording = not (re.match(r"\s*(?:Penjelasan|Judul)\b", header)
+                                   or PENJELASAN_ONLY.search(header) or heading)
     return ins
 
 
@@ -323,26 +329,32 @@ def changes(bluebell: str) -> dict[str, list[str]]:
     return {k: sorted(v, key=_key) for k, v in out.items() if v}
 
 
-def _split_pasal(content: str, targets: list[tuple[str, str]]) -> list[NewPasal]:
-    """Cut the quoted text at the headings of the named pasal, in the order they appear."""
-    found: list[tuple[int, int, str, str]] = []  # start, text start, num, kind
+def _split_pasal(content: str, targets: list[tuple[str, str]],
+                 ayat: dict[str, list[str]] | None = None) -> list[NewPasal]:
+    """Cut the quoted text at the headings of the named pasal, in the order they appear. A
+    heading may name the one ayat the instruction names ("Pasal 2, Pasal 3 ayat (2), Pasal 9
+    ... diubah": "Pasal 3 ayat (2) Jumlah ...", UU 4/1978); its text is then that ayat."""
+    found: list[tuple[int, int, str, str, str | None]] = []  # start, text start, num, kind, ayat
     pos = 0
     for num, kind in sorted(targets, key=lambda t: _key(t[0])):
-        pat = re.compile(rf"Pas[ai]l\s+{_ocr(num)}(?=\s)(?!\s+(?:ayat|huruf|angka|dan|,))")
+        named = "|".join(re.escape(x) for x in (ayat or {}).get(num, []))
+        one = rf"(?:\s+ayat\s+({named}))?" if named else ""
+        pat = re.compile(rf"Pas[ai]l\s+{_ocr(num)}{one}(?=\s)(?!\s+(?:ayat|huruf|angka|dan|,))")
         m = pat.search(content, pos)
         if m:
-            found.append((m.start(), m.end(), num, kind))
+            found.append((m.start(), m.end(), num, kind, m.group(1) if named else None))
             pos = m.end()
     if not found and len(targets) == 1:         # number misread in the heading: one target,
         m = re.match(r"\s*[" + QUOTES + r"]?Pas\S{1,3}\s+\S+(?=\s)", content)   # and the text starts with it
         if m:
-            found.append((m.start(), m.end(), *targets[0]))
+            found.append((m.start(), m.end(), *targets[0], None))
     out = []
-    for k, (_, at, num, kind) in enumerate(found):
+    for k, (_, at, num, kind, label) in enumerate(found):
         stop = found[k + 1][0] if k + 1 < len(found) else len(content)
         text = _unquote(content[at:stop].lstrip(". "))
         text = re.sub(r"\s*(?:BAB|Bagian|Paragraf)\s+\S+(?:\s+[A-Z][A-Z ,/]+)?(?:\s+Dihapus\.?)?$", "", text)
-        out.append(NewPasal(num, kind, text, lines(text)))
+        out.append(NewPasal(num, kind, text, _ayat(label, text), [label]) if label
+                   else NewPasal(num, kind, text, lines(text)))
     return out
 
 
@@ -376,10 +388,12 @@ def _key(num: str) -> tuple[int, int, str]:
 
 
 def _ocr(num: str) -> str:
-    """Pattern for a pasal number as it may appear in an OCR'd text layer (40 / 4O, 3O / 30)."""
-    swaps = {"0": "[0O]", "O": "[0O]", "1": "[1Il]", "I": "[1Il]", "5": "[5S]", "S": "[5S]"}
-    digits = "".join(swaps.get(c, re.escape(c)) for c in num)
-    return digits[:-1] + "[B8]" if num[-1:] == "B" else digits
+    """Pattern for a pasal number as it may appear in an OCR'd text layer (40 / 4O, 3O / 30), its
+    letter maybe set apart ("Pasal 23 B": UU 3/2015)."""
+    swaps = {"0": "[0O]", "O": "[0O]", "1": "[1Il]", "I": "[1Il]", "5": "[5S]", "S": "[5S]", "B": "[B8]"}
+    m = re.match(r"(\d*)(.*)", num)
+    digits, letters = ("".join(swaps.get(c, re.escape(c)) for c in part) for part in m.groups())
+    return digits + (r"\s?" + letters if m[1] and letters else letters)
 
 
 def lines(text: str) -> list[Line]:
