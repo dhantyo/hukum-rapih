@@ -65,3 +65,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46006/uu-no-20-tahun-1997
       note: null
 uji_materi: null
+reparse_error: 'v20: new text has 6488 words, stored text 10286'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu9-2018bt.pdf: kept old text (new text has
+    6488 words, stored text 10286)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu9-2018bt.pdf

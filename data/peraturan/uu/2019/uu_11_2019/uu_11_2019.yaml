@@ -29,18 +29,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2019_2019-08-13.txt
   pasal_count: 100
-  parser_version: 18
-  pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 1ff510348c699135743d64087a171e77e865b658a620cda3caf2c8286ac20ad8
-  ocr: true
-  ocr_engine: indra
-  ocr_fixed: 74
-  ocr_unknown: 70
+  parser_version: 20
+  pdf_source: peraturan.go.id
+  pdf_sha256: b7538d1dfca08d5bdcaf3f9d953a0ee99aac1c3ceee42f1640f886fe3a55756b
+  extra_pdf_sha256:
+  - 35c8a102ad2dac4d1c1754a68f72699a5e81d91bc93a47d84923f3b552e66cd6
   checks:
-    version: 1
+    version: 2
     failed: []
-    word_coverage: 0.9983
-    ocr_unknown_rate: 0.0055
+    word_coverage: 1.0
 pdf_sha256: b7538d1dfca08d5bdcaf3f9d953a0ee99aac1c3ceee42f1640f886fe3a55756b
 tanggal_pengundangan: '2019-08-13'
 tanggal_berlaku: '2019-08-13'
@@ -84,3 +81,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44462/uu-no-18-tahun-2002
       note: null
 uji_materi: null
+typed_pdf:
+  outcome: replaced
+  note: 'https://peraturan.go.id/files/uu11-2019bt.pdf + https://peraturan.go.id/files/uu11-2019pjl.pdf:
+    100 pasal'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu11-2019bt.pdf
+  - https://peraturan.go.id/files/uu11-2019pjl.pdf

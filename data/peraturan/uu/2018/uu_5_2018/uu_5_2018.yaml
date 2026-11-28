@@ -115,3 +115,11 @@ uji_materi:
     menjadi selengkapnya berbunyi, “Permohonan sebagaimana dimaksud pada ayat (2)
     dapat diajukan paling lama 10 (sepuluh) tahun terhitung sejak tanggal Undang-Undang
     ini mulai berlaku”.
+reparse_error: 'v20: new text has 4596 words, stored text 6822'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu5-2018bt.pdf: kept old text (new text has
+    4596 words, stored text 6822)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu5-2018bt.pdf

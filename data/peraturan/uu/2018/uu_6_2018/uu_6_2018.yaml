@@ -76,3 +76,11 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50665/uu-no-1-tahun-1962
       note: null
 uji_materi: null
+reparse_error: 'v20: new text has 7843 words, stored text 10041'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu6-2018bt.pdf: kept old text (new text has
+    7843 words, stored text 10041)'
+  parser_version: 20
+  files:
+  - https://peraturan.go.id/files/uu6-2018bt.pdf
