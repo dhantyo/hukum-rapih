@@ -45,6 +45,18 @@ def _each(items: Iterable[str], action: Callable[[str], str], delay: float = 0) 
     return 1 if failures else 0
 
 
+def year_range(text: str) -> range:
+    """"2010-2019" or "2014" as the years it names."""
+    first, _, last = text.partition("-")
+    try:
+        years = range(int(first), int(last or first) + 1)
+    except ValueError:
+        years = range(0)
+    if not years:
+        raise argparse.ArgumentTypeError(f"not a year or a range of years: {text!r}")
+    return years
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="hukum-rapih")
     parser.add_argument("--version", action="version", version=__version__)
@@ -96,6 +108,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("jenis", choices=["uu", "perppu"])
     p.add_argument("--limit", type=int, default=0, help="stop after N laws tried, reached or not (0 = all)")
     p.add_argument("--only", default="", help="comma-separated ids: just these")
+    p.add_argument("--years", type=year_range, default=None,
+                   help="just the laws of these years: 2010-2019, or one year (2014)")
 
     p = sub.add_parser("collect-queue", help="write queue/file-order/<id>.yaml for each law with "
                        "several BPK files and no order yet (downloads them from BPK)")
@@ -289,7 +303,7 @@ def main(argv: list[str] | None = None) -> int:
         only = {i.strip() for i in args.only.split(",") if i.strip()} or None
         done = failed = 0
         try:
-            for line in typed_pdfs(proxies.Rotating(route), args.jenis, args.data_dir, only):
+            for line in typed_pdfs(proxies.Rotating(route), args.jenis, args.data_dir, only, args.years):
                 print(line, flush=True)
                 done += line.startswith("ok")
                 failed += line.startswith("FAIL")

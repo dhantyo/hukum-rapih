@@ -5,17 +5,26 @@ Date: 2026-11-28 · Decided by: the operator; change by Claude
 ## What
 
 - For a law whose text was read with OCR from BPK's scan, `hukum-rapih typed-pdfs <jenis>`
-  (`typed_pdfs` in `pipeline/src/hukum_rapih/sources/peraturan_go_id.py`) downloads the law's PDF
-  from peraturan.go.id. The URL comes from the record (`source_pdf_url`, `other_sources`) or the
-  manifest, else from the law's page `/id/<jenis>-no-<nomor>-tahun-<tahun>`.
-- The PDF is used only when its sha256 is the one the manifest recorded for that URL (when it
-  records one) and its own text layer is not empty (`TYPED_CHARS_PER_PAGE`; a scan gains
-  nothing). It is then converted with `convert_pdf`, so the self-check gate (decision 0026)
-  decides whether its text replaces the OCR'd one.
+  (`typed_pdfs` in `pipeline/src/hukum_rapih/sources/peraturan_go_id.py`) downloads the law's
+  PDFs from peraturan.go.id: every one the law's page `/id/<jenis>-no-<nomor>-tahun-<tahun>`
+  links, and every one its record (`source_pdf_url`, `other_sources`) or the manifest names.
+- The site splits most laws from 2009 to 2022 into a body (`…bt.pdf`), a Penjelasan (`…pjl.pdf`) and
+  Lampiran (`…lamp.pdf`, `…lmp1.pdf`; `docs/sources.md`). The files are read as one text in
+  the order their names give (`reading_order`: body, Penjelasan, Lampiran by number), joined as
+  in decision 0023. When the names give no order (a name with another ending, two bodies), the
+  text is left alone and the outcome is `unclear`.
+- The files are used only when each one's sha256 is the one the manifest recorded for that URL
+  (when it records one) and each one's own text layer is not empty (`TYPED_CHARS_PER_PAGE`; a
+  scan gains nothing, and one scan in the set leaves the law as it is). They are then converted
+  with `convert_pdf`, so the self-check gate (decision 0026) decides whether their text replaces
+  the OCR'd one.
 - Each law's outcome is kept on its record as `typed_pdf` (`TypedPdf` in `records.py`): replaced,
-  kept, scan, differs, no_pdf. A scan, another file and a page with no PDF are not looked at
-  again; the rest are looked at again once `PARSER_REDO_BELOW` passes the look's parser. A law
-  the site could not be reached for has no `typed_pdf` and is tried on the next run.
+  kept, scan, differs, no_pdf, unclear, with the `files` read. A scan, another file, a page with
+  no PDF and names with no order are not looked at again; the rest are looked at again once
+  `PARSER_REDO_BELOW` passes the look's parser. A `kept` look with no `files` read the first file
+  only, before the files were joined (run 46150453977: UU 10/2014's body gave 458 words against
+  the stored 12,137), and is looked at again (`wants_typed_pdf`). A law the site could not be
+  reached for has no `typed_pdf` and is tried on the next run.
 - The BPK import leaves a typed text from peraturan.go.id alone when the record has a
   `typed_pdf` (`text_current` in `sources/peraturan_bpk.py`): BPK's PDF of such a law is the scan
   it replaced. A text from the earlier peraturan.go.id import has none and still goes to BPK's
@@ -26,7 +35,8 @@ Date: 2026-11-28 · Decided by: the operator; change by Claude
 - Safeguards: TLS is always verified; only public GETs are sent; at most `TRIES` proxies per
   request, `DELAY` apart, the wait doubling after each failure up to `BACKOFF_MAX`; the run
   stops after `BLOCKED_IN_A_ROW` answers of 403 or 429 in a row. `typed-pdfs.yml` runs by hand
-  only, in the `import-peraturan` concurrency group, with `only` for a sample.
+  only, in the `import-peraturan` concurrency group, with `only` for a sample and `years` for a
+  range of years (`--years 2010-2019`).
 
 ## Why
 
