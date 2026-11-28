@@ -132,6 +132,34 @@ def test_the_original_wording_is_kept_as_printed_beside_each_amendment(merged):
     assert by_pasal["27A"] == [[0, None], [1, [[None, "Setiap orang wajib.", 0]]]]
 
 
+ONE_AYAT = """BODY
+  ART I -
+    Beberapa ketentuan dalam Undang-Undang Nomor 4 Tahun 2009 diubah sebagai berikut:
+
+    POINT 1.
+      Ketentuan Pasal 4 ayat (2) diubah sehingga berbunyi sebagai berikut: Pasal 4 (2) Penguasaan diselenggarakan oleh Pemerintah Pusat.
+
+  ART II -
+    Undang-Undang ini mulai berlaku pada tanggal diundangkan.
+"""
+
+
+def test_a_change_of_one_ayat_keeps_the_others(tmp_path):          # Perppu 5/2008: Pasal 37A ayat (1)
+    data = tmp_path / "data"
+    _amended_family(data, ONE_AYAT, order=1)
+    (data / "koleksi").mkdir()
+    (data / "koleksi" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    merged = _export(data, tmp_path / "out") / "uu-tambang"
+    pasal_4 = _read(merged, "latest")["text"]["body"][0]["children"][0]
+    assert [(a["num"], a["children"][0]["text"]) for a in pasal_4["children"]] == [
+        ("(1)", "Mineral dikuasai oleh Negara, jang ditetapkan di Djakarta."),
+        ("(2)", "Penguasaan diselenggarakan oleh Pemerintah Pusat.")]
+    assert dict(_read(merged, "perubahan")["pasal"])["4"][1][1] == [
+        ["(1)", "Mineral dikuasai oleh Negara, jang ditetapkan di Djakarta.", 0],
+        ["(2)", "Penguasaan diselenggarakan oleh Pemerintah Pusat.", 0]]
+
+
 def test_a_missing_amendment_and_an_unapplied_instruction_leave_the_collection_incomplete(tmp_path):
     data = tmp_path / "data"
     _amended_family(data, UNAPPLIED, order=2)                  # "perubahan kedua": no first one

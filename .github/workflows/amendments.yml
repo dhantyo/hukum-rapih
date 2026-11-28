@@ -1,0 +1,69 @@
+name: Amendments read
+
+# How well amending laws are read (decision 0010, rule R7): the numbers of the histories stored
+# in data/, then of the histories `hukum-rapih relations` recomputes with this commit's code
+# (pipeline/scripts/amendment_report.py), and the merged UUD 1945 against the MPR's
+# consolidated text (pipeline/scripts/check_uud.py), whose parsed text comes from the last
+# import-bpk run with `jenis: uud`. Read-only: nothing is committed; the recomputed records'
+# diff is an artifact.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      [
+        "pipeline/src/hukum_rapih/amendments.py",
+        "pipeline/src/hukum_rapih/history.py",
+        "pipeline/src/hukum_rapih/relations.py",
+        "pipeline/src/hukum_rapih/corpus/merge.py",
+        "pipeline/scripts/amendment_report.py",
+        "pipeline/scripts/check_uud.py",
+        ".github/workflows/amendments.yml",
+      ]
+
+permissions:
+  contents: read
+  actions: read # the uud-check artifact of an import-bpk run
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - name: Numbers of the stored histories
+        run: uv run python scripts/amendment_report.py --json "$RUNNER_TEMP/stored.json"
+      - name: Recompute relations and histories with this code
+        run: uv run hukum-rapih relations
+      - name: Numbers after, against the stored ones
+        run: |
+          uv run python scripts/amendment_report.py --against "$RUNNER_TEMP/stored.json" --detail \
+            > "$RUNNER_TEMP/amendments.md"
+          sed '/^### Not complete/,$d' "$RUNNER_TEMP/amendments.md" >> "$GITHUB_STEP_SUMMARY"
+          git diff -- ../data > "$RUNNER_TEMP/relations.diff"
+          echo "Records the recomputation changes: $(git diff --name-only -- ../data | wc -l)" >> "$GITHUB_STEP_SUMMARY"
+      - name: The merged UUD 1945 against the consolidated text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=uud-check&per_page=1" -q '.artifacts[0].id // empty')
+          if [ -z "$id" ]; then
+            echo "No uud-check artifact left: run import-bpk with jenis uud" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/uud-check.zip"
+          unzip -q -o "$RUNNER_TEMP/uud-check.zip" -d "$RUNNER_TEMP/uud-check"
+          uv run python scripts/check_uud.py "$RUNNER_TEMP/uud-check/uud_1945_satu-naskah.txt" \
+            --out "$RUNNER_TEMP/uud.md"
+          sed '/^| Pasal |/,$d' "$RUNNER_TEMP/uud.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amendments-report
+          path: |
+            ${{ runner.temp }}/amendments.md
+            ${{ runner.temp }}/relations.diff
+            ${{ runner.temp }}/uud.md

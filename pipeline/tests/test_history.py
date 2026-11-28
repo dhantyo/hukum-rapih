@@ -82,5 +82,35 @@ def test_only_amended_laws_get_a_history_and_it_is_idempotent(tmp_path):
     assert build(tmp_path)["updated"] == 0
 
 
+PENETAPAN = """BODY
+  ART 1 -
+    Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2016 ditetapkan menjadi Undang-Undang.
+
+  ART 2 -
+    Undang-Undang ini mulai berlaku pada tanggal diundangkan.
+"""
+
+
+def test_the_law_that_enacts_an_amending_perppu_adds_no_change(tmp_path):   # UU 17/2016
+    _law(tmp_path, "uu_4_2009", {"amended_by": ["perppu_1_2016", "uu_17_2016"]}, BASE_TEXT)
+    _law(tmp_path, "perppu_1_2016", {"amends": [{"id": "uu_4_2009"}]}, AMENDING,
+         tanggal_penetapan="2016-05-25")
+    _law(tmp_path, "uu_17_2016", {"amends": [{"id": "uu_4_2009"}], "enacts": ["perppu_1_2016"]}, PENETAPAN,
+         tanggal_penetapan="2016-11-09")
+    enacted = _history(tmp_path)["points"][2]
+    assert (enacted["after"], enacted["counts"]["diubah"], enacted["not_applied"]) == (["uu_17_2016"], 0, [])
+    assert enacted["complete"] is True
+
+
+def test_what_changes_or_adds_inserts_a_pasal_the_text_does_not_have(tmp_path):   # UU 4/1978, the UUD
+    def kinds(verb: str) -> list[tuple[str, str]]:
+        _setup(tmp_path / verb, amending_text=AMENDING.replace(
+            "Ketentuan Pasal 4 diubah sehingga berbunyi sebagai berikut: Pasal 4",
+            f"Ketentuan Pasal 6A {verb} sehingga berbunyi sebagai berikut: Pasal 6A"))
+        return [(c["pasal"], c["type"]) for c in _history(tmp_path / verb)["changes"]][:1]
+    assert kinds("diubah dan ditambah") == [("6A", "disisipkan")]
+    assert kinds("diubah") == [("6A", "diubah")]        # said to be changed: a gap in the text before
+
+
 def test_history_of_unamended_is_none():
     assert history_of({"id": "uu_1_2001", "relationships": {"amended_by": []}}, {}, {}) is None

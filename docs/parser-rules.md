@@ -215,6 +215,49 @@ and on an amending law's Pasal I. A link layer must reuse these, not add a secon
 | R6 | OCR digits in cited pasal numbers (`4O`, `l3`, `Pasil`), `168` after `16A` read as `16B`; the text is never changed | `relations._num`, `_sequence` | `test_relations::test_ocr_misreads_in_numbers_only` |
 | R7 | Pasal I split into numbered instructions and the new wording of each pasal | `amendments.py` (`HEAD`, `VERB`, `FOLLOWS`, `PASAL_RE`) | `test_amendments.py` |
 
+R7 in detail (2026-11-28; measured by `pipeline/scripts/amendment_report.py`, run on Actions by
+`amendments.yml`). Each rule has a test named after it: in `test_amendments.py`, the merge of
+some ayat in `test_corpus_collections.py`, the two `history.py` rules in `test_history.py`.
+
+- A `Pasal n dihapus` inside a header (`Ketentuan huruf d Pasal 66 dihapus sehingga Pasal 66
+  berbunyi …`, UU 3/2020) neither starts an instruction nor deletes the pasal: an ayat, huruf,
+  angka or butir is deleted and the pasal gets new wording (`SUBUNIT_BEFORE`, `_numbered_list`).
+  A change of a huruf, angka or butir printed without its pasal is not read (Perppu 3/2000).
+- `sehingga Pasal n berbunyi` names the reworded pasal when the header names only ayat
+  (UU 10/2016). Positions (`Di antara Pasal 15 dan Bab VI`, `Diantara pasal 5 dan pasal 6`,
+  `Setelah Bab IC`) name no changed pasal (`POSITION`).
+- An inserted pasal always carries a letter: a last `0`, `1`, `5`, `8` printed in its number is
+  `O`, `I`, `S`, `B` (UU 1/2025 `Pasal 30` after `3N`, UU 35/2014 `Pasal 761`; `_inserted`).
+- One change with no number, in Pasal I or in an old law's Pasal 1 followed by its
+  commencement Pasal 2, when the introduction names a pasal (Perppu 4/2009, UU 2/1967). An old
+  law's list is not read: its other instructions (`harus dibaca` for a word throughout, a huruf
+  replaced) are not pasal wording, so the amendment stays unread rather than read in part
+  (UU 21/1948, UU 17/1961, UU 4/1967).
+- A number skipped in a numbered list is an instruction not recognised (`Pada Pasal 1 ayat (3)
+  huruf b, perkataan … dihapus`, UU 5/1975): it is kept with no pasal, so the merged text is
+  not complete, and the instruction before it ends where it starts (`_numbered_list`). A number
+  printed twice, or a list inside an instruction that starts again at 1, is not a gap. The
+  instruction starts these gaps showed (`Pasal 79 diubah`, `di hapus`, `Menambah dua ketentuan
+  baru … yang dijadikan`, `disempurnakan`, `Mengubah judul`, `Frasa Bagian …`) are listed with
+  their laws at `HEAD`.
+- Old wording: `ditambahkan satu pasal 5a`, `diadakan satu pasal lagi, yaitu pasal 1a`,
+  `dijadikan Pasal 83A`, `Menyetujui perubahan pasal 2`; a quoted wording loses its quotation
+  marks (`INSERTED`, `_unquote`). The colon after `sebagai berikut` may be missing (UU 19/2019).
+- Headings and the Penjelasan (`Setelah Bagian Kesatu ditambahkan 1 (satu) bagian`, `Ketentuan
+  Pasal 43 tetap, penjelasan … diubah`) are not pasal wording, unless the quoted text holds a
+  pasal: then its pasal headings are read (`Ketentuan Bab VII diubah …: BAB VII … Pasal 62 …`,
+  UU 2/2022; `HEADING`, `_headings`).
+- A change of some ayat: the instruction names them and only those are printed (Perppu 5/2008
+  `Pasal 37A ayat (1)`), or the one ayat named is printed without its number (Perppu 36/1960),
+  or the heading names it (`Pasal 3 ayat (2) Jumlah …`, UU 4/1978). The merge replaces or adds
+  only those ayat (`merged_lines`); a pasal printed whole replaces the whole pasal.
+- The MPR's amendments of the UUD 1945: the lead-in names the pasal, by ayat, and the BAB
+  headings; every pasal heading after it is a changed pasal, one not named changes the ayat
+  printed (`_mpr`). Renumbering and the Aturan Peralihan and Tambahan are not applied.
+- In `history.py`: where an instruction changes or adds (`mengubah dan/atau menambah`,
+  `diubah dan ditambah`, `CHANGES_OR_ADDS`), a pasal the text does not have yet is inserted;
+  a law that enacts a Perppu that amended the same law adds no change of its own (UU 17/2016).
+
 R1 matches capitals only (titles). Body text cites in title case (`Undang-Undang Nomor 4 Tahun
 2009 tentang …`, [uu-grammar.md](uu-grammar.md#citation-forms)).
 
