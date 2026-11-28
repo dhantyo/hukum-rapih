@@ -81,3 +81,9 @@ bpk:
     skip: []
     reason: the law, then its Lampiran
 uji_materi: null
+reparse_error: 'v20: new text has 1815 words, stored text 4227'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu1-1984.pdf: kept old text (new text has 1815
+    words, stored text 4227)'
+  parser_version: 20

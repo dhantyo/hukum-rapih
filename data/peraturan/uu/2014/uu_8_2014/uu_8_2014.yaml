@@ -95,3 +95,9 @@ bpk:
     reason: the law first, then the treaty in Indonesian, Korean and English as BPK
       numbers them (Lampiran 1 to 3)
 uji_materi: null
+reparse_error: 'v20: new text has 586 words, stored text 10757'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu8-2014bt.pdf: kept old text (new text has
+    586 words, stored text 10757)'
+  parser_version: 20

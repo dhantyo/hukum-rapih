@@ -76,3 +76,9 @@ bpk:
     skip: []
     reason: the law with its Penjelasan, then the treaty text as Lampiran
 uji_materi: null
+reparse_error: 'v20: new text has 556 words, stored text 13839'
+typed_pdf:
+  outcome: kept
+  note: 'https://peraturan.go.id/files/uu13-2014bt.pdf: kept old text (new text has
+    556 words, stored text 13839)'
+  parser_version: 20
