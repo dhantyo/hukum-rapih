@@ -91,6 +91,14 @@ class Bpk(_Model):
     parser_version: int | None = None
 
 
+class TypedPdf(_Model):
+    """The last look of ``hukum-rapih typed-pdfs`` at peraturan.go.id for a law whose text was
+    read with OCR (decision 0030)."""
+    outcome: Literal["replaced", "kept", "scan", "differs", "no_pdf"]
+    note: str                  # the conversion's note, or why the PDF was not used
+    parser_version: int        # PARSER_VERSION of that look
+
+
 class Changes(_Model):
     """Pasal an amending law changes, inserts or deletes (numbers as printed: "27A")."""
     diubah: list[str] | None = None
@@ -235,6 +243,7 @@ class Record(_Model):
     uji_materi: list[UjiMateri] | None = None
     bpk: Bpk | None = None
     other_sources: list[OtherSource] | None = None
+    typed_pdf: TypedPdf | None = None           # peraturan.go.id's PDF for an OCR'd text
     # --- written by history.py, only for a law that has been amended ---
     history: History | None = None
     # --- conversion state ---

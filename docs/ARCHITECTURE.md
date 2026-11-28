@@ -47,6 +47,7 @@ Names follow [NAMING.md](NAMING.md).
 |---|---|
 | `sources/` | One module per upstream site (`http.py` shared: User-Agent, retries; `wayback.py`). `peraturan_bpk.py` (main source since 2026-11-21) with `bpk_session.py` (Cloudflare: Scrapling browser once, then curl_cffi) and `dharmasastra.py` (archive.org copies of BPK's PDFs, tried first, [decision 0029](decisions/0029-bpk-pdfs-from-the-dharmasastra-archive.md)); `peraturan_go_id.py` (earlier imports; `convert_pdf` is shared) |
 | `uploads.py` | Hand-downloaded PDFs (from a GitHub release) → manifest line (sha256) + text |
+| `sources/proxies.py` | Free Indonesian proxies for peraturan.go.id (ProxyScrape's list, tested in parallel, rotated fastest first, the run stopped after refusals in a row), used by `typed-pdfs` and `scripts/probe_peraturan_go_id.py` ([decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md)) |
 | `manifest.py` | Source manifest records (sha256 per downloaded file; `archive_url` only on lines from before 2026-11-24) |
 | `naming.py` | Id validation (NAMING.md) |
 | `records.py` | The schema of a law record (Pydantic, `extra="forbid"`, strict types). `load_record` / `save_record` are the only way to read and write `data/peraturan/**/<id>.yaml`: records stay dicts, `save_record` validates and then dumps the same dict (`allow_unicode`, no key sorting), so a misspelt key or a wrong type fails before anything is written. A new field is added here first |
@@ -61,7 +62,7 @@ Names follow [NAMING.md](NAMING.md).
 | `amendments.py` | An amending law's Pasal I → numbered instructions and the new wording of each pasal (the corpus export reads `split`) |
 | `history.py` | The versions of an amended law and every change to its pasal → `history` in its record, recomputed with `relations` ([decision 0010](decisions/0010-versions-and-merged-text.md)) |
 | `file_order.py` | The file-order queue of the agent routine (decisions 0022, 0023): writes `queue/file-order/` on the `queue` branch, checks the answers and moves them onto `bpk.file_order`; `files_to_read` in `sources/peraturan_bpk.py` joins the files in that order |
-| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / import-pdf / relations / manifest / collect-queue / apply-answers` |
+| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers` |
 
 ## Workflows (.github/workflows)
 
@@ -72,6 +73,7 @@ Names follow [NAMING.md](NAMING.md).
 | `import-bpk.yml` | manual (schedule paused 2026-11-21 until the parser is fixed; normally every 6 h) | `mode: import`: BPK metadata, every PDF's sha256 recorded (the dharmasastra archive's archive.org copy first when its hash matches, Hugging Face mirror if BPK's download fails; nothing is uploaded to archive.org since 2026-11-24), text from BPK's PDF with the current parser, never replacing a text with one that has fewer pasal. `mode: reparse`: texts re-converted from our archive.org copies (hash-checked), no BPK. `only`, `no_text` for samples |
 | `parser-regression.yml` | push touching the parser + manual | the regression set (`pipeline/tests/regression.yaml`, fails on any law off) |
 | `import-peraturan.yml` | manual (schedule removed 2026-11-21) | import from peraturan.go.id (answers only Indonesian IPs; the Indonesian VPN action was removed 2026-11-24, so it works only when the site lets other IPs in) |
+| `typed-pdfs.yml` | manual | for laws whose BPK text was read with OCR: the law's PDF on peraturan.go.id through free Indonesian proxies, converted when it is the file recorded and has a text layer; the self-check gate decides whether it replaces the OCR'd text. Batches of 25, chained ([decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md)). `only` for a sample |
 | `import-uploads.yml` | manual | PDFs attached to a GitHub release → manifest line (sha256) + text (`import-pdf`) |
 | `queue-collect.yml` | manual | the file-order queue for the agent routine, pushed to the `queue` branch, never to main ([decision 0022](decisions/0022-agent-routine-for-judgement-calls.md)) |
 | `apply-answers.yml` | push to main touching `data/queue-answers/**` + manual | the routine's merged answers onto their records, then `import-bpk.yml` for those laws |
@@ -79,8 +81,8 @@ Names follow [NAMING.md](NAMING.md).
 | ~~`probe-bpk.yml`, `explore-bpk.yml`, `probe-bpk-app.yml`~~ | removed 2026-11-24 (last in c3332cfb) | one-off probes: which tool passes BPK's Cloudflare check (Scrapling won, `sources/bpk_session.py`); sample BPK pages (now `pipeline/tests/fixtures/bpk/`); BPK's Android app (never got the APK) |
 
 Where things run: everything recurring runs on GitHub Actions (no Claude session or personal
-computer needed). GitHub runners reach DPR files and the Wayback Machine, but peraturan.go.id only while it
-lets non-Indonesian IPs in. See [sources.md](sources.md) for what each site answers.
+computer needed). GitHub runners reach DPR files and the Wayback Machine; peraturan.go.id only through free
+Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.md](sources.md) for what each site answers.
 
 ## Reused instead of written
 
@@ -137,3 +139,4 @@ lets non-Indonesian IPs in. See [sources.md](sources.md) for what each site answ
 | BPK PDFs without Cloudflare (up to ~April 2025) | Hugging Face `Azzindani/ID_REG` (Apache-2.0), single files read from its zips by range request | byte-identical to BPK downloads (3/3 checked 2026-11-21); the importer falls back to it when a BPK download fails. `ID_REG_Parsed` (flat, one row per pasal) only for cross-checks |
 | BPK PDFs without Cloudflare (most UU, some Perppu) | archive.org copies listed by github.com/frenicohansen/idn-dharmasastra-archive (CC0), its mappings read as one tarball from GitHub, in `sources/dharmasastra.py` | [decision 0029](decisions/0029-bpk-pdfs-from-the-dharmasastra-archive.md). Checked 2026-11-28: 1,830 of our 2,054 UU files and 64 of 170 Perppu files are in it by sha256. Tried before BPK; a copy is kept only when its sha256 is the mapping's (and the recorded one). Not used: a shallow `git clone` (a subprocess and a folder to remove, for the same files), the GitHub contents API (one request per mapping, 2,115 on that day, against 60 an hour without a token) |
 | Getting past peraturan.bpk.go.id's Cloudflare check (managed challenge) | Scrapling `StealthyFetcher(solve_cloudflare=True, real_chrome=True)` (BSD-3) to get `cf_clearance`, then `curl_cffi` with the same cookies and user agent | `probe-bpk.yml`, 2026-11-21: the only one of four that passed from GitHub runners (2/2; PDF fetched in the browser and again with curl_cffi). Failed: plain Playwright (control), SeleniumBase UC mode, Camoufox (checkbox not clicked). Not used: CloakBrowser (binary needs a licence key), FlareSolverr (README: cannot solve CAPTCHAs), origin-IP finders (go around the site's protection), paid CAPTCHA services |
+| Reaching peraturan.go.id (Indonesian IPs only) from GitHub runners | ProxyScrape's free proxy list for Indonesia, through httpx's own proxy support (`socksio` for SOCKS5), in `sources/proxies.py` | [decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md); the operator's choice. Probe run 46144501940 (2026-11-28): 63 of 228 listed proxies reached the site. Not used: a paid Indonesian proxy or VPN (the operator chose free ones), the Indonesian VPN action removed 2026-11-24. No proxy-rotation package was evaluated: the probe's own class (rotation, back-off, the stop on refusals) moved into the module |

@@ -17,6 +17,11 @@ def test_a_new_parser_redoes_only_flagged_or_old_texts():
 
     assert not text_current({"versions": [{"text": "t.txt", "parser_version": PARSER_VERSION,
                                            "pdf_source": "peraturan.go.id"}]})  # not from BPK yet
+    # a typed text `typed-pdfs` put over BPK's scan (decision 0030): BPK has nothing better,
+    # whatever the parser
+    assert text_current({"versions": [{"text": "t.txt", "parser_version": PARSER_REDO_BELOW - 1,
+                                       "pdf_source": "peraturan.go.id"}],
+                         "typed_pdf": {"outcome": "replaced", "note": "n", "parser_version": 1}})
     assert not text_current({"parser_version_tried": PARSER_VERSION - 1})
     assert text_current({"parser_version_tried": PARSER_VERSION})
 
