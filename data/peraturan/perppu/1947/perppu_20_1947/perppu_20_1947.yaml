@@ -29,9 +29,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_20_1947_1947-06-26.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1d484ed7718d66dbe9eff03bf3054fd1cde9f49458287aba902dcd3bb4f37767
+  checks:
+    version: 2
+    failed:
+    - name: pasal_gap
+      detail: 4->6
+    word_coverage: 0.9959
 tanggal_pengundangan: '1947-07-26'
 tanggal_berlaku: '1947-06-26'
 lembaran_negara: kemenkumham.go.id

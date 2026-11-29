@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_14_1959_1959-09-26.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1d779ac12aea5389f9b7ae559a5fe2def42d8d59802501908eaaa41af8e69e81
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.995
 tanggal_pengundangan: '1959-09-29'
 lembaran_negara: 'LN. 1959 No. 107, TLN. No. 1863, LL SETNEG : 4 HLM'
 subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
@@ -44,5 +48,7 @@ bpk:
     sha256: 1d779ac12aea5389f9b7ae559a5fe2def42d8d59802501908eaaa41af8e69e81
     bytes: 29678
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1959/perppu_14_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

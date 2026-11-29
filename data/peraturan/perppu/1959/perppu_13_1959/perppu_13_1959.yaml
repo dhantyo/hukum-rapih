@@ -30,9 +30,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_13_1959_1959-09-26.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 20442daf7d440fd8ae81b8c8a44ec60efc1d13d546bab44af826f9fd08b5cddb
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9978
 tanggal_pengundangan: '1959-09-29'
 tanggal_berlaku: '1959-09-26'
 lembaran_negara: 'LN. 1959 No. 106, TLN. No. 1862, LL SETNEG : 8 HLM'
@@ -46,5 +52,7 @@ bpk:
     sha256: 20442daf7d440fd8ae81b8c8a44ec60efc1d13d546bab44af826f9fd08b5cddb
     bytes: 38795
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1959/perppu_13_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
