@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2012_2012-10-05.txt
   pasal_count: 79
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0df78cd4209ac33441e54ce635f91e6cb40c1fdb492bca9650a117044d6b7137
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9974
 pdf_sha256: f360c4cfd06f8ce7e99b2b85b042d045f276680d59c3938ade8bc5750d983b31
@@ -52,6 +52,8 @@ bpk:
     sha256: 0df78cd4209ac33441e54ce635f91e6cb40c1fdb492bca9650a117044d6b7137
     bytes: 251108
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_16_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

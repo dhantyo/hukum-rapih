@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_2011_2011-11-25.txt
   pasal_count: 47
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 837e70541ea0d558201c970044a7943197852764bae6fae7fda7661055e1944f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9945
 pdf_sha256: ab8cdba7011b99b06f7e1518816f29e97fcf2b254e66c1bcb696e4e29ff597a9
@@ -52,6 +52,8 @@ bpk:
     sha256: 837e70541ea0d558201c970044a7943197852764bae6fae7fda7661055e1944f
     bytes: 222946
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_23_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_38_1999

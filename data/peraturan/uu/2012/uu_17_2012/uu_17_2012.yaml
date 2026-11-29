@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2012_2012-10-29.txt
   pasal_count: 126
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4ab1ce718acf7cf5faa7935ea8f1201ae9dec0c1e351b7577ebb42fa8def12bb
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9984
 pdf_sha256: 912851c3414c4d395b07a47ec45ca95bd00d219c050abc97487a253adf7b926b
@@ -52,6 +52,8 @@ bpk:
     sha256: 4ab1ce718acf7cf5faa7935ea8f1201ae9dec0c1e351b7577ebb42fa8def12bb
     bytes: 342027
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_17_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: null

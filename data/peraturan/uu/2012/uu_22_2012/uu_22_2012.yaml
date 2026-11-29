@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2012_2012-11-16.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e5f77340d250ac00a833380f6c299c9f1214593fa6d28723c0697e845e31dc52
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.993
 pdf_sha256: de8dda72b765f4e16a0d7994e39f7d48c54d84b0bd4e0489af9ef0c6d71103f2
@@ -53,5 +53,7 @@ bpk:
     sha256: e5f77340d250ac00a833380f6c299c9f1214593fa6d28723c0697e845e31dc52
     bytes: 418353
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_22_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

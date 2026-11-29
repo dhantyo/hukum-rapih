@@ -33,17 +33,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2012_2012-07-23.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f3566a5319bfd16fb326182b6c2b0eefa536d75df51ef66697cdc7ef2485f7a0
   extra_pdf_sha256:
   - 877577b7f0cf05fa48c40e1637bce97f6254940ab802b0fd04a193c2729a72f1
   checks:
     version: 2
-    failed:
-    - name: word_coverage
-      detail: 0.9635 < 0.97
-    word_coverage: 0.9635
+    failed: []
+    word_coverage: 0.9903
 pdf_sha256: 21cc5d50b2d6efd749d0e3ee226b87a14aa42b7db07abda75fb1bc042a046b0f
 tanggal_pengundangan: '2012-07-23'
 tanggal_berlaku: '2012-07-23'
@@ -61,12 +59,16 @@ bpk:
     sha256: f3566a5319bfd16fb326182b6c2b0eefa536d75df51ef66697cdc7ef2485f7a0
     bytes: 179822
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_9_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/28438/Lampiran%20UU%20009%202012.pdf
     bpk_file_id: 28438
     filename: Lampiran UU 009 2012.pdf
     sha256: 877577b7f0cf05fa48c40e1637bce97f6254940ab802b0fd04a193c2729a72f1
     bytes: 79131
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_9_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

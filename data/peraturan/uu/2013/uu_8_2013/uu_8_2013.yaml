@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2013_2013-01-11.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3f65c971ec747b244e6e258e70bca47e4166752cbffc7b60a8a98c1a30e05ebb
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page-turn 1
@@ -55,5 +55,7 @@ bpk:
     sha256: 3f65c971ec747b244e6e258e70bca47e4166752cbffc7b60a8a98c1a30e05ebb
     bytes: 388823
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2013/uu_8_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

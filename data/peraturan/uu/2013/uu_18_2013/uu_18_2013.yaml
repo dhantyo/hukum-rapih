@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2013_2013-08-06.txt
   pasal_count: 114
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6044dacf97f9771114b5cae5519a7fd465afd6a97d65f767978c3b66eb50335b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.999
 pdf_sha256: 22ffe26e0b0a20a443f62d438e01bd2597a30c16296175f7dc2a13024421f9d0
@@ -53,6 +53,8 @@ bpk:
     sha256: 6044dacf97f9771114b5cae5519a7fd465afd6a97d65f767978c3b66eb50335b
     bytes: 393715
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2013/uu_18_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

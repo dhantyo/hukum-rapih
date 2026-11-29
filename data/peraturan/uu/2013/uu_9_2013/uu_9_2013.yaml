@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2013_2013-03-13.txt
   pasal_count: 49
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 853bded15ac8c4a9e27ef23214fb104e0ce74187d6309db9182fc5c3228f560f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 436301456319d9948023c7b4835d7c1225c74067b1d98885fa43a4a9d36f38c1
@@ -54,6 +54,8 @@ bpk:
     sha256: 853bded15ac8c4a9e27ef23214fb104e0ce74187d6309db9182fc5c3228f560f
     bytes: 275460
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2013/uu_9_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

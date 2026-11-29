@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2012_2012-11-16.txt
   pasal_count: 154
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4ac92ce58866a076ea3b40db8b87dbcae1f4f99915de05440fa1ad26ef998328
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9987
 pdf_sha256: a270102409b04e7fc548effa01b4b0593be3b2d5857558ce07ab6d801c907760
@@ -52,6 +52,8 @@ bpk:
     sha256: 4ac92ce58866a076ea3b40db8b87dbcae1f4f99915de05440fa1ad26ef998328
     bytes: 448996
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_18_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2012_2012-04-09.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 452bf8f96b856255de87ac46e675948555b366b5076ddadd39a0b15e6ebcc6a0
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: 452bf8f96b856255de87ac46e675948555b366b5076ddadd39a0b15e6ebcc6a0
     bytes: 105777
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_5_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/28402/Lampiran%20UU%20Nomor%205%20Tahun%202012%20(II).pdf
     bpk_file_id: 28402
     filename: Lampiran UU Nomor 5 Tahun 2012 (II).pdf
     sha256: 81b0028e75830178726db8d6eca446e16dace74a2eab0b58014f646cec4f981b
     bytes: 224905
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_5_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

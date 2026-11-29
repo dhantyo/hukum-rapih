@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2012_2012-11-17.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1911b297031b0d805fda7cce07d946e5c69e75e8c0a0b1dacb2355d82ec46e94
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 885c2afe52241f90e7eb753b1943f8427674b7f9b431ccb6561b2e47e5f38142
@@ -54,5 +54,7 @@ bpk:
     sha256: 1911b297031b0d805fda7cce07d946e5c69e75e8c0a0b1dacb2355d82ec46e94
     bytes: 402383
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_21_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

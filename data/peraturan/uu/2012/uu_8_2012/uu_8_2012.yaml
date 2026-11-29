@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2012_2012-05-11.txt
   pasal_count: 328
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6b89fe631cf47254dfa446118e3a3b4fd3bdc55bd3c3467dee57814ef4026d80
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: 6b89fe631cf47254dfa446118e3a3b4fd3bdc55bd3c3467dee57814ef4026d80
     bytes: 808848
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_8_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/28439/Lampiran%20UU%20Nomor%208%20Tahun%202012.pdf
     bpk_file_id: 28439
     filename: Lampiran UU Nomor 8 Tahun 2012.pdf
     sha256: d6f2dd96069e9ebd3b8f214c030c992e0968d4762505d4123b52196a4c5318b2
     bytes: 203132
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_8_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_2017

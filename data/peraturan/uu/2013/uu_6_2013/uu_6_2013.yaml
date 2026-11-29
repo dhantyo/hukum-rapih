@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2013_2013-01-11.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0f303d20e4cb4988706ada2903c6175629a266e3f849e065c6d73f0078b0a72b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9952
 pdf_sha256: a93edd3d96b06bcb504802e6ea3c4b84441126f0c64fa00367759afcf220c97f
@@ -53,5 +53,7 @@ bpk:
     sha256: 0f303d20e4cb4988706ada2903c6175629a266e3f849e065c6d73f0078b0a72b
     bytes: 368640
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2013/uu_6_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

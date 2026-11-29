@@ -36,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2012_2012-03-28.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 872b8cc27384c4c3499c70827a8dce3a834ccdb56846dbc393d3997bed8a9ac5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9918
 pdf_sha256: 4b2ee063d793a55b70cc776e1b0431ead7248f92d3ef494d9eda7c4f1b4354bf
@@ -60,5 +60,7 @@ bpk:
     sha256: 872b8cc27384c4c3499c70827a8dce3a834ccdb56846dbc393d3997bed8a9ac5
     bytes: 131828
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2012/uu_3_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

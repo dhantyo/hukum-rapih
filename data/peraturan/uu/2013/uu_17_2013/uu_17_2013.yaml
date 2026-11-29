@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2013_2013-07-22.txt
   pasal_count: 87
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4ff459e1cca3eb38e56004323a6b44f74b7b91ec980979a626b78b94cec70043
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9974
 pdf_sha256: 185cac1b2bf6cd253b85463dc8f16dc7815091627c877dd583d574efd2b6a520
@@ -54,6 +54,8 @@ bpk:
     sha256: 4ff459e1cca3eb38e56004323a6b44f74b7b91ec980979a626b78b94cec70043
     bytes: 266523
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2013/uu_17_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_8_1985
