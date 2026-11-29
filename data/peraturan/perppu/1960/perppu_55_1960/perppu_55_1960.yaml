@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_55_1960_1960-12-29.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 762aebac1052661af17b5155db944925a66cd8390b9d65a73abbb93511e3986b
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9992
 tanggal_pengundangan: '1960-12-29'
 tanggal_berlaku: '1960-12-29'
 lembaran_negara: 'LN. 1960 No. 173, TLN. No. 2116, LL SETNEG : 20 HLM'

@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_50_1960_1960-12-14.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fed2eab5a4ed593fde4f13f5048b67d525b449349ef4658088456813c0fec779
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9969
 tanggal_pengundangan: '1960-12-14'
 tanggal_berlaku: '1960-12-16'
 lembaran_negara: 'LN. 1960 No. 157, TLN. No. 2105, LL SETNEG : 6 HLM'

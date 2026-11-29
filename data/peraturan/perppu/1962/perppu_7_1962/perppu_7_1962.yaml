@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_7_1962_1962-08-03.txt
   pasal_count: 12
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 42414163ca427c927c44d2fb543ba65cbba666fba89cca43822afee2deb14148
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9985
 tanggal_pengundangan: '1962-08-03'
 tanggal_berlaku: '1962-08-03'
 lembaran_negara: 'LN. 1962 No. 41, TLN. No. 2468, LL SETNEG : 13 HLM'

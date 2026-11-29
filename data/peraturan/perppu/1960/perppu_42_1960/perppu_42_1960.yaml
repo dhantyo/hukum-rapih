@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_42_1960_1960-10-26.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 01d85d957fe0f2f596d360198b7b2c9a157b9dffe472f8fed16dda390bb700e0
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.996
 tanggal_pengundangan: '1960-10-26'
 tanggal_berlaku: '1960-10-31'
 lembaran_negara: 'LN. 1960 No. 129, TLN. No. 2066, LL SETNEG : 5 HLM'

@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_39_1960_1960-10-15.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 699985e966518e68f9d7bfa83206d88cde335610f2440b4a9090625d519c9610
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9974
 tanggal_pengundangan: '1960-10-15'
 tanggal_berlaku: '1960-10-15'
 lembaran_negara: 'LN. 1960 No. 124, TLN. No. 2062, LL SETNEG : 7 HLM'

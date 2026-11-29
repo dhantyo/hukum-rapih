@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_8_1963_1963-10-22.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b82beb01c49470ab0da9e742d55c90b93d82f198b757ef7ce2dde28c7862760d
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9982
 tanggal_pengundangan: '1963-10-21'
 tanggal_berlaku: '1963-11-10'
 lembaran_negara: 'LN. 1963 No. 102, TLN. No. 2594, LL SETNEG : 10 HLM'

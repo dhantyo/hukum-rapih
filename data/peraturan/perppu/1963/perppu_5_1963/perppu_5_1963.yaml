@@ -30,9 +30,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_1963_1963-06-22.txt
   pasal_count: 13
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0dd4dc16d53eb44134722ba5949cc1b1030f77de4981fd91d280fff45aa3949a
+  checks:
+    version: 2
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9983
 tanggal_pengundangan: '1963-06-22'
 tanggal_berlaku: '1963-06-22'
 lembaran_negara: 'LN. 1963 No. 63, TLN. No. 2557, LL SETNEG : 11 HLM'

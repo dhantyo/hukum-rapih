@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1962_1962-08-03.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 563d381527f8ffd5386edd6702a5e2126a4479a36908eab3d114a81688530230
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.997
 tanggal_pengundangan: '1962-08-03'
 tanggal_berlaku: '1962-08-03'
 lembaran_negara: 'LN. 1962 No. 40, TLN. No. 2476, LL SETNEG : 6 HLM'

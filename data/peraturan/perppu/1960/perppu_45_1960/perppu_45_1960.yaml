@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_45_1960_1960-10-29.txt
   pasal_count: 13
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ab62f6e29c1cb77febfb184c1fad18cac329abf2dc8d1c8a8a76141c542712a1
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9976
 tanggal_pengundangan: '1960-10-29'
 tanggal_berlaku: '1960-11-01'
 lembaran_negara: 'LN. 1960 No. 136, TLN. No. 2073, LL SETNEG : 9 HLM'

@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1963_1963-06-15.txt
   pasal_count: 26
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7f6eb1941901a0cabfae4b75d0107fc938df1e85152e1c98e25f0afdb4535574
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9985
 tanggal_pengundangan: '1963-06-15'
 tanggal_berlaku: '1963-05-01'
 lembaran_negara: 'LN. 1963 No. 66, LL SETNEG : 13 HLM'

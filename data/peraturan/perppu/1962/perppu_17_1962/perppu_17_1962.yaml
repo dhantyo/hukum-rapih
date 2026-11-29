@@ -30,9 +30,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_17_1962_1962-11-23.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1274e46470fdc7c3236696bd0dc724a56f0a41b769120a2d8ef329f19353a1fe
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9958
 tanggal_pengundangan: '1962-11-23'
 tanggal_berlaku: '1962-11-23'
 lembaran_negara: 'LN. 1962 No. 91, TLN. No. 2519, LL SETNEG : 5 HLM'

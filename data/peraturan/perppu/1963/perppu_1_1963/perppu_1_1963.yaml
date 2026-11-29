@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1963_1963-06-03.txt
   pasal_count: 4
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dbf1e6b9ad45192d3927d1a6ec500a9b72058d5b0d64699f56f28bbbb16fb864
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9947
 tanggal_pengundangan: '1963-06-03'
 tanggal_berlaku: '1963-01-01'
 lembaran_negara: 'LN. 1963 No. 11, TLN. No. 2529, LL SETNEG : 3 HLM'

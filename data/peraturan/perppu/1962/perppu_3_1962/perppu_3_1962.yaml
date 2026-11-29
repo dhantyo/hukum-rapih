@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_1962_1962-06-06.txt
   pasal_count: 17
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d1d71b055fefc0b32d85f29c3e4c0e6b3450cff395a947f51cd2b7eaa78d8f0e
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9977
 tanggal_pengundangan: '1962-06-06'
 tanggal_berlaku: '1962-06-06'
 lembaran_negara: 'LN. 1962 No. 21, TLN. No. 2438, LL SETNEG : 10 HLM'

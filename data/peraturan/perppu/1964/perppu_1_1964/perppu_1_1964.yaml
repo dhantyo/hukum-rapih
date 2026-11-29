@@ -38,9 +38,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1964_1964-01-06.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4c97bce09eca6a6edd55705ff8914ec8218090190d7039e003503a6dea9b6ea
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9969
 tanggal_pengundangan: '1964-01-06'
 tanggal_berlaku: '1964-01-06'
 lembaran_negara: 'LN. 1964 No. 1, TLN. No. 2606, LL SETNEG : 6 HLM'
@@ -54,6 +58,8 @@ bpk:
     sha256: f4c97bce09eca6a6edd55705ff8914ec8218090190d7039e003503a6dea9b6ea
     bytes: 69217
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1964/perppu_1_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_21_1959

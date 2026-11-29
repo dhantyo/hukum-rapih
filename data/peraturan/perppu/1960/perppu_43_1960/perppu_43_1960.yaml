@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_43_1960_1960-10-26.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ad51836072779ef6890d86a3d3eb2c274fd3b59a2e1f13e91bddbdb7a3f52f95
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9957
 tanggal_pengundangan: '1960-10-26'
 tanggal_berlaku: '1960-10-31'
 lembaran_negara: 'LN. 1960 No. 130, TLN. No. 2067, LL SETNEG : 5 HLM'

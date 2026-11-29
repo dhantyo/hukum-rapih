@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_1962_1962-02-14.txt
   pasal_count: 32
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9811b8a092b462d7b9e54b7a008b267e88bcc97d48daada223d1f2defadf3184
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1962-02-14'
 tanggal_berlaku: '1962-02-14'
 lembaran_negara: 'LN. 1962 No. 10, TLN. No. 2387, LL BPHN: 25 HLM'

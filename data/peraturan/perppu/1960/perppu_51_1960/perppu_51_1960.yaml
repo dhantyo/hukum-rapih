@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_51_1960_1960-12-14.txt
   pasal_count: 7
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 03a96e5063c568c2a0361d28cf65e99736c3bd1f799214effa2e6a8b7a2db4bd
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9988
 tanggal_pengundangan: '1960-12-14'
 tanggal_berlaku: '1960-12-16'
 lembaran_negara: 'LN. 1960 No. 158, TLN. No. 2106, LL SETNEG : 12 HLM'

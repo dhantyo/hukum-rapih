@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1961_1961-02-17.txt
   pasal_count: 12
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 45c8a6eaa10aca4baf99f9ef1f11c5c3baafd79a7f7f57f5a6f3a916614ec5de
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9982
 tanggal_pengundangan: '1961-02-17'
 tanggal_berlaku: '1961-02-17'
 lembaran_negara: 'LN. 1961 No. 8, TLN. No. 2146, LL SETNEG : 8 HLM'

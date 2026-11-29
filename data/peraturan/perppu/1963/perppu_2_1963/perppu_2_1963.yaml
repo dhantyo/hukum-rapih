@@ -29,9 +29,17 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1963_1963-05-22.txt
   pasal_count: 4
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5d09649f2f077358d2fbef2f382699db0bbc19c96e20ca36cf1a6c950aad996
+  checks:
+    version: 2
+    failed:
+    - name: pasal_gap
+      detail: 2->4
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9921
 tanggal_pengundangan: '1963-05-26'
 tanggal_berlaku: '1963-05-27'
 lembaran_negara: 'LN. 1963 No. 38, LL SETNEG : 3 HLM'

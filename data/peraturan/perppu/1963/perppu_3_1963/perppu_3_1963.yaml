@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_1963_1963-05-22.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0502be5d4636133e41cc6d77bd7a4554b05cff24a3b607b68c08e59c65e9113a
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9925
 tanggal_pengundangan: '1963-05-26'
 tanggal_berlaku: '1963-05-27'
 lembaran_negara: 'LN. 1963 No. 39, LL SETNEG : 3 HLM'

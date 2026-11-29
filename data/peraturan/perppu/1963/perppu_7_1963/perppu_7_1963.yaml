@@ -29,9 +29,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_7_1963_1963-10-12.txt
   pasal_count: 33
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 11312ce513f091f4370a06cb422f6a4de5ab7cd0152deb6cd43d83f2e7e21662
+  checks:
+    version: 2
+    failed:
+    - name: pasal_gap
+      detail: 31->31 31->33
+    word_coverage: 0.9992
 tanggal_pengundangan: '1963-10-12'
 tanggal_berlaku: '1963-10-12'
 lembaran_negara: 'LN. 1963 No. 95, TLN. No. 2590, LL SETNEG : 25 HLM'

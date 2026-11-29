@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_47_1960_1960-12-13.txt
   pasal_count: 10
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3dbfcb9eebd8bead76c2b820efc9a79edf8c6a04b542edabcd33f9a8acdbb2a7
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.998
 tanggal_pengundangan: '1960-12-13'
 tanggal_berlaku: '1961-01-01'
 lembaran_negara: 'LN. 1960 No. 151, TLN. No. 2102, LL SETNEG : 11 HLM'

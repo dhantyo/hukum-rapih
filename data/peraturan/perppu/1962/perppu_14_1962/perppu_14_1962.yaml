@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_14_1962_1962-08-03.txt
   pasal_count: 7
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 93339b90cf4b2e5fd164fc9992b276f42c7282d389afc2146a334f13733b5d00
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.996
 tanggal_pengundangan: '1962-08-03'
 tanggal_berlaku: '1962-09-01'
 lembaran_negara: 'LN. 1962/No. 52, TLN. No. 2484, LL SETNEG : 5 HLM'

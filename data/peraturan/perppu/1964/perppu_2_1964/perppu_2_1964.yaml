@@ -33,9 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1964_1964-02-13.txt
   pasal_count: 13
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 523b648da882176c41c5ad7d19b7d832710c8dcfd8ab3ba9c28b66caf3d79e8c
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9985
 tanggal_pengundangan: '1964-02-13'
 tanggal_berlaku: '1964-01-01'
 lembaran_negara: 'LN. 1964 No. 7, TLN. No. 2619, LL SETNEG : 7 HLM'
@@ -49,6 +53,8 @@ bpk:
     sha256: 523b648da882176c41c5ad7d19b7d832710c8dcfd8ab3ba9c28b66caf3d79e8c
     bytes: 87316
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1964/perppu_2_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_2022

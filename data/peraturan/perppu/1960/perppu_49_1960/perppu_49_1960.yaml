@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_49_1960_1960-12-14.txt
   pasal_count: 15
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1fe17402953ba053d83b95ab5baf1db330a24a2e909b28f03d2e63059d941095
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9988
 tanggal_pengundangan: '1960-12-14'
 tanggal_berlaku: '1960-12-16'
 lembaran_negara: 'LN. 1960 No. 156, TLN. No. 2104, LL SETNEG : 16 HLM'

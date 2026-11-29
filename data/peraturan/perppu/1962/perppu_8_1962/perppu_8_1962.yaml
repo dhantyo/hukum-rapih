@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_8_1962_1962-08-03.txt
   pasal_count: 11
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 456509f797bd908a4c1b06f3c5681deb7a13a820028f6fee2c0bae809e3f58d9
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9983
 tanggal_pengundangan: '1962-08-03'
 tanggal_berlaku: '1962-08-03'
 lembaran_negara: 'LN. 1962 No. 42, TLN. No. 2469, LL SETNEG : 11 HLM'

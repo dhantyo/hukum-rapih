@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_41_1960_1960-10-26.txt
   pasal_count: 28
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cba4fa5c2f4cf8f03d0806b9e9d7324c7a3825b0d32ddc57cd8f392d76234401
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9991
 tanggal_pengundangan: '1960-10-26'
 tanggal_berlaku: '1960-10-31'
 lembaran_negara: 'LN. 1960 No. 128, TLN. No. 2065, LL SETNEG : 23 HLM'

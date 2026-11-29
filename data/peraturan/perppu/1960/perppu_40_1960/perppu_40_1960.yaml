@@ -35,9 +35,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_40_1960_1960-10-15.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5da14489c3426f8713bb394017913dc527a2a476caf5a0bcaa9faf3d58ab69d9
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9977
 tanggal_pengundangan: '1960-10-15'
 tanggal_berlaku: '1960-10-15'
 lembaran_negara: 'LN. 1960 No. 125, TLN. No. 2063, LL SETNEG : 8 HLM'

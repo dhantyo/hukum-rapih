@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_46_1960_1960-12-03.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 306142be28b6d115ac514237e0450c8d212ae2cd9b67640b0848cba6f7660173
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9965
 tanggal_pengundangan: '1960-12-03'
 tanggal_berlaku: '1959-01-01'
 lembaran_negara: 'LN. 1960 No. 150, TLN. No. 2100, LL SETNEG : 6 HLM'

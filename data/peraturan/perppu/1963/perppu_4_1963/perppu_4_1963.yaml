@@ -32,9 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_4_1963_1963-06-22.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c7d4ccb22ff3798548bbdf70670a3553592f30f613c9d53e5d99b075f09c0f44
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9958
 tanggal_pengundangan: '1963-06-22'
 tanggal_berlaku: '1963-01-01'
 lembaran_negara: 'LN. 1963 No. 62, TLN. No. 2556, LL SETNEG : 5 HLM'

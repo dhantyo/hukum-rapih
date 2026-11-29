@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_12_1962_1962-08-03.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b8f73ceb1a4cc71f7d3755d32b7bbcc73c7b97b5b722f3306f87b157daacd235
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9915
 tanggal_pengundangan: '1962-08-03'
 tanggal_berlaku: '1962-08-03'
 lembaran_negara: 'LN. 1962 No. 50, TLN. No. 2482, LL SETNEG : 3 HLM'

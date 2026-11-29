@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1962_1962-05-12.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: faab0f8f05e4945a846788e71a722e85ab4759d8026061ba610dd8e25028e28f
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9949
 tanggal_pengundangan: '1962-05-12'
 tanggal_berlaku: '1962-05-12'
 lembaran_negara: 'LN. 1962 No. 18, TLN. No. 2430, LL SETNEG : 4 HLM'

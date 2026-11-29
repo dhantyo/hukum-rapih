@@ -28,9 +28,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_37_1960_1960-10-14.txt
   pasal_count: 31
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8cc82197c35f69377c5658585511796fd04b71bcfbbd843be6513cd1be5c04c0
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9993
 tanggal_pengundangan: '1960-10-14'
 tanggal_berlaku: '1960-10-14'
 lembaran_negara: 'LN. 1960 No. 119, TLN. No. 2055, LL SETNEG : 29 HLM'

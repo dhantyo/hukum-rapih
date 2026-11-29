@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_38_1960_1960-10-14.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 112134fed0d42d3c434339ca07c38512b0355ac717d25bf145410849036a1b45
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9986
 tanggal_pengundangan: '1960-10-14'
 tanggal_berlaku: '1960-10-14'
 lembaran_negara: 'LN. 1960 No. 120, TLN. No. 2058, LL SETNEG : 10 HLM'
