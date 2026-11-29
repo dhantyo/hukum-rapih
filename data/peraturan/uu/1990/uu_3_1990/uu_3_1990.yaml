@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1990_1990-07-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 954ffbe34b2cfce0c06ab2598cf1bbfc5dc7871a0c6d4d044349a6c1832405f3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 954ffbe34b2cfce0c06ab2598cf1bbfc5dc7871a0c6d4d044349a6c1832405f3
@@ -53,5 +53,7 @@ bpk:
     sha256: 954ffbe34b2cfce0c06ab2598cf1bbfc5dc7871a0c6d4d044349a6c1832405f3
     bytes: 16443
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1990/uu_3_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

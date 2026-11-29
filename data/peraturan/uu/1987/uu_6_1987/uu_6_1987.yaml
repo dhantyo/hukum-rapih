@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1987_1987-07-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 818437372d5cfa77287800e393f77594a3c2c7371f09fb37c158baa903541b26
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9948
 pdf_sha256: d8eb60b57dd12b159d99e4d83e489b5a681bf279446247dd24cce322077dbb37
@@ -53,5 +53,7 @@ bpk:
     sha256: 818437372d5cfa77287800e393f77594a3c2c7371f09fb37c158baa903541b26
     bytes: 27370
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1987/uu_6_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

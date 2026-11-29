@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1992_1992-03-31.txt
   pasal_count: 68
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f6abab8567344048ef3940f0add3bc6da80fe8fd5aeeb9f69d372ce5fb4b6bd9
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: f6abab8567344048ef3940f0add3bc6da80fe8fd5aeeb9f69d372ce5fb4b6bd9
@@ -54,6 +54,8 @@ bpk:
     sha256: f6abab8567344048ef3940f0add3bc6da80fe8fd5aeeb9f69d372ce5fb4b6bd9
     bytes: 146605
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1992/uu_9_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_6_2011

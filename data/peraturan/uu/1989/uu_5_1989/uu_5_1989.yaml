@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1989_1989-07-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 551e4ac6835ed123b6f9e958471f140f43dd5f9fcbac59c3e65622b55c491a0c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 551e4ac6835ed123b6f9e958471f140f43dd5f9fcbac59c3e65622b55c491a0c
@@ -53,5 +53,7 @@ bpk:
     sha256: 551e4ac6835ed123b6f9e958471f140f43dd5f9fcbac59c3e65622b55c491a0c
     bytes: 20061
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1989/uu_5_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

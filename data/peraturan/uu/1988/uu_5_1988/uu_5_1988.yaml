@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1988_1988-08-05.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2a3b846ff3f1a0b7ce0fc95bf7211bc238b5eebeddd860a22efaadf48edff4ce
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 9d75957a7202d4258830a999c357745011c668d47f672f01171e658510ec0277
@@ -54,6 +54,8 @@ bpk:
     sha256: 2a3b846ff3f1a0b7ce0fc95bf7211bc238b5eebeddd860a22efaadf48edff4ce
     bytes: 58045
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1988/uu_5_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_3_1987

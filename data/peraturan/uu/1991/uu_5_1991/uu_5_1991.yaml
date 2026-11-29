@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1991_1991-07-22.txt
   pasal_count: 36
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3adee04fd5247b9a0bcda02d1ead7a963ca12757de7642583b5fb2a5385802ec
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 3adee04fd5247b9a0bcda02d1ead7a963ca12757de7642583b5fb2a5385802ec
@@ -52,6 +52,8 @@ bpk:
     sha256: 3adee04fd5247b9a0bcda02d1ead7a963ca12757de7642583b5fb2a5385802ec
     bytes: 101524
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1991/uu_5_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_16_2004

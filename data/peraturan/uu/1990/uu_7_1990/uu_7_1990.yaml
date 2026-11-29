@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1990_1990-08-15.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 29327f6bda250e18da6dd321bf21249c41d3ae95689ed2af53549c4494337cde
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 7fe8fcd5b28baafd2e925adaf2063e5a6d560683c36ef2712ab55e9e6baa44cd
@@ -53,6 +53,8 @@ bpk:
     sha256: 29327f6bda250e18da6dd321bf21249c41d3ae95689ed2af53549c4494337cde
     bytes: 43238
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1990/uu_7_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: pp_4_1975

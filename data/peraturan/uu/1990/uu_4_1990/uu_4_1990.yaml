@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1990_1990-08-09.txt
   pasal_count: 14
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6f780ddc8d6ca11e7beb7fe8e6cee951891e4cca2a032ee5c55349dd34722868
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -55,6 +55,8 @@ bpk:
     sha256: 6f780ddc8d6ca11e7beb7fe8e6cee951891e4cca2a032ee5c55349dd34722868
     bytes: 40874
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1990/uu_4_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_13_2018

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1991_1991-07-18.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6e88a83ca7e0deeb09df87d722431069e9da85fdab57b96853f348bb15716557
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9945
 pdf_sha256: 6e88a83ca7e0deeb09df87d722431069e9da85fdab57b96853f348bb15716557
@@ -53,5 +53,7 @@ bpk:
     sha256: 6e88a83ca7e0deeb09df87d722431069e9da85fdab57b96853f348bb15716557
     bytes: 26721
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1991/uu_4_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

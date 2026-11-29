@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1992_1992-03-25.txt
   pasal_count: 61
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8e3a861bb0a9691d9a591633375a3c74a6e28b61291bc971419019c1510cddc4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9997
 pdf_sha256: 8e3a861bb0a9691d9a591633375a3c74a6e28b61291bc971419019c1510cddc4
@@ -52,6 +52,8 @@ bpk:
     sha256: 8e3a861bb0a9691d9a591633375a3c74a6e28b61291bc971419019c1510cddc4
     bytes: 179045
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1992/uu_7_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1989_1989-12-29.txt
   pasal_count: 108
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0a0020bc29e02c49e2edc00cc70e5893c200cb9ffc008d905a77b8e18dcb3e59
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 0a0020bc29e02c49e2edc00cc70e5893c200cb9ffc008d905a77b8e18dcb3e59
@@ -52,6 +52,8 @@ bpk:
     sha256: 0a0020bc29e02c49e2edc00cc70e5893c200cb9ffc008d905a77b8e18dcb3e59
     bytes: 126714
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1989/uu_7_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_50_2009

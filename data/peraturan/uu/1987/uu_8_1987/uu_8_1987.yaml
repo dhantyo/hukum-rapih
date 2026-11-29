@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1987_1987-09-28.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7005f163d9f46ec0879e46850ea0ff939813090b6b23486e3d6c33fd99d85b72
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 8c3afe68f936618c703ec82d832640b5c1e736b880c9de834f82760c785d7554
@@ -52,6 +52,8 @@ bpk:
     sha256: 7005f163d9f46ec0879e46850ea0ff939813090b6b23486e3d6c33fd99d85b72
     bytes: 46529
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1987/uu_8_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_9_2010

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1988_1988-03-01.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e5756bbe4346c6499b025fda08f1d6bdbf399f4baf0a5d671dc9ef0d4fca93fa
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.997
 pdf_sha256: c40c43a3129e6dc55434e75893dfb13972b77862902c9a73cc4ab065ce02016c
@@ -54,6 +54,8 @@ bpk:
     sha256: e5756bbe4346c6499b025fda08f1d6bdbf399f4baf0a5d671dc9ef0d4fca93fa
     bytes: 56161
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1988/uu_1_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_3_2002

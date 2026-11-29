@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1989_1989-04-01.txt
   pasal_count: 43
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ebe932aff0d4d3009de7d5d0978572d29b0a1f172c46d1e529acb05b489719ec
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: ebe932aff0d4d3009de7d5d0978572d29b0a1f172c46d1e529acb05b489719ec
@@ -52,6 +52,8 @@ bpk:
     sha256: ebe932aff0d4d3009de7d5d0978572d29b0a1f172c46d1e529acb05b489719ec
     bytes: 97445
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1989/uu_3_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_36_1999

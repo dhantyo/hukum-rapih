@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1991_1991-08-16.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f9065487bf58f16f7d0542a2ceee23b73af53751294febcca046a6a250c5b999
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9989
 pdf_sha256: f9065487bf58f16f7d0542a2ceee23b73af53751294febcca046a6a250c5b999
@@ -53,5 +53,7 @@ bpk:
     sha256: f9065487bf58f16f7d0542a2ceee23b73af53751294febcca046a6a250c5b999
     bytes: 57881
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1991/uu_6_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

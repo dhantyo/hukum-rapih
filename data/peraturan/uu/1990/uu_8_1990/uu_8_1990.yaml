@@ -45,6 +45,8 @@ bpk:
     sha256: 0113bdfe79488bb3802ceb20d958614cfdfa85096aa606b45caf333f62126b5b
     bytes: 55890
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1990/uu_8_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_6_1956
@@ -58,5 +60,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51088/uu-no-6-tahun-1956
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 15 pasal, stored text 16'
+reparse_error: 'v21: new text has 15 pasal, stored text 16'
 recheck: 'missed heading in penjelasan 5; watermark 7; closing: no date of signing'

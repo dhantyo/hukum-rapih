@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1991_1991-12-30.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 183dd8aac7a58c3b1231669f0e5648b59dc4b474ed7327fbcece4086f40a5cf7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 183dd8aac7a58c3b1231669f0e5648b59dc4b474ed7327fbcece4086f40a5cf7
@@ -53,6 +53,8 @@ bpk:
     sha256: 183dd8aac7a58c3b1231669f0e5648b59dc4b474ed7327fbcece4086f40a5cf7
     bytes: 60046
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1991/uu_7_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_36_2008
