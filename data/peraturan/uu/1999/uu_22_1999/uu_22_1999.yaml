@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1999_1999-05-07.txt
   pasal_count: 134
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 78ebce6439c3a069c779681ecb039aad92eed558efdee8d874d25be16a3e3f31
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9998
 pdf_sha256: 78ebce6439c3a069c779681ecb039aad92eed558efdee8d874d25be16a3e3f31

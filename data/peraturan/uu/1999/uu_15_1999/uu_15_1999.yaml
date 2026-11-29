@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_1999_1999-04-20.txt
   pasal_count: 20
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1209933b79ed25ecb634872500e9de0e656174d8eebcc502adb586fc279c16e2
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 15

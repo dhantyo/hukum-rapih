@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_40_1999_1999-09-23.txt
   pasal_count: 21
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 10614556d6e0aaac9a2318a9f0dfcdccdbfdccf66210246a247e289754f5b8a1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9989
 pdf_sha256: 10614556d6e0aaac9a2318a9f0dfcdccdbfdccf66210246a247e289754f5b8a1

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1999_1999-05-03.txt
   pasal_count: 30
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3552b49cce3442ae29ba5b3c26c3fbd5674e0a1a37065cc58cd7de1611944a52
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 20->22 22->22

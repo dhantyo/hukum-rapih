@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_46_1999_1999-10-04.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 15b43fb55f70cd68e4a15f8ae47642e66dff9571a8a903f8cfe1bcfa18f0546e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: 15b43fb55f70cd68e4a15f8ae47642e66dff9571a8a903f8cfe1bcfa18f0546e
