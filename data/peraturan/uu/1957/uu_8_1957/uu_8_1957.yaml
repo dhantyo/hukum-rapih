@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1957_1957-03-25.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d54eb445ac4c61d1fb162f0ee6843352336217ae1e1d42e47597c260a25efeae
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: d54eb445ac4c61d1fb162f0ee6843352336217ae1e1d42e47597c260a25efeae
     bytes: 31887
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_8_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/41744/UU%20Nomor%208%20Tahun%201957_LAMPIRAN.pdf
     bpk_file_id: 41744
     filename: UU Nomor 8 Tahun 1957_LAMPIRAN.pdf
     sha256: 9370636efaaa5ac40d4220139fd8c55fdfd41b23dc194b622448685cdc6297d9
     bytes: 31292
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_8_1957_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah sebagian:
     - id: uu_42_1954

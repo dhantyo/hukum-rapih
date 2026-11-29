@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1957_1957-03-25.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 08a7ef70dce75322e6aa290b9866617a969b7cbecfbffd1a331f516b4a7a18bc
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 08a7ef70dce75322e6aa290b9866617a969b7cbecfbffd1a331f516b4a7a18bc
     bytes: 28109
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_10_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/41750/UU%20Nomor%2010%20Tahun%201957_LAMPIRAN.pdf
     bpk_file_id: 41750
     filename: UU Nomor 10 Tahun 1957_LAMPIRAN.pdf
     sha256: e21201732b3f01efe56999c11cf69876614c8c657b7b07cfd6bd3346e8e67100
     bytes: 26583
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_10_1957_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_44_1954

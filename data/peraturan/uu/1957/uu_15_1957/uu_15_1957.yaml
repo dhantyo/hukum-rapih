@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_1957_1957-03-25.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 53fb86672db0fdbe47a8e957fb8f8e515b65bac4de4ff162baec544a0b267074
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: 53fb86672db0fdbe47a8e957fb8f8e515b65bac4de4ff162baec544a0b267074
     bytes: 28630
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_15_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/41762/UU%20Nomor%2015%20Tahun%201957_LAMPIRAN.pdf
     bpk_file_id: 41762
     filename: UU Nomor 15 Tahun 1957_LAMPIRAN.pdf
     sha256: cb9dfdc39beb5ffab2b0bfee1a32e184e1facacd35637b32134729d7db9c38bc
     bytes: 23682
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_15_1957_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_50_1954

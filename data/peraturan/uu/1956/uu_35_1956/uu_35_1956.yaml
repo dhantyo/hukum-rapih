@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_1956_1956-12-31.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 254d52ed0f93559e4a15c19728ff1756ccc836a52d72614139b5191053b00f80
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: 7e1846f9be3b28fdf6be571c31eb2c42d27db5e9c9393957baeec32da946c5fd
@@ -55,5 +55,7 @@ bpk:
     sha256: 254d52ed0f93559e4a15c19728ff1756ccc836a52d72614139b5191053b00f80
     bytes: 83367
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1956/uu_35_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

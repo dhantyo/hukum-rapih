@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_36_1957_1957-10-26.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 24aa8894611027c05953c2b29debb18e11637b8d522cd6f4dcd1fcc1d712954c
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page no. 1
@@ -59,5 +59,7 @@ bpk:
     sha256: 24aa8894611027c05953c2b29debb18e11637b8d522cd6f4dcd1fcc1d712954c
     bytes: 51260
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_36_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

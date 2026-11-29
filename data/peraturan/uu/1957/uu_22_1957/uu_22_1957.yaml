@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1957_1957-04-08.txt
   pasal_count: 32
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8aceac409580d599debef6090a9ea35607e6d1dd8d416139dd6efd7f6581cbb8
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 8aceac409580d599debef6090a9ea35607e6d1dd8d416139dd6efd7f6581cbb8
@@ -51,6 +51,8 @@ bpk:
     sha256: 8aceac409580d599debef6090a9ea35607e6d1dd8d416139dd6efd7f6581cbb8
     bytes: 93412
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_22_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_2004

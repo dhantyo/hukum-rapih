@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1957_1957-03-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1577138901b69f36a401b0c707fe43d5a8d8c8e458a02c22a322bd5456423f75
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9896
 pdf_sha256: d5ad429080db1efdb15d4cd140db8a254b13bb842c7fee433023188085398aa5
@@ -54,6 +54,8 @@ bpk:
     sha256: 1577138901b69f36a401b0c707fe43d5a8d8c8e458a02c22a322bd5456423f75
     bytes: 27842
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_4_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_38_1954

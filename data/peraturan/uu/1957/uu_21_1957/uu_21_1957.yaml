@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1957_1957-01-31.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 134b94fcad01589fe1255ca6670770c30bb8ae39384d161bb7b3e3a9b5ddd0ea
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '1957-04-08'
@@ -55,6 +55,8 @@ bpk:
     sha256: 134b94fcad01589fe1255ca6670770c30bb8ae39384d161bb7b3e3a9b5ddd0ea
     bytes: 57103
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_21_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_34_1953
