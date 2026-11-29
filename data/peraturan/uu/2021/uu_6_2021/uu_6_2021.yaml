@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2021_2021-10-27.txt
   pasal_count: 49
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f296bb9902efdad5aeea839359d80f057430a20d592dd023f4cd451346994beb
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
   checks:
     version: 2
     failed: []
-    word_coverage: 0.997
+    word_coverage: 0.9971
     ocr_unknown_rate: 0.0027
 pdf_sha256: 7191c300d4cec87e083e830be65ae1636cf7b2888ff2fe02dbab60b0e0309e45
 tanggal_pengundangan: '2021-10-27'
@@ -61,18 +61,24 @@ bpk:
     sha256: f296bb9902efdad5aeea839359d80f057430a20d592dd023f4cd451346994beb
     bytes: 4902061
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_6_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/178618/UU%20Nomor%206%20Tahun%202021%20-%20Lampiran%20I.pdf
     bpk_file_id: 178618
     filename: UU Nomor 6 Tahun 2021 - Lampiran I.pdf
     sha256: eb74af681430bc94823a4b41e15bcd606921f975d3617198adb3cc8d47e58edd
     bytes: 126226
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_6_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/178619/UU%20Nomor%206%20Tahun%202021%20-%20Lampiran%20II.pdf
     bpk_file_id: 178619
     filename: UU Nomor 6 Tahun 2021 - Lampiran II.pdf
     sha256: ba9f15e7abf3d9b5ce9293ffda599ce18d9741ace7d9b451cc5e1f23c017cdd2
     bytes: 55653
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_6_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

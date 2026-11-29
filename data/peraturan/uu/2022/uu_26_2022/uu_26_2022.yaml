@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_2022_2022-10-04.txt
   pasal_count: 13
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6c5bbac4cc7b709d9ea51c03b251c3b0c8ed9fae96742420fefde6cd7475e9a
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 10
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9971
     ocr_unknown_rate: 0.0016
@@ -59,5 +59,7 @@ bpk:
     sha256: e6c5bbac4cc7b709d9ea51c03b251c3b0c8ed9fae96742420fefde6cd7475e9a
     bytes: 2980441
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_26_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

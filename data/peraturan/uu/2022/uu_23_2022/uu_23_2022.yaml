@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_2022_2022-08-03.txt
   pasal_count: 57
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 306edf4e00933cd11e57622b3126bb57bc1329de47810c67e59e8fb8b80c9f98
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 36
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9965
     ocr_unknown_rate: 0.0061
@@ -57,5 +57,7 @@ bpk:
     sha256: 306edf4e00933cd11e57622b3126bb57bc1329de47810c67e59e8fb8b80c9f98
     bytes: 1729576
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_23_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

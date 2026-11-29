@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2021_2021-05-07.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7d86744d77174ee508a2632795cf8a1bda0bea64241d31906a7a0a5e453faf45
   extra_pdf_sha256:
@@ -67,24 +67,32 @@ bpk:
     sha256: 7d86744d77174ee508a2632795cf8a1bda0bea64241d31906a7a0a5e453faf45
     bytes: 580404
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_1_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261617/UU%20Nomor%201%20Tahun%202021%20-%20Naskah%20Terjemahan.pdf
     bpk_file_id: 261617
     filename: UU Nomor 1 Tahun 2021 - Naskah Terjemahan.pdf
     sha256: c7c94f9aba17a0098ecf869263a92c4d11381e50de9aceb56987bfa0963b8a48
     bytes: 753928
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_1_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261618/UU%20Nomor%201%20Tahun%202021%20-%20Naskah%20Resmi.pdf
     bpk_file_id: 261618
     filename: UU Nomor 1 Tahun 2021 - Naskah Resmi.pdf
     sha256: d540e51293c27046e42717900c13c6a78dfd38437f3bc98674505d49e7ed8571
     bytes: 1489952
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_1_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261619/UU%20Nomor%201%20Tahun%202021%20-%20Lampiran%20IE-CEPA.pdf
     bpk_file_id: 261619
     filename: UU Nomor 1 Tahun 2021 - Lampiran IE-CEPA.pdf
     sha256: 6fda396f64a1a29a32fe4a556ff607416247a7d37e54ad0afe315a5b8293d7d3
     bytes: 16839458
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_1_2021_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261620/UU%20Nomor%201%20Tahun%202021%20-%20Annex%20IE-CEPA.pdf
     bpk_file_id: 261620
     filename: UU Nomor 1 Tahun 2021 - Annex IE-CEPA.pdf

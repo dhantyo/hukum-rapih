@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2022_2022-02-15.txt
   pasal_count: 44
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b3d5971ff05b16e4aa65ae7efc1127605abf2e5b9a8ae2f91584610bc3918507
   extra_pdf_sha256:
@@ -42,7 +42,7 @@ versions:
   checks:
     version: 2
     failed: []
-    word_coverage: 0.9985
+    word_coverage: 0.9986
     ocr_unknown_rate: 0.0144
 pdf_sha256: 870c3ec1db5623e10d6eeae5d63169692e8e1b1920685c14b2a8a521ffe1aa5c
 tanggal_pengundangan: '2022-02-15'
@@ -62,18 +62,24 @@ bpk:
     sha256: b3d5971ff05b16e4aa65ae7efc1127605abf2e5b9a8ae2f91584610bc3918507
     bytes: 3258305
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_3_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/192291/UU%20Nomor%203%20Tahun%202022%20-%20Lampiran%20I.pdf
     bpk_file_id: 192291
     filename: UU Nomor 3 Tahun 2022 - Lampiran I.pdf
     sha256: 1d9559eee2d74cd972ab60e16e5125f8bceddc9598a42b302050587be59592ab
     bytes: 322849
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_3_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/192292/UU%20Nomor%203%20Tahun%202022%20-%20Lampiran%20II.pdf
     bpk_file_id: 192292
     filename: UU Nomor 3 Tahun 2022 - Lampiran II.pdf
     sha256: 3ea04ec4497b0c6d4da838554296bd61986ca74a5b43d56caf084a01277acb5c
     bytes: 13949154
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_3_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_21_2023

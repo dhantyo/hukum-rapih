@@ -54,7 +54,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2021_2021-07-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae600761a5c9f80228762173e05172c2f1009af5d76f3963c11b36ab85361cee
   ocr: true
@@ -62,7 +62,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 8
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9968
     ocr_unknown_rate: 0.0011
@@ -83,6 +83,8 @@ bpk:
     sha256: ae600761a5c9f80228762173e05172c2f1009af5d76f3963c11b36ab85361cee
     bytes: 2040898
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_2_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_35_2008

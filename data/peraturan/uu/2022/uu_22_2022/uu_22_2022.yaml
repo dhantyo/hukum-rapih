@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2022_2022-08-03.txt
   pasal_count: 99
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2f4bec8efbaadcd26ff82e049e8ce89ec5a95ecb51144905c5a936242a3a7103
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 107
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9982
     ocr_unknown_rate: 0.0092
@@ -57,6 +57,8 @@ bpk:
     sha256: 2f4bec8efbaadcd26ff82e049e8ce89ec5a95ecb51144905c5a936242a3a7103
     bytes: 2920366
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_22_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_12_1995

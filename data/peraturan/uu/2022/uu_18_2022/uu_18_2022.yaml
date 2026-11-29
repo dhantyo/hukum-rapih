@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2022_2022-07-25.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd4c99c4c167ae5045acaf87eeed52d9a4896892559aa606f3ec587c36282efa
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9844
     ocr_unknown_rate: 0.006
@@ -57,6 +57,8 @@ bpk:
     sha256: dd4c99c4c167ae5045acaf87eeed52d9a4896892559aa606f3ec587c36282efa
     bytes: 459505
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_18_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_61_1958

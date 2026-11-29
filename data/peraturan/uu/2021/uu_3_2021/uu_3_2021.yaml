@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2021_2021-10-06.txt
   pasal_count: 13
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2955946e934e34bbf04e69054fdc1d209a41a2aad603626c44579798f9d8069e
   extra_pdf_sha256:
@@ -64,24 +64,32 @@ bpk:
     sha256: 2955946e934e34bbf04e69054fdc1d209a41a2aad603626c44579798f9d8069e
     bytes: 1943670
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_3_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/178014/UU%20Nomor%203%20Tahun%202021%20-%20Lampiran_1-310.pdf
     bpk_file_id: 178014
     filename: UU Nomor 3 Tahun 2021 - Lampiran_1-310.pdf
     sha256: 167710d5f67223a9b2b08925515c6490eb399ce28f8ac4eb7ef900e6737b9e03
     bytes: 25999197
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_3_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/178015/UU%20Nomor%203%20Tahun%202021%20-%20Lampiran_311-822-c.pdf
     bpk_file_id: 178015
     filename: UU Nomor 3 Tahun 2021 - Lampiran_311-822-c.pdf
     sha256: d260b77731a82b74901e5f5b9afafc96b3d290e19868808bfeb6e4230958e858
     bytes: 10778279
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_3_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/178016/UU%20Nomor%203%20Tahun%202021%20-%20Lampiran_823-1077.pdf
     bpk_file_id: 178016
     filename: UU Nomor 3 Tahun 2021 - Lampiran_823-1077.pdf
     sha256: feba4b30b7f9a65c13cf22c66facb55e935b2b11fdb2354837c49a5e6ae2db4c
     bytes: 16732105
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_3_2021_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   tanggal_pengundangan: '2020-10-06'
   file_order:

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_28_2022_2022-10-27.txt
   pasal_count: 55
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 49e3562ca03be99633b36e92bfb52477176078168b1785bfcb303e248f608ddf
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 53
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: SK No 2
@@ -59,5 +59,7 @@ bpk:
     sha256: 49e3562ca03be99633b36e92bfb52477176078168b1785bfcb303e248f608ddf
     bytes: 7188481
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_28_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

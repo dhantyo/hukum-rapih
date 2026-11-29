@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2020_2020-11-02.txt
   pasal_count: 187
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 70b88855a92b1d0c648902872924739b029d6e8e925429e39581269148e9501d
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 29
   ocr_unknown: 551
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 1037, penjelasan 160
@@ -68,6 +68,8 @@ bpk:
     sha256: 70b88855a92b1d0c648902872924739b029d6e8e925429e39581269148e9501d
     bytes: 14954353
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_11_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_6_2023

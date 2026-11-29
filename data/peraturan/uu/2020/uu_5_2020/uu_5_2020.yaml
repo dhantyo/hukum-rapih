@@ -63,12 +63,16 @@ bpk:
     sha256: 7823129f3ef311289f01538579c1fefdedf66f9280155d6da34058513d94b21d
     bytes: 410100
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_5_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261613/UU%20Nomor%205%20Tahun%202020%20-%20Lampiran.pdf
     bpk_file_id: 261613
     filename: UU Nomor 5 Tahun 2020 - Lampiran.pdf
     sha256: f9ddc420e5d1001d644f769b8eb7df3656211a17129329d5de94bdeb91a4dcac
     bytes: 20542793
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_5_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -78,4 +82,4 @@ bpk:
     reason: law first, then the attached treaty text
 uji_materi: null
 recheck: file order set (decision 0023)
-reparse_error: 'v20: check ocr_unknown worse'
+reparse_error: 'v21: check ocr_unknown worse'

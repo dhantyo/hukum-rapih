@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2021_2021-10-29.txt
   pasal_count: 20
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ad45e199a739e081e2a1ffb4dfdf7283d59bc29f257215f69fa830dc43a2ea78
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 53
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 37, penjelasan 2
@@ -59,6 +59,8 @@ bpk:
     sha256: ad45e199a739e081e2a1ffb4dfdf7283d59bc29f257215f69fa830dc43a2ea78
     bytes: 12126450
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_7_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

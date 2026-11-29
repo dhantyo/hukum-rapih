@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2020_2020-10-13.txt
   pasal_count: 13
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8011160cebcd852fb11ae2d4155dd75d7f4ded49aac85a1a695fec158b7b6ef7
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 21
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9968
     ocr_unknown_rate: 0.0033
@@ -59,5 +59,7 @@ bpk:
     sha256: 8011160cebcd852fb11ae2d4155dd75d7f4ded49aac85a1a695fec158b7b6ef7
     bytes: 1898100
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_8_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

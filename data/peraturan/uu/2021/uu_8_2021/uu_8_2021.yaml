@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2021_2021-12-31.txt
   pasal_count: 11
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d4a41104b1947d8a42b83255613f693cab68952d3b9fb6d91b1087bdb9e53320
   ocr: true
@@ -40,7 +40,7 @@ versions:
   ocr_fixed: 2
   ocr_unknown: 14
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9931
     ocr_unknown_rate: 0.0055
@@ -62,5 +62,7 @@ bpk:
     sha256: d4a41104b1947d8a42b83255613f693cab68952d3b9fb6d91b1087bdb9e53320
     bytes: 715814
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2021/uu_8_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

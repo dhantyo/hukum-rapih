@@ -58,12 +58,16 @@ bpk:
     sha256: 11be614cb68c26ed93438b68d535a852a51d820688fcfdccf30ba2a5a4b799db
     bytes: 1475652
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_29_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/277992/UU%20Nomor%2029%20Tahun%202022%20-%20Lampiran%20I-II.pdf
     bpk_file_id: 277992
     filename: UU Nomor 29 Tahun 2022 - Lampiran I-II.pdf
     sha256: 85fec887659440768b610fa3096adb5ad5acc6bbe55ddde7b0b97b34d5e23084
     bytes: 10379771
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2022/uu_29_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   tanggal_pengundangan: '2002-12-08'
   file_order:
@@ -74,4 +78,4 @@ bpk:
     reason: law first, then Lampiran I-II
 uji_materi: null
 recheck: file order set (decision 0023)
-reparse_error: 'v20: check ocr_unknown worse'
+reparse_error: 'v21: check ocr_unknown worse'
