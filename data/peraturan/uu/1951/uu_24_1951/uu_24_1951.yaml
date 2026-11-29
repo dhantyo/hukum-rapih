@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_1951_1951-12-06.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8479b08880a0f36914323fa7e702eab5f26f9144ca1157c1ea670f240cc16887
   checks:
@@ -52,5 +52,7 @@ bpk:
     sha256: 8479b08880a0f36914323fa7e702eab5f26f9144ca1157c1ea670f240cc16887
     bytes: 75826
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_24_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

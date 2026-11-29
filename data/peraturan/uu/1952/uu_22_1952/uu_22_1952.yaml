@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1952_1952-12-23.txt
   pasal_count: 6
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 239ff5da3c14e318f3cdb74895dc417ab80cee076e357936092776f187c7531a
   checks:
@@ -53,5 +53,7 @@ bpk:
     sha256: 239ff5da3c14e318f3cdb74895dc417ab80cee076e357936092776f187c7531a
     bytes: 54317
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1952/uu_22_1952.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

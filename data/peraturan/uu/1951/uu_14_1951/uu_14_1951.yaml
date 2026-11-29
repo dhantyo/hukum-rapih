@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1951_1951-08-29.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7c443cb999a7df9254860c9543b634e2d003f6eb01c2c27415638b6989846f5d
   checks:
@@ -53,6 +53,8 @@ bpk:
     sha256: 7c443cb999a7df9254860c9543b634e2d003f6eb01c2c27415638b6989846f5d
     bytes: 54657
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_14_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_1_1949

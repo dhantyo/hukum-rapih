@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_1951_1951-09-16.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 16374c1b37c022d9852cbef425093e8fed37696bc25b0193b6da3eb95d34e95e
   checks:
@@ -58,5 +58,7 @@ bpk:
     sha256: 16374c1b37c022d9852cbef425093e8fed37696bc25b0193b6da3eb95d34e95e
     bytes: 67251
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_15_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

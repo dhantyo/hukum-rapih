@@ -32,9 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1953_1953-02-14.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fa322c1eedc73c6496e6cfc5fb2f5cc8723ac4e1e80e78e3c80b2accd21f43be
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9933
 pdf_sha256: 7941cacdf8d62e3f81a637ad9f9717adb54620daf4318bd715845e9b8e964a4d
 tanggal_pengundangan: '1953-02-21'
 tanggal_berlaku: '1953-02-21'
@@ -52,5 +56,7 @@ bpk:
     sha256: fa322c1eedc73c6496e6cfc5fb2f5cc8723ac4e1e80e78e3c80b2accd21f43be
     bytes: 28941
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_5_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

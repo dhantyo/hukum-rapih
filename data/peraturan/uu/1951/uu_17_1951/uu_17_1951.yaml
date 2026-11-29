@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1951_1951-10-12.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0b5e93bb87540e2041e9603b2d114c8429202383244c4121dcd867bc371e5649
   checks:
@@ -55,6 +55,8 @@ bpk:
     sha256: 0b5e93bb87540e2041e9603b2d114c8429202383244c4121dcd867bc371e5649
     bytes: 51839
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_17_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: perppu_5_1960

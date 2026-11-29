@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1951_1951-09-17.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd68917dac80af19731228164b6eeae80198188389d4a448372150f854c3336e
   checks:
@@ -54,5 +54,7 @@ bpk:
     sha256: dd68917dac80af19731228164b6eeae80198188389d4a448372150f854c3336e
     bytes: 54739
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_16_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

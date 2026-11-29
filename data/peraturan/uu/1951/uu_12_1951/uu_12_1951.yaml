@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1951_1951-08-29.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0ea8357f89e5c08c9c92a40f213154a3366696db6229c0e95989c4481cc59f08
   checks:
@@ -55,6 +55,8 @@ bpk:
     sha256: 0ea8357f89e5c08c9c92a40f213154a3366696db6229c0e95989c4481cc59f08
     bytes: 55156
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_12_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_14_1960
