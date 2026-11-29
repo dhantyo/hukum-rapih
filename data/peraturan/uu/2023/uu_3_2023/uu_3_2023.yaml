@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2023_2023-01-03.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2733c14ec11dc2830e6ed3c4857e732526db7afae5432dd5308daf1ebf4271fb
   extra_pdf_sha256:
@@ -66,12 +66,16 @@ bpk:
     sha256: 2733c14ec11dc2830e6ed3c4857e732526db7afae5432dd5308daf1ebf4271fb
     bytes: 501388
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_3_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/293546/UU%20Nomor%203%20Tahun%202023%20-%20Salinan%20Naskah%20Resmi.pdf
     bpk_file_id: 293546
     filename: UU Nomor 3 Tahun 2023 - Salinan Naskah Resmi.pdf
     sha256: ee15e2deaf602e8b6efd33f10b7b7ab37acec279389a7ab0359946dbb0a23b3f
     bytes: 8600884
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_3_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

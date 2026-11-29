@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2024_2026-07-02.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dad455e545658d09359b090f2cca7fe97a17dd95e22c1e37426e0e5695322204
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 8
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9845
     ocr_unknown_rate: 0.0076
@@ -59,6 +59,8 @@ bpk:
     sha256: dad455e545658d09359b090f2cca7fe97a17dd95e22c1e37426e0e5695322204
     bytes: 723280
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_17_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: null

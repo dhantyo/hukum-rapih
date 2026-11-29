@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2023_2023-03-31.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: de73c84f11d4e721a4c0e66cadadac7f698941ec8adff5934e70f32dc885fdae
   ocr: true
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 10
   ocr_unknown: 393
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9999
     ocr_unknown_rate: 0.0022
@@ -60,6 +60,8 @@ bpk:
     sha256: de73c84f11d4e721a4c0e66cadadac7f698941ec8adff5934e70f32dc885fdae
     bytes: 85354383
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_6_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_27_2026

@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2023_2023-12-20.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 72e6a04079799a2b0f68417caab281af13bddc3b974c5bcc2e22ea7a988f7ec4
   extra_pdf_sha256:
@@ -62,18 +62,24 @@ bpk:
     sha256: 72e6a04079799a2b0f68417caab281af13bddc3b974c5bcc2e22ea7a988f7ec4
     bytes: 1107539
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_22_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/332589/UU%20Nomor%2022%20Tahun%202023%20-%20Naskah%20Terjemahan.pdf
     bpk_file_id: 332589
     filename: UU Nomor 22 Tahun 2023 - Naskah Terjemahan.pdf
     sha256: 81008072ed768f8590b671ca030842552a357151c626be720dfcee9c54618b2f
     bytes: 94181
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_22_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/332590/UU%20Nomor%2022%20Tahun%202023%20-%20Naskah%20Resmi.pdf
     bpk_file_id: 332590
     filename: UU Nomor 22 Tahun 2023 - Naskah Resmi.pdf
     sha256: c7099b14892e9e0fd4637cd6c24bee19abdddcb796498259aab6129d0e316235
     bytes: 1427503
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_22_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

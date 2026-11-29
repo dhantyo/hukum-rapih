@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_2024_2026-07-02.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4d890c170aee296d102191c7a1a11e5fa7367e760c0681c85e21d4277f30bfe8
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 36
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9861
     ocr_unknown_rate: 0.029
@@ -59,6 +59,8 @@ bpk:
     sha256: 4d890c170aee296d102191c7a1a11e5fa7367e760c0681c85e21d4277f30bfe8
     bytes: 620079
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_26_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: null

@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2023_2023-01-03.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2e9dbd9eb7e03046526a1322afbafeb4e1828adea4afab498ca815e28ba9c190
   extra_pdf_sha256:
@@ -47,7 +47,7 @@ versions:
     version: 2
     failed: []
     word_coverage: 0.9933
-    ocr_unknown_rate: 0.012
+    ocr_unknown_rate: 0.0119
 pdf_sha256: 2e9dbd9eb7e03046526a1322afbafeb4e1828adea4afab498ca815e28ba9c190
 tanggal_pengundangan: '2023-01-03'
 tanggal_berlaku: '2023-01-03'
@@ -66,12 +66,16 @@ bpk:
     sha256: 2e9dbd9eb7e03046526a1322afbafeb4e1828adea4afab498ca815e28ba9c190
     bytes: 369311
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_2_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/293540/UU%20Nomor%202%20Tahun%202023%20-%20Naskah%20Resmi.pdf
     bpk_file_id: 293540
     filename: UU Nomor 2 Tahun 2023 - Naskah Resmi.pdf
     sha256: f4f1d310da7ebb0135623b6e0d9153193938b42a646f63a888df1bb0cd0ba795
     bytes: 3932595
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_2_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

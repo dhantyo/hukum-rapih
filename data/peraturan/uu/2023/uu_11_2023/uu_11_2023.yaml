@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2023_2023-05-04.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4b81198d8dd5d95a88bf1955966893f8f09fe927189a58c8fb771f8802970c0c
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 10
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -59,6 +59,8 @@ bpk:
     sha256: 4b81198d8dd5d95a88bf1955966893f8f09fe927189a58c8fb771f8802970c0c
     bytes: 487339
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_11_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_10_1950

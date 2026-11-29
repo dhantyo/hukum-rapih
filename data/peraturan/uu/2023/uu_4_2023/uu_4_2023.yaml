@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2023_2023-01-12.txt
   pasal_count: 346
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2be1b1e49af7c729fc2b09c16fcd94da0c601f70b9b6066e81e6b56d980b0e12
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 5
   ocr_unknown: 497
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 379, penjelasan 158

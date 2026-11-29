@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2023_2023-01-13.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 17a14e079370d3cd0936fdb43c1fda3c887bfbfc1afbce71e8ae62da4e2fbadb
   extra_pdf_sha256:
@@ -66,12 +66,16 @@ bpk:
     sha256: 17a14e079370d3cd0936fdb43c1fda3c887bfbfc1afbce71e8ae62da4e2fbadb
     bytes: 504604
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_5_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/295376/UU%20Nomor%205%20Tahun%202023%20-%20naskah%20terjemahan.pdf
     bpk_file_id: 295376
     filename: UU Nomor 5 Tahun 2023 - naskah terjemahan.pdf
     sha256: 1d3957bf4562fdf908261c6ab97ee2588f9755f8083b0b416586096e86aba64d
     bytes: 9867339
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_5_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

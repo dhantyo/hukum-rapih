@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2023_2023-10-11.txt
   pasal_count: 13
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f9f95953a4d0c76c80a76a9e38c9304bee5311d557e0cd6a48a97450040ff9b4
   extra_pdf_sha256:
@@ -64,30 +64,40 @@ bpk:
     sha256: f9f95953a4d0c76c80a76a9e38c9304bee5311d557e0cd6a48a97450040ff9b4
     bytes: 3480497
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/327035/2.%20Lampiran%20Salinan%20UU%20Nomor%2018%20Tahun%202023%20(i-400).pdf
     bpk_file_id: 327035
     filename: 2. Lampiran Salinan UU Nomor 18 Tahun 2023 (i-400).pdf
     sha256: 288bc5aa3b8029e094d3fcfa02880b09ef947c0c9bdbd5408df7d0d2d78e4c5d
     bytes: 43874860
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/327036/3.%20Lampiran%20Salinan%20UU%20Nomor%2018%20Tahun%202023%20(401-801).pdf
     bpk_file_id: 327036
     filename: 3. Lampiran Salinan UU Nomor 18 Tahun 2023 (401-801).pdf
     sha256: b0092cb86c2963179f66cdf84cfa77683105f2a84ccaf91b8fe05fe8aab4e4c7
     bytes: 47947167
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/327037/4.%20Lampiran%20Salinan%20UU%20Nomor%2018%20Tahun%202023%20(802-1245).pdf
     bpk_file_id: 327037
     filename: 4. Lampiran Salinan UU Nomor 18 Tahun 2023 (802-1245).pdf
     sha256: e08812bb4c2042af4ee54c54107ed89db7798c34dc018863dd15cb8d84291507
     bytes: 52412791
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/327038/5.%20Lampiran%20Salinan%20UU%20Nomor%2018%20Tahun%202023%20(1246-1431).pdf
     bpk_file_id: 327038
     filename: 5. Lampiran Salinan UU Nomor 18 Tahun 2023 (1246-1431).pdf
     sha256: c97e6bd902d36fb0ff54acb413857d79a3d0b6e4886f739fccd7a2a8399ed229
     bytes: 18254071
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
