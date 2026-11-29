@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0f4f8dff1dcd54dbc1b5f8cd3fe9299a9ad1913b4ae385ab6f1e46ae9404586a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: 0f4f8dff1dcd54dbc1b5f8cd3fe9299a9ad1913b4ae385ab6f1e46ae9404586a
@@ -56,6 +56,8 @@ bpk:
     sha256: 0f4f8dff1dcd54dbc1b5f8cd3fe9299a9ad1913b4ae385ab6f1e46ae9404586a
     bytes: 57740
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_5_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_45_1999

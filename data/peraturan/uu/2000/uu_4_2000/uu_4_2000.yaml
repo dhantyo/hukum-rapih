@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 211e48fa8d0cc6159ee2e489079a480f1ec15c3a581a3f3502909fdcacef9d39
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9964
 pdf_sha256: 211e48fa8d0cc6159ee2e489079a480f1ec15c3a581a3f3502909fdcacef9d39
@@ -53,6 +53,8 @@ bpk:
     sha256: 211e48fa8d0cc6159ee2e489079a480f1ec15c3a581a3f3502909fdcacef9d39
     bytes: 59560
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_4_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_12_2003

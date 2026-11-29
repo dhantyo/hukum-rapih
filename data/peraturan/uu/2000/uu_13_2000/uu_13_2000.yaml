@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3fdd3c9435c01e611101c6ff91c79bc0baf059d5ea270a864f1dd0d1205c74ba
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 3fdd3c9435c01e611101c6ff91c79bc0baf059d5ea270a864f1dd0d1205c74ba
@@ -56,6 +56,8 @@ bpk:
     sha256: 3fdd3c9435c01e611101c6ff91c79bc0baf059d5ea270a864f1dd0d1205c74ba
     bytes: 62494
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_13_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_34_2008

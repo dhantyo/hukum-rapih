@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2001_2001-06-21.txt
   pasal_count: 19
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 54025b3c043851b0ba203b7584d106981cd6034ab65ba5171fc9b2215a1fcabc
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: 54025b3c043851b0ba203b7584d106981cd6034ab65ba5171fc9b2215a1fcabc
@@ -52,5 +52,7 @@ bpk:
     sha256: 54025b3c043851b0ba203b7584d106981cd6034ab65ba5171fc9b2215a1fcabc
     bytes: 93082
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2001/uu_5_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

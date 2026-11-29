@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_56_1999_1999-10-04.txt
   pasal_count: 44
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1ef2709589c852d833a96e385cdd9bc140a3b9307c856a74f6872d9bee322b83
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing

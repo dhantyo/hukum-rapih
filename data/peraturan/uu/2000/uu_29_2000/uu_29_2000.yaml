@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_29_2000_2000-12-20.txt
   pasal_count: 76
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c0892078e691cbb38620f233b26fd69f48aecbe8b708d995b54dfcc56249694a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9998
 pdf_sha256: c0892078e691cbb38620f233b26fd69f48aecbe8b708d995b54dfcc56249694a
@@ -52,6 +52,8 @@ bpk:
     sha256: c0892078e691cbb38620f233b26fd69f48aecbe8b708d995b54dfcc56249694a
     bytes: 163132
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_29_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

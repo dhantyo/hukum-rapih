@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_2000_2000-10-23.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c8043b66c0a79311db855814f9a6dee478f6155864fd63f3164627f7ffb9c463
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: c8043b66c0a79311db855814f9a6dee478f6155864fd63f3164627f7ffb9c463
@@ -52,6 +52,8 @@ bpk:
     sha256: c8043b66c0a79311db855814f9a6dee478f6155864fd63f3164627f7ffb9c463
     bytes: 158669
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_24_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi:
 - putusan: Nomor 13/PUU-XVI/2018

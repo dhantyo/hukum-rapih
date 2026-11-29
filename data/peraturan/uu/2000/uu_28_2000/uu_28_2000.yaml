@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_28_2000_2000-12-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 424890662eb96a71cfdee1533c446779158c405307282d5bc83ef0fdeb16dffe
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9966
 pdf_sha256: 424890662eb96a71cfdee1533c446779158c405307282d5bc83ef0fdeb16dffe
@@ -55,6 +55,8 @@ bpk:
     sha256: 424890662eb96a71cfdee1533c446779158c405307282d5bc83ef0fdeb16dffe
     bytes: 59768
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_28_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_13_2003

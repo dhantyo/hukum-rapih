@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6629344b07cc06c8a9e37326bda5264c905951a950199e46ea744b4fca6cb26a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 6629344b07cc06c8a9e37326bda5264c905951a950199e46ea744b4fca6cb26a
@@ -53,6 +53,8 @@ bpk:
     sha256: 6629344b07cc06c8a9e37326bda5264c905951a950199e46ea744b4fca6cb26a
     bytes: 61319
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_7_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_47_1999

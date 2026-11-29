@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2000_2000-08-04.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e787f43addf943dc1c8cc21a3cf26fb892e095d3ab40899671b40383175376a3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: e787f43addf943dc1c8cc21a3cf26fb892e095d3ab40899671b40383175376a3
@@ -53,5 +53,7 @@ bpk:
     sha256: e787f43addf943dc1c8cc21a3cf26fb892e095d3ab40899671b40383175376a3
     bytes: 96989
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2000/uu_22_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
