@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1998_1998-03-13.txt
   pasal_count: 14
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 44752fe16a760757a9523285389071ac6a23cfcb4ddc34eb16dd500605028d9e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 44752fe16a760757a9523285389071ac6a23cfcb4ddc34eb16dd500605028d9e
@@ -53,6 +53,8 @@ bpk:
     sha256: 44752fe16a760757a9523285389071ac6a23cfcb4ddc34eb16dd500605028d9e
     bytes: 78642
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1998/uu_3_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_32_1999

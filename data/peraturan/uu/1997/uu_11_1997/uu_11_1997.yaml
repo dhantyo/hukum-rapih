@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1997_1997-04-29.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6cd76027b783d635f9b6d25b2fb20408a6a910c0eb8f20040aee1151f22a3936
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 81ccacb051d65a07550d8687ee81aa0f775ccf5de82cd7abea253e39c5890236
@@ -53,6 +53,8 @@ bpk:
     sha256: 6cd76027b783d635f9b6d25b2fb20408a6a910c0eb8f20040aee1151f22a3936
     bytes: 80361
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_11_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_2_1996

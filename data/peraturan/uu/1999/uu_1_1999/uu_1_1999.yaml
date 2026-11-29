@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1999_1999-01-27.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ca8d82d7c2213c2870969ad785be0579d8cf2faa1a8691b4a44c3a72db2520a4
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 22

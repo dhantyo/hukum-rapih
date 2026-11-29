@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1998_1998-11-30.txt
   pasal_count: 31
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7771708f704894a09d6c7c8128146aa9e8409e8e5ed4582fab8f7d049921571b
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 14->16
@@ -54,6 +54,8 @@ bpk:
     sha256: 7771708f704894a09d6c7c8128146aa9e8409e8e5ed4582fab8f7d049921571b
     bytes: 64029
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1998/uu_13_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_4_1965

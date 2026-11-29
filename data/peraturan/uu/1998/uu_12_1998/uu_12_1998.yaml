@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1998_1998-11-23.txt
   pasal_count: 17
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5a8631a2e5ef35eecf44e073081d295557dab96f36a3382bc926abd1244f24a
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 7->9
@@ -56,5 +56,7 @@ bpk:
     sha256: b5a8631a2e5ef35eecf44e073081d295557dab96f36a3382bc926abd1244f24a
     bytes: 64912
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1998/uu_12_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

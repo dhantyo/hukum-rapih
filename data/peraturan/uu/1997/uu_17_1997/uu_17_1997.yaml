@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1997_1997-05-23.txt
   pasal_count: 94
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b7eea561bebbd4ffee7c03aee05fa00227a8e48b8c46b0f66d5ffff8208ccc04
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9997
 pdf_sha256: b7eea561bebbd4ffee7c03aee05fa00227a8e48b8c46b0f66d5ffff8208ccc04
@@ -52,6 +52,8 @@ bpk:
     sha256: b7eea561bebbd4ffee7c03aee05fa00227a8e48b8c46b0f66d5ffff8208ccc04
     bytes: 148647
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_17_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_14_2002

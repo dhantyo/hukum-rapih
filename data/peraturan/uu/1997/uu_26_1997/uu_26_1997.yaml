@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_1997_1997-10-03.txt
   pasal_count: 40
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 91a33a2d9a73c3928dd44ae729cc7757b479d469442de332a67c289e48c56382
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 91a33a2d9a73c3928dd44ae729cc7757b479d469442de332a67c289e48c56382
@@ -53,6 +53,8 @@ bpk:
     sha256: 91a33a2d9a73c3928dd44ae729cc7757b479d469442de332a67c289e48c56382
     bytes: 84862
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_26_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_25_2014

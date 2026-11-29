@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_30_1997_1997-10-08.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5f17e92b6d56d71fedcf26bd3ec9db628a10f2e605f43522ced93f584226b164
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 5f17e92b6d56d71fedcf26bd3ec9db628a10f2e605f43522ced93f584226b164
@@ -53,5 +53,7 @@ bpk:
     sha256: 5f17e92b6d56d71fedcf26bd3ec9db628a10f2e605f43522ced93f584226b164
     bytes: 73928
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_30_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

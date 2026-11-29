@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1997_1997-05-19.txt
   pasal_count: 42
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d7464f76819e671ec922e86f0873d898f930d5c44023ed56295c4a69e0fe6b84
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 13->15
@@ -54,6 +54,8 @@ bpk:
     sha256: d7464f76819e671ec922e86f0873d898f930d5c44023ed56295c4a69e0fe6b84
     bytes: 80477
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_16_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_7_1960

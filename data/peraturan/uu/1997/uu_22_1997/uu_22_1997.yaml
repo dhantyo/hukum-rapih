@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1997_1997-09-01.txt
   pasal_count: 104
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8a79db485b7ed65cd3491cab610c5dee9995f81aee6fad5557710022a1c6f475
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9998
 pdf_sha256: 8a79db485b7ed65cd3491cab610c5dee9995f81aee6fad5557710022a1c6f475
@@ -52,6 +52,8 @@ bpk:
     sha256: 8a79db485b7ed65cd3491cab610c5dee9995f81aee6fad5557710022a1c6f475
     bytes: 192398
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_22_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_35_2009

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1997_1997-05-29.txt
   pasal_count: 28
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d3c02467c4c9be2a7c0e8f94ff8b6481299e26c9913141cb08f5d6a496ad6ef1
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 11
   ocr_unknown: 23
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9978
     ocr_unknown_rate: 0.003
@@ -58,6 +58,8 @@ bpk:
     sha256: d3c02467c4c9be2a7c0e8f94ff8b6481299e26c9913141cb08f5d6a496ad6ef1
     bytes: 10539370
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_21_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_20_2000

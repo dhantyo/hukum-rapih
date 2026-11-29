@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1998_1998-10-01.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5c6fb69eca752cb07ec4526d547196c79841a59cf19f9db505d7f34e3ca80eb
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: b5c6fb69eca752cb07ec4526d547196c79841a59cf19f9db505d7f34e3ca80eb
@@ -53,5 +53,7 @@ bpk:
     sha256: b5c6fb69eca752cb07ec4526d547196c79841a59cf19f9db505d7f34e3ca80eb
     bytes: 70214
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1998/uu_8_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

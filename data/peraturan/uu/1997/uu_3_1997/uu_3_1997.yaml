@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1997_1997-01-03.txt
   pasal_count: 67
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8dd2a5f46c1ec5ebe67c4de00228a4e1bb6fa4abbb5f63132a08c42aa74edaf4
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 63->65
@@ -54,6 +54,8 @@ bpk:
     sha256: 8dd2a5f46c1ec5ebe67c4de00228a4e1bb6fa4abbb5f63132a08c42aa74edaf4
     bytes: 103839
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_3_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_11_2012

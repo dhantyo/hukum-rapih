@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_28_1997_1997-10-07.txt
   pasal_count: 30
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bde185ba6af3d2f5eef44b10374e601dc55c4cf58e5c3f5456cba1082ce51e8e
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 15->17
@@ -55,6 +55,8 @@ bpk:
     sha256: bde185ba6af3d2f5eef44b10374e601dc55c4cf58e5c3f5456cba1082ce51e8e
     bytes: 96854
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1997/uu_28_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_2002
