@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1977_1977-03-01.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ac0d427c66b8fa206b58b1231308cebfbac207cd81d7cb62a8d045d64a752e36
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 1ef33fb2ea0337a75c56125be9b0217ee81fbaf347893ecbd8d7a01700c6bec1
@@ -53,6 +53,8 @@ bpk:
     sha256: ac0d427c66b8fa206b58b1231308cebfbac207cd81d7cb62a8d045d64a752e36
     bytes: 43465
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1977/uu_1_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_3_1978

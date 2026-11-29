@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1980_1980-08-02.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0a28f21dc48e99e9d6388563cce0e3ab8a57ac262438d3609d8f4e36fc2432eb
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9981
 pdf_sha256: ef8790d59ee4fb4052d139da7dc6a8f7bab922fd698301a0eab2e909193e435c
@@ -53,6 +53,8 @@ bpk:
     sha256: 0a28f21dc48e99e9d6388563cce0e3ab8a57ac262438d3609d8f4e36fc2432eb
     bytes: 50377
     archive_url: https://archive.org/download/uu_10_1980/uu_10_1980_1980-08-02.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1980/uu_10_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_20_2009

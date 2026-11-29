@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1979_1979-01-18.txt
   pasal_count: 48
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4e0b61c788bdad6f4ac3e3b6102d5b004d1cb552d95f68c67f7a1dd2e1ec069d
   extra_pdf_sha256:
@@ -54,12 +54,16 @@ bpk:
     sha256: 4e0b61c788bdad6f4ac3e3b6102d5b004d1cb552d95f68c67f7a1dd2e1ec069d
     bytes: 71800
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1979/uu_1_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/36015/UU%20Nomor%201%20Tahun%201979(LAMPIRAN).pdf
     bpk_file_id: 36015
     filename: UU Nomor 1 Tahun 1979(LAMPIRAN).pdf
     sha256: a0900f9405c7d634ecddf666b94eeb95168f65e2bbca79c82a6c2a177bf64d27
     bytes: 24844
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1979/uu_1_1979_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

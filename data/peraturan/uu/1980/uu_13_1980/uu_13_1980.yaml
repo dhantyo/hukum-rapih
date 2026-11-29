@@ -48,6 +48,8 @@ bpk:
     sha256: 521a56fe34634aabc2d5c823d4b838ecc6072f7d66989b71d3f4f44159995c76
     bytes: 85443
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1980/uu_13_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_38_2004
@@ -56,4 +58,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40785/uu-no-38-tahun-2004
       note: null
 uji_materi: null
-reparse_error: 'v20: check pasal_gap worse'
+reparse_error: 'v21: check pasal_gap worse'

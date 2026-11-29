@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1981_1981-06-26.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 15f475629b159f7de72c25854f546e1e3223e67dc72c1f249f2eeef62f4042ea
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9956
 pdf_sha256: a1d2068afb96be2bbb9ec8e13c889b1b073bed260057265ff60aeaf1c6642b1d
@@ -54,6 +54,8 @@ bpk:
     sha256: 15f475629b159f7de72c25854f546e1e3223e67dc72c1f249f2eeef62f4042ea
     bytes: 38967
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1981/uu_3_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_1_1980

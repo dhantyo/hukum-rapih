@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1979_1979-07-23.txt
   pasal_count: 16
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b1ac9563e42345cbc44e0c9d240e4ad21f8f6d7dcb7bbd62473812f1558c20b5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: b1ac9563e42345cbc44e0c9d240e4ad21f8f6d7dcb7bbd62473812f1558c20b5
@@ -52,5 +52,7 @@ bpk:
     sha256: b1ac9563e42345cbc44e0c9d240e4ad21f8f6d7dcb7bbd62473812f1558c20b5
     bytes: 40379
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1979/uu_4_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

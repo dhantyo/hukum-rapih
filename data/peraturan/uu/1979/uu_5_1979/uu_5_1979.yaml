@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1979_1979-12-01.txt
   pasal_count: 40
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b58dc69d6b8d426f046ad63039df711e8997175eff5c13a5c7e09b2469e21e9b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 014b43032922a4ae3d218ae25d7d851f13031752bde8c883716598a80100f8ff
@@ -52,6 +52,8 @@ bpk:
     sha256: b58dc69d6b8d426f046ad63039df711e8997175eff5c13a5c7e09b2469e21e9b
     bytes: 96546
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1979/uu_5_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_22_1999

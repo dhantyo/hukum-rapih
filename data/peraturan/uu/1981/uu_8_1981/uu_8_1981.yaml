@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1981_1981-12-31.txt
   pasal_count: 286
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b181015ac811f3fcb244bcc844fb0d54f86da8496f894c10ac53e181eb2ae255
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 2
@@ -54,6 +54,8 @@ bpk:
     sha256: b181015ac811f3fcb244bcc844fb0d54f86da8496f894c10ac53e181eb2ae255
     bytes: 431399
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1981/uu_8_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_20_2025

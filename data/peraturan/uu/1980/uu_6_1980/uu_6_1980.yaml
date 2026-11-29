@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1980_1980-07-05.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ee6e197697ef8a1cdbb4a2437e04807fff594c3ba92f9c3fd72d806f18cc332c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9917
 pdf_sha256: 1a67bc65c59807030aef64ccbc8ce3abd20354e16465f2bb92b04737b0b41950
@@ -53,5 +53,7 @@ bpk:
     sha256: ee6e197697ef8a1cdbb4a2437e04807fff594c3ba92f9c3fd72d806f18cc332c
     bytes: 37507
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1980/uu_6_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

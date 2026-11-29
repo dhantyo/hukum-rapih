@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1978_1978-08-03.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d11f421fc079fb2c764ea649d3e15278ae95a9b65a893e1d2c19b9d3820a07b9
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9957
 pdf_sha256: aeee50100c2c4a4243f94717680fa679f8e32076dacd08b84f50477458c7a2dc
@@ -54,5 +54,7 @@ bpk:
     sha256: d11f421fc079fb2c764ea649d3e15278ae95a9b65a893e1d2c19b9d3820a07b9
     bytes: 33118
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1978/uu_5_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

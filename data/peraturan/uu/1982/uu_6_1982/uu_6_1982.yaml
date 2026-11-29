@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1982_1982-04-12.txt
   pasal_count: 49
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d84085c4c6e53f34f4760331abfa12dd302d3354889557d7d18f3794a2ba66d6
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 8b33de222cb2dd02e6fb53c560b96116353492db1dc00b057061e99d4d97884c
@@ -52,6 +52,8 @@ bpk:
     sha256: d84085c4c6e53f34f4760331abfa12dd302d3354889557d7d18f3794a2ba66d6
     bytes: 76332
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1982/uu_6_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_19_2002
