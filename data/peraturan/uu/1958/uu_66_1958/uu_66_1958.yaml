@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_66_1958_1958-08-01.txt
   pasal_count: 73
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2a4ef23221a4eee7bf34fe83c9ebfc081e3939c3db601aac549201f309128422
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 6->8
@@ -55,6 +55,8 @@ bpk:
     sha256: 2a4ef23221a4eee7bf34fe83c9ebfc081e3939c3db601aac549201f309128422
     bytes: 143400
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_66_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_1988

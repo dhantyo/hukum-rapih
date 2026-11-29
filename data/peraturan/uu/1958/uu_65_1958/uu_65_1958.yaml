@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_65_1958_1958-08-11.txt
   pasal_count: 24
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 68f0c1c2d91c6740654295517e8939c94f4a9c9fc524c081a3f197e72c1b5310
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: b2fe7be2a5c3b6604d191d5c9f9e445671cc65cce6f05942f1571d2bc0f34c88
@@ -53,6 +53,8 @@ bpk:
     sha256: 68f0c1c2d91c6740654295517e8939c94f4a9c9fc524c081a3f197e72c1b5310
     bytes: 57891
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_65_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_20_2009

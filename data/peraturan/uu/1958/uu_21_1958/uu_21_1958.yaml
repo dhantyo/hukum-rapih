@@ -37,11 +37,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1958_1958-06-17.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9b9c1924e6970947ffb8b10f56a0bb3ad8af56f9751e898cf6b2694f6302d53f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 57f44f12465cb129bc60663a29f24988ea912d33758345c8bb36ac3282618690
@@ -61,6 +61,8 @@ bpk:
     sha256: 9b9c1924e6970947ffb8b10f56a0bb3ad8af56f9751e898cf6b2694f6302d53f
     bytes: 41014
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_21_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_14_2023

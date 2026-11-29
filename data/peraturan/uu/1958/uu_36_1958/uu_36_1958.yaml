@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_36_1958_1958-06-21.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7cae12bb35491d69ce73ee9354f5f0b9d8e39bb713e6efeebe9c43158171b300
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page no. 2
@@ -57,5 +57,7 @@ bpk:
     sha256: 7cae12bb35491d69ce73ee9354f5f0b9d8e39bb713e6efeebe9c43158171b300
     bytes: 25248
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_36_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

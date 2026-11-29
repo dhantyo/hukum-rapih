@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_69_1958_1958-08-09.txt
   pasal_count: 15
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b17410beab1ad09d919af3fe002126cce4a65e544083417a9853e5046650bfbd
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -57,6 +57,8 @@ bpk:
     sha256: b17410beab1ad09d919af3fe002126cce4a65e544083417a9853e5046650bfbd
     bytes: 62046
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_69_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_86_2024

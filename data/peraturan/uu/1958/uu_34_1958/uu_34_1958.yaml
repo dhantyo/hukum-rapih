@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_34_1958_1958-06-21.txt
   pasal_count: 3
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2dfbdf5a565975d65e7b1490a3696253664eeac0f3f7f9da48c1c59a1331112c
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: 2dfbdf5a565975d65e7b1490a3696253664eeac0f3f7f9da48c1c59a1331112c
     bytes: 29109
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_34_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/41485/UU%20Nomor%2034%20Tahun%201958(lampiran).pdf
     bpk_file_id: 41485
     filename: UU Nomor 34 Tahun 1958(lampiran).pdf
     sha256: db15ff9185c36f57dee90ebbc3580464a5dbeb1f1b8db6be6805f74e009ca2d3
     bytes: 28041
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_34_1958_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

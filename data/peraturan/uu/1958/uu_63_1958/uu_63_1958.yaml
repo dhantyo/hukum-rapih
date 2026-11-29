@@ -39,11 +39,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_63_1958_1958-07-31.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 440a65a87152ecad782c3f65a639b40f70419c573d000026a57f07a7a41292f3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 821ee496371f45e67746c9f5f123f6d24e745adcd6bba4dfd22ab5c03d556903
@@ -63,6 +63,8 @@ bpk:
     sha256: 440a65a87152ecad782c3f65a639b40f70419c573d000026a57f07a7a41292f3
     bytes: 33315
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_63_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_11_1953

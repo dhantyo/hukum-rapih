@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_28_1958_1958-06-21.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d8ee3b9da6a6aa395039ecfd009bf9732e530e2d5aa0a77deada73de6916f34b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9934
 pdf_sha256: 36d4c6a6cfdf199110916aa28c924d72bef7363fedd4ffe91ba5deb8dbcc63d0
@@ -54,5 +54,7 @@ bpk:
     sha256: d8ee3b9da6a6aa395039ecfd009bf9732e530e2d5aa0a77deada73de6916f34b
     bytes: 27378
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_28_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
