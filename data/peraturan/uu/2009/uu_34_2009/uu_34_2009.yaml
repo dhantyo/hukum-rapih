@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_34_2009_2009-09-10.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 50d438b984443ed35ceddd000b855d4fba7b642a27c717369342acbf3252c51b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.987
 pdf_sha256: 8f3e457a49d76da4e4f534327930bdef14e7c2c1b891c5f43eabd9e1b154284d
@@ -58,6 +58,8 @@ bpk:
     sha256: 50d438b984443ed35ceddd000b855d4fba7b642a27c717369342acbf3252c51b
     bytes: 59509
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_34_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_8_2019

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_39_2009_2009-10-14.txt
   pasal_count: 50
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 72f0791fa69652fe3ed2f9e049a13d8d940a0b6a0871d2fefe5ca835470188f8
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: 648a2878e29c4343e8e087ab7b1cefa5b8bfca6e79aeed0da557718cb14dfabd
@@ -52,6 +52,8 @@ bpk:
     sha256: 72f0791fa69652fe3ed2f9e049a13d8d940a0b6a0871d2fefe5ca835470188f8
     bytes: 138730
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_39_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

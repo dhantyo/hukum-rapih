@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2010_2010-06-15.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 69cdc464cb0b3bcc6ca27e9cb2d5d7062d5f4563e3060e02f14c4603d2c15bcc
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9719
 pdf_sha256: 69cdc464cb0b3bcc6ca27e9cb2d5d7062d5f4563e3060e02f14c4603d2c15bcc
@@ -56,5 +56,7 @@ bpk:
     sha256: 69cdc464cb0b3bcc6ca27e9cb2d5d7062d5f4563e3060e02f14c4603d2c15bcc
     bytes: 44969
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2010/uu_3_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2011_2011-11-02.txt
   pasal_count: 25
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 24f4e4a7de57ff9a65a1a70f3edaee9ba9fb63679cf406d7b023e99fdbdb1835
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9925
 pdf_sha256: 2ef0aa0ef077408d26b248c0c1986d7a9ab458adf0801d1e1ea0702cfc5f6ee2
@@ -53,5 +53,7 @@ bpk:
     sha256: 24f4e4a7de57ff9a65a1a70f3edaee9ba9fb63679cf406d7b023e99fdbdb1835
     bytes: 192494
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_16_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

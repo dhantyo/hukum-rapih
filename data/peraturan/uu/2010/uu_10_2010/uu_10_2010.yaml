@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2010_2010-11-19.txt
   pasal_count: 40
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7fee45d744e0a729adc1c3d6d54cdab8ad8dcb30b21b92d77e2feaf175d68136
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: 7fee45d744e0a729adc1c3d6d54cdab8ad8dcb30b21b92d77e2feaf175d68136
@@ -54,6 +54,8 @@ bpk:
     sha256: 7fee45d744e0a729adc1c3d6d54cdab8ad8dcb30b21b92d77e2feaf175d68136
     bytes: 299987
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2010/uu_10_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_11_2011

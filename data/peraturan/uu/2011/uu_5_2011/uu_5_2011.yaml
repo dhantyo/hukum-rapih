@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2011_2011-05-03.txt
   pasal_count: 62
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b74484fa26cc6bb9ad1d7a6a9671e1104e9d8eddf274b70c50ecfec5ca41f2a3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9982
 pdf_sha256: d9f58e0a4bee69b842f23e8b3929d624e96b731dbce2f3d4a04cf865dd39ceda
@@ -52,5 +52,7 @@ bpk:
     sha256: b74484fa26cc6bb9ad1d7a6a9671e1104e9d8eddf274b70c50ecfec5ca41f2a3
     bytes: 400569
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_5_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

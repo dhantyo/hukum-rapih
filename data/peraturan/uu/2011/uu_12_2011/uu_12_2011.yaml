@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_2011_2011-08-12.txt
   pasal_count: 81
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 539b705040f263ebf933b0ab739868a227e94932691407852e95aa0eaa05c8db
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 16
@@ -56,6 +56,8 @@ bpk:
     sha256: 539b705040f263ebf933b0ab739868a227e94932691407852e95aa0eaa05c8db
     bytes: 648819
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_12_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_1_2026

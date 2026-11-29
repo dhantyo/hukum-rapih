@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_2009_2009-10-12.txt
   pasal_count: 155
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 94cccf53d6a8a1e6446281a9b15121ca359aa2b1158fa333e35aac93eb81b232
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.997
 pdf_sha256: 53672a832db9c4bb9a211ec430079cab39c8dfa58f5f94651c1f1cb484eb9e2a
@@ -52,6 +52,8 @@ bpk:
     sha256: 94cccf53d6a8a1e6446281a9b15121ca359aa2b1158fa333e35aac93eb81b232
     bytes: 383981
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_35_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

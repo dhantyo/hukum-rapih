@@ -54,11 +54,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_42_2009_2009-10-15.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 17bb1512014f0eda9364f84baa33d0439633ac1cdd48801c134d105e6b58d444
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: aea74684ce4537cf243e7f98e30a0b66de874d92b0b20423a6d45d7e68135531
@@ -78,6 +78,8 @@ bpk:
     sha256: 17bb1512014f0eda9364f84baa33d0439633ac1cdd48801c134d105e6b58d444
     bytes: 263002
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_42_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_7_2021

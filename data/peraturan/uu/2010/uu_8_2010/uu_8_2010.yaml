@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2010_2010-10-22.txt
   pasal_count: 100
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fbe09bac263214d6cae1eb21344fab2a7331cef885a6fbfe3d848d4c69500967
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 34e763d0a51ecf9cc7b4504aabb1cfd27c4995d0d6e7d7952a037f91cfdd2666
@@ -53,6 +53,8 @@ bpk:
     sha256: fbe09bac263214d6cae1eb21344fab2a7331cef885a6fbfe3d848d4c69500967
     bytes: 244751
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2010/uu_8_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

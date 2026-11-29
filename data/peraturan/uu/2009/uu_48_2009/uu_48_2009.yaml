@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_48_2009_2009-10-29.txt
   pasal_count: 64
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6955cc3588a48cd07a623bb5c2140cf53f717f6ebdc7177d5043a52c06f6f084
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: c85ac683e5046daafe9e23de6852c1f119ffdbb0434f93d5151823fd98525d71
@@ -53,6 +53,8 @@ bpk:
     sha256: 6955cc3588a48cd07a623bb5c2140cf53f717f6ebdc7177d5043a52c06f6f084
     bytes: 130573
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_48_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_4_2004

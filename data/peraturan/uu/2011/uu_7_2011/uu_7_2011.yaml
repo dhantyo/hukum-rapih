@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2011_2011-06-28.txt
   pasal_count: 48
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 74e102520f0bc92600c39e5bd8ed6a823f45d142a20d5ec4812de017ed83d666
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9968
 pdf_sha256: 8cf519e4168b1945027068d957bfc2075ddc26f6abc3326f93eabd90bd99af5f
@@ -52,6 +52,8 @@ bpk:
     sha256: 74e102520f0bc92600c39e5bd8ed6a823f45d142a20d5ec4812de017ed83d666
     bytes: 257057
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_7_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

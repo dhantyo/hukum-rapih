@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_49_2009_2009-10-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2425f97bfcfa8770f4e61829f97eaad705497769886557cfa27ce2083af30e47
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 0b6d3cee0af551480f11bd54b289b92e6190552bef845416bd3f225f857fff68
@@ -54,6 +54,8 @@ bpk:
     sha256: 2425f97bfcfa8770f4e61829f97eaad705497769886557cfa27ce2083af30e47
     bytes: 119498
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_49_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_2_1986

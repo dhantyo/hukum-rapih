@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2011_2011-10-16.txt
   pasal_count: 137
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 123f69573e5d7dcf7280964c44d56957031c9cf9dfd57c1a33adef6b71eced95
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: 123f69573e5d7dcf7280964c44d56957031c9cf9dfd57c1a33adef6b71eced95
@@ -52,6 +52,8 @@ bpk:
     sha256: 123f69573e5d7dcf7280964c44d56957031c9cf9dfd57c1a33adef6b71eced95
     bytes: 597509
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_15_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_2017

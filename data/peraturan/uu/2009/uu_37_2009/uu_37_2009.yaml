@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_37_2009_2009-10-14.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 57791b56db6f3121717fb1a1dc2c23ffd23cc37637af2f9e21c6205992e302a1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9854
 pdf_sha256: 90d9cf0e1a67bd27d2960f8066a4c2383db7e331b548e4cef0b1aa379b6cf012
@@ -58,6 +58,8 @@ bpk:
     sha256: 57791b56db6f3121717fb1a1dc2c23ffd23cc37637af2f9e21c6205992e302a1
     bytes: 56541
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_37_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_6_2011
