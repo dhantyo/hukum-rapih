@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2015_2015-03-10.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e1abc7878fffc2d3d3be6c7abf39b5b34331ae1a4b5dcd9cf2f497e8a4c7d2da
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: a41d5254e46e4cdddbdd1bb395471aec10e1d5706a0830a35ccc388d2a7c3c44
@@ -56,5 +56,7 @@ bpk:
     sha256: e1abc7878fffc2d3d3be6c7abf39b5b34331ae1a4b5dcd9cf2f497e8a4c7d2da
     bytes: 197402
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2015/uu_5_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

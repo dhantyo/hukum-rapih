@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2014_2014-03-11.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 01dff85dc90be48f69ccf6611a6001e0a2c38f0dcd5b408a697348ee35885ce4
   extra_pdf_sha256:
@@ -66,24 +66,32 @@ bpk:
     sha256: 01dff85dc90be48f69ccf6611a6001e0a2c38f0dcd5b408a697348ee35885ce4
     bytes: 135441
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_8_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27858/UU%20Nomor%2008%20Tahun%202014_Lampiran%201.pdf
     bpk_file_id: 27858
     filename: UU Nomor 08 Tahun 2014_Lampiran 1.pdf
     sha256: 9828ca58b12d2728aaac61c3f1bea0f2727a421c244f2ca7cf6a6e0b25a6b922
     bytes: 11802398
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_8_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27859/UU%20Nomor%2008%20Tahun%202014_Lampiran%202.pdf
     bpk_file_id: 27859
     filename: UU Nomor 08 Tahun 2014_Lampiran 2.pdf
     sha256: de9a57ee8140e273088fc01d6d7fbcf3a6ea4bc5ca0c899b36cddbfab310d1a7
     bytes: 8827193
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_8_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27860/UU%20Nomor%2008%20Tahun%202014_Lampiran%203.pdf
     bpk_file_id: 27860
     filename: UU Nomor 08 Tahun 2014_Lampiran 3.pdf
     sha256: fecc68d524b7ec2509717b3f19210fc86f1782f7fdd8794b612f986a8a6badb2
     bytes: 11443456
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_8_2014_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -95,7 +103,6 @@ bpk:
     reason: the law first, then the treaty in Indonesian, Korean and English as BPK
       numbers them (Lampiran 1 to 3)
 uji_materi: null
-reparse_error: 'v20: new text has 1609 words, stored text 10757'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu8-2014bt.pdf + https://peraturan.go.id/files/uu8-2014pjl.pdf:

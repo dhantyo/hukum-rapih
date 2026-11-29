@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2014_2014-09-30.txt
   pasal_count: 72
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 15d8fbc45cd31c0a93ad16f718364ba47a6c5b4b19f4cf832abe17d3b9c52096
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 2b874a927eb89a98b06bb46dadb1f8e904dbeb0a053caf23cbc5e7fea54d92b3
@@ -53,6 +53,8 @@ bpk:
     sha256: 15d8fbc45cd31c0a93ad16f718364ba47a6c5b4b19f4cf832abe17d3b9c52096
     bytes: 359572
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_22_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_1_2015

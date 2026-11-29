@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2014_2014-08-05.txt
   pasal_count: 428
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3ff50ab11f6c4bf601a5ca33dedceffef0d92099df6a5490d6af09952f5020d1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: e565622ef1dd7ad794e1f1e1d19b527f33a799686043ae888844fe0df81e696b
@@ -58,6 +58,8 @@ bpk:
     sha256: 3ff50ab11f6c4bf601a5ca33dedceffef0d92099df6a5490d6af09952f5020d1
     bytes: 1213068
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_17_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_1_2020

@@ -58,11 +58,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2014_2014-01-15.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b6e91d9c4aa99899c67790980c246853d76e3166184a9af615ba8b08b71ef110
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: af2504ba114e30c0d402a2550776a480c4ef90662aa491d9cd28d98c0091c54c
@@ -82,6 +82,8 @@ bpk:
     sha256: b6e91d9c4aa99899c67790980c246853d76e3166184a9af615ba8b08b71ef110
     bytes: 439127
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_1_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

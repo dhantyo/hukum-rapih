@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2014_2014-03-11.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: abf5f3eacb757ec0d726ea58bfb20ff914c3c07c4ab58dab76957794a077d65e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: abf5f3eacb757ec0d726ea58bfb20ff914c3c07c4ab58dab76957794a077d65e
@@ -57,5 +57,7 @@ bpk:
     sha256: abf5f3eacb757ec0d726ea58bfb20ff914c3c07c4ab58dab76957794a077d65e
     bytes: 143012
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_9_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

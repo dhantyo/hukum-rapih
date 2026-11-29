@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2014_2014-03-19.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 30747241f76603be93cb7d3230b40faeaa592dce3adeed8c29898363fa1743ea
   extra_pdf_sha256:
@@ -63,18 +63,24 @@ bpk:
     sha256: 30747241f76603be93cb7d3230b40faeaa592dce3adeed8c29898363fa1743ea
     bytes: 189576
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_10_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27866/UU%20Nomor%2010%20Tahun%202014_Lampiran%201.pdf
     bpk_file_id: 27866
     filename: UU Nomor 10 Tahun 2014_Lampiran 1.pdf
     sha256: 14e0cd2fb9d6d05f081a4f008d0331ecde31bc1179cc74e4bbfac3e8fd338c78
     bytes: 11244725
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_10_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27867/UU%20Nomor%2010%20Tahun%202014_Lampiran%202.pdf
     bpk_file_id: 27867
     filename: UU Nomor 10 Tahun 2014_Lampiran 2.pdf
     sha256: 2331a2711f2667ab358a42059459c7cb676acda95a88090cc04a612d96f08acd
     bytes: 10973063
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_10_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -85,7 +91,6 @@ bpk:
     reason: the law, then Lampiran 1 (original convention) and Lampiran 2 (Indonesian
       translation)
 uji_materi: null
-reparse_error: 'v20: new text has 458 words, stored text 12137'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu10-2014bt.pdf: kept old text (new text has

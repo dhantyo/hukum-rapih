@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2015_2015-02-02.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4548d700a58bb5418af3616b07589983852473f1f3e666af6b4a1aea4cc55487
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: e504eae1f328700770b701c98494171722dc66734a788b3610160696c9db6e4b
@@ -58,6 +58,8 @@ bpk:
     sha256: 4548d700a58bb5418af3616b07589983852473f1f3e666af6b4a1aea4cc55487
     bytes: 166170
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2015/uu_2_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_17_2019

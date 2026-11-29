@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2014_2014-07-21.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 153a5fde0d5760667ae7ad656a6582c5c7c1dfebba637a3d981e4113a3f92e54
   extra_pdf_sha256:
@@ -62,12 +62,16 @@ bpk:
     sha256: 153a5fde0d5760667ae7ad656a6582c5c7c1dfebba637a3d981e4113a3f92e54
     bytes: 164788
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_13_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/224564/UU%20Nomor%2013%20Tahun%202014%20-%20Lampiran.pdf
     bpk_file_id: 224564
     filename: UU Nomor 13 Tahun 2014 - Lampiran.pdf
     sha256: 745c11d947b94cae763016d02f67bb630a3d7b2835737fa66d86e44f4ed90bff
     bytes: 6250407
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2014/uu_13_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -76,7 +80,6 @@ bpk:
     skip: []
     reason: the law with its Penjelasan, then the treaty text as Lampiran
 uji_materi: null
-reparse_error: 'v20: new text has 1259 words, stored text 13839'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu13-2014bt.pdf + https://peraturan.go.id/files/uu13-2014pjl.pdf:
