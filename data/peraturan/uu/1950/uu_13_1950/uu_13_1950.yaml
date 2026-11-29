@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1950_1950-08-08.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3f176e35c651eb182f47f33f9ec7eef92f1fee83faff99fb13ffcaa1380fc81b
   checks:
@@ -52,6 +52,8 @@ bpk:
     sha256: 3f176e35c651eb182f47f33f9ec7eef92f1fee83faff99fb13ffcaa1380fc81b
     bytes: 23288
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1950/uu_13_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_9_1965

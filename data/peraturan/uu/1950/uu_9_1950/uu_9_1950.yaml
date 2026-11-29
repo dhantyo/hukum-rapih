@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1950_1950-07-04.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ab24e662b5ddd26641e9b1815b36c447acfd0a1a8fdf000a7b4521c48a8f41b3
   checks:
@@ -53,5 +53,7 @@ bpk:
     sha256: ab24e662b5ddd26641e9b1815b36c447acfd0a1a8fdf000a7b4521c48a8f41b3
     bytes: 79092
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1950/uu_9_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

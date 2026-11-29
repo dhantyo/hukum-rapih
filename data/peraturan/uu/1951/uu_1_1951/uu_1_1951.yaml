@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1951_1951-01-06.txt
   pasal_count: 21
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d3052bf524fb429cf5c9eca2fcaf78797d42b0170b8dcd21a805f06b106a3b18
   checks:
@@ -55,6 +55,8 @@ bpk:
     sha256: d3052bf524fb429cf5c9eca2fcaf78797d42b0170b8dcd21a805f06b106a3b18
     bytes: 52584
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_1_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_13_2003

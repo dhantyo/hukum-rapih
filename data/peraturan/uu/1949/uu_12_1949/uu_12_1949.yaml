@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1949_1949-12-24.txt
   pasal_count: 12
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b43f48a227dcd829f71c28d9b276641f06636ddf1e6f6c8eeb6dc57f1bc71964
   checks:
@@ -55,6 +55,8 @@ bpk:
     sha256: b43f48a227dcd829f71c28d9b276641f06636ddf1e6f6c8eeb6dc57f1bc71964
     bytes: 59743
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1949/uu_12_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_27_1948

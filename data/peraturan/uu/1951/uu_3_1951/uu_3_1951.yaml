@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1951_1951-01-06.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 282cc88e3370ff875adcbb7fdda7ee247fafa3bdb83173276730cc894e2dffb1
   checks:
@@ -56,5 +56,7 @@ bpk:
     sha256: 282cc88e3370ff875adcbb7fdda7ee247fafa3bdb83173276730cc894e2dffb1
     bytes: 58546
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1951/uu_3_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

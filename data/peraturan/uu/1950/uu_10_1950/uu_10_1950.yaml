@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1950_1950-07-04.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 26cd81b4655a9a43d0255204d1e1ecd599775093c935a04717e931836fca5be0
   checks:
@@ -52,6 +52,8 @@ bpk:
     sha256: 26cd81b4655a9a43d0255204d1e1ecd599775093c935a04717e931836fca5be0
     bytes: 66668
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1950/uu_10_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_11_2023
