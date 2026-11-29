@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1965_1965-08-02.txt
   pasal_count: 59
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dab7848f71a5d46abcfef8795c2a575ead03ea86b9ba9019bbc477bf40b070a2
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9997
 pdf_sha256: dab7848f71a5d46abcfef8795c2a575ead03ea86b9ba9019bbc477bf40b070a2
@@ -52,6 +52,8 @@ bpk:
     sha256: dab7848f71a5d46abcfef8795c2a575ead03ea86b9ba9019bbc477bf40b070a2
     bytes: 219116
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1965/uu_14_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_12_1967

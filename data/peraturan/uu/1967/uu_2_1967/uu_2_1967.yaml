@@ -37,11 +37,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1967_1967-01-10.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5585402a58182281e325dafdd882e670664e633841b136eda772c68c66982d94
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9938
 pdf_sha256: 5585402a58182281e325dafdd882e670664e633841b136eda772c68c66982d94
@@ -61,6 +61,8 @@ bpk:
     sha256: 5585402a58182281e325dafdd882e670664e633841b136eda772c68c66982d94
     bytes: 30191
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1967/uu_2_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_9_1966

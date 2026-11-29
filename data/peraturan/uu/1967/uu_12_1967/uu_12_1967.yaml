@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1967_1967-12-18.txt
   pasal_count: 58
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 05cfe9ab033299758973fd2381f0569ab3ea84e4d020c5804ec00e0c32433a23
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -55,6 +55,8 @@ bpk:
     sha256: 05cfe9ab033299758973fd2381f0569ab3ea84e4d020c5804ec00e0c32433a23
     bytes: 141688
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1967/uu_12_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_25_1992

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_1965_1965-09-22.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 07f93c474be4862da03f793163efe78fc0c571010db29bb43b45b7fa3c626264
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9942
 pdf_sha256: 07f93c474be4862da03f793163efe78fc0c571010db29bb43b45b7fa3c626264
@@ -53,5 +53,7 @@ bpk:
     sha256: 07f93c474be4862da03f793163efe78fc0c571010db29bb43b45b7fa3c626264
     bytes: 81852
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1965/uu_20_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

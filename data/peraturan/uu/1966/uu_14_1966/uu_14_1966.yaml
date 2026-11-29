@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1966_1966-12-31.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d137d56a0891a77e51e41c4f3e74b0bc4f099ac5580bdd97b5ff5fe3315f7b88
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9941
 pdf_sha256: d137d56a0891a77e51e41c4f3e74b0bc4f099ac5580bdd97b5ff5fe3315f7b88
@@ -53,6 +53,8 @@ bpk:
     sha256: d137d56a0891a77e51e41c4f3e74b0bc4f099ac5580bdd97b5ff5fe3315f7b88
     bytes: 31175
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1966/uu_14_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_8_1968

@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1966_1966-02-14.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bd4178c59d8540985da132241ad559122fe88ccd214c653848ed226d7c2f237c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: bd4178c59d8540985da132241ad559122fe88ccd214c653848ed226d7c2f237c
@@ -56,6 +56,8 @@ bpk:
     sha256: bd4178c59d8540985da132241ad559122fe88ccd214c653848ed226d7c2f237c
     bytes: 39017
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1966/uu_1_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_9_1966

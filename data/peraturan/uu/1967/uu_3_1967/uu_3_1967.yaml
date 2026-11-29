@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1967_1967-05-06.txt
   pasal_count: 16
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7dbe7b364b42389dcf21d9f13bea4f9997a36e17a685329383e3573ca604f0c3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9984
 pdf_sha256: 7dbe7b364b42389dcf21d9f13bea4f9997a36e17a685329383e3573ca604f0c3
@@ -53,6 +53,8 @@ bpk:
     sha256: 7dbe7b364b42389dcf21d9f13bea4f9997a36e17a685329383e3573ca604f0c3
     bytes: 47949
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1967/uu_3_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_4_1978

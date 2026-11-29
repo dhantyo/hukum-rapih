@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1967_1967-10-11.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0de6cf99b4e84c73694499997787946e2de949bcdfa89ea7437f723d9d462d5c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '1967-10-11'
@@ -53,6 +53,8 @@ bpk:
     sha256: 0de6cf99b4e84c73694499997787946e2de949bcdfa89ea7437f723d9d462d5c
     bytes: 69448
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1967/uu_10_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_13_1966

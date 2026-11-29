@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1967_1967-05-24.txt
   pasal_count: 21
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f381f75cd9efc9dedd5fff98fc35629f48c218aab65d1a19b5be119e8061f0bc
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: f381f75cd9efc9dedd5fff98fc35629f48c218aab65d1a19b5be119e8061f0bc
@@ -52,6 +52,8 @@ bpk:
     sha256: f381f75cd9efc9dedd5fff98fc35629f48c218aab65d1a19b5be119e8061f0bc
     bytes: 82929
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1967/uu_5_1967.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_41_1999

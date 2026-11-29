@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1965_1965-08-23.txt
   pasal_count: 42
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7323f40e124fec3042ea7f44f04cc1c06d79ef9b0bc855d08ebed5937b2e66c3
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 4->6
@@ -59,6 +59,8 @@ bpk:
     sha256: 7323f40e124fec3042ea7f44f04cc1c06d79ef9b0bc855d08ebed5937b2e66c3
     bytes: 155726
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1965/uu_17_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_5_1973

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1968_1968-03-22.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f6181bd761d1be5b71e73790629790c165d9a3be92642efec7a4c83d6ea9bc18
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 2
   ocr_unknown: 4
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -59,6 +59,8 @@ bpk:
     sha256: f6181bd761d1be5b71e73790629790c165d9a3be92642efec7a4c83d6ea9bc18
     bytes: 977874
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_2_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_8_1983
