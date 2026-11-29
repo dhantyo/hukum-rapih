@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2026_2026-01-02.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 30
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
     ocr_unknown_rate: 0.0006
@@ -57,6 +57,8 @@ bpk:
     sha256: 30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389
     bytes: 15635422
     archive_url: https://archive.org/download/uu_1_2026/uu_1_2026_2026-01-02.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2026/uu_1_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_6_2023

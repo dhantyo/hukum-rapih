@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2026_2026-09-30.txt
   pasal_count: 52
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1608af2d0b9f242f3cb344629a45884fae88216424239ab10f5524d8331df669
   ocr: true
@@ -36,10 +36,10 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 265
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
-    ocr_unknown_rate: 0.0292
+    ocr_unknown_rate: 0.0291
 tanggal_pengundangan: '2026-09-30'
 tanggal_berlaku: '2026-09-30'
 lembaran_negara: 'LN 2026 (144), TLN (7201) : 50 hlm.; jdih.setneg.go.id'
@@ -53,5 +53,7 @@ bpk:
     sha256: 1608af2d0b9f242f3cb344629a45884fae88216424239ab10f5524d8331df669
     bytes: 3158494
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2026/uu_10_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

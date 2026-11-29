@@ -154,7 +154,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2025_2025-09-04.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 97d50c8dadb97fc1e592fb959302d2836d53d1c04a64cf1f8c3e36afe88cac72
   ocr: true
@@ -162,7 +162,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 143
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9985
     ocr_unknown_rate: 0.01
@@ -183,6 +183,8 @@ bpk:
     sha256: 97d50c8dadb97fc1e592fb959302d2836d53d1c04a64cf1f8c3e36afe88cac72
     bytes: 5165616
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_14_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_6_2023

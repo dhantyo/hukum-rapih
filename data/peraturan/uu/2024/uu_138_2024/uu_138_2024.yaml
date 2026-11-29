@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_138_2024_2024-10-28.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 523ef046eb77be8506b9b75954114cb4fdb273d6d9ae5e3d81b0a2d99ae39f8a
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 17
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9818
     ocr_unknown_rate: 0.0169
@@ -58,6 +58,8 @@ bpk:
     sha256: 523ef046eb77be8506b9b75954114cb4fdb273d6d9ae5e3d81b0a2d99ae39f8a
     bytes: 289256
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_138_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_29_1959

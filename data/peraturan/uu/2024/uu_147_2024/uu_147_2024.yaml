@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_147_2024_2024-10-28.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c19b9a606b7f319cfed49d8e5046e1c25410bd64c1f6849f46b561c300f672d9
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 35
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.983
     ocr_unknown_rate: 0.0306
@@ -58,6 +58,8 @@ bpk:
     sha256: c19b9a606b7f319cfed49d8e5046e1c25410bd64c1f6849f46b561c300f672d9
     bytes: 375885
     archive_url: https://archive.org/download/uu_147_2024/uu_147_2024_2024-10-28.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_147_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_29_1959

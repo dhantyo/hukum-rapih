@@ -40,7 +40,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2025_2025-03-26.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 91bd8acb3bb8cbf071aefb5ecb336a4a24bd1743b02a31b8f2cb6fc4e3d9e25b
   ocr: true
@@ -48,7 +48,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 6
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9941
     ocr_unknown_rate: 0.0018
@@ -69,6 +69,8 @@ bpk:
     sha256: 91bd8acb3bb8cbf071aefb5ecb336a4a24bd1743b02a31b8f2cb6fc4e3d9e25b
     bytes: 2817904
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_3_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_34_2004

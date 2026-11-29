@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2025_2025-10-22.txt
   pasal_count: 54
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d02eb4fc1a4297ca66a4acce9d76a69b5da23a6fddc3de89eea6dcc932e40c87
   extra_pdf_sha256:
@@ -60,12 +60,16 @@ bpk:
     sha256: d02eb4fc1a4297ca66a4acce9d76a69b5da23a6fddc3de89eea6dcc932e40c87
     bytes: 6843865
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_17_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/401738/UU%20Nomor%2017%20Tahun%202025%20-%20Lampiran.pdf
     bpk_file_id: 401738
     filename: UU Nomor 17 Tahun 2025 - Lampiran.pdf
     sha256: ea849b749369e7b3b7798f1b9195f6ba6759d85a863d397c009f9bb23cf73dee
     bytes: 882179
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_17_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

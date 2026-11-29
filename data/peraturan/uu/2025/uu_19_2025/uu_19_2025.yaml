@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2025_2025-10-29.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 78329f3f1b7b038c49cab02ac42bc223c568096901a315259051dae64a68d9dc
   extra_pdf_sha256:
@@ -64,12 +64,16 @@ bpk:
     sha256: 78329f3f1b7b038c49cab02ac42bc223c568096901a315259051dae64a68d9dc
     bytes: 449887
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_19_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/397062/UU%20Nomor%2019%20Tahun%202025%20-%20Salinan%20Naskah%20Resmi.pdf
     bpk_file_id: 397062
     filename: UU Nomor 19 Tahun 2025 - Salinan Naskah Resmi.pdf
     sha256: d9763e05cd33f669cbdb64624193b68f39f8945df327eb678ee6a48cb702541e
     bytes: 14661845
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_19_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

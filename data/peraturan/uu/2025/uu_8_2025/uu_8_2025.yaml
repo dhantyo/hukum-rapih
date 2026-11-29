@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2025_2025-08-20.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 137e76f14e2cc7b2d29a7f2887c786ac5df52daa4d6006e8615d1ca4409e50db
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 42
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9846
     ocr_unknown_rate: 0.0352
@@ -58,6 +58,8 @@ bpk:
     sha256: 137e76f14e2cc7b2d29a7f2887c786ac5df52daa4d6006e8615d1ca4409e50db
     bytes: 441275
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_8_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_29_1959

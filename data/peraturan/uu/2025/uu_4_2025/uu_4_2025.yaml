@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2025_2025-08-20.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8eea3b78d04cefb0785eb1a6d17d5a70b1014bac5511000e6ef32b2683a3f7f8
   ocr: true
@@ -36,10 +36,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 42
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9849
-    ocr_unknown_rate: 0.0345
+    ocr_unknown_rate: 0.0343
 pdf_sha256: 8eea3b78d04cefb0785eb1a6d17d5a70b1014bac5511000e6ef32b2683a3f7f8
 tanggal_pengundangan: '2025-08-20'
 tanggal_berlaku: '2025-08-20'
@@ -57,6 +57,8 @@ bpk:
     sha256: 8eea3b78d04cefb0785eb1a6d17d5a70b1014bac5511000e6ef32b2683a3f7f8
     bytes: 431835
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_4_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_29_1959

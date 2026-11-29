@@ -64,7 +64,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2025_2025-03-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d028674a86e8ec58de146e80e67d734d79c4a6ce0d0ac2fee4d6bf5e127679f3
   ocr: true
@@ -72,10 +72,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 161
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9973
-    ocr_unknown_rate: 0.021
+    ocr_unknown_rate: 0.0209
 pdf_sha256: d028674a86e8ec58de146e80e67d734d79c4a6ce0d0ac2fee4d6bf5e127679f3
 tanggal_pengundangan: '2025-03-19'
 tanggal_berlaku: '2025-03-19'
@@ -93,6 +93,8 @@ bpk:
     sha256: d028674a86e8ec58de146e80e67d734d79c4a6ce0d0ac2fee4d6bf5e127679f3
     bytes: 4694971
     archive_url: https://archive.org/download/uu_2_2025/uu_2_2025_2025-03-19.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2025/uu_2_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_6_2023
