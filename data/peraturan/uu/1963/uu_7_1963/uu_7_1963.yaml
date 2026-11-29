@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1963_1963-08-05.txt
   pasal_count: 12
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 22c89158aabe772f5eda043a5a7857ca8f30563f7f9a5415eda92cb98c9946be
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
 pdf_sha256: 22c89158aabe772f5eda043a5a7857ca8f30563f7f9a5415eda92cb98c9946be
@@ -52,6 +52,8 @@ bpk:
     sha256: 22c89158aabe772f5eda043a5a7857ca8f30563f7f9a5415eda92cb98c9946be
     bytes: 40528
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1963/uu_7_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_23_1992

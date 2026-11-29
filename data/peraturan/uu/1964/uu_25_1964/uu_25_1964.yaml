@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_25_1964_1964-11-25.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ccc3ff215acb4d9ee185490cc1a3a50e082c874fbf55f040e277ab573e5300c9
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: ccc3ff215acb4d9ee185490cc1a3a50e082c874fbf55f040e277ab573e5300c9
@@ -53,5 +53,7 @@ bpk:
     sha256: ccc3ff215acb4d9ee185490cc1a3a50e082c874fbf55f040e277ab573e5300c9
     bytes: 86035
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1964/uu_25_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

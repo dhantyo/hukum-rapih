@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1964_1964-09-23.txt
   pasal_count: 14
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9484850a3d043546123ad9e9f6bd15f6d9ca3f72f2bbee81b0d6066633bedbc1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9979
 pdf_sha256: 9484850a3d043546123ad9e9f6bd15f6d9ca3f72f2bbee81b0d6066633bedbc1
@@ -53,6 +53,8 @@ bpk:
     sha256: 9484850a3d043546123ad9e9f6bd15f6d9ca3f72f2bbee81b0d6066633bedbc1
     bytes: 76684
     archive_url: https://archive.org/download/uu_12_1964/uu_12_1964_1964-09-23.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1964/uu_12_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_2004

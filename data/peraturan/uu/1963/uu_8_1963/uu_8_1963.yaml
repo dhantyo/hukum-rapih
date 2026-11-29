@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1963_1963-08-24.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bfc97679384515bb04277d69bc213c7a895feb720e999bd889b97fa004dbd2f1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9931
 pdf_sha256: bfc97679384515bb04277d69bc213c7a895feb720e999bd889b97fa004dbd2f1
@@ -55,6 +55,8 @@ bpk:
     sha256: bfc97679384515bb04277d69bc213c7a895feb720e999bd889b97fa004dbd2f1
     bytes: 26338
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1963/uu_8_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_9_1962

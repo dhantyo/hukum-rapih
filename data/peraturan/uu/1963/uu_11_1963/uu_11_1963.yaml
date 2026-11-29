@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1963_1963-09-04.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bbfcfa63f9d811c2e2d5e515431eb73954c598cfb3ae07849e78a0ee3ede8331
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9903
 pdf_sha256: bbfcfa63f9d811c2e2d5e515431eb73954c598cfb3ae07849e78a0ee3ede8331
@@ -53,5 +53,7 @@ bpk:
     sha256: bbfcfa63f9d811c2e2d5e515431eb73954c598cfb3ae07849e78a0ee3ede8331
     bytes: 25193
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1963/uu_11_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

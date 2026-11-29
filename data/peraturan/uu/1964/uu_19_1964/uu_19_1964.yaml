@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_1964_1964-10-31.txt
   pasal_count: 31
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 229cf3a080b1fa79bfb814c98bc9b55967b5da9d0f7b9c1b0833908161cdb22d
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9992
 pdf_sha256: 229cf3a080b1fa79bfb814c98bc9b55967b5da9d0f7b9c1b0833908161cdb22d
@@ -53,6 +53,8 @@ bpk:
     sha256: 229cf3a080b1fa79bfb814c98bc9b55967b5da9d0f7b9c1b0833908161cdb22d
     bytes: 110762
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1964/uu_19_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_14_1970

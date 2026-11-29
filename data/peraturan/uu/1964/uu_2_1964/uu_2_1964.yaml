@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1964_1964-05-25.txt
   pasal_count: 16
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5949bd0000079058e7f8dd5be9f9c1388d92ae3379450568fec22ccbb8f66d71
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9987
 pdf_sha256: 5949bd0000079058e7f8dd5be9f9c1388d92ae3379450568fec22ccbb8f66d71
@@ -52,6 +52,8 @@ bpk:
     sha256: 5949bd0000079058e7f8dd5be9f9c1388d92ae3379450568fec22ccbb8f66d71
     bytes: 87233
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1964/uu_2_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: perppu_4_1963
