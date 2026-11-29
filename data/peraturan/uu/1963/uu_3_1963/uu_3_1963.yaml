@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1963_1963-06-22.txt
   pasal_count: 13
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 33c1bbd2725236e4831c2f95c2f34ddae08970b38cd61ccc36df33aaef7b91c6
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 8->10
@@ -60,6 +60,8 @@ bpk:
     sha256: 33c1bbd2725236e4831c2f95c2f34ddae08970b38cd61ccc36df33aaef7b91c6
     bytes: 39841
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1963/uu_3_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   tanggal_pengundangan: '1962-06-22'
 uji_materi: null

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1962_1962-01-18.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 578c64e58ced02698319571a8269cf97dc9c0be1b501ab3450273c7d9a619604
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9858
 pdf_sha256: 578c64e58ced02698319571a8269cf97dc9c0be1b501ab3450273c7d9a619604
@@ -54,5 +54,7 @@ bpk:
     sha256: 578c64e58ced02698319571a8269cf97dc9c0be1b501ab3450273c7d9a619604
     bytes: 23837
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1962/uu_3_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

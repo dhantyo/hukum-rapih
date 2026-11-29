@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1961_1961-02-25.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: de8afbff4b5ca0856c59e40f9088deca89709edee7ab348e932de7e23f1184d7
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: de8afbff4b5ca0856c59e40f9088deca89709edee7ab348e932de7e23f1184d7
     bytes: 60725
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_3_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/40375/UU%20Nomor%203%20Tahun%201961(LAMPIRAN).pdf
     bpk_file_id: 40375
     filename: UU Nomor 3 Tahun 1961(LAMPIRAN).pdf
     sha256: 03e6779c0ca3e8c3c5d44cf09c1719afe6cc2bd6f174c6fde4d826e737cd0276
     bytes: 49955
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_3_1961_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

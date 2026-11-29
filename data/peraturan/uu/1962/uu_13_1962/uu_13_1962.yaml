@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1962_1962-08-16.txt
   pasal_count: 31
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b281761adaa1fdddd8f353fce1c043cdba4689502b3a705dfa2c3d9e70d31b8b
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -55,6 +55,8 @@ bpk:
     sha256: b281761adaa1fdddd8f353fce1c043cdba4689502b3a705dfa2c3d9e70d31b8b
     bytes: 76271
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1962/uu_13_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_1992

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1961_1961-06-10.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7b62d7835a8fe90155c05f1546c08b86ed66b46e120c77da103a12d0bb8f6084
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9952
 pdf_sha256: 7b62d7835a8fe90155c05f1546c08b86ed66b46e120c77da103a12d0bb8f6084
@@ -54,5 +54,7 @@ bpk:
     sha256: 7b62d7835a8fe90155c05f1546c08b86ed66b46e120c77da103a12d0bb8f6084
     bytes: 41874
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_12_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1961_1961-10-11.txt
   pasal_count: 24
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ac3cc6c0f9ded1d9671c5dcd98f3a663edb64d64dc3310a4ba71f10a03237499
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9992
 pdf_sha256: ac3cc6c0f9ded1d9671c5dcd98f3a663edb64d64dc3310a4ba71f10a03237499
@@ -53,6 +53,8 @@ bpk:
     sha256: ac3cc6c0f9ded1d9671c5dcd98f3a663edb64d64dc3310a4ba71f10a03237499
     bytes: 73390
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_21_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_19_1992

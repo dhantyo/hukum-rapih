@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1961_1961-05-10.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 383a9bb03aeb4eb78e9d1ca97a5000aea1b5b8fd5a5ef9e65d77863f38a72cbd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 383a9bb03aeb4eb78e9d1ca97a5000aea1b5b8fd5a5ef9e65d77863f38a72cbd
@@ -53,5 +53,7 @@ bpk:
     sha256: 383a9bb03aeb4eb78e9d1ca97a5000aea1b5b8fd5a5ef9e65d77863f38a72cbd
     bytes: 55411
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_9_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

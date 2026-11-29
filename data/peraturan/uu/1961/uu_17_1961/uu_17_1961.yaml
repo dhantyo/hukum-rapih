@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1961_1961-07-12.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e16375e1b69778d369385467456aa208550c5c9feb50b31b31fc4dfdc1e73f8f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9938
 pdf_sha256: e51d79dcf91974779cab7b677753db624850fdeff4b3dd22466cb054b3eccba9
@@ -55,6 +55,8 @@ bpk:
     sha256: e16375e1b69778d369385467456aa208550c5c9feb50b31b31fc4dfdc1e73f8f
     bytes: 39838
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_17_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_8_1974

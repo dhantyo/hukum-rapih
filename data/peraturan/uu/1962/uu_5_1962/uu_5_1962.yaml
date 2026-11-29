@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1962_1962-02-14.txt
   pasal_count: 32
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cc60b99e6ec3a15f11aa47f3896e2c7a40d44d2b6acdbda405a744a4140e7d28
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: cc60b99e6ec3a15f11aa47f3896e2c7a40d44d2b6acdbda405a744a4140e7d28
@@ -53,6 +53,8 @@ bpk:
     sha256: cc60b99e6ec3a15f11aa47f3896e2c7a40d44d2b6acdbda405a744a4140e7d28
     bytes: 104439
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1962/uu_5_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_23_2014

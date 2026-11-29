@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1961_1961-04-29.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 37151b61bc725705dc238d02b1bba6dedb0f885800882a14c9d5c0f9da38add7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
 pdf_sha256: 37151b61bc725705dc238d02b1bba6dedb0f885800882a14c9d5c0f9da38add7
@@ -52,6 +52,8 @@ bpk:
     sha256: 37151b61bc725705dc238d02b1bba6dedb0f885800882a14c9d5c0f9da38add7
     bytes: 52258
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_8_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_13_2003

@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1962_1962-11-17.txt
   pasal_count: 16
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a07989eb9cb4e622a47972b2d20009243fddff06d5be8430cbb6000d03532904
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9975
 pdf_sha256: a07989eb9cb4e622a47972b2d20009243fddff06d5be8430cbb6000d03532904
@@ -58,6 +58,8 @@ bpk:
     sha256: a07989eb9cb4e622a47972b2d20009243fddff06d5be8430cbb6000d03532904
     bytes: 37020
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1962/uu_17_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: perppu_3_1962

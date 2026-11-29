@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1960_1960-02-08.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 47f66aba2e7217499eacca025e445e10137f11bbd06b7ffabc21d302f97999b4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9953
 pdf_sha256: 47f66aba2e7217499eacca025e445e10137f11bbd06b7ffabc21d302f97999b4

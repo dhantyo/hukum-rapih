@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1961_1961-06-30.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: de4d217772d6a0ed2fe5aae04370da7c2ddeb3fd309d2567a0be0d35387a810b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: b7b9bd8c845d995d377d467d26b761fb496627dadd89d8de4fcd2bfe75a9b15d
@@ -52,6 +52,8 @@ bpk:
     sha256: de4d217772d6a0ed2fe5aae04370da7c2ddeb3fd309d2567a0be0d35387a810b
     bytes: 43789
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1961/uu_16_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_5_1991
