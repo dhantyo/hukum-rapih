@@ -47,6 +47,8 @@ bpk:
     sha256: 3737f0d0ac9e9e88ffc55f1c2167ce1e728f0db2f421822ebc615a60593bb936
     bytes: 23342
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2004/uu_19_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023
@@ -67,5 +69,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45373/uu-no-41-tahun-1999
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 1051 words, stored text 1411'
+reparse_error: 'v21: new text has 1051 words, stored text 1411'
 recheck: 'page no. 2; closing: no date of signing'

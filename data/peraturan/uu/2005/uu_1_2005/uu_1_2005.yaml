@@ -47,6 +47,8 @@ bpk:
     sha256: e97cd2c99d5819c90d0d0498def6a3e2bc349108247ff9376318d74e84ebd107
     bytes: 44486
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2005/uu_1_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_9_2005
@@ -62,5 +64,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40782/uu-no-36-tahun-2004
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 2384 words, stored text 6882'
+reparse_error: 'v21: new text has 2384 words, stored text 6882'
 recheck: 'page no. 11; closing: no date of signing'

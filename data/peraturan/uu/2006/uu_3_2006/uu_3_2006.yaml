@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2006_2006-03-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bab53217b7fbd6d4db7cc217b0cfe7bb9f29186a2d1d682ae55f7c439536c7ac
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 3c1dc51193ad2da97970baea1c80c25f4aebefbd5ab1447373e501fb1dd1348a
@@ -53,6 +53,8 @@ bpk:
     sha256: bab53217b7fbd6d4db7cc217b0cfe7bb9f29186a2d1d682ae55f7c439536c7ac
     bytes: 43836
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_3_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_7_1989

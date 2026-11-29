@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_30_2004_2004-10-06.txt
   pasal_count: 92
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c15d0555c5fee1dd6dd9020d711e6c09eea68a279ab756cfa71c3051bab91d9f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9997
 pdf_sha256: c15d0555c5fee1dd6dd9020d711e6c09eea68a279ab756cfa71c3051bab91d9f
@@ -53,6 +53,8 @@ bpk:
     sha256: c15d0555c5fee1dd6dd9020d711e6c09eea68a279ab756cfa71c3051bab91d9f
     bytes: 222836
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2004/uu_30_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_2_2014

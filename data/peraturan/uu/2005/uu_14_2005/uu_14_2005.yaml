@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2005_2005-12-30.txt
   pasal_count: 84
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 130e2f15b4dfe97cd5551cbce1580e9654bcf420b11c7adf4edbc0d5b382879e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9981
 pdf_sha256: 130e2f15b4dfe97cd5551cbce1580e9654bcf420b11c7adf4edbc0d5b382879e
@@ -52,5 +52,7 @@ bpk:
     sha256: 130e2f15b4dfe97cd5551cbce1580e9654bcf420b11c7adf4edbc0d5b382879e
     bytes: 201471
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2005/uu_14_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2005_2005-10-28.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c2b4d6bb742e583bdd01c2407858896dbbdf5e56a912cf74ee46a5916940c175
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.999
 pdf_sha256: c2b4d6bb742e583bdd01c2407858896dbbdf5e56a912cf74ee46a5916940c175
@@ -55,5 +55,7 @@ bpk:
     sha256: c2b4d6bb742e583bdd01c2407858896dbbdf5e56a912cf74ee46a5916940c175
     bytes: 103540
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2005/uu_11_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

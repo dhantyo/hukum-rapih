@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_36_2004_2004-10-18.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9445c9b9ce3becc9c99fb02dae04c1147b1c5d2ac72acd48ec8c258af45cc96f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
 pdf_sha256: 9445c9b9ce3becc9c99fb02dae04c1147b1c5d2ac72acd48ec8c258af45cc96f
@@ -53,6 +53,8 @@ bpk:
     sha256: 9445c9b9ce3becc9c99fb02dae04c1147b1c5d2ac72acd48ec8c258af45cc96f
     bytes: 142619
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2004/uu_36_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_9_2005

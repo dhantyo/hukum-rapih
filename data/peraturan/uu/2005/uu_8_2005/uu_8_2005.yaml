@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2005_2005-10-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 018243519704e3e2ff709e95dea0aedac83b2b181e95bbb0e5d5409b008b1336
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.975
 pdf_sha256: 018243519704e3e2ff709e95dea0aedac83b2b181e95bbb0e5d5409b008b1336
@@ -54,6 +54,8 @@ bpk:
     sha256: 018243519704e3e2ff709e95dea0aedac83b2b181e95bbb0e5d5409b008b1336
     bytes: 65869
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2005/uu_8_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_23_2014

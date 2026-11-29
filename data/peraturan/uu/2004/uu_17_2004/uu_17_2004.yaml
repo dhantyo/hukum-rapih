@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2004_2004-07-28.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 054382c75b7aa605c0aa461613b56886a21709f53fd6eed6c47d6a8679cf97dd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: 054382c75b7aa605c0aa461613b56886a21709f53fd6eed6c47d6a8679cf97dd

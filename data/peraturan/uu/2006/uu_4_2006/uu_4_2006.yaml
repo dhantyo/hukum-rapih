@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2006_2006-03-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fed193ebf74c0bb2dd823d4440a4f5da6ac6a29b92a17a4c645e70b3d80e176a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9964
 pdf_sha256: 4d0605361fddad3330a49226ff034b90ad01e6b55e3bcd6ca23ac571b877253f
@@ -55,5 +55,7 @@ bpk:
     sha256: fed193ebf74c0bb2dd823d4440a4f5da6ac6a29b92a17a4c645e70b3d80e176a
     bytes: 36065
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_4_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
