@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_125_2024_2024-10-28.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 12f3c91b9a33bb74166f75bf24a552f014465208b41acd8e95776765e4591351
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 13
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9842
     ocr_unknown_rate: 0.0112
@@ -58,6 +58,8 @@ bpk:
     sha256: 12f3c91b9a33bb74166f75bf24a552f014465208b41acd8e95776765e4591351
     bytes: 339795
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_125_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_29_1959
