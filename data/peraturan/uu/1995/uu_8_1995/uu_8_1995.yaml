@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1995_1995-11-10.txt
   pasal_count: 116
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c351fd912aa91aa7810bee573eaec3637f2251609f9fdc7dc8dbb6614a67fe22
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page-turn 1
@@ -54,6 +54,8 @@ bpk:
     sha256: c351fd912aa91aa7810bee573eaec3637f2251609f9fdc7dc8dbb6614a67fe22
     bytes: 298646
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_8_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_4_2023

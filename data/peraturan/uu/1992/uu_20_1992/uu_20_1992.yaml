@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_1992_1992-08-31.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1b3b6baaa775ae22ff5c0785942c0eede951d51e0bece697e7a05367ab1be71b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9979
 pdf_sha256: 1b3b6baaa775ae22ff5c0785942c0eede951d51e0bece697e7a05367ab1be71b
@@ -54,5 +54,7 @@ bpk:
     sha256: 1b3b6baaa775ae22ff5c0785942c0eede951d51e0bece697e7a05367ab1be71b
     bytes: 36652
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1992/uu_20_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

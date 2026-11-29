@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1995_1995-08-24.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9f328ddf4ab1b0fd40b34c7dfaab2fb0511b0542273ee56034ebf8622ea6c167
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9961
 pdf_sha256: 9f328ddf4ab1b0fd40b34c7dfaab2fb0511b0542273ee56034ebf8622ea6c167
@@ -53,5 +53,7 @@ bpk:
     sha256: 9f328ddf4ab1b0fd40b34c7dfaab2fb0511b0542273ee56034ebf8622ea6c167
     bytes: 32923
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_7_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1995_1995-07-03.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f4b93714b908bb02f9bf5d453e958417dd13351607e7e9ab4ea6fbaeae29d34
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9977
 pdf_sha256: 4f4b93714b908bb02f9bf5d453e958417dd13351607e7e9ab4ea6fbaeae29d34
@@ -58,6 +58,8 @@ bpk:
     sha256: 4f4b93714b908bb02f9bf5d453e958417dd13351607e7e9ab4ea6fbaeae29d34
     bytes: 38596
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_5_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_4_1999

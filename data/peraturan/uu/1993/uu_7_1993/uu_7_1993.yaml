@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1993_1993-08-03.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 70644289e9e95191b4741b99efabfe14650999d8f7f87798b9531d420a7578cf
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -57,5 +57,7 @@ bpk:
     sha256: 70644289e9e95191b4741b99efabfe14650999d8f7f87798b9531d420a7578cf
     bytes: 29486
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1993/uu_7_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

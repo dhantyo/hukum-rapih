@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1993_1993-03-10.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fde588d424c2d8fef9ea05090d838d3525b245e7e34eb8b085074bcd98c35b2e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9985
 pdf_sha256: fde588d424c2d8fef9ea05090d838d3525b245e7e34eb8b085074bcd98c35b2e
@@ -53,6 +53,8 @@ bpk:
     sha256: fde588d424c2d8fef9ea05090d838d3525b245e7e34eb8b085074bcd98c35b2e
     bytes: 45781
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1993/uu_3_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_2_1994

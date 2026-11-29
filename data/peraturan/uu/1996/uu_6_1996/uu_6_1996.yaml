@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1996_1996-08-08.txt
   pasal_count: 27
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 11bb6266f93e94293c954a7deb12754041a189870b29998efb0a4bc9ea746f21
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 11bb6266f93e94293c954a7deb12754041a189870b29998efb0a4bc9ea746f21
@@ -52,6 +52,8 @@ bpk:
     sha256: 11bb6266f93e94293c954a7deb12754041a189870b29998efb0a4bc9ea746f21
     bytes: 97042
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1996/uu_6_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_32_2014

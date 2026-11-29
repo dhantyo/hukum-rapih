@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1993_1993-07-26.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 140f2832f65791549e7dbf6360829e48d5da12e3098b1fe0a3874ca5d7756cd6
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: 140f2832f65791549e7dbf6360829e48d5da12e3098b1fe0a3874ca5d7756cd6
@@ -53,6 +53,8 @@ bpk:
     sha256: 140f2832f65791549e7dbf6360829e48d5da12e3098b1fe0a3874ca5d7756cd6
     bytes: 54318
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1993/uu_4_1993.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: pp_21_1978

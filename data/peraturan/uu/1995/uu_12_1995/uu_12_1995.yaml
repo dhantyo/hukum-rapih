@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1995_1995-12-30.txt
   pasal_count: 54
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a5288e78465502acc70dde0eef5dbf55fe4bcf00c95fbd3044dbed9bcbedacac
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: a5288e78465502acc70dde0eef5dbf55fe4bcf00c95fbd3044dbed9bcbedacac
@@ -52,6 +52,8 @@ bpk:
     sha256: a5288e78465502acc70dde0eef5dbf55fe4bcf00c95fbd3044dbed9bcbedacac
     bytes: 95138
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_12_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_22_2022

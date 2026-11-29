@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1995_1995-08-03.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7a533311ff5a2e88f8ae9f26230da85bac3c953f7595b946c93f2fa7e8170b96
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9988
 pdf_sha256: 7a533311ff5a2e88f8ae9f26230da85bac3c953f7595b946c93f2fa7e8170b96
@@ -53,6 +53,8 @@ bpk:
     sha256: 7a533311ff5a2e88f8ae9f26230da85bac3c953f7595b946c93f2fa7e8170b96
     bytes: 56137
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_6_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: pp_19_1978

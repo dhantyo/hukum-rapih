@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1994_1994-08-01.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 909ce864d5ea1425897d704bf6663cb91e0d81290847c974ce48042eca286d95
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 909ce864d5ea1425897d704bf6663cb91e0d81290847c974ce48042eca286d95
@@ -55,5 +55,7 @@ bpk:
     sha256: 909ce864d5ea1425897d704bf6663cb91e0d81290847c974ce48042eca286d95
     bytes: 49024
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1994/uu_6_1994.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

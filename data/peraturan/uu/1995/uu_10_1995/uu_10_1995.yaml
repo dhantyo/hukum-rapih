@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1995_1995-12-30.txt
   pasal_count: 118
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b4e898e8edea49ad610b2f6b4a2459a825e29b4f08beddbef2055f8e68f170d6
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 25->16 16->27 44->46
@@ -54,6 +54,8 @@ bpk:
     sha256: b4e898e8edea49ad610b2f6b4a2459a825e29b4f08beddbef2055f8e68f170d6
     bytes: 284811
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1995/uu_10_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_17_2006

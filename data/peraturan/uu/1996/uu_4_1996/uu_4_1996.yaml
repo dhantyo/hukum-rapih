@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1996_1996-04-09.txt
   pasal_count: 31
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a50d9ee2f39bd2e59386e8b52dfc415b4bfaf425c75561bb1346dd29b9d37241
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 1
@@ -55,5 +55,7 @@ bpk:
     sha256: a50d9ee2f39bd2e59386e8b52dfc415b4bfaf425c75561bb1346dd29b9d37241
     bytes: 150936
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1996/uu_4_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

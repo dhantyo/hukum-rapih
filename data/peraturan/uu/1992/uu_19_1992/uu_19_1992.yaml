@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_1992_1992-08-28.txt
   pasal_count: 89
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4b1d98a3491900ba7338be85e9f3c681ba5dda275f8b9f2e28ac66cb29469882
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 71->73
@@ -56,6 +56,8 @@ bpk:
     sha256: 4b1d98a3491900ba7338be85e9f3c681ba5dda275f8b9f2e28ac66cb29469882
     bytes: 185890
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1992/uu_19_1992.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_15_2001
