@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_33_1960_1960-08-24.txt
   pasal_count: 6
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f2280b9d9707479f88ad6f582954aafcbf5e5c1056e9d73e72bea40c1be0ca4e
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9967
 tanggal_pengundangan: '1960-08-24'
 tanggal_berlaku: '1960-08-25'
 lembaran_negara: 'LN. 1960 No. 93, TLN. No. 2030, LL SETNEG : 7 HLM'

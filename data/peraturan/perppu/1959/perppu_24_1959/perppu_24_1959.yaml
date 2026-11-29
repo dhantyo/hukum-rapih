@@ -31,9 +31,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_24_1959_1959-12-21.txt
   pasal_count: 11
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d32b0f8520fe26426605ff3fbf1ea3d42dbaacb1268bfa803432af7d84f87124
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 5
+    word_coverage: 0.9996
 tanggal_pengundangan: '1959-12-21'
 tanggal_berlaku: '1959-12-21'
 lembaran_negara: 'LN. 1959 No. 141, TLN. No. 1909, LL SETNEG : 37 HLM'
@@ -47,6 +53,8 @@ bpk:
     sha256: d32b0f8520fe26426605ff3fbf1ea3d42dbaacb1268bfa803432af7d84f87124
     bytes: 97280
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1959/perppu_24_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_55_1960

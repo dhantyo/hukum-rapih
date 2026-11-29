@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_21_1960_1960-05-25.txt
   pasal_count: 18
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 033c061dfe649b59f85a2d7f9b18fa753b932137accb2f657df99442bf917e98
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9985
 tanggal_pengundangan: '1960-05-25'
 tanggal_berlaku: '1960-05-25'
 lembaran_negara: 'LN. 1960 No. 65, TLN. No. 1996, LL SETNEG : 5 HLM'

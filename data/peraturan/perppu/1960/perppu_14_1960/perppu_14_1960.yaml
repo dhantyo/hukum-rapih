@@ -34,9 +34,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_14_1960_1960-04-07.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6e7f747a33403a3e4763ad542985dd1e8a236d9b50774161064109faa439ea62
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9944
 tanggal_pengundangan: '1960-04-07'
 tanggal_berlaku: '1960-04-07'
 lembaran_negara: 'LN. 1960 No. 41, TLN. No. 1960, LL SETNEG : 4 HLM'

@@ -33,9 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_28_1960_1960-08-12.txt
   pasal_count: 4
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6a5e8ed53ab56cb3774aca1223c3b8fe954f105ca241d97f78a7b08310bec313
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9966
 tanggal_pengundangan: '1960-08-12'
 tanggal_berlaku: '1960-08-12'
 lembaran_negara: 'LN. 1960 No. 85, TLN. No. 2024, LL SETNEG : 6 HLM'

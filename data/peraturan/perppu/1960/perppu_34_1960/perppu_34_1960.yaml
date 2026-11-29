@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_34_1960_1960-08-24.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 151a044d1af2139d5ee57f6ffe6c48f8956e361dfe602db754ab5b6087a3834c
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9899
 tanggal_pengundangan: '1960-08-24'
 tanggal_berlaku: '1960-08-25'
 lembaran_negara: 'LN. 1960 No. 94, TLN. No. 2031, LL SETNEG : 3 HLM'

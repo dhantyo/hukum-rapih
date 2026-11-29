@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_1960_1960-02-19.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e888d464bc6ccd1c41e3b962edcae3754e5373e3a8c37318bbbd58847fb17b1b
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9954
 tanggal_pengundangan: '1960-02-19'
 tanggal_berlaku: '1960-02-19'
 lembaran_negara: 'LL SETNEG : 3 HLM'

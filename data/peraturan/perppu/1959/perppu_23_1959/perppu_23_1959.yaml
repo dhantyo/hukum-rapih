@@ -32,9 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_23_1959_1959-12-16.txt
   pasal_count: 62
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2df5f3596cf4392ce5d40281c7d2c40bc79f2328cf680c82a4c360426dae4082
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9998
 tanggal_pengundangan: '1959-12-16'
 tanggal_berlaku: '1959-12-16'
 lembaran_negara: 'LN. 1959 No. 139, TLN. No. 1908, LL SETNEG : 70 HLM'
@@ -48,6 +52,8 @@ bpk:
     sha256: 2df5f3596cf4392ce5d40281c7d2c40bc79f2328cf680c82a4c360426dae4082
     bytes: 171757
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1959/perppu_23_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_52_1960

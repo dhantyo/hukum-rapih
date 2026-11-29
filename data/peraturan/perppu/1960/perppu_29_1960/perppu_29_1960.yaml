@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_29_1960_1960-08-12.txt
   pasal_count: 19
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 00facbc0072df9ae781436771008094e2cd3ae5505cd3e776b29fe71af6a360a
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1960-08-12'
 tanggal_berlaku: '1960-08-12'
 lembaran_negara: 'LN. 1960 No. 86, TLN. No. 2061, LL BPHN : 13 HLM'

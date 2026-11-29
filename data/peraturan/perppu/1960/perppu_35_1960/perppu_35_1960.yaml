@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_35_1960_1960-08-24.txt
   pasal_count: 4
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3a842ed671a1a12bad6d78f565703a931a6c22fd06f730d20c05043d8a957b99
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9957
 tanggal_pengundangan: '1960-08-24'
 tanggal_berlaku: '1960-08-24'
 lembaran_negara: 'LN. 1960 No. 95, TLN. No. 2032, LL SETNEG : 6 HLM'

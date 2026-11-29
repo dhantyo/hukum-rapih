@@ -33,9 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_22_1960_1960-05-25.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d094a56bd633c2f64c6ff6070d3f59ec72274884866abf946e2f6b5bea17098b
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9956
 tanggal_pengundangan: '1960-05-25'
 tanggal_berlaku: '1960-05-25'
 lembaran_negara: 'LN. 1960 No. 66, TLN. No. 1997, LL SETNEG : 5 HLM'

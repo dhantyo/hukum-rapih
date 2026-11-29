@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_17_1960_1960-04-14.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c92185bf41390fa6299b98e24c596eb17d37262a6501c1feb89bf08764039526
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9941
 tanggal_pengundangan: '1960-04-14'
 tanggal_berlaku: '1960-04-14'
 lembaran_negara: 'LN. 1960 No. 51, LL SETNEG : 3 HLM'

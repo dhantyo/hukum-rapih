@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_25_1960_1960-06-09.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f5456601c9ccb6d4d0ba635234e032244e0ad15cbd213b6b1e5fd716cfac1f78
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9936
 tanggal_pengundangan: '1960-06-09'
 tanggal_berlaku: '1960-06-09'
 lembaran_negara: 'LN. 1960 No. 73, TLN. No. 2012, LL SETNEG : 4 HLM'

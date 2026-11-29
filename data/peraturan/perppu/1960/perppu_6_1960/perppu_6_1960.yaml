@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1960_1960-03-23.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8b486e0c5b30dd6c469e0a2ff9a17717ab9ff59d5c8a4c134094a18239c66287
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9906
 tanggal_pengundangan: '1960-03-23'
 tanggal_berlaku: '1960-01-01'
 lembaran_negara: 'LL SETNEG : 2 HLM'

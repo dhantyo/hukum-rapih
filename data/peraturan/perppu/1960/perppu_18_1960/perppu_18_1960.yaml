@@ -32,9 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_18_1960_1960-04-14.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f44083c971c54bfffc400328594cdd8864ac479ff4a057af6a4ba94d76367659
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9953
 tanggal_pengundangan: '1960-04-14'
 tanggal_berlaku: '1960-04-14'
 lembaran_negara: 'LN. 1960 No. 52, TLN. No. 1978, LL SETNEG : 5 HLM'

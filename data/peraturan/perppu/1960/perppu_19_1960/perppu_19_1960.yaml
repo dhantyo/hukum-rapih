@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_19_1960_1960-04-30.txt
   pasal_count: 36
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4a19071b0acc04c0cb1c1ff6e16b58d0fccdc6219cf13d55dc5630a59353204
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.999
 tanggal_pengundangan: '1960-04-30'
 tanggal_berlaku: '1960-04-30'
 lembaran_negara: 'LN. 1960 No. 59, LL SETNEG : 22 HLM'

@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_22_1959_1959-11-16.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: aa10f5f5589bf08c33aa943cae355f1cda0250ce1bd5f09350d88035c97f145f
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9957
 tanggal_pengundangan: '1959-11-16'
 tanggal_berlaku: '1959-11-16'
 lembaran_negara: 'LN. 1959 No. 131, TLN. No. 1959, LL SETNEG : 5 HLM'
@@ -47,5 +51,7 @@ bpk:
     sha256: aa10f5f5589bf08c33aa943cae355f1cda0250ce1bd5f09350d88035c97f145f
     bytes: 31503
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1959/perppu_22_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

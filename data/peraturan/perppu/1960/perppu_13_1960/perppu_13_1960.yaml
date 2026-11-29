@@ -29,9 +29,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_13_1960_1960-04-02.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 990def9140b7ffc2760a3314f73135441405789b6a5002f87497ec037ea29f12
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 12
+    word_coverage: 0.9985
 tanggal_pengundangan: '1960-04-02'
 tanggal_berlaku: '1960-04-11'
 lembaran_negara: 'LN. 1960 No. 39, TLN. No. 1964, LL SETNEG : 15 HLM'

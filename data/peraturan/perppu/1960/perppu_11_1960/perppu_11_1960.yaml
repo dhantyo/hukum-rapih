@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_11_1960_1960-03-23.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5f2830a384a9d1a45497007ba852981791f8f2c3cfeed43f5f3d024b18299702
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9905
 tanggal_pengundangan: '1960-03-23'
 tanggal_berlaku: '1960-03-23'
 lembaran_negara: 'LN. 1960 No. 32, TLN. No. 1958, LL SETNEG : 3 HLM'

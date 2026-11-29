@@ -31,9 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_8_1960_1960-03-23.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d8b63e3613e5d8ab41c238e9c299e4a909c1758700adefa89c53a7e9b07a695e
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9963
 tanggal_pengundangan: '1960-03-23'
 tanggal_berlaku: '1959-01-01'
 lembaran_negara: 'LN. 1960 No. 29, LL SETNEG : 6 HLM'

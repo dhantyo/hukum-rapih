@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_27_1960_1960-07-13.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: edd25fd68aca5fd36c226a65a7dd43d0ca71d7d157ed81e93d93f85701046de1
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9946
 tanggal_pengundangan: '1960-07-13'
 tanggal_berlaku: '1960-07-13'
 lembaran_negara: 'LN. 1960 No. 81, TLN. No. 2018, LL SETNEG : 4 HLM'
