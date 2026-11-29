@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1955_1955-08-08.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e309e896363ba6b8a15fa23a3beb20b319139787f44ce147a07b17cf11d1942c
   checks:
@@ -57,6 +57,8 @@ bpk:
     sha256: e309e896363ba6b8a15fa23a3beb20b319139787f44ce147a07b17cf11d1942c
     bytes: 76638
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1955/uu_12_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_19_2003

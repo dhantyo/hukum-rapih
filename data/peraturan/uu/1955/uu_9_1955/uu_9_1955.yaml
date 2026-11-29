@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1955_1955-06-30.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e767743ebfa5fcb2fc7524ea718bfa446270b7dd3e523dc2e9f355914193b14f
   checks:
@@ -56,5 +56,7 @@ bpk:
     sha256: e767743ebfa5fcb2fc7524ea718bfa446270b7dd3e523dc2e9f355914193b14f
     bytes: 42137
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1955/uu_9_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

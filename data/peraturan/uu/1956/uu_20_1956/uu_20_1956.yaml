@@ -40,6 +40,8 @@ bpk:
     sha256: 8ee04799cc104559d22fbb0cf96a399bf2fb8f1ecb1f721130fbe743892544ef
     bytes: 80054
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1956/uu_20_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_11_1946
@@ -49,4 +51,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25148/uu-no-11-tahun-1946
       note: null
 uji_materi: null
-parser_version_tried: 20
+parser_version_tried: 21

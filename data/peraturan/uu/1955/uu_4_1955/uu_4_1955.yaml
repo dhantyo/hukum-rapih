@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1955_1955-03-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4fbebf9c644085214b4b0b5ed6795515e60f9c4cb061da26fa469a876c2c9150
   checks:
@@ -56,6 +56,8 @@ bpk:
     sha256: 4fbebf9c644085214b4b0b5ed6795515e60f9c4cb061da26fa469a876c2c9150
     bytes: 49128
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1955/uu_4_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1956_1956-03-19.txt
   pasal_count: 13
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b654c569361d5c400689421ca673293629a041ccc8813ef697f04c4c90f464f3
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -55,5 +55,7 @@ bpk:
     sha256: b654c569361d5c400689421ca673293629a041ccc8813ef697f04c4c90f464f3
     bytes: 45582
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1956/uu_11_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

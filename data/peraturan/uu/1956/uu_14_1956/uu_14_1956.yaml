@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1956_1956-07-16.txt
   pasal_count: 11
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 52e31c33722d6fdc1e6e40debcc69a825433fbb90074bc31c7981af806eb9b48
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9978
 pdf_sha256: 66ffbb460860e5ab738938178f28b0439e8296e15f8c4221ca12d3e7d15124f5
@@ -53,6 +53,8 @@ bpk:
     sha256: 52e31c33722d6fdc1e6e40debcc69a825433fbb90074bc31c7981af806eb9b48
     bytes: 40242
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1956/uu_14_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: null

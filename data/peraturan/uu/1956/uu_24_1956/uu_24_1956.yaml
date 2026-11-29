@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_1956_1956-11-29.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 34a98a90a1dcd5408d3bf1a88f77f345414e0bf1dba6777e09a2abd9e91ca0c4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: a2ed73df505eeed45ebc5a57636bebbe840ee048c1641f075668112d89b672f0
@@ -54,6 +54,8 @@ bpk:
     sha256: 34a98a90a1dcd5408d3bf1a88f77f345414e0bf1dba6777e09a2abd9e91ca0c4
     bytes: 185630
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1956/uu_24_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_8_2023
