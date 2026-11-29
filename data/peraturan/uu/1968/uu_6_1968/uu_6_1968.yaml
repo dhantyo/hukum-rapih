@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1968_1968-07-03.txt
   pasal_count: 25
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ff8f7124c60ff94c8deaeeaaf544c8aeb70ee32cc9c00c318377b2e1ef107cea
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -54,6 +54,8 @@ bpk:
     sha256: ff8f7124c60ff94c8deaeeaaf544c8aeb70ee32cc9c00c318377b2e1ef107cea
     bytes: 59213
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_6_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_25_2007

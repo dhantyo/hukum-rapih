@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1968_1968-10-25.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ee6c671fed52e4f4d4729096ed608bebd98d316481b7e249e4bdbb145ddbdc09
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: ee6c671fed52e4f4d4729096ed608bebd98d316481b7e249e4bdbb145ddbdc09
@@ -54,6 +54,8 @@ bpk:
     sha256: ee6c671fed52e4f4d4729096ed608bebd98d316481b7e249e4bdbb145ddbdc09
     bytes: 17694
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_10_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_18_1997

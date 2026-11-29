@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1969_1969-08-08.txt
   pasal_count: 34
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d6814dca22c4814c4045becf6bcf0be0f757235138d8f44bfa8c8d117364c246
   checks:
-    version: 1
+    version: 2
     failed:
     - name: pasal_gap
       detail: 1->3
@@ -58,6 +58,8 @@ bpk:
     sha256: d6814dca22c4814c4045becf6bcf0be0f757235138d8f44bfa8c8d117364c246
     bytes: 330866
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1969/uu_11_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: pp_20_1960

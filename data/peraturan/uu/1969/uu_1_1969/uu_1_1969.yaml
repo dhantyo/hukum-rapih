@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1969_1969-03-11.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c52aab94f4c963778ac59589f696417dc27a8d7aece0a2fbfd3691d61500828f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9949
 pdf_sha256: c52aab94f4c963778ac59589f696417dc27a8d7aece0a2fbfd3691d61500828f
@@ -54,5 +54,7 @@ bpk:
     sha256: c52aab94f4c963778ac59589f696417dc27a8d7aece0a2fbfd3691d61500828f
     bytes: 31138
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1969/uu_1_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

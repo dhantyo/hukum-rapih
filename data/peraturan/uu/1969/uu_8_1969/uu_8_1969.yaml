@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1969_1969-07-05.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3ab1fe2d7535b74416ae53325340edd156eeaf87673bd71fb8b07fae0c0a0daf
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9956
 pdf_sha256: 3ab1fe2d7535b74416ae53325340edd156eeaf87673bd71fb8b07fae0c0a0daf
@@ -54,6 +54,8 @@ bpk:
     sha256: 3ab1fe2d7535b74416ae53325340edd156eeaf87673bd71fb8b07fae0c0a0daf
     bytes: 31504
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1969/uu_8_1969.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_13_1967

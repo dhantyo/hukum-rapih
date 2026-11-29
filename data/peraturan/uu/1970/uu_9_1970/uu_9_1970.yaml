@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1970_1970-08-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2217c80f59c1e844b2d8bdcfd27b9ba059a591a2d341adbb2d8b97ba2ecd085d
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9971
 pdf_sha256: 2217c80f59c1e844b2d8bdcfd27b9ba059a591a2d341adbb2d8b97ba2ecd085d
@@ -53,6 +53,8 @@ bpk:
     sha256: 2217c80f59c1e844b2d8bdcfd27b9ba059a591a2d341adbb2d8b97ba2ecd085d
     bytes: 35671
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1970/uu_9_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_6_1983

@@ -40,6 +40,8 @@ bpk:
     sha256: 174fb04326ba2f06f3554bfb359b8b8b8eb92d65bc44f0279caa66feeedaa9f7
     bytes: 12863
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_7_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_4_1984
@@ -54,4 +56,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50678/uu-no-6-tahun-1962
       note: null
 uji_materi: null
-parser_version_tried: 20
+parser_version_tried: 21

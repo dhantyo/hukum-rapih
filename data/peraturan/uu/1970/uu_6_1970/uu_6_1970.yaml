@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1970_1970-07-17.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1f6c5d0f44b16aa3f4d1420acd5e658e53d25b9dac17d1060db803d5bd5099c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.996
 pdf_sha256: a1f6c5d0f44b16aa3f4d1420acd5e658e53d25b9dac17d1060db803d5bd5099c
@@ -54,6 +54,8 @@ bpk:
     sha256: a1f6c5d0f44b16aa3f4d1420acd5e658e53d25b9dac17d1060db803d5bd5099c
     bytes: 31914
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1970/uu_6_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_2_1969

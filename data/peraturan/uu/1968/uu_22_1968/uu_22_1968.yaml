@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1968_1968-12-18.txt
   pasal_count: 28
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7e60695bf4958ee008956bbb73d849b3fa255e708f24346bb287039cf7d6575e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 7e60695bf4958ee008956bbb73d849b3fa255e708f24346bb287039cf7d6575e
@@ -51,6 +51,8 @@ bpk:
     sha256: 7e60695bf4958ee008956bbb73d849b3fa255e708f24346bb287039cf7d6575e
     bytes: 68270
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_22_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_1992

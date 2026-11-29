@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1970_1970-03-27.txt
   pasal_count: 27
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a8fb1497d37b9a11848b155e27532a04bc8c4b2711dc23cc2f8fef9fde49c7f9
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: a8fb1497d37b9a11848b155e27532a04bc8c4b2711dc23cc2f8fef9fde49c7f9
@@ -53,5 +53,7 @@ bpk:
     sha256: a8fb1497d37b9a11848b155e27532a04bc8c4b2711dc23cc2f8fef9fde49c7f9
     bytes: 96093
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1970/uu_3_1970.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

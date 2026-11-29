@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_1968_1968-12-27.txt
   pasal_count: 17
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 96068591f52cb088d997f3273bce69080f2bf13b604a58e0cf0a0a730dee22b2
   extra_pdf_sha256:
@@ -65,12 +65,16 @@ bpk:
     sha256: 540b219932bfc40cb0366cad5b199c07cf96defe55d5b10f25d397acdc44b701
     bytes: 107553
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_23_1968.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/273276/UU%20Nomor%2023%20Tahun%201968-.pdf
     bpk_file_id: 273276
     filename: UU Nomor 23 Tahun 1968-.pdf
     sha256: 96068591f52cb088d997f3273bce69080f2bf13b604a58e0cf0a0a730dee22b2
     bytes: 4526190
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1968/uu_23_1968_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_20_2009
