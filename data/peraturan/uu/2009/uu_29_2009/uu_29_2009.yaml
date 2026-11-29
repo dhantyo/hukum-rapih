@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_29_2009_2009-09-15.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ff6f5eeed40e8aef57ceed0ccab3c602da962ce396fb74209497bb478d61c4ce
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9958
 pdf_sha256: 9038c596274c3ac9796a6e17839f73c6d9e8608281f0ea2855a546c7d682c9c0
@@ -52,6 +52,8 @@ bpk:
     sha256: ff6f5eeed40e8aef57ceed0ccab3c602da962ce396fb74209497bb478d61c4ce
     bytes: 127342
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_29_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_15_1997

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_50_2008_2008-11-26.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0774cef6551a122b658cea24975cea99c30a9e0551085d4004768abaaa2ecf90
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9955
 pdf_sha256: da848b46835d98c14c6c4104379a09803a87cd8deb9612e40752d5cf67e1bdbd
@@ -53,5 +53,7 @@ bpk:
     sha256: 0774cef6551a122b658cea24975cea99c30a9e0551085d4004768abaaa2ecf90
     bytes: 122276
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_50_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

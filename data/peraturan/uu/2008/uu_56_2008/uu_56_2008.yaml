@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_56_2008_2008-11-26.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fa6ceb01a98414d84e4ac6cf9b2a737b13bce874d5a0036067f3be10537c6377
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9951
 pdf_sha256: acc8b06fcb1730d0210f54f78d090a809575ce09b462015867f2eaa575b993f8
@@ -54,6 +54,8 @@ bpk:
     sha256: fa6ceb01a98414d84e4ac6cf9b2a737b13bce874d5a0036067f3be10537c6377
     bytes: 103611
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_56_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_14_2013

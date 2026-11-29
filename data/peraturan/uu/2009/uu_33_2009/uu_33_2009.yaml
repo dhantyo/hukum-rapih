@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_33_2009_2009-10-08.txt
   pasal_count: 90
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 153d41bd499f38cb2b58b5906cb8b170808aeefd4aa5d6acd9fa4a45122ae36a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9977
 pdf_sha256: df9f8a889467fa726ef3cf66553fd95307b276a279563aff92ec2b9032a4ee00
@@ -52,6 +52,8 @@ bpk:
     sha256: 153d41bd499f38cb2b58b5906cb8b170808aeefd4aa5d6acd9fa4a45122ae36a
     bytes: 176818
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_33_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

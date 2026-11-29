@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_2009_2009-06-18.txt
   pasal_count: 44
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3b7908b8d8ab67ff7af24fec48ef2d54e8275631e66a959f1ffbc69482d3d43d
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9949
 pdf_sha256: aaed113474a3a9035e7ca4e61960df67174aea4846089263e1f5237d65ce50df
@@ -53,6 +53,8 @@ bpk:
     sha256: 3b7908b8d8ab67ff7af24fec48ef2d54e8275631e66a959f1ffbc69482d3d43d
     bytes: 165716
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_20_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_10_1980

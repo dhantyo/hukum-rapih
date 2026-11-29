@@ -36,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2009_2009-05-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3110998a593fae3d8108f91797b77f4779d21b146e030581a9a5fc88f1d365e1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9893
 pdf_sha256: 4d6a86728ef8a2ae8187c8872e556e5756087ab112768155ed24bf63ab64a04d
@@ -60,6 +60,8 @@ bpk:
     sha256: 3110998a593fae3d8108f91797b77f4779d21b146e030581a9a5fc88f1d365e1
     bytes: 60397
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_17_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_8_2012

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_47_2008_2008-11-26.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ff470a94831c12d28051e9ddd2441f6411a4e4a8396eb15fb4475040bcdc8b4c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9948
 pdf_sha256: 08c98d415ae7f319b2088ff79ac1e129fd9ccccdf818858f8bc7d9fcf0e56114
@@ -53,5 +53,7 @@ bpk:
     sha256: ff470a94831c12d28051e9ddd2441f6411a4e4a8396eb15fb4475040bcdc8b4c
     bytes: 97498
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_47_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2009_2009-06-04.txt
   pasal_count: 99
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e93cdd8d01eb5ebc1f961bcd13f2b043d967b5730d89fd604a4d8efb258bfccd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.999
 pdf_sha256: b2b7903e69d5e8ba6bbef17f17f65d220376a278f85e39c749dbb1f36bb5be6b
@@ -53,6 +53,8 @@ bpk:
     sha256: e93cdd8d01eb5ebc1f961bcd13f2b043d967b5730d89fd604a4d8efb258bfccd
     bytes: 376801
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_18_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

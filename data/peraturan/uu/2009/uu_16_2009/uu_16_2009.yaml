@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2009_2009-03-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0aa0621da8368276bcb2b0c284c404a026a343e279be3da1f8a7af6f16a2f38b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9804
 pdf_sha256: 8ae8a5e6dd7867514310af88b9c4ff0c8311cdc3579c9ad369c621c8bb16171a
@@ -54,6 +54,8 @@ bpk:
     sha256: 0aa0621da8368276bcb2b0c284c404a026a343e279be3da1f8a7af6f16a2f38b
     bytes: 66013
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_16_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_7_2021

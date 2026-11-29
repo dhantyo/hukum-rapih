@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_42_2008_2008-11-13.txt
   pasal_count: 262
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4be2d35b119695a1da323b0f0557e61dea326a2f136a189fc95caedcde224dd1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: 4be2d35b119695a1da323b0f0557e61dea326a2f136a189fc95caedcde224dd1
@@ -53,6 +53,8 @@ bpk:
     sha256: 4be2d35b119695a1da323b0f0557e61dea326a2f136a189fc95caedcde224dd1
     bytes: 339155
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_42_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_7_2017

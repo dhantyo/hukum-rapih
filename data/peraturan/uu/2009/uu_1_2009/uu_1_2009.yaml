@@ -45,6 +45,8 @@ bpk:
     sha256: be24c6b70eea9ce47ea3e9b75ca17772d9cacfe459f434b6ee21dc4b16ef64f9
     bytes: 806715
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_1_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_21_2025
@@ -78,5 +80,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46609/uu-no-15-tahun-1992
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 465 pasal, stored text 466'
+reparse_error: 'v21: new text has 465 pasal, stored text 466'
 recheck: 'page-turn 13; watermark 155; closing: no date of signing'

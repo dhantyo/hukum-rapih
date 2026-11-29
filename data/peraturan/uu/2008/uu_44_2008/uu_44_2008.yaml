@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_44_2008_2008-11-26.txt
   pasal_count: 45
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d536b3352c2b0b3c360b371798f6cf6be889322387f4e89b5173c59c814447f5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: e2ce04eea63a6ba2921d0404f77c151b175a7e02d549c84793c72d581eff0da7
@@ -52,6 +52,8 @@ bpk:
     sha256: d536b3352c2b0b3c360b371798f6cf6be889322387f4e89b5173c59c814447f5
     bytes: 95715
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_44_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

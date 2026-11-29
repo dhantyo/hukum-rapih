@@ -35,7 +35,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2009_2009-03-16.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 743fdfffe4348df7fbc64be3f11e49398054aec81446b11bf09d3d5d9de37abe
   checks:
@@ -59,5 +59,7 @@ bpk:
     sha256: 743fdfffe4348df7fbc64be3f11e49398054aec81446b11bf09d3d5d9de37abe
     bytes: 84496
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_15_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

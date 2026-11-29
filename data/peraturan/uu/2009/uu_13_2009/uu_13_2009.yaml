@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2009_2009-01-16.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 87f01d58d011746fb8a9eb7ac58a118a96885b0fab185e5561bd409c6c537914
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9961
 pdf_sha256: f2493fe155382820b8ba4e7dbd645e638a77ea014885b5f166331ccbd3ea7e3f
@@ -53,5 +53,7 @@ bpk:
     sha256: 87f01d58d011746fb8a9eb7ac58a118a96885b0fab185e5561bd409c6c537914
     bytes: 116367
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_13_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

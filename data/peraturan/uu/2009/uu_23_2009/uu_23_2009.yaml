@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_2009_2009-07-01.txt
   pasal_count: 11
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d52f3a30c008ed49be247aac8f62e35940c335625d5875893a6451f8cfc84a60
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9951
 pdf_sha256: 4d5ccb55f3f9ac1aec6ecb758dbb3b71756d668650c09648dff0805012d5d516
@@ -54,5 +54,7 @@ bpk:
     sha256: d52f3a30c008ed49be247aac8f62e35940c335625d5875893a6451f8cfc84a60
     bytes: 141765
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_23_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_49_2008_2008-11-26.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a3504365bf236615a07ecba94ee56987502c614e84cbd7a9b2f338d1ac72c4f5
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -55,5 +55,7 @@ bpk:
     sha256: a3504365bf236615a07ecba94ee56987502c614e84cbd7a9b2f338d1ac72c4f5
     bytes: 122427
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_49_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -48,11 +48,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_2009_2009-08-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1d3a1a3bf94a92dd3163330dffc48aa44ee6ff7c4aa879eab0841cb2a6fd4daf
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 2997f218ed6b9c4b87f9a925d8f4e36b2c53fce383e8a7711d5a4a54814117a0
@@ -72,6 +72,8 @@ bpk:
     sha256: 1d3a1a3bf94a92dd3163330dffc48aa44ee6ff7c4aa879eab0841cb2a6fd4daf
     bytes: 229377
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_26_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_41_2008

@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2009_2009-06-11.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9f870a1442e62a623746b8c8b54e738987ffd0860cc0350bf83e9d4dc74176b0
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 29
@@ -57,5 +57,7 @@ bpk:
     sha256: 9f870a1442e62a623746b8c8b54e738987ffd0860cc0350bf83e9d4dc74176b0
     bytes: 501142
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2009/uu_19_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
