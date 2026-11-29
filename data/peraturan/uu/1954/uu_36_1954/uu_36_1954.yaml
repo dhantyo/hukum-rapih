@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_36_1954_1954-12-10.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 624bde8c50aff886e9dc492cd435d137f70a807230fe67668f2f8fcfd419ccb8
   checks:
@@ -52,6 +52,8 @@ bpk:
     sha256: 624bde8c50aff886e9dc492cd435d137f70a807230fe67668f2f8fcfd419ccb8
     bytes: 44750
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_36_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_1_1954

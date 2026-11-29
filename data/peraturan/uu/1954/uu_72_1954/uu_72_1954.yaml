@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_72_1954_1954-11-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 726f7bb5023aef402990148d3a7a84cd697ef9a46ec46a9cd1283adac7e03d18
   checks:
@@ -54,5 +54,7 @@ bpk:
     sha256: 726f7bb5023aef402990148d3a7a84cd697ef9a46ec46a9cd1283adac7e03d18
     bytes: 26317
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_72_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

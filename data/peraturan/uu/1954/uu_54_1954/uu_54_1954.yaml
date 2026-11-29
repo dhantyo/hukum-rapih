@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_54_1954_1954-11-29.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8c1fcf71ffa60fb46bcbd694899f3750e2f372d4f0225adc2feed1c6dacc41a0
   checks:
@@ -54,6 +54,8 @@ bpk:
     sha256: 8c1fcf71ffa60fb46bcbd694899f3750e2f372d4f0225adc2feed1c6dacc41a0
     bytes: 31465
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_54_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_19_1957

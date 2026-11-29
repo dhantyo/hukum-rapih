@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1954_1954-07-27.txt
   pasal_count: 17
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 98bb97b4ae925d984fa10abe96eb9d5d95c838ac66889a6019e090c11c672162
   checks:
@@ -52,5 +52,7 @@ bpk:
     sha256: 98bb97b4ae925d984fa10abe96eb9d5d95c838ac66889a6019e090c11c672162
     bytes: 137150
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_22_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

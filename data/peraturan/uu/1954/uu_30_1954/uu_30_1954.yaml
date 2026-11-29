@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_30_1954_1954-09-14.txt
   pasal_count: 15
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dc775ec59bfc767aa59dfba44ae679ab3964acfc2bdcd1b21592823b12303477
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: dc775ec59bfc767aa59dfba44ae679ab3964acfc2bdcd1b21592823b12303477
     bytes: 51070
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_30_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/39739/UU%20Nomor%2030%20Tahun%201954_LAMPIRAN.pdf
     bpk_file_id: 39739
     filename: UU Nomor 30 Tahun 1954_LAMPIRAN.pdf
     sha256: 570b27a0406b335457cd52dd3f76a76bb74ca0b58f56fa9ad49f4cecbac8f5f5
     bytes: 22469
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_30_1954_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_20_2009
