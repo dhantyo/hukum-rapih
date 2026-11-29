@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_71_2024_2024-10-28.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1367bfaae87ef1df3fefafb4df58d0bc47d528f408a5bd21b5b03a08188fb8b8
   ocr: true
@@ -42,12 +42,12 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 75
   checks:
-    version: 1
+    version: 2
     failed:
     - name: ocr_unknown
-      detail: 0.0739 > 0.05
+      detail: 0.0728 > 0.05
     word_coverage: 0.9803
-    ocr_unknown_rate: 0.0739
+    ocr_unknown_rate: 0.0728
 pdf_sha256: 1367bfaae87ef1df3fefafb4df58d0bc47d528f408a5bd21b5b03a08188fb8b8
 tanggal_pengundangan: '2024-10-28'
 tanggal_berlaku: '2024-10-28'
@@ -65,5 +65,7 @@ bpk:
     sha256: 1367bfaae87ef1df3fefafb4df58d0bc47d528f408a5bd21b5b03a08188fb8b8
     bytes: 391896
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_71_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

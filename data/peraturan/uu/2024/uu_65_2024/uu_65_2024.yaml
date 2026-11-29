@@ -81,7 +81,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_65_2024_2024-10-28.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6a53e7cf96f00e1f592bc9b5fc52768bf3329237e28cf6f12144c0b5d25f6ec
   ocr: true
@@ -89,7 +89,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 31
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
     ocr_unknown_rate: 0.0031
@@ -110,6 +110,8 @@ bpk:
     sha256: e6a53e7cf96f00e1f592bc9b5fc52768bf3329237e28cf6f12144c0b5d25f6ec
     bytes: 92407916
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_65_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_6_2023

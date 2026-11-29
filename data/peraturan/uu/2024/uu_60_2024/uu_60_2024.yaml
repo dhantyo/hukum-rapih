@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_60_2024_2024-09-30.txt
   pasal_count: 13
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bf94074be46de6490523865b8c8e8dc75ea93a4f6decfd4916bac2ff82124f5f
   extra_pdf_sha256:
@@ -67,6 +67,8 @@ bpk:
     sha256: bf94074be46de6490523865b8c8e8dc75ea93a4f6decfd4916bac2ff82124f5f
     bytes: 2978954
     archive_url: https://archive.org/download/uu_60_2024/uu_60_2024_2024-09-30.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364407/2.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(i-409).pdf
     bpk_file_id: 364407
     filename: 2. Lampiran Salinan UU Nomor 60 Tahun 2024 (i-409).pdf
@@ -79,36 +81,48 @@ bpk:
     sha256: e49dcb9f80d754e451cc74ee757077a4262c4ef57eec052d19555a729efa11e3
     bytes: 38601944
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364409/4.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(901-1174).pdf
     bpk_file_id: 364409
     filename: 4. Lampiran Salinan UU Nomor 60 Tahun 2024 (901-1174).pdf
     sha256: 0ba0433617499c0b1990cc36d8b039d829133c9f3a1c621fb0d510205caced5a
     bytes: 20333498
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364410/5.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(1175-1500).pdf
     bpk_file_id: 364410
     filename: 5. Lampiran Salinan UU Nomor 60 Tahun 2024 (1175-1500).pdf
     sha256: ea05f6a87ca9883de6688e6ef1873231de2b94e756964e342e7de8b8168c251a
     bytes: 14274102
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364411/6.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(1501-1934).pdf
     bpk_file_id: 364411
     filename: 6. Lampiran Salinan UU Nomor 60 Tahun 2024 (1501-1934).pdf
     sha256: d8398b3a4003c2b8c5bcd35d33e6ae6610e4b8c39585f3d3c52c5333fad2cc4d
     bytes: 28230571
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364412/7.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(1935-2351).pdf
     bpk_file_id: 364412
     filename: 7. Lampiran Salinan UU Nomor 60 Tahun 2024 (1935-2351).pdf
     sha256: 702cf1f6c2cc7eb2f47fa5e14b53987917dec509dcf561077ea481612d7f5c39
     bytes: 56257392
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/364413/8.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(2352-2689).pdf
     bpk_file_id: 364413
     filename: 8. Lampiran Salinan UU Nomor 60 Tahun 2024 (2352-2689).pdf
     sha256: 3168ac994300866ab7ae7ddef403332052f885adc5da55aca467af4d7b628fbe
     bytes: 45411988
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
