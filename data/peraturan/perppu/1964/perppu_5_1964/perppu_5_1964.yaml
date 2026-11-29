@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_1964_1964-03-27.txt
   pasal_count: 5
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 463be72140f1ab50f3c732416599b064a244e73b6afee84247546c3ac245511d
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9989
 tanggal_pengundangan: '1964-03-27'
 tanggal_berlaku: '1964-04-17'
 lembaran_negara: 'LN. 1964 No. 29, TLN. No. 2638, LL SETNEG : 3 HLM'
@@ -45,5 +49,7 @@ bpk:
     sha256: 463be72140f1ab50f3c732416599b064a244e73b6afee84247546c3ac245511d
     bytes: 89815
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1964/perppu_5_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

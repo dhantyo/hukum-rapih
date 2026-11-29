@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2014_2014-10-02.txt
   pasal_count: 206
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e0357d2e6c3d01494846d78f4da20227e565190d70c1b11ed1448c870eff1f12
   extra_pdf_sha256:
@@ -53,12 +53,16 @@ bpk:
     sha256: e0357d2e6c3d01494846d78f4da20227e565190d70c1b11ed1448c870eff1f12
     bytes: 624407
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2014/perppu_1_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/42634/Perpu%20Nomor%201%20Tahun%202014%20-%20Penjelasan.pdf
     bpk_file_id: 42634
     filename: Perpu Nomor 1 Tahun 2014 - Penjelasan.pdf
     sha256: a099c09fcbaa0f830462ec8eb9f36127e41624ac8cb97d7886f2f489dadb2172
     bytes: 219308
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2014/perppu_1_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

@@ -37,9 +37,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2015_2015-02-18.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2e2554a8231381e756602e2925dc77bc69fb6b1af61a13d21e1ab572df7bff7a
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '2015-02-18'
 tanggal_berlaku: '2015-02-18'
 lembaran_negara: 'LN. 2015 No. 31, TLN No.5661, peraturan.go.id : 3 hlm.'

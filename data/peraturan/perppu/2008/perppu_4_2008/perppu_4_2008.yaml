@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_4_2008_2008-10-15.txt
   pasal_count: 31
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6dd65ae0d9221450e711682bf6e29607df712b44ddb1437ca4d31bb8e25403b4
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9948
 tanggal_pengundangan: '2008-10-15'
 tanggal_berlaku: '2008-10-15'
 lembaran_negara: 'LN. 2008 No. 149, TLN. No. 4907, LL SETNEG : 15 HLM'
@@ -46,6 +50,8 @@ bpk:
     sha256: 6dd65ae0d9221450e711682bf6e29607df712b44ddb1437ca4d31bb8e25403b4
     bytes: 112770
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2008/perppu_4_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_11_2015

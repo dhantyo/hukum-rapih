@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1965_1965-11-13.txt
   pasal_count: 3
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b9516d589946613e92e91a2211f5ebab60e6e268d83c5eb0202f46d26df01f0a
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9958
 tanggal_pengundangan: '1965-11-13'
 tanggal_berlaku: '1965-11-13'
 lembaran_negara: 'LN. 1965 No. 94, TLN. No. 2783, LL SETNEG : 3 HLM'
@@ -46,5 +50,7 @@ bpk:
     sha256: b9516d589946613e92e91a2211f5ebab60e6e268d83c5eb0202f46d26df01f0a
     bytes: 87410
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1965/perppu_1_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

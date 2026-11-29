@@ -31,9 +31,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_4_1964_1964-02-13.txt
   pasal_count: 14
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a5523d99f6ed5253ad31cf6b16fa8250f20fc9e583cb9bf4dd279bce918cd09c
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9981
 tanggal_pengundangan: '1964-02-13'
 tanggal_berlaku: '1964-01-01'
 lembaran_negara: 'LN. 1964 No. 9, TLN. No. 2621, LL SETNEG : 6 HLM'
@@ -47,5 +53,7 @@ bpk:
     sha256: a5523d99f6ed5253ad31cf6b16fa8250f20fc9e583cb9bf4dd279bce918cd09c
     bytes: 76252
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1964/perppu_4_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -38,9 +38,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2009_2009-07-17.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 02d2cac5cf66d19b241e8b2f27d9aa67388290b38483e8397e48eade78bad752
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9758
 tanggal_pengundangan: '2009-07-17'
 tanggal_berlaku: '2009-07-17'
 lembaran_negara: 'LN. 2009 No. 110, TLN. No. 5036, LL SETNEG : 4 HLM'
@@ -54,6 +58,8 @@ bpk:
     sha256: 02d2cac5cf66d19b241e8b2f27d9aa67388290b38483e8397e48eade78bad752
     bytes: 45854
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2009/perppu_2_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Ditetapkan dengan:
     - id: uu_34_2009

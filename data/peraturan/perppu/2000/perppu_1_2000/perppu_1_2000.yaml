@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2000_2000-09-01.txt
   pasal_count: 19
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 330760e64f081bad9ba80ee9f1866838b287a6a7e5a8ed13ee32f2711d505b66
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '2000-09-01'
 tanggal_berlaku: '2000-09-01'
 lembaran_negara: 'LN. 2000 No. 147, LL SETNEG : 7 HLM'
@@ -46,5 +50,7 @@ bpk:
     sha256: 330760e64f081bad9ba80ee9f1866838b287a6a7e5a8ed13ee32f2711d505b66
     bytes: 26717
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2000/perppu_1_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

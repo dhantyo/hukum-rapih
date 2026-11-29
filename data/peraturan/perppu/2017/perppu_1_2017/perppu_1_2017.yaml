@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2017_2017-05-08.txt
   pasal_count: 10
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 448507fb5426a35a312a880bea6937d195f45fd48648c9a96b3550a91b537dee
   ocr: true
@@ -55,6 +55,8 @@ bpk:
     sha256: 448507fb5426a35a312a880bea6937d195f45fd48648c9a96b3550a91b537dee
     bytes: 1534857
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2017/perppu_1_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Ditetapkan dengan:
     - id: uu_9_2017

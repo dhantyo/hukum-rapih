@@ -36,9 +36,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_2009_2009-07-17.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e63b327a09612de820c87ff1e39fbcb7e03b76f5b596eac4ca92bb0d9a048a03
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9708
 tanggal_pengundangan: '2009-07-17'
 tanggal_berlaku: '2009-07-17'
 lembaran_negara: 'LN. 2009 No. 111, TLN. No. 5037, LL SETNEG : 3 HLM'
@@ -52,5 +56,7 @@ bpk:
     sha256: e63b327a09612de820c87ff1e39fbcb7e03b76f5b596eac4ca92bb0d9a048a03
     bytes: 43211
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2009/perppu_3_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -35,9 +35,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_2000_2000-09-25.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 383a61c2b6102601e62fce0c9371a117aaf74fe6f0b747075ce42966df8e1380
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 lembaran_negara: 'LN. 2000 No. 167, TLN. No.4004, peraturan.go.id : 4 hlm.'
 subjek: KETENAGAKERJAAN
 bpk:
@@ -49,5 +53,7 @@ bpk:
     sha256: 383a61c2b6102601e62fce0c9371a117aaf74fe6f0b747075ce42966df8e1380
     bytes: 23076
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2000/perppu_3_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

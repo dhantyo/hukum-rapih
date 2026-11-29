@@ -32,9 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_1998_1998-09-28.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 65f9b9e91c87011f86e02340e02d0efaf1e2fcfa2ac14c570537a09f2eb382dc
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9926
 tanggal_pengundangan: '1998-09-28'
 tanggal_berlaku: '1998-09-28'
 lembaran_negara: 'LN. 1998 No. 165, TLN. No. 3784, LL SETNEG : 4 HLM'
@@ -48,5 +52,7 @@ bpk:
     sha256: 65f9b9e91c87011f86e02340e02d0efaf1e2fcfa2ac14c570537a09f2eb382dc
     bytes: 31485
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1998/perppu_3_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

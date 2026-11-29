@@ -41,9 +41,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2007_2007-06-04.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 26fd433e0b221d95d6463932f85063af308c55611da495e2ae8b57d9def60b48
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9886
 tanggal_pengundangan: '2007-06-04'
 tanggal_berlaku: '2007-06-04'
 lembaran_negara: 'LN. 2006 No. 72, TLN. No. 4729, LL SETNEG : 6 HLM'
@@ -58,5 +62,7 @@ bpk:
     sha256: 26fd433e0b221d95d6463932f85063af308c55611da495e2ae8b57d9def60b48
     bytes: 12748
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2007/perppu_1_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

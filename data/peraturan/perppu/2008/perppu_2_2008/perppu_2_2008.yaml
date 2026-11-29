@@ -34,9 +34,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2008_2008-10-13.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dc2be2212b6eb4c3884946d30f00c92f7c0145b738deb469d8e1a30def917eb2
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9821
 tanggal_pengundangan: '2008-10-13'
 tanggal_berlaku: '2008-10-13'
 lembaran_negara: 'LN. 2008 No. 142, TLN. No. 4901, LL SETNEG : 4 HLM'
@@ -50,5 +54,7 @@ bpk:
     sha256: dc2be2212b6eb4c3884946d30f00c92f7c0145b738deb469d8e1a30def917eb2
     bytes: 58388
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2008/perppu_2_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

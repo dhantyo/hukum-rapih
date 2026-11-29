@@ -37,9 +37,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2006_2006-03-07.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6bc8bac2865db2482c77cbdf7be64b10b2ce9a994fe5d7e5e97627570b071432
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9849
 tanggal_pengundangan: '2006-03-07'
 tanggal_berlaku: '2006-03-07'
 lembaran_negara: 'LN. 2006 No. 19, TLN. No. 4608, LL SETNEG : 4 HLM'
@@ -54,5 +58,7 @@ bpk:
     sha256: 6bc8bac2865db2482c77cbdf7be64b10b2ce9a994fe5d7e5e97627570b071432
     bytes: 11699
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2006/perppu_1_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

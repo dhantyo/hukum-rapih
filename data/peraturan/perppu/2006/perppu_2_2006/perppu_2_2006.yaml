@@ -31,9 +31,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2006_2006-10-02.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 85180a812c4eccb435f6071f7b0875e29ff3d19957db74b5cc43c102148257ce
+  checks:
+    version: 2
+    failed:
+    - name: word_coverage
+      detail: 0.9321 < 0.97
+    word_coverage: 0.9321
 tanggal_pengundangan: '2006-10-02'
 tanggal_berlaku: '2006-10-02'
 lembaran_negara: 'LN. 2006 No. 69, TLN. No. 4638, LL SETNEG : 3 HLM'
@@ -47,5 +53,7 @@ bpk:
     sha256: 85180a812c4eccb435f6071f7b0875e29ff3d19957db74b5cc43c102148257ce
     bytes: 11074
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2006/perppu_2_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

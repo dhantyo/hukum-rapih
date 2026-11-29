@@ -35,9 +35,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2008_2008-04-16.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 92c056d39f3278111524b168f923e9cd079551879d7aa573777db090bf0f2e38
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9885
 tanggal_pengundangan: '2008-04-16'
 tanggal_berlaku: '2008-04-16'
 lembaran_negara: 'LN. 2008 No. 57, TLN. No. 4842, LL SETNEG : 9 HLM'
@@ -51,6 +55,8 @@ bpk:
     sha256: 92c056d39f3278111524b168f923e9cd079551879d7aa573777db090bf0f2e38
     bytes: 53821
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2008/perppu_1_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Ditetapkan dengan:
     - id: uu_35_2008

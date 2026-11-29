@@ -30,9 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1964_1964-05-02.txt
   pasal_count: 21
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1c757c4cb3520429d41233aeada3839c1f4f409f6e46352b21c5140ca2c781d6
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9987
 tanggal_pengundangan: '1964-05-02'
 tanggal_berlaku: '1964-05-02'
 lembaran_negara: 'LN. 1964 No. 41, TLN. No. 2645, LL SETNEG : 7 HLM'
@@ -47,6 +51,8 @@ bpk:
     sha256: 1c757c4cb3520429d41233aeada3839c1f4f409f6e46352b21c5140ca2c781d6
     bytes: 84464
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1964/perppu_6_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Ditetapkan dengan:
     - id: uu_17_1965

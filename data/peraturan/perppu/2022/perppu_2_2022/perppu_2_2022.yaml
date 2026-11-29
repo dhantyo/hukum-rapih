@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2022_2022-12-30.txt
   pasal_count: 188
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 386f6838053fe33f613dca5653195427da2cf742259d4202293419d8c8b328d7
   ocr: true
@@ -57,6 +57,8 @@ bpk:
     sha256: 386f6838053fe33f613dca5653195427da2cf742259d4202293419d8c8b328d7
     bytes: 64489366
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2022/perppu_2_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Ditetapkan dengan:
     - id: uu_6_2023

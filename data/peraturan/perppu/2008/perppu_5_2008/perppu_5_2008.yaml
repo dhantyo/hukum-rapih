@@ -34,9 +34,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_2008_2008-12-31.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1a1ffe96d6ea8289871d513e63554a8f192ae44c2746fed5ac591801a0f2f8a
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9798
 tanggal_pengundangan: '2008-12-31'
 tanggal_berlaku: '2009-01-01'
 lembaran_negara: 'LN. 2008 No. 211, TLN. No. 4953, LL SETNEG : 4 HLM'
@@ -50,5 +54,7 @@ bpk:
     sha256: a1a1ffe96d6ea8289871d513e63554a8f192ae44c2746fed5ac591801a0f2f8a
     bytes: 48176
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2008/perppu_5_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

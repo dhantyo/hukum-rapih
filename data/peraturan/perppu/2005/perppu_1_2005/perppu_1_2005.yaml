@@ -31,9 +31,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2005_2005-01-04.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ee45232ff5e1cd1e1dc055c90dea5fed58297ecd9aca53bedb21f2014b2f41c9
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9967
 tanggal_pengundangan: '2005-01-04'
 tanggal_berlaku: '2005-01-04'
 lembaran_negara: 'LN. 2005 No. 4, TLN. No. 4468, peraturan.go.id: 6 hlm.'
@@ -47,5 +53,7 @@ bpk:
     sha256: ee45232ff5e1cd1e1dc055c90dea5fed58297ecd9aca53bedb21f2014b2f41c9
     bytes: 36645
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2005/perppu_1_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

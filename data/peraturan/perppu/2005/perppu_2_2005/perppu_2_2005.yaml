@@ -31,9 +31,17 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2005_2005-04-16.txt
   pasal_count: 27
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 487d7367389f12ebaccedeccecda02c0caf7baf54183e867fab39bb5ca1bfa43
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
 tanggal_pengundangan: '2005-04-16'
 tanggal_berlaku: '2005-04-16'
 lembaran_negara: 'LN. 2005 No. 35, TLN. No. 4492, LL SETNEG : 10 HLM'
@@ -47,5 +55,7 @@ bpk:
     sha256: 487d7367389f12ebaccedeccecda02c0caf7baf54183e867fab39bb5ca1bfa43
     bytes: 151628
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2005/perppu_2_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

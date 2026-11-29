@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1999_1999-10-08.txt
   pasal_count: 25
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 98ff18092069aee887405286ef314342392451dfe810935992e55c430be7d4fd
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1999-10-08'
 tanggal_berlaku: '1999-10-08'
 lembaran_negara: 'LL DPR : 7 HLM'
@@ -45,5 +49,7 @@ bpk:
     sha256: 98ff18092069aee887405286ef314342392451dfe810935992e55c430be7d4fd
     bytes: 192404
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1999/perppu_1_1999.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

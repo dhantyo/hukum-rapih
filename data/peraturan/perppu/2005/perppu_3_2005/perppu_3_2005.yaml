@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_2005_2005-04-27.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dc80ed23110835a9c87df290a1c40c34ee7937b08037e6e41d79b7ae73b57708
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9835
 tanggal_pengundangan: '2005-04-27'
 tanggal_berlaku: '2005-04-27'
 lembaran_negara: 'LN. 2005 No. 38, TLN. No. 4493, LL SETNEG : 3 HLM'
@@ -45,5 +49,7 @@ bpk:
     sha256: dc80ed23110835a9c87df290a1c40c34ee7937b08037e6e41d79b7ae73b57708
     bytes: 47407
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2005/perppu_3_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

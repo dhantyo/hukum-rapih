@@ -37,9 +37,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2009_2009-02-26.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 296300e05f28fb37259e337a2d3193d587db05f329786569b1ad59bd88843181
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9801
 tanggal_pengundangan: '2009-02-26'
 tanggal_berlaku: '2009-02-26'
 lembaran_negara: 'LN. 2009 No. 41, TLN. No. 4986, LL SETNEG : 5 HLM'
@@ -54,5 +58,7 @@ bpk:
     sha256: 296300e05f28fb37259e337a2d3193d587db05f329786569b1ad59bd88843181
     bytes: 43664
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2009/perppu_1_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

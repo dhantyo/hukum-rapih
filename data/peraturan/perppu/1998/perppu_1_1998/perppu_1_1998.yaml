@@ -29,9 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1998_1998-04-22.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2cc51d3688e8677f44f7e8b50de75df75a0552cd7f8645e5f1c816d26b5708bf
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9998
 tanggal_pengundangan: '1998-04-22'
 tanggal_berlaku: '1998-08-20'
 lembaran_negara: 'LN. 1998 No. 87, TLN. No. 3761, LL SETNEG : 72 HLM'
@@ -45,5 +49,7 @@ bpk:
     sha256: 2cc51d3688e8677f44f7e8b50de75df75a0552cd7f8645e5f1c816d26b5708bf
     bytes: 218273
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1998/perppu_1_1998.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -36,9 +36,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_4_2009_2009-09-21.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a7aefa36904b7618d7cf8e0e669b8b652b0c13c8e711d4515fa1e66a4df54692
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9822
 tanggal_pengundangan: '2009-09-22'
 tanggal_berlaku: '2009-09-22'
 lembaran_negara: 'LN. 2009 No. 132, TLN. No. 5051, LL SETNEG : 5 HLM'
@@ -53,5 +57,7 @@ bpk:
     sha256: a7aefa36904b7618d7cf8e0e669b8b652b0c13c8e711d4515fa1e66a4df54692
     bytes: 55150
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2009/perppu_4_2009.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

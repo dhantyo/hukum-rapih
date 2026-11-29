@@ -33,9 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2002_2002-10-18.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 00f513d2b2f26734f2f54fff7630b12f611006e53dfec58d603b0a3a0e7b2f6f
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9748
 tanggal_pengundangan: '2002-10-18'
 tanggal_berlaku: '2002-10-18'
 lembaran_negara: 'LN. 2002 No. 107, TLN. No. 4233, LL SETNEG : 3 HLM'
@@ -49,5 +53,7 @@ bpk:
     sha256: 00f513d2b2f26734f2f54fff7630b12f611006e53dfec58d603b0a3a0e7b2f6f
     bytes: 17243
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2002/perppu_2_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -31,9 +31,15 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1997_1997-12-31.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b79907b8a78fc3b2589b098147500d7d6b8dff6a448213cd728e9779842e6ecb
+  checks:
+    version: 2
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
 tanggal_pengundangan: '1997-12-31'
 tanggal_berlaku: '1997-12-31'
 lembaran_negara: 'LN. 1997 No. 98, TLN No. 3723, LL DPR : 2 HLM'
@@ -47,5 +53,7 @@ bpk:
     sha256: b79907b8a78fc3b2589b098147500d7d6b8dff6a448213cd728e9779842e6ecb
     bytes: 25764
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1997/perppu_1_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

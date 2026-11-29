@@ -34,9 +34,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2004_2004-03-11.txt
   pasal_count: 2
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 400a9a42c0962097d80131c8b1703b3d484389fe8f519af80a9c175598bd4858
+  checks:
+    version: 2
+    failed: []
+    word_coverage: 0.9765
 tanggal_pengundangan: '2004-03-11'
 tanggal_berlaku: '2004-03-11'
 lembaran_negara: 'LN. 2004 No. 29, TLN. No. 4374, LL SETNEG : 3 HLM'
@@ -50,6 +54,8 @@ bpk:
     sha256: 400a9a42c0962097d80131c8b1703b3d484389fe8f519af80a9c175598bd4858
     bytes: 18510
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-2004/perppu_1_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_2_2022

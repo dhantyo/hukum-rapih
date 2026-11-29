@@ -30,9 +30,17 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1971_1971-10-05.txt
   pasal_count: 17
-  parser_version: 17
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1a53f5021c6df835b32dbf8c2b4c609bc4c03fb10386c830c89f35631401a60c
+  checks:
+    version: 2
+    failed:
+    - name: pasal_gap
+      detail: 12->14
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9987
 tanggal_pengundangan: '1971-10-05'
 tanggal_berlaku: '1971-10-05'
 lembaran_negara: 'LN. 1971 No. 82, LL SETNEG : 10 HLM'
@@ -46,5 +54,7 @@ bpk:
     sha256: 1a53f5021c6df835b32dbf8c2b4c609bc4c03fb10386c830c89f35631401a60c
     bytes: 51920
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perppu-1971/perppu_2_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
