@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2007_2007-01-02.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6dd48963ea4e313485bec92289017d154d5335d1c9683c70bd1dca955c94f423
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 6dd48963ea4e313485bec92289017d154d5335d1c9683c70bd1dca955c94f423
     bytes: 23986
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_10_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29404/UU%20Nomor%2010%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29404
     filename: UU Nomor 10 Tahun 2007_penjelasan.pdf
     sha256: dd84db1f6d1dbac54852f33edf988bb197dbca241ffe7edad49173dbe84a83c3
     bytes: 11092
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_10_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

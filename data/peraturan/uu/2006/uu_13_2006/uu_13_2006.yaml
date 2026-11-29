@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2006_2006-08-11.txt
   pasal_count: 46
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 21f7b6b03dc7f859c986afec8f2e9a55ea878b1fcdf5f9dd8cc47711e7c11c63
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: 47595db2ced400b83e2e2cba408174861a4e0cc1467c171447722f772c2b97be
@@ -53,6 +53,8 @@ bpk:
     sha256: 21f7b6b03dc7f859c986afec8f2e9a55ea878b1fcdf5f9dd8cc47711e7c11c63
     bytes: 36935
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_13_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_3_2026

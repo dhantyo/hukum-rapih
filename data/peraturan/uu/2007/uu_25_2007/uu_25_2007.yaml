@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_25_2007_2007-04-26.txt
   pasal_count: 40
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8bf290f398e60852dc169af92dc0e4fa19ce5a2bd8643b792e137458a58c7a33
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 17697b246d0745082fa133eeed554a45dd1c28fa84fa9d8501b4fff5fff19b61
@@ -53,6 +53,8 @@ bpk:
     sha256: 8bf290f398e60852dc169af92dc0e4fa19ce5a2bd8643b792e137458a58c7a33
     bytes: 65651
     archive_url: https://archive.org/download/uu_25_2007/uu_25_2007_2007-04-26.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_25_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

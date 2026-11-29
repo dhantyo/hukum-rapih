@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_2007_2007-08-10.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6774c5e95cad6cacd60386609ff49af4adeb25178ec05aa855b1bdede9173ce4
   extra_pdf_sha256:
@@ -53,12 +53,16 @@ bpk:
     sha256: 6774c5e95cad6cacd60386609ff49af4adeb25178ec05aa855b1bdede9173ce4
     bytes: 129260
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_35_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29547/UU%20Nomor%2035%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29547
     filename: UU Nomor 35 Tahun 2007_penjelasan.pdf
     sha256: 39536fb81699741c11855e1ed5ba9fea7376830e6064a1193f7580a55542ffa3
     bytes: 64066
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_35_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

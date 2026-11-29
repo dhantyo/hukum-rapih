@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_37_2007_2007-08-10.txt
   pasal_count: 24
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a5ba636c4874f7726550b12ce06ec4acec02915db104d05c65e3863b9a6aff36
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -53,5 +53,7 @@ bpk:
     sha256: a5ba636c4874f7726550b12ce06ec4acec02915db104d05c65e3863b9a6aff36
     bytes: 163998
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_37_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

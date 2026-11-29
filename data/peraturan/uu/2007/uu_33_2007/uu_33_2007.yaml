@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_33_2007_2007-08-10.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bd818104810973c4b90c2dff0c335a8f79bf0368cc0ba1ec2e85e88538798d99
   extra_pdf_sha256:
@@ -53,12 +53,16 @@ bpk:
     sha256: bd818104810973c4b90c2dff0c335a8f79bf0368cc0ba1ec2e85e88538798d99
     bytes: 130845
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_33_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29540/UU%20Nomor%2033%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29540
     filename: UU Nomor 33 Tahun 2007_penjelasan.pdf
     sha256: fa8db27c86536e67a28d86eeffa468ef4f09e6d6e21b515bfb165a43a4b5fc53
     bytes: 63061
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_33_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

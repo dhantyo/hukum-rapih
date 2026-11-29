@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2007_2007-01-02.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 10c399a656c47975fd489fbe55c90f8b1ac777cf1c1aba43502c5e732b422936
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 10c399a656c47975fd489fbe55c90f8b1ac777cf1c1aba43502c5e732b422936
     bytes: 23284
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_16_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29419/UU%20Nomor%2016%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29419
     filename: UU Nomor 16 Tahun 2007_penjelasan.pdf
     sha256: 7979f80ff3a15e0cbe7cf3fc6fd4c16b3135b68698fac7bb695e249efaa0d099
     bytes: 10852
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_16_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

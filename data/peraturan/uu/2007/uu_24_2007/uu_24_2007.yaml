@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_2007_2007-04-26.txt
   pasal_count: 85
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e27f3a17310738a564c2e14b1af7055cdbb32669cc6c375d04504e2ba885d2d0
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 88fb823b6403b458bf1ab6e7da9acf5a4be825dc9239182d48d937a8452782b9
@@ -52,5 +52,7 @@ bpk:
     sha256: e27f3a17310738a564c2e14b1af7055cdbb32669cc6c375d04504e2ba885d2d0
     bytes: 67215
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_24_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

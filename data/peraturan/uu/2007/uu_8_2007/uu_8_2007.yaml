@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2007_2007-01-02.txt
   pasal_count: 22
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fd7a33566de563edb191568d743e9a69016145776693915217832925bd660da6
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: fd7a33566de563edb191568d743e9a69016145776693915217832925bd660da6
     bytes: 25111
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_8_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29398/UU%20Nomor%208%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29398
     filename: UU Nomor 8 Tahun 2007_penjelasan.pdf
     sha256: b13a63b172d442c49e727b502e77f8e63879e9a4684e4f440824794c862391ce
     bytes: 10690
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_8_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

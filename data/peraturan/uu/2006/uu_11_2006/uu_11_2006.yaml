@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2006_2006-08-01.txt
   pasal_count: 273
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 72c743c444fae30b13a937ae7c8a3a4825ad7aa27f24c35db4c4a86b4b758ed1
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 510759c72f7c29859dabd4dfea4abaeacd79066d4d5485022630ffb5aa821191
@@ -52,6 +52,8 @@ bpk:
     sha256: 72c743c444fae30b13a937ae7c8a3a4825ad7aa27f24c35db4c4a86b4b758ed1
     bytes: 263556
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_11_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_18_2001

@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2006_2006-12-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d5bbc3833d906f85250718dbff24ccded83661f58e875c3d3c6112f3b17684f3
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: fea54220a1660c770f4b4fa16e8c826ae96fd59b4b285bc36cc984ff338ab0f2
@@ -58,6 +58,8 @@ bpk:
     sha256: d5bbc3833d906f85250718dbff24ccded83661f58e875c3d3c6112f3b17684f3
     bytes: 11048
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_21_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_67_2024

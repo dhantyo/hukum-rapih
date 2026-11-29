@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_31_2007_2007-08-10.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9cf84a6775fea6b82ae9123d284d3a13d0c7b11703657e8d30aabc2061a02703
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9925
 pdf_sha256: 0c2157b5848a9c5e256d8904b74652e1ce417a2c4171de0201c549faa2efa329
@@ -53,5 +53,7 @@ bpk:
     sha256: 9cf84a6775fea6b82ae9123d284d3a13d0c7b11703657e8d30aabc2061a02703
     bytes: 113934
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_31_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

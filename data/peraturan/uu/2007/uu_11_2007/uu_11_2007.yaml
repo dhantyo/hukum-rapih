@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2007_2007-01-02.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b2d80d8248d90fffefdd9716a43a3d1fbc58b4d5aaa48af575f200ca1c80dee5
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: b2d80d8248d90fffefdd9716a43a3d1fbc58b4d5aaa48af575f200ca1c80dee5
     bytes: 22343
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_11_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29407/UU%20Nomor%2011%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29407
     filename: UU Nomor 11 Tahun 2007_penjelasan.pdf
     sha256: 64b491a3ca29f91c692386a3b7ef157c6158efd0715f002c48976f2e105262a6
     bytes: 11383
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_11_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

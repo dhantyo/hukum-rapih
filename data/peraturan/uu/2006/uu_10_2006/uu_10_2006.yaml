@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2006_2006-07-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 35e96f16a134bb146c64f9461584f083225746de7ae7128fd1a5362586235a27
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9864
 pdf_sha256: ac5373e47ba4888b454f7f26a493138ce5d84ed36879887696268c69033eec99
@@ -56,6 +56,8 @@ bpk:
     sha256: 35e96f16a134bb146c64f9461584f083225746de7ae7128fd1a5362586235a27
     bytes: 10555
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_10_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_10_2008

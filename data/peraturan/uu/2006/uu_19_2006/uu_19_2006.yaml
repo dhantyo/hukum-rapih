@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2006_2006-12-28.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bb1d4932ffd8fcaca56a4553623fcaab772a38ee28ff955f912f079ef5fa1a45
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9922
 pdf_sha256: 11caf67c44d93e0a5999cd8960b488a5e192345a003b6f848c9c831e0f61f546
@@ -54,6 +54,8 @@ bpk:
     sha256: bb1d4932ffd8fcaca56a4553623fcaab772a38ee28ff955f912f079ef5fa1a45
     bytes: 18156
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_19_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_64_2024

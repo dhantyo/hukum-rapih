@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2007_2007-04-19.txt
   pasal_count: 67
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3e880d69f1f408a4e58f5bcf0b64db9a7d771c804e8e7489a626de20d41c7bc2
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -55,6 +55,8 @@ bpk:
     sha256: 3e880d69f1f408a4e58f5bcf0b64db9a7d771c804e8e7489a626de20d41c7bc2
     bytes: 57104
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_21_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

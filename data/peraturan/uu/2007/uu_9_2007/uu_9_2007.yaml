@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2007_2007-01-02.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 525f77f93dfe3cb0dd203962bbb9feda47650dbe856adc712a05b407a5e3dc08
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 525f77f93dfe3cb0dd203962bbb9feda47650dbe856adc712a05b407a5e3dc08
     bytes: 24036
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_9_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29402/UU%20Nomor%209%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29402
     filename: UU Nomor 9 Tahun 2007_penjelasan.pdf
     sha256: c9cf718bed82fc6e746710f7ce9f6fd61d8f0282d8d451dde56735198e6baed2
     bytes: 11645
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_9_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

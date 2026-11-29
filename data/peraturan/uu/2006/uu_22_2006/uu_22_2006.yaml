@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2006_2006-12-29.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f06d68634bb99c42267c742ae2dd44a8c357706a3afcd9adac83f1a279914d1b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9877
 pdf_sha256: 8f1370644d63322efa942f4a6b63a90cd3d2b280ecd2a9e8e30f349510f05244
@@ -54,5 +54,7 @@ bpk:
     sha256: f06d68634bb99c42267c742ae2dd44a8c357706a3afcd9adac83f1a279914d1b
     bytes: 15612
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2006/uu_22_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

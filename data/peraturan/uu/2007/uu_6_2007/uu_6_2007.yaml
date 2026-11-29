@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2007_2007-01-02.txt
   pasal_count: 23
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 48bc6c0711086f923e02f4bfc5d1c140cf1f50dd12b4b8429a9a59d59d7919b8
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 48bc6c0711086f923e02f4bfc5d1c140cf1f50dd12b4b8429a9a59d59d7919b8
     bytes: 22357
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_6_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/29393/UU%20Nomor%206%20Tahun%202007_penjelasan.pdf
     bpk_file_id: 29393
     filename: UU Nomor 6 Tahun 2007_penjelasan.pdf
     sha256: 025553be85495d9045a3dabb0af495b12f8af2ec62177ce2d0239456e860c4f1
     bytes: 10799
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_6_2007_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

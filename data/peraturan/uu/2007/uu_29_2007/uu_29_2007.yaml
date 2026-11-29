@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_29_2007_2007-07-30.txt
   pasal_count: 40
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 817a3929a01b5089fafa8f0e729852c2d6a92d0a7e87360f912178299b07427c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9963
 pdf_sha256: 4e1bee1dc01855c34f16686d094a2763d40682ffa6fc2674be7c08e0c1890603
@@ -54,6 +54,8 @@ bpk:
     sha256: 817a3929a01b5089fafa8f0e729852c2d6a92d0a7e87360f912178299b07427c
     bytes: 45257
     archive_url: https://archive.org/download/uu_29_2007/uu_29_2007_2007-07-30.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_29_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_2024
