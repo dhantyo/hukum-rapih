@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2020_2020-02-28.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0db8e06103886667e6628fde1c142b1ac9221fae0370ce7fc9ceeb49810033ec
   extra_pdf_sha256:
@@ -63,18 +63,24 @@ bpk:
     sha256: 0db8e06103886667e6628fde1c142b1ac9221fae0370ce7fc9ceeb49810033ec
     bytes: 605615
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_1_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/273243/UU%20Nomor%201%20Tahun%202020%20-%20Lamp.%20Eng.pdf
     bpk_file_id: 273243
     filename: UU Nomor 1 Tahun 2020 - Lamp. Eng.pdf
     sha256: 0bfb80ab8b2cd53c80d76391f0e5c860d6676906d3e78f6a9412b1759c7d4ff1
     bytes: 79368852
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_1_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/273245/UU%20Nomor%201%20Tahun%202020%20-%20Lamp.%20Indonesia.pdf
     bpk_file_id: 273245
     filename: UU Nomor 1 Tahun 2020 - Lamp. Indonesia.pdf
     sha256: c9c0c775ab7f2245a7b8da32f62f340fd80256567c345655ca86d0d41e65ae36
     bytes: 89328777
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_1_2020_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

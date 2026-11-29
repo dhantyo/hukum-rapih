@@ -36,7 +36,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2017_2017-01-12.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3dab799570ebc80f3c2caa86e96d00ced199af80af07b6721dd6b9b7eebd4afa
   extra_pdf_sha256:
@@ -49,7 +49,7 @@ versions:
     version: 2
     failed: []
     word_coverage: 0.9965
-    ocr_unknown_rate: 0.0195
+    ocr_unknown_rate: 0.0194
 pdf_sha256: 004740b550e1e6dcd445f93ec859532c06c33bf0444e37e6ae73add9d5ebbc90
 tanggal_pengundangan: '2017-01-12'
 tanggal_berlaku: '2017-01-12'
@@ -67,12 +67,16 @@ bpk:
     sha256: 3dab799570ebc80f3c2caa86e96d00ced199af80af07b6721dd6b9b7eebd4afa
     bytes: 829206
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_1_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/571/UU%20Nomor%201%20Tahun%202017%20-%20Lampiran.pdf
     bpk_file_id: 571
     filename: UU Nomor 1 Tahun 2017 - Lampiran.pdf
     sha256: 191d3699b87e73ab4abed4716ea563749984a3d1385cd9a81d7f874c5ae86019
     bytes: 13540421
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_1_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -81,7 +85,6 @@ bpk:
     skip: []
     reason: the law, then its Lampiran
 uji_materi: null
-reparse_error: 'v20: new text has 1541 words, stored text 4927'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu1-2017bt.pdf + https://peraturan.go.id/files/uu1-2017pjl.pdf:

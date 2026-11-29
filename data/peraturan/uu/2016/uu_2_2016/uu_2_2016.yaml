@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2016_2016-01-15.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0fb6cbbe45bfc499780b8dcf5f00a9b813f8e6b048a2f2b22f03ba4e33ada116
   extra_pdf_sha256:
@@ -60,12 +60,16 @@ bpk:
     sha256: 0fb6cbbe45bfc499780b8dcf5f00a9b813f8e6b048a2f2b22f03ba4e33ada116
     bytes: 29816
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_2_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27528/UU%20Nomor%202%20Tahun%202016%20-%20Penjelasan.pdf
     bpk_file_id: 27528
     filename: UU Nomor 2 Tahun 2016 - Penjelasan.pdf
     sha256: 67013d1f06a27c73964a718adbe21a622793c8f355c8426ec96fdab6f37232ce
     bytes: 26760
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_2_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

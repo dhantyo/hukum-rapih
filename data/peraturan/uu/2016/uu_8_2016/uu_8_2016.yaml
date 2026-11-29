@@ -45,6 +45,8 @@ bpk:
     sha256: 7c264bd5e109b81c9426963f9bb5f49fa8fed1dce5b6b24f240665e6e11f5a81
     bytes: 603956
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_8_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_4_1997
@@ -65,5 +67,5 @@ uji_materi:
     kusta, dan orang kecil, serta penyandang atau penderita penyakit kronis lainnya
     setelah melalui asesmen oleh tenaga medis yang merupakan pilihan secara sukarela
     dari penyandang atau penderita penyakit kronis”
-reparse_error: 'v20: new text has 152 pasal, stored text 153'
+reparse_error: 'v21: new text has 152 pasal, stored text 153'
 recheck: 'page no. 51; closing: no date of signing'

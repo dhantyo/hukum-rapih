@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2017_2017-11-22.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2e7b4688787ec77f5a39fe3024ba1bed5dc9c04f45c1816bbd5c273505b3e958
   ocr: true
@@ -40,10 +40,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9874
-    ocr_unknown_rate: 0.0029
+    ocr_unknown_rate: 0.0028
 tanggal_pengundangan: '2017-11-22'
 tanggal_berlaku: '2017-11-22'
 lembaran_negara: 'LN.2017/NO.240, TLN NO.6140, LL SETNEG : 4 HLM.'
@@ -60,6 +60,8 @@ bpk:
     sha256: 2e7b4688787ec77f5a39fe3024ba1bed5dc9c04f45c1816bbd5c273505b3e958
     bytes: 754383
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_17_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
 typed_pdf:

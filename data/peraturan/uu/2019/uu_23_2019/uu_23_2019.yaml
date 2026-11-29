@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_2019_2019-10-24.txt
   pasal_count: 87
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fe9ddf62aca3f4a934d8a4b7a15f39bc2aed48377a2f4f44c4b37497b1024007
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: fe9ddf62aca3f4a934d8a4b7a15f39bc2aed48377a2f4f44c4b37497b1024007
     bytes: 259810
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_23_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/114483/UU%20Nomor%2023%20Tahun%202019_pjl.pdf
     bpk_file_id: 114483
     filename: UU Nomor 23 Tahun 2019_pjl.pdf
     sha256: d44cc0ede6bfe3e23acab01cb80d4e78299fed3078e10b4a04de0a831657dcec
     bytes: 197284
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_23_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_56_1999

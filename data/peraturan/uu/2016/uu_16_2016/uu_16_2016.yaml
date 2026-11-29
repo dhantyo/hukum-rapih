@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2016_2016-10-24.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b71c12210b68a688b3829416ad9babb3e8616760efb991f722faa71b737c7227
   ocr: true
@@ -40,12 +40,12 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 128
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 8
     word_coverage: 0.9987
-    ocr_unknown_rate: 0.0077
+    ocr_unknown_rate: 0.0076
 pdf_sha256: 4a3bdf967f8be9736ed3b7a7fc5b57797ab63081e85a9249520e3477466b731b
 tanggal_pengundangan: '2016-10-25'
 tanggal_berlaku: '2016-10-25'
@@ -63,9 +63,10 @@ bpk:
     sha256: b71c12210b68a688b3829416ad9babb3e8616760efb991f722faa71b737c7227
     bytes: 3106832
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_16_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-reparse_error: 'v20: new text has 2475 words, stored text 16719'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu16-2016bt.pdf + https://peraturan.go.id/files/uu16-2016pjl.pdf:

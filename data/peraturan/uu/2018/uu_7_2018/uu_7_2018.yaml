@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2018_2018-08-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f53fff60a0a1397d4733a8495e28776abe8b9c19748de8a1dcdcc1f9349dc5c1
   ocr: true
@@ -42,7 +42,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9804
     ocr_unknown_rate: 0.0039
@@ -63,9 +63,10 @@ bpk:
     sha256: f53fff60a0a1397d4733a8495e28776abe8b9c19748de8a1dcdcc1f9349dc5c1
     bytes: 362097
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2018/uu_7_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-reparse_error: 'v20: new text has 587 words, stored text 1019'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu7-2018bt.pdf: kept old text (new text has

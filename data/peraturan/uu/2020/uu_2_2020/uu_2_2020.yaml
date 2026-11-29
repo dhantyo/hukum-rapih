@@ -37,7 +37,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2020_2020-05-16.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c695529b6149b262dcbd70a9a504418d876b88a4b9e7dded9bea4487d0939a4d
   ocr: true
@@ -45,7 +45,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 68
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9982
     ocr_unknown_rate: 0.0074
@@ -68,6 +68,8 @@ bpk:
     sha256: c695529b6149b262dcbd70a9a504418d876b88a4b9e7dded9bea4487d0939a4d
     bytes: 2878902
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_2_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_7_2021

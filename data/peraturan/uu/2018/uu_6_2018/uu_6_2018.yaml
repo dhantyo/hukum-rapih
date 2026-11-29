@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2018_2018-08-07.txt
   pasal_count: 98
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5dfcf27ad60c50f8241476251971bbae4586a824eec664561b9c798ee770763f
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 7
   ocr_unknown: 183
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9978
     ocr_unknown_rate: 0.0182
@@ -57,6 +57,8 @@ bpk:
     sha256: 5dfcf27ad60c50f8241476251971bbae4586a824eec664561b9c798ee770763f
     bytes: 3052237
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2018/uu_6_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_17_2023
@@ -76,7 +78,6 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50665/uu-no-1-tahun-1962
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 7843 words, stored text 10041'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu6-2018bt.pdf: kept old text (new text has

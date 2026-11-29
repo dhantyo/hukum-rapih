@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_2019_2019-10-24.txt
   pasal_count: 34
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d60a0802e270fd2fd4bc8e8f374923e80d41d2f619a4cb30b69931f33ad024c5
   extra_pdf_sha256:
@@ -54,12 +54,16 @@ bpk:
     sha256: d60a0802e270fd2fd4bc8e8f374923e80d41d2f619a4cb30b69931f33ad024c5
     bytes: 195722
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_24_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/114485/UU%20Nomor%2024%20Tahun%202019_Penj.pdf
     bpk_file_id: 114485
     filename: UU Nomor 24 Tahun 2019_Penj.pdf
     sha256: 4f98dd23c858d8555c78ff73b969ab91ebc13f3697c39e7ac7ad0eb2f3bbd9e4
     bytes: 169241
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_24_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2017_2017-09-20.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8fc07b7da2f514e622911661bfb18ffe5f2e7b9c602b00dca89439168db9df0a
   extra_pdf_sha256:
@@ -62,18 +62,24 @@ bpk:
     sha256: 8fc07b7da2f514e622911661bfb18ffe5f2e7b9c602b00dca89439168db9df0a
     bytes: 1232416
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_11_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/43002/UU%20Nomor%2011%20Tahun%202017%20-%20(Salinan%20Naskah%20Resmi).pdf
     bpk_file_id: 43002
     filename: UU Nomor 11 Tahun 2017 - (Salinan Naskah Resmi).pdf
     sha256: c714f737b92b6290186f2591d45f780a508203c079c7c92b12fcb9121f0cc09a
     bytes: 3177257
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_11_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/43003/UU%20Nomor%2011%20Tahun%202017%20-%20(Naskah%20Terjemahan).pdf
     bpk_file_id: 43003
     filename: UU Nomor 11 Tahun 2017 - (Naskah Terjemahan).pdf
     sha256: 11f8edbfc8af6add653b84fa398db6d5f8878d0ce67ab0aafe88d5ae1b417b91
     bytes: 472338
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_11_2017_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -84,7 +90,6 @@ bpk:
     reason: the law, then the convention original and its Indonesian translation as
       printed
 uji_materi: null
-reparse_error: 'v20: new text has 2034 words, stored text 30085'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu11-2017bt.pdf + https://peraturan.go.id/files/uu11-2017pjl.pdf:

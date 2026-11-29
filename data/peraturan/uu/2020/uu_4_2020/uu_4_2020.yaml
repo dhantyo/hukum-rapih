@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2020_2020-08-05.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1011c344e6f83c7fa3802d0a38828840cb1731e9df54bf05282da02e06f8ded4
   extra_pdf_sha256:
@@ -66,12 +66,16 @@ bpk:
     sha256: 1011c344e6f83c7fa3802d0a38828840cb1731e9df54bf05282da02e06f8ded4
     bytes: 292236
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_4_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/261609/UU%20Nomor%204%20Tahun%202020%20-%20Lampiran.pdf
     bpk_file_id: 261609
     filename: UU Nomor 4 Tahun 2020 - Lampiran.pdf
     sha256: df3374aeb357c2e91f3f942a70e99d15fd27cbdbade60b11ccbe8325890b4bef
     bytes: 4222617
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_4_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

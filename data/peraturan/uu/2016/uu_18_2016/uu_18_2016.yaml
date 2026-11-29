@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2016_2016-11-17.txt
   pasal_count: 44
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a75496a615f49eec2ac83ed3d2c21eb63d04862a7c6dd556877337cc38c11e50
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 34
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9951
     ocr_unknown_rate: 0.0023
@@ -59,6 +59,8 @@ bpk:
     sha256: a75496a615f49eec2ac83ed3d2c21eb63d04862a7c6dd556877337cc38c11e50
     bytes: 7305548
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_18_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
 history:
@@ -192,7 +194,6 @@ history:
     instruction: 18
     point: uu_18_2016_2017-08-21
     wording: read
-reparse_error: 'v20: new text has 9588 words, stored text 14581'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu18-2016bt.pdf: kept old text (new text has

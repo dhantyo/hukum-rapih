@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2016_2016-04-15.txt
   pasal_count: 55
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8ad564fe0163acbbc703ccaccda2e572ddc37d707b82fa39907a9674d52446bc
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 271bb86720c98ad633ea96e09b2fa613231381e392219770c509e3b1cb536be6
@@ -54,6 +54,8 @@ bpk:
     sha256: 8ad564fe0163acbbc703ccaccda2e572ddc37d707b82fa39907a9674d52446bc
     bytes: 359086
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_9_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_4_2023

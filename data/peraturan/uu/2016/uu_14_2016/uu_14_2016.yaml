@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2016_2016-09-28.txt
   pasal_count: 14
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6755d0431000af652d6aba53e176bb44516d48d4ed00adfb7c977492349e60f6
   extra_pdf_sha256:
@@ -56,12 +56,16 @@ bpk:
     sha256: 6755d0431000af652d6aba53e176bb44516d48d4ed00adfb7c977492349e60f6
     bytes: 45707
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_14_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/27560/UU%20Nomor%2014%20Tahun%202016%20-%20Penjelasan.pdf
     bpk_file_id: 27560
     filename: UU Nomor 14 Tahun 2016 - Penjelasan.pdf
     sha256: b6ed3da626b4c3fabd75578a32ef6b961c88dae3d91bbf06330e5379b6e37170
     bytes: 275018
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2016/uu_14_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

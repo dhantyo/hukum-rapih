@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2017_2017-11-20.txt
   pasal_count: 46
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 51697e8f4821175137c0264b576e743e0ee696f68818281cdb35499388890279
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 4
   ocr_unknown: 32
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9955
     ocr_unknown_rate: 0.0021
@@ -57,6 +57,8 @@ bpk:
     sha256: 51697e8f4821175137c0264b576e743e0ee696f68818281cdb35499388890279
     bytes: 5494222
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2017/uu_15_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
 typed_pdf:

@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2018_2018-08-23.txt
   pasal_count: 73
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae9a38006a2b0f6e70cc570ae84649500421e442d74ac59ec1abf2e6aecddbf7
   ocr: true
@@ -36,7 +36,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 14
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.998
     ocr_unknown_rate: 0.0014
@@ -57,6 +57,8 @@ bpk:
     sha256: ae9a38006a2b0f6e70cc570ae84649500421e442d74ac59ec1abf2e6aecddbf7
     bytes: 2824951
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2018/uu_9_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_20_1997
@@ -65,7 +67,6 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46006/uu-no-20-tahun-1997
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 6488 words, stored text 10286'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu9-2018bt.pdf: kept old text (new text has

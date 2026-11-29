@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_2019_2019-09-17.txt
   pasal_count: 15
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d3e40016c6acd8c1f7351fedb26805d6988c2f21e825d2f30ac2d55827d06f62
   extra_pdf_sha256:
@@ -62,18 +62,24 @@ bpk:
     sha256: d3e40016c6acd8c1f7351fedb26805d6988c2f21e825d2f30ac2d55827d06f62
     bytes: 1527343
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_12_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/112473/UU%20Nomor%2012%20Tahun%202019%20-%20Lamp..pdf
     bpk_file_id: 112473
     filename: UU Nomor 12 Tahun 2019 - Lamp..pdf
     sha256: c90f87b866a56d4a97e531e72c9ca66196bc0d01a4c572a515e89ff563fa24bb
     bytes: 20258880
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_12_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/112474/UU%20Nomor%2012%20Tahun%202019%20-%20Lamp....pdf
     bpk_file_id: 112474
     filename: UU Nomor 12 Tahun 2019 - Lamp....pdf
     sha256: b8345c27c3c4cf78d2b9306684b400263e6818fe312b78b7028023e59ce89ad1
     bytes: 23423693
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_12_2019_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2019_2019-01-10.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 19e8be2b3a0e56679ff8b07ee5311c2c060aa0e626eb394c7eb772d84c2683a8
   extra_pdf_sha256:
@@ -63,12 +63,16 @@ bpk:
     sha256: 19e8be2b3a0e56679ff8b07ee5311c2c060aa0e626eb394c7eb772d84c2683a8
     bytes: 249555
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_1_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/91609/UU%20Nomor%201%20Tahun%202019%20-%20Salinan%20perjanjian.pdf
     bpk_file_id: 91609
     filename: UU Nomor 1 Tahun 2019 - Salinan perjanjian.pdf
     sha256: 0fa58bb76bdb8ff3556a4d10b0157ab64fd490bac0bbcbf8e26b5792ad522895
     bytes: 24660505
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_1_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -77,7 +81,6 @@ bpk:
     skip: []
     reason: the law, then the treaty text
 uji_materi: null
-reparse_error: 'v20: new text has 894 words, stored text 9994'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu1-2019bt.pdf + https://peraturan.go.id/files/uu1-2019pjl.pdf:

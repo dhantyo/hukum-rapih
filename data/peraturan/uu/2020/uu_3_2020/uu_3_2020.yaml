@@ -183,7 +183,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2020_2020-06-10.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0b658c6120492bbfd570bb4372a201e1c8d0bb438f699ba20fd14b8f2425c68f
   ocr: true
@@ -191,7 +191,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 330
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.999
     ocr_unknown_rate: 0.0198
@@ -212,6 +212,8 @@ bpk:
     sha256: 0b658c6120492bbfd570bb4372a201e1c8d0bb438f699ba20fd14b8f2425c68f
     bytes: 4630137
     archive_url: https://archive.org/download/uu_3_2020/uu_3_2020_2020-06-10.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2020/uu_3_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_2_2025

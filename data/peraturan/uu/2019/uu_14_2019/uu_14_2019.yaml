@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2019_2019-10-01.txt
   pasal_count: 69
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7ad30c2fc882166bd8ff07d41aa40cbbd4f3d6ed68557d4ea5f9b974a47af8c9
   extra_pdf_sha256:
@@ -55,12 +55,16 @@ bpk:
     sha256: 7ad30c2fc882166bd8ff07d41aa40cbbd4f3d6ed68557d4ea5f9b974a47af8c9
     bytes: 251752
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_14_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/112810/UU%20Nomor%2014-2019_Penjelasan.pdf
     bpk_file_id: 112810
     filename: UU Nomor 14-2019_Penjelasan.pdf
     sha256: a380e3ad6640160ad497342d5b4abd8a250e1f7c50e92c84931ec3eb89740055
     bytes: 200131
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_14_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut sebagian:
     - id: uu_11_2009

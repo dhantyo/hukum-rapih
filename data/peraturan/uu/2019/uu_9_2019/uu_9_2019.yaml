@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2019_2019-08-01.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: edda0c1e739cb60364e0cae6611612039fa00d1c6d5ab04ab1886be5889f330c
   extra_pdf_sha256:
@@ -63,12 +63,16 @@ bpk:
     sha256: edda0c1e739cb60364e0cae6611612039fa00d1c6d5ab04ab1886be5889f330c
     bytes: 399451
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_9_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/107914/UU%20Nomor%209%20Tahun%202019%20-%20Lampiran.pdf
     bpk_file_id: 107914
     filename: UU Nomor 9 Tahun 2019 - Lampiran.pdf
     sha256: 8a768b8d0e39b014c568316b148eb8de581698784dca4c6ba7801f6e2b54ced5
     bytes: 11042064
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_9_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -77,7 +81,6 @@ bpk:
     skip: []
     reason: the law first, then the treaty text in Lampiran
 uji_materi: null
-reparse_error: 'v20: new text has 846 words, stored text 10463'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu9-2019bt.pdf + https://peraturan.go.id/files/uu9-2019pjl.pdf:

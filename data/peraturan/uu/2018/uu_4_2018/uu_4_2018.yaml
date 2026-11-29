@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_2018_2018-05-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5c2ea59ba287cecdff9157b879fbbd6a44d327462c96332e89cc7afb20730f8a
   ocr: true
@@ -42,10 +42,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 21
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9913
-    ocr_unknown_rate: 0.0091
+    ocr_unknown_rate: 0.009
 pdf_sha256: 8d55d680470512255d5693f53747b4b07b6302b33189c9bf4c85232a2ea90ebb
 tanggal_pengundangan: '2018-05-25'
 tanggal_berlaku: '2018-05-25'
@@ -63,9 +63,10 @@ bpk:
     sha256: 5c2ea59ba287cecdff9157b879fbbd6a44d327462c96332e89cc7afb20730f8a
     bytes: 946814
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2018/uu_4_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-reparse_error: 'v20: new text has 614 words, stored text 2307'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu4-2018bt.pdf: kept old text (new text has

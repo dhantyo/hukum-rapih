@@ -59,7 +59,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2018_2018-06-21.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 41395f938a86a60fa231a1b2aaed0b8e21a7fec815601079c9a4e05e8ada7ec0
   ocr: true
@@ -67,7 +67,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 19
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9959
     ocr_unknown_rate: 0.0028
@@ -88,6 +88,8 @@ bpk:
     sha256: 41395f938a86a60fa231a1b2aaed0b8e21a7fec815601079c9a4e05e8ada7ec0
     bytes: 2777837
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2018/uu_5_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023
@@ -123,7 +125,6 @@ uji_materi:
     menjadi selengkapnya berbunyi, “Permohonan sebagaimana dimaksud pada ayat (2)
     dapat diajukan paling lama 10 (sepuluh) tahun terhitung sejak tanggal Undang-Undang
     ini mulai berlaku”.
-reparse_error: 'v20: new text has 4596 words, stored text 6822'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu5-2018bt.pdf: kept old text (new text has

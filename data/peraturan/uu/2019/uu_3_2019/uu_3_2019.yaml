@@ -35,7 +35,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2019_2019-01-10.txt
   pasal_count: 2
-  parser_version: 20
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae7d6e2775be73f2c21caa0540cf26d513efa289f5d47b52bbc2b348ca55e735
   extra_pdf_sha256:
@@ -66,12 +66,16 @@ bpk:
     sha256: ae7d6e2775be73f2c21caa0540cf26d513efa289f5d47b52bbc2b348ca55e735
     bytes: 295402
     archive_url: https://archive.org/download/uu_3_2019/uu_3_2019_2019-01-10.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_3_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/91619/UU%20Nomor%203%20Tahun%202019%20-%20Salinan%20Kesepahaman.pdf
     bpk_file_id: 91619
     filename: UU Nomor 3 Tahun 2019 - Salinan Kesepahaman.pdf
     sha256: b0631b5c137694004f54a40f49594ad3366354df66b7c7e3d3866b4b3f9a405a
     bytes: 13329347
     archive_url: https://archive.org/download/uu_3_2019/uu_3_2019_2019-01-10_2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2019/uu_3_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -80,7 +84,6 @@ bpk:
     skip: []
     reason: law first, then the attached memorandum text
 uji_materi: null
-reparse_error: 'v20: new text has 1121 words, stored text 5079'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu3-2019bt.pdf + https://peraturan.go.id/files/uu3-2019pjl.pdf:
