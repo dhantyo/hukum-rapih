@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1985_1985-02-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c01b6385db3db1466b5d18ee5fef9611af8bbb019435a8207ea18fc634d92d02
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: c01b6385db3db1466b5d18ee5fef9611af8bbb019435a8207ea18fc634d92d02
@@ -53,6 +53,8 @@ bpk:
     sha256: c01b6385db3db1466b5d18ee5fef9611af8bbb019435a8207ea18fc634d92d02
     bytes: 25413
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1985/uu_3_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_1999

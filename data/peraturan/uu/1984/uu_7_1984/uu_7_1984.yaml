@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1984_1984-07-24.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b6f36c85129eee946ee59f4d0fe1461247c3efe2fd355778f5ec0c44817dd2cd
   checks:
@@ -55,12 +55,16 @@ bpk:
     sha256: b6f36c85129eee946ee59f4d0fe1461247c3efe2fd355778f5ec0c44817dd2cd
     bytes: 34815
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_7_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/175140/UU_1984_7.pdf
     bpk_file_id: 175140
     filename: UU_1984_7.pdf
     sha256: 1625806124de60c7a917f30b22088037209dd3256bf6f502d3c3baee4c50d5cf
     bytes: 243351
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_7_1984_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1984_1984-03-10.txt
   pasal_count: 8
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 77b6978b6a67eb5c0cde90bbe700225dd609741cfdc7f237b32cf42c1117bff8
   extra_pdf_sha256:
@@ -60,12 +60,16 @@ bpk:
     sha256: 77b6978b6a67eb5c0cde90bbe700225dd609741cfdc7f237b32cf42c1117bff8
     bytes: 40294
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_1_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/315477/UU%20Nomor%201%20Tahun%201984%20_%20Lamp..pdf
     bpk_file_id: 315477
     filename: UU Nomor 1 Tahun 1984 _ Lamp..pdf
     sha256: 73471a06d851165d6359141df77bd8d68cf061965e290f5972d016a3dea0c805
     bytes: 539211
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_1_1984_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_7_1985
@@ -81,7 +85,6 @@ bpk:
     skip: []
     reason: the law, then its Lampiran
 uji_materi: null
-reparse_error: 'v20: new text has 1815 words, stored text 4227'
 typed_pdf:
   outcome: kept
   note: 'https://peraturan.go.id/files/uu1-1984.pdf: kept old text (new text has 1815

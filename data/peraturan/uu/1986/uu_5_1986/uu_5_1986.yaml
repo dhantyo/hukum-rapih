@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1986_1986-12-29.txt
   pasal_count: 145
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e7e98ac83cfe7fc3a4a7c2f7ad4b93c9d1729433c54ce1c62c86e8716dc96bdc
   checks:
@@ -52,12 +52,16 @@ bpk:
     sha256: 8dabcc6be5312e1212b6cbed52560b86b309ffca28de6bf15eaef6378f4fab94
     bytes: 139721
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1986/uu_5_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/47525/UU_NO_5_1986-1.pdf
     bpk_file_id: 47525
     filename: UU_NO_5_1986-1.pdf
     sha256: e7e98ac83cfe7fc3a4a7c2f7ad4b93c9d1729433c54ce1c62c86e8716dc96bdc
     bytes: 238563
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1986/uu_5_1986_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_51_2009

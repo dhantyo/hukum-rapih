@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1983_1983-12-31.txt
   pasal_count: 36
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 27a630958ba1066df3407313bdbf7f2cd0642cb707de98e0861797c191c6e691
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: body 27
@@ -57,6 +57,8 @@ bpk:
     sha256: 27a630958ba1066df3407313bdbf7f2cd0642cb707de98e0861797c191c6e691
     bytes: 260940
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1983/uu_7_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

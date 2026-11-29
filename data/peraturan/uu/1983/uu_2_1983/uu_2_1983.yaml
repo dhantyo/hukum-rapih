@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1983_1983-02-28.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6f02fa7e3072ce0837f8323375c35088c4689a9a0028f0be923dbfb9befd140c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 95d1c0a296f887dfca6db487e8b840271177b558904d3cd92564622a0738cc88
@@ -53,5 +53,7 @@ bpk:
     sha256: 6f02fa7e3072ce0837f8323375c35088c4689a9a0028f0be923dbfb9befd140c
     bytes: 39307
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1983/uu_2_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

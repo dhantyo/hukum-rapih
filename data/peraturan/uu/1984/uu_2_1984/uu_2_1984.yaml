@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1984_1984-06-05.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 72954329ba0278b95f02f799591dc6c5c65f7492d996579368f1f2348e3ad056
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.994
 pdf_sha256: e3c6a816568568279cba5e32e54733bf6396780c87743b05354e8e4c3c57ebb2
@@ -53,5 +53,7 @@ bpk:
     sha256: 72954329ba0278b95f02f799591dc6c5c65f7492d996579368f1f2348e3ad056
     bytes: 27763
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_2_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

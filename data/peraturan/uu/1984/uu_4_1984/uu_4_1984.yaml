@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1984_1984-06-22.txt
   pasal_count: 17
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 90006013b22de83d25d8c5c61bc0f385c85a77126e7b893d71016f70b62616cd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 92e60e41add09051797bd9bf4511e177a74ad5559106264e20fa0758b73938ce
@@ -52,6 +52,8 @@ bpk:
     sha256: 90006013b22de83d25d8c5c61bc0f385c85a77126e7b893d71016f70b62616cd
     bytes: 59505
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1984/uu_4_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_17_2023

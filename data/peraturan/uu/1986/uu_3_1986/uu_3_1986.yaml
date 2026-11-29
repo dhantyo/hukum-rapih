@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1986_1986-06-04.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 45777d0cae47a95560cc461ce6b7f9c0f66fa4f87a503196ef346cd09cba9d74
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.997
 pdf_sha256: 9b65625b20e18762616ce72ad680b5efaf6bb572ee46b71a906d7abe7c6d9527
@@ -54,6 +54,8 @@ bpk:
     sha256: 45777d0cae47a95560cc461ce6b7f9c0f66fa4f87a503196ef346cd09cba9d74
     bytes: 30516
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1986/uu_3_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_4_1985

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1985_1985-12-27.txt
   pasal_count: 31
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d30dab656b6635f02c7c2430b514a29d2ef437796cbd7fe62a76b5b7ea3b3175
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -55,6 +55,8 @@ bpk:
     sha256: d30dab656b6635f02c7c2430b514a29d2ef437796cbd7fe62a76b5b7ea3b3175
     bytes: 107609
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1985/uu_12_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_12_1994

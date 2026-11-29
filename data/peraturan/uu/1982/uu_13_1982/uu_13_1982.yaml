@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1982_1982-08-20.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b6a1e0ec1541fa68e24f4f442f4731c378f8e68abddfbbb190580d9a72b7d8a4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9947
 pdf_sha256: e1129f75035f83745c2e67bed8694e1d5fc9469dcf1d734c29f8313a7341a2d1
@@ -54,5 +54,7 @@ bpk:
     sha256: b6a1e0ec1541fa68e24f4f442f4731c378f8e68abddfbbb190580d9a72b7d8a4
     bytes: 30147
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1982/uu_13_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

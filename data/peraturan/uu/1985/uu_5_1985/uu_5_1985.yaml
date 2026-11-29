@@ -45,6 +45,8 @@ bpk:
     sha256: 4a867946c37f90b4045359115927d564c2aac977456480b4e534f5780dc9f86c
     bytes: 94507
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1985/uu_5_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_6_1999
@@ -54,5 +56,5 @@ bpk:
       note: null
   tanggal_pengundangan: '1985-03-18'
 uji_materi: null
-reparse_error: 'v20: new text has 26 pasal, stored text 32'
+reparse_error: 'v21: new text has 26 pasal, stored text 32'
 recheck: 'watermark 10; closing: no date of signing'

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1982_1982-09-20.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b97cc9b4081df4171aa36eab908ce8c9bccbaf21a4e7ffd591475dfc5a5ce752
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 0157028fd7712e5136d70a64adc00b2c1813506da993b8d6701f56b10871ba1f
@@ -54,6 +54,8 @@ bpk:
     sha256: b97cc9b4081df4171aa36eab908ce8c9bccbaf21a4e7ffd591475dfc5a5ce752
     bytes: 55220
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1982/uu_21_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_40_1999

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1985_1985-12-27.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6d79f896dfe3fd861b1f37c11acd3ce7b8b04305af8fc1c42459014813d1a1bf
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 6d79f896dfe3fd861b1f37c11acd3ce7b8b04305af8fc1c42459014813d1a1bf
@@ -53,6 +53,8 @@ bpk:
     sha256: 6d79f896dfe3fd861b1f37c11acd3ce7b8b04305af8fc1c42459014813d1a1bf
     bytes: 61642
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1985/uu_13_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_10_2020

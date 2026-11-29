@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1985_1985-06-17.txt
   pasal_count: 20
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 42ba706a7a9e12ebad583e4e414c3e7e78c1491f820932f258174f51f1bce8a2
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 42ba706a7a9e12ebad583e4e414c3e7e78c1491f820932f258174f51f1bce8a2
@@ -53,6 +53,8 @@ bpk:
     sha256: 42ba706a7a9e12ebad583e4e414c3e7e78c1491f820932f258174f51f1bce8a2
     bytes: 40938
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1985/uu_8_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_17_2013
