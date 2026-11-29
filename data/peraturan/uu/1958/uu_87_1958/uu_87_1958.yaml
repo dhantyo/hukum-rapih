@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_87_1958_1958-12-27.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 21a5c6c39bfe3076fe3027e117602c666cf21c21d54264fe4cc62c73799ae523
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9941
 pdf_sha256: 9edf6df9a90c6ef33cd68b8c8b1eaf91f415bff6a65cb491105eb8d234decfac
@@ -53,6 +53,8 @@ bpk:
     sha256: 21a5c6c39bfe3076fe3027e117602c666cf21c21d54264fe4cc62c73799ae523
     bytes: 27088
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_87_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_18_1997

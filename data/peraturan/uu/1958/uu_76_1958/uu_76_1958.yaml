@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_76_1958_1958-10-07.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ae235f757dea38f17e8bc1dda3a157249343824a413d380c714a832fd7ddcaf6
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9961
 pdf_sha256: 181666b424e94b0945b5199d6730b7d16fb302b555306fa10dd2761115f4bc85
@@ -56,5 +56,7 @@ bpk:
     sha256: ae235f757dea38f17e8bc1dda3a157249343824a413d380c714a832fd7ddcaf6
     bytes: 182231
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_76_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

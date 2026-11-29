@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1960_1960-01-07.txt
   pasal_count: 17
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 988972532152c1fc3de7e80887b3803ddcbe5024a914ad26f5e73e75ad945a99
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 988972532152c1fc3de7e80887b3803ddcbe5024a914ad26f5e73e75ad945a99

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_81_1958_1958-10-23.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9b3a77829ec2e18f76662922653e165107f7427b79c7da436954666ea31b18cf
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 67bad36fd72ac8a6718704df631f979f0cdff37287ccd4a207e3bc13d4a685aa
@@ -54,6 +54,8 @@ bpk:
     sha256: 9b3a77829ec2e18f76662922653e165107f7427b79c7da436954666ea31b18cf
     bytes: 56693
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_81_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_16_1958

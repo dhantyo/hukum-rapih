@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1959_1959-02-24.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1ed8bb42d437ec0a977b48c83b08180a12fa867196dae39d46a7284d4a259107
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9855
 pdf_sha256: 1ed8bb42d437ec0a977b48c83b08180a12fa867196dae39d46a7284d4a259107
@@ -54,5 +54,7 @@ bpk:
     sha256: 1ed8bb42d437ec0a977b48c83b08180a12fa867196dae39d46a7284d4a259107
     bytes: 25852
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1959/uu_3_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

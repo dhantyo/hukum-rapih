@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1959_1959-03-09.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 77e6996a51e57616611b936c68affc6329b716b3b4eead2f5113a8666fe9a563
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9942
 pdf_sha256: af72582e7b459f7d4a14da19112d62d34d1a3b6f1e9b110c3e1fcedc43253653
@@ -53,6 +53,8 @@ bpk:
     sha256: 77e6996a51e57616611b936c68affc6329b716b3b4eead2f5113a8666fe9a563
     bytes: 29528
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1959/uu_5_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_17_1997

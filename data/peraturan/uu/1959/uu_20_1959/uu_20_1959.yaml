@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c19c0770efa8452a8bbc6aa8746115eb84439845bbfbfe9bf9bc14d114ceb41a
   ocr: true
@@ -41,7 +41,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 0
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0
@@ -61,5 +61,7 @@ bpk:
     sha256: c19c0770efa8452a8bbc6aa8746115eb84439845bbfbfe9bf9bc14d114ceb41a
     bytes: 818506
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1959/uu_20_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

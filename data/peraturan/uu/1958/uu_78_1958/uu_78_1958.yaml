@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_78_1958_1958-10-14.txt
   pasal_count: 21
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a0802e335551b81a41f97b3fb4782e484ced5c271d5180f4a0702f6feb875945
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9992
 pdf_sha256: 33b34f9a9ff1fa57c9b3de4be4718fa05d66564ed0681a73051b5e35897510b3
@@ -54,6 +54,8 @@ bpk:
     sha256: a0802e335551b81a41f97b3fb4782e484ced5c271d5180f4a0702f6feb875945
     bytes: 264761
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_78_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_16_1965

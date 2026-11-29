@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_82_1958_1958-12-17.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 219a72fb2e8dd5f569490731ef45e37e9b1bba1d13e2aaf03833432a3db54e0c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9957
 tanggal_pengundangan: '1958-12-17'
@@ -58,5 +58,7 @@ bpk:
     sha256: 219a72fb2e8dd5f569490731ef45e37e9b1bba1d13e2aaf03833432a3db54e0c
     bytes: 28947
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_82_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

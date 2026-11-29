@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1959_1959-03-28.txt
   pasal_count: 6
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0c65078701aca8f568c8917d62a66541111c705c79b770c5bcadfa5bcbe9e91f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 0c65078701aca8f568c8917d62a66541111c705c79b770c5bcadfa5bcbe9e91f
@@ -52,6 +52,8 @@ bpk:
     sha256: 0c65078701aca8f568c8917d62a66541111c705c79b770c5bcadfa5bcbe9e91f
     bytes: 39558
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1959/uu_10_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_11_1961

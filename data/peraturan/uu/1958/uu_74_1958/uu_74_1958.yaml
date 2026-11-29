@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_74_1958_1958-08-11.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4dea84b8d1ec04bb4116752bddc09aee7064c94113808b5a958212979b9970c6
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 4fcf07df5c5ac7848fcda264f391779aaa22771c81b3ce12de7c1972763d0f0a
@@ -56,6 +56,8 @@ bpk:
     sha256: 4dea84b8d1ec04bb4116752bddc09aee7064c94113808b5a958212979b9970c6
     bytes: 251438
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_74_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_18_1997

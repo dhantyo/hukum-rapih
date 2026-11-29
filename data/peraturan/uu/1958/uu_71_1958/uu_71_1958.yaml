@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_71_1958_1958-09-09.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 59e38a72333ac876055a22ed9945fd62b022e6dcfa7a6518d618fe32bdc2efcd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9958
 pdf_sha256: 10eb2ab6a3eff7416f3f16dfc1709842c1957eae1dcc111f67a9a6e3e327d12c
@@ -56,6 +56,8 @@ bpk:
     sha256: 59e38a72333ac876055a22ed9945fd62b022e6dcfa7a6518d618fe32bdc2efcd
     bytes: 178494
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_71_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_27_1953

@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_77_1958_1958-09-02.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd449aae24e463c12c39015fcafa839c48892141d784f2c740a06a9bbbc209c7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 8162cbef2aaac3bb8fd6c94f058bc68f9a32e27028f22783a84db3ff99206eda
@@ -56,6 +56,8 @@ bpk:
     sha256: dd449aae24e463c12c39015fcafa839c48892141d784f2c740a06a9bbbc209c7
     bytes: 211767
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_77_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: perppu_43_1960

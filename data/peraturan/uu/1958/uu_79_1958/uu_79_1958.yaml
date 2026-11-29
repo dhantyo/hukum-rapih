@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_79_1958_1958-10-19.txt
   pasal_count: 50
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 17e3593da80022e6081acfa9297355bd4203c690cc4b89970e4e01cc87e1e1f7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 75eb08a56a8fb5c50781283e1a0f39beb4f547ced3a373da7685f99a5bf6ec93
@@ -53,6 +53,8 @@ bpk:
     sha256: 17e3593da80022e6081acfa9297355bd4203c690cc4b89970e4e01cc87e1e1f7
     bytes: 326991
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_79_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_14_1965
