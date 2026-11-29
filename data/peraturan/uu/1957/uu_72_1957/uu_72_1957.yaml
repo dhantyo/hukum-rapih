@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_72_1957_1957-11-19.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c1fae67c4314582eaa4de7e7ff529cba5b6d392976e4ba6499590f58a778922d
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9936
 tanggal_pengundangan: '1957-11-29'
@@ -53,6 +53,8 @@ bpk:
     sha256: c1fae67c4314582eaa4de7e7ff529cba5b6d392976e4ba6499590f58a778922d
     bytes: 30305
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1957/uu_72_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null

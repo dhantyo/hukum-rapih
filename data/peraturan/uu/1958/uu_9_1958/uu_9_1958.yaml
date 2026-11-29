@@ -47,12 +47,16 @@ bpk:
     sha256: 016d4b530bd2e94c533c433675f71cfebfcf48efefe1b99e3ff0a8686da2bfc5
     bytes: 28243
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_9_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/40927/UU%20Nomor%209%20Tahun%201958(LAMPIRAN).pdf
     bpk_file_id: 40927
     filename: UU Nomor 9 Tahun 1958(LAMPIRAN).pdf
     sha256: 118847f8cd67013fff4403cf32c4662ad740ac2b93c48e8b1f65d3fd91abfa66
     bytes: 36296
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_9_1958_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
   file_order:
     order:
@@ -62,4 +66,4 @@ bpk:
     reason: the law first, then its Lampiran (the agreement text)
 uji_materi: null
 recheck: file order set (decision 0023)
-reparse_error: 'v20: new text has 3 pasal, stored text 11'
+reparse_error: 'v21: new text has 3 pasal, stored text 11'

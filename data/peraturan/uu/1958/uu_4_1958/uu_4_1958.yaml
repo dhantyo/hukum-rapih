@@ -51,6 +51,8 @@ bpk:
     sha256: bf5cba3d6cb68acd1ada4f853b589d6cbdc8eb6b71ead08398a995fbe738db00
     bytes: 33873
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_4_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null
@@ -61,5 +63,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52918/uudrt-no-7-tahun-1953
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 1026 words, stored text 1779'
+reparse_error: 'v21: new text has 1026 words, stored text 1779'
 recheck: 'missed heading in body 4; watermark 11; closing: no date of signing'

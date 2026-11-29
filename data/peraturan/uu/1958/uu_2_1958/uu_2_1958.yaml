@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1958_1958-01-11.txt
   pasal_count: 3
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 243dd444436c7b371db1b404fe404959093a20c0dad7444d462bb94e1555750c
   extra_pdf_sha256:
@@ -40,7 +40,7 @@ versions:
     failed: []
     word_coverage: 0.9989
 pdf_sha256: b25b956f4be44421bfe77e8dde0cc4010bf5c876da7930173f62f98a6104a47c
-tanggal_pengundangan: '1955-04-22'
+tanggal_pengundangan: '1958-01-27'
 tanggal_berlaku: '1958-01-27'
 lembaran_negara: 'LN. 1958 No. 5, LL SETNEG : 3 HLM'
 subjek: KEWARGANEGARAAN DAN IMIGRASI - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN
@@ -57,12 +57,16 @@ bpk:
     sha256: 243dd444436c7b371db1b404fe404959093a20c0dad7444d462bb94e1555750c
     bytes: 24873
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_2_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/53752/UU%20Nomor%202%20Tahun%201958(LAMPIRAN).pdf
     bpk_file_id: 53752
     filename: UU Nomor 2 Tahun 1958(LAMPIRAN).pdf
     sha256: 5ce9e90902690a986f73ba2741d8886bce509805749694e0721d0e7120afd711
     bytes: 47157
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1958/uu_2_1958_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_4_1969
