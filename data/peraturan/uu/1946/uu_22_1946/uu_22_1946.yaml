@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1946_1946-11-21.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c08151e98013be39083b7a6ebf9ee570ae80c65c82ecaaa8e375baa3e857c620
   checks:
@@ -50,6 +50,8 @@ bpk:
     sha256: c08151e98013be39083b7a6ebf9ee570ae80c65c82ecaaa8e375baa3e857c620
     bytes: 60612
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1946/uu_22_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_32_1954

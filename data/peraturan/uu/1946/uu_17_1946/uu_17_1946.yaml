@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1946_1946-10-01.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 39861f20b76bf763deec48b6948a1d9b8337f912851e777c1f4be28e81576489
   checks:
@@ -50,5 +50,7 @@ bpk:
     sha256: 39861f20b76bf763deec48b6948a1d9b8337f912851e777c1f4be28e81576489
     bytes: 41398
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1946/uu_17_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

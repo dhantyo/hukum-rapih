@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_1946_1946-11-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c76e7d96366251449f83c788ec2bdbc99b58310471248f9058ce59319a9f167c
   checks:
@@ -51,6 +51,8 @@ bpk:
     sha256: c76e7d96366251449f83c788ec2bdbc99b58310471248f9058ce59319a9f167c
     bytes: 41156
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1946/uu_23_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_74_1957

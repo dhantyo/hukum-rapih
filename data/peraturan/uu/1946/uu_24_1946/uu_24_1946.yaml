@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_1946_1946-11-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 52083b586e807802b577a5389ff7affade17bf15e7683df7530cabb294a26e91
   checks:
@@ -51,5 +51,7 @@ bpk:
     sha256: 52083b586e807802b577a5389ff7affade17bf15e7683df7530cabb294a26e91
     bytes: 41069
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1946/uu_24_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
