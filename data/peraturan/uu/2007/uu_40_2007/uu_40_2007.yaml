@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_40_2007_2007-08-16.txt
   pasal_count: 161
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 46b8cc0283bc99b5fe5bda856d3c3dfdefddce9661e9afe4d0106d3f96c6481b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 2dbced16d6ecbe4a68bff4b456a8d92318d4e9e2da676ccd65c8924807f7aa82
@@ -52,6 +52,8 @@ bpk:
     sha256: 46b8cc0283bc99b5fe5bda856d3c3dfdefddce9661e9afe4d0106d3f96c6481b
     bytes: 596665
     archive_url: https://archive.org/download/uu_40_2007/uu_40_2007_2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_40_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

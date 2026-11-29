@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_45_2007_2007-11-06.txt
   pasal_count: 18
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6ec5ccc5b272116cb3876939fc42cb9de718a8b0f78960d730fce0878a7abfb
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9982
 pdf_sha256: e6ec5ccc5b272116cb3876939fc42cb9de718a8b0f78960d730fce0878a7abfb

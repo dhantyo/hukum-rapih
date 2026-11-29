@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2008_2008-07-16.txt
   pasal_count: 70
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ba044926efef1ab4d9ce708fa715dcd549532ed3ed257d9b9640b61d91c48ecd
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9985
 pdf_sha256: d106a1645d4fdc5ce3c3f639b1a83d0733751335e84c8a6f971053550507a415
@@ -52,6 +52,8 @@ bpk:
     sha256: ba044926efef1ab4d9ce708fa715dcd549532ed3ed257d9b9640b61d91c48ecd
     bytes: 223080
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_21_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_6_2023

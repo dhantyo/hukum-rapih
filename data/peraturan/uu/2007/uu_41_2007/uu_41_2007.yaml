@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_41_2007_2007-09-22.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 56c53e048f4a0c027b2ed88ef0f48a50dd4d4d1d28e95d67ee4fd89ada89c6d7
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 760d10bfb8f4c463c1fc01a87e401077555aa64b7265a57ab07f9d5135e83294
@@ -54,6 +54,8 @@ bpk:
     sha256: 56c53e048f4a0c027b2ed88ef0f48a50dd4d4d1d28e95d67ee4fd89ada89c6d7
     bytes: 204457
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_41_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_18_2006

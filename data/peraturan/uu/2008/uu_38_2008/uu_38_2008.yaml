@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_38_2008_2008-11-06.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6e1c1cee808c255fff7c4c2c3b7ef665d9d412742e681e7955c5d944f158a6e4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9785
 pdf_sha256: 76c513bea724803cc1f9f582b65104315ad7c764d466e2517657cd813d43cedf
@@ -54,5 +54,7 @@ bpk:
     sha256: 6e1c1cee808c255fff7c4c2c3b7ef665d9d412742e681e7955c5d944f158a6e4
     bytes: 59507
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_38_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2008_2008-05-07.txt
   pasal_count: 32
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e04f6c2cd8a92697351421e1bfe8f78b5a1ec91304f937c4177b5c20c5a6a836
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 2f6a7d48f73f945c61e94e5b2787ce568859a5f03621235f2832ee8a5a16f9ba
@@ -52,5 +52,7 @@ bpk:
     sha256: e04f6c2cd8a92697351421e1bfe8f78b5a1ec91304f937c4177b5c20c5a6a836
     bytes: 134550
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_19_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

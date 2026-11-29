@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_2008_2008-07-21.txt
   pasal_count: 23
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 864c5134e277607c06f80be265c0190e74d2c6c0507753968a571ac948c995f4
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -55,5 +55,7 @@ bpk:
     sha256: 864c5134e277607c06f80be265c0190e74d2c6c0507753968a571ac948c995f4
     bytes: 105756
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_22_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

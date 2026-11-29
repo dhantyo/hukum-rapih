@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2008_2008-04-30.txt
   pasal_count: 64
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1265f6ec0dba866732982fe5036f88836967fd87cc346a2e53f75d39f12fd717
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 98eb4b06461ac3ccb52237e3c79e48a339a70a2a372611d706424c9ad27edb50
@@ -52,6 +52,8 @@ bpk:
     sha256: 1265f6ec0dba866732982fe5036f88836967fd87cc346a2e53f75d39f12fd717
     bytes: 183905
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2008/uu_14_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi:
 - putusan: 77/PUU-XIV/2016

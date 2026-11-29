@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_2008_2008-07-25.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e407864d0280fc49116a07e5ebc2d3613013f05bc3f49d92a6991287a122b586
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9726
 pdf_sha256: e407864d0280fc49116a07e5ebc2d3613013f05bc3f49d92a6991287a122b586

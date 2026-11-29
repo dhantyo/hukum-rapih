@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_42_2007_2007-10-23.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7e0569af653a1a2ee78379f3c7604c330c426025a3624a7d848fe96252330ac0
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 314dc5211fc214f8bbb99c5ea7dde73129f9f3f43ad6f2bf95e34b1da141cc85
@@ -55,5 +55,7 @@ bpk:
     sha256: 7e0569af653a1a2ee78379f3c7604c330c426025a3624a7d848fe96252330ac0
     bytes: 110890
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2007/uu_42_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
