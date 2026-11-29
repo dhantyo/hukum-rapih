@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2002_2002-04-10.txt
   pasal_count: 26
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6678f266ac943f46cc5fcdb24b9442ac14a4345a3fa8fb8a90667a93215fbc4b
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 6678f266ac943f46cc5fcdb24b9442ac14a4345a3fa8fb8a90667a93215fbc4b
@@ -56,5 +56,7 @@ bpk:
     sha256: 6678f266ac943f46cc5fcdb24b9442ac14a4345a3fa8fb8a90667a93215fbc4b
     bytes: 153107
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_5_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

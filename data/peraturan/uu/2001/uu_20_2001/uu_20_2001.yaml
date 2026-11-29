@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_2001_2001-11-21.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cee68ff5d2c0877a7e2f611dbcc24c009c1358a09cc260caedc287b993bba0b4
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: cee68ff5d2c0877a7e2f611dbcc24c009c1358a09cc260caedc287b993bba0b4
@@ -53,6 +53,8 @@ bpk:
     sha256: cee68ff5d2c0877a7e2f611dbcc24c009c1358a09cc260caedc287b993bba0b4
     bytes: 111727
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2001/uu_20_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

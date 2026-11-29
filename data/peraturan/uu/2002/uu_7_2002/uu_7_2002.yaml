@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2002_2002-04-10.txt
   pasal_count: 19
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0de1bfa5eaafabe5495325e1ec166fb61fc67e22f7dd6b57e6c7b149ecfccc7c
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9929
 pdf_sha256: 0de1bfa5eaafabe5495325e1ec166fb61fc67e22f7dd6b57e6c7b149ecfccc7c
@@ -53,6 +53,8 @@ bpk:
     sha256: 0de1bfa5eaafabe5495325e1ec166fb61fc67e22f7dd6b57e6c7b149ecfccc7c
     bytes: 119600
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_7_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_3_2022

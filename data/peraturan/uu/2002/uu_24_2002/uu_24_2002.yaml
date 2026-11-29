@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_2002_2002-10-22.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6dcf3014340554f3d47148710c73054efba991fc01cf4635db15caf93c472afb
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9993
 pdf_sha256: 6dcf3014340554f3d47148710c73054efba991fc01cf4635db15caf93c472afb
@@ -52,6 +52,8 @@ bpk:
     sha256: 6dcf3014340554f3d47148710c73054efba991fc01cf4635db15caf93c472afb
     bytes: 65268
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_24_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_4_2023

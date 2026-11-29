@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2002_2002-04-10.txt
   pasal_count: 19
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bdb1a407977681946ee9580ca0dca220d16c11d2081edc329680904c16275afa
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9928
 pdf_sha256: bdb1a407977681946ee9580ca0dca220d16c11d2081edc329680904c16275afa
@@ -53,5 +53,7 @@ bpk:
     sha256: bdb1a407977681946ee9580ca0dca220d16c11d2081edc329680904c16275afa
     bytes: 80098
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_9_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

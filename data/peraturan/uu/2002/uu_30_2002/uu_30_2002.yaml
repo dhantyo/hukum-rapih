@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_30_2002_2002-12-27.txt
   pasal_count: 72
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8354a20fd0e5c25aace0c8f91ac47e69e65e17338f371452fb4941bb1c81a906
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page-turn 1
@@ -60,6 +60,8 @@ bpk:
     sha256: 8354a20fd0e5c25aace0c8f91ac47e69e65e17338f371452fb4941bb1c81a906
     bytes: 114379
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_30_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_19_2019

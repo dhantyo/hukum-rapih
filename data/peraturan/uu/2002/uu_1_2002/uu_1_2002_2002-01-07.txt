@@ -232,7 +232,14 @@ ATTACHMENT Penjelasan
           Cukup jelas
 
         PARA Ayat (3)
-          Pembiayaan dalam negeri terdiri dari: (dalam rupiah) a. Perbankan dalam negeri 7.550.584.000.000,00 b. Privatisasi 5.000.000.000.000,00 c. Penjualan aset program restrukturisasi perbankan 30.980.200.000.000,00 d. Penjualan obligasi dalam negeri 658.100.000.000,00 Dikurangi dengan: e. Pembayaran cicilan pokok utang dalam negeri 0,00 Pembiayaan luar negeri bersih terdiri dari: a. Penarikan pinjaman luar negeri bruto 30.283.900.000.000,00 Penarikan pinjaman program 10.623.900.000.000,00 Penarikan pinjaman proyek 19.660.000.000.000,00 Dikurangi dengan: b. Pembayaran cicilan pokok utang luar negeri 19.745.800.000.000,00
+          Pembiayaan dalam negeri terdiri dari: (dalam rupiah) a. Perbankan dalam negeri 7.550.584.000.000,00 b. Privatisasi 5.000.000.000.000,00 c. Penjualan aset program restrukturisasi perbankan 30.980.200.000.000,00 d. Penjualan obligasi dalam negeri 658.100.000.000,00 Dikurangi dengan: e. Pembayaran cicilan pokok utang dalam negeri 0,00 Pembiayaan luar negeri bersih terdiri dari:
+
+          BLOCKLIST
+            ITEM a.
+              Penarikan pinjaman luar negeri bruto 30.283.900.000.000,00 Penarikan pinjaman program 10.623.900.000.000,00 Penarikan pinjaman proyek 19.660.000.000.000,00 Dikurangi dengan:
+
+            ITEM b.
+              Pembayaran cicilan pokok utang luar negeri 19.745.800.000.000,00
 
       PARA Angka 8
         Pasal 13 Sisa Kurang Pembiayaan Anggaran tersebut bersumber dari rekening penampung (escrow account) subsidi yang ditunda pembayarannya hingga selesai dilakukan audit.

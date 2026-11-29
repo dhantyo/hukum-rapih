@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_2002_2002-10-22.txt
   pasal_count: 93
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 18d763363788ee89878d257950be92069d86451e3b0b32a07913189ec5364fd2
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 18d763363788ee89878d257950be92069d86451e3b0b32a07913189ec5364fd2
@@ -55,6 +55,8 @@ bpk:
     sha256: 18d763363788ee89878d257950be92069d86451e3b0b32a07913189ec5364fd2
     bytes: 110712
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_23_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023

@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2002_2002-06-28.txt
   pasal_count: 7
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c70c9a628e575f74d0970ce81a263bec7c50fdfd7743e868d4bccb748586fe98
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 20
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9974
     ocr_unknown_rate: 0.0034
@@ -58,5 +58,7 @@ bpk:
     sha256: c70c9a628e575f74d0970ce81a263bec7c50fdfd7743e868d4bccb748586fe98
     bytes: 6942122
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_17_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

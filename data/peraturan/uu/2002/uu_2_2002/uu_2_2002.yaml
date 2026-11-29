@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2002_2002-01-08.txt
   pasal_count: 45
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5f003fc2773105f00671883c933d5b57dc63728aa90ae291089d40a6656be290
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 5f003fc2773105f00671883c933d5b57dc63728aa90ae291089d40a6656be290
@@ -53,6 +53,8 @@ bpk:
     sha256: 5f003fc2773105f00671883c933d5b57dc63728aa90ae291089d40a6656be290
     bytes: 174163
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_2_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_5_2026

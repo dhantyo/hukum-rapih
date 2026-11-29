@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_2003_2003-03-25.txt
   pasal_count: 193
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0d3868d19082be34c875a376729998b4d948cac745b1e613d90e6f257d5bf273
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9999
 pdf_sha256: 2602a4a461a345ab3f45712b5e4232769a15435c28b6c2d8b191a4c7b9e6279f
@@ -52,6 +52,8 @@ bpk:
     sha256: 0d3868d19082be34c875a376729998b4d948cac745b1e613d90e6f257d5bf273
     bytes: 297503
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_13_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_27_2026

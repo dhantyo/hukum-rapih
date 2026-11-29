@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2002_2002-01-08.txt
   pasal_count: 29
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 98190bf9b13b453cfa7419f77ecbdb0d97749a8f2550650e837a49ce16ab756f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 98190bf9b13b453cfa7419f77ecbdb0d97749a8f2550650e837a49ce16ab756f
@@ -52,6 +52,8 @@ bpk:
     sha256: 98190bf9b13b453cfa7419f77ecbdb0d97749a8f2550650e837a49ce16ab756f
     bytes: 148082
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2002/uu_3_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mencabut:
     - id: uu_1_1988
