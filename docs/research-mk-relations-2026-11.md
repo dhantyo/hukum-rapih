@@ -326,6 +326,8 @@ Counts behind the flag: "Cukup jelas" 62,895 entries and other casing about 280,
 - **Old laws, basic structure.** Read "Fatsal" as a pasal and "Memori Penjelasan" as the heading, and split at the PDF's paragraph breaks; nothing deeper. Links then work at pasal level.
 - **Missing Penjelasan.** Count again once all files of a law are joined, then look only at those still missing.
 
+The parser part (labels, lists, implicit Pasal I, old laws) is in parser v21: rules S35 to S40 in [parser-rules.md](parser-rules.md#structure). `pipeline/scripts/penjelasan_report.py` prints the four numbers above for the stored texts and for a fresh parse (`.github/workflows/penjelasan.yml`).
+
 ## Proposed order
 
 Superseded on 2026-11-28 by the build order below; the decisions are 0021 to 0028.

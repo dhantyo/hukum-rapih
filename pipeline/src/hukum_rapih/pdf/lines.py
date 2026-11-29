@@ -1,4 +1,4 @@
-"""What a single cleaned line is, read from its text alone: rules L1-L24 of
+"""What a single cleaned line is, read from its text alone: rules L1-L26 of
 ``docs/parser-rules.md`` ("Line classification").
 
 Two registries, each entry carrying its inventory ids, the law that caused it and its test:
@@ -39,6 +39,8 @@ class Kind(StrEnum):
     CLOSING = "closing"
     LAMPIRAN = "lampiran"
     SALINAN = "salinan"
+    ATTESTATION = "attestation"
+    FATSAL = "fatsal"
 
 
 @dataclass(frozen=True)
@@ -147,9 +149,11 @@ def normalise(lines: list[str]) -> list[str]:
     return out
 
 
-# --------------------------------------------------------------------------- classes (L6-L24)
+# --------------------------------------------------------------------------- classes (L6-L26)
 
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
+# a number in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
+ORDINAL_WORDS = r"[Pp]ertama|[Kk]esatu|[Kk]e-?(?:dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)"
 
 
 RULES = (
@@ -190,9 +194,11 @@ RULES = (
                 _regex(r"^(?:[I1l]\.\s*|A\.\s*)?(?:PEND?JELASAN\s+)?UMUM\.?$", lambda m: ("umum",)),
                 _regex(r"^(?:II\.\s*|B\.\s*)?(?:PEND?JELASAN\s+)?PASAL DEMI PASAL\.?$",
                        lambda m: ("pasal_demi_pasal",)))),
-    Rule(Kind.PENJELASAN_LABEL, ("L20",), "all", "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
-         _first(_regex(r"^Ayat\s+\((\d+)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
-                _regex(r"^Huruf\s+([a-z])\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
+    # an inserted "Ayat (2a)"; "Huruf 1" printed for "Huruf l" (2026-11-28: Perppu 2/2022, UU 4/2026)
+    Rule(Kind.PENJELASAN_LABEL, ("L20",), "all; Perppu 2/2022 (v21)",
+         "test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka",
+         _first(_regex(r"^Ayat\s+\((\d+[a-z]?)\)\s*(.*)$", lambda m: (f"Ayat ({m[1]})", m[2])),
+                _regex(r"^Huruf\s+([a-z]|1(?=\s|$))\s*(.*)$", lambda m: (f"Huruf {m[1]}", m[2])),
                 _regex(r"^Angka\s+(\d+)\s*(.*)$", lambda m: (f"Angka {m[1]}", m[2])))),
     # old spelling (Ejaan Lama) and OCR: "Djakarta, tanggal 23 Nopember 1945", "Disjahkan di"
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
@@ -206,6 +212,15 @@ RULES = (
     Rule(Kind.SALINAN, ("L24",), "UU 14/2013, 2/2025 (v7)",
          "test_penjelasan::test_penjelasan_after_the_copy_certification_is_kept",
          _regex(r"^Salinan sesuai dengan aslinya", flags=re.IGNORECASE)),
+    # the State Secretary's attestation under an old law's Penjelasan: "Mengetahui:" / "Sekretaris Negara,"
+    # and the name (2026-11-28: UU 30/1964, Perppu 8/1963)
+    Rule(Kind.ATTESTATION, ("L25",), "UU 30/1964, Perppu 8/1963 (v21)",
+         "test_line_classes::test_a_line_is_of_its_class_with_its_fields",
+         _regex(r"^Mengetahui\s*(?::|,?$)")),
+    # an old Penjelasan's pasal, its explanation run in after the full stop: "Fatsal pertama. Komite
+    # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
+    Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
+         _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
 )
 
 

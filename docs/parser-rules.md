@@ -1,6 +1,6 @@
 # Parser rules
 
-Every rule the UU parser applies today (parser v17), where it lives and which test covers it.
+Every rule the UU parser applies today (parser v21), where it lives and which test covers it.
 Groundwork for the rewrite of `pipeline/src/hukum_rapih/pdf/structure.py`; the structure the
 rules aim at is in [uu-grammar.md](uu-grammar.md).
 
@@ -16,10 +16,10 @@ of citations in the text (see [Citations](#citations)).
 | Layer | Rules | No test before | Tests added |
 |---|---:|---:|---:|
 | Page cleanup (`pdf/extract.py`, `pdf/edges.py`) | 26 | 2 | 2 |
-| Line classification (`pdf/lines.py`) | 24 | 8 | 8 |
-| Structure (`pdf/structure.py` `TABLE`) | 34 | 7 | 6 |
+| Line classification (`pdf/lines.py`) | 26 | 8 | 8 |
+| Structure (`pdf/structure.py` `TABLE`) | 40 | 7 | 6 |
 | Closing fields (`closing.py`) | 12 | 2 | 2 |
-| **All** | **96** | **19** | **18** |
+| **All** | **104** | **19** | **18** |
 
 S17's test pins what it does today, which is a defect ([Known gaps](#known-gaps), G4). Three
 more tests are `xfail(strict=True)`: they state what the rewrite must do and fail until it does.
@@ -48,7 +48,7 @@ PDF pages to cleaned printed lines, before anything is classified.
 | P16 | Running header `PRESIDEN` / `REPUBLIK INDONESIA` and OCR variants, pages 2+ | Pasal.id rules (v2) | `extract.RUNNING_HEADER_RE` | `test_structure::test_page_headers_and_numbers_removed_after_page_one` |
 | P17 | `SALINAN` stamp in page 1's header zone | peraturan.go.id PDFs | `extract._clean_page` | `test_structure::test_page_headers_and_numbers_removed_after_page_one` |
 | P18 | Never content, anywhere: `SK No` serials, site URLs, gazette header `2022, No.4`, browser print header and footer | Pasal.id; UU 19/2003 (v9) | `extract.NEVER_CONTENT_RE` | `test_page_furniture::test_browser_print_header_and_footer_are_not_content`, `test_ocr_serials_and_bars`; `test_structure::test_page_headers_and_numbers_removed_after_page_one` |
-| P19 | Never content: `Halaman 2 dari 10`, `3 of 12`, djpp and ditjen marks, `file:///` paths | Pasal.id rules | `extract.NEVER_CONTENT_RE` | **new** `test_page_furniture::test_print_and_site_marks_are_dropped_anywhere_on_a_page` |
+| P19 | Never content: `Halaman 2 dari 10`, `3 of 12`, djpp and ditjen marks (`depkumham` or `kemenkumham`, alone or on one line), `file:///` paths | Pasal.id rules; 2026-11-28: UU 9/1976, UU 8/1981 kept them glued to `Cukup jelas.` | `extract.NEVER_CONTENT_RE` | **new** `test_page_furniture::test_print_and_site_marks_are_dropped_anywhere_on_a_page` |
 | P20 | Trailing page numbers and dashes in the footer | peraturan.go.id PDFs | `extract._clean_page` | `test_structure::test_page_headers_and_numbers_removed_after_page_one` |
 | P21 | Page-turn words (`Pasal 2…`, `d. bahwa . . .`) in a page's last 2 lines | UU 25/1956 (v5) | `extract.is_page_turn`, `CATCHWORD_ZONE` | `test_page_furniture::test_page_turn_words_and_split_page_numbers_are_dropped` |
 | P22 | A long dot run is a form's dot leader, not a page-turn | UU 12/1953 | `extract.is_page_turn` | `test_page_furniture::test_form_dot_leaders_are_not_page_turn_words` |
@@ -87,11 +87,13 @@ in the law named where there is one, in `test_line_classes::test_a_line_is_of_it
 | L17 | `PENJELASAN UMUM` on one line opens Penjelasan and Umum | | UU 25/1956 (v5) | `Kind.PENJELASAN_UMUM` | `test_penjelasan::test_penjelasan_umum_on_one_line` |
 | L18 | `I. UMUM`, `A. PENJELASAN UMUM.`, OCR `1. UMUM`; `II. PASAL DEMI PASAL`, `B. …` | | UU 6/1967, 2/2025 (v8) | `Kind.PENJELASAN_PART` | `test_penjelasan::test_penjelasan_with_lettered_sections`, `test_penjelasan_after_the_copy_certification_is_kept` |
 | L19 | `I.` or `II.` alone on a line before its section name is dropped | | Penjelasan layout | `Kind.PENJELASAN_PART` | **new** `test_penjelasan::test_penjelasan_sections_with_the_numeral_on_its_own_line` |
-| L20 | Penjelasan labels `Ayat (1)`, `Huruf a`, `Angka 2` | | all | `Kind.PENJELASAN_LABEL` | **new** `test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka` |
+| L20 | Penjelasan labels `Ayat (1)`, `Huruf a`, `Angka 2`; an inserted `Ayat (2a)`; `Huruf 1`, printed for `Huruf l` | | all; Perppu 2/2022 (v21) | `Kind.PENJELASAN_LABEL` | **new** `test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka`; `test_line_classes::test_a_line_is_of_its_class_with_its_fields` |
 | L21 | Closing lines: `Agar setiap orang …`, `Disahkan di`, `Diundangkan di`, `Ditetapkan di`, `Djakarta, tanggal`, LN and TLN lines | | UU 4/2009, 25/1956, 1/1945 (v3, v5) | `Kind.CLOSING` | `test_closing::test_closing_kept_line_by_line`, `test_old_closing_formula`; `test_structure::test_old_spelling_closing_and_penjelasan` |
 | L22 | Old and misread closing forms: `Dikeluarkan di`, `Disahkah di`, `Disjahkan di`, `Diumumkan` | | old spelling, OCR | `Kind.CLOSING` | **new** `test_closing::test_closing_variants_end_the_last_pasal` |
 | L23 | `LAMPIRAN`, `LAMPIRAN I` … | | UU 14/2013 (v7) | `Kind.LAMPIRAN` | `test_penjelasan::test_lampiran_after_the_penjelasan` |
 | L24 | `Salinan sesuai dengan aslinya` starts the copy certification | | UU 14/2013, 2/2025 (v7) | `Kind.SALINAN` | `test_penjelasan::test_lampiran_after_the_penjelasan`, `test_penjelasan_after_the_copy_certification_is_kept` |
+| L25 | `Mengetahui:` (or `Mengetahui` alone) starts the State Secretary's attestation | | UU 30/1964, Perppu 8/1963 (v21) | `Kind.ATTESTATION` | `test_line_classes::test_a_line_is_of_its_class_with_its_fields` |
+| L26 | `Fatsal` + a number, in figures or words (`pertama`, `ke-tiga`), and a full stop, its explanation run in after it on the line (`Fatsal 2 dimaksudkan` is a reference) | | UU 1/1945 (v21) | `Kind.FATSAL` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
 
 ## Structure
 
@@ -133,7 +135,7 @@ column against the cells' ids.
 | S19 | In the Penjelasan a pasal heading in sequence, or any later pasal of the law after a sentence end | | UU 2/1962 (v13) | `p_pasal`; `p_pasal_follows` | `test_penjelasan::test_penjelasan_may_skip_pasal` |
 | S20 | A misprinted pasal in the Penjelasan, confirmed by the next heading | | v13 | `p_pasal`; `misprinted` | **new** `test_penjelasan::test_misprinted_pasal_in_the_penjelasan_is_kept_when_the_next_one_confirms_it` |
 | S21 | An amending law's Penjelasan has `Pasal I`, `Pasal II`; Arabic pasal inside are labels | | UU 2/2025, 11-13/2022 (v8, v12) | `p_pasal_i`; `Context.amending_law` | `test_penjelasan::test_penjelasan_after_the_copy_certification_is_kept`; `test_amending_laws::test_amending_penjelasan_puts_angka_above_ayat` |
-| S22 | Penjelasan Umum: a new paragraph after each sentence end | | v1 | `paragraph`, `text_after_part` | **new** `test_penjelasan::test_penjelasan_sections_with_the_numeral_on_its_own_line` |
+| S22 | Penjelasan: a new paragraph where a line starts with a capital, or a number and a capital (`8. Seperti`), after a sentence end, in the Umum and under a pasal or label. The PDF gives lines, not paragraphs; this is the break the lines show | | v1; UU 24/1956, UU 27/1953 (v21) | `paragraph`, `text_after_heading`; `paragraph_starts`, `NUMBERED_PARAGRAPH_RE` | **new** `test_penjelasan::test_penjelasan_sections_with_the_numeral_on_its_own_line`; `test_structure_table::test_a_state_reads_its_lines` |
 | S23 | A Lampiran keeps its lines as printed, a Penjelasan heading too, unless it names the law itself (number and year of the title) and the law's Penjelasan has not come: then it opens the Penjelasan, read from a separate PDF after the Lampiran. A Perppu enacted by the law is printed whole in the Lampiran, its Penjelasan too | | UU 14/2013, 13/2022 (v7, v12), UU 9/2017 (v18) | `lampiran_opens`, `penjelasan_in_lampiran`, `lampiran_in_lampiran`, `lampiran_text`; `penjelasan_of_the_law`, `CITED_RE`, `PENJELASAN_TITLE_LINES` | `test_penjelasan::test_lampiran_after_the_penjelasan`, `test_penjelasan_quoted_in_a_lampiran_after_the_penjelasan_stays_in_the_lampiran`, `test_penjelasan_of_an_enacted_perppu_stays_in_the_lampiran_and_the_laws_own_follows`; `test_structure_table::test_a_state_reads_its_lines` |
 | S24 | The copy certification (`Salinan sesuai dengan aslinya` …) after the first pasal is left out with a warning; inside a Lampiran without one | | UU 14/2013 | `salinan_opens`, `salinan_in_lampiran`, `salinan_line` | `test_penjelasan::test_lampiran_after_the_penjelasan` |
 | S25 | The certification skip ends at a Penjelasan or Lampiran heading, or after 15 lines with a warning | | UU 2/2025 (v8) | `salinan_runs_out`, `salinan_ends`; `SALINAN_MAX` | `test_penjelasan::test_penjelasan_after_the_copy_certification_is_kept`, `test_a_runaway_copy_certification_skip_is_capped` |
@@ -146,6 +148,12 @@ column against the cells' ids.
 | S32 | Before the Penjelasan's first pasal a part line (`I. UMUM`, `II. PASAL DEMI PASAL`) opens its part; the numeral alone on its line is dropped | | UU 6/1967, 2/2025 (v8) | `part_numeral`, `part` | `test_penjelasan::test_penjelasan_sections_with_the_numeral_on_its_own_line`, `test_penjelasan_with_lettered_sections` |
 | S33 | `Ayat (1)`, `Huruf a`, `Angka 2` are labels only under a Penjelasan pasal | | Lampiran II item 190 | `p_label` | `test_penjelasan::test_penjelasan_labels_for_ayat_huruf_and_angka` |
 | S34 | A joined file (decision 0023) with no Penjelasan or Lampiran heading in its first lines starts a Lampiran once the law's own text has ended (its closing read, or its Penjelasan open); in the body or a Lampiran it goes on with what is open (a body or a Lampiran in parts). A copy certification ends with its file | | 2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text (v20) | `file_opens_lampiran`, `salinan_ends_at_file`; `file_opens_no_part`, `file_starts`, `FILE_HEAD_LINES` | `test_joined_files.py` |
+| S35 | `(2)` printed without `Ayat` under a Penjelasan pasal is an ayat label, in sequence from `(1)` and after a finished entry (a full stop, `Cukup jelas`, the pasal heading); `(1)` may start again (an amending law's next change) | | 2026-11-28: UU 1/1974 `(1) … (2) …` in one entry, `Cukup jelas. (2)Cukup jelas` | `p_ayat`; `p_ayat_follows`, `entry_ended` | `test_structure_table::test_a_state_reads_its_lines`, `test_penjelasan::test_lists_and_ayat_printed_alone_in_the_penjelasan_are_valid_akoma_ntoso` |
+| S36 | Penjelasan lists, strictly: a list starts only at `a.` or `1.` right after a colon, and goes on only with the next letter or number of an open list (numbers in a lettered item nest, as S9); written as a Bluebell `BLOCKLIST`, so prose and lists mix in any order. The same rule is meant for prose Lampiran | | 2026-11-28: 491 texts with `a. … b. …` inside one paragraph (UU 13/1997) | `p_item`; `p_item_follows`, `place` | `test_structure_table::test_a_state_reads_its_lines`, `test_penjelasan::test_lists_and_ayat_printed_alone_in_the_penjelasan_are_valid_akoma_ntoso` |
+| S37 | `Angka 1` in an amending law's Pasal demi Pasal, before any pasal, opens `Pasal I` (not printed; warned), so its labels nest as under a printed one | | 2026-11-28: UU 13/1997 | `implicit_pasal_i`; `open_p_pasal` | `test_structure_table::test_a_state_reads_its_lines` |
+| S38 | `Mengetahui:` in the Penjelasan opens the closing: the attestation lines stay as printed, out of the last entry | | 2026-11-28: UU 30/1964 and 19 other laws of the 1960s (`Cukup jelas. Mengetahui: Sekretaris Negara, …`) | `attestation_opens` | `test_structure_table::test_a_state_reads_its_lines` |
+| S39 | After the Penjelasan heading, its title is the lines in capitals (`No.`, `tentang` aside); the first other line starts a paragraph | | 2026-11-28: UU 13/1952, UU 1/1945 (gap G8): a Penjelasan without part headings was read whole into its heading | `text_after_heading`; `after_heading`, `title_line`, `TITLE_SMALL_RE` | `test_structure_table::test_a_state_reads_its_lines`, `test_penjelasan::test_an_old_penjelasan_keeps_its_title_apart_from_its_paragraphs` |
+| S40 | `Fatsal pertama. …` in sequence is the Penjelasan's pasal (written `ART pertama`, the number as printed), its run-in explanation the first paragraph | | 2026-11-28: UU 1/1945 | `fatsal`; `fatsal_follows`, `pasal_number` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
 
 ## How to add or change a rule
 
@@ -275,7 +283,6 @@ pass once the rewrite handles them.
 | G5 | A date read from `Djakarta, tanggal 23 Nopember 1945,` keeps the comma | C4 | outside: closing fields (C4) | none |
 | G6 | `NOISE_RE` eats the word after `backspace`: a banner followed by `Pasal 1` leaves `1`, then dropped as a page number | P10 | outside: page cleanup (P10) | none |
 | G7 | An amending law with Arabic pasal takes the amended law's first quoted heading that is in sequence for its own (UU 7/2021: Pasal 4 in BAB III) | [parser-review](parser-review-2026-11.md), v17 | `pasal` | none |
-| G8 | Old Penjelasan bodies (`A. Pemandangan Umum`, `Fatsal pertama.`) are one paragraph | UU 1/1945 | `paragraph` | none |
 | G10 | A separate Penjelasan PDF whose heading is read inside a line is not opened: its text stays in the Lampiran before it | UU 9/2017: the stored text (v11) has `Tahun 2017 Nomor 190) PENJELASAN ATAS UNDANG-UNDANG … NOMOR 9 TAHUN 2017 …` as one Lampiran line; not re-read since, the file is not in the mirror | outside: page cleanup of the separate PDF | none |
 
 ## Design for the rewrite
@@ -323,7 +330,7 @@ Keep three layers and give each the shape its rules have:
    (last pasal, BAB, ayat, open lists) are guards on transitions, not flags. **Done**
    (`pdf/structure.py`, [Structure](#structure)): same output as v17 on every local input.
 
-Still to do: fix G1-G4, G7, G8 and G10, each in the cell the Known gaps table names (a fix changes
+Still to do: fix G1-G4, G7 and G10, each in the cell the Known gaps table names (a fix changes
 output, so it bumps `PARSER_VERSION`), then the [inline references](#inline-references) layer.
 
 The regression set (20/20) and the tests listed here are the bar for each step of the rewrite.

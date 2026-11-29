@@ -16,8 +16,8 @@ Inputs, all local, nothing downloaded and no OCR run:
   random order that mostly runs front to back, so the rare orders the laws hardly contain (a
   certification inside a Lampiran, a closing line in the Penjelasan) are compared too.
 
-Both parsers get the same lines, so this compares ``parse_lines`` (pdf/structure.py and what it
-imports) and nothing before it. Exit status 1 if any document differs. Read-only.
+Both parsers get the same lines, so this compares ``parse_lines`` (pdf/structure.py and the line
+registry pdf/lines.py of each) and nothing before it. Exit status 1 if any document differs. Read-only.
 """
 
 from __future__ import annotations
@@ -46,17 +46,23 @@ from hukum_rapih.pdf.stored import printed_lines
 
 
 def base_parser(ref: str):
-    """The parser module of ``ref``, imported next to the working tree's package so that its
-    relative imports (``.ocr_fix``) resolve."""
-    source = subprocess.run(["git", "show", f"{ref}:pipeline/src/hukum_rapih/pdf/structure.py"],
-                            cwd=ROOT, check=True, capture_output=True, text=True).stdout
-    path = Path(tempfile.mkdtemp()) / "structure.py"
-    path.write_text(source, encoding="utf-8")
-    spec = importlib.util.spec_from_file_location("hukum_rapih.pdf._base_structure", path)
-    module = importlib.util.module_from_spec(spec)
-    sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
-    return module
+    """The parser module of ``ref`` with the line registry of ``ref`` (``lines.py``), imported
+    next to the working tree's package so that its other relative imports (``.ocr_fix``) resolve."""
+    def load(name: str, source: str):
+        path = Path(tempfile.mkdtemp()) / f"{name}.py"
+        path.write_text(source, encoding="utf-8")
+        spec = importlib.util.spec_from_file_location(f"hukum_rapih.pdf.{name}", path)
+        module = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = module
+        spec.loader.exec_module(module)
+        return module
+
+    def show(name: str) -> str:
+        return subprocess.run(["git", "show", f"{ref}:pipeline/src/hukum_rapih/pdf/{name}.py"],
+                              cwd=ROOT, check=True, capture_output=True, text=True).stdout
+
+    load("_base_lines", show("lines"))
+    return load("_base_structure", show("structure").replace("from .lines import", "from ._base_lines import"))
 
 
 # Lines printed in the laws, by the part of a law they belong to. ``{n}``, ``{r}``, ``{a}``:

@@ -105,6 +105,9 @@ def test_peraturan_go_id_banner_is_dropped():                       # old UU fro
 
 
 @pytest.mark.parametrize("junk", ["Halaman 2 dari 10", "3 of 12", "www.djpp.depkumham.go.id",
-                                  "ditjen Peraturan Perundang-undangan", "file:///C:/UU/2003/19.htm"])
+                                  "ditjen Peraturan Perundang-undangan", "file:///C:/UU/2003/19.htm",
+                                  # 2026-11-28: UU 8/1981, UU 9/1976 ("Cukup jelas. www.djpp…" in the Penjelasan)
+                                  "www.djpp.kemenkumham.go.id",
+                                  "www.djpp.depkumham.go.id ditjen Peraturan Perundang-undangan"])
 def test_print_and_site_marks_are_dropped_anywhere_on_a_page(junk):
     assert _clean_page(["teks", junk, "isi"], first_page=False) == ["teks", "isi"]

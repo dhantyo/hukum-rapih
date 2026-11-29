@@ -66,6 +66,38 @@ def test_penjelasan_labels_for_ayat_huruf_and_angka():               # Lampiran 
         ("Ayat (1)", "Cukup jelas."), ("Huruf a", "Cukup jelas."), ("Angka 2", "Yang dimaksud dengan “x” adalah y.")]
 
 
+def test_lists_and_ayat_printed_alone_in_the_penjelasan_are_valid_akoma_ntoso():   # UU 13/1997, UU 1/1974
+    from hukum_rapih.akn.bluebell import to_bluebell
+    from hukum_rapih.akn.build import to_akn
+
+    doc = parse_lines(LAW + [
+        "PENJELASAN", "I. UMUM", "Arah penyempurnaan meliputi:", "1. persyaratan:", "a. kebaruan;", "b. jangka waktu.",
+        "2. penghapusan.", "Dengan latar belakang itu.", "Selain itu:", "a. satu;", "b. dua.",
+        "II. PASAL DEMI PASAL", "Pasal 1", "(1) Undang-undang ini menganut asas monogami.",
+        "(2) Pengadilan memberi izin apabila:", "a. isteri tidak dapat menjalankan kewajiban;", "b. isteri sakit.",
+        "Pasal 2", "Cukup jelas.", "Pasal 3", "Cukup jelas."])
+    text = to_bluebell(doc)
+    umum = text.partition("PART I - UMUM\n")[2].partition("PART II")[0]
+    assert umum.split("\n")[:8] == ["    Arah penyempurnaan meliputi:", "", "    BLOCKLIST", "      ITEM 1.",
+                                    "        persyaratan:", "", "        BLOCKLIST", "          ITEM a."]
+    assert "    Dengan latar belakang itu.\n\n    Selain itu:\n\n    BLOCKLIST\n      ITEM a." in umum
+    assert "      PARA (2)\n        Pengadilan memberi izin apabila:\n\n        BLOCKLIST\n          ITEM a." in text
+    to_akn(text, "/akn/id/act/uu/1974/1", "act")                        # valid Akoma Ntoso
+
+
+def test_an_old_penjelasan_keeps_its_title_apart_from_its_paragraphs():   # UU 13/1952: one block before
+    from hukum_rapih.akn.bluebell import to_bluebell
+    from hukum_rapih.akn.build import to_akn
+
+    doc = parse_lines(LAW + ["PENJELASAN ATAS UNDANG UNDANG NO 13 TAHUN 1952", "TENTANG", "PERUBAHAN BERSELANG",
+                             "Seperti telah diterangkan.", "Bea-bea spesifik belum disesuaikan."])
+    text = to_bluebell(doc)
+    assert text.partition("ATTACHMENT Penjelasan\n")[2] == (
+        "  PART - PENJELASAN\n    PENJELASAN ATAS UNDANG UNDANG NO 13 TAHUN 1952 TENTANG PERUBAHAN BERSELANG\n\n"
+        "    Seperti telah diterangkan.\n\n    Bea-bea spesifik belum disesuaikan.\n")
+    to_akn(text, "/akn/id/act/uu/1952/13", "act")
+
+
 def test_misprinted_pasal_in_the_penjelasan_is_kept_when_the_next_one_confirms_it():
     doc = parse_lines(LAW + ["PENJELASAN", "II. PASAL DEMI PASAL", "Pasal 1", "Cukup jelas.",
                              "Pasal 9", "Cukup jelas.", "Pasal 3", "Cukup jelas."])

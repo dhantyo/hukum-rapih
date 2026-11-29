@@ -297,7 +297,6 @@ Measured with the current parser (v17) on BPK's PDFs:
   (I, II, II, I) instead of 2.
 - List levels 3 and 4 (`a)`, `1)`, L12 94-95) are not recognised; they stay in the text of the
   level-2 item.
-- Old Penjelasan bodies (`A. Pemandangan Umum`, `Fatsal pertama.`, UU 1/1945) are one paragraph.
 
 - No citation is linked yet. `relations.py` reads citations only from titles (in capitals) and
   from an amending law's instructions.

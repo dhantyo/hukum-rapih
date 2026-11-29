@@ -35,7 +35,8 @@ NEVER_CONTENT_RE = re.compile(
     r"|-\s*\d+\s*-"                                      # page numbers like - 3 -
     r"|(?:www\.)?peraturan\.go\.id"
     r"|(?:www\.)?dpr\.go\.id"
-    r"|(?:www\.)?djpp\.depkumham\.go\.id"
+    # the ministry's site, alone or with its name on the same line (2026-11-28: UU 9/1976, UU 8/1981)
+    r"|(?:www\.)?djpp\.(?:dep|kemen)kumham\.go\.id(?:\s+ditjen\s+Peraturan\s+Perundang-undangan)?"
     r"|ditjen\s+Peraturan\s+Perundang-undangan"
     r"|file:///\S+"
     # a web page printed from a browser (BPK's UU 19/2003): header "4/3/24, 9:34 AM <page title>",

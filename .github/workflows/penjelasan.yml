@@ -1,0 +1,67 @@
+name: Penjelasan read
+
+# How well the Penjelasan of each law is read (decision 0021): the numbers of the texts stored in
+# data/, then every law's PDF parsed with origin/main's parser and with this commit's (text layer,
+# no OCR, the same lines for both; pipeline/scripts/penjelasan_report.py), and the self-checks a
+# new text fails that origin/main's passes. Runs when the parser changes. Read-only: nothing is
+# committed; both parses are an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Laws to parse from their PDFs, at random (0 = every law with a stored text)"
+        default: "0"
+      ids:
+        description: "Or just these law ids, comma-separated (e.g. uu_13_1952,uu_13_1997)"
+        default: ""
+  push:
+    paths:
+      [
+        "pipeline/src/hukum_rapih/pdf/**",
+        "pipeline/src/hukum_rapih/akn/bluebell.py",
+        "pipeline/scripts/penjelasan_report.py",
+        ".github/workflows/penjelasan.yml",
+      ]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: penjelasan-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      HUKUM_RAPIH_PDF_CACHE: /home/runner/pdf-cache # downloaded from the mirror, kept for this run only
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # origin/main's parser, to compare with
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - name: Numbers of the stored texts
+        shell: bash
+        run: uv run python scripts/penjelasan_report.py --detail > "$RUNNER_TEMP/stored.md"; sed '/^- /d' "$RUNNER_TEMP/stored.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Every law's PDF parsed with origin/main's parser and this commit's
+        shell: bash
+        env:
+          SAMPLE: ${{ inputs.sample || '0' }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          uv run python scripts/penjelasan_report.py --reparse "$RUNNER_TEMP/reparse" --sample "$SAMPLE" ${IDS//,/ } \
+            > "$RUNNER_TEMP/reparse.md"
+          head -n 150 "$RUNNER_TEMP/reparse.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: penjelasan-report
+          path: |
+            ${{ runner.temp }}/stored.md
+            ${{ runner.temp }}/reparse.md
+            ${{ runner.temp }}/reparse

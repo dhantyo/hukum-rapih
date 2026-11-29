@@ -1,4 +1,4 @@
-"""What a single line is, from its text alone (pdf/lines.py, rules L1-L24 of
+"""What a single line is, from its text alone (pdf/lines.py, rules L1-L26 of
 docs/parser-rules.md). Lines are printed lines of the law the inventory names. The heading
 repairs (L1-L5, ``normalise``) are tested in test_headings.py."""
 
@@ -48,6 +48,8 @@ CASES = [
     ("UU 14/2013", "Ayat (1)", Kind.PENJELASAN_LABEL, ("Ayat (1)", "")),
     ("UU 12/2022", "Huruf a", Kind.PENJELASAN_LABEL, ("Huruf a", "")),
     ("UU 14/2013", "Angka 1", Kind.PENJELASAN_LABEL, ("Angka 1", "")),
+    ("Perppu 2/2022", "Ayat (2a) Cukup jelas.", Kind.PENJELASAN_LABEL, ("Ayat (2a)", "Cukup jelas.")),
+    ("Perppu 2/2022", "Huruf 1 Cukup jelas.", Kind.PENJELASAN_LABEL, ("Huruf 1", "Cukup jelas.")),
     ("UU 12/2022", "Agar setiap orang mengetahuinya, memerintahkan", Kind.CLOSING, ()),
     ("UU 25/1956", "Agar supaya setiap orang dapat mengetahuinya, memerintahkan", Kind.CLOSING, ()),
     ("UU 12/2022", "Disahkan di Jakarta", Kind.CLOSING, ()),
@@ -61,6 +63,10 @@ CASES = [
     ("UU 14/2013", "LAMPIRAN", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "LAMPIRAN I", Kind.LAMPIRAN, ()),
     ("UU 14/2013", "Salinan sesuai dengan aslinya", Kind.SALINAN, ()),
+    ("UU 30/1964", "Mengetahui:", Kind.ATTESTATION, ()),
+    ("Perppu 1/1963", "Mengetahui: Menteri/Pejabat Sekretaris Negara", Kind.ATTESTATION, ()),
+    ("UU 1/1945", "Fatsal pertama. Komite Nasional Daerah diadakan", Kind.FATSAL,
+     ("pertama", "Komite Nasional Daerah diadakan")),
 ]
 
 
@@ -79,6 +85,10 @@ def test_a_line_is_of_its_class_with_its_fields(law, line, kind, fields):
     ("Penjelasan pasal ini", Kind.PENJELASAN),
     ("Disahkan oleh", Kind.CLOSING),
     ("LAMPIRAN UNDANG-UNDANG", Kind.LAMPIRAN),
+    ("Huruf 12 dan huruf 13", Kind.PENJELASAN_LABEL),
+    ("Mengetahui bahwa hal itu", Kind.ATTESTATION),
+    ("Fatsal 2 dimaksudkan untuk memberi tempat", Kind.FATSAL),       # UU 1/1945: a reference
+    ("Fatsal ke-tiga.", Kind.FATSAL),                                 # no explanation run in
 ])
 def test_a_line_that_only_looks_like_a_class_is_not_of_it(line, kind):
     assert kind not in classify(line)
@@ -99,7 +109,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 25)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 27)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

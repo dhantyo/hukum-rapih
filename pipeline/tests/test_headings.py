@@ -120,3 +120,16 @@ def test_inserted_pasal_with_a_letter_follows_its_number():          # Lampiran 
     doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Pasal 2", "Dua.", "Pasal 2A",
                        "Sisipan.", "Pasal 3", "Tiga."])
     assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1", "Pasal 2", "Pasal 2A", "Pasal 3"]
+
+
+def test_fatsal_run_into_its_text_is_a_pasal():                    # UU 1/1945's Penjelasan
+    from hukum_rapih.akn.bluebell import to_bluebell
+
+    doc = parse_lines(["Pasal 1", "Satu.", "Pasal 2", "Dua.", "PENDJELASAN UNDANG-UNDANG 1945 NO. 1",
+                       "Didalam menjalankan Undang-Undang ini.", "B. Pendjelasan sefasal-sefasal",
+                       "Fatsal pertama. Komite Nasional Daerah diadakan.", "Fatsal kedua. Badan Perwakilan",
+                       "Fatsal 2 dimaksudkan untuk memberi tempat."])
+    assert [(b.label, b.text) for b in doc.blocks if b.kind in {"p_pasal", "text"}][-4:] == [
+        ("Pasal pertama", ""), ("", "Komite Nasional Daerah diadakan."), ("Pasal kedua", ""),
+        ("", "Badan Perwakilan Fatsal 2 dimaksudkan untuk memberi tempat.")]
+    assert "    ART pertama -" + chr(10) + "      Komite Nasional Daerah diadakan." in to_bluebell(doc)
