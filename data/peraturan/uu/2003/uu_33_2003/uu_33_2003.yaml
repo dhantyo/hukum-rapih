@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_33_2003_2003-12-18.txt
   pasal_count: 20
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d7c99adb48c77988e6304697de9b3b81e36da6fc4018963e2c489d62f444fae0
   checks:
-    version: 1
+    version: 2
     failed:
     - name: page_furniture
       detail: page-turn 1
@@ -55,5 +55,7 @@ bpk:
     sha256: d7c99adb48c77988e6304697de9b3b81e36da6fc4018963e2c489d62f444fae0
     bytes: 60873
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_33_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

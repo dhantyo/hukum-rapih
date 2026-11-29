@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2004_2004-01-15.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b4d4dcc2de5a96065d2f7fc81bbf07c1fdc845242cde3e8e704cf29283966b15
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 1.0
 pdf_sha256: 501f31aaf144e9461a26659757976e7b7d9451d1d0bb4dd021a45a6acf1271fa
@@ -53,6 +53,8 @@ bpk:
     sha256: b4d4dcc2de5a96065d2f7fc81bbf07c1fdc845242cde3e8e704cf29283966b15
     bytes: 66678
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2004/uu_5_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_3_2009

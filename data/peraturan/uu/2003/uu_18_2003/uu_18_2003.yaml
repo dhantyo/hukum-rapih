@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2003_2003-04-05.txt
   pasal_count: 36
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7ffb2b03159b714d3bff7ada2234d909d7af2c1e74ee7304ad346b8b44c0b9f8
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -54,6 +54,8 @@ bpk:
     sha256: 7ffb2b03159b714d3bff7ada2234d909d7af2c1e74ee7304ad346b8b44c0b9f8
     bytes: 80185
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_18_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi:
 - putusan: 126/PUU-XXIV/2026

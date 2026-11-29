@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_40_2003_2003-12-18.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a6a87ea6db9baf12806570e4ff24157ecd21ac56b3ed6920769184b40d07fba5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9992
 pdf_sha256: a6a87ea6db9baf12806570e4ff24157ecd21ac56b3ed6920769184b40d07fba5
@@ -54,6 +54,8 @@ bpk:
     sha256: a6a87ea6db9baf12806570e4ff24157ecd21ac56b3ed6920769184b40d07fba5
     bytes: 72785
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_40_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi:
 - putusan: 123/PUU-VII/2009

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2003_2003-02-25.txt
   pasal_count: 19
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f07ce2ad16fb8d5472cb31d2b69926b7a83b7c20925f971554b086c0c3b06a16
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.999
 pdf_sha256: f07ce2ad16fb8d5472cb31d2b69926b7a83b7c20925f971554b086c0c3b06a16
@@ -54,5 +54,7 @@ bpk:
     sha256: f07ce2ad16fb8d5472cb31d2b69926b7a83b7c20925f971554b086c0c3b06a16
     bytes: 63330
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_10_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2004_2004-01-14.txt
   pasal_count: 74
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3ff00b533626a97e9935c09d42ec443000598b3a43cab4063b9cacc104bc9946
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9985
 pdf_sha256: 0184af2431a679a925a593e5fd1856204d0ee2f0297b62bf5cf5273b3ec9ffe8
@@ -52,6 +52,8 @@ bpk:
     sha256: 3ff00b533626a97e9935c09d42ec443000598b3a43cab4063b9cacc104bc9946
     bytes: 237268
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2004/uu_1_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_1_2020

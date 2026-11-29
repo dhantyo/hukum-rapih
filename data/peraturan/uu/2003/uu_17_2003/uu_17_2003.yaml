@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_2003_2003-04-05.txt
   pasal_count: 39
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 95dbbfa55cde3799d3c8ab537d2d6c5f8807a2edc2f35a79c37792d99efc1c5f
   checks:
-    version: 1
+    version: 2
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -54,6 +54,8 @@ bpk:
     sha256: 95dbbfa55cde3799d3c8ab537d2d6c5f8807a2edc2f35a79c37792d99efc1c5f
     bytes: 128073
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_17_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: perppu_1_2020

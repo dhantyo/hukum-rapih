@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2003_2003-02-25.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e33fd36f452c141a19e2fa6b9df61eddcb23ede9950d0fa1b3389cbb898e0654
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9981
 pdf_sha256: e33fd36f452c141a19e2fa6b9df61eddcb23ede9950d0fa1b3389cbb898e0654
@@ -56,6 +56,8 @@ bpk:
     sha256: e33fd36f452c141a19e2fa6b9df61eddcb23ede9950d0fa1b3389cbb898e0654
     bytes: 43786
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_11_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_34_2008

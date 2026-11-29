@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_27_2003_2003-10-22.txt
   pasal_count: 44
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fe4f15a115984dc13a6021b20d893634449724d7f5b42f9e198a40d7003ba202
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9992
 pdf_sha256: fe4f15a115984dc13a6021b20d893634449724d7f5b42f9e198a40d7003ba202
@@ -52,6 +52,8 @@ bpk:
     sha256: fe4f15a115984dc13a6021b20d893634449724d7f5b42f9e198a40d7003ba202
     bytes: 72302
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_27_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_21_2014

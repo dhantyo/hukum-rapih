@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2003_2003-04-04.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 30b6b89be4bbb469bed8dc6ff424bb56486d8e850ae809740cd33adcd1d28a6f
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9959
 pdf_sha256: 30b6b89be4bbb469bed8dc6ff424bb56486d8e850ae809740cd33adcd1d28a6f
@@ -56,6 +56,8 @@ bpk:
     sha256: 30b6b89be4bbb469bed8dc6ff424bb56486d8e850ae809740cd33adcd1d28a6f
     bytes: 33487
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_16_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi:
 - putusan: 013/PUU-I/2003

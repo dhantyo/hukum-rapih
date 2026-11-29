@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2003_2003-04-04.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a63799dc9c61586684efd010f30b2aef66b83d5fe1ac91f00b9327ec55512d45
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9958
 pdf_sha256: a63799dc9c61586684efd010f30b2aef66b83d5fe1ac91f00b9327ec55512d45
@@ -56,6 +56,8 @@ bpk:
     sha256: a63799dc9c61586684efd010f30b2aef66b83d5fe1ac91f00b9327ec55512d45
     bytes: 33266
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2003/uu_15_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut sebagian dengan:
     - id: uu_1_2023
