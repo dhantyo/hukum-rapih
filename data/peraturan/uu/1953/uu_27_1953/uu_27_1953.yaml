@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_27_1953_1953-12-18.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7829bef72b4692a2aaf6a6a4489fdef34a30d0b3bdc46e60919aa920571c7292
   checks:
@@ -57,6 +57,8 @@ bpk:
     sha256: 7829bef72b4692a2aaf6a6a4489fdef34a30d0b3bdc46e60919aa920571c7292
     bytes: 50037
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_27_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_71_1958

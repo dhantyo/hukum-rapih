@@ -35,7 +35,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1954_1953-12-29.txt
   pasal_count: 2
-  parser_version: 19
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4919ea7e2c0795a370fb23d1b3f8169e54b9d6051317151d4a864b0bf1bbebde
   extra_pdf_sha256:
@@ -63,12 +63,16 @@ bpk:
     sha256: 4919ea7e2c0795a370fb23d1b3f8169e54b9d6051317151d4a864b0bf1bbebde
     bytes: 48716
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_1_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   - url: https://peraturan.bpk.go.id/Download/36869/UU%20Nomor%201%20Tahun%201954_LAMPIRAN.pdf
     bpk_file_id: 36869
     filename: UU Nomor 1 Tahun 1954_LAMPIRAN.pdf
     sha256: ae75922a504ac385a47f00ce1af4525d14d95cb3a3e7a0c287ef24ccf6feee81
     bytes: 24147
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_1_1954_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_36_1954

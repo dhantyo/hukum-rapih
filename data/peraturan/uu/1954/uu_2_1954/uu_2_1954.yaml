@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1954_1953-12-29.txt
   pasal_count: 11
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2084199eda4f1523856aaf3dad1ac98264276ef26418af510793c7a1e3cfbeea
   checks:
@@ -54,6 +54,8 @@ bpk:
     sha256: 2084199eda4f1523856aaf3dad1ac98264276ef26418af510793c7a1e3cfbeea
     bytes: 70896
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_2_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_81_1958

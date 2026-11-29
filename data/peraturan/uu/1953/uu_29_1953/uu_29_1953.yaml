@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_29_1953_1953-12-18.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 051cac58651924d7ff4828d8b9d35b51cae69df006d381bd8c25aa7e6a4b8dda
   checks:
@@ -58,5 +58,7 @@ bpk:
     sha256: 051cac58651924d7ff4828d8b9d35b51cae69df006d381bd8c25aa7e6a4b8dda
     bytes: 41201
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_29_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

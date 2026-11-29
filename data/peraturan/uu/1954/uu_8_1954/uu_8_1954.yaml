@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1954_1954-02-27.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e15d00dba405fff17ff96adb44012532e0e24e363cfce26f393449b169ddbd9f
   checks:
@@ -56,6 +56,8 @@ bpk:
     sha256: e15d00dba405fff17ff96adb44012532e0e24e363cfce26f393449b169ddbd9f
     bytes: 52179
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_8_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null

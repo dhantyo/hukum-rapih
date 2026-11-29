@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1954_1954-02-27.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d5f52ebb77378d45b714cff1863d6bc44216c52fd41d3b4868ede53f4a0cb15f
   checks:
@@ -54,6 +54,8 @@ bpk:
     sha256: d5f52ebb77378d45b714cff1863d6bc44216c52fd41d3b4868ede53f4a0cb15f
     bytes: 35715
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_10_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null

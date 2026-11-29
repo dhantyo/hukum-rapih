@@ -48,6 +48,8 @@ bpk:
     sha256: 66da689a714ac555b88c4002d6beee7a8bedb51b6d79d383d3b4883e3bac1a7d
     bytes: 25734
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_19_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_1988
@@ -56,5 +58,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46808/uu-no-2-tahun-1988
       note: null
 uji_materi: null
-reparse_error: 'v20: new text has 2 pasal, stored text 11'
+reparse_error: 'v21: new text has 2 pasal, stored text 11'
 recheck: 'missed heading in body 8; closing: no date of signing'

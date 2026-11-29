@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1953_1953-05-20.txt
   pasal_count: 9
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 422ab5f57f9cd6b7453301f348641491904506490ed852104035b6798307a82a
   checks:
@@ -55,6 +55,8 @@ bpk:
     sha256: 422ab5f57f9cd6b7453301f348641491904506490ed852104035b6798307a82a
     bytes: 32776
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_14_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: null

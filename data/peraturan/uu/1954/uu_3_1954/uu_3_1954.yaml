@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1954_1953-12-19.txt
   pasal_count: 4
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7c7b91e18e703148598c526c86ab69c95c1771d359bb3d9d188beb2462b5830c
   checks:
@@ -56,6 +56,8 @@ bpk:
     sha256: 7c7b91e18e703148598c526c86ab69c95c1771d359bb3d9d188beb2462b5830c
     bytes: 32121
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1954/uu_3_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Menetapkan:
     - id: null

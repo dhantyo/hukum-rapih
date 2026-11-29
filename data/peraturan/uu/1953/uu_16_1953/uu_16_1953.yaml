@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1953_1953-05-20.txt
   pasal_count: 21
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4ebdf7318081f3193eac4bdf2662154edd8f816752825c31f4a0b878d72e9fca
   checks:
@@ -53,6 +53,8 @@ bpk:
     sha256: 4ebdf7318081f3193eac4bdf2662154edd8f816752825c31f4a0b878d72e9fca
     bytes: 42860
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1953/uu_16_1953.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_2_1988
