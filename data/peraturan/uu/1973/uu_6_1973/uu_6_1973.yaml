@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1973_1973-12-08.txt
   pasal_count: 3
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: db667d36692941e18c4f06f5c0bfcecd2e674aa113fe6a5aeca5d45fd925062e
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9955
 pdf_sha256: db667d36692941e18c4f06f5c0bfcecd2e674aa113fe6a5aeca5d45fd925062e
@@ -55,5 +55,7 @@ bpk:
     sha256: db667d36692941e18c4f06f5c0bfcecd2e674aa113fe6a5aeca5d45fd925062e
     bytes: 32278
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1973/uu_6_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

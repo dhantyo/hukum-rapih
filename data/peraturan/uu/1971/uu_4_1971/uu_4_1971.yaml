@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1971_1971-03-29.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b89c73bcad72d5c2f94d7bd3162c2cf68afaa3d19a02c75c0a6d637cb2a4def5
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9961
 pdf_sha256: b89c73bcad72d5c2f94d7bd3162c2cf68afaa3d19a02c75c0a6d637cb2a4def5
@@ -54,6 +54,8 @@ bpk:
     sha256: b89c73bcad72d5c2f94d7bd3162c2cf68afaa3d19a02c75c0a6d637cb2a4def5
     bytes: 37844
     archive_url: https://archive.org/download/uu_4_1971/uu_4_1971_1971-03-29.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1971/uu_4_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: null

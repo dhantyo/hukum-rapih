@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1973_1973-01-12.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3c364916ec059dc849a354d324a6f303292c959374dbd16377968f6413e40e1a
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9977
 pdf_sha256: 3c364916ec059dc849a354d324a6f303292c959374dbd16377968f6413e40e1a
@@ -54,5 +54,7 @@ bpk:
     sha256: 3c364916ec059dc849a354d324a6f303292c959374dbd16377968f6413e40e1a
     bytes: 40524
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1973/uu_2_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1976_1976-04-05.txt
   pasal_count: 2
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9a4675c64cffe27ddde401ed7d75a5a44481b55ad609d52441e6384a32a7b941
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9976
 pdf_sha256: de1c0ee17d7555204dffc1fc5e80419fabbb82b4d5d321865a691df4aeeacd73
@@ -54,6 +54,8 @@ bpk:
     sha256: 9a4675c64cffe27ddde401ed7d75a5a44481b55ad609d52441e6384a32a7b941
     bytes: 59502
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1976/uu_3_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_12_2006

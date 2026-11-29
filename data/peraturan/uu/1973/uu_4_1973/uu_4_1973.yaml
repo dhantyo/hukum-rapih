@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1973_1973-06-08.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 858fdb5fcd56e4e3e0a003f50623d91805ff534400269c9a5fb4b23a10e5ef1a
   checks:
-    version: 1
+    version: 2
     failed:
     - name: missed_heading
       detail: penjelasan 4
@@ -56,6 +56,8 @@ bpk:
     sha256: 858fdb5fcd56e4e3e0a003f50623d91805ff534400269c9a5fb4b23a10e5ef1a
     bytes: 34331
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1973/uu_4_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Mengubah:
     - id: uu_1_1972

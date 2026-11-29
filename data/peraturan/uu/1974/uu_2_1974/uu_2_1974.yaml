@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1974_1974-03-14.txt
   pasal_count: 8
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d88a0e8a0d8880f392466b4f0f70228e40753947be32065cd02d08de2089bae2
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9982
 pdf_sha256: d88a0e8a0d8880f392466b4f0f70228e40753947be32065cd02d08de2089bae2
@@ -53,6 +53,8 @@ bpk:
     sha256: d88a0e8a0d8880f392466b4f0f70228e40753947be32065cd02d08de2089bae2
     bytes: 43250
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1974/uu_2_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Diubah dengan:
     - id: uu_2_1975

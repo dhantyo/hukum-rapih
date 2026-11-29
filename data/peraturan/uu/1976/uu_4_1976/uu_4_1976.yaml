@@ -50,6 +50,8 @@ bpk:
     sha256: 0161b588c4c3a54437ef92e300991f32c2e638a2ad0582550cd237c84a3d3609
     bytes: 71521
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1976/uu_4_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_1_2023
@@ -71,5 +73,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25029/uu-no-1-tahun-1946
       note: null
 uji_materi: null
-reparse_error: 'v20: new Penjelasan has 0 words, stored 1205'
+reparse_error: 'v21: new Penjelasan has 0 words, stored 1205'
 recheck: 'watermark 8; closing: no date of signing'

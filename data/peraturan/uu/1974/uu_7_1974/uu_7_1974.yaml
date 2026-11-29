@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1974_1974-11-06.txt
   pasal_count: 5
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 299d18d162d6fdc64d9a456ce35daa3b40750b3fe162f68200f5e0c8e046d2b0
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9968
 pdf_sha256: 299d18d162d6fdc64d9a456ce35daa3b40750b3fe162f68200f5e0c8e046d2b0
@@ -52,6 +52,8 @@ bpk:
     sha256: 299d18d162d6fdc64d9a456ce35daa3b40750b3fe162f68200f5e0c8e046d2b0
     bytes: 35159
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1974/uu_7_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_1_2023

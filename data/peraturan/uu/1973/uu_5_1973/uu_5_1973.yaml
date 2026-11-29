@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1973_1973-07-16.txt
   pasal_count: 22
-  parser_version: 18
+  parser_version: 21
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 81455a4f01fdfa5124c2fd55c69d288bb5df25f55e556e7cfe263e32d7d2dddf
   checks:
-    version: 1
+    version: 2
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 81455a4f01fdfa5124c2fd55c69d288bb5df25f55e556e7cfe263e32d7d2dddf
@@ -52,6 +52,8 @@ bpk:
     sha256: 81455a4f01fdfa5124c2fd55c69d288bb5df25f55e556e7cfe263e32d7d2dddf
     bytes: 64762
     archive_url: null
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-1973/uu_5_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan:
     Dicabut dengan:
     - id: uu_15_2006
