@@ -118,6 +118,6 @@ The web Worker itself on Cloudflare, 2026-12-08 (run 48168672248, same method; t
 | a page that does not exist | 0.30 / 0.97 / 0.97 ms | |
 | /cari/hasil/?q=pajak (rendered by the app) | 7.3 / 107 / 107 ms | |
 
-The minutes of the cold rounds (24 redeploys, 4 pages each) measured p99 and max 3.3 to 6.6 ms. Before the app was imported lazily, the catalog and Pagefind files went through it and reached 7 to 7.6 ms (run 48154966753).
+A second run of the same commit (attempt 2) measured page maxima of 2.1 to 5.3 ms and release files at most 3.9 ms, with one exception: the first request of the /ruu/perampasan-aset/ minute took 10.1 ms of CPU and 386 ms of wall time (the others about 150 ms), most likely a new isolate. /cari/hasil/ reached 233 ms. The minutes of the cold rounds (24 redeploys, 4 pages each) measured p99 and max 3.3 to 6.6 ms in both runs. Before the app was imported lazily, the catalog and Pagefind files went through it and reached 7 to 7.6 ms (run 48154966753).
 
 Add a row when a change moves one of these numbers, and give the date and the PR.

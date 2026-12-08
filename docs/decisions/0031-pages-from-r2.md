@@ -64,10 +64,12 @@ from, and the Worker passes them on untouched.
 The free plan gives a Worker 10 ms of CPU per request. Passing a stored body on costs almost
 none of it, whatever its size: the runtime streams the bytes outside JavaScript. Measured on
 Cloudflare on 2026-12-08 (`.github/workflows/worker-cpu-check.yml`, numbers in
-`docs/performance.md`): the web Worker spent at most 4.6 ms on any stored page or release file
-in a warm isolate, including UU 11/2020 (6.9 MB), and at most 6.6 ms on the first requests
-after a redeploy. A minimal trial Worker measured the same bodies at 4.8 ms. We asked for a
-margin of two (5 ms): warm requests meet it; the first requests of a new isolate keep 3.4 ms.
+`docs/performance.md`): the web Worker spent at most 5.3 ms on any stored page or release file
+in a warm isolate over two runs, including UU 11/2020 (6.9 MB), and 4 to 6.6 ms on the first
+requests after 48 redeploys. One request in about 2,200 took 10.1 ms: the first of its minute,
+with 386 ms of wall time, most likely a new isolate. A minimal trial Worker measured the same
+bodies at 4.8 ms. We asked for a margin of two (5 ms): warm requests nearly meet it; a new
+isolate does not, and relies on the free plan tolerating an occasional overrun (open items).
 
 Rejected:
 
