@@ -1,5 +1,5 @@
-import { handleRequest } from "./dist/server/server.js";
 import type { CorpusBucket } from "./src/server/corpus.ts";
+import { releaseFileOf } from "./src/server/release-files.ts";
 import {
   SITE_ENCODING,
   siteFileOf,
@@ -11,17 +11,21 @@ interface Env {
   SITE_BUILD: string;
 }
 
-interface SiteFile {
+interface StoredFile {
   key: string;
   type: string;
+  cacheControl: string;
+  encoding?: string;
 }
 
 const POINTER_TTL_MS = 60_000;
+const IMMUTABLE = "public, max-age=31536000, immutable";
+const REVALIDATE = "public, max-age=0, must-revalidate";
 
 let pointer: { release: Promise<string | null>; readAt: number } | undefined;
 
-const readPointer = async (env: Env, build: string) => {
-  const object = await env.CORPUS.get(siteReleaseKey(build));
+const readPointer = async (env: Env) => {
+  const object = await env.CORPUS.get(siteReleaseKey(env.SITE_BUILD));
 
   if (object === null) {
     return null;
@@ -32,11 +36,11 @@ const readPointer = async (env: Env, build: string) => {
   return text.trim();
 };
 
-const siteRelease = async (env: Env, build: string) => {
+const siteRelease = async (env: Env) => {
   const now = Date.now();
 
   if (pointer === undefined || now - pointer.readAt > POINTER_TTL_MS) {
-    const release = readPointer(env, build);
+    const release = readPointer(env);
 
     pointer = { release, readAt: now };
     release.catch(() => {
@@ -65,65 +69,101 @@ const isUnchanged = (request: Request, etag: string) =>
     ?.split(",")
     .some((candidate) => candidate.trim() === etag) === true;
 
-const serveSiteFile = async (
-  request: Request,
-  env: Env,
-  release: string | null,
-  file: SiteFile
-) => {
-  if (release === null) {
-    return plainPage(503, "Situs sedang diperbarui. Coba lagi sebentar lagi.");
-  }
-
-  const object = await env.CORPUS.get(`releases/${release}/${file.key}`);
+const serveStored = async (request: Request, env: Env, file: StoredFile) => {
+  const object = await env.CORPUS.get(file.key);
 
   if (object === null) {
     return plainPage(404, "Halaman tidak ditemukan.");
   }
 
-  const headers = {
-    "Cache-Control": "public, max-age=0, must-revalidate",
-    ETag: object.httpEtag,
-  };
+  const headers = { "Cache-Control": file.cacheControl, ETag: object.httpEtag };
 
   if (isUnchanged(request, object.httpEtag)) {
     return new Response(null, { status: 304, headers });
   }
 
+  const responseHeaders = new Headers({
+    ...headers,
+    "Content-Type": file.type,
+  });
+
+  if (file.encoding !== undefined) {
+    responseHeaders.set("Content-Encoding", file.encoding);
+  }
+
   const init = {
-    headers: {
-      ...headers,
-      "Content-Type": file.type,
-      "Content-Encoding": SITE_ENCODING,
-    },
-    encodeBody: "manual",
+    headers: responseHeaders,
+    encodeBody: file.encoding === undefined ? "automatic" : "manual",
   };
 
   return new Response(request.method === "HEAD" ? null : object.body, init);
 };
 
+const storedFileOf = async (pathname: string, env: Env) => {
+  const releaseFile = releaseFileOf(pathname);
+
+  if (releaseFile !== null) {
+    return {
+      key: `releases/${releaseFile.release}/${releaseFile.key}`,
+      type: releaseFile.type,
+      cacheControl: IMMUTABLE,
+    };
+  }
+
+  const siteFile = siteFileOf(pathname, env.SITE_BUILD);
+
+  if (siteFile === null) {
+    return null;
+  }
+
+  const release = await siteRelease(env);
+
+  return release === null
+    ? "unavailable"
+    : {
+        key: `releases/${release}/${siteFile.key}`,
+        type: siteFile.type,
+        cacheControl: REVALIDATE,
+        encoding: SITE_ENCODING,
+      };
+};
+
+const renderInApp = async (request: Request, env: Env) => {
+  const [{ handleRequest }, release] = await Promise.all([
+    import("./dist/server/server.js"),
+    siteRelease(env),
+  ]);
+
+  return await handleRequest(request, {
+    event: {
+      locals: {
+        corpus: env.CORPUS,
+        activeCorpusRelease:
+          release === null ? undefined : Promise.resolve(release),
+      },
+    },
+  });
+};
+
 export default {
   async fetch(request: Request, env: Env) {
-    const build = env.SITE_BUILD;
-    const release = await siteRelease(env, build);
     const isRead = request.method === "GET" || request.method === "HEAD";
 
     const file = isRead
-      ? siteFileOf(new URL(request.url).pathname, build)
+      ? await storedFileOf(new URL(request.url).pathname, env)
       : null;
 
-    if (file !== null) {
-      return await serveSiteFile(request, env, release, file);
+    if (file === "unavailable") {
+      return plainPage(
+        503,
+        "Situs sedang diperbarui. Coba lagi sebentar lagi."
+      );
     }
 
-    return await handleRequest(request, {
-      event: {
-        locals: {
-          corpus: env.CORPUS,
-          activeCorpusRelease:
-            release === null ? undefined : Promise.resolve(release),
-        },
-      },
-    });
+    if (file !== null) {
+      return await serveStored(request, env, file);
+    }
+
+    return await renderInApp(request, env);
   },
 };

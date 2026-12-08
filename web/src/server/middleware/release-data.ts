@@ -1,42 +1,9 @@
 import type { StartMiddleware } from "@solidjs/vite-plugin";
-import * as v from "valibot";
 
-import {
-  catalogFilePath,
-  comparisonFilePath,
-  searchIndexFilePath,
-} from "../../lib/schemas.ts";
 import { readReleaseObject } from "../corpus.ts";
+import { releaseFileOf } from "../release-files.ts";
 
 const IMMUTABLE = "public, max-age=31536000, immutable";
-const JSON_TYPE = "application/json; charset=utf-8";
-
-const SEARCH_INDEX_TYPES = new Map([
-  ["js", "text/javascript; charset=utf-8"],
-  ["json", JSON_TYPE],
-  ["css", "text/css; charset=utf-8"],
-]);
-
-const releaseFileOf = (pathname: string) => {
-  const [release = "", ...parts] = pathname.split("/").slice(2);
-  const name = parts.join("/");
-
-  if (v.is(comparisonFilePath, pathname) || v.is(catalogFilePath, pathname)) {
-    return { release, key: name, type: JSON_TYPE };
-  }
-
-  if (v.is(searchIndexFilePath, pathname)) {
-    const extension = name.slice(name.lastIndexOf(".") + 1);
-
-    return {
-      release,
-      key: `pagefind/${name}`,
-      type: SEARCH_INDEX_TYPES.get(extension) ?? "application/octet-stream",
-    };
-  }
-
-  return null;
-};
 
 const isUnchanged = (request: Request, etag: string) =>
   request.headers

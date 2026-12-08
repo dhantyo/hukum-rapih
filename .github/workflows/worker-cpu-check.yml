@@ -12,6 +12,7 @@ on:
     branches: [feat/pages-from-r2]
     paths:
       - .github/scripts/**
+      - web/worker.ts
       - .github/workflows/worker-cpu-check.yml
 
 permissions:
