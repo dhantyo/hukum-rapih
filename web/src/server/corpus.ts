@@ -41,6 +41,12 @@ const fileObject = (bytes: Buffer<ArrayBuffer>) => {
   } satisfies CorpusObject;
 };
 
+/** Whether this server has a corpus to read: the R2 binding, or `HUKUM_CORPUS_DIR` in Node. A
+ * build without one (the CI check build) still renders the pages that need no data. */
+export const hasCorpus = () =>
+  getRequestEvent()?.locals.corpus !== undefined ||
+  isPresent(process.env.HUKUM_CORPUS_DIR);
+
 const readCorpusObject = async (key: string) => {
   const bucket = getRequestEvent()?.locals.corpus;
 

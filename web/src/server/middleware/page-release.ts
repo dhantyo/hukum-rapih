@@ -1,6 +1,6 @@
 import type { StartMiddleware } from "@solidjs/vite-plugin";
 
-import { readActiveRelease } from "../corpus.ts";
+import { hasCorpus, readActiveRelease } from "../corpus.ts";
 
 declare module "@solidjs/web" {
   interface RequestEventLocals {
@@ -10,7 +10,9 @@ declare module "@solidjs/web" {
 
 /** Reads the release before the render, so the document head can name it (`lib/page-release.ts`). */
 export const pageRelease: StartMiddleware = async (event, proceed) => {
-  event.locals.pageRelease = await readActiveRelease();
+  if (hasCorpus()) {
+    event.locals.pageRelease = await readActiveRelease();
+  }
 
   return await proceed();
 };

@@ -8,7 +8,7 @@ import {
 
 interface Env {
   CORPUS: CorpusBucket;
-  SITE_BUILD?: string;
+  SITE_BUILD: string;
 }
 
 interface SiteFile {
@@ -105,13 +105,6 @@ const serveSiteFile = async (
 export default {
   async fetch(request: Request, env: Env) {
     const build = env.SITE_BUILD;
-
-    if (build === undefined) {
-      return await handleRequest(request, {
-        event: { locals: { corpus: env.CORPUS } },
-      });
-    }
-
     const release = await siteRelease(env, build);
     const isRead = request.method === "GET" || request.method === "HEAD";
 
