@@ -88,9 +88,7 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | /uu/11/2020/ | 1,074 ms | stored page from R2, see below |
 | /koleksi/bumn/ | 220 ms | stored page from R2 |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
-| /cari/hasil/?q=… (no JavaScript) | — | about 10 ms |
-
-Add a row when a change moves one of these numbers, and give the date and the PR.
+| /cari/hasil/?q=… (no JavaScript) | — | about 10 ms locally; 7 ms median, 107 ms max on Cloudflare (below) |
 
 Worker CPU of a stored page passed on from R2, on Cloudflare (Workers Analytics, `cpuTime` per one-minute slot of about 90 requests, 30 in a row and 3 bursts of 20; cold is 24 requests right after a redeploy, from the tail, whole milliseconds), 2026-12-08, a minimal trial Worker that reads the pointer and returns the body (run 48138194851):
 
@@ -103,3 +101,23 @@ Worker CPU of a stored page passed on from R2, on Cloudflare (Workers Analytics,
 | /uu/11/2008/ (399 KB) | 0.55 / 1.3 / 1.3 ms | 0.68 / 3.7 / 3.7 ms | 0.65 / 2.7 / 2.7 ms | — | 2 ms |
 | an empty response | 0.14 / 0.5 / 0.5 ms | | | | |
 
+The web Worker itself on Cloudflare, 2026-12-08 (run 48168672248, same method; the app is imported only for a request no stored file answers):
+
+| Request | p50 / p99 / max | cold max (tail) |
+|---|---|---|
+| /uu/11/2020/ | 1.1 / 4.6 / 4.6 ms | 5 ms |
+| /uu/11/2020/, no compression asked | 0.47 / 1.8 / 1.8 ms | |
+| /koleksi/bumn/ | 0.64 / 2.8 / 2.8 ms | 6 ms |
+| draft-final document | 0.95 / 3.8 / 3.8 ms | 6 ms |
+| /ruu/perampasan-aset/ | 0.39 / 1.8 / 1.8 ms | |
+| /uu/11/2008/ | 0.36 / 0.86 / 0.86 ms | 5 ms |
+| a `_static/<build>/` result | 0.40 / 0.94 / 0.94 ms | |
+| law-catalog.json | 0.91 / 2.0 / 2.0 ms | |
+| pagefind.js | 0.36 / 0.73 / 0.73 ms | |
+| a comparison index | 0.34 / 0.66 / 0.66 ms | |
+| a page that does not exist | 0.30 / 0.97 / 0.97 ms | |
+| /cari/hasil/?q=pajak (rendered by the app) | 7.3 / 107 / 107 ms | |
+
+The minutes of the cold rounds (24 redeploys, 4 pages each) measured p99 and max 3.3 to 6.6 ms. Before the app was imported lazily, the catalog and Pagefind files went through it and reached 7 to 7.6 ms (run 48154966753).
+
+Add a row when a change moves one of these numbers, and give the date and the PR.
