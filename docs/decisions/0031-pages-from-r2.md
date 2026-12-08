@@ -40,7 +40,10 @@ from, and the Worker passes them on untouched.
   `<meta name="corpus-release">` (`server/middleware/page-release.ts`, `lib/page-release.ts`),
   inside `<NoHydration>`. Search and the browser comparison read it. `CORPUS_RELEASE` is gone
   from the build, so one build serves every release and a re-render of the same commit produces
-  the same assets.
+  the same assets. Two dependency patches (`web/patches/`) make that hold: `@solidjs/vite-plugin`
+  takes its server-function build id from `SITE_BUILD` instead of random bytes, and `fontless`
+  inserts its `@font-face` blocks in source order instead of the order its lookups finish
+  (2026-12-08: two CI builds of one commit differed in both).
 - **Search and comparisons from the release.** `/data/<release>/law-catalog.json` and
   `/search-index/<release>/…` stream from R2 beside the comparison files (the Worker, and
   `server/middleware/release-data.ts` in dev). `export-corpus --public` is no longer used by the deploy, and the deploy's

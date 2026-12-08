@@ -1,0 +1,31 @@
+diff --git a/dist/index.mjs b/dist/index.mjs
+index 6ac22216bc4a5cc19d2ccb4f53b5733c86898576..f87694dff3c4e3225d6bde63976f40a18b2e7f94 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -803,12 +803,11 @@ async function transformCSS(options, code, id, opts = {}) {
+ 			preloads
+ 		});
+ 		const prefaces = await Promise.all(pendingDeclarations.map((declaration) => renderDeclaration(declaration, id, options)));
+-		if (safeInsertionIndex > 0) s.appendLeft(safeInsertionIndex, `\n${prefaces.join("")}`);
+-		else s.prepend(prefaces.join(""));
+ 		if (fallbackOptions && insertFontFamilies) {
+ 			const insertedFamilies = fallbackMap.map((f) => `"${f.name}"`).join(", ");
+ 			s.prependLeft(fallbackOptions.index, `, ${insertedFamilies}`);
+ 		}
++		return prefaces.join("");
+ 	}
+ 	const existingFontFamilies = /* @__PURE__ */ new Set();
+ 	function processNode(node, parentOffset = 0) {
+@@ -841,7 +840,11 @@ async function transformCSS(options, code, id, opts = {}) {
+ 		});
+ 	}
+ 	processNode(ast);
+-	await Promise.all(promises);
++	const prefacesInSourceOrder = (await Promise.all(promises)).filter(Boolean).join("");
++	if (prefacesInSourceOrder) {
++		if (safeInsertionIndex > 0) s.appendLeft(safeInsertionIndex, `\n${prefacesInSourceOrder}`);
++		else s.prepend(prefacesInSourceOrder);
++	}
+ 	options.exposeUsage?.(id, usages);
+ 	return s;
+ }

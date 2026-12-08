@@ -2,6 +2,9 @@ allowBuilds:
   "@swc/core": true
   esbuild: true
   workerd: true
+patchedDependencies:
+  '@solidjs/vite-plugin': patches/@solidjs__vite-plugin.patch
+  fontless: patches/fontless.patch
 permissions:
   "@solidjs/diagnostics":
     skills: true

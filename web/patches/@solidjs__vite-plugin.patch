@@ -1,0 +1,13 @@
+diff --git a/dist/esm/index.mjs b/dist/esm/index.mjs
+index a99b132dcc91141b87fe0aa7045aae9b9683d8d0..ae0d71dd2a2a4d19c913ea4c7f781612127368e2 100644
+--- a/dist/esm/index.mjs
++++ b/dist/esm/index.mjs
+@@ -1317,7 +1317,7 @@ function createServerFunctionsPlugins(options = {}, internal = {}) {
+ 	let currentServer;
+ 	const deploymentSecret = randomBytes(32).toString("hex");
+ 	const deploymentSecretSnippet = `globalThis.__SOLID_SECRET__ ??= ${JSON.stringify(deploymentSecret)};`;
+-	const buildId = randomBytes(8).toString("hex");
++	const buildId = process.env.SITE_BUILD?.slice(0, 16) ?? randomBytes(8).toString("hex");
+ 	const stampsBuild = runtime.server === DEFAULT_RUNTIME && runtime.client === DEFAULT_RUNTIME;
+ 	const clientRuntimes = /* @__PURE__ */ new Map([[runtime.client, CLIENT_RUNTIME_ID], [`${runtime.client}/client`, `${CLIENT_RUNTIME_ID}/client`]]);
+ 	const clientRuntimeIds = new Set(clientRuntimes.values());
