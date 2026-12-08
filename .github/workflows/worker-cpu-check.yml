@@ -81,7 +81,7 @@ jobs:
             --immutable --checksum --exclude /release-id --stats 30s --stats-one-line -v
           rclone copyto "$RUNNER_TEMP/corpus/releases/$release/release-id" "$REMOTE/releases/$release/release-id" --immutable --checksum
           bash ../.github/scripts/publish-site.sh "$REMOTE" "$release" "$GITHUB_SHA" "$RUNNER_TEMP/split"
-          static="$(cd "$RUNNER_TEMP/split/site" && find _static -type f | head -1)"
+          static="$(cd "$RUNNER_TEMP/split/site" && find _static -type f -print -quit)"
           printf 'release=%s\nstatic=/%s\n' "$release" "$static" >> "$GITHUB_OUTPUT"
 
       - name: Deploy the trial Worker
