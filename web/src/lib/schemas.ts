@@ -30,6 +30,17 @@ export const comparisonFilePath = matching(
   `/data/${RELEASE_ID}/collections/${SLUG}/comparisons/${COMPARISON_FILE}\\.json`
 );
 
+/** The law catalog of a release, read by search in the browser. */
+export const catalogFilePath = matching(
+  `/data/${RELEASE_ID}/law-catalog\\.json`
+);
+
+/** A file of a release's Pagefind index (`pagefind.js`, `index/…`, `fragment/…`), read by
+ * full-text search in the browser. No part of the name may be empty or `..`. */
+export const searchIndexFilePath = matching(
+  String.raw`/search-index/${RELEASE_ID}/(?:[a-z]+/)?[\w-]+(?:\.[\w-]+)*`
+);
+
 const compareVersions = v.union([
   v.pipe(
     v.string(),

@@ -1,25 +1,41 @@
 import type { StartMiddleware } from "@solidjs/vite-plugin";
 import * as v from "valibot";
 
-import { comparisonFilePath } from "../../lib/schemas.ts";
+import {
+  catalogFilePath,
+  comparisonFilePath,
+  searchIndexFilePath,
+} from "../../lib/schemas.ts";
 import { readReleaseObject } from "../corpus.ts";
 
 const IMMUTABLE = "public, max-age=31536000, immutable";
-const PATH_RELEASE = 2;
-const PATH_SLUG = 4;
-const PATH_FILE = 6;
+const JSON_TYPE = "application/json; charset=utf-8";
 
-const releaseObjectOf = (pathname: string) => {
-  if (!v.is(comparisonFilePath, pathname)) {
-    return null;
+const SEARCH_INDEX_TYPES = new Map([
+  ["js", "text/javascript; charset=utf-8"],
+  ["json", JSON_TYPE],
+  ["css", "text/css; charset=utf-8"],
+]);
+
+const releaseFileOf = (pathname: string) => {
+  const [release = "", ...parts] = pathname.split("/").slice(2);
+  const name = parts.join("/");
+
+  if (v.is(comparisonFilePath, pathname) || v.is(catalogFilePath, pathname)) {
+    return { release, key: name, type: JSON_TYPE };
   }
 
-  const parts = pathname.split("/");
+  if (v.is(searchIndexFilePath, pathname)) {
+    const extension = name.slice(name.lastIndexOf(".") + 1);
 
-  return {
-    release: parts[PATH_RELEASE],
-    key: `collections/${parts[PATH_SLUG]}/comparisons/${parts[PATH_FILE]}`,
-  };
+    return {
+      release,
+      key: `pagefind/${name}`,
+      type: SEARCH_INDEX_TYPES.get(extension) ?? "application/octet-stream",
+    };
+  }
+
+  return null;
 };
 
 const isUnchanged = (request: Request, etag: string) =>
@@ -29,15 +45,16 @@ const isUnchanged = (request: Request, etag: string) =>
     .some((candidate) => candidate.trim() === etag) === true;
 
 /**
- * The published comparison files of a release, straight from the corpus to the browser, so the
- * browser can build the rows of a comparison itself. The address names the release, so a file
- * never changes and is cached for good; the bytes are passed on as a stream and never parsed.
+ * The files of a release the browser reads itself, straight from the corpus: the comparison
+ * files (the rows of a comparison), the law catalog and the Pagefind index (search). The address
+ * names the release, so a file never changes and is cached for good; the bytes are passed on as a
+ * stream and never parsed.
  */
 export const releaseData: StartMiddleware = async (event, proceed) => {
   const { request } = event;
   const { pathname } = new URL(request.url);
 
-  const wanted = releaseObjectOf(pathname);
+  const wanted = releaseFileOf(pathname);
 
   if (wanted === null) {
     return await proceed();
@@ -66,6 +83,6 @@ export const releaseData: StartMiddleware = async (event, proceed) => {
   }
 
   return new Response(request.method === "HEAD" ? null : file.body, {
-    headers: { ...headers, "Content-Type": "application/json; charset=utf-8" },
+    headers: { ...headers, "Content-Type": wanted.type },
   });
 };

@@ -1,9 +1,10 @@
-import { HydrationScript } from "@solidjs/web";
+import { getRequestEvent, HydrationScript } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { preloads } from "fontless/runtime";
-import { For } from "solid-js";
+import { For, NoHydration } from "solid-js";
 import type { ParentProps } from "solid-js";
 
+import { PAGE_RELEASE_META } from "./lib/page-release.ts";
 import { css } from "./styles/css.ts";
 import { color, font, size } from "./styles/tokens.stylex.ts";
 
@@ -23,6 +24,12 @@ const Document = (props: ParentProps) => (
     <head>
       <meta charset="utf-8" />
       <meta property="csp-nonce" />
+      <NoHydration>
+        <meta
+          name={PAGE_RELEASE_META}
+          content={getRequestEvent()?.locals.pageRelease}
+        />
+      </NoHydration>
       <For each={preloads}>{(link) => <link {...link} />}</For>
       <HydrationScript />
     </head>

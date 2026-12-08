@@ -1,6 +1,3 @@
-import { readFileSync } from "node:fs";
-import nodePath from "node:path";
-
 import { serverFunctions } from "@solidjs/prerender/integration";
 import solid from "@solidjs/vite-plugin";
 import stylex from "@stylexswc/unplugin/vite";
@@ -11,14 +8,6 @@ import * as v from "valibot";
 import { defineConfig } from "vitest/config";
 
 import { staticPagePath } from "./src/lib/schemas.ts";
-
-const corpusRelease = () => {
-  const directory = process.env.HUKUM_CORPUS_DIR;
-
-  return directory === undefined
-    ? ""
-    : readFileSync(nodePath.join(directory, "active-release"), "utf-8").trim();
-};
 
 const everyLinkedPageRenders = {
   name: "every-linked-page-renders",
@@ -61,6 +50,7 @@ export default defineConfig({
     }),
     prerender({
       mode: "hybrid",
+      buildId: process.env.SITE_BUILD,
       emitPages: true,
       pages: ["/", "/tentang/", "/cari/", "/uu/", "/koleksi/", "/ruu/"],
       concurrency: 4,
@@ -73,9 +63,6 @@ export default defineConfig({
       ],
     }),
   ],
-  define: {
-    "import.meta.env.CORPUS_RELEASE": JSON.stringify(corpusRelease()),
-  },
   server: { port: 3000 },
   optimizeDeps: { exclude: ["@ui-sdk/core"] },
   build: { target: "esnext", assetsInlineLimit: 0 },

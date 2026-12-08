@@ -2,6 +2,7 @@ import { isServer } from "@solidjs/web";
 
 import { catalog } from "./catalog-record.ts";
 import type { Catalog } from "./catalog-record.ts";
+import { pageRelease } from "./page-release.ts";
 import { loadPagefind } from "./pagefind.ts";
 import { parseRecord } from "./parse-record.ts";
 import { tokenise } from "./search-matches.ts";
@@ -10,10 +11,10 @@ import { isPresent } from "./text.ts";
 let loading: Promise<Catalog> | undefined;
 
 export const corpusRelease = () => {
-  const release: string = import.meta.env.CORPUS_RELEASE;
+  const release = pageRelease();
 
   if (!isPresent(release)) {
-    throw new Error("This build does not know its corpus release");
+    throw new Error("This page does not name its corpus release");
   }
 
   return release;
