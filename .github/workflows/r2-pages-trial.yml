@@ -1,0 +1,157 @@
+name: R2 pages CPU trial
+
+# Measures the Worker CPU of serving a stored page from R2 on real Cloudflare, with a separate
+# Worker (web-r2-trial) and its own R2 prefix (trial-r2-pages/). Never touches the web Worker or
+# the active-release pointer. A commit whose message contains "trial cleanup" deletes both instead.
+
+on:
+  push:
+    branches: [feat/pages-from-r2]
+    paths:
+      - web/trial/r2-pages/**
+      - .github/workflows/r2-pages-trial.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-pages-trial
+  cancel-in-progress: false
+
+env:
+  SITE: https://web.hukum-rapih.workers.dev
+  PREFIX: trial-r2-pages
+  RCLONE_CONFIG_R2_TYPE: s3
+  RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+  RCLONE_CONFIG_R2_REGION: auto
+  RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+
+jobs:
+  measure:
+    if: ${{ !contains(github.event.head_commit.message, 'trial cleanup') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: web
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      TRIAL: trial/r2-pages
+      OUT: ${{ github.workspace }}/trial-out
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: web/.node-version
+      - uses: pnpm/action-setup@v5
+        with:
+          package_json_file: web/package.json
+      - run: pnpm install --frozen-lockfile
+      - name: Install rclone and brotli
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          sudo apt-get install -y brotli
+
+      - name: Store the test pages under the trial prefix
+        run: |
+          set -euo pipefail
+          export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          bash "$TRIAL/fetch-pages.sh" "$SITE" "$RUNNER_TEMP/tree" | tee -a "$GITHUB_STEP_SUMMARY"
+          rclone copy "$RUNNER_TEMP/tree/$PREFIX" "r2:hukum-bersih-corpus/$PREFIX" --checksum
+          rclone lsl "r2:hukum-bersih-corpus/$PREFIX" | sed 's/^/    /'
+
+      - name: Deploy the trial Worker
+        id: deploy
+        run: |
+          set -euo pipefail
+          export WRANGLER_OUTPUT_FILE_PATH="$RUNNER_TEMP/deploy.jsonl"
+          pnpm exec wrangler deploy --config "$TRIAL/wrangler.jsonc"
+          url="$(jq -ers '[.[] | select(.type == "deploy") | .targets[] | select(test("workers\\.dev"))] | last' "$WRANGLER_OUTPUT_FILE_PATH")"
+          printf 'url=%s\n' "${url%/}" >> "$GITHUB_OUTPUT"
+          printf 'start=%s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
+      - name: Tail, cold rounds and warm load
+        env:
+          URL: ${{ steps.deploy.outputs.url }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT"
+          pnpm exec wrangler tail web-r2-trial --format json > "$RUNNER_TEMP/tail-raw.json" 2> "$RUNNER_TEMP/tail.err" &
+          tail_pid=$!
+          sleep 15
+
+          # Cold: a redeploy starts fresh isolates; the requests right after it are cold.
+          cold=(/raw/uu/11/2020/ /br/uu/11/2020/ /raw/koleksi/bumn/ /raw/uu/11/2008/)
+          for round in $(seq 1 24); do
+            pnpm exec wrangler deploy --config "$TRIAL/wrangler.jsonc" --var "ROUND:$round" > /dev/null
+            sleep 5
+            for i in 0 1 2 3; do
+              path="${cold[$(( (round + i) % 4 ))]}"
+              curl -fsS -o /dev/null -H 'Accept-Encoding: br, gzip' "$URL$path?cold=$round"
+            done
+          done
+
+          node "$TRIAL/load.mjs" "$URL" /noop/ \
+            /raw/uu/11/2020/ /gz/uu/11/2020/ /br/uu/11/2020/ "/raw/uu/11/2020/?identity" \
+            /raw/koleksi/bumn/ /gz/koleksi/bumn/ /br/koleksi/bumn/ "/raw/koleksi/bumn/?identity" \
+            /raw/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ \
+            /br/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ \
+            /raw/ruu/perampasan-aset/ /br/ruu/perampasan-aset/ \
+            /raw/uu/11/2008/ /gz/uu/11/2008/ /br/uu/11/2008/ | tee "$OUT/slots.jsonl"
+
+          sleep 20
+          kill "$tail_pid" || true
+          sed 's/^/tail: /' "$RUNNER_TEMP/tail.err" | head -20
+          # Keep only what the report needs: no headers or client addresses.
+          jq -c '{cpuTime, wallTime, outcome, eventTimestamp, event: {request: {url: .event.request.url}}}' \
+            "$RUNNER_TEMP/tail-raw.json" > "$OUT/tail.jsonl" || echo "tail output did not parse"
+
+      - name: Read CPU time from Workers Analytics
+        env:
+          START: ${{ steps.deploy.outputs.start }}
+        run: |
+          sleep 240
+          node "$TRIAL/graphql.mjs" web-r2-trial "$START" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$OUT/graphql.json"
+          jq -c '{introspected, errors}' "$OUT/graphql.json"
+
+      - name: Report
+        if: always()
+        run: |
+          node "$TRIAL/cpu-report.mjs" "$OUT" | tee "$OUT/report.txt"
+          { echo '```'; cat "$OUT/report.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r2-pages-trial
+          path: trial-out/
+
+  cleanup:
+    if: ${{ contains(github.event.head_commit.message, 'trial cleanup') }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: web/.node-version
+      - uses: pnpm/action-setup@v5
+        with:
+          package_json_file: web/package.json
+      - run: pnpm install --frozen-lockfile
+      - name: Delete the trial Worker and its R2 prefix
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          pnpm exec wrangler delete --name web-r2-trial --force
+          rclone purge "r2:hukum-bersih-corpus/$PREFIX"
