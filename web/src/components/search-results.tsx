@@ -227,16 +227,18 @@ export const CollectionResults = (props: {
   </SearchGroup>
 );
 
+export const LawList = (props: { laws: SearchLaw[] }) => (
+  <ul class={css(searchStyles.list)}>
+    <For each={props.laws}>{(law) => <LawItem law={law} />}</For>
+  </ul>
+);
+
 export const LawResults = (props: { laws: SearchLaw[] }) => {
   const [shown, setShown] = createSignal(FIRST_LAWS);
 
   return (
     <SearchGroup title="Nomor dan judul">
-      <ul class={css(searchStyles.list)}>
-        <For each={props.laws.slice(0, shown())}>
-          {(law) => <LawItem law={law} />}
-        </For>
-      </ul>
+      <LawList laws={props.laws.slice(0, shown())} />
       <Show when={props.laws.length > shown()}>
         <SearchMore
           onClick={() => {

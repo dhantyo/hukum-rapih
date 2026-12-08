@@ -215,3 +215,5 @@ export const searchMatches = (query: string, catalog: Catalog) => {
     laws: laws.slice(0, LAW_LIMIT).map(toSearchLaw),
   };
 };
+
+export type SearchMatches = ReturnType<typeof searchMatches>;

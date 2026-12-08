@@ -4,6 +4,7 @@ import type { CorpusBucket } from "./src/server/corpus.ts";
 
 interface Env {
   CORPUS: CorpusBucket;
+  ASSETS: { fetch: (request: Request) => Promise<Response> };
   CF_VERSION_METADATA?: { id: string };
 }
 
@@ -30,7 +31,9 @@ export default {
         : undefined;
 
     return await handleRequest(request, {
-      event: { locals: { corpus: env.CORPUS, publicPages } },
+      event: {
+        locals: { corpus: env.CORPUS, assets: env.ASSETS, publicPages },
+      },
     });
   },
 };
