@@ -11,7 +11,7 @@ on:
   push:
     branches: [feat/pages-from-r2]
     paths:
-      - .github/scripts/worker-cpu/**
+      - .github/scripts/**
       - .github/workflows/worker-cpu-check.yml
 
 permissions:
@@ -176,8 +176,9 @@ jobs:
           previous="$(rclone cat "$REMOTE/previous-build" 2>/dev/null | tr -d '\n' || true)"
           for build in $(git log -50 --format=%H); do
             [[ "$build" == "$live" || "$build" == "$previous" ]] && continue
-            if release="$(rclone cat "$REMOTE/builds/$build/release" 2>/dev/null)"; then
-              rclone purge "$REMOTE/releases/$(tr -d '\n' <<< "$release")/site/$build" || true
+            release="$(rclone cat "$REMOTE/builds/$build/release" 2>/dev/null | tr -d '\n' || true)"
+            if [[ "$release" =~ ^[a-f0-9]{64}$ ]]; then
+              rclone purge "$REMOTE/releases/$release/site/$build" || true
               rclone purge "$REMOTE/builds/$build"
               echo "Deleted the trial build $build"
             fi

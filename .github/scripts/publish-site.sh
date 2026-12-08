@@ -32,7 +32,10 @@ if [[ "$(rclone cat "$remote/releases/$release/release-id")" != "$release" ]]; t
     exit 1
 fi
 
-if deployed="$(rclone cat "$remote/builds/$build/assets.txt" 2>/dev/null)"; then
+# On R2, rclone cat of a missing key succeeds with nothing (it reads the key as a folder), so an
+# empty list means "not stored yet". A real list is never empty.
+deployed="$(rclone cat "$remote/builds/$build/assets.txt" 2>/dev/null || true)"
+if [[ -n "$deployed" ]]; then
     if ! diff <(printf '%s\n' "$deployed") "$split/assets.txt" >&2; then
         echo "The render of $build does not match its deployed assets. Nothing published." >&2
         exit 1
@@ -43,7 +46,7 @@ fi
 
 previous="$(rclone cat "$remote/builds/$build/release" 2>/dev/null | tr -d '\n' || true)"
 
-rclone copy "$split/site" "$remote/releases/$release/site/$build" --checksum \
+rclone copy "$split/site" "$remote/releases/$release/site/$build" --checksum --transfers 32 --checkers 32 \
     --stats 30s --stats-one-line -v >&2
 printf '%s\n' "$release" | rclone rcat "$remote/builds/$build/release" >&2
 
