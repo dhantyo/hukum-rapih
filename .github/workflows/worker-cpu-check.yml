@@ -110,7 +110,12 @@ jobs:
           # Cold: a redeploy starts fresh isolates; the requests right after it are cold.
           cold=(/uu/11/2020/ /koleksi/bumn/ /ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ /uu/11/2008/)
           for round in $(seq 1 24); do
-            pnpm exec wrangler deploy --name "$WORKER" --var "SITE_BUILD:$GITHUB_SHA" --var "ROUND:$round" > /dev/null
+            # The deploy API fails now and then (2026-12-08: "unknown error" on a redeploy).
+            for attempt in 1 2 3; do
+              pnpm exec wrangler deploy --name "$WORKER" --var "SITE_BUILD:$GITHUB_SHA" --var "ROUND:$round" > /dev/null && break
+              (( attempt < 3 )) || exit 1
+              sleep 10
+            done
             sleep 5
             for i in 0 1 2 3; do
               path="${cold[$(( (round + i) % 4 ))]}"
