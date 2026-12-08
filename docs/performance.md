@@ -7,7 +7,8 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 - **Measure the real artifact.** Build with a fresh corpus (`HUKUM_CORPUS_DIR`, see `web/README.md`) and serve `dist/client` as static files, the way the Cloudflare Worker serves it. Do not measure the node server: it re-renders each page on request, which Cloudflare never does.
 - **Use the same harness on both sides.** Use headless Chromium through playwright-core, with 4× CPU throttle and a phone viewport (412×823, DPR 2.625). Take the median of 5 runs, and alternate the runs between the base and the change (A, B, A, B) so machine load hits both equally. Record total blocking time, long tasks, JS heap, FCP and LCP. Check that each run did the work: no errors, no 4xx, same DOM node count.
 - **Attribute the time before you fix anything.** Take a CPU profile or a Performance trace and split the time into script, style, layout and paint. Name the function that caused each forced layout or full style recalculation. A fix aimed at a guessed cause has failed here more than once.
-- **Measure Worker CPU on the Worker.** Run `wrangler dev` with the inspector profiler on the user isolate. Summing process CPU counts the local R2 simulator too, which production never pays. A local number is a guide, not proof of the 10 ms free-plan limit.
+- **Measure Worker CPU on the Worker.** Run `wrangler dev` with the inspector profiler on the user isolate (`.github/scripts/worker-cpu/profile-local.mjs`). Summing process CPU counts the local R2 simulator too, which production never pays. A local number is a guide, not proof of the 10 ms free-plan limit: a sample after a pause carries the whole pause, so the local max reads up to 20 ms where Cloudflare measures under 5.
+- **Prove the CPU limit on Cloudflare.** Run the **Worker CPU check** workflow (`.github/workflows/worker-cpu-check.yml`). It deploys the commit as `web-r2-trial`, redeploys 24 times for cold isolates, loads one address per minute (30 in a row, then 3 bursts of 20) and reads `cpuTime` per minute from Workers Analytics (`workersInvocationsAdaptive`: quantiles and `max`) and per request from `wrangler tail`. The Workers deploy token reads both. Report the max, not the median.
 - **Trace invalidations, not only time.** A profile says where time went; a Performance trace with invalidation tracking says which change made the browser restyle or relayout, and the JS stack that forced it. Fonts reloading, sheets inserted and attributes written all show up there and nowhere else.
 - **Bound a fix with a ceiling test before building it.** Strip the suspect from the built output (patch the JS, delete the CSS rules) and measure. If even removing it entirely saves little, do not build the proper fix. This ruled out patching ui-sdk Resizable (about 90 ms) and sized the `:has()` redesign (about 0.5 s).
 - **Probe single operations on the real page.** Time one `setAttribute`, one stylesheet insert or one `getBoundingClientRect` in the loaded document from the console or a script. Costs depend on the document's size, so a probe on a small test page misleads.
@@ -19,9 +20,16 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 
 On the free plan a Worker gets 10 ms of CPU per request. An uncached render of UU 11/2020 took about 1,074 ms, and BUMN about 220 ms, so both failed with Error 1102. No tuning of a render gets 100× faster.
 
-- **Prerender every public page at build and serve it as a static asset** (decision 0019). Cloudflare serves the file without running the Worker. Use Solid's own `prerender-crawler`; do not write a crawler.
+- **Prerender every public page at build** (decision 0019) and pass the stored page on from R2 (decision 0031). Use Solid's own `prerender-crawler`; do not write a crawler.
 - **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). Only the no-JavaScript search (`/cari/hasil/`) still renders on the Worker, at about 10 ms per query.
 - **An edge cache does not rescue a render that fails.** The first, uncached request still runs into the limit. The Cache API also does nothing on `*.workers.dev`.
+
+### Passing a stored body on costs no CPU, whatever its size (2026-12-08)
+
+A Worker that returns an R2 object's body stream untouched never touches the bytes in JavaScript: the runtime pipes them. On Cloudflare the 6.9 MB UU 11/2020 cost no more CPU than a 36 KB draft index, and a request that returns nothing cost 0.1 ms at the median. Wall time was 200 ms to 1 s; CPU was about 1 ms.
+
+- **Store pages compressed.** brotli at build cut the site (2,135 pages and 2,133 baked results) from 694 MB to 66 MB and cost no Worker CPU: raw, gzip and brotli measured the same. Cloudflare's edge re-encodes a stored `br` body for a client that does not accept it, outside the Worker's CPU (a request with `Accept-Encoding: identity` measured the same).
+- **Never read the body.** Parsing, rewriting or decompressing a 7 MB page in the Worker would cost what a render costs. The release goes into the HTML at build, not at request time.
 
 ### Ship precomputed results, not engines (2026-11-26)
 
@@ -77,9 +85,21 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 
 | Request | Rendered on the Worker | Now |
 |---|---|---|
-| /uu/11/2020/ | 1,074 ms | static asset, no Worker CPU |
-| /koleksi/bumn/ | 220 ms | static asset |
+| /uu/11/2020/ | 1,074 ms | stored page from R2, see below |
+| /koleksi/bumn/ | 220 ms | stored page from R2 |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
 | /cari/hasil/?q=… (no JavaScript) | — | about 10 ms |
 
 Add a row when a change moves one of these numbers, and give the date and the PR.
+
+Worker CPU of a stored page passed on from R2, on Cloudflare (Workers Analytics, `cpuTime` per one-minute slot of about 90 requests, 30 in a row and 3 bursts of 20; cold is 24 requests right after a redeploy, from the tail, whole milliseconds), 2026-12-08, a minimal trial Worker that reads the pointer and returns the body (run 48138194851):
+
+| Page (raw size) | raw p50 / p99 / max | gzip stored | brotli stored | no compression asked | cold max |
+|---|---|---|---|---|---|
+| /uu/11/2020/ (6.9 MB) | 0.34 / 1.0 / 1.0 ms | 0.60 / 2.2 / 2.2 ms | 1.0 / 4.8 / 4.8 ms | 0.99 / 3.5 / 3.5 ms | 3 ms |
+| /koleksi/bumn/ (1.3 MB) | 0.70 / 1.9 / 1.9 ms | 0.68 / 1.9 / 1.9 ms | 0.56 / 1.4 / 1.5 ms | 0.58 / 1.7 / 1.7 ms | 3 ms |
+| draft-final document (612 KB) | 0.57 / 1.5 / 1.5 ms | — | 0.62 / 3.5 / 3.5 ms | — | — |
+| /ruu/perampasan-aset/ (36 KB) | 0.89 / 4.2 / 4.2 ms | — | 0.52 / 1.2 / 1.2 ms | — | — |
+| /uu/11/2008/ (399 KB) | 0.55 / 1.3 / 1.3 ms | 0.68 / 3.7 / 3.7 ms | 0.65 / 2.7 / 2.7 ms | — | 2 ms |
+| an empty response | 0.14 / 0.5 / 0.5 ms | | | | |
+

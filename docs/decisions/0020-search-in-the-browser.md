@@ -2,6 +2,9 @@
 
 Date: 2026-11-26 · Decided by: the operator; change by Claude
 
+Where pages, the catalog and the Pagefind index are served from is superseded by
+[decision 0031](0031-pages-from-r2.md): from the R2 release, not from the deploy.
+
 ## What
 
 `/cari/` is a prerendered page like every other (decision 0019). With JavaScript it searches in
