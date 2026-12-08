@@ -1,4 +1,4 @@
-// Turn the trial's raw evidence into one table per source.
+// Turn the CPU check's raw evidence into one table per source.
 // - tail.jsonl: `wrangler tail --format json` events; keeps url, cpuTime, wallTime, outcome.
 // - slots.jsonl: load.mjs output; joined with graphql.json (per-minute cpuTime quantiles).
 // A request with ?cold=<round> was made right after a redeploy (a fresh isolate); ?identity asked

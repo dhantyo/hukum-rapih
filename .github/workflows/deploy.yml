@@ -38,37 +38,40 @@ jobs:
         run: uv sync
 
       # The pipeline reads data/ and writes the corpus: laws, collections, drafts, the catalog and the
-      # Pagefind index. `--publish` stores it as releases/<id>/ and points active-release at it;
-      # `--public` writes the active release's catalog and index into web/public, which the build
-      # copies to dist/client.
+      # Pagefind index. `--publish` stores it as releases/<id>/ and points active-release at it.
       - name: Prepare preview corpus
         working-directory: pipeline
-        run: uv run hukum-rapih export-corpus --publish "$RUNNER_TEMP/corpus" --public ../web/public
+        run: uv run hukum-rapih export-corpus --publish "$RUNNER_TEMP/corpus"
 
-      # The build renders every public page from that corpus (prerender-crawler) into dist/client,
-      # which the Worker serves as static assets; the Worker itself only answers search, the
-      # citation lookup, the JSON endpoints and /data/<release>/.
+      # The build renders every public page from that corpus (prerender-crawler) under the build
+      # name SITE_BUILD (the commit). split-site.sh moves the pages and baked results out of
+      # dist/client into the site for R2 (decision 0031); dist/client keeps the scripts, styles
+      # and fonts, the Worker's static assets.
       - name: Build Solid Worker and prerender the pages
         env:
           HUKUM_CORPUS_DIR: ${{ runner.temp }}/corpus
+          SITE_BUILD: ${{ github.sha }}
         run: pnpm run build
 
-      - name: Check the prerendered pages
+      - name: Split the site from the static assets
         run: |
-          pages="$(find dist/client -name index.html | wc -l)"
-          files="$(find dist/client -type f | wc -l)"
-          echo "pages=$pages files=$files"
+          sudo apt-get install -y brotli
+          summary="$(bash ../.github/scripts/split-site.sh dist/client "$RUNNER_TEMP/split")"
+          echo "$summary"
+          pages="$(sed -E 's/.*pages=([0-9]+).*/\1/' <<< "$summary")"
           test "$pages" -gt 1000
-          test "$files" -lt 20000
+          test "$(find dist/client -type f | wc -l)" -lt 20000
           test -z "$(find dist/client -type f -size +25M)"
-          printf 'Prerendered %s pages, %s asset files.\n' "$pages" "$files" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Site: %s\n' "$summary" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Install rclone
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash
           rclone version
 
-      - name: Publish the corpus to preview R2
+      # The release, then the site of this build in it, then the build's pointer. The live Worker
+      # reads only builds/<its build>/release, so nothing here changes what it serves.
+      - name: Publish the corpus and the site to preview R2
         id: corpus
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -86,18 +89,23 @@ jobs:
           : "${RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY:?Preview R2 secret key is required}"
 
           export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          remote=preview:hukum-bersih-corpus
 
           echo "Checking R2 connectivity..."
-          rclone lsf preview:hukum-bersih-corpus --max-depth 1
+          rclone lsf "$remote" --max-depth 1
 
-          # The pointer is about to move: remember the release the live Worker reads, for the prune step.
-          previous="$(rclone cat preview:hukum-bersih-corpus/active-release 2>/dev/null | tr -d '\n' || true)"
-          if ! [[ "$previous" =~ ^[a-f0-9]{64}$ ]]; then previous=""; fi
+          # Remembered for the prune step: what the live Worker reads until the deploy.
+          replaced="$(rclone cat "$remote/active-release" 2>/dev/null | tr -d '\n' || true)"
+          if ! [[ "$replaced" =~ ^[a-f0-9]{64}$ ]]; then replaced=""; fi
+          previous_build="$(rclone cat "$remote/live-build" 2>/dev/null | tr -d '\n' || true)"
+          if ! [[ "$previous_build" =~ ^[a-f0-9]{40}$ ]]; then previous_build=""; fi
 
           echo "Publishing corpus..."
-          release="$(bash ../.github/scripts/upload-release.sh "$RUNNER_TEMP/corpus" preview:hukum-bersih-corpus)"
+          release="$(bash ../.github/scripts/upload-release.sh "$RUNNER_TEMP/corpus" "$remote")"
+          echo "Publishing the site of $GITHUB_SHA..."
+          bash ../.github/scripts/publish-site.sh "$remote" "$release" "$GITHUB_SHA" "$RUNNER_TEMP/split" > /dev/null
 
-          printf 'release=%s\nprevious=%s\n' "$release" "$previous" >> "$GITHUB_OUTPUT"
+          printf 'release=%s\nreplaced=%s\nprevious_build=%s\n' "$release" "$replaced" "$previous_build" >> "$GITHUB_OUTPUT"
 
       - name: Deploy preview Worker
         id: worker
@@ -107,16 +115,18 @@ jobs:
         run: |
           : "${CLOUDFLARE_API_TOKEN:?Preview Workers API token is required}"
           export WRANGLER_OUTPUT_FILE_PATH="$RUNNER_TEMP/solid-deploy.jsonl"
-          pnpm exec wrangler deploy
+          pnpm exec wrangler deploy --var "SITE_BUILD:$GITHUB_SHA"
           url="$(jq -ers '[.[] | select(.type == "deploy") | .targets[] | select(test("^https://web\\.[a-z0-9-]+\\.workers\\.dev/?$"))] | last' "$WRANGLER_OUTPUT_FILE_PATH")"
           printf 'url=%s\n' "${url%/}" >> "$GITHUB_OUTPUT"
 
-      # Runs only when the deploy succeeded (the default step condition). Keeps the new release and the
-      # one active before it, so redeploying the previous Worker still finds its corpus.
-      - name: Prune old corpus releases
+      # Runs only when the deploy succeeded (the default step condition). Records which build is
+      # live (the site refresh renders with it) and the one before (its rollback), then deletes
+      # every build and release neither reads.
+      - name: Record the live build and prune
         env:
           RELEASE: ${{ steps.corpus.outputs.release }}
-          PREVIOUS: ${{ steps.corpus.outputs.previous }}
+          REPLACED: ${{ steps.corpus.outputs.replaced }}
+          PREVIOUS_BUILD: ${{ steps.corpus.outputs.previous_build }}
           RCLONE_CONFIG_PREVIEW_TYPE: s3
           RCLONE_CONFIG_PREVIEW_PROVIDER: Cloudflare
           RCLONE_CONFIG_PREVIEW_REGION: auto
@@ -125,12 +135,19 @@ jobs:
           RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          set -euo pipefail
           export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
-          bash ../.github/scripts/prune-releases.sh preview:hukum-bersih-corpus "$RELEASE" "$PREVIOUS" | tee -a "$GITHUB_STEP_SUMMARY"
+          remote=preview:hukum-bersih-corpus
+          if [[ -n "$PREVIOUS_BUILD" && "$PREVIOUS_BUILD" != "$GITHUB_SHA" ]]; then
+            printf '%s\n' "$PREVIOUS_BUILD" | rclone rcat "$remote/previous-build"
+          fi
+          printf '%s\n' "$GITHUB_SHA" | rclone rcat "$remote/live-build"
+          previous="$(rclone cat "$remote/previous-build" 2>/dev/null | tr -d '\n' || true)"
+          bash ../.github/scripts/prune-releases.sh "$remote" "$GITHUB_SHA" "$previous" "$REPLACED" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Deployment summary
         env:
           PREVIEW_URL: ${{ steps.worker.outputs.url }}
           RELEASE: ${{ steps.corpus.outputs.release }}
         run: |
-          printf 'Preview: %s\n\nCorpus release: `%s`\n' "$PREVIEW_URL" "$RELEASE" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Preview: %s\n\nCorpus release: `%s`\nBuild: `%s`\n' "$PREVIEW_URL" "$RELEASE" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

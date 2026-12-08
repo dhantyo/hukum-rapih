@@ -1,15 +1,17 @@
 #!/usr/bin/env bash
-# Delete old corpus releases from a remote, keeping the release just deployed and the one that was
-# active before it, so redeploying the previous Worker (which has its release id baked in) always
-# finds its files. Run it only after the Worker deploy succeeded.
+# Delete what neither the live Worker nor its rollback reads (decision 0031). Kept:
+#   - builds/<live>/ and builds/<previous>/ (the Worker deployed before it); other builds go;
+#   - the releases those two builds point at, the remote's active-release, and <replaced>: the
+#     release the live build pointed at before this run, which isolates may still read for a
+#     minute (the Worker's pointer cache);
+# every other releases/<id>/ folder is deleted. Run it only after the Worker deploy (or the data
+# fix) succeeded.
 #
-# Nothing is deleted unless both releases are known: the new one must be the remote's active-release
-# and have its ready marker, and the previous one must be a valid id different from the new one.
-# A missing previous release (first deploy) or previous == new (a re-run) skips the prune.
-# Only folders named by a 64-hex id are touched. Safe to re-run: a second run finds nothing to delete.
+# Nothing is deleted unless the live build points at a release that has its ready marker. Only
+# folders named by a release id (64 hex) or a build id (40 hex) are touched. Safe to re-run.
 #
-# Usage: prune-releases.sh [--dry-run] <remote> <new-release> <previous-release>
-#   <previous-release> may be empty when there was none.
+# Usage: prune-releases.sh [--dry-run] <remote> <live-build> <previous-build> <replaced-release>
+#   <previous-build> and <replaced-release> may be empty.
 
 set -euo pipefail
 
@@ -19,64 +21,90 @@ if [[ "${1:-}" == "--dry-run" ]]; then
     shift
 fi
 
-usage="usage: prune-releases.sh [--dry-run] <remote> <new-release> <previous-release>"
+usage="usage: prune-releases.sh [--dry-run] <remote> <live-build> <previous-build> <replaced-release>"
 remote="${1:?$usage}"
-new="${2:?$usage}"
+live="${2:?$usage}"
 previous="${3-}"
-id_pattern='^[a-f0-9]{64}$'
+replaced="${4-}"
+release_pattern='^[a-f0-9]{64}$'
+build_pattern='^[a-f0-9]{40}$'
 
-if ! [[ "$new" =~ $id_pattern ]]; then
-    echo "invalid new release id: $new" >&2
+if ! [[ "$live" =~ $build_pattern ]]; then
+    echo "invalid live build: $live" >&2
+    exit 1
+fi
+if [[ -n "$previous" && ! "$previous" =~ $build_pattern ]]; then
+    echo "invalid previous build: $previous" >&2
+    exit 1
+fi
+if [[ -n "$replaced" && ! "$replaced" =~ $release_pattern ]]; then
+    echo "invalid replaced release: $replaced" >&2
     exit 1
 fi
 
-if [[ -z "$previous" ]]; then
-    echo "No previous release known. Nothing pruned."
-    exit 0
-fi
-if ! [[ "$previous" =~ $id_pattern ]]; then
-    echo "invalid previous release id: $previous" >&2
-    exit 1
-fi
-if [[ "$previous" == "$new" ]]; then
-    echo "Previous release equals the new release $new. Nothing pruned."
-    exit 0
-fi
+release_of() {
+    rclone cat "$remote/builds/$1/release" 2>/dev/null | tr -d '\n' || true
+}
 
-active="$(rclone cat "$remote/active-release" | tr -d '\n')"
-if [[ "$active" != "$new" ]]; then
-    echo "Remote active-release is $active, not $new. Nothing pruned." >&2
-    exit 1
-fi
-if [[ "$(rclone cat "$remote/releases/$new/release-id")" != "$new" ]]; then
-    echo "Release $new has no ready marker. Nothing pruned." >&2
+live_release="$(release_of "$live")"
+if ! [[ "$live_release" =~ $release_pattern ]] ||
+   [[ "$(rclone cat "$remote/releases/$live_release/release-id")" != "$live_release" ]]; then
+    echo "Live build $live points at no ready release. Nothing pruned." >&2
     exit 1
 fi
 
-# Read the whole listing first: if it fails, nothing is deleted.
-listing="$(rclone lsf "$remote/releases" --dirs-only)"
+keep_builds=("$live")
+keep_releases=("$live_release" "$replaced")
+if [[ -n "$previous" ]]; then
+    keep_builds+=("$previous")
+    keep_releases+=("$(release_of "$previous")")
+fi
+keep_releases+=("$(rclone cat "$remote/active-release" 2>/dev/null | tr -d '\n' || true)")
 
-echo "Keeping $new (new) and $previous (previous)."
+kept() {
+    local wanted="$1"
+    shift
+    local item
+    for item in "$@"; do
+        [[ "$item" == "$wanted" ]] && return 0
+    done
+    return 1
+}
+
+# Read both listings first: if either fails, nothing is deleted.
+builds="$(rclone lsf "$remote/builds" --dirs-only 2>/dev/null || true)"
+releases="$(rclone lsf "$remote/releases" --dirs-only)"
+
+echo "Keeping builds ${keep_builds[*]} and releases $(printf '%s ' "${keep_releases[@]}" | xargs)."
 deleted=0
+delete() {
+    if [[ "$dry_run" == true ]]; then
+        echo "Would delete $1"
+    else
+        echo "Deleting $1"
+        rclone purge "$remote/$1"
+    fi
+    deleted=$((deleted + 1))
+}
+
+while IFS= read -r entry; do
+    id="${entry%/}"
+    [[ "$id" =~ $build_pattern ]] || continue
+    kept "$id" "${keep_builds[@]}" || delete "builds/$id"
+done <<< "$builds"
+
 while IFS= read -r entry; do
     [[ -n "$entry" ]] || continue
     id="${entry%/}"
-    if ! [[ "$id" =~ $id_pattern ]]; then
-        echo "Leaving $entry (not a release id)."
-    elif [[ "$id" == "$new" || "$id" == "$previous" ]]; then
+    if ! [[ "$id" =~ $release_pattern ]]; then
+        echo "Leaving releases/$entry (not a release id)."
         continue
-    elif [[ "$dry_run" == true ]]; then
-        echo "Would delete releases/$id"
-        deleted=$((deleted + 1))
-    else
-        echo "Deleting releases/$id"
-        rclone purge "$remote/releases/$id"
-        deleted=$((deleted + 1))
     fi
-done <<< "$listing"
+    kept "$id" "${keep_releases[@]}" || delete "releases/$id"
+done <<< "$releases"
 
 if [[ "$dry_run" == true ]]; then
-    echo "Dry run: $deleted release(s) would be deleted."
+    echo "Dry run: $deleted folder(s) would be deleted."
 else
-    echo "Deleted $deleted release(s)."
+    echo "Deleted $deleted folder(s)."
 fi

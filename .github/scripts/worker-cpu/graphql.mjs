@@ -1,4 +1,4 @@
-// Read the trial Worker's per-minute CPU time from the Workers Analytics GraphQL API.
+// Read a Worker's per-minute CPU time from the Workers Analytics GraphQL API.
 // Introspects the dataset first and asks for every cpuTime field it offers (quantiles and max),
 // so the query keeps working when Cloudflare adds or renames one.
 // Needs CLOUDFLARE_API_TOKEN with Account Analytics Read, and CLOUDFLARE_ACCOUNT_ID.

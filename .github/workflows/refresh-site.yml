@@ -1,0 +1,91 @@
+name: Refresh site
+
+# A data fix without a Worker deploy (decision 0031): export the corpus from data/ on main, render
+# every page with the app build that is live (live-build in R2, a commit), upload the release and
+# its site, then move that build's pointer. The Worker serves the new pages within a minute (its
+# pointer cache). A code change still goes through "Deploy site".
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  RCLONE_CONFIG_PREVIEW_TYPE: s3
+  RCLONE_CONFIG_PREVIEW_PROVIDER: Cloudflare
+  RCLONE_CONFIG_PREVIEW_REGION: auto
+  RCLONE_CONFIG_PREVIEW_NO_CHECK_BUCKET: "true"
+  RCLONE_CONFIG_PREVIEW_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  RCLONE_CONFIG_PREVIEW_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  REMOTE: preview:hukum-bersih-corpus
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v7
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: web/.node-version
+      - uses: pnpm/action-setup@v5
+        with:
+          package_json_file: web/package.json
+      - name: Install rclone and brotli
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          sudo apt-get install -y brotli
+
+      - name: Find the live build
+        id: live
+        run: |
+          set -euo pipefail
+          export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          build="$(rclone cat "$REMOTE/live-build" | tr -d '\n')"
+          previous="$(rclone cat "$REMOTE/previous-build" 2>/dev/null | tr -d '\n' || true)"
+          if ! [[ "$build" =~ ^[a-f0-9]{40}$ ]]; then
+            echo "No live build recorded; run Deploy site first." >&2
+            exit 1
+          fi
+          git worktree add "$RUNNER_TEMP/live" "$build"
+          printf 'build=%s\nprevious=%s\n' "$build" "$previous" >> "$GITHUB_OUTPUT"
+
+      # The pipeline of main reads data/ of main. The live app must read what it writes: a format
+      # change reaches the site through "Deploy site", which renders with the new app.
+      - name: Export the corpus
+        working-directory: pipeline
+        run: |
+          uv sync
+          uv run hukum-rapih export-corpus --publish "$RUNNER_TEMP/corpus"
+
+      - name: Render every page with the live build
+        working-directory: ${{ runner.temp }}/live/web
+        env:
+          HUKUM_CORPUS_DIR: ${{ runner.temp }}/corpus
+          SITE_BUILD: ${{ steps.live.outputs.build }}
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm run build
+          bash "$GITHUB_WORKSPACE/.github/scripts/split-site.sh" dist/client "$RUNNER_TEMP/split" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # publish-site.sh refuses a render whose static assets differ from the deployed ones.
+      - name: Publish the release and the site
+        env:
+          BUILD: ${{ steps.live.outputs.build }}
+          PREVIOUS: ${{ steps.live.outputs.previous }}
+        run: |
+          set -euo pipefail
+          export RCLONE_CONFIG_PREVIEW_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          scripts="$GITHUB_WORKSPACE/.github/scripts"
+          release="$(bash "$scripts/upload-release.sh" "$RUNNER_TEMP/corpus" "$REMOTE")"
+          replaced="$(bash "$scripts/publish-site.sh" "$REMOTE" "$release" "$BUILD" "$RUNNER_TEMP/split")"
+          printf 'Build `%s` now serves release `%s` (was `%s`).\n\n' "$BUILD" "$release" "$replaced" >> "$GITHUB_STEP_SUMMARY"
+          bash "$scripts/prune-releases.sh" "$REMOTE" "$BUILD" "$PREVIOUS" "$replaced" | tee -a "$GITHUB_STEP_SUMMARY"

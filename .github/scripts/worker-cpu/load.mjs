@@ -1,4 +1,4 @@
-// Load the trial Worker one path per wall-clock minute, so Cloudflare's per-minute analytics give
+// Load a Worker one path per wall-clock minute, so Cloudflare's per-minute analytics give
 // each path its own CPU quantiles. Each slot: 30 requests one after another, then 3 bursts of 20
 // at once. Prints one JSON line per slot: {path, minute, requests, failures}.
 //

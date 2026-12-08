@@ -1,15 +1,18 @@
-name: R2 pages CPU trial
+name: Worker CPU check
 
-# Measures the Worker CPU of serving a stored page from R2 on real Cloudflare, with a separate
-# Worker (web-r2-trial) and its own R2 prefix (trial-r2-pages/). Never touches the web Worker or
-# the active-release pointer. A commit whose message contains "trial cleanup" deletes both instead.
+# Measures the CPU the web Worker spends per request on real Cloudflare (decision 0031): it deploys
+# this commit as a separate Worker, web-r2-trial, with its own build pointer (builds/<commit>/), loads
+# it and reads cpuTime from Workers Analytics and the tail. It never deploys the web Worker or moves
+# live-build or active-release. A commit whose message contains "trial cleanup" deletes the trial
+# Worker and its build instead. Run it before a change that could make a request cost more CPU.
 
 on:
+  workflow_dispatch:
   push:
     branches: [feat/pages-from-r2]
     paths:
-      - web/trial/r2-pages/**
-      - .github/workflows/r2-pages-trial.yml
+      - .github/scripts/worker-cpu/**
+      - .github/workflows/worker-cpu-check.yml
 
 permissions:
   contents: read
@@ -19,30 +22,31 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE: https://web.hukum-rapih.workers.dev
-  PREFIX: trial-r2-pages
   RCLONE_CONFIG_R2_TYPE: s3
   RCLONE_CONFIG_R2_PROVIDER: Cloudflare
   RCLONE_CONFIG_R2_REGION: auto
   RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+  RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
+  REMOTE: r2:hukum-bersih-corpus
+  TRIAL: ../.github/scripts/worker-cpu
+  WORKER: web-r2-trial
 
 jobs:
   measure:
     if: ${{ !contains(github.event.head_commit.message, 'trial cleanup') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     defaults:
       run:
         working-directory: web
     env:
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
-      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      TRIAL: trial/r2-pages
       OUT: ${{ github.workspace }}/trial-out
     steps:
       - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
       - uses: actions/setup-node@v5
         with:
           node-version-file: web/.node-version
@@ -55,38 +59,56 @@ jobs:
           curl -fsSL https://rclone.org/install.sh | sudo bash
           sudo apt-get install -y brotli
 
-      - name: Store the test pages under the trial prefix
+      - name: Export the corpus, build and split the site
+        env:
+          SITE_BUILD: ${{ github.sha }}
+          HUKUM_CORPUS_DIR: ${{ runner.temp }}/corpus
+        run: |
+          set -euo pipefail
+          (cd ../pipeline && uv sync && uv run hukum-rapih export-corpus --publish "$HUKUM_CORPUS_DIR")
+          pnpm run build
+          bash ../.github/scripts/split-site.sh dist/client "$RUNNER_TEMP/split" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # The release as upload-release.sh stores it, but without moving active-release; then the
+      # site and this commit's own pointer.
+      - name: Store the release and the site
+        id: store
         run: |
           set -euo pipefail
           export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
-          bash "$TRIAL/fetch-pages.sh" "$SITE" "$RUNNER_TEMP/tree" | tee -a "$GITHUB_STEP_SUMMARY"
-          rclone copy "$RUNNER_TEMP/tree/$PREFIX" "r2:hukum-bersih-corpus/$PREFIX" --checksum
-          rclone lsl "r2:hukum-bersih-corpus/$PREFIX" | sed 's/^/    /'
+          release="$(tr -d '\n' < "$RUNNER_TEMP/corpus/active-release")"
+          rclone copy "$RUNNER_TEMP/corpus/releases/$release" "$REMOTE/releases/$release" \
+            --immutable --checksum --exclude /release-id --stats 30s --stats-one-line -v
+          rclone copyto "$RUNNER_TEMP/corpus/releases/$release/release-id" "$REMOTE/releases/$release/release-id" --immutable --checksum
+          bash ../.github/scripts/publish-site.sh "$REMOTE" "$release" "$GITHUB_SHA" "$RUNNER_TEMP/split"
+          static="$(cd "$RUNNER_TEMP/split/site" && find _static -type f | head -1)"
+          printf 'release=%s\nstatic=/%s\n' "$release" "$static" >> "$GITHUB_OUTPUT"
 
       - name: Deploy the trial Worker
         id: deploy
         run: |
           set -euo pipefail
           export WRANGLER_OUTPUT_FILE_PATH="$RUNNER_TEMP/deploy.jsonl"
-          pnpm exec wrangler deploy --config "$TRIAL/wrangler.jsonc"
+          pnpm exec wrangler deploy --name "$WORKER" --var "SITE_BUILD:$GITHUB_SHA"
           url="$(jq -ers '[.[] | select(.type == "deploy") | .targets[] | select(test("workers\\.dev"))] | last' "$WRANGLER_OUTPUT_FILE_PATH")"
-          printf 'url=%s\n' "${url%/}" >> "$GITHUB_OUTPUT"
-          printf 'start=%s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+          printf 'url=%s\nstart=%s\n' "${url%/}" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
 
       - name: Tail, cold rounds and warm load
         env:
           URL: ${{ steps.deploy.outputs.url }}
+          R: ${{ steps.store.outputs.release }}
+          STATIC: ${{ steps.store.outputs.static }}
         run: |
           set -euo pipefail
           mkdir -p "$OUT"
-          pnpm exec wrangler tail web-r2-trial --format json > "$RUNNER_TEMP/tail-raw.json" 2> "$RUNNER_TEMP/tail.err" &
+          pnpm exec wrangler tail "$WORKER" --format json > "$RUNNER_TEMP/tail-raw.json" 2> "$RUNNER_TEMP/tail.err" &
           tail_pid=$!
           sleep 15
 
           # Cold: a redeploy starts fresh isolates; the requests right after it are cold.
-          cold=(/raw/uu/11/2020/ /br/uu/11/2020/ /raw/koleksi/bumn/ /raw/uu/11/2008/)
+          cold=(/uu/11/2020/ /koleksi/bumn/ /ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ /uu/11/2008/)
           for round in $(seq 1 24); do
-            pnpm exec wrangler deploy --config "$TRIAL/wrangler.jsonc" --var "ROUND:$round" > /dev/null
+            pnpm exec wrangler deploy --name "$WORKER" --var "SITE_BUILD:$GITHUB_SHA" --var "ROUND:$round" > /dev/null
             sleep 5
             for i in 0 1 2 3; do
               path="${cold[$(( (round + i) % 4 ))]}"
@@ -94,13 +116,11 @@ jobs:
             done
           done
 
-          node "$TRIAL/load.mjs" "$URL" /noop/ \
-            /raw/uu/11/2020/ /gz/uu/11/2020/ /br/uu/11/2020/ "/raw/uu/11/2020/?identity" \
-            /raw/koleksi/bumn/ /gz/koleksi/bumn/ /br/koleksi/bumn/ "/raw/koleksi/bumn/?identity" \
-            /raw/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ \
-            /br/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ \
-            /raw/ruu/perampasan-aset/ /br/ruu/perampasan-aset/ \
-            /raw/uu/11/2008/ /gz/uu/11/2008/ /br/uu/11/2008/ | tee "$OUT/slots.jsonl"
+          node "$TRIAL/load.mjs" "$URL" /uu/11/2020/ "/uu/11/2020/?identity" /koleksi/bumn/ \
+            /ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final/ /ruu/perampasan-aset/ \
+            /uu/11/2008/ "$STATIC" "/data/$R/law-catalog.json" "/search-index/$R/pagefind.js" \
+            "/data/$R/collections/ite/comparisons/index.json" "/cari/hasil/?q=pajak" \
+            /uu/99/2099/ | tee "$OUT/slots.jsonl"
 
           sleep 20
           kill "$tail_pid" || true
@@ -114,7 +134,7 @@ jobs:
           START: ${{ steps.deploy.outputs.start }}
         run: |
           sleep 240
-          node "$TRIAL/graphql.mjs" web-r2-trial "$START" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$OUT/graphql.json"
+          node "$TRIAL/graphql.mjs" "$WORKER" "$START" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$OUT/graphql.json"
           jq -c '{introspected, errors}' "$OUT/graphql.json"
 
       - name: Report
@@ -126,7 +146,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: r2-pages-trial
+          name: worker-cpu-check
           path: trial-out/
 
   cleanup:
@@ -135,13 +155,10 @@ jobs:
     defaults:
       run:
         working-directory: web
-    env:
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
-      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 50
       - uses: actions/setup-node@v5
         with:
           node-version-file: web/.node-version
@@ -149,9 +166,20 @@ jobs:
         with:
           package_json_file: web/package.json
       - run: pnpm install --frozen-lockfile
-      - name: Delete the trial Worker and its R2 prefix
+      - name: Delete the trial Worker, its builds and the first trial's prefix
         run: |
+          set -euo pipefail
           curl -fsSL https://rclone.org/install.sh | sudo bash
           export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
-          pnpm exec wrangler delete --name web-r2-trial --force
-          rclone purge "r2:hukum-bersih-corpus/$PREFIX"
+          pnpm exec wrangler delete --name "$WORKER" --force || true
+          live="$(rclone cat "$REMOTE/live-build" 2>/dev/null | tr -d '\n' || true)"
+          previous="$(rclone cat "$REMOTE/previous-build" 2>/dev/null | tr -d '\n' || true)"
+          for build in $(git log -50 --format=%H); do
+            [[ "$build" == "$live" || "$build" == "$previous" ]] && continue
+            if release="$(rclone cat "$REMOTE/builds/$build/release" 2>/dev/null)"; then
+              rclone purge "$REMOTE/releases/$(tr -d '\n' <<< "$release")/site/$build" || true
+              rclone purge "$REMOTE/builds/$build"
+              echo "Deleted the trial build $build"
+            fi
+          done
+          rclone purge "$REMOTE/trial-r2-pages" || true
