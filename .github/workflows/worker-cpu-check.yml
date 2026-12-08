@@ -3,24 +3,23 @@ name: Worker CPU check
 # Measures the CPU the web Worker spends per request on real Cloudflare (decision 0031): it deploys
 # this commit as a separate Worker, web-r2-trial, with its own build pointer (builds/<commit>/), loads
 # it and reads cpuTime from Workers Analytics and the tail. It never deploys the web Worker or moves
-# live-build or active-release. A commit whose message contains "trial cleanup" deletes the trial
-# Worker and its build instead. Run it before a change that could make a request cost more CPU.
+# live-build or active-release. Run it with "cleanup" to delete the trial Worker and the trial
+# builds of the last 50 commits instead. Run it before a change that could make a request cost
+# more CPU, from that change's branch, and clean up afterwards.
 
 on:
   workflow_dispatch:
-  push:
-    branches: [feat/pages-from-r2]
-    paths:
-      - .github/scripts/**
-      - web/worker.ts
-      - web/patches/**
-      - .github/workflows/worker-cpu-check.yml
+    inputs:
+      cleanup:
+        description: Delete the trial Worker and its builds instead of measuring
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
-  group: r2-pages-trial
+  group: worker-cpu-check
   cancel-in-progress: false
 
 env:
@@ -38,7 +37,7 @@ env:
 
 jobs:
   measure:
-    if: ${{ !contains(github.event.head_commit.message, 'trial cleanup') }}
+    if: ${{ !inputs.cleanup }}
     runs-on: ubuntu-latest
     timeout-minutes: 150
     defaults:
@@ -157,7 +156,7 @@ jobs:
           path: trial-out/
 
   cleanup:
-    if: ${{ contains(github.event.head_commit.message, 'trial cleanup') }}
+    if: ${{ inputs.cleanup }}
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -173,7 +172,7 @@ jobs:
         with:
           package_json_file: web/package.json
       - run: pnpm install --frozen-lockfile
-      - name: Delete the trial Worker, its builds and the first trial's prefix
+      - name: Delete the trial Worker and its builds
         run: |
           set -euo pipefail
           curl -fsSL https://rclone.org/install.sh | sudo bash
@@ -190,4 +189,3 @@ jobs:
               echo "Deleted the trial build $build"
             fi
           done
-          rclone purge "$REMOTE/trial-r2-pages" || true
