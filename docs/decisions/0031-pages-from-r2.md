@@ -29,18 +29,21 @@ from, and the Worker passes them on untouched.
 - **Worker** (`web/worker.ts`). It reads `builds/<SITE_BUILD>/release` and keeps it for a minute
   per isolate. A GET or HEAD for a page path (`staticPagePath`) or for its own `_static/<build>/`
   gets the stored object's body stream with `Content-Encoding: br` and `encodeBody: "manual"`:
-  no parsing, no render. A page that is not stored is a short 404 page; no pointer is a 503. It
-  never renders a page on request. Everything else (search without JavaScript, `/_server`,
-  `/data/<release>/…`, `/search-index/<release>/…`, redirects, other 404s) goes to the Solid app
-  with that release as `activeCorpusRelease`. Static assets keep the scripts, styles and fonts.
+  no parsing, no render. A release file (`/data/<release>/…`, `/search-index/<release>/…`,
+  `server/release-files.ts`) is streamed the same way from the release its address names. A page
+  that is not stored is a short 404 page; no pointer is a 503. It never renders a page on
+  request. Everything else (search without JavaScript, `/_server`, redirects, other 404s) goes
+  to the Solid app with that release as `activeCorpusRelease`. The app is imported on the first
+  such request, so an isolate that only serves stored files never loads it. Static assets keep
+  the scripts, styles and fonts.
 - **Release in the page, not the scripts.** The document head carries
   `<meta name="corpus-release">` (`server/middleware/page-release.ts`, `lib/page-release.ts`),
   inside `<NoHydration>`. Search and the browser comparison read it. `CORPUS_RELEASE` is gone
   from the build, so one build serves every release and a re-render of the same commit produces
   the same assets.
 - **Search and comparisons from the release.** `/data/<release>/law-catalog.json` and
-  `/search-index/<release>/…` stream from R2 (`server/middleware/release-data.ts`, beside the
-  comparison files). `export-corpus --public` is no longer used by the deploy, and the deploy's
+  `/search-index/<release>/…` stream from R2 beside the comparison files (the Worker, and
+  `server/middleware/release-data.ts` in dev). `export-corpus --public` is no longer used by the deploy, and the deploy's
   static assets drop from about 6,900 files to about 140.
 - **Code change** (Deploy site, every push to `main`): export, build with `SITE_BUILD`, split
   the pages and baked results out of `dist/client` (`split-site.sh`), upload the release, the
