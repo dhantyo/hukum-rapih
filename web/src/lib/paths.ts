@@ -11,3 +11,34 @@ export const draftChangesUrl = (
   draft: string,
   changes: { from: string; to: string }
 ) => `/ruu/${draft}/beda/${changes.from}...${changes.to}/`;
+
+/** The version a law's address shows with no version segment: its newest text. */
+export const LATEST = "latest";
+
+/** The segment of a law's address that holds its original text when the address itself shows the merged text. */
+export const ORIGINAL_TEXT = "asli";
+
+const COLLECTION_PAGE =
+  /^\/koleksi\/[a-z0-9-]+\/(?:(?<date>\d{4}-\d{2}-\d{2})\/)?$/u;
+
+/**
+ * One address per law (decision 0031): a collection's page and its dated versions live under the
+ * base law's path, and when that path shows the merged text the original moves to `asli/`. Any
+ * other link is returned as it is.
+ */
+export const lawAddress = (href: string, base: string, merged: boolean) => {
+  const collection = COLLECTION_PAGE.exec(href)?.groups;
+
+  if (collection) {
+    return collection.date === undefined ? base : `${base}${collection.date}/`;
+  }
+
+  return merged && href === base ? `${base}${ORIGINAL_TEXT}/` : href;
+};
+
+/** Whether a family's versions include a merged text, which moves the base law's own text to `asli/`. */
+export const hasMergedVersion = (versions: { href?: string }[]) =>
+  versions.some(
+    (version) =>
+      version.href !== undefined && COLLECTION_PAGE.test(version.href)
+  );

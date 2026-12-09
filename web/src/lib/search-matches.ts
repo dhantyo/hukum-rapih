@@ -3,6 +3,7 @@ import type {
   CatalogCollection,
   LawCatalogEntry,
 } from "./catalog-record.ts";
+import { baseIdOf } from "./catalog-record.ts";
 import { citeOf, norm, pasalOf } from "./search-query.ts";
 import { isPresent } from "./text.ts";
 
@@ -40,7 +41,7 @@ const toSearchCollection = (
   group: CatalogCollection,
   byId: Map<string, LawCatalogEntry>
 ) => ({
-  url: group.u,
+  url: byId.get(baseIdOf(group) ?? "")?.u ?? group.u,
   name: group.name,
   subject: group.named ? group.t : null,
   count: group.mem.filter(([, role]) => role !== REPLACED_ROLE).length,

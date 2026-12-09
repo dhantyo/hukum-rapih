@@ -1,0 +1,157 @@
+import * as stylex from "@stylexjs/stylex";
+import { For, Show } from "solid-js";
+
+import { lawAddress } from "../lib/paths.ts";
+import { isPresent } from "../lib/text.ts";
+import { button } from "../styles/button.ts";
+import { css } from "../styles/css.ts";
+import { linkStyles } from "../styles/link.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
+
+const DOT = "0.75rem";
+
+const styles = stylex.create({
+  strip: {
+    gap: space.s4,
+    alignItems: "flex-end",
+    display: "flex",
+    flexWrap: "wrap",
+    marginBlockStart: space.s4,
+  },
+  axis: {
+    margin: 0,
+    padding: 0,
+    listStyle: "none",
+    display: "flex",
+    maxInlineSize: "100%",
+    overflowX: "auto",
+  },
+  point: {
+    paddingInlineEnd: space.s6,
+    position: "relative",
+    "::before": {
+      backgroundColor: color.lineStrong,
+      blockSize: 1,
+      content: '""',
+      insetBlockStart: `calc(${DOT} / 2)`,
+      insetInlineEnd: 0,
+      insetInlineStart: 0,
+      position: "absolute",
+    },
+  },
+  last: { "::before": { insetInlineEnd: "auto" } },
+  entry: {
+    textDecoration: "none",
+    color: color.text,
+    display: "grid",
+    rowGap: space.s1,
+  },
+  dot: {
+    borderColor: color.lineStrong,
+    borderStyle: "solid",
+    borderWidth: 1,
+    backgroundColor: color.lineStrong,
+    blockSize: DOT,
+    boxSizing: "border-box",
+    inlineSize: DOT,
+    position: "relative",
+  },
+  dotHere: { borderColor: color.accent, backgroundColor: color.accent },
+  dotMissing: { backgroundColor: color.background },
+  year: { fontVariantNumeric: "tabular-nums", fontWeight: 700 },
+  label: { color: color.textMuted, fontSize: size.xs, whiteSpace: "nowrap" },
+  here: { color: color.accent },
+});
+
+export interface StripVersion {
+  label: string;
+  date: string | null;
+  href?: string;
+  missing: boolean;
+  here: boolean;
+}
+
+const yearOf = (version: StripVersion) =>
+  isPresent(version.date) ? version.date.slice(0, 4) : "?";
+
+const Point = (props: {
+  version: StripVersion;
+  last: boolean;
+  href?: string;
+}) => {
+  const inner = () => (
+    <>
+      <span
+        class={css(
+          styles.dot,
+          props.version.missing && styles.dotMissing,
+          props.version.here && styles.dotHere
+        )}
+      />
+      <span class={css(styles.year, props.version.here && styles.here)}>
+        {yearOf(props.version)}
+      </span>
+      <span class={css(styles.label)}>{props.version.label}</span>
+    </>
+  );
+
+  return (
+    <li class={css(styles.point, props.last && styles.last)}>
+      <Show
+        when={!props.version.here && props.href}
+        fallback={
+          <span
+            class={css(styles.entry)}
+            aria-current={props.version.here ? "page" : undefined}
+          >
+            {inner()}
+          </span>
+        }
+        keyed
+      >
+        {(href) => (
+          <a class={css(linkStyles.base, styles.entry)} href={href}>
+            {inner()}
+          </a>
+        )}
+      </Show>
+    </li>
+  );
+};
+
+/**
+ * Every version of a law on one time axis, oldest first: a filled dot has text, a hollow one is
+ * known but not here, the red one is on screen. Links lead to the law's one address
+ * (`lawAddress`); `compareHref` adds the one button that compares them.
+ */
+export const VersionStrip = (props: {
+  versions: StripVersion[];
+  base: string;
+  merged: boolean;
+  compareHref?: string;
+}) => (
+  <nav class={css(styles.strip)} aria-label="Versi">
+    <ol class={css(styles.axis)}>
+      <For each={props.versions}>
+        {(version, index) => (
+          <Point
+            version={version}
+            last={index() === props.versions.length - 1}
+            href={
+              isPresent(version.href)
+                ? lawAddress(version.href, props.base, props.merged)
+                : undefined
+            }
+          />
+        )}
+      </For>
+    </ol>
+    <Show when={props.compareHref}>
+      {(href) => (
+        <a class={css(button.base)} href={href()}>
+          Bandingkan
+        </a>
+      )}
+    </Show>
+  </nav>
+);

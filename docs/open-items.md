@@ -14,7 +14,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 ## Web
 
-- The contents list in the side panel scrolls itself to the pasal being read, which on collection pages pulls it past the version timeline and feels like a jump. Proposed: only scroll when the current entry is out of view, never while the reader is using the panel, and fold the timeline once the reader scrolls into the text.
+- The contents list in the side panel scrolls itself to the pasal being read, which can feel like a jump. Proposed: only scroll when the current entry is out of view, never while the reader is using the panel, and fold the timeline once the reader scrolls into the text.
 - Comparing three or more versions: say between the columns what each one is compared with (each column is marked against its neighbour in the order shown, so a reordered column can be compared with a newer version).
 - On a law page comparison, the "= tidak berubah" tag on unchanged pasal assumes the first version is the law's own text; check it on amending-law pages such as `/uu/3/2020/?v=…`.
 - Collections without a merged text still list only the changed pasal in the comparison, with no unchanged rows.

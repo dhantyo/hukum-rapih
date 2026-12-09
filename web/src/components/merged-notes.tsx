@@ -2,40 +2,32 @@ import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
 import { pasalKey } from "../lib/display.ts";
-import { tanggal } from "../lib/labels.ts";
-import { isPresent } from "../lib/text.ts";
 import type { CollectionVersion } from "../server/records/collection-version.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
-  box: {
-    borderColor: {
-      default: color.line,
-      ":is([data-incomplete])": color.warn,
-    },
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s3,
-    paddingInline: space.s4,
-    boxSizing: "border-box",
+  incomplete: {
+    paddingBlock: space.s1,
+    borderInlineStartColor: color.accent,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 3,
     fontSize: size.sm,
-    marginBlockEnd: space.s5,
+    marginBlockEnd: space.s4,
+    maxInlineSize: size.measure,
+    paddingInlineStart: space.s4,
+  },
+  head: { margin: 0, fontWeight: 700 },
+  list: { margin: 0, paddingInlineStart: space.s5 },
+  item: { marginBlockStart: space.s1 },
+  note: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.sm,
+    marginBlockEnd: space.s4,
     maxInlineSize: size.measure,
   },
-  line: { margin: 0 },
-  next: { marginBlockStart: space.s2 },
-  head: { fontSize: size.base, fontWeight: 600 },
-  headSmall: { fontSize: size.sm },
-  list: {
-    margin: 0,
-    marginBlockStart: space.s2,
-    paddingInlineStart: space.s5,
-  },
-  item: { marginBlockStart: { default: 0, ":not(:first-child)": space.s1 } },
-  small: { color: color.textMuted },
 });
 
 type Citation = CollectionVersion["amendments"][number];
@@ -92,49 +84,19 @@ const Completeness = (props: { version: CollectionVersion }) => (
   </ul>
 );
 
-export const MergedBanner = (props: { version: CollectionVersion }) => (
-  <aside
-    class={css(styles.box)}
-    data-incomplete={props.version.incomplete ? "" : undefined}
-    aria-label="Tentang teks gabungan"
-  >
-    <p class={css(styles.line, styles.head)}>
-      Teks gabungan per{" "}
-      {isPresent(props.version.date)
-        ? tanggal(props.version.date)
-        : "tanggal tidak diketahui"}
-      , disusun otomatis.
-    </p>
-    <p class={css(styles.line, styles.next)}>
-      Gabungan{" "}
-      <a class={linkClass} href={props.version.base.href}>
-        {props.version.base.label}
-      </a>{" "}
-      dan perubahannya sampai{" "}
-      <For each={props.version.amendments}>
-        {(citation, index) => (
-          <>
-            {index() > 0 && " dan "}
-            <CitationLink citation={citation} />
-          </>
-        )}
-      </For>
-      . Bukan teks konsolidasi resmi; teks asli setiap undang-undang ada di
-      halamannya.
-    </p>
-    {props.version.incomplete && (
-      <>
-        <p class={css(styles.line, styles.next, styles.head, styles.headSmall)}>
-          Belum lengkap:
-        </p>
+/** Under a merged text's head: "Belum lengkap" and what is missing when the merge is incomplete, and where its Penjelasan comes from. */
+export const MergedNotes = (props: { version: CollectionVersion }) => (
+  <>
+    <Show when={props.version.incomplete}>
+      <aside class={css(styles.incomplete)} aria-label="Belum lengkap">
+        <p class={css(styles.head)}>Belum lengkap</p>
         <Completeness version={props.version} />
-      </>
-    )}
-    {props.version.text.penjelasan.length > 0 && (
-      <p class={css(styles.line, styles.next, styles.small)}>
-        Penjelasan di bawah menurut teks asli {props.version.base.label};
-        perubahan penjelasan belum digabung.
+      </aside>
+    </Show>
+    <Show when={props.version.text.penjelasan.length > 0}>
+      <p class={css(styles.note)}>
+        Penjelasan menurut teks asli {props.version.base.label}.
       </p>
-    )}
-  </aside>
+    </Show>
+  </>
 );

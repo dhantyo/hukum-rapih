@@ -181,13 +181,8 @@ const CollectionItem = (props: { collection: SearchCollection }) => (
       {props.collection.name}
     </a>
     <div class={css(searchStyles.meta)}>
-      <span class={css(searchStyles.tag)}>Koleksi</span>
       <Show when={props.collection.subject} keyed>
         {(subject) => <span>{subject}</span>}
-      </Show>
-      <span>{props.collection.count} undang-undang</span>
-      <Show when={props.collection.changed > 0}>
-        <Badge tone="diubah">diubah {props.collection.changed}×</Badge>
       </Show>
     </div>
     <ul class={css(searchStyles.children)}>
@@ -215,7 +210,7 @@ const CollectionItem = (props: { collection: SearchCollection }) => (
 export const CollectionResults = (props: {
   collections: SearchCollection[];
 }) => (
-  <SearchGroup title="Koleksi">
+  <SearchGroup title="Beserta perubahannya">
     <ul class={css(searchStyles.list)}>
       <For each={props.collections}>
         {(collection) => <CollectionItem collection={collection} />}

@@ -1,73 +1,58 @@
-import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
 import type {
   Collection,
   CollectionComparisonView,
 } from "../lib/collections.ts";
-import { tanggal } from "../lib/labels.ts";
 import { useSpanText } from "../lib/span-text.ts";
-import { isPresent } from "../lib/text.ts";
-import { css } from "../styles/css.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
-import { Badge } from "./badge.tsx";
 import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
-import { CollectionHistory } from "./collection-timeline.tsx";
-import { CollectionVersions } from "./collection-versions.tsx";
-import { Breadcrumbs, DocLayout } from "./doc-layout.tsx";
+import { DocLayout } from "./doc-layout.tsx";
 import { LawText } from "./law-text.tsx";
 import { Toc } from "./law-toc.tsx";
-import { MergedBanner } from "./merged-banner.tsx";
+import { MergedNotes } from "./merged-notes.tsx";
+import { changeYears, StatusRow } from "./status-row.tsx";
+import { VersionStrip } from "./version-strip.tsx";
 
-const styles = stylex.create({
-  meta: {
-    gap: `${space.s2} ${space.s4}`,
-    alignItems: "center",
-    display: "flex",
-    flexWrap: "wrap",
-  },
-  muted: { color: color.textMuted, fontSize: size.sm },
-});
+const crumbs = (version: NonNullable<Collection["merged"]>) => {
+  const year = version.base.href.split("/").at(-2) ?? "";
 
-const crumbs = (collection: Collection, dated: boolean) => {
-  const date = collection.merged?.date;
-
-  return dated
-    ? [
-        { href: "/koleksi/", label: "Koleksi" },
-        {
-          href: collection.path.replace(/[^/]+\/$/u, ""),
-          label: collection.name,
-        },
-        { label: isPresent(date) ? tanggal(date) : "tanggal tidak diketahui" },
-      ]
-    : [{ href: "/koleksi/", label: "Koleksi" }, { label: collection.name }];
+  return [
+    { href: "/uu/", label: "Peraturan" },
+    { href: `/uu/tahun/${year}/`, label: year },
+    { label: version.base.label },
+  ];
 };
 
 const MergedHeadMeta = (props: {
+  collection: Collection;
   version: NonNullable<Collection["merged"]>;
+  compareHref?: string;
 }) => (
-  <div class={css(styles.meta)}>
-    <Show when={props.version.status}>
-      {(status) => <Badge tone={status().key}>{status().label}</Badge>}
-    </Show>
-    <span class={css(styles.muted)}>
-      Versi {isPresent(props.version.date) ? tanggal(props.version.date) : "?"}{" "}
-      · setelah{" "}
-      {props.version.amendments.map((entry) => entry.label).join(" dan ")}
-    </span>
-    <Show when={props.version.amended > 0}>
-      <Badge tone="diubah">diubah {props.version.amended}×</Badge>
-    </Show>
-  </div>
+  <>
+    <StatusRow
+      status={props.version.status?.key}
+      label={props.version.status?.label}
+      changed={changeYears(props.version.versions)}
+      generated
+    />
+    <VersionStrip
+      versions={props.version.versions.map((version) => ({
+        ...version,
+        here: version.href === props.collection.path,
+      }))}
+      base={props.version.base.href}
+      merged
+      compareHref={props.compareHref}
+    />
+  </>
 );
 
-const MergedCollection = (props: {
+/** A merged version of a collection on its base law's address (decision 0031). */
+export const CollectionReader = (props: {
   collection: Collection;
   version: NonNullable<Collection["merged"]>;
   comparison: CollectionComparisonView | null;
-  dated: boolean;
 }) => {
   const spanText = useSpanText(() => ({
     slug: props.collection.slug,
@@ -81,32 +66,32 @@ const MergedCollection = (props: {
 
   return (
     <DocLayout
-      crumbs={crumbs(props.collection, props.dated)}
-      flushCrumbs
-      eyebrow={`${props.version.baseTitle}, versi gabungan`}
+      crumbs={crumbs(props.version)}
+      eyebrow={props.version.baseTitle}
       title={props.version.title}
       subtitle={props.collection.named ? props.collection.title : undefined}
-      headMeta={<MergedHeadMeta version={props.version} />}
+      headMeta={
+        <MergedHeadMeta
+          collection={props.collection}
+          version={props.version}
+          compareHref={
+            props.comparison === null
+              ? undefined
+              : firstToLatestHref(props.comparison)
+          }
+        />
+      }
       text={props.version.text}
       comparing={props.comparison?.requested === true}
       panelLabel="Daftar isi"
       panel={
         <>
-          <CollectionVersions
-            versions={props.version.versions}
-            current={props.collection.path}
-            compareHref={
-              props.comparison === null
-                ? undefined
-                : firstToLatestHref(props.comparison)
-            }
-          />
           <Toc text={props.version.text} />
           <CollectionFacts facts={props.version.facts} />
         </>
       }
     >
-      <MergedBanner version={props.version} />
+      <MergedNotes version={props.version} />
       {props.comparison !== null && (
         <CollectionCompare
           comparison={props.comparison}
@@ -120,38 +105,3 @@ const MergedCollection = (props: {
     </DocLayout>
   );
 };
-
-export const CollectionReader = (props: {
-  collection: Collection;
-  comparison: CollectionComparisonView | null;
-  dated: boolean;
-}) => (
-  <Show
-    when={props.collection.merged}
-    fallback={
-      <main>
-        <Breadcrumbs crumbs={crumbs(props.collection, props.dated)} flush />
-        {props.collection.timeline !== null && (
-          <CollectionHistory
-            name={props.collection.name}
-            subtitle={
-              props.collection.named ? props.collection.title : undefined
-            }
-            timeline={props.collection.timeline}
-            comparison={props.comparison}
-          />
-        )}
-      </main>
-    }
-    keyed
-  >
-    {(merged) => (
-      <MergedCollection
-        collection={props.collection}
-        version={merged}
-        comparison={props.comparison}
-        dated={props.dated}
-      />
-    )}
-  </Show>
-);

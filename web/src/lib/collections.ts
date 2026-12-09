@@ -4,8 +4,8 @@ import * as v from "valibot";
 
 import { readComparison } from "../server/comparison.ts";
 import { readCatalog } from "../server/records/catalog.ts";
-import { readCollectionTimeline } from "../server/records/collection-timeline.ts";
 import { readCollectionVersion } from "../server/records/collection-version.ts";
+import { baseIdOf } from "./catalog-record.ts";
 import type { CompareRequest } from "./compare.ts";
 import { collectionVersion, slug } from "./schemas.ts";
 
@@ -16,11 +16,12 @@ export const getCollections = prerendered(async () => {
   const laws = new Map(catalog.laws.map((law) => [law.id, law]));
 
   return catalog.koleksi.map((group) => {
-    const baseId = group.mem.find(([, role]) => role === "pokok")?.[0];
+    const baseId = baseIdOf(group);
     const base = baseId === undefined ? undefined : laws.get(baseId);
 
     return {
       ...group,
+      u: base?.u ?? group.u,
       cite: base?.c ?? baseId ?? "",
       year: base?.y ?? 0,
       laws: group.mem.filter(([, role]) => role !== "digantikan").length,
@@ -48,12 +49,7 @@ export const getCollection = prerendered(
 
     const merged = await readCollectionVersion(collectionSlug, version);
 
-    const timeline =
-      merged === null && version === "latest"
-        ? await readCollectionTimeline(collectionSlug)
-        : null;
-
-    if (merged === null && timeline === null) {
+    if (merged === null) {
       return null;
     }
 
@@ -64,7 +60,6 @@ export const getCollection = prerendered(
       title: collection.t,
       path: version === "latest" ? collection.u : `${collection.u}${version}/`,
       merged,
-      timeline,
     };
   }
 );

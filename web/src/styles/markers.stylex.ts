@@ -9,6 +9,3 @@ export const fold = stylex.defineMarker();
 
 /** On the clickable head of a fold, so a part inside it can react to the pointer. */
 export const foldHead = stylex.defineMarker();
-
-/** On the link of a version row, so its label follows the pointer. */
-export const versionLink = stylex.defineMarker();

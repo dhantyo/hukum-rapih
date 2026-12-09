@@ -36,3 +36,7 @@ export type LawCatalogEntry = v.InferOutput<typeof entry>;
 export type CatalogCollection = v.InferOutput<typeof collection>;
 
 export type Catalog = v.InferOutput<typeof catalog>;
+
+/** The id of a collection's base law, whose address holds the collection's pages (decision 0031). */
+export const baseIdOf = (group: CatalogCollection) =>
+  group.mem.find(([, role]) => role === "pokok")?.[0];

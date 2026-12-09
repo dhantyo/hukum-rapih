@@ -1,0 +1,32 @@
+import { describe, expect, it } from "vitest";
+
+import { hasMergedVersion, lawAddress } from "./paths.ts";
+
+const BASE = "/uu/11/2008/";
+
+describe(lawAddress, () => {
+  it.each([
+    ["/koleksi/ite/", BASE],
+    ["/koleksi/ite/2016-11-25/", "/uu/11/2008/2016-11-25/"],
+    [BASE, "/uu/11/2008/asli/"],
+    ["/uu/19/2016/", "/uu/19/2016/"],
+  ])("moves %s of a merged collection to %s", (href, address) => {
+    expect(lawAddress(href, BASE, true)).toBe(address);
+  });
+
+  it("keeps the base law's own address when the collection has no merged text", () => {
+    expect(lawAddress(BASE, BASE, false)).toBe(BASE);
+  });
+});
+
+describe(hasMergedVersion, () => {
+  it("finds a merged version among a family's links", () => {
+    expect(
+      hasMergedVersion([{ href: BASE }, { href: "/koleksi/ite/2016-11-25/" }])
+    ).toBeTruthy();
+  });
+
+  it("finds none when every version is a law's own text", () => {
+    expect(hasMergedVersion([{ href: BASE }, {}])).toBeFalsy();
+  });
+});

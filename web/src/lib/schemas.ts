@@ -14,8 +14,10 @@ export const year = matching(String.raw`\d{4}`);
 export const slug = matching(SLUG);
 export const draftDocumentId = matching(DRAFT_DOCUMENT_ID);
 export const draftPair = matching(DRAFT_PAIR);
-export const versionDate = matching(VERSION_DATE);
 export const collectionVersion = matching(`(?:latest|${VERSION_DATE})`);
+
+/** The version segment of a law's address: its original text or a merged version's date. */
+export const lawVersion = matching(`(?:asli|${VERSION_DATE})`);
 
 const MAX_COLUMNS = 32;
 const VERSION_ID = "[a-z0-9_-]+";
@@ -66,15 +68,14 @@ export const collectionComparisonPath = matching(
 );
 
 export const publicDocumentPath = v.union([
-  matching(LAW_PATH),
-  matching(`/koleksi/${SLUG}/(?:${VERSION_DATE}/)?`),
+  matching(`${LAW_PATH}(?:(?:asli|${VERSION_DATE})/)?`),
   matching(`/ruu/${SLUG}/${DRAFT_DOCUMENT_ID}/`),
   matching(`/ruu/${SLUG}/beda/${DRAFT_PAIR}/`),
 ]);
 
 export const staticPagePath = v.union([
   publicDocumentPath,
-  matching("/(?:tentang/|cari/|uu/|koleksi/|ruu/)?"),
+  matching("/(?:tentang/|cari/|uu/|ruu/)?"),
   matching(String.raw`/uu/tahun/\d{4}/`),
   matching(`/ruu/${SLUG}/`),
 ]);

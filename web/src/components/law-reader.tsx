@@ -1,31 +1,25 @@
 import * as stylex from "@stylexjs/stylex";
-import { Show } from "solid-js";
+import { For, Show } from "solid-js";
 
 import type { LawComparison } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
+import { hasMergedVersion } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import { lawHeading } from "../lib/titles.ts";
-import type { LawRecord } from "../server/records/law.ts";
+import type { Family, LawRecord } from "../server/records/law.ts";
 import { css } from "../styles/css.ts";
-import { linkClass, linkStyles } from "../styles/link.ts";
+import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
-import { Badge } from "./badge.tsx";
 import { columnsHref, CompareBar } from "./compare-bar.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
 import { DocLayout } from "./doc-layout.tsx";
-import { KoleksiBox, RelationsBanner, StatusBanner } from "./law-banners.tsx";
-import { Facts, Versions } from "./law-panel.tsx";
+import { Facts } from "./law-panel.tsx";
 import { LawText } from "./law-text.tsx";
 import { Toc } from "./law-toc.tsx";
+import { changeYears, Names, StatusRow } from "./status-row.tsx";
+import { VersionStrip } from "./version-strip.tsx";
 
 const styles = stylex.create({
-  meta: {
-    gap: `${space.s2} ${space.s4}`,
-    alignItems: "center",
-    display: "flex",
-    flexWrap: "wrap",
-  },
-  muted: { color: color.textMuted, fontSize: size.sm },
   notice: {
     paddingBlock: space.s1,
     borderInlineStartColor: color.accent,
@@ -37,7 +31,6 @@ const styles = stylex.create({
     paddingInlineStart: space.s4,
   },
   paragraph: { margin: 0 },
-  small: { fontSize: size.sm },
   button: {
     borderColor: color.lineStrong,
     borderRadius: size.radius,
@@ -58,60 +51,68 @@ const missingReason = {
   pending: "PDF resminya belum diproses.",
 } as const;
 
-const crumbs = (law: LawRecord) =>
-  law.family?.named === true
-    ? [
-        { href: "/koleksi/", label: "Koleksi" },
-        { href: `/koleksi/${law.family.slug}/`, label: law.family.name },
-        { label: law.cite },
-      ]
-    : [
-        { href: "/uu/", label: "Undang-Undang" },
-        { href: `/uu/tahun/${law.year}/`, label: String(law.year) },
-        { label: law.cite },
-      ];
+const crumbs = (law: LawRecord) => [
+  { href: "/uu/", label: "Peraturan" },
+  { href: `/uu/tahun/${law.year}/`, label: String(law.year) },
+  { label: law.cite },
+];
+
+const familyBase = (law: LawRecord, family: Family) =>
+  family.isBase
+    ? law.path
+    : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
+
+const FamilyStrip = (props: { law: LawRecord; family: Family }) => {
+  const base = () => familyBase(props.law, props.family);
+  const merged = () => hasMergedVersion(props.family.versions);
+
+  return (
+    <VersionStrip
+      versions={props.family.versions.map((version) => ({
+        ...version,
+        missing: version.kind === "missing",
+      }))}
+      base={base()}
+      merged={merged()}
+      compareHref={
+        props.family.comparable && props.law.text !== null ? "?v=" : undefined
+      }
+    />
+  );
+};
 
 const HeadMeta = (props: { law: LawRecord }) => (
-  <div class={css(styles.meta)}>
-    <Show when={props.law.status}>
-      {(status) => (
-        <Badge tone={status()}>{props.law.statusLabel ?? status()}</Badge>
+  <>
+    <StatusRow
+      status={props.law.status}
+      label={props.law.statusLabel ?? props.law.status}
+      revokedBy={props.law.revokedBy}
+      changed={changeYears(props.law.family?.versions ?? [])}
+    >
+      <Show when={props.law.date}>
+        {(date) => <> · ditetapkan {tanggal(date())}</>}
+      </Show>
+      <For each={props.law.relations}>
+        {(relation) => (
+          <>
+            {` · ${relation.verb} `}
+            <Names items={[relation]} />
+          </>
+        )}
+      </For>
+    </StatusRow>
+    <Show when={props.law.family}>
+      {(family) => (
+        <Show when={family().versions.length > 0}>
+          <FamilyStrip law={props.law} family={family()} />
+        </Show>
       )}
     </Show>
-    <Show when={props.law.date}>
-      {(date) => (
-        <span class={css(styles.muted)}>Ditetapkan {tanggal(date())}</span>
-      )}
-    </Show>
-    <Show when={props.law.pasalCount}>
-      {(count) => <span class={css(styles.muted)}>{count()} pasal</span>}
-    </Show>
-    <Show when={props.law.amendmentCount > 0}>
-      <Badge
-        tone="diubah"
-        href={
-          props.law.family === undefined
-            ? undefined
-            : `/koleksi/${props.law.family.slug}/${
-                props.law.family.versions.length > 0 ? "" : "#riwayat"
-              }`
-        }
-      >
-        diubah {props.law.amendmentCount}×
-      </Badge>
-    </Show>
-  </div>
+  </>
 );
 
 const Panel = (props: { law: LawRecord; comparison?: LawComparison }) => (
   <>
-    <Show when={props.law.family}>
-      {(family) => (
-        <Show when={family().versions.length > 0}>
-          <Versions family={family()} />
-        </Show>
-      )}
-    </Show>
     <Show when={props.law.text}>
       {(text) => <Toc text={text()} comparison={props.comparison} />}
     </Show>
@@ -153,7 +154,7 @@ const Panel = (props: { law: LawRecord; comparison?: LawComparison }) => (
 
 const summaryOf = (comparison: LawComparison) => {
   if (comparison.unknown) {
-    return "Versi yang diminta tidak dikenal di koleksi ini.";
+    return "Versi yang diminta tidak dikenal.";
   }
 
   return new Set(comparison.chosen).size < 2
@@ -183,17 +184,6 @@ const LawCompareBar = (props: { comparison: LawComparison }) => (
 
 const Body = (props: { law: LawRecord; comparison?: LawComparison }) => (
   <>
-    <StatusBanner law={props.law} />
-    <Show
-      when={props.law.family}
-      fallback={<RelationsBanner law={props.law} />}
-    >
-      {(family) => (
-        <Show when={family().versions.length === 0}>
-          <KoleksiBox family={family()} />
-        </Show>
-      )}
-    </Show>
     <Show
       when={props.law.text}
       fallback={
@@ -216,14 +206,6 @@ const Body = (props: { law: LawRecord; comparison?: LawComparison }) => (
     >
       {(text) => (
         <>
-          <p class={css(styles.notice, styles.small)}>
-            Teks ini diambil otomatis dari PDF resmi dan bisa memuat kesalahan
-            baca. Bila ragu, periksa{" "}
-            <a class={linkClass} href={props.law.pdf ?? props.law.source}>
-              PDF resminya
-            </a>
-            .
-          </p>
           <Show when={props.comparison}>
             {(comparison) => (
               <>

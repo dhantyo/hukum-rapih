@@ -2,11 +2,9 @@ import { createRouter, defineRoute, intentPreload } from "@solidjs/router";
 import { lazy } from "solid-js";
 import * as v from "valibot";
 
-import { preloadCollection } from "./lib/collection-page.ts";
-import { preloadLaw } from "./lib/law-page.ts";
-import { lawUrl } from "./lib/paths.ts";
+import { preloadLawAddress } from "./lib/law-page.ts";
+import { LATEST, lawUrl } from "./lib/paths.ts";
 import {
-  collectionsQuery,
   draftBillQuery,
   draftBillsQuery,
   draftComparisonQuery,
@@ -14,7 +12,7 @@ import {
   overviewQuery,
   yearQuery,
 } from "./lib/queries.ts";
-import { compareSearch, searchPage, versionDate } from "./lib/schemas.ts";
+import { compareSearch, lawVersion, searchPage } from "./lib/schemas.ts";
 import { prefetchSearch } from "./lib/search-data.ts";
 
 export const Router = createRouter({
@@ -42,45 +40,26 @@ export const Router = createRouter({
       },
     }),
     defineRoute({
-      path: "/uu/:nomor/:tahun",
+      path: "/uu/:nomor/:tahun/:versi",
+      matchFilters: { versi: (versi: string) => v.is(lawVersion, versi) },
       search: compareSearch,
-      component: lazy(async () => await import("./routes/law.tsx")),
+      component: lazy(async () => await import("./routes/law-version.tsx")),
       preload: ({ params, location }) => {
-        preloadLaw(lawUrl(params), v.parse(compareSearch, location.query));
-      },
-    }),
-    {
-      path: "/koleksi",
-      component: lazy(
-        async () => await import("./routes/collection-index.tsx")
-      ),
-      preload: () => {
-        void collectionsQuery();
-      },
-    },
-    defineRoute({
-      path: "/koleksi/:slug/:versi",
-      matchFilters: { versi: (versi: string) => v.is(versionDate, versi) },
-      search: compareSearch,
-      component: lazy(
-        async () => await import("./routes/collection-version.tsx")
-      ),
-      preload: ({ params, location }) => {
-        preloadCollection(
-          params.slug,
+        preloadLawAddress(
+          lawUrl(params),
           params.versi,
           v.parse(compareSearch, location.query)
         );
       },
     }),
     defineRoute({
-      path: "/koleksi/:slug",
+      path: "/uu/:nomor/:tahun",
       search: compareSearch,
-      component: lazy(async () => await import("./routes/collection.tsx")),
+      component: lazy(async () => await import("./routes/law.tsx")),
       preload: ({ params, location }) => {
-        preloadCollection(
-          params.slug,
-          "latest",
+        preloadLawAddress(
+          lawUrl(params),
+          LATEST,
           v.parse(compareSearch, location.query)
         );
       },

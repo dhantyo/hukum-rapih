@@ -37,9 +37,8 @@ describe("the path of a page built ahead of time", () => {
       "/uu/",
       "/uu/tahun/2008/",
       "/uu/11/2008/",
-      "/koleksi/",
-      "/koleksi/bumn/",
-      "/koleksi/bumn/2025-02-24/",
+      "/uu/19/2003/asli/",
+      "/uu/19/2003/2025-02-24/",
       "/ruu/",
       "/ruu/perampasan-aset/",
     ]) {
@@ -53,6 +52,8 @@ describe("the path of a page built ahead of time", () => {
       "/cari/laws.json",
       "/uu/11/2008",
       "/koleksi/bumn/perubahan.json",
+      "/koleksi/bumn/",
+      "/uu/19/2003/terbaru/",
       "/uu/tahun/abc/",
       "/data/c501581381b8c443/law-catalog.json",
     ]) {

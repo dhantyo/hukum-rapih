@@ -353,7 +353,7 @@ export const CollectionCompare = (props: {
         </CompareBar>
         <ComparisonFailure comparison={props.comparison} />
         <Show when={props.comparison.unknown}>
-          <output>Versi yang diminta tidak dikenal di koleksi ini.</output>
+          <output>Versi yang diminta tidak dikenal.</output>
         </Show>
         <Show when={props.comparison.chosen.length > 0}>
           <Grid
