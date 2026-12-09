@@ -23,5 +23,5 @@ Solid 2 on a Cloudflare Worker. `pnpm run check` enforces the style rules; this 
 | Change the law, draft or collection page layout, the side panel, folds or collapsibles | `docs/document-pages.md` |
 | Touch the header that follows the scroll, anything sticky under it, or the comparer's pill and column motion | `docs/motion.md` |
 | Read the corpus, add a published field, or change the comparer | `docs/comparer.md` |
-| Change search (`/cari/`, `/cari/hasil/`, Pagefind) | `docs/search.md` |
+| Change search (`/cari/`, Pagefind) | `docs/search.md` |
 | Change something that could make a page slower, or measure speed | `../docs/performance.md` |

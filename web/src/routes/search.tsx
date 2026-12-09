@@ -27,6 +27,7 @@ import { corpusRelease, loadCatalog } from "../lib/search-data.ts";
 import { searchUrl } from "../lib/search-form.ts";
 import { searchMatches } from "../lib/search-matches.ts";
 import { css } from "../styles/css.ts";
+import { linkStyles } from "../styles/link.ts";
 
 const URL_PAUSE_MS = 200;
 
@@ -112,6 +113,23 @@ const SearchPage = (props: RouteProps<"/cari">) => {
           writeAddress(query());
         }}
       />
+      <noscript>
+        <p class={css(searchStyles.hint)}>
+          Pencarian membutuhkan JavaScript. Tanpa JavaScript, telusuri daftar{" "}
+          <a class={css(linkStyles.base)} href="/uu/">
+            undang-undang
+          </a>
+          ,{" "}
+          <a class={css(linkStyles.base)} href="/koleksi/">
+            koleksi
+          </a>{" "}
+          atau{" "}
+          <a class={css(linkStyles.base)} href="/ruu/">
+            rancangan undang-undang
+          </a>
+          .
+        </p>
+      </noscript>
       <Show when={query() !== ""} fallback={<SearchExamples />}>
         <div class={css(searchStyles.results)} aria-live="polite">
           <Show when={failed()}>
