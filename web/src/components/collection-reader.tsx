@@ -4,6 +4,7 @@ import type {
   Collection,
   CollectionComparisonView,
 } from "../lib/collections.ts";
+import { tanggal } from "../lib/labels.ts";
 import { useSpanText } from "../lib/span-text.ts";
 import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
@@ -11,7 +12,7 @@ import { DocLayout } from "./doc-layout.tsx";
 import { LawText } from "./law-text.tsx";
 import { Toc } from "./law-toc.tsx";
 import { MergedNotes } from "./merged-notes.tsx";
-import { changeYears, StatusRow } from "./status-row.tsx";
+import { changeYears, Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
 
 const crumbs = (version: NonNullable<Collection["merged"]>) => {
@@ -28,25 +29,51 @@ const MergedHeadMeta = (props: {
   collection: Collection;
   version: NonNullable<Collection["merged"]>;
   compareHref?: string;
-}) => (
-  <>
-    <StatusRow
-      status={props.version.status?.key}
-      label={props.version.status?.label}
-      changed={changeYears(props.version.versions)}
-      generated
-    />
-    <VersionStrip
-      versions={props.version.versions.map((version) => ({
-        ...version,
-        here: version.href === props.collection.path,
-      }))}
-      base={props.version.base.href}
-      merged
-      compareHref={props.compareHref}
-    />
-  </>
-);
+}) => {
+  const current = () =>
+    props.version.versions.find(
+      (entry) => entry.href === props.collection.path
+    );
+
+  const by = (label: string) =>
+    props.version.amendments.filter((amendment) =>
+      label.includes(amendment.label)
+    );
+
+  return (
+    <>
+      <StatusRow
+        status={props.version.status?.key}
+        label={props.version.status?.label}
+        changed={changeYears(props.version.versions)}
+        generated
+      >
+        <Show when={current()} keyed>
+          {(entry) => (
+            <>
+              <Show when={entry.date}>
+                {(date) => <> · teks per {tanggal(date())}</>}
+              </Show>
+              <Show when={by(entry.label).length > 0}>
+                {" · setelah "}
+                <Names items={by(entry.label)} />
+              </Show>
+            </>
+          )}
+        </Show>
+      </StatusRow>
+      <VersionStrip
+        versions={props.version.versions.map((version) => ({
+          ...version,
+          here: version.href === props.collection.path,
+        }))}
+        base={props.version.base.href}
+        merged
+        compareHref={props.compareHref}
+      />
+    </>
+  );
+};
 
 /** A merged version of a collection on its base law's address (decision 0031). */
 export const CollectionReader = (props: {
