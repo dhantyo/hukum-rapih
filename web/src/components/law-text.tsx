@@ -1,15 +1,6 @@
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { usePreference } from "@ui-sdk/solid/preferences";
-import {
-  createEffect,
-  createMemo,
-  For,
-  Match,
-  NoHydration,
-  Show,
-  Switch,
-} from "solid-js";
+import { createMemo, For, Match, NoHydration, Show, Switch } from "solid-js";
 
 import {
   aliasOf,
@@ -28,7 +19,7 @@ import {
   pasalKey,
   preview,
 } from "../lib/display.ts";
-import { format, penjelasan } from "../lib/reading-preferences.ts";
+import { useLawTextPreferences } from "../lib/law-text-preferences.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
@@ -877,33 +868,6 @@ const DocumentNodes = (props: DocumentNodesProps) => (
   </For>
 );
 
-const placeExplanations = (law: HTMLElement, under: boolean) => {
-  for (const entry of law.querySelectorAll<HTMLElement>("[data-pj-for]")) {
-    const home = law.querySelector(`[data-pj-home="${entry.id}"]`);
-
-    if (under && home === null) {
-      const anchor = document.querySelector(
-        `#pasal-${CSS.escape(entry.dataset.pjFor ?? "")}`
-      );
-
-      const target = anchor
-        ?.closest("details")
-        ?.querySelector(":scope > [id$='-c']");
-
-      if (target) {
-        const marker = document.createElement("span");
-
-        marker.hidden = true;
-        marker.dataset.pjHome = entry.id;
-        entry.before(marker);
-        target.append(entry);
-      }
-    } else if (!under && home !== null) {
-      home.replaceWith(entry);
-    }
-  }
-};
-
 /** The body of one pasal as the reader shows it, without the heading or the fold. */
 export const PasalText = (props: { node: AknNode }) => (
   <DocumentNodes nodes={props.node.children} />
@@ -1005,8 +969,6 @@ export const LawText = (props: {
   useFolds();
 
   let law: HTMLElement | undefined;
-  const placement = usePreference(penjelasan);
-  const current = usePreference(format);
 
   const compareIndex = createMemo(
     () => props.comparison && indexComparison(props.comparison)
@@ -1014,29 +976,10 @@ export const LawText = (props: {
 
   const plain = () => (compareIndex() === undefined ? props.text : undefined);
 
-  createEffect(
-    () => ({
-      value: placement().value,
-      text: props.text,
-      index: compareIndex(),
-    }),
-    ({ value }) => {
-      if (law) {
-        placeExplanations(law, value === "pasal");
-      }
-    }
-  );
-
   // WARNING: the plain text sits under NoHydration, so only an effect out here can change its parts.
-  createEffect(
-    () => ({ value: current().value, text: props.text, index: compareIndex() }),
-    ({ value }) => {
-      for (const element of law?.querySelectorAll<HTMLDetailsElement>(
-        "details[data-part]"
-      ) ?? []) {
-        element.open = value === "asli" || element.dataset.part !== "pembukaan";
-      }
-    }
+  useLawTextPreferences(
+    () => law,
+    () => ({ text: props.text, comparison: compareIndex() })
   );
 
   return (
