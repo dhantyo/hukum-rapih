@@ -19,6 +19,7 @@ Code, tests and workflow files are the source of truth for numbers, thresholds a
 ## Rules
 
 - Keep the source text as printed. Never modernise old spelling (Djakarta, jang, PENDJELASAN, Nopember) or fix the source's typos. The parser may recognise old forms to find structure. OCR fixes are allowed only for clear machine misreads (REPUEUK to REPUBLIK).
+- The web shows the text as published: no re-casing, relabelling or other rewriting in `web/`. A clean-up belongs in `pipeline/` (decision 0033).
 - Never commit PDFs. Never rewrite the history of `data/`. Never fabricate or reconstruct a missing document version, and never make up a date.
 - Don't scrape pasal.id.
 - Ask before adding a new source or regulation type (ministry rules such as Permen are not imported).
