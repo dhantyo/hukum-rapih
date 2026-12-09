@@ -4,6 +4,7 @@ import {
   cukupJelas,
   modernHeading,
   modernLabel,
+  openingSummary,
   pasalKey,
   preview,
 } from "./display.ts";
@@ -59,6 +60,26 @@ describe(preview, () => {
 
     expect(preview(article)).toBe("Setiap orang berhak atas sandang.");
     expect(preview(article, 20)).toBe("Setiap orang berhak…");
+  });
+});
+
+describe(openingSummary, () => {
+  it("names each opening clause with the number of points in the list after it", () => {
+    const list = (count: number) => ({
+      tag: "blockList",
+      children: Array.from({ length: count }, () => paragraph("item")),
+    });
+
+    expect(
+      openingSummary([
+        paragraph("Menimbang:"),
+        list(3),
+        paragraph("Mengingat bahwa"),
+        paragraph("Dengan Persetujuan Bersama"),
+        paragraph("Memperhatikan:"),
+        list(0),
+      ])
+    ).toStrictEqual(["Menimbang (3)", "Mengingat", "Memperhatikan"]);
   });
 });
 

@@ -17,11 +17,14 @@ import {
   elementId,
   EXPLANATION_ID,
 } from "../lib/anchors.ts";
+import { indexComparison } from "../lib/compare-index.ts";
+import type { CompareIndex } from "../lib/compare-index.ts";
 import type { CompareRow, LawComparison } from "../lib/compare.ts";
 import {
   cukupJelas,
   modernHeading,
   modernLabel,
+  openingSummary,
   pasalKey,
   preview,
 } from "../lib/display.ts";
@@ -701,13 +704,6 @@ interface DocumentNodesProps {
   comparison?: CompareIndex;
 }
 
-interface CompareIndex {
-  labels: string[];
-  ownChosen: boolean;
-  blocks: ReadonlyMap<string, CompareRow>;
-  after: Readonly<Record<string, CompareRow[]>>;
-}
-
 const ExplanationEntry = (props: {
   node: AknNode;
   id?: string;
@@ -881,29 +877,6 @@ const DocumentNodes = (props: DocumentNodesProps) => (
   </For>
 );
 
-const openingSummary = (preamble: readonly AknNode[]) =>
-  preamble.flatMap((node, index) => {
-    const heading =
-      node.tag === "p"
-        ? /^(?<name>Menimbang|Mengingat|Memperhatikan)\b/iu.exec(
-            node.text ?? ""
-          )
-        : null;
-
-    if (heading === null) {
-      return [];
-    }
-
-    const count =
-      preamble[index + 1]?.tag === "blockList"
-        ? preamble[index + 1].children.length
-        : 0;
-
-    return [
-      count > 0 ? `${heading.groups?.name} (${count})` : heading.groups?.name,
-    ];
-  });
-
 const placeExplanations = (law: HTMLElement, under: boolean) => {
   for (const entry of law.querySelectorAll<HTMLElement>("[data-pj-for]")) {
     const home = law.querySelector(`[data-pj-home="${entry.id}"]`);
@@ -929,24 +902,6 @@ const placeExplanations = (law: HTMLElement, under: boolean) => {
       home.replaceWith(entry);
     }
   }
-};
-
-const indexComparison = (comparison: LawComparison) => {
-  const byNumber = new Map(comparison.rows.map((row) => [row.num, row]));
-
-  return {
-    labels: comparison.chosen.map(
-      (id) => comparison.versions.find((entry) => entry.id === id)?.cite ?? id
-    ),
-    ownChosen: comparison.chosen.includes(comparison.versions[0]?.id ?? ""),
-    blocks: byNumber,
-    after: Object.fromEntries(
-      Object.entries(comparison.after).map(([eId, nums]) => [
-        eId,
-        nums.flatMap((num) => byNumber.get(num) ?? []),
-      ])
-    ),
-  } satisfies CompareIndex;
 };
 
 /** The body of one pasal as the reader shows it, without the heading or the fold. */

@@ -136,3 +136,27 @@ export const preview = (node: AknNode, max = PREVIEW_LENGTH) => {
     ? `${text.slice(0, max).replace(TRAILING_WORD, "")}…`
     : text;
 };
+
+/** The opening clauses of a preamble (Menimbang, Mengingat, Memperhatikan), each with its number of points. */
+export const openingSummary = (preamble: readonly AknNode[]) =>
+  preamble.flatMap((node, index) => {
+    const heading =
+      node.tag === "p"
+        ? /^(?<name>Menimbang|Mengingat|Memperhatikan)\b/iu.exec(
+            node.text ?? ""
+          )
+        : null;
+
+    if (heading === null) {
+      return [];
+    }
+
+    const count =
+      preamble[index + 1]?.tag === "blockList"
+        ? preamble[index + 1].children.length
+        : 0;
+
+    return [
+      count > 0 ? `${heading.groups?.name} (${count})` : heading.groups?.name,
+    ];
+  });
