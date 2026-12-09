@@ -13,8 +13,6 @@ import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
-const SCRIPTED = "@media (scripting: enabled)";
-const NO_SCRIPT = "@media (scripting: none)";
 const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
 const SCROLLBAR_SIZE = "0.6rem";
@@ -22,13 +20,13 @@ const SCROLLBAR_SIZE = "0.6rem";
 const styles = stylex.create({
   root: { position: "relative" },
   viewport: {
-    scrollbarWidth: { [SCRIPTED]: "none", default: "auto" },
+    scrollbarWidth: "none",
   },
   head: {
     "--scroll-area-overflow-x-start": "inherit",
     overflow: "clip",
     backgroundColor: color.background,
-    display: { [NO_SCRIPT]: "none", default: "block" },
+    display: "block",
     position: "sticky",
     zIndex: 2,
     top: headerOffset.shown,
@@ -37,7 +35,6 @@ const styles = stylex.create({
     "--scroll-area-overflow-x-start": "inherit",
     translate: "calc(-1 * var(--scroll-area-overflow-x-start, 0px)) 0",
   },
-  headInline: { display: { [SCRIPTED]: "none", default: "block" } },
   rail: {
     blockSize: SCROLLBAR_SIZE,
     marginBlockStart: space.s1,
@@ -95,13 +92,6 @@ export const ScrollRow = (props: {
     >
       <ScrollAreaContent>
         <div style={{ "min-inline-size": props.minWidth }}>
-          <Show when={props.head}>
-            {(renderHead) => (
-              <div class={css(styles.headInline)} aria-hidden="true">
-                {renderHead()()}
-              </div>
-            )}
-          </Show>
           {props.children}
         </div>
       </ScrollAreaContent>

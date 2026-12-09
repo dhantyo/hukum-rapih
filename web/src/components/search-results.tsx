@@ -24,8 +24,6 @@ const EXAMPLES = [
   "pencemaran nama baik",
 ];
 
-const NO_SCRIPT = "@media (scripting: none)";
-
 export const searchStyles = stylex.create({
   results: { maxInlineSize: "52rem" },
   group: { marginBlockStart: space.s6 },
@@ -99,7 +97,6 @@ export const searchStyles = stylex.create({
     backgroundColor: "transparent",
     color: color.accent,
     cursor: "pointer",
-    display: { [NO_SCRIPT]: "none", default: null },
     fontSize: size.sm,
     marginBlockStart: space.s3,
     minBlockSize: size.tap,

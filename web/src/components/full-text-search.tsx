@@ -40,16 +40,11 @@ const TYPING_PAUSE_MS = 150;
 const HIT_LIMIT = 500;
 const HITS_PER_PAGE = 3;
 
-const NO_SCRIPT_OFF = "@media (scripting: enabled)";
-
 const styles = stylex.create({
   count: {
     margin: `0 0 ${space.s2}`,
     color: color.textMuted,
     fontSize: size.sm,
-  },
-  needsScript: {
-    display: { [NO_SCRIPT_OFF]: "none", default: null },
   },
   subs: {
     margin: 0,
@@ -319,9 +314,6 @@ export const FullTextSearch = (props: {
 
   return (
     <>
-      <p class={css(searchStyles.hint, styles.needsScript)}>
-        Pencarian isi peraturan membutuhkan JavaScript.
-      </p>
       <Show when={state() === "error"}>
         <output>Pencarian teks gagal. Coba lagi.</output>
       </Show>

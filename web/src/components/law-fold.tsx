@@ -10,7 +10,6 @@ import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 
 const CLOSED = ":not([open])";
-const SEEDED = ":is([data-seed])";
 const HEAD_HOVER = ":hover";
 const NO_HOVER = "@media (hover: none)";
 const VIEW_TOP = 100;
@@ -57,7 +56,6 @@ const styles = stylex.create({
     transform: {
       default: "rotate(90deg)",
       [stylex.when.ancestor(CLOSED, fold)]: "none",
-      [stylex.when.ancestor(SEEDED, fold)]: "none",
     },
     verticalAlign: { default: null, [media.tablet]: "top" },
     "::before": {

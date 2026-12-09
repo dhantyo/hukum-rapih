@@ -66,7 +66,6 @@ const COLUMNS = `:has([data-slot="scroll-area"]:not(#${PANEL_ID} *))`;
 const HIDDEN_TEXT = `${HIDDEN}:not(${COLUMNS})`;
 const HOVERED = ":is([data-hovering])";
 const DRAGGED = ":is([data-dragging])";
-const NO_SCRIPT = "@media (scripting: none)";
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset.shown})`;
 
@@ -109,7 +108,7 @@ const styles = stylex.create({
   },
   panel: {
     transition: { [MOTION]: "max-width 0.24s ease-out", default: null },
-    display: { default: null, [media.tabletScripted]: "none" },
+    display: { default: null, [media.tablet]: "none" },
     fontSize: size.sm,
     maxInlineSize: {
       [FOLD]: {
@@ -122,7 +121,6 @@ const styles = stylex.create({
       [media.tablet]: "none",
     },
     position: {
-      [NO_SCRIPT]: "static",
       default: "sticky",
       [media.tablet]: "static",
     },
@@ -195,7 +193,6 @@ const styles = stylex.create({
   viewport: {
     blockSize: "100%",
     maxBlockSize: {
-      [NO_SCRIPT]: "none",
       default: PANEL_HEIGHT,
       [media.tablet]: "none",
     },

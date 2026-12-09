@@ -67,7 +67,6 @@ export const size = stylex.defineVars({
 
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
-  tabletScripted: "@media (max-width: 960px) and (scripting: enabled)",
   phone: "@media (max-width: 640px)",
   touch: "@media (pointer: coarse), (max-width: 640px)",
 });

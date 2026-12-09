@@ -27,7 +27,7 @@ const styles = stylex.create({
   },
   folds: {
     gap: space.s3,
-    display: { default: "flex", "@media (scripting: none)": "none" },
+    display: "flex",
   },
   foldButton: {
     font: "inherit",

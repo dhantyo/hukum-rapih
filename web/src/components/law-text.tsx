@@ -976,12 +976,7 @@ const LawBody = (props: {
       </div>
     </Show>
     <Show when={props.text.preamble.length > 0}>
-      <details
-        open
-        data-seed
-        data-preamble
-        class={css(styles.preamble, styles.measure, fold)}
-      >
+      <details data-preamble class={css(styles.preamble, styles.measure, fold)}>
         <summary class={css(styles.preambleSummary, foldHead)}>
           <FoldChevron flexItem />
           <span class={css(styles.summaryTitle)}>Pembukaan</span>
@@ -1063,7 +1058,6 @@ export const LawText = (props: {
 
       if (element) {
         element.open = value === "asli";
-        delete element.dataset.seed;
       }
     }
   );

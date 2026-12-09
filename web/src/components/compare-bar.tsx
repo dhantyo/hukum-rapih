@@ -6,7 +6,6 @@ import { createEffect, createSignal, For, Show } from "solid-js";
 import { GLIDE_MS } from "../lib/column-shift.ts";
 import type { VersionChoice } from "../lib/compare.ts";
 import { createTextSlide } from "../lib/text-slide.ts";
-import { button } from "../styles/button.ts";
 import { pillRange } from "../styles/column-shift.stylex.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
@@ -18,8 +17,6 @@ import { Column, Grip, Handle, Root } from "./column-parts.tsx";
 import { Legend } from "./compare-block.tsx";
 
 const GRABBED = ":is([data-grabbed])";
-const NO_SCRIPT = "@media (scripting: none)";
-const SCRIPTED = "@media (scripting: enabled)";
 const MIN_COLUMNS = 2;
 const SEPARATOR = ",";
 const RAIL_THICKNESS = "2px";
@@ -144,7 +141,6 @@ const styles = stylex.create({
     color: color.textMuted,
     cursor: { default: "grab", ":active": "grabbing" },
     display: {
-      [NO_SCRIPT]: "none",
       default: "grid",
       [media.tablet]: "none",
     },
@@ -211,10 +207,6 @@ const styles = stylex.create({
     position: "absolute",
     transform: "translate(50%, -50%)",
     zIndex: 2,
-  },
-  submit: {
-    display: { [SCRIPTED]: "none", default: "inline-flex" },
-    marginBlockStart: space.s2,
   },
 });
 
@@ -493,9 +485,6 @@ export const CompareBar = (props: {
         <Columns versions={props.versions} ids={props.ids} href={props.href} />
         <Legend />
         {props.children}
-        <button type="submit" class={css(button.base, styles.submit)}>
-          Bandingkan
-        </button>
       </form>
     </section>
   );
