@@ -19,7 +19,6 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - On a law page comparison, the "= tidak berubah" tag on unchanged pasal assumes the first version is the law's own text; check it on amending-law pages such as `/uu/3/2020/?v=…`.
 - Collections without a merged text still list only the changed pasal in the comparison, with no unchanged rows.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
-- No-JavaScript search (`/cari/hasil/`) renders on the Worker at about 10 ms of CPU, the free-plan limit. Make the results page lighter; add the edge cache once the site has its own domain (the Cache API does nothing on `*.workers.dev`).
 - Performance, next steps (`docs/performance.md`): replace the `<html>`-anchored `:has()` rules that restyle the whole document on every insert (about 0.5 s on UU 11/2020), then stop sending the law text a second time in the hydration data (about half of a law page's compressed HTML; postponed).
 - Undecided: whether search keeps the old results or clears them while new ones load; whether the draft synopsis shares the comparer's marks and legend.
 - `docs/solid-migration-handover.md` still describes the rewrite as in progress; bring it up to date or retire it.

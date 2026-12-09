@@ -20,7 +20,7 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 On the free plan a Worker gets 10 ms of CPU per request. An uncached render of UU 11/2020 took about 1,074 ms, and BUMN about 220 ms, so both failed with Error 1102. No tuning of a render gets 100× faster.
 
 - **Prerender every public page at build and serve it as a static asset** (decision 0019). Cloudflare serves the file without running the Worker. Use Solid's own `prerender-crawler`; do not write a crawler.
-- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). Only the no-JavaScript search (`/cari/hasil/`) still renders on the Worker, at about 10 ms per query.
+- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). JavaScript is required (decision 0035), so no page renders on the Worker per request.
 - **An edge cache does not rescue a render that fails.** The first, uncached request still runs into the limit. The Cache API also does nothing on `*.workers.dev`.
 
 ### Ship precomputed results, not engines (2026-11-26)
@@ -92,7 +92,7 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | /uu/11/2020/ | 1,074 ms | static asset, no Worker CPU |
 | /koleksi/bumn/ | 220 ms | static asset |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
-| /cari/hasil/?q=… (no JavaScript) | — | about 10 ms |
+| /cari/hasil/?q=… (no JavaScript) | 5–14 ms median, up to 148 ms on a fresh isolate (Cloudflare) | removed, decision 0035 |
 
 2026-12-09, the server-component text on another machine, so compare the two columns with each other, not with the table above:
 
