@@ -446,7 +446,7 @@ const partsPresent = (text: ReaderText) => [
 export const ReadingSettings = (props: { text?: ReaderText }) => (
   <Preferences preferences={readingPreferences}>
     <Popover>
-      <PopoverTrigger class={css(styles.trigger)} aria-label="Tampilan teks">
+      <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
         <GearIcon />
       </PopoverTrigger>
       <PopoverContent
@@ -456,15 +456,15 @@ export const ReadingSettings = (props: { text?: ReaderText }) => (
         collisionPadding={16}
       >
         <PopoverTitle class={css(accessibility.visuallyHidden)}>
-          Tampilan teks
+          Pengaturan
         </PopoverTitle>
         <ThemeChoice />
-        <FontChoice />
-        <SizeChoice />
         <Show when={props.text}>
           {(text) => (
             <div class={css(styles.section)}>
               <p class={css(styles.sectionHead)}>Teks peraturan</p>
+              <FontChoice />
+              <SizeChoice />
               <FormatChoice />
               <Show when={text().penjelasan.length > 0}>
                 <PenjelasanChoice />
