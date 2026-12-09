@@ -17,6 +17,8 @@ import {
   elementId,
   EXPLANATION_ID,
 } from "../lib/anchors.ts";
+import { CitationContext } from "../lib/citation.ts";
+import type { CitationSource } from "../lib/citation.ts";
 import type { CompareRow, LawComparison } from "../lib/compare.ts";
 import {
   cukupJelas,
@@ -34,7 +36,8 @@ import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { AddedPasal, PasalBlock } from "./compare-block.tsx";
-import { Fold, FoldChevron, Permalink, useFolds } from "./law-fold.tsx";
+import { Fold, FoldChevron, useFolds } from "./law-fold.tsx";
+import { PasalTools, usePasalCopy } from "./pasal-tools.tsx";
 
 const CLOSED = ":not([open])";
 const ASLI = ':is([data-format="asli"])';
@@ -477,7 +480,10 @@ const ArticleNotes = (props: {
 }) => (
   <For each={noteGroups(props.notes)}>
     {([kind, list]) => (
-      <p class={css(styles.note, kind === "unreadable" && styles.noteWarn)}>
+      <p
+        class={css(styles.note, kind === "unreadable" && styles.noteWarn)}
+        data-note
+      >
         {noteLabels[kind]}{" "}
         <For each={list}>
           {(note, index) => (
@@ -552,9 +558,11 @@ const ArticleSection = (props: {
           >
             <FoldChevron />
             {heading()}
-            {isPresent(permalink()) && (
-              <Permalink target={permalink() ?? ""} label={heading()} />
-            )}
+            <PasalTools
+              num={props.node.num ?? ""}
+              target={permalink()}
+              notes={props.notes}
+            />
           </h3>
           <Show when={props.same}>
             <span class={css(styles.sameTag)}>
@@ -1023,8 +1031,10 @@ export const LawText = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
   comparison?: LawComparison;
+  citation?: CitationSource;
 }) => {
   useFolds();
+  usePasalCopy();
 
   let law: HTMLElement | undefined;
   const placement = usePreference(penjelasan);
@@ -1063,32 +1073,37 @@ export const LawText = (props: {
   );
 
   return (
-    <article
-      class={css(reading.law, props.comparison === undefined && styles.measure)}
-      data-law
-      ref={(element: HTMLElement) => {
-        law = element;
-      }}
-    >
-      <Show
-        when={plain()}
-        keyed
-        fallback={
-          <LawBody
-            text={props.text}
-            notes={props.notes}
-            comparison={compareIndex()}
-          />
-        }
-      >
-        {(text) => (
-          <div class={css(styles.served)}>
-            <NoHydration>
-              <LawBody text={text} notes={props.notes} />
-            </NoHydration>
-          </div>
+    <CitationContext value={props.citation ?? null}>
+      <article
+        class={css(
+          reading.law,
+          props.comparison === undefined && styles.measure
         )}
-      </Show>
-    </article>
+        data-law
+        ref={(element: HTMLElement) => {
+          law = element;
+        }}
+      >
+        <Show
+          when={plain()}
+          keyed
+          fallback={
+            <LawBody
+              text={props.text}
+              notes={props.notes}
+              comparison={compareIndex()}
+            />
+          }
+        >
+          {(text) => (
+            <div class={css(styles.served)}>
+              <NoHydration>
+                <LawBody text={text} notes={props.notes} />
+              </NoHydration>
+            </div>
+          )}
+        </Show>
+      </article>
+    </CitationContext>
   );
 };

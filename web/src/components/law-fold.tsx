@@ -5,9 +5,8 @@ import { onSettled } from "solid-js";
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
-import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const CLOSED = ":not([open])";
 const HEAD_HOVER = ":hover";
@@ -70,22 +69,6 @@ const styles = stylex.create({
     },
   },
   flexItem: { marginInlineEnd: 0 },
-  permalink: {
-    paddingInline: space.s1,
-    textDecoration: "none",
-    color: color.textMuted,
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    fontWeight: 400,
-    insetBlockStart: 0,
-    insetInlineEnd: 0,
-    opacity: {
-      default: 0,
-      ":focus-visible": 1,
-      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: 1,
-    },
-    position: "absolute",
-  },
 });
 
 /** The arrow hanging in the left margin of a fold's heading (before the text on narrow screens). */
@@ -98,18 +81,6 @@ export const FoldChevron = (props: { flexItem?: boolean }) => (
     )}
     aria-hidden="true"
   />
-);
-
-/** The "#" that links to a pasal, shown on hover and on keyboard focus (always on touch). */
-export const Permalink = (props: { target: string; label: string }) => (
-  <a
-    class={css(linkStyles.base, styles.permalink)}
-    href={`#${props.target}`}
-    target="_self"
-    aria-label={`Tautan ke ${props.label}`}
-  >
-    #
-  </a>
 );
 
 /** A native `<details>` that is open in the HTML, so the text reads without JavaScript, and
