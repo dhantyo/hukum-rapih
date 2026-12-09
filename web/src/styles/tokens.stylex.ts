@@ -1,26 +1,29 @@
 import * as stylex from "@stylexjs/stylex";
 
-const DARK = "@media screen and (prefers-color-scheme: dark)";
-
+/**
+ * Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
+ * sets it from the reader's theme on `<html>` (`colorScheme` in `lib/reading-preferences.ts`),
+ * and with no choice it is `light dark`, which follows the system.
+ */
 export const color = stylex.defineVars({
-  background: { default: "#f8f5ee", [DARK]: "#1f1d1a" },
-  backgroundSubtle: { default: "#efeadf", [DARK]: "#27241f" },
-  surface: { default: "#fbf9f4", [DARK]: "#2a2722" },
-  text: { default: "#2b2824", [DARK]: "#e6dfd0" },
-  textMuted: { default: "#605a50", [DARK]: "#ada493" },
-  line: { default: "#ddd5c6", [DARK]: "#3a362f" },
-  lineStrong: { default: "#8a8274", [DARK]: "#7d7568" },
-  accent: { default: "#2c4a78", [DARK]: "#9fb8de" },
-  ok: { default: "#3b5a34", [DARK]: "#a9c79b" },
-  warn: { default: "#7a5216", [DARK]: "#d6b06a" },
-  gone: { default: "#6e675c", [DARK]: "#9a9284" },
-  insBackground: { default: "#e4eadb", [DARK]: "#29331f" },
-  insText: { default: "#2f4a29", [DARK]: "#cfe0c2" },
-  delBackground: { default: "#f2e2da", [DARK]: "#3c2622" },
-  delText: { default: "#6b2e24", [DARK]: "#efc6bb" },
-  modBackground: { default: "#f1e8d2", [DARK]: "#3a3020" },
-  modText: { default: "#5a4314", [DARK]: "#ecd9a8" },
-  scrim: { default: "rgb(43 40 36 / 0.4)", [DARK]: "rgb(0 0 0 / 0.6)" },
+  background: "light-dark(#f8f5ee, #1f1d1a)",
+  backgroundSubtle: "light-dark(#efeadf, #27241f)",
+  surface: "light-dark(#fbf9f4, #2a2722)",
+  text: "light-dark(#2b2824, #e6dfd0)",
+  textMuted: "light-dark(#605a50, #ada493)",
+  line: "light-dark(#ddd5c6, #3a362f)",
+  lineStrong: "light-dark(#8a8274, #7d7568)",
+  accent: "light-dark(#2c4a78, #9fb8de)",
+  ok: "light-dark(#3b5a34, #a9c79b)",
+  warn: "light-dark(#7a5216, #d6b06a)",
+  gone: "light-dark(#6e675c, #9a9284)",
+  insBackground: "light-dark(#e4eadb, #29331f)",
+  insText: "light-dark(#2f4a29, #cfe0c2)",
+  delBackground: "light-dark(#f2e2da, #3c2622)",
+  delText: "light-dark(#6b2e24, #efc6bb)",
+  modBackground: "light-dark(#f1e8d2, #3a3020)",
+  modText: "light-dark(#5a4314, #ecd9a8)",
+  scrim: "light-dark(rgb(43 40 36 / 0.4), rgb(0 0 0 / 0.6))",
 });
 
 export const space = stylex.defineVars({

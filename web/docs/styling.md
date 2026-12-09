@@ -4,13 +4,13 @@ StyleX, the one CSS file, fonts, and interactive controls built on ui-sdk. Sourc
 
 ## StyleX
 
-StyleX only. Write `stylex.create` beside the component, name tokens through `styles/tokens.stylex.ts`, and apply with `css(...)` from `styles/css.ts`. Styles shared by several components are in `styles/reading.ts`. Tokens are literal `defineVars` values in `styles/tokens.stylex.ts`, each colour with its dark value under a `prefers-color-scheme` media key, and nothing imports from `web/src/styles/`. StyleX cannot style a bare element, so every `<a>` takes `linkClass` or `linkStyles.base` from `styles/link.ts` (first in `css(...)`, so its own colour still wins). Style a state with `stylex.when`, not with a global selector.
+StyleX only. Write `stylex.create` beside the component, name tokens through `styles/tokens.stylex.ts`, and apply with `css(...)` from `styles/css.ts`. Styles shared by several components are in `styles/reading.ts`. Tokens are literal `defineVars` values in `styles/tokens.stylex.ts`, each colour a `light-dark(light, dark)` pair that the page's `color-scheme` resolves: `document.tsx` sets it from the theme choice on `<html>` (`colorScheme` in `lib/reading-preferences.ts`, a ui-sdk `createColorScheme` in the settings popover), and with none it is `light dark`, which follows the system, and nothing imports from `web/src/styles/`. StyleX cannot style a bare element, so every `<a>` takes `linkClass` or `linkStyles.base` from `styles/link.ts` (first in `css(...)`, so its own colour still wins). Style a state with `stylex.when`, not with a global selector.
 
 ## The look
 
 Ink on paper: a warm off-white ground (`color.background`), softened near-black ink (`color.text`, about 13:1, not 21:1), a muted ink for meta (`color.textMuted`), and one deep ink-blue (`color.accent`) for links, the current place and focus. The comparer's marks are soft tints whose text stays above WCAG AA; the dark scheme is warm charcoal with cream ink. Corners are square (`size.radius`), nothing has a shadow, a gradient or a filled card: group with rules (a hairline `color.line`; `color.lineStrong` for control borders) and space. A notice is one line with a thin rule on its start edge, not a box (`color.warn` when it warns). Links take the accent ink (`styles/link.ts`); every button and link that acts as one takes `button.base` from `styles/button.ts`. Headings and the header brand keep the weights of the site before the redesign (`h1` to `h3` in `styles/stylex.css`).
 
-Styles assume a modern browser with JavaScript on. The only media queries are the layout breakpoints (`media.tablet`, `media.phone` and their complement, min-width 961px), `prefers-reduced-motion` and `prefers-color-scheme: dark`; there is no `scripting`, `hover`, `pointer`, `print` or `@supports` branch.
+Styles assume a modern browser with JavaScript on. The only media queries are the layout breakpoints (`media.tablet`, `media.phone` and their complement, min-width 961px) and `prefers-reduced-motion`; dark mode needs no query (see the tokens above). There is no `scripting`, `hover`, `pointer`, `print` or `@supports` branch.
 
 ## The one CSS file
 

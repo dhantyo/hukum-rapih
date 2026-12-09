@@ -652,7 +652,7 @@ export const DocLayout = (props: {
   title: string;
   subtitle?: string;
   headMeta: JSX.Element;
-  /** The text on this page: the "Aa" settings in the header then offer its parts. */
+  /** The text on this page: the settings (the gear) in the header then offer its parts. */
   text?: ReaderText;
   panelLabel: string;
   panel: JSX.Element;

@@ -14,6 +14,7 @@ import {
 import { For, Show } from "solid-js";
 
 import {
+  colorScheme,
   cukupJelas,
   fontAsli,
   fontModern,
@@ -25,12 +26,12 @@ import {
 } from "../lib/reading-preferences.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
-import { reading } from "../styles/reading.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
 const checked = ":is([data-checked])";
+const ICON = "1.25rem";
 
 const styles = stylex.create({
   trigger: {
@@ -48,9 +49,6 @@ const styles = stylex.create({
     color: color.text,
     cursor: "pointer",
     display: "grid",
-    fontSize: size.base,
-    fontWeight: 600,
-    lineHeight: 1.6,
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
@@ -58,76 +56,107 @@ const styles = stylex.create({
     minHeight: size.tap,
     minWidth: size.tap,
   },
+  icon: {
+    fill: "none",
+    stroke: "currentColor",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    strokeWidth: 1.5,
+    blockSize: ICON,
+    flexShrink: 0,
+    inlineSize: ICON,
+  },
   pop: {
-    padding: space.s4,
     borderColor: color.line,
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
+    paddingBlock: space.s2,
+    paddingInline: space.s4,
     backgroundColor: color.surface,
     boxSizing: "border-box",
     color: color.text,
-    inlineSize: "min(23rem, calc(100vw - 2rem))",
+    inlineSize: "min(29rem, calc(100vw - 2rem))",
     maxBlockSize: "var(--available-height)",
     overflowY: "auto",
   },
+  section: {
+    borderBlockStartColor: color.lineStrong,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 1,
+    marginBlockStart: space.s2,
+    paddingBlockStart: space.s2,
+  },
+  sectionHead: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.xs,
+    paddingBlockStart: space.s1,
+  },
   fieldset: {
     margin: 0,
-    padding: 0,
-    borderWidth: 0,
-    marginBlockEnd: space.s4,
+    borderInlineWidth: 0,
+    paddingBlock: space.s3,
+    paddingInline: 0,
+    alignItems: "start",
+    borderBlockEndWidth: 0,
+    borderBlockStartColor: color.line,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: { default: 1, ":first-of-type": 0 },
+    columnGap: space.s3,
+    display: "grid",
+    gridTemplateColumns: {
+      default: "6.5rem minmax(0, 1fr)",
+      [media.phone]: "minmax(0, 1fr)",
+    },
     minInlineSize: 0,
+    rowGap: space.s2,
   },
   legend: {
     padding: 0,
     color: color.textMuted,
+    float: "inline-start",
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.06em",
-    marginBlockEnd: space.s2,
+    lineHeight: { default: size.tap, [media.phone]: 1.6 },
     textTransform: "uppercase",
   },
+  control: { gap: space.s2, display: "grid", minInlineSize: 0 },
   group: { gap: space.s2, display: "flex", flexWrap: "wrap" },
-  stack: { gap: space.s1, display: "grid" },
+  stack: { gap: space.s2, display: "grid" },
   item: {
     padding: `${space.s1} ${space.s3}`,
-    borderColor: { [checked]: color.accent, default: color.lineStrong },
+    borderColor: { [checked]: color.accent, default: color.line },
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
+    gap: space.s2,
+    alignItems: "center",
     backgroundColor: {
       [checked]: color.backgroundSubtle,
       default: "transparent",
     },
-    color: color.text,
+    boxSizing: "border-box",
+    color: { [checked]: color.accent, default: color.text },
     cursor: "pointer",
+    display: "inline-flex",
     fontFamily: "inherit",
     fontSize: size.sm,
     minBlockSize: size.tap,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": 2 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 2 },
   },
-  option: {
-    padding: space.s2,
-    borderRadius: size.radius,
-    borderWidth: 0,
-    backgroundColor: {
-      [checked]: color.backgroundSubtle,
-      default: "transparent",
-    },
-    color: color.text,
-    cursor: "pointer",
+  itemRow: {
+    paddingBlock: space.s2,
+    alignItems: "start",
     display: "grid",
-    fontFamily: "inherit",
-    fontSize: "inherit",
     textAlign: "start",
   },
+  label: { gap: space.s2, alignItems: "center", display: "inline-flex" },
   note: { color: color.textMuted, fontSize: size.xs },
-  preview: {
-    margin: 0,
-    borderBlockStartColor: color.line,
-    borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
-    paddingBlockStart: space.s3,
-  },
 });
 
 const formatOptions = [
@@ -163,14 +192,40 @@ const partLabels = {
   penutup: "Penutup",
 } as const;
 
+const Icon = (props: { children: JSX.Element }) => (
+  <svg class={css(styles.icon)} viewBox="0 0 24 24" aria-hidden="true">
+    {props.children}
+  </svg>
+);
+
+const GearIcon = () => (
+  <Icon>
+    <path d="M19.1 9.8 L21.9 10.3 L21.9 13.7 L19.1 14.2 L18.5 15.5 L20.2 17.8 L17.8 20.2 L15.5 18.5 L14.2 19.1 L13.7 21.9 L10.3 21.9 L9.8 19.1 L8.5 18.5 L6.2 20.2 L3.8 17.8 L5.5 15.5 L4.9 14.2 L2.1 13.7 L2.1 10.3 L4.9 9.8 L5.5 8.5 L3.8 6.2 L6.2 3.8 L8.5 5.5 L9.8 4.9 L10.3 2.1 L13.7 2.1 L14.2 4.9 L15.5 5.5 L17.8 3.8 L20.2 6.2 L18.5 8.5 Z" />
+    <circle cx="12" cy="12" r="3" />
+  </Icon>
+);
+
+const SunIcon = () => (
+  <Icon>
+    <circle cx="12" cy="12" r="4" />
+    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+  </Icon>
+);
+
+const MoonIcon = () => (
+  <Icon>
+    <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
+  </Icon>
+);
+
 const Fieldset = (props: { legend: JSX.Element; children: JSX.Element }) => (
   <fieldset class={css(styles.fieldset)}>
     <legend class={css(styles.legend)}>{props.legend}</legend>
-    {props.children}
+    <div class={css(styles.control)}>{props.children}</div>
   </fieldset>
 );
 
-type Option = readonly [value: string, label: string, note?: string];
+type Option = readonly [value: string, label: JSX.Element, note?: string];
 
 const ChoiceGroup = (props: {
   label: string;
@@ -193,9 +248,9 @@ const ChoiceGroup = (props: {
       {([value, label, note]) => (
         <SegmentedControlItem
           value={value}
-          class={css(props.rows === true ? styles.option : styles.item)}
+          class={css(styles.item, props.rows === true && styles.itemRow)}
         >
-          <span>{label}</span>
+          <span class={css(styles.label)}>{label}</span>
           <Show when={note}>
             <span class={css(styles.note)}>{note}</span>
           </Show>
@@ -206,6 +261,44 @@ const ChoiceGroup = (props: {
 );
 
 const showOrHide = (shown: boolean) => (shown ? "show" : "hide");
+
+const isScheme = (value: string) =>
+  value === "light" || value === "dark" || value === "system";
+
+const ThemeChoice = () => {
+  const state = usePreference(colorScheme);
+
+  return (
+    <Fieldset legend="Tema">
+      <ChoiceGroup
+        label="Tema"
+        value={state().value}
+        options={[
+          [
+            "light",
+            <>
+              <SunIcon />
+              <span>Terang</span>
+            </>,
+          ],
+          [
+            "dark",
+            <>
+              <MoonIcon />
+              <span>Gelap</span>
+            </>,
+          ],
+          ["system", "Sistem"],
+        ]}
+        onPick={(next) => {
+          if (isScheme(next)) {
+            colorScheme.set(next);
+          }
+        }}
+      />
+    </Fieldset>
+  );
+};
 
 const FormatChoice = () => {
   const state = usePreference(format);
@@ -259,7 +352,7 @@ const PartChoice = (props: { present: readonly (keyof typeof parts)[] }) => {
   };
 
   return (
-    <Fieldset legend="Bagian yang ditampilkan">
+    <Fieldset legend="Bagian">
       <For each={props.present}>
         {(name) => (
           <LabelledCheckbox
@@ -282,11 +375,9 @@ const FontChoice = () => {
   const isAsli = () => current().value === "asli";
 
   return (
-    <Fieldset
-      legend={<>Huruf teks peraturan · format {isAsli() ? "Asli" : "Modern"}</>}
-    >
+    <Fieldset legend="Huruf">
       <ChoiceGroup
-        label="Huruf teks peraturan"
+        label={`Huruf teks peraturan, format ${isAsli() ? "Asli" : "Modern"}`}
         rows
         value={isAsli() ? asli().value : modern().value}
         options={fontOptions}
@@ -323,15 +414,12 @@ const partsPresent = (text: ReaderText) => [
   ...(text.conclusions.length > 0 ? (["penutup"] as const) : []),
 ];
 
-/** The "Aa" popover: how law text is shown (DESIGN.md "Tampilan"). With `text`, it also offers the parts that text has. */
+/** The settings popover behind the gear: theme, font and size, and with `text` how that law text is shown and which of its parts (DESIGN.md "Tampilan"). */
 export const ReadingSettings = (props: { text?: ReaderText }) => (
   <Preferences preferences={readingPreferences}>
     <Popover>
-      <PopoverTrigger
-        class={css(reading.law, styles.trigger)}
-        aria-label="Tampilan teks"
-      >
-        <span aria-hidden="true">Aa</span>
+      <PopoverTrigger class={css(styles.trigger)} aria-label="Tampilan teks">
+        <GearIcon />
       </PopoverTrigger>
       <PopoverContent
         class={css(styles.pop)}
@@ -342,23 +430,21 @@ export const ReadingSettings = (props: { text?: ReaderText }) => (
         <PopoverTitle class={css(accessibility.visuallyHidden)}>
           Tampilan teks
         </PopoverTitle>
+        <ThemeChoice />
+        <FontChoice />
+        <SizeChoice />
         <Show when={props.text}>
           {(text) => (
-            <>
+            <div class={css(styles.section)}>
+              <p class={css(styles.sectionHead)}>Teks peraturan</p>
               <FormatChoice />
               <Show when={text().penjelasan.length > 0}>
                 <PenjelasanChoice />
               </Show>
               <PartChoice present={partsPresent(text())} />
-            </>
+            </div>
           )}
         </Show>
-        <FontChoice />
-        <SizeChoice />
-        <p class={css(reading.law, styles.preview)}>
-          Setiap Orang berhak atas pengakuan, jaminan, perlindungan, dan
-          kepastian hukum yang adil.
-        </p>
       </PopoverContent>
     </Popover>
   </Preferences>

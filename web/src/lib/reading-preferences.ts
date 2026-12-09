@@ -1,4 +1,8 @@
-import { createLocalStorage, createPreference } from "@ui-sdk/core";
+import {
+  createColorScheme,
+  createLocalStorage,
+  createPreference,
+} from "@ui-sdk/core";
 
 const choice = <const Values extends readonly [string, ...string[]]>(
   key: string,
@@ -48,6 +52,12 @@ export const fontModern = choice(
   "atkinson"
 );
 
+/** Light, dark or the system's (`data-color-scheme` on `<html>`); `document.tsx` turns it into `color-scheme`. */
+export const colorScheme = createColorScheme({
+  global: true,
+  storage: createLocalStorage("hb-color-scheme"),
+});
+
 /** Whether the side panel of a document page is open on wide screens (`data-panel` on `<html>`). */
 export const panel = choice("hb-panel", "data-panel", panels, "shown");
 
@@ -66,6 +76,7 @@ export const parts = {
 } as const;
 
 export const readingPreferences = [
+  colorScheme,
   format,
   penjelasan,
   cukupJelas,

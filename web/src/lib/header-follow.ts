@@ -10,7 +10,7 @@ const FOLLOWER = "[data-under-header]";
  * `slot` is the header's place in the page: the header leaves it (absolute, then fixed), so the
  * slot keeps the header's height and nothing below it moves. The header carries `data-mode`
  * (`free`, `pinned` or `hidden`), which its styles turn into position and slide. It stays put
- * while focus is in it or its "Aa" popover is open, and tucks away after a jump within the page.
+ * while focus is in it or its settings popover is open, and tucks away after a jump within the page.
  * `offsetVar` is the `var(--name)` of the variable that tells sticky elements how much of the
  * header covers the window. When it changes, every sticky element marked `data-under-header` slides
  * by `translate` from where it was to its new place, with the header's own transition.

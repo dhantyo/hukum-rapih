@@ -8,6 +8,13 @@ import { css } from "./styles/css.ts";
 import { color, font, size } from "./styles/tokens.stylex.ts";
 
 const styles = stylex.create({
+  html: {
+    colorScheme: {
+      default: "light dark",
+      ":is([data-color-scheme=dark])": "dark",
+      ":is([data-color-scheme=light])": "light",
+    },
+  },
   body: {
     margin: 0,
     backgroundColor: color.background,
@@ -19,7 +26,7 @@ const styles = stylex.create({
 });
 
 const Document = (props: ParentProps) => (
-  <html lang="id" class={css(stylex.defaultMarker())}>
+  <html lang="id" class={css(styles.html, stylex.defaultMarker())}>
     <head>
       <meta charset="utf-8" />
       <meta property="csp-nonce" />
