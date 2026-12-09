@@ -1,4 +1,11 @@
 {
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "enabledPlugins": {
+    "pstack@cursor-plugins": true,
+    "taste-skill@taste-skill": true
+  },
   "extraKnownMarketplaces": {
     "cursor-plugins": {
       "source": {
@@ -6,11 +13,5 @@
         "repo": "cursor/plugins"
       }
     }
-  },
-  "enabledPlugins": {
-    "pstack@cursor-plugins": true
-  },
-  "env": {
-    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
   }
 }
