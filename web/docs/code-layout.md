@@ -16,7 +16,7 @@ Define each once in `lib/schemas.ts` and reuse it with `v.is` or inside a record
 
 ## Server functions
 
-In `lib/`, `GET(async (...) => { "use server"; ... })`. Check every argument against a `lib/schemas.ts` schema, return `null` (or `[]` for a list) when it fails, then call one reader from `server/records/`. Example: `lib/collections.ts`. A function a crawled page reads is `prerendered(async (...) => { "use server"; ... })` from `@solidjs/prerender` instead of `GET` (decision 0019): the build bakes its calls into `_static/` so a client navigation reads a file; only the no-JavaScript search (`/cari/hasil/`) stays `GET`.
+In `lib/`, `GET(async (...) => { "use server"; ... })`. Check every argument against a `lib/schemas.ts` schema, return `null` (or `[]` for a list) when it fails, then call one reader from `server/records/`. Example: `lib/collections.ts`. A function a crawled page reads is `prerendered(async (...) => { "use server"; ... })` from `@solidjs/prerender` instead of `GET` (decision 0019): the build bakes its calls into `_static/` so a client navigation reads a file.
 
 ## Queries
 

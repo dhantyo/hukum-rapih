@@ -15,7 +15,6 @@ import {
   listDraftBills,
 } from "./drafts";
 import { getLaw, getLawOverview, getLawYear } from "./laws";
-import { getSearchResults } from "./search";
 
 export const lawQuery = query(getLaw, "law");
 export const overviewQuery = query(getLawOverview, "overview");
@@ -40,7 +39,6 @@ export const collectionComparisonQuery = query(
   "collection-comparison"
 );
 
-export const searchQuery = query(getSearchResults, "search");
 export const draftBillsQuery = query(listDraftBills, "drafts");
 export const draftBillQuery = query(getDraftBill, "draft");
 export const draftTextQuery = query(getDraftText, "draft-text");

@@ -122,11 +122,6 @@ export const Router = createRouter({
       preload: prefetchSearch,
     },
     {
-      path: "/cari/hasil",
-      search: searchPage,
-      component: lazy(async () => await import("./routes/search-plain.tsx")),
-    },
-    {
       path: "/tentang",
       component: lazy(async () => await import("./routes/about.tsx")),
     },
