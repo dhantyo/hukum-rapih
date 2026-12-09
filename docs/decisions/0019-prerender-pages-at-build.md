@@ -29,7 +29,7 @@ workflow.
   page and its pair files are of one release. The preview workflow keeps only the new release and
   the previous one in the bucket (`.github/scripts/prune-releases.sh`), enough to roll back by
   redeploying the previous Worker. Hydration renders the plain page first, so it
-  matches the HTML.
+  matches the HTML; the Node server does the same (decision 0035).
 - **Worker.** `wrangler.jsonc` keeps `run_worker_first: false`: a request that matches an asset
   never runs the Worker, with or without a query string. What has no asset reaches the Worker:
   `/data/<release>/...` of a comparison file,

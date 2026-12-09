@@ -4,9 +4,10 @@ Date: 2026-11-26 · Decided by: the operator; change by Claude
 
 ## What
 
-A visit to a `?v=` address of a comparison is rendered on the server, as before (decision 0017):
-a shared link and a visit without JavaScript show it. A change made on the page (pick, add,
-remove, swap, drag, keys, a quick choice) no longer calls the server renderer. The browser
+A visit to a `?v=` address of a comparison is rendered in the browser after load (decision 0035
+stopped the server rendering it; on Cloudflare it never did, because an asset matches on the path
+alone). A change made on the page (pick, add, remove, swap, drag, keys, a quick choice) does not
+call the server renderer either. The browser
 fetches the published pair files as static files, parses them with the same valibot schemas and
 maps them with the same `lib/compare.ts`.
 

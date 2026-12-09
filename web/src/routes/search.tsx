@@ -1,6 +1,5 @@
 import { useNavigate } from "@solidjs/router";
 import type { RouteProps } from "@solidjs/router";
-import { isServer } from "@solidjs/web";
 import {
   createEffect,
   createMemo,
@@ -40,7 +39,7 @@ const SearchPage = (props: RouteProps<"/cari">) => {
   let written: string | undefined;
 
   const addressed = () =>
-    !isServer && hydrated() ? v.parse(searchPage, props.location.query).q : "";
+    hydrated() ? v.parse(searchPage, props.location.query).q : "";
 
   const text = () => typed() ?? addressed();
   const query = () => v.parse(searchText, text());
