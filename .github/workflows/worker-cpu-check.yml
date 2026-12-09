@@ -37,7 +37,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        variant: [base, new]
+        variant: ${{ fromJSON(github.event_name == 'push' && '["new"]' || '["base","new"]') }}
     env:
       WORKER: web-cpu-trial-${{ matrix.variant }}
       OUT: ${{ github.workspace }}/trial-out
@@ -106,7 +106,8 @@ jobs:
               q="${queries[$(( (round - 1 + i) % count ))]}"
               mark="seq=$i"
               (( i == 0 )) && mark="cold=$round"
-              curl -fsS -o /dev/null "$URL/cari/hasil/?q=$(encode "$q")&$mark"
+              code="$(curl -sS -o /dev/null -w '%{http_code}' "$URL/cari/hasil/?q=$(encode "$q")&$mark" 2>&1)" || true
+              echo "round $round $mark q=[$q] -> $code" | tee -a "$OUT/requests.log"
             done
           done
 
@@ -144,4 +145,89 @@ jobs:
       - name: Delete the trial Worker
         if: always()
         working-directory: code/web
+        run: pnpm exec wrangler delete --name "$WORKER" --force || true
+
+  # Where the CPU of a catalog search goes, step by step, on a Worker that does only those steps
+  # (.github/scripts/worker-cpu/probe/worker.ts).
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      WORKER: web-cpu-probe
+      OUT: ${{ github.workspace }}/probe-out
+      STEPS: noop r2 json valibot tokens search
+      CONFIG: ${{ github.workspace }}/.github/scripts/worker-cpu/probe/wrangler.jsonc
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: web/.node-version
+      - uses: pnpm/action-setup@v5
+        with:
+          package_json_file: web/package.json
+      - run: pnpm install --frozen-lockfile
+        working-directory: web
+
+      - name: Deploy the probe, cold rounds, then load
+        id: run
+        working-directory: web
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT"
+          export WRANGLER_OUTPUT_FILE_PATH="$RUNNER_TEMP/deploy.jsonl"
+          pnpm exec wrangler deploy --config "$CONFIG" --var "ROUND:0"
+          URL="$(jq -ers --arg w "$WORKER" '[.[] | select(.type == "deploy") | .targets[] | select(test("^https://" + $w + "\\.[a-z0-9-]+\\.workers\\.dev/?$"))] | last' "$WRANGLER_OUTPUT_FILE_PATH")"
+          URL="${URL%/}"
+          printf 'start=%s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
+          pnpm exec wrangler tail "$WORKER" --format json > "$RUNNER_TEMP/tail-raw.json" 2> "$RUNNER_TEMP/tail.err" &
+          tail_pid=$!
+          sleep 15
+
+          round=0
+          for rep in 1 2 3 4 5; do
+            for step in $STEPS; do
+              round=$(( round + 1 ))
+              for attempt in 1 2 3; do
+                pnpm exec wrangler deploy --config "$CONFIG" --var "ROUND:$round" > /dev/null && break
+                (( attempt < 3 )) || exit 1
+                sleep 10
+              done
+              sleep 5
+              code="$(curl -sS -o /dev/null -w '%{http_code}' "$URL/$step?cold=$round" 2>&1)" || true
+              echo "round $round $step cold -> $code" | tee -a "$OUT/requests.log"
+              for i in 1 2 3; do curl -sS -o /dev/null "$URL/$step?seq=$i" || true; done
+            done
+          done
+
+          node "$GITHUB_WORKSPACE/.github/scripts/worker-cpu/load.mjs" "$URL" $(for step in $STEPS; do printf '/%s ' "$step"; done) | tee "$OUT/slots.jsonl"
+
+          sleep 20
+          kill "$tail_pid" || true
+          jq -c '{cpuTime, wallTime, outcome, eventTimestamp, event: {request: {url: .event.request.url}}}' \
+            "$RUNNER_TEMP/tail-raw.json" > "$OUT/tail.jsonl" || echo "tail output did not parse"
+
+      - name: Read CPU time from Workers Analytics
+        if: always()
+        env:
+          START: ${{ steps.run.outputs.start }}
+        run: |
+          sleep 240
+          node .github/scripts/worker-cpu/graphql.mjs "$WORKER" "$START" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$OUT/graphql.json"
+
+      - name: Report
+        if: always()
+        run: |
+          node .github/scripts/worker-cpu/report.mjs "$OUT" | tee "$OUT/report.txt"
+          { echo "### probe"; echo '```'; cat "$OUT/report.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: worker-cpu-check-probe
+          path: probe-out/
+
+      - name: Delete the probe Worker
+        if: always()
+        working-directory: web
         run: pnpm exec wrangler delete --name "$WORKER" --force || true

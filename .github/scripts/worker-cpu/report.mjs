@@ -38,7 +38,8 @@ const groups = new Map();
 for (const event of tail) {
   const url = new URL(event.event.request.url);
   const kind = url.searchParams.has("cold") ? "cold" : "warm";
-  const key = `${kind} ${url.pathname}?q=${(url.searchParams.get("q") ?? "").slice(0, 24)}`;
+  const query = url.searchParams.get("q");
+  const key = `${kind} ${url.pathname}${query === null ? "" : `?q=${query.slice(0, 24)}`}`;
   groups.set(key, [...(groups.get(key) ?? []), event]);
 }
 for (const [key, events] of [...groups].toSorted()) {
