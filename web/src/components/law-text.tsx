@@ -10,14 +10,13 @@ import {
 } from "../lib/anchors.ts";
 import { indexComparison } from "../lib/compare-index.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
-import type { CompareRow, LawComparison } from "../lib/compare.ts";
+import type { LawComparison } from "../lib/compare.ts";
 import {
   cukupJelas,
   modernHeading,
   modernLabel,
   openingSummary,
   pasalKey,
-  preview,
 } from "../lib/display.ts";
 import { useLawTextPreferences } from "../lib/law-text-preferences.ts";
 import { isPresent } from "../lib/text.ts";
@@ -28,12 +27,12 @@ import { linkClass } from "../styles/link.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
-import { AddedPasal, PasalBlock } from "./compare-block.tsx";
+import type { PasalNote } from "./article-notes.tsx";
+import { ArticleSection } from "./article-section.tsx";
+import { AddedPasal } from "./compare-block.tsx";
 import { Fold, FoldChevron, useFolds } from "./law-fold.tsx";
-import { PasalLink } from "./pasal-link.tsx";
 import { ReadingLabel } from "./reading-label.tsx";
 
-const CLOSED = ":not([open])";
 const ASLI = ':is([data-format="asli"])';
 const PER_PASAL = ':is([data-penjelasan="pasal"])';
 const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
@@ -41,7 +40,6 @@ const NO_CUKUP_JELAS = ':is([data-cj="hide"])';
 const NO_PEMBUKAAN = ':is([data-pembukaan="hide"])';
 const NO_BATANG = ':is([data-batang="hide"])';
 const NO_PENUTUP = ':is([data-penutup="hide"])';
-const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
 
 const styles = stylex.create({
   numbered: {
@@ -53,37 +51,6 @@ const styles = stylex.create({
     },
   },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
-  alias: { display: "block", scrollMarginBlockStart: space.s4 },
-  article: { scrollMarginBlockStart: space.s4 },
-  sameTag: {
-    gap: space.s1,
-    alignItems: "center",
-    color: color.textMuted,
-    display: "inline-flex",
-    fontFamily: font.ui,
-    fontSize: size.xs,
-    marginInlineStart: space.s2,
-  },
-  preview: {
-    overflow: "hidden",
-    color: color.textMuted,
-    display: {
-      default: "none",
-      [stylex.when.ancestor(CLOSED, fold)]: "block",
-    },
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    fontWeight: 400,
-    letterSpacing: 0,
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
-    textOverflow: "ellipsis",
-    textTransform: "none",
-    whiteSpace: "nowrap",
-  },
-  hitArticle: { paddingBlock: space.s1 },
   hitChapter: {
     paddingBlockEnd: space.s1,
     paddingBlockStart: {
@@ -92,23 +59,11 @@ const styles = stylex.create({
     },
   },
   hitPart: { paddingBlock: space.s1 },
-  firstArticle: {
-    marginBlockStart: {
-      default: space.s2,
-      [stylex.when.ancestor(ASLI)]: space.s6,
-    },
-  },
   firstChapter: {
     borderBlockStartStyle: "none",
     marginBlockStart: {
       default: space.s5,
       [stylex.when.ancestor(ASLI)]: space.s7,
-    },
-  },
-  unchanged: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ONLY_CHANGED)]: "none",
     },
   },
   served: {
@@ -201,25 +156,6 @@ const styles = stylex.create({
       default: space.s2,
       [stylex.when.ancestor(ASLI)]: 0,
     },
-  },
-  note: {
-    margin: 0,
-    color: color.warn,
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    marginBlockEnd: space.s3,
-    maxInlineSize: size.measure,
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
-  },
-  noteWarn: {
-    borderInlineStartColor: color.warn,
-    borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 2,
-    color: color.text,
-    paddingInlineStart: space.s2,
   },
   conclusions: {
     display: {
@@ -338,165 +274,6 @@ const headingStyle = (tag: string) => {
   }
 
   return tag === "subpart" ? styles.subpart : undefined;
-};
-
-const noteLabels = {
-  diubah: "Diubah oleh",
-  disisipkan: "Disisipkan oleh",
-  dihapus: "Dihapus oleh",
-  unreadable: "Diubah oleh",
-};
-
-export interface PasalNote {
-  kind?: keyof typeof noteLabels;
-  label: string;
-  href?: string;
-  by?: string;
-}
-
-const noteGroups = (notes: PasalNote[]) => {
-  const groups = new Map<keyof typeof noteLabels, PasalNote[]>();
-
-  for (const note of notes) {
-    const kind = note.kind ?? "diubah";
-
-    groups.set(kind, [...(groups.get(kind) ?? []), note]);
-  }
-
-  return [...groups];
-};
-
-const joiner = (index: number, count: number) => {
-  if (index === 0) {
-    return "";
-  }
-
-  return index === count - 1 ? " dan " : ", ";
-};
-
-const ArticleNotes = (props: {
-  notes: PasalNote[];
-  num: string;
-  compared: boolean;
-}) => (
-  <For each={noteGroups(props.notes)}>
-    {([kind, list]) => (
-      <p
-        class={css(styles.note, kind === "unreadable" && styles.noteWarn)}
-        data-note
-      >
-        {noteLabels[kind]}{" "}
-        <For each={list}>
-          {(note, index) => (
-            <>
-              {joiner(index(), list.length)}
-              {isPresent(note.href) ? (
-                <a class={linkClass} href={note.href}>
-                  {note.label}
-                </a>
-              ) : (
-                note.label
-              )}
-              {isPresent(note.by) && !props.compared && (
-                <>
-                  {" ("}
-                  <a
-                    class={linkClass}
-                    href={`?v=${note.by}#pasal-${pasalKey(props.num)}`}
-                  >
-                    bandingkan
-                  </a>
-                  {")"}
-                </>
-              )}
-            </>
-          )}
-        </For>
-        {kind === "unreadable" &&
-          "; teks barunya belum terbaca, di bawah ini teks sebelumnya"}
-      </p>
-    )}
-  </For>
-);
-
-const ArticleSection = (props: {
-  node: AknNode;
-  id?: string;
-  alias?: string;
-  notes?: PasalNote[];
-  compare?: CompareRow;
-  same: boolean;
-  labels: string[];
-  first: boolean;
-  top: boolean;
-  children: JSX.Element;
-}) => {
-  const heading = () => `Pasal ${props.node.num ?? ""}`.trim();
-  const permalink = () => props.alias ?? props.id;
-
-  return (
-    <Fold
-      id={props.id}
-      top={props.top}
-      num={props.node.num}
-      compared={props.compare !== undefined}
-      class={css(
-        styles.article,
-        props.compare === undefined && styles.unchanged
-      )}
-      head={
-        <>
-          {isPresent(props.alias) && (
-            <span id={props.alias} class={css(styles.alias)} />
-          )}
-          <h3
-            id={isPresent(props.id) ? `${props.id}-h` : undefined}
-            class={css(
-              lawText.articleHeading,
-              styles.hitArticle,
-              props.first && styles.firstArticle
-            )}
-          >
-            <FoldChevron />
-            {heading()}
-            <PasalLink num={props.node.num ?? ""} target={permalink()} />
-          </h3>
-          <Show when={props.same}>
-            <span class={css(styles.sameTag)}>
-              <span aria-hidden="true">=</span>
-              tidak berubah, sama di semua versi
-            </span>
-          </Show>
-          <span class={css(styles.preview)} aria-hidden="true">
-            {preview(props.node)}
-          </span>
-        </>
-      }
-    >
-      <Show when={props.notes}>
-        {(notes) => (
-          <ArticleNotes
-            notes={notes()}
-            num={props.node.num ?? ""}
-            compared={props.compare !== undefined}
-          />
-        )}
-      </Show>
-      <Show
-        when={props.compare}
-        fallback={
-          <div
-            id={isPresent(props.id) ? `${props.id}-c` : undefined}
-            class={css(lawText.measure)}
-          >
-            {props.children}
-          </div>
-        }
-      >
-        {(row) => <PasalBlock row={row()} labels={props.labels} fits />}
-      </Show>
-    </Fold>
-  );
 };
 
 const HeadingSection = (props: {
