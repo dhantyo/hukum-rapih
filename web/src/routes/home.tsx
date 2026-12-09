@@ -11,16 +11,15 @@ import { Router } from "../router.tsx";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 
 const LATEST_LAWS = 6;
-const PHONE = "@media (max-width: 800px)";
 
 const styles = stylex.create({
   hero: {
     paddingBlockEnd: space.s6,
-    paddingBlockStart: { [PHONE]: space.s6, default: space.s8 },
+    paddingBlockStart: { [media.tablet]: space.s6, default: space.s8 },
     maxWidth: "46rem",
   },
   title: {
@@ -47,9 +46,9 @@ const styles = stylex.create({
     minWidth: 0,
   },
   columns: {
-    gap: { [PHONE]: 0, default: space.s7 },
+    gap: { [media.tablet]: 0, default: space.s7 },
     display: "grid",
-    gridTemplateColumns: { [PHONE]: "1fr", default: "1fr 1fr" },
+    gridTemplateColumns: { [media.tablet]: "1fr", default: "1fr 1fr" },
   },
   small: { fontSize: size.sm },
 });

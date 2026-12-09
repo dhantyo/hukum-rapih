@@ -53,7 +53,7 @@ const styles = stylex.create({
     borderBlockStartStyle: "solid",
     borderBlockStartWidth: 1,
     containerType: "inline-size",
-    fontSize: { default: "inherit", "@media (max-width: 960px)": size.base },
+    fontSize: { default: "inherit", [media.tablet]: size.base },
     paddingBlockStart: space.s3,
   },
   flush: { marginBlock: 0, borderBlockStartWidth: 0, paddingBlockStart: 0 },

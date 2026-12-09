@@ -11,9 +11,7 @@ import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 
 const CLOSED = ":not([open])";
 const HEAD_HOVER = ":hover";
-const NO_HOVER = "@media (hover: none)";
 const VIEW_TOP = 100;
-const PRINT = "@media print";
 const WIDE = "@media (min-width: 961px)";
 
 const styles = stylex.create({
@@ -41,10 +39,7 @@ const styles = stylex.create({
       default: color.textMuted,
       [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.accent,
     },
-    display: {
-      [PRINT]: "none",
-      default: "inline-block",
-    },
+    display: "inline-block",
     inlineSize: 16,
     insetInlineStart: {
       default: `calc(-1 * ${space.s6})`,
@@ -79,14 +74,12 @@ const styles = stylex.create({
     paddingInline: space.s1,
     textDecoration: "none",
     color: color.textMuted,
-    display: { [PRINT]: "none", default: null },
     fontFamily: font.ui,
     fontSize: size.sm,
     fontWeight: 400,
     insetBlockStart: 0,
     insetInlineEnd: 0,
     opacity: {
-      [NO_HOVER]: 1,
       default: 0,
       ":focus-visible": 1,
       [stylex.when.ancestor(HEAD_HOVER, foldHead)]: 1,
@@ -184,45 +177,14 @@ const revealHash = () => {
   }
 };
 
-const openForPrint = () => {
-  let reopened: HTMLDetailsElement[] = [];
-
-  const open = () => {
-    reopened = [...folds()].filter((details) => !details.open);
-
-    for (const details of reopened) {
-      details.open = true;
-    }
-  };
-
-  const restore = () => {
-    for (const details of reopened) {
-      details.open = false;
-    }
-
-    reopened = [];
-  };
-
-  window.addEventListener("beforeprint", open);
-  window.addEventListener("afterprint", restore);
-
-  return () => {
-    window.removeEventListener("beforeprint", open);
-    window.removeEventListener("afterprint", restore);
-  };
-};
-
 /** One listener each for the whole text, whatever its length. */
 export const useFolds = () => {
   onSettled(() => {
     revealHash();
     window.addEventListener("hashchange", revealHash);
 
-    const stopPrint = openForPrint();
-
     return () => {
       window.removeEventListener("hashchange", revealHash);
-      stopPrint();
     };
   });
 };

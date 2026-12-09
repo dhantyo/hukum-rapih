@@ -1,9 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 
 import { headerOffset } from "./header-offset.stylex.ts";
-import { color, size, space } from "./tokens.stylex.ts";
+import { color, media, size, space } from "./tokens.stylex.ts";
 
-const PHONE = "@media (max-width: 760px)";
 const LARGE = ':is([data-size="large"])';
 const SHOW_SAME = ":has([data-show-same]:checked)";
 const NUMBER_COLUMN = "2.3rem";
@@ -13,7 +12,7 @@ export const synopsisStyles = stylex.create({
   versions: {
     gap: space.s3,
     display: "grid",
-    gridTemplateColumns: { [PHONE]: "1fr", default: "1fr 1fr" },
+    gridTemplateColumns: { [media.tablet]: "1fr", default: "1fr 1fr" },
   },
   card: {
     borderColor: color.line,
@@ -42,7 +41,7 @@ export const synopsisStyles = stylex.create({
     paddingBlock: space.s3,
     backgroundColor: color.background,
     columnGap: space.s5,
-    display: { [PHONE]: "none", default: "grid" },
+    display: { [media.tablet]: "none", default: "grid" },
     fontSize: size.sm,
     fontWeight: 600,
     gridTemplateColumns: "1fr 1fr",
@@ -103,7 +102,7 @@ export const synopsisStyles = stylex.create({
   pair: {
     columnGap: space.s5,
     display: "grid",
-    gridTemplateColumns: { [PHONE]: "1fr", default: "1fr 1fr" },
+    gridTemplateColumns: { [media.tablet]: "1fr", default: "1fr 1fr" },
   },
   cellHeading: {
     fontSize: size.base,
@@ -122,7 +121,7 @@ export const synopsisStyles = stylex.create({
     fontStyle: "italic",
   },
   mutedCell: { color: color.textMuted },
-  hiddenOnPhone: { display: { [PHONE]: "none", default: null } },
+  hiddenOnPhone: { display: { [media.tablet]: "none", default: null } },
   line: {
     borderRadius: size.radius,
     marginBlock: space.hairline,
@@ -135,17 +134,17 @@ export const synopsisStyles = stylex.create({
       [stylex.when.ancestor(LARGE)]: size.lawLarge,
     },
     gridTemplateColumns: {
-      [PHONE]: `minmax(${PHONE_NUMBER_COLUMN}, max-content) 1fr`,
+      [media.tablet]: `minmax(${PHONE_NUMBER_COLUMN}, max-content) 1fr`,
       default: `minmax(${NUMBER_COLUMN}, max-content) 1fr`,
     },
     lineHeight: 1.6,
     marginInlineStart: {
-      [PHONE]: `calc(var(--i, 0) * ${PHONE_NUMBER_COLUMN})`,
+      [media.tablet]: `calc(var(--i, 0) * ${PHONE_NUMBER_COLUMN})`,
       default: `calc(var(--i, 0) * ${NUMBER_COLUMN})`,
     },
   },
-  sideLine: { display: { [PHONE]: "none", default: "grid" } },
-  inlineLine: { display: { [PHONE]: "grid", default: "none" } },
+  sideLine: { display: { [media.tablet]: "none", default: "grid" } },
+  inlineLine: { display: { [media.tablet]: "grid", default: "none" } },
   removed: { backgroundColor: color.delBackground, color: color.delText },
   added: { backgroundColor: color.insBackground, color: color.insText },
   ghost: { paddingBlock: 0, visibility: "hidden" },

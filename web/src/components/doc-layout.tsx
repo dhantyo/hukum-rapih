@@ -82,10 +82,7 @@ const styles = stylex.create({
   },
   crumbsFlush: { marginBlockStart: 0 },
   crumb: {
-    marginBlock: { default: null, [media.touch]: `calc(-1 * ${space.s3})` },
-    paddingBlock: { default: null, [media.touch]: space.s3 },
     color: color.textMuted,
-    display: { default: null, [media.touch]: "inline-block" },
   },
   head: {
     marginBlock: `${space.s4} ${space.s6}`,

@@ -38,7 +38,6 @@ const styles = stylex.create({
     color: color.accent,
     cursor: "pointer",
     fontSize: size.xs,
-    minBlockSize: { default: null, "@media (pointer: coarse)": size.tap },
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
@@ -54,7 +53,6 @@ const styles = stylex.create({
   chapterLink: {
     paddingBlock: {
       default: space.s1,
-      "@media (pointer: coarse)": space.s3,
     },
     paddingInline: space.s3,
     textDecoration: "none",
@@ -125,11 +123,9 @@ const styles = stylex.create({
     fontWeight: { [current]: 600, default: null, ":is([data-mk])": 600 },
     minBlockSize: {
       default: space.s6,
-      "@media (pointer: coarse)": size.tap,
     },
     minInlineSize: {
       default: "2.25rem",
-      "@media (pointer: coarse)": size.tap,
     },
   },
   summary: { listStyle: "none", cursor: "pointer" },

@@ -1,7 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 
 import { versionLink } from "./markers.stylex.ts";
-import { color, media, size, space } from "./tokens.stylex.ts";
+import { color, size, space } from "./tokens.stylex.ts";
 
 const OPEN = ":is([data-open])";
 const CHEVRON_TURN_OVERHANG = 2;
@@ -109,7 +109,6 @@ export const versions = stylex.create({
   dotHere: { insetInlineStart: space.s1 },
   entry: {
     borderRadius: size.radius,
-    paddingBlock: { default: null, [media.touch]: space.s2 },
     textDecoration: "none",
     color: color.text,
     display: "grid",

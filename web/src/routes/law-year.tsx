@@ -10,7 +10,6 @@ import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
-import { touch } from "../styles/touch.ts";
 import NotFound from "./not-found.tsx";
 
 const styles = stylex.create({
@@ -32,7 +31,7 @@ const LawYear = (props: RouteProps<"/uu/tahun/:tahun">) => {
           <PageTitle>{`Undang-Undang tahun ${items.year}`}</PageTitle>
           <nav class={css(styles.crumbs)} aria-label="Lokasi">
             <a
-              class={css(styles.crumbLink, linkStyles.base, touch.link)}
+              class={css(styles.crumbLink, linkStyles.base)}
               href={slashed(Router.paths.uu)}
             >
               Peraturan

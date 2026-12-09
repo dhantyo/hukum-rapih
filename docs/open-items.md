@@ -23,6 +23,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - Performance, next steps (`docs/performance.md`): replace the `<html>`-anchored `:has()` rules that restyle the whole document on every insert (about 0.5 s on UU 11/2020), then stop sending the law text a second time in the hydration data (about half of a law page's compressed HTML; postponed).
 - Undecided: whether search keeps the old results or clears them while new ones load; whether the draft synopsis shares the comparer's marks and legend.
 - `docs/solid-migration-handover.md` still describes the rewrite as in progress; bring it up to date or retire it.
+- Export a law or version as PDF (replaces print CSS, which was removed).
 - Production domain: attach it to the `web` Worker (whether a plain CNAME works for a Worker is not yet known).
 
 ## Sources
