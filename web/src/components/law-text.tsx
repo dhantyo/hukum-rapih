@@ -330,12 +330,6 @@ const styles = stylex.create({
       [stylex.when.ancestor(ASLI)]: space.s2,
     },
   },
-  hiddenInAsli: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
-  },
   penjelasan: {
     borderBlockStartColor: color.line,
     borderBlockStartStyle: {
@@ -960,6 +954,29 @@ export const PasalText = (props: { node: AknNode }) => (
   <DocumentNodes nodes={props.node.children} />
 );
 
+const PartFold = (props: {
+  part: "pembukaan" | "batang" | "penutup";
+  title: string;
+  meta?: string;
+  base: Parameters<typeof css>[0];
+  children: JSX.Element;
+}) => (
+  <details
+    open={props.part !== "pembukaan"}
+    data-part={props.part}
+    class={css(props.base, fold)}
+  >
+    <summary class={css(styles.preambleSummary, foldHead)}>
+      <FoldChevron flexItem />
+      <span class={css(styles.summaryTitle)}>{props.title}</span>
+      <Show when={props.meta}>
+        <span class={css(styles.summaryMeta)}>{props.meta}</span>
+      </Show>
+    </summary>
+    {props.children}
+  </details>
+);
+
 const LawBody = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
@@ -978,18 +995,16 @@ const LawBody = (props: {
       </div>
     </Show>
     <Show when={props.text.preamble.length > 0}>
-      <details data-preamble class={css(styles.preamble, styles.measure, fold)}>
-        <summary class={css(styles.preambleSummary, foldHead)}>
-          <FoldChevron flexItem />
-          <span class={css(styles.summaryTitle)}>Pembukaan</span>
-          <span class={css(styles.summaryMeta)}>
-            {openingSummary(props.text.preamble).join(" · ")}
-          </span>
-        </summary>
+      <PartFold
+        part="pembukaan"
+        title="Pembukaan"
+        meta={openingSummary(props.text.preamble).join(" · ")}
+        base={[styles.preamble, styles.measure]}
+      >
         <DocumentNodes nodes={props.text.preamble} />
-      </details>
+      </PartFold>
     </Show>
-    <div class={css(styles.body)}>
+    <PartFold part="batang" title="Batang tubuh" base={styles.body}>
       <DocumentNodes
         nodes={props.text.body}
         top
@@ -997,17 +1012,17 @@ const LawBody = (props: {
         notes={props.notes}
         comparison={props.comparison}
       />
-    </div>
+    </PartFold>
     <Show when={props.text.conclusions.length > 0}>
-      <section
-        id={CONCLUSIONS_ID}
-        class={css(styles.conclusions, styles.measure)}
+      <PartFold
+        part="penutup"
+        title="Pengesahan dan pengundangan"
+        base={[styles.conclusions, styles.measure]}
       >
-        <h2 class={css(styles.chapter, styles.hiddenInAsli)}>
-          Pengesahan dan pengundangan
-        </h2>
-        <DocumentNodes nodes={props.text.conclusions} spaced />
-      </section>
+        <div id={CONCLUSIONS_ID}>
+          <DocumentNodes nodes={props.text.conclusions} spaced />
+        </div>
+      </PartFold>
     </Show>
     <Show when={props.text.penjelasan.length > 0}>
       <Fold
@@ -1060,12 +1075,10 @@ export const LawText = (props: {
   createEffect(
     () => ({ value: current().value, text: props.text, index: compareIndex() }),
     ({ value }) => {
-      const element = law?.querySelector<HTMLDetailsElement>(
-        "details[data-preamble]"
-      );
-
-      if (element) {
-        element.open = value === "asli";
+      for (const element of law?.querySelectorAll<HTMLDetailsElement>(
+        "details[data-part]"
+      ) ?? []) {
+        element.open = value === "asli" || element.dataset.part !== "pembukaan";
       }
     }
   );
