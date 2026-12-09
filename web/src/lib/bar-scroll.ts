@@ -23,12 +23,3 @@ export const step = (
 
   return top > last ? "hidden" : "pinned";
 };
-
-/** How many px of the header are on screen. */
-export const shownPx = (mode: HeaderMode, top: number, height: number) => {
-  if (mode === "free") {
-    return Math.max(0, height - top);
-  }
-
-  return mode === "pinned" ? height : 0;
-};

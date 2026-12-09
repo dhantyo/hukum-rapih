@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { shownPx, step } from "./bar-scroll.ts";
+import { step } from "./bar-scroll.ts";
 import type { HeaderMode } from "./bar-scroll.ts";
 
 const HEIGHT = 60;
@@ -25,7 +25,6 @@ describe("header following the scroll", () => {
       "hidden",
       "hidden",
     ]);
-    expect(shownPx("free", 20, HEIGHT)).toBe(40);
   });
 
   it("comes back whole on the first step up, however small", () => {
@@ -34,7 +33,6 @@ describe("header following the scroll", () => {
       "pinned",
       "pinned",
     ]);
-    expect(shownPx("pinned", 1990, HEIGHT)).toBe(HEIGHT);
   });
 
   it("slides away again on the first step down", () => {

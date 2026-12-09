@@ -12,15 +12,12 @@ import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { underHeader } from "../styles/under-header.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { ReadingSettings } from "./reading-settings.tsx";
 
 const COMPARING = ":has([data-cmp-bar])";
-const FOLLOWING = ":is([data-mode])";
-const FREE = ':is([data-mode="free"])';
-const HIDDEN = ':is([data-mode="hidden"])';
-const PINNED = ':is([data-mode="pinned"])';
-const MOTION = "@media (prefers-reduced-motion: no-preference)";
+const AWAY = ':is([data-mode="pinned"], [data-mode="hidden"])';
 
 const styles = stylex.create({
   skip: {
@@ -37,59 +34,50 @@ const styles = stylex.create({
       ":focus": space.s2,
     },
   },
+  height: { blockSize: size.header },
   header: {
-    insetInline: { [FOLLOWING]: 0, default: null },
-    transition: {
-      [MOTION]: {
-        [HIDDEN]: "transform 0.24s ease-out",
-        [PINNED]: "transform 0.24s ease-out",
-        default: null,
-      },
-      default: null,
-    },
+    insetInline: { [AWAY]: 0, default: null },
     backgroundColor: color.background,
-    blockSize: "calc-size(auto, round(up, size, 1px))",
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
-    position: {
-      [FREE]: "absolute",
-      [HIDDEN]: "fixed",
-      [PINNED]: "fixed",
+    position: { [AWAY]: "fixed", default: null },
+    transform: {
+      [AWAY]: `translateY(calc(${headerOffset["--header-shown"]} - 100%))`,
       default: null,
     },
-    zIndex: { [FOLLOWING]: 15, default: null },
-    top: { [FOLLOWING]: 0, default: null },
+    zIndex: { [AWAY]: 15, default: null },
+    top: { [AWAY]: 0, default: null },
   },
   bar: {
     marginInline: "auto",
-    paddingBlock: { default: 0, [media.tablet]: space.s3 },
     paddingInline: space.s4,
+    alignContent: "center",
     alignItems: "center",
-    boxSizing: "border-box",
+    blockSize: "100%",
     columnGap: space.s3,
     display: "flex",
     flexWrap: "wrap",
-    rowGap: {
-      default: space.s5,
-      [media.tablet]: space.s3,
-      [media.phone]: space.s2,
-    },
+    rowGap: space.s2,
     maxWidth: {
       default: size.page,
       [stylex.when.ancestor(COMPARING)]: size.pageWide,
     },
-    minHeight: size.headerMin,
   },
   brand: {
     textDecoration: "none",
     color: color.text,
-    flexBasis: { default: "auto", [media.phone]: "100%" },
     fontSize: size.lg,
     fontWeight: 700,
     letterSpacing: "-0.01em",
   },
-  nav: { columnGap: space.s4, display: "flex", marginInlineEnd: space.s3 },
+  nav: {
+    columnGap: { default: space.s4, [media.phone]: space.s2 },
+    display: "flex",
+    flexBasis: { default: "auto", [media.tablet]: "100%" },
+    marginInlineEnd: { default: space.s3, [media.tablet]: 0 },
+    order: { default: 0, [media.tablet]: 1 },
+  },
   link: {
     paddingBlock: space.s1,
     textDecoration: "none",
@@ -101,23 +89,18 @@ const styles = stylex.create({
     borderBlockEndWidth: 2,
     color: color.text,
     fontWeight: 500,
+    whiteSpace: "nowrap",
   },
   linkActive: {
     borderBlockEndColor: color.accent,
     color: color.accent,
   },
   search: {
-    flexBasis: {
-      default: size.search,
-      [media.tablet]: "calc(100% - 4rem)",
-    },
-    flexGrow: { default: 0, [media.tablet]: 1 },
+    flexBasis: { default: size.search, [media.phone]: 0 },
+    flexGrow: { default: 0, [media.phone]: 1 },
     flexShrink: 1,
-    marginInlineStart: { default: "auto", [media.tablet]: 0 },
-    order: { default: 0, [media.tablet]: 3 },
-  },
-  settings: {
-    order: { default: 0, [media.tablet]: 4 },
+    marginInlineStart: "auto",
+    minWidth: 0,
   },
   settingsEnd: { marginInlineStart: "auto" },
   field: {
@@ -182,15 +165,18 @@ export const SiteHeader = (props: { pending: boolean }) => {
   let slot!: HTMLDivElement;
   let header!: HTMLElement;
 
-  onSettled(() => followHeader(header, slot, headerOffset.shown));
+  onSettled(() => followHeader(header, slot));
 
   return (
     <>
       <a class={css(linkStyles.base, styles.skip)} href="#main">
         Langsung ke isi
       </a>
-      <div ref={slot}>
-        <header ref={header} class={css(styles.header)}>
+      <div ref={slot} class={css(styles.height)}>
+        <header
+          ref={header}
+          class={css(styles.header, styles.height, underHeader.offset)}
+        >
           <div class={css(styles.bar)}>
             <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
               Hukum Rapih
@@ -225,9 +211,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
                 </form>
               </search>
             </Show>
-            <div
-              class={css(styles.settings, !hasSearch() && styles.settingsEnd)}
-            >
+            <div class={css(!hasSearch() && styles.settingsEnd)}>
               <ReadingSettings text={readerText()} />
             </div>
           </div>

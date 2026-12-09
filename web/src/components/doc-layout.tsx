@@ -47,7 +47,9 @@ import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
+import { motion } from "../styles/motion.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { underHeader } from "../styles/under-header.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 const HIDDEN = ':is([data-panel="hidden"])';
@@ -67,7 +69,7 @@ const HIDDEN_TEXT = `${HIDDEN}:not(${COLUMNS})`;
 const HOVERED = ":is([data-hovering])";
 const DRAGGED = ":is([data-dragging])";
 const BAR_SHOWN = ":is([data-visible])";
-const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset.shown})`;
+const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset["--header-shown"]})`;
 
 const rem = (value: number) => `${value}rem` as const;
 
@@ -104,7 +106,10 @@ const styles = stylex.create({
     display: { default: null, [media.tablet]: "block !important" },
   },
   panel: {
-    transition: { [MOTION]: "max-width 0.24s ease-out", default: null },
+    transition: {
+      [MOTION]: `max-width 0.24s ease-out, --header-shown ${motion.collapseDuration} ${motion.collapseEasing}`,
+      default: null,
+    },
     display: { default: null, [media.tablet]: "none" },
     fontSize: size.sm,
     maxInlineSize: {
@@ -121,7 +126,7 @@ const styles = stylex.create({
       default: "sticky",
       [media.tablet]: "static",
     },
-    top: `calc(${space.s4} + ${headerOffset.shown})`,
+    top: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
   },
   handle: {
     alignSelf: "stretch",
@@ -588,13 +593,12 @@ const PanelGroup = (props: {
     >
       <ResizablePanel
         id={PANEL_ID}
-        class={css(styles.panel)}
+        class={css(underHeader.offset, styles.panel)}
         defaultSize={startWidth}
         minSize={rem(PANEL_REM.min)}
         maxSize={rem(PANEL_REM.max)}
         collapsible
         collapsedSize={rem(PANEL_REM.collapsed)}
-        data-under-header
       >
         <Show when={!props.tablet}>
           <div class={css(styles.rail)}>

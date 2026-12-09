@@ -15,6 +15,7 @@ import type { DraftDocument } from "../server/records/draft.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { synopsisStyles as styles } from "../styles/synopsis.ts";
+import { underHeader } from "../styles/under-header.ts";
 import NotFound from "./not-found.tsx";
 
 const yearOf = (document: DraftDocument) => document.date.slice(0, 4);
@@ -100,7 +101,7 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
                 <SameRowsToggle label="Tampilkan juga pasal yang isi dan nomornya tidak berubah" />
               </div>
               <div class={css(styles.synopsis)}>
-                <div class={css(styles.head)} data-under-header>
+                <div class={css(styles.head, underHeader.offset)}>
                   <div>{draftVersionName(record.older)}</div>
                   <div>{draftVersionName(record.newer)}</div>
                 </div>

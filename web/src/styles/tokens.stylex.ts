@@ -62,7 +62,7 @@ export const size = stylex.defineVars({
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
-  headerMin: "4rem",
+  header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
   tab: "1rem",

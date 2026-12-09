@@ -12,6 +12,7 @@ import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
 import { motion } from "../styles/motion.stylex.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
+import { underHeader } from "../styles/under-header.ts";
 import { VersionPicker } from "./collection-version-picker.tsx";
 import { Column, Grip, Handle, Root } from "./column-parts.tsx";
 import { Legend } from "./compare-block.tsx";
@@ -35,7 +36,7 @@ const styles = stylex.create({
   sticky: {
     position: { default: "sticky", [media.tablet]: "static" },
     zIndex: 4,
-    top: headerOffset.shown,
+    top: headerOffset["--header-shown"],
   },
   top: {
     gap: `${space.s1} ${space.s4}`,
@@ -442,10 +443,12 @@ export const CompareBar = (props: {
 
   return (
     <section
-      class={css(styles.root, props.sticky === true && styles.sticky)}
+      class={css(
+        styles.root,
+        props.sticky === true && [styles.sticky, underHeader.offset]
+      )}
       aria-labelledby="cmp-title"
       data-cmp-bar
-      data-under-header
     >
       <div class={css(styles.top)}>
         <h2 id="cmp-title" class={css(styles.title)}>

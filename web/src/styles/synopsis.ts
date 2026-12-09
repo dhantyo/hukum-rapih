@@ -50,7 +50,7 @@ export const synopsisStyles = stylex.create({
     borderBottomColor: color.line,
     borderBottomStyle: "solid",
     borderBottomWidth: 2,
-    top: headerOffset.shown,
+    top: headerOffset["--header-shown"],
   },
   chapter: {
     paddingBlock: space.s2,

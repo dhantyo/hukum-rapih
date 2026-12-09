@@ -12,6 +12,7 @@ import { Show } from "solid-js";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
+import { underHeader } from "../styles/under-header.ts";
 
 const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
@@ -29,7 +30,7 @@ const styles = stylex.create({
     display: "block",
     position: "sticky",
     zIndex: 2,
-    top: headerOffset.shown,
+    top: headerOffset["--header-shown"],
   },
   headTrack: {
     "--scroll-area-overflow-x-start": "inherit",
@@ -75,7 +76,7 @@ export const ScrollRow = (props: {
   <ScrollArea type="auto" class={[css(styles.root), props.class]}>
     <Show when={props.head}>
       {(renderHead) => (
-        <div class={css(styles.head)} aria-hidden="true" data-under-header>
+        <div class={css(styles.head, underHeader.offset)} aria-hidden="true">
           <div
             class={css(styles.headTrack)}
             style={{ "min-inline-size": props.minWidth }}

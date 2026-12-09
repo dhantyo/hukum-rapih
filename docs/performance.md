@@ -48,6 +48,8 @@ The sticky side panel jumped when the header slid back in. Two fixes failed befo
 
 What worked: on each show/hide flip, measure which marked elements (`data-under-header`) the flip actually moved, then start one Web Animation per element with the header transition's own duration and easing (`slideFollowers` in `web/src/lib/header-follow.ts`). A per-frame record showed the header-to-panel gap constant to 0.1 px. Both failures shared one wrong premise: that the follower should react to the header's mode. Whether it moves depends on whether it is stuck, which only a measurement can tell.
 
+2026-12-09: replaced. The header got a fixed height, and its `transform` and each sticky element's `top` now read one transitioned custom property, so they move in the same frame and nothing is measured (`web/docs/motion.md`). Fix 1 drifted because the header ran its own compositor transition beside it. The property is set on the header and each sticky element, not on `<html>`: set on `<html>` it restyled the whole of UU 11/2020 each frame, about 120 ms of style work a frame (dev server, 4x CPU throttling) against about 25 ms before; set on its readers, about 45 ms.
+
 ### "No jump" means the layout stays put, not a smoother animation (2026-11-26)
 
 Folds looked like they jumped when opened. A height animation did not help, because the cause was spacing: heading styles under `:not([open])` gave closed folds different margins from open ones, so every trigger moved 40 px. Make spacing around a trigger independent of its state ([web/docs/document-pages.md](../web/docs/document-pages.md#collapsibles)). Check it by recording each summary's position before and after toggling. It must not move.
