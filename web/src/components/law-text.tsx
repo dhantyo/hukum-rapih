@@ -11,32 +11,28 @@ import {
 import { indexComparison } from "../lib/compare-index.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
 import type { LawComparison } from "../lib/compare.ts";
-import {
-  cukupJelas,
-  modernHeading,
-  modernLabel,
-  openingSummary,
-  pasalKey,
-} from "../lib/display.ts";
+import { modernLabel, openingSummary } from "../lib/display.ts";
 import { useLawTextPreferences } from "../lib/law-text-preferences.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
-import { linkClass } from "../styles/link.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
 import { ArticleSection } from "./article-section.tsx";
 import { AddedPasal } from "./compare-block.tsx";
+import {
+  ExplanationEntry,
+  ExplanationHeading,
+} from "./explanation-sections.tsx";
+import { HeadingSection } from "./heading-section.tsx";
 import { Fold, FoldChevron, useFolds } from "./law-fold.tsx";
 import { ReadingLabel } from "./reading-label.tsx";
 
 const ASLI = ':is([data-format="asli"])';
-const PER_PASAL = ':is([data-penjelasan="pasal"])';
 const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
-const NO_CUKUP_JELAS = ':is([data-cj="hide"])';
 const NO_PEMBUKAAN = ':is([data-pembukaan="hide"])';
 const NO_BATANG = ':is([data-batang="hide"])';
 const NO_PENUTUP = ':is([data-penutup="hide"])';
@@ -51,21 +47,6 @@ const styles = stylex.create({
     },
   },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
-  hitChapter: {
-    paddingBlockEnd: space.s1,
-    paddingBlockStart: {
-      default: `calc(${space.s4} + ${space.s1})`,
-      [stylex.when.ancestor(ASLI)]: space.s1,
-    },
-  },
-  hitPart: { paddingBlock: space.s1 },
-  firstChapter: {
-    borderBlockStartStyle: "none",
-    marginBlockStart: {
-      default: space.s5,
-      [stylex.when.ancestor(ASLI)]: space.s7,
-    },
-  },
   served: {
     display: "contents",
   },
@@ -132,31 +113,6 @@ const styles = stylex.create({
       [stylex.when.ancestor(NO_BATANG)]: "none",
     },
   },
-  subpart: {
-    color: {
-      default: color.textMuted,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    fontSize: {
-      default: size.md,
-      [media.phone]: size.base,
-      [stylex.when.ancestor(ASLI)]: "1em",
-    },
-  },
-  headingNumber: {
-    color: {
-      default: color.textMuted,
-      [stylex.when.ancestor(ASLI)]: null,
-    },
-    fontWeight: {
-      default: 400,
-      [stylex.when.ancestor(ASLI)]: 600,
-    },
-    marginInlineEnd: {
-      default: space.s2,
-      [stylex.when.ancestor(ASLI)]: 0,
-    },
-  },
   conclusions: {
     display: {
       default: null,
@@ -199,66 +155,6 @@ const styles = stylex.create({
       [stylex.when.ancestor(ASLI)]: space.s6,
     },
   },
-  penjelasanTitle: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
-  },
-  pdp: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "none",
-    },
-  },
-  pjLabel: {
-    display: {
-      default: "none",
-      [stylex.when.ancestor(PER_PASAL)]: "inline",
-    },
-  },
-  pjPasal: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "none",
-    },
-  },
-  pjEntry: {
-    borderInlineStartColor: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: color.line,
-    },
-    borderInlineStartStyle: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "solid",
-    },
-    borderInlineStartWidth: {
-      default: 0,
-      [stylex.when.ancestor(PER_PASAL)]: 2,
-    },
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENJELASAN)]: "none",
-    },
-    fontFamily: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: font.ui,
-    },
-    fontSize: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: size.sm,
-    },
-    paddingInlineStart: {
-      default: 0,
-      [stylex.when.ancestor(PER_PASAL)]: space.s4,
-    },
-  },
-  cukupJelas: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_CUKUP_JELAS)]: "none",
-    },
-  },
 });
 
 const headingLabels = new Map([
@@ -267,115 +163,6 @@ const headingLabels = new Map([
   ["part", "Bagian"],
   ["subpart", "Paragraf"],
 ]);
-
-const headingStyle = (tag: string) => {
-  if (tag === "part") {
-    return lawText.part;
-  }
-
-  return tag === "subpart" ? styles.subpart : undefined;
-};
-
-const HeadingSection = (props: {
-  node: AknNode;
-  label: string;
-  id?: string;
-  first: boolean;
-  top: boolean;
-  children: JSX.Element;
-}) => {
-  const numbered = (label: string) =>
-    isPresent(props.node.num) ? `${label} ${props.node.num}` : undefined;
-
-  const original = () => numbered(props.label);
-  const modern = () => numbered(props.label === "BAB" ? "Bab" : props.label);
-  const heading = () => props.node.heading;
-
-  return (
-    <Fold
-      id={props.id}
-      top={props.top}
-      head={
-        <h2
-          class={css(
-            lawText.chapter,
-            headingStyle(props.node.tag),
-            props.node.tag === "chapter" ? styles.hitChapter : styles.hitPart,
-            props.first && props.top && styles.firstChapter
-          )}
-        >
-          <FoldChevron />
-          <span class={css(styles.headingNumber)}>
-            <ReadingLabel original={original() ?? ""} modern={modern() ?? ""} />
-          </span>
-          {isPresent(heading()) && (
-            <>
-              {" "}
-              <span class={css(lawText.headingSub)}>
-                <ReadingLabel
-                  original={heading() ?? ""}
-                  modern={modernHeading(heading() ?? "")}
-                />
-              </span>
-            </>
-          )}
-        </h2>
-      }
-    >
-      {props.children}
-    </Fold>
-  );
-};
-
-const PASAL_DEMI_PASAL = /pasal\s+demi\s+pasal/iu;
-const PENJELASAN_TITLE = /^penjelasan$/iu;
-
-const ExplanationHeading = (props: {
-  node: AknNode;
-  label: string;
-  id?: string;
-  children: JSX.Element;
-}) => {
-  const heading = () => props.node.heading ?? "";
-
-  const isTitle = () =>
-    props.node.tag === "part" &&
-    !isPresent(props.node.num) &&
-    PENJELASAN_TITLE.test(heading());
-
-  const isPdp = () =>
-    props.node.tag === "part" && PASAL_DEMI_PASAL.test(heading());
-
-  const number = () =>
-    props.node.tag === "part"
-      ? props.node.num
-      : `${props.label} ${props.node.num ?? ""}`.trim();
-
-  return (
-    <section
-      id={props.id}
-      class={css(isPdp() && styles.pdp, isTitle() && styles.penjelasanTitle)}
-    >
-      <Show when={!isTitle()}>
-        <h2 class={css(lawText.chapter, lawText.part)}>
-          {number()}
-          {isPresent(heading()) && (
-            <>
-              {" "}
-              <span class={css(lawText.headingSub)}>
-                <ReadingLabel
-                  original={heading()}
-                  modern={modernHeading(heading())}
-                />
-              </span>
-            </>
-          )}
-        </h2>
-      </Show>
-      {props.children}
-    </section>
-  );
-};
 
 interface DocumentNodesProps {
   nodes: readonly AknNode[];
@@ -386,42 +173,6 @@ interface DocumentNodesProps {
   notes?: Record<string, PasalNote[]>;
   comparison?: CompareIndex;
 }
-
-const ExplanationEntry = (props: {
-  node: AknNode;
-  id?: string;
-  children: JSX.Element;
-}) => {
-  const key = () =>
-    isPresent(props.node.num) ? pasalKey(props.node.num) : undefined;
-
-  const label = () => `Pasal ${props.node.num ?? ""}`.trim();
-
-  return (
-    <section
-      id={props.id}
-      data-pj-for={key()}
-      class={css(styles.pjEntry, cukupJelas(props.node) && styles.cukupJelas)}
-    >
-      <h3
-        id={isPresent(props.id) ? `${props.id}-h` : undefined}
-        class={css(lawText.articleHeading)}
-      >
-        <span class={css(styles.pjPasal)}>
-          {isPresent(key()) ? (
-            <a class={linkClass} href={`#pasal-${key()}`} target="_self">
-              {label()}
-            </a>
-          ) : (
-            label()
-          )}
-        </span>
-        <span class={css(styles.pjLabel)}>Penjelasan</span>
-      </h3>
-      {props.children}
-    </section>
-  );
-};
 
 const noteOf = (
   alias: string | undefined,
