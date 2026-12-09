@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27869/UU%20Nomor%2011%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_6_1974
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -77,3 +78,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47414/uu-no-6-tahun-1974
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1974
+  citation: Undang-Undang Nomor 6 Tahun 1974
+  at: Pasal 57
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/42473/PP_Pengganti_UU_No_1_
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1970
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -54,3 +55,13 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1970
+  citation: Undang-undang Nomor 3 Tahun 1970
+  at: Pasal 18
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

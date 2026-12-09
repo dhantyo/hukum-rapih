@@ -17,8 +17,10 @@ relationships:
   amends: []
   amended_by:
   - perppu_2_2009
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_17_1999
+  revoked_by:
+  - uu_8_2019
   enacts: []
   enacted_by: []
 versions:
@@ -118,3 +120,13 @@ history:
     instruction: 4
     point: uu_13_2008_2009-07-17
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_17_1999
+  citation: Undang-Undang Nomor 17 Tahun 1999
+  at: Pasal 67
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

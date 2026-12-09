@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35313/UU%20Nomor%203%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_2_1951
+  revoked_by:
+  - uu_24_2011
   enacts: []
   enacted_by: []
 versions:
@@ -93,3 +95,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25367/uu-no-33-tahun-1947
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1951
+  citation: Undang-undang Nomor 2 Tahun 1951
+  at: Pasal 34
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

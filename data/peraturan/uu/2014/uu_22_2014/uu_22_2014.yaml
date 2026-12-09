@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/26775/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_15_2011
+  revoked_by:
+  - perppu_1_2014
   enacts: []
   enacted_by: []
 versions:
@@ -64,3 +66,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37341/uu-no-1-tahun-2015
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_2011
+  citation: Undang-Undang Nomor 15 Tahun 2011
+  at: Pasal 70
+  evidence:
+  - body
+  confidence: clean

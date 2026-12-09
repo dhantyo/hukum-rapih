@@ -18,7 +18,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/42200/UU%20Nomor%2074%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_6_1946
   revoked_by:
   - perppu_23_1959
   enacts: []
@@ -75,3 +76,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25175/uu-no-16-tahun-1946
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: '"Regeling of de Staat van Oorlog en van Beleg" (Staatsblad 1939 No. 582)
+    dengan segala perubahan-perubahannya'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_6_1946
+  citation: Undang-undang No. 6 tahun 1946
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

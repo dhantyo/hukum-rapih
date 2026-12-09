@@ -58,3 +58,22 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Hamsterordonnantie Suiker 1949 (Staatsblad 1949 No. 340)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Hamsterordonnantie Koffie 1949 (Staatsblad 1949 No. 416)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

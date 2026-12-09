@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28096/UU%20Nomor%2030%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_15_1985
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -84,3 +85,13 @@ uji_materi:
   amar: Pasal 10 ayat (2) dan Pasal 11 ayat (1) Undang-Undang Nomor 30 Tahun 2009
     tentang Ketenagalistrikan bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai
     kekuatan hukum mengikat secara bersyarat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1985
+  citation: Undang-Undang Nomor 15 Tahun 1985
+  at: Pasal 57
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

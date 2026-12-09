@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36622/UU%20Nomor%207%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_21_1964
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -62,3 +63,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50335/uu-no-21-tahun-1964
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_21_1964
+  citation: Undang-undang No. 21 tahun 1964
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

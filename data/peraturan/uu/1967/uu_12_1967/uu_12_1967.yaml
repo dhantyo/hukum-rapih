@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/38865/UU%20Nomor%2012%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_14_1965
+  revoked_by:
+  - uu_25_1992
   enacts: []
   enacted_by: []
 versions:
@@ -71,3 +73,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50196/uu-no-14-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_14_1965
+  citation: Undang-undang No.14 tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

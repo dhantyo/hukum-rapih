@@ -18,7 +18,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35765/UU%20Nomor%2010%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1970
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -65,3 +66,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47618/uu-no-4-tahun-1970
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1970
+  citation: Undang-undang Nomor 4 Tahun 1970
+  at: Pasal 1
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

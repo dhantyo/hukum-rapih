@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35314/UU%20Nomor%204%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_1_1964
+  revoked_by:
+  - uu_1_2011
   enacts: []
   enacted_by: []
 versions:
@@ -70,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50228/uu-no-1-tahun-1964
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1964
+  citation: Undang-undang Nomor 1 Tahun 1964
+  at: Pasal 41
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

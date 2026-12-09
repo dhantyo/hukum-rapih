@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27793/UU%20Nomor%20%208%20T
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_15_2002
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -86,3 +87,13 @@ uji_materi:
     pidana asal’ adalah pejabat atau instansi yang oleh peraturan perundang-undangan
     diberi kewenangan untuk melakukan penyidikan”; 3. Memerintahkan pemuatan Putusan
     ini dalam Berita Negara Republik Indonesia sebagaimana mestinya.'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_2002
+  citation: Undang-Undang Nomor 15 Tahun 2002
+  at: Pasal 99
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -19,7 +19,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/42809/perpu%20010%201960.pd
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_29_1957
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -60,3 +61,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52475/uu-no-29-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_29_1957
+  citation: Undang-undang No. 29 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

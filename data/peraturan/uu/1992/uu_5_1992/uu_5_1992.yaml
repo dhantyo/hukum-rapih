@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_11_2010
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,15 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38552/uu-no-11-tahun-2010
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Monumenten Ordonnantie Nomor 19 Tahun 1931 (Staatsblad Tahun 1931 Nomor
+    238), sebagaimana telah diubah dengan Monumenten Ordonnantie Nomor 21 Tahun 1934
+    (Staatsblad Tahun 1934 Nomor 515)
+  at: Pasal 31
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

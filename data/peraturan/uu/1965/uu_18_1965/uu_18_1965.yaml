@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_5_1974
   enacts: []
   enacted_by: []
 versions:
@@ -70,3 +71,32 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52381/uu-no-1-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 6 tahun 1959 (disempurnakan)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 2 tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 5 tahun 1960 (disempurnakan) juncto Penetapan Presiden
+    No. 7 tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

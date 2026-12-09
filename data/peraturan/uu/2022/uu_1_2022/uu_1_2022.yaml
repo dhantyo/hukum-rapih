@@ -17,7 +17,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/189520/UU%20Nomor%201%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_33_2004
+  - uu_28_2009
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -105,3 +107,60 @@ uji_materi:
     Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat
     secara bersyarat, sepanjang tidak dimaknai sebagai "bagian dari jasa pelayanan
     kesehatan tradisional."
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_33_2004
+  citation: Undang-Undang Nomor 33 Tahun 2004
+  at: Pasal 189
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_28_2009
+  citation: Undang-Undang Nomor 28 Tahun 2009
+  at: Pasal 189
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_23_2014
+  citation: Pasal 1 angka 30, Pasal 1 angka 38, Pasal 1 angka 47 sampai dengan angka
+    49, Pasal 245 sepanjang terkait dengan Pajak Daerah dan Retribusi Daerah, Pasal
+    279, Pasal 285 ayat (2) huruf a angka 1 sampai dengan angka 4, Pasal 288 sampai
+    dengan Pasal 291, Pasal 296, Pasal 302, Pasal 324, dan Pasal 325 Undang-Undang
+    Nomor 23 Tahun 2014
+  pasal:
+  - '1'
+  - '245'
+  - '279'
+  - '285'
+  - 288-291
+  - '296'
+  - '302'
+  - '324'
+  - '325'
+  at: Pasal 189
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_11_2020
+  citation: Pasal 114 dan Pasal 176 angka 4 ayat (4) dalam Pasal 252 dan angka 7 Undang-Undang
+    Nomor 11 Tahun 2020
+  pasal:
+  - '114'
+  - '176'
+  - '252'
+  at: Pasal 189
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 252 in the target's text

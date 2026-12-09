@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_23_2007
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,74 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39896/uu-no-23-tahun-2007
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Algemeene Regelen betreffende den Aanleg en de Exploitatie van Spoor en
+    Tramwegen, bestemd voor Algemeen Verkeer in Nederlandsch Indie (Koninklijke Besluit,
+    Staatsblad 1926 Nomor 26 jo. Staatsbiad Nom
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Algemeene Bepalingen betreffende de Spoor en Tramwegen (Ordonnantie, Staatsblad
+    1927 Nomor 258)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bepalingen betreffende den Aanleg en het Bedrijf der Spoorwegen (Ordonnantie,
+    Staatsblad 1927 Nomor 259)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bepalingen voor de Stadstramwegen (Ordonnantie, Staatsblad 1927 Nomor
+    260)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bepalingen Landelijke Tramwegen (Ordonnantie, Staatsblad 1927 Nomor 261)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bepalingen betreffende het Vervoer over Spoorwegen (Ordonnantie, Staatsblad
+    1927 Nomor 262)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Industriebaan Ordonnantie (Staatsblad 1885 Nomor 158 jo Staatsblad 1938
+    Nomor 595)
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

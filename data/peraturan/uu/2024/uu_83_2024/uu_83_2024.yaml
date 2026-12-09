@@ -70,3 +70,16 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kabupaten Lombok Tengah dalam Undang-Undang
         Nomor 69 Tahun 1958, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_69_1958
+  citation: ketentuan yang mengatur mengenai Kabupaten Lombok Tengah dalam Undang-undang
+    Nomor 69 Tahun 1958
+  scope: Kabupaten Lombok Tengah
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

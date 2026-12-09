@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_24_2013
-  revokes: []
+  revokes:
+  - uu_4_1961
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -304,3 +305,32 @@ history:
     instruction: 32
     point: uu_23_2006_2013-12-24
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bevolking van Java en Madura,Staatsblad 1920:751 jo. Staatsblad 1927:564)
+  at: Pasal 106
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Peraturan Pencatatan Sipil untuk Golongan Kristen Indonesia (Huwelijksordonantie
+    voor Christenen Indonesiers Java, Minahasa en Amboiena, Staatsblad 1933:74 jo.
+    Staatsblad 1936:607 sebagaimana diubah t
+  at: Pasal 106
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_4_1961
+  citation: Undang-Undang Nomor 4 Tahun 1961
+  at: Pasal 106
+  evidence:
+  - body
+  confidence: clean

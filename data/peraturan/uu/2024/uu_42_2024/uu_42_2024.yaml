@@ -78,3 +78,25 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kabupaten Indragiri Hulu dalam UU Nomor
         12 Tahun 1956, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_12_1956
+  citation: Undang-undang Nomor 12 Tahun 1956
+  scope: Kabupaten Indragiri Hulu
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_1965
+  citation: Undang-undang Nomor 6 Tahun 1965
+  scope: Kabupaten Indragiri Hulu
+  at: Pasal 9
+  evidence:
+  - body
+  confidence: clean

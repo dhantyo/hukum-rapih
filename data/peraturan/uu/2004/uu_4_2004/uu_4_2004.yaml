@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/306788/UU%20Nomor%204%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_14_1970
+  revoked_by:
+  - uu_48_2009
   enacts: []
   enacted_by: []
 versions:
@@ -73,3 +75,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47929/uu-no-14-tahun-1970
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_14_1970
+  citation: Undang-Undang Nomor 14 Tahun 1970
+  at: Pasal 48
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/39475/UU%20Nomor%2015%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_75_1957
+  revoked_by:
+  - uu_7_1967
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52757/uu-no-75-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_75_1957
+  citation: Undang-undang No. 75 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29487/UU%20Nomor%2023%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_13_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46605/uu-no-13-tahun-1992
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_1992
+  citation: Undang-Undang Nomor 13 Tahun 1992
+  at: Pasal 217
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -67,3 +67,75 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53607/uu-no-9-tahun-2017
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_1983
+  citation: Pasal 35 ayat (2) dan Pasal 35A Undang-Undang Nomor 6 Tahun 1983
+  pasal:
+  - '35'
+  - 35A
+  scope: pelaksanaan akses informasi keuangan untuk kepentingan perpajakan berdasarkan
+    Peraturan Pemerintah Pengganti Undang-Undang ini
+  at: Pasal 8
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 35A in the target's text
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_7_1992
+  citation: Pasal 40 dan Pasal 41 Undang-Undang Nomor 7 Tahun 1992
+  pasal:
+  - '40'
+  - '41'
+  scope: pelaksanaan akses informasi keuangan untuk kepentingan perpajakan berdasarkan
+    Peraturan Pemerintah Pengganti Undang-Undang ini
+  at: Pasal 8
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_8_1995
+  citation: Pasal 47 Undang-Undang Nomor 8 Tahun 1995
+  pasal:
+  - '47'
+  scope: pelaksanaan akses informasi keuangan untuk kepentingan perpajakan berdasarkan
+    Peraturan Pemerintah Pengganti Undang-Undang ini
+  at: Pasal 8
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_32_1997
+  citation: Pasal 17, Pasal 27, dan Pasal 55 Undang-Undang Nomor 32 Tahun 1997
+  pasal:
+  - '17'
+  - '27'
+  - '55'
+  scope: pelaksanaan akses informasi keuangan untuk kepentingan perpajakan berdasarkan
+    Peraturan Pemerintah Pengganti Undang-Undang ini
+  at: Pasal 8
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_21_2008
+  citation: Pasal 41 dan Pasal 42 Undang-Undang Nomor 21 Tahun 2008
+  pasal:
+  - '41'
+  - '42'
+  scope: pelaksanaan akses informasi keuangan untuk kepentingan perpajakan berdasarkan
+    Peraturan Pemerintah Pengganti Undang-Undang ini
+  at: Pasal 8
+  evidence:
+  - body
+  confidence: clean

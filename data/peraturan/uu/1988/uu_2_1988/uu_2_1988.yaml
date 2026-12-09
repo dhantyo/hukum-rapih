@@ -16,8 +16,17 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35581/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_12_1953
+  - uu_13_1953
+  - uu_15_1953
+  - uu_16_1953
+  - uu_17_1953
+  - uu_19_1958
+  - uu_55_1958
+  - uu_66_1958
+  revoked_by:
+  - uu_34_2004
   enacts: []
   enacted_by: []
 versions:
@@ -118,3 +127,68 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45293/uu-no-12-tahun-1953
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_12_1953
+  citation: Undang-undang Nomor 12 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_13_1953
+  citation: Undang-undang Nomor 13 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_15_1953
+  citation: Undang-undang Nomor 15 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_16_1953
+  citation: Undang-undang Nomor 16 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_17_1953
+  citation: Undang-undang Nomor 17 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_19_1958
+  citation: Undang-undang Nomor 19 Tahun 1958
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_55_1958
+  citation: Undang-undang Nomor 55 Tahun 1958
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_66_1958
+  citation: Undang-undang Nomor 66 Tahun 1958
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

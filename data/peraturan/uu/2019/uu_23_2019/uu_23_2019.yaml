@@ -17,7 +17,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/114482/UU%20Nomor%2023%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_27_1997
+  - uu_56_1999
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -84,3 +86,20 @@ bpk:
     skip: []
     reason: the law, then its Penjelasan
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_27_1997
+  citation: Undang-Undang Nomor 27 Tahun 1997
+  at: Pasal 85
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_56_1999
+  citation: Undang-Undang Nomor 56 Tahun 1999
+  at: Pasal 85
+  evidence:
+  - body
+  confidence: clean

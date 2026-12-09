@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/197117/UU%20Nomor%2011%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_2005
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -67,3 +68,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40234/uu-no-3-tahun-2005
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_2005
+  citation: Undang-Undang Nomor 3 Tahun 2005
+  at: Pasal 109
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

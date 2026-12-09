@@ -65,3 +65,17 @@ bpk:
       note: Pasal 4 Undang-Undang Nomor 9 Tahun 2013
   tanggal_pengundangan: '2013-01-13'
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: perppu_1_2002
+  citation: Pasal 11 dan Pasal 13 huruf a Peraturan Pemerintah Pengganti Undang-Undang
+    Nomor 1 Tahun 2002
+  pasal:
+  - '11'
+  - '13'
+  at: Pasal 48
+  evidence:
+  - body
+  confidence: clean

@@ -70,3 +70,16 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kabupaten Tanah Datar dalam UU Nomor
         12 Tahun 1956, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_12_1956
+  citation: ketentuan yang mengatur mengenai Kabupaten Tanah Datar dalam Undang-undang
+    Nomor 12 Tahun 1956
+  scope: Kabupaten Tanah Datar
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/42965/perpu%20043%201960.pd
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_77_1958
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -59,3 +60,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52871/uu-no-77-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_77_1958
+  citation: Undang-undang No. 77 tahun 1958
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

@@ -73,3 +73,16 @@ typed_pdf:
   outcome: scan
   note: 'https://peraturan.go.id/files/UU_Nomor_18_Tahun_2022.pdf: no text layer'
   parser_version: 20
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_61_1958
+  citation: ketentuan yang mengatur mengenai Provinsi Jambi dalam Undang-Undang Nomor
+    61 Tahun 1958
+  scope: Provinsi Jambi
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

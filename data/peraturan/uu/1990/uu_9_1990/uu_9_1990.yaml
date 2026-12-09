@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35462/UU%20Nomor%209%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_6_1956
+  revoked_by:
+  - uu_10_2009
   enacts: []
   enacted_by: []
 versions:
@@ -57,3 +59,12 @@ bpk:
 uji_materi: null
 reparse_error: 'v21: new text has 1 pasal, stored text 16'
 recheck: 'missed heading in penjelasan 4; watermark 6; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1956
+  citation: Undang-undang Nomor 6 Tahun 1956
+  at: Pasal 16
+  evidence:
+  - body
+  confidence: clean

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29221/UU%20Nomor%2020%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_9_1995
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46199/uu-no-9-tahun-1995
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1995
+  citation: Undang-Undang Republik Indonesia Nomor 9 tahun 1995
+  at: Pasal 42
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

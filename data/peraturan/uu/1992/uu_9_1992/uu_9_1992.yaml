@@ -19,7 +19,8 @@ relationships:
   - perppu_3_2009
   - uu_37_2009
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_6_2011
   enacts: []
   enacted_by: []
 versions:
@@ -122,3 +123,60 @@ history:
     instruction: 2
     point: uu_9_1992_2009-07-17
     wording: none
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Toelatingstesluit (Staatsblad 1916 Nomor 47) sebagaimana telah diubah
+    dan ditambah terakhir dengan Staatsblad 1949 Nomor 330 serta Toelatingsordonnantie
+    (Staatsblad 1949 Nomor 331)
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu-drt_42_1950
+  citation: Undang-undang Nomor 42 Drt. Tahun 1950
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_9_1953
+  citation: Undang-undang Nomor 9 Drt. Tahun 1953
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_8_1955
+  citation: Undang-undang Nomor 8 Drt. Tahun 1955
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_9_1955
+  citation: Undang-undang Nomor 9 Drt. Tahun 1955
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_14_1959
+  citation: Undang-undang Nomor 14 Drt. Tahun 1959
+  at: Pasal 67
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

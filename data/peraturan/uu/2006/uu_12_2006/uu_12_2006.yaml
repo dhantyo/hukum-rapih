@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29811/UU%20Nomor%2012%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_62_1958
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -68,3 +69,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52324/uu-no-62-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_62_1958
+  citation: Undang-Undang Nomor 62 Tahun 1958
+  at: Pasal 44
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

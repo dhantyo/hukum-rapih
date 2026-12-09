@@ -69,3 +69,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45439/uu-no-34-tahun-1953
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_6_1952
+  citation: Undang-undang Darurat No. 6 tahun 1952
+  at: Pasal VI
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

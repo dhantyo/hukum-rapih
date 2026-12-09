@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_6_1999
   enacts: []
   enacted_by: []
 versions:
@@ -58,3 +59,13 @@ bpk:
 uji_materi: null
 reparse_error: 'v21: new text has 26 pasal, stored text 32'
 recheck: 'watermark 10; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bedrijfsreglementerings-ordonnantie 1934 (Staatsblad 1938 Nomor 86)
+  at: Pasal 30
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

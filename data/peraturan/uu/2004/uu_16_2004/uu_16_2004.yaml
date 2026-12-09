@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_11_2021
-  revokes: []
+  revokes:
+  - uu_5_1991
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -368,3 +369,13 @@ history:
     instruction: 39
     point: uu_16_2004_2021-12-31
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1991
+  citation: Undang-Undang Nomor 5 Tahun 1991
+  at: Pasal 41
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

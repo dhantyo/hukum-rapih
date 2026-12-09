@@ -60,3 +60,14 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_13_1955
+  citation: Undang-undang Darurat No. 13 tahun 1955
+  at: Pasal 1
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29809/UU%20Nomor%2011%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_18_2001
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -69,3 +70,12 @@ uji_materi:
     Aceh bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum
     mengikat sepanjang tidak dimaknai dikecualikan bagi mantan terpidana yang secara
     terbuka dan jujur mengemukakan kepada publik bahwa yang bersangkutan mantan terpidana
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_18_2001
+  citation: Undang-Undang Nomor 18 Tahun 2001
+  at: Pasal 272
+  evidence:
+  - body
+  confidence: clean

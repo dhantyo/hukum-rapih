@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29473/UU%20Nomor%2014%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_1_1949
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -63,3 +64,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/33340/uu-no-1-tahun-1949
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1949
+  citation: Undang-undang No. 1 tahun 1949
+  at: Pasal 1
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Semua ordonansi-ordonansi Pajak Bumi dan peraturan-peraturan daerah yang
+    konkordan dengan ordonansi-ordonansi tersebut
+  at: Pasal 2
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

@@ -64,3 +64,34 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Indische Tarief Wet Staatsblad Tahun 1873 Nomor 35 sebagaimana telah diubah
+    dan ditambah
+  at: Pasal 117
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Rechten Ordonnantie Staatsblad Tahun 1882 Nomor 240 sebagaimana telah
+    diubah dan ditambah
+  at: Pasal 117
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Tarief Ordonnantie Staatsblad tahun 1910 Nomor 628 sebagaimana telah diubah
+    dan ditambah.
+  at: Pasal 117
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

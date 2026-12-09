@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/354559/UU%20Nomor%2037%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_12_1956
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -77,3 +78,13 @@ uji_materi:
     Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan
     hukum mengikat secara bersyarat sepanjang tidak dimaknai ”Batang Hari”, sehingga
     ditulis menjadi “Batang Hari.”
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_12_1956
+  citation: Undang-undang Nomor 12 Tahun 1956
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

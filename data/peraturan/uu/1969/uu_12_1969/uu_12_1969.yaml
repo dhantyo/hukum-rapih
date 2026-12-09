@@ -58,3 +58,16 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_5_1969
+  citation: Ketentuan-ketentuan nomor urut 3 dan 6 Lampiran IIA Undang-undang No.
+    5 tahun 1969
+  scope: nomor urut 3 dan 6 Lampiran IIA
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

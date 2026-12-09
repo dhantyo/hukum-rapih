@@ -71,3 +71,17 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kota Sibolga dalam Undang-Undang Darurat
         Nomor 8 Tahun 1956, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_8_1956
+  citation: ketentuan yang mengatur mengenai Kota Sibolga dalam Undang-Undang Darurat
+    Nomor 8 Tahun 1956
+  scope: Kota Sibolga
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

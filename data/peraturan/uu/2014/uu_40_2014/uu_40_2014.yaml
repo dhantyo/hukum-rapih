@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28114/UU%20Nomor%2040%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_2_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -95,3 +96,13 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu40-2014bt.pdf
   - https://peraturan.go.id/files/uu40-2014pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1992
+  citation: Undang-Undang Nomor 2 Tahun 1992
+  at: Pasal 90
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

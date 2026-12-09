@@ -68,3 +68,16 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52333/uu-no-64-tahun-1958
       note: Mencabut ketentuan yang mengatur mengenai Provinsi Nusa Tenggara Barat
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_64_1958
+  citation: ketentuan yang mengatur mengenai Provinsi Nusa Tenggara Barat dalam Undang-Undang
+    Nomor 64 Tahun 1958
+  scope: Provinsi Nusa Tenggara Barat
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

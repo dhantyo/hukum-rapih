@@ -56,3 +56,16 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_34_1954
+  citation: Ketentuan Pasal 4 dan Pasal 5 Undang-Undang Nomor 34 Tahun 1954
+  pasal:
+  - '4'
+  - '5'
+  at: Pasal 60
+  evidence:
+  - body
+  confidence: clean

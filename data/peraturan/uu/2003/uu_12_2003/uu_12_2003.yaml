@@ -20,8 +20,10 @@ relationships:
   amended_by:
   - perppu_2_2004
   - perppu_1_2006
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_3_1999
+  revoked_by:
+  - uu_10_2008
   enacts: []
   enacted_by: []
 versions:
@@ -151,3 +153,13 @@ history:
     instruction: 1
     point: uu_12_2003_2006-03-07
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1999
+  citation: Undang-undang Nomor 3 Tahun 1999
+  at: Pasal 149
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -84,3 +84,16 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53591/perpu-no-47-tahun-1960
       note: Ketentuan yang mengatur mengenai Provinsi Sulawesi Tengah
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_13_1964
+  citation: ketentuan yang mengatur mengenai Provinsi Sulawesi Tengah dalam Undang-Undang
+    Nomor 13 Tahun 1964
+  scope: Provinsi Sulawesi Tengah
+  at: Pasal 7
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

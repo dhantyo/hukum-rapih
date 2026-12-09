@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_17_2023
   enacts: []
   enacted_by: []
 versions:
@@ -70,3 +71,15 @@ uji_materi:
     kedokteran 2 (dua) orang;..." bertentangan dengan UUD NRI Tahun 1945 dan tidak
     mempunyai kekuatan hukum mengikat sepanjang unsur "organisasi profesi kedokteran"
     tidak dimaknai sebagai tidak menjadi pengurus organisasi profesi kedokteran.'
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_23_1992
+  citation: Pasal 54 Undang-undang Nomor 23 Tahun 1992
+  pasal:
+  - '54'
+  at: Pasal 85
+  evidence:
+  - body
+  confidence: clean

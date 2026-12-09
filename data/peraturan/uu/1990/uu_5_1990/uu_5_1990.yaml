@@ -59,3 +59,43 @@ bpk:
 uji_materi: null
 reparse_error: 'v21: new text has 43 pasal, stored text 45'
 recheck: 'watermark 14; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Perburuan (Jachtordonnantie 1931 Staatsblad 1931 Nummer 133)
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Perlindungan Binatang-binatang Liar (Dierenbeschermingsordonnantie
+    1931 Staatsblad 1931 Nummer 134)
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Perburuan Jawa dan Madura (Jachtcrdonnantie Java en Madoera
+    1940 Staatsblad 1939 Nummer 733)
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Perlindungan Alam (Natuurbeschermingsordonnantie 1941 Staatsblad
+    1941 Nummer 167)
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

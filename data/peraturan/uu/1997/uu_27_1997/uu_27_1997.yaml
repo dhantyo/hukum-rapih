@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34596/UU%20Nomor%2027%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_14_1962
+  revoked_by:
+  - uu_23_2019
   enacts: []
   enacted_by: []
 versions:
@@ -71,3 +73,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50975/uu-no-14-tahun-1962
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_14_1962
+  citation: Undang-undang Nomor 14 Tahun 1962
+  at: Pasal 35
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

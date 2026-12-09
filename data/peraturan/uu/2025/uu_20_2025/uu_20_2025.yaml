@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/400351/UU%20Nomor%2020%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_8_1981
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -67,3 +68,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47041/uu-no-8-tahun-1981
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_8_1981
+  citation: Undang-Undang Nomor 8 Tahun 1981
+  at: Pasal 362
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

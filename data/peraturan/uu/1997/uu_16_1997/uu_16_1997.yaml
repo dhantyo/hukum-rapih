@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34497/UU%20Nomor%2016%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_6_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -69,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51313/uu-no-6-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1960
+  citation: Undang-undang Nomor 6 Tahun 1960
+  at: Pasal 42
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

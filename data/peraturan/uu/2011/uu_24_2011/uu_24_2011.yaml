@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28701/UU%2024%20Tahun%20201
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -86,3 +87,23 @@ uji_materi:
     Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 5256) bertentangan
     dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan tidak memiliki
     kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: Peraturan Pemerintah Nomor 36 Tahun 1995
+  scope: Pasal 62 ayat (1), berdasarkan Undang-Undang ini
+  at: Pasal 68
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_3_1992
+  citation: Undang-Undang Nomor 3 Tahun 1992
+  at: Pasal 69
+  evidence:
+  - body
+  confidence: clean
