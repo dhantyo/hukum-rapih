@@ -11,6 +11,7 @@ import {
   SegmentedControl,
   SegmentedControlItem,
 } from "@ui-sdk/solid/segmented-control";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@ui-sdk/solid/tooltip";
 import { For, Show } from "solid-js";
 
 import {
@@ -155,6 +156,16 @@ const styles = stylex.create({
     display: "grid",
     textAlign: "start",
   },
+  tip: {
+    padding: `${space.s1} ${space.s2}`,
+    borderColor: color.lineStrong,
+    borderStyle: "solid",
+    borderWidth: 1,
+    backgroundColor: color.background,
+    color: color.text,
+    fontSize: size.xs,
+    zIndex: 30,
+  },
   label: { gap: space.s2, alignItems: "center", display: "inline-flex" },
   note: { color: color.textMuted, fontSize: size.xs },
 });
@@ -265,37 +276,54 @@ const showOrHide = (shown: boolean) => (shown ? "show" : "hide");
 const isScheme = (value: string) =>
   value === "light" || value === "dark" || value === "system";
 
+const SystemIcon = () => (
+  <Icon>
+    <rect x="3" y="4" width="18" height="12" />
+    <path d="M8 20h8M12 16v4" />
+  </Icon>
+);
+
+const themeOptions = [
+  ["light", "Terang", SunIcon],
+  ["dark", "Gelap", MoonIcon],
+  ["system", "Ikuti sistem", SystemIcon],
+] as const;
+
 const ThemeChoice = () => {
   const state = usePreference(colorScheme);
 
   return (
     <Fieldset legend="Tema">
-      <ChoiceGroup
-        label="Tema"
+      <SegmentedControl
+        class={css(styles.group)}
+        aria-label="Tema"
         value={state().value}
-        options={[
-          [
-            "light",
-            <>
-              <SunIcon />
-              <span>Terang</span>
-            </>,
-          ],
-          [
-            "dark",
-            <>
-              <MoonIcon />
-              <span>Gelap</span>
-            </>,
-          ],
-          ["system", "Sistem"],
-        ]}
-        onPick={(next) => {
-          if (isScheme(next)) {
+        onValueChange={(next) => {
+          if (next !== null && isScheme(next)) {
             colorScheme.set(next);
           }
         }}
-      />
+      >
+        <For each={themeOptions}>
+          {([value, name, Glyph]) => (
+            <Tooltip>
+              <TooltipTrigger
+                render={(props) => (
+                  <SegmentedControlItem
+                    {...props}
+                    value={value}
+                    aria-label={name}
+                    class={css(styles.item)}
+                  >
+                    <Glyph />
+                  </SegmentedControlItem>
+                )}
+              />
+              <TooltipContent class={css(styles.tip)}>{name}</TooltipContent>
+            </Tooltip>
+          )}
+        </For>
+      </SegmentedControl>
     </Fieldset>
   );
 };
