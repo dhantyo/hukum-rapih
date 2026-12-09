@@ -285,12 +285,12 @@ What the next step (rules to find relations in every type) has to handle that UU
 - **Volume**: the archive's mapping (`docs/sources.md`) already lists PDFs for 2,309 PP, 2,640 Perpres
   and 19,919 Perda, without titles, dates or relations; those come from BPK's detail pages.
 
-## 7. Questions for the operator
+## 7. Decided (2026-12-09)
 
-1. Use Akoma Ntoso's modification types as the internal relation kinds (section 5)?
-2. Which types come next after UU and Perppu: PP and Perpres (delegation links), TAP MPR
-   (cited by 312 laws), or Perda (the largest group)?
-3. Should a computed status (section 4) be shown per provision as well as per law?
+1. Relation kinds are Akoma Ntoso's modification types: decision 0031.
+2. PP and Perpres come next, relations first: decision 0032.
+3. Whether a computed status (section 4) is shown per provision as well as per law is decided
+   once the relations are mapped (`docs/open-items.md`).
 
 ## Sources
 

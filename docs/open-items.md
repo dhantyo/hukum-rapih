@@ -22,6 +22,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - No-JavaScript search (`/cari/hasil/`) renders on the Worker at about 10 ms of CPU, the free-plan limit. Make the results page lighter; add the edge cache once the site has its own domain (the Cache API does nothing on `*.workers.dev`).
 - Performance, next steps (`docs/performance.md`): replace the `<html>`-anchored `:has()` rules that restyle the whole document on every insert (about 0.5 s on UU 11/2020), then stop sending the law text a second time in the hydration data (about half of a law page's compressed HTML; postponed).
 - Undecided: whether search keeps the old results or clears them while new ones load; whether the draft synopsis shares the comparer's marks and legend.
+- Undecided: whether a law page shows a computed status (in force, revoked, not binding by MK ruling) for each pasal as well as for the whole law; decide once relations are mapped (decision 0031).
 - `docs/solid-migration-handover.md` still describes the rewrite as in progress; bring it up to date or retire it.
 - Production domain: attach it to the `web` Worker (whether a plain CNAME works for a Worker is not yet known).
 
