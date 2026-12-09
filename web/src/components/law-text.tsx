@@ -960,39 +960,22 @@ const PartFold = (props: {
   meta?: string;
   base: Parameters<typeof css>[0];
   children: JSX.Element;
-}) => {
-  const current = usePreference(format);
-  let details: HTMLDetailsElement | undefined;
-
-  createEffect(
-    () => current().value === "asli" || props.part !== "pembukaan",
-    (open) => {
-      if (details) {
-        details.open = open;
-      }
-    }
-  );
-
-  return (
-    <details
-      open={props.part !== "pembukaan"}
-      data-part={props.part}
-      class={css(props.base, fold)}
-      ref={(element: HTMLDetailsElement) => {
-        details = element;
-      }}
-    >
-      <summary class={css(styles.preambleSummary, foldHead)}>
-        <FoldChevron flexItem />
-        <span class={css(styles.summaryTitle)}>{props.title}</span>
-        <Show when={props.meta}>
-          <span class={css(styles.summaryMeta)}>{props.meta}</span>
-        </Show>
-      </summary>
-      {props.children}
-    </details>
-  );
-};
+}) => (
+  <details
+    open={props.part !== "pembukaan"}
+    data-part={props.part}
+    class={css(props.base, fold)}
+  >
+    <summary class={css(styles.preambleSummary, foldHead)}>
+      <FoldChevron flexItem />
+      <span class={css(styles.summaryTitle)}>{props.title}</span>
+      <Show when={props.meta}>
+        <span class={css(styles.summaryMeta)}>{props.meta}</span>
+      </Show>
+    </summary>
+    {props.children}
+  </details>
+);
 
 const LawBody = (props: {
   text: ReaderText;
@@ -1068,6 +1051,7 @@ export const LawText = (props: {
 
   let law: HTMLElement | undefined;
   const placement = usePreference(penjelasan);
+  const current = usePreference(format);
 
   const compareIndex = createMemo(
     () => props.comparison && indexComparison(props.comparison)
@@ -1084,6 +1068,17 @@ export const LawText = (props: {
     ({ value }) => {
       if (law) {
         placeExplanations(law, value === "pasal");
+      }
+    }
+  );
+
+  createEffect(
+    () => ({ value: current().value, text: props.text, index: compareIndex() }),
+    ({ value }) => {
+      for (const element of law?.querySelectorAll<HTMLDetailsElement>(
+        "details[data-part]"
+      ) ?? []) {
+        element.open = value === "asli" || element.dataset.part !== "pembukaan";
       }
     }
   );
