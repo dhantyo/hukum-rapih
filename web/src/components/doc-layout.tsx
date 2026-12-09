@@ -25,7 +25,7 @@ import {
 } from "solid-js";
 
 import { ReaderViewContext } from "../lib/reader-view.ts";
-import type { ReaderText } from "../server/records/reader-text.ts";
+import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -375,7 +375,7 @@ export const DocLayout = (props: {
   subtitle?: string;
   headMeta: JSX.Element;
   /** The text on this page: the settings (the gear) in the header then offer its parts. */
-  text?: ReaderText;
+  text?: TextOutline;
   panelLabel: string;
   panel: JSX.Element;
   /** The page holds a comparison: the text widens and the panel moves into the drawer below 1500px. */

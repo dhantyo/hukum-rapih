@@ -34,11 +34,11 @@ const placeExplanations = (law: HTMLElement, under: boolean) => {
 
 /**
  * Applies the reader's Penjelasan placement and format to the law text under `law`, again each
- * time the text or comparison it shows changes. Call it outside the text's `NoHydration`, where effects run.
+ * time the text or comparison it shows changes. Call it outside the text, which is server markup or under `NoHydration`, where effects run.
  */
 export const useLawTextPreferences = (
   law: () => HTMLElement | undefined,
-  shown: () => { text: ReaderText; comparison?: CompareIndex }
+  shown: () => { text?: ReaderText; comparison?: CompareIndex }
 ) => {
   const placement = usePreference(penjelasan);
   const current = usePreference(format);

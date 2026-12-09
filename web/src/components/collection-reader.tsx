@@ -6,6 +6,7 @@ import type {
 } from "../lib/collections.ts";
 import { tanggal } from "../lib/labels.ts";
 import { useSpanText } from "../lib/span-text.ts";
+import { outlineOf } from "../lib/text-outline.ts";
 import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
 import { DocLayout } from "./doc-layout.tsx";
@@ -108,12 +109,12 @@ export const CollectionReader = (props: {
           }
         />
       }
-      text={props.version.text}
+      text={outlineOf(props.version.text)}
       comparing={props.comparison?.requested === true}
       panelLabel="Daftar isi"
       panel={
         <>
-          <Toc text={props.version.text} />
+          <Toc text={outlineOf(props.version.text)} />
           <CollectionFacts facts={props.version.facts} />
         </>
       }

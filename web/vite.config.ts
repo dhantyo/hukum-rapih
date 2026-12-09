@@ -56,7 +56,7 @@ export default defineConfig({
         nodeServer: true,
       },
       ssr: true,
-      serverFunctions: true,
+      serverFunctions: { components: true },
       diagnostics: true,
     }),
     prerender({

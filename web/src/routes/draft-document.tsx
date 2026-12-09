@@ -17,6 +17,7 @@ import {
 } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftTextQuery } from "../lib/queries.ts";
+import { outlineOf } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftDocument as DraftDocumentRecord } from "../server/records/draft.ts";
@@ -122,7 +123,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
             title={`${docTypeLabel(record.document.type)}, ${tanggal(record.document.date)}`}
             subtitle={record.document.ruu_title ?? record.title}
             headMeta={<Provenance document={record.document} />}
-            text={record.text}
+            text={outlineOf(record.text)}
             panelLabel="Keterangan"
             panel={
               <>
@@ -132,7 +133,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
                     others={record.comparable}
                   />
                 </Facts>
-                <Toc text={record.text} />
+                <Toc text={outlineOf(record.text)} />
               </>
             }
           >

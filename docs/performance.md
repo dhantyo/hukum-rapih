@@ -31,9 +31,19 @@ We tried computing comparison diffs in the browser with a port of the pipeline's
 
 Hydrating the plain law text created a reactive owner for each DOM node. On UU 11/2020 that was 44% of main-thread time, about 13 s of blocking time at 4× throttle, and 245 MB of heap. The text has no interactive parts of its own.
 
-- **Leave inert text unhydrated.** `LawText` (`web/src/components/law-text.tsx`) renders the plain text inside `<NoHydration>`. The same page went to 5.2 s of blocking time and 12 MB of heap (PR #36).
+- **Leave inert text unhydrated.** `LawText` (`web/src/components/law-text.tsx`) rendered the plain text inside `<NoHydration>`. The same page went to 5.2 s of blocking time and 12 MB of heap (PR #36).
 - **The trade-off.** A handler or ref inside the unhydrated tree never runs, so attach listeners outside it. Links inside it get no hover preload.
-- **Serialized data is cheap in CPU but costs bytes.** A page holding only the hydration data ran about 0.7 s of long tasks on UU 11/2020. That data is still about half of a law page's compressed HTML.
+- **Serialized data is cheap in CPU but costs bytes.** A page holding only the hydration data ran about 0.7 s of long tasks on UU 11/2020. That data was about half of a law page's compressed HTML, because `getLaw` sent the whole text a second time for the page to hydrate against.
+
+### Ship a law's own text as a server component (2026-12-09)
+
+`NoHydration` kept the text from hydrating, but the page still carried it twice: once as markup, once in the hydration data. A law's own text is now a Solid server component, `getLawTextView` (`web/src/lib/law-text-view.tsx`). It is a `prerendered()` server function, so the crawl renders it at build and it never runs on the Worker. The page holds only its markup, and a client navigation reads the baked artifact from `_static/`. `getLaw` sends an outline instead of the text (`web/src/lib/text-outline.ts`: BAB and pasal without their content, the anchors, which parts exist), which is all the contents, the settings and the header read. A comparison reads the full text from `getLawText`, which the view bakes for every law that has a text.
+
+- **The rule.** Text that the page only shows ships as server markup. The client gets data only for what it computes with.
+- **Behaviour on the text stays document-level.** A server component cannot hold handlers, so the fold listener (`useFolds`) and the preference effects (`useLawTextPreferences`) stay in `LawText`, outside the view, and work on the server markup. Moving the Penjelasan under each pasal moves DOM nodes that the server rendered.
+- **Measured on UU 11/2020** (static files, the harness above, median of 5, alternating): HTML 7.16 MB to 4.07 MB (895 KB to 420 KB gzip, 413 KB to 270 KB brotli); hydration data 3.2 MB to 85 KB; blocking time 1.85 s to 1.32 s; long tasks 2.26 s to 1.72 s; JS heap 7.2 MB to 4.0 MB; first paint about 1.16 s to 0.39 s. A merged-text address sheds the unused law text too (`/uu/11/2008/`: hydration data 282 KB to 156 KB).
+- **The cost.** The build writes two more files per law with a text (the view and the full text in `_static/`): 6,854 to 10,735 files and 739 MB to 841 MB for the corpus of 2026-12-09, against Cloudflare's 20,000-file limit. A client navigation to a law reads `getLaw`, then the view, one after the other.
+- **Not yet.** Collection and draft texts still use `NoHydration` and still send their text in the hydration data.
 
 ### Native elements beat a component per node
 
@@ -83,5 +93,11 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | /koleksi/bumn/ | 220 ms | static asset |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
 | /cari/hasil/?q=… (no JavaScript) | — | about 10 ms |
+
+2026-12-09, the server-component text on another machine, so compare the two columns with each other, not with the table above:
+
+| Page | `NoHydration` (TBT, heap) | Server component (TBT, heap) |
+|---|---|---|
+| /uu/11/2020/ | 1.85 s, 7.2 MB | 1.32 s, 4.0 MB |
 
 Add a row when a change moves one of these numbers, and give the date and the PR.

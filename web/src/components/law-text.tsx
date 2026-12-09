@@ -1,4 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
+import type { Component } from "solid-js";
 import { createMemo, NoHydration, Show } from "solid-js";
 
 import { indexComparison } from "../lib/compare-index.ts";
@@ -24,11 +25,15 @@ export const PasalText = (props: { node: AknNode }) => (
   <DocumentNodes nodes={props.node.children} />
 );
 
-/** A law's text. Without a comparison it is served as plain HTML that does not hydrate. */
+/**
+ * A law's text. With `served` (a server component) and no comparison it is that component's
+ * markup; else it renders `text`, as plain HTML that does not hydrate when nothing is compared.
+ */
 export const LawText = (props: {
-  text: ReaderText;
+  text?: ReaderText;
   notes?: Record<string, PasalNote[]>;
   comparison?: LawComparison;
+  served?: Component;
 }) => {
   useFolds();
 
@@ -38,9 +43,7 @@ export const LawText = (props: {
     () => props.comparison && indexComparison(props.comparison)
   );
 
-  const plain = () => (compareIndex() === undefined ? props.text : undefined);
-
-  // WARNING: the plain text sits under NoHydration, so only an effect out here can change its parts.
+  // WARNING: the plain text is server markup or under NoHydration, so only an effect out here can change its parts.
   useLawTextPreferences(
     () => law,
     () => ({ text: props.text, comparison: compareIndex() })
@@ -58,23 +61,36 @@ export const LawText = (props: {
       }}
     >
       <Show
-        when={plain()}
-        keyed
+        when={compareIndex() === undefined}
         fallback={
-          <LawBody
-            text={props.text}
-            notes={props.notes}
-            comparison={compareIndex()}
-          />
+          <Show when={props.text}>
+            {(text) => (
+              <LawBody
+                text={text()}
+                notes={props.notes}
+                comparison={compareIndex()}
+              />
+            )}
+          </Show>
         }
       >
-        {(text) => (
-          <div class={css(styles.served)}>
-            <NoHydration>
-              <LawBody text={text} notes={props.notes} />
-            </NoHydration>
-          </div>
-        )}
+        <Show
+          when={props.served}
+          keyed
+          fallback={
+            <Show when={props.text} keyed>
+              {(text) => (
+                <div class={css(styles.served)}>
+                  <NoHydration>
+                    <LawBody text={text} notes={props.notes} />
+                  </NoHydration>
+                </div>
+              )}
+            </Show>
+          }
+        >
+          {(Served) => <Served />}
+        </Show>
       </Show>
     </article>
   );

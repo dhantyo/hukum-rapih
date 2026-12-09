@@ -25,7 +25,7 @@ import {
   readingPreferences,
   size as sizePreference,
 } from "../lib/reading-preferences.ts";
-import type { ReaderText } from "../server/records/reader-text.ts";
+import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -434,16 +434,14 @@ const SizeChoice = () => {
   );
 };
 
-const partsPresent = (text: ReaderText) => [
-  ...(text.preface.length + text.preamble.length > 0
-    ? (["pembukaan"] as const)
-    : []),
+const partsPresent = (text: TextOutline) => [
+  ...(text.opening ? (["pembukaan"] as const) : []),
   "batang" as const,
-  ...(text.conclusions.length > 0 ? (["penutup"] as const) : []),
+  ...(text.closing ? (["penutup"] as const) : []),
 ];
 
 /** The settings popover behind the gear: theme, font and size, and with `text` how that law text is shown and which of its parts (DESIGN.md "Tampilan"). */
-export const ReadingSettings = (props: { text?: ReaderText }) => (
+export const ReadingSettings = (props: { text?: TextOutline }) => (
   <Preferences preferences={readingPreferences}>
     <Popover>
       <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
@@ -466,7 +464,7 @@ export const ReadingSettings = (props: { text?: ReaderText }) => (
               <FontChoice />
               <SizeChoice />
               <FormatChoice />
-              <Show when={text().penjelasan.length > 0}>
+              <Show when={text().explanation}>
                 <PenjelasanChoice />
               </Show>
               <PartChoice present={partsPresent(text())} />

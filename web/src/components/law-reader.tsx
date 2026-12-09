@@ -1,12 +1,16 @@
+import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
 import type { LawComparison } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
+import type { ComparedLaw } from "../lib/law-page.ts";
+import { getLawTextView } from "../lib/law-text-view.tsx";
+import type { OutlinedLaw } from "../lib/laws.ts";
 import { hasMergedVersion } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import { lawHeading } from "../lib/titles.ts";
-import type { Family, LawRecord } from "../server/records/law.ts";
+import type { Family } from "../server/records/law.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -51,18 +55,18 @@ const missingReason = {
   pending: "PDF resminya belum diproses.",
 } as const;
 
-const crumbs = (law: LawRecord) => [
+const crumbs = (law: OutlinedLaw) => [
   { href: "/uu/", label: "Peraturan" },
   { href: `/uu/tahun/${law.year}/`, label: String(law.year) },
   { label: law.cite },
 ];
 
-const familyBase = (law: LawRecord, family: Family) =>
+const familyBase = (law: OutlinedLaw, family: Family) =>
   family.isBase
     ? law.path
     : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
 
-const FamilyStrip = (props: { law: LawRecord; family: Family }) => {
+const FamilyStrip = (props: { law: OutlinedLaw; family: Family }) => {
   const base = () => familyBase(props.law, props.family);
   const merged = () => hasMergedVersion(props.family.versions);
 
@@ -81,7 +85,7 @@ const FamilyStrip = (props: { law: LawRecord; family: Family }) => {
   );
 };
 
-const HeadMeta = (props: { law: LawRecord }) => (
+const HeadMeta = (props: { law: OutlinedLaw }) => (
   <>
     <StatusRow
       status={props.law.status}
@@ -111,7 +115,7 @@ const HeadMeta = (props: { law: LawRecord }) => (
   </>
 );
 
-const Panel = (props: { law: LawRecord; comparison?: LawComparison }) => (
+const Panel = (props: { law: OutlinedLaw; comparison?: LawComparison }) => (
   <>
     <Show when={props.law.text}>
       {(text) => <Toc text={text()} comparison={props.comparison} />}
@@ -182,7 +186,20 @@ const LawCompareBar = (props: { comparison: LawComparison }) => (
   />
 );
 
-const Body = (props: { law: LawRecord; comparison?: LawComparison }) => (
+const OwnText = (props: { path: string; compared?: ComparedLaw }) => {
+  const Served = dynamic(async () => await getLawTextView(props.path));
+
+  return (
+    <LawText
+      text={props.compared?.text}
+      notes={props.compared?.notes}
+      comparison={props.compared?.comparison}
+      served={Served}
+    />
+  );
+};
+
+const Body = (props: { law: OutlinedLaw; compared?: ComparedLaw }) => (
   <>
     <Show
       when={props.law.text}
@@ -204,30 +221,22 @@ const Body = (props: { law: LawRecord; comparison?: LawComparison }) => (
         </div>
       }
     >
-      {(text) => (
-        <>
-          <Show when={props.comparison}>
-            {(comparison) => (
-              <>
-                <LawCompareBar comparison={comparison()} />
-                <ComparisonFailure comparison={comparison()} />
-              </>
-            )}
-          </Show>
-          <LawText
-            text={text() ?? undefined}
-            notes={props.law.notes}
-            comparison={props.comparison}
-          />
-        </>
-      )}
+      <Show when={props.compared?.comparison}>
+        {(comparison) => (
+          <>
+            <LawCompareBar comparison={comparison()} />
+            <ComparisonFailure comparison={comparison()} />
+          </>
+        )}
+      </Show>
+      <OwnText path={props.law.path} compared={props.compared} />
     </Show>
   </>
 );
 
 export const LawReader = (props: {
-  law: LawRecord;
-  comparison?: LawComparison;
+  law: OutlinedLaw;
+  compared?: ComparedLaw;
 }) => {
   const text = () => props.law.text;
 
@@ -239,10 +248,10 @@ export const LawReader = (props: {
       headMeta={<HeadMeta law={props.law} />}
       text={text() ?? undefined}
       panelLabel={text() ? "Daftar isi" : "Keterangan"}
-      panel={<Panel law={props.law} comparison={props.comparison} />}
-      comparing={props.comparison !== undefined}
+      panel={<Panel law={props.law} comparison={props.compared?.comparison} />}
+      comparing={props.compared !== undefined}
     >
-      <Body law={props.law} comparison={props.comparison} />
+      <Body law={props.law} compared={props.compared} />
     </DocLayout>
   );
 };
