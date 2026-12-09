@@ -45,6 +45,11 @@ jobs:
         working-directory: pipeline
         run: uv run hukum-rapih export-corpus --publish "$RUNNER_TEMP/corpus" --public ../web/public
 
+      # The Worker reads the catalog for /cari/hasil/ in shards (web/docs/search.md). `pnpm run build` writes
+      # them; this proves that a search over them answers like a search over the whole catalog.
+      - name: Check the search shards
+        run: node scripts/write-search-shards.ts --check
+
       # The build renders every public page from that corpus (prerender-crawler) into dist/client,
       # which the Worker serves as static assets; the Worker itself only answers search, the
       # citation lookup, the JSON endpoints and /data/<release>/.
@@ -61,6 +66,7 @@ jobs:
           test "$pages" -gt 1000
           test "$files" -lt 20000
           test -z "$(find dist/client -type f -size +25M)"
+          grep -q 'aria-label="Cari teks hukum"' dist/client/cari/index.html
           printf 'Prerendered %s pages, %s asset files.\n' "$pages" "$files" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Install rclone

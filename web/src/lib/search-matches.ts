@@ -59,7 +59,7 @@ const toSearchCollection = (
 
 const tokenCache = new Map<string, string[]>();
 
-const tokensOf = (text: string) => {
+export const tokensOf = (text: string) => {
   const known = tokenCache.get(text);
 
   if (known !== undefined) {
@@ -72,10 +72,13 @@ const tokensOf = (text: string) => {
   return tokens;
 };
 
-const matchesWords = (query: string) => {
-  const words = norm(query)
+export const wordsOf = (query: string) =>
+  norm(query)
     .split(" ")
     .filter((word) => word !== "" && word !== "uu");
+
+const matchesWords = (query: string) => {
+  const words = wordsOf(query);
 
   return (text: string) => {
     const candidates = tokensOf(text);
@@ -89,7 +92,7 @@ const matchesWords = (query: string) => {
 
 const lawTexts = new WeakMap<LawCatalogEntry, string>();
 
-const lawText = (law: LawCatalogEntry) => {
+export const lawText = (law: LawCatalogEntry) => {
   const known = lawTexts.get(law);
 
   if (known !== undefined) {

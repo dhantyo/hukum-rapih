@@ -7,18 +7,8 @@ import { plainPage, plainShell } from "../../lib/plain-search-shell.ts";
 import { searchText } from "../../lib/schemas.ts";
 import { PLAIN_SEARCH_PATH } from "../../lib/search-form.ts";
 import { searchMatches } from "../../lib/search-matches.ts";
-import { readCatalog } from "../records/catalog.ts";
-
-interface Assets {
-  fetch: (request: Request) => Promise<Response>;
-}
-
-declare module "@solidjs/web" {
-  interface RequestEventLocals {
-    /** The static assets of this build; the Worker passes its binding. */
-    assets?: Assets;
-  }
-}
+import { readSearchCatalog } from "../records/search-catalog.ts";
+import type { Assets } from "../records/search-catalog.ts";
 
 const SEARCH_PAGE_PATH = "/cari/";
 
@@ -63,7 +53,12 @@ export const plainSearch: StartMiddleware = async (event, proceed) => {
   const page = await searchShell(request, event.locals.assets);
 
   const matches =
-    query === "" ? undefined : searchMatches(query, await readCatalog());
+    query === ""
+      ? undefined
+      : searchMatches(
+          query,
+          await readSearchCatalog(query, request, event.locals.assets)
+        );
 
   const results =
     matches === undefined
