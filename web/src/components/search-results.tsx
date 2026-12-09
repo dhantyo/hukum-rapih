@@ -3,7 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createSignal, For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
 
-import { plainSearchUrl, searchUrl } from "../lib/search-form.ts";
+import { searchUrl } from "../lib/search-form.ts";
 import type {
   SearchArticle,
   SearchCollection,
@@ -252,7 +252,7 @@ export const SearchExamples = () => {
             <Show when={index() > 0}>{", "}</Show>
             <a
               class={css(linkStyles.base)}
-              href={plainSearchUrl(example)}
+              href={searchUrl(example)}
               onClick={(event) => {
                 event.preventDefault();
                 navigate(searchUrl(example));

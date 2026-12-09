@@ -178,7 +178,6 @@ const LawCompareBar = (props: { comparison: LawComparison }) => (
           ]
     }
     href={columnsHref}
-    action="./"
     summary={summaryOf(props.comparison)}
     sticky
     onlyChanged

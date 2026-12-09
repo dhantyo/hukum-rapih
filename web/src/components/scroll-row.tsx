@@ -63,8 +63,8 @@ const styles = stylex.create({
  * A row of columns that keep a readable width and scroll sideways when they do not fit, in a
  * ui-sdk scroll area: the browser still scrolls (wheel, Shift and wheel, touch, keys and
  * find-in-page), the area adds a styled bar held at the bottom of the window. `minWidth` is the width the columns need side by side, so a row
- * that fits never scrolls. `head` is a header row: shown in the content without a script, and
- * with one kept under the site header while the rows scroll down and carried sideways with them.
+ * that fits never scrolls. `head` is a header row, kept under the site header while the rows scroll
+ * down and carried sideways with them.
  */
 export const ScrollRow = (props: {
   label: string;

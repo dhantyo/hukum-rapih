@@ -66,19 +66,14 @@ export const versionName = (version: VersionChoice) =>
     ? `${version.label} · ${tanggal(version.date)}`
     : version.label;
 
-/**
- * One version picker. It is a ui-sdk Select named like the search parameter it fills, so a
- * GET form submits the choice (`v`, once for each column).
- */
+/** One version picker: a ui-sdk Select that reports the version picked. */
 export const VersionPicker = (props: {
-  name: string;
   label: string;
   versions: VersionChoice[];
   value: string;
   onPick?: (id: string) => void;
 }) => (
   <Select
-    name={props.name}
     defaultValue={props.value}
     items={props.versions.map((version) => ({
       value: version.id,

@@ -83,8 +83,7 @@ export const FoldChevron = (props: { flexItem?: boolean }) => (
   />
 );
 
-/** A native `<details>` that is open in the HTML, so the text reads without JavaScript, and
- * folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */
+/** A native `<details>` that is open in the HTML and folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */
 export const Fold = (props: {
   id?: string;
   top?: boolean;

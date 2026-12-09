@@ -12,8 +12,8 @@ request.
 - Routes are a config list in `src/router.tsx`. Pages are lazy `routes/*.tsx` files, each with a
   `preload` that calls the same `query` as the page.
 - Each server function is wrapped once in `src/lib/queries.ts`.
-- Pages render with `renderMode: 'async'`, so a visitor without JavaScript never sees a
-  `<Loading>` fallback.
+- Pages render with `renderMode: 'async'`, so the HTML of a page is complete when the server
+  sends it, with no `<Loading>` fallback in it.
 - No redirect adds the trailing slash (a middleware did until 2026-12-09); the asset layer's default handling serves prerendered pages with or without the slash.
 - Plain `<a>` links; the router intercepts them and preloads on hover, focus and touch.
 - Conventions and the pitfalls found while porting are in `web/AGENTS.md` and the topic docs it lists in `web/docs/`.

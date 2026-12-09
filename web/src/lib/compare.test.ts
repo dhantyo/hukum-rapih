@@ -115,9 +115,8 @@ describe(pickColumns, () => {
     });
   });
 
-  it("takes the versions of a comma list or a repeated field, in order", () => {
+  it("takes the versions of a comma list, in order", () => {
     expect(pickColumns(ids, { v: "d,a,c" }).columns).toStrictEqual([3, 0, 2]);
-    expect(pickColumns(ids, { v: ["b", "c"] }).columns).toStrictEqual([1, 2]);
   });
 
   it("sets one version against the one before it, the first against the next", () => {

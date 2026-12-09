@@ -20,7 +20,7 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 On the free plan a Worker gets 10 ms of CPU per request. An uncached render of UU 11/2020 took about 1,074 ms, and BUMN about 220 ms, so both failed with Error 1102. No tuning of a render gets 100× faster.
 
 - **Prerender every public page at build and serve it as a static asset** (decision 0019). Cloudflare serves the file without running the Worker. Use Solid's own `prerender-crawler`; do not write a crawler.
-- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). Only the no-JavaScript search (`/cari/hasil/`) still renders on the Worker, at about 10 ms per query.
+- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). JavaScript is required (decision 0035), so no page renders on the Worker per request.
 - **An edge cache does not rescue a render that fails.** The first, uncached request still runs into the limit. The Cache API also does nothing on `*.workers.dev`.
 
 ### Ship precomputed results, not engines (2026-11-26)
@@ -47,7 +47,7 @@ Hydrating the plain law text created a reactive owner for each DOM node. On UU 1
 
 ### Native elements beat a component per node
 
-A ui-sdk `Collapsible` per fold measured slower on UU 11/2020 than native `<details>`. `<details>` costs no script, opens on find-in-page and `#pasal-N`, and works without JavaScript. Use a component for the one or two disclosures on a page, never for one per node of a long text. Virtualising the text was ruled out because it breaks Ctrl+F. `content-visibility: auto` keeps the text findable while skipping layout for what is off screen.
+A ui-sdk `Collapsible` per fold measured slower on UU 11/2020 than native `<details>`. `<details>` costs no script, and opens on find-in-page and `#pasal-N`. Use a component for the one or two disclosures on a page, never for one per node of a long text. Virtualising the text was ruled out because it breaks Ctrl+F. `content-visibility: auto` keeps the text findable while skipping layout for what is off screen.
 
 ### Animate transforms from one trigger, never layout properties (2026-11-26)
 
@@ -71,7 +71,7 @@ After #36, about 68% of what remained on UU 11/2020 was native style and layout:
 - **Let ui-sdk use constructed sheets.** A `csp-nonce` meta in `web/src/document.tsx` switches it to adopted stylesheets, and `@layer ui-sdk, reset;` in `web/src/styles/stylex.css` keeps the cascade order. Layout time on UU 11/2020 went from 3.5 s to 0.8 s.
 - **Write page-level state only when it changes.** header-follow wrote a root custom property equal to its default at start-up (`web/src/lib/header-follow.ts`); it now writes only on a change.
 - **Measure what a suspect costs before you fix it.** Rewriting the `<html>` preference attributes with the same values measured free. Patching out Resizable's measurement saved about 90 ms, within noise. Neither was changed.
-- **Next limit.** Rules anchored on `<html>` with `:has()` (`COMPARING`, `FOLDED`, `COLUMNS`, `ONLY_CHANGED`, `SHOW_SAME`) make any insert anywhere restyle the whole document. Stripping them saved about 0.5 s more on UU 11/2020, but they carry the no-JavaScript comparison layout, so replacing them is its own task.
+- **Next limit.** Rules anchored on `<html>` with `:has()` (`COMPARING`, `FOLDED`, `COLUMNS`, `ONLY_CHANGED`, `SHOW_SAME`) make any insert anywhere restyle the whole document. Stripping them saved about 0.5 s more on UU 11/2020, but they set the comparison layout from the DOM, so replacing them with state is its own task.
 
 ## Measured numbers
 
@@ -92,7 +92,7 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | /uu/11/2020/ | 1,074 ms | static asset, no Worker CPU |
 | /koleksi/bumn/ | 220 ms | static asset |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
-| /cari/hasil/?q=… (no JavaScript) | — | about 10 ms |
+| /cari/hasil/?q=… (no JavaScript) | 5–14 ms median, up to 148 ms on a fresh isolate (Cloudflare) | removed, decision 0035 |
 
 2026-12-09, the server-component text on another machine, so compare the two columns with each other, not with the table above:
 

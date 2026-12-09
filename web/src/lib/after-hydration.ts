@@ -1,4 +1,3 @@
-import { isServer } from "@solidjs/web";
 import { createSignal, onSettled } from "solid-js";
 import type * as v from "valibot";
 
@@ -6,13 +5,12 @@ import type { compareSearch } from "./schemas.ts";
 
 type CompareSearch = v.InferOutput<typeof compareSearch>;
 
-let hydrated = isServer;
+// WARNING: prerendered pages have no query string, so `?v=` and `?q=` stay hidden until the page has hydrated, or hydration would not match the HTML.
+let hydrated = false;
 
-const renderedWithComparison = () =>
-  !isServer && document.querySelector("[data-cmp-bar]") !== null;
-
-export const useHydrated = (renderedWith: () => boolean = () => false) => {
-  const [ready, setReady] = createSignal(hydrated || renderedWith());
+/** False on the server and until the page has hydrated, so the first render matches the prerendered HTML; true after. */
+export const useHydrated = () => {
+  const [ready, setReady] = createSignal(hydrated);
 
   onSettled(() => {
     hydrated = true;
@@ -22,8 +20,13 @@ export const useHydrated = (renderedWith: () => boolean = () => false) => {
   return ready;
 };
 
-export const useHydratedSearch = (search: () => CompareSearch) => {
-  const ready = useHydrated(renderedWithComparison);
+/** The address without the versions to compare: what the server renders and the first render shows. */
+export const withoutVersions = (search: CompareSearch) =>
+  ({ ...search, v: undefined }) satisfies CompareSearch;
 
-  return () => (ready() ? search() : { ...search(), v: undefined });
+/** `search` once the page has hydrated, else without `v`: a comparison is built in the browser. */
+export const useHydratedSearch = (search: () => CompareSearch) => {
+  const ready = useHydrated();
+
+  return () => (ready() ? search() : withoutVersions(search()));
 };

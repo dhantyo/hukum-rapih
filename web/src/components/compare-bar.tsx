@@ -363,7 +363,6 @@ const Columns = (props: {
                     <Grip />
                   </Handle>
                   <VersionPicker
-                    name="v"
                     label={`Versi kolom ${index() + 1}`}
                     versions={props.versions}
                     value={idOf(key)}
@@ -422,14 +421,13 @@ const Columns = (props: {
 
 /**
  * The bar of every comparison: its title and summary, the chooser of versions, what the marks
- * mean. `children` are more fields of the same GET form (a filter, quick choices). `action` is
- * where the form without a script goes; `href` is the address of a choice of columns.
+ * mean. `children` are more controls (a filter, quick choices); `href` is the address of a choice
+ * of columns.
  */
 export const CompareBar = (props: {
   versions: VersionChoice[];
   ids: string[];
   href: (ids: string[]) => string;
-  action: string;
   summary: string;
   /** Pinned under the site header while the text scrolls (the reading view). */
   sticky?: boolean;
@@ -484,11 +482,9 @@ export const CompareBar = (props: {
           </Show>
         </div>
       </div>
-      <form method="get" action={props.action}>
-        <Columns versions={props.versions} ids={props.ids} href={props.href} />
-        <Legend />
-        {props.children}
-      </form>
+      <Columns versions={props.versions} ids={props.ids} href={props.href} />
+      <Legend />
+      {props.children}
     </section>
   );
 };

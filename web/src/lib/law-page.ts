@@ -1,9 +1,10 @@
+import { isServer } from "@solidjs/web";
 import { createMemo } from "solid-js";
 import type * as v from "valibot";
 
 import type { PasalNote } from "../server/records/law.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
-import { useHydratedSearch } from "./after-hydration.ts";
+import { useHydratedSearch, withoutVersions } from "./after-hydration.ts";
 import { noteShown } from "./browser-comparison.ts";
 import { preloadCollection } from "./collection-page.ts";
 import { comparisonRequest, placeInText } from "./compare.ts";
@@ -91,11 +92,13 @@ export const preloadLawAddress = (
   const preload = async () => {
     const law = await lawQuery(path);
     const slug = law === null ? undefined : mergedSlug(law);
+    // WARNING: the server answers the address without `v`, as the page renders it; the browser adds `v` after hydration.
+    const asked = isServer ? withoutVersions(search) : search;
 
     if (slug !== undefined && version !== ORIGINAL_TEXT) {
-      preloadCollection(slug, version, search);
+      preloadCollection(slug, version, asked);
     } else {
-      preloadLaw(path, search);
+      preloadLaw(path, asked);
     }
   };
 

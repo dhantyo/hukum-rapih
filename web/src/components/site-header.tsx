@@ -13,7 +13,7 @@ import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { PLAIN_SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
+import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
@@ -196,7 +196,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
               <search class={css(styles.search)} aria-label="Cari cepat">
                 <form
                   class={css(styles.form)}
-                  action={PLAIN_SEARCH_PATH}
+                  action={SEARCH_PATH}
                   method="get"
                   onSubmit={submitSearch}
                 >

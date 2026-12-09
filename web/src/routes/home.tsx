@@ -6,7 +6,7 @@ import { DraftRows, LawRows } from "../components/law-rows.tsx";
 import { slashed } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { PLAIN_SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
+import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
@@ -69,7 +69,7 @@ const Home = () => {
         <search>
           <form
             class={css(styles.search)}
-            action={PLAIN_SEARCH_PATH}
+            action={SEARCH_PATH}
             method="get"
             onSubmit={submitSearch}
           >

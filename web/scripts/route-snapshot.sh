@@ -135,13 +135,6 @@ urls=(
   "$draft/beda/"
   "/ruu/tidak-ada/beda/$older...$newer/"
   /cari/
-  /cari/hasil/
-  '/cari/hasil/?q='
-  '/cari/hasil/?q=ite'
-  '/cari/hasil/?q=pasal+27+ite'
-  '/cari/hasil/?q=uu+11/2008'
-  '/cari/hasil/?q=zzzzqqq'
-  '/cari/hasil/?q=%3Cscript%3E'
 )
 
 # Every ordered pair of versions of three amended laws, on the law page and on the collection page

@@ -48,7 +48,6 @@ describe("the path of a page built ahead of time", () => {
 
   it("refuses what the Worker answers", () => {
     for (const path of [
-      "/cari/hasil/",
       "/cari/laws.json",
       "/uu/11/2008",
       "/koleksi/bumn/perubahan.json",
