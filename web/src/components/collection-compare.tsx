@@ -175,7 +175,6 @@ const PasalFilter = (props: {
     <InputGroup class={css(styles.findGroup)}>
       <Input
         type="search"
-        name="pasal"
         placeholder="mis. 5 atau 17A"
         autocomplete="off"
         class={css(styles.findInput)}
@@ -288,9 +287,9 @@ const Grid = (props: {
  * Compare any number of versions of a collection, a pasal at a time: one column per version,
  * marked against its neighbour. The reader changes the columns in the shared bar, takes a quick
  * choice and narrows the rows to one pasal. The choice lives in the address
- * (`?v=a,b,c&pasal=5`), so a view can be shared and every control is a link or a field of one
- * GET form, which works without a script. A visit to the address gets the pasal that differ from
- * the server; a change made on the page builds them in the browser from the published files.
+ * (`?v=a,b,c&pasal=5`), so a view can be shared and every control is a link or a handler. The
+ * browser builds the pasal that differ from the published files, on a visit to the address and on
+ * every change made on the page.
  */
 export const CollectionCompare = (props: {
   comparison: Comparison;
@@ -331,7 +330,6 @@ export const CollectionCompare = (props: {
           versions={versions()}
           ids={ids()}
           href={(next) => columnsHref(next, pasal())}
-          action="./"
           summary={
             props.comparison.chosen.length > 0
               ? summaryOf(counted(), props.comparison.chosen.length, pasal())
