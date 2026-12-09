@@ -6,32 +6,36 @@ closer to a well-made official gazette than to a startup. Indonesian first.
 
 Direction taken from legislation.gov.uk, Fedlex (Switzerland), the GOV.UK design system and
 La Fabrique de la Loi (looked at 2026-11-21): metadata panel beside the text, breadcrumbs,
-version timeline, table of contents, prominent search, white page, one link color, status
-colors. Not copied: no logos, crests or brand assets of those sites.
+version timeline, table of contents, prominent search, one link color, status
+colors. The look is ink on paper (see Color). Not copied: no logos, crests or brand assets of those sites.
 
 Tokens live in `web/src/styles/tokens.stylex.ts` as literal StyleX tokens; components use the names, never raw values.
 
 ## Color
 
-| Token | Light | Dark | Role |
-|---|---|---|---|
-| `--bg` | `#ffffff` | `#111418` | page |
-| `--bg-subtle` | `#f5f6f7` | `#181c21` | side panels, table heads, code |
-| `--surface` | `#ffffff` | `#1c2127` | cards on subtle backgrounds |
-| `--text` | `#1b1f24` | `#e6e8eb` | body text (15.9:1 / 14.6:1) |
-| `--text-muted` | `#59616b` | `#a3abb5` | meta, captions (6.3:1 / 7.6:1) |
-| `--line` | `#dde1e5` | `#2d343c` | borders, rules |
-| `--line-strong` | `#808993` | `#69727d` | edges of controls: inputs, buttons, chips, "Aa" (3.6:1 / 3.8:1 on `--bg`; WCAG 1.4.11 asks 3:1) |
-| `--primary` | `#1d4f91` | `#8cb4f0` | links, buttons, focus, current nav (7.9:1 / 8.6:1) |
-| `--primary-bg` | `#e8f0fa` | `#1a2a40` | selected items, highlights |
-| `--ok` | `#17683a` | `#6fcf97` | *berlaku*, *Resmi* |
-| `--warn` | `#8a5a00` | `#e7b75f` | *diubah*, *berubah*, low confidence |
-| `--gone` | `#6b7280` | `#9aa3ad` | *dicabut*, *tidak berlaku*, not found |
-| `--ins-bg` / `--ins-text` | `#e3f4e8` / `#14532d` | `#163a24` / `#b9ecc8` | inserted text in comparisons |
-| `--del-bg` / `--del-text` | `#fbe4e4` / `#7f1d1d` | `#43201f` / `#f6c3c0` | deleted text in comparisons |
-| `--mod-bg` / `--mod-text` | `#fbefd5` / `#6b4400` | `#3d2f12` / `#f3d9a4` | reworded text in comparisons (Fedlex "modified"; 7.5:1 / 9.5:1) |
+Ink on paper. The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`,
+each a `light-dark()` pair; that file holds every value, this section holds the rules.
 
-No brand red: in this product red means "deleted". No gradients.
+- **Paper, not white.** The page is a warm off-white (`background`), with a slightly deeper
+  tone for panels and table heads (`backgroundSubtle`). Dark mode is warm charcoal paper with
+  cream ink, never blue-black and never pure black.
+- **Soft ink, not black.** Body text is a softened near-black (`text`), about 12:1 to 14:1 on
+  the paper, never #000 on #fff (21:1 strains the eyes over long reading). Meta and captions use
+  `textMuted`, at least 4.5:1.
+- **One accent, deep ink-blue** (`accent`): links, focus, the current place in navigation, the
+  version on screen. Nothing else is coloured to attract the eye. No brand red, no black-and-red
+  Swiss scheme (tried 2026-12-09 and dropped: too harsh to read), no bright blue.
+- **Rules are hairlines.** `line` for separators, `lineStrong` for the edge of a control (3:1
+  against the paper, WCAG 1.4.11). Nothing is boxed, filled or shadowed to separate it.
+- **Status uses muted tones:** `ok` (berlaku, Resmi), `warn` (diubah, incomplete, low confidence),
+  `gone` (dicabut, tidak berlaku, not found). Status is a short word, never only a colour.
+- **Comparison marks are soft tints** (`insBackground`/`insText`, `delBackground`/`delText`,
+  `modBackground`/`modText`) whose text stays above 7:1 on its tint. The tints stay close to the
+  paper; red and green are earthy, never neon. Deleted also means struck through, so the meaning
+  never rests on colour alone.
+- **Never go back:** no pure white or pure black grounds, no saturated primary colours, no
+  gradients. A new colour is a token with a role here first; a component never writes a colour.
+- `scrim` dims the page behind the phone drawer and dialogs.
 
 ## Typography
 
@@ -40,8 +44,8 @@ No brand red: in this product red means "deleted". No gradients.
 - **Source Serif 4** (variable): the legal text itself (pasal, ayat, penjelasan), so the law
   reads like a document and the interface like a tool.
 - The law-text face depends on the format (decision 0009): **Atkinson Hyperlegible Next** in
-  Modern (the default), **Source Serif 4** in Asli. Readers can change it with the "Aa" control
-  in the header (`web/src/components/reading-settings.tsx`, stored in their browser), separately for
+  Modern (the default), **Source Serif 4** in Asli. Readers can change it in the settings
+  popover (`web/src/components/reading-settings.tsx`, stored in their browser), separately for
   each format: Source Serif 4, Literata, Public Sans, Atkinson Hyperlegible Next; size normal
   or large (shared). Components keep using `--font-law` / `--fs-law`, which the choice
   overrides.
@@ -71,7 +75,7 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped (buttons, the "Aa" control). Page width 72rem (`--page`; 100rem `--page-wide` while comparing versions); reading column 42rem; side panel 17rem by default; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped (buttons, the gear). Page width 72rem (`--page`; 100rem `--page-wide` while comparing versions); reading column 42rem; side panel 17rem by default; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages: breadcrumbs, title block, then two columns: side panel (Versi, table of
 contents, facts; sticky) and the text (`web/src/components/doc-layout.tsx`). On wide screens the
@@ -90,44 +94,31 @@ with the page. Further down, the first step down slides it away and the first st
 back in whole (0.24s ease-out), however small the step: one motion each way, never a header
 half shown by the scroll and then snapped. (The retired Astro site brought
 it back by the distance scrolled and settled a half-shown header after 140ms; a short wheel step
-showed it half, then full.) Script only switches its mode; the browser runs the slide. It stays while "Aa" is open or focus is in it, and tucks away
+showed it half, then full.) Script only switches its mode; the browser runs the slide. It stays while the settings popover is open or focus is in it, and tucks away
 after a jump within the page. Sticky things below it (side panel, comparison bar) sit at
 `--header-shown`: its height while pinned, else 0.
 
 ## Shape and depth
 
-Radius `--r-sm` 4px (badges, inputs, buttons), `--r-md` 8px (cards, panels). No shadows except
-`--shadow-pop` for floating things (popovers, the phone drawer and its button). Borders do the
-separating.
+Square corners (`size.radius` and `size.radiusMd` are 0). No shadows and no filled cards:
+borders and space do the separating; floating things (popovers, tooltips, the phone drawer) are
+a paper surface with a `lineStrong` edge. A notice is one line with a thin rule on its start edge.
 
 ## Components
 
-- **Header**: site name, main nav (Peraturan · RUU · Tentang), search field on every page.
+- **Header**: site name, main nav (Peraturan · Sedang dibahas · Tentang), search field on every page except home, and a gear button that opens the settings popover.
 - **Breadcrumbs**: muted, `›` separated.
-- **Status badge**: small pill, colored text and border, no fill (berlaku/diubah/dicabut;
+- **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
-- **Status banner** (law pages, above the text): a repealed law says "sudah tidak berlaku" and
-  links to what repealed it (border `--gone`); an amended law says the text is the original
-  wording and links to the latest merged version (border `--warn`). Pattern from
-  legislation.gov.uk and Fedlex. `web/src/components/law-banners.tsx`.
-- **Versi** (side panel, first; `web/src/components/law-panel.tsx`): every version of a law family,
-  oldest first, like Fedlex's "All versions of this law": date, "Teks asli" / "Setelah UU
-  3/2020", what it changed, "belum lengkap" when incomplete; dots `--ok` (in force), `--gone`
-  (earlier), dashed (a known amendment we lack). The version on screen gets `--primary-bg`.
-  Data: each record's `history` (decision 0010).
-- **Merged text** (Koleksi page; `web/src/components/collection-reader.tsx`, decision 0010): the latest
-  version of a law family, merged automatically; older versions at `/koleksi/<slug>/<date>/`.
-  Same reading view as a law page. Above it a banner (`merged-banner.tsx`): "Teks gabungan per
-  <date>, disusun otomatis", what it merges, "bukan teks konsolidasi resmi", and when incomplete
-  (`--warn` border) exactly what is missing. Under each changed pasal: "Diubah oleh / Disisipkan
-  oleh / Dihapus oleh UU n/yyyy"; a change whose wording could not be read keeps the previous text
-  and says so (`--bg-subtle` tint).
-- **Jump target**: the pasal a link jumped to gets `--primary-bg`, which fades out after about two
+- **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dicabut oleh X", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. No banner boxes; "belum lengkap" is one short note naming what is missing.
+- **Version strip** (`web/src/components/version-strip.tsx`, decision 0031): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. Data: each record's `history` (decision 0010).
+- **One address per law** (decision 0031): `/uu/<nomor>/<tahun>/` opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
+- **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
 - **Fact list** (side panel): label above value, `--fs-sm`.
 - **Table of contents**: BAB headings with their pasal range; current item marked with
-  `--primary` left border. The BAB being read opens to a grid of its pasal numbers (the pasal in
-  view on `--primary-bg`); laws without BAB show the grid of all pasal. A "Ke pasal" box lists the pasal
+  `accent` left border. The BAB being read opens to a grid of its pasal numbers (the pasal in
+  view on `backgroundSubtle`); laws without BAB show the grid of all pasal. A "Ke pasal" box lists the pasal
   whose number starts with what is typed; picking one jumps to `#pasal-<n>`.
 - **Law text**: serif, hanging numbers for ayat/huruf/angka. Two formats, chosen by the reader
   ([decision 0009](docs/decisions/0009-law-view-asli-modern.md)); the text is the same, only
@@ -156,18 +147,12 @@ separating.
     "Angka 3" shown as (1), d., 3. in Modern.
   - Each pasal has a short anchor `#pasal-27` (first pasal with that number) beside its Akoma
     Ntoso eId; "#" after the heading links to it (on hover; always on touch screens).
-  - Long laws use `content-visibility: auto` per chapter. Print: text, title and status banner
-    only, always light, everything unfolded.
-- **Reading settings ("Aa" in the header)**: one popover for how text is shown. Every page:
-  font and size. Pages with a law or draft text add, first: Format (Modern/Asli, option rows
-  like the fonts), Penjelasan (chips: Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup
-  jelas"), Bagian yang ditampilkan (chips: Pembukaan, Batang tubuh, Penutup). Option rows and
-  chips are native radios/checkboxes; the checked one gets `--primary-bg`. Remembered in the
-  browser (`hb-font`, `hb-size`, `hb-view`), applied before first paint.
+  - Long laws use `content-visibility: auto` per chapter.
+- **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Format (Modern/Asli), Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes the accent border.
 - **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing
   everything turns the text into an outline of BAB and Pasal.
 - **Synopsis (comparison)**: two columns, old left, new right, one row per pasal pair;
-  deletions `--del-*`, insertions `--ins-*`; one inline column on phones.
+  deletions `del*`, insertions `ins*`; one inline column on phones.
 - **Comparing versions in place** (`web/src/components/compare-bar.tsx`, decision 0010; replaces the
   Perubahan page). Always the whole law, and the reader stays put: "Diubah oleh UU 3/2020" under
   a pasal compares the version before that amendment with the one it made, keeping that pasal
@@ -175,15 +160,15 @@ separating.
   Every changed pasal opens in place (a pasal the text lacks is placed after its neighbour);
   rows pair by ayat / item number, so "8. Dihapus." sits beside the old item 8.
   - Sticky bar: title, "n pasal berbeda", "Yang berubah saja", "Tutup"; under it one **module
-    per column**, centred over it, joined by a rail (`--line-strong`), a round swap button in
-    the middle. A module is a raised pill (`--shadow-sm`, `--r-md`) with a grip and the
+    per column**, centred over it, joined by a rail (`lineStrong`), a round swap button in
+    the middle. A module is a hairline-edged tag with a grip and the
     version's citation ("UU 3/2020", never "Teks asli" / "Setelah"). Drag a module across, or
     press swap: the columns slide with it; where they cross, the column not held fades.
-  - Colours are chronological whichever side a version is on: inserted `--ins-*`, deleted
-    `--del-*` struck, reworded `--mod-*` (struck on the older side), "Dihapus." in `--gone`
-    italic, "tidak ada padanan" grey italic on `--bg-subtle`.
-  - Contents: BAB with changes open, with counts per kind; pasal cells tinted `--ins-*`,
-    `--del-*` (struck) or `--mod-*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
+  - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
+    `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
+    italic, "tidak ada padanan" grey italic on `backgroundSubtle`.
+  - Contents: BAB with changes open, with counts per kind; pasal cells tinted `ins*`,
+    `del*` (struck) or `mod*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
     minus, dot), never font glyphs.
   - Width: the page widens to `--page-wide`; unchanged text stays at `--measure`. From 1500px
     the side panel stays; 961–1499px it folds to its rail; up to 960px one inline column, no
@@ -191,8 +176,7 @@ separating.
   - Motion (motion.dev): springs (`visualDuration` 0.38, `bounce` 0.18) for drag, swap and
     changes growing out of the text they replace; quick ease-in (0.16s) for things leaving.
     Nothing animates under reduced motion.
-- **Buttons**: primary (filled `--primary`), secondary (outline), quiet (text). Focus: 3px
-  outline `--primary` with 2px offset, always visible on keyboard focus.
+- **Buttons**: one style (`styles/button.ts`): hairline edge, accent text, a subtle paper fill on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
 - **Lists of laws**: rows, not cards: title, number/year, status badge, one line of meta.
 
 ## Imagery and icons
