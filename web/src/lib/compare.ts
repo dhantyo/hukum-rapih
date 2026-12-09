@@ -100,9 +100,9 @@ export interface ColumnSelection {
   columns: readonly number[];
 }
 
-/** The `v` of the search: a comma list, or the field repeated by a GET form. */
+/** The `v` of the search: a comma list. */
 export interface CompareRequest {
-  v?: string | string[];
+  v?: string;
 }
 
 const SEPARATOR = ",";
@@ -148,10 +148,7 @@ export const pickColumns = (ids: string[], request: CompareRequest) => {
     return notAsked;
   }
 
-  const named = [request.v]
-    .flat()
-    .flatMap((entry) => entry.split(SEPARATOR))
-    .filter((id) => id !== "");
+  const named = request.v.split(SEPARATOR).filter((id) => id !== "");
 
   const columns = named.map((id) => ids.indexOf(id));
 

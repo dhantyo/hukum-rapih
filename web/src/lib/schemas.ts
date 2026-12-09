@@ -19,7 +19,6 @@ export const collectionVersion = matching(`(?:latest|${VERSION_DATE})`);
 /** The version segment of a law's address: its original text or a merged version's date. */
 export const lawVersion = matching(`(?:asli|${VERSION_DATE})`);
 
-const MAX_COLUMNS = 32;
 const VERSION_ID = "[a-z0-9_-]+";
 const RELEASE_ID = "[a-z0-9][a-z0-9-]{0,63}";
 const COMPARISON_FILE = `(?:index|${VERSION_ID}\\.\\.\\.${VERSION_ID})`;
@@ -32,14 +31,11 @@ export const comparisonFilePath = matching(
   `/data/${RELEASE_ID}/collections/${SLUG}/comparisons/${COMPARISON_FILE}\\.json`
 );
 
-const compareVersions = v.union([
-  v.pipe(
-    v.string(),
-    v.regex(new RegExp(`^(?:${VERSION_ID}(?:,${VERSION_ID})*)?$`, "u")),
-    v.maxLength(1024)
-  ),
-  v.pipe(v.array(matching(VERSION_ID)), v.maxLength(MAX_COLUMNS)),
-]);
+const compareVersions = v.pipe(
+  v.string(),
+  v.regex(new RegExp(`^(?:${VERSION_ID}(?:,${VERSION_ID})*)?$`, "u")),
+  v.maxLength(1024)
+);
 
 /** The versions a page compares: `v` lists any number of them, one column each, left to right.
  * One version stands for it against the one before it; an empty `v` for the first against the
@@ -90,10 +86,7 @@ export const searchText = v.fallback(
 );
 
 export const compareSearch = v.object({
-  v: v.fallback(
-    v.optional(v.union([v.string(), v.array(v.string())])),
-    undefined
-  ),
+  v: v.fallback(v.optional(v.string()), undefined),
   pasal: v.fallback(v.optional(v.string()), undefined),
 });
 
