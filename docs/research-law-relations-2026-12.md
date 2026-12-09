@@ -124,10 +124,10 @@ Identifier ontology property. "Now" is what the pipeline does today.
 
 | Relation | Signal in the text | Texts | AKN | ELI | Now |
 |---|---|---:|---|---|---|
-| Revocation, whole law | "dicabut dan dinyatakan tidak berlaku" (item 146), usually in the Ketentuan Penutup | 291 | `textualMod` repeal on the work, `eventRef type="repeal"` | `repeals` | from titles only (7); text rule decided (decision 0025) |
-| Revocation of some pasal | "Pasal 5 … Undang-Undang … dicabut" | 22 | `textualMod` repeal on the provisions | `repeals` (partial) | decided, not built |
-| Withdrawal before entry into force | "ditarik kembali dan dinyatakan tidak berlaku" (items 149, 226) | 2 | `forceMod` endOfEnactment | `repeals` | not read |
-| Older wording | "(dinyatakan) tidak berlaku lagi" | 177 | as revocation | `repeals` | not read |
+| Revocation, whole law | "dicabut dan dinyatakan tidak berlaku" (item 146), usually in the Ketentuan Penutup | 291 | `textualMod` repeal on the work, `eventRef type="repeal"` | `repeals` | built: `revocations.py` reads the closing provisions and older laws' decision clause (2026-12-09) |
+| Revocation of some pasal | "Pasal 5 … Undang-Undang … dicabut" | 22 | `textualMod` repeal on the provisions | `repeals` (partial) | built: subtype `sebagian` with the pasal or the matter named |
+| Withdrawal before entry into force | "ditarik kembali dan dinyatakan tidak berlaku" (items 149, 226) | 2 | `textualMod` repeal, subtype `ditarik_kembali` (decision 0031) | `repeals` | built; none found in UU and Perppu yet |
+| Older wording | "(dinyatakan) tidak berlaku lagi" | 177 | as revocation | `repeals` | built, as revocation |
 | Perppu rejected by the DPR | a separate UU "tentang Pencabutan Peraturan Pemerintah Pengganti Undang-Undang", which also settles its consequences (Pasal 52 ayat 5-7) | few | `forceMod` endOfEnactment | `repeals` | from the title |
 | Deferred revocation | ends when the replacing law enters into force (UU 6/1969 Pasal 2, Lampiran III) | rare | `forceMod` endOfEnactment with a condition | `repeals` | not read |
 | Lapse with the base law | an amending law whose only content is changes to a revoked law (derived, decision 0025) | derived | `efficacyMod` endOfEfficacy | none | decided, not built |
@@ -343,7 +343,8 @@ These hold for every type and extend the decided rules for UU (`docs/research-mk
 2. **Two signals make a relation clean.** Menimbang and the body, title and Pasal I, a PP's
    Menimbang and the UU's delegating ayat, or our text and an MK or MA ruling. One signal is
    stored as reported, not shown as fact. BPK's status lists never count as a signal
-   (decision 0025).
+   (decision 0025). Revocations are the exception: the target check of rule 3 is their second
+   signal (measured below).
 3. **Every target must resolve.** The cited law exists in our data (or is kept as citation text
    with no id), and the cited pasal, ayat or huruf exists in the target's text *as in force on
    the source's date*. A target that does not resolve is reported, never guessed.
@@ -353,6 +354,34 @@ These hold for every type and extend the decided rules for UU (`docs/research-mk
    only clear machine misreads are fixed, decision 0013).
 5. **Each relation records its evidence** (which signals, at which eIds) and its kind from
    decision 0031, so a person can check it and a better parser can redo it.
+
+### Revocations in UU and Perppu, measured (2026-12-09)
+
+`revocations.py` applies rules 1, 3, 4 and 5 to every stored UU and Perppu text
+(`hukum-rapih relations`).
+
+- **What it finds.** 844 revocations stated in 523 laws: 533 clean, 311 reported. 147 come from
+  the decision clause of older laws ("MEMUTUSKAN: Dengan mencabut: …"), which Lampiran II does not
+  describe but laws from the 1940s to the 1980s use. 253 are partial: a pasal list or ranges ("Pasal 314
+  sampai dengan Pasal 412") or a matter ("ketentuan yang mengatur mengenai Kota Bogor dalam",
+  "sepanjang berkaitan dengan …"). Clean revocations of a whole law raised `revokes` from 7 links
+  (titles and peraturan.go.id's status) to 334.
+- **Why some are only reported.** 206 name no UU, UU Darurat or Perppu (Staatsblad, ordonansi,
+  PP: kept as words), 97 name a law we do not hold (UU Darurat, Pnps, Perppu not imported), and
+  8 name a pasal that the target's text does not have.
+- **Against BPK.** BPK's "Mencabut" lists 451 pairs; 412 have a target we hold and 316 of those
+  are read. Of the 96 not read, 36 are amenders in a chain ("sebagaimana telah diubah dengan …"),
+  which decision 0025 leaves out on purpose; the rest are mostly not stated as a revocation in
+  the text (forming a new region, keeping a law in force for a year, the enacting UU of a Perppu)
+  and a few wordings not read yet (see `docs/open-items.md`). The reader finds 30 clean
+  revocations of a whole law that BPK lacks; 17 of them revoke a Perppu, 12 of those from the
+  1960s.
+- **Rule 2 for revocations.** Of the 533 clean ones, 334 also have the target in the Menimbang
+  or the title; 199 have the body alone. Requiring two signals would hide a third of correct
+  revocations, while the body's closing provisions are where the law itself acts. For
+  revocations the second signal is therefore the target check of rule 3 (a record we hold, not
+  newer than the revoking law, every named pasal in its text); the Menimbang and title are kept
+  as `evidence`, so a stricter view can still be computed.
 
 ## Sources
 

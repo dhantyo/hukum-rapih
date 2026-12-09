@@ -1,6 +1,6 @@
 """Relationships between regulations: which law amends, revokes or enacts which.
 
-Two sources, both already in data/ (no download needed):
+Three sources, all already in data/ (no download needed):
 
 1. Titles ("tentang"): "PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 11 TAHUN 2008 ...",
    "MENGUBAH DAN MENAMBAH UNDANG-UNDANG NO. 12 TAHUN 1956", "PENCABUTAN UNDANG-UNDANG ...",
@@ -8,6 +8,10 @@ Two sources, both already in data/ (no download needed):
    UNDANG-UNDANG".
 2. The amending law's own text, which states what it changes: "Ketentuan ayat (3) Pasal 31
    diubah", "disisipkan 2 (dua) pasal, yakni Pasal 45A dan Pasal 45B", "Pasal 9 dihapus".
+3. A UU's or Perppu's closing provisions and decision clause, which state what they revoke
+   ("Undang-Undang Nomor 5 Tahun 1962 … dicabut dan dinyatakan tidak berlaku"); read by
+   ``revocations.py`` into the record's ``relations`` (decision 0031), each marked ``clean`` or
+   ``reported``. A clean revocation of a whole law is also a ``revokes`` below.
 
 Written into each record's ``relationships``: the amending law gets ``amends`` (with the pasal it
 changes), ``revokes`` and ``enacts``; the target gets ``amended_by`` / ``revoked_by`` /
@@ -195,14 +199,29 @@ def build(data_dir: Path) -> dict[str, int]:
     recs = {k: load_record(p) for k, p in paths.items()}
     rel = {k: {"amends": [], "amended_by": [], "revokes": [], "revoked_by": [],
                "enacts": [], "enacted_by": [], **{key: [] for key in FORCE_KEYS}} for k in recs}
+    from . import revocations
+
+    pasal: dict[str, set[str]] = {}
+
+    def pasal_of(i: str) -> set[str]:
+        if i not in pasal:
+            pasal[i] = _pasal_numbers(recs[i], paths[i].parent) if i in recs else set()
+        return pasal[i]
+
+    stated: dict[str, list[dict]] = {}          # what each UU and Perppu's own text says
     for k, rec in recs.items():
         found = from_title(rec.get("tentang") or "")
         found["amends"] += of_constitution(rec)
         text = ""
-        if found["amends"] or rec["type"] == "keppres":
+        if found["amends"] or rec["type"] in ("keppres", "uu", "perppu"):
             for v in rec.get("versions") or []:
                 if v.get("text") and (paths[k].parent / v["text"]).exists():
                     text = (paths[k].parent / v["text"]).read_text()
+        if rec["type"] in ("uu", "perppu") and text:
+            stated[k] = revocations.relations(rec, text, recs, pasal_of)
+            for r in stated[k]:                 # a clean revocation of the whole law
+                if r["confidence"] == "clean" and r.get("subtype") in (None, "ditarik_kembali"):
+                    found["revokes"].append(r["target"])
         if rec["type"] == "keppres" and text:
             for key, ids in force_in_text(text).items():
                 for target in ids:
@@ -221,7 +240,7 @@ def build(data_dir: Path) -> dict[str, int]:
                 rel[k]["amends"].append(entry)
                 if entry["id"] in rel:
                     rel[entry["id"]]["amended_by"].append(k)
-        for target in found["revokes"]:
+        for target in dict.fromkeys(found["revokes"]):
             rel[k]["revokes"].append(target)
             if target in rel:
                 rel[target]["revoked_by"].append(k)
@@ -262,7 +281,7 @@ def build(data_dir: Path) -> dict[str, int]:
                     entry["changes"] = _checked(entry["changes"], known)
 
     stats = {"amends": 0, "revokes": 0, "enacts": 0, "reinstates": 0, "ends": 0,
-             "with_changes": 0, "updated": 0}
+             "with_changes": 0, "stated_clean": 0, "stated_reported": 0, "updated": 0}
     for k, rec in recs.items():
         r = rel[k]
         for key in FORCE_KEYS:                  # rare: kept out of the other records
@@ -271,8 +290,15 @@ def build(data_dir: Path) -> dict[str, int]:
         for key in ("amends", "revokes", "enacts", "reinstates", "ends"):
             stats[key] += len(r.get(key, []))
         stats["with_changes"] += sum(1 for a in r["amends"] if a.get("changes"))
-        if rec.get("relationships") != r:
+        for stated_rel in stated.get(k, []):
+            stats[f"stated_{stated_rel['confidence']}"] += 1
+        changed = rec.get("relationships") != r or rec.get("relations") != (stated.get(k) or None)
+        if changed:
             rec["relationships"] = r
+            if stated.get(k):
+                rec["relations"] = stated[k]
+            else:
+                rec.pop("relations", None)
             save_record(paths[k], rec)
             stats["updated"] += 1
     return stats
