@@ -1,6 +1,13 @@
 import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, For, onSettled, Show, useContext } from "solid-js";
+import {
+  createMemo,
+  createSignal,
+  For,
+  onSettled,
+  Show,
+  useContext,
+} from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
@@ -158,10 +165,11 @@ export const SiteHeader = (props: { pending: boolean }) => {
   const submitSearch = useSearchSubmit();
   const [readerText] = useContext(ReaderViewContext);
   const hasSearch = () => location.pathname !== Router.paths();
+  const [settingsOpen, setSettingsOpen] = createSignal(false);
   let slot!: HTMLDivElement;
   let header!: HTMLElement;
 
-  onSettled(() => followHeader(header, slot));
+  onSettled(() => followHeader(header, slot, settingsOpen));
 
   return (
     <>
@@ -208,7 +216,12 @@ export const SiteHeader = (props: { pending: boolean }) => {
               </search>
             </Show>
             <div class={css(!hasSearch() && styles.settingsEnd)}>
-              <ReadingSettings text={readerText()} />
+              <ReadingSettings
+                text={readerText()}
+                onOpenChange={(open) => {
+                  setSettingsOpen(open);
+                }}
+              />
             </div>
           </div>
         </header>

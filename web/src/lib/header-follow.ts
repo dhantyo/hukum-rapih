@@ -7,10 +7,14 @@ import type { HeaderMode } from "./bar-scroll.ts";
  * `slot` is the header's place in the page and has the header's fixed height, so nothing below it
  * moves when the header leaves it. The header carries `data-mode` (`free`, `pinned` or `hidden`)
  * and `<html>` carries the same value as `data-header`, which the styles turn into position, slide
- * and the offset that sticky elements read. The header does not hide while focus is in it or its
- * settings popover is open, and tucks away after a jump within the page.
+ * and the offset that sticky elements read. The header does not hide while focus is in it or `menuOpen` says a
+ * menu of it is open, and tucks away after a jump within the page.
  */
-export const followHeader = (header: HTMLElement, slot: HTMLElement) => {
+export const followHeader = (
+  header: HTMLElement,
+  slot: HTMLElement,
+  menuOpen: () => boolean
+) => {
   const root = document.documentElement;
   const height = () => slot.offsetHeight;
   const maxTop = () => root.scrollHeight - innerHeight;
@@ -22,9 +26,7 @@ export const followHeader = (header: HTMLElement, slot: HTMLElement) => {
   let lastTop = 0;
   let frame = 0;
 
-  const held = () =>
-    header.querySelector('[aria-expanded="true"]') !== null ||
-    header.contains(document.activeElement);
+  const held = () => menuOpen() || header.contains(document.activeElement);
 
   const show = (next: HeaderMode) => {
     mode = next;

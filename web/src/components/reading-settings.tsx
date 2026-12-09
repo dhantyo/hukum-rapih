@@ -441,9 +441,12 @@ const partsPresent = (text: TextOutline) => [
 ];
 
 /** The settings popover behind the gear: theme, font and size, and with `text` how that law text is shown and which of its parts (DESIGN.md "Tampilan"). */
-export const ReadingSettings = (props: { text?: TextOutline }) => (
+export const ReadingSettings = (props: {
+  text?: TextOutline;
+  onOpenChange: (open: boolean) => void;
+}) => (
   <Preferences preferences={readingPreferences}>
-    <Popover>
+    <Popover onOpenChange={props.onOpenChange}>
       <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
         <GearIcon />
       </PopoverTrigger>
