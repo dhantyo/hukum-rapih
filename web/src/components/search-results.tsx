@@ -227,7 +227,7 @@ export const CollectionResults = (props: {
   </SearchGroup>
 );
 
-export const LawList = (props: { laws: SearchLaw[] }) => (
+const LawList = (props: { laws: SearchLaw[] }) => (
   <ul class={css(searchStyles.list)}>
     <For each={props.laws}>{(law) => <LawItem law={law} />}</For>
   </ul>

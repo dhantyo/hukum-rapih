@@ -50,6 +50,6 @@ cannot fail with error 1102, and typing no longer waits for a round trip.
   the 20,000 the free plan allows, and the corpus can grow about three times before that binds
   (it was four).
 - The no-JavaScript results page still costs about 10 ms of CPU on the Worker. It is only for
-  readers without JavaScript and for a direct visit to `/cari/hasil/`.
+  readers without JavaScript and for a direct visit to `/cari/hasil/`. Decision 0031 made it cheap.
 - A search of a release newer than the build needs a deploy, as every page does (decision 0019).
 - `/cari/laws.json` is gone. The catalog is the file of its release.

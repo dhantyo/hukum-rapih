@@ -1,19 +1,15 @@
 name: Worker CPU check
 
 # Measures the CPU the no-JavaScript search page (/cari/hasil/) costs per request on real
-# Cloudflare. For each variant it builds that ref, deploys it as its own trial Worker
-# (web-cpu-trial-<variant>, never the web Worker; it only reads the corpus bucket), sends
+# Cloudflare. Run it by hand (Actions, "Worker CPU check", on the branch to measure). For each
+# variant (base is main, new is the branch) it builds that ref, deploys it as its own trial Worker
+# (web-cpu-trial-<variant>, never the web Worker; it binds the corpus bucket and writes nothing to it), sends
 # requests, and reads cpuTime from the tail (fresh isolates: one redeploy per round) and from
 # Workers Analytics (per-minute p50, p99 and max, warm and burst load). It deletes the Worker at the
 # end. The gate: p99 and max under 5 ms, half the 10 ms free-plan limit. It writes nothing to R2.
 
 on:
   workflow_dispatch:
-  push:
-    branches: [perf/plain-search-cpu]
-    paths:
-      - .github/workflows/worker-cpu-check.yml
-      - .github/scripts/worker-cpu/**
 
 permissions:
   contents: read
@@ -25,7 +21,7 @@ concurrency:
 env:
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN }}
-  COLD_ROUNDS: 16 # rounds of fresh isolates, one request each
+  COLD_ROUNDS: 16
   QUERIES: >-
     pajak|perseroan terbatas|kepailitan|zzzxqq||4/2009|pasal 27 ite|perseroan terbatas pertambangan mineral batubara lingkungan hidup ketenagakerjaan perlindungan konsumen kesehatan pendidikan tinggi keuangan negara perbendaharaan daerah otonomi khusus kehutanan kelautan perikanan pertanian peternakan kepolisian kejaksaan kehakiman peradilan agama militer pajak penghasilan pajak pertambahan nilai bea meterai
 
@@ -37,7 +33,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        variant: ${{ fromJSON(github.event_name == 'push' && '["new"]' || '["base","new"]') }}
+        variant: [base, new]
     env:
       WORKER: web-cpu-trial-${{ matrix.variant }}
       OUT: ${{ github.workspace }}/trial-out
