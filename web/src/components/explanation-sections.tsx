@@ -82,7 +82,7 @@ const styles = stylex.create({
 const PASAL_DEMI_PASAL = /pasal\s+demi\s+pasal/iu;
 const PENJELASAN_TITLE = /^penjelasan$/iu;
 
-/** A heading of the Penjelasan, which does not fold; the "Penjelasan" title itself shows only in the Asli format. */
+/** A heading of the Penjelasan, which does not fold. */
 export const ExplanationHeading = (props: {
   node: AknNode;
   label: string;
