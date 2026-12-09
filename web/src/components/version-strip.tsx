@@ -36,10 +36,10 @@ const styles = stylex.create({
     listStyle: "none",
     display: "flex",
   },
+  rail: { blockSize: BAR, marginBlockStart: space.s3, position: "relative" },
   bar: {
     transition: "opacity 0.15s ease",
     blockSize: BAR,
-    marginBlockStart: space.s3,
     opacity: { [VISIBLE]: 1, default: 0 },
   },
   thumb: {
@@ -171,9 +171,11 @@ export const VersionStrip = (props: {
           </ol>
         </ScrollAreaContent>
       </ScrollAreaViewport>
-      <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
-        <ScrollAreaThumb class={css(styles.thumb)} />
-      </ScrollAreaScrollbar>
+      <div class={css(styles.rail)}>
+        <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+          <ScrollAreaThumb class={css(styles.thumb)} />
+        </ScrollAreaScrollbar>
+      </div>
     </ScrollArea>
     <Show when={props.compareHref}>
       {(href) => (
