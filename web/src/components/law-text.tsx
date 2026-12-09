@@ -1016,13 +1016,19 @@ const LawBody = (props: {
       </section>
     </Show>
     <Show when={props.text.penjelasan.length > 0}>
-      <section
+      <Fold
         id={EXPLANATION_ID}
+        top
         class={css(styles.penjelasan, styles.measure)}
+        head={
+          <h2 class={css(styles.chapter)}>
+            <FoldChevron />
+            Penjelasan
+          </h2>
+        }
       >
-        <h2 class={css(styles.chapter, styles.penjelasanTitle)}>Penjelasan</h2>
         <DocumentNodes nodes={props.text.penjelasan} explanation />
-      </section>
+      </Fold>
     </Show>
   </>
 );

@@ -12,7 +12,7 @@ Beside each pasal heading, shown on hover and focus, `PasalTools` (`components/p
 
 ## Folds in the law text
 
-BAB, Bagian, Paragraf and Pasal fold with a native `<details open>` (`components/law-fold.tsx`), so find-in-page and `#pasal-N` open the fold, and no per-node script runs; ui-sdk `Collapsible` per fold measured slower on `/uu/11/2020/`. One `hashchange` listener opens the fold of a link's target. A part of a fold reads the fold's open state with `stylex.when.ancestor(":not([open])", fold)` and a dedicated marker from `styles/markers.stylex.ts` (never the default marker, which is on `<html>`). That is exact only for a visible part, because a part under a closed ancestor is hidden. A style that is set only under a condition needs a real default: `default: null` in a later style removes the earlier value.
+BAB, Bagian, Paragraf, Pasal and the Penjelasan at the end fold with a native `<details open>` (`components/law-fold.tsx`), so find-in-page and `#pasal-N` open the fold, and no per-node script runs; ui-sdk `Collapsible` per fold measured slower on `/uu/11/2020/`. One `hashchange` listener opens the fold of a link's target. A part of a fold reads the fold's open state with `stylex.when.ancestor(":not([open])", fold)` and a dedicated marker from `styles/markers.stylex.ts` (never the default marker, which is on `<html>`). That is exact only for a visible part, because a part under a closed ancestor is hidden. A style that is set only under a condition needs a real default: `default: null` in a later style removes the earlier value.
 
 ## Collapsibles
 
