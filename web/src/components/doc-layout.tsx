@@ -8,13 +8,6 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@ui-sdk/solid/drawer";
-import { usePreference } from "@ui-sdk/solid/preferences";
-import {
-  createResizableController,
-  Resizable,
-  ResizableHandle,
-  ResizablePanel,
-} from "@ui-sdk/solid/resizable";
 import {
   ScrollArea,
   ScrollAreaContent,
@@ -22,7 +15,6 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
 import {
   createEffect,
   createSignal,
@@ -32,46 +24,27 @@ import {
   useContext,
 } from "solid-js";
 
-import {
-  PANEL_REM,
-  readSavedWidth,
-  saveWidth,
-  WIDTH_SCRIPT,
-} from "../lib/panel-size.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
-import {
-  comparePanel,
-  panel as panelPreference,
-} from "../lib/reading-preferences.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
-import { motion } from "../styles/motion.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
-const HIDDEN = ':is([data-panel="hidden"])';
 const TABLET_QUERY = "(max-width: 960px)";
-const FOLD = "@media (min-width: 961px) and (max-width: 1499px)";
-const FOLD_QUERY = FOLD.replace("@media ", "");
-const WIDE = "@media (min-width: 961px)";
+const NARROW = "@media (min-width: 961px) and (max-width: 1499px)";
+const NARROW_QUERY = NARROW.replace("@media ", "");
 
 const COMPARING = ":has([data-cmp-bar])";
-const FOLDED = ':has([data-cmp-bar]):not([data-cmp-panel="open"])';
-const UNFOLDED = ':has([data-cmp-bar])[data-cmp-panel="open"]';
 
 const PANEL_ID = "doc-panel";
 
 const COLUMNS = `:has([data-slot="scroll-area"]:not(#${PANEL_ID} *))`;
-const HIDDEN_TEXT = `${HIDDEN}:not(${COLUMNS})`;
-const HOVERED = ":is([data-hovering])";
 const DRAGGED = ":is([data-dragging])";
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset["--header-shown"]})`;
-
-const rem = (value: number) => `${value}rem` as const;
 
 const styles = stylex.create({
   crumbs: {
@@ -102,104 +75,35 @@ const styles = stylex.create({
   },
   doc: { display: "block" },
   group: {
-    alignItems: "flex-start",
-    display: { default: null, [media.tablet]: "block !important" },
+    alignItems: "start",
+    columnGap: space.s5,
+    display: "grid",
+    gridTemplateColumns: {
+      [NARROW]: { [COMPARING]: "minmax(0, 1fr)", default: null },
+      default: `${size.panel} minmax(0, 1fr)`,
+      [media.tablet]: "minmax(0, 1fr)",
+    },
   },
   panel: {
-    transition: {
-      [MOTION]: `max-width 0.24s ease-out, --header-shown ${motion.collapseDuration} ${motion.collapseEasing}`,
+    display: {
+      [NARROW]: {
+        default: null,
+        [stylex.when.ancestor(COMPARING)]: "none",
+      },
       default: null,
+      [media.tablet]: "none",
     },
-    display: { default: null, [media.tablet]: "none" },
     fontSize: size.sm,
-    maxInlineSize: {
-      [FOLD]: {
-        default: null,
-        [stylex.when.ancestor(FOLDED)]: size.tap,
-        [stylex.when.ancestor(UNFOLDED)]: "none",
-      },
-      default: null,
-      [stylex.when.ancestor(HIDDEN)]: size.tap,
-      [media.tablet]: "none",
-    },
-    position: {
-      default: "sticky",
-      [media.tablet]: "static",
-    },
+    position: "sticky",
     top: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
-  },
-  handle: {
-    alignSelf: "stretch",
-    display: { default: "block", [media.tablet]: "none" },
-    inlineSize: space.s5,
-    outlineStyle: "none",
-    position: "relative",
-    "::after": {
-      insetBlock: 0,
-      backgroundColor: {
-        [DRAGGED]: color.accent,
-        [HOVERED]: color.lineStrong,
-        default: "transparent",
-        ":focus-visible": color.accent,
-      },
-      content: '""',
-      inlineSize: { [DRAGGED]: 2, default: 1, ":focus-visible": 3 },
-      insetInlineStart: "50%",
-      position: "absolute",
-      transform: "translateX(-50%)",
-    },
-  },
-  rail: {
-    display: {
-      [FOLD]: {
-        default: null,
-        [stylex.when.ancestor(FOLDED)]: "block",
-        [stylex.when.ancestor(UNFOLDED)]: "none",
-      },
-      default: "none",
-      [stylex.when.ancestor(HIDDEN)]: "block",
-      [media.tablet]: "none",
-    },
-  },
-  railButton: {
-    padding: 0,
-    borderRadius: size.radius,
-    borderWidth: 0,
-    placeItems: "center",
-    backgroundColor: "transparent",
-    blockSize: size.tap,
-    color: {
-      default: color.textMuted,
-      ":hover": color.accent,
-    },
-    cursor: "pointer",
-    display: "grid",
-    inlineSize: size.tap,
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": -2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 2 },
-  },
-  content: {
-    display: {
-      [FOLD]: {
-        default: null,
-        [stylex.when.ancestor(FOLDED)]: "none",
-        [stylex.when.ancestor(UNFOLDED)]: "block",
-      },
-      default: "block",
-      [stylex.when.ancestor(HIDDEN)]: "none",
-      [media.tablet]: "block",
-    },
   },
   viewport: {
     blockSize: "100%",
-    maxBlockSize: {
-      default: PANEL_HEIGHT,
-      [media.tablet]: "none",
-    },
     paddingBlockEnd: space.s6,
-    paddingInlineEnd: { default: space.s3, [media.tablet]: 0 },
+  },
+  viewportFixed: {
+    maxBlockSize: PANEL_HEIGHT,
+    paddingInlineEnd: space.s3,
   },
   bar: {
     borderRadius: size.radius,
@@ -212,49 +116,15 @@ const styles = stylex.create({
     backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
     inlineSize: "100%",
   },
-  panelBar: { marginBlockEnd: space.s4 },
-  hideButton: {
-    borderRadius: size.radius,
-    borderWidth: 0,
-    gap: space.s1,
-    paddingBlock: space.s1,
-    paddingInline: 0,
-    alignItems: "center",
-    backgroundColor: "transparent",
-    color: {
-      default: color.textMuted,
-      ":hover": color.accent,
-    },
-    cursor: "pointer",
-    display: { default: "inline-flex", [media.tablet]: "none" },
-    fontFamily: "inherit",
-    fontSize: size.xs,
-    minBlockSize: space.s6,
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 2 },
-  },
   text: {
-    minInlineSize: 0,
     paddingInlineStart: {
+      [NARROW]: {
+        default: null,
+        [stylex.when.ancestor(COMPARING)]: 0,
+      },
       default: space.s5,
       [stylex.when.ancestor(COLUMNS)]: 0,
       [media.tablet]: 0,
-    },
-  },
-  textBody: {
-    marginInline: {
-      [WIDE]: { default: null, [stylex.when.ancestor(COMPARING)]: 0 },
-      default: null,
-      [stylex.when.ancestor(HIDDEN_TEXT)]: "auto",
-      [media.tablet]: 0,
-    },
-    inlineSize: {
-      [WIDE]: { default: null, [stylex.when.ancestor(COMPARING)]: "auto" },
-      default: null,
-      [stylex.when.ancestor(HIDDEN_TEXT)]: `min(100%, ${size.measure})`,
-      [media.tablet]: "auto",
     },
   },
   tab: {
@@ -349,23 +219,6 @@ export interface Crumb {
   label: string;
 }
 
-const Chevron = (props: { direction: "left" | "right" }) => (
-  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-    <path
-      d={
-        props.direction === "left"
-          ? "M9.5 3.5 5 8l4.5 4.5"
-          : "M6.5 3.5 11 8l-4.5 4.5"
-      }
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    />
-  </svg>
-);
-
 export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
   <nav
     class={css(styles.crumbs, props.flush === true && styles.crumbsFlush)}
@@ -391,13 +244,14 @@ export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
 const PanelScroll = (props: {
   label: string;
   class?: string;
+  fixed?: boolean;
   children: JSX.Element;
 }) => (
   <ScrollArea class={props.class}>
     <ScrollAreaViewport
       render={(viewport) => <aside {...viewport} />}
       aria-label={props.label}
-      class={css(styles.viewport)}
+      class={css(styles.viewport, props.fixed === true && styles.viewportFixed)}
     >
       <ScrollAreaContent>{props.children}</ScrollAreaContent>
     </ScrollAreaViewport>
@@ -482,166 +336,31 @@ const PanelDrawer = (props: { label: string; children: JSX.Element }) => {
   );
 };
 
-const writeCollapsed = (next: boolean, inFoldedMode: boolean) => {
-  if (inFoldedMode) {
-    comparePanel.set(next ? "closed" : "open");
-  } else {
-    panelPreference.set(next ? "hidden" : "shown");
-  }
-};
-
-const useFoldedPanel = (props: { comparing: boolean; tablet: boolean }) => {
-  const state = usePreference(panelPreference);
-  const compared = usePreference(comparePanel);
-  const narrow = useMedia(FOLD_QUERY);
-  const controller = createResizableController();
-  const folded = () => props.comparing && narrow();
-
-  const collapsed = () =>
-    folded() ? compared().value !== "open" : state().value === "hidden";
-
-  const setCollapsed = (next: boolean) => {
-    writeCollapsed(next, folded());
-  };
-
-  const settle = (want: { collapsed: boolean; tablet: boolean }) => {
-    if (want.tablet || controller.isCollapsed(PANEL_ID) === want.collapsed) {
-      return;
-    }
-
-    if (want.collapsed) {
-      controller.collapse(PANEL_ID);
-    } else {
-      controller.expand(PANEL_ID);
-    }
-  };
-
-  let wanted = { collapsed: false, folded: false, tablet: false };
-
-  createEffect(
-    () => ({
-      collapsed: collapsed(),
-      folded: folded(),
-      tablet: props.tablet,
-    }),
-    (want) => {
-      wanted = want;
-      settle(want);
-
-      const frame = requestAnimationFrame(() => {
-        settle(want);
-      });
-
-      return () => {
-        cancelAnimationFrame(frame);
-      };
-    }
-  );
-
-  let groupCollapsed = false;
-
-  const follow = () => {
-    const next = controller.isCollapsed(PANEL_ID);
-
-    if (next !== groupCollapsed) {
-      groupCollapsed = next;
-
-      if (next !== wanted.collapsed) {
-        writeCollapsed(next, wanted.folded);
-      }
-    }
-  };
-
-  const remember = () => {
-    const width = document
-      .querySelector(`#${PANEL_ID}`)
-      ?.getBoundingClientRect().width;
-
-    if (width !== undefined && !controller.isCollapsed(PANEL_ID)) {
-      saveWidth(
-        width /
-          Number(
-            getComputedStyle(document.documentElement).fontSize.slice(0, -2)
-          )
-      );
-    }
-  };
-
-  return { collapsed, controller, follow, remember, setCollapsed };
-};
-
 const PanelGroup = (props: {
   label: string;
-  comparing: boolean;
-  tablet: boolean;
+  drawer: boolean;
   panel: JSX.Element;
   children: JSX.Element;
-}) => {
-  const fold = useFoldedPanel(props);
-  const startWidth = rem(readSavedWidth() ?? PANEL_REM.default);
+}) => (
+  <div class={css(styles.group)}>
+    <div id={PANEL_ID} class={css(underHeader.offset, styles.panel)}>
+      <Show when={!props.drawer}>
+        <PanelScroll label={props.label} fixed>
+          {props.panel}
+        </PanelScroll>
+      </Show>
+    </div>
+    <div class={css(styles.text)}>{props.children}</div>
+  </div>
+);
 
-  const setShown = (next: boolean) => {
-    fold.setCollapsed(!next);
-  };
+// WARNING: keep in step with the NARROW and tablet rules of `group`, `panel` and `text`, which serve the HTML sent before the script runs.
+const useDrawer = (comparing: () => boolean) => {
+  const tablet = useMedia(TABLET_QUERY);
+  const narrow = useMedia(NARROW_QUERY);
 
-  return (
-    <Resizable
-      class={css(styles.group)}
-      controller={fold.controller}
-      onLayoutChange={fold.follow}
-      onLayoutCommit={fold.remember}
-    >
-      <ResizablePanel
-        id={PANEL_ID}
-        class={css(underHeader.offset, styles.panel)}
-        defaultSize={startWidth}
-        minSize={rem(PANEL_REM.min)}
-        maxSize={rem(PANEL_REM.max)}
-        collapsible
-        collapsedSize={rem(PANEL_REM.collapsed)}
-      >
-        <Show when={!props.tablet}>
-          <div class={css(styles.rail)}>
-            <Toggle
-              class={css(styles.railButton)}
-              aria-label={`Panel samping (${props.label.toLowerCase()})`}
-              pressed={!fold.collapsed()}
-              onPressedChange={setShown}
-            >
-              <ToggleIcon>
-                <Chevron direction="right" />
-              </ToggleIcon>
-            </Toggle>
-          </div>
-          <PanelScroll label={props.label} class={css(styles.content)}>
-            <div class={css(styles.panelBar)}>
-              <Toggle
-                class={css(styles.hideButton)}
-                pressed={!fold.collapsed()}
-                onPressedChange={setShown}
-              >
-                <ToggleIcon>
-                  <Chevron direction="left" />
-                </ToggleIcon>
-                Sembunyikan
-              </Toggle>
-            </div>
-            {props.panel}
-          </PanelScroll>
-        </Show>
-      </ResizablePanel>
-      <ResizableHandle
-        class={css(styles.handle)}
-        aria-label="Ubah lebar panel samping"
-      />
-      <ResizablePanel class={css(styles.text)} minSize={rem(20)}>
-        <div class={css(styles.textBody)}>{props.children}</div>
-      </ResizablePanel>
-    </Resizable>
-  );
+  return () => tablet() || (comparing() && narrow());
 };
-
-const useTablet = () => useMedia(TABLET_QUERY);
 
 /**
  * A document page: breadcrumbs, the title block, then a side panel beside the text
@@ -660,12 +379,12 @@ export const DocLayout = (props: {
   text?: ReaderText;
   panelLabel: string;
   panel: JSX.Element;
-  /** The page holds a comparison: the text widens and the panel folds away below 1500px. */
+  /** The page holds a comparison: the text widens and the panel moves into the drawer below 1500px. */
   comparing?: boolean;
   children: JSX.Element;
 }) => {
   const [, setReaderText] = useContext(ReaderViewContext);
-  const tablet = useTablet();
+  const drawer = useDrawer(() => props.comparing === true);
 
   createEffect(
     () => props.text,
@@ -690,14 +409,12 @@ export const DocLayout = (props: {
         {props.headMeta}
       </header>
       <div class={css(styles.doc)}>
-        <script>{WIDTH_SCRIPT}</script>
-        <Show when={tablet()}>
+        <Show when={drawer()}>
           <PanelDrawer label={props.panelLabel}>{props.panel}</PanelDrawer>
         </Show>
         <PanelGroup
           label={props.panelLabel}
-          comparing={props.comparing === true}
-          tablet={tablet()}
+          drawer={drawer()}
           panel={props.panel}
         >
           {props.children}

@@ -58,6 +58,7 @@ export const size = stylex.defineVars({
   tap: "2.75rem",
   page: "100rem",
   measure: "42rem",
+  panel: "17rem",
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
