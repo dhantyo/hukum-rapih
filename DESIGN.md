@@ -168,7 +168,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Contents: BAB with changes open, with counts per kind; pasal cells tinted `ins*`,
     `del*` (struck) or `mod*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
     minus, dot), never font glyphs.
-  - Width: the page widens to `--page-wide`; unchanged text stays at `--measure`. From 1500px
+  - Width: the page is the same width as everywhere (`--page`); unchanged text stays at `--measure`. From 1500px
     the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
   - Motion (motion.dev): springs (`visualDuration` 0.38, `bounce` 0.18) for drag, swap and
