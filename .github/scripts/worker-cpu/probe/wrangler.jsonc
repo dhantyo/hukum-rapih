@@ -1,8 +1,0 @@
-{
-  "name": "web-cpu-probe",
-  "main": "worker.ts",
-  "workers_dev": true,
-  "compatibility_date": "2026-11-01",
-  "compatibility_flags": ["nodejs_compat"],
-  "r2_buckets": [{ "binding": "CORPUS", "bucket_name": "hukum-bersih-corpus" }],
-}

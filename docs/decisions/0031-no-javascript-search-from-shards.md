@@ -31,8 +31,7 @@ now does the least it can:
 
 ## Why
 
-Measured on real Cloudflare on 2026-12-09 (`.github/workflows/worker-cpu-check.yml`, a trial Worker
-that is deleted after the run; numbers in `docs/performance.md`): the page took 5 to 14 ms at the median, 29 to 115 ms at p99 per minute slot and 148 ms at most, so the free plan's 10 ms limit failed it on most requests. A probe Worker that did the steps one by one showed where it went:
+Measured on real Cloudflare on 2026-12-09 (a trial Worker deleted after the run; numbers in `docs/performance.md`): the page took 5 to 14 ms at the median, 29 to 115 ms at p99 per minute slot and 148 ms at most, so the free plan's 10 ms limit failed it on most requests. A probe Worker that did the steps one by one showed where it went:
 
 - the full app render with no query: 5.5 ms warm, 36 ms on a fresh isolate;
 - reading the 457 KB catalog from R2: 3 ms, parsing it with valibot: 7 ms, tokenising it: 6 ms,
