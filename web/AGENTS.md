@@ -12,7 +12,6 @@ Solid 2 on a Cloudflare Worker. `pnpm run check` enforces the style rules; this 
   2. `createEffect` takes two functions, compute then apply: `createEffect(() => count(), v => { el.title = v; })`.
   3. Write stores through the draft: `setStore(s => { s.user.name = "B"; })`.
 - A dev warning `[CODE]` names its section in the `reactivity-diagnostics` skill. Fix the cause; never suppress a code.
-- Prove a refactor changes no behaviour with `scripts/route-snapshot.sh` (see its header) before and after, and diff.
 
 ## Read when you need it
 

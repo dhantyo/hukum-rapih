@@ -22,7 +22,7 @@ gitignore
 .DS_Store
 Thumbs.db
 
-# Route snapshots and staged corpora (scripts/route-snapshot.sh)
+# Staged corpora
 .snapshots
 
 # The corpus a local dev server reads (HUKUM_CORPUS_DIR), written by `hukum-rapih export-corpus --publish`
