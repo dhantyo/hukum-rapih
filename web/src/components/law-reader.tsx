@@ -216,7 +216,6 @@ const Body = (props: { law: LawRecord; comparison?: LawComparison }) => (
           </Show>
           <LawText
             text={text() ?? undefined}
-            citation={{ cite: props.law.cite, asOf: null }}
             notes={props.law.notes}
             comparison={props.comparison}
           />

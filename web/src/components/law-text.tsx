@@ -17,8 +17,6 @@ import {
   elementId,
   EXPLANATION_ID,
 } from "../lib/anchors.ts";
-import { CitationContext } from "../lib/citation.ts";
-import type { CitationSource } from "../lib/citation.ts";
 import type { CompareRow, LawComparison } from "../lib/compare.ts";
 import {
   cukupJelas,
@@ -37,7 +35,7 @@ import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { AddedPasal, PasalBlock } from "./compare-block.tsx";
 import { Fold, FoldChevron, useFolds } from "./law-fold.tsx";
-import { PasalTools, usePasalCopy } from "./pasal-tools.tsx";
+import { PasalLink } from "./pasal-link.tsx";
 
 const CLOSED = ":not([open])";
 const ASLI = ':is([data-format="asli"])';
@@ -558,11 +556,7 @@ const ArticleSection = (props: {
           >
             <FoldChevron />
             {heading()}
-            <PasalTools
-              num={props.node.num ?? ""}
-              target={permalink()}
-              notes={props.notes}
-            />
+            <PasalLink num={props.node.num ?? ""} target={permalink()} />
           </h3>
           <Show when={props.same}>
             <span class={css(styles.sameTag)}>
@@ -1037,10 +1031,8 @@ export const LawText = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
   comparison?: LawComparison;
-  citation?: CitationSource;
 }) => {
   useFolds();
-  usePasalCopy();
 
   let law: HTMLElement | undefined;
   const placement = usePreference(penjelasan);
@@ -1079,37 +1071,32 @@ export const LawText = (props: {
   );
 
   return (
-    <CitationContext value={props.citation ?? null}>
-      <article
-        class={css(
-          reading.law,
-          props.comparison === undefined && styles.measure
-        )}
-        data-law
-        ref={(element: HTMLElement) => {
-          law = element;
-        }}
+    <article
+      class={css(reading.law, props.comparison === undefined && styles.measure)}
+      data-law
+      ref={(element: HTMLElement) => {
+        law = element;
+      }}
+    >
+      <Show
+        when={plain()}
+        keyed
+        fallback={
+          <LawBody
+            text={props.text}
+            notes={props.notes}
+            comparison={compareIndex()}
+          />
+        }
       >
-        <Show
-          when={plain()}
-          keyed
-          fallback={
-            <LawBody
-              text={props.text}
-              notes={props.notes}
-              comparison={compareIndex()}
-            />
-          }
-        >
-          {(text) => (
-            <div class={css(styles.served)}>
-              <NoHydration>
-                <LawBody text={text} notes={props.notes} />
-              </NoHydration>
-            </div>
-          )}
-        </Show>
-      </article>
-    </CitationContext>
+        {(text) => (
+          <div class={css(styles.served)}>
+            <NoHydration>
+              <LawBody text={text} notes={props.notes} />
+            </NoHydration>
+          </div>
+        )}
+      </Show>
+    </article>
   );
 };

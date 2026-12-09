@@ -100,14 +100,7 @@ export const CollectionReader = (props: {
         />
       )}
       <Show when={!comparing()}>
-        <LawText
-          text={props.version.text}
-          notes={props.version.notes}
-          citation={{
-            cite: props.version.base.label,
-            asOf: props.version.date,
-          }}
-        />
+        <LawText text={props.version.text} notes={props.version.notes} />
       </Show>
     </DocLayout>
   );
