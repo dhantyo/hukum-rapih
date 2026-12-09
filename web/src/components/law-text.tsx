@@ -23,6 +23,7 @@ import { useLawTextPreferences } from "../lib/law-text-preferences.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
+import { lawText } from "../styles/law-text.ts";
 import { linkClass } from "../styles/link.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
@@ -30,6 +31,7 @@ import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { AddedPasal, PasalBlock } from "./compare-block.tsx";
 import { Fold, FoldChevron, useFolds } from "./law-fold.tsx";
 import { PasalLink } from "./pasal-link.tsx";
+import { ReadingLabel } from "./reading-label.tsx";
 
 const CLOSED = ":not([open])";
 const ASLI = ':is([data-format="asli"])';
@@ -42,7 +44,6 @@ const NO_PENUTUP = ':is([data-penutup="hide"])';
 const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
 
 const styles = stylex.create({
-  measure: { maxInlineSize: size.measure },
   numbered: {
     columnGap: space.s1,
     display: "grid",
@@ -176,54 +177,6 @@ const styles = stylex.create({
       [stylex.when.ancestor(NO_BATANG)]: "none",
     },
   },
-  chapter: {
-    marginBlock: {
-      default: `${space.s7} ${space.s3}`,
-      [stylex.when.ancestor(ASLI)]: `${space.s7} ${space.s4}`,
-    },
-    borderBlockStartColor: color.line,
-    borderBlockStartStyle: {
-      default: "solid",
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
-    borderBlockStartWidth: 1,
-    fontFamily: {
-      default: font.ui,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    fontSize: {
-      default: size.xl,
-      [media.phone]: size.lg,
-      [stylex.when.ancestor(ASLI)]: "1em",
-    },
-    fontWeight: 600,
-    lineHeight: {
-      default: 1.3,
-      [stylex.when.ancestor(ASLI)]: 1.5,
-    },
-    paddingBlockStart: {
-      default: space.s4,
-      [stylex.when.ancestor(ASLI)]: 0,
-    },
-    position: "relative",
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
-  },
-  part: {
-    marginBlock: {
-      default: `${space.s6} ${space.s2}`,
-      [stylex.when.ancestor(ASLI)]: `${space.s7} ${space.s4}`,
-    },
-    borderBlockStartStyle: "none",
-    fontSize: {
-      default: size.lg,
-      [media.phone]: size.md,
-      [stylex.when.ancestor(ASLI)]: "1em",
-    },
-    paddingBlockStart: 0,
-  },
   subpart: {
     color: {
       default: color.textMuted,
@@ -247,37 +200,6 @@ const styles = stylex.create({
     marginInlineEnd: {
       default: space.s2,
       [stylex.when.ancestor(ASLI)]: 0,
-    },
-  },
-  headingSub: {
-    display: {
-      default: "inline",
-      [stylex.when.ancestor(ASLI)]: "block",
-    },
-  },
-  articleHeading: {
-    marginBlock: {
-      default: `${space.s5} ${space.s2}`,
-      [stylex.when.ancestor(ASLI)]: `${space.s6} ${space.s3}`,
-    },
-    fontFamily: {
-      default: font.ui,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    fontSize: {
-      default: size.md,
-      [media.phone]: size.base,
-      [stylex.when.ancestor(ASLI)]: "1em",
-    },
-    fontWeight: 600,
-    lineHeight: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: 1.5,
-    },
-    position: "relative",
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
     },
   },
   note: {
@@ -412,7 +334,7 @@ const headingLabels = new Map([
 
 const headingStyle = (tag: string) => {
   if (tag === "part") {
-    return styles.part;
+    return lawText.part;
   }
 
   return tag === "subpart" ? styles.subpart : undefined;
@@ -431,13 +353,6 @@ export interface PasalNote {
   href?: string;
   by?: string;
 }
-
-const ReadingLabel = (props: { original: string; modern: string }) => (
-  <Show when={props.original !== props.modern} fallback={props.original}>
-    <span class={css(reading.originalLabel)}>{props.original}</span>
-    <span class={css(reading.modernLabel)}>{props.modern}</span>
-  </Show>
-);
 
 const noteGroups = (notes: PasalNote[]) => {
   const groups = new Map<keyof typeof noteLabels, PasalNote[]>();
@@ -537,7 +452,7 @@ const ArticleSection = (props: {
           <h3
             id={isPresent(props.id) ? `${props.id}-h` : undefined}
             class={css(
-              styles.articleHeading,
+              lawText.articleHeading,
               styles.hitArticle,
               props.first && styles.firstArticle
             )}
@@ -572,7 +487,7 @@ const ArticleSection = (props: {
         fallback={
           <div
             id={isPresent(props.id) ? `${props.id}-c` : undefined}
-            class={css(styles.measure)}
+            class={css(lawText.measure)}
           >
             {props.children}
           </div>
@@ -606,7 +521,7 @@ const HeadingSection = (props: {
       head={
         <h2
           class={css(
-            styles.chapter,
+            lawText.chapter,
             headingStyle(props.node.tag),
             props.node.tag === "chapter" ? styles.hitChapter : styles.hitPart,
             props.first && props.top && styles.firstChapter
@@ -619,7 +534,7 @@ const HeadingSection = (props: {
           {isPresent(heading()) && (
             <>
               {" "}
-              <span class={css(styles.headingSub)}>
+              <span class={css(lawText.headingSub)}>
                 <ReadingLabel
                   original={heading() ?? ""}
                   modern={modernHeading(heading() ?? "")}
@@ -665,12 +580,12 @@ const ExplanationHeading = (props: {
       class={css(isPdp() && styles.pdp, isTitle() && styles.penjelasanTitle)}
     >
       <Show when={!isTitle()}>
-        <h2 class={css(styles.chapter, styles.part)}>
+        <h2 class={css(lawText.chapter, lawText.part)}>
           {number()}
           {isPresent(heading()) && (
             <>
               {" "}
-              <span class={css(styles.headingSub)}>
+              <span class={css(lawText.headingSub)}>
                 <ReadingLabel
                   original={heading()}
                   modern={modernHeading(heading())}
@@ -713,7 +628,7 @@ const ExplanationEntry = (props: {
     >
       <h3
         id={isPresent(props.id) ? `${props.id}-h` : undefined}
-        class={css(styles.articleHeading)}
+        class={css(lawText.articleHeading)}
       >
         <span class={css(styles.pjPasal)}>
           {isPresent(key()) ? (
@@ -918,7 +833,7 @@ const LawBody = (props: {
         part="pembukaan"
         title="Pembukaan"
         meta={openingSummary(props.text.preamble).join(" · ")}
-        base={[styles.preamble, styles.measure]}
+        base={[styles.preamble, lawText.measure]}
       >
         <DocumentNodes nodes={props.text.preamble} />
       </PartFold>
@@ -936,7 +851,7 @@ const LawBody = (props: {
       <PartFold
         part="penutup"
         title="Pengesahan dan pengundangan"
-        base={[styles.conclusions, styles.measure]}
+        base={[styles.conclusions, lawText.measure]}
       >
         <div id={CONCLUSIONS_ID}>
           <DocumentNodes nodes={props.text.conclusions} spaced />
@@ -947,9 +862,9 @@ const LawBody = (props: {
       <Fold
         id={EXPLANATION_ID}
         top
-        class={css(styles.penjelasan, styles.measure)}
+        class={css(styles.penjelasan, lawText.measure)}
         head={
-          <h2 class={css(styles.chapter)}>
+          <h2 class={css(lawText.chapter)}>
             <FoldChevron />
             Penjelasan
           </h2>
@@ -984,7 +899,10 @@ export const LawText = (props: {
 
   return (
     <article
-      class={css(reading.law, props.comparison === undefined && styles.measure)}
+      class={css(
+        reading.law,
+        props.comparison === undefined && lawText.measure
+      )}
       data-law
       ref={(element: HTMLElement) => {
         law = element;
