@@ -15,7 +15,7 @@ const styles = stylex.create({
 /**
  * Shows the pasal whose text and number did not change. A plain checkbox, not a ui-sdk one:
  * the browser keeps its state, and the rows below react to it in CSS (`data-show-same` in
- * `styles/synopsis.ts`), so it works before the page's script has run and without it.
+ * `styles/synopsis.ts`), so it works before the page's script has run.
  */
 export const SameRowsToggle = (props: { label: string }) => (
   <label class={css(styles.label)}>

@@ -64,7 +64,7 @@ const styles = stylex.create({
 
 /**
  * Neighbouring pasal that read the same in every column, as one quiet row that says so and opens
- * to the text, shown once. A native `<details>`, so it works without a script and find-in-page
+ * to the text, shown once. A native `<details>`, so it needs no script and find-in-page
  * opens it. The "Yang berubah saja" box of the bar hides it.
  */
 export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
