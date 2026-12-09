@@ -10,15 +10,15 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 const styles = stylex.create({
   incomplete: {
     paddingBlock: space.s1,
-    borderInlineStartColor: color.accent,
+    borderInlineStartColor: color.warn,
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 3,
+    borderInlineStartWidth: 2,
     fontSize: size.sm,
     marginBlockEnd: space.s4,
     maxInlineSize: size.measure,
     paddingInlineStart: space.s4,
   },
-  head: { margin: 0, fontWeight: 700 },
+  head: { margin: 0, fontWeight: 600 },
   list: { margin: 0, paddingInlineStart: space.s5 },
   item: { marginBlockStart: space.s1 },
   note: {

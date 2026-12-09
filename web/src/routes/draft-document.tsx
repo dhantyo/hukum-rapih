@@ -35,9 +35,9 @@ const styles = stylex.create({
   muted: { color: color.textMuted, fontSize: size.sm },
   notice: {
     paddingBlock: space.s1,
-    borderInlineStartColor: color.accent,
+    borderInlineStartColor: color.lineStrong,
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 3,
+    borderInlineStartWidth: 2,
     boxSizing: "border-box",
     fontSize: size.sm,
     maxInlineSize: size.measure,

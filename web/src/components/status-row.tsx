@@ -14,8 +14,8 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockStart: space.s2,
   },
-  state: { color: color.text, fontWeight: 700 },
-  gone: { color: color.accent },
+  state: { color: color.text, fontWeight: 600 },
+  gone: { color: color.warn },
   tag: {
     color: color.textMuted,
     fontSize: size.xs,

@@ -58,7 +58,7 @@ const styles = stylex.create({
   },
   dotHere: { borderColor: color.accent, backgroundColor: color.accent },
   dotMissing: { backgroundColor: color.background },
-  year: { fontVariantNumeric: "tabular-nums", fontWeight: 700 },
+  year: { fontVariantNumeric: "tabular-nums", fontWeight: 600 },
   label: { color: color.textMuted, fontSize: size.xs, whiteSpace: "nowrap" },
   here: { color: color.accent },
 });
@@ -121,7 +121,7 @@ const Point = (props: {
 
 /**
  * Every version of a law on one time axis, oldest first: a filled dot has text, a hollow one is
- * known but not here, the red one is on screen. Links lead to the law's one address
+ * known but not here, the one in the accent ink is on screen. Links lead to the law's one address
  * (`lawAddress`); `compareHref` adds the one button that compares them.
  */
 export const VersionStrip = (props: {

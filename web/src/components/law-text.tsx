@@ -301,9 +301,9 @@ const styles = stylex.create({
     },
   },
   noteWarn: {
-    borderInlineStartColor: color.accent,
+    borderInlineStartColor: color.warn,
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 3,
+    borderInlineStartWidth: 2,
     color: color.text,
     paddingInlineStart: space.s2,
   },

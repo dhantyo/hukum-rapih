@@ -60,7 +60,7 @@ const styles = stylex.create({
   },
   pop: {
     padding: space.s4,
-    borderColor: color.lineStrong,
+    borderColor: color.line,
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,

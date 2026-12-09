@@ -65,9 +65,8 @@ const styles = stylex.create({
     fontSize: size.sm,
   },
   mark: {
-    backgroundColor: "transparent",
+    backgroundColor: color.modBackground,
     color: color.text,
-    fontWeight: 700,
   },
   rest: { margin: 0, color: color.textMuted, fontSize: size.sm },
 });

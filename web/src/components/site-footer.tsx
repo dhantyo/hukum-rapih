@@ -8,9 +8,10 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
   footer: {
-    borderBlockStartColor: color.lineStrong,
+    backgroundColor: color.backgroundSubtle,
+    borderBlockStartColor: color.line,
     borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 3,
+    borderBlockStartWidth: 1,
     marginBlockStart: space.s8,
   },
   inner: {

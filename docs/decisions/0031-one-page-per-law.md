@@ -18,7 +18,7 @@ Date: 2026-12-09 · Decided by: the operator; change by Claude
   one status line in plain words (`web/src/components/status-row.tsx`: "Berlaku · diubah 2016,
   2024", "Dicabut oleh …", "Dibahas di DPR", "Disahkan"), and a strip of its versions on one time
   axis (`web/src/components/version-strip.tsx`), the only place the word "versi" appears. A filled
-  dot has text, a hollow one is known but has none here, the red one is on screen; "Bandingkan"
+  dot has text, a hollow one is known but has none here, the one in the accent ink is on screen; "Bandingkan"
   opens the comparer. "Koleksi" is no longer a word on the site.
 - Removed with it: the banners above the text (`law-banners.tsx`, the long merged-text box), the
   "diubah N×" counts, the side panel's version list and the collection timeline page. A merged
