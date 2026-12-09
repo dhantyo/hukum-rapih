@@ -1,8 +1,7 @@
 import type { StartMiddleware } from "@solidjs/vite-plugin";
-import { renderToString } from "@solidjs/web";
 import * as v from "valibot";
 
-import { PlainSearchResults } from "../../components/plain-search-results.tsx";
+import { plainResultsHtml } from "../../components/plain-search-html.ts";
 import { plainPage, plainShell } from "../../lib/plain-search-shell.ts";
 import { searchText } from "../../lib/schemas.ts";
 import { PLAIN_SEARCH_PATH } from "../../lib/search-form.ts";
@@ -60,13 +59,7 @@ export const plainSearch: StartMiddleware = async (event, proceed) => {
           await readSearchCatalog(query, request, event.locals.assets)
         );
 
-  const results =
-    matches === undefined
-      ? ""
-      : renderToString(
-          () => <PlainSearchResults query={query} matches={matches} />,
-          { noScripts: true }
-        );
+  const results = matches === undefined ? "" : plainResultsHtml(query, matches);
 
   return new Response(plainPage(page, query, results), {
     headers: { "Content-Type": "text/html; charset=utf-8" },

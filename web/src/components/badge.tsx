@@ -38,6 +38,9 @@ const tones = new Map([
   ["leak", styles.gone],
 ]);
 
+export const badgeClass = (tone: string) =>
+  css([styles.badge, tones.get(tone) ?? styles.gone]);
+
 /**
  * A status or provenance pill: coloured text and border, no fill. A tone not listed gets the quiet
  * tone; with an `href` the pill is a link.
@@ -48,7 +51,7 @@ export const Badge = (props: ParentProps<{ tone: string; href?: string }>) => {
   return (
     <Show
       when={props.href}
-      fallback={<span class={css(classes())}>{props.children}</span>}
+      fallback={<span class={badgeClass(props.tone)}>{props.children}</span>}
     >
       {(href) => (
         <a class={css(linkStyles.base, classes())} href={href()}>
