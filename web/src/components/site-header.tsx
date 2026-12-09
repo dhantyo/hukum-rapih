@@ -146,8 +146,7 @@ const TRAILING_SLASH = /\/$/u;
 
 const sections = [
   { href: slashed(Router.paths.uu), label: "Peraturan" },
-  { href: slashed(Router.paths.koleksi), label: "Koleksi" },
-  { href: slashed(Router.paths.ruu), label: "RUU" },
+  { href: slashed(Router.paths.ruu), label: "Sedang dibahas" },
   { href: slashed(Router.paths.tentang), label: "Tentang" },
 ];
 

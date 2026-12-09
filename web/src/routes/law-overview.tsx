@@ -5,18 +5,14 @@ import { createMemo, For, Show } from "solid-js";
 import { LawRows } from "../components/law-rows.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { slashed } from "../lib/paths.ts";
-import { overviewQuery } from "../lib/queries.ts";
+import { collectionsQuery, overviewQuery } from "../lib/queries.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
-  lead: {
-    color: color.textMuted,
-    fontSize: size.lg,
-    maxWidth: size.measure,
-  },
+  lead: { color: color.textMuted, fontSize: size.sm },
   years: {
     gap: space.s5,
     display: "grid",
@@ -39,21 +35,34 @@ const styles = stylex.create({
     maxWidth: "7rem",
   },
   count: { color: color.textMuted },
+  popular: {
+    margin: 0,
+    padding: 0,
+    listStyle: "none",
+    columnGap: space.s5,
+    display: "flex",
+    flexWrap: "wrap",
+    fontWeight: 600,
+    rowGap: space.s2,
+  },
 });
 
 const LawOverview = () => {
   const overview = createMemo(async () => await overviewQuery());
 
+  const collections = createMemo(async () => await collectionsQuery());
+  const named = () => collections().filter((collection) => collection.named);
+
   return (
     <main>
-      <PageTitle>Undang-Undang</PageTitle>
+      <PageTitle>Peraturan</PageTitle>
       <Meta
         name="description"
         content="Semua undang-undang Republik Indonesia sebagai teks yang bersih dan mudah dibaca."
       />
-      <h1>Undang-Undang</h1>
+      <h1>Peraturan</h1>
       <p class={css(styles.lead)}>
-        {overview().total.toLocaleString("id-ID")} undang-undang dari{" "}
+        {overview().total.toLocaleString("id-ID")} undang-undang · sumber{" "}
         <For each={overview().sources}>
           {(source, index) => (
             <>
@@ -64,10 +73,19 @@ const LawOverview = () => {
             </>
           )}
         </For>
-        , {overview().withText.toLocaleString("id-ID")} di antaranya sudah
-        tersedia sebagai teks. Sisanya berupa PDF hasil pindaian yang masih
-        menunggu OCR.
       </p>
+      <h2>Dikenal sebagai</h2>
+      <ul class={css(styles.popular)}>
+        <For each={named()}>
+          {(collection) => (
+            <li>
+              <a class={linkClass} href={collection.u}>
+                {collection.name}
+              </a>
+            </li>
+          )}
+        </For>
+      </ul>
       <h2>Menurut tahun</h2>
       <div class={css(styles.years)}>
         <For each={overview().decades}>

@@ -20,7 +20,6 @@ const styles = stylex.create({
   },
   crumbLink: { color: color.textMuted },
   separator: { marginInline: space.s2 },
-  muted: { color: color.textMuted },
 });
 
 const LawYear = (props: RouteProps<"/uu/tahun/:tahun">) => {
@@ -36,7 +35,7 @@ const LawYear = (props: RouteProps<"/uu/tahun/:tahun">) => {
               class={css(styles.crumbLink, linkStyles.base, touch.link)}
               href={slashed(Router.paths.uu)}
             >
-              Undang-Undang
+              Peraturan
             </a>
             <span class={css(styles.separator)} aria-hidden="true">
               ›
@@ -44,9 +43,6 @@ const LawYear = (props: RouteProps<"/uu/tahun/:tahun">) => {
             <span>{items.year}</span>
           </nav>
           <h1>Undang-Undang tahun {items.year}</h1>
-          <p class={css(styles.muted)}>
-            {items.rows.length} undang-undang, terbaru di atas.
-          </p>
           <LawRows laws={items.rows} />
         </main>
       )}
