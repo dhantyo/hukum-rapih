@@ -37,12 +37,10 @@ const styles = stylex.create({
     display: "flex",
   },
   bar: {
-    insetInline: 0,
     transition: "opacity 0.15s ease",
     blockSize: BAR,
-    insetBlockEnd: 0,
+    marginBlockStart: space.s3,
     opacity: { [VISIBLE]: 1, default: 0 },
-    position: "absolute",
   },
   thumb: {
     backgroundColor: { [DRAGGING]: color.accent, default: color.lineStrong },
