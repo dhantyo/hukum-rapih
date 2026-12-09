@@ -11,30 +11,10 @@ import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
+const LATEST_LAWS = 10;
+
 const styles = stylex.create({
   lead: { color: color.textMuted, fontSize: size.sm },
-  years: {
-    gap: space.s5,
-    display: "grid",
-    gridTemplateColumns: "repeat(auto-fill, minmax(9rem, 1fr))",
-  },
-  decadeTitle: {
-    marginBlock: `0 ${space.s2}`,
-    color: color.textMuted,
-    fontSize: size.sm,
-  },
-  yearList: {
-    margin: 0,
-    padding: 0,
-    listStyle: "none",
-    fontSize: size.sm,
-  },
-  yearItem: {
-    display: "flex",
-    justifyContent: "space-between",
-    maxWidth: "7rem",
-  },
-  count: { color: color.textMuted },
   popular: {
     margin: 0,
     padding: 0,
@@ -45,13 +25,34 @@ const styles = stylex.create({
     fontWeight: 600,
     rowGap: space.s2,
   },
+  decades: { margin: 0, padding: 0, listStyle: "none" },
+  decade: {
+    paddingBlock: space.s2,
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    columnGap: space.s4,
+    display: "grid",
+    gridTemplateColumns: "5rem 1fr",
+  },
+  decadeName: { color: color.textMuted, fontSize: size.sm },
+  years: {
+    margin: 0,
+    padding: 0,
+    listStyle: "none",
+    columnGap: space.s4,
+    display: "flex",
+    flexWrap: "wrap",
+    rowGap: space.s1,
+  },
+  more: { fontSize: size.sm, marginBlockStart: space.s3 },
 });
 
 const LawOverview = () => {
   const overview = createMemo(async () => await overviewQuery());
-
   const collections = createMemo(async () => await collectionsQuery());
   const named = () => collections().filter((collection) => collection.named);
+  const latestYear = () => overview().decades.at(0)?.years.at(0)?.year;
 
   return (
     <main>
@@ -62,17 +63,7 @@ const LawOverview = () => {
       />
       <h1>Peraturan</h1>
       <p class={css(styles.lead)}>
-        {overview().total.toLocaleString("id-ID")} undang-undang · sumber{" "}
-        <For each={overview().sources}>
-          {(source, index) => (
-            <>
-              <Show when={index() > 0}>{" dan "}</Show>
-              <a class={linkClass} href={`https://${source.host}`}>
-                {source.name}
-              </a>
-            </>
-          )}
-        </For>
+        {overview().total.toLocaleString("id-ID")} undang-undang
       </p>
       <h2>Dikenal sebagai</h2>
       <ul class={css(styles.popular)}>
@@ -86,33 +77,41 @@ const LawOverview = () => {
           )}
         </For>
       </ul>
+      <h2>Terbaru</h2>
+      <LawRows laws={overview().recent.slice(0, LATEST_LAWS)} />
+      <Show when={latestYear()} keyed>
+        {(year) => (
+          <p class={css(styles.more)}>
+            <a class={linkClass} href={slashed(Router.paths.uu.tahun(year))}>
+              Semua tahun {year} →
+            </a>
+          </p>
+        )}
+      </Show>
       <h2>Menurut tahun</h2>
-      <div class={css(styles.years)}>
+      <ul class={css(styles.decades)}>
         <For each={overview().decades}>
           {(decade) => (
-            <div>
-              <h3 class={css(styles.decadeTitle)}>{decade.decade}-an</h3>
-              <ul class={css(styles.yearList)}>
+            <li class={css(styles.decade)}>
+              <span class={css(styles.decadeName)}>{decade.decade}-an</span>
+              <ul class={css(styles.years)}>
                 <For each={decade.years}>
-                  {({ year, count }) => (
-                    <li class={css(styles.yearItem)}>
+                  {({ year }) => (
+                    <li>
                       <a
                         class={linkClass}
                         href={slashed(Router.paths.uu.tahun(year))}
                       >
                         {year}
-                      </a>{" "}
-                      <span class={css(styles.count)}>{count}</span>
+                      </a>
                     </li>
                   )}
                 </For>
               </ul>
-            </div>
+            </li>
           )}
         </For>
-      </div>
-      <h2>Terbaru</h2>
-      <LawRows laws={overview().recent} />
+      </ul>
     </main>
   );
 };
