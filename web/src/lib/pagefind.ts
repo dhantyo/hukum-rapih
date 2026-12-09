@@ -23,7 +23,11 @@ const isPagefind = (value: unknown): value is Pagefind =>
   typeof value.search === "function";
 
 const importPagefind = async (release: string) => {
-  const modulePath = `/search-index/${release}/pagefind.js`;
+  // WARNING: keep the full URL, since dev Vite adds ?import to a root-relative import() and refuses /public files.
+  const modulePath = new URL(
+    `/search-index/${release}/pagefind.js`,
+    location.origin
+  ).href;
 
   const pagefind: unknown = await import(
     /* @vite-ignore */
