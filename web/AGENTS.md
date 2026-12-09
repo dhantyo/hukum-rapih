@@ -13,7 +13,6 @@ Solid 2 on a Cloudflare Worker. `pnpm run check` enforces the style rules; this 
   3. Write stores through the draft: `setStore(s => { s.user.name = "B"; })`.
 - A dev warning `[CODE]` names its section in the `reactivity-diagnostics` skill. Fix the cause; never suppress a code.
 - Show the text exactly as the record gives it: never re-case, relabel, trim or reword it in `web/`. Ask for the clean-up in `pipeline/` instead (decision 0033).
-- Prove a refactor changes no behaviour with `scripts/route-snapshot.sh` (see its header) before and after, and diff.
 
 ## Read when you need it
 
