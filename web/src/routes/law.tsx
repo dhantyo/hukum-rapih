@@ -8,23 +8,23 @@ import { PageTitle } from "../components/page-title.tsx";
 import { useCollection } from "../lib/collection-page.ts";
 import { tanggal } from "../lib/labels.ts";
 import { mergedSlug, useLawComparison } from "../lib/law-page.ts";
+import type { OutlinedLaw } from "../lib/laws.ts";
 import { LATEST, lawUrl, ORIGINAL_TEXT } from "../lib/paths.ts";
 import { lawQuery } from "../lib/queries.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
-import type { LawRecord } from "../server/records/law.ts";
 import NotFound from "./not-found.tsx";
 
 type CompareSearch = v.InferOutput<typeof compareSearch>;
 
-const pageTitle = (law: LawRecord) => {
+const pageTitle = (law: OutlinedLaw) => {
   const name =
     law.shortName === undefined ? law.cite : `${law.shortName} (${law.cite})`;
 
   return isPresent(law.subject) ? `${name} tentang ${law.subject}` : name;
 };
 
-const versionTitle = (law: LawRecord, version: string) => {
+const versionTitle = (law: OutlinedLaw, version: string) => {
   if (version === LATEST) {
     return pageTitle(law);
   }
@@ -35,7 +35,7 @@ const versionTitle = (law: LawRecord, version: string) => {
 };
 
 const OriginalText = (props: {
-  law: LawRecord;
+  law: OutlinedLaw;
   title: string;
   search: () => CompareSearch;
 }) => {
@@ -47,7 +47,7 @@ const OriginalText = (props: {
   return (
     <>
       <PageTitle>{props.title}</PageTitle>
-      <LawReader law={props.law} comparison={comparison()} />
+      <LawReader law={props.law} compared={comparison()} />
     </>
   );
 };

@@ -1,19 +1,33 @@
 import { createMemo } from "solid-js";
 import type * as v from "valibot";
 
-import type { LawRecord } from "../server/records/law.ts";
+import type { PasalNote } from "../server/records/law.ts";
+import type { ReaderText } from "../server/records/reader-text.ts";
 import { useHydratedSearch } from "./after-hydration.ts";
 import { noteShown } from "./browser-comparison.ts";
 import { preloadCollection } from "./collection-page.ts";
 import { comparisonRequest, placeInText } from "./compare.ts";
+import type { LawComparison } from "./compare.ts";
+import type { OutlinedLaw } from "./laws.ts";
 import { ORIGINAL_TEXT } from "./paths.ts";
-import { collectionComparisonQuery, lawQuery } from "./queries.ts";
+import {
+  collectionComparisonQuery,
+  lawQuery,
+  lawTextQuery,
+} from "./queries.ts";
 import type { compareSearch } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
 type CompareSearch = v.InferOutput<typeof compareSearch>;
 
-const comparisonAsked = (law: LawRecord, search: CompareSearch) =>
+/** A comparison placed in a law's own text, with that text and its notes. */
+export interface ComparedLaw {
+  comparison: LawComparison;
+  text: ReaderText;
+  notes: Record<string, PasalNote[]>;
+}
+
+const comparisonAsked = (law: OutlinedLaw, search: CompareSearch) =>
   search.v !== undefined && law.family?.comparable === true && law.text !== null
     ? { slug: law.family.slug, request: comparisonRequest(search) }
     : undefined;
@@ -32,9 +46,9 @@ export const preloadLaw = (path: string, search: CompareSearch) => {
 };
 
 /** The comparison of the law's collection that the address asks for, placed in the law's own
- * text; undefined when it asks for none. */
+ * text, with that text and its notes; undefined when it asks for none. */
 export const useLawComparison = (
-  record: () => LawRecord,
+  record: () => OutlinedLaw,
   search: () => CompareSearch
 ) => {
   const hydratedSearch = useHydratedSearch(search);
@@ -51,14 +65,19 @@ export const useLawComparison = (
             await collectionComparisonQuery(asked.slug, asked.request)
           );
 
-    return comparison === null || law.text === null
+    const full = comparison === null ? null : await lawTextQuery(law.path);
+
+    return comparison === null || full === null
       ? undefined
-      : placeInText(comparison, law.text);
+      : ({
+          ...full,
+          comparison: placeInText(comparison, full.text),
+        } satisfies ComparedLaw);
   });
 };
 
 /** The collection whose merged text a law's address shows: its own, when the law is the base of a collection with a merged text (decision 0031). */
-export const mergedSlug = (law: LawRecord) =>
+export const mergedSlug = (law: OutlinedLaw) =>
   law.family?.isBase === true && isPresent(law.family.latestHref)
     ? law.family.slug
     : undefined;

@@ -4,7 +4,7 @@ import type { ReaderText } from "../server/records/reader-text.ts";
 import { textSource } from "./compare-span.ts";
 import type { ListedVersion } from "./compare-span.ts";
 import type { Comparison } from "./compare.ts";
-import { collectionQuery, lawQuery } from "./queries.ts";
+import { collectionQuery, lawTextQuery } from "./queries.ts";
 
 interface SpanTextInput {
   slug: string;
@@ -28,7 +28,7 @@ const readSource = async (
     return collection?.merged?.text;
   }
 
-  const law = await lawQuery(source.path);
+  const law = await lawTextQuery(source.path);
 
   return law?.text ?? undefined;
 };

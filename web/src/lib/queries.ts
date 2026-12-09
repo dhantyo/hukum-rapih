@@ -14,10 +14,11 @@ import {
   getDraftText,
   listDraftBills,
 } from "./drafts";
-import { getLaw, getLawOverview, getLawYear } from "./laws";
+import { getLaw, getLawOverview, getLawText, getLawYear } from "./laws";
 import { getSearchResults } from "./search";
 
 export const lawQuery = query(getLaw, "law");
+export const lawTextQuery = query(getLawText, "law-text");
 export const overviewQuery = query(getLawOverview, "overview");
 export const yearQuery = query(getLawYear, "year");
 export const collectionsQuery = query(getCollections, "collections");
