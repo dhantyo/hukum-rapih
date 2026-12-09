@@ -292,6 +292,68 @@ What the next step (rules to find relations in every type) has to handle that UU
 3. Whether a computed status (section 4) is shown per provision as well as per law is decided
    once the relations are mapped (`docs/open-items.md`).
 
+## 8. A sample of PP and Perpres (2026-12-09)
+
+54 texts from the archive's release (`mapping.jsonl.gz`): 6 per type and decade, the main file
+only, under 8 MB, sha256 checked, text from the PDF's own text layer with PyMuPDF. A regex scan,
+so the counts are a first look, not a measurement.
+
+| Signal | PP (24) | Perpres (30) |
+|---|---:|---:|
+| Menimbang names the pasal it implements ("untuk melaksanakan ketentuan Pasal …") | 8 | 2 |
+| … and the scan could also read the law's number | 5 | 2 |
+| Title "PERUBAHAN … ATAS PERATURAN …" | 6 | 5 |
+| Revokes ("dicabut dan dinyatakan tidak berlaku", "tidak berlaku lagi") | 4 | 7 |
+| Keeps rules in force ("masih tetap berlaku sepanjang …") | 3 | 4 |
+| Delegates down (Peraturan Menteri, Kepala, Badan, Perpres) | 5 | 5 |
+| A "Mengingat" label the scan found | 19 | 21 |
+
+What the sample shows:
+
+- **The PDFs are scans with a text layer, and its numbers are unreliable.** 15 of 54 texts have
+  misread digits in citations: "Undang-Undang Nomor 2 Tahun 2O2O", "Pasal 5 ayat (21" for
+  "ayat (2)", "Nomor 1 1 Tahun 2O2O" for 11, and "Pasal 772" for a pasal of UU 11/2020 that does
+  not exist. The "Mengingat" label itself is missing from some, read into a side column or
+  dropped. Rule 4 below follows from this.
+- **Only some PP implement a pasal.** The rest amend or revoke an earlier PP, or rest on a whole
+  UU named in Mengingat. Perpres mostly rest on the President's own power (Pasal 4 ayat 1 of the
+  UUD, as UU 12/2011 Pasal 13 allows), so they link up through Mengingat, not Menimbang.
+- **Menimbang states intent, the body acts.** "Peraturan Pemerintah Nomor 9 Tahun 2018 … sudah
+  tidak sesuai lagi … sehingga perlu dicabut" (PP 33/2025) and "beberapa ketentuan dalam
+  Peraturan Pemerintah Nomor 11 Tahun 2005 … perlu diubah" (PP 17/2024) announce what the body
+  then does. Two places saying the same thing make a relation sure (rule 2).
+- **Two kinds of "Perpres".** 12 of the 30 Perpres sampled are Peraturan Presiden of 1959-1966,
+  the type UU 5/1969 turned into UU or handed back to the government (section 3.D), not the
+  Perpres of UU 10/2004 and UU 12/2011. They share the prefix `perpres` in the archive and in
+  `docs/NAMING.md`; their numbers do not collide (different years), but their rank does. The
+  period decides the rank (section 1).
+- **The archive's PP start in the 1990s.** Its release maps PP from 1990 on (347 of the 1990s,
+  none earlier), and its listing for `pp` stops at PP 71/2001. PP from 1945 to 1989 have to come
+  from BPK or the archive's next run.
+
+### Rules to find a relation (draft)
+
+These hold for every type and extend the decided rules for UU (`docs/research-mk-relations-2026-11.md`).
+
+1. **Read each kind where Lampiran II puts it**: title (amendment, revocation, enactment,
+   ratification), Menimbang (intent, implementation, MK follow-up), Mengingat (basis), Pasal I
+   (amendment), Ketentuan Peralihan (keep in force, adapt by a deadline), Ketentuan Penutup
+   (revoke, keep in force, commencement), a delegating ayat (delegation). The same words
+   elsewhere (Penjelasan, a quoted pasal of another law) are not the relation.
+2. **Two signals make a relation clean.** Menimbang and the body, title and Pasal I, a PP's
+   Menimbang and the UU's delegating ayat, or our text and an MK or MA ruling. One signal is
+   stored as reported, not shown as fact. BPK's status lists never count as a signal
+   (decision 0025).
+3. **Every target must resolve.** The cited law exists in our data (or is kept as citation text
+   with no id), and the cited pasal, ayat or huruf exists in the target's text *as in force on
+   the source's date*. A target that does not resolve is reported, never guessed.
+4. **Numbers in citations are read leniently, then checked strictly.** O and o for 0, I and l for
+   1, "(21" for "(2)" and split digits ("1 1") are tried only inside a citation, and a reading is
+   kept only when rule 3 resolves it. The stored text keeps what the PDF says (`AGENTS.md`:
+   only clear machine misreads are fixed, decision 0013).
+5. **Each relation records its evidence** (which signals, at which eIds) and its kind from
+   decision 0031, so a person can check it and a better parser can redo it.
+
 ## Sources
 
 - UU 12/2011, Pasal 7-15, 52, 100 and Lampiran II items 127-159 and 198-241, from our stored text
