@@ -1,3 +1,5 @@
+import type { Change } from "./change.ts";
+
 const MONTHS = [
   "Januari",
   "Februari",
@@ -90,8 +92,8 @@ export const docTypeLabel = (type: string) => docTypes.get(type) ?? type;
 export const stageLabel = (stage: string) => stages.get(stage) ?? stage;
 
 export const STATUS = {
-  sama: "Tidak berubah",
-  berubah: "Berubah",
-  baru: "Baru",
-  dihapus: "Dihapus",
-} as const;
+  same: "Tidak berubah",
+  mod: "Berubah",
+  ins: "Baru",
+  del: "Dihapus",
+} as const satisfies Record<Change, string>;

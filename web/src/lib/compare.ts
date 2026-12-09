@@ -1,6 +1,7 @@
 import * as v from "valibot";
 
 import type { ReaderText } from "../server/records/reader-text.ts";
+import type { Change } from "./change.ts";
 import type { DiffLine, DiffPart } from "./diff-line.ts";
 import { pasalKey } from "./display.ts";
 import type {
@@ -12,16 +13,20 @@ import type {
 import { compareRequest } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
-/** How a piece of a changed ayat is shown: kept, inserted, struck, reworded (old or new side),
- * repealed ("gone") or absent from that version ("none"). */
-export interface Piece {
-  kind: "same" | "ins" | "del" | "gone" | "modOld" | "modNew" | "none";
-  value: string;
-}
+/**
+ * How a piece of a changed ayat is shown. `same`, `ins`, `del` and `mod` are a `Change`; a
+ * reworded stretch is two `mod` pieces, one for the `old` side and one for the `new`. Two more
+ * kinds are not changes but shown on their own: `repealed` is the newer text of a line that now
+ * reads "Dihapus." (set apart from struck text), and `gap` stands in the column that has no
+ * counterpart for a line its neighbour has.
+ */
+export type Piece =
+  | { kind: "same" | "ins" | "del" | "repealed" | "gap"; value: string }
+  | { kind: "mod"; side: "old" | "new"; value: string };
 
 /** One ayat, huruf or angka as one column shows it. */
 export interface CompareLine {
-  kind: DiffLine["kind"];
+  kind: Change;
   indent: number;
   num?: string;
   pieces: Piece[];
@@ -35,7 +40,8 @@ export interface CompareCell {
   lines: CompareLine[];
 }
 
-export type Mark = "ins" | "del" | "mod";
+/** What happened to a pasal: a `Change` other than `same`, since only a changed pasal is listed. */
+export type Mark = Exclude<Change, "same">;
 
 export interface CompareRow {
   num: string;
@@ -215,8 +221,8 @@ const pieces = (parts: DiffPart[]) => {
 
     if (part.removed && next?.added) {
       out.push(
-        { kind: "modOld", value: part.value },
-        { kind: "modNew", value: next.value }
+        { kind: "mod", side: "old", value: part.value },
+        { kind: "mod", side: "new", value: next.value }
       );
       index += 1;
     } else if (part.added) {
@@ -231,10 +237,10 @@ const pieces = (parts: DiffPart[]) => {
   return out;
 };
 
-const whole = (kind: Piece["kind"], value: string) =>
+const whole = (kind: Exclude<Piece["kind"], "mod">, value: string) =>
   [{ kind, value }] satisfies Piece[];
 
-const none: Piece[] = [{ kind: "none", value: "" }];
+const unpaired: Piece[] = [{ kind: "gap", value: "" }];
 
 const isRepealed = (line: DiffLine, side: "a" | "b") =>
   line[side] !== undefined && REPEALED.test(textOf(line, side).trim());
@@ -243,9 +249,13 @@ const wordSides = (row: DiffLine) => {
   const all = pieces(row.parts);
 
   return {
-    old: all.filter((piece) => piece.kind !== "ins" && piece.kind !== "modNew"),
+    old: all.filter(
+      (piece) =>
+        piece.kind !== "ins" && !(piece.kind === "mod" && piece.side === "new")
+    ),
     current: all.filter(
-      (piece) => piece.kind !== "del" && piece.kind !== "modOld"
+      (piece) =>
+        piece.kind !== "del" && !(piece.kind === "mod" && piece.side === "old")
     ),
     merged: all,
   };
@@ -253,7 +263,7 @@ const wordSides = (row: DiffLine) => {
 
 const repealedSides = (row: DiffLine, gap: Piece[]) => {
   const before = row.a ? whole("del", textOf(row, "a")) : gap;
-  const current = whole("gone", textOf(row, "b"));
+  const current = whole("repealed", textOf(row, "b"));
 
   return {
     old: before,
@@ -267,7 +277,7 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
     return repealedSides(row, gap);
   }
 
-  if (row.kind === "sama") {
+  if (row.kind === "same") {
     const same = whole("same", textOf(row, "b"));
 
     return {
@@ -277,13 +287,13 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
     };
   }
 
-  if (row.kind === "baru") {
+  if (row.kind === "ins") {
     const added = whole("ins", textOf(row, "b"));
 
     return { old: gap, current: added, merged: added };
   }
 
-  if (row.kind === "dihapus") {
+  if (row.kind === "del") {
     const removed = whole("del", textOf(row, "a"));
 
     return { old: removed, current: gap, merged: removed };
@@ -303,7 +313,7 @@ const sideLines = (link: PairRow, side: Side) => {
 
   return linesOf(link).map((row) => {
     const place = row.b ?? row.a;
-    const sides = sidesOf(row, bothSides ? none : []);
+    const sides = sidesOf(row, bothSides ? unpaired : []);
 
     return {
       kind: row.kind,
@@ -334,7 +344,7 @@ const plainLines = (link: PairRow, side: Side) =>
       ? []
       : [
           {
-            kind: "sama",
+            kind: "same",
             indent: place.indent,
             num: place.num,
             pieces: whole("same", textOf(row, side === "older" ? "a" : "b")),

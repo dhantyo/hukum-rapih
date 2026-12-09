@@ -15,10 +15,10 @@ type Side = "a" | "b";
 type Kind = DraftComparisonLine["kind"];
 
 const STATUS_STYLE = {
-  sama: undefined,
-  berubah: styles.statusBerubah,
-  baru: styles.statusBaru,
-  dihapus: styles.statusDihapus,
+  same: undefined,
+  mod: styles.statusMod,
+  ins: styles.statusIns,
+  del: styles.statusDel,
 } as const;
 
 const memo = <Key extends string>(build: (key: Key) => string | undefined) => {
@@ -38,8 +38,8 @@ const oldLineClass = memo((kind: Kind) =>
     reading.law,
     styles.line,
     styles.sideLine,
-    kind === "dihapus" && styles.removed,
-    kind === "baru" && styles.ghost
+    kind === "del" && styles.removed,
+    kind === "ins" && styles.ghost
   )
 );
 
@@ -48,8 +48,8 @@ const newLineClass = memo((kind: Kind) =>
     reading.law,
     styles.line,
     styles.sideLine,
-    kind === "baru" && styles.added,
-    kind === "dihapus" && styles.ghost
+    kind === "ins" && styles.added,
+    kind === "del" && styles.ghost
   )
 );
 
@@ -58,8 +58,8 @@ const inlineLineClass = memo((kind: Kind) =>
     reading.law,
     styles.line,
     styles.inlineLine,
-    kind === "dihapus" && styles.removed,
-    kind === "baru" && styles.added
+    kind === "del" && styles.removed,
+    kind === "ins" && styles.added
   )
 );
 
@@ -124,11 +124,11 @@ const OldLine = (props: {
         )}
       </Show>
       <span class={textClass(props.line.a?.num !== undefined)}>
-        <Show when={kind() !== "baru"}>
+        <Show when={kind() !== "ins"}>
           <For each={props.line.parts.filter((part) => !part.added)}>
             {(part) =>
               part.removed ? (
-                <del class={kind() === "dihapus" ? plainDelClass : delClass}>
+                <del class={kind() === "del" ? plainDelClass : delClass}>
                   {part.value}
                 </del>
               ) : (
@@ -137,7 +137,7 @@ const OldLine = (props: {
             }
           </For>
         </Show>
-        <Show when={props.line.kind === "dihapus"}>
+        <Show when={props.line.kind === "del"}>
           <Reference line={props.line} versions={props.versions} />
         </Show>
       </span>
@@ -168,11 +168,11 @@ const NewLine = (props: {
         )}
       </Show>
       <span class={textClass(props.line.b?.num !== undefined)}>
-        <Show when={kind() !== "dihapus"}>
+        <Show when={kind() !== "del"}>
           <For each={props.line.parts.filter((part) => !part.removed)}>
             {(part) =>
               part.added ? (
-                <ins class={kind() === "baru" ? plainInsClass : insClass}>
+                <ins class={kind() === "ins" ? plainInsClass : insClass}>
                   {part.value}
                 </ins>
               ) : (
@@ -181,7 +181,7 @@ const NewLine = (props: {
             }
           </For>
         </Show>
-        <Show when={props.line.kind === "baru"}>
+        <Show when={props.line.kind === "ins"}>
           <Reference line={props.line} versions={props.versions} />
         </Show>
       </span>
@@ -193,10 +193,10 @@ const InlineLine = (props: {
   line: DraftComparisonLine;
   versions: Record<Side, string>;
 }) => {
-  const removed = () => props.line.kind === "dihapus";
+  const removed = () => props.line.kind === "del";
   const number = () => (props.line.b ?? props.line.a)?.num;
 
-  const plain = () => removed() || props.line.kind === "baru";
+  const plain = () => removed() || props.line.kind === "ins";
   const insMark = () => (plain() ? plainInsClass : insClass);
   const delMark = () => (plain() ? plainDelClass : delClass);
 
@@ -271,7 +271,7 @@ export const SynopsisRow = (props: {
     id={props.row.anchor}
     class={css(
       styles.row,
-      props.row.status === "sama" && !props.row.renumbered && styles.sameRow
+      props.row.status === "same" && !props.row.renumbered && styles.sameRow
     )}
   >
     <div class={css(styles.meta)}>
@@ -287,7 +287,7 @@ export const SynopsisRow = (props: {
         {STATUS[props.row.status]}
       </a>
       {props.row.moved && <span class={css(styles.tag)}>dipindah</span>}
-      {props.row.status === "sama" && props.row.renumbered && (
+      {props.row.status === "same" && props.row.renumbered && (
         <span class={css(styles.tag)}>nomor berubah</span>
       )}
       {props.row.weak && (
@@ -304,15 +304,15 @@ export const SynopsisRow = (props: {
         pasal={props.row.a}
         version={props.versions.a}
         missing="Tidak ada pada versi ini"
-        muted={props.row.status === "baru"}
-        hiddenOnPhone={props.row.status === "baru"}
+        muted={props.row.status === "ins"}
+        hiddenOnPhone={props.row.status === "ins"}
       />
       <PasalHeading
         pasal={props.row.b}
         version={props.versions.b}
         missing="Dihapus"
-        muted={props.row.status === "dihapus"}
-        hiddenOnPhone={props.row.status === "dihapus"}
+        muted={props.row.status === "del"}
+        hiddenOnPhone={props.row.status === "del"}
       />
       <For each={props.row.lines}>
         {(line) => (

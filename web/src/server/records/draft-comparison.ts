@@ -1,12 +1,13 @@
 import * as v from "valibot";
 
+import { publishedChange } from "../../lib/change.ts";
+import type { Change } from "../../lib/change.ts";
 import { diffLine } from "../../lib/diff-line.ts";
 import { parseRecord } from "../../lib/parse-record.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { draftDocument } from "./draft.ts";
 
 const anchor = v.pipe(v.string(), v.regex(/^[ab]-[\w.:-]+$/u));
-const status = v.picklist(["sama", "berubah", "baru", "dihapus"]);
 
 const line = v.object({
   ...diffLine.entries,
@@ -23,7 +24,7 @@ const pasal = v.object({ label: v.string() });
 
 const row = v.object({
   anchor,
-  status,
+  status: publishedChange,
   renumbered: v.boolean(),
   moved: v.boolean(),
   weak: v.boolean(),
@@ -38,14 +39,26 @@ const comparison = v.object({
   title: v.string(),
   older: draftDocument,
   newer: draftDocument,
-  counts: v.object({
-    sama: v.number(),
-    berubah: v.number(),
-    baru: v.number(),
-    dihapus: v.number(),
-    renumbered: v.number(),
-    moved: v.number(),
-  }),
+  counts: v.pipe(
+    v.object({
+      sama: v.number(),
+      berubah: v.number(),
+      baru: v.number(),
+      dihapus: v.number(),
+      renumbered: v.number(),
+      moved: v.number(),
+    }),
+    v.transform(({ sama, berubah, baru, dihapus, renumbered, moved }) => ({
+      ...({
+        same: sama,
+        mod: berubah,
+        ins: baru,
+        del: dihapus,
+      } satisfies Record<Change, number>),
+      renumbered,
+      moved,
+    }))
+  ),
   rows: v.array(row),
 });
 

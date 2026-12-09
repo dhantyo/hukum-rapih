@@ -39,14 +39,14 @@ const styles = stylex.create({
     backgroundColor: color.modBackground,
     color: color.modText,
   },
-  modOld: { textDecoration: "line-through" },
-  none: {
+  oldSide: { textDecoration: "line-through" },
+  gap: {
     paddingInline: space.s1,
     backgroundColor: color.backgroundSubtle,
     color: color.textMuted,
     fontStyle: "italic",
   },
-  gone: { color: color.gone, fontStyle: "italic" },
+  repealed: { color: color.gone, fontStyle: "italic" },
   block: {
     marginBlock: `${space.s2} ${space.s4}`,
     borderBlockStartColor: color.line,
@@ -208,7 +208,7 @@ export const Legend = () => (
       <ins class={css(changes.ins)}>disisipkan</ins>{" "}
       <del class={css(changes.del)}>dihapus</del>{" "}
       <mark class={css(styles.modText)}>diubah</mark>{" "}
-      <span class={css(styles.none)}>tidak ada padanan</span>
+      <span class={css(styles.gap)}>tidak ada padanan</span>
     </span>
   </p>
 );
@@ -219,7 +219,9 @@ const PieceText = (props: { piece: Piece }) => (
       <mark
         class={css(
           styles.modText,
-          props.piece.kind === "modOld" && styles.modOld
+          props.piece.kind === "mod" &&
+            props.piece.side === "old" &&
+            styles.oldSide
         )}
       >
         {props.piece.value}
@@ -233,11 +235,11 @@ const PieceText = (props: { piece: Piece }) => (
     <Match when={props.piece.kind === "del"}>
       <del class={css(changes.del)}>{props.piece.value}</del>
     </Match>
-    <Match when={props.piece.kind === "gone"}>
-      <span class={css(styles.gone)}>{props.piece.value}</span>
+    <Match when={props.piece.kind === "repealed"}>
+      <span class={css(styles.repealed)}>{props.piece.value}</span>
     </Match>
-    <Match when={props.piece.kind === "none"}>
-      <span class={css(styles.none)}>tidak ada padanan</span>
+    <Match when={props.piece.kind === "gap"}>
+      <span class={css(styles.gap)}>tidak ada padanan</span>
     </Match>
   </Switch>
 );
