@@ -95,9 +95,9 @@ export const synopsisStyles = stylex.create({
     textDecoration: "none",
     color: color.textMuted,
   },
-  statusBerubah: { color: color.warn },
-  statusBaru: { color: color.ok },
-  statusDihapus: { color: color.delText },
+  statusMod: { color: color.warn },
+  statusIns: { color: color.ok },
+  statusDel: { color: color.delText },
   tag: { color: color.textMuted, fontWeight: 600 },
   pair: {
     columnGap: space.s5,

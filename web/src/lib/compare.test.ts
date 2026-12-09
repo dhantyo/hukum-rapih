@@ -43,27 +43,27 @@ const part = (value: string, added = false, removed = false) => ({
 const side = (num?: string) => ({ num, indent: 0 });
 
 const reworded = {
-  kind: "berubah",
+  kind: "mod",
   a: side("(1)"),
   b: side("(1)"),
   parts: [part("Pajak"), part(" tepat waktu", true), part(" dibayar.")],
 } satisfies DiffLine;
 
 const inserted = {
-  kind: "baru",
+  kind: "ins",
   b: side(),
   parts: [part("Pasal baru.", true)],
 } satisfies DiffLine;
 
 const removed = {
-  kind: "dihapus",
+  kind: "del",
   a: side(),
   parts: [part("Dihapus nanti.", false, true)],
 } satisfies DiffLine;
 
 const sameLine = (num: string, text: string) =>
   ({
-    kind: "sama",
+    kind: "same",
     a: side(num),
     b: side(num),
     parts: [part(text)],
@@ -188,7 +188,7 @@ describe(compareColumns, () => {
   it("pairs lines by number where the pair carries them so", () => {
     const byPosition = changed("4", [
       {
-        kind: "berubah",
+        kind: "mod",
         a: side("(1)"),
         b: side("(2)"),
         parts: [part("lama", false, true), part("baru", true)],

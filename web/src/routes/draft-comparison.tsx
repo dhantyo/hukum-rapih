@@ -79,16 +79,16 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
               </div>
               <div class={css(styles.card)}>
                 <span class={css(styles.summaryCount)}>
-                  <strong>{counts.berubah}</strong> pasal berubah
+                  <strong>{counts.mod}</strong> pasal berubah
                 </span>
                 <span class={css(styles.summaryCount)}>
-                  <strong>{counts.baru}</strong> pasal baru
+                  <strong>{counts.ins}</strong> pasal baru
                 </span>
                 <span class={css(styles.summaryCount)}>
-                  <strong>{counts.dihapus}</strong> pasal dihapus
+                  <strong>{counts.del}</strong> pasal dihapus
                 </span>
                 <span class={css(styles.summaryCount)}>
-                  <strong>{counts.sama}</strong> tidak berubah
+                  <strong>{counts.same}</strong> tidak berubah
                 </span>
                 <div class={css(styles.muted, styles.note)}>
                   Nomor pasal bergeser antarversi, jadi pasal dicocokkan

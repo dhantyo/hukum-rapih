@@ -105,7 +105,14 @@ describe("a published draft comparison", () => {
 
     const record = await readDraftComparison("x", PAIR);
 
-    expect(record?.counts).toMatchObject({ sama: 1, berubah: 1 });
+    expect(record?.counts).toStrictEqual({
+      same: 1,
+      mod: 1,
+      ins: 1,
+      del: 1,
+      renumbered: 0,
+      moved: 0,
+    });
     expect(record?.rows.map((row) => row.anchor)).toStrictEqual([
       "b-art_1",
       "a-art_2",
@@ -113,11 +120,14 @@ describe("a published draft comparison", () => {
       "b-art_3",
     ]);
     expect(record?.rows.map((row) => row.status)).toStrictEqual([
-      "berubah",
-      "dihapus",
-      "baru",
-      "sama",
+      "mod",
+      "del",
+      "ins",
+      "same",
     ]);
+    expect(
+      record?.rows.map((row) => row.lines.map((line) => line.kind))
+    ).toStrictEqual([["mod"], ["del"], ["ins"], ["same"]]);
   });
 
   it("is found only in its published order", async () => {

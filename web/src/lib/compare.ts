@@ -1,6 +1,7 @@
 import * as v from "valibot";
 
 import type { ReaderText } from "../server/records/reader-text.ts";
+import type { Change } from "./change.ts";
 import type { DiffLine, DiffPart } from "./diff-line.ts";
 import { pasalKey } from "./display.ts";
 import type {
@@ -21,7 +22,7 @@ export interface Piece {
 
 /** One ayat, huruf or angka as one column shows it. */
 export interface CompareLine {
-  kind: DiffLine["kind"];
+  kind: Change;
   indent: number;
   num?: string;
   pieces: Piece[];
@@ -267,7 +268,7 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
     return repealedSides(row, gap);
   }
 
-  if (row.kind === "sama") {
+  if (row.kind === "same") {
     const same = whole("same", textOf(row, "b"));
 
     return {
@@ -277,13 +278,13 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
     };
   }
 
-  if (row.kind === "baru") {
+  if (row.kind === "ins") {
     const added = whole("ins", textOf(row, "b"));
 
     return { old: gap, current: added, merged: added };
   }
 
-  if (row.kind === "dihapus") {
+  if (row.kind === "del") {
     const removed = whole("del", textOf(row, "a"));
 
     return { old: removed, current: gap, merged: removed };
@@ -334,7 +335,7 @@ const plainLines = (link: PairRow, side: Side) =>
       ? []
       : [
           {
-            kind: "sama",
+            kind: "same",
             indent: place.indent,
             num: place.num,
             pieces: whole("same", textOf(row, side === "older" ? "a" : "b")),
