@@ -16,7 +16,6 @@ import { underHeader } from "../styles/under-header.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { ReadingSettings } from "./reading-settings.tsx";
 
-const COMPARING = ":has([data-cmp-bar])";
 const AWAY = ':is([data-mode="pinned"], [data-mode="hidden"])';
 
 const styles = stylex.create({
@@ -59,10 +58,7 @@ const styles = stylex.create({
     display: "flex",
     flexWrap: "wrap",
     rowGap: space.s2,
-    maxWidth: {
-      default: size.page,
-      [stylex.when.ancestor(COMPARING)]: size.pageWide,
-    },
+    maxWidth: size.page,
   },
   brand: {
     textDecoration: "none",
