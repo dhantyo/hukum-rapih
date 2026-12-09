@@ -1,4 +1,11 @@
 import * as stylex from "@stylexjs/stylex";
+import {
+  ScrollArea,
+  ScrollAreaContent,
+  ScrollAreaScrollbar,
+  ScrollAreaThumb,
+  ScrollAreaViewport,
+} from "@ui-sdk/solid/scroll-area";
 import { For, Show } from "solid-js";
 
 import { lawAddress } from "../lib/paths.ts";
@@ -9,6 +16,9 @@ import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const DOT = "0.75rem";
+const BAR = "0.4rem";
+const VISIBLE = ":is([data-visible])";
+const DRAGGING = ":is([data-dragging])";
 
 const styles = stylex.create({
   strip: {
@@ -18,13 +28,25 @@ const styles = stylex.create({
     flexWrap: "wrap",
     marginBlockStart: space.s4,
   },
+  area: { maxInlineSize: "100%", minInlineSize: 0, position: "relative" },
+  viewport: { scrollbarWidth: "none" },
   axis: {
     margin: 0,
     padding: 0,
     listStyle: "none",
     display: "flex",
-    maxInlineSize: "100%",
-    overflowX: "auto",
+  },
+  bar: {
+    insetInline: 0,
+    transition: "opacity 0.15s ease",
+    blockSize: BAR,
+    insetBlockEnd: 0,
+    opacity: { [VISIBLE]: 1, default: 0 },
+    position: "absolute",
+  },
+  thumb: {
+    backgroundColor: { [DRAGGING]: color.accent, default: color.lineStrong },
+    blockSize: "100%",
   },
   point: {
     paddingInlineEnd: space.s6,
@@ -131,21 +153,30 @@ export const VersionStrip = (props: {
   compareHref?: string;
 }) => (
   <nav class={css(styles.strip)} aria-label="Versi">
-    <ol class={css(styles.axis)}>
-      <For each={props.versions}>
-        {(version, index) => (
-          <Point
-            version={version}
-            last={index() === props.versions.length - 1}
-            href={
-              isPresent(version.href)
-                ? lawAddress(version.href, props.base, props.merged)
-                : undefined
-            }
-          />
-        )}
-      </For>
-    </ol>
+    <ScrollArea type="auto" class={css(styles.area)}>
+      <ScrollAreaViewport class={css(styles.viewport)}>
+        <ScrollAreaContent>
+          <ol class={css(styles.axis)}>
+            <For each={props.versions}>
+              {(version, index) => (
+                <Point
+                  version={version}
+                  last={index() === props.versions.length - 1}
+                  href={
+                    isPresent(version.href)
+                      ? lawAddress(version.href, props.base, props.merged)
+                      : undefined
+                  }
+                />
+              )}
+            </For>
+          </ol>
+        </ScrollAreaContent>
+      </ScrollAreaViewport>
+      <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+        <ScrollAreaThumb class={css(styles.thumb)} />
+      </ScrollAreaScrollbar>
+    </ScrollArea>
     <Show when={props.compareHref}>
       {(href) => (
         <a class={css(button.base)} href={href()}>
