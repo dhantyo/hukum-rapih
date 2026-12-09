@@ -75,15 +75,13 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped (buttons, the gear). Page width 100rem (`--page`, the same in every mode so nothing shifts when comparing); reading column 42rem; side panel 17rem by default; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped (buttons, the gear). Page width 100rem (`--page`, the same in every mode so nothing shifts when comparing); reading column 42rem; side panel 17rem; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages: breadcrumbs, title block, then two columns: side panel (Versi, table of
 contents, facts; sticky) and the text (`web/src/components/doc-layout.tsx`). On wide screens the
-reader can drag the divider to resize the panel, or hide it ("Sembunyikan", Enter on the divider,
-or dragging it narrower than its minimum): a slim strip with a "›" button stays and the text
-column centres. The width starts at 17rem and stays between 13rem and 24rem (the text keeps
-its measure); the width and the hidden state are remembered (`hb-panel-width`, `hb-panel`,
-applied before first paint). Up to 960px the panel is a
+panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
+sits in the same place for everyone. Up to 960px (and, on a page that compares versions,
+up to 1499px) the panel is a
 drawer from the left over the text (`--scrim` behind it), opened from a slim chevron tab on the
 left edge (16px wide, 44px touch target): tap it, or pull it right and the drawer follows the
 finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
@@ -171,8 +169,8 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     `del*` (struck) or `mod*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
     minus, dot), never font glyphs.
   - Width: the page widens to `--page-wide`; unchanged text stays at `--measure`. From 1500px
-    the side panel stays; 961–1499px it folds to its rail; up to 960px one inline column, no
-    dragging.
+    the side panel stays; below it the panel is in the drawer (as up to 960px), so the
+    columns have the room.
   - Motion (motion.dev): springs (`visualDuration` 0.38, `bounce` 0.18) for drag, swap and
     changes growing out of the text they replace; quick ease-in (0.16s) for things leaving.
     Nothing animates under reduced motion.

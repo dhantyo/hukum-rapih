@@ -364,8 +364,7 @@ const useDrawer = (comparing: () => boolean) => {
 
 /**
  * A document page: breadcrumbs, the title block, then a side panel beside the text
- * (DESIGN.md "Spacing and layout"). Without JavaScript the panel is plain content beside
- * or above the text.
+ * (DESIGN.md "Spacing and layout"). The panel is fixed; a drawer takes its place on a tablet.
  */
 export const DocLayout = (props: {
   crumbs: Crumb[];
