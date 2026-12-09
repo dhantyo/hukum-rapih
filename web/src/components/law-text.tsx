@@ -1072,6 +1072,7 @@ export const LawText = (props: {
     }
   );
 
+  // WARNING: the plain text sits under NoHydration, so only an effect out here can change its parts.
   createEffect(
     () => ({ value: current().value, text: props.text, index: compareIndex() }),
     ({ value }) => {
