@@ -185,6 +185,64 @@ describe(compareColumns, () => {
     expect(one.merged?.[0].num).toBe("(1)");
   });
 
+  it("shows a reworded stretch as mod, struck on the old side and plain on the new", () => {
+    const line = {
+      kind: "mod",
+      a: side("(1)"),
+      b: side("(1)"),
+      parts: [part("lama", false, true), part("baru", true)],
+    } satisfies DiffLine;
+
+    const [row] = compareColumns(versions, columns([0, 1]), [
+      { pasal: [changed("1", [line])] },
+    ]).rows;
+
+    const oldPiece = { kind: "mod", side: "old", value: "lama" };
+    const newPiece = { kind: "mod", side: "new", value: "baru" };
+
+    expect(row.cells[0].lines[0].pieces).toStrictEqual([oldPiece]);
+    expect(row.cells[1].lines[0].pieces).toStrictEqual([newPiece]);
+    expect(row.merged?.[0].pieces).toStrictEqual([oldPiece, newPiece]);
+  });
+
+  it("sets a line that now reads Dihapus apart from struck text", () => {
+    const line = {
+      kind: "mod",
+      a: side("(1)"),
+      b: side("(1)"),
+      parts: [part("Pajak dibayar.", false, true), part("Dihapus.", true)],
+    } satisfies DiffLine;
+
+    const [row] = compareColumns(versions, columns([0, 1]), [
+      { pasal: [changed("1", [line])] },
+    ]).rows;
+
+    expect(row.cells[0].lines[0].pieces).toStrictEqual([
+      { kind: "del", value: "Pajak dibayar." },
+    ]);
+    expect(row.cells[1].lines[0].pieces).toStrictEqual([
+      { kind: "repealed", value: "Dihapus." },
+    ]);
+    expect(row.merged?.[0].pieces.map((piece) => piece.kind)).toStrictEqual([
+      "del",
+      "same",
+      "repealed",
+    ]);
+  });
+
+  it("leaves a gap in the column that has no counterpart for a line", () => {
+    const [row] = compareColumns(versions, columns([0, 1]), [
+      { pasal: [changed("1", [inserted])] },
+    ]).rows;
+
+    expect(row.cells[0].lines[0].pieces).toStrictEqual([
+      { kind: "gap", value: "" },
+    ]);
+    expect(row.cells[1].lines[0].pieces).toStrictEqual([
+      { kind: "ins", value: "Pasal baru." },
+    ]);
+  });
+
   it("pairs lines by number where the pair carries them so", () => {
     const byPosition = changed("4", [
       {
