@@ -3,8 +3,9 @@ import { For, onSettled, Show } from "solid-js";
 
 import type { LawComparison, Mark } from "../lib/compare.ts";
 import { modernHeading, pasalKey } from "../lib/display.ts";
+import type { TextOutline } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
-import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
+import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { panel } from "../styles/panel.ts";
@@ -174,7 +175,7 @@ const range = (cells: Cell[]) => {
 
 const cellsOf = (
   nodes: AknNode[],
-  anchors: ReaderText["anchors"],
+  anchors: TextOutline["anchors"],
   comparison: LawComparison | undefined
 ) => {
   const marks = new Map(comparison?.rows.map((row) => [row.num, row.mark]));
@@ -244,7 +245,7 @@ const PasalGrid = (props: { cells: Cell[]; label: string }) => (
 
 const Chapter = (props: {
   chapter: AknNode;
-  anchors: ReaderText["anchors"];
+  anchors: TextOutline["anchors"];
   comparison?: LawComparison;
 }) => {
   const cells = () =>
@@ -387,7 +388,7 @@ const followReading = (toc: HTMLElement) => {
 };
 
 export const Toc = (props: {
-  text: ReaderText;
+  text: TextOutline;
   comparison?: LawComparison;
 }) => {
   let toc: HTMLElement | undefined;
@@ -462,7 +463,7 @@ export const Toc = (props: {
             <PasalGrid cells={loose()} label="Pasal" />
           </li>
         </Show>
-        <Show when={props.text.penjelasan.length > 0}>
+        <Show when={props.text.explanation}>
           <li class={css(styles.penjelasan)}>
             <a
               href="#penjelasan"

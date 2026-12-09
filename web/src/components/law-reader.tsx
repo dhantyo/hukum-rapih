@@ -4,6 +4,7 @@ import { For, Show } from "solid-js";
 import type { LawComparison } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
 import { hasMergedVersion } from "../lib/paths.ts";
+import { outlineOf } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { Family, LawRecord } from "../server/records/law.ts";
@@ -114,7 +115,7 @@ const HeadMeta = (props: { law: LawRecord }) => (
 const Panel = (props: { law: LawRecord; comparison?: LawComparison }) => (
   <>
     <Show when={props.law.text}>
-      {(text) => <Toc text={text()} comparison={props.comparison} />}
+      {(text) => <Toc text={outlineOf(text())} comparison={props.comparison} />}
     </Show>
     <Facts
       title="Keterangan"
@@ -237,7 +238,7 @@ export const LawReader = (props: {
       eyebrow={props.law.title}
       title={lawHeading(props.law)}
       headMeta={<HeadMeta law={props.law} />}
-      text={text() ?? undefined}
+      text={props.law.text === null ? undefined : outlineOf(props.law.text)}
       panelLabel={text() ? "Daftar isi" : "Keterangan"}
       panel={<Panel law={props.law} comparison={props.comparison} />}
       comparing={props.comparison !== undefined}
