@@ -14,7 +14,7 @@ request.
 - Each server function is wrapped once in `src/lib/queries.ts`.
 - Pages render with `renderMode: 'async'`, so a visitor without JavaScript never sees a
   `<Loading>` fallback.
-- No redirect adds the trailing slash (a middleware did until 2026-12-09); the asset layer's `auto-trailing-slash` serves prerendered pages.
+- No redirect adds the trailing slash (a middleware did until 2026-12-09); the asset layer's default handling serves prerendered pages with or without the slash.
 - Plain `<a>` links; the router intercepts them and preloads on hover, focus and touch.
 - Conventions and the pitfalls found while porting are in `web/AGENTS.md` and the topic docs it lists in `web/docs/`.
 
