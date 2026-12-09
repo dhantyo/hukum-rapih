@@ -15,7 +15,7 @@ const styles = stylex.create({
       ":is([data-tone=changed], [data-tone=relations])": color.warn,
       ":is([data-tone=gone])": color.gone,
     },
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingBlock: space.s3,
@@ -42,10 +42,10 @@ const styles = stylex.create({
   step: {
     borderColor: {
       default: color.line,
-      ":is([data-kind=here])": color.link,
+      ":is([data-kind=here])": color.accent,
       ":is([data-kind=missing])": color.gone,
     },
-    borderRadius: 999,
+    borderRadius: size.radius,
     borderStyle: {
       default: "solid",
       ":is([data-kind=missing])": "dashed",
@@ -57,7 +57,7 @@ const styles = stylex.create({
     alignItems: "baseline",
     backgroundColor: {
       default: null,
-      ":is([data-kind=here])": color.linkBackground,
+      ":is([data-kind=here])": color.backgroundSubtle,
     },
     color: {
       default: null,

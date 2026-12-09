@@ -3,36 +3,24 @@ import * as stylex from "@stylexjs/stylex";
 const DARK = "@media screen and (prefers-color-scheme: dark)";
 
 export const color = stylex.defineVars({
-  background: { default: "#ffffff", [DARK]: "#111418" },
-  backgroundSubtle: { default: "#f5f6f7", [DARK]: "#181c21" },
-  surface: { default: "#ffffff", [DARK]: "#1c2127" },
-  text: { default: "#1b1f24", [DARK]: "#e6e8eb" },
-  textMuted: { default: "#59616b", [DARK]: "#a3abb5" },
-  line: { default: "#dde1e5", [DARK]: "#2d343c" },
-  lineStrong: { default: "#808993", [DARK]: "#69727d" },
-  link: { default: "#1d4f91", [DARK]: "#8cb4f0" },
-  linkBackground: { default: "#e8f0fa", [DARK]: "#1a2a40" },
-  ok: { default: "#17683a", [DARK]: "#6fcf97" },
-  warn: { default: "#8a5a00", [DARK]: "#e7b75f" },
-  gone: { default: "#6b7280", [DARK]: "#9aa3ad" },
-  insBackground: { default: "#e3f4e8", [DARK]: "#163a24" },
-  insText: { default: "#14532d", [DARK]: "#b9ecc8" },
-  delBackground: { default: "#fbe4e4", [DARK]: "#43201f" },
-  delText: { default: "#7f1d1d", [DARK]: "#f6c3c0" },
-  modBackground: { default: "#fbefd5", [DARK]: "#3d2f12" },
-  modText: { default: "#6b4400", [DARK]: "#f3d9a4" },
-  scrim: { default: "rgb(17 20 24 / 0.4)", [DARK]: "rgb(0 0 0 / 0.6)" },
-});
-
-export const shadow = stylex.defineVars({
-  pop: {
-    default: "0 6px 24px rgb(0 0 0 / 0.12)",
-    [DARK]: "0 6px 24px rgb(0 0 0 / 0.5)",
-  },
-  sm: {
-    default: "0 1px 2px rgb(0 0 0 / 0.08)",
-    [DARK]: "0 1px 2px rgb(0 0 0 / 0.4)",
-  },
+  background: { default: "#ffffff", [DARK]: "#0a0a0a" },
+  backgroundSubtle: { default: "#f2f2f2", [DARK]: "#161616" },
+  surface: { default: "#ffffff", [DARK]: "#121212" },
+  text: { default: "#0a0a0a", [DARK]: "#f2f2f2" },
+  textMuted: { default: "#555555", [DARK]: "#a6a6a6" },
+  line: { default: "#d6d6d6", [DARK]: "#2e2e2e" },
+  lineStrong: { default: "#0a0a0a", [DARK]: "#f2f2f2" },
+  accent: { default: "#d10000", [DARK]: "#ff4d4d" },
+  ok: { default: "#0a0a0a", [DARK]: "#f2f2f2" },
+  warn: { default: "#d10000", [DARK]: "#ff4d4d" },
+  gone: { default: "#777777", [DARK]: "#999999" },
+  insBackground: { default: "#e6e6e6", [DARK]: "#262626" },
+  insText: { default: "#0a0a0a", [DARK]: "#f2f2f2" },
+  delBackground: { default: "#fde3e3", [DARK]: "#3d1414" },
+  delText: { default: "#a30000", [DARK]: "#ffb3b3" },
+  modBackground: { default: "#f2f2f2", [DARK]: "#1e1e1e" },
+  modText: { default: "#0a0a0a", [DARK]: "#f2f2f2" },
+  scrim: { default: "rgb(10 10 10 / 0.4)", [DARK]: "rgb(0 0 0 / 0.6)" },
 });
 
 export const space = stylex.defineVars({
@@ -70,15 +58,13 @@ export const size = stylex.defineVars({
   measure: "42rem",
   hang: "2.4rem",
   hangSm: "1.9rem",
-  radius: "4px",
-  radiusMd: "8px",
+  radius: "0",
   headerMin: "4rem",
   search: "20rem",
   drawer: "22rem",
   tab: "1rem",
 });
 
-/** The breakpoints of DESIGN.md: up to 960px the panel is a drawer, up to 640px the type steps down. */
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
   tabletScripted: "@media (max-width: 960px) and (scripting: enabled)",

@@ -32,7 +32,7 @@ const styles = stylex.create({
     fontSize: size.base,
     fontWeight: 600,
     minBlockSize: space.s6,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
@@ -41,7 +41,7 @@ const styles = stylex.create({
   content: {
     padding: space.s1,
     borderColor: color.lineStrong,
-    borderRadius: 4,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     marginBlock: space.s1,
@@ -49,12 +49,12 @@ const styles = stylex.create({
     maxWidth: "20rem",
   },
   item: {
-    borderRadius: 4,
+    borderRadius: size.radius,
     paddingBlock: space.s1,
     paddingInline: space.s2,
     backgroundColor: {
       default: null,
-      ":is([data-highlighted])": color.linkBackground,
+      ":is([data-highlighted])": color.backgroundSubtle,
     },
     cursor: "pointer",
   },

@@ -57,7 +57,7 @@ const styles = stylex.create({
     paddingInline: space.s2,
     backgroundColor: {
       default: null,
-      ":is([data-highlighted])": color.linkBackground,
+      ":is([data-highlighted])": color.backgroundSubtle,
     },
     cursor: "pointer",
   },

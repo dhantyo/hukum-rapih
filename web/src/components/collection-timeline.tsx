@@ -32,7 +32,7 @@ const CLOSED = ":not([open])";
 const styles = stylex.create({
   eyebrow: {
     margin: `${space.s4} 0 0`,
-    color: color.link,
+    color: color.accent,
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.08em",
@@ -59,7 +59,7 @@ const styles = stylex.create({
     margin: `${space.s1} 0 0`,
     color: {
       default: color.textMuted,
-      ":is([data-kind=pokok])": color.link,
+      ":is([data-kind=pokok])": color.accent,
     },
     fontSize: size.xs,
     fontWeight: 600,
@@ -83,14 +83,13 @@ const styles = stylex.create({
   },
   box: {
     borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
-    backgroundColor: color.backgroundSubtle,
     marginBlockStart: space.s2,
   },
   trigger: {
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderWidth: 0,
     gap: `${space.s2} ${space.s4}`,
     listStyle: "none",
@@ -107,7 +106,7 @@ const styles = stylex.create({
     fontSize: size.sm,
     inlineSize: "100%",
     justifyContent: "space-between",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -3 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -119,7 +118,7 @@ const styles = stylex.create({
   countDisisipkan: { color: color.ok },
   countDihapus: { color: color.delText },
   more: {
-    color: color.link,
+    color: color.accent,
     fontWeight: 600,
     whiteSpace: "nowrap",
     "::after": {
@@ -139,8 +138,8 @@ const styles = stylex.create({
     borderBlockStartColor: color.line,
     borderBlockStartStyle: "solid",
     borderBlockStartWidth: 1,
-    borderEndEndRadius: size.radiusMd,
-    borderEndStartRadius: size.radiusMd,
+    borderEndEndRadius: size.radius,
+    borderEndStartRadius: size.radius,
   },
   group: {
     margin: `${space.s3} 0 ${space.s2}`,
@@ -161,15 +160,15 @@ const styles = stylex.create({
   chip: {
     borderColor: {
       default: color.line,
-      ":hover": color.link,
+      ":hover": color.accent,
     },
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingBlock: space.hairline,
     textDecoration: "none",
-    backgroundColor: { default: null, ":hover": color.linkBackground },
-    color: { default: color.text, ":hover": color.link },
+    backgroundColor: { default: null, ":hover": color.backgroundSubtle },
+    color: { default: color.text, ":hover": color.accent },
     display: "block",
     fontSize: size.sm,
     fontVariantNumeric: "tabular-nums",

@@ -34,13 +34,14 @@ const styles = stylex.create({
   },
   muted: { color: color.textMuted, fontSize: size.sm },
   notice: {
-    borderRadius: size.radiusMd,
-    paddingBlock: space.s2,
-    paddingInline: space.s3,
-    backgroundColor: color.backgroundSubtle,
+    paddingBlock: space.s1,
+    borderInlineStartColor: color.accent,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 3,
     boxSizing: "border-box",
     fontSize: size.sm,
     maxInlineSize: size.measure,
+    paddingInlineStart: space.s4,
   },
   compare: { fontSize: size.sm, marginBlockStart: space.s3 },
 });

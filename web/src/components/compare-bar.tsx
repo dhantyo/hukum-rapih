@@ -6,19 +6,13 @@ import { createEffect, createSignal, For, Show } from "solid-js";
 import { GLIDE_MS } from "../lib/column-shift.ts";
 import type { VersionChoice } from "../lib/compare.ts";
 import { createTextSlide } from "../lib/text-slide.ts";
+import { button } from "../styles/button.ts";
 import { pillRange } from "../styles/column-shift.stylex.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
 import { motion } from "../styles/motion.stylex.ts";
-import {
-  color,
-  font,
-  media,
-  shadow,
-  size,
-  space,
-} from "../styles/tokens.stylex.ts";
+import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { VersionPicker } from "./collection-version-picker.tsx";
 import { Column, Grip, Handle, Root } from "./column-parts.tsx";
 import { Legend } from "./compare-block.tsx";
@@ -66,7 +60,7 @@ const styles = stylex.create({
     alignItems: "center",
     display: "inline-flex",
   },
-  check: { accentColor: color.link },
+  check: { accentColor: color.accent },
   close: {
     font: "inherit",
     borderColor: color.lineStrong,
@@ -81,7 +75,7 @@ const styles = stylex.create({
     minBlockSize: space.s6,
   },
   add: {
-    borderColor: color.link,
+    borderColor: color.accent,
     borderRadius: size.radius,
     borderStyle: "dashed",
     borderWidth: 1,
@@ -111,7 +105,7 @@ const styles = stylex.create({
   stackedSlot: { justifySelf: { default: "center", [media.phone]: "stretch" } },
   slot: {
     borderColor: color.lineStrong,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     gap: space.s1,
@@ -124,11 +118,13 @@ const styles = stylex.create({
     },
     alignItems: "center",
     backgroundColor: color.background,
-    boxShadow: { [GRABBED]: shadow.pop, default: shadow.sm },
     display: "flex",
     justifySelf: "center",
     maxInlineSize: "100%",
     minInlineSize: 0,
+    outlineColor: color.lineStrong,
+    outlineStyle: { [GRABBED]: "solid", default: "none" },
+    outlineWidth: 1,
     position: "relative",
     scale: { [GRABBED]: 1.04, default: 1 },
     translate: {
@@ -154,7 +150,7 @@ const styles = stylex.create({
     },
     flexShrink: 0,
     inlineSize: space.s4,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
@@ -192,8 +188,8 @@ const styles = stylex.create({
   swap: {
     borderColor: {
       default: color.lineStrong,
-      ":focus-visible": color.link,
-      ":hover": color.link,
+      ":focus-visible": color.accent,
+      ":hover": color.accent,
     },
     borderRadius: "50%",
     borderStyle: "solid",
@@ -202,12 +198,12 @@ const styles = stylex.create({
     textDecoration: "none",
     backgroundColor: color.background,
     blockSize: space.s6,
-    color: { default: color.textMuted, ":hover": color.link },
+    color: { default: color.textMuted, ":hover": color.accent },
     display: { default: "grid", [media.tablet]: "none" },
     inlineSize: space.s6,
     insetBlockStart: "50%",
     insetInlineEnd: 0,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
@@ -217,18 +213,8 @@ const styles = stylex.create({
     zIndex: 2,
   },
   submit: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingInline: space.s4,
-    backgroundColor: color.background,
-    color: color.link,
-    cursor: "pointer",
-    display: { [SCRIPTED]: "none", default: "block" },
+    display: { [SCRIPTED]: "none", default: "inline-flex" },
     marginBlockStart: space.s2,
-    minBlockSize: size.tap,
   },
 });
 
@@ -507,7 +493,7 @@ export const CompareBar = (props: {
         <Columns versions={props.versions} ids={props.ids} href={props.href} />
         <Legend />
         {props.children}
-        <button type="submit" class={css(styles.submit)}>
+        <button type="submit" class={css(button.base, styles.submit)}>
           Bandingkan
         </button>
       </form>

@@ -8,6 +8,7 @@ import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { PLAIN_SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
+import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkClass, linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -46,21 +47,6 @@ const styles = stylex.create({
     flexGrow: 1,
     fontSize: size.lg,
     minWidth: 0,
-  },
-  submit: {
-    font: "inherit",
-    borderColor: color.link,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s3,
-    paddingInline: { [PHONE]: space.s3, default: space.s4 },
-    backgroundColor: color.link,
-    color: color.background,
-    cursor: "pointer",
-    fontSize: size.sm,
-    fontWeight: 600,
-    lineHeight: 1,
   },
   stats: { color: color.textMuted, fontSize: size.sm },
   columns: {
@@ -108,7 +94,7 @@ const Home = () => {
               placeholder="Contoh: perampasan aset, pasal 27 ITE, perkawinan…"
               onFocus={prefetchSearch}
             />
-            <button class={css(styles.submit)} type="submit">
+            <button class={css(button.base)} type="submit">
               Cari
             </button>
           </form>

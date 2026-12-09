@@ -13,11 +13,10 @@ const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
 const styles = stylex.create({
   run: {
     borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     marginBlock: space.s3,
-    backgroundColor: color.backgroundSubtle,
     display: {
       default: "block",
       [stylex.when.ancestor(ONLY_CHANGED)]: "none",
@@ -36,7 +35,7 @@ const styles = stylex.create({
   },
   sign: {
     borderColor: color.lineStrong,
-    borderRadius: 999,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     alignItems: "center",

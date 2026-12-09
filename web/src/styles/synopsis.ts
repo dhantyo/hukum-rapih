@@ -17,13 +17,12 @@ export const synopsisStyles = stylex.create({
   },
   card: {
     borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     marginBlock: space.s3,
     paddingBlock: space.s4,
     paddingInline: space.s5,
-    backgroundColor: color.backgroundSubtle,
     fontSize: size.sm,
   },
   versionCard: {
@@ -90,7 +89,7 @@ export const synopsisStyles = stylex.create({
   },
   status: {
     borderColor: "currentColor",
-    borderRadius: 999,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingInline: space.s2,
@@ -163,13 +162,11 @@ export const synopsisStyles = stylex.create({
   },
   refLink: { color: "inherit" },
   ins: {
-    borderRadius: 2,
     textDecoration: "none",
     backgroundColor: color.insBackground,
     color: color.insText,
   },
   del: {
-    borderRadius: 2,
     backgroundColor: color.delBackground,
     color: color.delText,
   },

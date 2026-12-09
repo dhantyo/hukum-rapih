@@ -11,17 +11,13 @@ import { Show } from "solid-js";
 
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
-import { scrollRoot } from "../styles/scroll-row.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const SCRIPTED = "@media (scripting: enabled)";
 const NO_SCRIPT = "@media (scripting: none)";
-const AT_START = ":is([data-at-x-start])";
-const AT_END = ":is([data-at-x-end])";
 const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
 const SCROLLBAR_SIZE = "0.6rem";
-const FADE_SIZE = "1.25rem";
 
 const styles = stylex.create({
   root: { position: "relative" },
@@ -42,24 +38,6 @@ const styles = stylex.create({
     translate: "calc(-1 * var(--scroll-area-overflow-x-start, 0px)) 0",
   },
   headInline: { display: { [SCRIPTED]: "none", default: "block" } },
-  fade: {
-    insetBlock: 0,
-    transition: "opacity 0.15s ease",
-    inlineSize: FADE_SIZE,
-    pointerEvents: "none",
-    position: "absolute",
-    zIndex: 1,
-  },
-  fadeStart: {
-    backgroundImage: `linear-gradient(to right, ${color.background}, transparent)`,
-    insetInlineStart: 0,
-    opacity: { default: 1, [stylex.when.ancestor(AT_START, scrollRoot)]: 0 },
-  },
-  fadeEnd: {
-    backgroundImage: `linear-gradient(to left, ${color.background}, transparent)`,
-    insetInlineEnd: 0,
-    opacity: { default: 1, [stylex.when.ancestor(AT_END, scrollRoot)]: 0 },
-  },
   rail: {
     blockSize: SCROLLBAR_SIZE,
     marginBlockStart: space.s1,
@@ -76,7 +54,7 @@ const styles = stylex.create({
   thumb: {
     borderRadius: size.radius,
     backgroundColor: {
-      [DRAGGING]: color.link,
+      [DRAGGING]: color.accent,
       default: color.lineStrong,
     },
     blockSize: "100%",
@@ -86,8 +64,7 @@ const styles = stylex.create({
 /**
  * A row of columns that keep a readable width and scroll sideways when they do not fit, in a
  * ui-sdk scroll area: the browser still scrolls (wheel, Shift and wheel, touch, keys and
- * find-in-page), the area adds a styled bar held at the bottom of the window and a fade at each
- * edge that has more beyond it. `minWidth` is the width the columns need side by side, so a row
+ * find-in-page), the area adds a styled bar held at the bottom of the window. `minWidth` is the width the columns need side by side, so a row
  * that fits never scrolls. `head` is a header row: shown in the content without a script, and
  * with one kept under the site header while the rows scroll down and carried sideways with them.
  */
@@ -98,7 +75,7 @@ export const ScrollRow = (props: {
   class?: string;
   children: JSX.Element;
 }) => (
-  <ScrollArea type="auto" class={[css(scrollRoot, styles.root), props.class]}>
+  <ScrollArea type="auto" class={[css(styles.root), props.class]}>
     <Show when={props.head}>
       {(renderHead) => (
         <div class={css(styles.head)} aria-hidden="true" data-under-header>
@@ -129,8 +106,6 @@ export const ScrollRow = (props: {
         </div>
       </ScrollAreaContent>
     </ScrollAreaViewport>
-    <div class={css(styles.fade, styles.fadeStart)} aria-hidden="true" />
-    <div class={css(styles.fade, styles.fadeEnd)} aria-hidden="true" />
     <div class={css(styles.rail)}>
       <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
         <ScrollAreaThumb class={css(styles.thumb)} />

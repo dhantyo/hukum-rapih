@@ -47,7 +47,7 @@ import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
-import { color, media, shadow, size, space } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 const HIDDEN = ':is([data-panel="hidden"])';
@@ -137,10 +137,10 @@ const styles = stylex.create({
     "::after": {
       insetBlock: 0,
       backgroundColor: {
-        [DRAGGED]: color.link,
+        [DRAGGED]: color.accent,
         [HOVERED]: color.lineStrong,
         default: "transparent",
-        ":focus-visible": color.link,
+        ":focus-visible": color.accent,
       },
       content: '""',
       inlineSize: { [DRAGGED]: 2, default: 1, ":focus-visible": 3 },
@@ -170,12 +170,12 @@ const styles = stylex.create({
     blockSize: size.tap,
     color: {
       default: color.textMuted,
-      ":hover": color.link,
+      ":hover": color.accent,
     },
     cursor: "pointer",
     display: "grid",
     inlineSize: size.tap,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 2 },
@@ -210,7 +210,7 @@ const styles = stylex.create({
   },
   thumb: {
     borderRadius: size.radius,
-    backgroundColor: { [DRAGGED]: color.link, default: color.lineStrong },
+    backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
     inlineSize: "100%",
   },
   panelBar: { marginBlockEnd: space.s4 },
@@ -224,14 +224,14 @@ const styles = stylex.create({
     backgroundColor: "transparent",
     color: {
       default: color.textMuted,
-      ":hover": color.link,
+      ":hover": color.accent,
     },
     cursor: "pointer",
     display: { default: "inline-flex", [media.tablet]: "none" },
     fontFamily: "inherit",
     fontSize: size.xs,
     minBlockSize: space.s6,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 2 },
@@ -266,13 +266,13 @@ const styles = stylex.create({
     placeItems: "center",
     backgroundColor: color.background,
     blockSize: space.s8,
-    borderEndEndRadius: size.radiusMd,
+    borderEndEndRadius: size.radius,
     borderInlineStartWidth: 0,
-    borderStartEndRadius: size.radiusMd,
+    borderStartEndRadius: size.radius,
     color: {
       default: color.textMuted,
-      ":focus-visible": color.link,
-      ":hover": color.link,
+      ":focus-visible": color.accent,
+      ":hover": color.accent,
     },
     cursor: "pointer",
     display: "grid",
@@ -295,7 +295,9 @@ const styles = stylex.create({
     paddingInline: space.s5,
     backgroundColor: color.background,
     blockSize: "100dvh",
-    boxShadow: shadow.pop,
+    borderInlineEndColor: color.lineStrong,
+    borderInlineEndStyle: "solid",
+    borderInlineEndWidth: 1,
     boxSizing: "border-box",
     color: color.text,
     display: "flex",
@@ -329,14 +331,14 @@ const styles = stylex.create({
     blockSize: size.tap,
     color: {
       default: color.textMuted,
-      ":hover": color.link,
+      ":hover": color.accent,
     },
     cursor: "pointer",
     display: "grid",
     fontSize: size.lg,
     inlineSize: size.tap,
     marginInlineEnd: `calc(-1 * ${space.s3})`,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 2 },

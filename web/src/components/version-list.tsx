@@ -7,6 +7,7 @@ import { For } from "solid-js";
 
 import { tanggal } from "../lib/labels.ts";
 import { isPresent } from "../lib/text.ts";
+import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { versionLink } from "../styles/markers.stylex.ts";
@@ -101,10 +102,7 @@ export const VersionList = (props: {
         <For each={props.items}>{(item) => <VersionRow item={item} />}</For>
       </ol>
       {isPresent(props.compareHref) && (
-        <a
-          class={css(linkStyles.base, versions.compare)}
-          href={props.compareHref}
-        >
+        <a class={css(button.base, versions.compare)} href={props.compareHref}>
           Bandingkan versi
         </a>
       )}

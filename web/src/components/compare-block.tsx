@@ -36,13 +36,11 @@ const styles = stylex.create({
   },
   legendItem: { gap: space.s1, alignItems: "center", display: "inline-flex" },
   modText: {
-    borderRadius: 2,
     backgroundColor: color.modBackground,
     color: color.modText,
   },
   modOld: { textDecoration: "line-through" },
   none: {
-    borderRadius: 2,
     paddingInline: space.s1,
     backgroundColor: color.backgroundSubtle,
     color: color.textMuted,

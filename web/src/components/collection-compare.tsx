@@ -9,9 +9,9 @@ import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
+import { button } from "../styles/button.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { versionName } from "./collection-version-picker.tsx";
 import { columnsHref, CompareBar } from "./compare-bar.tsx";
@@ -40,19 +40,6 @@ const styles = stylex.create({
     display: "flex",
     flexWrap: "wrap",
   },
-  preset: {
-    borderColor: {
-      default: color.lineStrong,
-      ":hover": color.link,
-    },
-    borderRadius: 999,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: "0.2rem",
-    paddingInline: space.s3,
-    textDecoration: "none",
-    color: color.text,
-  },
   find: {
     gap: space.s2,
     alignItems: "center",
@@ -71,7 +58,7 @@ const styles = stylex.create({
     boxSizing: "border-box",
     color: color.text,
     inlineSize: "11rem",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 1 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 2 },
@@ -86,7 +73,7 @@ const styles = stylex.create({
     insetBlock: 0,
     alignItems: "center",
     backgroundColor: "transparent",
-    color: color.link,
+    color: color.accent,
     cursor: "pointer",
     display: "flex",
     inlineSize: size.tap,
@@ -97,7 +84,7 @@ const styles = stylex.create({
   note: {
     padding: `${space.s2} ${space.s3}`,
     borderColor: color.warn,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     fontSize: size.sm,
@@ -168,7 +155,7 @@ const Presets = (props: {
       <For each={presets()}>
         {(preset) => (
           <a
-            class={css(linkStyles.base, styles.preset)}
+            class={css(button.base)}
             href={columnsHref(preset.ids, props.pasal)}
           >
             {preset.label}

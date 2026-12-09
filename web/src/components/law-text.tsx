@@ -298,11 +298,11 @@ const styles = stylex.create({
     },
   },
   noteWarn: {
-    borderRadius: size.radius,
-    paddingBlock: space.s1,
-    paddingInline: space.s2,
-    backgroundColor: color.backgroundSubtle,
+    borderInlineStartColor: color.accent,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 3,
     color: color.text,
+    paddingInlineStart: space.s2,
   },
   conclusions: {
     display: {

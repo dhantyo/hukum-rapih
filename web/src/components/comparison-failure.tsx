@@ -4,6 +4,7 @@ import { Show } from "solid-js";
 
 import type { Comparison } from "../lib/compare.ts";
 import { collectionComparisonQuery } from "../lib/queries.ts";
+import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
@@ -11,7 +12,7 @@ const styles = stylex.create({
   failure: {
     padding: `${space.s2} ${space.s3}`,
     borderColor: color.warn,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     gap: space.s3,
@@ -21,18 +22,6 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockEnd: space.s3,
     maxInlineSize: size.measure,
-  },
-  retry: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s1,
-    paddingInline: space.s3,
-    backgroundColor: color.background,
-    color: color.link,
-    cursor: "pointer",
   },
 });
 
@@ -45,7 +34,7 @@ export const ComparisonFailure = (props: { comparison: Comparison }) => (
       sebelumnya.
       <button
         type="button"
-        class={css(styles.retry)}
+        class={css(button.base)}
         onClick={() => {
           revalidate(collectionComparisonQuery.key);
         }}

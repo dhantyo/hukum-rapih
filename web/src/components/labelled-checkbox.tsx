@@ -16,14 +16,14 @@ const styles = stylex.create({
   disabled: { color: color.textMuted, cursor: "default" },
   box: {
     padding: 0,
-    borderColor: color.link,
+    borderColor: color.accent,
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 2,
     alignItems: "center",
     backgroundColor: {
       default: color.background,
-      ":is([data-checked])": color.link,
+      ":is([data-checked])": color.accent,
     },
     color: color.background,
     cursor: "inherit",

@@ -26,7 +26,7 @@ import {
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { reading } from "../styles/reading.ts";
-import { color, size, space, shadow } from "../styles/tokens.stylex.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
@@ -51,7 +51,7 @@ const styles = stylex.create({
     fontSize: size.base,
     fontWeight: 600,
     lineHeight: 1.6,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -60,12 +60,11 @@ const styles = stylex.create({
   },
   pop: {
     padding: space.s4,
-    borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderColor: color.lineStrong,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     backgroundColor: color.surface,
-    boxShadow: shadow.pop,
     boxSizing: "border-box",
     color: color.text,
     inlineSize: "min(23rem, calc(100vw - 2rem))",
@@ -92,12 +91,12 @@ const styles = stylex.create({
   stack: { gap: space.s1, display: "grid" },
   item: {
     padding: `${space.s1} ${space.s3}`,
-    borderColor: { [checked]: color.link, default: color.lineStrong },
-    borderRadius: 999,
+    borderColor: { [checked]: color.accent, default: color.lineStrong },
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     backgroundColor: {
-      [checked]: color.linkBackground,
+      [checked]: color.backgroundSubtle,
       default: "transparent",
     },
     color: color.text,
@@ -111,7 +110,7 @@ const styles = stylex.create({
     borderRadius: size.radius,
     borderWidth: 0,
     backgroundColor: {
-      [checked]: color.linkBackground,
+      [checked]: color.backgroundSubtle,
       default: "transparent",
     },
     color: color.text,

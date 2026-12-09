@@ -9,7 +9,7 @@ const styles = stylex.create({
     display: "block",
     marginBlockStart: space.s3,
   },
-  box: { accentColor: color.link, marginInlineEnd: space.s2 },
+  box: { accentColor: color.accent, marginInlineEnd: space.s2 },
 });
 
 /**

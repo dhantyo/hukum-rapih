@@ -15,7 +15,7 @@ const styles = stylex.create({
       default: color.line,
       ":is([data-incomplete])": color.warn,
     },
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingBlock: space.s3,

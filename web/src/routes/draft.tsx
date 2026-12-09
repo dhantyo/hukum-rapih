@@ -29,8 +29,8 @@ const styles = stylex.create({
   },
   muted: { color: color.textMuted, fontSize: size.sm },
   compare: {
-    borderColor: color.link,
-    borderRadius: size.radiusMd,
+    borderColor: color.accent,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: { default: 1, ":hover": 2 },
     paddingBlock: {
@@ -42,13 +42,12 @@ const styles = stylex.create({
       ":hover": `calc(${space.s5} - 1px)`,
     },
     textDecoration: "none",
-    backgroundColor: color.linkBackground,
     boxSizing: "border-box",
     color: color.text,
     display: "block",
     maxInlineSize: size.measure,
   },
-  compareLabel: { color: color.link, display: "block", fontWeight: 600 },
+  compareLabel: { color: color.accent, display: "block", fontWeight: 600 },
 });
 
 const comparedVersions = (draft: DraftBill) => {

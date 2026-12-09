@@ -29,7 +29,7 @@ const styles = stylex.create({
     listStyle: "none",
     cursor: "pointer",
     display: "block",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -40,7 +40,7 @@ const styles = stylex.create({
     blockSize: 16,
     color: {
       default: color.textMuted,
-      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.link,
+      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.accent,
     },
     display: {
       [PRINT]: "none",
