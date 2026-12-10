@@ -1,0 +1,42 @@
+id: perpres_106_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_106_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397213/Perpres%20Nomor%20106%20Tahun%202025.pdf
+sha256: 7197c06d9a49754f4d42f08f611722a2e96c75c91e0bc648c8e9c004652d2dbe
+extract_version: 1
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 40, 41]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 33, 34]
+    8: [0, 1, 2, 40, 41]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 41, 42]
+    11: [0, 1, 2, 44, 45]
+    12: [0, 1, 2, 45, 46]
+    13: [0, 1, 2, 47, 48]
+    14: [0, 1, 2, 40, 41]
+    15: [0, 1, 2, 46, 47]
+    16: [0, 1, 2, 38, 39]
+    17: [0, 1, 2, 42, 43]
+    18: [0, 1, 2, 43, 44]
+    19: [0, 1, 2, 35, 36]
+    20: [0, 1, 2, 25]
+quality:
+  words: 3902
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

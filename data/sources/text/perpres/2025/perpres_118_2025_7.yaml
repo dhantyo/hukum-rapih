@@ -1,0 +1,26 @@
+id: perpres_118_2025_7
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_7.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404248/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20VI,%20VII.pdf
+sha256: 25d3f87abf30e1f4329c7095578997ad2931ec085a6495799d47f6d26818a143
+extract_version: 1
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 4]
+  edge_rows:
+    1: [0, 1, 2, 37]
+    2: [0, 1, 2, 39]
+    3: [37]
+    4: [0, 1, 2, 34]
+quality:
+  words: 416
+  known: 0.969
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

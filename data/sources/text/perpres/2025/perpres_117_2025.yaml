@@ -1,0 +1,34 @@
+id: perpres_117_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_117_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406770/1.%20Salinan%20Perpres%20Nomor%20117%20Tahun%202025.pdf
+sha256: 5d42d9a32f7a7aa2c93abd1b014bbcdb9cf6910395e6190261b5d0fa700d45d5
+extract_version: 1
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 44, 45]
+    6: [0, 1, 2, 47, 48]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 39, 40]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 43, 44]
+    11: [0, 1, 2, 37, 38]
+    12: [0, 1, 2, 26]
+quality:
+  words: 2017
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

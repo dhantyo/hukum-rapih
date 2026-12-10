@@ -1,0 +1,35 @@
+id: perpres_116_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_116_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406644/Perpres%20Nomor%20116%20Tahun%202025.pdf
+sha256: 8017834cef93eda05f2044919ff36146d90cbf55df4e6ec93524415343ded524
+extract_version: 1
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 42, 43]
+    6: [0, 1, 2, 35, 36]
+    7: [34, 35]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 39, 40]
+    11: [0, 1, 2, 40, 41]
+    12: [0, 1, 2, 36, 37]
+    13: [0, 1, 2, 24]
+quality:
+  words: 2126
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
