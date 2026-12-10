@@ -1,0 +1,24 @@
+id: perpres_63_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_63_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33190/Perpres%20Nomor%2063%20Tahun%202016.pdf
+sha256: e52cc8bffa46573e6c2014ee44d0b1bdff1194707f7115d5d0fd3a824dee89c4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 510
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
