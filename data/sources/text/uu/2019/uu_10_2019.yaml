@@ -1,0 +1,30 @@
+id: uu_10_2019
+jenis: uu
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2019/uu_10_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107921/UU%20Nomor%2010%20Tahun%202019.pdf
+sha256: c6dd1766ad624fb3c5d21ac05ef4da853deded012e2ddec17aae42aabc977201
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 6]
+  edge_rows:
+    1: [1, 2, 30, 31]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 24]
+    5: [30, 31]
+    6: [0, 1, 2, 29]
+quality:
+  words: 851
+  known: 0.952
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

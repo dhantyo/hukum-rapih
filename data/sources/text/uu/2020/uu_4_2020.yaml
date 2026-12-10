@@ -1,0 +1,28 @@
+id: uu_4_2020
+jenis: uu
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2020/uu_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261608/UU%20Nomor%204%20Tahun%202020.pdf
+sha256: 1011c344e6f83c7fa3802d0a38828840cb1731e9df54bf05282da02e06f8ded4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 24]
+quality:
+  words: 535
+  known: 0.97
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
