@@ -73,16 +73,30 @@ def stored(root: Path, id_: str) -> textstore.StoredText:
 
 # ---- reading and loading back --------------------------------------------------------------
 
-def test_a_stored_pdf_loads_back_as_the_parser_reads_the_pdf(tmp_path, monkeypatch):
+def test_the_parser_reads_a_stored_pdf_as_it_reads_the_pdf_itself(tmp_path, monkeypatch):
     pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW, ["Pasal 1", "Dalam Peraturan Pemerintah ini yang dimaksud"])
     archive(monkeypatch, {"pp_5_2020": pdf})
     root = tmp_path / "text"
-
     out = list(textstore.run(root, ("pp",)))
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(root))
 
+    stored: dict = {}
+    read: dict = {}
     assert out[-2].startswith("ok pp_5_2020 ok 2 pages")
-    stats: dict = {}
-    assert textstore.load(root, "pp", "2020", "pp_5_2020") == (page_lines(pdf, stats), stats)
+    assert textstore.stored_lines(pdf, stored) == page_lines(pdf, read)
+    assert stored == read
+
+
+def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):
+    pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW)
+    archive(monkeypatch, {"pp_5_2020": pdf})
+    root = tmp_path / "text"
+    monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION - 1)
+    list(textstore.run(root, ("pp",)))
+    monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION)
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(root))
+
+    assert textstore.stored_lines(pdf, {}) is None
 
 
 def test_header_and_footer_rows_of_a_scan_stay_in_the_text_and_out_of_the_parser_lines(tmp_path):
@@ -92,7 +106,8 @@ def test_header_and_footer_rows_of_a_scan_stay_in_the_text_and_out_of_the_parser
     page = {"rows": ["PRESIDEN", *LAW, "- 2 -"], "gone": [0, 6], "ocr": True, "head_cut": True}
     textstore.store(root, m, textstore.Read(pages=[page], pictures=[0], stats={"ocr_engine": "indra"}))
 
-    lines, stats = textstore.load(root, "pp", "2020", "pp_5_2020")
+    stats: dict = {}
+    lines = textstore.lines_of(root / "pp/2020/pp_5_2020.yaml", stats)
 
     assert (root / "pp/2020/pp_5_2020.txt").read_text() == "\n".join(page["rows"]) + "\n\f\n"
     assert lines == [LAW]

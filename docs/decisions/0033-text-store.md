@@ -25,6 +25,10 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   the files to read again, worst first; a comment when every file of a type is read) and
   `data/sources/text/<jenis>/INDEX.md`, every stored file by year with its verdict.
   `hukum-rapih text-store --report` prints the same page.
+- The parser reads a PDF's pages from the store when it holds a current text of the same bytes
+  (same sha256, `EXTRACT_VERSION`, OCR call and engine; `textstore.stored_lines` in
+  `parse_pdf`), so an import or reparse downloads the PDF but neither extracts nor OCRs it
+  again. `$HUKUM_RAPIH_TEXT_STORE` names another store, `off` none (the tests).
 - A file is read again when its bytes, `EXTRACT_VERSION` (`pdf/extract.py`) or
   `OCR_CACHE_VERSION` change, or when it was read by the fallback OCR engine; a failed file only
   when asked (`retry_failed`) or when `EXTRACT_VERSION` changes.

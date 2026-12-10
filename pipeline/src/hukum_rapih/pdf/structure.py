@@ -1008,10 +1008,14 @@ def parse_pdf(pdf: Path, extra: Sequence[Path] = (), stats: dict | None = None) 
     publishes as a separate file (UU 19/2003) or a treaty the law ratifies (UU 13/2014).
     ``stats``: filled by the page reading (OCR pages, the header/footer lines cut by position,
     ...) and with the cleaned ``lines`` the parser read, for a caller that wants to see them."""
+    from ..textstore import stored_lines
     from .extract import clean_lines, page_lines
 
     stats = stats if stats is not None else {}
-    files = [clean_lines(page_lines(path, stats), stats) for path in (pdf, *extra)]
+    files = []
+    for path in (pdf, *extra):     # pages read once into the text store are not read again (0033)
+        pages = stored_lines(path, stats)
+        files.append(clean_lines(page_lines(path, stats) if pages is None else pages, stats))
     stats["lines"] = [line for lines in files for line in lines]
     doc = parse_files(files)
     if stats.get("ocr_pages"):

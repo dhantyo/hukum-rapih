@@ -26,6 +26,7 @@ use up a run; it is then stored as failed and read again only when asked (``retr
 from __future__ import annotations
 
 import datetime
+import functools
 import hashlib
 import os
 import re
@@ -44,7 +45,7 @@ from pydantic import BaseModel, Field
 
 from . import USER_AGENT
 from .pdf.extract import EXTRACT_VERSION, Page, note_pages, ocr_engine, read_pages
-from .pdf.ocr_cache import OCR_CACHE_VERSION
+from .pdf.ocr_cache import OCR_CACHE_VERSION, file_sha256
 from .pdf.ocr_fix import dictionary_words, lexicon
 from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
@@ -128,22 +129,59 @@ def paths(root: Path, jenis: str, tahun: str, id_: str) -> tuple[Path, Path]:
     return folder / f"{id_}.txt", folder / f"{id_}.yaml"
 
 
-def load(root: Path, jenis: str, tahun: str, id_: str) -> tuple[list[list[str]], dict]:
-    """A stored text as the parser takes it from ``page_lines``: the lines of each page and the
-    stats ``clean_lines`` and the parser's warnings read."""
-    txt, meta = paths(root, jenis, tahun, id_)
+def store_dir() -> Path | None:
+    """``$HUKUM_RAPIH_TEXT_STORE`` (``off`` or empty: none), else the repository's
+    ``data/sources/text``; the parser reads stored pages from here (``stored_lines``)."""
+    value = os.environ.get("HUKUM_RAPIH_TEXT_STORE")
+    if value is None:
+        return Path(__file__).resolve().parents[3] / "data" / "sources" / "text"
+    return None if value.strip().lower() in ("", "off") else Path(value)
+
+
+def current(s: StoredText) -> bool:
+    """Read by this extraction and, for scans, this OCR call and engine: what ``page_lines``
+    would give now."""
+    return (s.verdict != "failed" and s.extract_version == EXTRACT_VERSION
+            and (s.ocr is None or (s.ocr.version == OCR_CACHE_VERSION and s.ocr.engine == ocr_engine())))
+
+
+@functools.cache
+def _by_sha256(root: Path) -> dict[str, Path]:
+    """sha256 of the file read -> its ``.yaml``, for every current stored text."""
+    out = {}
+    for meta in sorted(root.glob("*/*/*.yaml")):
+        s = StoredText.model_validate(load_yaml(meta.read_text()))
+        if current(s):
+            out[s.sha256] = meta
+    return out
+
+
+def stored_lines(pdf: Path, stats: dict) -> list[list[str]] | None:
+    """``page_lines(pdf, stats)`` from the store, without reading the PDF's pages again, when the
+    store holds a current text of these exact bytes; else None."""
+    root = store_dir()
+    meta = _by_sha256(root).get(file_sha256(pdf)) if root and root.is_dir() else None
+    return lines_of(meta, stats) if meta else None
+
+
+def lines_of(meta: Path, stats: dict) -> list[list[str]]:
+    """The stored text whose ``.yaml`` is ``meta`` as the parser takes it from ``page_lines``:
+    the lines of each page, and in ``stats`` what ``clean_lines`` and the parser's warnings read
+    (added to what earlier files of the same law put there)."""
     stored = StoredText.model_validate(load_yaml(meta.read_text()))
-    rows = parse(txt.read_text())
+    rows = parse(meta.with_suffix(".txt").read_text())
     ocr = stored.ocr
     pages = [Page(tuple(r),
                   frozenset(ocr.edge_rows.get(n, ())) if ocr else frozenset(),
                   ocr=bool(ocr) and n in ocr.pages,
                   head_cut=bool(ocr) and n in ocr.head_cut)
              for n, r in enumerate(rows, 1)]
-    stats: dict = {"ocr_pages": 0, "ocr_cached": 0}
-    if ocr:          # every OCR'd page comes from the store, as it would from the OCR cache
-        stats.update(ocr_pages=len(ocr.pages), ocr_cached=len(ocr.pages), ocr_engine=ocr.engine)
-    return note_pages(pages, stats), stats
+    stats["ocr_pages"] = stats.get("ocr_pages", 0) + (len(ocr.pages) if ocr else 0)
+    # every OCR'd page comes from the store, as it would from the OCR cache
+    stats["ocr_cached"] = stats.get("ocr_cached", 0) + (len(ocr.pages) if ocr else 0)
+    if ocr:
+        stats["ocr_engine"] = ocr.engine
+    return note_pages(pages, stats)
 
 
 # ---- how good the text looks --------------------------------------------------------------
@@ -297,8 +335,7 @@ def due(m: Mapping, root: Path, retry_failed: bool) -> bool:
     s = StoredText.model_validate(load_yaml(meta.read_text()))
     if s.verdict == "failed":
         return retry_failed or s.extract_version < EXTRACT_VERSION
-    return (s.sha256 != m.sha256 or s.extract_version < EXTRACT_VERSION
-            or (s.ocr is not None and (s.ocr.version < OCR_CACHE_VERSION or s.ocr.engine != ocr_engine())))
+    return s.sha256 != m.sha256 or not current(s)
 
 
 def todo(mappings: list[Mapping], root: Path, jenis: tuple[str, ...], only: set[str],
