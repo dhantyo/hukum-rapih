@@ -1,0 +1,33 @@
+id: perpres_9_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122182/Perpres%20Nomor%209%20Tahun%202020.pdf
+sha256: 5bad6021c25ef71c24aa5583afee9e243f64418e550ef4bd9e832e80f3b0bc32
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 30, 31]
+    8: [0, 1, 2, 24]
+    9: [43]
+quality:
+  words: 1301
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perpres_97_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_97_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140458/Perpres%20Nomor%2097%20Tahun%202020.pdf
+sha256: f169edcc850ceecb1ab1312ac45e9ff5f111a4c98dea85d9b10c8f5a2eaa0c41
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 24, 25]
+    4: [0, 1, 2, 24]
+quality:
+  words: 512
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
