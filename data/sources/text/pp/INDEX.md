@@ -1,9 +1,9 @@
 # PP: stored texts
 
-925 of 2,457 files read: ✅ 861 · 🟡 64 · 🔴 0 · ⛔ 0.
+950 of 2,457 files read: ✅ 868 · 🟡 82 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (64)
+## To read again (82)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
@@ -69,6 +69,24 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_33_2015_9](2015/pp_33_2015_9.txt) · 88 pages · 100.0%: page 3: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 10: a picture and no text; page
 - 🟡 [pp_34_2015_10](2015/pp_34_2015_10.txt) · 128 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
 - 🟡 [pp_34_2015_11](2015/pp_34_2015_11.txt) · 16 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_34_2015_2](2015/pp_34_2015_2.txt) · 32 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_34_2015_3](2015/pp_34_2015_3.txt) · 26 pages · 100.0%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_34_2015_4](2015/pp_34_2015_4.txt) · 65 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_34_2015_5](2015/pp_34_2015_5.txt) · 74 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_34_2015_6](2015/pp_34_2015_6.txt) · 11 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text
+- 🟡 [pp_34_2015_7](2015/pp_34_2015_7.txt) · 53 pages · 100.0%: page 2: a picture and no text; page 3: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_34_2015_8](2015/pp_34_2015_8.txt) · 46 pages · 100.0%: page 3: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_34_2015_9](2015/pp_34_2015_9.txt) · 112 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_35_2015_10](2015/pp_35_2015_10.txt) · 128 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_35_2015_11](2015/pp_35_2015_11.txt) · 16 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_35_2015_2](2015/pp_35_2015_2.txt) · 32 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_35_2015_3](2015/pp_35_2015_3.txt) · 26 pages · 100.0%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_35_2015_4](2015/pp_35_2015_4.txt) · 65 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_35_2015_5](2015/pp_35_2015_5.txt) · 74 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_35_2015_6](2015/pp_35_2015_6.txt) · 11 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text
+- 🟡 [pp_35_2015_7](2015/pp_35_2015_7.txt) · 53 pages · 100.0%: page 2: a picture and no text; page 3: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
+- 🟡 [pp_35_2015_8](2015/pp_35_2015_8.txt) · 46 pages · 100.0%: page 3: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_35_2015_9](2015/pp_35_2015_9.txt) · 112 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
 
 ## 2026 (27)
 
@@ -948,10 +966,11 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_98_2016](2016/pp_98_2016.txt) · 4 pages · 98.7%
 - ✅ [pp_99_2016](2016/pp_99_2016.txt) · 20 pages · 99.0%
 
-## 2015 (80)
+## 2015 (105)
 
 - ✅ [pp_1_2015](2015/pp_1_2015.txt) · 4 pages · 99.6%
 - ✅ [pp_2_2015](2015/pp_2_2015.txt) · 61 pages · 99.7%
+- ✅ [pp_3_2015](2015/pp_3_2015.txt) · 176 pages · 98.5%
 - ✅ [pp_10_2015](2015/pp_10_2015.txt) · 24 pages · 99.5%
 - ✅ [pp_11_2015](2015/pp_11_2015.txt) · 16 pages · 97.3%
 - ✅ [pp_12_2015](2015/pp_12_2015.txt) · 4 pages · 99.0%
@@ -987,6 +1006,30 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_34_2015](2015/pp_34_2015.txt) · 7 pages · 99.9%
 - 🟡 [pp_34_2015_10](2015/pp_34_2015_10.txt) · 128 pages · 100.0%
 - 🟡 [pp_34_2015_11](2015/pp_34_2015_11.txt) · 16 pages · 100.0%
+- 🟡 [pp_34_2015_2](2015/pp_34_2015_2.txt) · 32 pages · 100.0%
+- 🟡 [pp_34_2015_3](2015/pp_34_2015_3.txt) · 26 pages · 100.0%
+- 🟡 [pp_34_2015_4](2015/pp_34_2015_4.txt) · 65 pages · 100.0%
+- 🟡 [pp_34_2015_5](2015/pp_34_2015_5.txt) · 74 pages · 100.0%
+- 🟡 [pp_34_2015_6](2015/pp_34_2015_6.txt) · 11 pages · 100.0%
+- 🟡 [pp_34_2015_7](2015/pp_34_2015_7.txt) · 53 pages · 100.0%
+- 🟡 [pp_34_2015_8](2015/pp_34_2015_8.txt) · 46 pages · 100.0%
+- 🟡 [pp_34_2015_9](2015/pp_34_2015_9.txt) · 112 pages · 100.0%
+- ✅ [pp_35_2015](2015/pp_35_2015.txt) · 7 pages · 99.9%
+- 🟡 [pp_35_2015_10](2015/pp_35_2015_10.txt) · 128 pages · 100.0%
+- 🟡 [pp_35_2015_11](2015/pp_35_2015_11.txt) · 16 pages · 100.0%
+- 🟡 [pp_35_2015_2](2015/pp_35_2015_2.txt) · 32 pages · 100.0%
+- 🟡 [pp_35_2015_3](2015/pp_35_2015_3.txt) · 26 pages · 100.0%
+- 🟡 [pp_35_2015_4](2015/pp_35_2015_4.txt) · 65 pages · 100.0%
+- 🟡 [pp_35_2015_5](2015/pp_35_2015_5.txt) · 74 pages · 100.0%
+- 🟡 [pp_35_2015_6](2015/pp_35_2015_6.txt) · 11 pages · 100.0%
+- 🟡 [pp_35_2015_7](2015/pp_35_2015_7.txt) · 53 pages · 100.0%
+- 🟡 [pp_35_2015_8](2015/pp_35_2015_8.txt) · 46 pages · 100.0%
+- 🟡 [pp_35_2015_9](2015/pp_35_2015_9.txt) · 112 pages · 100.0%
+- ✅ [pp_36_2015](2015/pp_36_2015.txt) · 4 pages · 99.8%
+- ✅ [pp_37_2015](2015/pp_37_2015.txt) · 5 pages · 99.8%
+- ✅ [pp_38_2015](2015/pp_38_2015.txt) · 20 pages · 99.9%
+- ✅ [pp_39_2015](2015/pp_39_2015.txt) · 4 pages · 98.7%
+- ✅ [pp_40_2015](2015/pp_40_2015.txt) · 6 pages · 100.0%
 - ✅ [pp_100_2015](2015/pp_100_2015.txt) · 4 pages · 100.0%
 - ✅ [pp_101_2015](2015/pp_101_2015.txt) · 4 pages · 100.0%
 - ✅ [pp_102_2015](2015/pp_102_2015.txt) · 88 pages · 96.8%
