@@ -1,0 +1,28 @@
+id: pp_34_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_34_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132424/PP%20Nomor%2034%20Tahun%202020.pdf
+sha256: d830a04b2ef37582e5db772cd54c365bdbcb9cb7454d4974e40de517f772843d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 25, 26]
+    2: [0, 1, 2, 23, 24]
+    3: [0, 1, 2, 26]
+    4: [30]
+quality:
+  words: 413
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

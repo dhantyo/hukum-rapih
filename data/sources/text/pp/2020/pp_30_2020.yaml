@@ -1,0 +1,43 @@
+id: pp_30_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_30_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130908/PP%20Nomor%2030%20Tahun%202020.pdf
+sha256: 071bc591c1f7b4f2546cf5797752f9524eb8da88f11a2e4bc8948b06efc5a4c1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 24]
+    8: [33, 34]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 40, 41]
+    11: [0, 1, 2, 42, 43]
+    12: [0, 1, 2, 40, 41]
+    13: [0, 1, 2, 41, 42]
+    14: [0, 1, 2, 40, 41]
+    15: [0, 1, 2, 43, 44]
+    16: [0, 1, 2, 39, 40]
+    17: [0, 1, 2, 37, 38]
+    18: [0, 1, 2, 33, 34]
+    19: [0, 1, 2, 33]
+quality:
+  words: 3929
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

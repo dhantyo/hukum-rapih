@@ -1,0 +1,41 @@
+id: pp_16_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_16_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/124093/PP%20Nomor%2016%20Tahun%202020.pdf
+sha256: b60e52274ac61849edb1953463db7f7c390907e5728dfbb6959f0129ab733a62
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 35, 36]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 35, 36]
+    10: [0, 1, 2, 46, 47]
+    11: [0, 1, 2]
+    12: [0, 1, 2, 24]
+    13: [36, 37]
+    14: [0, 1, 2, 35, 36]
+    15: [0, 1, 2, 32, 33]
+    16: [0, 1, 2, 35, 36]
+    17: [0, 1, 2, 20]
+quality:
+  words: 2488
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
