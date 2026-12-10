@@ -1,9 +1,9 @@
 # UU: stored texts
 
-1,150 of 2,053 files read: ✅ 1,104 · 🟡 44 · 🔴 2 · ⛔ 0.
+1,175 of 2,053 files read: ✅ 1,128 · 🟡 45 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (46)
+## To read again (47)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
@@ -37,6 +37,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_130_2024](2024/uu_130_2024.txt) · 8 pages · 95.8%: page 3: under 70% of its words known
 - 🟡 [uu_24_2012](2012/uu_24_2012.txt) · 28 pages · 95.8%: page 22: under 70% of its words known
 - 🟡 [uu_110_2024](2024/uu_110_2024.txt) · 11 pages · 95.9%: page 4: under 70% of its words known
+- 🟡 [uu_1_1984_2](1984/uu_1_1984_2.txt) · 15 pages · 95.9%: page 2: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text
 - 🟡 [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 95.9%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 159: under 70% of its words known; pag
 - 🟡 [uu_5_1996](1996/uu_5_1996.txt) · 17 pages · 95.9%: page 12: under 70% of its words known
 - 🟡 [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 96.4%: page 4: under 70% of its words known
@@ -1317,10 +1318,41 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_7_1987](1987/uu_7_1987.txt) · 17 pages · 99.7%
 - ✅ [uu_8_1987](1987/uu_8_1987.txt) · 8 pages · 100.0%
 
-## 1986 (5)
+## 1986 (6)
 
 - ✅ [uu_1_1986](1986/uu_1_1986.txt) · 7 pages · 99.9%
 - ✅ [uu_2_1986](1986/uu_2_1986.txt) · 27 pages · 98.8%
 - ✅ [uu_3_1986](1986/uu_3_1986.txt) · 4 pages · 99.4%
 - ✅ [uu_4_1986](1986/uu_4_1986.txt) · 3 pages · 100.0%
 - ✅ [uu_5_1986](1986/uu_5_1986.txt) · 36 pages · 98.7%
+- ✅ [uu_5_1986_2](1986/uu_5_1986_2.txt) · 71 pages · 99.9%
+
+## 1985 (17)
+
+- ✅ [uu_1_1985](1985/uu_1_1985.txt) · 9 pages · 98.9%
+- ✅ [uu_2_1985](1985/uu_2_1985.txt) · 16 pages · 99.3%
+- ✅ [uu_3_1985](1985/uu_3_1985.txt) · 5 pages · 98.7%
+- ✅ [uu_4_1985](1985/uu_4_1985.txt) · 7 pages · 98.9%
+- ✅ [uu_5_1985](1985/uu_5_1985.txt) · 11 pages · 99.9%
+- ✅ [uu_6_1985](1985/uu_6_1985.txt) · 3 pages · 98.5%
+- ✅ [uu_7_1985](1985/uu_7_1985.txt) · 5 pages · 98.7%
+- ✅ [uu_8_1985](1985/uu_8_1985.txt) · 11 pages · 98.5%
+- ✅ [uu_9_1985](1985/uu_9_1985.txt) · 21 pages · 98.7%
+- ✅ [uu_10_1985](1985/uu_10_1985.txt) · 4 pages · 98.8%
+- ✅ [uu_11_1985](1985/uu_11_1985.txt) · 5 pages · 97.7%
+- ✅ [uu_12_1985](1985/uu_12_1985.txt) · 22 pages · 99.4%
+- ✅ [uu_13_1985](1985/uu_13_1985.txt) · 14 pages · 98.3%
+- ✅ [uu_14_1985](1985/uu_14_1985.txt) · 30 pages · 99.9%
+- ✅ [uu_15_1985](1985/uu_15_1985.txt) · 15 pages · 99.3%
+- ✅ [uu_16_1985](1985/uu_16_1985.txt) · 26 pages · 98.9%
+- ✅ [uu_17_1985](1985/uu_17_1985.txt) · 10 pages · 99.5%
+
+## 1984 (7)
+
+- ✅ [uu_1_1984](1984/uu_1_1984.txt) · 8 pages · 100.0%
+- 🟡 [uu_1_1984_2](1984/uu_1_1984_2.txt) · 15 pages · 95.9%
+- ✅ [uu_2_1984](1984/uu_2_1984.txt) · 3 pages · 99.5%
+- ✅ [uu_3_1984](1984/uu_3_1984.txt) · 5 pages · 100.0%
+- ✅ [uu_4_1984](1984/uu_4_1984.txt) · 16 pages · 99.7%
+- ✅ [uu_5_1984](1984/uu_5_1984.txt) · 26 pages · 99.8%
+- ✅ [uu_6_1984](1984/uu_6_1984.txt) · 20 pages · 99.0%

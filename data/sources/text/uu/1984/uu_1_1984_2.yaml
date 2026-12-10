@@ -1,0 +1,25 @@
+id: uu_1_1984_2
+jenis: uu
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-1984/uu_1_1984_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315477/UU%20Nomor%201%20Tahun%201984%20_%20Lamp..pdf
+sha256: 73471a06d851165d6359141df77bd8d68cf061965e290f5972d016a3dea0c805
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 988
+  known: 0.959
+  low_pages: []
+  blank_pages: [2, 6, 8, 12]
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 6: a picture and no text', 'page 8: a picture and no
+    text', 'page 12: a picture and no text']
