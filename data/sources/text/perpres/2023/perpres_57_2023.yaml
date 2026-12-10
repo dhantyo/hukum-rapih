@@ -1,0 +1,36 @@
+id: perpres_57_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_57_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322353/Perpres%20Nomor%2057%20Tahun%202023.pdf
+sha256: 980b86dae9cc2fb00d741328bb596cf93fdb019cb088f548ef44a1bb2d94d141
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 28, 29]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 2, 29, 30]
+    10: [0, 1, 2, 28, 29]
+    11: [0, 1, 2, 26, 27]
+    12: [0, 1, 2, 25]
+quality:
+  words: 1411
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
