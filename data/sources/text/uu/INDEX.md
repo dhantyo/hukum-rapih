@@ -1,9 +1,9 @@
 # UU: stored texts
 
-1,700 of 2,053 files read: ✅ 1,650 · 🟡 48 · 🔴 2 · ⛔ 0.
+1,725 of 2,053 files read: ✅ 1,674 · 🟡 49 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (50)
+## To read again (51)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
@@ -15,6 +15,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 84.7%: 85% of the words are known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 70% of its words known; page 45: under 
 - 🟡 [uu_1_2021_4](2021/uu_1_2021_4.txt) · 928 pages · 85.1%: 85% of the words are known; page 41: under 70% of its words known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 
 - 🟡 [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 85.9%: 86% of the words are known; page 333: under 70% of its words known; page 334: under 70% of its words known; page 336: under 70% of its words known; page 417: un
+- 🟡 [uu_9_1957_2](1957/uu_9_1957_2.txt) · 1 pages · 87.5%: 88% of the words are known
 - 🟡 [uu_3_2021_3](2021/uu_3_2021_3.txt) · 512 pages · 87.7%: 88% of the words are known; page 220: under 70% of its words known; page 221: under 70% of its words known; page 222: under 70% of its words known; page 223: un
 - 🟡 [uu_7_2017_6](2017/uu_7_2017_6.txt) · 18 pages · 88.6%: 89% of the words are known
 - 🟡 [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 88.8%: 89% of the words are known; page 6: under 70% of its words known
@@ -1889,7 +1890,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_86_1958](1958/uu_86_1958.txt) · 7 pages · 99.2%
 - ✅ [uu_87_1958](1958/uu_87_1958.txt) · 3 pages · 99.8%
 
-## 1957 (74)
+## 1957 (88)
 
 - ✅ [uu_1_1957](1957/uu_1_1957.txt) · 104 pages · 99.5%
 - ✅ [uu_2_1957](1957/uu_2_1957.txt) · 36 pages · 97.9%
@@ -1897,6 +1898,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_4_1957](1957/uu_4_1957.txt) · 3 pages · 99.6%
 - ✅ [uu_5_1957](1957/uu_5_1957.txt) · 2 pages · 100.0%
 - ✅ [uu_6_1957](1957/uu_6_1957.txt) · 2 pages · 99.5%
+- ✅ [uu_7_1957](1957/uu_7_1957.txt) · 3 pages · 98.6%
+- ✅ [uu_7_1957_2](1957/uu_7_1957_2.txt) · 2 pages · 93.9%
+- ✅ [uu_8_1957](1957/uu_8_1957.txt) · 5 pages · 99.6%
+- ✅ [uu_8_1957_2](1957/uu_8_1957_2.txt) · 4 pages · 96.0%
+- ✅ [uu_9_1957](1957/uu_9_1957.txt) · 3 pages · 98.0%
+- 🟡 [uu_9_1957_2](1957/uu_9_1957_2.txt) · 1 pages · 87.5%
 - ✅ [uu_10_1957](1957/uu_10_1957.txt) · 3 pages · 99.3%
 - ✅ [uu_10_1957_2](1957/uu_10_1957_2.txt) · 2 pages · 94.3%
 - ✅ [uu_11_1957](1957/uu_11_1957.txt) · 2 pages · 99.5%
@@ -1965,3 +1972,25 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_70_1957](1957/uu_70_1957.txt) · 4 pages · 98.0%
 - ✅ [uu_71_1957](1957/uu_71_1957.txt) · 7 pages · 97.1%
 - ✅ [uu_72_1957](1957/uu_72_1957.txt) · 4 pages · 99.5%
+- ✅ [uu_73_1957](1957/uu_73_1957.txt) · 3 pages · 98.9%
+- ✅ [uu_74_1957](1957/uu_74_1957.txt) · 41 pages · 99.4%
+- ✅ [uu_75_1957](1957/uu_75_1957.txt) · 9 pages · 99.6%
+- ✅ [uu_76_1957](1957/uu_76_1957.txt) · 3 pages · 100.0%
+- ✅ [uu_77_1957](1957/uu_77_1957.txt) · 12 pages · 98.3%
+- ✅ [uu_78_1957](1957/uu_78_1957.txt) · 3 pages · 97.3%
+- ✅ [uu_79_1957](1957/uu_79_1957.txt) · 5 pages · 99.5%
+- ✅ [uu_80_1957](1957/uu_80_1957.txt) · 4 pages · 99.6%
+
+## 1956 (11)
+
+- ✅ [uu_1_1956](1956/uu_1_1956.txt) · 4 pages · 98.3%
+- ✅ [uu_10_1956](1956/uu_10_1956.txt) · 5 pages · 99.7%
+- ✅ [uu_11_1956](1956/uu_11_1956.txt) · 11 pages · 98.5%
+- ✅ [uu_12_1956](1956/uu_12_1956.txt) · 16 pages · 99.5%
+- ✅ [uu_13_1956](1956/uu_13_1956.txt) · 5 pages · 99.7%
+- ✅ [uu_14_1956](1956/uu_14_1956.txt) · 9 pages · 99.9%
+- ✅ [uu_15_1956](1956/uu_15_1956.txt) · 10 pages · 100.0%
+- ✅ [uu_16_1956](1956/uu_16_1956.txt) · 4 pages · 98.9%
+- ✅ [uu_17_1956](1956/uu_17_1956.txt) · 3 pages · 99.2%
+- ✅ [uu_18_1956](1956/uu_18_1956.txt) · 4 pages · 99.3%
+- ✅ [uu_19_1956](1956/uu_19_1956.txt) · 82 pages · 99.8%
