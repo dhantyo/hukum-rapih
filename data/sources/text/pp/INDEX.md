@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,200 of 2,457 files read: ✅ 2,084 · 🟡 116 · 🔴 0 · ⛔ 0.
+2,225 of 2,457 files read: ✅ 2,108 · 🟡 117 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (116)
+## To read again (117)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -59,6 +59,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_34_2003_4](2003/pp_34_2003_4.txt) · 39 pages · 97.4%: page 9: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; page 15: a picture and no text; page 18: a picture and no text; p
 - 🟡 [pp_34_2003_5](2003/pp_34_2003_5.txt) · 17 pages · 97.4%: page 6: a picture and no text; page 16: a picture and no text
 - 🟡 [pp_16_2014](2014/pp_16_2014.txt) · 79 pages · 97.8%: page 76: under 70% of its words known; page 77: under 70% of its words known
+- 🟡 [pp_94_1999](1999/pp_94_1999.txt) · 36 pages · 98.1%: page 8: under 70% of its words known
 - 🟡 [pp_18_2019_6](2019/pp_18_2019_6.txt) · 49 pages · 99.0%: page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; p
 - 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%: page 6: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; p
 - 🟡 [pp_19_2019_2](2019/pp_19_2019_2.txt) · 30 pages · 99.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
@@ -2304,7 +2305,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_154_2000](2000/pp_154_2000.txt) · 25 pages · 99.6%
 - ✅ [pp_155_2000](2000/pp_155_2000.txt) · 30 pages · 99.7%
 
-## 1999 (90)
+## 1999 (99)
 
 - ✅ [pp_1_1999](1999/pp_1_1999.txt) · 5 pages · 100.0%
 - ✅ [pp_2_1999](1999/pp_2_1999.txt) · 48 pages · 99.1%
@@ -2314,6 +2315,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_6_1999](1999/pp_6_1999.txt) · 30 pages · 99.7%
 - ✅ [pp_7_1999](1999/pp_7_1999.txt) · 26 pages · 98.2%
 - ✅ [pp_8_1999](1999/pp_8_1999.txt) · 32 pages · 98.9%
+- ✅ [pp_9_1999](1999/pp_9_1999.txt) · 76 pages · 98.6%
 - ✅ [pp_10_1999](1999/pp_10_1999.txt) · 11 pages · 98.9%
 - ✅ [pp_11_1999](1999/pp_11_1999.txt) · 3 pages · 99.8%
 - ✅ [pp_12_1999](1999/pp_12_1999.txt) · 5 pages · 100.0%
@@ -2396,3 +2398,30 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_89_1999](1999/pp_89_1999.txt) · 5 pages · 98.3%
 - ✅ [pp_90_1999](1999/pp_90_1999.txt) · 5 pages · 99.5%
 - ✅ [pp_91_1999](1999/pp_91_1999.txt) · 4 pages · 98.4%
+- ✅ [pp_92_1999](1999/pp_92_1999.txt) · 8 pages · 99.3%
+- ✅ [pp_93_1999](1999/pp_93_1999.txt) · 35 pages · 99.0%
+- 🟡 [pp_94_1999](1999/pp_94_1999.txt) · 36 pages · 98.1%
+- ✅ [pp_95_1999](1999/pp_95_1999.txt) · 6 pages · 99.6%
+- ✅ [pp_96_1999](1999/pp_96_1999.txt) · 9 pages · 99.9%
+- ✅ [pp_97_1999](1999/pp_97_1999.txt) · 5 pages · 98.8%
+- ✅ [pp_98_1999](1999/pp_98_1999.txt) · 9 pages · 99.3%
+- ✅ [pp_99_1999](1999/pp_99_1999.txt) · 3 pages · 99.5%
+
+## 1998 (16)
+
+- ✅ [pp_1_1998](1998/pp_1_1998.txt) · 39 pages · 99.4%
+- ✅ [pp_10_1998](1998/pp_10_1998.txt) · 7 pages · 97.7%
+- ✅ [pp_11_1998](1998/pp_11_1998.txt) · 5 pages · 98.9%
+- ✅ [pp_12_1998](1998/pp_12_1998.txt) · 39 pages · 99.7%
+- ✅ [pp_13_1998](1998/pp_13_1998.txt) · 43 pages · 99.8%
+- ✅ [pp_14_1998](1998/pp_14_1998.txt) · 5 pages · 99.8%
+- ✅ [pp_15_1998](1998/pp_15_1998.txt) · 5 pages · 99.8%
+- ✅ [pp_16_1998](1998/pp_16_1998.txt) · 5 pages · 99.8%
+- ✅ [pp_17_1998](1998/pp_17_1998.txt) · 6 pages · 99.7%
+- ✅ [pp_18_1998](1998/pp_18_1998.txt) · 3 pages · 100.0%
+- ✅ [pp_19_1998](1998/pp_19_1998.txt) · 4 pages · 99.8%
+- ✅ [pp_20_1998](1998/pp_20_1998.txt) · 5 pages · 100.0%
+- ✅ [pp_21_1998](1998/pp_21_1998.txt) · 7 pages · 98.0%
+- ✅ [pp_22_1998](1998/pp_22_1998.txt) · 5 pages · 99.7%
+- ✅ [pp_23_1998](1998/pp_23_1998.txt) · 6 pages · 100.0%
+- ✅ [pp_24_1998](1998/pp_24_1998.txt) · 9 pages · 100.0%
