@@ -1,0 +1,32 @@
+id: uu_55_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_55_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354668/UU%20Nomor%2055%20Tahun%202024.pdf
+sha256: 2d189ef498c2d10c4b34e3f42b0f3e0dbcaf57f4a18b4e2a7ec8144123fb0b63
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 25]
+    6: [34, 35]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 12]
+quality:
+  words: 1045
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

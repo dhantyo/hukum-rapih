@@ -1,0 +1,33 @@
+id: uu_46_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_46_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354655/UU%20Nomor%2046%20Tahun%202024.pdf
+sha256: 2c730fbb6e2bdb87382924e099875c7a09a1016878192b22663451eb0dc0ca3f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 29, 30]
+    5: [0, 1, 2, 27, 28]
+    6: [0, 1, 2, 25]
+    7: [33, 34]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 16]
+quality:
+  words: 1052
+  known: 0.971
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

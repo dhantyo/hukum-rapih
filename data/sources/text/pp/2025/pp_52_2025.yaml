@@ -1,0 +1,29 @@
+id: pp_52_2025
+jenis: pp
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_52_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407208/PP%20Nomor%2052%20Tahun%202025.pdf
+sha256: dd65eb3dfe513c606fa74012077db7d8aece665ecaeb5b0946f13ea4cd16f836
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 26]
+    5: [0, 1, 2, 25]
+quality:
+  words: 743
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

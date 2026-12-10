@@ -1,0 +1,40 @@
+id: pp_55_2025
+jenis: pp
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_55_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407211/PP%20Nomor%2055%20Tahun%202025.pdf
+sha256: ccd736c6c72757459ec8497c3a38ee2769b086493bd922cfe6ec781a03868c3d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 25, 26]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 42, 43]
+    7: [43, 44]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 38, 39]
+    11: [0, 1, 2, 25]
+    12: [36, 37]
+    13: [0, 1, 2, 32, 33]
+    14: [0, 1, 2, 28, 29]
+    15: [0, 1, 2, 34, 35]
+    16: [0, 1, 2, 31]
+quality:
+  words: 2237
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
