@@ -1,0 +1,30 @@
+id: uu_129_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_129_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367834/UU%20Nomor%20129%20Tahun%202024.pdf
+sha256: 956eb921484bd5d6c092c6df22f81a0adef36f488c966768b7ebfafdc6da3ccd
+extract_version: 1
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 8]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 27, 28]
+    3: [0, 1, 2, 25, 26]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 27, 28]
+    6: [0, 1, 2, 26]
+    7: [38, 39]
+    8: [0, 1, 2, 31]
+quality:
+  words: 929
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

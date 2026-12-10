@@ -1,0 +1,29 @@
+id: uu_134_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_134_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367769/UU%20Nomor%20134%20Tahun%202024.pdf
+sha256: 6a3f6ec2a1f3a520abb19c45f5c54988b96c6e11b42fdc75a0734451efa87aad
+extract_version: 1
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 25]
+    6: [37, 38]
+    7: [0, 1, 2, 29]
+quality:
+  words: 912
+  known: 0.979
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

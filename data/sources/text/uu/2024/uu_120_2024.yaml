@@ -1,0 +1,32 @@
+id: uu_120_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_120_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367838/UU%20Nomor%20120%20Tahun%202024.pdf
+sha256: 8490cec36317f900de65b34dd24e4c94a0b44a5068e065f873360fe915bad2e3
+extract_version: 1
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 35, 36]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 28, 29]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 26]
+    8: [39, 40]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 10]
+quality:
+  words: 1302
+  known: 0.968
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
