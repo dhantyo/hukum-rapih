@@ -1,0 +1,30 @@
+id: perpres_28_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_28_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193908/Perpres%20Nomor%2028%20Tahun%202022.pdf
+sha256: b168999510efbecfb4a3f7132bcc1e4fe4cad6272803302a5393b133e9ff6e48
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 22, 23]
+    5: [0, 1, 2, 25]
+    6: [24]
+quality:
+  words: 632
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

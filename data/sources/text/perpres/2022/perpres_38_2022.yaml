@@ -1,0 +1,30 @@
+id: perpres_38_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_38_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/195296/Perpres%20Nomor%2038%20Tahun%202022.pdf
+sha256: dd956faef779cf3d4f880e7c1270619aecf02ab8912c7e38b036c6059eb9aaa2
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 27, 28]
+    6: [0, 1, 2, 25]
+quality:
+  words: 827
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
