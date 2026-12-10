@@ -1,0 +1,24 @@
+id: pp_81_2016
+jenis: pp
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2016/pp_81_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/27912/PP%20Nomor%2081%20Tahun%202016.pdf
+sha256: 0ed8953afa54934cfbb03a8a9c32e93eaf189810b4eb7c8ac379d38e8d5c60c2
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 427
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
