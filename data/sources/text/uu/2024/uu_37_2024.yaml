@@ -1,0 +1,31 @@
+id: uu_37_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_37_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354559/UU%20Nomor%2037%20Tahun%202024.pdf
+sha256: e832de32ac95d9a0680ab2f6dea47a3bb77eb783e41bc8bcf4ca486ad8193206
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 25]
+    6: [38, 39]
+    7: [0, 1, 2, 31]
+quality:
+  words: 937
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

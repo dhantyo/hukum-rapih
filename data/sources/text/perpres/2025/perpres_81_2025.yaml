@@ -1,0 +1,29 @@
+id: perpres_81_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_81_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389672/Perpres%20Nomor%2081%20Tahun%202025.pdf
+sha256: b497f64276a94a6ad6a03101c177d42742558d5b115adbf589f680120cd8b58b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 39, 40]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 28, 29]
+    5: [0, 1, 2, 25]
+quality:
+  words: 774
+  known: 0.979
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
