@@ -1,0 +1,25 @@
+id: perpres_16_2026
+jenis: perpres
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_16_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413103/Perpres%20No.%2016%20Tahun%202026.pdf
+sha256: d4590be1cdb04b390ce90fa818a59c66df36bc8c71cb52aa4a9f10675fa485cf
+extract_version: 1
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 42, 43]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 25]
+quality:
+  words: 433
+  known: 0.982
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

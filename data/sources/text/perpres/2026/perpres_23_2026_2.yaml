@@ -1,0 +1,22 @@
+id: perpres_23_2026_2
+jenis: perpres
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_23_2026_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413111/Perpres%20No.%2023%20Tahun%202026%20-%20Salinan%20Naskah%20Resmi.pdf
+sha256: 8573c445f1c47352c99fb04e0aedaa56238c9cc155b91027a4cdaa8686438d94
+extract_version: 1
+read_on: '2026-12-10'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5433
+  known: 0.96
+  low_pages: []
+  blank_pages: [1]
+verdict: poor
+problems: ['page 1: a picture and no text']
