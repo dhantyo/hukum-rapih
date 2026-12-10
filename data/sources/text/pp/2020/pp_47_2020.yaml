@@ -1,0 +1,39 @@
+id: pp_47_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_47_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/135912/PP%20Nomor%2047%20Tahun%202020.pdf
+sha256: 69b9860554a9ceb7016386f2000cab7a99977e2a53bcbaa662e18e5e65e6ab12
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 26, 27]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 38, 39]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 35, 36]
+    10: [0, 1, 2, 24, 25]
+    11: [0, 1, 2, 25]
+    12: [31, 32]
+    13: [0, 1, 2, 31, 32]
+    14: [0, 1, 2, 26, 27]
+    15: [0, 1, 2, 10]
+quality:
+  words: 2196
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

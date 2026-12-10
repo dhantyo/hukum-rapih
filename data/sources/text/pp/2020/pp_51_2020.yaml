@@ -1,0 +1,43 @@
+id: pp_51_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_51_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138480/PP%20Nomor%2051%20Tahun%202020.pdf
+sha256: dacfcd4fceead7b8f15cb833fb5cf42b24d150ae60ce829700e25d4d7a40be1c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 27, 28]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 30, 31]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 34, 35]
+    10: [0, 1, 2, 30, 31]
+    11: [0, 1, 2, 32, 33]
+    12: [0, 1, 2, 31, 32]
+    13: [0, 1, 2, 25]
+    14: [29, 30]
+    15: [0, 1, 2, 31, 32]
+    16: [0, 1, 2, 30, 31]
+    17: [0, 1, 2, 32, 33]
+    18: [0, 1, 2, 36, 37]
+    19: [0, 1, 2, 34]
+quality:
+  words: 2461
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

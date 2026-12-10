@@ -1,9 +1,9 @@
 # PP: stored texts
 
-450 of 2,457 files read: ✅ 423 · 🟡 27 · 🔴 0 · ⛔ 0.
+475 of 2,457 files read: ✅ 447 · 🟡 28 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (27)
+## To read again (28)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
@@ -16,6 +16,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 - 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
+- 🟡 [pp_50_2020](2020/pp_50_2020.txt) · 14 pages · 92.7%: page 12: under 70% of its words known
 - 🟡 [pp_28_2021_2](2021/pp_28_2021_2.txt) · 214 pages · 93.0%: page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: 
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_46_2023](2023/pp_46_2023.txt) · 355 pages · 93.3%: page 27: under 70% of its words known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page
@@ -470,10 +471,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_123_2021](2021/pp_123_2021.txt) · 4 pages · 99.4%
 - ✅ [pp_124_2021](2021/pp_124_2021.txt) · 3 pages · 99.0%
 
-## 2020 (31)
+## 2020 (56)
 
 - ✅ [pp_1_2020](2020/pp_1_2020.txt) · 56 pages · 99.0%
 - ✅ [pp_2_2020](2020/pp_2_2020.txt) · 7 pages · 99.2%
+- ✅ [pp_3_2020](2020/pp_3_2020.txt) · 10 pages · 99.9%
+- ✅ [pp_4_2020](2020/pp_4_2020.txt) · 17 pages · 99.9%
 - ✅ [pp_10_2020](2020/pp_10_2020.txt) · 24 pages · 99.3%
 - ✅ [pp_11_2020](2020/pp_11_2020.txt) · 6 pages · 99.5%
 - ✅ [pp_12_2020](2020/pp_12_2020.txt) · 68 pages · 99.4%
@@ -503,3 +506,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_34_2020](2020/pp_34_2020.txt) · 4 pages · 99.0%
 - ✅ [pp_35_2020](2020/pp_35_2020.txt) · 35 pages · 98.3%
 - ✅ [pp_36_2020](2020/pp_36_2020.txt) · 25 pages · 95.2%
+- ✅ [pp_37_2020](2020/pp_37_2020.txt) · 4 pages · 98.5%
+- ✅ [pp_38_2020](2020/pp_38_2020.txt) · 10 pages · 97.8%
+- ✅ [pp_39_2020](2020/pp_39_2020.txt) · 22 pages · 99.5%
+- ✅ [pp_40_2020](2020/pp_40_2020.txt) · 3 pages · 98.6%
+- ✅ [pp_41_2020](2020/pp_41_2020.txt) · 10 pages · 97.2%
+- ✅ [pp_42_2020](2020/pp_42_2020.txt) · 41 pages · 99.3%
+- ✅ [pp_43_2020](2020/pp_43_2020.txt) · 21 pages · 99.1%
+- ✅ [pp_44_2020](2020/pp_44_2020.txt) · 26 pages · 99.0%
+- ✅ [pp_45_2020](2020/pp_45_2020.txt) · 4 pages · 99.6%
+- ✅ [pp_46_2020](2020/pp_46_2020.txt) · 17 pages · 99.6%
+- ✅ [pp_47_2020](2020/pp_47_2020.txt) · 15 pages · 99.6%
+- ✅ [pp_48_2020](2020/pp_48_2020.txt) · 14 pages · 98.5%
+- ✅ [pp_49_2020](2020/pp_49_2020.txt) · 25 pages · 96.0%
+- 🟡 [pp_50_2020](2020/pp_50_2020.txt) · 14 pages · 92.7%
+- ✅ [pp_51_2020](2020/pp_51_2020.txt) · 19 pages · 98.8%
+- ✅ [pp_52_2020](2020/pp_52_2020.txt) · 4 pages · 99.6%
+- ✅ [pp_53_2020](2020/pp_53_2020.txt) · 5 pages · 98.7%
+- ✅ [pp_54_2020](2020/pp_54_2020.txt) · 57 pages · 97.2%
+- ✅ [pp_55_2020](2020/pp_55_2020.txt) · 4 pages · 99.2%
+- ✅ [pp_56_2020](2020/pp_56_2020.txt) · 88 pages · 95.8%
+- ✅ [pp_57_2020](2020/pp_57_2020.txt) · 5 pages · 98.5%
+- ✅ [pp_58_2020](2020/pp_58_2020.txt) · 63 pages · 99.8%
+- ✅ [pp_59_2020](2020/pp_59_2020.txt) · 49 pages · 99.9%

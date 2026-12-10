@@ -1,0 +1,38 @@
+id: pp_50_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_50_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138054/PP%20Nomor%2050%20Tahun%202020.pdf
+sha256: fc393027b44887e91af2ab45c36979e35c0cb77fcd5e573c3853132134ba799c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+    5: [30, 31]
+    6: [0, 1, 2, 49, 50]
+    7: [0, 1, 2, 54, 55]
+    8: [0, 1, 2, 47, 48]
+    9: [0, 1, 2, 45, 46]
+    10: [0, 1, 2, 47, 48]
+    11: [0, 1, 2]
+    12: [0, 1, 2, 48, 49]
+    13: [0, 1, 2, 51]
+    14: [0, 1, 2, 16]
+quality:
+  words: 1328
+  known: 0.927
+  low_pages: [12]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known']
