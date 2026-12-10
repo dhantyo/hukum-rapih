@@ -1,0 +1,46 @@
+id: pp_4_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334940/PP%20Nomor%204%20Tahun%202024.pdf
+sha256: 023ff4a656ca6e104e7fcce0ae41916eaeeb5c687ca7fdfd1c76de9d423c54e1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 46, 47]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 33, 34]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 39, 40]
+    12: [0, 1, 2, 37, 38]
+    13: [0, 1, 2, 35, 36]
+    14: [0, 1, 2, 37, 38]
+    15: [0, 1, 2, 46, 47]
+    16: [0, 1, 2, 25]
+    17: [31, 32]
+    18: [0, 1, 2, 30, 31]
+    19: [0, 1, 2, 32, 33]
+    20: [0, 1, 2, 43, 44]
+    21: [0, 1, 2, 32, 33]
+    22: [0, 1, 2, 6]
+quality:
+  words: 2740
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

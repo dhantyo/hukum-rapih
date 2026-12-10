@@ -1,0 +1,37 @@
+id: pp_38_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_38_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312731/PP%20Nomor%2038%20Tahun%202023.pdf
+sha256: 499771c909e5f76adcdd51a83e550ba1f51dbf3c810116915b89f9008d33f063
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 44, 45]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 37, 38]
+    8: [0, 1, 41, 42]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 25]
+    11: [33, 34]
+    12: [0, 1, 35, 36]
+    13: [0, 1, 2, 26]
+quality:
+  words: 2109
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

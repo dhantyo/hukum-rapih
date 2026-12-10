@@ -1,0 +1,31 @@
+id: pp_29_2022
+jenis: pp
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_29_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219049/PP%20Nomor%2029%20Tahun%202022.pdf
+sha256: e26ce3988a2860d23411244aa6175eae1a97d35ccfac22d175eeb8dc51a0a375
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 25]
+    5: [29, 30]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 31]
+quality:
+  words: 1116
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,30 @@
+id: pp_42_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_42_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315400/PP%20Nomor%2042%20Tahun%202023.pdf
+sha256: ee3c6837c48190b3652a505c0e3fa494e2e964f942c380ac2e78137c6729b4c3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 40, 41]
+    2: [0, 1, 2, 44, 45]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 21, 22]
+    6: [0, 1, 2, 25]
+quality:
+  words: 868
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

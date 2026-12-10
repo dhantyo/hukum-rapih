@@ -1,0 +1,29 @@
+id: pp_5_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335286/PP%20Nomor%205%20Tahun%202024.pdf
+sha256: 408f626ac5d4b751628eb94c39fe065fc396f03e8bcf91c16b0ac31abef6f261
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 25]
+    5: [52, 53]
+quality:
+  words: 577
+  known: 0.976
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

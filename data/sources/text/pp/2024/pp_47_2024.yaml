@@ -1,0 +1,42 @@
+id: pp_47_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_47_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367238/PP%20Nomor%2047%20Tahun%202024.pdf
+sha256: c5be9e4515c24bb81ea28f20e1ec3acafb3f9c6d0c2aa11fee810c62fc84fd6b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 44, 45]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 39, 40]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 39, 40]
+    11: [0, 1, 2, 34, 35]
+    12: [0, 1, 2, 29, 30]
+    13: [0, 1, 2, 25]
+    14: [35, 36]
+    15: [0, 1, 2, 43, 44]
+    16: [0, 1, 2, 39, 40]
+    17: [0, 1, 2, 39, 40]
+    18: [0, 1, 2, 22]
+quality:
+  words: 3017
+  known: 0.974
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

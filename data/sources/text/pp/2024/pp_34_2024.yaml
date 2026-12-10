@@ -1,0 +1,41 @@
+id: pp_34_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_34_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356658/PP%20Nomor%2034%20Tahun%202024.pdf
+sha256: 7e151bb6516b78a2597fecfe78a21a4d0a4d43e592a57682ee399d5da902dfd0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 42, 43]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 45, 46]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 37, 38]
+    8: [0, 1, 2, 40, 41]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 42, 43]
+    11: [0, 1, 2, 37, 38]
+    12: [0, 1, 2, 25]
+    13: [43, 44]
+    14: [0, 1, 2, 37, 38]
+    15: [0, 1, 2, 37, 38]
+    16: [0, 1, 2, 42, 43]
+    17: [0, 1, 2, 8]
+quality:
+  words: 2761
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

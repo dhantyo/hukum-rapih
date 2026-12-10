@@ -1,0 +1,31 @@
+id: pp_40_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_40_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364099/PP%20Nomor%2040%20Tahun%202024.pdf
+sha256: bbee808eec43b17bf826ebc785cc5410db929815fbfe297f07185519fe1c8089
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 44, 45]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 25]
+    5: [38, 39]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 32]
+quality:
+  words: 923
+  known: 0.983
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

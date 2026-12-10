@@ -1,0 +1,28 @@
+id: pp_61_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_61_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332594/PP%20Nomor%2061%20Tahun%202023.pdf
+sha256: c84f921191084a6b4f12855949cc674f2dd4e606dab45a21765d48412b4590df
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 40, 41]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 25]
+quality:
+  words: 559
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

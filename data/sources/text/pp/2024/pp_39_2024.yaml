@@ -1,0 +1,36 @@
+id: pp_39_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_39_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363270/PP%20Nomor%2039%20Tahun%202024.pdf
+sha256: 7f4f4bbe81f8d48c6697552377c7c8aa9632de3d442368301811d1bcb327ea11
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 24]
+    8: [35, 36]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 40, 41]
+    11: [0, 1, 2, 25]
+    12: [59]
+quality:
+  words: 1901
+  known: 0.932
+  low_pages: [12]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known']

@@ -1,0 +1,41 @@
+id: pp_47_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_47_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322588/PP%20Nomor%2047%20Tahun%202023.pdf
+sha256: 8c258cb662438cfcf5b9b8fdab47f2bf1d439a066f0379f1045f336c55b82b81
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 32, 33]
+    6: [0, 1, 2, 38, 39]
+    7: [33, 34]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 32, 33]
+    11: [0, 1, 2, 25]
+    12: [28, 29]
+    13: [39, 40]
+    14: [0, 1, 2, 42, 43]
+    15: [0, 1, 2, 41, 42]
+    16: [0, 1, 2, 36, 37]
+    17: [0, 1, 2, 33]
+quality:
+  words: 2909
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

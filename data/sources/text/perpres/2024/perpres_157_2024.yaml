@@ -1,0 +1,44 @@
+id: perpres_157_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_157_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366971/Perpres%20Nomor%20157%20Tahun%202024.pdf
+sha256: f29b5bd3a407d16e0c1f0010a5d9c83b9577cd28e99e0f779ed860efc330cc53
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 44, 45]
+    5: [0, 1, 2, 43, 44]
+    6: [0, 1, 2, 43, 44]
+    7: [0, 1, 2, 43, 44]
+    8: [0, 1, 2, 45, 46]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 42, 43]
+    11: [0, 1, 2, 40, 41]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 42, 43]
+    14: [0, 1, 2, 40, 41]
+    15: [0, 1, 2, 41, 42]
+    16: [0, 1, 2, 42, 43]
+    17: [0, 1, 2, 36, 37]
+    18: [0, 1, 2, 41, 42]
+    19: [0, 1, 2, 47, 48]
+    20: [0, 1, 2, 25]
+quality:
+  words: 3506
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

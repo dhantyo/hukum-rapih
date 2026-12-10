@@ -1,0 +1,39 @@
+id: perpres_160_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_160_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366984/Perpres%20Nomor%20160%20Tahun%202024.pdf
+sha256: 0a29b656a82de80164cbe6d9a3e28fae5e1729a17a782b1249e47926a7b129ee
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 38, 39]
+    6: [0, 1, 2, 39, 40]
+    7: [0, 1, 2, 35, 36]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 38, 39]
+    11: [0, 1, 2, 38, 39]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 33, 34]
+    15: [0, 1, 2, 25]
+quality:
+  words: 2189
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
