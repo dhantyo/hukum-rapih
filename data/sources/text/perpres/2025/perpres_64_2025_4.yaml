@@ -1,0 +1,25 @@
+id: perpres_64_2025_4
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_64_2025_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382012/Perpres%20Nomor%2064%20Tahun%202025%20Lampiran%203.pdf
+sha256: 6ee042aa00c4e86d64cbee8c1b98c4ab5fad4a45565704d577576e42db835371
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 468
+  known: 0.855
+  low_pages: [4, 9]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 4: under 70% of its words known', 'page 9: under 70% of its
+    words known']
