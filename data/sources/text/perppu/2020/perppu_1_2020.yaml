@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perppu-2020/perppu
 bpk_url: https://peraturan.bpk.go.id/Download/125897/Perpu%20Nomor%201%20Tahun%202020.pdf
 sha256: 50b00b0ede04b0c69cee473c7fdeacc188ae16b68af3b8e078de7f634444fc6b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 46
 ocr:
@@ -67,6 +67,7 @@ quality:
   known: 0.985
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []
