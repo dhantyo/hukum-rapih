@@ -1,0 +1,32 @@
+id: perpres_24_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_24_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96980/Perpres%20Nomor%2024%20Tahun%202019.pdf
+sha256: 8b2b21e4a6832a02b1bb43d75acfa4aa5157e12f3505d0f1afe2172df76dac00
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 24]
+    8: [40]
+quality:
+  words: 1207
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
