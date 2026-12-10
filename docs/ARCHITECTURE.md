@@ -36,6 +36,8 @@ data/
     ruu.yaml                               stages, every known document with provenance
     versions/<doc id>.txt                  draft texts (Bluebell)
   sources/manifests/<host>.jsonl           one line per fetched file
+  sources/text/<jenis>/<tahun>/<id>.txt    every printed line of an archived PDF, as read (decision 0033)
+  sources/text/<jenis>/<tahun>/<id>.yaml   where it came from, how it was read, how good it looks
   queue-answers/file-order/<id>.yaml       the agent routine's file order, until applied (decision 0022)
 ```
 
@@ -51,7 +53,7 @@ Names follow [NAMING.md](NAMING.md).
 | `manifest.py` | Source manifest records (sha256 per downloaded file; `archive_url` only on lines from before 2026-11-24) |
 | `naming.py` | Id validation (NAMING.md) |
 | `records.py` | The schema of a law record (Pydantic, `extra="forbid"`, strict types). `load_record` / `save_record` are the only way to read and write `data/peraturan/**/<id>.yaml`: records stay dicts, `save_record` validates and then dumps the same dict (`allow_unicode`, no key sorting), so a misspelt key or a wrong type fails before anything is written. A new field is added here first |
-| `pdf/extract.py` | PDF → cleaned lines (headers, page numbers, footers, signature boxes removed) |
+| `pdf/extract.py` | PDF → cleaned lines (headers, page numbers, footers, signature boxes removed). `read_pages` keeps every row with the header and footer rows `edges.py` found on scans; `page_lines` drops them (`note_pages`); `EXTRACT_VERSION` numbers what `read_pages` returns |
 | `pdf/ocr_cache.py` | The engine's raw OCR of each scanned page, kept by the PDF's sha256 + engine + DPI + `OCR_CACHE_VERSION` in `$HUKUM_RAPIH_OCR_CACHE` (default `~/.cache/hukum-rapih/ocr`, `<engine>/<sha256>.json.gz`; `off` disables), so a page is OCR'd once, ever; the spell fix is not cached. Workflows keep it between runs with `.github/actions/ocr-cache` |
 | `pdf/ocr_fix.py` | Misread words of scanned pages corrected when a spell check is confident; word lists and shape confusions in `pdf/ocr_rules/` ([decision 0013](decisions/0013-ocr-spell-fix.md)) |
 | `pdf/structure.py` | Lines → structural blocks (BAB … Pasal, ayat, huruf/angka, Penjelasan) |
@@ -62,8 +64,9 @@ Names follow [NAMING.md](NAMING.md).
 | `revocations.py` | What a UU's or Perppu's closing provisions and decision clause revoke, whole or in part, each checked against the records → `relations` in the revoking law's record ([decision 0031](decisions/0031-relation-kinds-from-akoma-ntoso.md)) |
 | `amendments.py` | An amending law's Pasal I → numbered instructions and the new wording of each pasal (the corpus export reads `split`) |
 | `history.py` | The versions of an amended law and every change to its pasal → `history` in its record, recomputed with `relations` ([decision 0010](decisions/0010-versions-and-merged-text.md)) |
+| `textstore.py` | The text store ([decision 0033](decisions/0033-text-store.md)): reads each PDF the dharmasastra archive maps for UU, Perppu, PP and Perpres (a child process per file, with a time limit), writes `data/sources/text/`, judges each file `ok` / `poor` / `bad` / `failed` by its known words, and `load`s a stored text back as `page_lines` gives it |
 | `file_order.py` | The file-order queue of the agent routine (decisions 0022, 0023): writes `queue/file-order/` on the `queue` branch, checks the answers and moves them onto `bpk.file_order`; `files_to_read` in `sources/peraturan_bpk.py` joins the files in that order |
-| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers` |
+| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers / text-store` |
 
 ## Workflows (.github/workflows)
 
@@ -76,6 +79,7 @@ Names follow [NAMING.md](NAMING.md).
 | `import-peraturan.yml` | manual (schedule removed 2026-11-21) | import from peraturan.go.id (answers only Indonesian IPs; the Indonesian VPN action was removed 2026-11-24, so it works only when the site lets other IPs in) |
 | `typed-pdfs.yml` | manual | for laws whose BPK text was read with OCR: the law's PDFs on peraturan.go.id through free Indonesian proxies (body, Penjelasan, Lampiran), read as one text in the order their names give when each is the file recorded and has a text layer; the self-check gate decides whether it replaces the OCR'd text. Batches of 25, chained ([decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md)). `only` for a sample, `years` for a range of years |
 | `import-uploads.yml` | manual | PDFs attached to a GitHub release → manifest line (sha256) + text (`import-pdf`) |
+| `text-store.yml` | daily + manual | the text store ([decision 0033](decisions/0033-text-store.md)): one job per type (`jenis`: all, uu, perppu, pp, perpres), batches of 25 committed as they end, chained; the step summary lists every file to read again. `only`, `retry_failed` |
 | `queue-collect.yml` | manual | the file-order queue for the agent routine, pushed to the `queue` branch, never to main ([decision 0022](decisions/0022-agent-routine-for-judgement-calls.md)) |
 | `apply-answers.yml` | push to main touching `data/queue-answers/**` + manual | the routine's merged answers onto their records, then `import-bpk.yml` for those laws |
 | ~~`fetch.yml`, `archive-pending.yml`, `archive-retitle.yml`, `archive-delete.yml`~~ | removed 2026-11-24 ([decision 0014](decisions/0014-no-archive-uploads.md)) | download + upload to archive.org, retitle, delete |
@@ -97,6 +101,7 @@ Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.m
 | Word diff in the corpus export (`pipeline/`) | `rapidiff` 0.3.0 (Rust `similar`, Myers, a prebuilt wheel) followed by the semantic cleanup of the Python `diff-match-patch`, in `corpus/compare.py` | measured 2026-11-25 on 400 paragraph pairs: 61 ms against 383 ms for pure Python `diff-match-patch`; 379 of 400 groupings equal the JavaScript engine's. In the full export (13,311 calls) the word diff takes 2.6 s of 126 s |
 | Matching reworded ayat, finding where text went | TF-IDF cosine similarity (standard information-retrieval weighting) | common legal words weigh little; a pointer is shown only for a clear best match |
 | Comparison layout | Synopsis / DIM-style side-by-side table | [decision 0006](decisions/0006-comparison-as-synopsis.md); `xmldiff` tried and rejected |
+| Keeping what was read from a PDF | One text file per PDF, a page closed by a form feed as pdftotext closes pages, plus a YAML file; laid out as `frenicohansen/idn-dharmasastra-archive` lays out its mappings | [decision 0033](decisions/0033-text-store.md). Considered 2026-12-10: git LFS (the store is text, which git packs well, and LFS has a bandwidth quota), a Hugging Face dataset (a second place to keep in step with `data/`), the Actions cache as now (drops what is not used for 7 days) |
 | archive.org | (nothing: no uploads since 2026-11-24, [decision 0014](decisions/0014-no-archive-uploads.md)); existing copies are read with `urllib` | `internetarchive` and `pikepdf` dependencies removed |
 | PDF text | PyMuPDF | |
 | OCR of scanned pages | Indra OCR (`indra-ocr`, CPU; Tesseract `ind` as fallback) | [decision 0012](decisions/0012-indra-ocr.md): checked on hand-typed ground truth against Tesseract (Ubuntu and `tessdata_best`), PaddleOCR (server, mobile/RapidOCR, VL), GLM-OCR, MinerU2.5-Pro, markitdown |

@@ -20,15 +20,21 @@ What we know about each site we read, and from where it answers. Dated, newest f
 
 - A GitHub repository (CC0) whose workflow downloads BPK's PDFs, uploads each to archive.org
   (one item per type and year, `peraturan-indonesia-<jenis>-<tahun>`) and commits one mapping
-  per PDF, `data/mapping/<jenis>/<id>.yaml`: `bpk_url`, `bpk_filename`, `archive_url`, `sha256`
-  and `bytes` of BPK's file, `uploaded_at`, `verified_at`.
+  per PDF, `data/mapping/<jenis>/<tahun>/<id>.yaml`: `id`, `bpk_url`, `bpk_filename`,
+  `archive_url`, `sha256` and `bytes` of the copy, `uploaded_at`, `verified_at`; a copy the
+  archive repaired before upload has `repaired: true` and BPK's own hash as `bpk_sha256`.
 - 2026-11-28: UU and Perppu only. 1,830 of our 2,054 UU files and 64 of our 170 Perppu files
   are in it by sha256; 2,096 of its 2,115 mappings carry `verified_at`. By BPK's URL it maps
   2,052 UU and 66 Perppu files; for the other 222 UU and 2 Perppu files its sha256 is not the one
   we recorded (why was not checked), so the importer takes those from BPK.
 - The importer tries a listed copy before BPK and keeps it only when its sha256 is the
   mapping's (decision 0029, `sources/dharmasastra.py`). It reads the repository as one tarball
-  from `codeload.github.com`, with no API token.
+  from `codeload.github.com`, with no API token. 2026-12-10: a Claude Code cloud session's proxy
+  refused `codeload.github.com` (403); GitHub's runners read it.
+- 2026-12-10: 8,282 files for the four types we import, all PDF: 2,052 UU, 84 Perppu, 2,457 PP,
+  3,689 Perpres (about 15.8 GB). Perda also hold `doc`, `docx`, `rtf`, `xls` and `xlsx` files
+  and files taken out of archives (`inner_path`). The text store reads the four types (decision
+  0033, `text-store.yml`).
 
 ## Hugging Face mirror `Azzindani/ID_REG`
 
