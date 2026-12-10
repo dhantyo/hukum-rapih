@@ -1,0 +1,24 @@
+id: pp_42_2017
+jenis: pp
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2017/pp_42_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41015/PP%20Nomor%2042%20Tahun%202017.pdf
+sha256: 824a9f35dcba462e763d9a116141b32bcc214b0dec8c0fc969998889384e1b5e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1177
+  known: 0.977
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
