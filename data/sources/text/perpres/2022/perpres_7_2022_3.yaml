@@ -1,0 +1,24 @@
+id: perpres_7_2022_3
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_7_2022_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/189976/Perpres%20Nomor%207%20Tahun%202022%20-%20Lampiran%20II.pdf
+sha256: 48d152526ff211ee7fb5f6b42f1ba56d60dabcb7b720f63f23fd3dc49a1f7222
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 518
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

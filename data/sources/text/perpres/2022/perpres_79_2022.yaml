@@ -1,0 +1,29 @@
+id: perpres_79_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_79_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201982/Perpres%20Nomor%2079%20Tahun%202022.pdf
+sha256: df468695b1e7c14d2d10adc613008d3040840ae75d03794c12ca4d44194951fc
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 28, 29]
+    4: [0, 1, 2, 25]
+    5: [26]
+quality:
+  words: 575
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
