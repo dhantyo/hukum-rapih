@@ -1,0 +1,29 @@
+id: perpres_24_2013_2
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_24_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250580/Perpres%2024%202013%20-%20LAMPIRAN.pdf
+sha256: 2b6b4611e0dcfaae93895b76b4f5fe11758509ef348bc0eb0507a56469f7c480
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4258
+  known: 0.755
+  low_pages: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
+  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70%
+    of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
+  'page 21: under 70% of its words known']
