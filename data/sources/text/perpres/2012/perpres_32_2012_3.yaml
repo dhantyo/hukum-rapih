@@ -1,0 +1,25 @@
+id: perpres_32_2012_3
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_32_2012_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249932/Peraturan%20Presiden%20No%2032%20Tahun%202012%20-%20Lamp.%202.pdf
+sha256: 49e3a4c1782aa3874a7f713a7e193186ea29a28d036c5b53f88b47e7fbb8f52d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 812
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  languages:
+    es: [1, 3, 2]
+verdict: ok
+problems: []

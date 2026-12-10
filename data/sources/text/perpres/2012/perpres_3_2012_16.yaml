@@ -1,0 +1,24 @@
+id: perpres_3_2012_16
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_16.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/273470/PERPRES%203-2012%20LAMP8.pdf
+sha256: 90c880529e70698b9c262db36615c7c7939c1d7b877098e7300871740b412e97
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1978
+  known: 0.951
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

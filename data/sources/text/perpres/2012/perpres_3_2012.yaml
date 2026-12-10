@@ -1,0 +1,18 @@
+id: perpres_3_2012
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/68783/Peraturan%20Presiden%20No%203%20Tahun%202012.pdf
+sha256: 3b95fe68617e8b99dbcd21355d18e8b70e18ecf1afcef26366b59203fd0538a5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 181
+quality:
+  words: 31335
+  known: 0.929
+  low_pages: [24, 25]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 25: under 70% of its words known']
