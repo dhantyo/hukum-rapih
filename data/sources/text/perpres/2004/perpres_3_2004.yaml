@@ -1,0 +1,24 @@
+id: perpres_3_2004
+jenis: perpres
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2004/perpres_3_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258341/PERPRES%20No.3%20TH%202004.pdf
+sha256: 8c63c6fbe278222d54508947a29c9519d0627320414f7298d8cea7f1a9827e4b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 805
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-3,499 of 3,689 files read: ✅ 3,055 · 🟡 332 · 🔴 112 · ⛔ 0.
+3,524 of 3,689 files read: ✅ 3,079 · 🟡 333 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (444)
+## To read again (445)
 
 - 🔴 [perpres_129_2018_4](2018/perpres_129_2018_4.txt) · 1 pages · 0.0%: no text read; page 1: a picture and no text
 - 🔴 [perpres_18_2019_3](2019/perpres_18_2019_3.txt) · 62 pages · 0.0%: 0% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% o
@@ -256,6 +256,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_32_2015_2](2015/perpres_32_2015_2.txt) · 127 pages · 85.6%: 86% of the words are known
 - 🟡 [perpres_33_2015_3](2015/perpres_33_2015_3.txt) · 82 pages · 85.6%: 86% of the words are known; page 16: under 70% of its words known; page 17: under 70% of its words known; page 18: under 70% of its words known; page 20: under 
 - 🟡 [perpres_4_2023_14](2023/perpres_4_2023_14.txt) · 32 pages · 86.0%: 86% of the words are known
+- 🟡 [perpres_78_2005](2005/perpres_78_2005.txt) · 19 pages · 86.0%: 86% of the words are known
 - 🟡 [perpres_88_2011_16](2011/perpres_88_2011_16.txt) · 117 pages · 86.0%: 86% of the words are known; page 53: under 70% of its words known; page 69: under 70% of its words known
 - 🟡 [perpres_123_2024_3](2024/perpres_123_2024_3.txt) · 28 pages · 86.1%: 86% of the words are known; page 7: under 70% of its words known; page 9: under 70% of its words known; page 14: under 70% of its words known
 - 🟡 [perpres_179_2014_2](2014/perpres_179_2014_2.txt) · 107 pages · 86.1%: 86% of the words are known; page 72: under 70% of its words known; page 74: under 70% of its words known
@@ -3949,13 +3950,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_111_2006](2006/perpres_111_2006.txt) · 2 pages · 100.0%
 - ✅ [perpres_112_2006](2006/perpres_112_2006.txt) · 5 pages · 99.8%
 
-## 2005 (63)
+## 2005 (83)
 
 - ✅ [perpres_1_2005](2005/perpres_1_2005.txt) · 5 pages · 99.0%
 - ✅ [perpres_2_2005](2005/perpres_2_2005.txt) · 4 pages · 98.5%
 - ✅ [perpres_3_2005](2005/perpres_3_2005.txt) · 3 pages · 96.5%
 - ✅ [perpres_4_2005](2005/perpres_4_2005.txt) · 3 pages · 95.1%
 - ✅ [perpres_5_2005](2005/perpres_5_2005.txt) · 3 pages · 98.2%
+- ✅ [perpres_6_2005](2005/perpres_6_2005.txt) · 3 pages · 99.4%
+- ✅ [perpres_7_2005](2005/perpres_7_2005.txt) · 4 pages · 100.0%
+- ✅ [perpres_8_2005](2005/perpres_8_2005.txt) · 6 pages · 98.4%
+- ✅ [perpres_9_2005](2005/perpres_9_2005.txt) · 66 pages · 99.6%
 - ✅ [perpres_10_2005](2005/perpres_10_2005.txt) · 63 pages · 99.2%
 - ✅ [perpres_11_2005](2005/perpres_11_2005.txt) · 5 pages · 92.9%
 - ✅ [perpres_12_2005](2005/perpres_12_2005.txt) · 6 pages · 98.6%
@@ -4014,3 +4019,27 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_65_2005](2005/perpres_65_2005.txt) · 12 pages · 99.8%
 - ✅ [perpres_66_2005](2005/perpres_66_2005.txt) · 4 pages · 99.5%
 - ✅ [perpres_67_2005](2005/perpres_67_2005.txt) · 30 pages · 99.1%
+- ✅ [perpres_68_2005](2005/perpres_68_2005.txt) · 21 pages · 98.7%
+- ✅ [perpres_69_2005](2005/perpres_69_2005.txt) · 8 pages · 99.6%
+- ✅ [perpres_70_2005](2005/perpres_70_2005.txt) · 18 pages · 99.7%
+- ✅ [perpres_71_2005](2005/perpres_71_2005.txt) · 7 pages · 99.7%
+- ✅ [perpres_72_2005](2005/perpres_72_2005.txt) · 4 pages · 97.1%
+- ✅ [perpres_73_2005](2005/perpres_73_2005.txt) · 5 pages · 99.7%
+- ✅ [perpres_74_2005](2005/perpres_74_2005.txt) · 24 pages · 97.4%
+- ✅ [perpres_75_2005](2005/perpres_75_2005.txt) · 7 pages · 99.5%
+- ✅ [perpres_76_2005](2005/perpres_76_2005.txt) · 3 pages · 93.9%
+- ✅ [perpres_77_2005](2005/perpres_77_2005.txt) · 4 pages · 99.3%
+- 🟡 [perpres_78_2005](2005/perpres_78_2005.txt) · 19 pages · 86.0%
+- ✅ [perpres_79_2005](2005/perpres_79_2005.txt) · 2 pages · 98.9%
+- ✅ [perpres_80_2005](2005/perpres_80_2005.txt) · 6 pages · 99.5%
+- ✅ [perpres_81_2005](2005/perpres_81_2005.txt) · 10 pages · 95.9%
+- ✅ [perpres_82_2005](2005/perpres_82_2005.txt) · 9 pages · 98.9%
+- ✅ [perpres_83_2005](2005/perpres_83_2005.txt) · 14 pages · 96.6%
+
+## 2004 (5)
+
+- ✅ [perpres_1_2004](2004/perpres_1_2004.txt) · 3 pages · 99.4%
+- ✅ [perpres_2_2004](2004/perpres_2_2004.txt) · 7 pages · 96.8%
+- ✅ [perpres_3_2004](2004/perpres_3_2004.txt) · 6 pages · 99.0%
+- ✅ [perpres_3_2004_2](2004/perpres_3_2004_2.txt) · 12 pages · 95.7%
+- ✅ [perpres_4_2004](2004/perpres_4_2004.txt) · 17 pages · 93.6%
