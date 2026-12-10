@@ -1,0 +1,24 @@
+id: pp_5_2017
+jenis: pp
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2017/pp_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40667/PP%205%20TAHUN%202017.pdf
+sha256: 8766c64a24aa3868104a6f015fe8d1d1c0280001af2945282b9a4c974e5ee7e1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1540
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
