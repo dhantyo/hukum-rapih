@@ -1,6 +1,6 @@
 # UU: stored texts
 
-2,050 of 2,053 files read: ✅ 1,997 · 🟡 51 · 🔴 2 · ⛔ 0.
+2,053 of 2,053 files read: ✅ 2,000 · 🟡 51 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (53)
@@ -2328,7 +2328,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_40_1947](1947/uu_40_1947.txt) · 3 pages · 89.6%
 - ✅ [uu_41_1947](1947/uu_41_1947.txt) · 2 pages · 91.9%
 
-## 1946 (21)
+## 1946 (23)
 
 - ✅ [uu_1_1946](1946/uu_1_1946.txt) · 10 pages · 95.7%
 - ✅ [uu_2_1946](1946/uu_2_1946.txt) · 2 pages · 96.7%
@@ -2337,6 +2337,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_5_1946](1946/uu_5_1946.txt) · 3 pages · 99.3%
 - ✅ [uu_6_1946](1946/uu_6_1946.txt) · 6 pages · 99.9%
 - ✅ [uu_7_1946](1946/uu_7_1946.txt) · 5 pages · 99.7%
+- ✅ [uu_8_1946](1946/uu_8_1946.txt) · 3 pages · 98.9%
+- ✅ [uu_9_1946](1946/uu_9_1946.txt) · 2 pages · 100.0%
 - ✅ [uu_10_1946](1946/uu_10_1946.txt) · 2 pages · 100.0%
 - ✅ [uu_11_1946](1946/uu_11_1946.txt) · 2 pages · 98.5%
 - ✅ [uu_12_1946](1946/uu_12_1946.txt) · 5 pages · 99.1%
@@ -2351,3 +2353,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_22_1946](1946/uu_22_1946.txt) · 5 pages · 98.8%
 - ✅ [uu_23_1946](1946/uu_23_1946.txt) · 1 pages · 100.0%
 - ✅ [uu_24_1946](1946/uu_24_1946.txt) · 1 pages · 100.0%
+
+## 1945 (1)
+
+- ✅ [uu_1_1945](1945/uu_1_1945.txt) · 11 pages · 91.1%
