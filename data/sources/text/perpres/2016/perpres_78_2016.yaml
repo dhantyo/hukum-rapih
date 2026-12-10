@@ -1,0 +1,24 @@
+id: perpres_78_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_78_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33171/Perpres%20Nomor%2078%20Tahun%202016.pdf
+sha256: 1d208c598f2b3eca0bf8d918181c3b15cf4a628a6e352a529c72f7891e6ffc74
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1172
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,25 @@
+id: perpres_88_2016_2
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_88_2016_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247235/Perpres%20Nomor%2088%20Tahun%202016%20-%20Lampiran.pdf
+sha256: 961e109208bea6cb16e30fc66230fbd15b99204a15591bdf6767b8433783455d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 42
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5891
+  known: 0.929
+  low_pages: [24]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known']

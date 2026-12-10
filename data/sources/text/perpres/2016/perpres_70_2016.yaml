@@ -1,0 +1,24 @@
+id: perpres_70_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_70_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33180/Perpres%20Nomor%2070%20Tahun%202016.pdf
+sha256: 5bcb83584628049e5b00052ef866da7094124c6e5c0eabe6157242f72249a63c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 498
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

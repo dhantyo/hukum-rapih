@@ -1,0 +1,24 @@
+id: perpres_73_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_73_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33177/Perpres%20Nomor%2073%20Tahun%202016.pdf
+sha256: 0f8136a941dcd8d34aeb35012a8635e17d5be99047ea95fbc551a507f8e1f0a6
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 399
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
