@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,299 of 3,689 files read: ✅ 2,858 · 🟡 329 · 🔴 112 · ⛔ 0.
+3,324 of 3,689 files read: ✅ 2,883 · 🟡 329 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (441)
@@ -3716,7 +3716,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_81_2008](2008/perpres_81_2008.txt) · 10 pages · 99.7%
 - ✅ [perpres_82_2008](2008/perpres_82_2008.txt) · 5 pages · 100.0%
 
-## 2007 (87)
+## 2007 (112)
 
 - ✅ [perpres_1_2007](2007/perpres_1_2007.txt) · 20 pages · 99.8%
 - ✅ [perpres_2_2007](2007/perpres_2_2007.txt) · 3 pages · 99.2%
@@ -3724,6 +3724,9 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_4_2007](2007/perpres_4_2007.txt) · 2 pages · 100.0%
 - ✅ [perpres_5_2007](2007/perpres_5_2007.txt) · 4 pages · 100.0%
 - ✅ [perpres_6_2007](2007/perpres_6_2007.txt) · 3 pages · 100.0%
+- ✅ [perpres_7_2007](2007/perpres_7_2007.txt) · 5 pages · 98.7%
+- ✅ [perpres_8_2007](2007/perpres_8_2007.txt) · 3 pages · 99.1%
+- ✅ [perpres_9_2007](2007/perpres_9_2007.txt) · 4 pages · 98.0%
 - ✅ [perpres_10_2007](2007/perpres_10_2007.txt) · 8 pages · 99.4%
 - ✅ [perpres_11_2007](2007/perpres_11_2007.txt) · 4 pages · 100.0%
 - ✅ [perpres_12_2007](2007/perpres_12_2007.txt) · 4 pages · 100.0%
@@ -3792,6 +3795,28 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_75_2007](2007/perpres_75_2007.txt) · 5 pages · 99.6%
 - ✅ [perpres_76_2007](2007/perpres_76_2007.txt) · 14 pages · 98.8%
 - ✅ [perpres_77_2007](2007/perpres_77_2007.txt) · 6 pages · 99.6%
+- ✅ [perpres_78_2007](2007/perpres_78_2007.txt) · 3 pages · 99.3%
+- ✅ [perpres_79_2007](2007/perpres_79_2007.txt) · 3 pages · 99.2%
+- ✅ [perpres_80_2007](2007/perpres_80_2007.txt) · 3 pages · 99.7%
+- ✅ [perpres_81_2007](2007/perpres_81_2007.txt) · 3 pages · 99.7%
+- ✅ [perpres_82_2007](2007/perpres_82_2007.txt) · 18 pages · 98.9%
+- ✅ [perpres_83_2007](2007/perpres_83_2007.txt) · 16 pages · 93.9%
+- ✅ [perpres_84_2007](2007/perpres_84_2007.txt) · 3 pages · 99.0%
+- ✅ [perpres_85_2007](2007/perpres_85_2007.txt) · 8 pages · 98.3%
+- ✅ [perpres_86_2007](2007/perpres_86_2007.txt) · 13 pages · 99.8%
+- ✅ [perpres_87_2007](2007/perpres_87_2007.txt) · 3 pages · 99.5%
+- ✅ [perpres_88_2007](2007/perpres_88_2007.txt) · 5 pages · 99.8%
+- ✅ [perpres_89_2007](2007/perpres_89_2007.txt) · 12 pages · 96.6%
+- ✅ [perpres_90_2007](2007/perpres_90_2007.txt) · 22 pages · 97.0%
+- ✅ [perpres_91_2007](2007/perpres_91_2007.txt) · 5 pages · 99.8%
+- ✅ [perpres_92_2007](2007/perpres_92_2007.txt) · 3 pages · 100.0%
+- ✅ [perpres_93_2007](2007/perpres_93_2007.txt) · 4 pages · 100.0%
+- ✅ [perpres_94_2007](2007/perpres_94_2007.txt) · 7 pages · 99.9%
+- ✅ [perpres_95_2007](2007/perpres_95_2007.txt) · 11 pages · 99.9%
+- ✅ [perpres_96_2007](2007/perpres_96_2007.txt) · 6 pages · 99.9%
+- ✅ [perpres_97_2007](2007/perpres_97_2007.txt) · 5 pages · 100.0%
+- ✅ [perpres_98_2007](2007/perpres_98_2007.txt) · 5 pages · 100.0%
+- ✅ [perpres_99_2007](2007/perpres_99_2007.txt) · 19 pages · 96.8%
 - ✅ [perpres_100_2007](2007/perpres_100_2007.txt) · 3 pages · 97.5%
 - ✅ [perpres_101_2007](2007/perpres_101_2007.txt) · 3 pages · 99.3%
 - ✅ [perpres_102_2007](2007/perpres_102_2007.txt) · 3 pages · 99.4%
