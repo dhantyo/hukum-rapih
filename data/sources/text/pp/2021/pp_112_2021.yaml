@@ -1,0 +1,28 @@
+id: pp_112_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_112_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/180145/PP%20Nomor%20112%20Tahun%202021.pdf
+sha256: 207d04282fdf1b98bfbd5053cc2c545c7dc5f7a70de169c80549d974715549d7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 25]
+quality:
+  words: 495
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

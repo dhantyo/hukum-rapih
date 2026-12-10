@@ -1,0 +1,40 @@
+id: pp_4_2022
+jenis: pp
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/190000/PP%20Nomor%204%20Tahun%202022.pdf
+sha256: 4d828f9cfdc8afb87a0941bd3d2dd3b7e6029623172f42f162122d61b4f20710
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15, 16]
+  edge_rows:
+    1: [1, 2, 29, 30]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 34, 35]
+    7: [36, 37]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 33, 34]
+    10: [0, 1, 2, 33, 34]
+    11: [0, 1, 2, 24, 25]
+    12: [0, 1, 2, 25]
+    13: [32, 33]
+    14: [0, 1, 2, 32, 33]
+    15: [0, 1, 2, 32, 33]
+    16: [0, 1, 2, 27]
+quality:
+  words: 1792
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
