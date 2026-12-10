@@ -1,0 +1,36 @@
+id: pp_64_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_64_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111352/PP%20Nomor%2064%20Tahun%202019.pdf
+sha256: 57665d7e769aef571b0a535e38e9298a86504b9a8fe552bf3081c2d28e1b9b79
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 26, 27]
+    8: [0, 1, 2, 24]
+    9: [27, 28]
+    10: [0, 1, 2, 33, 34]
+    11: [0, 1, 2, 35, 36]
+    12: [0, 1, 2, 10]
+quality:
+  words: 1616
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,40 @@
+id: pp_65_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_65_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112455/PP%20Nomor%2065%20Tahun%202019.pdf
+sha256: c7974a9f2bbdbb60d9b811aa41aee3a6bdac5d55e565c52ef96442033e2fec55
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 42, 43]
+    6: [0, 1, 2, 39, 40]
+    7: [43, 44]
+    8: [0, 1, 2, 40, 41]
+    9: [0, 1, 2, 37, 38]
+    10: [0, 1, 2, 39, 40]
+    11: [0, 1, 2, 29, 30]
+    12: [0, 1, 2, 23]
+    13: [37, 38]
+    14: [0, 1, 2, 40, 41]
+    15: [0, 1, 2, 37, 38]
+    16: [0, 1, 2, 32]
+quality:
+  words: 2459
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

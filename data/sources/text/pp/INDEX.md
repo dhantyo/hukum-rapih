@@ -1,14 +1,15 @@
 # PP: stored texts
 
-575 of 2,457 files read: ✅ 528 · 🟡 47 · 🔴 0 · ⛔ 0.
+600 of 2,457 files read: ✅ 551 · 🟡 49 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (47)
+## To read again (49)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%: 86% of the words are known; page 5: under 70% of its words known
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
+- 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
 - 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%: 89% of the words are known
@@ -21,6 +22,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2021_2](2021/pp_28_2021_2.txt) · 214 pages · 93.0%: page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: 
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_46_2023](2023/pp_46_2023.txt) · 355 pages · 93.3%: page 27: under 70% of its words known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page
+- 🟡 [pp_64_2019_2](2019/pp_64_2019_2.txt) · 241 pages · 93.3%: page 173: under 70% of its words known
 - 🟡 [pp_43_2023](2023/pp_43_2023.txt) · 93 pages · 94.2%: page 22: under 70% of its words known; page 25: under 70% of its words known; page 28: under 70% of its words known; page 73: under 70% of its words known; page
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 94.8%: page 63: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 94.9%: page 10: under 70% of its words known
@@ -576,12 +578,15 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_80_2020](2020/pp_80_2020.txt) · 5 pages · 98.0%
 - ✅ [pp_81_2020](2020/pp_81_2020.txt) · 20 pages · 99.6%
 
-## 2019 (73)
+## 2019 (98)
 
 - ✅ [pp_1_2019](2019/pp_1_2019.txt) · 11 pages · 98.1%
 - ✅ [pp_2_2019](2019/pp_2_2019.txt) · 8 pages · 95.4%
 - ✅ [pp_3_2019](2019/pp_3_2019.txt) · 7 pages · 94.9%
 - ✅ [pp_4_2019](2019/pp_4_2019.txt) · 15 pages · 95.9%
+- ✅ [pp_5_2019](2019/pp_5_2019.txt) · 38 pages · 92.5%
+- ✅ [pp_6_2019](2019/pp_6_2019.txt) · 59 pages · 99.6%
+- ✅ [pp_7_2019](2019/pp_7_2019.txt) · 32 pages · 96.3%
 - ✅ [pp_10_2019](2019/pp_10_2019.txt) · 6 pages · 98.6%
 - ✅ [pp_11_2019](2019/pp_11_2019.txt) · 8 pages · 99.3%
 - ✅ [pp_12_2019](2019/pp_12_2019.txt) · 184 pages · 98.1%
@@ -651,3 +656,25 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_57_2019](2019/pp_57_2019.txt) · 23 pages · 99.1%
 - ✅ [pp_58_2019](2019/pp_58_2019.txt) · 4 pages · 99.0%
 - ✅ [pp_59_2019](2019/pp_59_2019.txt) · 26 pages · 99.7%
+- ✅ [pp_60_2019](2019/pp_60_2019.txt) · 19 pages · 92.3%
+- ✅ [pp_61_2019](2019/pp_61_2019.txt) · 3 pages · 97.4%
+- ✅ [pp_62_2019](2019/pp_62_2019.txt) · 10 pages · 99.8%
+- ✅ [pp_63_2019](2019/pp_63_2019.txt) · 39 pages · 98.6%
+- ✅ [pp_64_2019](2019/pp_64_2019.txt) · 12 pages · 99.4%
+- 🟡 [pp_64_2019_2](2019/pp_64_2019_2.txt) · 241 pages · 93.3%
+- ✅ [pp_65_2019](2019/pp_65_2019.txt) · 16 pages · 99.6%
+- ✅ [pp_66_2019](2019/pp_66_2019.txt) · 6 pages · 99.3%
+- ✅ [pp_67_2019](2019/pp_67_2019.txt) · 66 pages · 99.0%
+- ✅ [pp_68_2019](2019/pp_68_2019.txt) · 8 pages · 92.9%
+- ✅ [pp_69_2019](2019/pp_69_2019.txt) · 26 pages · 97.7%
+- ✅ [pp_70_2019](2019/pp_70_2019.txt) · 126 pages · 99.2%
+- ✅ [pp_71_2019](2019/pp_71_2019.txt) · 90 pages · 99.2%
+- ✅ [pp_72_2019](2019/pp_72_2019.txt) · 42 pages · 99.3%
+- ✅ [pp_73_2019](2019/pp_73_2019.txt) · 35 pages · 99.6%
+- ✅ [pp_74_2019](2019/pp_74_2019.txt) · 62 pages · 94.1%
+- ✅ [pp_75_2019](2019/pp_75_2019.txt) · 61 pages · 99.0%
+- ✅ [pp_76_2019](2019/pp_76_2019.txt) · 5 pages · 96.0%
+- ✅ [pp_77_2019](2019/pp_77_2019.txt) · 53 pages · 98.6%
+- ✅ [pp_78_2019](2019/pp_78_2019.txt) · 81 pages · 96.9%
+- 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%
+- ✅ [pp_80_2019](2019/pp_80_2019.txt) · 61 pages · 97.7%
