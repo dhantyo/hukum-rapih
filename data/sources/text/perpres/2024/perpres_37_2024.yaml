@@ -1,0 +1,29 @@
+id: perpres_37_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_37_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340305/Perpres%20Nomor%2037%20Tahun%202024.pdf
+sha256: e4949e963d325ac59c7e3374fc632b7af746272e987d0dd16cf2e01d52088801
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+    5: [26]
+quality:
+  words: 572
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
