@@ -1,0 +1,24 @@
+id: perpres_66_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_66_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255389/Perpres%20Nomor%2066%20Tahun%202014.pdf
+sha256: afbad713dba780e05b4dffa596195d76ff5c27b4390cd3aafb3e7404a9dd9244
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 433
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

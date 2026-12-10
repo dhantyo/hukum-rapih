@@ -1,0 +1,24 @@
+id: perpres_65_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_65_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255293/Perpres%20Nomor%2065%20Tahun%202014.pdf
+sha256: 51317ace65f899b3423fa3e666b2d4c9fa2f3b538cae67b2415411ce1111541f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 432
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
