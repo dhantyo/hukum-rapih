@@ -26,6 +26,7 @@ use up a run; it is then stored as failed and read again only when asked (``retr
 from __future__ import annotations
 
 import datetime
+import functools
 import hashlib
 import os
 import re
@@ -44,7 +45,7 @@ from pydantic import BaseModel, Field
 
 from . import USER_AGENT
 from .pdf.extract import EXTRACT_VERSION, Page, note_pages, ocr_engine, read_pages
-from .pdf.ocr_cache import OCR_CACHE_VERSION
+from .pdf.ocr_cache import OCR_CACHE_VERSION, file_sha256
 from .pdf.ocr_fix import dictionary_words, lexicon
 from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
@@ -82,10 +83,13 @@ class StoredText(BaseModel):
     id: str
     jenis: str
     tahun: str
-    archive_url: str
+    archive_url: str | None = None                  # None: a record's file the archive lacks
     bpk_url: str
     sha256: str                                     # of the file read
     bpk_sha256: str | None = None                   # BPK's file, when the archive repaired it
+    # a repaired copy: BPK's own file was read from the Hugging Face mirror ("mirror", sha256 is
+    # then bpk_sha256), or the mirror lacks it and the repaired copy was read ("missing")
+    original: Literal["mirror", "missing"] | None = None
     extract_version: int
     read_on: str
     pages: int = 0
@@ -128,22 +132,59 @@ def paths(root: Path, jenis: str, tahun: str, id_: str) -> tuple[Path, Path]:
     return folder / f"{id_}.txt", folder / f"{id_}.yaml"
 
 
-def load(root: Path, jenis: str, tahun: str, id_: str) -> tuple[list[list[str]], dict]:
-    """A stored text as the parser takes it from ``page_lines``: the lines of each page and the
-    stats ``clean_lines`` and the parser's warnings read."""
-    txt, meta = paths(root, jenis, tahun, id_)
+def store_dir() -> Path | None:
+    """``$HUKUM_RAPIH_TEXT_STORE`` (``off`` or empty: none), else the repository's
+    ``data/sources/text``; the parser reads stored pages from here (``stored_lines``)."""
+    value = os.environ.get("HUKUM_RAPIH_TEXT_STORE")
+    if value is None:
+        return Path(__file__).resolve().parents[3] / "data" / "sources" / "text"
+    return None if value.strip().lower() in ("", "off") else Path(value)
+
+
+def current(s: StoredText) -> bool:
+    """Read by this extraction and, for scans, this OCR call and engine: what ``page_lines``
+    would give now."""
+    return (s.verdict != "failed" and s.extract_version == EXTRACT_VERSION
+            and (s.ocr is None or (s.ocr.version == OCR_CACHE_VERSION and s.ocr.engine == ocr_engine())))
+
+
+@functools.cache
+def _by_sha256(root: Path) -> dict[str, Path]:
+    """sha256 of the file read -> its ``.yaml``, for every current stored text."""
+    out = {}
+    for meta in sorted(root.glob("*/*/*.yaml")):
+        s = StoredText.model_validate(load_yaml(meta.read_text()))
+        if current(s):
+            out[s.sha256] = meta
+    return out
+
+
+def stored_lines(pdf: Path, stats: dict) -> list[list[str]] | None:
+    """``page_lines(pdf, stats)`` from the store, without reading the PDF's pages again, when the
+    store holds a current text of these exact bytes; else None."""
+    root = store_dir()
+    meta = _by_sha256(root).get(file_sha256(pdf)) if root and root.is_dir() else None
+    return lines_of(meta, stats) if meta else None
+
+
+def lines_of(meta: Path, stats: dict) -> list[list[str]]:
+    """The stored text whose ``.yaml`` is ``meta`` as the parser takes it from ``page_lines``:
+    the lines of each page, and in ``stats`` what ``clean_lines`` and the parser's warnings read
+    (added to what earlier files of the same law put there)."""
     stored = StoredText.model_validate(load_yaml(meta.read_text()))
-    rows = parse(txt.read_text())
+    rows = parse(meta.with_suffix(".txt").read_text())
     ocr = stored.ocr
     pages = [Page(tuple(r),
                   frozenset(ocr.edge_rows.get(n, ())) if ocr else frozenset(),
                   ocr=bool(ocr) and n in ocr.pages,
                   head_cut=bool(ocr) and n in ocr.head_cut)
              for n, r in enumerate(rows, 1)]
-    stats: dict = {"ocr_pages": 0, "ocr_cached": 0}
-    if ocr:          # every OCR'd page comes from the store, as it would from the OCR cache
-        stats.update(ocr_pages=len(ocr.pages), ocr_cached=len(ocr.pages), ocr_engine=ocr.engine)
-    return note_pages(pages, stats), stats
+    stats["ocr_pages"] = stats.get("ocr_pages", 0) + (len(ocr.pages) if ocr else 0)
+    # every OCR'd page comes from the store, as it would from the OCR cache
+    stats["ocr_cached"] = stats.get("ocr_cached", 0) + (len(ocr.pages) if ocr else 0)
+    if ocr:
+        stats["ocr_engine"] = ocr.engine
+    return note_pages(pages, stats)
 
 
 # ---- how good the text looks --------------------------------------------------------------
@@ -215,6 +256,26 @@ def extract(pdf: Path, minutes: float = FILE_MINUTES) -> Read:
         return Read.model_validate_json(out.read_text())
 
 
+def original(m: Mapping, to: Path, data_dir: Path) -> bool:
+    """For a copy the archive repaired: BPK's own file into ``to`` from the Hugging Face mirror
+    (``data/sources/mirrors/id_reg.json``), when the mirror has it with the archive's
+    ``bpk_sha256``. Our records hold BPK's bytes, so its text is the one the parser meets."""
+    import zipfile
+
+    from remotezip import RemoteZipError
+
+    from .sources.peraturan_bpk import from_mirror
+
+    try:
+        got = from_mirror(m.bpk_filename, data_dir)
+    except (OSError, RemoteZipError, zipfile.BadZipFile, KeyError):   # network, or not in the zip
+        return False
+    if got is None or hashlib.sha256(got[0]).hexdigest() != m.bpk_sha256:
+        return False
+    to.write_bytes(got[0])
+    return True
+
+
 def download(client: httpx.Client, m: Mapping, to: Path) -> None:
     """The archive.org copy into ``to``, its sha256 checked; ``httpx.HTTPError`` or
     ``ValueError`` after ``DOWNLOAD_TRIES``."""
@@ -235,10 +296,13 @@ def download(client: httpx.Client, m: Mapping, to: Path) -> None:
             time.sleep(10 * attempt)
 
 
-def store(root: Path, m: Mapping, read: Read | Exception) -> StoredText:
-    """Write the ``.txt`` and ``.yaml`` of ``m`` from what reading it gave."""
-    base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url,
-            "bpk_url": m.bpk_url, "sha256": m.sha256, "bpk_sha256": m.bpk_sha256,
+def store(root: Path, m: Mapping, read: Read | Exception,
+          original: Literal["mirror", "missing"] | None = None) -> StoredText:
+    """Write the ``.txt`` and ``.yaml`` of ``m`` from what reading it gave; ``original``: which
+    file of a repaired copy was read (``StoredText.original``)."""
+    base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url or None,
+            "bpk_url": m.bpk_url, "sha256": m.bpk_sha256 if original == "mirror" else m.sha256,
+            "bpk_sha256": m.bpk_sha256, "original": original,
             "extract_version": EXTRACT_VERSION, "read_on": datetime.date.today().isoformat()}
     stored, text = (_failed(base, read), None) if isinstance(read, Exception) else _judged(base, read)
     txt, meta = paths(root, m.jenis, m.tahun, m.id)
@@ -290,15 +354,49 @@ def stored_texts(root: Path) -> Iterator[StoredText]:
 
 def due(m: Mapping, root: Path, retry_failed: bool) -> bool:
     """Not stored yet, stored from other bytes, by an older extraction or OCR call, or with an
-    engine other than this run's (a fallback), or failed and ``retry_failed``."""
+    engine other than this run's (a fallback), a repaired copy whose original was not looked
+    for, or failed and ``retry_failed``."""
     meta = paths(root, m.jenis, m.tahun, m.id)[1]
     if not meta.exists():
         return True
     s = StoredText.model_validate(load_yaml(meta.read_text()))
     if s.verdict == "failed":
         return retry_failed or s.extract_version < EXTRACT_VERSION
-    return (s.sha256 != m.sha256 or s.extract_version < EXTRACT_VERSION
-            or (s.ocr is not None and (s.ocr.version < OCR_CACHE_VERSION or s.ocr.engine != ocr_engine())))
+    if m.bpk_sha256 and s.original is None:     # a repaired copy, stored before the mirror was asked
+        return True
+    return s.sha256 != (m.bpk_sha256 if s.original == "mirror" else m.sha256) or not current(s)
+
+
+def record_files(data_dir: Path, archived: list[Mapping], jenis: tuple[str, ...]) -> list[Mapping]:
+    """Files of our records that the archive lacks but the Hugging Face mirror holds by name
+    (most Perppu, 2026-12-10), as mappings with no archive copy: BPK's own file is read from
+    the mirror (``original``). Ids follow the archive's (``perppu_10_1960``, ``_2`` for a
+    regulation's second file in BPK's order); an id the archive uses is left to the archive."""
+    import json
+
+    from .yamlio import load_yaml as read
+
+    index = data_dir / "sources" / "mirrors" / "id_reg.json"
+    mirror = json.loads(index.read_text())["files"] if index.exists() else {}
+    shas = {m.sha256 for m in archived} | {m.bpk_sha256 for m in archived if m.bpk_sha256}
+    ids = {m.id for m in archived}
+    out = []
+    for j in jenis:
+        for path in sorted((data_dir / "peraturan" / j).glob("*/*/*.yaml")):
+            rec = read(path.read_text())
+            for n, f in enumerate((rec.get("bpk") or {}).get("files") or [], 1):
+                file_id = rec["id"] if n == 1 else f"{rec['id']}_{n}"
+                sha = f.get("sha256")
+                if sha and sha not in shas and file_id not in ids and f["filename"].replace(" ", "_") in mirror:
+                    out.append(Mapping(file_id, j, str(rec["year"]), "", sha, f["url"], sha,
+                                       int(f.get("bytes") or 0), f["filename"]))
+    return out
+
+
+def all_files(root: Path, jenis: tuple[str, ...]) -> list[Mapping]:
+    """The archive's mappings and the records' files it lacks (``record_files``)."""
+    archived = dharmasastra.read_all(dharmasastra.tarball())
+    return archived + record_files(root.parents[1], archived, jenis)
 
 
 def todo(mappings: list[Mapping], root: Path, jenis: tuple[str, ...], only: set[str],
@@ -323,7 +421,7 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
     """Read and store the due files; one line per file (``ok``, ``FAIL``, ``skip``), ``STOP``
     when archive.org stops answering, ``done`` at the end."""
     known_words({"dan"})                             # Hunspell missing: stop before any download
-    mappings = dharmasastra.read_all(dharmasastra.tarball())
+    mappings = all_files(root, jenis)
     due_now = todo(mappings, root, jenis, only or set(), retry_failed)
     yield f"due {len(due_now)} of {sum(m.jenis in jenis for m in mappings)} mapped file(s)"
     failed_downloads = 0
@@ -332,8 +430,12 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             tempfile.TemporaryDirectory() as tmp:
         for m in due_now[:limit or None]:
             pdf = Path(tmp) / f"{m.id}.pdf"
+            source = ("mirror" if original(m, pdf, root.parents[1]) else "missing") if m.bpk_sha256 else None
             try:
-                download(client, m, pdf)
+                if source != "mirror":
+                    if not m.archive_url:
+                        raise ValueError("not in the mirror now, and the archive has no copy")
+                    download(client, m, pdf)
             except (httpx.HTTPError, ValueError) as e:
                 failed_downloads += 1
                 yield f"skip {m.id}: download: {type(e).__name__}: {str(e)[:120]}"
@@ -346,16 +448,16 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             if isinstance(read, Read) and read.stats.get("ocr_missing"):
                 yield f"STOP no OCR on this runner: {read.stats['ocr_missing']}"
                 return
-            s = store(root, m, read)
+            s = store(root, m, read, source)
             q = f" {s.pages} pages, {s.quality.known:.3f} known" if s.quality else ""
             yield f"{'FAIL' if s.verdict == 'failed' else 'ok'} {m.id} {s.verdict}{q}" + \
                 (f" ({'; '.join(s.problems)[:200]})" if s.problems else "")
     yield "done"
 
 
-def mapped_counts(jenis: tuple[str, ...] = JENIS) -> dict[str, int]:
-    """Type -> files the archive maps, in ``jenis`` order."""
-    mappings = dharmasastra.read_all(dharmasastra.tarball())
+def mapped_counts(root: Path, jenis: tuple[str, ...] = JENIS) -> dict[str, int]:
+    """Type -> files to read (``all_files``), in ``jenis`` order."""
+    mappings = all_files(root, jenis)
     return {j: sum(m.jenis == j for m in mappings) for j in jenis}
 
 

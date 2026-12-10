@@ -41,6 +41,7 @@ class Mapping(NamedTuple):
     bpk_url: str
     bpk_sha256: str | None    # BPK's own file, when the copy is a repaired one
     bytes: int
+    bpk_filename: str = ""
 
 
 def read_all(tarball: bytes) -> list[Mapping]:
@@ -60,7 +61,7 @@ def read_all(tarball: bytes) -> list[Mapping]:
             bpk_sha = m.get("bpk_sha256")
             out.append(Mapping(str(m["id"]), parts[3], parts[4], m["archive_url"], m["sha256"],
                                m["bpk_url"], bpk_sha if bpk_sha and bpk_sha != m["sha256"] else None,
-                               int(m.get("bytes") or 0)))
+                               int(m.get("bytes") or 0), str(m.get("bpk_filename") or "")))
     return sorted(out, key=lambda m: (m.jenis, m.tahun, m.id))
 
 

@@ -48,7 +48,7 @@ def _again(texts: list[StoredText], folder: dict[str, str], limit: int | None) -
 
 
 def progress(root: Path, mapped: dict[str, int], base: str) -> str:
-    """The progress page for the types in ``mapped`` (type -> files the archive maps); links
+    """The progress page for the types in ``mapped`` (type -> files to read); links
     start with ``base``, the store folder's URL."""
     texts = [s for s in stored_texts(root) if s.jenis in mapped]
     rows = []
@@ -57,8 +57,9 @@ def progress(root: Path, mapped: dict[str, int], base: str) -> str:
         rows.append(f"| [{j.upper()}]({base}/{j}/INDEX.md) | {_bar(len(got), total)} "
                     f"| {len(got):,} / {total:,} | {_counts(got)} |")
     again = _again(texts, {j: f"{base}/{j}/" for j in mapped}, SHOWN)
-    intro = ("Every PDF that `frenicohansen/idn-dharmasastra-archive` keeps for these types, read once "
-             f"into `data/sources/text` (decision 0033). {LEGEND}")
+    intro = ("Every PDF that `frenicohansen/idn-dharmasastra-archive` keeps for these types, and our "
+             "records' PDFs it lacks that the Hugging Face mirror holds, read once into "
+             f"`data/sources/text` (decision 0033). {LEGEND}")
     return "\n".join([
         intro, "",
         "| Type | Progress | Read | Verdicts |", "|---|---|---:|---|", *rows, "",
@@ -80,7 +81,7 @@ def index(root: Path, jenis: str, mapped: int) -> str:
     again = _again(texts, {jenis: ""}, None)
     return "\n".join([
         f"# {jenis.upper()}: stored texts", "",
-        f"{len(texts):,} of {mapped:,} mapped files read: {_counts(texts)}.",
+        f"{len(texts):,} of {mapped:,} files read: {_counts(texts)}.",
         "Written by `text-store.yml` (decision 0033).", "",
         f"## To read again ({len(again)})", "", *(again or ["None."]), "", *by_year,
     ]).rstrip() + "\n"
