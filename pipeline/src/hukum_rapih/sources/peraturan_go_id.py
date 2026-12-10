@@ -22,7 +22,7 @@ import time
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
-from typing import NamedTuple
+from typing import TYPE_CHECKING, NamedTuple
 
 import httpx
 
@@ -30,6 +30,9 @@ from .. import USER_AGENT
 from ..manifest import ManifestEntry, entry_for_file, manifest_path
 from ..records import load_record, save_record
 from .proxies import NotReached
+
+if TYPE_CHECKING:
+    from ..textstore import StoredPdf
 
 BASE = "https://peraturan.go.id"
 SOURCE = "peraturan.go.id"     # a text version's ``pdf_source`` for a PDF from here
@@ -180,7 +183,8 @@ def _append_to_manifest(data_dir: Path, entry: ManifestEntry) -> None:
         f.write(json.dumps(entry.to_dict(), ensure_ascii=False) + "\n")
 
 
-def convert_pdf(pdf: Path, rec: dict, folder: Path, source: str, extra: list[Path] | None = None) -> str:
+def convert_pdf(pdf: Path | StoredPdf, rec: dict, folder: Path, source: str,
+                extra: list[Path | StoredPdf] | None = None) -> str:
     """Parse a local PDF of the record and (re)write its text version. A failed parse never
     costs the text we already have (2026-11-21: an outage deleted three texts); the new text
     replaces the old one only once it exists, and only when it fails no self-check the stored
@@ -189,8 +193,8 @@ def convert_pdf(pdf: Path, rec: dict, folder: Path, source: str, extra: list[Pat
     from ..akn.bluebell import to_bluebell
     from ..akn.build import to_akn
     from ..checks import run_checks, words
-    from ..manifest import sha256_file
     from ..pdf.structure import PARSER_VERSION, parse_pdf
+    from ..textstore import sha256_of
 
     work, date = rec["id"], rec.get("tanggal_penetapan")
     old = [v for v in rec.get("versions") or [] if v.get("text")]
@@ -239,8 +243,8 @@ def convert_pdf(pdf: Path, rec: dict, folder: Path, source: str, extra: list[Pat
             "date": date, "date_basis": "tanggal_penetapan",
             "text": f"{version}.txt", "pasal_count": doc.pasal_count,
             "parser_version": PARSER_VERSION,
-            "pdf_source": source, "pdf_sha256": sha256_file(pdf),
-            **({"extra_pdf_sha256": [sha256_file(x) for x in extra]} if extra else {}),
+            "pdf_source": source, "pdf_sha256": sha256_of(pdf),
+            **({"extra_pdf_sha256": [sha256_of(x) for x in extra]} if extra else {}),
             **({"ocr": True, "ocr_engine": _ocr_engine(doc.warnings)}
                if any(w.startswith("ocr:") for w in doc.warnings) else {}),
             **({"ocr_fixed": len(doc.ocr_fixes.changed), "ocr_unknown": ocr_unknown}

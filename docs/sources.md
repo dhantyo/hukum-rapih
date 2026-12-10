@@ -16,6 +16,14 @@ What we know about each site we read, and from where it answers. Dated, newest f
 - BPK has an Android app (`id.go.bpk.jdih.pro`) that may use an API. The APK was never obtained (APKPure blocked from runners, Google Play needs a login).
 - A formal KIP request to BPK's PPID is the other route to the files.
 
+## Our own archive.org items (uploaded before 2026-11-24, decision 0014)
+
+- 2026-12-10: all 29 items our records link (`bpk.files[].archive_url`, one item per law,
+  `archive.org/download/<id>/…`) are dark: `archive.org/metadata/<id>` gives `is_dark: true`
+  and downloads answer 403. The archive below holds the same bytes for those laws.
+  `pipeline/tests/regression.yaml` now points to its copies, and `reparse-bpk` reads a law from
+  the text store when it holds all of the law's files (decision 0033).
+
 ## archive.org copies of BPK's PDFs: `frenicohansen/idn-dharmasastra-archive`
 
 - A GitHub repository (CC0) whose workflow downloads BPK's PDFs, uploads each to archive.org

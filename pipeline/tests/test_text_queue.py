@@ -164,6 +164,9 @@ def test_the_queue_takes_the_worst_texts_first_up_to_its_size(tmp_path, monkeypa
     answer(tmp_path, "pp_2_2020", pages={1: {"same": True}})
     assert list(text_queue.waiting(tmp_path)) == ["pp_1_2020"]               # an answer is waiting
 
+    monkeypatch.setattr(text_queue, "JUDGE_VERSION", textstore.JUDGE_VERSION + 1)
+    assert text_queue.waiting(tmp_path) == {}                                # to be judged again first
+
 
 def test_collect_writes_each_page_with_its_picture_and_removes_what_is_done(tmp_path, monkeypatch):
     import pymupdf

@@ -26,10 +26,14 @@ from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
 from urllib.parse import unquote
 
 from ..naming import work_uri
 from ..records import load_record, save_record
+
+if TYPE_CHECKING:
+    from ..textstore import StoredPdf
 from .bpk_session import BASE
 
 SOURCE = "peraturan.bpk.go.id"
@@ -359,7 +363,7 @@ def done(rec: dict) -> bool:
     return no_pdf_lately(rec) or (files_done(rec) and text_current(rec))
 
 
-def retext(pdf: Path, rec: dict, folder: Path, extra: list[Path] | None = None) -> str:
+def retext(pdf: Path | StoredPdf, rec: dict, folder: Path, extra: list[Path | StoredPdf] | None = None) -> str:
     """Convert BPK's PDF to the record's text with the current parser, unless that was done.
     A stored text is only replaced by a valid one with at least as many pasal (convert_pdf)."""
     from ..pdf.structure import PARSER_VERSION
@@ -646,39 +650,52 @@ def known_records(data_dir: Path) -> dict[int, Path]:
 
 
 def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
-    """Re-convert texts from the PDFs we archived on archive.org (no BPK, no Cloudflare): for
-    records whose BPK files are all archived but whose text is not from the current parser.
-    The download is checked against the hash recorded at import."""
-    import urllib.request
-
-    from ..manifest import sha256_file
+    """Re-convert texts whose text is not from the current parser, for records whose BPK files
+    are all downloaded (no BPK, no Cloudflare): from the text store when it holds every file's
+    text (decision 0033: nothing is downloaded), else from the copies on archive.org, each
+    download checked against the hash recorded at import."""
+    from ..textstore import stored_pdf
 
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         rec = load_record(path)
         if only and rec["id"] not in only:
             continue
         wanted = files_to_read(rec.get("bpk") or {})
-        if not wanted:
+        if not wanted or not files_done(rec) or text_current(rec):
             continue
-        if not files_done(rec) or text_current(rec) or not all(f.get("archive_url") for f in wanted):
-            continue
-        with tempfile.TemporaryDirectory() as tmp:
-            pdfs, failed = [], None
-            for n, f in enumerate(wanted):
-                pdf = Path(tmp) / f"{n}.pdf"
+        stored = [stored_pdf(f.get("sha256")) or stored_pdf(f.get("archived_sha256")) for f in wanted]
+        if all(stored):
+            note = "from the text store, " + retext(stored[0], rec, path.parent, stored[1:])
+        elif all(f.get("archive_url") for f in wanted):
+            with tempfile.TemporaryDirectory() as tmp:
                 try:
-                    urllib.request.urlretrieve(f["archive_url"], pdf)
-                except Exception as e:  # noqa: BLE001 - keep going; resumable
-                    failed = f"archive.org: {e}"
-                    break
-                got = sha256_file(pdf)
-                if got not in {f.get("sha256"), f.get("archived_sha256")}:
-                    failed = f"archived file differs from the one recorded ({got[:12]})"
-                    break
-                pdfs.append(pdf)
-            if failed:
-                yield f"FAIL {rec['id']}: {failed}"
-                continue
-            note = retext(pdfs[0], rec, path.parent, pdfs[1:])
+                    pdfs = download_archived(wanted, Path(tmp))
+                except ValueError as e:
+                    yield f"FAIL {rec['id']}: {e}"
+                    continue
+                note = retext(pdfs[0], rec, path.parent, pdfs[1:])
+        else:
+            continue
         save_record(path, rec)
         yield f"ok   {rec['id']}: reparsed, {note}"
+
+
+def download_archived(wanted: list[dict], folder: Path) -> list[Path]:
+    """The archive.org copies of ``wanted`` in ``folder``; ``ValueError`` when one cannot be
+    downloaded or is not the file recorded at import."""
+    import urllib.request
+
+    from ..manifest import sha256_file
+
+    pdfs = []
+    for n, f in enumerate(wanted):
+        pdf = folder / f"{n}.pdf"
+        try:
+            urllib.request.urlretrieve(f["archive_url"], pdf)
+        except Exception as e:     # reported per law; the run goes on, resumable
+            raise ValueError(f"archive.org: {e}") from e
+        got = sha256_file(pdf)
+        if got not in {f.get("sha256"), f.get("archived_sha256")}:
+            raise ValueError(f"archived file differs from the one recorded ({got[:12]})")
+        pdfs.append(pdf)
+    return pdfs
