@@ -1,0 +1,24 @@
+id: perpres_41_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_41_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252421/Perpres%20Nomor%2041%20Tahun%202004.pdf
+sha256: 80c25aa2a09c8cc16e71823cbd70d43890f173ce02feda6de194f32ee50ae9a2
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1081
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

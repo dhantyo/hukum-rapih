@@ -1,0 +1,24 @@
+id: perpres_31_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_31_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252361/Perpres%20Nomor%2031%20Tahun%202014.pdf
+sha256: 2fba38aaae32d66efa6f6c2927432fa091c7842719f2a02d961dd981b48d454a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 459
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
