@@ -1,0 +1,30 @@
+id: perpres_34_2026
+jenis: perpres
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_34_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415291/Perpres%20No.%2034%20Tahun%202026.pdf
+sha256: fd2b8be6d083b7aa1d007693114d925734c1978cfb541f1e61dc2cb3025425da
+extract_version: 1
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 45, 46]
+    3: [0, 1, 2, 54, 55]
+    4: [0, 1, 2, 45, 46]
+    5: [0, 1, 2, 48, 49]
+    6: [0, 1, 2, 48, 49]
+    7: [0, 1, 2, 42, 43]
+    8: [0, 1, 2, 24]
+quality:
+  words: 1427
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
