@@ -1,0 +1,28 @@
+id: pp_89_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_89_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169498/PP%20Nomor%2089%20Tahun%202021.pdf
+sha256: 0a770d82aa94fa05d56bf619f974ac244d2150f1abc65d6543b76750c1154cc1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 24, 25]
+    4: [0, 1, 2, 25]
+quality:
+  words: 463
+  known: 0.978
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
