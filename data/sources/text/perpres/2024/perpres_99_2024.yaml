@@ -1,0 +1,29 @@
+id: perpres_99_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_99_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358471/Perpres%20Nomor%2099%20Tahun%202024.pdf
+sha256: be0d6138b5710a803d5987c074b16870543ff253354f08771847a9e58c71fe56
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 26]
+    5: [32]
+quality:
+  words: 654
+  known: 0.96
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

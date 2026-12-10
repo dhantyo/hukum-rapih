@@ -1,0 +1,36 @@
+id: perpres_90_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_90_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355997/Perpres%20Nomor%2090%20Tahun%202024.pdf
+sha256: f375e64c917c940443addc5541e2b2d26ec343c7775dd332de5a9622e1473cf3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 25]
+    9: [47, 48]
+    10: [0, 1, 2, 55, 56]
+    11: [0, 1, 2, 55, 56]
+    12: [0, 1, 2, 54]
+quality:
+  words: 1449
+  known: 0.908
+  low_pages: [6]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 6: under 70% of its words known']
