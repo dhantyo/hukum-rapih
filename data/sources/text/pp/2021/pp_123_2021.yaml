@@ -1,0 +1,28 @@
+id: pp_123_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_123_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188924/PP%20Nomor%20123%20Tahun%202021.pdf
+sha256: fb04c6554dfccccd494c368386f4ccf052803154bb2d9b46c43c3ea5901164a7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 25]
+quality:
+  words: 525
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
