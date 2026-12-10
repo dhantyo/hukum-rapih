@@ -1,0 +1,24 @@
+id: perpres_78_2013
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_78_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262268/Perpres%2078%202013.pdf
+sha256: 54eef13c866ebd804e83b6b49a43f3b39a812b027926e5b196d9eaf3040f1efc
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1258
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

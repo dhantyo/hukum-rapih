@@ -1,0 +1,24 @@
+id: perpres_75_2013
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_75_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262266/Perpres%2075%202013.pdf
+sha256: 38efc6f368fd9a741cb9899acb254fce79a448c1be1bd1a32837082ede946d73
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 554
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
