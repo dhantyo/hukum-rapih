@@ -1,0 +1,28 @@
+id: pp_97_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_97_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170782/PP%20Nomor%2097%20Tahun%202021.pdf
+sha256: 5b709fe839bae2b4756b9bd7f4b6d39bd04bdd52a232db4719f89bf42df34eda
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+quality:
+  words: 504
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

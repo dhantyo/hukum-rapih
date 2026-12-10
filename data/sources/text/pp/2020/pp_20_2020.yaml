@@ -1,0 +1,31 @@
+id: pp_20_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_20_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125633/PP%20Nomor%2020%20Tahun%202020.pdf
+sha256: 0e3b15acca347bec34db7f914bc78f148b7896236240edbe3cd538af39688dfb
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [1, 2, 32, 33]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 43, 44]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 23]
+quality:
+  words: 1148
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

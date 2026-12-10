@@ -1,0 +1,28 @@
+id: pp_45_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_45_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134771/PP%20Nomor%2045%20Tahun%202020.pdf
+sha256: d9c7b76622c3506a1009594a4975247f4f79ad46db8c1d79122c58a0b41c3273
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 36, 37]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 25]
+quality:
+  words: 540
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: pp_55_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_55_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/139880/PP%20Nomor%2055%20Tahun%202020.pdf
+sha256: 195609cb42f06f6cc4dc83a5c7e57ed83a7fcb6d82036890aef8a49598343586
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 45, 46]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 25]
+quality:
+  words: 598
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

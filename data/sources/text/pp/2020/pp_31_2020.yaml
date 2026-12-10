@@ -1,0 +1,28 @@
+id: pp_31_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_31_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132422/PP%20Nomor%2031%20Tahun%202020.pdf
+sha256: e7fd123da5e39591990b484305cee178c01c2e38701fa5e22a84f08ece739ee5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 30, 31]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 25]
+quality:
+  words: 467
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
