@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,324 of 3,689 files read: ✅ 2,883 · 🟡 329 · 🔴 112 · ⛔ 0.
+3,349 of 3,689 files read: ✅ 2,908 · 🟡 329 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (441)
@@ -3830,3 +3830,31 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_110_2007](2007/perpres_110_2007.txt) · 7 pages · 99.8%
 - ✅ [perpres_111_2007](2007/perpres_111_2007.txt) · 97 pages · 97.4%
 - ✅ [perpres_112_2007](2007/perpres_112_2007.txt) · 22 pages · 94.0%
+
+## 2006 (25)
+
+- ✅ [perpres_1_2006](2006/perpres_1_2006.txt) · 4 pages · 99.7%
+- ✅ [perpres_10_2006](2006/perpres_10_2006.txt) · 23 pages · 99.7%
+- ✅ [perpres_11_2006](2006/perpres_11_2006.txt) · 4 pages · 98.1%
+- ✅ [perpres_12_2006](2006/perpres_12_2006.txt) · 6 pages · 99.3%
+- ✅ [perpres_13_2006](2006/perpres_13_2006.txt) · 4 pages · 100.0%
+- ✅ [perpres_14_2006](2006/perpres_14_2006.txt) · 5 pages · 99.6%
+- ✅ [perpres_15_2006](2006/perpres_15_2006.txt) · 7 pages · 99.5%
+- ✅ [perpres_16_2006](2006/perpres_16_2006.txt) · 3 pages · 100.0%
+- ✅ [perpres_17_2006](2006/perpres_17_2006.txt) · 3 pages · 97.5%
+- ✅ [perpres_18_2006](2006/perpres_18_2006.txt) · 3 pages · 97.8%
+- ✅ [perpres_19_2006](2006/perpres_19_2006.txt) · 6 pages · 99.3%
+- ✅ [perpres_20_2006](2006/perpres_20_2006.txt) · 7 pages · 99.5%
+- ✅ [perpres_100_2006](2006/perpres_100_2006.txt) · 7 pages · 99.7%
+- ✅ [perpres_101_2006](2006/perpres_101_2006.txt) · 3 pages · 97.5%
+- ✅ [perpres_102_2006](2006/perpres_102_2006.txt) · 3 pages · 96.5%
+- ✅ [perpres_103_2006](2006/perpres_103_2006.txt) · 4 pages · 99.5%
+- ✅ [perpres_104_2006](2006/perpres_104_2006.txt) · 7 pages · 99.7%
+- ✅ [perpres_105_2006](2006/perpres_105_2006.txt) · 3 pages · 97.7%
+- ✅ [perpres_106_2006](2006/perpres_106_2006.txt) · 2 pages · 96.8%
+- ✅ [perpres_107_2006](2006/perpres_107_2006.txt) · 5 pages · 100.0%
+- ✅ [perpres_108_2006](2006/perpres_108_2006.txt) · 3 pages · 100.0%
+- ✅ [perpres_109_2006](2006/perpres_109_2006.txt) · 17 pages · 98.5%
+- ✅ [perpres_110_2006](2006/perpres_110_2006.txt) · 2 pages · 100.0%
+- ✅ [perpres_111_2006](2006/perpres_111_2006.txt) · 2 pages · 100.0%
+- ✅ [perpres_112_2006](2006/perpres_112_2006.txt) · 5 pages · 99.8%
