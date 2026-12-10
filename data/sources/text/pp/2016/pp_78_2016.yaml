@@ -1,0 +1,24 @@
+id: pp_78_2016
+jenis: pp
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2016/pp_78_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/27874/PP%20Nomor%2078%20Tahun%202016.pdf
+sha256: fe0598190292321979ca8da48d6756e4b9561deedd8199b2cc3f7de2fc559b02
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 505
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
