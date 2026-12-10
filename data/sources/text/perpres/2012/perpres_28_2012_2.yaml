@@ -1,0 +1,27 @@
+id: perpres_28_2012_2
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_28_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249831/Peraturan%20Presiden%20No%2028%20Tahun%202012%20-%20Lamp.1%20-1.pdf
+sha256: 02e9776f2d86fb7d2e9277eb6397f1b4d94d4a3ad9d2462446b4f93c76b34a45
+bpk_sha256: 3a370fc30c3ce397af4733aae236dad8ce8a0a892b965da44874acd9be08b479
+original: missing
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 440
+  known: 0.875
+  low_pages: [4, 7]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 4: under 70% of its words known', 'page 7: under 70% of its
+    words known']

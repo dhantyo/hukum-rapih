@@ -1,0 +1,29 @@
+id: perpres_28_2012_3
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_28_2012_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249832/Peraturan%20Presiden%20No%2028%20Tahun%202012%20-%20Lamp.1%20-2.pdf
+sha256: f5a783e268ca5c0a3d4344a1c4556ad66a0e8e6dc1099f6bb26c6e1fd515e18f
+bpk_sha256: 78c053b37fee097caca0fca81ce8299b9f9c47aeff20d27a6d30e2f2f7d69ce0
+original: missing
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 440
+  known: 0.555
+  low_pages: [1, 2, 3, 6, 8, 9, 13, 14, 15]
+  blank_pages: []
+  languages: {}
+verdict: bad
+problems: [56% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    8: under 70% of its words known', 'page 9: under 70% of its words known', 'page 13: under 70% of its
+    words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known']

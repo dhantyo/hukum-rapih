@@ -1,0 +1,24 @@
+id: perpres_2_2012
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249117/Peraturan%20Presiden%20No%202%20Tahun%202012.pdf
+sha256: f698a004ce83bf6cdbaf8d197ecff277e2f7232a720ea937c00e536eca2263c6
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2706
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
