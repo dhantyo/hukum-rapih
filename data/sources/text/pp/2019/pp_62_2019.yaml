@@ -1,0 +1,34 @@
+id: pp_62_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_62_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111351/PP%20Nomor%2062%20Tahun%202019.pdf
+sha256: bafa9a8afe715cb0426546e1a6372b76f83f5c28fea91e09ed2a6228b250a2c7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 44, 45]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 23]
+    7: [32, 33]
+    8: [0, 1, 2, 39, 40]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 33]
+quality:
+  words: 1709
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: pp_61_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_61_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112448/PP%20Nomor%2061%20Tahun%202019.pdf
+sha256: dad1986421b4c90faa31c17e92c77ae81b89ee629cce079303fcc903d1b7b021
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 3]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [43, 44]
+    3: [0, 1, 2, 24]
+quality:
+  words: 459
+  known: 0.974
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
