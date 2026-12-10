@@ -1,0 +1,24 @@
+id: perpres_15_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_15_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52216/Perpres%20Nomor%2015%20Tahun%202017.pdf
+sha256: b11969c4f1b59ccb1038f766c8b9e391c396777eab966fc1f9257e9df0a084c7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 695
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

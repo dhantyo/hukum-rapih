@@ -1,0 +1,24 @@
+id: perpres_133_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_133_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64007/Perpres%20Nomor%20133%20Tahun%202017.pdf
+sha256: f67c5ca9f7c05144a67eaad11263943928d2fa9914ceaf00a5e3f45c201b7a70
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 645
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
