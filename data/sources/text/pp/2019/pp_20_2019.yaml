@@ -1,0 +1,31 @@
+id: pp_20_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_20_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94030/PP%20Nomor%2020%20Tahun%202019.pdf
+sha256: 3354d5ee6671173c2c84d9340d0caa874e8da1e401064fc984973401e27cf0c4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 28, 29]
+    7: [0, 1, 2, 25]
+quality:
+  words: 980
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

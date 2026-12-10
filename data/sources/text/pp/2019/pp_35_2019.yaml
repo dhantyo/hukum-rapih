@@ -1,0 +1,36 @@
+id: pp_35_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_35_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96991/PP%20Nomor%2035%20Tahun%202019.pdf
+sha256: 5d2e0d25f0aac19f5e73c0c2aa8bda0805bb2d432ed7a807094aa3db4b527668
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 25]
+    8: [37, 38]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 39, 40]
+    11: [0, 1, 2, 38, 39]
+    12: [0, 1, 2, 31]
+quality:
+  words: 1827
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
