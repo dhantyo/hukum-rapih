@@ -31,6 +31,10 @@ What we know about each site we read, and from where it answers. Dated, newest f
   mapping's (decision 0029, `sources/dharmasastra.py`). It reads the repository as one tarball
   from `codeload.github.com`, with no API token. 2026-12-10: a Claude Code cloud session's proxy
   refused `codeload.github.com` (403); GitHub's runners read it.
+- 2026-12-10: 539 of its files for the four types are repaired copies (`bpk_sha256`); the Hugging
+  Face mirror holds BPK's own file for 462 of them (211 UU, 2 Perppu, 64 PP, 185 Perpres) by
+  file name, and 2 of 2 fetched matched `bpk_sha256`. On 4 UU, the PDF's own text was the same
+  in the original and the repaired copy; MuPDF reports "No default Layer config" on the originals.
 - 2026-12-10: 8,282 files for the four types we import, all PDF: 2,052 UU, 84 Perppu, 2,457 PP,
   3,689 Perpres (about 15.8 GB). Perda also hold `doc`, `docx`, `rtf`, `xls` and `xlsx` files
   and files taken out of archives (`inner_path`). The text store reads the four types (decision

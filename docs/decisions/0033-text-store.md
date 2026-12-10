@@ -12,6 +12,13 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   text here as `<jenis>/<tahun>/<id>.txt`, with `<id>.yaml` beside it (`textstore.StoredText`:
   source, sha256, how it was read, quality, verdict). A regulation's second file is `<id>_2`, as
   there.
+- Besides the archive's files, our records' BPK files that it lacks are read from the Hugging
+  Face mirror (`record_files`), under ids made as the archive makes them; an id the archive uses
+  is left to it. Their `.yaml` has no `archive_url`.
+- For a copy the archive repaired before upload (`bpk_sha256`), BPK's own file is read from the
+  Hugging Face mirror when it holds it with that hash (`original: mirror`), since our records
+  hold BPK's bytes and the parser looks texts up by sha256; otherwise the repaired copy is read
+  (`original: missing`).
 - The `.txt` holds every printed line of every page, one per line, each page closed by a line
   holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
   finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.load` gives the
@@ -25,6 +32,10 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   the files to read again, worst first; a comment when every file of a type is read) and
   `data/sources/text/<jenis>/INDEX.md`, every stored file by year with its verdict.
   `hukum-rapih text-store --report` prints the same page.
+- The parser reads a PDF's pages from the store when it holds a current text of the same bytes
+  (same sha256, `EXTRACT_VERSION`, OCR call and engine; `textstore.stored_lines` in
+  `parse_pdf`), so an import or reparse downloads the PDF but neither extracts nor OCRs it
+  again. `$HUKUM_RAPIH_TEXT_STORE` names another store, `off` none (the tests).
 - A file is read again when its bytes, `EXTRACT_VERSION` (`pdf/extract.py`) or
   `OCR_CACHE_VERSION` change, or when it was read by the fallback OCR engine; a failed file only
   when asked (`retry_failed`) or when `EXTRACT_VERSION` changes.
@@ -45,8 +56,10 @@ stored text and its archive.org copy are found by the same id.
   12 MB). Git stores text compressed.
 - A change below `read_pages` (how words become rows, `edges.py`, the OCR engine) still needs
   the PDFs: bumping `EXTRACT_VERSION` or `OCR_CACHE_VERSION` reads every affected file again.
-- Only what the archive holds is read: our records with a PDF it lacks (most Perppu) are not
-  in the store yet. Perda are left out (phase 3, `docs/BRIEF.md`).
+- Our records' PDFs that the archive lacks are read only when the Hugging Face mirror holds them
+  (84 of 95, 2026-12-10, most of them Perppu); the rest (the UUD 1945 and its amendments,
+  Keppres 150/1959, 3 Perppu, UU 19/2003's second file) are read at import as before. Perda are
+  left out (phase 3, `docs/BRIEF.md`).
 - The stored text is machine-read source material for the parser, never served as the law.
   Supersedes decision 0014's "parsed and discarded" for the text, not for the PDFs.
 

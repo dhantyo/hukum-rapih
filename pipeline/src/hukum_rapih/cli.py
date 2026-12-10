@@ -388,7 +388,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.report or args.index:
             from . import textstore_report
 
-            mapped = textstore.mapped_counts(jenis)
+            mapped = textstore.mapped_counts(root, jenis)
             if args.report:
                 print(textstore_report.progress(root, mapped, store_url()))
             for j in jenis if args.index else ():

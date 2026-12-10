@@ -1,0 +1,38 @@
+id: pp_17_2026
+jenis: pp
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_17_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413095/PP%20Nomor%2017%20Tahun%202026.pdf
+sha256: 627a83513c00f7b2be83ed361e9fe4af79fd0e24e8163bdd13a627082637e822
+extract_version: 1
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 25]
+    7: [33, 34]
+    8: [0, 1, 2, 42, 43]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 12]
+    11: [36, 37]
+    12: [0, 1, 2, 37, 38]
+    13: [0, 1, 2, 36, 37]
+    14: [0, 1, 2, 34, 35]
+    15: [0, 1, 2, 37, 38]
+    16: [0, 1, 2, 36]
+quality:
+  words: 2108
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

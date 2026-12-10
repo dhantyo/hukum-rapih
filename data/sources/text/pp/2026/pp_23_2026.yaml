@@ -1,0 +1,31 @@
+id: pp_23_2026
+jenis: pp
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_23_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415158/PP%20Nomor%2023%20Tahun%202026.pdf
+sha256: 4bc09d60cb1c0178de624624701976f21230675159d2a8f1cae473bac4011527
+extract_version: 1
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 7, 9]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 46, 47]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 44, 45]
+    5: [0, 1, 2, 25]
+    6: [33, 34]
+    7: [0, 1, 2, 27]
+    8: [31, 32]
+    9: [0, 1, 2, 24]
+quality:
+  words: 1287
+  known: 0.975
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

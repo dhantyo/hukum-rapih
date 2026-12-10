@@ -43,15 +43,17 @@ def pdf_of(path: Path, *pages: list[str]) -> Path:
     return path
 
 
-def archive(monkeypatch, pdfs: dict[str, Path]) -> list[str]:
+def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | None = None) -> list[str]:
     """The archive maps each PDF (``pp/2020/<id>.yaml``) and archive.org serves it; returns the
-    ids downloaded."""
+    ids downloaded. ``originals``: BPK's own file of a PDF the archive repaired, by id."""
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
         for id_, pdf in pdfs.items():
             m = {"id": id_, "bpk_url": f"https://peraturan.bpk.go.id/Download/1/{id_}.pdf",
-                 "archive_url": f"https://archive.org/download/x/{id_}.pdf",
+                 "bpk_filename": f"{id_}.pdf", "archive_url": f"https://archive.org/download/x/{id_}.pdf",
                  "sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(), "bytes": pdf.stat().st_size}
+            if id_ in (originals or {}):
+                m |= {"repaired": True, "bpk_sha256": hashlib.sha256(originals[id_].read_bytes()).hexdigest()}
             data = yaml.safe_dump(m).encode()
             info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/pp/2020/{id_}.yaml")
             info.size = len(data)
@@ -73,26 +75,41 @@ def stored(root: Path, id_: str) -> textstore.StoredText:
 
 # ---- reading and loading back --------------------------------------------------------------
 
-def test_a_stored_pdf_loads_back_as_the_parser_reads_the_pdf(tmp_path, monkeypatch):
+def test_the_parser_reads_a_stored_pdf_as_it_reads_the_pdf_itself(tmp_path, monkeypatch):
     pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW, ["Pasal 1", "Dalam Peraturan Pemerintah ini yang dimaksud"])
     archive(monkeypatch, {"pp_5_2020": pdf})
-    root = tmp_path / "text"
-
+    root = tmp_path / "data/sources/text"
     out = list(textstore.run(root, ("pp",)))
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(root))
 
+    stored: dict = {}
+    read: dict = {}
     assert out[-2].startswith("ok pp_5_2020 ok 2 pages")
-    stats: dict = {}
-    assert textstore.load(root, "pp", "2020", "pp_5_2020") == (page_lines(pdf, stats), stats)
+    assert textstore.stored_lines(pdf, stored) == page_lines(pdf, read)
+    assert stored == read
+
+
+def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):
+    pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW)
+    archive(monkeypatch, {"pp_5_2020": pdf})
+    root = tmp_path / "data/sources/text"
+    monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION - 1)
+    list(textstore.run(root, ("pp",)))
+    monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION)
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(root))
+
+    assert textstore.stored_lines(pdf, {}) is None
 
 
 def test_header_and_footer_rows_of_a_scan_stay_in_the_text_and_out_of_the_parser_lines(tmp_path):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     m = dharmasastra.Mapping("pp_5_2020", "pp", "2020", "https://archive.org/x", "ab" * 32,
                              "https://bpk/x", None, 1)
     page = {"rows": ["PRESIDEN", *LAW, "- 2 -"], "gone": [0, 6], "ocr": True, "head_cut": True}
     textstore.store(root, m, textstore.Read(pages=[page], pictures=[0], stats={"ocr_engine": "indra"}))
 
-    lines, stats = textstore.load(root, "pp", "2020", "pp_5_2020")
+    stats: dict = {}
+    lines = textstore.lines_of(root / "pp/2020/pp_5_2020.yaml", stats)
 
     assert (root / "pp/2020/pp_5_2020.txt").read_text() == "\n".join(page["rows"]) + "\n\f\n"
     assert lines == [LAW]
@@ -101,7 +118,7 @@ def test_header_and_footer_rows_of_a_scan_stay_in_the_text_and_out_of_the_parser
 
 
 def test_a_row_holding_a_form_feed_is_stored_as_failed_without_text(tmp_path):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     m = dharmasastra.Mapping("pp_5_2020", "pp", "2020", "https://archive.org/x", "ab" * 32,
                              "https://bpk/x", None, 1)
     page = {"rows": ["Pasal 1\fPasal 2"], "gone": [], "ocr": False, "head_cut": False}
@@ -150,14 +167,39 @@ def test_without_hunspell_nothing_is_downloaded(tmp_path, monkeypatch):
     monkeypatch.setattr(textstore, "dictionary_words", lambda words: None)
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
     with pytest.raises(RuntimeError, match="Hunspell"):
-        list(textstore.run(tmp_path / "text", ("pp",)))
+        list(textstore.run(tmp_path / "data/sources/text", ("pp",)))
     assert fetched == []
 
 
 # ---- what a run reads ----------------------------------------------------------------------
 
+@pytest.mark.parametrize("in_mirror", [True, False])
+def test_for_a_repaired_copy_bpks_own_file_is_read_when_the_mirror_has_it(tmp_path, monkeypatch, in_mirror):
+    from hukum_rapih.sources import peraturan_bpk
+
+    copy = pdf_of(tmp_path / "copy.pdf", LAW)
+    own = pdf_of(tmp_path / "own.pdf", LAW, ["Pasal 1"])
+    fetched = archive(monkeypatch, {"pp_5_2020": copy}, originals={"pp_5_2020": own})
+    monkeypatch.setattr(peraturan_bpk, "from_mirror",
+                        lambda name, data: (own.read_bytes(), "mirror") if in_mirror and name == "pp_5_2020.pdf" else None)
+    root = tmp_path / "data/sources/text"
+
+    list(textstore.run(root, ("pp",)))
+
+    s = stored(root, "pp_5_2020")
+    if in_mirror:
+        assert (s.original, s.pages, fetched) == ("mirror", 2, [])
+        assert s.sha256 == hashlib.sha256(own.read_bytes()).hexdigest()
+    else:
+        assert (s.original, s.pages, fetched) == ("missing", 1, ["pp_5_2020"])
+    fetched.clear()
+    list(textstore.run(root, ("pp",)))
+    assert fetched == []
+
+
+
 def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
                                     "pp_6_2020": pdf_of(tmp_path / "b.pdf", LAW)})
     list(textstore.run(root, ("pp",)))
@@ -172,7 +214,7 @@ def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
 
 
 def test_a_failed_file_is_read_again_only_when_asked(tmp_path, monkeypatch):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
     real = textstore.extract
     monkeypatch.setattr(textstore, "extract", lambda pdf: (_ for _ in ()).throw(TimeoutError("not read in 30 min")))
@@ -193,14 +235,14 @@ def test_a_run_stops_when_archive_org_stops_answering(tmp_path, monkeypatch):
         raise httpx.ConnectError("archive.org")
 
     monkeypatch.setattr(textstore, "download", down)
-    out = list(textstore.run(tmp_path / "text", ("pp",)))
+    out = list(textstore.run(tmp_path / "data/sources/text", ("pp",)))
 
     assert out[-1].startswith("STOP") and sum(line.startswith("skip") for line in out) == textstore.STOP_AFTER
-    assert not (tmp_path / "text").exists()
+    assert not (tmp_path / "data/sources/text").exists()
 
 
 def test_the_progress_page_counts_each_type_and_lists_files_to_read_again_worst_first(tmp_path, monkeypatch):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
                           "pp_6_2020": pdf_of(tmp_path / "b.pdf", [" ".join(JUNK)] * 12),
                           "pp_7_2020": pdf_of(tmp_path / "c.pdf", [" ".join(PROSE)] * 12, [" ".join(JUNK)] * 5)})
@@ -215,7 +257,7 @@ def test_the_progress_page_counts_each_type_and_lists_files_to_read_again_worst_
 
 
 def test_the_index_lists_every_stored_file_by_year_newest_first(tmp_path, monkeypatch):
-    root = tmp_path / "text"
+    root = tmp_path / "data/sources/text"
     m = {i: dharmasastra.Mapping(i, "pp", i[-4:], "https://archive.org/x", "ab" * 32, "https://bpk/x", None, 1)
          for i in ("pp_10_2019", "pp_9_2020", "pp_10_2020")}
     for mapping in m.values():
@@ -224,6 +266,36 @@ def test_the_index_lists_every_stored_file_by_year_newest_first(tmp_path, monkey
     index = textstore_report.index(root, "pp", 5)
 
     by_year = index[index.index("## 2020"):]
-    assert "3 of 5 mapped files read" in index
+    assert "3 of 5 files read" in index
     assert by_year.index("## 2020 (2)") < by_year.index("- ⛔ [pp_9_2020](2020/pp_9_2020.yaml) · not read") \
         < by_year.index("- ⛔ [pp_10_2020]") < by_year.index("## 2019 (1)")
+
+
+def test_a_records_file_the_archive_lacks_is_read_from_the_mirror(tmp_path, monkeypatch):
+    import json
+
+    from hukum_rapih.sources import peraturan_bpk
+
+    root = tmp_path / "data/sources/text"
+    archived = pdf_of(tmp_path / "a.pdf", LAW)
+    own = pdf_of(tmp_path / "b.pdf", LAW, ["Pasal 1"])
+    fetched = archive(monkeypatch, {"pp_5_2020": archived})
+    files = [{"url": f"https://peraturan.bpk.go.id/Download/{n}/{name}", "bpk_file_id": n, "filename": name,
+              "sha256": hashlib.sha256(pdf.read_bytes()).hexdigest()}
+             for n, (name, pdf) in enumerate([("PP 6 2020.pdf", own), ("PP 5 2020.pdf", archived)], 1)]
+    for id_, f in (("pp_6_2020", files[0]), ("pp_5_2020", files[1])):
+        rec = tmp_path / f"data/peraturan/pp/2020/{id_}/{id_}.yaml"
+        rec.parent.mkdir(parents=True)
+        rec.write_text(yaml.safe_dump({"id": id_, "type": "pp", "year": 2020, "bpk": {"files": [f]}}))
+    index = tmp_path / "data/sources/mirrors/id_reg.json"
+    index.parent.mkdir(parents=True)
+    index.write_text(json.dumps({"files": {"PP_6_2020.pdf": ["z.zip", 1], "PP_5_2020.pdf": ["z.zip", 1]}}))
+    monkeypatch.setattr(peraturan_bpk, "from_mirror", lambda name, data: (own.read_bytes(), "mirror")
+                        if name == "PP 6 2020.pdf" else None)
+
+    out = list(textstore.run(root, ("pp",)))
+
+    assert out[0] == "due 2 of 2 mapped file(s)"          # the archive's file is not listed twice
+    s = stored(root, "pp_6_2020")
+    assert (s.original, s.archive_url, s.pages, fetched) == ("mirror", None, 2, ["pp_5_2020"])
+
