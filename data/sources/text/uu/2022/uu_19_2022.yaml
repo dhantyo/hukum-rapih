@@ -1,0 +1,31 @@
+id: uu_19_2022
+jenis: uu
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_19_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261642/UU%20Nomor%2019%20Tahun%202022.pdf
+sha256: c24598803ca3898b93724582b44ea4b97ea12f2834f219fc7ad58fca7de17258
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 24]
+    6: [37, 38]
+    7: [0, 1, 2, 38]
+quality:
+  words: 1018
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

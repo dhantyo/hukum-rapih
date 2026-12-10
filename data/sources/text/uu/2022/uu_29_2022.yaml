@@ -1,0 +1,44 @@
+id: uu_29_2022
+jenis: uu
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_29_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277991/UU%20Nomor%2029%20Tahun%202022.pdf
+sha256: 11be614cb68c26ed93438b68d535a852a51d820688fcfdccf30ba2a5a4b799db
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 32, 33]
+    7: [0, 1, 2, 40, 41]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 34, 35]
+    10: [0, 1, 2, 40, 41]
+    11: [0, 1, 2, 40, 41]
+    12: [0, 1, 2, 36, 37]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 31, 32]
+    15: [0, 1, 2, 24]
+    16: [43, 44]
+    17: [0, 1, 2, 32, 33]
+    18: [0, 1, 2, 34, 35]
+    19: [0, 1, 2, 31, 32]
+    20: [0, 1, 2, 30]
+quality:
+  words: 3200
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
