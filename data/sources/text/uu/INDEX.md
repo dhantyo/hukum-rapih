@@ -1,11 +1,12 @@
 # UU: stored texts
 
-1,075 of 2,053 files read: ✅ 1,030 · 🟡 44 · 🔴 1 · ⛔ 0.
+1,125 of 2,053 files read: ✅ 1,079 · 🟡 44 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (45)
+## To read again (46)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
+- 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.1%: 78% of the words are known; page 2: under 70% of its words known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 16: under 7
 - 🟡 [uu_3_2021_4](2021/uu_3_2021_4.txt) · 255 pages · 79.8%: 80% of the words are known; page 11: under 70% of its words known; page 14: under 70% of its words known; page 15: under 70% of its words known; page 16: under 
@@ -1224,6 +1225,68 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_11_1994](1994/uu_11_1994.txt) · 65 pages · 99.8%
 - ✅ [uu_12_1994](1994/uu_12_1994.txt) · 9 pages · 99.9%
 
-## 1993 (1)
+## 1993 (7)
 
 - ✅ [uu_1_1993](1993/uu_1_1993.txt) · 7 pages · 100.0%
+- ✅ [uu_2_1993](1993/uu_2_1993.txt) · 17 pages · 99.5%
+- ✅ [uu_3_1993](1993/uu_3_1993.txt) · 11 pages · 99.9%
+- ✅ [uu_4_1993](1993/uu_4_1993.txt) · 17 pages · 99.7%
+- ✅ [uu_5_1993](1993/uu_5_1993.txt) · 8 pages · 99.9%
+- ✅ [uu_6_1993](1993/uu_6_1993.txt) · 17 pages · 99.1%
+- ✅ [uu_7_1993](1993/uu_7_1993.txt) · 3 pages · 99.2%
+
+## 1992 (25)
+
+- ✅ [uu_1_1992](1992/uu_1_1992.txt) · 18 pages · 99.1%
+- ✅ [uu_2_1992](1992/uu_2_1992.txt) · 35 pages · 99.3%
+- ✅ [uu_3_1992](1992/uu_3_1992.txt) · 40 pages · 99.7%
+- ✅ [uu_4_1992](1992/uu_4_1992.txt) · 53 pages · 99.6%
+- ✅ [uu_5_1992](1992/uu_5_1992.txt) · 26 pages · 99.5%
+- ✅ [uu_6_1992](1992/uu_6_1992.txt) · 13 pages · 99.6%
+- ✅ [uu_7_1992](1992/uu_7_1992.txt) · 68 pages · 99.9%
+- ✅ [uu_8_1992](1992/uu_8_1992.txt) · 46 pages · 99.6%
+- ✅ [uu_9_1992](1992/uu_9_1992.txt) · 57 pages · 99.8%
+- ✅ [uu_10_1992](1992/uu_10_1992.txt) · 42 pages · 99.8%
+- ✅ [uu_11_1992](1992/uu_11_1992.txt) · 71 pages · 99.4%
+- ✅ [uu_12_1992](1992/uu_12_1992.txt) · 62 pages · 99.4%
+- ✅ [uu_13_1992](1992/uu_13_1992.txt) · 41 pages · 99.4%
+- ✅ [uu_14_1992](1992/uu_14_1992.txt) · 78 pages · 99.8%
+- ✅ [uu_15_1992](1992/uu_15_1992.txt) · 59 pages · 99.8%
+- ✅ [uu_16_1992](1992/uu_16_1992.txt) · 38 pages · 98.2%
+- ✅ [uu_17_1992](1992/uu_17_1992.txt) · 8 pages · 99.7%
+- ✅ [uu_18_1992](1992/uu_18_1992.txt) · 5 pages · 100.0%
+- ✅ [uu_19_1992](1992/uu_19_1992.txt) · 73 pages · 98.7%
+- ✅ [uu_20_1992](1992/uu_20_1992.txt) · 9 pages · 99.5%
+- ✅ [uu_21_1992](1992/uu_21_1992.txt) · 114 pages · 99.3%
+- ✅ [uu_22_1992](1992/uu_22_1992.txt) · 6 pages · 100.0%
+- ✅ [uu_23_1992](1992/uu_23_1992.txt) · 41 pages · 98.2%
+- ✅ [uu_24_1992](1992/uu_24_1992.txt) · 64 pages · 99.7%
+- ✅ [uu_25_1992](1992/uu_25_1992.txt) · 57 pages · 99.7%
+
+## 1991 (7)
+
+- ✅ [uu_1_1991](1991/uu_1_1991.txt) · 19 pages · 99.0%
+- ✅ [uu_2_1991](1991/uu_2_1991.txt) · 12 pages · 99.9%
+- ✅ [uu_3_1991](1991/uu_3_1991.txt) · 8 pages · 100.0%
+- ✅ [uu_4_1991](1991/uu_4_1991.txt) · 5 pages · 100.0%
+- ✅ [uu_5_1991](1991/uu_5_1991.txt) · 37 pages · 99.7%
+- ✅ [uu_6_1991](1991/uu_6_1991.txt) · 19 pages · 100.0%
+- ✅ [uu_7_1991](1991/uu_7_1991.txt) · 20 pages · 99.9%
+
+## 1990 (11)
+
+- ✅ [uu_1_1990](1990/uu_1_1990.txt) · 8 pages · 99.1%
+- ✅ [uu_2_1990](1990/uu_2_1990.txt) · 5 pages · 99.0%
+- ✅ [uu_3_1990](1990/uu_3_1990.txt) · 3 pages · 98.7%
+- ✅ [uu_4_1990](1990/uu_4_1990.txt) · 9 pages · 99.0%
+- ✅ [uu_5_1990](1990/uu_5_1990.txt) · 28 pages · 98.4%
+- ✅ [uu_6_1990](1990/uu_6_1990.txt) · 11 pages · 98.2%
+- ✅ [uu_7_1990](1990/uu_7_1990.txt) · 11 pages · 98.5%
+- ✅ [uu_8_1990](1990/uu_8_1990.txt) · 15 pages · 96.5%
+- 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%
+- ✅ [uu_10_1990](1990/uu_10_1990.txt) · 6 pages · 98.9%
+- ✅ [uu_11_1990](1990/uu_11_1990.txt) · 14 pages · 98.4%
+
+## 1989 (1)
+
+- ✅ [uu_1_1989](1989/uu_1_1989.txt) · 4 pages · 99.6%
