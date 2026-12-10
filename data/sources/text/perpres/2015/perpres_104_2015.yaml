@@ -1,0 +1,24 @@
+id: perpres_104_2015
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_104_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258279/Perpres%20Nomor%20104%20Tahun%202015.pdf
+sha256: a9210e0592315a37709372f67e876411231d7ee9b81fbf9181fe6bbf2ca53950
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 928
+  known: 0.949
+  low_pages: [8]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']

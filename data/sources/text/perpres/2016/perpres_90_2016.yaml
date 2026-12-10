@@ -1,0 +1,24 @@
+id: perpres_90_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_90_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33156/Perpres%20Nomor%2090%20Tahun%202016.pdf
+sha256: 1d4d942ef4d5c63bc43687338bd20d8b1fd4b82410c0e22b203ffc7fa87f0cb7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1591
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
