@@ -1,0 +1,24 @@
+id: perpres_64_2022_2
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_64_2022_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201670/Perpres%20Nomor%2064%20Tahun%202022%20-%20Lampiran%20I%20sd%20VIII,%20XI,%20XIII%20sd%20XVII.pdf
+sha256: 4fdee6e21f29bcc4138a98a7d2710fd641c58df0e661071f2026cbe595bf68e3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1613
+  known: 0.799
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]

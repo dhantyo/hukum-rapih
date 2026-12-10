@@ -1,0 +1,36 @@
+id: perpres_64_2022_4
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_64_2022_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201672/Perpres%20Nomor%2064%20Tahun%202022%20-%20Lampiran%20X.pdf
+sha256: c095e390163e70e9edae90d5617f16ee78c0a189c033bab508a3ef405aab07b5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 154
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141,
+    142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2281
+  known: 0.802
+  low_pages: [6, 14, 15, 28, 37, 42, 55, 58, 73, 74]
+  blank_pages: []
+  languages:
+    pt: [10, 24, 33, 34, 44, 53, 54, 64]
+    es: [25, 43]
+verdict: poor
+problems: [80% of the words are known, 'page 6: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 28: under 70% of its words known',
+  'page 37: under 70% of its words known', 'page 42: under 70% of its words known', 'page 55: under 70%
+    of its words known', 'page 58: under 70% of its words known', 'page 73: under 70% of its words known',
+  'page 74: under 70% of its words known']

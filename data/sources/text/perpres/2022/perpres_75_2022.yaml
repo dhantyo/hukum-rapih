@@ -1,0 +1,43 @@
+id: perpres_75_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_75_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/202294/Perpres%20Nomor%2075%20Tahun%202022.pdf
+sha256: 95599d53b6c54ceda294335d24c738eec7e68dfca9c51355b5a557fad206246d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  edge_rows:
+    1: [0, 1, 2, 22, 23]
+    2: [41, 42]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 39, 40]
+    7: [0, 1, 2, 37, 38]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 39, 40]
+    12: [0, 1, 2, 35, 36]
+    13: [0, 1, 2, 36, 37]
+    14: [0, 1, 2, 33, 34]
+    15: [0, 1, 2, 39, 40]
+    16: [0, 1, 2, 40, 41]
+    17: [0, 1, 2, 41, 42]
+    18: [0, 1, 2, 41, 42]
+    19: [0, 1, 2, 25]
+quality:
+  words: 3044
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
