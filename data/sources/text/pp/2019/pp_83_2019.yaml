@@ -1,0 +1,36 @@
+id: pp_83_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_83_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118709/PP%20Nomor%2083%20Tahun%202019.pdf
+sha256: 121c783d4d78e619105b7760a14713791417f3940bb94d0d8869683e77f12387
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 25]
+    8: [40, 41]
+    9: [0, 1, 2, 41, 42]
+    10: [0, 1, 2, 36, 37]
+    11: [0, 1, 2, 41, 42]
+    12: [0, 1, 2, 12]
+quality:
+  words: 1793
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
