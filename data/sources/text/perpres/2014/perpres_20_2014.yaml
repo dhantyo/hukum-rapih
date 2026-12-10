@@ -1,0 +1,25 @@
+id: perpres_20_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_20_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65973/Perpres%20Nomor%2020%20Tahun%202014%20-%20Lampiran.pdf
+sha256: e7fb7ed42434452a5738ae7f83b47a71e7861aa372ff765e8cc7042602f82ed9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3300
+  known: 0.972
+  low_pages: []
+  blank_pages: []
+  languages:
+    nl: [13, 14, 15, 16, 17, 18]
+verdict: ok
+problems: []
