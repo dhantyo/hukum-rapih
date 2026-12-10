@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-2,824 of 3,689 files read: ✅ 2,412 · 🟡 303 · 🔴 109 · ⛔ 0.
+2,849 of 3,689 files read: ✅ 2,437 · 🟡 303 · 🔴 109 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (412)
@@ -3271,9 +3271,11 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_125_2012](2012/perpres_125_2012.txt) · 14 pages · 94.2%
 - ✅ [perpres_126_2012](2012/perpres_126_2012.txt) · 7 pages · 99.5%
 
-## 2011 (16)
+## 2011 (41)
 
 - ✅ [perpres_1_2011](2011/perpres_1_2011.txt) · 4 pages · 100.0%
+- ✅ [perpres_2_2011](2011/perpres_2_2011.txt) · 4 pages · 100.0%
+- ✅ [perpres_3_2011](2011/perpres_3_2011.txt) · 14 pages · 100.0%
 - ✅ [perpres_10_2011](2011/perpres_10_2011.txt) · 8 pages · 99.7%
 - ✅ [perpres_11_2011](2011/perpres_11_2011.txt) · 5 pages · 97.0%
 - ✅ [perpres_12_2011](2011/perpres_12_2011.txt) · 5 pages · 99.0%
@@ -3289,3 +3291,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_21_2011](2011/perpres_21_2011.txt) · 3 pages · 97.8%
 - ✅ [perpres_22_2011](2011/perpres_22_2011.txt) · 4 pages · 94.8%
 - ✅ [perpres_23_2011](2011/perpres_23_2011.txt) · 29 pages · 96.4%
+- ✅ [perpres_23_2011_2](2011/perpres_23_2011_2.txt) · 64 pages · 93.8%
+- ✅ [perpres_24_2011](2011/perpres_24_2011.txt) · 3 pages · 95.5%
+- ✅ [perpres_25_2011](2011/perpres_25_2011.txt) · 5 pages · 96.7%
+- ✅ [perpres_26_2011](2011/perpres_26_2011.txt) · 3 pages · 96.0%
+- ✅ [perpres_27_2011](2011/perpres_27_2011.txt) · 4 pages · 99.5%
+- ✅ [perpres_28_2011](2011/perpres_28_2011.txt) · 14 pages · 99.4%
+- ✅ [perpres_29_2011](2011/perpres_29_2011.txt) · 6 pages · 100.0%
+- ✅ [perpres_30_2011](2011/perpres_30_2011.txt) · 20 pages · 100.0%
+- ✅ [perpres_31_2011](2011/perpres_31_2011.txt) · 4 pages · 98.9%
+- ✅ [perpres_33_2011](2011/perpres_33_2011.txt) · 4 pages · 97.5%
+- ✅ [perpres_33_2011_2](2011/perpres_33_2011_2.txt) · 16 pages · 98.5%
+- ✅ [perpres_34_2011](2011/perpres_34_2011.txt) · 3 pages · 98.7%
+- ✅ [perpres_34_2011_2](2011/perpres_34_2011_2.txt) · 5 pages · 93.9%
+- ✅ [perpres_34_2011_3](2011/perpres_34_2011_3.txt) · 5 pages · 94.7%
+- ✅ [perpres_34_2011_4](2011/perpres_34_2011_4.txt) · 5 pages · 100.0%
+- ✅ [perpres_35_2011](2011/perpres_35_2011.txt) · 4 pages · 99.2%
+- ✅ [perpres_36_2011](2011/perpres_36_2011.txt) · 3 pages · 99.0%
+- ✅ [perpres_37_2011](2011/perpres_37_2011.txt) · 4 pages · 99.3%
+- ✅ [perpres_37_2011_2](2011/perpres_37_2011_2.txt) · 15 pages · 99.3%
+- ✅ [perpres_37_2011_3](2011/perpres_37_2011_3.txt) · 9 pages · 97.7%
+- ✅ [perpres_37_2011_4](2011/perpres_37_2011_4.txt) · 10 pages · 98.0%
+- ✅ [perpres_38_2011](2011/perpres_38_2011.txt) · 4 pages · 95.2%
+- ✅ [perpres_39_2011](2011/perpres_39_2011.txt) · 5 pages · 99.6%
