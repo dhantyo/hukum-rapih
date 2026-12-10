@@ -1,15 +1,15 @@
 # PERPPU: stored texts
 
-167 of 167 files read: ✅ 166 · 🟡 1 · 🔴 0 · ⛔ 0.
+167 of 167 files read: ✅ 167 · 🟡 0 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (1)
+## To read again (0)
 
-- 🟡 [perppu_1_2022](2022/perppu_1_2022.txt) · 35 pages · 96.0%: page 30: under 70% of its words known; page 31: under 70% of its words known; page 32: under 70% of its words known
+None.
 
 ## 2022 (2)
 
-- 🟡 [perppu_1_2022](2022/perppu_1_2022.txt) · 35 pages · 96.0%
+- ✅ [perppu_1_2022](2022/perppu_1_2022.txt) · 35 pages · 98.7%
 - ✅ [perppu_2_2022](2022/perppu_2_2022.txt) · 1117 pages · 99.6%
 
 ## 2020 (2)

@@ -7,22 +7,20 @@ sha256: 13bf5887993ad898a76a46e7459722dca6b30752de7b692d3a68510ebb6606ba
 bpk_sha256: dc44cd5ccac36b5848b81434031d4101d13ce04dc0521091d2d09ba91c575bbe
 original: missing
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 893
 quality:
   words: 241264
-  known: 0.847
-  low_pages: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 60, 64, 66, 68, 79, 80, 81, 84,
-    91, 92, 94, 105, 109, 110, 117, 159, 184, 188, 192, 194, 195, 196, 203, 204, 205, 206, 207, 208, 209,
-    210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 232, 233, 242,
-    243, 244, 245, 246, 247, 248, 249, 255, 261, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360,
-    361, 365, 366, 383, 384]
+  known: 0.846
+  low_pages: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 60, 62, 64, 66, 68, 78, 79, 80,
+    81, 84, 91, 92, 94, 105, 106, 109, 110, 117, 118, 119, 159, 184, 188, 192, 194, 195, 196, 203, 204,
+    205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224,
+    225, 226, 232, 233, 242, 243, 244, 245, 246, 247, 248, 249, 255, 261, 350, 351, 352, 353, 354, 355,
+    356, 357, 358, 359, 360, 361, 365, 366, 383, 384, 470, 782]
   blank_pages: []
-  languages:
-    nl: [78]
-    pt: [119, 62, 118]
-    fr: [470, 106, 782]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [85% of the words are known, 'page 42: under 70% of its words known', 'page 43: under 70% of
     its words known', 'page 44: under 70% of its words known', 'page 45: under 70% of its words known',
@@ -30,12 +28,14 @@ problems: [85% of the words are known, 'page 42: under 70% of its words known', 
     of its words known', 'page 49: under 70% of its words known', 'page 50: under 70% of its words known',
   'page 51: under 70% of its words known', 'page 52: under 70% of its words known', 'page 53: under 70%
     of its words known', 'page 54: under 70% of its words known', 'page 55: under 70% of its words known',
-  'page 60: under 70% of its words known', 'page 64: under 70% of its words known', 'page 66: under 70%
-    of its words known', 'page 68: under 70% of its words known', 'page 79: under 70% of its words known',
-  'page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page 84: under 70%
-    of its words known', 'page 91: under 70% of its words known', 'page 92: under 70% of its words known',
-  'page 94: under 70% of its words known', 'page 105: under 70% of its words known', 'page 109: under
-    70% of its words known', 'page 110: under 70% of its words known', 'page 117: under 70% of its words
+  'page 60: under 70% of its words known', 'page 62: under 70% of its words known', 'page 64: under 70%
+    of its words known', 'page 66: under 70% of its words known', 'page 68: under 70% of its words known',
+  'page 78: under 70% of its words known', 'page 79: under 70% of its words known', 'page 80: under 70%
+    of its words known', 'page 81: under 70% of its words known', 'page 84: under 70% of its words known',
+  'page 91: under 70% of its words known', 'page 92: under 70% of its words known', 'page 94: under 70%
+    of its words known', 'page 105: under 70% of its words known', 'page 106: under 70% of its words known',
+  'page 109: under 70% of its words known', 'page 110: under 70% of its words known', 'page 117: under
+    70% of its words known', 'page 118: under 70% of its words known', 'page 119: under 70% of its words
     known', 'page 159: under 70% of its words known', 'page 184: under 70% of its words known', 'page
     188: under 70% of its words known', 'page 192: under 70% of its words known', 'page 194: under 70%
     of its words known', 'page 195: under 70% of its words known', 'page 196: under 70% of its words known',
@@ -60,4 +60,5 @@ problems: [85% of the words are known, 'page 42: under 70% of its words known', 
     357: under 70% of its words known', 'page 358: under 70% of its words known', 'page 359: under 70%
     of its words known', 'page 360: under 70% of its words known', 'page 361: under 70% of its words known',
   'page 365: under 70% of its words known', 'page 366: under 70% of its words known', 'page 383: under
-    70% of its words known', 'page 384: under 70% of its words known']
+    70% of its words known', 'page 384: under 70% of its words known', 'page 470: under 70% of its words
+    known', 'page 782: under 70% of its words known']

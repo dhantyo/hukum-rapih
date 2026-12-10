@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2014/uu_5_2014.
 bpk_url: https://peraturan.bpk.go.id/Download/27837/UU%20Nomor%2005%20Tahun%202014.pdf
 sha256: 7c80a4e58b75f5ea401fbf1fa7f0d7fc0155fda9d603198e28e8a94af4f13e26
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 105
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.97
   low_pages: []
   blank_pages: [105]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 105: a picture and no text']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2012/uu_8_2012.
 bpk_url: https://peraturan.bpk.go.id/Download/26759/UU%20Nomor%208%20Tahun%202012.pdf
 sha256: 6b89fe631cf47254dfa446118e3a3b4fd3bdc55bd3c3467dee57814ef4026d80
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 212
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 1.0
   low_pages: []
   blank_pages: [212]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 212: a picture and no text']

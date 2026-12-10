@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_60_2024
 bpk_url: https://peraturan.bpk.go.id/Download/364408/3.%20Lampiran%20Salinan%20UU%20Nomor%2060%20Tahun%202024%20(410-900).pdf
 sha256: e49dcb9f80d754e451cc74ee757077a4262c4ef57eec052d19555a729efa11e3
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 491
 ocr:
@@ -40,9 +40,9 @@ ocr:
 quality:
   words: 46299
   known: 0.948
-  low_pages: []
+  low_pages: [198]
   blank_pages: []
-  languages:
-    pt: [198]
-verdict: ok
-problems: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 198: under 70% of its words known']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perppu-2017/perppu
 bpk_url: https://peraturan.bpk.go.id/Download/42660/Perpu%20Nomor%202%20Tahun%202017.pdf
 sha256: 9e94724cb08b9c8572886f4f504cdabda58fe684c5f6f77de9ef3261f5389a8c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.99
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2019/uu_11_2019
 bpk_url: https://peraturan.bpk.go.id/Download/107926/UU%20Nomor%2011%20Tahun%202019.pdf
 sha256: 1ff510348c699135743d64087a171e77e865b658a620cda3caf2c8286ac20ad8
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 83
 ocr:
@@ -108,6 +108,7 @@ quality:
   known: 0.987
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []
