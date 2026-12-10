@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2017/uu_7_2017_
 bpk_url: https://peraturan.bpk.go.id/Download/26742/UU_Nomor_7_Tahun_2017_-_Lampiran_II.pdf
 sha256: ba9cd249e509d0c343db424bb0ba83397daf6cf4b8841842f348c48a048ca2ff
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 32
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.916
   low_pages: [17]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 17: under 70% of its words known']

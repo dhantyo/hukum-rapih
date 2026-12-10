@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2025/uu_15_2025
 bpk_url: https://peraturan.bpk.go.id/Download/393065/5.%20Salinan%20Lampiran%20UU%20Nomor%2015%20Tahun%202025%20Halaman%20604%20s.d.%20808_.pdf
 sha256: 7d9611d43bf3a391112e38f01ea453c6023e7b18e1640f19695759761b6aa923
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 205
 ocr:
@@ -26,13 +26,14 @@ ocr:
 quality:
   words: 26182
   known: 0.899
-  low_pages: [16, 39, 51, 158, 190, 192, 201, 202, 203, 204, 205]
+  low_pages: [16, 39, 51, 158, 190, 192, 193, 201, 202, 203, 204, 205]
   blank_pages: []
-  languages:
-    pt: [193]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [90% of the words are known, 'page 16: under 70% of its words known', 'page 39: under 70% of
     its words known', 'page 51: under 70% of its words known', 'page 158: under 70% of its words known',
-  'page 190: under 70% of its words known', 'page 192: under 70% of its words known', 'page 201: under
-    70% of its words known', 'page 202: under 70% of its words known', 'page 203: under 70% of its words
-    known', 'page 204: under 70% of its words known', 'page 205: under 70% of its words known']
+  'page 190: under 70% of its words known', 'page 192: under 70% of its words known', 'page 193: under
+    70% of its words known', 'page 201: under 70% of its words known', 'page 202: under 70% of its words
+    known', 'page 203: under 70% of its words known', 'page 204: under 70% of its words known', 'page
+    205: under 70% of its words known']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_12_2022
 bpk_url: https://peraturan.bpk.go.id/Download/202006/UU%20Nomor%2012%20Tahun%202022.pdf
 sha256: 97ea8de9c5ffdbc937db2373c0fd70b822d193a12e80ace24581d928de32efb4
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 84
 ocr:
@@ -109,6 +109,7 @@ quality:
   known: 0.993
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

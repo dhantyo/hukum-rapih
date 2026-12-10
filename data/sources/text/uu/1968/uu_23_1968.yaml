@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-1968/uu_23_1968
 bpk_url: https://peraturan.bpk.go.id/Download/273252/UU_NO_23_1968_Lampiran.pdf
 sha256: 540b219932bfc40cb0366cad5b199c07cf96defe55d5b10f25d397acdc44b701
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 2
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.783
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [78% of the words are known]

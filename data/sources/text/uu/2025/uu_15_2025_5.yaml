@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2025/uu_15_2025
 bpk_url: https://peraturan.bpk.go.id/Download/393062/6.%20Salinan%20Lampiran%20UU%20Nomor%2015%20Tahun%202025%20Halaman%20809%20s.d.%201708.pdf
 sha256: b42dc21970cf80d512610af781324c819d0cdec335e43390a125c6826e5deb8f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 900
 ocr:
@@ -1003,9 +1003,9 @@ ocr:
 quality:
   words: 193528
   known: 0.957
-  low_pages: [247]
+  low_pages: [247, 248]
   blank_pages: []
-  languages:
-    nl: [248]
+  maps: []
+  languages: {}
 verdict: poor
-problems: ['page 247: under 70% of its words known']
+problems: ['page 247: under 70% of its words known', 'page 248: under 70% of its words known']

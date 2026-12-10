@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2019/uu_12_2019
 bpk_url: https://peraturan.bpk.go.id/Download/112474/UU%20Nomor%2012%20Tahun%202019%20-%20Lamp....pdf
 sha256: b8345c27c3c4cf78d2b9306684b400263e6818fe312b78b7028023e59ce89ad1
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 403
 ocr:
@@ -35,17 +35,20 @@ ocr:
   edge_rows: {}
 quality:
   words: 56528
-  known: 0.901
-  low_pages: [65, 67, 190, 308, 309, 325, 366, 373, 374, 375, 376, 377, 380, 396, 397, 398, 400]
+  known: 0.9
+  low_pages: [63, 65, 67, 190, 308, 309, 325, 366, 373, 374, 375, 376, 377, 380, 385, 391, 392, 396, 397,
+    398, 400]
   blank_pages: []
+  maps: []
   languages:
-    nl: [63, 312, 385, 391, 392]
+    nl: [312]
 verdict: poor
-problems: ['page 65: under 70% of its words known', 'page 67: under 70% of its words known', 'page 190:
-    under 70% of its words known', 'page 308: under 70% of its words known', 'page 309: under 70% of its
-    words known', 'page 325: under 70% of its words known', 'page 366: under 70% of its words known',
-  'page 373: under 70% of its words known', 'page 374: under 70% of its words known', 'page 375: under
-    70% of its words known', 'page 376: under 70% of its words known', 'page 377: under 70% of its words
-    known', 'page 380: under 70% of its words known', 'page 396: under 70% of its words known', 'page
-    397: under 70% of its words known', 'page 398: under 70% of its words known', 'page 400: under 70%
-    of its words known']
+problems: ['page 63: under 70% of its words known', 'page 65: under 70% of its words known', 'page 67:
+    under 70% of its words known', 'page 190: under 70% of its words known', 'page 308: under 70% of its
+    words known', 'page 309: under 70% of its words known', 'page 325: under 70% of its words known',
+  'page 366: under 70% of its words known', 'page 373: under 70% of its words known', 'page 374: under
+    70% of its words known', 'page 375: under 70% of its words known', 'page 376: under 70% of its words
+    known', 'page 377: under 70% of its words known', 'page 380: under 70% of its words known', 'page
+    385: under 70% of its words known', 'page 391: under 70% of its words known', 'page 392: under 70%
+    of its words known', 'page 396: under 70% of its words known', 'page 397: under 70% of its words known',
+  'page 398: under 70% of its words known', 'page 400: under 70% of its words known']
