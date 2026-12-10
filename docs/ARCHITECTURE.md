@@ -38,6 +38,7 @@ data/
   sources/manifests/<host>.jsonl           one line per fetched file
   sources/text/<jenis>/<tahun>/<id>.txt    every printed line of an archived PDF, as read (decision 0033)
   sources/text/<jenis>/<tahun>/<id>.yaml   where it came from, how it was read, how good it looks
+  sources/text/<jenis>/INDEX.md            every stored file of the type by year, with its verdict
   queue-answers/file-order/<id>.yaml       the agent routine's file order, until applied (decision 0022)
 ```
 
@@ -64,7 +65,7 @@ Names follow [NAMING.md](NAMING.md).
 | `revocations.py` | What a UU's or Perppu's closing provisions and decision clause revoke, whole or in part, each checked against the records → `relations` in the revoking law's record ([decision 0031](decisions/0031-relation-kinds-from-akoma-ntoso.md)) |
 | `amendments.py` | An amending law's Pasal I → numbered instructions and the new wording of each pasal (the corpus export reads `split`) |
 | `history.py` | The versions of an amended law and every change to its pasal → `history` in its record, recomputed with `relations` ([decision 0010](decisions/0010-versions-and-merged-text.md)) |
-| `textstore.py` | The text store ([decision 0033](decisions/0033-text-store.md)): reads each PDF the dharmasastra archive maps for UU, Perppu, PP and Perpres (a child process per file, with a time limit), writes `data/sources/text/`, judges each file `ok` / `poor` / `bad` / `failed` by its known words, and `load`s a stored text back as `page_lines` gives it |
+| `textstore.py` | The text store ([decision 0033](decisions/0033-text-store.md)): reads each PDF the dharmasastra archive maps for UU, Perppu, PP and Perpres (a child process per file, with a time limit), writes `data/sources/text/`, judges each file `ok` / `poor` / `bad` / `failed` by its known words, and `load`s a stored text back as `page_lines` gives it. `textstore_report.py`: the progress page (the `text-store` issue) and each type's `INDEX.md` |
 | `file_order.py` | The file-order queue of the agent routine (decisions 0022, 0023): writes `queue/file-order/` on the `queue` branch, checks the answers and moves them onto `bpk.file_order`; `files_to_read` in `sources/peraturan_bpk.py` joins the files in that order |
 | `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers / text-store` |
 
@@ -79,7 +80,7 @@ Names follow [NAMING.md](NAMING.md).
 | `import-peraturan.yml` | manual (schedule removed 2026-11-21) | import from peraturan.go.id (answers only Indonesian IPs; the Indonesian VPN action was removed 2026-11-24, so it works only when the site lets other IPs in) |
 | `typed-pdfs.yml` | manual | for laws whose BPK text was read with OCR: the law's PDFs on peraturan.go.id through free Indonesian proxies (body, Penjelasan, Lampiran), read as one text in the order their names give when each is the file recorded and has a text layer; the self-check gate decides whether it replaces the OCR'd text. Batches of 25, chained ([decision 0030](decisions/0030-typed-pdfs-through-indonesian-proxies.md)). `only` for a sample, `years` for a range of years |
 | `import-uploads.yml` | manual | PDFs attached to a GitHub release → manifest line (sha256) + text (`import-pdf`) |
-| `text-store.yml` | daily + manual | the text store ([decision 0033](decisions/0033-text-store.md)): one job per type (`jenis`: all, uu, perppu, pp, perpres), batches of 25 committed as they end, chained; the step summary lists every file to read again. `only`, `retry_failed` |
+| `text-store.yml` | daily + manual | the text store ([decision 0033](decisions/0033-text-store.md)): one job per type (`jenis`: all, uu, perppu, pp, perpres), batches of 25 committed as they end, chained; after each batch the body of the open issue labelled `text-store` becomes the progress page and `<jenis>/INDEX.md` is rewritten. `only`, `retry_failed` |
 | `queue-collect.yml` | manual | the file-order queue for the agent routine, pushed to the `queue` branch, never to main ([decision 0022](decisions/0022-agent-routine-for-judgement-calls.md)) |
 | `apply-answers.yml` | push to main touching `data/queue-answers/**` + manual | the routine's merged answers onto their records, then `import-bpk.yml` for those laws |
 | ~~`fetch.yml`, `archive-pending.yml`, `archive-retitle.yml`, `archive-delete.yml`~~ | removed 2026-11-24 ([decision 0014](decisions/0014-no-archive-uploads.md)) | download + upload to archive.org, retitle, delete |

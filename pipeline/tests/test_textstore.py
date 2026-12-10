@@ -12,7 +12,7 @@ import httpx
 import pytest
 import yaml
 
-from hukum_rapih import textstore
+from hukum_rapih import textstore, textstore_report
 from hukum_rapih.pdf import extract as pdf_extract
 from hukum_rapih.pdf.extract import Page, page_lines
 from hukum_rapih.sources import dharmasastra
@@ -199,15 +199,31 @@ def test_a_run_stops_when_archive_org_stops_answering(tmp_path, monkeypatch):
     assert not (tmp_path / "text").exists()
 
 
-def test_the_report_lists_files_to_read_again_worst_first(tmp_path, monkeypatch):
+def test_the_progress_page_counts_each_type_and_lists_files_to_read_again_worst_first(tmp_path, monkeypatch):
     root = tmp_path / "text"
     archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
                           "pp_6_2020": pdf_of(tmp_path / "b.pdf", [" ".join(JUNK)] * 12),
                           "pp_7_2020": pdf_of(tmp_path / "c.pdf", [" ".join(PROSE)] * 12, [" ".join(JUNK)] * 5)})
     list(textstore.run(root, ("pp",)))
 
-    report = textstore.report(root, ("pp",), {"pp": 3})
+    page = textstore_report.progress(root, {"pp": 4, "uu": 2}, "https://x/text")
 
-    assert "| pp | 3 | 1 | 1 | 1 | 0 |" in report
-    assert report.index("pp_6_2020` bad") < report.index("pp_7_2020` poor")
-    assert "pp_5_2020" not in report
+    assert "| [PP](https://x/text/pp/INDEX.md) | ████████░░ 75% | 3 / 4 | ✅ 1 · 🟡 1 · 🔴 1 · ⛔ 0 |" in page
+    assert "| [UU](https://x/text/uu/INDEX.md) | ░░░░░░░░░░ 0% | 0 / 2 |" in page
+    assert page.index("[pp_6_2020](https://x/text/pp/2020/pp_6_2020.txt)") < page.index("[pp_7_2020]")
+    assert "[pp_5_2020]" not in page
+
+
+def test_the_index_lists_every_stored_file_by_year_newest_first(tmp_path, monkeypatch):
+    root = tmp_path / "text"
+    m = {i: dharmasastra.Mapping(i, "pp", i[-4:], "https://archive.org/x", "ab" * 32, "https://bpk/x", None, 1)
+         for i in ("pp_10_2019", "pp_9_2020", "pp_10_2020")}
+    for mapping in m.values():
+        textstore.store(root, mapping, TimeoutError("not read in 30 min"))
+
+    index = textstore_report.index(root, "pp", 5)
+
+    by_year = index[index.index("## 2020"):]
+    assert "3 of 5 mapped files read" in index
+    assert by_year.index("## 2020 (2)") < by_year.index("- ⛔ [pp_9_2020](2020/pp_9_2020.yaml) · not read") \
+        < by_year.index("- ⛔ [pp_10_2020]") < by_year.index("## 2019 (1)")

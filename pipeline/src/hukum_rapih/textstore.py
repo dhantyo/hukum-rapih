@@ -12,7 +12,7 @@ with ``<id>.yaml`` beside it.
   ``load`` gives the parser exactly what ``page_lines`` gives it from the PDF.
 - ``<id>.yaml`` (``StoredText``): where the file came from, how it was read, how good its text
   looks and the verdict, ``ok``, ``poor``, ``bad`` or ``failed`` (no ``.txt``). ``poor`` and
-  ``bad`` files are the ones to read again by other means (``report``).
+  ``bad`` files are the ones to read again by other means (``textstore_report.py`` lists them).
 
 How good a text looks is the share of its words that our typed texts (``ocr_rules/lexicon.txt``)
 or Hunspell's Indonesian and English dictionaries know. Measured on the text layers of 63 PDFs
@@ -353,34 +353,10 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
     yield "done"
 
 
-def report(root: Path, jenis: tuple[str, ...] = JENIS, mapped: dict[str, int] | None = None) -> str:
-    """Markdown: per type, the files stored by verdict, then every file to look at again,
-    worst first."""
-    counts: dict[str, dict[str, int]] = {j: {} for j in jenis}
-    triage = []
-    for s in stored_texts(root):
-        if s.jenis not in counts:
-            continue
-        counts[s.jenis][s.verdict] = counts[s.jenis].get(s.verdict, 0) + 1
-        if s.verdict != "ok":
-            triage.append(s)
-    head = "| Type | Mapped | ok | poor | bad | failed |\n|---|---:|---:|---:|---:|---:|\n"
-    rows = "".join(f"| {j} | {(mapped or {}).get(j, '')} | " +
-                   " | ".join(str(counts[j].get(v, 0)) for v in ("ok", "poor", "bad", "failed")) + " |\n"
-                   for j in jenis)
-    order = {"failed": 0, "bad": 1, "poor": 2}
-    triage.sort(key=lambda s: (order[s.verdict], s.quality.known if s.quality else 0, s.id))
-    lines = "".join(f"- `{s.jenis}/{s.tahun}/{s.id}` {s.verdict}: {'; '.join(s.problems)[:200]}\n"
-                    for s in triage)
-    return head + rows + (f"\n### To read again ({len(triage)})\n\n{lines}" if triage else "")
-
-
 def mapped_counts(jenis: tuple[str, ...] = JENIS) -> dict[str, int]:
-    counts: dict[str, int] = {}
-    for m in dharmasastra.read_all(dharmasastra.tarball()):
-        if m.jenis in jenis:
-            counts[m.jenis] = counts.get(m.jenis, 0) + 1
-    return counts
+    """Type -> files the archive maps, in ``jenis`` order."""
+    mappings = dharmasastra.read_all(dharmasastra.tarball())
+    return {j: sum(m.jenis == j for m in mappings) for j in jenis}
 
 
 if __name__ == "__main__":

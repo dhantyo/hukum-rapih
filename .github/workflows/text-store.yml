@@ -9,6 +9,8 @@ name: Text store
 # One job per type, in parallel; each writes only its own folder. Batches are committed and
 # pushed as they finish, so runs resume; a run out of time with work left starts the next one,
 # and the schedule restarts a chain that stopped (archive.org down) and picks up new mappings.
+# Progress: the open issue labelled "text-store" (its body is rewritten after every batch; a
+# comment when a type is finished) and data/sources/text/<jenis>/INDEX.md (every file by year).
 on:
   schedule:
     - cron: "17 3 * * *"   # daily, 10:17 WIB
@@ -35,6 +37,7 @@ on:
 permissions:
   contents: write
   actions: write # to start the next run when this one ends with work left
+  issues: write  # the progress issue
 
 jobs:
   read:
@@ -66,19 +69,29 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # The open issue labelled text-store: its body becomes the progress page (all types).
+          issue=$(gh api "repos/$GITHUB_REPOSITORY/issues?labels=text-store&state=open" --jq '.[0].number // empty')
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          update_issue() {
+            [ -n "$issue" ] || return 0
+            (cd pipeline && uv run hukum-rapih text-store --report) > "$RUNNER_TEMP/progress.md" || return 0
+            echo "_Updated $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M') WIB by [the $JENIS run]($run_url)._" >> "$RUNNER_TEMP/progress.md"
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$issue" -F body=@"$RUNNER_TEMP/progress.md" >/dev/null || true
+          }
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}"
           # A batch is saved only when it ends, so it starts only if it will fit: estimated by
           # the longest of the last three batches, plus 5 minutes to commit (as import-bpk.yml).
           end=$(( $(date +%s) + 340 * 60 ))
-          batch=0; recent=""; estimate=0; total=0; left=no
+          batch=0; recent=""; estimate=0; total=0; left=no; finished=no
           while :; do
             if [ $(( $(date +%s) + estimate + 300 )) -ge "$end" ]; then left=yes; break; fi
             batch=$((batch + 1)); started=$(date +%s)
             out=$(cd pipeline && uv run hukum-rapih text-store --jenis "$JENIS" --limit "$BATCH" $ONLY $RETRY 2>&1 | tee /dev/stderr || true)
             n=$(echo "$out" | grep -cE '^(ok|FAIL) ' || true)
             echo "$out" | grep -E '^(FAIL|STOP|skip)' >> "$GITHUB_STEP_SUMMARY" || true
+            (cd pipeline && uv run hukum-rapih text-store --jenis "$JENIS" --index) || true
             git add "data/sources/text/$JENIS"
             if ! git diff --cached --quiet; then
               git commit -qm "chore(data): store the text of $n $JENIS file(s)"
@@ -86,6 +99,7 @@ jobs:
                 git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
                 sleep $((i * 20))
               done
+              update_issue
             fi
             echo "$out" | grep -q '^STOP' && { echo "::error::$(echo "$out" | grep '^STOP')"; exit 1; }
             echo "$out" | grep -q '^done' || { echo "::error::text-store ended without finishing"; exit 1; }
@@ -94,10 +108,18 @@ jobs:
             estimate=$(echo "$recent" | awk '{m=0; for(i=1;i<=NF;i++) if($i>m) m=$i; print m}')
             echo "batch $batch: $n file(s) in $((took / 60)) min"
             due=$(echo "$out" | sed -n 's/^due \([0-9]*\) .*/\1/p')
-            [ "${due:-0}" -le "$BATCH" ] && break        # this batch took the last ones due
+            if [ "${due:-0}" -le "$BATCH" ]; then finished=yes; break; fi   # this batch took the last ones due
             [ "$n" -eq 0 ] && break                      # every download skipped: try again tomorrow
             [ -n "$ONLY" ] && break
           done
+          if [ "$finished" = yes ] && [ "$total" -gt 0 ] && [ -z "$ONLY" ] && [ -n "$issue" ]; then
+            # one notification per type, when the last of its mapped files is read
+            row=$(grep -i "^| \[$JENIS\]" "$RUNNER_TEMP/progress.md" || true)
+            read_of=$(echo "$row" | cut -d'|' -f4 | tr -d ' ,')         # e.g. 2052/2052
+            if [ -n "$read_of" ] && [ "${read_of%/*}" = "${read_of#*/}" ]; then
+              gh api "repos/$GITHUB_REPOSITORY/issues/$issue/comments" -f body="${JENIS^^}: all ${read_of#*/} mapped files are read:$(echo "$row" | cut -d'|' -f5). [Run]($run_url)" >/dev/null || true
+            fi
+          fi
           if [ "$left" = yes ] && [ "$total" -gt 0 ] && [ -z "$ONLY" ] && [ "${{ inputs.chain }}" != false ]; then
             echo "Time is up with work left: starting the next run" | tee -a "$GITHUB_STEP_SUMMARY"
             gh workflow run text-store.yml --ref "${GITHUB_REF_NAME}" -f jenis="$JENIS" \

@@ -19,8 +19,12 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
 - Each file is judged by the share of its words that our typed texts or Hunspell know:
   `ok`, `poor` (under `POOR`, a page under `PAGE_KNOWN`, or a page with a picture and no text),
   `bad` (under `BAD`, or no text) or `failed` (not read in `FILE_MINUTES`, or not readable; no
-  `.txt`). `hukum-rapih text-store --report` lists every file that is not `ok`, worst first.
-  The thresholds are constants in `textstore.py`.
+  `.txt`). The thresholds are constants in `textstore.py`.
+- Progress is on GitHub, readable from the phone app (`textstore_report.py`): the open issue
+  labelled `text-store` (its body is rewritten after every batch with each type's progress and
+  the files to read again, worst first; a comment when every file of a type is read) and
+  `data/sources/text/<jenis>/INDEX.md`, every stored file by year with its verdict.
+  `hukum-rapih text-store --report` prints the same page.
 - A file is read again when its bytes, `EXTRACT_VERSION` (`pdf/extract.py`) or
   `OCR_CACHE_VERSION` change, or when it was read by the fallback OCR engine; a failed file only
   when asked (`retry_failed`) or when `EXTRACT_VERSION` changes.

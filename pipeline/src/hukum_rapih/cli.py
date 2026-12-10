@@ -46,6 +46,15 @@ def _each(items: Iterable[str], action: Callable[[str], str], delay: float = 0) 
     return 1 if failures else 0
 
 
+def store_url() -> str:
+    """The text store's folder on GitHub when run in a workflow (links on the progress page),
+    else its path in the repository."""
+    repo, ref = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_REF_NAME")
+    if not (repo and ref):
+        return "data/sources/text"
+    return f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}/blob/{ref}/data/sources/text"
+
+
 def year_range(text: str) -> range:
     """"2010-2019" or "2014" as the years it names."""
     first, _, last = text.partition("-")
@@ -154,8 +163,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--limit", type=int, default=0, help="stop after N files (0 = all due)")
     p.add_argument("--only", default="", help="comma-separated file ids: just these, read again")
     p.add_argument("--retry-failed", action="store_true", help="read failed files again")
-    p.add_argument("--report", action="store_true", help="print the counts and the files to read "
-                   "again (Markdown) instead of reading")
+    p.add_argument("--report", action="store_true", help="print the progress page (Markdown: counts "
+                   "and the files to read again) instead of reading")
+    p.add_argument("--index", action="store_true", help="write <jenis>/INDEX.md, every stored file "
+                   "by year, for each type instead of reading")
 
     p = sub.add_parser("import-pdf", help="record and convert hand-downloaded PDFs")
     p.add_argument("pdfs", nargs="+", type=Path, help="named like 'UU Nomor 4 Tahun 2009.pdf'")
@@ -374,8 +385,15 @@ def main(argv: list[str] | None = None) -> int:
         unknown = set(jenis) - set(textstore.JENIS)
         if unknown:
             parser.error(f"text-store keeps only {', '.join(textstore.JENIS)}: not {', '.join(sorted(unknown))}")
-        if args.report:
-            print(textstore.report(root, jenis, textstore.mapped_counts(jenis)))
+        if args.report or args.index:
+            from . import textstore_report
+
+            mapped = textstore.mapped_counts(jenis)
+            if args.report:
+                print(textstore_report.progress(root, mapped, store_url()))
+            for j in jenis if args.index else ():
+                (root / j).mkdir(parents=True, exist_ok=True)
+                (root / j / "INDEX.md").write_text(textstore_report.index(root, j, mapped.get(j, 0)))
             return 0
         only = {i for i in args.only.split(",") if i}
         status = 0
