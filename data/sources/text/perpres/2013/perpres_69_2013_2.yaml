@@ -1,0 +1,25 @@
+id: perpres_69_2013_2
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_69_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262261/Perpres%2069%202013%20-%20Lampiran.pdf
+sha256: 78e384faa3b16220df35effb7884aa057f11ad0d160cf33460ad04b77e6ee3c0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 6, 8, 10, 12, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3053
+  known: 0.94
+  low_pages: [7, 9, 11, 13]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known', 'page 9: under 70% of its words known', 'page 11: under
+    70% of its words known', 'page 13: under 70% of its words known']
