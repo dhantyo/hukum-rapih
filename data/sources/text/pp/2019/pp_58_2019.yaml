@@ -1,0 +1,28 @@
+id: pp_58_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_58_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111349/PP%20Nomor%2058%20Tahun%202019.pdf
+sha256: 942b3dbf8ba2ec62fa42d3ebda1e4e28a112dbac3c626b01321dae482c56b25a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 32, 33]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 25]
+quality:
+  words: 508
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,32 @@
+id: pp_54_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_54_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107887/PP%20Nomor%2054%20Tahun%202019.pdf
+sha256: 5a96c539cba5d6312972825a49c92b2cf321f2824802a3af5fa340fd2e889021
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 6, 7, 8]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 26]
+    5: [30, 31]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 33, 34]
+    8: [0, 1, 2, 8]
+quality:
+  words: 1043
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

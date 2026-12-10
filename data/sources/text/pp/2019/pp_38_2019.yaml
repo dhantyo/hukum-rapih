@@ -1,0 +1,33 @@
+id: pp_38_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_38_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96995/PP%20Nomor%2038%20Tahun%202019.pdf
+sha256: a51bc15d1513208ec46b018e5c41a64ede04e7237f580c1406beee752ab5a90a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 7, 9]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 24]
+    6: [28, 29]
+    7: [0, 1, 2, 21]
+    8: [34, 35]
+    9: [0, 1, 2, 40]
+quality:
+  words: 1022
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

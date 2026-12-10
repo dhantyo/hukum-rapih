@@ -1,0 +1,37 @@
+id: pp_50_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_50_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102849/PP%20Nomor%2050%20Tahun%202019.pdf
+sha256: 89e4d0fc0cffbfab8852283395d98cfb0a85d05875178f9354faf905fcb48764
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 45, 46]
+    6: [0, 1, 2, 37, 38]
+    7: [33, 34]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 25]
+    10: [31, 32]
+    11: [0, 1, 2, 30, 31]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 20]
+quality:
+  words: 2081
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
