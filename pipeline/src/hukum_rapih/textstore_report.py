@@ -9,7 +9,8 @@ from pathlib import Path
 
 from .textstore import StoredText, stored_texts
 
-MARK = {"ok": "✅", "poor": "🟡", "bad": "🔴", "failed": "⛔"}
+MARK = {"ok": "✅", "poor": "🟡", "bad": "🔴", "map": "🗺️", "failed": "⛔"}
+AGAIN = {"failed": 0, "bad": 1, "poor": 2}   # the verdicts to read again, worst first
 LEGEND = " · ".join(f"{mark} {verdict}" for verdict, mark in MARK.items())
 SHOWN = 30      # files to read again listed on the progress page; an issue body holds 65,536 characters
 BAR = 10
@@ -26,9 +27,8 @@ def _counts(texts: list[StoredText]) -> str:
 
 
 def _worst_first(texts: list[StoredText]) -> list[StoredText]:
-    order = {"failed": 0, "bad": 1, "poor": 2}
-    return sorted((s for s in texts if s.verdict != "ok"),
-                  key=lambda s: (order[s.verdict], s.quality.known if s.quality else 0, s.id))
+    return sorted((s for s in texts if s.verdict in AGAIN),
+                  key=lambda s: (AGAIN[s.verdict], s.quality.known if s.quality else 0, s.id))
 
 
 def _file(s: StoredText, folder: str) -> str:
@@ -63,7 +63,7 @@ def progress(root: Path, mapped: dict[str, int], base: str) -> str:
     return "\n".join([
         intro, "",
         "| Type | Progress | Read | Verdicts |", "|---|---|---:|---|", *rows, "",
-        f"### To read again ({sum(s.verdict != 'ok' for s in texts):,})", "", *(again or ["None so far."]),
+        f"### To read again ({sum(s.verdict in AGAIN for s in texts):,})", "", *(again or ["None so far."]),
     ]) + "\n"
 
 

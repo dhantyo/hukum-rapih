@@ -164,7 +164,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("relations", help="recompute amends/revokes/enacts links between regulations")
 
     p = sub.add_parser("text-store", help="read the PDFs that frenicohansen/idn-dharmasastra-archive "
-                       "maps into data/sources/text, each judged ok, poor, bad or failed (decision 0033)")
+                       "maps into data/sources/text, each judged ok, poor, bad, map or failed (decision 0033)")
     p.add_argument("--jenis", default="", help="comma-separated types, in the order to read them "
                    "(default: uu,perppu,pp,perpres)")
     p.add_argument("--limit", type=int, default=0, help="stop after N files (0 = all due)")

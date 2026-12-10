@@ -11,8 +11,9 @@ with ``<id>.yaml`` beside it.
   one). Header and footer rows of scanned pages stay in; the ``.yaml`` names them, so
   ``load`` gives the parser exactly what ``page_lines`` gives it from the PDF.
 - ``<id>.yaml`` (``StoredText``): where the file came from, how it was read, how good its text
-  looks and the verdict, ``ok``, ``poor``, ``bad`` or ``failed`` (no ``.txt``). ``poor`` and
-  ``bad`` files are the ones to read again by other means (``textstore_report.py`` lists them).
+  looks and the verdict, ``ok``, ``poor``, ``bad``, ``map`` (mostly map sheets, whose labels are
+  not judged) or ``failed`` (no ``.txt``). ``poor`` and ``bad`` files are the ones to read again
+  by other means (``textstore_report.py`` lists them).
 
 How good a text looks is the share of its words that our typed texts (``ocr_rules/lexicon.txt``)
 or Hunspell's Indonesian and English dictionaries know. Measured on the text layers of 63 PDFs
@@ -46,7 +47,7 @@ from pydantic import BaseModel, Field
 from . import USER_AGENT
 from .pdf.extract import EXTRACT_VERSION, Page, note_pages, ocr_engine, read_pages
 from .pdf.ocr_cache import OCR_CACHE_VERSION, file_sha256
-from .pdf.ocr_fix import dictionary_words, lexicon
+from .pdf.ocr_fix import broken_text_layers, dictionary_words, lexicon
 from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
 from .yamlio import load_yaml
@@ -64,9 +65,23 @@ WORD = re.compile(r"[^\W\d_]{2,}")
 # Hunspell's dictionaries for pages in another language, read right but unknown to Indonesian and
 # English ones: Dutch in colonial-era texts (perppu_5_1964 page 12, a tariff list), the others in
 # treaties a law ratifies (perpres_30_2026_2: the International Coffee Agreement in Portuguese)
-LANGUAGES = {"nl": "nl_NL", "pt": "pt_PT,pt_BR", "fr": "fr_FR", "es": "es_ES", "de": "de_DE"}
-JUDGE_VERSION = 2     # 2: pages in LANGUAGES. A text judged by an older version is judged again
-Verdict = Literal["ok", "poor", "bad", "failed"]
+LANGUAGES = {"nl": "nl_NL", "pt": "pt_PT,pt_BR", "fr": "fr_FR", "es": "es_ES", "de": "de_DE",
+             "cs": "cs_CZ"}    # perpres_67_2022_2: an air services agreement in Czech
+# A language's dictionary must know this share of a page's words on its own: Czech's accepts
+# many fragments of Indonesian place names ("kec", "web"; perpres_18_2020_4, a table of districts)
+OWN_KNOWN = 0.5
+# Hunspell has no Chinese: a page mostly in Han characters is Chinese by its script
+# (perpres_18_2019_3, a maritime convention); its words count as known
+SCRIPTS = {"zh": re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")}
+# A map sheet's text is its labels: grid codes ("La-031"), coordinates ("110° 22' 40\" BT"), place
+# names. A page holding MAP_MARKS of these marks whose words are too few to judge or under
+# PAGE_KNOWN is a map; its words are left out of the share (102 of the 112 bad Perpres, 2026-12-10:
+# border-area spatial plans). A boundary article in prose is mostly known words and stays judged.
+MAP_MARK = re.compile(r"\b(?:BT|BB|LU|LS)\b|LEMBAR\s*:|INDEKS PETA|SUMBER PETA|(?i:\bskala\s*1\s*:)")
+MAP_MARKS = 2
+MAP_SHARE = 0.5       # a file whose pages with text are at least this share maps is a map
+JUDGE_VERSION = 3     # 2: pages in LANGUAGES; 3: cs, SCRIPTS and maps. Older verdicts are judged again
+Verdict = Literal["ok", "poor", "bad", "map", "failed"]
 
 
 class Ocr(BaseModel):
@@ -82,6 +97,7 @@ class Quality(BaseModel):
     known: float                                    # share of words that are known
     low_pages: list[int] = Field(default_factory=list)     # pages below PAGE_KNOWN
     blank_pages: list[int] = Field(default_factory=list)   # a picture and no text read
+    maps: list[int] = Field(default_factory=list)          # map sheets, not judged
     languages: dict[str, list[int]] = Field(default_factory=dict)   # language -> pages in it
 
 
@@ -169,8 +185,9 @@ def store_dir() -> Path | None:
 
 def current(s: StoredText) -> bool:
     """Read by this extraction and, for scans, this OCR call and engine: what ``page_lines``
-    would give now."""
-    return (s.verdict != "failed" and s.extract_version == EXTRACT_VERSION
+    would give now. A file listed as having a broken text layer is current once OCR read it all."""
+    broken = s.sha256 in broken_text_layers() and (s.ocr is None or len(s.ocr.pages) < s.pages)
+    return (s.verdict != "failed" and s.extract_version == EXTRACT_VERSION and not broken
             and (s.ocr is None or (s.ocr.version == OCR_CACHE_VERSION and s.ocr.engine == ocr_engine())))
 
 
@@ -263,43 +280,74 @@ def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Qua
     words = [[w.lower() for w in WORD.findall(" ".join(p.lines))] for p in pages]
     known = known_words({w for ws in words for w in ws})
     hits = [len(ws) if n in checked else sum(w in known for w in ws) for n, ws in enumerate(words, 1)]
-    low = [n for n, ws in enumerate(words, 1) if len(ws) >= MIN_WORDS and hits[n - 1] / len(ws) < PAGE_KNOWN]
+    script = {n: lang for n, p in enumerate(pages, 1) if n not in checked and (lang := in_script(p.lines))}
+    for n in script:
+        hits[n - 1] = len(words[n - 1])
+    maps = [n for n, p in enumerate(pages, 1)
+            if n not in checked and is_map(p.lines, len(words[n - 1]), hits[n - 1])]
+    low = [n for n, ws in enumerate(words, 1)
+           if n not in maps and len(ws) >= MIN_WORDS and hits[n - 1] / len(ws) < PAGE_KNOWN]
     foreign = in_languages({n: words[n - 1] for n in low}, known)
     for n, (_, hit) in foreign.items():
         hits[n - 1] = hit
     low = [n for n in low if n not in foreign]
-    total = sum(len(ws) for ws in words)
-    share = round(sum(hits) / total, 3) if total else 0.0
+    judged = [n for n in range(1, len(words) + 1) if n not in maps]
+    total = sum(len(words[n - 1]) for n in judged)
+    share = round(sum(hits[n - 1] for n in judged) / total, 3) if total else 0.0
     blank = [n + 1 for n in sorted(pictures) if n < len(words) and not words[n] and n + 1 not in checked]
-    languages = {lang: [n for n, (lg, _) in foreign.items() if lg == lang] for lang in LANGUAGES}
-    problems = []
-    if not total:
-        problems.append("no text read")
-    elif share < POOR:
-        problems.append(f"{share:.0%} of the words are known")
-    problems += [f"page {n}: under {PAGE_KNOWN:.0%} of its words known" for n in low]
-    problems += [f"page {n}: a picture and no text" for n in blank]
-    verdict: Verdict = "bad" if not total or share < BAD else "poor" if problems else "ok"
-    quality = Quality(words=total, known=share, low_pages=low, blank_pages=blank,
+    pages_in = {**{n: lang for n, (lang, _) in foreign.items()}, **script}
+    languages = {lang: sorted(n for n, lg in pages_in.items() if lg == lang) for lang in [*LANGUAGES, *SCRIPTS]}
+    quality = Quality(words=total, known=share, low_pages=low, blank_pages=blank, maps=maps,
                       languages={lang: ns for lang, ns in languages.items() if ns})
-    return quality, verdict, problems
+    mostly_maps = bool(maps) and len(maps) >= MAP_SHARE * sum(bool(ws) for ws in words)
+    return quality, *_verdict(quality, mostly_maps)
+
+
+def _verdict(q: Quality, mostly_maps: bool) -> tuple[Verdict, list[str]]:
+    problems = []
+    if not q.words and not mostly_maps:
+        problems.append("no text read")
+    elif q.words and q.known < POOR:
+        problems.append(f"{q.known:.0%} of the words are known")
+    problems += [f"page {n}: under {PAGE_KNOWN:.0%} of its words known" for n in q.low_pages]
+    problems += [f"page {n}: a picture and no text" for n in q.blank_pages]
+    verdict: Verdict = ("map" if mostly_maps else "bad" if not q.words or q.known < BAD
+                        else "poor" if problems else "ok")
+    return verdict, problems
+
+
+def in_script(lines: list[str] | tuple[str, ...]) -> str | None:
+    """The language of ``SCRIPTS`` whose characters are at least half the page's letters."""
+    text = "".join(lines)
+    letters = sum(c.isalpha() for c in text)
+    return next((lang for lang, chars in SCRIPTS.items()
+                 if letters and len(chars.findall(text)) * 2 >= letters), None)
+
+
+def is_map(lines: list[str] | tuple[str, ...], words: int, hits: int) -> bool:
+    """A map sheet: ``MAP_MARKS`` map marks, and too few words to judge or under ``PAGE_KNOWN``
+    of them (``hits``) known."""
+    marks = sum(len(MAP_MARK.findall(line)) for line in lines)
+    return marks >= MAP_MARKS and (words < MIN_WORDS or hits / words < PAGE_KNOWN)
 
 
 def in_languages(pages: dict[int, list[str]], known: set[str]) -> dict[int, tuple[str, int]]:
     """Page -> (language, words known) for each of ``pages`` (number -> its words, lower case)
     whose words ``known`` and the dictionary of one of ``LANGUAGES`` together know at
-    ``PAGE_KNOWN``: the language that knows most of them (Spanish and Portuguese share many)."""
+    ``PAGE_KNOWN``, that dictionary alone knowing ``OWN_KNOWN`` of them: the language that knows
+    most of them (Spanish and Portuguese share many)."""
     if not pages:
         return {}
-    unknown = {w for ws in pages.values() for w in ws if w not in known}
+    every = {w for ws in pages.values() for w in ws}
     out: dict[int, tuple[str, int]] = {}
     for lang, dictionaries in LANGUAGES.items():
-        ok = dictionary_words(unknown, dictionaries)
+        ok = dictionary_words(every, dictionaries)
         if ok is None:
             raise RuntimeError(f"Hunspell's {dictionaries} dictionary is needed to judge texts")
         for n, ws in pages.items():
             hit = sum(w in known or w in ok for w in ws)
-            if hit / len(ws) >= PAGE_KNOWN and hit > out.get(n, ("", 0))[1]:
+            own = sum(w in ok for w in ws)
+            if hit / len(ws) >= PAGE_KNOWN and own / len(ws) >= OWN_KNOWN and hit > out.get(n, ("", 0))[1]:
                 out[n] = (lang, hit)
     return out
 

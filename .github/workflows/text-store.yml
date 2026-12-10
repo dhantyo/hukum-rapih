@@ -2,7 +2,7 @@ name: Text store
 
 # Reads every PDF that frenicohansen/idn-dharmasastra-archive keeps for UU, Perppu, PP and
 # Perpres once, from archive.org, into data/sources/text/<jenis>/<tahun>/<id>.txt with a .yaml
-# saying how it was read and how good the text looks (ok, poor, bad, failed). A parser change
+# saying how it was read and how good the text looks (ok, poor, bad, map, failed). A parser change
 # then reads these instead of downloading and OCR'ing every PDF again (decision 0033,
 # pipeline/src/hukum_rapih/textstore.py). No BPK, no Cloudflare: only GitHub and archive.org.
 #
@@ -62,9 +62,9 @@ jobs:
       - uses: astral-sh/setup-uv@v7
       - name: "Install (OCR for scanned pages: Indra, Tesseract as fallback; Hunspell judges the text)"
         run: |
-          # Dutch, Portuguese, French, Spanish, German: pages in textstore.LANGUAGES
+          # Dutch, Portuguese, French, Spanish, German, Czech: pages in textstore.LANGUAGES
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us \
-            hunspell-nl hunspell-pt-pt hunspell-pt-br hunspell-fr hunspell-es hunspell-de-de >/dev/null
+            hunspell-nl hunspell-pt-pt hunspell-pt-br hunspell-fr hunspell-es hunspell-de-de hunspell-cs >/dev/null
           cd pipeline && uv sync --extra ocr
           uv run python -c 'import indra_ocr; indra_ocr.load()'   # Indra's models (~76 MB) once, before the parallel OCR workers
       - name: Read in batches

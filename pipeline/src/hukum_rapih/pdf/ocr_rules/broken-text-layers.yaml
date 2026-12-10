@@ -1,0 +1,8 @@
+# PDFs whose text layer is there but cut apart, so every page is read with our OCR instead, as a
+# scan's is (extract.read_pages). Keyed by the file's sha256; `id` and `why` are for people.
+# Seen: what the text store read from the layer (data/sources/text, decision 0033).
+- sha256: 536203490286a68ea6b651236871110bb378989b75795e287379a6ccf9befc3f
+  id: perpres_172_2014
+  why: >-
+    Word printed through PScript5 to Distiller; each page's text is cut into tiles, so words
+    break at their edges ("Kri teria Barang g khu usus", 2026-12-10)
