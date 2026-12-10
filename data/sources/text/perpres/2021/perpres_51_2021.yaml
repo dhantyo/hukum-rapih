@@ -1,0 +1,24 @@
+id: perpres_51_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_51_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161718/Perpres%20Nomor%2051%20Tahun%202021.pdf
+sha256: 68c13276974881fb9bcb98024255232674fa8e0ca27d366af15f914806f66cc9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 671
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
