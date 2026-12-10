@@ -1,0 +1,40 @@
+id: perpres_117_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_117_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/221769/Perpres%20Nomor%20117%20Tahun%202022.pdf
+sha256: ae81767796bbff138cd219e7fefcf93cdd2fd6a64e9723b9d81b2297b8b9e6e4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 44, 45]
+    4: [0, 1, 2, 39, 40]
+    5: [0, 1, 2, 45, 46]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 44, 45]
+    8: [0, 1, 2, 45, 46]
+    9: [0, 1, 2, 44, 45]
+    10: [0, 1, 2, 41, 42]
+    11: [0, 1, 2, 42, 43]
+    12: [0, 1, 2, 44, 45]
+    13: [0, 1, 2, 39, 40]
+    14: [0, 1, 2, 41, 42]
+    15: [0, 1, 2, 38, 39]
+    16: [0, 1, 2, 25]
+quality:
+  words: 2724
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
