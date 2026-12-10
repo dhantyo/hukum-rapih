@@ -1,0 +1,24 @@
+id: perpres_172_2015_2
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_172_2015_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258332/Perpres%20Nomor%20172%20Tahun%202015.pdf
+sha256: 3f29275d10b46bb318149ca48dba9494989a5e5417bf7d089327d8e05857389d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 333
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
