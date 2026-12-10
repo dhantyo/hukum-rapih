@@ -83,7 +83,7 @@ class StoredText(BaseModel):
     id: str
     jenis: str
     tahun: str
-    archive_url: str
+    archive_url: str | None = None                  # None: a record's file the archive lacks
     bpk_url: str
     sha256: str                                     # of the file read
     bpk_sha256: str | None = None                   # BPK's file, when the archive repaired it
@@ -300,7 +300,7 @@ def store(root: Path, m: Mapping, read: Read | Exception,
           original: Literal["mirror", "missing"] | None = None) -> StoredText:
     """Write the ``.txt`` and ``.yaml`` of ``m`` from what reading it gave; ``original``: which
     file of a repaired copy was read (``StoredText.original``)."""
-    base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url,
+    base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url or None,
             "bpk_url": m.bpk_url, "sha256": m.bpk_sha256 if original == "mirror" else m.sha256,
             "bpk_sha256": m.bpk_sha256, "original": original,
             "extract_version": EXTRACT_VERSION, "read_on": datetime.date.today().isoformat()}
@@ -367,6 +367,38 @@ def due(m: Mapping, root: Path, retry_failed: bool) -> bool:
     return s.sha256 != (m.bpk_sha256 if s.original == "mirror" else m.sha256) or not current(s)
 
 
+def record_files(data_dir: Path, archived: list[Mapping], jenis: tuple[str, ...]) -> list[Mapping]:
+    """Files of our records that the archive lacks but the Hugging Face mirror holds by name
+    (most Perppu, 2026-12-10), as mappings with no archive copy: BPK's own file is read from
+    the mirror (``original``). Ids follow the archive's (``perppu_10_1960``, ``_2`` for a
+    regulation's second file in BPK's order); an id the archive uses is left to the archive."""
+    import json
+
+    from .yamlio import load_yaml as read
+
+    index = data_dir / "sources" / "mirrors" / "id_reg.json"
+    mirror = json.loads(index.read_text())["files"] if index.exists() else {}
+    shas = {m.sha256 for m in archived} | {m.bpk_sha256 for m in archived if m.bpk_sha256}
+    ids = {m.id for m in archived}
+    out = []
+    for j in jenis:
+        for path in sorted((data_dir / "peraturan" / j).glob("*/*/*.yaml")):
+            rec = read(path.read_text())
+            for n, f in enumerate((rec.get("bpk") or {}).get("files") or [], 1):
+                file_id = rec["id"] if n == 1 else f"{rec['id']}_{n}"
+                sha = f.get("sha256")
+                if sha and sha not in shas and file_id not in ids and f["filename"].replace(" ", "_") in mirror:
+                    out.append(Mapping(file_id, j, str(rec["year"]), "", sha, f["url"], sha,
+                                       int(f.get("bytes") or 0), f["filename"]))
+    return out
+
+
+def all_files(root: Path, jenis: tuple[str, ...]) -> list[Mapping]:
+    """The archive's mappings and the records' files it lacks (``record_files``)."""
+    archived = dharmasastra.read_all(dharmasastra.tarball())
+    return archived + record_files(root.parents[1], archived, jenis)
+
+
 def todo(mappings: list[Mapping], root: Path, jenis: tuple[str, ...], only: set[str],
          retry_failed: bool) -> list[Mapping]:
     """The mappings to read, newest year first within each type, in ``jenis`` order."""
@@ -389,7 +421,7 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
     """Read and store the due files; one line per file (``ok``, ``FAIL``, ``skip``), ``STOP``
     when archive.org stops answering, ``done`` at the end."""
     known_words({"dan"})                             # Hunspell missing: stop before any download
-    mappings = dharmasastra.read_all(dharmasastra.tarball())
+    mappings = all_files(root, jenis)
     due_now = todo(mappings, root, jenis, only or set(), retry_failed)
     yield f"due {len(due_now)} of {sum(m.jenis in jenis for m in mappings)} mapped file(s)"
     failed_downloads = 0
@@ -401,6 +433,8 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             source = ("mirror" if original(m, pdf, root.parents[1]) else "missing") if m.bpk_sha256 else None
             try:
                 if source != "mirror":
+                    if not m.archive_url:
+                        raise ValueError("not in the mirror now, and the archive has no copy")
                     download(client, m, pdf)
             except (httpx.HTTPError, ValueError) as e:
                 failed_downloads += 1
@@ -421,9 +455,9 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
     yield "done"
 
 
-def mapped_counts(jenis: tuple[str, ...] = JENIS) -> dict[str, int]:
-    """Type -> files the archive maps, in ``jenis`` order."""
-    mappings = dharmasastra.read_all(dharmasastra.tarball())
+def mapped_counts(root: Path, jenis: tuple[str, ...] = JENIS) -> dict[str, int]:
+    """Type -> files to read (``all_files``), in ``jenis`` order."""
+    mappings = all_files(root, jenis)
     return {j: sum(m.jenis == j for m in mappings) for j in jenis}
 
 

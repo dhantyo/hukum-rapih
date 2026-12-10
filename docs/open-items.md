@@ -30,7 +30,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 - Decide whether texts first imported from peraturan.go.id switch to BPK's PDFs (`bpk.pasal_count` holds BPK's count for comparison).
 - Omnibus amendments (Cipta Kerja) are not linked to the laws they amend, for example PT (UU 40/2007) and Penanaman Modal (UU 25/2007). Planned in decision 0025.
-- The text store (decision 0033): `text-store.yml` has not run yet (its schedule starts once it is on `main`). Next: the agent routine's queue for files judged `poor`, `bad` or `failed`; a reparse that needs no download at all (the parser reads stored pages, but `convert_pdf` still takes the PDF for its sha256); the PDFs of our records the archive lacks (most Perppu).
+- The text store (decision 0033): `text-store.yml` has not run yet (its schedule starts once it is on `main`). Next: the agent routine's queue for files judged `poor`, `bad` or `failed`; a reparse that needs no download at all (the parser reads stored pages, but `convert_pdf` still takes the PDF for its sha256); 11 PDFs of our records that neither the archive nor the Hugging Face mirror holds (the UUD texts, Keppres 150/1959, 3 Perppu, a file of UU 19/2003) are not stored.
 - Joined files (decision 0023): the queue, answer check, `apply-answers` and the join are in (decision 0022, "The file-order queue"); the routine that reads the queue and opens answer PRs is not set up, and `queue-collect.yml` has not run.
 - UU 15/2009's stored text opens with its Penjelasan (TLN 4991) and holds only Penjelasan pasal, from the one file BPK lists; it is the stored text `front_matter` failed on 2026-11-28.
 
