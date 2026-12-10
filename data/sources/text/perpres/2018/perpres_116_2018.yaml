@@ -1,0 +1,24 @@
+id: perpres_116_2018
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_116_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89804/Perpres%20Nomor%20116%20Tahun%202018.pdf
+sha256: ea78e6b1a503f5832a45f67ffc890dd6152be2c87579a1a826dadb46d7deac50
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1280
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
