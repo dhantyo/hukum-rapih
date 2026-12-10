@@ -1,0 +1,33 @@
+id: uu_86_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_86_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367688/UU%20Nomor%2086%20Tahun%202024.pdf
+sha256: ba2d5e6b0c5aa6d64c2e788f9c3a8bd8c95ef1fc3d05068d06984f93e0905a04
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 39, 40]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 25]
+    7: [39, 40]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 8]
+quality:
+  words: 1191
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

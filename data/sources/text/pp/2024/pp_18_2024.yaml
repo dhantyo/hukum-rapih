@@ -1,0 +1,28 @@
+id: pp_18_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_18_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342633/PP%20Nomor%2018%20Tahun%202024.pdf
+sha256: 37e17a73e993fe6709069b47a9d334ad526b4aefc250943115c22cef516cf5b5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 25]
+quality:
+  words: 534
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,33 @@
+id: uu_12_2023
+jenis: uu
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2023/uu_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305751/UU%20Nomor%2012%20Tahun%202023.pdf
+sha256: 64a93637ff8db0f8b04674a40bea1eb8644c1e7054262a716fba58cbd875447d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 22]
+    7: [32, 33]
+    8: [0, 1, 2, 30, 31]
+    9: [0, 1, 2, 23]
+quality:
+  words: 1044
+  known: 0.971
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

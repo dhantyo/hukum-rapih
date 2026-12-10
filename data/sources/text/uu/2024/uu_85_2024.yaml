@@ -1,0 +1,33 @@
+id: uu_85_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_85_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367684/UU%20Nomor%2085%20Tahun%202024.pdf
+sha256: 54fe71ec32df7d8adebf700f9bd58ca30462363214fdce59a8f2c14c7dc0b9a0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 25]
+    7: [41, 42]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 8]
+quality:
+  words: 1132
+  known: 0.972
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
