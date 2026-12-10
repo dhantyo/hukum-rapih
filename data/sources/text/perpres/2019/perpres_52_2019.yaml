@@ -1,0 +1,24 @@
+id: perpres_52_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_52_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112424/Perpres%20Nomor%2052%20Tahun%202019.pdf
+sha256: 749cad9bdd5628e887b700ed620e6e9bd6119642549e317fb39fb7a1c95eca3b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 370
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
