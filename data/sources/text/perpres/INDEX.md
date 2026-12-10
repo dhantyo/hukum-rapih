@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,524 of 3,689 files read: ✅ 3,079 · 🟡 333 · 🔴 112 · ⛔ 0.
+3,549 of 3,689 files read: ✅ 3,104 · 🟡 333 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (445)
@@ -4036,10 +4036,41 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_82_2005](2005/perpres_82_2005.txt) · 9 pages · 98.9%
 - ✅ [perpres_83_2005](2005/perpres_83_2005.txt) · 14 pages · 96.6%
 
-## 2004 (5)
+## 2004 (6)
 
 - ✅ [perpres_1_2004](2004/perpres_1_2004.txt) · 3 pages · 99.4%
 - ✅ [perpres_2_2004](2004/perpres_2_2004.txt) · 7 pages · 96.8%
 - ✅ [perpres_3_2004](2004/perpres_3_2004.txt) · 6 pages · 99.0%
 - ✅ [perpres_3_2004_2](2004/perpres_3_2004_2.txt) · 12 pages · 95.7%
 - ✅ [perpres_4_2004](2004/perpres_4_2004.txt) · 17 pages · 93.6%
+- ✅ [perpres_5_2004](2004/perpres_5_2004.txt) · 6 pages · 99.5%
+
+## 1966 (7)
+
+- ✅ [perpres_1_1966](1966/perpres_1_1966.txt) · 2 pages · 99.5%
+- ✅ [perpres_2_1966](1966/perpres_2_1966.txt) · 8 pages · 98.8%
+- ✅ [perpres_3_1966](1966/perpres_3_1966.txt) · 3 pages · 100.0%
+- ✅ [perpres_4_1966](1966/perpres_4_1966.txt) · 3 pages · 99.8%
+- ✅ [perpres_5_1966](1966/perpres_5_1966.txt) · 3 pages · 99.3%
+- ✅ [perpres_6_1966](1966/perpres_6_1966.txt) · 5 pages · 96.0%
+- ✅ [perpres_7_1966](1966/perpres_7_1966.txt) · 2 pages · 100.0%
+
+## 1965 (17)
+
+- ✅ [perpres_1_1965](1965/perpres_1_1965.txt) · 2 pages · 94.5%
+- ✅ [perpres_2_1965](1965/perpres_2_1965.txt) · 9 pages · 99.3%
+- ✅ [perpres_3_1965](1965/perpres_3_1965.txt) · 2 pages · 95.5%
+- ✅ [perpres_10_1965](1965/perpres_10_1965.txt) · 1 pages · 100.0%
+- ✅ [perpres_11_1965](1965/perpres_11_1965.txt) · 1 pages · 96.0%
+- ✅ [perpres_12_1965](1965/perpres_12_1965.txt) · 1 pages · 100.0%
+- ✅ [perpres_13_1965](1965/perpres_13_1965.txt) · 9 pages · 99.7%
+- ✅ [perpres_14_1965](1965/perpres_14_1965.txt) · 4 pages · 99.1%
+- ✅ [perpres_15_1965](1965/perpres_15_1965.txt) · 2 pages · 100.0%
+- ✅ [perpres_16_1965](1965/perpres_16_1965.txt) · 7 pages · 98.5%
+- ✅ [perpres_17_1965](1965/perpres_17_1965.txt) · 4 pages · 99.3%
+- ✅ [perpres_18_1965](1965/perpres_18_1965.txt) · 3 pages · 99.2%
+- ✅ [perpres_19_1965](1965/perpres_19_1965.txt) · 2 pages · 99.4%
+- ✅ [perpres_20_1965](1965/perpres_20_1965.txt) · 2 pages · 99.7%
+- ✅ [perpres_21_1965](1965/perpres_21_1965.txt) · 4 pages · 99.3%
+- ✅ [perpres_22_1965](1965/perpres_22_1965.txt) · 3 pages · 96.7%
+- ✅ [perpres_23_1965](1965/perpres_23_1965.txt) · 2 pages · 99.4%
