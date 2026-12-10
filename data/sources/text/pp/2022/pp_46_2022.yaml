@@ -1,0 +1,32 @@
+id: pp_46_2022
+jenis: pp
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_46_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277699/PP%20Nomor%2046%20Tahun%202022.pdf
+sha256: bd4f542be664d3e8b468c470faf7622fa7d7c85517fcf54d23c78064eeb72e90
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 38, 39]
+    6: [0, 1, 2, 37, 38]
+    7: [0, 1, 2, 23, 24]
+    8: [0, 1, 2, 25]
+quality:
+  words: 1172
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

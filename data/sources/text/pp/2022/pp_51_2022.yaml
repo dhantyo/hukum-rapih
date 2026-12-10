@@ -1,0 +1,29 @@
+id: pp_51_2022
+jenis: pp
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_51_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280177/PP%20Nomor%2051%20Tahun%202022.pdf
+sha256: a3ae28cbfbe0da03f831d5a6353f0726b5b36a11acbb9e47d37ad89ee4bd57f1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 43, 44]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 26]
+quality:
+  words: 765
+  known: 0.982
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
