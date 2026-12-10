@@ -1,0 +1,24 @@
+id: perpres_92_2018
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_92_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85233/Perpres%20Nomor%2092%20Tahun%202018.pdf
+sha256: dbdef72e120fa8744c2cfbde0be5a6ac19c5f50c41db223e717cf4cb182922c4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 800
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

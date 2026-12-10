@@ -1,0 +1,24 @@
+id: perpres_104_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_104_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63891/Perpres%20Nomor%20104%20Tahun%202017.pdf
+sha256: 59688376560947ec150d6c4d33760758e45d3c6f50f6594de3fa4a70e1c5f6e5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 624
+  known: 0.952
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
