@@ -1,0 +1,32 @@
+id: perpres_38_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_38_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/99825/Perpres%20Nomor%2038%20Tahun%202019.pdf
+sha256: 23adebbe9f392529877070e6d4cbe285476e127bef6cdd151f782b2ea9de0102
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 8]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 42, 43]
+    6: [0, 1, 2, 37, 38]
+    7: [23, 24]
+    8: [0, 1, 2, 23]
+quality:
+  words: 1401
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

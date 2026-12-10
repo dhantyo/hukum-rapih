@@ -1,0 +1,24 @@
+id: perpres_41_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_41_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/101269/Perpres%20Nomor%2041%20Tahun%202019.pdf
+sha256: 1bac909054eaa3504b671f59e7ea82d0e353145ea1a91fd0f8a1a5b68b78aecf
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 726
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

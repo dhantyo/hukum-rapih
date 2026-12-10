@@ -1,0 +1,24 @@
+id: perpres_44_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_44_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107871/Perpres%20Nomor%2044%20Tahun%202019.pdf
+sha256: c4ca6deb50b592a2214d4ccdc173388ad5bc6eb8e23947fa8279e0adfc982432
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 936
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

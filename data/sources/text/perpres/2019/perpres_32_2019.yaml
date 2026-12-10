@@ -1,0 +1,39 @@
+id: perpres_32_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_32_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98537/Perpres%20Nomor%2032%20Tahun%202019.pdf
+sha256: 631e281ac2c9252862ac14075e926b9e12b48b126402e4a839b38bd29c245059
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 45, 46]
+    3: [0, 1, 2, 44, 45]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 35, 36]
+    7: [42, 43]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 34, 35]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 32, 33]
+    12: [0, 1, 2]
+    13: [0, 1, 2, 24]
+    14: [0, 1, 2, 24]
+    15: [20]
+quality:
+  words: 2286
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
