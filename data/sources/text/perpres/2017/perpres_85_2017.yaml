@@ -1,0 +1,24 @@
+id: perpres_85_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_85_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63642/Perpres%20Nomor%2085%20Tahun%202017.pdf
+sha256: dede478e23d54cb70f23c9252526303a700f3324ebf0ede0cf48192dd8648465
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 385
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
