@@ -1,0 +1,36 @@
+id: uu_63_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_63_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365011/UU%20Nomor%2063%20Tahun%202024.pdf
+sha256: 924daf24ae46894fb5e149bd8f3e97cc5b161a784234b741a9c6599d1648e324
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 42, 43]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 26, 27]
+    7: [0, 1, 2, 25]
+    8: [40, 41]
+    9: [0, 1, 2, 41, 42]
+    10: [0, 1, 2, 34, 35]
+    11: [0, 1, 2, 38, 39]
+    12: [0, 1, 2, 15]
+quality:
+  words: 1756
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

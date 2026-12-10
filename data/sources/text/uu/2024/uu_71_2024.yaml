@@ -1,0 +1,31 @@
+id: uu_71_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_71_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366832/UU%20Nomor%2071%20Tahun%2020224.pdf
+sha256: 1367bfaae87ef1df3fefafb4df58d0bc47d528f408a5bd21b5b03a08188fb8b8
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+    5: [32, 33]
+    6: [0, 1, 2, 39, 40]
+    7: [0, 1, 2, 9]
+quality:
+  words: 930
+  known: 0.916
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
