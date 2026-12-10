@@ -1,0 +1,32 @@
+id: perpres_71_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_71_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349581/Perpres%20Nomor%2071%20Tahun%202024.pdf
+sha256: 7ffe177278dd8619a6bdccf0e93e3ee4d82114a9a798619f5237277b2df5bbdf
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 25]
+    8: [40]
+quality:
+  words: 1144
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

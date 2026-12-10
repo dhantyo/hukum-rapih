@@ -1,0 +1,36 @@
+id: pp_1_2021_2
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_1_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150177/PP%20Nomor%201%20Tahun%202021%20-%20Penjelasan.pdf
+sha256: c5da9359c70559d64ddcf6ccf6934dddc4a7daa4af56fecdd88b5e9d6dc55222
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 3, 4, 5, 6, 7, 8, 9, 11, 12]
+  edge_rows:
+    1: [0, 1, 29, 30]
+    2: [33, 34]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 24, 25]
+    6: [0, 1, 2, 28, 29]
+    7: [0, 1, 2, 30, 31]
+    8: [0, 1, 2, 30, 31]
+    9: [0, 1, 2, 29, 30]
+    10: [30, 31]
+    11: [0, 1, 2, 30, 31]
+    12: [0, 1, 2, 24]
+quality:
+  words: 1086
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

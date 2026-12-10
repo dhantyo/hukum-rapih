@@ -1,0 +1,30 @@
+id: perpres_54_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_54_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342157/Perpres%20Nomor%2054%20Tahun%202024.pdf
+sha256: b056cdba42b855be34af98e56acd4104168a48c4b2b26fd5a49690e4daaec159
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 42, 43]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 25]
+quality:
+  words: 986
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
