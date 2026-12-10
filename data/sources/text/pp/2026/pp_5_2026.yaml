@@ -1,0 +1,30 @@
+id: pp_5_2026
+jenis: pp
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_5_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411499/PP%20Nomor%205%20Tahun%202026.pdf
+sha256: 8fa2fc0c810d82f446f4188471920face5aad540f0e4d1deb42e7707bc595e84
+extract_version: 1
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 41, 42]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 25]
+    6: [42, 43]
+    7: [0, 1, 2, 36, 37]
+    8: [0, 1, 2, 10]
+quality:
+  words: 1215
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

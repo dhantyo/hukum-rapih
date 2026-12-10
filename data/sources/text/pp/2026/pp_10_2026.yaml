@@ -1,0 +1,28 @@
+id: pp_10_2026
+jenis: pp
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_10_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413045/PP%20Nomor%2010%20Tahun%202026.pdf
+sha256: 1351ad74300cde8dde1c154f6d309405bde583230bd666495ba888f88cae9186
+extract_version: 1
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 6]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 25]
+    5: [35, 36]
+    6: [0, 1, 2, 10]
+quality:
+  words: 781
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

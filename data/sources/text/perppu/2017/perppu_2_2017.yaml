@@ -1,0 +1,22 @@
+id: perppu_2_2017
+jenis: perppu
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perppu-2017/perppu_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/42660/Perpu%20Nomor%202%20Tahun%202017.pdf
+sha256: 9e94724cb08b9c8572886f4f504cdabda58fe684c5f6f77de9ef3261f5389a8c
+extract_version: 1
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3278
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
