@@ -1,6 +1,6 @@
 # PP: stored texts
 
-50 of 2,457 mapped files read: ✅ 46 · 🟡 4 · 🔴 0 · ⛔ 0.
+50 of 2,457 files read: ✅ 46 · 🟡 4 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (4)
