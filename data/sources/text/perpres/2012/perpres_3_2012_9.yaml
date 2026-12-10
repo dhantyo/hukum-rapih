@@ -1,0 +1,24 @@
+id: perpres_3_2012_9
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_9.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249243/PERPRES%203-2012%20LAMP9.pdf
+sha256: c67a8c57738ef3ec900d025611eb9a1c536de7396af569a278ea2e03df28e2aa
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1750
+  known: 0.884
+  low_pages: [4]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 4: under 70% of its words known']
