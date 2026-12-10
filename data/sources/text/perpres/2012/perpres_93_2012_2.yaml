@@ -1,0 +1,26 @@
+id: perpres_93_2012_2
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_93_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250231/Peraturan%20Presiden%20No%2093%20Tahun%202012%20-%20Lamp..pdf
+sha256: 0c5d80bd4a428fa8926399e0185cb8450cd06a9069cf47da90598efe3c70e7d4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2909
+  known: 0.778
+  low_pages: [10, 11, 12, 13, 14]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 10: under 70% of its words known', 'page 11: under 70% of
+    its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of its words known',
+  'page 14: under 70% of its words known']
