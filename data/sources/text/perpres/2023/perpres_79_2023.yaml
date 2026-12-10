@@ -1,0 +1,39 @@
+id: perpres_79_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_79_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331723/Perpres%20Nomor%2079%20Tahun%202023.pdf
+sha256: 6eb281b443d1d1831d7d9a0553a2f81c926b3b882828dae4a030a1a398ba8dc1
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 40, 41]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 44, 45]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 44, 45]
+    9: [0, 1, 2, 43, 44]
+    10: [0, 1, 2, 42, 43]
+    11: [0, 1, 2, 40, 41]
+    12: [0, 1, 2, 45, 46]
+    13: [0, 1, 2, 42, 43]
+    14: [0, 1, 2, 36, 37]
+    15: [0, 1, 2, 25]
+quality:
+  words: 2668
+  known: 0.948
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
