@@ -1,0 +1,24 @@
+id: pp_1_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91063/PP%20Nomor%201%20Tahun%202019.pdf
+sha256: f95ffdada861eadad276d752bfb9978ca51c4ad61a8eede5418c8fd749d9184a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1942
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

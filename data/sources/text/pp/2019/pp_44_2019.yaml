@@ -1,0 +1,27 @@
+id: pp_44_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_44_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/101293/PP%20Nomor%2044%20Tahun%202019.pdf
+sha256: 0cb23b5611a7108e797660162426ec51b8ec21d10c32f95790b4e0bc3bd83652
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 24]
+quality:
+  words: 385
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

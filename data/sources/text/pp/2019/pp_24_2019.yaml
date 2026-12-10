@@ -1,0 +1,44 @@
+id: pp_24_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_24_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95810/PP%20Nomor%2024%20Tahun%202019.pdf
+sha256: 7f798428f423c32b1eeb47e890f66ead0a9870e3307e1644affb7afa876cf032
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 31, 32]
+    7: [32, 33]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 2, 32, 33]
+    10: [0, 1, 2, 30, 31]
+    11: [0, 1, 2, 25]
+    12: [30, 31]
+    13: [0, 1, 2, 31, 32]
+    14: [0, 1, 2, 31, 32]
+    15: [0, 1, 2, 32, 33]
+    16: [0, 1, 2, 33, 34]
+    17: [0, 1, 2, 31, 32]
+    18: [33, 34]
+    19: [0, 1, 2, 31, 32]
+    20: [0, 1, 2, 8]
+quality:
+  words: 2283
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
