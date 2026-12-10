@@ -1,0 +1,24 @@
+id: perpres_104_2012
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_104_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250438/Peraturan%20Presiden%20No%20104%20Tahun%202012.pdf
+sha256: 75dccfdedfcc4d9d169b3bc4cb1aded393145bfde6215f987b552ed1fc01d987
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1066
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
