@@ -1,0 +1,34 @@
+id: pp_19_2019_6
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_19_2019_6.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94029/PP%20Nomor%2019%20Tahun%202019%20-%20Lamp.%20V.pdf
+sha256: 75517d76cf8f9ebd29cf22f7994a6e1321c80764535047d2b28726caf8591000
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 51]
+    2: [0, 1, 2, 45]
+    3: [0, 1, 2, 39]
+    4: [0, 1, 2, 34]
+    5: [0, 1, 2, 45]
+    6: [0, 1, 2, 26]
+    7: [0, 1, 2, 49]
+    8: [0, 1, 2, 26]
+    9: [0, 1, 2]
+quality:
+  words: 250
+  known: 0.972
+  low_pages: []
+  blank_pages: [3, 4, 6, 8]
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 8: a picture and no text']
