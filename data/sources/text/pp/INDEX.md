@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,350 of 2,457 files read: ✅ 2,231 · 🟡 119 · 🔴 0 · ⛔ 0.
+2,375 of 2,457 files read: ✅ 2,254 · 🟡 121 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (119)
+## To read again (121)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -21,6 +21,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
 - 🟡 [pp_1_1996](1996/pp_1_1996.txt) · 13 pages · 86.5%: 86% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
+- 🟡 [pp_30_1996](1996/pp_30_1996.txt) · 12 pages · 88.3%: 88% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%: 89% of the words are known
 - 🟡 [pp_49_1999](1999/pp_49_1999.txt) · 12 pages · 88.8%: 89% of the words are known
@@ -35,6 +36,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 - 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
+- 🟡 [pp_43_1996](1996/pp_43_1996.txt) · 10 pages · 89.9%: 90% of the words are known; page 7: under 70% of its words known
 - 🟡 [pp_82_1998](1998/pp_82_1998.txt) · 10 pages · 91.6%: page 3: under 70% of its words known; page 4: under 70% of its words known
 - 🟡 [pp_40_2004](2004/pp_40_2004.txt) · 7 pages · 92.2%: page 7: under 70% of its words known
 - 🟡 [pp_50_2020](2020/pp_50_2020.txt) · 14 pages · 92.7%: page 12: under 70% of its words known
@@ -2544,9 +2546,11 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_47_1997](1997/pp_47_1997.txt) · 74 pages · 98.9%
 - ✅ [pp_48_1997](1997/pp_48_1997.txt) · 5 pages · 99.9%
 
-## 1996 (12)
+## 1996 (37)
 
 - 🟡 [pp_1_1996](1996/pp_1_1996.txt) · 13 pages · 86.5%
+- ✅ [pp_2_1996](1996/pp_2_1996.txt) · 9 pages · 99.6%
+- ✅ [pp_3_1996](1996/pp_3_1996.txt) · 7 pages · 98.0%
 - ✅ [pp_10_1996](1996/pp_10_1996.txt) · 6 pages · 99.9%
 - ✅ [pp_11_1996](1996/pp_11_1996.txt) · 6 pages · 99.2%
 - ✅ [pp_12_1996](1996/pp_12_1996.txt) · 8 pages · 99.7%
@@ -2558,3 +2562,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_18_1996](1996/pp_18_1996.txt) · 7 pages · 99.2%
 - ✅ [pp_19_1996](1996/pp_19_1996.txt) · 8 pages · 99.7%
 - ✅ [pp_20_1996](1996/pp_20_1996.txt) · 8 pages · 99.4%
+- ✅ [pp_21_1996](1996/pp_21_1996.txt) · 25 pages · 98.1%
+- ✅ [pp_22_1996](1996/pp_22_1996.txt) · 10 pages · 99.8%
+- ✅ [pp_23_1996](1996/pp_23_1996.txt) · 22 pages · 99.4%
+- ✅ [pp_24_1996](1996/pp_24_1996.txt) · 10 pages · 99.7%
+- ✅ [pp_26_1996](1996/pp_26_1996.txt) · 6 pages · 99.8%
+- ✅ [pp_27_1996](1996/pp_27_1996.txt) · 13 pages · 99.7%
+- ✅ [pp_28_1996](1996/pp_28_1996.txt) · 22 pages · 99.6%
+- ✅ [pp_29_1996](1996/pp_29_1996.txt) · 8 pages · 99.6%
+- 🟡 [pp_30_1996](1996/pp_30_1996.txt) · 12 pages · 88.3%
+- ✅ [pp_31_1996](1996/pp_31_1996.txt) · 9 pages · 98.2%
+- ✅ [pp_32_1996](1996/pp_32_1996.txt) · 28 pages · 99.4%
+- ✅ [pp_33_1996](1996/pp_33_1996.txt) · 32 pages · 97.4%
+- ✅ [pp_34_1996](1996/pp_34_1996.txt) · 31 pages · 99.8%
+- ✅ [pp_35_1996](1996/pp_35_1996.txt) · 8 pages · 99.2%
+- ✅ [pp_36_1996](1996/pp_36_1996.txt) · 7 pages · 99.2%
+- ✅ [pp_37_1996](1996/pp_37_1996.txt) · 28 pages · 98.9%
+- ✅ [pp_38_1996](1996/pp_38_1996.txt) · 17 pages · 93.6%
+- ✅ [pp_39_1996](1996/pp_39_1996.txt) · 17 pages · 92.2%
+- ✅ [pp_40_1996](1996/pp_40_1996.txt) · 64 pages · 99.5%
+- ✅ [pp_41_1996](1996/pp_41_1996.txt) · 11 pages · 99.9%
+- ✅ [pp_42_1996](1996/pp_42_1996.txt) · 7 pages · 94.8%
+- 🟡 [pp_43_1996](1996/pp_43_1996.txt) · 10 pages · 89.9%
+- ✅ [pp_44_1996](1996/pp_44_1996.txt) · 15 pages · 95.1%
