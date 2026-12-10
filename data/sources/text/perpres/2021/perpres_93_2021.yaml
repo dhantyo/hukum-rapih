@@ -1,0 +1,35 @@
+id: perpres_93_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_93_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/173476/Perpres%20Nomor%2093%20Tahun%202021.pdf
+sha256: 63b26d802cc4ce164321cf63c78c65c63bf6998740ee1bf8ed32a1d49c55a8ec
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 42, 43]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 40, 41]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 37, 38]
+    10: [0, 1, 2, 30, 31]
+    11: [0, 1, 2, 25]
+quality:
+  words: 1598
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
