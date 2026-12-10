@@ -1,0 +1,32 @@
+id: uu_4_2022
+jenis: uu
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/196469/UU%20Nomor%204%20Tahun%202022.pdf
+sha256: 5d824eac3b9f4c59ee2ca43d924da244aa874e978c437d9fcf702f938e8445cc
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 8]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 25, 26]
+    6: [0, 1, 2, 24]
+    7: [34, 35]
+    8: [0, 1, 2, 21]
+quality:
+  words: 906
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
