@@ -18,6 +18,7 @@ from enum import StrEnum
 from itertools import accumulate
 from pathlib import Path
 
+from ..textstore import StoredPdf, stored_lines
 from .lines import Kind, Line, classify, normalise
 from .ocr_fix import Fixes
 
@@ -1003,12 +1004,12 @@ def parse_files(files: Sequence[list[str]], observe: Observer = ignore) -> Docum
     return ctx.doc
 
 
-def parse_pdf(pdf: Path, extra: Sequence[Path] = (), stats: dict | None = None) -> Document:
+def parse_pdf(pdf: Path | StoredPdf, extra: Sequence[Path | StoredPdf] = (), stats: dict | None = None) -> Document:
     """``extra``: further PDFs of the same law read after it, such as a Penjelasan that BPK
-    publishes as a separate file (UU 19/2003) or a treaty the law ratifies (UU 13/2014).
+    publishes as a separate file (UU 19/2003) or a treaty the law ratifies (UU 13/2014). A
+    ``StoredPdf`` is read from the text store alone (decision 0033).
     ``stats``: filled by the page reading (OCR pages, the header/footer lines cut by position,
     ...) and with the cleaned ``lines`` the parser read, for a caller that wants to see them."""
-    from ..textstore import stored_lines
     from .extract import clean_lines, page_lines
 
     stats = stats if stats is not None else {}

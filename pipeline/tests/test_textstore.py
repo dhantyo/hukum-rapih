@@ -89,6 +89,37 @@ def test_the_parser_reads_a_stored_pdf_as_it_reads_the_pdf_itself(tmp_path, monk
     assert stored == read
 
 
+def test_a_law_whose_files_the_store_holds_is_reparsed_without_a_download(tmp_path, monkeypatch):
+    import urllib.request
+
+    from recfactory import make_record
+
+    from hukum_rapih.records import load_record, save_record
+    from hukum_rapih.sources import peraturan_bpk as bpk
+    from hukum_rapih.sources.peraturan_go_id import convert_pdf
+
+    pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW, ["Pasal 1", "Satu ayat.", "Pasal 2", "Dua ayat."])
+    archive(monkeypatch, {"pp_5_2020": pdf})
+    data = tmp_path / "data"
+    list(textstore.run(data / "sources/text", ("pp",)))
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(data / "sources/text"))
+    sha = hashlib.sha256(pdf.read_bytes()).hexdigest()
+    rec = make_record("pp_5_2020", tanggal_penetapan="2020-05-01", bpk={"id": 1, "files": [
+        {"url": "u", "bpk_file_id": 1, "filename": "f.pdf", "sha256": sha}]})     # no archive.org copy
+    path = bpk.record_path(data, rec["id"])
+    path.parent.mkdir(parents=True)
+    save_record(path, rec)
+    monkeypatch.setattr(urllib.request, "urlretrieve", lambda *a: pytest.fail("downloaded"))
+
+    assert list(bpk.reparse(data)) == ["ok   pp_5_2020: reparsed, from the text store, 2 pasal"]
+    version = load_record(path)["versions"][0]
+    assert version["pdf_sha256"] == sha
+    from_pdf = make_record("pp_5_2020", tanggal_penetapan="2020-05-01")
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", "off")
+    convert_pdf(pdf, from_pdf, tmp_path / "from_pdf", source=bpk.SOURCE)
+    assert (path.parent / version["text"]).read_text() == (tmp_path / "from_pdf" / version["text"]).read_text()
+
+
 def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):
     pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW)
     archive(monkeypatch, {"pp_5_2020": pdf})

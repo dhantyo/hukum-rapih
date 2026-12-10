@@ -37,7 +37,7 @@ import tempfile
 import time
 from collections.abc import Iterator
 from pathlib import Path
-from typing import Literal
+from typing import Literal, NamedTuple
 
 import httpx
 import yaml
@@ -185,11 +185,31 @@ def _by_sha256(root: Path) -> dict[str, Path]:
     return out
 
 
-def stored_lines(pdf: Path, stats: dict) -> list[list[str]] | None:
-    """``page_lines(pdf, stats)`` from the store, without reading the PDF's pages again, when the
-    store holds a current text of these exact bytes; else None."""
+class StoredPdf(NamedTuple):
+    """A PDF known only by its sha256, whose current text the store holds (``stored_pdf``): the
+    parser reads its pages from the store, so it is converted without its bytes."""
+
+    sha256: str
+
+
+def _stored_meta(sha256: str) -> Path | None:
     root = store_dir()
-    meta = _by_sha256(root).get(file_sha256(pdf)) if root and root.is_dir() else None
+    return _by_sha256(root).get(sha256) if root and root.is_dir() else None
+
+
+def stored_pdf(sha256: str | None) -> StoredPdf | None:
+    """The PDF of these bytes as a ``StoredPdf``, when the store holds its current text."""
+    return StoredPdf(sha256) if sha256 and _stored_meta(sha256) else None
+
+
+def sha256_of(pdf: Path | StoredPdf) -> str:
+    return pdf.sha256 if isinstance(pdf, StoredPdf) else file_sha256(pdf)
+
+
+def stored_lines(pdf: Path | StoredPdf, stats: dict) -> list[list[str]] | None:
+    """``page_lines(pdf, stats)`` from the store, without reading the PDF's pages again, when the
+    store holds a current text of these exact bytes; else None (never for a ``StoredPdf``)."""
+    meta = _stored_meta(sha256_of(pdf))
     return lines_of(meta, stats) if meta else None
 
 

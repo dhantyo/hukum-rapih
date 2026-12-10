@@ -28,6 +28,7 @@ from . import USER_AGENT
 from .pdf.extract import Page
 from .textstore import (
     JENIS,
+    JUDGE_VERSION,
     PAGE_END,
     Checked,
     StoredText,
@@ -159,8 +160,9 @@ def apply(data_dir: Path) -> Iterator[str]:
 # ---- the queue -----------------------------------------------------------------------------
 
 def pages_to_check(s: StoredText) -> list[int]:
-    """The pages of a poor or bad text that look poorly read and no model compared yet."""
-    if s.verdict not in ("poor", "bad") or s.quality is None:
+    """The pages of a poor or bad text that look poorly read and no model compared yet. A text
+    judged by an older ``JUDGE_VERSION`` waits for the text store to judge it again."""
+    if s.verdict not in ("poor", "bad") or s.quality is None or s.judge_version < JUDGE_VERSION:
         return []
     done = {*s.checked.pages(), *s.checked.unreadable} if s.checked else set()
     return sorted({*s.quality.low_pages, *s.quality.blank_pages} - done)
