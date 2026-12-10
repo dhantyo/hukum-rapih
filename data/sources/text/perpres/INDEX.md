@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,099 of 3,689 files read: ✅ 2,658 · 🟡 329 · 🔴 112 · ⛔ 0.
+3,124 of 3,689 files read: ✅ 2,683 · 🟡 329 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (441)
@@ -3568,10 +3568,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_87_2010](2010/perpres_87_2010.txt) · 3 pages · 100.0%
 - ✅ [perpres_88_2010](2010/perpres_88_2010.txt) · 6 pages · 100.0%
 
-## 2009 (29)
+## 2009 (54)
 
 - ✅ [perpres_1_2009](2009/perpres_1_2009.txt) · 6 pages · 99.7%
 - ✅ [perpres_2_2009](2009/perpres_2_2009.txt) · 9 pages · 100.0%
+- ✅ [perpres_3_2009](2009/perpres_3_2009.txt) · 13 pages · 100.0%
+- ✅ [perpres_4_2009](2009/perpres_4_2009.txt) · 8 pages · 100.0%
 - ✅ [perpres_10_2009](2009/perpres_10_2009.txt) · 5 pages · 100.0%
 - ✅ [perpres_11_2009](2009/perpres_11_2009.txt) · 4 pages · 100.0%
 - ✅ [perpres_12_2009](2009/perpres_12_2009.txt) · 6 pages · 99.9%
@@ -3599,3 +3601,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_34_2009](2009/perpres_34_2009.txt) · 3 pages · 100.0%
 - ✅ [perpres_35_2009](2009/perpres_35_2009.txt) · 3 pages · 100.0%
 - ✅ [perpres_36_2009](2009/perpres_36_2009.txt) · 3 pages · 95.6%
+- ✅ [perpres_37_2009](2009/perpres_37_2009.txt) · 3 pages · 96.8%
+- ✅ [perpres_38_2009](2009/perpres_38_2009.txt) · 3 pages · 100.0%
+- ✅ [perpres_39_2009](2009/perpres_39_2009.txt) · 5 pages · 100.0%
+- ✅ [perpres_40_2009](2009/perpres_40_2009.txt) · 9 pages · 99.7%
+- ✅ [perpres_41_2009](2009/perpres_41_2009.txt) · 5 pages · 100.0%
+- ✅ [perpres_42_2009](2009/perpres_42_2009.txt) · 8 pages · 100.0%
+- ✅ [perpres_43_2009](2009/perpres_43_2009.txt) · 8 pages · 99.8%
+- ✅ [perpres_44_2009](2009/perpres_44_2009.txt) · 12 pages · 100.0%
+- ✅ [perpres_45_2009](2009/perpres_45_2009.txt) · 7 pages · 99.4%
+- ✅ [perpres_46_2009](2009/perpres_46_2009.txt) · 3 pages · 100.0%
+- ✅ [perpres_47_2009](2009/perpres_47_2009.txt) · 47 pages · 99.9%
+- ✅ [perpres_48_2009](2009/perpres_48_2009.txt) · 4 pages · 98.5%
+- ✅ [perpres_49_2009](2009/perpres_49_2009.txt) · 3 pages · 97.0%
+- ✅ [perpres_51_2009](2009/perpres_51_2009.txt) · 5 pages · 99.2%
+- ✅ [perpres_52_2009](2009/perpres_52_2009.txt) · 6 pages · 99.2%
+- ✅ [perpres_53_2009](2009/perpres_53_2009.txt) · 25 pages · 97.5%
+- ✅ [perpres_53_2009_2](2009/perpres_53_2009_2.txt) · 19 pages · 95.9%
+- ✅ [perpres_54_2009](2009/perpres_54_2009.txt) · 16 pages · 96.8%
+- ✅ [perpres_55_2009](2009/perpres_55_2009.txt) · 3 pages · 97.1%
+- ✅ [perpres_56_2009](2009/perpres_56_2009.txt) · 4 pages · 99.5%
+- ✅ [perpres_57_2009](2009/perpres_57_2009.txt) · 8 pages · 90.6%
+- ✅ [perpres_58_2009](2009/perpres_58_2009.txt) · 4 pages · 96.1%
+- ✅ [perpres_59_2009](2009/perpres_59_2009.txt) · 5 pages · 92.7%
