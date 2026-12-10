@@ -1,0 +1,33 @@
+id: uu_17_2025_2
+jenis: uu
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2025/uu_17_2025_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401738/UU%20Nomor%2017%20Tahun%202025%20-%20Lampiran.pdf
+sha256: ea849b749369e7b3b7798f1b9195f6ba6759d85a863d397c009f9bb23cf73dee
+extract_version: 1
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 82]
+    2: [0, 1, 2, 46, 47]
+    3: [0, 1, 2, 49]
+    4: [0, 1, 2, 48]
+    5: [0, 1, 2, 50]
+    6: [0, 1, 2, 47, 48]
+    7: [0, 1, 2, 50]
+    8: [0, 1, 2, 48, 49]
+    9: [0, 1, 2, 44]
+    10: [0, 1, 2, 52]
+    11: [35]
+quality:
+  words: 1866
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

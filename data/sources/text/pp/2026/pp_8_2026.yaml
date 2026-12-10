@@ -1,0 +1,28 @@
+id: pp_8_2026
+jenis: pp
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_8_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411502/PP%20Nomor%208%20Tahun%202026.pdf
+sha256: 4956fb9663d8fdc46529c78ca039ecbfcf99cf73de42dd1e83105aab0bde8a3e
+extract_version: 1
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 6]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 44, 45]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 25]
+    5: [32, 33]
+    6: [0, 1, 2, 10]
+quality:
+  words: 786
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

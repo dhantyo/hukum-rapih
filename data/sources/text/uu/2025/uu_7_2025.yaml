@@ -1,0 +1,30 @@
+id: uu_7_2025
+jenis: uu
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2025/uu_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393549/UU%20Nomor%207%20Tahun%202025.pdf
+sha256: 85b0ce5de520e0f537b44ce271b062afee75bc418b8e73d84709669f78bad8e0
+extract_version: 1
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 40, 41]
+    5: [0, 1, 2, 25]
+    6: [39, 40]
+    7: [0, 1, 2, 30, 31]
+    8: [0, 1, 2, 8]
+quality:
+  words: 953
+  known: 0.974
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

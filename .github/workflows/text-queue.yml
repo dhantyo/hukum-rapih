@@ -1,0 +1,54 @@
+name: Collect the text-page queue
+
+# Writes the queue the agent routine reads (decisions 0022, 0034): the pages of the text store
+# (decision 0033) that look poorly read, worst texts first, each with a picture of the page and
+# its rows as stored (`hukum-rapih text-queue`, pipeline/src/hukum_rapih/text_queue.py). Texts
+# already queued for the same pages are skipped; entries no longer wanted are removed. The PDFs
+# stay on the runner; the pictures go to the `queue` branch only; this workflow never writes main.
+on:
+  schedule:
+    - cron: "43 21 * * *"   # daily, 04:43 WIB, after the day's text-store batches
+  workflow_dispatch:
+
+permissions:
+  contents: write # pushes the queue branch
+
+concurrency:
+  group: queue-branch # one writer of the queue branch at a time (queue-collect.yml too)
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: cd pipeline && uv sync
+      - name: Check out the queue branch
+        run: |
+          git config user.name "hukum-rapih bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q origin queue; then
+            git worktree add -q -B queue "$RUNNER_TEMP/queue" FETCH_HEAD
+          else
+            git worktree add -q --orphan -b queue "$RUNNER_TEMP/queue"   # the first run
+          fi
+      - name: Collect
+        run: |
+          set -o pipefail
+          cd pipeline
+          uv run hukum-rapih text-queue "$RUNNER_TEMP/queue" | tee "$RUNNER_TEMP/collect.log"
+      - name: Push the queue
+        if: always()
+        run: |
+          grep -E '^(ok|gone|FAIL)' "$RUNNER_TEMP/collect.log" >> "$GITHUB_STEP_SUMMARY" || true
+          cd "$RUNNER_TEMP/queue"
+          git add queue/text-pages/   # collect always leaves the folder; removals are staged too
+          if git diff --cached --quiet; then
+            echo "queue unchanged" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          n=$(git diff --cached --name-only -- '*.yaml' | wc -l)
+          git commit -qm "queue/text-pages: $n text(s) written or removed"
+          git push -q origin HEAD:refs/heads/queue

@@ -1,0 +1,41 @@
+id: pp_24_2025
+jenis: pp
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_24_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381828/PP%20Nomor%2024%20Tahun%202025.pdf
+sha256: 0c3d85ac0ad0eba98742d1097f0ced9fbe59584df23fff9731b66d8db989981e
+extract_version: 1
+read_on: '2026-12-10'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 39, 40]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 41, 42]
+    11: [0, 1, 2, 39, 40]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 25]
+    15: [40, 41]
+    16: [0, 1, 2, 38, 39]
+    17: [0, 1, 2, 32, 33]
+    18: [0, 1, 2, 33, 34]
+    19: [0, 1, 2, 16]
+quality:
+  words: 2805
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
