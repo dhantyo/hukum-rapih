@@ -1,0 +1,24 @@
+id: perpres_26_2015
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_26_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257645/Perpres%20Nomor%2026%20Tahun%202015.pdf
+sha256: a3f3e6d9237bbd2c66fa77b4a87c0e767ada3e61c4bade6039c07f64d1d6565d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1609
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
