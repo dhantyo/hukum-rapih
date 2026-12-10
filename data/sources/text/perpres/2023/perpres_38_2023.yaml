@@ -1,0 +1,44 @@
+id: perpres_38_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_38_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/307434/Perpres%20Nomor%2038%20Tahun%202023.pdf
+sha256: ee04410dc6f8bccd858cb55d15ac0f6c88f67fb0b12f1f50e8961b8043060a12
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 42, 43]
+    6: [0, 1, 2, 44, 45]
+    7: [0, 1, 2, 45, 46]
+    8: [0, 1, 2, 43, 44]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 47, 48]
+    11: [0, 1, 2, 42, 43]
+    12: [0, 1, 2, 38, 39]
+    13: [0, 1, 2, 37, 38]
+    14: [0, 1, 2, 34, 35]
+    15: [0, 1, 2, 38, 39]
+    16: [0, 1, 2, 32, 33]
+    17: [0, 1, 2, 33, 34]
+    18: [0, 1, 2, 38, 39]
+    19: [0, 1, 2, 40, 41]
+    20: [0, 1, 2, 25]
+quality:
+  words: 3400
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

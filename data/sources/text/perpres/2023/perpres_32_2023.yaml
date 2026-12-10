@@ -1,0 +1,32 @@
+id: perpres_32_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_32_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/307255/Perpres%20Nomor%2032%20Tahun%202023.pdf
+sha256: 4af2cfa2e90ca8a801d6a34d782c075335366ce24408fadcac47eab7fbcd506e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 33, 34]
+    7: [0, 1, 2, 25]
+    8: [42]
+quality:
+  words: 1151
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
