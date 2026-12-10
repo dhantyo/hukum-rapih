@@ -1,0 +1,28 @@
+id: perpres_104_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_104_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/143848/Perpres%20Nomor%20104%20Tahun%202020.pdf
+sha256: a76aa3ed4dcea89b82d76b54c1efad20e37883f9bac5902925d65beacbc489ae
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 34, 35]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 25]
+quality:
+  words: 509
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

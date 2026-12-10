@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-1,049 of 3,689 files read: ✅ 836 · 🟡 128 · 🔴 85 · ⛔ 0.
+1,074 of 3,689 files read: ✅ 861 · 🟡 128 · 🔴 85 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (213)
@@ -1111,7 +1111,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_133_2022](2022/perpres_133_2022.txt) · 10 pages · 99.6%
 - ✅ [perpres_134_2022](2022/perpres_134_2022.txt) · 675 pages · 95.4%
 
-## 2021 (172)
+## 2021 (175)
 
 - ✅ [perpres_1_2021](2021/perpres_1_2021.txt) · 22 pages · 99.4%
 - ✅ [perpres_2_2021](2021/perpres_2_2021.txt) · 6 pages · 96.3%
@@ -1128,6 +1128,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_7_2021](2021/perpres_7_2021.txt) · 9 pages · 99.3%
 - ✅ [perpres_7_2021_2](2021/perpres_7_2021_2.txt) · 113 pages · 95.3%
 - ✅ [perpres_8_2021](2021/perpres_8_2021.txt) · 54 pages · 98.8%
+- ✅ [perpres_9_2021](2021/perpres_9_2021.txt) · 31 pages · 99.8%
 - ✅ [perpres_11_2021](2021/perpres_11_2021.txt) · 22 pages · 95.5%
 - ✅ [perpres_12_2021](2021/perpres_12_2021.txt) · 47 pages · 98.2%
 - ✅ [perpres_14_2021](2021/perpres_14_2021.txt) · 10 pages · 96.6%
@@ -1251,6 +1252,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_95_2021](2021/perpres_95_2021.txt) · 5 pages · 98.9%
 - ✅ [perpres_96_2021](2021/perpres_96_2021.txt) · 5 pages · 98.7%
 - ✅ [perpres_97_2021](2021/perpres_97_2021.txt) · 22 pages · 99.8%
+- ✅ [perpres_98_2021](2021/perpres_98_2021.txt) · 68 pages · 96.4%
+- ✅ [perpres_99_2021](2021/perpres_99_2021.txt) · 6 pages · 99.0%
 - ✅ [perpres_100_2021](2021/perpres_100_2021.txt) · 6 pages · 93.9%
 - ✅ [perpres_101_2021](2021/perpres_101_2021.txt) · 6 pages · 92.9%
 - ✅ [perpres_102_2021](2021/perpres_102_2021.txt) · 6 pages · 98.6%
@@ -1285,3 +1288,28 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_115_2021_4](2021/perpres_115_2021_4.txt) · 96 pages · 94.2%
 - ✅ [perpres_116_2021](2021/perpres_116_2021.txt) · 5 pages · 98.8%
 - ✅ [perpres_117_2021](2021/perpres_117_2021.txt) · 6 pages · 97.5%
+
+## 2020 (22)
+
+- ✅ [perpres_10_2020](2020/perpres_10_2020.txt) · 9 pages · 98.8%
+- ✅ [perpres_100_2020](2020/perpres_100_2020.txt) · 14 pages · 98.2%
+- ✅ [perpres_101_2020](2020/perpres_101_2020.txt) · 4 pages · 99.5%
+- ✅ [perpres_101_2020_2](2020/perpres_101_2020_2.txt) · 36 pages · 98.6%
+- ✅ [perpres_102_2020](2020/perpres_102_2020.txt) · 10 pages · 99.6%
+- ✅ [perpres_103_2020](2020/perpres_103_2020.txt) · 13 pages · 99.3%
+- ✅ [perpres_104_2020](2020/perpres_104_2020.txt) · 4 pages · 99.6%
+- ✅ [perpres_105_2020](2020/perpres_105_2020.txt) · 4 pages · 98.5%
+- ✅ [perpres_105_2020_2](2020/perpres_105_2020_2.txt) · 7 pages · 94.3%
+- ✅ [perpres_106_2020](2020/perpres_106_2020.txt) · 15 pages · 99.8%
+- ✅ [perpres_107_2020](2020/perpres_107_2020.txt) · 29 pages · 99.7%
+- ✅ [perpres_108_2020](2020/perpres_108_2020.txt) · 11 pages · 97.2%
+- ✅ [perpres_109_2020](2020/perpres_109_2020.txt) · 20 pages · 94.2%
+- ✅ [perpres_110_2020](2020/perpres_110_2020.txt) · 5 pages · 99.6%
+- ✅ [perpres_111_2020](2020/perpres_111_2020.txt) · 4 pages · 99.3%
+- ✅ [perpres_112_2020](2020/perpres_112_2020.txt) · 9 pages · 99.8%
+- ✅ [perpres_113_2020](2020/perpres_113_2020.txt) · 10 pages · 99.5%
+- ✅ [perpres_114_2020](2020/perpres_114_2020.txt) · 23 pages · 97.5%
+- ✅ [perpres_115_2020](2020/perpres_115_2020.txt) · 10 pages · 95.4%
+- ✅ [perpres_116_2020](2020/perpres_116_2020.txt) · 35 pages · 99.6%
+- ✅ [perpres_117_2020](2020/perpres_117_2020.txt) · 7 pages · 99.2%
+- ✅ [perpres_118_2020](2020/perpres_118_2020.txt) · 16 pages · 99.3%

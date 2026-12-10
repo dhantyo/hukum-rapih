@@ -1,0 +1,44 @@
+id: perpres_109_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_109_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/144967/Perpres%20Nomor%20109%20Tahun%202020.pdf
+sha256: b53b4020f2fe1d65b52c24108e67b9b2519f95ef148e1197762b60069bff4a22
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 40, 41]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 25]
+    8: [35, 36]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 36, 37]
+    12: [0, 1, 2, 39, 40]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 33, 34]
+    15: [0, 1, 2, 34, 35]
+    16: [0, 1, 2, 36, 37]
+    17: [0, 1, 2, 36, 37]
+    18: [0, 1, 2, 37, 38]
+    19: [0, 1, 2, 33, 34]
+    20: [0, 1, 2, 22]
+quality:
+  words: 3132
+  known: 0.942
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

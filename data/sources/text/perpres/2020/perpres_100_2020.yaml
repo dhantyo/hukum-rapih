@@ -1,0 +1,38 @@
+id: perpres_100_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_100_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140460/Perpres%20Nomor%20100%20Tahun%202020.pdf
+sha256: 257903ed202b597166b3d919555fc40c1f1ad8a5102726998a16fe17d34005f0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 38, 39]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 25]
+    10: [41, 42]
+    11: [0, 1, 2, 35, 36]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 35, 36]
+    14: [0, 1, 2, 25]
+quality:
+  words: 1916
+  known: 0.982
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

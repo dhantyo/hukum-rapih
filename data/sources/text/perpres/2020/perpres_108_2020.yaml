@@ -1,0 +1,35 @@
+id: perpres_108_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_108_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/143286/Perpres%20Nomor%20108%20Tahun%202020.pdf
+sha256: 7c5789f595062c573540edc7328c42146b3dc4b98ed1e54c65f22a4d53533c37
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 38, 39]
+    7: [37, 38]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 35, 36]
+    11: [0, 1, 2, 25]
+quality:
+  words: 1582
+  known: 0.972
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

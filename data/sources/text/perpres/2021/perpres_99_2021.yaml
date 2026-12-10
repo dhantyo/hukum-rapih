@@ -1,0 +1,30 @@
+id: perpres_99_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_99_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/180702/Perpres%20Nomor%2099%20Tahun%202021.pdf
+sha256: 3cea99bab7e7e807a72023c4049af059087d8d8d02629d97ac5b2f5a79f572f9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 27, 28]
+    4: [0, 1, 2, 26, 27]
+    5: [0, 1, 2, 25]
+    6: [33]
+quality:
+  words: 706
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,33 @@
+id: perpres_112_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_112_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/144982/Perpres%20Nomor%20112%20Tahun%202020.pdf
+sha256: d5141c777f26f263409402ca4b1f956a58eda6c4b567966d78df02d48c51884c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 25]
+quality:
+  words: 1196
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
