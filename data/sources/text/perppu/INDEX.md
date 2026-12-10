@@ -1,6 +1,6 @@
 # PERPPU: stored texts
 
-108 of 167 files read: ✅ 107 · 🟡 1 · 🔴 0 · ⛔ 0.
+133 of 167 files read: ✅ 132 · 🟡 1 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (1)
@@ -145,7 +145,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perppu_8_1963](1963/perppu_8_1963.txt) · 10 pages · 99.0%
 - ✅ [perppu_9_1963](1963/perppu_9_1963.txt) · 3 pages · 100.0%
 
-## 1962 (15)
+## 1962 (17)
 
 - ✅ [perppu_1_1962](1962/perppu_1_1962.txt) · 10 pages · 99.6%
 - ✅ [perppu_2_1962](1962/perppu_2_1962.txt) · 4 pages · 98.4%
@@ -154,6 +154,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perppu_5_1962](1962/perppu_5_1962.txt) · 25 pages · 99.5%
 - ✅ [perppu_6_1962](1962/perppu_6_1962.txt) · 6 pages · 99.5%
 - ✅ [perppu_7_1962](1962/perppu_7_1962.txt) · 13 pages · 99.4%
+- ✅ [perppu_8_1962](1962/perppu_8_1962.txt) · 11 pages · 99.6%
+- ✅ [perppu_9_1962](1962/perppu_9_1962.txt) · 7 pages · 99.4%
 - ✅ [perppu_10_1962](1962/perppu_10_1962.txt) · 3 pages · 99.7%
 - ✅ [perppu_11_1962](1962/perppu_11_1962.txt) · 8 pages · 98.7%
 - ✅ [perppu_12_1962](1962/perppu_12_1962.txt) · 3 pages · 99.4%
@@ -162,6 +164,35 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perppu_15_1962](1962/perppu_15_1962.txt) · 4 pages · 99.8%
 - ✅ [perppu_16_1962](1962/perppu_16_1962.txt) · 16 pages · 99.3%
 - ✅ [perppu_17_1962](1962/perppu_17_1962.txt) · 5 pages · 98.9%
+
+## 1961 (1)
+
+- ✅ [perppu_1_1961](1961/perppu_1_1961.txt) · 8 pages · 98.1%
+
+## 1960 (22)
+
+- ✅ [perppu_1_1960](1960/perppu_1_1960.txt) · 4 pages · 97.4%
+- ✅ [perppu_2_1960](1960/perppu_2_1960.txt) · 5 pages · 99.3%
+- ✅ [perppu_10_1960](1960/perppu_10_1960.txt) · 3 pages · 99.8%
+- ✅ [perppu_11_1960](1960/perppu_11_1960.txt) · 3 pages · 99.7%
+- ✅ [perppu_12_1960](1960/perppu_12_1960.txt) · 5 pages · 96.9%
+- ✅ [perppu_13_1960](1960/perppu_13_1960.txt) · 15 pages · 99.7%
+- ✅ [perppu_14_1960](1960/perppu_14_1960.txt) · 4 pages · 98.1%
+- ✅ [perppu_15_1960](1960/perppu_15_1960.txt) · 4 pages · 100.0%
+- ✅ [perppu_16_1960](1960/perppu_16_1960.txt) · 4 pages · 98.3%
+- ✅ [perppu_17_1960](1960/perppu_17_1960.txt) · 3 pages · 98.1%
+- ✅ [perppu_18_1960](1960/perppu_18_1960.txt) · 5 pages · 99.5%
+- ✅ [perppu_19_1960](1960/perppu_19_1960.txt) · 22 pages · 99.9%
+- ✅ [perppu_20_1960](1960/perppu_20_1960.txt) · 5 pages · 94.9%
+- ✅ [perppu_21_1960](1960/perppu_21_1960.txt) · 15 pages · 99.8%
+- ✅ [perppu_22_1960](1960/perppu_22_1960.txt) · 5 pages · 99.7%
+- ✅ [perppu_23_1960](1960/perppu_23_1960.txt) · 9 pages · 99.1%
+- ✅ [perppu_24_1960](1960/perppu_24_1960.txt) · 26 pages · 97.6%
+- ✅ [perppu_25_1960](1960/perppu_25_1960.txt) · 4 pages · 100.0%
+- ✅ [perppu_26_1960](1960/perppu_26_1960.txt) · 4 pages · 99.5%
+- ✅ [perppu_27_1960](1960/perppu_27_1960.txt) · 4 pages · 99.2%
+- ✅ [perppu_28_1960](1960/perppu_28_1960.txt) · 6 pages · 97.3%
+- ✅ [perppu_29_1960](1960/perppu_29_1960.txt) · 13 pages · 99.5%
 
 ## 1959 (29)
 
