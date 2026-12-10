@@ -1,9 +1,9 @@
 # PP: stored texts
 
-1,475 of 2,457 files read: ✅ 1,380 · 🟡 95 · 🔴 0 · ⛔ 0.
+1,525 of 2,457 files read: ✅ 1,428 · 🟡 97 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (95)
+## To read again (97)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -37,6 +37,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_58_2015](2015/pp_58_2015.txt) · 142 pages · 95.8%: page 116: under 70% of its words known
 - 🟡 [pp_20_2019_6](2019/pp_20_2019_6.txt) · 9 pages · 96.1%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
 - 🟡 [pp_9_2024_11](2024/pp_9_2024_11.txt) · 9 pages · 96.1%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
+- 🟡 [pp_76_2010](2010/pp_76_2010.txt) · 21 pages · 96.2%: page 20: under 70% of its words known
 - 🟡 [pp_24_2018_2](2018/pp_24_2018_2.txt) · 146 pages · 96.4%: page 35: a picture and no text
 - 🟡 [pp_9_2024_6](2024/pp_9_2024_6.txt) · 9 pages · 96.5%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
 - 🟡 [pp_19_2019_6](2019/pp_19_2019_6.txt) · 9 pages · 97.2%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
@@ -45,6 +46,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%: page 6: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; p
 - 🟡 [pp_19_2019_2](2019/pp_19_2019_2.txt) · 30 pages · 99.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
 - 🟡 [pp_68_2014_2](2014/pp_68_2014_2.txt) · 215 pages · 99.0%: page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 8: a picture and no text; page 
+- 🟡 [pp_7_2010](2010/pp_7_2010.txt) · 58 pages · 99.0%: page 4: under 70% of its words known
 - 🟡 [pp_9_2024_3](2024/pp_9_2024_3.txt) · 25 pages · 99.1%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
 - 🟡 [pp_18_2019_2](2019/pp_18_2019_2.txt) · 66 pages · 99.2%: page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
 - 🟡 [pp_18_2019_9](2019/pp_18_2019_9.txt) · 122 pages · 99.2%: page 3: a picture and no text; page 5: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
@@ -1591,11 +1593,15 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_78_2011](2011/pp_78_2011.txt) · 5 pages · 98.4%
 - ✅ [pp_79_2011](2011/pp_79_2011.txt) · 3 pages · 98.4%
 
-## 2010 (33)
+## 2010 (83)
 
 - ✅ [pp_1_2010](2010/pp_1_2010.txt) · 15 pages · 99.9%
 - ✅ [pp_2_2010](2010/pp_2_2010.txt) · 8 pages · 97.7%
 - ✅ [pp_3_2010](2010/pp_3_2010.txt) · 7 pages · 97.7%
+- ✅ [pp_4_2010](2010/pp_4_2010.txt) · 20 pages · 99.5%
+- ✅ [pp_5_2010](2010/pp_5_2010.txt) · 82 pages · 99.4%
+- ✅ [pp_6_2010](2010/pp_6_2010.txt) · 25 pages · 98.0%
+- 🟡 [pp_7_2010](2010/pp_7_2010.txt) · 58 pages · 99.0%
 - ✅ [pp_10_2010](2010/pp_10_2010.txt) · 35 pages · 99.8%
 - ✅ [pp_11_2010](2010/pp_11_2010.txt) · 16 pages · 99.7%
 - ✅ [pp_12_2010](2010/pp_12_2010.txt) · 35 pages · 96.9%
@@ -1626,3 +1632,49 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_38_2010](2010/pp_38_2010.txt) · 68 pages · 95.6%
 - ✅ [pp_39_2010](2010/pp_39_2010.txt) · 80 pages · 99.8%
 - ✅ [pp_40_2010](2010/pp_40_2010.txt) · 8 pages · 99.9%
+- ✅ [pp_41_2010](2010/pp_41_2010.txt) · 35 pages · 98.8%
+- ✅ [pp_42_2010](2010/pp_42_2010.txt) · 18 pages · 98.7%
+- ✅ [pp_43_2010](2010/pp_43_2010.txt) · 21 pages · 99.6%
+- ✅ [pp_44_2010](2010/pp_44_2010.txt) · 20 pages · 99.3%
+- ✅ [pp_45_2010](2010/pp_45_2010.txt) · 9 pages · 100.0%
+- ✅ [pp_46_2010](2010/pp_46_2010.txt) · 59 pages · 98.9%
+- ✅ [pp_47_2010](2010/pp_47_2010.txt) · 8 pages · 99.0%
+- ✅ [pp_48_2010](2010/pp_48_2010.txt) · 33 pages · 96.6%
+- ✅ [pp_49_2010](2010/pp_49_2010.txt) · 4 pages · 99.1%
+- ✅ [pp_50_2010](2010/pp_50_2010.txt) · 11 pages · 99.6%
+- ✅ [pp_51_2010](2010/pp_51_2010.txt) · 7 pages · 99.7%
+- ✅ [pp_52_2010](2010/pp_52_2010.txt) · 9 pages · 96.5%
+- ✅ [pp_53_2010](2010/pp_53_2010.txt) · 95 pages · 99.9%
+- ✅ [pp_54_2010](2010/pp_54_2010.txt) · 19 pages · 99.9%
+- ✅ [pp_55_2010](2010/pp_55_2010.txt) · 23 pages · 98.5%
+- ✅ [pp_56_2010](2010/pp_56_2010.txt) · 17 pages · 99.9%
+- ✅ [pp_57_2010](2010/pp_57_2010.txt) · 16 pages · 99.7%
+- ✅ [pp_58_2010](2010/pp_58_2010.txt) · 15 pages · 99.9%
+- ✅ [pp_59_2010](2010/pp_59_2010.txt) · 16 pages · 98.9%
+- ✅ [pp_60_2010](2010/pp_60_2010.txt) · 5 pages · 99.5%
+- ✅ [pp_61_2010](2010/pp_61_2010.txt) · 21 pages · 99.4%
+- ✅ [pp_62_2010](2010/pp_62_2010.txt) · 14 pages · 96.3%
+- ✅ [pp_63_2010](2010/pp_63_2010.txt) · 4 pages · 98.0%
+- ✅ [pp_64_2010](2010/pp_64_2010.txt) · 26 pages · 99.0%
+- ✅ [pp_65_2010](2010/pp_65_2010.txt) · 4 pages · 100.0%
+- ✅ [pp_66_2010](2010/pp_66_2010.txt) · 46 pages · 99.4%
+- ✅ [pp_67_2010](2010/pp_67_2010.txt) · 4 pages · 99.7%
+- ✅ [pp_68_2010](2010/pp_68_2010.txt) · 24 pages · 100.0%
+- ✅ [pp_69_2010](2010/pp_69_2010.txt) · 11 pages · 99.8%
+- ✅ [pp_70_2010](2010/pp_70_2010.txt) · 5 pages · 99.3%
+- ✅ [pp_71_2010](2010/pp_71_2010.txt) · 413 pages · 98.7%
+- ✅ [pp_72_2010](2010/pp_72_2010.txt) · 55 pages · 98.2%
+- ✅ [pp_73_2010](2010/pp_73_2010.txt) · 3 pages · 97.6%
+- ✅ [pp_74_2010](2010/pp_74_2010.txt) · 5 pages · 97.6%
+- ✅ [pp_75_2010](2010/pp_75_2010.txt) · 5 pages · 97.5%
+- 🟡 [pp_76_2010](2010/pp_76_2010.txt) · 21 pages · 96.2%
+- ✅ [pp_77_2010](2010/pp_77_2010.txt) · 4 pages · 99.7%
+- ✅ [pp_78_2010](2010/pp_78_2010.txt) · 29 pages · 95.9%
+- ✅ [pp_79_2010](2010/pp_79_2010.txt) · 42 pages · 99.7%
+- ✅ [pp_80_2010](2010/pp_80_2010.txt) · 12 pages · 99.7%
+- ✅ [pp_81_2010](2010/pp_81_2010.txt) · 3 pages · 98.1%
+- ✅ [pp_82_2010](2010/pp_82_2010.txt) · 3 pages · 98.1%
+- ✅ [pp_83_2010](2010/pp_83_2010.txt) · 22 pages · 97.2%
+- ✅ [pp_84_2010](2010/pp_84_2010.txt) · 11 pages · 99.1%
+- ✅ [pp_85_2010](2010/pp_85_2010.txt) · 3 pages · 98.1%
+- ✅ [pp_86_2010](2010/pp_86_2010.txt) · 4 pages · 99.4%
