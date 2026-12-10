@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-324 of 3,689 files read: ✅ 295 · 🟡 29 · 🔴 0 · ⛔ 0.
+349 of 3,689 files read: ✅ 318 · 🟡 31 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (29)
+## To read again (31)
 
 - 🟡 [perpres_65_2025_6](2025/perpres_65_2025_6.txt) · 27 pages · 71.1%: 71% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 27: under 70% of its words known
 - 🟡 [perpres_65_2025_3](2025/perpres_65_2025_3.txt) · 27 pages · 73.9%: 74% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 27: under 70% of its words known
@@ -31,7 +31,9 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_116_2024](2024/perpres_116_2024.txt) · 240 pages · 95.1%: page 96: under 70% of its words known; page 97: under 70% of its words known; page 101: under 70% of its words known; page 103: under 70% of its words known; pa
 - 🟡 [perpres_118_2025_3](2025/perpres_118_2025_3.txt) · 300 pages · 95.3%: page 278: under 70% of its words known; page 279: under 70% of its words known; page 280: under 70% of its words known; page 281: under 70% of its words known; 
 - 🟡 [perpres_117_2024](2024/perpres_117_2024.txt) · 152 pages · 95.7%: page 62: under 70% of its words known; page 64: under 70% of its words known; page 70: under 70% of its words known; page 71: under 70% of its words known; page
+- 🟡 [perpres_40_2024_2](2024/perpres_40_2024_2.txt) · 384 pages · 95.8%: page 39: a picture and no text
 - 🟡 [perpres_23_2026_2](2026/perpres_23_2026_2.txt) · 39 pages · 96.0%: page 1: a picture and no text
+- 🟡 [perpres_57_2024_2](2024/perpres_57_2024_2.txt) · 555 pages · 96.3%: page 426: under 70% of its words known; page 434: under 70% of its words known
 - 🟡 [perpres_32_2026_2](2026/perpres_32_2026_2.txt) · 238 pages · 96.4%: page 41: under 70% of its words known; page 42: under 70% of its words known; page 116: under 70% of its words known
 - 🟡 [perpres_99_2025_2](2025/perpres_99_2025_2.txt) · 25 pages · 98.7%: page 25: a picture and no text
 
@@ -200,12 +202,13 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_119_2025](2025/perpres_119_2025.txt) · 5 pages · 99.5%
 - ✅ [perpres_120_2025](2025/perpres_120_2025.txt) · 12 pages · 99.0%
 
-## 2024 (165)
+## 2024 (190)
 
 - ✅ [perpres_1_2024](2024/perpres_1_2024.txt) · 9 pages · 96.1%
 - ✅ [perpres_1_2024_2](2024/perpres_1_2024_2.txt) · 207 pages · 95.5%
 - ✅ [perpres_2_2024](2024/perpres_2_2024.txt) · 4 pages · 98.8%
 - ✅ [perpres_3_2024](2024/perpres_3_2024.txt) · 4 pages · 98.9%
+- ✅ [perpres_4_2024](2024/perpres_4_2024.txt) · 8 pages · 98.9%
 - ✅ [perpres_10_2024](2024/perpres_10_2024.txt) · 8 pages · 97.2%
 - ✅ [perpres_11_2024](2024/perpres_11_2024.txt) · 4 pages · 96.8%
 - ✅ [perpres_12_2024](2024/perpres_12_2024.txt) · 17 pages · 98.4%
@@ -245,6 +248,30 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_39_2024_2](2024/perpres_39_2024_2.txt) · 18 pages · 98.6%
 - ✅ [perpres_39_2024_3](2024/perpres_39_2024_3.txt) · 15 pages · 99.0%
 - ✅ [perpres_40_2024](2024/perpres_40_2024.txt) · 5 pages · 94.0%
+- 🟡 [perpres_40_2024_2](2024/perpres_40_2024_2.txt) · 384 pages · 95.8%
+- ✅ [perpres_41_2024](2024/perpres_41_2024.txt) · 5 pages · 98.6%
+- ✅ [perpres_42_2024](2024/perpres_42_2024.txt) · 20 pages · 98.2%
+- ✅ [perpres_43_2024](2024/perpres_43_2024.txt) · 5 pages · 98.1%
+- ✅ [perpres_44_2024](2024/perpres_44_2024.txt) · 5 pages · 98.8%
+- ✅ [perpres_45_2024](2024/perpres_45_2024.txt) · 5 pages · 98.2%
+- ✅ [perpres_46_2024](2024/perpres_46_2024.txt) · 5 pages · 95.3%
+- ✅ [perpres_47_2024](2024/perpres_47_2024.txt) · 5 pages · 98.3%
+- ✅ [perpres_48_2024](2024/perpres_48_2024.txt) · 5 pages · 98.9%
+- ✅ [perpres_49_2024](2024/perpres_49_2024.txt) · 72 pages · 98.1%
+- ✅ [perpres_50_2024](2024/perpres_50_2024.txt) · 8 pages · 98.7%
+- ✅ [perpres_51_2024](2024/perpres_51_2024.txt) · 7 pages · 98.7%
+- ✅ [perpres_52_2024](2024/perpres_52_2024.txt) · 5 pages · 98.0%
+- ✅ [perpres_53_2024](2024/perpres_53_2024.txt) · 5 pages · 97.8%
+- ✅ [perpres_54_2024](2024/perpres_54_2024.txt) · 6 pages · 99.3%
+- ✅ [perpres_55_2024](2024/perpres_55_2024.txt) · 17 pages · 96.6%
+- ✅ [perpres_56_2024](2024/perpres_56_2024.txt) · 9 pages · 98.5%
+- ✅ [perpres_57_2024](2024/perpres_57_2024.txt) · 8 pages · 99.4%
+- 🟡 [perpres_57_2024_2](2024/perpres_57_2024_2.txt) · 555 pages · 96.3%
+- ✅ [perpres_57_2024_3](2024/perpres_57_2024_3.txt) · 440 pages · 94.5%
+- ✅ [perpres_57_2024_4](2024/perpres_57_2024_4.txt) · 355 pages · 94.6%
+- ✅ [perpres_57_2024_5](2024/perpres_57_2024_5.txt) · 444 pages · 95.1%
+- ✅ [perpres_57_2024_6](2024/perpres_57_2024_6.txt) · 206 pages · 96.3%
+- ✅ [perpres_57_2024_7](2024/perpres_57_2024_7.txt) · 304 pages · 97.1%
 - ✅ [perpres_100_2024](2024/perpres_100_2024.txt) · 13 pages · 99.8%
 - ✅ [perpres_101_2024](2024/perpres_101_2024.txt) · 40 pages · 96.1%
 - ✅ [perpres_102_2024](2024/perpres_102_2024.txt) · 7 pages · 98.7%
