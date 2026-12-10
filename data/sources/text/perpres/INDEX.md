@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,674 of 3,689 files read: ✅ 3,229 · 🟡 333 · 🔴 112 · ⛔ 0.
+3,689 of 3,689 files read: ✅ 3,244 · 🟡 333 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (445)
@@ -4193,9 +4193,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_20_1961](1961/perpres_20_1961.txt) · 9 pages · 98.9%
 - ✅ [perpres_21_1961](1961/perpres_21_1961.txt) · 4 pages · 99.2%
 
-## 1960 (19)
+## 1960 (28)
 
 - ✅ [perpres_1_1960](1960/perpres_1_1960.txt) · 2 pages · 100.0%
+- ✅ [perpres_2_1960](1960/perpres_2_1960.txt) · 3 pages · 100.0%
+- ✅ [perpres_3_1960](1960/perpres_3_1960.txt) · 8 pages · 97.7%
+- ✅ [perpres_4_1960](1960/perpres_4_1960.txt) · 5 pages · 94.7%
+- ✅ [perpres_5_1960](1960/perpres_5_1960.txt) · 3 pages · 99.3%
+- ✅ [perpres_6_1960](1960/perpres_6_1960.txt) · 6 pages · 99.6%
+- ✅ [perpres_7_1960](1960/perpres_7_1960.txt) · 2 pages · 100.0%
+- ✅ [perpres_8_1960](1960/perpres_8_1960.txt) · 3 pages · 100.0%
+- ✅ [perpres_9_1960](1960/perpres_9_1960.txt) · 8 pages · 98.9%
 - ✅ [perpres_10_1960](1960/perpres_10_1960.txt) · 3 pages · 99.4%
 - ✅ [perpres_11_1960](1960/perpres_11_1960.txt) · 2 pages · 99.4%
 - ✅ [perpres_12_1960](1960/perpres_12_1960.txt) · 5 pages · 99.2%
@@ -4214,3 +4222,13 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_25_1960](1960/perpres_25_1960.txt) · 2 pages · 100.0%
 - ✅ [perpres_26_1960](1960/perpres_26_1960.txt) · 6 pages · 98.1%
 - ✅ [perpres_27_1960](1960/perpres_27_1960.txt) · 6 pages · 98.6%
+- ✅ [perpres_28_1960](1960/perpres_28_1960.txt) · 27 pages · 99.9%
+
+## 1959 (6)
+
+- ✅ [perpres_1_1959](1959/perpres_1_1959.txt) · 7 pages · 97.4%
+- ✅ [perpres_2_1959](1959/perpres_2_1959.txt) · 5 pages · 100.0%
+- ✅ [perpres_3_1959](1959/perpres_3_1959.txt) · 2 pages · 100.0%
+- ✅ [perpres_5_1959](1959/perpres_5_1959.txt) · 5 pages · 99.2%
+- ✅ [perpres_14_1959](1959/perpres_14_1959.txt) · 8 pages · 99.2%
+- ✅ [perpres_15_1959](1959/perpres_15_1959.txt) · 2 pages · 100.0%
