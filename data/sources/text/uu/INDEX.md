@@ -1,9 +1,9 @@
 # UU: stored texts
 
-275 of 2,053 files read: ✅ 253 · 🟡 21 · 🔴 1 · ⛔ 0.
+300 of 2,053 files read: ✅ 277 · 🟡 22 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (22)
+## To read again (23)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -16,6 +16,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 89.9%: 90% of the words are known; page 16: under 70% of its words known; page 39: under 70% of its words known; page 51: under 70% of its words known; page 158: under
 - 🟡 [uu_15_2025_4](2025/uu_15_2025_4.txt) · 104 pages · 90.5%: page 73: under 70% of its words known
 - 🟡 [uu_60_2024_5](2024/uu_60_2024_5.txt) · 326 pages · 90.9%: page 77: under 70% of its words known; page 78: under 70% of its words known; page 82: under 70% of its words known
+- 🟡 [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 91.2%: page 49: under 70% of its words known; page 50: under 70% of its words known
 - 🟡 [uu_18_2023_4](2023/uu_18_2023_4.txt) · 444 pages · 92.7%: page 161: under 70% of its words known; page 162: under 70% of its words known; page 179: under 70% of its words known; page 180: under 70% of its words known; 
 - 🟡 [uu_18_2023_3](2023/uu_18_2023_3.txt) · 401 pages · 93.1%: page 117: under 70% of its words known; page 118: under 70% of its words known; page 360: under 70% of its words known
 - 🟡 [uu_22_2023_3](2023/uu_22_2023_3.txt) · 96 pages · 93.9%: page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% of its words known; page 10: under 70% of its words known; page 11
@@ -301,7 +302,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_29_2022](2022/uu_29_2022.txt) · 20 pages · 99.2%
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%
 
-## 2021 (17)
+## 2021 (23)
 
 - ✅ [uu_1_2021](2021/uu_1_2021.txt) · 7 pages · 95.6%
 - ✅ [uu_1_2021_2](2021/uu_1_2021_2.txt) · 71 pages · 98.9%
@@ -318,5 +319,36 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_4_2021_3](2021/uu_4_2021_3.txt) · 19 pages · 96.8%
 - ✅ [uu_5_2021](2021/uu_5_2021.txt) · 6 pages · 97.8%
 - ✅ [uu_5_2021_2](2021/uu_5_2021_2.txt) · 56 pages · 99.5%
+- ✅ [uu_6_2021](2021/uu_6_2021.txt) · 96 pages · 99.4%
+- ✅ [uu_6_2021_2](2021/uu_6_2021_2.txt) · 3 pages · 98.9%
+- ✅ [uu_6_2021_3](2021/uu_6_2021_3.txt) · 2 pages · 96.0%
+- ✅ [uu_7_2021](2021/uu_7_2021.txt) · 224 pages · 99.8%
+- ✅ [uu_8_2021](2021/uu_8_2021.txt) · 15 pages · 99.2%
+- ✅ [uu_9_2021](2021/uu_9_2021.txt) · 13 pages · 99.6%
 - ✅ [uu_10_2021](2021/uu_10_2021.txt) · 14 pages · 99.6%
 - ✅ [uu_11_2021](2021/uu_11_2021.txt) · 40 pages · 99.6%
+
+## 2020 (17)
+
+- ✅ [uu_1_2020](2020/uu_1_2020.txt) · 7 pages · 99.0%
+- ✅ [uu_1_2020_2](2020/uu_1_2020_2.txt) · 212 pages · 99.0%
+- ✅ [uu_1_2020_3](2020/uu_1_2020_3.txt) · 228 pages · 99.1%
+- ✅ [uu_2_2020](2020/uu_2_2020.txt) · 53 pages · 98.4%
+- ✅ [uu_3_2020](2020/uu_3_2020.txt) · 93 pages · 97.2%
+- ✅ [uu_4_2020](2020/uu_4_2020.txt) · 4 pages · 97.0%
+- ✅ [uu_4_2020_2](2020/uu_4_2020_2.txt) · 15 pages · 99.1%
+- ✅ [uu_5_2020](2020/uu_5_2020.txt) · 6 pages · 98.9%
+- 🟡 [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 91.2%
+- ✅ [uu_6_2020](2020/uu_6_2020.txt) · 15 pages · 99.3%
+- ✅ [uu_7_2020](2020/uu_7_2020.txt) · 17 pages · 99.7%
+- ✅ [uu_8_2020](2020/uu_8_2020.txt) · 30 pages · 99.5%
+- ✅ [uu_9_2020](2020/uu_9_2020.txt) · 99 pages · 99.2%
+- ✅ [uu_10_2020](2020/uu_10_2020.txt) · 36 pages · 99.3%
+- ✅ [uu_11_2020](2020/uu_11_2020.txt) · 1187 pages · 99.5%
+- ✅ [uu_12_2020](2020/uu_12_2020.txt) · 7 pages · 97.6%
+- ✅ [uu_13_2020](2020/uu_13_2020.txt) · 12 pages · 99.2%
+
+## 2019 (2)
+
+- ✅ [uu_10_2019](2019/uu_10_2019.txt) · 6 pages · 95.2%
+- ✅ [uu_10_2019_2](2019/uu_10_2019_2.txt) · 48 pages · 99.2%
