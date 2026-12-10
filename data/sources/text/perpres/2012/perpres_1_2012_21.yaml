@@ -1,0 +1,24 @@
+id: perpres_1_2012_21
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_1_2012_21.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249090/9.%20AFAS%207%20CTC.pdf
+sha256: 53617600987419acba1cb26f437fff600c0a60d087163f98a765626391b11467
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1064
+  known: 0.935
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
