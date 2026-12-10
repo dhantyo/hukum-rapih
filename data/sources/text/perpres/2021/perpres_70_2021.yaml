@@ -1,0 +1,30 @@
+id: perpres_70_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_70_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167977/Perpres%20Nomor%2070%20Tahun%202021.pdf
+sha256: a9cbb5c68ff79d04a258598313a0ef584dd72385159b9c6cf58a4aae45e60dcc
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [1, 2, 34, 35]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 25]
+quality:
+  words: 791
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

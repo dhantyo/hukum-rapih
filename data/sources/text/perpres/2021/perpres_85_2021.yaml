@@ -1,0 +1,31 @@
+id: perpres_85_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_85_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171141/Perpres%20Nomor%2085%20Tahun%202021.pdf
+sha256: 4f13c23279a9109f0d0788ca9692cf941b6c16f25af81c697b98b7a86be29c04
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [1, 2, 30, 31]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 25]
+quality:
+  words: 1055
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perpres_77_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_77_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169137/Perpres%20Nomor%2077%20Tahun%202021.pdf
+sha256: 4be56416848e2698ef0f33a3cbe8b2aa88bdf5b79d5defd5bb52827311be6f88
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 26]
+quality:
+  words: 560
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
