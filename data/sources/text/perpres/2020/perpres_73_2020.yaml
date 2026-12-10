@@ -1,0 +1,47 @@
+id: perpres_73_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_73_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132429/Perpres%20Nomor%2073%20Tahun%202020.pdf
+sha256: e88a8439e26705c7f5eec22626273a1ada359f9d2badc2c0c84d98621d528cc9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  edge_rows:
+    1: [1, 2, 30, 31]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 26, 27]
+    6: [0, 1, 2, 25, 26]
+    7: [0, 1, 2, 31, 32]
+    8: [0, 1, 2, 32]
+    9: [0, 1, 2, 32, 33]
+    10: [0, 1, 2, 31, 32]
+    11: [0, 1, 2, 35]
+    12: [0, 1, 2, 31, 32]
+    13: [0, 1, 2, 33, 34]
+    14: [0, 1, 2, 27, 28]
+    15: [0, 1, 2, 32]
+    16: [0, 1, 2, 28, 29]
+    17: [0, 1, 2, 33, 34]
+    18: [0, 1, 2, 29, 30]
+    19: [0, 1, 2, 26, 27]
+    20: [0, 1, 2, 29, 30]
+    21: [0, 1, 2, 26, 27]
+    22: [0, 1, 2, 23, 24]
+    23: [0, 1, 2, 24]
+quality:
+  words: 2825
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

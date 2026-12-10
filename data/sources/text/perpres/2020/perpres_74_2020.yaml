@@ -1,0 +1,28 @@
+id: perpres_74_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_74_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/133049/Perpres%20Nomor%2074%20Tahun%202020.pdf
+sha256: 26555771179574bd2d8f4bd7e5cff9356dcaf9259d2d674cd3a084f0f2beba39
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 27, 28]
+    4: [0, 1, 2, 24]
+quality:
+  words: 588
+  known: 0.976
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

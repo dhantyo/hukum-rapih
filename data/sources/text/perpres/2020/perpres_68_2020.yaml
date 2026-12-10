@@ -1,0 +1,36 @@
+id: perpres_68_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_68_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130639/Perpres%20Nomor%2068%20Tahun%202020.pdf
+sha256: cb070903242f31ccbe64f5975d778b293054c3c934bf5a80465e1a593c70efd5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 32, 33]
+    7: [0, 1, 2, 31, 32]
+    8: [0, 1, 2, 33, 34]
+    9: [0, 1, 2, 35, 36]
+    10: [0, 1, 2, 35, 36]
+    11: [0, 1, 2, 31, 32]
+    12: [0, 1, 2, 25]
+quality:
+  words: 1536
+  known: 0.945
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

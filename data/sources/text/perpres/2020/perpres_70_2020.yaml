@@ -1,0 +1,29 @@
+id: perpres_70_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_70_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130906/Perpres%20Nomor%2070%20Tahun%202020.pdf
+sha256: c8c3e461a894fec3c02d1ef6ed1f12c6dd7425ba1e0013dfba71d0f479a74973
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [1, 2, 36, 37]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+    5: [27]
+quality:
+  words: 592
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
