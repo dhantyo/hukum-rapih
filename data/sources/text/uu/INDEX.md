@@ -1,9 +1,9 @@
 # UU: stored texts
 
-650 of 2,053 files read: ✅ 608 · 🟡 41 · 🔴 1 · ⛔ 0.
+675 of 2,053 files read: ✅ 632 · 🟡 42 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (42)
+## To read again (43)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -38,6 +38,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_110_2024](2024/uu_110_2024.txt) · 11 pages · 95.9%: page 4: under 70% of its words known
 - 🟡 [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 95.9%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 159: under 70% of its words known; pag
 - 🟡 [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 96.4%: page 4: under 70% of its words known
+- 🟡 [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 96.4%: page 25: under 70% of its words known
 - 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 97.0%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 92: under 70% of its words known; page
 - 🟡 [uu_5_2014](2014/uu_5_2014.txt) · 105 pages · 97.0%: page 105: a picture and no text
 - 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%: page 37: under 70% of its words known; page 38: under 70% of its words known; page 39: under 70% of its words known
@@ -709,11 +710,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_51_2009](2009/uu_51_2009.txt) · 33 pages · 100.0%
 - ✅ [uu_52_2009](2009/uu_52_2009.txt) · 49 pages · 99.6%
 
-## 2008 (43)
+## 2008 (56)
 
 - ✅ [uu_1_2008](2008/uu_1_2008.txt) · 14 pages · 99.4%
 - ✅ [uu_2_2008](2008/uu_2_2008.txt) · 31 pages · 100.0%
 - ✅ [uu_3_2008](2008/uu_3_2008.txt) · 21 pages · 99.7%
+- ✅ [uu_4_2008](2008/uu_4_2008.txt) · 21 pages · 99.5%
+- ✅ [uu_5_2008](2008/uu_5_2008.txt) · 21 pages · 99.4%
+- ✅ [uu_6_2008](2008/uu_6_2008.txt) · 21 pages · 99.5%
+- ✅ [uu_7_2008](2008/uu_7_2008.txt) · 21 pages · 99.6%
+- ✅ [uu_8_2008](2008/uu_8_2008.txt) · 21 pages · 99.8%
+- 🟡 [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 96.4%
 - ✅ [uu_10_2008](2008/uu_10_2008.txt) · 201 pages · 99.8%
 - ✅ [uu_11_2008](2008/uu_11_2008.txt) · 38 pages · 99.6%
 - ✅ [uu_12_2008](2008/uu_12_2008.txt) · 37 pages · 100.0%
@@ -754,3 +761,25 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_47_2008](2008/uu_47_2008.txt) · 20 pages · 96.7%
 - ✅ [uu_48_2008](2008/uu_48_2008.txt) · 22 pages · 97.1%
 - ✅ [uu_49_2008](2008/uu_49_2008.txt) · 22 pages · 100.0%
+- ✅ [uu_50_2008](2008/uu_50_2008.txt) · 22 pages · 99.8%
+- ✅ [uu_51_2008](2008/uu_51_2008.txt) · 21 pages · 99.4%
+- ✅ [uu_52_2008](2008/uu_52_2008.txt) · 21 pages · 97.1%
+- ✅ [uu_53_2008](2008/uu_53_2008.txt) · 20 pages · 99.8%
+- ✅ [uu_54_2008](2008/uu_54_2008.txt) · 21 pages · 99.6%
+- ✅ [uu_55_2008](2008/uu_55_2008.txt) · 21 pages · 96.9%
+- ✅ [uu_56_2008](2008/uu_56_2008.txt) · 19 pages · 99.6%
+
+## 2007 (12)
+
+- ✅ [uu_10_2007](2007/uu_10_2007.txt) · 16 pages · 99.6%
+- ✅ [uu_10_2007_2](2007/uu_10_2007_2.txt) · 8 pages · 99.0%
+- ✅ [uu_11_2007](2007/uu_11_2007.txt) · 15 pages · 99.8%
+- ✅ [uu_11_2007_2](2007/uu_11_2007_2.txt) · 8 pages · 99.4%
+- ✅ [uu_12_2007](2007/uu_12_2007.txt) · 16 pages · 98.7%
+- ✅ [uu_12_2007_2](2007/uu_12_2007_2.txt) · 8 pages · 98.4%
+- ✅ [uu_13_2007](2007/uu_13_2007.txt) · 24 pages · 99.4%
+- ✅ [uu_14_2007](2007/uu_14_2007.txt) · 25 pages · 99.5%
+- ✅ [uu_15_2007](2007/uu_15_2007.txt) · 26 pages · 97.4%
+- ✅ [uu_16_2007](2007/uu_16_2007.txt) · 15 pages · 99.6%
+- ✅ [uu_16_2007_2](2007/uu_16_2007_2.txt) · 8 pages · 99.2%
+- ✅ [uu_17_2007](2007/uu_17_2007.txt) · 13 pages · 99.5%
