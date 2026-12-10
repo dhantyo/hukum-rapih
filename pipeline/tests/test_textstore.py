@@ -43,15 +43,17 @@ def pdf_of(path: Path, *pages: list[str]) -> Path:
     return path
 
 
-def archive(monkeypatch, pdfs: dict[str, Path]) -> list[str]:
+def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | None = None) -> list[str]:
     """The archive maps each PDF (``pp/2020/<id>.yaml``) and archive.org serves it; returns the
-    ids downloaded."""
+    ids downloaded. ``originals``: BPK's own file of a PDF the archive repaired, by id."""
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
         for id_, pdf in pdfs.items():
             m = {"id": id_, "bpk_url": f"https://peraturan.bpk.go.id/Download/1/{id_}.pdf",
-                 "archive_url": f"https://archive.org/download/x/{id_}.pdf",
+                 "bpk_filename": f"{id_}.pdf", "archive_url": f"https://archive.org/download/x/{id_}.pdf",
                  "sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(), "bytes": pdf.stat().st_size}
+            if id_ in (originals or {}):
+                m |= {"repaired": True, "bpk_sha256": hashlib.sha256(originals[id_].read_bytes()).hexdigest()}
             data = yaml.safe_dump(m).encode()
             info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/pp/2020/{id_}.yaml")
             info.size = len(data)
@@ -170,6 +172,31 @@ def test_without_hunspell_nothing_is_downloaded(tmp_path, monkeypatch):
 
 
 # ---- what a run reads ----------------------------------------------------------------------
+
+@pytest.mark.parametrize("in_mirror", [True, False])
+def test_for_a_repaired_copy_bpks_own_file_is_read_when_the_mirror_has_it(tmp_path, monkeypatch, in_mirror):
+    from hukum_rapih.sources import peraturan_bpk
+
+    copy = pdf_of(tmp_path / "copy.pdf", LAW)
+    own = pdf_of(tmp_path / "own.pdf", LAW, ["Pasal 1"])
+    fetched = archive(monkeypatch, {"pp_5_2020": copy}, originals={"pp_5_2020": own})
+    monkeypatch.setattr(peraturan_bpk, "from_mirror",
+                        lambda name, data: (own.read_bytes(), "mirror") if in_mirror and name == "pp_5_2020.pdf" else None)
+    root = tmp_path / "text"
+
+    list(textstore.run(root, ("pp",)))
+
+    s = stored(root, "pp_5_2020")
+    if in_mirror:
+        assert (s.original, s.pages, fetched) == ("mirror", 2, [])
+        assert s.sha256 == hashlib.sha256(own.read_bytes()).hexdigest()
+    else:
+        assert (s.original, s.pages, fetched) == ("missing", 1, ["pp_5_2020"])
+    fetched.clear()
+    list(textstore.run(root, ("pp",)))
+    assert fetched == []
+
+
 
 def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
     root = tmp_path / "text"

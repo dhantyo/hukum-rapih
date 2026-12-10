@@ -12,6 +12,10 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   text here as `<jenis>/<tahun>/<id>.txt`, with `<id>.yaml` beside it (`textstore.StoredText`:
   source, sha256, how it was read, quality, verdict). A regulation's second file is `<id>_2`, as
   there.
+- For a copy the archive repaired before upload (`bpk_sha256`), BPK's own file is read from the
+  Hugging Face mirror when it holds it with that hash (`original: mirror`), since our records
+  hold BPK's bytes and the parser looks texts up by sha256; otherwise the repaired copy is read
+  (`original: missing`).
 - The `.txt` holds every printed line of every page, one per line, each page closed by a line
   holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
   finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.load` gives the

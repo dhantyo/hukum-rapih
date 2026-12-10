@@ -87,6 +87,9 @@ class StoredText(BaseModel):
     bpk_url: str
     sha256: str                                     # of the file read
     bpk_sha256: str | None = None                   # BPK's file, when the archive repaired it
+    # a repaired copy: BPK's own file was read from the Hugging Face mirror ("mirror", sha256 is
+    # then bpk_sha256), or the mirror lacks it and the repaired copy was read ("missing")
+    original: Literal["mirror", "missing"] | None = None
     extract_version: int
     read_on: str
     pages: int = 0
@@ -253,6 +256,26 @@ def extract(pdf: Path, minutes: float = FILE_MINUTES) -> Read:
         return Read.model_validate_json(out.read_text())
 
 
+def original(m: Mapping, to: Path, data_dir: Path) -> bool:
+    """For a copy the archive repaired: BPK's own file into ``to`` from the Hugging Face mirror
+    (``data/sources/mirrors/id_reg.json``), when the mirror has it with the archive's
+    ``bpk_sha256``. Our records hold BPK's bytes, so its text is the one the parser meets."""
+    import zipfile
+
+    from remotezip import RemoteZipError
+
+    from .sources.peraturan_bpk import from_mirror
+
+    try:
+        got = from_mirror(m.bpk_filename, data_dir)
+    except (OSError, RemoteZipError, zipfile.BadZipFile, KeyError):   # network, or not in the zip
+        return False
+    if got is None or hashlib.sha256(got[0]).hexdigest() != m.bpk_sha256:
+        return False
+    to.write_bytes(got[0])
+    return True
+
+
 def download(client: httpx.Client, m: Mapping, to: Path) -> None:
     """The archive.org copy into ``to``, its sha256 checked; ``httpx.HTTPError`` or
     ``ValueError`` after ``DOWNLOAD_TRIES``."""
@@ -273,10 +296,13 @@ def download(client: httpx.Client, m: Mapping, to: Path) -> None:
             time.sleep(10 * attempt)
 
 
-def store(root: Path, m: Mapping, read: Read | Exception) -> StoredText:
-    """Write the ``.txt`` and ``.yaml`` of ``m`` from what reading it gave."""
+def store(root: Path, m: Mapping, read: Read | Exception,
+          original: Literal["mirror", "missing"] | None = None) -> StoredText:
+    """Write the ``.txt`` and ``.yaml`` of ``m`` from what reading it gave; ``original``: which
+    file of a repaired copy was read (``StoredText.original``)."""
     base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url,
-            "bpk_url": m.bpk_url, "sha256": m.sha256, "bpk_sha256": m.bpk_sha256,
+            "bpk_url": m.bpk_url, "sha256": m.bpk_sha256 if original == "mirror" else m.sha256,
+            "bpk_sha256": m.bpk_sha256, "original": original,
             "extract_version": EXTRACT_VERSION, "read_on": datetime.date.today().isoformat()}
     stored, text = (_failed(base, read), None) if isinstance(read, Exception) else _judged(base, read)
     txt, meta = paths(root, m.jenis, m.tahun, m.id)
@@ -328,14 +354,17 @@ def stored_texts(root: Path) -> Iterator[StoredText]:
 
 def due(m: Mapping, root: Path, retry_failed: bool) -> bool:
     """Not stored yet, stored from other bytes, by an older extraction or OCR call, or with an
-    engine other than this run's (a fallback), or failed and ``retry_failed``."""
+    engine other than this run's (a fallback), a repaired copy whose original was not looked
+    for, or failed and ``retry_failed``."""
     meta = paths(root, m.jenis, m.tahun, m.id)[1]
     if not meta.exists():
         return True
     s = StoredText.model_validate(load_yaml(meta.read_text()))
     if s.verdict == "failed":
         return retry_failed or s.extract_version < EXTRACT_VERSION
-    return s.sha256 != m.sha256 or not current(s)
+    if m.bpk_sha256 and s.original is None:     # a repaired copy, stored before the mirror was asked
+        return True
+    return s.sha256 != (m.bpk_sha256 if s.original == "mirror" else m.sha256) or not current(s)
 
 
 def todo(mappings: list[Mapping], root: Path, jenis: tuple[str, ...], only: set[str],
@@ -369,8 +398,10 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             tempfile.TemporaryDirectory() as tmp:
         for m in due_now[:limit or None]:
             pdf = Path(tmp) / f"{m.id}.pdf"
+            source = ("mirror" if original(m, pdf, root.parents[1]) else "missing") if m.bpk_sha256 else None
             try:
-                download(client, m, pdf)
+                if source != "mirror":
+                    download(client, m, pdf)
             except (httpx.HTTPError, ValueError) as e:
                 failed_downloads += 1
                 yield f"skip {m.id}: download: {type(e).__name__}: {str(e)[:120]}"
@@ -383,7 +414,7 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
             if isinstance(read, Read) and read.stats.get("ocr_missing"):
                 yield f"STOP no OCR on this runner: {read.stats['ocr_missing']}"
                 return
-            s = store(root, m, read)
+            s = store(root, m, read, source)
             q = f" {s.pages} pages, {s.quality.known:.3f} known" if s.quality else ""
             yield f"{'FAIL' if s.verdict == 'failed' else 'ok'} {m.id} {s.verdict}{q}" + \
                 (f" ({'; '.join(s.problems)[:200]})" if s.problems else "")
