@@ -1,0 +1,30 @@
+id: pp_21_2025
+jenis: pp
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_21_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381779/PP%20Nomor%2021%20Tahun%202025.pdf
+sha256: c9fdc6f26e7bb91ff4c3b6a0b3b6ba326f1dbed5ab8fa7fd3264a417b86dd7b1
+extract_version: 1
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 25]
+    6: [31, 32]
+    7: [0, 1, 2, 30]
+    8: [33]
+quality:
+  words: 1052
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

@@ -1,14 +1,16 @@
 # PP: stored texts
 
-25 of 2,457 mapped files read: ✅ 23 · 🟡 2 · 🔴 0 · ⛔ 0.
+50 of 2,457 mapped files read: ✅ 46 · 🟡 4 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (2)
+## To read again (4)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known; page 181: under 70% of its words known
+- 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%: 89% of the words are known
+- 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 
-## 2026 (25)
+## 2026 (27)
 
 - ✅ [pp_1_2026](2026/pp_1_2026.txt) · 65 pages · 99.6%
 - ✅ [pp_2_2026](2026/pp_2_2026.txt) · 17 pages · 96.6%
@@ -17,6 +19,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_5_2026](2026/pp_5_2026.txt) · 8 pages · 98.1%
 - ✅ [pp_6_2026](2026/pp_6_2026.txt) · 55 pages · 95.3%
 - ✅ [pp_7_2026](2026/pp_7_2026.txt) · 74 pages · 99.3%
+- ✅ [pp_8_2026](2026/pp_8_2026.txt) · 6 pages · 98.6%
+- ✅ [pp_9_2026](2026/pp_9_2026.txt) · 41 pages · 99.6%
 - ✅ [pp_10_2026](2026/pp_10_2026.txt) · 6 pages · 99.2%
 - ✅ [pp_11_2026](2026/pp_11_2026.txt) · 77 pages · 99.8%
 - ✅ [pp_13_2026](2026/pp_13_2026.txt) · 22 pages · 98.5%
@@ -35,3 +39,29 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_27_2026](2026/pp_27_2026.txt) · 47 pages · 99.5%
 - ✅ [pp_30_2026](2026/pp_30_2026.txt) · 58 pages · 99.5%
 - ✅ [pp_31_2026](2026/pp_31_2026.txt) · 22 pages · 99.1%
+
+## 2025 (23)
+
+- ✅ [pp_1_2025](2025/pp_1_2025.txt) · 5 pages · 97.5%
+- ✅ [pp_10_2025](2025/pp_10_2025.txt) · 28 pages · 99.3%
+- ✅ [pp_11_2025](2025/pp_11_2025.txt) · 39 pages · 99.6%
+- ✅ [pp_12_2025](2025/pp_12_2025.txt) · 9 pages · 94.8%
+- ✅ [pp_15_2025](2025/pp_15_2025.txt) · 30 pages · 97.7%
+- ✅ [pp_16_2025](2025/pp_16_2025.txt) · 4 pages · 97.1%
+- ✅ [pp_17_2025](2025/pp_17_2025.txt) · 52 pages · 99.6%
+- ✅ [pp_18_2025](2025/pp_18_2025.txt) · 19 pages · 98.0%
+- ✅ [pp_19_2025](2025/pp_19_2025.txt) · 56 pages · 94.8%
+- ✅ [pp_20_2025](2025/pp_20_2025.txt) · 3 pages · 97.4%
+- ✅ [pp_21_2025](2025/pp_21_2025.txt) · 8 pages · 98.1%
+- ✅ [pp_22_2025](2025/pp_22_2025.txt) · 8 pages · 99.3%
+- ✅ [pp_23_2025](2025/pp_23_2025.txt) · 10 pages · 99.2%
+- ✅ [pp_24_2025](2025/pp_24_2025.txt) · 19 pages · 98.4%
+- ✅ [pp_25_2025](2025/pp_25_2025.txt) · 15 pages · 97.9%
+- ✅ [pp_26_2025](2025/pp_26_2025.txt) · 43 pages · 98.3%
+- ✅ [pp_27_2025](2025/pp_27_2025.txt) · 37 pages · 99.1%
+- ✅ [pp_28_2025](2025/pp_28_2025.txt) · 383 pages · 97.6%
+- 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%
+- ✅ [pp_28_2025_11](2025/pp_28_2025_11.txt) · 758 pages · 90.1%
+- 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%
+- ✅ [pp_28_2025_13](2025/pp_28_2025_13.txt) · 748 pages · 91.5%
+- ✅ [pp_28_2025_14](2025/pp_28_2025_14.txt) · 443 pages · 93.1%
