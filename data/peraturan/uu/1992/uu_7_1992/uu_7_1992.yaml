@@ -16,7 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35317/UU%20Nomor%207%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_12_1962
+  - uu_14_1967
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -135,3 +137,30 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50697/uu-no-12-tahun-1962
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Staatsblad Tahun 1929 Nomor 357 tanggal 14 September 1929
+  at: Pasal 60
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_12_1962
+  citation: Undang-undang Nomor 12 Tahun 1962
+  at: Pasal 60
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_14_1967
+  citation: Undang-undang Nomor 14 Tahun 1967
+  at: Pasal 60
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

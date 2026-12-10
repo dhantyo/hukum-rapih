@@ -17,7 +17,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/287447/Perpu%20Nomor%202%20
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1982
+  - uu_11_2020
   revoked_by: []
   enacts: []
   enacted_by:
@@ -500,3 +502,30 @@ bpk:
       url: null
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Staatsblad Tahun 1926 Nomor 226 juncto Staatsblad Tahun 1940 Nomor 450
+  at: Pasal 110
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_3_1982
+  citation: Undang-Undang Nomor 3 Tahun 1982
+  at: Pasal 116
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_11_2020
+  citation: Undang-Undang Nomor 11 Tahun 2020
+  at: Pasal 185
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

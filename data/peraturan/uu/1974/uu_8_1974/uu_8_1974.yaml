@@ -16,8 +16,13 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36393/UU%20Nomor%208%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_21_1952
+  - uu_28_1957
+  - uu_17_1961
+  - uu_18_1961
+  revoked_by:
+  - uu_5_2014
   enacts: []
   enacted_by: []
 versions:
@@ -98,3 +103,37 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40268/uu-no-21-tahun-1952
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_18_1961
+  citation: Undang-undang Nomor 18 Tahun 1961
+  at: Pasal 39
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_21_1952
+  citation: Undang-undang Nomor 21 Tahun 1952
+  at: Pasal 39
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_28_1957
+  citation: Undang-undang Nomor 28 Tahun 1957
+  at: Pasal 39
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_17_1961
+  citation: Undang-undang Nomor 17 Tahun 1961
+  at: Pasal 39
+  evidence:
+  - body
+  confidence: clean

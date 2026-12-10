@@ -19,7 +19,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36976/UU%20Nomor%2013%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_75_1954
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -66,3 +67,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50979/uu-no-75-tahun-1954
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_75_1954
+  citation: Undang-undang No. 75 tahun 1954
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

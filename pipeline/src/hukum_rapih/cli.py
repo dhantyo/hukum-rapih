@@ -12,6 +12,7 @@
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
+    text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
     apply-answers    move the routine's merged answers onto their records (file_order.py)
 """
 
@@ -43,6 +44,15 @@ def _each(items: Iterable[str], action: Callable[[str], str], delay: float = 0) 
             failures += 1
             print(f"FAILED  {item}: {e}")
     return 1 if failures else 0
+
+
+def store_url() -> str:
+    """The text store's folder on GitHub when run in a workflow (links on the progress page),
+    else its path in the repository."""
+    repo, ref = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_REF_NAME")
+    if not (repo and ref):
+        return "data/sources/text"
+    return f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}/blob/{ref}/data/sources/text"
 
 
 def year_range(text: str) -> range:
@@ -145,6 +155,18 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--corpus", type=Path, default=corpus_default, help=corpus_help)
 
     sub.add_parser("relations", help="recompute amends/revokes/enacts links between regulations")
+
+    p = sub.add_parser("text-store", help="read the PDFs that frenicohansen/idn-dharmasastra-archive "
+                       "maps into data/sources/text, each judged ok, poor, bad or failed (decision 0033)")
+    p.add_argument("--jenis", default="", help="comma-separated types, in the order to read them "
+                   "(default: uu,perppu,pp,perpres)")
+    p.add_argument("--limit", type=int, default=0, help="stop after N files (0 = all due)")
+    p.add_argument("--only", default="", help="comma-separated file ids: just these, read again")
+    p.add_argument("--retry-failed", action="store_true", help="read failed files again")
+    p.add_argument("--report", action="store_true", help="print the progress page (Markdown: counts "
+                   "and the files to read again) instead of reading")
+    p.add_argument("--index", action="store_true", help="write <jenis>/INDEX.md, every stored file "
+                   "by year, for each type instead of reading")
 
     p = sub.add_parser("import-pdf", help="record and convert hand-downloaded PDFs")
     p.add_argument("pdfs", nargs="+", type=Path, help="named like 'UU Nomor 4 Tahun 2009.pdf'")
@@ -354,6 +376,31 @@ def main(argv: list[str] | None = None) -> int:
         print(build(args.data_dir))
         print(build_history(args.data_dir))     # versions and changes of amended laws (0010)
         return 0
+
+    if args.command == "text-store":
+        from . import textstore
+
+        root = args.data_dir / "sources" / "text"
+        jenis = tuple(j for j in args.jenis.split(",") if j) or textstore.JENIS
+        unknown = set(jenis) - set(textstore.JENIS)
+        if unknown:
+            parser.error(f"text-store keeps only {', '.join(textstore.JENIS)}: not {', '.join(sorted(unknown))}")
+        if args.report or args.index:
+            from . import textstore_report
+
+            mapped = textstore.mapped_counts(jenis)
+            if args.report:
+                print(textstore_report.progress(root, mapped, store_url()))
+            for j in jenis if args.index else ():
+                (root / j).mkdir(parents=True, exist_ok=True)
+                (root / j / "INDEX.md").write_text(textstore_report.index(root, j, mapped.get(j, 0)))
+            return 0
+        only = {i for i in args.only.split(",") if i}
+        status = 0
+        for line in textstore.run(root, jenis, args.limit, only, args.retry_failed):
+            print(line, flush=True)
+            status = 1 if line.startswith("STOP") else status
+        return status
 
     if args.command == "export-corpus":
         from .corpus.export import export_corpus

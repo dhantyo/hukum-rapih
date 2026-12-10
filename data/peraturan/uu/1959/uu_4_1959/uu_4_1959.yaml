@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_6_1984
   enacts: []
   enacted_by: []
 versions:
@@ -61,3 +62,14 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46976/uu-no-6-tahun-1984
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: '"Postordonnantie 1935" (Staatsbald 1934 No. 720), sebagaimana sudah beberapa
+    kali diubah dan ditambah, terakhir dengan undang-undang No. 30 tahun 1956'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

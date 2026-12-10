@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35325/UU%20Nomor%2014%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_3_1965
+  revoked_by:
+  - uu_22_2009
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49975/uu-no-3-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1965
+  citation: Undang-undang Nomor 3 Tahun 1965
+  at: Pasal 73
+  evidence:
+  - body
+  confidence: clean

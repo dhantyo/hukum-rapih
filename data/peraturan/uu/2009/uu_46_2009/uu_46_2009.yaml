@@ -80,3 +80,17 @@ uji_materi:
     serta dapat diangkat untuk masa jabatan 5 (lima) tahun berikutnya dengan terlebih
     dahulu mengikuti proses seleksi kembali sesuai dengan peraturan perundang-undangan
     yang berlaku.”
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_30_2002
+  citation: ketentuan Pasal 53 sampai dengan Pasal 62 dari Bab VII mengenai pemeriksaan
+    di sidang pengadilan yang diatur dalam Undang-Undang Nomor 30 Tahun 2002
+  pasal:
+  - 53-62
+  at: Pasal 39
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/43041/PERPU%20No.%206%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_25_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,21 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51771/uudrt-no-3-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_3_1958
+  citation: Undang-undang No.3 Drt. tahun 1958
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: perppu_25_1960
+  citation: Undang-undang No. 25 Prp tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

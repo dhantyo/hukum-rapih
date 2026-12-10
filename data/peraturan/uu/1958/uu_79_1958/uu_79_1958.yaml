@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_14_1965
   enacts: []
   enacted_by: []
 versions:
@@ -63,3 +64,24 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50196/uu-no-14-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: a. Regeling Cooperatieve Verenigingen 1949 dalam Ordonansi 7 Juli 1949
+    (Staatsblad No. 179)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: b. Algemene Regeling op de Cooperatieve Vereniging dalam Ordonansi 11
+    Maret 1933 (Staatsblad No. 108)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_2_2004
   enacts: []
   enacted_by: []
 versions:
@@ -63,3 +64,18 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40452/uu-no-2-tahun-2004
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: '"Regeling Ontslagrecht voor bepaalde niet Europe se Arbeiders" (Staatsblad
+    1941 No. 396) dan peraturan-peraturan lain mengenai pemutusan hubungan kerja seperti
+    tersebut didalam Kitab Undang-undang Huk'
+  scope: pasal 1601 sampai dengan 1603 Oud dan pasal 1601 sampai dengan 1603, yang
+    berlawanan dengan ketentuan-ketentuan tersebut didalam Undang-undang ini
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

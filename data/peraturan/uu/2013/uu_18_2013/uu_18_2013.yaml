@@ -93,3 +93,19 @@ uji_materi:
     Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat sepanjang
     tidak dimaknai, “dikecualikan untuk masyarakat yang hidup secara turun temurun
     di dalam hutan dan tidak ditujukan untuk kepentingan komersial.”
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_41_1999
+  citation: ketentuan Pasal 78 ayat (1) mengenai ketentuan pidana terhadap Pasal 50
+    ayat (1) serta ayat (2) mengenai ketentuan pidana terhadap Pasal 50 ayat (3) huruf
+    a dan huruf b, ayat (6), ayat (7), ayat (9), dan ayat (10) dalam Undang-Undang
+    Nomor 41 Tahun 1999
+  pasal:
+  - '78'
+  - '50'
+  at: Pasal 112
+  evidence:
+  - body
+  confidence: clean

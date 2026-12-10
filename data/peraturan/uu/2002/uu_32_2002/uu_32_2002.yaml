@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32772/UU%20Nomor%2032%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_24_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -85,3 +86,13 @@ uji_materi:
     62 ayat (1) dan (2) untuk bagian anak kalimat “… KPI bersama …”, Undang-undang
     Nomor 32 Tahun 2002 bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai
     kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_24_1997
+  citation: Undang-Undang Nomor 24 Tahun 1997
+  at: Pasal 63
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

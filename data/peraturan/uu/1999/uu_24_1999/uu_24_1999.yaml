@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33835/UU%20Nomor%2024%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_32_1964
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -61,3 +62,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50392/uu-no-32-tahun-1964
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_32_1964
+  citation: Undang-undang Nomor 32 Tahun 1964
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

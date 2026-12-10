@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30504/UU%20Nomor%2032%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_22_1999
+  revoked_by:
+  - uu_23_2014
   enacts: []
   enacted_by: []
 versions:
@@ -134,3 +136,13 @@ uji_materi:
     Pasal 82 ayat (2) sepanjang anak kalimat “… oleh DPRD” Undang-Undang Nomor 32
     Tahun 2004 Tentang Pemerintahan Daerah bertentangan dengan UUD NRI Tahun 1945
     dan tidak mempunyai kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_22_1999
+  citation: Undang-Undang Nomor 22 Tahun 1999
+  at: Pasal 239
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

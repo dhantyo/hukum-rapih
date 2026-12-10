@@ -390,3 +390,31 @@ history:
     instruction: 40
     point: uu_7_1983_1995-01-01
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_1_1967
+  citation: Pasal 15 ke 4 dan ke 5 dan Pasal 16 Undang-undang Nomor 1 Tahun 1967
+  pasal:
+  - '15'
+  - '16'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_1968
+  citation: Pasal 9, Pasal 12 ke 4 dan ke 5, Pasal 13, dan Pasal 14 Undang-undang
+    Nomor 6 Tahun 1968
+  pasal:
+  - '9'
+  - '12'
+  - '13'
+  - '14'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

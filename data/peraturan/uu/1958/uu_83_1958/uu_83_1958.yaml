@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_15_1992
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,15 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46609/uu-no-15-tahun-1992
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: '"Luchtvaart besluit 1932 (Staatsblad 1933 No. 118) dan "Luchtvaart ordonnantic
+    1934" (Staatsblad 1934 No. 205, sebagaimana telah diubah dan ditambah terakhir
+    dengan Staatsblad 1942 No. 36)'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

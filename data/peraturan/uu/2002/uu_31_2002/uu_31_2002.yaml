@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32769/UU%20Nomor%2031%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_2_1999
+  revoked_by:
+  - uu_2_2008
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45270/uu-no-2-tahun-1999
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1999
+  citation: Undang-undang Nomor 2 Tahun 1999
+  at: Pasal 31
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

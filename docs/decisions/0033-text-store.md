@@ -1,0 +1,57 @@
+# 0033 The text of each archived PDF is read once and kept in data/sources/text
+
+Date: 2026-12-10 · Decided by: the operator; change by Claude
+
+## What
+
+- `text-store.yml` reads every PDF that `frenicohansen/idn-dharmasastra-archive` maps for UU,
+  Perppu, PP and Perpres, from archive.org, and keeps what `pdf/extract.read_pages` reads from
+  it in `data/sources/text/`. One job per type, chained past GitHub's 6-hour limit; a daily
+  schedule restarts a chain that stopped and picks up files the archive added.
+- The layout is the archive's own: its mapping `data/mapping/<jenis>/<tahun>/<id>.yaml` has its
+  text here as `<jenis>/<tahun>/<id>.txt`, with `<id>.yaml` beside it (`textstore.StoredText`:
+  source, sha256, how it was read, quality, verdict). A regulation's second file is `<id>_2`, as
+  there.
+- The `.txt` holds every printed line of every page, one per line, each page closed by a line
+  holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
+  finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.load` gives the
+  parser exactly what `page_lines` gives it from the PDF, its statistics included.
+- Each file is judged by the share of its words that our typed texts or Hunspell know:
+  `ok`, `poor` (under `POOR`, a page under `PAGE_KNOWN`, or a page with a picture and no text),
+  `bad` (under `BAD`, or no text) or `failed` (not read in `FILE_MINUTES`, or not readable; no
+  `.txt`). The thresholds are constants in `textstore.py`.
+- Progress is on GitHub, readable from the phone app (`textstore_report.py`): the open issue
+  labelled `text-store` (its body is rewritten after every batch with each type's progress and
+  the files to read again, worst first; a comment when every file of a type is read) and
+  `data/sources/text/<jenis>/INDEX.md`, every stored file by year with its verdict.
+  `hukum-rapih text-store --report` prints the same page.
+- A file is read again when its bytes, `EXTRACT_VERSION` (`pdf/extract.py`) or
+  `OCR_CACHE_VERSION` change, or when it was read by the fallback OCR engine; a failed file only
+  when asked (`retry_failed`) or when `EXTRACT_VERSION` changes.
+
+## Why
+
+The PDFs are not kept (decision 0014), and the raw OCR is kept only in GitHub's Actions cache,
+which drops what is not used for 7 days and holds at most 10 GB. So each parser change meant
+downloading every PDF again (BPK behind Cloudflare, or proxies for peraturan.go.id) and OCR'ing
+every scan again, the slowest step. The parser's work starts from `page_lines`; keeping that
+step's output makes a reparse a local run over text. The archive's layout is followed so a
+stored text and its archive.org copy are found by the same id.
+
+## What we gave up
+
+- The repository grows by the text of 8,282 PDFs: 1.2 KB a page and 20 KB a file on 63 sample
+  PDFs (2026-12-10), about 160 MB in all if the sample is typical (it left out files over
+  12 MB). Git stores text compressed.
+- A change below `read_pages` (how words become rows, `edges.py`, the OCR engine) still needs
+  the PDFs: bumping `EXTRACT_VERSION` or `OCR_CACHE_VERSION` reads every affected file again.
+- Only what the archive holds is read: our records with a PDF it lacks (most Perppu) are not
+  in the store yet. Perda are left out (phase 3, `docs/BRIEF.md`).
+- The stored text is machine-read source material for the parser, never served as the law.
+  Supersedes decision 0014's "parsed and discarded" for the text, not for the PDFs.
+
+## Next
+
+Files judged `poor`, `bad` or `failed` go to the agent routine (decision 0022) to be read from
+page images. The queue, the answer format and how an answer is marked as read by a model, not
+by OCR, are decided when the first runs show how many such files there are and of what kind.

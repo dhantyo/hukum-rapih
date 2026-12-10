@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34556/UU%20Nomor%2019%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_19_1959
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51466/uu-no-19-tahun-1959
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_19_1959
+  citation: Undang-undang Nomor 19 Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

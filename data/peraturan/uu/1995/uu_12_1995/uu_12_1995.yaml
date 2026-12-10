@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_22_2022
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,42 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/218804/uu-no-22-tahun-2022
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonnantie op de Voorwaardelijke Invrijheidstelling (Stb. 1917-749, 27
+    Desember 1917 jo. Stb. 1926-488) sepanjang yang berkaitan dengan pemasyarakatan
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Gestichtenreglement (Stb. 1917-708, 10 Desember 1917)
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Dwangopvoedingsregeling (Stb. 1917-741, 24 Desember 1917)
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Uitvoeringsordonnantie op de Voorwaardelijke Veroordeeling (Stb. 1926-487,
+    6 November 1926) sepanjang yang berkaitan dengan pemasyarakatan
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

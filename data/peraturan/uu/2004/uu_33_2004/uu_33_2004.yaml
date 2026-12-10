@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30506/UU%20Nomor%2033%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_25_1999
+  revoked_by:
+  - uu_1_2022
   enacts: []
   enacted_by: []
 versions:
@@ -78,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45337/uu-no-25-tahun-1999
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_25_1999
+  citation: Undang-Undang Nomor 25 Tahun 1999
+  at: Pasal 109
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

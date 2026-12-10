@@ -19,8 +19,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32167/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_4_1999
+  revoked_by:
+  - uu_27_2009
   enacts: []
   enacted_by: []
 versions:
@@ -73,3 +75,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45276/uu-no-4-tahun-1999
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1999
+  citation: Undang-Undang Nomor 4 Tahun 1999
+  at: Pasal 113
+  evidence:
+  - body
+  confidence: clean

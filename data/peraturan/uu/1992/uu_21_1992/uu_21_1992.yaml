@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_17_2008
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,67 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39060/uu-no-17-tahun-2008
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Indische Scheepvaartswet, Staatsblad Tahun 1936 Nomor 700
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Loodsdienst Ordonnantie, Staatsblad Tahun 1927 Nomor 62
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Scheepmeetings Ordonnantie, Staatsblad Tahun 1927 Nomor 210
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Binnenscheepen Ordonnantie, Staatsblad Tahun 1927 Nomor 289
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Zeebrieven en Scheepspassen Ordonnantie, Staatsblad Tahun 1935 Nomor 492
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Scheepen Ordonnantie, Staatsblad Tahun 1935 Nomor 66
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Bakengeld Ordonnantie, Staatsblad Tahun 1935 Nomor 468
+  at: Pasal 131
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

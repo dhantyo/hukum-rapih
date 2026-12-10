@@ -51,3 +51,13 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_5_1952
+  citation: Undang-undang Darurat No. 5 tahun 1952
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

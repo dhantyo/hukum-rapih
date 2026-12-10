@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/113525/UU%20Nomor%2017%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_11_1974
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -155,3 +156,24 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu17-2019bt.pdf
   - https://peraturan.go.id/files/uu17-2019pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_11_1974
+  citation: Undang-Undang Nomor 11 Tahun 1974
+  at: Pasal 76
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_23_2014
+  citation: lampiran yang merupakan bagian tidak terpisahkan dari Undang-Undang Nomor
+    23 Tahun 2014
+  scope: lampiran yang merupakan bagian tidak terpisahkan
+  at: Pasal 77
+  evidence:
+  - body
+  confidence: clean

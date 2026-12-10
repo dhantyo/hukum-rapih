@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/54114/UU%20Nomor%2019%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_10_1946
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -60,3 +61,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25133/uu-no-10-tahun-1946
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_10_1946
+  citation: Undang-undang No. 10 tahun 1946
+  at: Pasal 1
+  evidence:
+  - body
+  confidence: clean

@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_66_2024
-  revokes: []
+  revokes:
+  - uu_21_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -541,3 +542,13 @@ history:
     instruction: 67
     point: uu_17_2008_2024-10-28
     wording: none
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_21_1992
+  citation: Undang-Undang Nomor 21 Tahun 1992
+  at: Pasal 354
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

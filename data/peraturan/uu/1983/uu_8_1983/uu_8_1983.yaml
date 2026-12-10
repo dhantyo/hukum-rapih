@@ -19,7 +19,8 @@ relationships:
   amended_by:
   - uu_11_1994
   - uu_42_2009
-  revokes: []
+  revokes:
+  - uu_35_1953
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -419,3 +420,12 @@ history:
     instruction: 18
     point: uu_8_1983_2010-04-01
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_35_1953
+  citation: Undang-undang Nomor 35 Tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

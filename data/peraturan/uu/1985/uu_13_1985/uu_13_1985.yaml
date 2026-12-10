@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_10_2020
   enacts: []
   enacted_by: []
 versions:
@@ -76,3 +77,15 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25148/uu-no-11-tahun-1946
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Aturan Bea Meterai 1921 (Zegelverordening 1921) (Staatsblad Tahun 1921
+    Nomor 498) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang
+    Nomor 2 Prp Tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

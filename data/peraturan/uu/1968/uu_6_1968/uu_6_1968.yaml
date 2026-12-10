@@ -16,8 +16,11 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/49261/UU%20Nomor%206%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_26_1964
+  - uu_27_1964
+  revoked_by:
+  - uu_25_2007
   enacts: []
   enacted_by: []
 versions:
@@ -87,3 +90,20 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50347/uu-no-26-tahun-1964
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_26_1964
+  citation: Undang-undang No. 26 tahun 1964
+  at: Pasal 24
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_27_1964
+  citation: Undang-undang No. 27 tahun 1964
+  at: Pasal 24
+  evidence:
+  - body
+  confidence: clean

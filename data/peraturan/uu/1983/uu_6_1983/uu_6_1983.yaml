@@ -18,7 +18,9 @@ relationships:
   amended_by:
   - uu_9_1994
   - perppu_5_2008
-  revokes: []
+  revokes:
+  - uu_8_1967
+  - uu_10_1970
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -424,3 +426,40 @@ history:
     instruction: 1
     point: uu_6_1983_2009-01-01
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 1. Ordonansi Pajak Perseroan 1925 (Staatsblad Tahun 1925 Nomor 319) sebagaimana
+    telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 8 Tahun 1970
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 2. Ordonansi Pajak Pendapatan, 1944 (Staatsblad Tahun 1944 Nomor 17) sebagaimana
+    telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 9 Tahun 1970
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_8_1967
+  citation: Undang-undang Nomor 8 Tahun 1967
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_10_1970
+  citation: Undang-undang Nomor 10 Tahun 1970
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

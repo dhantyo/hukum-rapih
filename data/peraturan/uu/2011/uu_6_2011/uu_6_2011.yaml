@@ -17,7 +17,9 @@ relationships:
   amends: []
   amended_by:
   - uu_63_2024
-  revokes: []
+  revokes:
+  - uu_9_1992
+  - uu_37_2009
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -186,3 +188,21 @@ history:
     instruction: 10
     point: uu_6_2011_2024-10-17
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1992
+  citation: Undang-Undang Nomor 9 Tahun 1992
+  at: Pasal 142
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_37_2009
+  citation: Undang-Undang Nomor 37 Tahun 2009
+  at: Pasal 142
+  evidence:
+  - body
+  confidence: clean

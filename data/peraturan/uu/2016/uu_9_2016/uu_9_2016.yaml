@@ -77,3 +77,45 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/135060/perpu-no-1-tahun-2020
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_10_1998
+  citation: Pasal 37A Undang-Undang Nomor 10 Tahun 1998
+  pasal:
+  - 37A
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 37A in the target's text
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_23_1999
+  citation: Pasal 11 ayat (4) dan ayat (5) serta Pasal 55 ayat (5) Undang-Undang Nomor
+    23 Tahun 1999
+  pasal:
+  - '11'
+  - '55'
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_21_2011
+  citation: Pasal 1 angka 25, Pasal 44, Pasal 45, Pasal 46, dan Pasal 69 ayat (3)
+    Undang-Undang Nomor 21 Tahun 2011
+  pasal:
+  - '1'
+  - '44'
+  - '45'
+  - '46'
+  - '69'
+  at: Pasal 53
+  evidence:
+  - body
+  confidence: clean

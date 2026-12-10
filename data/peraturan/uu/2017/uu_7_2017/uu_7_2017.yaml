@@ -18,7 +18,10 @@ relationships:
   amended_by:
   - perppu_1_2022
   - uu_7_2023
-  revokes: []
+  revokes:
+  - uu_42_2008
+  - uu_15_2011
+  - uu_8_2012
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -336,3 +339,44 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu7-2017bt.pdf
   - https://peraturan.go.id/files/uu7-2017pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_42_2008
+  citation: Undang-Undang Nomor 42 Tahun 2008
+  at: Pasal 571
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_15_2011
+  citation: Undang-Undang Nomor 15 Tahun 2011
+  at: Pasal 571
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_8_2012
+  citation: Undang-Undang Nomor 8 Tahun 2012
+  at: Pasal 571
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_11_2006
+  citation: Pasal 57 dan Pasal 60 ayat (1), ayat (2), serta ayat (4) Undang-Undang
+    Nomor 11 Tahun 2006
+  pasal:
+  - '57'
+  - '60'
+  at: Pasal 571
+  evidence:
+  - body
+  confidence: clean

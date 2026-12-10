@@ -16,7 +16,17 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/314883/UU%20Nomor%2017%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1984
+  - uu_29_2004
+  - uu_36_2009
+  - uu_44_2009
+  - uu_20_2013
+  - uu_18_2014
+  - uu_36_2014
+  - uu_38_2014
+  - uu_6_2018
+  - uu_4_2019
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -172,3 +182,93 @@ uji_materi:
     sertifikat kompetensi serta mendapatkan STR dan SIP diwajibkan mengikuti pendidikan
     profesi yang materi dan kurikulumnya dirancang secara khusus dengan waktu yang
     lebih singkat sebelum perpanjangan SIP dilakukan”;
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_419_1949
+  citation: Undang-Undang Nomor 419 Tahun 1949
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_4_1984
+  citation: Undang-Undang Nomor 4 Tahun 1984
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_29_2004
+  citation: Undang-Undang Nomor 29 Tahun 2004
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_36_2009
+  citation: Undang-Undang Nomor 36 Tahun 2009
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_44_2009
+  citation: Undang-Undang Nomor 44 Tahun 2009
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_20_2013
+  citation: Undang-Undang Nomor 20 Tahun 2013
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_18_2014
+  citation: Undang-Undang Nomor 18 Tahun 2014
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_36_2014
+  citation: Undang-Undang Nomor 36 Tahun 2014
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_38_2014
+  citation: Undang-Undang Nomor 38 Tahun 2014
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_6_2018
+  citation: Undang-Undang Nomor 6 Tahun 2018
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_4_2019
+  citation: Undang-Undang Nomor 4 Tahun 2019
+  at: Pasal 454
+  evidence:
+  - body
+  confidence: clean

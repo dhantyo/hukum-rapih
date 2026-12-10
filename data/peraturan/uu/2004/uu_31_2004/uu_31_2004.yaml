@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30499/UU%20Nomor%2031%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_9_1985
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -82,3 +83,24 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46958/uu-no-9-tahun-1985
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1985
+  citation: Undang-Undang Nomor 9 Tahun 1985
+  at: Pasal 110
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_5_1983
+  citation: ketentuan tentang pidana denda dalam Pasal 16 ayat (1) Undang-Undang Nomor
+    5 Tahun 1983
+  scope: tentang pidana denda dalam Pasal 16 ayat (1)
+  at: Pasal 110
+  evidence:
+  - body
+  confidence: clean

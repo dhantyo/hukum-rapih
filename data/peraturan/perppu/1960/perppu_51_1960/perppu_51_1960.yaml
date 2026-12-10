@@ -63,3 +63,32 @@ bpk:
       url: null
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: a. Ordonansi "Onrechtmatige occupatie van gronden" (Staatsblaad 1948 No.
+    110)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu-drt_8_1954
+  citation: Undang-undang Darurat No. 8 tahun 1954
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_1_1956
+  citation: Undang-undang Darurat No. 1 tahun 1956
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

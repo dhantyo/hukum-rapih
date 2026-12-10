@@ -70,3 +70,17 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kabupaten Aceh Barat dalam Undang-Undang
         Darurat Nomor 7 Tahun 1956, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_7_1956
+  citation: ketentuan yang mengatur mengenai Kabupaten Aceh Barat dalam Undang-Undang
+    Darurat Nomor 7 Tahun 1956
+  scope: Kabupaten Aceh Barat
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

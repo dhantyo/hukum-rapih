@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36545/UU%20Nomor%203%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - perppu_24_1960
+  revoked_by:
+  - uu_31_1999
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53496/perpu-no-24-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_24_1960
+  citation: Undang-undang No. 24 Prp. tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

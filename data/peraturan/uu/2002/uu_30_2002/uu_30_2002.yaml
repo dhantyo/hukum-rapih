@@ -521,3 +521,28 @@ history:
     instruction: 37
     point: uu_30_2002_2019-10-17
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_31_1999
+  citation: Pasal 27 Undang-Undang Nomor 31 Tahun 1999
+  pasal:
+  - '27'
+  at: Pasal 71
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_28_1999
+  citation: ketentuan mengenai Komisi Pemeriksa sebagaimana dimaksud dalam Pasal 10
+    sampai dengan Pasal 19 dalam BAB VII Undang-Undang Nomor 28 Tahun 1999
+  scope: Komisi Pemeriksa sebagaimana dimaksud dalam Pasal 10 sampai dengan Pasal
+    19 dalam BAB VII
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: clean

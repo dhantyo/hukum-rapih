@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/43185/PERPRU%20No.%20005%20
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_2_1963
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -53,3 +54,13 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_2_1963
+  citation: Peraturan Pemerintah Pengganti Undang-undang No. 2 tahun 1963
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

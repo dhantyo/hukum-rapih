@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_25_2014
   enacts: []
   enacted_by: []
 versions:
@@ -70,3 +71,15 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25381/uu-no-40-tahun-1947
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Wetboek van Krijgstucht voor Nederlands Indie (Staatsblad 1934 Nomor 168)
+    sebagaimana telah diubah dengan Undang-undang Nomor 40 Tahun 1947 yang disebut
+    Kitab Undang-undang Hukum Disiplin Tentara (KUH
+  at: Pasal 37
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

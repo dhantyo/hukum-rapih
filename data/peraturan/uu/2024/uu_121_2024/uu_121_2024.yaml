@@ -76,3 +76,16 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kota Yogyakarta dalam Undang-Undang Nomor
         16 Tahun 1950 dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_16_1950
+  citation: ketentuan yang mengatur mengenai Kota Yogyakarta dalam Undang-Undang Nomor
+    16 Tahun 1950
+  scope: Kota Yogyakarta
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

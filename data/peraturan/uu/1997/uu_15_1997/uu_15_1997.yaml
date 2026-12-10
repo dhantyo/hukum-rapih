@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34495/UU%20Nomor%2015%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1972
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -68,3 +69,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47549/uu-no-3-tahun-1972
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1972
+  citation: Undang-undang Nomor 3 Tahun 1972
+  at: Pasal 41
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

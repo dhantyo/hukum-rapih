@@ -17,7 +17,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30131/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_22_1957
+  - uu_12_1964
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -94,3 +96,22 @@ uji_materi:
     melalui konsiliasi."
 reparse_error: 'v21: new Penjelasan has 0 words, stored 3271'
 recheck: 'watermark 18; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_22_1957
+  citation: Undang-undang Nomor 22 Tahun 1957
+  at: Pasal 125
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_12_1964
+  citation: Undang-undang Nomor 12 Tahun 1964
+  at: Pasal 125
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

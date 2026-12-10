@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305766/UU%20Nomor%2013%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_20_1958
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51717/uu-no-20-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_20_1958
+  citation: Undang-Undang Nomor 20 Tahun 1958
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/40393/UU%20Nomor%206%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_2_1957
+  revoked_by:
+  - uu_10_1969
   enacts: []
   enacted_by: []
 versions:
@@ -69,3 +71,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52384/uu-no-2-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1957
+  citation: Undang-undang No. 2 Tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

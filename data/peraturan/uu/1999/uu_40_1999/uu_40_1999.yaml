@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33870/UU%20Nomor%2040%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_11_1966
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -72,3 +73,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49812/uu-no-11-tahun-1966
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_11_1966
+  citation: Undang-undang Nomor 11 Tahun 1966
+  at: Pasal 20
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: pnps_4_1963
+  citation: Undang-undang Nomor 4 PNPS Tahun 1963
+  at: Pasal 20
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

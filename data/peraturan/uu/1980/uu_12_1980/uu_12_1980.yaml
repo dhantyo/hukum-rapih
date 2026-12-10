@@ -20,7 +20,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36011/UU%20Nomor%2012%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_9_1953
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -99,3 +100,12 @@ uji_materi:
     Lembaran Negara Republik Indonesia Nomor 3182) menjadi bertentangan dengan Undang-Undang
     Dasar Negara Republik Indonesia Tahun 1945 dan tidak memiliki kekuatan hukum mengikat
     secara permanen.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1953
+  citation: Undang-undang Nomor 9 Tahun 1953
+  at: Pasal 28
+  evidence:
+  - body
+  confidence: clean

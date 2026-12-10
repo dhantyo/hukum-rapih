@@ -7,6 +7,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - The next parser iteration (self-checks, joined files, Lampiran and Penjelasan structure, relations from the text, MK rulings, references, the UUD 1945): decisions 0021 to 0028, findings and build order in `docs/research-mk-relations-2026-11.md`.
 - Parser rewrite (`docs/parser-rules.md`, "Design for the rewrite"): the line registry (`pdf/lines.py`) and the structure state machine (`pdf/structure.py`) are done, with v17's output. Next: fix the known gaps G1-G4, G7 and G10, each in the cell `docs/parser-rules.md` names, then the inline references layer.
 - Amending laws not read yet (rule R7 in `docs/parser-rules.md`; `amendments.yml` prints the numbers and lists them): old laws whose amendment is a list or a change of words throughout ("harus dibaca", UU 21/1948, Perppu 4/1963), of a huruf or angka (UU 17/1961, UU 4/2026's changes to UU 4/2023), or that only redraw a region (UU 2/1965 and the other 1960s Daerah laws); full restatements ("ditetapkan sebagai Undang-undang dengan perubahan sehingga berbunyi", UU 25/1959, UU 21/1958); an instruction list in Pasal II (UU 4/1975); a BAB deleted with its pasal (UU 2/2014); renumbering.
+- Revocations not read yet (`revocations.py`; numbers in `docs/research-law-relations-2026-12.md`, section 8): a sentence break the source mistypes inside a title (UU 11/1990: "Jakarta Raya. Tetap"), a law kept in force for a set time and then ended (UU 7/1992 on the 1968 bank laws), deferred revocation and lapse with the base law. R1 and R8 in `docs/parser-rules.md` are two patterns for one citation: reading titles with R8's would give 12 titles a relation they lack now (the `No. 47 Prp Tahun 1960` form, enacted UU Darurat); merge them as a change of its own. Next relation slices: the laws an omnibus amends, short title forms, then the same rules on a PP and Perpres sample (decision 0032).
 - The UUD 1945: Perubahan Pertama and Kedua have no text (BPK's PDFs gave none), so the merged UUD lacks their pasal (`pipeline/scripts/check_uud.py`, also run by `amendments.yml`). The Aturan Peralihan and Aturan Tambahan, and the renumbering in Perubahan Keempat, are not applied.
 - The UUD 1945 and Keppres 150/1959 are in `data/` but not on the site (`SITE_TYPES` in `corpus/regulations.py`).
 - Text versions are dated by tanggal penetapan when the source has no pengundangan date.
@@ -21,6 +22,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
 - Performance, next steps (`docs/performance.md`): replace the `<html>`-anchored `:has()` rules that restyle the whole document on every insert (about 0.5 s on UU 11/2020), then stop sending the law text a second time in the hydration data (about half of a law page's compressed HTML; postponed).
 - Undecided: whether search keeps the old results or clears them while new ones load; whether the draft synopsis shares the comparer's marks and legend.
+- Undecided: whether a law page shows a computed status (in force, revoked, not binding by MK ruling) for each pasal as well as for the whole law; decide once relations are mapped (decision 0031).
 - `docs/solid-migration-handover.md` still describes the rewrite as in progress; bring it up to date or retire it.
 - Production domain: attach it to the `web` Worker (whether a plain CNAME works for a Worker is not yet known).
 
@@ -28,6 +30,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 - Decide whether texts first imported from peraturan.go.id switch to BPK's PDFs (`bpk.pasal_count` holds BPK's count for comparison).
 - Omnibus amendments (Cipta Kerja) are not linked to the laws they amend, for example PT (UU 40/2007) and Penanaman Modal (UU 25/2007). Planned in decision 0025.
+- The text store (decision 0033): `text-store.yml` has not run yet (its schedule starts once it is on `main`). Next: the agent routine's queue for files judged `poor`, `bad` or `failed`; the parser and `reparse-bpk` reading stored texts (`textstore.load`) instead of PDFs; the PDFs of our records the archive lacks (most Perppu).
 - Joined files (decision 0023): the queue, answer check, `apply-answers` and the join are in (decision 0022, "The file-order queue"); the routine that reads the queue and opens answer PRs is not set up, and `queue-collect.yml` has not run.
 - UU 15/2009's stored text opens with its Penjelasan (TLN 4991) and holds only Penjelasan pasal, from the one file BPK lists; it is the stored text `front_matter` failed on 2026-11-28.
 

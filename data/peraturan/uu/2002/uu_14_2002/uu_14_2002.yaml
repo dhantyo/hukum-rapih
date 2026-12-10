@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32721/UU%20Nomor%2014%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_17_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -82,3 +83,12 @@ uji_materi:
     1945 dan tidak mempunyai kekuatan hukum mengikat sepanjang tidak dimaknai disamakan
     denan usia pemberhentian dengan hormat hakim tinggi pada pengadilan tinggi tata
     usaha negara.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_17_1997
+  citation: Undang-undang Nomor 17 Tahun 1997
+  at: Pasal 96
+  evidence:
+  - body
+  confidence: clean

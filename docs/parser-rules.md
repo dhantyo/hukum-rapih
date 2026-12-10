@@ -211,7 +211,8 @@ Six parser rules exist only to keep citations from being read as structure (Ref 
 L3, S1, S3, S4, S10, S27. The parser never reads a citation; it only avoids them.
 
 Citations are read today outside the parser, in `relations.py` and `amendments.py`, on titles
-and on an amending law's Pasal I. A link layer must reuse these, not add a second set:
+and on an amending law's Pasal I, and in `revocations.py` in running text. A link layer must
+reuse these, not add another set:
 
 | ID | Rule | Code | Test |
 |---|---|---|---|
@@ -222,6 +223,7 @@ and on an amending law's Pasal I. A link layer must reuse these, not add a secon
 | R5 | Changed, inserted, deleted pasal from `Ketentuan … diubah`, `Di antara … disisipkan … yakni …`, `Pasal n dihapus` | `relations.CHANGED_RE`, `BETWEEN_RE`, `INSERTED_RE`, `DELETED_RE`, `PASAL_RE` | `test_relations::test_changes_in_text` |
 | R6 | OCR digits in cited pasal numbers (`4O`, `l3`, `Pasil`), `168` after `16A` read as `16B`; the text is never changed | `relations._num`, `_sequence` | `test_relations::test_ocr_misreads_in_numbers_only` |
 | R7 | Pasal I split into numbered instructions and the new wording of each pasal | `amendments.py` (`HEAD`, `VERB`, `FOLLOWS`, `PASAL_RE`) | `test_amendments.py` |
+| R8 | A law cited in running text, any case, numbers read through OCR misreads (`Nomor 1 1 Tahun 2O2O`), with `Drt`, `Pnps` and `Prp` forms; the revocations a law states, their part and their checks (decision 0031) | `revocations.CITE`, `target_id`, `in_text`, `relations` | `test_revocations.py` |
 
 R7 in detail (2026-11-28; measured by `pipeline/scripts/amendment_report.py`, run on Actions by
 `amendments.yml`). Each rule has a test named after it: in `test_amendments.py`, the merge of

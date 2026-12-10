@@ -76,3 +76,16 @@ bpk:
       note: Ketentuan yang mengatur mengenai Kabupaten Cirebon dalam Undang-Undang
         Nomor 14 Tahun 1950 dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_14_1950
+  citation: ketentuan yang mengatur mengenai Kabupaten Cirebon dalam Undang-Undang
+    Nomor 14 Tahun 1950
+  scope: Kabupaten Cirebon
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

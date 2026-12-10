@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_2_2011
-  revokes: []
+  revokes:
+  - uu_31_2002
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -200,3 +201,13 @@ history:
     instruction: 18
     point: uu_2_2008_2011-01-15
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_31_2002
+  citation: Undang-Undang Nomor 31 Tahun 2002
+  at: Pasal 52
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

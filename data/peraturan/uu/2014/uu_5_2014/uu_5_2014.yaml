@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27837/UU%20Nomor%2005%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_8_1974
+  revoked_by:
+  - uu_20_2023
   enacts: []
   enacted_by: []
 versions:
@@ -87,3 +89,13 @@ uji_materi:
     atau kurungan berdasarkan putusan pengadilan yang telah memiliki kekuatan hukum
     tetap karena melakukan tindak pidana kejahatan jabatan atau tindak pidana kejahatan
     yang ada hubungannya dengan jabatan”;
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_8_1974
+  citation: Undang-Undang Nomor 8 Tahun 1974
+  at: Pasal 136
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

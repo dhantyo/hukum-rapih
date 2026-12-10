@@ -10,6 +10,7 @@ handles the running "PRESIDEN REPUBLIK INDONESIA" header and its OCR variants, p
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass
 from pathlib import Path
 
 from .edges import Row, detect_layout, edge_rows
@@ -67,6 +68,10 @@ OCR_DPI = 300
 # or "tesseract" (Tesseract `ind` through PyMuPDF, used before). Set with $HUKUM_RAPIH_OCR.
 # When Indra cannot be loaded (package or model missing), Tesseract reads the pages instead.
 OCR_ENGINES = ("indra", "tesseract")
+# What ``read_pages`` returns for a PDF: bump when it changes (how words become rows, edges.py,
+# which pages count as scans), so the stored texts are read again (textstore.py, decision 0033).
+# OCR calls have their own number, OCR_CACHE_VERSION.
+EXTRACT_VERSION = 1
 
 
 def ocr_engine() -> str:
@@ -78,8 +83,45 @@ def ocr_engine() -> str:
     return engine
 
 
+@dataclass(frozen=True)
+class Page:
+    """A page as read: every printed line top to bottom, and which of them ``edges.py`` found
+    to be the page's header or footer (scanned pages only; they are kept here, not dropped, so
+    a stored page loses nothing, ``textstore.py``)."""
+
+    rows: tuple[str, ...]
+    gone: frozenset[int] = frozenset()   # indices of header and footer rows
+    ocr: bool = False                    # read with our OCR (a scanned page)
+    head_cut: bool = False               # edges.py took off its header
+
+    @property
+    def lines(self) -> list[str]:
+        return [r for i, r in enumerate(self.rows) if i not in self.gone]
+
+
 def page_lines(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[list[str]]:
-    """Printed lines per page. Scanned pages (a picture filling the page) are read with our own
+    """Printed lines per page, header and footer of scanned pages removed by position
+    (``read_pages``); ``stats`` as ``read_pages`` and ``note_pages`` fill it."""
+    stats = stats if stats is not None else {}
+    return note_pages(read_pages(pdf, stats, ocr), stats)
+
+
+def note_pages(pages: list[Page], stats: dict) -> list[list[str]]:
+    """The lines of ``pages`` for ``clean_lines``, and in ``stats`` what it and the parser's
+    warnings read from them: ``ocr_scanned`` and ``edge_head`` (pages, this file only),
+    ``edge_lines`` and ``edge_at`` (the removed lines, added to those of earlier files)."""
+    stats.setdefault("edge_lines", [])
+    stats.setdefault("edge_at", [])                  # the same lines with their page: (page, text)
+    stats["ocr_scanned"] = [n for n, p in enumerate(pages) if p.ocr]   # for clean_lines: pages to spell-fix
+    stats["edge_head"] = [n for n, p in enumerate(pages) if p.head_cut]  # clean_lines leaves their header alone
+    for n, p in enumerate(pages):
+        stats["edge_lines"] += [p.rows[i] for i in sorted(p.gone)]
+        stats["edge_at"] += [(n + 1, p.rows[i]) for i in sorted(p.gone)]
+    return [p.lines for p in pages]
+
+
+def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[Page]:
+    """Every page of ``pdf``. Scanned pages (a picture filling the page) are read with our own
     OCR (``ocr_engine()``), not with the text layer that came with the PDF: BPK's scans carry
     someone else's OCR ("2OO2", "REPUBUK"; docs/parser-review-2026-11.md). ``stats`` receives
     ``ocr_pages``, ``ocr_engine`` (the engine that read them), ``ocr_cached`` (how many of those
@@ -91,8 +133,6 @@ def page_lines(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[l
     stats = stats if stats is not None else {}
     stats.setdefault("ocr_pages", 0)
     stats.setdefault("ocr_cached", 0)
-    stats.setdefault("edge_lines", [])
-    stats.setdefault("edge_at", [])                  # the same lines with their page: (page, text)
     with pymupdf.open(pdf) as doc:
         scans = [p.number for p in doc if ocr and is_scan(p)] if not stats.get("ocr_missing") else []
         read: dict[int, list] = {}
@@ -124,25 +164,19 @@ def page_lines(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[l
                     errors.append(f"{engine}: {type(e).__name__}: {str(e)[:120]}")
             else:
                 stats["ocr_missing"] = "; ".join(errors)
-        stats["ocr_scanned"] = sorted(read)              # for clean_lines: pages to spell-fix
-        # Header and footer of scanned pages are cut by position (edges.py), only in a layout
-        # the document's own pages show. ``edge_head``: pages whose header that took off, which
-        # clean_lines then does not look at again.
+        # Header and footer of scanned pages are found by position (edges.py), only in a layout
+        # the document's own pages show.
         boxes = {n: (row_boxes(words), doc[n].rect.width, doc[n].rect.height) for n, words in read.items()}
         layout = detect_layout([b for n, b in boxes.items() if n > 0])
-        stats["edge_head"] = []
         out = []
         for p in doc:
             if p.number not in read:
-                out.append(rows(visible(p, p.get_text("words"))))
+                out.append(Page(tuple(rows(visible(p, p.get_text("words"))))))
                 continue
             page_rows, width, height = boxes[p.number]
             edges = edge_rows(page_rows, width, height, layout, first=p.number == 0)
-            stats["edge_lines"] += [page_rows[i].text for i in sorted(edges.gone)]
-            stats["edge_at"] += [(p.number + 1, page_rows[i].text) for i in sorted(edges.gone)]
-            if edges.head:
-                stats["edge_head"].append(p.number)
-            out.append([r.text for i, r in enumerate(page_rows) if i not in edges.gone])
+            out.append(Page(tuple(r.text for r in page_rows), frozenset(edges.gone), ocr=True,
+                            head_cut=bool(edges.head)))
         return out
 
 

@@ -313,3 +313,15 @@ history:
     instruction: 26
     point: uu_6_2014_2024-04-25
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_32_2004
+  citation: Pasal 200 sampai dengan Pasal 216 Undang-Undang Nomor 32 Tahun 2004
+  pasal:
+  - 200-216
+  at: Pasal 121
+  evidence:
+  - body
+  confidence: clean

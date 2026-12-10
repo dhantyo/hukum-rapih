@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36542/UU%20Nomor%201%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -64,3 +65,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51308/uu-no-4-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1960
+  citation: Undang-undang No. 4 Tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305711/UU%20Nomor%208%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_10_1948
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -77,3 +78,25 @@ bpk:
       note: Ketentuan mengenai perubahan peraturan pembentukan Propinsi Sumatera Utara
         dalam Undang-Undang Nomor 24 Tahun 1956
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_10_1948
+  citation: Undang-Undang Nomor 10 Tahun 1948
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_24_1956
+  citation: ketentuan mengenai perubahan peraturan pembentukan Propinsi Sumatera Utara
+    dalam Undang-Undang Nomor 24 Tahun 1956
+  scope: perubahan peraturan pembentukan Propinsi Sumatera Utara
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

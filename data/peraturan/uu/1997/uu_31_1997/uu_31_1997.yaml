@@ -78,3 +78,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37969/uu-no-5-tahun-1950
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: pnps_5_1965
+  citation: Undang-undang Nomor 5 Pnps Tahun 1965
+  at: Pasal 352
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: pnps_3_1965
+  citation: Undang-undang Nomor 3 Pnps Tahun 1965
+  at: Pasal 352
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

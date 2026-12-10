@@ -19,7 +19,9 @@ relationships:
   - perppu_2_2014
   - uu_2_2015
   - uu_9_2015
-  revokes: []
+  revokes:
+  - uu_5_1962
+  - uu_32_2004
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -291,3 +293,49 @@ history:
     instruction: 6
     point: uu_23_2014_2015-03-18
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1962
+  citation: Undang-Undang Nomor 5 Tahun 1962
+  at: Pasal 409
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_32_2004
+  citation: Undang-Undang Nomor 32 Tahun 2004
+  at: Pasal 409
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_28_2009
+  citation: Pasal 157, Pasal 158 ayat (2) sampai dengan ayat (9), dan Pasal 159 Undang-Undang
+    Nomor 28 Tahun 2009
+  pasal:
+  - '157'
+  - '158'
+  - '159'
+  at: Pasal 409
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_17_2014
+  citation: Pasal 1 angka 4, Pasal 314 sampai dengan Pasal 412, Pasal 418 sampai dengan
+    Pasal 421 Undang-Undang Nomor 17 Tahun 2014
+  pasal:
+  - '1'
+  - 314-412
+  - 418-421
+  at: Pasal 409
+  evidence:
+  - body
+  confidence: clean

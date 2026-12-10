@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28105/UU%20Nomor%2035%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_22_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -85,3 +86,24 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46016/uu-no-22-tahun-1997
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_22_1997
+  citation: Undang-Undang Nomor 22 Tahun 1997
+  at: Pasal 153
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_5_1997
+  citation: Lampiran mengenai jenis Psikotropika Golongan I dan Golongan II sebagaimana
+    tercantum dalam Lampiran Undang-Undang Nomor 5 Tahun 1997
+  scope: Lampiran mengenai jenis Psikotropika Golongan I dan Golongan II
+  at: Pasal 153
+  evidence:
+  - body
+  confidence: clean

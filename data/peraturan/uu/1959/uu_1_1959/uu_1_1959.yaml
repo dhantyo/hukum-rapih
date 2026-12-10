@@ -58,3 +58,23 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_15_1957
+  citation: Undang-undang Darurat No. 15 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_24_1957
+  citation: Undang-undang Darurat No. 24 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

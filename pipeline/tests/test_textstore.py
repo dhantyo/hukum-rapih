@@ -1,0 +1,229 @@
+"""The text store (decision 0033): the archive's PDFs read once into data/sources/text, each
+judged, and loaded back as the parser would read the PDF."""
+
+from __future__ import annotations
+
+import hashlib
+import io
+import tarfile
+from pathlib import Path
+
+import httpx
+import pytest
+import yaml
+
+from hukum_rapih import textstore, textstore_report
+from hukum_rapih.pdf import extract as pdf_extract
+from hukum_rapih.pdf.extract import Page, page_lines
+from hukum_rapih.sources import dharmasastra
+
+LAW = ["PERATURAN PEMERINTAH REPUBLIK INDONESIA", "NOMOR 5 TAHUN 2020", "TENTANG",
+       "Menimbang bahwa untuk melaksanakan ketentuan Pasal 5 Undang-Undang",
+       "perlu menetapkan Peraturan Pemerintah tentang pelaksanaan undang-undang"]
+PROSE = ["bahwa", "untuk", "melaksanakan", "ketentuan", "dalam", "pasal", "undang", "undang", "perlu",
+         "menetapkan", "peraturan", "pemerintah", "tentang", "pelaksanaan"]
+JUNK = ["lWSj", "Ncgara", "Linto", "Jrnbvk"]    # a rotated table read as fragments
+
+
+@pytest.fixture(autouse=True)
+def lexicon_only(monkeypatch):
+    """Hunspell stands aside: a word is known when our typed texts have it."""
+    monkeypatch.setattr(textstore, "dictionary_words", lambda words: set())
+
+
+def pdf_of(path: Path, *pages: list[str]) -> Path:
+    import pymupdf
+
+    doc = pymupdf.open()
+    for lines in pages:
+        page = doc.new_page()
+        for k, line in enumerate(lines):
+            page.insert_text((72, 72 + 20 * k), line)
+    doc.save(path)
+    return path
+
+
+def archive(monkeypatch, pdfs: dict[str, Path]) -> list[str]:
+    """The archive maps each PDF (``pp/2020/<id>.yaml``) and archive.org serves it; returns the
+    ids downloaded."""
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w:gz") as tar:
+        for id_, pdf in pdfs.items():
+            m = {"id": id_, "bpk_url": f"https://peraturan.bpk.go.id/Download/1/{id_}.pdf",
+                 "archive_url": f"https://archive.org/download/x/{id_}.pdf",
+                 "sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(), "bytes": pdf.stat().st_size}
+            data = yaml.safe_dump(m).encode()
+            info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/pp/2020/{id_}.yaml")
+            info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+    monkeypatch.setattr(dharmasastra, "tarball", lambda: buf.getvalue())
+    fetched = []
+
+    def download(client, m, to):
+        fetched.append(m.id)
+        to.write_bytes(pdfs[m.id].read_bytes())
+
+    monkeypatch.setattr(textstore, "download", download)
+    return fetched
+
+
+def stored(root: Path, id_: str) -> textstore.StoredText:
+    return textstore.StoredText.model_validate(yaml.safe_load((root / "pp/2020" / f"{id_}.yaml").read_text()))
+
+
+# ---- reading and loading back --------------------------------------------------------------
+
+def test_a_stored_pdf_loads_back_as_the_parser_reads_the_pdf(tmp_path, monkeypatch):
+    pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW, ["Pasal 1", "Dalam Peraturan Pemerintah ini yang dimaksud"])
+    archive(monkeypatch, {"pp_5_2020": pdf})
+    root = tmp_path / "text"
+
+    out = list(textstore.run(root, ("pp",)))
+
+    assert out[-2].startswith("ok pp_5_2020 ok 2 pages")
+    stats: dict = {}
+    assert textstore.load(root, "pp", "2020", "pp_5_2020") == (page_lines(pdf, stats), stats)
+
+
+def test_header_and_footer_rows_of_a_scan_stay_in_the_text_and_out_of_the_parser_lines(tmp_path):
+    root = tmp_path / "text"
+    m = dharmasastra.Mapping("pp_5_2020", "pp", "2020", "https://archive.org/x", "ab" * 32,
+                             "https://bpk/x", None, 1)
+    page = {"rows": ["PRESIDEN", *LAW, "- 2 -"], "gone": [0, 6], "ocr": True, "head_cut": True}
+    textstore.store(root, m, textstore.Read(pages=[page], pictures=[0], stats={"ocr_engine": "indra"}))
+
+    lines, stats = textstore.load(root, "pp", "2020", "pp_5_2020")
+
+    assert (root / "pp/2020/pp_5_2020.txt").read_text() == "\n".join(page["rows"]) + "\n\f\n"
+    assert lines == [LAW]
+    assert stats["edge_lines"] == ["PRESIDEN", "- 2 -"]
+    assert (stats["ocr_scanned"], stats["edge_head"], stats["ocr_engine"]) == ([0], [0], "indra")
+
+
+def test_a_row_holding_a_form_feed_is_stored_as_failed_without_text(tmp_path):
+    root = tmp_path / "text"
+    m = dharmasastra.Mapping("pp_5_2020", "pp", "2020", "https://archive.org/x", "ab" * 32,
+                             "https://bpk/x", None, 1)
+    page = {"rows": ["Pasal 1\fPasal 2"], "gone": [], "ocr": False, "head_cut": False}
+
+    s = textstore.store(root, m, textstore.Read(pages=[page], pictures=[], stats={}))
+
+    assert s.verdict == "failed" and "form feed" in s.problems[0]
+    assert not (root / "pp/2020/pp_5_2020.txt").exists()
+
+
+def test_a_file_not_read_in_time_is_stopped_and_reported(tmp_path):
+    pdf = pdf_of(tmp_path / "x.pdf", LAW)
+    with pytest.raises(TimeoutError):
+        textstore.extract(pdf, minutes=0.001)
+
+
+# ---- judging -------------------------------------------------------------------------------
+
+def page(*words: str) -> Page:
+    return Page((" ".join(words),))
+
+
+def mix(known: int, junk: int) -> Page:
+    """A page of ``known`` words the lexicon has and ``junk`` it lacks."""
+    return page(*(PROSE * 40)[:known], *(JUNK * 10)[:junk])
+
+
+@pytest.mark.parametrize(("pages", "pictures", "verdict", "problem"), [
+    ([mix(18, 2)], set(), "ok", None),                                  # 0.90 known: POOR is not reached
+    ([mix(18, 3)], set(), "poor", "86% of the words are known"),
+    ([mix(14, 6)], set(), "poor", "70% of the words are known"),        # 0.70: BAD is not reached
+    ([mix(14, 7)], set(), "bad", "67% of the words are known"),
+    ([mix(420, 0), mix(0, 19)], set(), "ok", None),                     # under MIN_WORDS: not judged
+    ([mix(420, 0), mix(0, 20)], set(), "poor", "page 2: under 70% of its words known"),
+    ([mix(40, 0), Page(())], {1}, "poor", "page 2: a picture and no text"),
+    ([mix(40, 0), Page(())], set(), "ok", None),                        # a blank page with no picture
+    ([Page(())], {0}, "bad", "no text read"),
+])
+def test_a_text_is_judged_by_the_share_of_its_words_that_are_known(pages, pictures, verdict, problem):
+    _, got, problems = textstore.judge(pages, pictures)
+    assert got == verdict
+    assert (problem in problems) if problem else problems == []
+
+
+def test_without_hunspell_nothing_is_downloaded(tmp_path, monkeypatch):
+    monkeypatch.setattr(textstore, "dictionary_words", lambda words: None)
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
+    with pytest.raises(RuntimeError, match="Hunspell"):
+        list(textstore.run(tmp_path / "text", ("pp",)))
+    assert fetched == []
+
+
+# ---- what a run reads ----------------------------------------------------------------------
+
+def test_a_second_run_reads_only_what_changed_since(tmp_path, monkeypatch):
+    root = tmp_path / "text"
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
+                                    "pp_6_2020": pdf_of(tmp_path / "b.pdf", LAW)})
+    list(textstore.run(root, ("pp",)))
+    fetched.clear()
+
+    list(textstore.run(root, ("pp",)))
+    assert fetched == []
+
+    monkeypatch.setattr(textstore, "EXTRACT_VERSION", pdf_extract.EXTRACT_VERSION + 1)
+    list(textstore.run(root, ("pp",), limit=1))
+    assert len(fetched) == 1
+
+
+def test_a_failed_file_is_read_again_only_when_asked(tmp_path, monkeypatch):
+    root = tmp_path / "text"
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
+    real = textstore.extract
+    monkeypatch.setattr(textstore, "extract", lambda pdf: (_ for _ in ()).throw(TimeoutError("not read in 30 min")))
+    assert list(textstore.run(root, ("pp",)))[-2].startswith("FAIL pp_5_2020 failed")
+    monkeypatch.setattr(textstore, "extract", real)
+
+    list(textstore.run(root, ("pp",)))
+    assert stored(root, "pp_5_2020").verdict == "failed"
+    list(textstore.run(root, ("pp",), retry_failed=True))
+    assert stored(root, "pp_5_2020").verdict == "ok" and len(fetched) == 2
+
+
+def test_a_run_stops_when_archive_org_stops_answering(tmp_path, monkeypatch):
+    pdfs = {f"pp_{n}_2020": pdf_of(tmp_path / f"{n}.pdf", LAW) for n in range(textstore.STOP_AFTER + 2)}
+    archive(monkeypatch, pdfs)
+
+    def down(client, m, to):
+        raise httpx.ConnectError("archive.org")
+
+    monkeypatch.setattr(textstore, "download", down)
+    out = list(textstore.run(tmp_path / "text", ("pp",)))
+
+    assert out[-1].startswith("STOP") and sum(line.startswith("skip") for line in out) == textstore.STOP_AFTER
+    assert not (tmp_path / "text").exists()
+
+
+def test_the_progress_page_counts_each_type_and_lists_files_to_read_again_worst_first(tmp_path, monkeypatch):
+    root = tmp_path / "text"
+    archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
+                          "pp_6_2020": pdf_of(tmp_path / "b.pdf", [" ".join(JUNK)] * 12),
+                          "pp_7_2020": pdf_of(tmp_path / "c.pdf", [" ".join(PROSE)] * 12, [" ".join(JUNK)] * 5)})
+    list(textstore.run(root, ("pp",)))
+
+    page = textstore_report.progress(root, {"pp": 4, "uu": 2}, "https://x/text")
+
+    assert "| [PP](https://x/text/pp/INDEX.md) | ████████░░ 75% | 3 / 4 | ✅ 1 · 🟡 1 · 🔴 1 · ⛔ 0 |" in page
+    assert "| [UU](https://x/text/uu/INDEX.md) | ░░░░░░░░░░ 0% | 0 / 2 |" in page
+    assert page.index("[pp_6_2020](https://x/text/pp/2020/pp_6_2020.txt)") < page.index("[pp_7_2020]")
+    assert "[pp_5_2020]" not in page
+
+
+def test_the_index_lists_every_stored_file_by_year_newest_first(tmp_path, monkeypatch):
+    root = tmp_path / "text"
+    m = {i: dharmasastra.Mapping(i, "pp", i[-4:], "https://archive.org/x", "ab" * 32, "https://bpk/x", None, 1)
+         for i in ("pp_10_2019", "pp_9_2020", "pp_10_2020")}
+    for mapping in m.values():
+        textstore.store(root, mapping, TimeoutError("not read in 30 min"))
+
+    index = textstore_report.index(root, "pp", 5)
+
+    by_year = index[index.index("## 2020"):]
+    assert "3 of 5 mapped files read" in index
+    assert by_year.index("## 2020 (2)") < by_year.index("- ⛔ [pp_9_2020](2020/pp_9_2020.yaml) · not read") \
+        < by_year.index("- ⛔ [pp_10_2020]") < by_year.index("## 2019 (1)")

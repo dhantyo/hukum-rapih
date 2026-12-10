@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34570/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_9_1976
+  revoked_by:
+  - uu_35_2009
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47215/uu-no-9-tahun-1976
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1976
+  citation: Undang-undang Nomor 9 Tahun 1976
+  at: Pasal 103
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

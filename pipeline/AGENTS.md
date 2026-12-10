@@ -13,10 +13,11 @@ Run everything with `uv` from this folder. `uv sync --extra ocr` adds Indra OCR;
 - Don't redo good work. A new parser version re-converts only flagged records and texts older than `PARSER_REDO_BELOW` (`OCR_REDO_BELOW` for OCR'd texts). Raise them only for a fix that changes laws passing every check; the self-check gate below keeps a redone text only when no check gets worse. The rule is `text_current` in `sources/peraturan_bpk.py`.
 - A stored text is replaced only by a parse that keeps its pasal and `WORDS_KEPT` of its words, both measured on the stored text itself, not on the record's `pasal_count` (`measure`, `_poorer_than_stored` in `sources/peraturan_go_id.py`), and that fails no self-check the stored text passes; otherwise the record gets `reparse_error`. The self-checks are rows of `CHECKS` in `checks.py` (decision 0026), stored as the version's `checks`; `scripts/check_texts.py` runs them over the stored texts.
 - Bump `OCR_CACHE_VERSION` (`pdf/ocr_cache.py`) when the OCR call changes. OCR rules are data in `pdf/ocr_rules/` (decision 0013).
+- Bump `EXTRACT_VERSION` (`pdf/extract.py`) when what `read_pages` returns changes (rows, `edges.py`, scan detection): the text store (`textstore.py`, decision 0033) then reads every file again.
 
 ## Records and Akoma Ntoso
 
-- Read and write law records only through `load_record` / `save_record` (`records.py`). Add a new field to the schema there first. `relations.py` and `history.py` write `relationships` and `history`; both run in `hukum-rapih relations`, are idempotent and are never edited by hand.
+- Read and write law records only through `load_record` / `save_record` (`records.py`). Add a new field to the schema there first. `relations.py` (with `revocations.py`) and `history.py` write `relationships`, `relations` and `history`; both run in `hukum-rapih relations`, are idempotent and are never edited by hand.
 - How well amending laws are read (rule R7): `amendments.yml` runs on a push that changes `amendments.py`, `history.py`, `relations.py` or `corpus/merge.py`, and prints `scripts/amendment_report.py`'s numbers before and after, and the UUD check.
 - Before touching `akn/` or a workflow, run `hukum-rapih build-akn --out <dir>` then `uv run python scripts/validate_akn.py <dir>` (OASIS 3.0 XSD) and actionlint, as `ci.yml` does. Laws with no known date keep the bare year and are listed, not failed.
 - Lint and test: `uv run ruff check .` and `uv run pytest`. Tests are grouped by topic (`tests/test_headings.py`, `test_penjelasan.py`, ...), not by parser version.

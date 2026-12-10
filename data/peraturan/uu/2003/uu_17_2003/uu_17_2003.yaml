@@ -72,3 +72,27 @@ uji_materi:
   amar: Frasa "kegiatan, dan jenis belanja" dalam Pasal 15 ayat (5) Undang-Undang
     Nomor 17 Tahun 2003 bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai
     kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: Indische Comptabiliteitswet (ICW), Staatsblad Tahun 1925 Nomor 448 sebagaimana
+    telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 9 Tahun 1968
+  scope: telah diatur dalam undang-undang ini
+  at: Pasal 37
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: Reglement voor het Administratief Beheer (RAB) Stbl. 1933 Nomor 381
+  scope: telah diatur dalam undang-undang ini
+  at: Pasal 37
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

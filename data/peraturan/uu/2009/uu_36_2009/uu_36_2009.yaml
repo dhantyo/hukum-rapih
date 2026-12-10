@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28107/UU%20Nomor%2036%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_23_1992
+  revoked_by:
+  - uu_17_2023
   enacts: []
   enacted_by: []
 versions:
@@ -100,3 +102,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46620/uu-no-23-tahun-1992
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_23_1992
+  citation: Undang-Undang Nomor 23 Tahun 1992
+  at: Pasal 204
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

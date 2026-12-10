@@ -56,3 +56,14 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_2_1998
+  citation: Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 1998
+  at: Pasal I
+  evidence:
+  - body
+  - title
+  - menimbang
+  confidence: clean

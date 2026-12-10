@@ -16,7 +16,15 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/287456/UU%20Nomor%201%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_1_1946
+  - uu_73_1958
+  - uu_1_1960
+  - perppu_16_1960
+  - perppu_18_1960
+  - uu_7_1974
+  - uu_4_1976
+  - uu_27_1999
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -294,3 +302,338 @@ uji_materi:
     Lembaran Negara Republik Indonesia Nomor 6842) bertentangan dengan Undang-Undang
     Dasar Negara Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum
     mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1946
+  citation: Undang-Undang Nomor 1 Tahun 1946
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_1_1951
+  citation: Pasal 5 ayat (3) huruf b dan huruf c Undang-Undang Darurat Nomor 1 Tahun
+    1951
+  pasal:
+  - '5'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_12_1951
+  citation: Pasal 1 dan Pasal 2 Undang-Undang Darurat Nomor 12 Tahun 1951
+  pasal:
+  - '1'
+  - '2'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_73_1958
+  citation: Undang-Undang Nomor 73 Tahun 1958
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_1_1960
+  citation: Undang-Undang Nomor 1 Tahun 1960
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: perppu_16_1960
+  citation: Undang-Undang Nomor 16 Prp. Tahun 1960
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: perppu_18_1960
+  citation: Undang-Undang Nomor 18 Prp. Tahun 1960
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Pasal 4 Penetapan Presiden Nomor 1 Tahun 1965
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_7_1974
+  citation: Undang-Undang Nomor 7 Tahun 1974
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_4_1976
+  citation: Undang-Undang Nomor 4 Tahun 1976
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_27_1999
+  citation: Undang-Undang Nomor 27 Tahun 1999
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_31_1999
+  citation: Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13 Undang-Undang
+    Nomor 31 Tahun 1999
+  pasal:
+  - '2'
+  - '3'
+  - '5'
+  - '11'
+  - '13'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_26_2000
+  citation: Pasal 8, Pasal 9, dan Pasal 36 sampai dengan Pasal 40 Undang-Undang Nomor
+    26 Tahun 2000
+  pasal:
+  - '8'
+  - '9'
+  - 36-40
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_23_2002
+  citation: Pasal 81 ayat (1) dan Pasal 82 Undang-Undang Nomor 23 Tahun 2002
+  pasal:
+  - '81'
+  - '82'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_15_2003
+  citation: Pasal 6 dan Pasal 7 Undang-Undang Nomor 15 Tahun 2003
+  pasal:
+  - '6'
+  - '7'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 6, 7 in the target's text
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_20_2003
+  citation: Pasal 69 Undang-Undang Nomor 20 Tahun 2003
+  pasal:
+  - '69'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_21_2007
+  citation: Pasal 2 Undang-Undang Nomor 21 Tahun 2007
+  pasal:
+  - '2'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_11_2008
+  citation: Pasal 27 ayat (1), Pasal 27 ayat (3), Pasal 28 ayat (2), Pasal 30, Pasal
+    31 ayat (1), Pasal 31 ayat (2), Pasal 36, Pasal 45 ayat (1), Pasal 45 ayat (3),
+    Pasal 45A ayat (2), Pasal 46, Pasal 47, dan Pasal 51 ayat (2) Undang-Undang Nomor
+    11 Tahun 2008
+  pasal:
+  - '27'
+  - '28'
+  - '30'
+  - '31'
+  - '36'
+  - '45'
+  - 45A
+  - '46'
+  - '47'
+  - '51'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 45A in the target's text
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_40_2008
+  citation: Pasal 15 dan Pasal 17 Undang-Undang Nomor 40 Tahun 2008
+  pasal:
+  - '15'
+  - '17'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_44_2008
+  citation: Pasal 29 Undang-Undang Nomor 44 Tahun 2008
+  pasal:
+  - '29'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_24_2009
+  citation: Pasal 66 sampai dengan Pasal 71 Undang-Undang Nomor 24 Tahun 2009
+  pasal:
+  - 66-71
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_36_2009
+  citation: Pasal 192, Pasal 194, dan Pasal 195 Undang-Undang Nomor 36 Tahun 2009
+  pasal:
+  - '192'
+  - '194'
+  - '195'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_35_2009
+  citation: Pasal 111 sampai dengan Pasal 126 Undang-Undang Nomor 35 Tahun 2009
+  pasal:
+  - 111-126
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_8_2010
+  citation: Pasal 2 ayat (1), Pasal 3, Pasal 4, dan Pasal 5 Undang-Undang Nomor 8
+    Tahun 2010
+  pasal:
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_2011
+  citation: Pasal 120 ayat (1) dan Pasal 126 huruf e Undang-Undang Nomor 6 Tahun 2011
+  pasal:
+  - '120'
+  - '126'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_7_2011
+  citation: Pasal 36 ayat (1), ayat (2), ayat (3), dan ayat (4) Undang-Undang Nomor
+    7 Tahun 2011
+  pasal:
+  - '36'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_18_2012
+  citation: Pasal 136 Undang-Undang Nomor 18 Tahun 2012
+  pasal:
+  - '136'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_9_2013
+  citation: Pasal 4 Undang-Undang Nomor 9 Tahun 2013
+  pasal:
+  - '4'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_13_2006
+  citation: Pasal 37, Pasal 38, Pasal 39, dan Pasal 41 Undang-Undang Nomor 13 Tahun
+    2006
+  pasal:
+  - '37'
+  - '38'
+  - '39'
+  - '41'
+  at: Pasal 622
+  evidence:
+  - body
+  confidence: clean

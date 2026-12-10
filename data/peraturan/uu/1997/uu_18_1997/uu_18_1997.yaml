@@ -16,8 +16,14 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34503/UU%20Nomor%2018%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_12_1947
+  - uu_14_1947
+  - uu_74_1958
+  - perppu_27_1959
+  - uu_10_1968
+  revoked_by:
+  - uu_28_2009
   enacts: []
   enacted_by: []
 versions:
@@ -124,3 +130,97 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25253/uu-no-12-tahun-1947
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordinansi Pajak Kendaraan Bermotor 1934 (Staatsblad Tahun 1934 Nomor 718
+    sebagaimana telah diubah dengan Staatsblad Tahun 1939 Nomor 226 dan Staatsblad
+    Tahun 1949 Nomor 376, Peraturan Pemerintah Pengg
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Pajak Potong 1936 (Staasblad Tahun 1936 Nomor 671) sebagaimana
+    telah ditambahkan dan diubah, terakhir dengan Staatsblad Tahun 1949 Nomor 317
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_12_1947
+  citation: Undang-undang Nomor 12 Tahun 1947
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_14_1947
+  citation: Undang-undang Nomor 14 tahun 1947
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_32_1956
+  citation: Pasal 3 ayat (1) huruf e, huruf f, huruf g, dan huruf h Undang-undang
+    Nomor 32 Tahun 1956
+  pasal:
+  - '3'
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu-drt_11_1957
+  citation: Undang-undang Nomor 11 Drt. Tahun 1957
+  at: Pasal 45
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_12_1957
+  citation: Undang-undang Nomor 12 Drt. Tahun 1957
+  at: Pasal 45
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_74_1958
+  citation: Undang-undang Nomor 74 tahun 1958
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: perppu_27_1959
+  citation: Undang-undng Nomor 27 Prp. Tahun 1959
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_10_1968
+  citation: Undang-undang Nomor 10 Tahun 1968
+  at: Pasal 45
+  evidence:
+  - body
+  confidence: clean

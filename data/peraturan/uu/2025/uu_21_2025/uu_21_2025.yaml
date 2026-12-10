@@ -69,3 +69,16 @@ bpk:
         (2), ayat (3), dan ayat (4), Pasal 8, Pasal 401, dan Pasal 402 Undang-Undang
         Nomor 1 Tahun 2009 tentang Penerbangan, dicabut dan dinyatakan tidak berlaku.
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_1_2009
+  citation: ketentuan dalam Pasal 7 ayat (2), ayat (3), dan ayat (4), Pasal 8, Pasal
+    401, dan Pasal 402 Undang-Undang Nomor 1 Tahun 2009
+  scope: dalam Pasal 7 ayat (2), ayat (3), dan ayat (4), Pasal 8, Pasal 401, dan Pasal
+    402
+  at: Pasal 61
+  evidence:
+  - body
+  confidence: clean

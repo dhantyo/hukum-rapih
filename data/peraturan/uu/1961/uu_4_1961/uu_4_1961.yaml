@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_23_2006
   enacts: []
   enacted_by: []
 versions:
@@ -62,3 +63,24 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40202/uu-no-23-tahun-2006
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Pasal 41 ayat (1), (2) dan (3) Peraturan Catatan Sipil untuk orang Indonesia
+    (Staatsblad 1920 No. 751 jo 1927 No. 564)
+  at: Pasal 9
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Pasal 47 ayat (1) dan (2) Peraturan Catatan Sipil untuk orang Indonesia
+    Keristen (Staatsblad 1933 No. 75 jo Staatsblad 1936 No. 607)
+  at: Pasal 9
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

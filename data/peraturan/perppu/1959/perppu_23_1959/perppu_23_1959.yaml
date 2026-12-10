@@ -70,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53491/perpu-no-22-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_74_1957
+  citation: Undang-undang No. 74 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  - title
+  confidence: clean
