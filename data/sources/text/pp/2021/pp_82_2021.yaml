@@ -1,0 +1,36 @@
+id: pp_82_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_82_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168425/PP%20Nomor%2082%20Tahun%202021.pdf
+sha256: 56164623263fd7bfb3541bcd1e7c98d282ac9be44bb9fbc217db9fc36d63e8e7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 28, 29]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 29, 30]
+    7: [0, 1, 2, 25]
+    8: [32, 33]
+    9: [0, 1, 2, 41, 42]
+    10: [0, 1, 2, 38, 39]
+    11: [0, 1, 2, 35, 36]
+    12: [0, 1, 2, 30]
+quality:
+  words: 1578
+  known: 0.999
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

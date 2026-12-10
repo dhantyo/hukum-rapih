@@ -1,0 +1,35 @@
+id: pp_67_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_67_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162142/PP%20Nomor%2067%20Tahun%202021.pdf
+sha256: 9bb66b0349842b4834c4f6d5c953abd736555cf2aa7a88a6aa3f417349c0248e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 43, 44]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 25]
+    7: [38, 39]
+    8: [0, 1, 2, 39, 40]
+    9: [0, 1, 2, 37, 38]
+    10: [0, 1, 2, 35, 36]
+    11: [0, 1, 2, 18]
+quality:
+  words: 1913
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

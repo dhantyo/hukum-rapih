@@ -1,11 +1,12 @@
 # PP: stored texts
 
-375 of 2,457 files read: ✅ 350 · 🟡 25 · 🔴 0 · ⛔ 0.
+400 of 2,457 files read: ✅ 373 · 🟡 27 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (25)
+## To read again (27)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
+- 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
@@ -14,6 +15,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_6](2025/pp_28_2025_6.txt) · 189 pages · 89.5%: 90% of the words are known; page 171: under 70% of its words known
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
+- 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
 - 🟡 [pp_28_2021_2](2021/pp_28_2021_2.txt) · 214 pages · 93.0%: page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: 
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_46_2023](2023/pp_46_2023.txt) · 355 pages · 93.3%: page 27: under 70% of its words known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page
@@ -329,7 +331,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_62_2022](2022/pp_62_2022.txt) · 4 pages · 99.2%
 - ✅ [pp_63_2022](2022/pp_63_2022.txt) · 5 pages · 97.9%
 
-## 2021 (92)
+## 2021 (117)
 
 - ✅ [pp_1_2021](2021/pp_1_2021.txt) · 28 pages · 99.8%
 - ✅ [pp_1_2021_2](2021/pp_1_2021_2.txt) · 12 pages · 99.7%
@@ -338,6 +340,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_4_2021](2021/pp_4_2021.txt) · 4 pages · 98.6%
 - ✅ [pp_5_2021](2021/pp_5_2021.txt) · 739 pages · 97.6%
 - ✅ [pp_5_2021_2](2021/pp_5_2021_2.txt) · 64 pages · 99.6%
+- ✅ [pp_6_2021](2021/pp_6_2021.txt) · 35 pages · 97.3%
+- ✅ [pp_7_2021](2021/pp_7_2021.txt) · 121 pages · 99.0%
 - ✅ [pp_10_2021](2021/pp_10_2021.txt) · 25 pages · 99.9%
 - ✅ [pp_11_2021](2021/pp_11_2021.txt) · 71 pages · 98.6%
 - ✅ [pp_12_2021](2021/pp_12_2021.txt) · 71 pages · 99.0%
@@ -397,6 +401,29 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_60_2021_2](2021/pp_60_2021_2.txt) · 16 pages · 96.5%
 - ✅ [pp_61_2021](2021/pp_61_2021.txt) · 11 pages · 99.4%
 - ✅ [pp_62_2021](2021/pp_62_2021.txt) · 10 pages · 99.1%
+- 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%
+- ✅ [pp_63_2021](2021/pp_63_2021.txt) · 34 pages · 99.8%
+- ✅ [pp_64_2021](2021/pp_64_2021.txt) · 41 pages · 99.5%
+- ✅ [pp_65_2021](2021/pp_65_2021.txt) · 5 pages · 99.0%
+- ✅ [pp_66_2021](2021/pp_66_2021.txt) · 5 pages · 99.4%
+- ✅ [pp_67_2021](2021/pp_67_2021.txt) · 12 pages · 98.5%
+- ✅ [pp_68_2021](2021/pp_68_2021.txt) · 12 pages · 96.7%
+- ✅ [pp_69_2021](2021/pp_69_2021.txt) · 8 pages · 98.1%
+- 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%
+- ✅ [pp_70_2021](2021/pp_70_2021.txt) · 7 pages · 99.6%
+- ✅ [pp_71_2021](2021/pp_71_2021.txt) · 10 pages · 95.7%
+- ✅ [pp_72_2021](2021/pp_72_2021.txt) · 4 pages · 98.3%
+- ✅ [pp_73_2021](2021/pp_73_2021.txt) · 6 pages · 99.6%
+- ✅ [pp_74_2021](2021/pp_74_2021.txt) · 12 pages · 99.8%
+- ✅ [pp_75_2021](2021/pp_75_2021.txt) · 61 pages · 94.3%
+- ✅ [pp_75_2021_2](2021/pp_75_2021_2.txt) · 12 pages · 97.8%
+- ✅ [pp_76_2021](2021/pp_76_2021.txt) · 6 pages · 99.4%
+- ✅ [pp_77_2021](2021/pp_77_2021.txt) · 4 pages · 98.8%
+- ✅ [pp_78_2021](2021/pp_78_2021.txt) · 83 pages · 99.7%
+- ✅ [pp_79_2021](2021/pp_79_2021.txt) · 28 pages · 95.7%
+- ✅ [pp_80_2021](2021/pp_80_2021.txt) · 14 pages · 99.0%
+- ✅ [pp_81_2021](2021/pp_81_2021.txt) · 17 pages · 99.2%
+- ✅ [pp_82_2021](2021/pp_82_2021.txt) · 12 pages · 99.9%
 - ✅ [pp_100_2021](2021/pp_100_2021.txt) · 25 pages · 99.7%
 - ✅ [pp_101_2021](2021/pp_101_2021.txt) · 7 pages · 99.6%
 - ✅ [pp_102_2021](2021/pp_102_2021.txt) · 4 pages · 98.6%
