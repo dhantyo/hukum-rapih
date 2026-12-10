@@ -1,0 +1,29 @@
+id: perpres_44_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_44_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340847/Perpres%20Nomor%2044%20Tahun%202024.pdf
+sha256: 6905b1beac3a58be8f38331dfe6dfef2dc24dff5280715edc0608cd336c4ace2
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 25]
+    5: [27]
+quality:
+  words: 599
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
