@@ -1,0 +1,31 @@
+id: perpres_135_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_135_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365243/Perpres%20Nomor%20135%20Tahun%202024.pdf
+sha256: 98e1f32afd567597ac2d306682c6232193e38738d28935aa8daf4df0c31c470f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 40, 41]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 44, 45]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 25]
+    7: [43]
+quality:
+  words: 1084
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
