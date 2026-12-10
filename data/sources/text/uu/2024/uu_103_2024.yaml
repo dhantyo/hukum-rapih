@@ -1,0 +1,32 @@
+id: uu_103_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_103_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367783/UU%20Nomor%20103%20Tahun%202024.pdf
+sha256: 160ead55338a61ca742502432f50d15a29ea6028069f5fd5f70aab2b02c7e024
+extract_version: 1
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 32, 33]
+    7: [0, 1, 2, 25]
+    8: [39, 40]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 25]
+quality:
+  words: 1305
+  known: 0.973
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
