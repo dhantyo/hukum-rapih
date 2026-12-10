@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-2,299 of 3,689 files read: ✅ 1,968 · 🟡 227 · 🔴 104 · ⛔ 0.
+2,324 of 3,689 files read: ✅ 1,985 · 🟡 233 · 🔴 106 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (331)
+## To read again (339)
 
 - 🔴 [perpres_129_2018_4](2018/perpres_129_2018_4.txt) · 1 pages · 0.0%: no text read; page 1: a picture and no text
 - 🔴 [perpres_18_2019_3](2019/perpres_18_2019_3.txt) · 62 pages · 0.0%: 0% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% o
@@ -91,6 +91,7 @@ Written by `text-store.yml` (decision 0033).
 - 🔴 [perpres_31_2015_10](2015/perpres_31_2015_10.txt) · 240 pages · 67.5%: 68% of the words are known; page 29: under 70% of its words known; page 37: under 70% of its words known; page 58: under 70% of its words known; page 70: under 
 - 🔴 [perpres_3_2022_3](2022/perpres_3_2022_3.txt) · 18 pages · 67.7%: 68% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 7: under 70% 
 - 🔴 [perpres_66_2023_13](2023/perpres_66_2023_13.txt) · 56 pages · 67.9%: 68% of the words are known; page 5: under 70% of its words known; page 8: under 70% of its words known; page 11: under 70% of its words known; page 14: under 70
+- 🔴 [perpres_58_2014_3](2014/perpres_58_2014_3.txt) · 12 pages · 68.0%: 68% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
 - 🔴 [perpres_119_2022_12](2022/perpres_119_2022_12.txt) · 62 pages · 68.1%: 68% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [perpres_11_2019_2](2019/perpres_11_2019_2.txt) · 191 pages · 68.2%: 68% of the words are known; page 1: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% 
 - 🔴 [perpres_4_2023_16](2023/perpres_4_2023_16.txt) · 24 pages · 68.4%: 68% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
@@ -99,6 +100,7 @@ Written by `text-store.yml` (decision 0033).
 - 🔴 [perpres_60_2022_5](2022/perpres_60_2022_5.txt) · 90 pages · 68.7%: 69% of the words are known; page 20: under 70% of its words known; page 23: under 70% of its words known; page 25: under 70% of its words known; page 26: under 
 - 🔴 [perpres_66_2023_27](2023/perpres_66_2023_27.txt) · 56 pages · 68.7%: 69% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
 - 🔴 [perpres_4_2023_26](2023/perpres_4_2023_26.txt) · 24 pages · 68.8%: 69% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
+- 🔴 [perpres_58_2014_2](2014/perpres_58_2014_2.txt) · 12 pages · 68.8%: 69% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [perpres_66_2023_19](2023/perpres_66_2023_19.txt) · 55 pages · 69.2%: 69% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
 - 🔴 [perpres_69_2023_2](2023/perpres_69_2023_2.txt) · 39 pages · 69.3%: 69% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% 
 - 🔴 [perpres_66_2023_25](2023/perpres_66_2023_25.txt) · 55 pages · 69.4%: 69% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
@@ -180,10 +182,12 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_4_2022_4](2022/perpres_4_2022_4.txt) · 12 pages · 80.4%: 80% of the words are known; page 3: under 70% of its words known; page 7: under 70% of its words known; page 9: under 70% of its words known; page 12: under 70%
 - 🟡 [perpres_4_2022_2](2022/perpres_4_2022_2.txt) · 2 pages · 80.5%: 80% of the words are known
 - 🟡 [perpres_23_2024_4](2024/perpres_23_2024_4.txt) · 101 pages · 81.4%: 81% of the words are known; page 24: under 70% of its words known; page 56: under 70% of its words known; page 67: under 70% of its words known; page 68: under 
+- 🟡 [perpres_59_2014_10](2014/perpres_59_2014_10.txt) · 3 pages · 81.5%: 82% of the words are known
 - 🟡 [perpres_23_2024_3](2024/perpres_23_2024_3.txt) · 101 pages · 81.9%: 82% of the words are known; page 24: under 70% of its words known; page 46: under 70% of its words known; page 47: under 70% of its words known; page 55: under 
 - 🟡 [perpres_5_2022_4](2022/perpres_5_2022_4.txt) · 8 pages · 81.9%: 82% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 7: under 70% 
 - 🟡 [perpres_5_2022_6](2022/perpres_5_2022_6.txt) · 8 pages · 82.1%: 82% of the words are known; page 3: under 70% of its words known; page 5: under 70% of its words known; page 7: under 70% of its words known
 - 🟡 [perpres_83_2018_2](2018/perpres_83_2018_2.txt) · 28 pages · 82.6%: 83% of the words are known
+- 🟡 [perpres_57_2014_2](2014/perpres_57_2014_2.txt) · 91 pages · 82.7%: 83% of the words are known; page 66: under 70% of its words known; page 84: under 70% of its words known; page 30: a picture and no text; page 31: a picture and
 - 🟡 [perpres_97_2017_3](2017/perpres_97_2017_3.txt) · 63 pages · 82.8%: 83% of the words are known; page 11: under 70% of its words known; page 13: under 70% of its words known; page 14: under 70% of its words known; page 44: under 
 - 🟡 [perpres_23_2021_2](2021/perpres_23_2021_2.txt) · 136 pages · 82.9%: 83% of the words are known
 - 🟡 [perpres_34_2015_3](2015/perpres_34_2015_3.txt) · 150 pages · 83.0%: 83% of the words are known; page 10: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; page
@@ -196,6 +200,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_34_2015_5](2015/perpres_34_2015_5.txt) · 280 pages · 84.0%: 84% of the words are known; page 26: under 70% of its words known; page 32: under 70% of its words known; page 33: under 70% of its words known; page 17: a pict
 - 🟡 [perpres_5_2022_2](2022/perpres_5_2022_2.txt) · 2 pages · 84.0%: 84% of the words are known
 - 🟡 [perpres_56_2014_10](2014/perpres_56_2014_10.txt) · 44 pages · 84.1%: 84% of the words are known; page 6: under 70% of its words known; page 14: under 70% of its words known; page 42: under 70% of its words known
+- 🟡 [perpres_57_2014_12](2014/perpres_57_2014_12.txt) · 91 pages · 84.3%: 84% of the words are known; page 23: under 70% of its words known; page 29: under 70% of its words known; page 45: under 70% of its words known
 - 🟡 [perpres_29_2023_2](2023/perpres_29_2023_2.txt) · 70 pages · 84.5%: 84% of the words are known; page 2: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
 - 🟡 [perpres_3_2017_2](2017/perpres_3_2017_2.txt) · 25 pages · 84.6%: 85% of the words are known
 - 🟡 [perpres_48_2014_17](2014/perpres_48_2014_17.txt) · 19 pages · 84.8%: 85% of the words are known
@@ -242,7 +247,9 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_21_2014_3](2014/perpres_21_2014_3.txt) · 27 pages · 89.1%: 89% of the words are known; page 26: under 70% of its words known; page 27: under 70% of its words known
 - 🟡 [perpres_91_2021_7](2021/perpres_91_2021_7.txt) · 1 pages · 89.1%: 89% of the words are known
 - 🟡 [perpres_56_2014_2](2014/perpres_56_2014_2.txt) · 42 pages · 89.2%: 89% of the words are known
+- 🟡 [perpres_57_2014_10](2014/perpres_57_2014_10.txt) · 5 pages · 89.2%: 89% of the words are known
 - 🟡 [perpres_48_2014_15](2014/perpres_48_2014_15.txt) · 29 pages · 89.3%: 89% of the words are known
+- 🟡 [perpres_57_2014_9](2014/perpres_57_2014_9.txt) · 7 pages · 89.3%: 89% of the words are known
 - 🟡 [perpres_66_2023_14](2023/perpres_66_2023_14.txt) · 53 pages · 89.3%: 89% of the words are known
 - 🟡 [perpres_87_2021_2](2021/perpres_87_2021_2.txt) · 124 pages · 89.4%: 89% of the words are known; page 35: under 70% of its words known; page 36: under 70% of its words known; page 49: under 70% of its words known; page 101: under
 - 🟡 [perpres_18_2020_2](2020/perpres_18_2020_2.txt) · 61 pages · 89.5%: 90% of the words are known
@@ -290,6 +297,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_201_2024_5](2024/perpres_201_2024_5.txt) · 429 pages · 93.4%: page 202: under 70% of its words known
 - 🟡 [perpres_92_2021_8](2021/perpres_92_2021_8.txt) · 666 pages · 93.9%: page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 70% of its words known; page 23: under 70% of its words known; page
 - 🟡 [perpres_92_2021_4](2021/perpres_92_2021_4.txt) · 666 pages · 94.2%: page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 70% of its words known; page 23: under 70% of its words known; page
+- 🟡 [perpres_57_2014](2014/perpres_57_2014.txt) · 162 pages · 94.3%: page 26: under 70% of its words known; page 27: under 70% of its words known; page 28: under 70% of its words known; page 31: under 70% of its words known
 - 🟡 [perpres_117_2025_5](2025/perpres_117_2025_5.txt) · 322 pages · 94.4%: page 264: under 70% of its words known
 - 🟡 [perpres_25_2024_2](2024/perpres_25_2024_2.txt) · 14 pages · 94.4%: page 5: under 70% of its words known
 - 🟡 [perpres_32_2015](2015/perpres_32_2015.txt) · 161 pages · 94.4%: page 48: under 70% of its words known
@@ -2426,7 +2434,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_172_2015_2](2015/perpres_172_2015_2.txt) · 3 pages · 99.7%
 - ✅ [perpres_172_2015_3](2015/perpres_172_2015_3.txt) · 24 pages · 96.1%
 
-## 2014 (246)
+## 2014 (271)
 
 - ✅ [perpres_1_2014](2014/perpres_1_2014.txt) · 22 pages · 96.5%
 - ✅ [perpres_2_2014](2014/perpres_2_2014.txt) · 7 pages · 99.9%
@@ -2537,6 +2545,31 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_56_2014_7](2014/perpres_56_2014_7.txt) · 11 pages · 89.0%
 - ✅ [perpres_56_2014_8](2014/perpres_56_2014_8.txt) · 5 pages · 90.5%
 - 🟡 [perpres_56_2014_9](2014/perpres_56_2014_9.txt) · 12 pages · 88.2%
+- 🟡 [perpres_57_2014](2014/perpres_57_2014.txt) · 162 pages · 94.3%
+- 🟡 [perpres_57_2014_10](2014/perpres_57_2014_10.txt) · 5 pages · 89.2%
+- ✅ [perpres_57_2014_11](2014/perpres_57_2014_11.txt) · 6 pages · 90.6%
+- 🟡 [perpres_57_2014_12](2014/perpres_57_2014_12.txt) · 91 pages · 84.3%
+- ✅ [perpres_57_2014_13](2014/perpres_57_2014_13.txt) · 67 pages · 93.0%
+- ✅ [perpres_57_2014_14](2014/perpres_57_2014_14.txt) · 20 pages · 97.9%
+- ✅ [perpres_57_2014_15](2014/perpres_57_2014_15.txt) · 19 pages · 98.7%
+- 🟡 [perpres_57_2014_2](2014/perpres_57_2014_2.txt) · 91 pages · 82.7%
+- ✅ [perpres_57_2014_3](2014/perpres_57_2014_3.txt) · 40 pages · 92.2%
+- ✅ [perpres_57_2014_4](2014/perpres_57_2014_4.txt) · 42 pages · 96.4%
+- ✅ [perpres_57_2014_5](2014/perpres_57_2014_5.txt) · 5 pages · 94.4%
+- ✅ [perpres_57_2014_6](2014/perpres_57_2014_6.txt) · 30 pages · 97.1%
+- ✅ [perpres_57_2014_7](2014/perpres_57_2014_7.txt) · 11 pages · 95.8%
+- ✅ [perpres_57_2014_8](2014/perpres_57_2014_8.txt) · 9 pages · 93.0%
+- 🟡 [perpres_57_2014_9](2014/perpres_57_2014_9.txt) · 7 pages · 89.3%
+- ✅ [perpres_58_2014](2014/perpres_58_2014.txt) · 38 pages · 93.7%
+- 🔴 [perpres_58_2014_2](2014/perpres_58_2014_2.txt) · 12 pages · 68.8%
+- 🔴 [perpres_58_2014_3](2014/perpres_58_2014_3.txt) · 12 pages · 68.0%
+- ✅ [perpres_58_2014_4](2014/perpres_58_2014_4.txt) · 20 pages · 91.6%
+- ✅ [perpres_59_2014](2014/perpres_59_2014.txt) · 4 pages · 98.5%
+- 🟡 [perpres_59_2014_10](2014/perpres_59_2014_10.txt) · 3 pages · 81.5%
+- ✅ [perpres_59_2014_11](2014/perpres_59_2014_11.txt) · 94 pages · 97.8%
+- ✅ [perpres_59_2014_12](2014/perpres_59_2014_12.txt) · 74 pages · 97.9%
+- ✅ [perpres_59_2014_13](2014/perpres_59_2014_13.txt) · 120 pages · 98.3%
+- ✅ [perpres_59_2014_14](2014/perpres_59_2014_14.txt) · 87 pages · 97.9%
 - ✅ [perpres_100_2014](2014/perpres_100_2014.txt) · 10 pages · 99.5%
 - ✅ [perpres_101_2014](2014/perpres_101_2014.txt) · 9 pages · 99.3%
 - ✅ [perpres_101_2014_2](2014/perpres_101_2014_2.txt) · 1 pages · 93.0%
