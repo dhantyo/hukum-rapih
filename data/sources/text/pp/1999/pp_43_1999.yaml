@@ -5,15 +5,15 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-1999/pp_43_1999
 bpk_url: https://peraturan.bpk.go.id/Download/43751/PP%20No.%2043%20th%201999.pdf
 sha256: de330b57aed3c59eaef8b2be713f141a7dd7847561f2fc88173fc4c9102d00d7
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 8
 quality:
   words: 1915
-  known: 0.854
-  low_pages: []
+  known: 0.848
+  low_pages: [3]
   blank_pages: []
-  languages:
-    pt: [3]
+  maps: []
+  languages: {}
 verdict: poor
-problems: [85% of the words are known]
+problems: [85% of the words are known, 'page 3: under 70% of its words known']

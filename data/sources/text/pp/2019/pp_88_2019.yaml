@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_88_2019
 bpk_url: https://peraturan.bpk.go.id/Download/119577/PP%20Nomor%2088%20Tahun%202019.pdf
 sha256: 82f8d1f83e90b58b8f86b28cbc42ee6d259b22b038d53ab0baca64bce91f6a9b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 24
 ocr:
@@ -43,6 +43,7 @@ quality:
   known: 0.993
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

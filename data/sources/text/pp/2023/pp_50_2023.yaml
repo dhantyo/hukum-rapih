@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_50_2023
 bpk_url: https://peraturan.bpk.go.id/Download/324156/PP%20Nomor%2050%20Tahun%202023.pdf
 sha256: 49e3a439abc2022a3552ca3020bcfa52ac73f66701c113f0aa0f9514cd748443
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 23
 ocr:
@@ -42,6 +42,7 @@ quality:
   known: 0.99
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

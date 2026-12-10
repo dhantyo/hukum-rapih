@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-1999/pp_44_1999
 bpk_url: https://peraturan.bpk.go.id/Download/43754/PP%20No.%2044%20th%201999.pdf
 sha256: ace5b1df5f9ffbf1daeef0036973987bbf4f3212383d8a8abcba17ad56f97812
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 11
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.85
   low_pages: [7]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [85% of the words are known, 'page 7: under 70% of its words known']

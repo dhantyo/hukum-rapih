@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_22_2020
 bpk_url: https://peraturan.bpk.go.id/Download/128474/PP%20Nomor%2022%20Tahun%202020.pdf
 sha256: 8a7f0d478bb4a9f240386732c7a88ecd923e187bb8620936fbd04227d832a231
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 127
 ocr:
@@ -156,6 +156,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

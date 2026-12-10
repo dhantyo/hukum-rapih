@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_64_2019
 bpk_url: https://peraturan.bpk.go.id/Download/111353/PP%20Nomor%2064%20Tahun%202019%20-%20Lampiran.pdf
 sha256: d0d925dc3f627cc0964cadb3633aec96eaaa0fcea2d4c8ffb5eb4009ed0241fb
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 241
 ocr:
@@ -279,9 +279,9 @@ ocr:
 quality:
   words: 24093
   known: 0.933
-  low_pages: [173]
+  low_pages: [92, 173]
   blank_pages: []
-  languages:
-    nl: [92]
+  maps: []
+  languages: {}
 verdict: poor
-problems: ['page 173: under 70% of its words known']
+problems: ['page 92: under 70% of its words known', 'page 173: under 70% of its words known']

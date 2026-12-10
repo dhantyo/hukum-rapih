@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_26_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154532/PP%20Nomor%2026%20Tahun%202021.pdf
 sha256: 62a3e3a9abe459051edaf28de2916e8beec339f329137db6453be47886566496
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 119
 ocr:
@@ -146,6 +146,7 @@ quality:
   known: 0.987
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

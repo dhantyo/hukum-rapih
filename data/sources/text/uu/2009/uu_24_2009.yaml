@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2009/uu_24_2009
 bpk_url: https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf
 sha256: 0d06340e5244cc44f086d72e7af629cd2b15c114e27d68d5e639cadcb7b3c33e
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 57
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.985
   low_pages: [51, 52]
   blank_pages: [53, 54, 55, 56]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 51: under 70% of its words known', 'page 52: under 70% of its words known', 'page 53:

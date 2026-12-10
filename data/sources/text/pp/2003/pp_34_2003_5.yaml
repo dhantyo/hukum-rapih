@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2003/pp_34_2003
 bpk_url: https://peraturan.bpk.go.id/Download/41533/PP%20No.34%20TH%202003_lampiran5.pdf
 sha256: b97f579212ab6ebcc732e96caabc591287f96e66e4dc3062c2f8217d1a5225b6
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 17
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.974
   low_pages: []
   blank_pages: [6, 16]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 6: a picture and no text', 'page 16: a picture and no text']

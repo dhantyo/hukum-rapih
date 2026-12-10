@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_1_2024.
 bpk_url: https://peraturan.bpk.go.id/Download/333079/PP%20Nomor%201%20Tahun%202024.pdf
 sha256: 8366012d19ca3cddeeb3b740264dd56eb8c73f8d10f37a514dc4c0257e21cf32
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 117
 ocr:
@@ -144,6 +144,7 @@ quality:
   known: 0.989
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

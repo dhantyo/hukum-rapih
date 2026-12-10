@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_18_2026
 bpk_url: https://peraturan.bpk.go.id/Download/413096/PP%20Nomor%2018%20Tahun%202026.pdf
 sha256: d04ab7cb57ca74d032ac72c74cf42e98035b6f43d6efd8b321df0c4f9c542d7a
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 211
 ocr:
@@ -26,10 +26,10 @@ ocr:
 quality:
   words: 29193
   known: 0.891
-  low_pages: []
+  low_pages: [181]
   blank_pages: []
-  languages:
-    fr: [181]
+  maps: []
+  languages: {}
 checked:
   by: claude-code (agent session)
   'on': '2026-12-10'
@@ -39,4 +39,4 @@ checked:
   edge_rows:
     180: [0, 1, 2, 29]
 verdict: poor
-problems: [89% of the words are known]
+problems: [89% of the words are known, 'page 181: under 70% of its words known']

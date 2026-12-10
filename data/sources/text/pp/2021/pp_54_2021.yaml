@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_54_2021
 bpk_url: https://peraturan.bpk.go.id/Download/156872/PP%20Nomor%2054%20Tahun%202021.pdf
 sha256: fc86ac88db98c0f45ff5213692268c489bd128cd05fa15d6d1e91e6808ff3f45
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 11
 ocr:
@@ -30,6 +30,7 @@ quality:
   known: 0.998
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

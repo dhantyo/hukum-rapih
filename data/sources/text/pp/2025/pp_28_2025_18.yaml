@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_28_2025
 bpk_url: https://peraturan.bpk.go.id/Download/394946/2.10%20Lampiran%20I.J%20sd.%20I.P%20PP%20Nomor%2028%20Tahun%202025.pdf
 sha256: 17870d64d5b60ddfb7dd7a763a6aafea9e645df0850888beee135232b85e60d2
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 500
 ocr:
@@ -40,9 +40,9 @@ ocr:
 quality:
   words: 38270
   known: 0.901
-  low_pages: []
+  low_pages: [67, 82]
   blank_pages: []
-  languages:
-    nl: [67, 82]
-verdict: ok
-problems: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 67: under 70% of its words known', 'page 82: under 70% of its words known']

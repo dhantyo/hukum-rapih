@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_3_2020.
 bpk_url: https://peraturan.bpk.go.id/Download/121551/PP%20Nomor%203%20Tahun%202020.pdf
 sha256: 39b8a2d7bd96ebc0d1404a1735c800f976c5a958cf92445258f0c03972412757
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 10
 ocr:
@@ -29,6 +29,7 @@ quality:
   known: 0.999
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

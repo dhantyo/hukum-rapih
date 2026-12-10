@@ -5,15 +5,15 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-1998/pp_77_1998
 bpk_url: https://peraturan.bpk.go.id/Download/44830/PP%20No.%2077%20Tahun%201998.pdf
 sha256: 30eff7de1dc3f21b5b1764a896282e0b3339f5c1caa910ea33dc27d907b93617
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 10
 quality:
   words: 1007
-  known: 0.95
-  low_pages: []
+  known: 0.948
+  low_pages: [6]
   blank_pages: []
-  languages:
-    pt: [6]
-verdict: ok
-problems: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: under 70% of its words known']

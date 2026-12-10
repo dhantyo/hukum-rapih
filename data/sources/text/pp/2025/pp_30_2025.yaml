@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_30_2025
 bpk_url: https://peraturan.bpk.go.id/Download/401419/PP%20Nomor%2030%20Tahun%202025.pdf
 sha256: 3a0a06913a4d479740642b7528eb3485d8452441501eff06cc1b9af23c0499cc
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 70
 ocr:
@@ -93,6 +93,7 @@ quality:
   known: 0.987
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

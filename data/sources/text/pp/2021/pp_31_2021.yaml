@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_31_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154557/PP%20Nomor%2031%20Tahun%202021.pdf
 sha256: 062921cb1c0ddffe4ed0c18d5a6fcdbf45f73a71264ff02a3ab50c2d71b05871
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 213
 ocr:
@@ -250,6 +250,7 @@ quality:
   known: 0.98
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

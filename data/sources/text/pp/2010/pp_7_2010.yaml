@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2010/pp_7_2010.
 bpk_url: https://peraturan.bpk.go.id/Download/36062/PP%207%20Tahun%202010.pdf
 sha256: 7a4c2128e0ad450cedca39b1e2a74b342b4685b71517156b9e12fd237f760f32
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 58
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.99
   low_pages: [4]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 4: under 70% of its words known']

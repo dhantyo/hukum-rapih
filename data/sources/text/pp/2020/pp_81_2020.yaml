@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_81_2020
 bpk_url: https://peraturan.bpk.go.id/Download/149729/PP%20Nomor%2081%20Tahun%202020.pdf
 sha256: e09784dbc7c3f6a49325bb8598f585e3886d516d98b09b4559a4c4f8df892cb2
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -39,6 +39,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

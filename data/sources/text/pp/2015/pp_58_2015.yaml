@@ -5,15 +5,16 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2015/pp_58_2015
 bpk_url: https://peraturan.bpk.go.id/Download/29007/PP%20Nomor%2058%20Tahun%202015.pdf
 sha256: c25968373e16c8a20fe3d2d0da869b8406089afe213fbe957dd1306654be5b1c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 142
 quality:
   words: 16290
-  known: 0.958
-  low_pages: [116]
+  known: 0.956
+  low_pages: [103, 111, 116]
   blank_pages: []
-  languages:
-    pt: [103, 111]
+  maps: []
+  languages: {}
 verdict: poor
-problems: ['page 116: under 70% of its words known']
+problems: ['page 103: under 70% of its words known', 'page 111: under 70% of its words known', 'page 116:
+    under 70% of its words known']

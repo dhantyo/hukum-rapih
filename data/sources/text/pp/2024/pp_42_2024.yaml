@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_42_2024
 bpk_url: https://peraturan.bpk.go.id/Download/365010/PP%20Nomor%2042%20Tahun%202024.pdf
 sha256: 0863219864c2edaa81bdd2f1b9fcdb4868d2a86cccf13f5855f9c5334a6b0259
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 96
 ocr:
@@ -121,6 +121,7 @@ quality:
   known: 0.969
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_26_2020
 bpk_url: https://peraturan.bpk.go.id/Download/129506/PP%20Nomor%2026%20Tahun%202020.pdf
 sha256: ba4b0fc8bebf9dc55f856bb5edb2ab37cd538e643b6d16f6da68bdf8e0b65eb9
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 45
 ocr:
@@ -66,6 +66,7 @@ quality:
   known: 0.99
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

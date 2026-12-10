@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-1990/uu_9_1990.
 bpk_url: https://peraturan.bpk.go.id/Download/35462/UU%20Nomor%209%20Tahun%201990.pdf
 sha256: 57ce08138563cfded6903c749ff6908ac90426aeaff0bacccb399e3c66f2e875
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 29
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.666
   low_pages: [4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
   blank_pages: [27]
+  maps: []
   languages: {}
 verdict: bad
 problems: [67% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
