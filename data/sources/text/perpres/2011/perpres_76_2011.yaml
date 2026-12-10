@@ -1,0 +1,24 @@
+id: perpres_76_2011
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_76_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248172/Perpres_no_76_2011.pdf
+sha256: 003d4cb1898da3d9717a70d5e697c234b019cc4b6cd895b8537ba5615aed3584
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 368
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
