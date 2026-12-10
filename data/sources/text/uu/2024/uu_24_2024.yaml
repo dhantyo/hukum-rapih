@@ -1,0 +1,32 @@
+id: uu_24_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_24_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350011/UU%20Nomor%2024%20Tahun%202024.pdf
+sha256: 8d39801dce0d8d28ecf3f6487584ed5985113e81345327d2bbf3925c3d825a65
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 8]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 30, 31]
+    6: [0, 1, 2, 25]
+    7: [41, 42]
+    8: [0, 1, 2, 32]
+quality:
+  words: 1036
+  known: 0.983
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

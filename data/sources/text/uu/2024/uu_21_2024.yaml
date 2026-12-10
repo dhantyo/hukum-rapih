@@ -1,0 +1,33 @@
+id: uu_21_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_21_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350048/UU%20Nomor%2021%20Tahun%202024.pdf
+sha256: 520ca06a3a47b8738dbac51cc2910287dcc36a4dda18328e5f0faba961056634
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 26, 27]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 28, 29]
+    5: [0, 1, 2, 29, 30]
+    6: [0, 1, 2, 25]
+    7: [40, 41]
+    8: [0, 1, 2, 29, 30]
+    9: [0, 1, 2, 8]
+quality:
+  words: 999
+  known: 0.963
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
