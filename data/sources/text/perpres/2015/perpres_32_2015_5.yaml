@@ -1,0 +1,27 @@
+id: perpres_32_2015_5
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_32_2015_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257767/Perpres%20Nomor%2032%20Tahun%202015%20-%20Lampiran%201%20-%204.pdf
+sha256: a388449a26775a59ca53dd64009faab1f7af2d561a4d15d1949556c9d94fda87
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 59
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 143
+  known: 0.923
+  low_pages: []
+  blank_pages: [32, 33, 34]
+  languages: {}
+verdict: poor
+problems: ['page 32: a picture and no text', 'page 33: a picture and no text', 'page 34: a picture and
+    no text']

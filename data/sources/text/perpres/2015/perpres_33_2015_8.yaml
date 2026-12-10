@@ -1,0 +1,29 @@
+id: perpres_33_2015_8
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_33_2015_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/273966/Perpres%20Nomor%2033%20Tahun%202015%20-%20Lampiran%202%20-%202.pdf
+sha256: c09abc9b8ff48d491688759a4c39ec806382fb3d93a7907be29afefcecb3023b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 83
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 232
+  known: 0.793
+  low_pages: []
+  blank_pages: [19, 47, 60, 70, 74, 76, 80, 82]
+  languages: {}
+verdict: poor
+problems: [79% of the words are known, 'page 19: a picture and no text', 'page 47: a picture and no text',
+  'page 60: a picture and no text', 'page 70: a picture and no text', 'page 74: a picture and no text',
+  'page 76: a picture and no text', 'page 80: a picture and no text', 'page 82: a picture and no text']
