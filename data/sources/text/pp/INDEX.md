@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,000 of 2,457 files read: ✅ 1,893 · 🟡 107 · 🔴 0 · ⛔ 0.
+2,025 of 2,457 files read: ✅ 1,917 · 🟡 108 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (107)
+## To read again (108)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -16,6 +16,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
+- 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%: 89% of the words are known
 - 🟡 [pp_17_2014](2014/pp_17_2014.txt) · 242 pages · 88.9%: 89% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
 - 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%: 89% of the words are known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 70% of its words known
@@ -2137,12 +2138,22 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_84_2001](2001/pp_84_2001.txt) · 9 pages · 99.3%
 - ✅ [pp_85_2001](2001/pp_85_2001.txt) · 6 pages · 100.0%
 
-## 2000 (45)
+## 2000 (70)
 
+- ✅ [pp_1_2000](2000/pp_1_2000.txt) · 6 pages · 99.4%
 - ✅ [pp_10_2000](2000/pp_10_2000.txt) · 13 pages · 99.7%
 - ✅ [pp_11_2000](2000/pp_11_2000.txt) · 4 pages · 97.5%
 - ✅ [pp_12_2000](2000/pp_12_2000.txt) · 14 pages · 99.2%
 - ✅ [pp_13_2000](2000/pp_13_2000.txt) · 6 pages · 99.6%
+- ✅ [pp_14_2000](2000/pp_14_2000.txt) · 7 pages · 98.9%
+- 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%
+- ✅ [pp_16_2000](2000/pp_16_2000.txt) · 4 pages · 100.0%
+- ✅ [pp_17_2000](2000/pp_17_2000.txt) · 5 pages · 99.8%
+- ✅ [pp_18_2000](2000/pp_18_2000.txt) · 7 pages · 99.7%
+- ✅ [pp_19_2000](2000/pp_19_2000.txt) · 13 pages · 99.9%
+- ✅ [pp_20_2000](2000/pp_20_2000.txt) · 7 pages · 98.0%
+- ✅ [pp_21_2000](2000/pp_21_2000.txt) · 5 pages · 98.1%
+- ✅ [pp_22_2000](2000/pp_22_2000.txt) · 4 pages · 98.9%
 - ✅ [pp_100_2000](2000/pp_100_2000.txt) · 17 pages · 99.0%
 - ✅ [pp_101_2000](2000/pp_101_2000.txt) · 21 pages · 93.4%
 - ✅ [pp_102_2000](2000/pp_102_2000.txt) · 22 pages · 97.2%
@@ -2184,3 +2195,18 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_138_2000](2000/pp_138_2000.txt) · 17 pages · 99.9%
 - ✅ [pp_139_2000](2000/pp_139_2000.txt) · 9 pages · 99.8%
 - ✅ [pp_140_2000](2000/pp_140_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_141_2000](2000/pp_141_2000.txt) · 9 pages · 96.7%
+- ✅ [pp_142_2000](2000/pp_142_2000.txt) · 6 pages · 98.9%
+- ✅ [pp_143_2000](2000/pp_143_2000.txt) · 23 pages · 99.8%
+- ✅ [pp_144_2000](2000/pp_144_2000.txt) · 9 pages · 99.8%
+- ✅ [pp_145_2000](2000/pp_145_2000.txt) · 10 pages · 99.5%
+- ✅ [pp_146_2000](2000/pp_146_2000.txt) · 5 pages · 99.6%
+- ✅ [pp_147_2000](2000/pp_147_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_148_2000](2000/pp_148_2000.txt) · 8 pages · 99.5%
+- ✅ [pp_149_2000](2000/pp_149_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_150_2000](2000/pp_150_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_151_2000](2000/pp_151_2000.txt) · 28 pages · 99.8%
+- ✅ [pp_152_2000](2000/pp_152_2000.txt) · 21 pages · 99.9%
+- ✅ [pp_153_2000](2000/pp_153_2000.txt) · 24 pages · 99.3%
+- ✅ [pp_154_2000](2000/pp_154_2000.txt) · 25 pages · 99.6%
+- ✅ [pp_155_2000](2000/pp_155_2000.txt) · 30 pages · 99.7%
