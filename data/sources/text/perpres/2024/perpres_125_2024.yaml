@@ -1,0 +1,29 @@
+id: perpres_125_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_125_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365040/Perpres%20Nomor%20125%20Tahun%202024.pdf
+sha256: 1c8647dc7e8132fb9f443c53c581e4f08b9551c3bfa9a34cc533859edad3a51a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 40, 41]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 25]
+    5: [27]
+quality:
+  words: 645
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
