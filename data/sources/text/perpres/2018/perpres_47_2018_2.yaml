@@ -1,0 +1,28 @@
+id: perpres_47_2018_2
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_47_2018_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74853/Perpres%20Nomor%2047%20Tahun%202018%20-%20Lampiran.pdf
+sha256: 2e7ed15681229794dd57065f4672be8c3459a562387419e6c29ea3a8d4180a7f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5157
+  known: 0.93
+  low_pages: [25, 26, 27]
+  blank_pages: []
+  languages:
+    fr: [13, 14, 15]
+    es: [17, 19, 18]
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:
+    under 70% of its words known']
