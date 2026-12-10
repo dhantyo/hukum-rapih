@@ -1,0 +1,42 @@
+id: perpres_132_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_132_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365435/Perpres%20Nomor%20132%20Tahun%202024.pdf
+sha256: c44d77db410a9cf802b9e1c4cc43269f55291dbb3d4d12a1ab167927852ea3ee
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 40, 41]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 40, 41]
+    10: [0, 1, 2, 41, 42]
+    11: [0, 1, 2, 36, 37]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 40, 41]
+    14: [0, 1, 2, 41, 42]
+    15: [0, 1, 2, 47, 48]
+    16: [0, 1, 2, 42, 43]
+    17: [0, 1, 2, 35, 36]
+    18: [0, 1, 2, 25]
+quality:
+  words: 3119
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
