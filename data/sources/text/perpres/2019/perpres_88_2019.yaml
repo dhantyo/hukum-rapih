@@ -1,0 +1,39 @@
+id: perpres_88_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_88_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/120105/Perpres%20Nomor%2088%20Tahun%202019.pdf
+sha256: 5e0a01790f987efd1f7f493cb0af7d0b8de6d78d1dd2fdd10d28550be83c73dc
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 25, 26]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 33, 34]
+    4: [32, 33]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 34, 35]
+    7: [39, 40]
+    8: [0, 1, 2, 44, 45]
+    9: [0, 1, 2, 34, 35]
+    10: [0, 1, 2, 32, 33]
+    11: [0, 1, 2, 34, 35]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 37, 38]
+    14: [0, 1, 34, 35]
+    15: [0, 1, 2, 24]
+quality:
+  words: 2126
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

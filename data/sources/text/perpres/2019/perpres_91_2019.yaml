@@ -1,0 +1,32 @@
+id: perpres_91_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_91_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/119090/Perpres%20Nomor%2091%20Tahun%202019.pdf
+sha256: 811d34ffc356f1f194470495bf1d83b13f9bc4b5d5df84f40c27623997ca4e36
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 27, 28]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 28, 29]
+    7: [0, 1, 2, 29, 30]
+    8: [0, 1, 2, 26]
+quality:
+  words: 874
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
