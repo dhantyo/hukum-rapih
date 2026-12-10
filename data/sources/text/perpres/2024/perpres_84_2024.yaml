@@ -1,0 +1,35 @@
+id: perpres_84_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_84_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355247/Perpres%20Nomor%2084%20Tahun%202024.pdf
+sha256: 3e82e0ea1867a06f22c545931954154808923941f35a4bc7cc06f17c03334608
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 7, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 46, 47]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 25]
+    6: [37, 38]
+    7: [0, 1, 2, 43, 44]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 41, 42]
+    10: [0, 1, 2, 28]
+quality:
+  words: 1149
+  known: 0.905
+  low_pages: [7, 8, 9, 10]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under
+    70% of its words known', 'page 10: under 70% of its words known']

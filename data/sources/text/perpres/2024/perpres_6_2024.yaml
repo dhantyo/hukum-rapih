@@ -1,0 +1,32 @@
+id: perpres_6_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334892/Perpres%20Nomor%206%20Tahun%202024.pdf
+sha256: e39db1f926771af8bd3a2225159b3da44ca029f5408eb8af143789e020c07aae
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 41, 42]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 25]
+    8: [39]
+quality:
+  words: 1205
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
