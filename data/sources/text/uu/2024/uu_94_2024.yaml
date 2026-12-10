@@ -1,0 +1,33 @@
+id: uu_94_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_94_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367734/UU%20Nomor%2094%20Tahun%202024.pdf
+sha256: fe212948dce7ae5926b3c3dabe68c50c030f23c7a1f7054346cfaecf93396bc0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 39, 40]
+    6: [0, 1, 2, 25]
+    7: [38, 39]
+    8: [0, 1, 34, 35]
+    9: [0, 1, 2, 12]
+quality:
+  words: 1302
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

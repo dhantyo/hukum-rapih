@@ -1,0 +1,35 @@
+id: uu_99_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_99_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367773/UU%20Nomor%2099%20Tahun%202024.pdf
+sha256: 7cfe436b0cea8344bebd2c3ba71324dea57cf4e1513eadbb89f79a59ad1921f4
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 27, 28]
+    5: [0, 1, 2, 29, 30]
+    6: [0, 1, 2, 26, 27]
+    7: [0, 1, 2, 32, 33]
+    8: [0, 1, 2, 25]
+    9: [38, 39]
+    10: [0, 1, 2, 31, 32]
+    11: [0, 1, 2, 8]
+quality:
+  words: 1266
+  known: 0.957
+  low_pages: [4]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 4: under 70% of its words known']
