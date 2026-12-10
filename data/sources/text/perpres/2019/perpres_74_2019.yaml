@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/113566/Perpres%20Nomor%2074%20Tahun%202019.pdf
 sha256: 7533cea63ac1ef7280a2698aee48e5dca148fa46adff1148fac84174c202c74b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -35,6 +35,7 @@ quality:
   known: 0.978
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/90608/Perpres%20Nomor%20141%20Tahun%202018.pdf
 sha256: f6d8592ad503f2d08cbf665881816cf36cbc75e0fd76bc1fefd9f84a113070d5
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 214
 ocr:
@@ -28,6 +28,7 @@ quality:
   known: 0.968
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

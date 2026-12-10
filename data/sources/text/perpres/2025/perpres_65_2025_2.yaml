@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/382021/Perpres%20Nomor%2065%20Tahun%202025%20Lampiran%201.pdf
 sha256: 6f823d46455fdb8eb1ecac4e8e408ebe27edd86735f9280a672f108fd450c052
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 2
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.867
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [87% of the words are known]

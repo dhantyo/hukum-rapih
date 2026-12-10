@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/181980/6.1.%20Lampiran%20V%20Salinan%20Perpres%20Nomor%20104%20Tahun%202021%20(V.01%20s.d.%20V.09).pdf
 sha256: 2fbb8e6a256a8567ef16f39c1a5909ce7aae9db24f92a6601efbb2bf54b636b6
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 534
 ocr:
@@ -44,6 +44,7 @@ quality:
   known: 0.976
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

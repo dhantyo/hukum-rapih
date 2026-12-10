@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/189972/Perpres%20Nomor%202%20Tahun%202022%20-%20Lampiran%20I.pdf
 sha256: 01fb59c15f36959380e8ad5cb9f4e4bc7ebc2ff5e4da1591b595579e84068437
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 38
 ocr:
@@ -58,6 +58,7 @@ quality:
   known: 0.979
   low_pages: [36]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 36: under 70% of its words known']

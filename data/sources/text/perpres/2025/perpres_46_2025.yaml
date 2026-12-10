@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/380134/Peraturan%20Presiden%20Nomor%2046%20Tahun%202025.pdf
 sha256: 92c401edadc972fc01d5936dfa1c192dfdb7567eddeffab164cc28e40a0af168
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 80
 ocr:
@@ -105,6 +105,7 @@ quality:
   known: 0.989
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/148739/Perpres%20Nomor%20118%20Tahun%202020.pdf
 sha256: 4e0aa001f28808a9fce7729fa668f2fee66a4297d2c8cafcc7472460d48149e0
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -35,6 +35,7 @@ quality:
   known: 0.993
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/85188/Perpres%20Nomor%2074%20Tahun%202018.pdf
 sha256: 4297d393e3b74707f4912207fabe884db7029138d410d5a91c9bdb42682e998b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 4
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.965
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

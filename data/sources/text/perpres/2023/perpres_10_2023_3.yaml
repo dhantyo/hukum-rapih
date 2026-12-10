@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/296459/Perpres%20Nomor%2010%20Tahun%202023%20-%20Salinan%20Naskah%20Resmi.pdf
 sha256: c3fc3756d1e80ed348e2698421330a44adb28ef7c702cd0d2f307795a6052d45
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 22
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.993
   low_pages: []
   blank_pages: []
+  maps: []
   languages:
     fr: [2, 3, 4, 5, 6, 7, 8, 9, 11]
 verdict: ok

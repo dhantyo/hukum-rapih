@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/247235/Perpres%20Nomor%2088%20Tahun%202016%20-%20Lampiran.pdf
 sha256: 961e109208bea6cb16e30fc66230fbd15b99204a15591bdf6767b8433783455d
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 42
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.929
   low_pages: [24]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 24: under 70% of its words known']

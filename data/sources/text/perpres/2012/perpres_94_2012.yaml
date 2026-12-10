@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/69249/Peraturan%20Presiden%20No%2094%20Tahun%202012.pdf
 sha256: 65fba574f192c5f90a3dc9f579d71386f094789778f4d83a4db4bb44471ebd93
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 5
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.982
   low_pages: []
   blank_pages: [5]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 5: a picture and no text']

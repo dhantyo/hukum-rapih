@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/34786/Perpres%20Nomor%20103%20Tahun%202015.pdf
 sha256: 4e380aadb46c3cc79d55c3c33e567feab941a2c5eb9dab1c19c8b27a883e6a3e
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 10
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

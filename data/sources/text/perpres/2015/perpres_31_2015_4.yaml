@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/257661/Perpres%20Nomor%2031%20Tahun%202015%20-%20Lampiran%201%20-%202.pdf
 sha256: 2697b3afb489e5f9dd068fbf0d2a6ee5c5e212f7eb79bd6dc9a2ab42ba3aa25e
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 135
 ocr:
@@ -20,39 +20,16 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2802
-  known: 0.503
-  low_pages: [1, 2, 3, 5, 8, 11, 12, 15, 18, 19, 20, 24, 25, 26, 30, 31, 33, 36, 37, 38, 39, 41, 42, 43,
-    44, 45, 52, 54, 57, 66, 67, 68, 69, 75, 76, 77, 78, 80, 81, 83, 84, 85, 88, 89, 90, 91, 92, 94, 95,
-    96, 102, 103, 104, 105, 117, 118, 119, 121, 124, 125, 126, 127, 128, 130, 133]
+  words: 0
+  known: 0.0
+  low_pages: []
   blank_pages: []
-  languages:
-    pt: [32]
-verdict: bad
-problems: [50% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
-    words known', 'page 3: under 70% of its words known', 'page 5: under 70% of its words known', 'page
-    8: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
-    its words known', 'page 15: under 70% of its words known', 'page 18: under 70% of its words known',
-  'page 19: under 70% of its words known', 'page 20: under 70% of its words known', 'page 24: under 70%
-    of its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
-  'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page 33: under 70%
-    of its words known', 'page 36: under 70% of its words known', 'page 37: under 70% of its words known',
-  'page 38: under 70% of its words known', 'page 39: under 70% of its words known', 'page 41: under 70%
-    of its words known', 'page 42: under 70% of its words known', 'page 43: under 70% of its words known',
-  'page 44: under 70% of its words known', 'page 45: under 70% of its words known', 'page 52: under 70%
-    of its words known', 'page 54: under 70% of its words known', 'page 57: under 70% of its words known',
-  'page 66: under 70% of its words known', 'page 67: under 70% of its words known', 'page 68: under 70%
-    of its words known', 'page 69: under 70% of its words known', 'page 75: under 70% of its words known',
-  'page 76: under 70% of its words known', 'page 77: under 70% of its words known', 'page 78: under 70%
-    of its words known', 'page 80: under 70% of its words known', 'page 81: under 70% of its words known',
-  'page 83: under 70% of its words known', 'page 84: under 70% of its words known', 'page 85: under 70%
-    of its words known', 'page 88: under 70% of its words known', 'page 89: under 70% of its words known',
-  'page 90: under 70% of its words known', 'page 91: under 70% of its words known', 'page 92: under 70%
-    of its words known', 'page 94: under 70% of its words known', 'page 95: under 70% of its words known',
-  'page 96: under 70% of its words known', 'page 102: under 70% of its words known', 'page 103: under
-    70% of its words known', 'page 104: under 70% of its words known', 'page 105: under 70% of its words
-    known', 'page 117: under 70% of its words known', 'page 118: under 70% of its words known', 'page
-    119: under 70% of its words known', 'page 121: under 70% of its words known', 'page 124: under 70%
-    of its words known', 'page 125: under 70% of its words known', 'page 126: under 70% of its words known',
-  'page 127: under 70% of its words known', 'page 128: under 70% of its words known', 'page 130: under
-    70% of its words known', 'page 133: under 70% of its words known']
+  maps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135]
+  languages: {}
+verdict: map
+problems: []

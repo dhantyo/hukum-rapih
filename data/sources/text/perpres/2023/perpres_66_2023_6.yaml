@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/360205/5.%20Perpres%20Nomor%2066%20Tahun%202023%20Lamp.%20IE.pdf
 sha256: fb7b3feaf801a9c1cc608376f0599dbce004f00a31651c2d5ee1ae03150a0ec0
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 55
 ocr:
@@ -17,13 +17,13 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1125
-  known: 0.643
-  low_pages: [7, 21, 25, 26, 30, 31, 35]
+  words: 225
+  known: 0.902
+  low_pages: []
   blank_pages: []
+  maps: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+    29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
+    54]
   languages: {}
-verdict: bad
-problems: [64% of the words are known, 'page 7: under 70% of its words known', 'page 21: under 70% of
-    its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
-  'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page 35: under 70%
-    of its words known']
+verdict: map
+problems: []

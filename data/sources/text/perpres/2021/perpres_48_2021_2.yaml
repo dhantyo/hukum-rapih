@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/246998/Perpres%20Nomor%2048%20Tahun%202021%20-%20Naskah%20Resmi.pdf
 sha256: 3d0123fc0773b0bfd87ad4848febd8e36f282cb99b91560d17164c72b3528b8e
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 26
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.953
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

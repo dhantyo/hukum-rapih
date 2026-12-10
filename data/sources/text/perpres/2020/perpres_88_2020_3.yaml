@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/254365/Perpres%20Nomor%2088%20Tahun%202020%20-%20Salinan%20Terjemahan.pdf
 sha256: 558e82f63ba58e80ab250317fddc97a124a6b9e9094dbd19fd29e9d92cf9b93c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 46
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.994
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/66453/Perpres%20Nomor%2077%20Tahun%202014.pdf
 sha256: 02f2b75d4491e26fad1dc2167daab2e0cf67097286806f008ca444ccb3825c83
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 163
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.926
   low_pages: [23, 26, 27]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 23: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:

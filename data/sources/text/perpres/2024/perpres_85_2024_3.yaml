@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/360281/Perpres%20Nomor%2085%20Tahun%202024%20Lamp.%20IIA.pdf
 sha256: 18da61a0c27107ac3a9f7bbd6148c259cb733fcd6e668b3268151e1afba750d0
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 151
 ocr:
@@ -22,19 +22,20 @@ ocr:
   edge_rows: {}
 quality:
   words: 2991
-  known: 0.793
-  low_pages: [43, 44, 55, 58, 64, 65, 67, 69, 70, 71, 78, 84, 87, 92, 93, 95, 96, 98, 100, 102, 103]
+  known: 0.792
+  low_pages: [43, 44, 52, 55, 58, 64, 65, 67, 69, 70, 71, 78, 79, 84, 87, 92, 93, 95, 96, 98, 100, 102,
+    103]
   blank_pages: []
-  languages:
-    nl: [79]
-    pt: [52]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [79% of the words are known, 'page 43: under 70% of its words known', 'page 44: under 70% of
-    its words known', 'page 55: under 70% of its words known', 'page 58: under 70% of its words known',
-  'page 64: under 70% of its words known', 'page 65: under 70% of its words known', 'page 67: under 70%
-    of its words known', 'page 69: under 70% of its words known', 'page 70: under 70% of its words known',
-  'page 71: under 70% of its words known', 'page 78: under 70% of its words known', 'page 84: under 70%
-    of its words known', 'page 87: under 70% of its words known', 'page 92: under 70% of its words known',
-  'page 93: under 70% of its words known', 'page 95: under 70% of its words known', 'page 96: under 70%
-    of its words known', 'page 98: under 70% of its words known', 'page 100: under 70% of its words known',
-  'page 102: under 70% of its words known', 'page 103: under 70% of its words known']
+    its words known', 'page 52: under 70% of its words known', 'page 55: under 70% of its words known',
+  'page 58: under 70% of its words known', 'page 64: under 70% of its words known', 'page 65: under 70%
+    of its words known', 'page 67: under 70% of its words known', 'page 69: under 70% of its words known',
+  'page 70: under 70% of its words known', 'page 71: under 70% of its words known', 'page 78: under 70%
+    of its words known', 'page 79: under 70% of its words known', 'page 84: under 70% of its words known',
+  'page 87: under 70% of its words known', 'page 92: under 70% of its words known', 'page 93: under 70%
+    of its words known', 'page 95: under 70% of its words known', 'page 96: under 70% of its words known',
+  'page 98: under 70% of its words known', 'page 100: under 70% of its words known', 'page 102: under
+    70% of its words known', 'page 103: under 70% of its words known']

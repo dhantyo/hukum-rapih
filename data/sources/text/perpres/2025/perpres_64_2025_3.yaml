@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/382011/Perpres%20Nomor%2064%20Tahun%202025%20Lampiran%202.pdf
 sha256: 5fc8989c21e10a1d4c1414f0fd61c622b45c890b29e8766852e5532a466805b8
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 9
 ocr:
@@ -15,11 +15,11 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 581
-  known: 0.769
-  low_pages: [3, 4, 9]
+  words: 316
+  known: 0.968
+  low_pages: []
   blank_pages: []
+  maps: [3, 4, 6, 8, 9]
   languages: {}
-verdict: poor
-problems: [77% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
-    words known', 'page 9: under 70% of its words known']
+verdict: map
+problems: []

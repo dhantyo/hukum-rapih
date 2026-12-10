@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/63883/Perpres%20Nomor%20102%20Tahun%202017.pdf
 sha256: 5a735fe841233e49060c8324d3515238b3082a3406164dc2cc9ff507e5b94f6b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 5
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.99
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

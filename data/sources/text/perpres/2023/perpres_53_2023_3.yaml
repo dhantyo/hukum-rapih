@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/320760/Perpres%20Nomor%2053%20Tahun%202023%20-%20Lampiran%20II.pdf
 sha256: e0d2ccaed6b8df5352d0f5099df85ab398df2bf02a8b89d471e89bf1aafcfbda
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 42
 ocr:
@@ -63,6 +63,7 @@ quality:
   known: 0.984
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

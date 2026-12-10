@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/356485/Perpres%20Nomor%2087%20Tahun%202024.pdf
 sha256: b9dcfc3225891828d4a4ab6fc65cfc37f96bab190a92c485eac2c40f6038b7ee
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 160
 ocr:
@@ -185,11 +185,12 @@ ocr:
 quality:
   words: 30413
   known: 0.915
-  low_pages: [16, 18, 19, 37, 60, 78, 79]
+  low_pages: [16, 18, 19, 23, 37, 60, 78, 79]
   blank_pages: []
-  languages:
-    es: [23]
+  maps: []
+  languages: {}
 verdict: poor
 problems: ['page 16: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19:
-    under 70% of its words known', 'page 37: under 70% of its words known', 'page 60: under 70% of its
-    words known', 'page 78: under 70% of its words known', 'page 79: under 70% of its words known']
+    under 70% of its words known', 'page 23: under 70% of its words known', 'page 37: under 70% of its
+    words known', 'page 60: under 70% of its words known', 'page 78: under 70% of its words known', 'page
+    79: under 70% of its words known']

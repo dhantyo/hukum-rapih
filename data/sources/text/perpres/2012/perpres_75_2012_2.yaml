@@ -5,15 +5,16 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/69218/Peraturan%20Presiden%20No%2075%20Tahun%202012_Lampiran.pdf
 sha256: 02f308ed7365dd7d15360f72561a1941a57b6354981c921d73764be7930d8d9f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 33
 quality:
   words: 11601
-  known: 0.984
-  low_pages: [30, 31]
+  known: 0.983
+  low_pages: [28, 30, 31, 33]
   blank_pages: []
-  languages:
-    pt: [28, 33]
+  maps: []
+  languages: {}
 verdict: poor
-problems: ['page 30: under 70% of its words known', 'page 31: under 70% of its words known']
+problems: ['page 28: under 70% of its words known', 'page 30: under 70% of its words known', 'page 31:
+    under 70% of its words known', 'page 33: under 70% of its words known']

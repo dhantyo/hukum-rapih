@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/333066/2.%20Lampiran%20I%20Salinan%20Perpres%20Nomor%2072%20Tahun%202023.pdf
 sha256: e2f980519876ce978b85a9439da59d536dc1799cbce70a89f69939f8414e4354
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 53
 ocr:
@@ -17,20 +17,12 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1528
-  known: 0.724
-  low_pages: [6, 7, 9, 10, 12, 16, 18, 19, 20, 23, 24, 26, 34, 40, 43, 46, 48, 50, 51]
+  words: 630
+  known: 0.833
+  low_pages: []
   blank_pages: [21]
-  languages:
-    pt: [42, 15, 35]
-    es: [28]
-verdict: poor
-problems: [72% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
-    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
-    12: under 70% of its words known', 'page 16: under 70% of its words known', 'page 18: under 70% of
-    its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
-  'page 23: under 70% of its words known', 'page 24: under 70% of its words known', 'page 26: under 70%
-    of its words known', 'page 34: under 70% of its words known', 'page 40: under 70% of its words known',
-  'page 43: under 70% of its words known', 'page 46: under 70% of its words known', 'page 48: under 70%
-    of its words known', 'page 50: under 70% of its words known', 'page 51: under 70% of its words known',
-  'page 21: a picture and no text']
+  maps: [4, 6, 7, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 22, 23, 24, 26, 28, 31, 32, 33, 34, 35, 37, 40,
+    41, 42, 43, 44, 45, 46, 48, 49, 50, 51]
+  languages: {}
+verdict: map
+problems: [83% of the words are known, 'page 21: a picture and no text']

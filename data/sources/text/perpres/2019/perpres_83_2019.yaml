@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/118679/Perpres%20Nomor%2083%20Tahun%202019.pdf
 sha256: 17d4d9a62698f8b44679775cb72f55fd2ac10f1d6ac5513bd6e28fabd52b667c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 14
 ocr:
@@ -33,6 +33,7 @@ quality:
   known: 0.998
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/306239/Perpres%20Nomor%2025%20Tahun%202023%20-%20Terjemahan%20AFAFIST.pdf
 sha256: 750bc86123f4f78f829556c70e231ddff5d1297f756b18a22d46181942267f0c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 18
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.984
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/364508/7.%20Lampiran%20IV%20Perpres%20Nomor%2081%20Tahun%202023.pdf
 sha256: 47dcbbaaf839c551ca0643dbb42d59ec8ddaa766f14e6a6dce11a4d53da77ea2
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 139
 ocr:
@@ -24,6 +24,7 @@ quality:
   known: 0.884
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [88% of the words are known]

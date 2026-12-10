@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/343615/Perpres%20Nomor%2057%20Tahun%202024%20-%20Lamp.%20Hlm.%20996%20-%201350-c.pdf
 sha256: 3580a2e4bba32444e1e5c1bf7fb042f8707d8c9db2da77b40932638dd7f79f46
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 355
 ocr:
@@ -406,6 +406,7 @@ quality:
   known: 0.946
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

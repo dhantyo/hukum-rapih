@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/112432/Perpres%20Nomor%2060%20Tahun%202019.pdf
 sha256: 8aa2ec839e84ebe35b334df939ead0958eb2a92bb886b03afe47e119f43633d5
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 5
 ocr:
@@ -24,6 +24,7 @@ quality:
   known: 0.99
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

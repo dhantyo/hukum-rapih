@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/360267/Perpres%20Nomor%2023%20Tahun%202024%20Lamp.%20IV.pdf
 sha256: 464970fc31862b102e9f49c948c12680d421d7dcb95d3823f108ed17a6df3ed7
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 224
 ocr:
@@ -26,10 +26,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 17691
-  known: 0.925
-  low_pages: []
+  known: 0.923
+  low_pages: [166, 176, 177]
   blank_pages: []
-  languages:
-    nl: [166, 176, 177]
-verdict: ok
-problems: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 166: under 70% of its words known', 'page 176: under 70% of its words known', 'page 177:
+    under 70% of its words known']

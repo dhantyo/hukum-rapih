@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/366975/Perpres%20Nomor%20158%20Tahun%202024.pdf
 sha256: bf165bb10bbd07231866cc47f00101360aba78329da90e0e2a9dda0840a49b8e
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 41
 ocr:
@@ -62,6 +62,7 @@ quality:
   known: 0.998
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

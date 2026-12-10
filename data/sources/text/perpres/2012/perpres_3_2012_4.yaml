@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/249151/PERPRES%20032012-LAMP2.pdf
 sha256: e98fcce012f6ac448e6869ebe3bd71af53593f0bbaee5a8b2993ab67510dc61b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 72
 ocr:
@@ -17,17 +17,15 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1367
-  known: 0.798
-  low_pages: [14, 15, 54, 61, 64]
+  words: 1081
+  known: 0.821
+  low_pages: [14, 23, 43, 61]
   blank_pages: [11, 20, 35, 36, 38, 47, 53, 58]
-  languages:
-    nl: [43]
-    pt: [23, 40]
+  maps: [12, 13, 15, 17, 27, 29, 30, 32, 40, 42, 48, 49, 54, 55, 63, 64, 65, 66, 67]
+  languages: {}
 verdict: poor
-problems: [80% of the words are known, 'page 14: under 70% of its words known', 'page 15: under 70% of
-    its words known', 'page 54: under 70% of its words known', 'page 61: under 70% of its words known',
-  'page 64: under 70% of its words known', 'page 11: a picture and no text', 'page 20: a picture and no
-    text', 'page 35: a picture and no text', 'page 36: a picture and no text', 'page 38: a picture and
-    no text', 'page 47: a picture and no text', 'page 53: a picture and no text', 'page 58: a picture
-    and no text']
+problems: [82% of the words are known, 'page 14: under 70% of its words known', 'page 23: under 70% of
+    its words known', 'page 43: under 70% of its words known', 'page 61: under 70% of its words known',
+  'page 11: a picture and no text', 'page 20: a picture and no text', 'page 35: a picture and no text',
+  'page 36: a picture and no text', 'page 38: a picture and no text', 'page 47: a picture and no text',
+  'page 53: a picture and no text', 'page 58: a picture and no text']

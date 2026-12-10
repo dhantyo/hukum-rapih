@@ -7,7 +7,7 @@ sha256: 4b6f0fdf4a88588b3f5e8ea34e0ab0888f0487833eea133348428aee0d9f79f2
 bpk_sha256: b08c7233b04027bb60d3e4568232a76413f6007051f627f5ebe29eacde55fa03
 original: missing
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -17,12 +17,12 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 252
-  known: 0.548
-  low_pages: [3, 7, 8, 10, 14]
+  words: 148
+  known: 0.608
+  low_pages: [3, 7, 8, 10]
   blank_pages: []
+  maps: [1, 2, 4, 6, 9, 11, 12, 13, 14]
   languages: {}
-verdict: bad
-problems: [55% of the words are known, 'page 3: under 70% of its words known', 'page 7: under 70% of its
-    words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its words known', 'page
-    14: under 70% of its words known']
+verdict: map
+problems: [61% of the words are known, 'page 3: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its words known']

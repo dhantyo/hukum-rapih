@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/70550/Perpres%20Nomor%2045%20Tahun%202015.pdf
 sha256: 1db23fd7fa110ba842fe07ce23c6270978aa27c1211bfb1aa2e40684d159de42
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 28
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: [27]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 27: a picture and no text']

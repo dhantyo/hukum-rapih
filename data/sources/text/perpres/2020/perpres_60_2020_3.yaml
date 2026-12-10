@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/199216/Perpres%20Nomor%2060%20Tahun%202020%20-%20Lampiran%20II.pdf
 sha256: e6c755d2df40c976c723b50ca80b760444d91d26f04d2db339d53b935b14bab0
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 162
 ocr:
@@ -22,37 +22,18 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 4504
-  known: 0.656
-  low_pages: [10, 21, 27, 30, 31, 32, 33, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 48, 49, 50, 52, 53,
-    54, 55, 56, 57, 70, 72, 80, 81, 82, 99, 102, 112, 113, 116, 120, 121, 122, 123, 124, 125, 126, 127,
-    128, 129, 131, 132, 133, 134, 135, 137, 139, 140, 141, 142, 143, 157, 158, 159, 162]
+  words: 1777
+  known: 0.829
+  low_pages: [39, 40, 45, 46, 126, 127]
   blank_pages: []
+  maps: [10, 12, 13, 15, 18, 20, 21, 23, 25, 26, 27, 28, 30, 31, 32, 33, 34, 36, 37, 38, 41, 42, 43, 44,
+    47, 48, 49, 50, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 64, 66, 67, 68, 70, 72, 73, 76, 77, 78, 79,
+    80, 81, 82, 83, 85, 86, 87, 88, 90, 91, 93, 96, 97, 98, 99, 100, 101, 102, 103, 106, 108, 109, 112,
+    113, 114, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 128, 129, 130, 131, 132, 133, 134, 135,
+    136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156,
+    157, 158, 159, 161, 162]
   languages: {}
-verdict: bad
-problems: [66% of the words are known, 'page 10: under 70% of its words known', 'page 21: under 70% of
-    its words known', 'page 27: under 70% of its words known', 'page 30: under 70% of its words known',
-  'page 31: under 70% of its words known', 'page 32: under 70% of its words known', 'page 33: under 70%
-    of its words known', 'page 37: under 70% of its words known', 'page 38: under 70% of its words known',
-  'page 39: under 70% of its words known', 'page 40: under 70% of its words known', 'page 41: under 70%
-    of its words known', 'page 42: under 70% of its words known', 'page 44: under 70% of its words known',
-  'page 45: under 70% of its words known', 'page 46: under 70% of its words known', 'page 47: under 70%
-    of its words known', 'page 48: under 70% of its words known', 'page 49: under 70% of its words known',
-  'page 50: under 70% of its words known', 'page 52: under 70% of its words known', 'page 53: under 70%
-    of its words known', 'page 54: under 70% of its words known', 'page 55: under 70% of its words known',
-  'page 56: under 70% of its words known', 'page 57: under 70% of its words known', 'page 70: under 70%
-    of its words known', 'page 72: under 70% of its words known', 'page 80: under 70% of its words known',
-  'page 81: under 70% of its words known', 'page 82: under 70% of its words known', 'page 99: under 70%
-    of its words known', 'page 102: under 70% of its words known', 'page 112: under 70% of its words known',
-  'page 113: under 70% of its words known', 'page 116: under 70% of its words known', 'page 120: under
-    70% of its words known', 'page 121: under 70% of its words known', 'page 122: under 70% of its words
-    known', 'page 123: under 70% of its words known', 'page 124: under 70% of its words known', 'page
-    125: under 70% of its words known', 'page 126: under 70% of its words known', 'page 127: under 70%
-    of its words known', 'page 128: under 70% of its words known', 'page 129: under 70% of its words known',
-  'page 131: under 70% of its words known', 'page 132: under 70% of its words known', 'page 133: under
-    70% of its words known', 'page 134: under 70% of its words known', 'page 135: under 70% of its words
-    known', 'page 137: under 70% of its words known', 'page 139: under 70% of its words known', 'page
-    140: under 70% of its words known', 'page 141: under 70% of its words known', 'page 142: under 70%
-    of its words known', 'page 143: under 70% of its words known', 'page 157: under 70% of its words known',
-  'page 158: under 70% of its words known', 'page 159: under 70% of its words known', 'page 162: under
-    70% of its words known']
+verdict: map
+problems: [83% of the words are known, 'page 39: under 70% of its words known', 'page 40: under 70% of
+    its words known', 'page 45: under 70% of its words known', 'page 46: under 70% of its words known',
+  'page 126: under 70% of its words known', 'page 127: under 70% of its words known']

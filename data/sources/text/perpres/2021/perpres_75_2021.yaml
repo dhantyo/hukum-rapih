@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/168550/Perpres%20Nomor%2075%20Tahun%202021.pdf
 sha256: 9ad540c6186c463566f10d90728b1d136d9ff8dece0890aec9257c0c24192c31
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 10
 ocr:
@@ -29,6 +29,7 @@ quality:
   known: 0.988
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

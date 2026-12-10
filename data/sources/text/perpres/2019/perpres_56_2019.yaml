@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/112429/Perpres%20Nomor%2056%20Tahun%202019.pdf
 sha256: 7be85b34d0357c3df62587ac3d8e50ebd8e8e254f79ec0e3cdd3da12a9f06f85
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 50
 ocr:
@@ -17,13 +17,13 @@ ocr:
   edge_rows: {}
 quality:
   words: 6818
-  known: 0.794
-  low_pages: [20, 24, 25, 26, 31]
+  known: 0.793
+  low_pages: [20, 23, 24, 25, 26, 31, 36]
   blank_pages: []
-  languages:
-    pt: [36]
-    es: [23]
+  maps: []
+  languages: {}
 verdict: poor
-problems: [79% of the words are known, 'page 20: under 70% of its words known', 'page 24: under 70% of
-    its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
-  'page 31: under 70% of its words known']
+problems: [79% of the words are known, 'page 20: under 70% of its words known', 'page 23: under 70% of
+    its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
+  'page 26: under 70% of its words known', 'page 31: under 70% of its words known', 'page 36: under 70%
+    of its words known']

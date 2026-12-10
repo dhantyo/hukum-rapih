@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/248940/2.%20AFAS_7_Indonesia.pdf
 sha256: eb0aaa91dbccf3a97151530a671097b251014649fe105255cc1736194082d3c1
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 71
 ocr:
@@ -21,6 +21,7 @@ quality:
   known: 0.98
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/255041/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.5%20Papua.pdf
 sha256: c46402212e9ed4f7a5c3674dc305ec463df5c25651899205977db133dc20756f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 9
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.93
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

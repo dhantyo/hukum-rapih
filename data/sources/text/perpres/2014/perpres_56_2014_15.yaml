@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/262288/Perpres%20Nomor%2056%20Tahun%202014.pdf
 sha256: 2cc2b498718947c1e3d2d4a443985f960f5acfeb6018b4133d5b49708afaeacd
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 178
 ocr:
@@ -23,13 +23,14 @@ ocr:
   edge_rows: {}
 quality:
   words: 32664
-  known: 0.919
-  low_pages: [19, 21, 22, 26, 32, 58, 61, 64, 66]
+  known: 0.918
+  low_pages: [19, 21, 22, 25, 26, 32, 58, 61, 64, 66]
   blank_pages: []
-  languages:
-    pt: [25]
+  maps: []
+  languages: {}
 verdict: poor
 problems: ['page 19: under 70% of its words known', 'page 21: under 70% of its words known', 'page 22:
-    under 70% of its words known', 'page 26: under 70% of its words known', 'page 32: under 70% of its
-    words known', 'page 58: under 70% of its words known', 'page 61: under 70% of its words known', 'page
-    64: under 70% of its words known', 'page 66: under 70% of its words known']
+    under 70% of its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its
+    words known', 'page 32: under 70% of its words known', 'page 58: under 70% of its words known', 'page
+    61: under 70% of its words known', 'page 64: under 70% of its words known', 'page 66: under 70% of
+    its words known']

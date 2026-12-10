@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/33189/Perpres%20Nomor%2062%20Tahun%202016.pdf
 sha256: f96ce087e32693c585375a38a88418b8116fd4e3c917b799538f2645cac14bc3
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 29
 ocr:
@@ -18,9 +18,10 @@ ocr:
 quality:
   words: 4176
   known: 0.901
-  low_pages: [26, 28]
+  low_pages: [26, 27, 28]
   blank_pages: []
-  languages:
-    fr: [27]
+  maps: []
+  languages: {}
 verdict: poor
-problems: ['page 26: under 70% of its words known', 'page 28: under 70% of its words known']
+problems: ['page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page 28:
+    under 70% of its words known']

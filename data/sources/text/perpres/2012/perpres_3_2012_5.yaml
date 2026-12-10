@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/249194/PERPRES%20032012-LAMP%203.pdf
 sha256: 4f59bbc3208856a3a655510c21dec632f56cd0fadd8f164be8ece38d938e2963
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 59
 ocr:
@@ -21,6 +21,7 @@ quality:
   known: 0.897
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [90% of the words are known]

@@ -7,7 +7,7 @@ sha256: dba12c7f03e64179bfc1eaa04f15611bdbd523e2d3a24325a9977b55d6b30aa7
 bpk_sha256: dba12c7f03e64179bfc1eaa04f15611bdbd523e2d3a24325a9977b55d6b30aa7
 original: mirror
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 3
 quality:
@@ -15,6 +15,7 @@ quality:
   known: 1.0
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

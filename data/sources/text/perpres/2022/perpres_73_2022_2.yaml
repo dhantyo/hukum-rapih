@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/252123/Perpres%20Nomor%2073%20Tahun%202022%20-%20Naskah%20Resmi.pdf
 sha256: 14c5f4713cad80bf2f7e1769d1b49e20338b0a944eab17579e03660a5fb138ac
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 62
 ocr:
@@ -21,7 +21,8 @@ quality:
   known: 0.974
   low_pages: []
   blank_pages: []
+  maps: []
   languages:
-    es: [28, 29, 30, 31, 32, 33, 35, 36, 39, 42, 44, 34, 37, 38, 40, 41, 43]
+    es: [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
 verdict: ok
 problems: []

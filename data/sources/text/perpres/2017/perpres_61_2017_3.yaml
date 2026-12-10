@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/254608/Perpres%20Nomor%2061%20Tahun%202017%20-%20Naskah%20Resmi.pdf
 sha256: 0132b638929237ce059c51be8d9d58a7cf0967f64817002b74d7261026e890d5
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.966
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

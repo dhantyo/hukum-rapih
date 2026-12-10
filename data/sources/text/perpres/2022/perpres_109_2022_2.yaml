@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/218651/Perpres%20Nomor%20109%20Tahun%202022%20-%20Salinan%20Naskah%20Resmi.pdf
 sha256: 15d0781979e5a0fd7aac0444679fd6b69df555cece28117a711d8900f9d109b3
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 14
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.975
   low_pages: []
   blank_pages: [1, 7, 13]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 1: a picture and no text', 'page 7: a picture and no text', 'page 13: a picture and no

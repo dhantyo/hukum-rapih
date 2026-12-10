@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/112428/Perpres%20Nomor%2054%20Tahun%202019%20-%20Lamp..pdf
 sha256: c8af6f5edce75c534302413895ebb15acc011635db57aa6234be54c915b88af6
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 47
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.763
   low_pages: [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [76% of the words are known, 'page 16: under 70% of its words known', 'page 17: under 70% of

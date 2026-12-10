@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/322354/Perpres%20Nomor%2058%20Tahun%202023.pdf
 sha256: 9ab19bf4510bc10891e0a4505e14aa4a4e7ee39e91d95c998b9d0791d7ec8b17
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 25
 ocr:
@@ -44,6 +44,7 @@ quality:
   known: 0.992
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

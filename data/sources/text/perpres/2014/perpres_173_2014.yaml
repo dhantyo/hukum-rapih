@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67377/Perpres%20Nomor%20173%20Tahun%202014%20-%20Lampiran.pdf
 sha256: 29cd1365f356370e822587abc935a67b72ca1d6f27c7947fa67f6fc6a88bce44
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 22
 ocr:
@@ -16,12 +16,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 2802
-  known: 0.899
-  low_pages: [8, 9, 10, 11, 12, 13, 14]
+  known: 0.972
+  low_pages: []
   blank_pages: []
-  languages: {}
-verdict: poor
-problems: [90% of the words are known, 'page 8: under 70% of its words known', 'page 9: under 70% of its
-    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
-    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
-    its words known']
+  maps: []
+  languages:
+    zh: [8, 9, 10, 11, 12, 13, 14]
+verdict: ok
+problems: []

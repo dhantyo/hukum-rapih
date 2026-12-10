@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/63710/Perpres%20Nomor%2097%20Tahun%202017%20-%20Lampiran%20I.pdf
 sha256: 3d5f30d23f22d49521290236518870c98a4b74b8bfad2fd39ec11b10b9cbb0c4
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 1
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.952
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/29345/Perpres%20Nomor%2016%20Tahun%202016.pdf
 sha256: 9140ae805d4bc737e54422b3ad979e9d2b5b9120928dc5d80e080ae7c5cdd5e5
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 11
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 1.0
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

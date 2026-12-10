@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67224/Perpres%20Nomor%20163%20Tahun%202014.pdf
 sha256: 2564d983221bdb16dcd201d298ebf89b335ffdac14202e23efa42dce3d78d1da
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 3
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.871
   low_pages: [2]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [87% of the words are known, 'page 2: under 70% of its words known']

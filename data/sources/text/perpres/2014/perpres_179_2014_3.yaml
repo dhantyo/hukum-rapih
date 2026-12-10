@@ -5,20 +5,21 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67558/Perpres%20Nomor%20179%20Tahun%202014%20-%20Lampiran%20Indikasi%20NTT%20-%202.pdf
 sha256: 1881b1ff14af2010aafde36ce2e5ccef9d22c9cc91a58b92575f8fe712d04f10
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 140
 quality:
   words: 10505
   known: 0.832
-  low_pages: [25, 26, 28, 29, 30, 31, 32, 34, 35, 36, 37, 39, 40, 41]
+  low_pages: [25, 26, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41]
   blank_pages: []
-  languages:
-    pt: [38]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [83% of the words are known, 'page 25: under 70% of its words known', 'page 26: under 70% of
     its words known', 'page 28: under 70% of its words known', 'page 29: under 70% of its words known',
   'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page 32: under 70%
     of its words known', 'page 34: under 70% of its words known', 'page 35: under 70% of its words known',
-  'page 36: under 70% of its words known', 'page 37: under 70% of its words known', 'page 39: under 70%
-    of its words known', 'page 40: under 70% of its words known', 'page 41: under 70% of its words known']
+  'page 36: under 70% of its words known', 'page 37: under 70% of its words known', 'page 38: under 70%
+    of its words known', 'page 39: under 70% of its words known', 'page 40: under 70% of its words known',
+  'page 41: under 70% of its words known']

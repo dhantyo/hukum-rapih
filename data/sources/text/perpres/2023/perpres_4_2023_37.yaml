@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/299459/37.%20Lampiran%20IIIH%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
 sha256: 93f24741dc62f069a4cb0f29a88f1e68b16b5618e36f9946e7ff63eceda36eee
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -15,15 +15,11 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 606
-  known: 0.734
-  low_pages: [4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 18, 19, 20]
+  words: 211
+  known: 0.891
+  low_pages: []
   blank_pages: []
+  maps: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20]
   languages: {}
-verdict: poor
-problems: [73% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
-    words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
-    8: under 70% of its words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its
-    words known', 'page 11: under 70% of its words known', 'page 12: under 70% of its words known', 'page
-    14: under 70% of its words known', 'page 16: under 70% of its words known', 'page 18: under 70% of
-    its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known']
+verdict: map
+problems: [89% of the words are known]

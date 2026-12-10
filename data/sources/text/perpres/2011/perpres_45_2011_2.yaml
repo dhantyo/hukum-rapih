@@ -7,7 +7,7 @@ sha256: c48443c4442288172b408625e950bb074626df62d2bfa7e8648421ac381a4116
 bpk_sha256: a76906f40d715456453476286600b97027544b5e705b53be0935b1691e94fcb2
 original: missing
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 25
 ocr:
@@ -21,6 +21,7 @@ quality:
   known: 0.828
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [83% of the words are known]

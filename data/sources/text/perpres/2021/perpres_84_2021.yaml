@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/182641/Perpres%20Nomor%2084%20Tahun%202021.pdf
 sha256: 2f249aece9a61ef423dca778b36a99ab95832a2b79406f2dfbeea2ae069b1b6f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 8
 ocr:
@@ -27,6 +27,7 @@ quality:
   known: 0.924
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

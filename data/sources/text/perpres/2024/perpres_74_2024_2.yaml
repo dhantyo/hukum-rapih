@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/351514/Perpres%20Nomor%2074%20Tahun%202024%20Naskah%20Resmi.pdf
 sha256: d64e645b9f30880f8ea3fbba1e95338b052f216d64e25cc5f8f6a3749e362798
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 141
 ocr:
@@ -24,6 +24,7 @@ quality:
   known: 0.967
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

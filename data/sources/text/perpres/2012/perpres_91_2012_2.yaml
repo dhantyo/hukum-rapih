@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/250197/Peraturan%20Presiden%20No%2091%20Tahun%202012%20-%20Lamp..pdf
 sha256: 2e8239019d32da382156ea60ec2600b6e28798195496cf515c68f747c0da964c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 12
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.745
   low_pages: [5, 6, 7, 8]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [74% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its

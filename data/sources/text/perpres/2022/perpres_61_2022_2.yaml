@@ -5,15 +5,15 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/200950/Perpres%20Nomor%2061%20Tahun%202022%20-%20Naskah%20Terjemahan.pdf
 sha256: 08328b1cfcf39b10e5f6d9f441c511ca40006f289a1cb22f9b4700a1425fad0f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 26
 quality:
   words: 3950
-  known: 0.944
-  low_pages: []
+  known: 0.943
+  low_pages: [25]
   blank_pages: []
-  languages:
-    es: [25]
-verdict: ok
-problems: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known']

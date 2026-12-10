@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/134682/Perpres%20Nomor%2083%20Tahun%202020%20-%20Lampiran.pdf
 sha256: e330259d1ab270320ca885c66dd31b242e11c7383fbbd100b81a9f10ca7bfc48
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 55
 ocr:
@@ -17,11 +17,11 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 3012
-  known: 0.896
-  low_pages: [11, 17, 20, 23]
+  words: 2759
+  known: 0.917
+  low_pages: []
   blank_pages: []
+  maps: [6, 7, 8, 11, 17, 19, 20, 23, 30, 31, 34, 35]
   languages: {}
-verdict: poor
-problems: [90% of the words are known, 'page 11: under 70% of its words known', 'page 17: under 70% of
-    its words known', 'page 20: under 70% of its words known', 'page 23: under 70% of its words known']
+verdict: ok
+problems: []

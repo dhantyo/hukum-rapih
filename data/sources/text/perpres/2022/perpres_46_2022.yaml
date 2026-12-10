@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/199220/Perpres%20Nomor%2046%20Tahun%202022.pdf
 sha256: e34bbebe17568aa79aad79911c1ae69f3e493ccf63abd85f4bd134081393b814
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 5
 ocr:
@@ -24,6 +24,7 @@ quality:
   known: 0.989
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

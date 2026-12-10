@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/126092/Perpres%20Nomor%2054%20Tahun%202020%20-%20Lampiran.pdf
 sha256: 2288fa110d07ca527252b63e7257d219455d7e3966c28119f91c6f79dda24243
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 25
 ocr:
@@ -44,6 +44,7 @@ quality:
   known: 0.987
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

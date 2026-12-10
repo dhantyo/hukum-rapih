@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/66483/Perpres%20Nomor%2081%20Tahun%202014.pdf
 sha256: 39fc30941d836835e7d2035981862a6c95e864d4cdebdf60181bae5064a2a14a
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 179
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.922
   low_pages: [42, 56]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 42: under 70% of its words known', 'page 56: under 70% of its words known']

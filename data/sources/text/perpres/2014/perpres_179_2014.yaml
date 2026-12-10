@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67553/Perpres%20Nomor%20179%20Tahun%202014.pdf
 sha256: 8a3dcb6c81e4f6d63f08f6ec2c0cf77e4fdffa88d0eeb5ccf270a620d483bc5c
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 171
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.927
   low_pages: [29, 46, 47, 65, 66]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 29: under 70% of its words known', 'page 46: under 70% of its words known', 'page 47:

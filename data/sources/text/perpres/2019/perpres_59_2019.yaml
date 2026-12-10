@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/111340/Perpres%20Nomor%2059%20Tahun%202019.pdf
 sha256: 3f584f0d6bede4ee9037629acb261208b85d3aaae8cf18fa2784e5f22c297707
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 15
 ocr:
@@ -34,6 +34,7 @@ quality:
   known: 0.986
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

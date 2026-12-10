@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/248669/Perpres_no_87_2011%20-%20LAMP3.pdf
 sha256: 12d769297ba4e465ca2ea74bf4bc3d33219ea8c96d59b3d3d9a941f9a8d4b98b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 152
 ocr:
@@ -23,11 +23,10 @@ ocr:
 quality:
   words: 23912
   known: 0.839
-  low_pages: [14, 31]
+  low_pages: [14, 19, 22, 31]
   blank_pages: []
-  languages:
-    nl: [19]
-    es: [22]
+  maps: []
+  languages: {}
 verdict: poor
-problems: [84% of the words are known, 'page 14: under 70% of its words known', 'page 31: under 70% of
-    its words known']
+problems: [84% of the words are known, 'page 14: under 70% of its words known', 'page 19: under 70% of
+    its words known', 'page 22: under 70% of its words known', 'page 31: under 70% of its words known']

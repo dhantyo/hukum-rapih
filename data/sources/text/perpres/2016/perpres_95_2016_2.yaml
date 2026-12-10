@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/261870/Perpres%20Nomor%2095%20Tahun%202016%20-%20Lampiran.pdf
 sha256: 1280ab769301e4443dddcb55ecad35f1549c146d6f63fcc0765b7fa59f760ef2
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 116
 ocr:
@@ -20,18 +20,13 @@ ocr:
   edge_rows: {}
 quality:
   words: 36427
-  known: 0.963
-  low_pages: [79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96]
+  known: 0.989
+  low_pages: [2]
   blank_pages: []
+  maps: []
   languages:
     fr: [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
-    es: [2, 39, 40, 41, 42, 43, 46, 47, 48, 49, 50, 51, 54, 55, 56, 57, 44, 45, 52, 53]
+    es: [39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57]
+    zh: [79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96]
 verdict: poor
-problems: ['page 79: under 70% of its words known', 'page 80: under 70% of its words known', 'page 81:
-    under 70% of its words known', 'page 82: under 70% of its words known', 'page 83: under 70% of its
-    words known', 'page 84: under 70% of its words known', 'page 85: under 70% of its words known', 'page
-    86: under 70% of its words known', 'page 87: under 70% of its words known', 'page 88: under 70% of
-    its words known', 'page 89: under 70% of its words known', 'page 90: under 70% of its words known',
-  'page 91: under 70% of its words known', 'page 92: under 70% of its words known', 'page 93: under 70%
-    of its words known', 'page 94: under 70% of its words known', 'page 95: under 70% of its words known',
-  'page 96: under 70% of its words known']
+problems: ['page 2: under 70% of its words known']

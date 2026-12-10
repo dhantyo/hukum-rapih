@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/386422/2025perpres080_lampiran_1.pdf
 sha256: 747c3c29561957ec6ddeca3cd336ce751596272dd6ad5b67a99451ec31766ce7
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 91
 ocr:
@@ -114,6 +114,7 @@ quality:
   known: 0.987
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

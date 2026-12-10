@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/393661/Perpres%20Nomor%2094%20Tahun%202025.pdf
 sha256: cd8273bb5534931f864588f2326856d69ebc82298c1e64ddcea2bdd668127039
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 14
 ocr:
@@ -33,6 +33,7 @@ quality:
   known: 0.975
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

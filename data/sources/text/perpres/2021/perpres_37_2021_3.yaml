@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/252152/Perpres%20Nomor%2037%20Tahun%202021%20-%20Naskah%20Resmi.pdf
 sha256: 02e39e5aaffe7f91cccf08b3114a8f9000697e48caeb411dfdf5a8cd9cf80dce
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 17
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.986
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

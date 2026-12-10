@@ -5,15 +5,15 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/66112/Perpres%20Nomor%2039%20Tahun%202014%20-%20Lampiran%201.pdf
 sha256: a8f44ecce18b16bd334acd57be0d200f2ef5e1e4f9bc65defacff1d3dd9b412b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 3
 quality:
   words: 382
-  known: 0.838
-  low_pages: []
+  known: 0.825
+  low_pages: [1]
   blank_pages: []
-  languages:
-    pt: [1]
+  maps: []
+  languages: {}
 verdict: poor
-problems: [84% of the words are known]
+problems: [82% of the words are known, 'page 1: under 70% of its words known']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/250048/Peraturan%20Presiden%20No%2058%20Tahun%202012%20-%20Lampiran.pdf
 sha256: 65b7197c38cd7f831e0e5e8ff42b7585f2b2cb234eab87c1c75bd82b75c0181d
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 12
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.988
   low_pages: []
   blank_pages: []
+  maps: []
   languages:
     nl: [5, 6, 7, 8]
 verdict: ok

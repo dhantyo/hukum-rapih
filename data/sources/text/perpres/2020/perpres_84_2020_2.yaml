@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/134171/Perpres%20Nomor%2084%20Tahun%202020%20-%20naskah%20asli.pdf
 sha256: 825fcfb039eed01c87f1b9d7dc554b9bc2a641d8aa21cc175659961a467c035b
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 6
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.938
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

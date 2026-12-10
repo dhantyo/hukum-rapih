@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/249596/Prepres%200132012%20-%20Lampiran15.pdf
 sha256: 2fa1d716dfd0b8a03aad4682eb90a3dcd4617530276acc094c919a3e85f362ec
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 386
 ocr:
@@ -36,10 +36,10 @@ quality:
   words: 32649
   known: 0.835
   low_pages: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61,
-    62, 63, 132, 145, 146, 147, 150, 151, 205, 225, 245]
+    62, 63, 132, 145, 146, 147, 150, 151, 205, 225, 229, 245]
   blank_pages: []
-  languages:
-    nl: [229]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [84% of the words are known, 'page 40: under 70% of its words known', 'page 41: under 70% of
     its words known', 'page 42: under 70% of its words known', 'page 43: under 70% of its words known',
@@ -54,4 +54,5 @@ problems: [84% of the words are known, 'page 40: under 70% of its words known', 
   'page 132: under 70% of its words known', 'page 145: under 70% of its words known', 'page 146: under
     70% of its words known', 'page 147: under 70% of its words known', 'page 150: under 70% of its words
     known', 'page 151: under 70% of its words known', 'page 205: under 70% of its words known', 'page
-    225: under 70% of its words known', 'page 245: under 70% of its words known']
+    225: under 70% of its words known', 'page 229: under 70% of its words known', 'page 245: under 70%
+    of its words known']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/248706/Perpres_no_88_2011%20-%20Lampiran%201.pdf
 sha256: b053cdf402899e0b54b0da1258e9316f16bd8c4aa106863501dfad8e1102d1eb
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 145
 ocr:
@@ -21,12 +21,14 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1296
-  known: 0.711
-  low_pages: [98, 99, 118]
+  words: 997
+  known: 0.758
+  low_pages: [99, 118]
   blank_pages: [34, 36, 68, 74]
+  maps: [20, 22, 24, 47, 49, 51, 56, 58, 72, 80, 82, 84, 87, 89, 92, 93, 94, 96, 97, 98, 100, 101, 102,
+    103, 105, 106, 109, 111, 113, 115, 116, 120, 121, 124, 131, 133, 135, 139, 141, 143]
   languages: {}
 verdict: poor
-problems: [71% of the words are known, 'page 98: under 70% of its words known', 'page 99: under 70% of
-    its words known', 'page 118: under 70% of its words known', 'page 34: a picture and no text', 'page
-    36: a picture and no text', 'page 68: a picture and no text', 'page 74: a picture and no text']
+problems: [76% of the words are known, 'page 99: under 70% of its words known', 'page 118: under 70% of
+    its words known', 'page 34: a picture and no text', 'page 36: a picture and no text', 'page 68: a
+    picture and no text', 'page 74: a picture and no text']

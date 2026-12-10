@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/307245/Perpres%20Nomor%2029%20Tahun%202023%20-%20Lampiran.pdf
 sha256: 754b905070a86b37b0168e595286d2b7b7d50d2001a103390fd23b7dbb6bd0b8
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 70
 ocr:
@@ -17,17 +17,11 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 4921
-  known: 0.845
-  low_pages: [2, 5, 6, 7, 8, 10, 11, 12, 15, 16, 17, 18, 21, 27, 28, 29, 30, 33]
+  words: 3964
+  known: 0.934
+  low_pages: [16]
   blank_pages: []
+  maps: [2, 5, 6, 7, 8, 9, 10, 11, 12, 15, 17, 18, 20, 21, 27, 28, 29, 30, 32, 33]
   languages: {}
 verdict: poor
-problems: [84% of the words are known, 'page 2: under 70% of its words known', 'page 5: under 70% of its
-    words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
-    8: under 70% of its words known', 'page 10: under 70% of its words known', 'page 11: under 70% of
-    its words known', 'page 12: under 70% of its words known', 'page 15: under 70% of its words known',
-  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70%
-    of its words known', 'page 21: under 70% of its words known', 'page 27: under 70% of its words known',
-  'page 28: under 70% of its words known', 'page 29: under 70% of its words known', 'page 30: under 70%
-    of its words known', 'page 33: under 70% of its words known']
+problems: ['page 16: under 70% of its words known']

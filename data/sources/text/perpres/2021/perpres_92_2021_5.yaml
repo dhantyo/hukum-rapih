@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/178120/Perpres%20Nomor%2092%20Tahun%202021%20-%20Lampiran%20Arab.pdf
 sha256: 8016448436ae62d8c574e9a74e4bebd2d57340169d763cb25c5b10c932cd59c4
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 666
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.967
   low_pages: [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 287, 397]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 20: under 70% of its words known', 'page 21: under 70% of its words known', 'page 22:

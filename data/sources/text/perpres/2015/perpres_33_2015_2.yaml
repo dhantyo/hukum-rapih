@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/70461/Perpres%20Nomor%2033%20Tahun%202015%20-%20Lampiran%203%20-%201%20.pdf
 sha256: a7eabbf61d9598909a40a5aced67ae96722966d6fc8b3b2c270f75b3adb559e8
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 80
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.85
   low_pages: [60, 61, 62, 64]
   blank_pages: []
+  maps: []
   languages:
     pt: [65]
 verdict: poor

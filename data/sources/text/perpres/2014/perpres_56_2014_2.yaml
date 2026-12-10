@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/254495/Perpres%20Nomor%2056%20Tahun%202014%20-%20Lampiran%20I.A%20Nusa%20Tenggara.pdf
 sha256: 3863d9d06a13566c7d4625c4b26366be7e72dd9775e6f131e30cf8928ae6112d
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 42
 ocr:
@@ -20,6 +20,7 @@ quality:
   known: 0.892
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [89% of the words are known]

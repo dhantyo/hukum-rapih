@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/127554/Perpres%20Nomor%2064%20Tahun%202020.pdf
 sha256: 15df58914b2ca170d4199c7d38bd18e4bfe9729b2ba979e8e2c07e1e4be59ecd
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 12
 ocr:
@@ -31,6 +31,7 @@ quality:
   known: 0.98
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

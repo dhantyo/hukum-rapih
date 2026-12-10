@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/126090/Perpres%20Nomor%2046%20Tahun%202020%20-%20Terjemahan.pdf
 sha256: 486b0e0969d3a0033e144746c185f0ef6d3f45679a5e8367e9ec547a8fce6f4f
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 8
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.926
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

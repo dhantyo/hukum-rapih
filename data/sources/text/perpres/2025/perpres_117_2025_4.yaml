@@ -7,7 +7,7 @@ sha256: 57658fe35d30e682139178c656fb6357ab972069e892d023dd6f6206e02f5881
 bpk_sha256: 8f91b663db24709bdfe7d15a831e1546f41f0f3bd55ffd096d99b83bc3e413a6
 original: missing
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 184
 ocr:
@@ -29,6 +29,7 @@ quality:
   known: 0.96
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

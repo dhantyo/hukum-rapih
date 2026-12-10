@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/225902/Perpres%20Nomor%2021%20Tahun%202016-.pdf
 sha256: 93fbda7297c7dc961520ef5a7b6c20f9dfbaa3755a0457eedd3f273a8ace1252
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 9
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.884
   low_pages: [7, 8, 9]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [88% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its

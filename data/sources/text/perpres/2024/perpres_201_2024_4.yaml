@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/369379/Perpres%20Nomor%20201%20Tahun%202024%20-%20Lamp.%20IIIa.pdf
 sha256: 1954681a7ce16d92c4b45d20095c7dce82a9e24ec5a18bbb4b8cbcceaee7606d
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 400
 ocr:
@@ -37,6 +37,7 @@ quality:
   known: 0.988
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

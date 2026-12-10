@@ -7,7 +7,7 @@ sha256: 87022a9657467dc5c83e82e86ccaf97a23e3a000be4bc856baaba2c5e2356288
 bpk_sha256: 87022a9657467dc5c83e82e86ccaf97a23e3a000be4bc856baaba2c5e2356288
 original: mirror
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 19
 quality:
@@ -15,6 +15,7 @@ quality:
   known: 0.86
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [86% of the words are known]

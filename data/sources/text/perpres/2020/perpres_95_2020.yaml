@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/139396/Perpres%20Nomor%2095%20Tahun%202020.pdf
 sha256: c98b06f4d38a1dfd58ba421b85e3bc7fccb887476533820c80b4b8d11560d8dc
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 21
 ocr:
@@ -40,6 +40,7 @@ quality:
   known: 0.999
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

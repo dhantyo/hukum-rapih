@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/368677/Perpres%20Nomor%20123%20Tahun%202024%20-%20Lampiran%20III.pdf
 sha256: 7e9d9e6d2385ad3844f03d119a92b2e5dad417bcc6b8aa27188242414215afde
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 176
 ocr:
@@ -24,10 +24,10 @@ ocr:
 quality:
   words: 14551
   known: 0.898
-  low_pages: [15, 16, 53]
+  low_pages: [15, 16, 53, 54]
   blank_pages: []
-  languages:
-    nl: [54]
+  maps: []
+  languages: {}
 verdict: poor
 problems: [90% of the words are known, 'page 15: under 70% of its words known', 'page 16: under 70% of
-    its words known', 'page 53: under 70% of its words known']
+    its words known', 'page 53: under 70% of its words known', 'page 54: under 70% of its words known']

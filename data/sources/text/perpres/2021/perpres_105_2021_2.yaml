@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/184443/Perpres%20Nomor%20105%20Tahun%202021%20-%20Lampiran_c.pdf
 sha256: 72b616459dca6acd4485ad329f23b5a3f06ebb74cdef864367c13d9f8c0a0dba
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 736
 ocr:
@@ -52,15 +52,16 @@ ocr:
 quality:
   words: 113332
   known: 0.931
-  low_pages: [243, 254, 414, 458, 460, 539, 570, 607, 610, 618, 652, 661, 665, 666]
+  low_pages: [243, 254, 414, 458, 460, 494, 538, 539, 570, 607, 610, 618, 652, 660, 661, 665, 666]
   blank_pages: []
-  languages:
-    pt: [538, 660]
-    fr: [494]
+  maps: []
+  languages: {}
 verdict: poor
 problems: ['page 243: under 70% of its words known', 'page 254: under 70% of its words known', 'page 414:
     under 70% of its words known', 'page 458: under 70% of its words known', 'page 460: under 70% of its
-    words known', 'page 539: under 70% of its words known', 'page 570: under 70% of its words known',
-  'page 607: under 70% of its words known', 'page 610: under 70% of its words known', 'page 618: under
-    70% of its words known', 'page 652: under 70% of its words known', 'page 661: under 70% of its words
-    known', 'page 665: under 70% of its words known', 'page 666: under 70% of its words known']
+    words known', 'page 494: under 70% of its words known', 'page 538: under 70% of its words known',
+  'page 539: under 70% of its words known', 'page 570: under 70% of its words known', 'page 607: under
+    70% of its words known', 'page 610: under 70% of its words known', 'page 618: under 70% of its words
+    known', 'page 652: under 70% of its words known', 'page 660: under 70% of its words known', 'page
+    661: under 70% of its words known', 'page 665: under 70% of its words known', 'page 666: under 70%
+    of its words known']

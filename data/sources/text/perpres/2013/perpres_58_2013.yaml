@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/251064/Perpres%2058%202013.pdf
 sha256: 43c2b9f43a4f3f821cbac0647ddac4e6ef54f3009a03008b1afdb838d26990d9
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -19,6 +19,7 @@ quality:
   known: 0.985
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

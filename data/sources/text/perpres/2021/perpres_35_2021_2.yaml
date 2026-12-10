@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/163580/Perpres%20Nomor%2035%20Tahun%202021%20-%20Salinan.pdf
 sha256: c4939bb5c6dc708a96366725de8bf0d0cbb09735d5612e604258fb9636faa8df
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 86
 ocr:
@@ -22,6 +22,7 @@ quality:
   known: 0.991
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

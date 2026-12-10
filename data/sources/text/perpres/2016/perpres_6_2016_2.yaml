@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/261813/Perpres%20Nomor%206%20Tahun%202016%20-%20Lampiran.pdf
 sha256: bc62e4fe764383e4b3c455b8b8b43cb8058c3a39cd53b9ad33a519874381f134
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 99
 ocr:
@@ -22,6 +22,7 @@ quality:
   known: 0.993
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []
