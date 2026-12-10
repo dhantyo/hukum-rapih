@@ -1,0 +1,35 @@
+id: pp_76_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_76_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149200/PP%20Nomor%2076%20Tahun%202020.pdf
+sha256: 0ddc0c6ed48723b141be70136cfca64054529f8cf1d99dd92f43fd02914225e3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11]
+  edge_rows:
+    1: [1, 2, 27, 28]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 25]
+    7: [29, 30]
+    8: [0, 1, 2, 33, 34]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 32, 33]
+    11: [0, 1, 2, 14]
+quality:
+  words: 1321
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

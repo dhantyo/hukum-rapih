@@ -1,0 +1,42 @@
+id: pp_62_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_62_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/143298/Salinan%20PP%20Nomor%2062%20Tahun%202020.pdf
+sha256: 518eeeff5faea5867a67403a6b696233851962a9429312acf23d94117d6f6622
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: [1, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  edge_rows:
+    1: [0, 1, 2, 24, 25]
+    2: [35, 36]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 25]
+    5: [21, 22]
+    6: [0, 1, 2, 9]
+    7: [28, 29]
+    8: [0, 1, 2, 37]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 33, 34]
+    11: [0, 1, 2, 36, 37]
+    12: [0, 1, 2, 29, 30]
+    13: [0, 1, 2, 33, 34]
+    14: [0, 1, 2, 37, 38]
+    15: [0, 1, 2, 41, 42]
+    16: [0, 1, 2, 33, 34]
+    17: [0, 1, 2, 35, 36]
+    18: [0, 1, 2, 23]
+quality:
+  words: 1913
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
