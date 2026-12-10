@@ -13,7 +13,9 @@
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
-    apply-answers    move the routine's merged answers onto their records (file_order.py)
+    text-queue       write the text-page queue for the agent routine (text_queue.py)
+    apply-answers    move the routine's merged answers onto their records and into the text
+                     store (file_order.py, text_queue.py)
 """
 
 from __future__ import annotations
@@ -127,8 +129,13 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--only", default="", help="comma-separated ids: just these")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
+    p = sub.add_parser("text-queue", help="write queue/text-pages/<id>.yaml and page pictures for "
+                       "the worst-read pages of the text store (downloads their PDFs)")
+    p.add_argument("queue", type=Path, help="a checkout of the queue branch")
+
     sub.add_parser("apply-answers", help="move data/queue-answers/file-order/<id>.yaml onto "
-                   "each record's bpk.file_order and delete the answer")
+                   "each record's bpk.file_order, store data/queue-answers/text-pages/<id>.yaml "
+                   "in the text store, and delete each answer applied")
 
     p = sub.add_parser("export-corpus", help="write the web corpus from data/ into a folder")
     p.add_argument("stage", type=Path, nargs="?",
@@ -353,11 +360,22 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         return 1 if failed else 0
 
-    if args.command == "apply-answers":
-        from . import file_order
+    if args.command == "text-queue":
+        from . import text_queue
 
         failed = 0
-        for line in file_order.apply(args.data_dir):
+        for line in text_queue.collect(args.data_dir, args.queue / text_queue.QUEUE):
+            print(line, flush=True)
+            failed += line.startswith("FAIL")
+        return 1 if failed else 0
+
+    if args.command == "apply-answers":
+        import itertools
+
+        from . import file_order, text_queue
+
+        failed = 0
+        for line in itertools.chain(file_order.apply(args.data_dir), text_queue.apply(args.data_dir)):
             print(line, flush=True)
             failed += line.startswith("FAIL")
         return 1 if failed else 0

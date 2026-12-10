@@ -21,12 +21,16 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   (`original: missing`).
 - The `.txt` holds every printed line of every page, one per line, each page closed by a line
   holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
-  finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.load` gives the
+  finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.lines_of` gives the
   parser exactly what `page_lines` gives it from the PDF, its statistics included.
 - Each file is judged by the share of its words that our typed texts or Hunspell know:
   `ok`, `poor` (under `POOR`, a page under `PAGE_KNOWN`, or a page with a picture and no text),
   `bad` (under `BAD`, or no text) or `failed` (not read in `FILE_MINUTES`, or not readable; no
-  `.txt`). The thresholds are constants in `textstore.py`.
+  `.txt`). The thresholds are constants in `textstore.py`. A page under `PAGE_KNOWN` whose words
+  one of the Hunspell dictionaries in `LANGUAGES` (Dutch, Portuguese, French, Spanish, German)
+  brings to `PAGE_KNOWN` is in that language, not poorly read (`quality.languages`): the
+  Lampiran of a treaty, a colonial tariff list. A text judged by an older `JUDGE_VERSION` is
+  judged again from its stored pages, with no download.
 - Progress is on GitHub, readable from the phone app (`textstore_report.py`): the open issue
   labelled `text-store` (its body is rewritten after every batch with each type's progress and
   the files to read again, worst first; a comment when every file of a type is read) and
@@ -65,6 +69,4 @@ stored text and its archive.org copy are found by the same id.
 
 ## Next
 
-Files judged `poor`, `bad` or `failed` go to the agent routine (decision 0022) to be read from
-page images. The queue, the answer format and how an answer is marked as read by a model, not
-by OCR, are decided when the first runs show how many such files there are and of what kind.
+Pages of `poor` and `bad` texts go to the agent routine with their picture: decision 0034.
