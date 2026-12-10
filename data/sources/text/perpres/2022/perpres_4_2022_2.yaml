@@ -1,0 +1,25 @@
+id: perpres_4_2022_2
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_4_2022_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191316/Perpres%20Nomor%204%20Tahun%202022%20-%20Lampiran%20I.pdf
+sha256: 9c545ab7c8d6d2fa8075f9bd047a95c3455e7146d3e2c71589a3d45f9d62b0fb
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 87
+  known: 0.805
+  low_pages: []
+  blank_pages: []
+  languages:
+    nl: [2]
+verdict: poor
+problems: [80% of the words are known]
