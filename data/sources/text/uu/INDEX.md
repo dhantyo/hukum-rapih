@@ -1,9 +1,9 @@
 # UU: stored texts
 
-425 of 2,053 files read: ✅ 394 · 🟡 30 · 🔴 1 · ⛔ 0.
+450 of 2,053 files read: ✅ 418 · 🟡 31 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (31)
+## To read again (32)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -36,6 +36,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%: page 37: under 70% of its words known; page 38: under 70% of its words known; page 39: under 70% of its words known
 - 🟡 [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 98.0%: page 29: under 70% of its words known
 - 🟡 [uu_16_2016](2016/uu_16_2016.txt) · 71 pages · 99.0%: page 16: a picture and no text
+- 🟡 [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.1%: page 4: a picture and no text
 
 ## 2026 (7)
 
@@ -488,8 +489,10 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_13_2015](2015/uu_13_2015.txt) · 12 pages · 98.2%
 - ✅ [uu_14_2015](2015/uu_14_2015.txt) · 75 pages · 99.8%
 
-## 2014 (10)
+## 2014 (35)
 
+- ✅ [uu_1_2014](2014/uu_1_2014.txt) · 35 pages · 99.4%
+- ✅ [uu_2_2014](2014/uu_2_2014.txt) · 43 pages · 99.3%
 - ✅ [uu_10_2014](2014/uu_10_2014.txt) · 13 pages · 99.7%
 - ✅ [uu_10_2014_2](2014/uu_10_2014_2.txt) · 18 pages · 97.8%
 - ✅ [uu_10_2014_3](2014/uu_10_2014_3.txt) · 15 pages · 99.6%
@@ -500,3 +503,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_14_2014](2014/uu_14_2014.txt) · 27 pages · 96.7%
 - ✅ [uu_15_2014](2014/uu_15_2014.txt) · 27 pages · 97.4%
 - ✅ [uu_16_2014](2014/uu_16_2014.txt) · 27 pages · 97.7%
+- ✅ [uu_17_2014](2014/uu_17_2014.txt) · 306 pages · 99.9%
+- ✅ [uu_18_2014](2014/uu_18_2014.txt) · 69 pages · 98.3%
+- ✅ [uu_19_2014](2014/uu_19_2014.txt) · 6 pages · 99.5%
+- ✅ [uu_20_2014](2014/uu_20_2014.txt) · 39 pages · 99.0%
+- ✅ [uu_21_2014](2014/uu_21_2014.txt) · 61 pages · 100.0%
+- ✅ [uu_22_2014](2014/uu_22_2014.txt) · 62 pages · 99.1%
+- ✅ [uu_23_2014](2014/uu_23_2014.txt) · 460 pages · 99.4%
+- ✅ [uu_24_2014](2014/uu_24_2014.txt) · 27 pages · 99.7%
+- ✅ [uu_25_2014](2014/uu_25_2014.txt) · 44 pages · 99.7%
+- ✅ [uu_26_2014](2014/uu_26_2014.txt) · 54 pages · 98.5%
+- ✅ [uu_27_2014](2014/uu_27_2014.txt) · 54 pages · 99.9%
+- 🟡 [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.1%
+- ✅ [uu_29_2014](2014/uu_29_2014.txt) · 64 pages · 99.6%
+- ✅ [uu_30_2014](2014/uu_30_2014.txt) · 99 pages · 99.7%
+- ✅ [uu_31_2014](2014/uu_31_2014.txt) · 37 pages · 98.3%
+- ✅ [uu_32_2014](2014/uu_32_2014.txt) · 60 pages · 99.5%
+- ✅ [uu_33_2014](2014/uu_33_2014.txt) · 40 pages · 96.8%
+- ✅ [uu_34_2014](2014/uu_34_2014.txt) · 46 pages · 98.5%
+- ✅ [uu_35_2014](2014/uu_35_2014.txt) · 66 pages · 99.8%
+- ✅ [uu_36_2014](2014/uu_36_2014.txt) · 78 pages · 99.4%
+- ✅ [uu_37_2014](2014/uu_37_2014.txt) · 71 pages · 98.8%
+- ✅ [uu_38_2014](2014/uu_38_2014.txt) · 52 pages · 99.2%
+- ✅ [uu_39_2014](2014/uu_39_2014.txt) · 74 pages · 99.0%
