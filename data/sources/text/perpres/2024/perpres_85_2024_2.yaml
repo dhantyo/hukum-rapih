@@ -1,0 +1,24 @@
+id: perpres_85_2024_2
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_85_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360280/Perpres%20Nomor%2085%20Tahun%202024%20Lamp.%20I.pdf
+sha256: e3e2362bcf564b0f6ee730c449cf3cb1e1cc811d982d5a7249f76b88bf460c72
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 170
+  known: 0.924
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
