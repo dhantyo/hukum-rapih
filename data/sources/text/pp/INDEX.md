@@ -1,11 +1,13 @@
 # PP: stored texts
 
-1,050 of 2,457 files read: ✅ 962 · 🟡 88 · 🔴 0 · ⛔ 0.
+1,475 of 2,457 files read: ✅ 1,380 · 🟡 95 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (88)
+## To read again (95)
 
+- 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
+- 🟡 [pp_10_2012](2012/pp_10_2012.txt) · 21 pages · 84.1%: 84% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%: 86% of the words are known; page 5: under 70% of its words known
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
@@ -16,6 +18,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_8](2025/pp_28_2025_8.txt) · 800 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_6](2025/pp_28_2025_6.txt) · 189 pages · 89.5%: 90% of the words are known; page 171: under 70% of its words known
+- 🟡 [pp_29_2012_2](2012/pp_29_2012_2.txt) · 1 pages · 89.5%: 90% of the words are known
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 - 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
@@ -41,6 +44,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_18_2019_6](2019/pp_18_2019_6.txt) · 49 pages · 99.0%: page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; p
 - 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%: page 6: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; p
 - 🟡 [pp_19_2019_2](2019/pp_19_2019_2.txt) · 30 pages · 99.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_68_2014_2](2014/pp_68_2014_2.txt) · 215 pages · 99.0%: page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 8: a picture and no text; page 
 - 🟡 [pp_9_2024_3](2024/pp_9_2024_3.txt) · 25 pages · 99.1%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
 - 🟡 [pp_18_2019_2](2019/pp_18_2019_2.txt) · 66 pages · 99.2%: page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
 - 🟡 [pp_18_2019_9](2019/pp_18_2019_9.txt) · 122 pages · 99.2%: page 3: a picture and no text; page 5: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
@@ -56,6 +60,8 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_18_2019_5](2019/pp_18_2019_5.txt) · 48 pages · 99.6%: page 6: a picture and no text; page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; pa
 - 🟡 [pp_18_2019_8](2019/pp_18_2019_8.txt) · 122 pages · 99.6%: page 3: a picture and no text; page 5: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; pag
 - 🟡 [pp_43_2018](2018/pp_43_2018.txt) · 26 pages · 99.6%: page 25: a picture and no text
+- 🟡 [pp_62_2013](2013/pp_62_2013.txt) · 28 pages · 99.6%: page 28: a picture and no text
+- 🟡 [pp_73_2013](2013/pp_73_2013.txt) · 56 pages · 99.6%: page 56: a picture and no text
 - 🟡 [pp_19_2019_5](2019/pp_19_2019_5.txt) · 72 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_23_2018](2018/pp_23_2018.txt) · 21 pages · 99.7%: page 20: a picture and no text
 - 🟡 [pp_34_2016](2016/pp_34_2016.txt) · 26 pages · 99.7%: page 5: a picture and no text
@@ -65,6 +71,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_20_2019_4](2019/pp_20_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_20_2019_5](2019/pp_20_2019_5.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_10](2024/pp_9_2024_10.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
+- 🟡 [pp_88_2014](2014/pp_88_2014.txt) · 18 pages · 99.9%: page 18: a picture and no text
 - 🟡 [pp_33_2015_2](2015/pp_33_2015_2.txt) · 66 pages · 100.0%: page 5: a picture and no text; page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
 - 🟡 [pp_33_2015_3](2015/pp_33_2015_3.txt) · 25 pages · 100.0%: page 12: a picture and no text; page 14: a picture and no text; page 16: a picture and no text; page 18: a picture and no text; page 20: a picture and no text; 
 - 🟡 [pp_33_2015_4](2015/pp_33_2015_4.txt) · 48 pages · 100.0%: page 6: a picture and no text; page 8: a picture and no text; page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; pag
@@ -1148,10 +1155,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_141_2015](2015/pp_141_2015.txt) · 18 pages · 98.6%
 - ✅ [pp_142_2015](2015/pp_142_2015.txt) · 44 pages · 98.5%
 
-## 2014 (32)
+## 2014 (110)
 
 - ✅ [pp_1_2014](2014/pp_1_2014.txt) · 7 pages · 99.1%
 - ✅ [pp_2_2014](2014/pp_2_2014.txt) · 142 pages · 95.7%
+- ✅ [pp_3_2014](2014/pp_3_2014.txt) · 153 pages · 97.8%
+- ✅ [pp_4_2014](2014/pp_4_2014.txt) · 37 pages · 98.5%
+- ✅ [pp_5_2014](2014/pp_5_2014.txt) · 24 pages · 99.8%
+- ✅ [pp_6_2014](2014/pp_6_2014.txt) · 7 pages · 94.5%
+- ✅ [pp_7_2014](2014/pp_7_2014.txt) · 4 pages · 99.2%
+- ✅ [pp_8_2014](2014/pp_8_2014.txt) · 8 pages · 96.8%
+- ✅ [pp_9_2014](2014/pp_9_2014.txt) · 54 pages · 97.0%
 - ✅ [pp_10_2014](2014/pp_10_2014.txt) · 6 pages · 99.6%
 - ✅ [pp_11_2014](2014/pp_11_2014.txt) · 27 pages · 99.5%
 - ✅ [pp_11_2014_2](2014/pp_11_2014_2.txt) · 6 pages · 98.6%
@@ -1177,8 +1191,438 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_31_2014](2014/pp_31_2014.txt) · 8 pages · 98.2%
 - ✅ [pp_32_2014](2014/pp_32_2014.txt) · 7 pages · 97.9%
 - ✅ [pp_33_2014](2014/pp_33_2014.txt) · 17 pages · 98.5%
+- ✅ [pp_34_2014](2014/pp_34_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_34_2014_2](2014/pp_34_2014_2.txt) · 1 pages · 93.9%
+- ✅ [pp_35_2014](2014/pp_35_2014.txt) · 5 pages · 100.0%
+- ✅ [pp_35_2014_2](2014/pp_35_2014_2.txt) · 1 pages · 97.7%
+- ✅ [pp_36_2014](2014/pp_36_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_36_2014_2](2014/pp_36_2014_2.txt) · 1 pages · 97.9%
+- ✅ [pp_37_2014](2014/pp_37_2014.txt) · 7 pages · 100.0%
+- ✅ [pp_38_2014](2014/pp_38_2014.txt) · 7 pages · 100.0%
+- ✅ [pp_39_2014](2014/pp_39_2014.txt) · 7 pages · 100.0%
+- ✅ [pp_40_2014](2014/pp_40_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_41_2014](2014/pp_41_2014.txt) · 5 pages · 100.0%
+- ✅ [pp_42_2014](2014/pp_42_2014.txt) · 6 pages · 100.0%
+- ✅ [pp_43_2014](2014/pp_43_2014.txt) · 91 pages · 99.8%
+- ✅ [pp_44_2014](2014/pp_44_2014.txt) · 29 pages · 92.6%
+- ✅ [pp_45_2014](2014/pp_45_2014.txt) · 12 pages · 99.9%
+- ✅ [pp_46_2014](2014/pp_46_2014.txt) · 66 pages · 99.6%
+- ✅ [pp_47_2014](2014/pp_47_2014.txt) · 64 pages · 98.3%
+- ✅ [pp_48_2014](2014/pp_48_2014.txt) · 5 pages · 100.0%
+- ✅ [pp_49_2014](2014/pp_49_2014.txt) · 104 pages · 98.6%
+- ✅ [pp_50_2014](2014/pp_50_2014.txt) · 7 pages · 98.7%
+- ✅ [pp_51_2014](2014/pp_51_2014.txt) · 7 pages · 99.5%
+- ✅ [pp_52_2014](2014/pp_52_2014.txt) · 7 pages · 99.2%
+- ✅ [pp_53_2014](2014/pp_53_2014.txt) · 20 pages · 99.9%
+- ✅ [pp_54_2014](2014/pp_54_2014.txt) · 3 pages · 100.0%
+- ✅ [pp_55_2014](2014/pp_55_2014.txt) · 10 pages · 99.8%
+- ✅ [pp_56_2014](2014/pp_56_2014.txt) · 50 pages · 98.1%
+- ✅ [pp_57_2014](2014/pp_57_2014.txt) · 38 pages · 99.5%
+- ✅ [pp_58_2014](2014/pp_58_2014.txt) · 6 pages · 99.7%
+- ✅ [pp_60_2014](2014/pp_60_2014.txt) · 25 pages · 99.6%
+- ✅ [pp_61_2014](2014/pp_61_2014.txt) · 55 pages · 99.5%
+- ✅ [pp_62_2014](2014/pp_62_2014.txt) · 50 pages · 99.7%
+- ✅ [pp_63_2014](2014/pp_63_2014.txt) · 15 pages · 98.9%
+- ✅ [pp_64_2014](2014/pp_64_2014.txt) · 17 pages · 98.0%
+- ✅ [pp_65_2014](2014/pp_65_2014.txt) · 10 pages · 99.4%
+- ✅ [pp_66_2014](2014/pp_66_2014.txt) · 59 pages · 99.0%
+- ✅ [pp_67_2014](2014/pp_67_2014.txt) · 29 pages · 99.6%
+- ✅ [pp_68_2014](2014/pp_68_2014.txt) · 27 pages · 98.6%
+- 🟡 [pp_68_2014_2](2014/pp_68_2014_2.txt) · 215 pages · 99.0%
+- 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%
+- ✅ [pp_69_2014](2014/pp_69_2014.txt) · 83 pages · 98.6%
+- ✅ [pp_70_2014](2014/pp_70_2014.txt) · 20 pages · 99.9%
+- ✅ [pp_71_2014](2014/pp_71_2014.txt) · 38 pages · 99.3%
+- ✅ [pp_72_2014](2014/pp_72_2014.txt) · 10 pages · 100.0%
+- ✅ [pp_73_2014](2014/pp_73_2014.txt) · 5 pages · 96.7%
+- ✅ [pp_74_2014](2014/pp_74_2014.txt) · 77 pages · 99.9%
+- ✅ [pp_75_2014](2014/pp_75_2014.txt) · 16 pages · 99.8%
+- ✅ [pp_75_2014_2](2014/pp_75_2014_2.txt) · 6 pages · 99.6%
+- ✅ [pp_76_2014](2014/pp_76_2014.txt) · 17 pages · 97.5%
+- ✅ [pp_77_2014](2014/pp_77_2014.txt) · 34 pages · 96.9%
+- ✅ [pp_78_2014](2014/pp_78_2014.txt) · 26 pages · 96.2%
+- ✅ [pp_79_2014](2014/pp_79_2014.txt) · 36 pages · 98.9%
+- ✅ [pp_80_2014](2014/pp_80_2014.txt) · 3 pages · 97.6%
+- ✅ [pp_81_2014](2014/pp_81_2014.txt) · 3 pages · 97.5%
+- ✅ [pp_82_2014](2014/pp_82_2014.txt) · 3 pages · 97.5%
+- ✅ [pp_83_2014](2014/pp_83_2014.txt) · 3 pages · 100.0%
+- ✅ [pp_84_2014](2014/pp_84_2014.txt) · 21 pages · 99.2%
+- ✅ [pp_85_2014](2014/pp_85_2014.txt) · 7 pages · 94.4%
+- ✅ [pp_86_2014](2014/pp_86_2014.txt) · 3 pages · 99.0%
+- ✅ [pp_87_2014](2014/pp_87_2014.txt) · 65 pages · 99.2%
+- 🟡 [pp_88_2014](2014/pp_88_2014.txt) · 18 pages · 99.9%
+- ✅ [pp_89_2014](2014/pp_89_2014.txt) · 9 pages · 97.3%
+- ✅ [pp_90_2014](2014/pp_90_2014.txt) · 7 pages · 99.3%
+- ✅ [pp_91_2014](2014/pp_91_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_92_2014](2014/pp_92_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_93_2014](2014/pp_93_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_94_2014](2014/pp_94_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_95_2014](2014/pp_95_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_96_2014](2014/pp_96_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_97_2014](2014/pp_97_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_98_2014](2014/pp_98_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_99_2014](2014/pp_99_2014.txt) · 4 pages · 100.0%
 - ✅ [pp_100_2014](2014/pp_100_2014.txt) · 3 pages · 100.0%
 - ✅ [pp_101_2014](2014/pp_101_2014.txt) · 233 pages · 99.5%
 - ✅ [pp_102_2014](2014/pp_102_2014.txt) · 15 pages · 100.0%
 - ✅ [pp_103_2014](2014/pp_103_2014.txt) · 31 pages · 98.9%
 - ✅ [pp_103_2014_2](2014/pp_103_2014_2.txt) · 14 pages · 99.5%
+
+## 2013 (103)
+
+- ✅ [pp_1_2013](2013/pp_1_2013.txt) · 8 pages · 99.4%
+- ✅ [pp_1_2013_2](2013/pp_1_2013_2.txt) · 16 pages · 96.2%
+- ✅ [pp_2_2013](2013/pp_2_2013.txt) · 11 pages · 99.8%
+- ✅ [pp_3_2013](2013/pp_3_2013.txt) · 32 pages · 95.2%
+- ✅ [pp_4_2013](2013/pp_4_2013.txt) · 27 pages · 94.7%
+- ✅ [pp_5_2013](2013/pp_5_2013.txt) · 17 pages · 98.1%
+- ✅ [pp_6_2013](2013/pp_6_2013.txt) · 32 pages · 99.7%
+- ✅ [pp_7_2013](2013/pp_7_2013.txt) · 6 pages · 98.0%
+- ✅ [pp_8_2013](2013/pp_8_2013.txt) · 25 pages · 99.2%
+- ✅ [pp_9_2013](2013/pp_9_2013.txt) · 56 pages · 99.7%
+- ✅ [pp_10_2013](2013/pp_10_2013.txt) · 4 pages · 99.2%
+- ✅ [pp_11_2013](2013/pp_11_2013.txt) · 4 pages · 99.1%
+- ✅ [pp_12_2013](2013/pp_12_2013.txt) · 4 pages · 99.0%
+- ✅ [pp_13_2013](2013/pp_13_2013.txt) · 4 pages · 99.1%
+- ✅ [pp_14_2013](2013/pp_14_2013.txt) · 4 pages · 99.2%
+- ✅ [pp_15_2013](2013/pp_15_2013.txt) · 31 pages · 99.8%
+- ✅ [pp_16_2013](2013/pp_16_2013.txt) · 9 pages · 95.5%
+- ✅ [pp_17_2013](2013/pp_17_2013.txt) · 27 pages · 98.4%
+- ✅ [pp_18_2013](2013/pp_18_2013.txt) · 19 pages · 100.0%
+- ✅ [pp_19_2013](2013/pp_19_2013.txt) · 5 pages · 99.5%
+- ✅ [pp_20_2013](2013/pp_20_2013.txt) · 12 pages · 99.6%
+- ✅ [pp_21_2013](2013/pp_21_2013.txt) · 9 pages · 99.9%
+- ✅ [pp_22_2013](2013/pp_22_2013.txt) · 1 pages · 92.3%
+- ✅ [pp_22_2013_2](2013/pp_22_2013_2.txt) · 5 pages · 98.7%
+- ✅ [pp_23_2013](2013/pp_23_2013.txt) · 1 pages · 97.0%
+- ✅ [pp_23_2013_2](2013/pp_23_2013_2.txt) · 4 pages · 98.5%
+- ✅ [pp_24_2013](2013/pp_24_2013.txt) · 5 pages · 98.9%
+- ✅ [pp_25_2013](2013/pp_25_2013.txt) · 7 pages · 100.0%
+- ✅ [pp_26_2013](2013/pp_26_2013.txt) · 7 pages · 100.0%
+- ✅ [pp_27_2013](2013/pp_27_2013.txt) · 7 pages · 100.0%
+- ✅ [pp_28_2013](2013/pp_28_2013.txt) · 4 pages · 99.5%
+- ✅ [pp_29_2013](2013/pp_29_2013.txt) · 5 pages · 99.4%
+- ✅ [pp_30_2013](2013/pp_30_2013.txt) · 5 pages · 99.4%
+- ✅ [pp_31_2013](2013/pp_31_2013.txt) · 180 pages · 99.7%
+- ✅ [pp_32_2013](2013/pp_32_2013.txt) · 52 pages · 98.9%
+- ✅ [pp_33_2013](2013/pp_33_2013.txt) · 13 pages · 99.7%
+- ✅ [pp_34_2013](2013/pp_34_2013.txt) · 2 pages · 96.5%
+- ✅ [pp_35_2013](2013/pp_35_2013.txt) · 3 pages · 96.4%
+- ✅ [pp_36_2013](2013/pp_36_2013.txt) · 4 pages · 97.9%
+- ✅ [pp_37_2013](2013/pp_37_2013.txt) · 4 pages · 98.0%
+- ✅ [pp_38_2013](2013/pp_38_2013.txt) · 8 pages · 99.6%
+- ✅ [pp_39_2013](2013/pp_39_2013.txt) · 4 pages · 99.4%
+- ✅ [pp_40_2013](2013/pp_40_2013.txt) · 53 pages · 99.8%
+- ✅ [pp_41_2013](2013/pp_41_2013.txt) · 12 pages · 99.6%
+- ✅ [pp_42_2013](2013/pp_42_2013.txt) · 29 pages · 99.6%
+- ✅ [pp_43_2013](2013/pp_43_2013.txt) · 7 pages · 99.7%
+- ✅ [pp_44_2013](2013/pp_44_2013.txt) · 4 pages · 99.4%
+- ✅ [pp_45_2013](2013/pp_45_2013.txt) · 118 pages · 99.2%
+- ✅ [pp_46_2013](2013/pp_46_2013.txt) · 15 pages · 99.3%
+- ✅ [pp_47_2013](2013/pp_47_2013.txt) · 11 pages · 99.4%
+- ✅ [pp_48_2013](2013/pp_48_2013.txt) · 22 pages · 99.9%
+- ✅ [pp_49_2013](2013/pp_49_2013.txt) · 28 pages · 95.4%
+- ✅ [pp_50_2013](2013/pp_50_2013.txt) · 6 pages · 97.9%
+- ✅ [pp_51_2013](2013/pp_51_2013.txt) · 3 pages · 99.3%
+- ✅ [pp_52_2013](2013/pp_52_2013.txt) · 4 pages · 98.9%
+- ✅ [pp_53_2013](2013/pp_53_2013.txt) · 3 pages · 99.3%
+- ✅ [pp_54_2013](2013/pp_54_2013.txt) · 3 pages · 99.3%
+- ✅ [pp_55_2013](2013/pp_55_2013.txt) · 3 pages · 99.2%
+- ✅ [pp_56_2013](2013/pp_56_2013.txt) · 3 pages · 98.8%
+- ✅ [pp_57_2013](2013/pp_57_2013.txt) · 12 pages · 97.1%
+- ✅ [pp_58_2013](2013/pp_58_2013.txt) · 14 pages · 96.2%
+- ✅ [pp_59_2013](2013/pp_59_2013.txt) · 30 pages · 99.2%
+- ✅ [pp_60_2013](2013/pp_60_2013.txt) · 16 pages · 98.0%
+- ✅ [pp_61_2013](2013/pp_61_2013.txt) · 40 pages · 97.5%
+- 🟡 [pp_62_2013](2013/pp_62_2013.txt) · 28 pages · 99.6%
+- ✅ [pp_63_2013](2013/pp_63_2013.txt) · 43 pages · 99.8%
+- ✅ [pp_64_2013](2013/pp_64_2013.txt) · 20 pages · 97.3%
+- ✅ [pp_65_2013](2013/pp_65_2013.txt) · 74 pages · 94.8%
+- ✅ [pp_66_2013](2013/pp_66_2013.txt) · 79 pages · 95.7%
+- ✅ [pp_67_2013](2013/pp_67_2013.txt) · 69 pages · 94.9%
+- ✅ [pp_68_2013](2013/pp_68_2013.txt) · 75 pages · 94.8%
+- ✅ [pp_69_2013](2013/pp_69_2013.txt) · 9 pages · 99.8%
+- ✅ [pp_70_2013](2013/pp_70_2013.txt) · 6 pages · 99.9%
+- ✅ [pp_71_2013](2013/pp_71_2013.txt) · 3 pages · 100.0%
+- ✅ [pp_72_2013](2013/pp_72_2013.txt) · 4 pages · 99.8%
+- 🟡 [pp_73_2013](2013/pp_73_2013.txt) · 56 pages · 99.6%
+- ✅ [pp_74_2013](2013/pp_74_2013.txt) · 102 pages · 96.1%
+- ✅ [pp_75_2013](2013/pp_75_2013.txt) · 9 pages · 99.5%
+- ✅ [pp_76_2013](2013/pp_76_2013.txt) · 11 pages · 100.0%
+- ✅ [pp_77_2013](2013/pp_77_2013.txt) · 15 pages · 99.1%
+- ✅ [pp_78_2013](2013/pp_78_2013.txt) · 11 pages · 99.7%
+- ✅ [pp_79_2013](2013/pp_79_2013.txt) · 97 pages · 99.8%
+- ✅ [pp_80_2013](2013/pp_80_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_81_2013](2013/pp_81_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_82_2013](2013/pp_82_2013.txt) · 6 pages · 100.0%
+- ✅ [pp_83_2013](2013/pp_83_2013.txt) · 6 pages · 100.0%
+- ✅ [pp_84_2013](2013/pp_84_2013.txt) · 14 pages · 99.8%
+- ✅ [pp_85_2013](2013/pp_85_2013.txt) · 18 pages · 100.0%
+- ✅ [pp_86_2013](2013/pp_86_2013.txt) · 20 pages · 99.9%
+- ✅ [pp_87_2013](2013/pp_87_2013.txt) · 37 pages · 99.6%
+- ✅ [pp_88_2013](2013/pp_88_2013.txt) · 22 pages · 99.2%
+- ✅ [pp_89_2013](2013/pp_89_2013.txt) · 5 pages · 99.8%
+- ✅ [pp_90_2013](2013/pp_90_2013.txt) · 5 pages · 99.0%
+- ✅ [pp_91_2013](2013/pp_91_2013.txt) · 5 pages · 99.7%
+- ✅ [pp_92_2013](2013/pp_92_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_93_2013](2013/pp_93_2013.txt) · 4 pages · 99.8%
+- ✅ [pp_94_2013](2013/pp_94_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_95_2013](2013/pp_95_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_96_2013](2013/pp_96_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_97_2013](2013/pp_97_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_98_2013](2013/pp_98_2013.txt) · 4 pages · 100.0%
+- ✅ [pp_99_2013](2013/pp_99_2013.txt) · 55 pages · 99.3%
+- ✅ [pp_100_2013](2013/pp_100_2013.txt) · 7 pages · 100.0%
+
+## 2012 (132)
+
+- ✅ [pp_1_2012](2012/pp_1_2012.txt) · 49 pages · 99.7%
+- ✅ [pp_2_2012](2012/pp_2_2012.txt) · 27 pages · 99.8%
+- ✅ [pp_3_2012](2012/pp_3_2012.txt) · 6 pages · 99.6%
+- ✅ [pp_3_2012_2](2012/pp_3_2012_2.txt) · 13 pages · 93.9%
+- ✅ [pp_4_2012](2012/pp_4_2012.txt) · 9 pages · 99.5%
+- ✅ [pp_4_2012_2](2012/pp_4_2012_2.txt) · 13 pages · 97.2%
+- ✅ [pp_5_2012](2012/pp_5_2012.txt) · 9 pages · 96.0%
+- ✅ [pp_6_2012](2012/pp_6_2012.txt) · 6 pages · 98.3%
+- ✅ [pp_7_2012](2012/pp_7_2012.txt) · 6 pages · 97.6%
+- ✅ [pp_8_2012](2012/pp_8_2012.txt) · 7 pages · 97.2%
+- ✅ [pp_9_2012](2012/pp_9_2012.txt) · 19 pages · 99.1%
+- 🟡 [pp_10_2012](2012/pp_10_2012.txt) · 21 pages · 84.1%
+- ✅ [pp_11_2012](2012/pp_11_2012.txt) · 18 pages · 99.7%
+- ✅ [pp_12_2012](2012/pp_12_2012.txt) · 29 pages · 99.3%
+- ✅ [pp_13_2012](2012/pp_13_2012.txt) · 6 pages · 98.4%
+- ✅ [pp_14_2012](2012/pp_14_2012.txt) · 38 pages · 99.9%
+- ✅ [pp_15_2012](2012/pp_15_2012.txt) · 5 pages · 99.3%
+- ✅ [pp_15_2012_2](2012/pp_15_2012_2.txt) · 1 pages · 93.9%
+- ✅ [pp_16_2012](2012/pp_16_2012.txt) · 6 pages · 99.6%
+- ✅ [pp_16_2012_2](2012/pp_16_2012_2.txt) · 1 pages · 97.7%
+- ✅ [pp_17_2012](2012/pp_17_2012.txt) · 5 pages · 99.5%
+- ✅ [pp_17_2012_2](2012/pp_17_2012_2.txt) · 1 pages · 97.9%
+- ✅ [pp_18_2012](2012/pp_18_2012.txt) · 6 pages · 100.0%
+- ✅ [pp_18_2012_2](2012/pp_18_2012_2.txt) · 48 pages · 100.0%
+- ✅ [pp_19_2012](2012/pp_19_2012.txt) · 7 pages · 100.0%
+- ✅ [pp_19_2012_2](2012/pp_19_2012_2.txt) · 1 pages · 100.0%
+- ✅ [pp_20_2012](2012/pp_20_2012.txt) · 7 pages · 99.9%
+- ✅ [pp_20_2012_2](2012/pp_20_2012_2.txt) · 1 pages · 100.0%
+- ✅ [pp_21_2012](2012/pp_21_2012.txt) · 4 pages · 100.0%
+- ✅ [pp_22_2012](2012/pp_22_2012.txt) · 5 pages · 100.0%
+- ✅ [pp_23_2012](2012/pp_23_2012.txt) · 5 pages · 100.0%
+- ✅ [pp_24_2012](2012/pp_24_2012.txt) · 14 pages · 98.0%
+- ✅ [pp_25_2012](2012/pp_25_2012.txt) · 32 pages · 99.8%
+- ✅ [pp_26_2012](2012/pp_26_2012.txt) · 6 pages · 98.6%
+- ✅ [pp_26_2012_2](2012/pp_26_2012_2.txt) · 1 pages · 92.1%
+- ✅ [pp_27_2012](2012/pp_27_2012.txt) · 50 pages · 96.7%
+- ✅ [pp_28_2012](2012/pp_28_2012.txt) · 130 pages · 98.7%
+- ✅ [pp_29_2012](2012/pp_29_2012.txt) · 6 pages · 95.2%
+- 🟡 [pp_29_2012_2](2012/pp_29_2012_2.txt) · 1 pages · 89.5%
+- ✅ [pp_30_2012](2012/pp_30_2012.txt) · 21 pages · 99.9%
+- ✅ [pp_31_2012](2012/pp_31_2012.txt) · 8 pages · 100.0%
+- ✅ [pp_32_2012](2012/pp_32_2012.txt) · 7 pages · 97.6%
+- ✅ [pp_33_2012](2012/pp_33_2012.txt) · 42 pages · 99.6%
+- ✅ [pp_34_2012](2012/pp_34_2012.txt) · 4 pages · 98.6%
+- ✅ [pp_35_2012](2012/pp_35_2012.txt) · 7 pages · 95.6%
+- ✅ [pp_36_2012](2012/pp_36_2012.txt) · 4 pages · 99.4%
+- ✅ [pp_37_2012](2012/pp_37_2012.txt) · 44 pages · 99.4%
+- ✅ [pp_38_2012](2012/pp_38_2012.txt) · 9 pages · 99.5%
+- ✅ [pp_39_2012](2012/pp_39_2012.txt) · 56 pages · 99.9%
+- ✅ [pp_40_2012](2012/pp_40_2012.txt) · 30 pages · 99.4%
+- ✅ [pp_41_2012](2012/pp_41_2012.txt) · 30 pages · 99.1%
+- ✅ [pp_42_2012](2012/pp_42_2012.txt) · 12 pages · 99.6%
+- ✅ [pp_43_2012](2012/pp_43_2012.txt) · 18 pages · 99.6%
+- ✅ [pp_44_2012](2012/pp_44_2012.txt) · 11 pages · 99.4%
+- ✅ [pp_45_2012](2012/pp_45_2012.txt) · 8 pages · 99.6%
+- ✅ [pp_46_2012](2012/pp_46_2012.txt) · 55 pages · 99.6%
+- ✅ [pp_47_2012](2012/pp_47_2012.txt) · 8 pages · 99.7%
+- ✅ [pp_48_2012](2012/pp_48_2012.txt) · 8 pages · 99.6%
+- ✅ [pp_49_2012](2012/pp_49_2012.txt) · 7 pages · 99.6%
+- ✅ [pp_50_2012](2012/pp_50_2012.txt) · 80 pages · 99.5%
+- ✅ [pp_51_2012](2012/pp_51_2012.txt) · 47 pages · 98.1%
+- ✅ [pp_52_2012](2012/pp_52_2012.txt) · 31 pages · 97.6%
+- ✅ [pp_53_2012](2012/pp_53_2012.txt) · 17 pages · 98.8%
+- ✅ [pp_54_2012](2012/pp_54_2012.txt) · 65 pages · 97.3%
+- ✅ [pp_55_2012](2012/pp_55_2012.txt) · 118 pages · 99.0%
+- ✅ [pp_56_2012](2012/pp_56_2012.txt) · 15 pages · 100.0%
+- ✅ [pp_57_2012](2012/pp_57_2012.txt) · 18 pages · 99.9%
+- ✅ [pp_58_2012](2012/pp_58_2012.txt) · 7 pages · 99.7%
+- ✅ [pp_59_2012](2012/pp_59_2012.txt) · 7 pages · 99.7%
+- ✅ [pp_60_2012](2012/pp_60_2012.txt) · 9 pages · 99.7%
+- ✅ [pp_61_2012](2012/pp_61_2012.txt) · 10 pages · 99.8%
+- ✅ [pp_62_2012](2012/pp_62_2012.txt) · 36 pages · 99.1%
+- ✅ [pp_63_2012](2012/pp_63_2012.txt) · 5 pages · 98.9%
+- ✅ [pp_64_2012](2012/pp_64_2012.txt) · 22 pages · 99.9%
+- ✅ [pp_65_2012](2012/pp_65_2012.txt) · 40 pages · 96.8%
+- ✅ [pp_66_2012](2012/pp_66_2012.txt) · 8 pages · 95.9%
+- ✅ [pp_67_2012](2012/pp_67_2012.txt) · 4 pages · 98.8%
+- ✅ [pp_68_2012](2012/pp_68_2012.txt) · 3 pages · 99.3%
+- ✅ [pp_69_2012](2012/pp_69_2012.txt) · 4 pages · 96.9%
+- ✅ [pp_70_2012](2012/pp_70_2012.txt) · 4 pages · 98.1%
+- ✅ [pp_71_2012](2012/pp_71_2012.txt) · 6 pages · 99.7%
+- ✅ [pp_72_2012](2012/pp_72_2012.txt) · 53 pages · 99.8%
+- ✅ [pp_73_2012](2012/pp_73_2012.txt) · 3 pages · 99.0%
+- ✅ [pp_74_2012](2012/pp_74_2012.txt) · 18 pages · 98.5%
+- ✅ [pp_75_2012](2012/pp_75_2012.txt) · 2 pages · 100.0%
+- ✅ [pp_75_2012_2](2012/pp_75_2012_2.txt) · 1 pages · 98.1%
+- ✅ [pp_76_2012](2012/pp_76_2012.txt) · 2 pages · 100.0%
+- ✅ [pp_76_2012_2](2012/pp_76_2012_2.txt) · 2 pages · 94.9%
+- ✅ [pp_77_2012](2012/pp_77_2012.txt) · 63 pages · 99.7%
+- ✅ [pp_78_2012](2012/pp_78_2012.txt) · 6 pages · 99.9%
+- ✅ [pp_79_2012](2012/pp_79_2012.txt) · 56 pages · 98.8%
+- ✅ [pp_80_2012](2012/pp_80_2012.txt) · 32 pages · 99.7%
+- ✅ [pp_81_2012](2012/pp_81_2012.txt) · 36 pages · 98.3%
+- ✅ [pp_82_2012](2012/pp_82_2012.txt) · 70 pages · 99.2%
+- ✅ [pp_83_2012](2012/pp_83_2012.txt) · 11 pages · 99.8%
+- ✅ [pp_84_2012](2012/pp_84_2012.txt) · 21 pages · 99.5%
+- ✅ [pp_85_2012](2012/pp_85_2012.txt) · 3 pages · 99.3%
+- ✅ [pp_86_2012](2012/pp_86_2012.txt) · 4 pages · 98.9%
+- ✅ [pp_87_2012](2012/pp_87_2012.txt) · 5 pages · 99.5%
+- ✅ [pp_88_2012](2012/pp_88_2012.txt) · 4 pages · 99.3%
+- ✅ [pp_89_2012](2012/pp_89_2012.txt) · 3 pages · 99.1%
+- ✅ [pp_90_2012](2012/pp_90_2012.txt) · 4 pages · 99.3%
+- ✅ [pp_91_2012](2012/pp_91_2012.txt) · 4 pages · 99.3%
+- ✅ [pp_92_2012](2012/pp_92_2012.txt) · 3 pages · 99.3%
+- ✅ [pp_93_2012](2012/pp_93_2012.txt) · 4 pages · 99.4%
+- ✅ [pp_94_2012](2012/pp_94_2012.txt) · 10 pages · 100.0%
+- ✅ [pp_94_2012_2](2012/pp_94_2012_2.txt) · 2 pages · 100.0%
+- ✅ [pp_94_2012_3](2012/pp_94_2012_3.txt) · 2 pages · 96.2%
+- ✅ [pp_94_2012_4](2012/pp_94_2012_4.txt) · 1 pages · 100.0%
+- ✅ [pp_95_2012](2012/pp_95_2012.txt) · 77 pages · 99.3%
+- ✅ [pp_96_2012](2012/pp_96_2012.txt) · 18 pages · 98.8%
+- ✅ [pp_96_2012_2](2012/pp_96_2012_2.txt) · 13 pages · 98.5%
+- ✅ [pp_97_2012](2012/pp_97_2012.txt) · 15 pages · 98.5%
+- ✅ [pp_98_2012](2012/pp_98_2012.txt) · 4 pages · 99.4%
+- ✅ [pp_99_2012](2012/pp_99_2012.txt) · 20 pages · 99.9%
+- ✅ [pp_100_2012](2012/pp_100_2012.txt) · 28 pages · 99.1%
+- ✅ [pp_101_2012](2012/pp_101_2012.txt) · 14 pages · 98.4%
+- ✅ [pp_102_2012](2012/pp_102_2012.txt) · 7 pages · 99.7%
+- ✅ [pp_103_2012](2012/pp_103_2012.txt) · 13 pages · 99.9%
+- ✅ [pp_104_2012](2012/pp_104_2012.txt) · 4 pages · 99.4%
+- ✅ [pp_105_2012](2012/pp_105_2012.txt) · 22 pages · 96.1%
+- ✅ [pp_106_2012](2012/pp_106_2012.txt) · 9 pages · 99.3%
+- ✅ [pp_107_2012](2012/pp_107_2012.txt) · 4 pages · 99.8%
+- ✅ [pp_108_2012](2012/pp_108_2012.txt) · 4 pages · 99.8%
+- ✅ [pp_109_2012](2012/pp_109_2012.txt) · 50 pages · 99.3%
+- ✅ [pp_110_2012](2012/pp_110_2012.txt) · 4 pages · 98.6%
+- ✅ [pp_111_2012](2012/pp_111_2012.txt) · 4 pages · 97.3%
+- ✅ [pp_112_2012](2012/pp_112_2012.txt) · 4 pages · 99.8%
+- ✅ [pp_113_2012](2012/pp_113_2012.txt) · 3 pages · 99.8%
+- ✅ [pp_114_2012](2012/pp_114_2012.txt) · 4 pages · 99.8%
+- ✅ [pp_115_2012](2012/pp_115_2012.txt) · 4 pages · 99.6%
+- ✅ [pp_116_2012](2012/pp_116_2012.txt) · 4 pages · 98.6%
+
+## 2011 (79)
+
+- ✅ [pp_1_2011](2011/pp_1_2011.txt) · 32 pages · 99.7%
+- ✅ [pp_2_2011](2011/pp_2_2011.txt) · 53 pages · 99.3%
+- ✅ [pp_3_2011](2011/pp_3_2011.txt) · 3 pages · 97.9%
+- ✅ [pp_4_2011](2011/pp_4_2011.txt) · 4 pages · 97.9%
+- ✅ [pp_5_2011](2011/pp_5_2011.txt) · 12 pages · 99.3%
+- ✅ [pp_6_2011](2011/pp_6_2011.txt) · 18 pages · 99.5%
+- ✅ [pp_7_2011](2011/pp_7_2011.txt) · 46 pages · 96.6%
+- ✅ [pp_8_2011](2011/pp_8_2011.txt) · 27 pages · 99.4%
+- ✅ [pp_9_2011](2011/pp_9_2011.txt) · 13 pages · 96.6%
+- ✅ [pp_10_2011](2011/pp_10_2011.txt) · 62 pages · 97.5%
+- ✅ [pp_11_2011](2011/pp_11_2011.txt) · 5 pages · 96.0%
+- ✅ [pp_12_2011](2011/pp_12_2011.txt) · 5 pages · 97.0%
+- ✅ [pp_13_2011](2011/pp_13_2011.txt) · 5 pages · 96.7%
+- ✅ [pp_14_2011](2011/pp_14_2011.txt) · 6 pages · 97.9%
+- ✅ [pp_15_2011](2011/pp_15_2011.txt) · 7 pages · 97.9%
+- ✅ [pp_16_2011](2011/pp_16_2011.txt) · 7 pages · 97.9%
+- ✅ [pp_17_2011](2011/pp_17_2011.txt) · 5 pages · 97.3%
+- ✅ [pp_18_2011](2011/pp_18_2011.txt) · 5 pages · 97.0%
+- ✅ [pp_19_2011](2011/pp_19_2011.txt) · 5 pages · 97.6%
+- ✅ [pp_20_2011](2011/pp_20_2011.txt) · 4 pages · 96.6%
+- ✅ [pp_21_2011](2011/pp_21_2011.txt) · 21 pages · 99.5%
+- ✅ [pp_22_2011](2011/pp_22_2011.txt) · 6 pages · 98.8%
+- ✅ [pp_23_2011](2011/pp_23_2011.txt) · 17 pages · 99.4%
+- ✅ [pp_24_2011](2011/pp_24_2011.txt) · 14 pages · 97.5%
+- ✅ [pp_25_2011](2011/pp_25_2011.txt) · 20 pages · 99.8%
+- ✅ [pp_26_2011](2011/pp_26_2011.txt) · 10 pages · 97.1%
+- ✅ [pp_27_2011](2011/pp_27_2011.txt) · 10 pages · 96.3%
+- ✅ [pp_28_2011](2011/pp_28_2011.txt) · 39 pages · 96.3%
+- ✅ [pp_29_2011](2011/pp_29_2011.txt) · 51 pages · 94.6%
+- ✅ [pp_30_2011](2011/pp_30_2011.txt) · 54 pages · 99.6%
+- ✅ [pp_31_2011](2011/pp_31_2011.txt) · 5 pages · 99.2%
+- ✅ [pp_32_2011](2011/pp_32_2011.txt) · 58 pages · 99.8%
+- ✅ [pp_33_2011](2011/pp_33_2011.txt) · 19 pages · 99.9%
+- ✅ [pp_34_2011](2011/pp_34_2011.txt) · 100 pages · 99.5%
+- ✅ [pp_35_2011](2011/pp_35_2011.txt) · 11 pages · 94.8%
+- ✅ [pp_36_2011](2011/pp_36_2011.txt) · 8 pages · 99.6%
+- ✅ [pp_37_2011](2011/pp_37_2011.txt) · 17 pages · 99.8%
+- ✅ [pp_38_2011](2011/pp_38_2011.txt) · 61 pages · 99.3%
+- ✅ [pp_39_2011](2011/pp_39_2011.txt) · 8 pages · 97.4%
+- ✅ [pp_40_2011](2011/pp_40_2011.txt) · 33 pages · 99.9%
+- ✅ [pp_41_2011](2011/pp_41_2011.txt) · 32 pages · 99.9%
+- ✅ [pp_42_2011](2011/pp_42_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_43_2011](2011/pp_43_2011.txt) · 12 pages · 98.8%
+- ✅ [pp_44_2011](2011/pp_44_2011.txt) · 5 pages · 100.0%
+- ✅ [pp_45_2011](2011/pp_45_2011.txt) · 7 pages · 99.8%
+- ✅ [pp_46_2011](2011/pp_46_2011.txt) · 26 pages · 99.0%
+- ✅ [pp_47_2011](2011/pp_47_2011.txt) · 7 pages · 99.6%
+- ✅ [pp_48_2011](2011/pp_48_2011.txt) · 46 pages · 96.9%
+- ✅ [pp_49_2011](2011/pp_49_2011.txt) · 7 pages · 99.4%
+- ✅ [pp_50_2011](2011/pp_50_2011.txt) · 81 pages · 98.1%
+- ✅ [pp_51_2011](2011/pp_51_2011.txt) · 5 pages · 99.6%
+- ✅ [pp_52_2011](2011/pp_52_2011.txt) · 9 pages · 99.7%
+- ✅ [pp_53_2011](2011/pp_53_2011.txt) · 3 pages · 99.3%
+- ✅ [pp_54_2011](2011/pp_54_2011.txt) · 4 pages · 97.8%
+- ✅ [pp_55_2011](2011/pp_55_2011.txt) · 3 pages · 99.3%
+- ✅ [pp_56_2011](2011/pp_56_2011.txt) · 14 pages · 99.8%
+- ✅ [pp_57_2011](2011/pp_57_2011.txt) · 7 pages · 99.7%
+- ✅ [pp_58_2011](2011/pp_58_2011.txt) · 4 pages · 99.2%
+- ✅ [pp_59_2011](2011/pp_59_2011.txt) · 3 pages · 99.3%
+- ✅ [pp_60_2011](2011/pp_60_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_61_2011](2011/pp_61_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_62_2011](2011/pp_62_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_63_2011](2011/pp_63_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_64_2011](2011/pp_64_2011.txt) · 4 pages · 99.3%
+- ✅ [pp_65_2011](2011/pp_65_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_66_2011](2011/pp_66_2011.txt) · 3 pages · 99.1%
+- ✅ [pp_67_2011](2011/pp_67_2011.txt) · 4 pages · 99.1%
+- ✅ [pp_68_2011](2011/pp_68_2011.txt) · 4 pages · 99.3%
+- ✅ [pp_69_2011](2011/pp_69_2011.txt) · 3 pages · 99.3%
+- ✅ [pp_70_2011](2011/pp_70_2011.txt) · 4 pages · 99.4%
+- ✅ [pp_71_2011](2011/pp_71_2011.txt) · 3 pages · 99.3%
+- ✅ [pp_72_2011](2011/pp_72_2011.txt) · 4 pages · 97.6%
+- ✅ [pp_73_2011](2011/pp_73_2011.txt) · 4 pages · 98.5%
+- ✅ [pp_74_2011](2011/pp_74_2011.txt) · 104 pages · 99.9%
+- ✅ [pp_75_2011](2011/pp_75_2011.txt) · 4 pages · 99.3%
+- ✅ [pp_76_2011](2011/pp_76_2011.txt) · 6 pages · 95.8%
+- ✅ [pp_77_2011](2011/pp_77_2011.txt) · 4 pages · 98.7%
+- ✅ [pp_78_2011](2011/pp_78_2011.txt) · 5 pages · 98.4%
+- ✅ [pp_79_2011](2011/pp_79_2011.txt) · 3 pages · 98.4%
+
+## 2010 (33)
+
+- ✅ [pp_1_2010](2010/pp_1_2010.txt) · 15 pages · 99.9%
+- ✅ [pp_2_2010](2010/pp_2_2010.txt) · 8 pages · 97.7%
+- ✅ [pp_3_2010](2010/pp_3_2010.txt) · 7 pages · 97.7%
+- ✅ [pp_10_2010](2010/pp_10_2010.txt) · 35 pages · 99.8%
+- ✅ [pp_11_2010](2010/pp_11_2010.txt) · 16 pages · 99.7%
+- ✅ [pp_12_2010](2010/pp_12_2010.txt) · 35 pages · 96.9%
+- ✅ [pp_13_2010](2010/pp_13_2010.txt) · 50 pages · 97.0%
+- ✅ [pp_14_2010](2010/pp_14_2010.txt) · 24 pages · 98.6%
+- ✅ [pp_15_2010](2010/pp_15_2010.txt) · 157 pages · 99.8%
+- ✅ [pp_16_2010](2010/pp_16_2010.txt) · 111 pages · 100.0%
+- ✅ [pp_17_2010](2010/pp_17_2010.txt) · 215 pages · 99.3%
+- ✅ [pp_18_2010](2010/pp_18_2010.txt) · 17 pages · 99.8%
+- ✅ [pp_19_2010](2010/pp_19_2010.txt) · 20 pages · 99.8%
+- ✅ [pp_20_2010](2010/pp_20_2010.txt) · 130 pages · 99.6%
+- ✅ [pp_21_2010](2010/pp_21_2010.txt) · 34 pages · 99.2%
+- ✅ [pp_22_2010](2010/pp_22_2010.txt) · 28 pages · 97.1%
+- ✅ [pp_23_2010](2010/pp_23_2010.txt) · 76 pages · 96.6%
+- ✅ [pp_24_2010](2010/pp_24_2010.txt) · 20 pages · 99.9%
+- ✅ [pp_25_2010](2010/pp_25_2010.txt) · 5 pages · 99.2%
+- ✅ [pp_27_2010](2010/pp_27_2010.txt) · 6 pages · 99.5%
+- ✅ [pp_28_2010](2010/pp_28_2010.txt) · 6 pages · 100.0%
+- ✅ [pp_29_2010](2010/pp_29_2010.txt) · 7 pages · 99.9%
+- ✅ [pp_30_2010](2010/pp_30_2010.txt) · 7 pages · 100.0%
+- ✅ [pp_31_2010](2010/pp_31_2010.txt) · 5 pages · 100.0%
+- ✅ [pp_32_2010](2010/pp_32_2010.txt) · 4 pages · 100.0%
+- ✅ [pp_33_2010](2010/pp_33_2010.txt) · 5 pages · 100.0%
+- ✅ [pp_34_2010](2010/pp_34_2010.txt) · 11 pages · 99.7%
+- ✅ [pp_35_2010](2010/pp_35_2010.txt) · 56 pages · 98.5%
+- ✅ [pp_36_2010](2010/pp_36_2010.txt) · 27 pages · 99.9%
+- ✅ [pp_37_2010](2010/pp_37_2010.txt) · 105 pages · 99.1%
+- ✅ [pp_38_2010](2010/pp_38_2010.txt) · 68 pages · 95.6%
+- ✅ [pp_39_2010](2010/pp_39_2010.txt) · 80 pages · 99.8%
+- ✅ [pp_40_2010](2010/pp_40_2010.txt) · 8 pages · 99.9%
