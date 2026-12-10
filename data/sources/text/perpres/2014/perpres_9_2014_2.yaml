@@ -1,0 +1,25 @@
+id: perpres_9_2014_2
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_9_2014_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252266/Perpres%20Nomor%2009%20Tahun%202014%20-%20Lampiran.pdf
+sha256: 1a47b48ca1cab3ef6e363f7cdbe7458daf6c7fb366ed6f5900435e49bceb1b2c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2417
+  known: 0.74
+  low_pages: [5, 6, 7, 8]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [74% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known']

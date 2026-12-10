@@ -1,0 +1,24 @@
+id: perpres_112_2013
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_112_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251180/Perpres%20112%202013.pdf
+sha256: 59581416c49f5e6dd73c9f6b7efc4b59cdb848d38c139c9652f0a425f2d1f65d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 784
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

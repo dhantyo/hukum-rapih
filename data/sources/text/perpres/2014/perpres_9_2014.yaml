@@ -1,0 +1,24 @@
+id: perpres_9_2014
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_9_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252265/Perpres%20Nomor%2009%20Tahun%202014.pdf
+sha256: 2397131e5e985826713c797e9b56e9b2bcced4a3a2f44d27273a0a4900133e6d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 442
+  known: 0.964
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
