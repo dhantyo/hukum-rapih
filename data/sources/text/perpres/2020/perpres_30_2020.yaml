@@ -1,0 +1,28 @@
+id: perpres_30_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_30_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/123372/Perpres%20Nomor%2030%20Tahun%202020.pdf
+sha256: 277ef604d43eb6cf1b6e2fb70fffdca688dfc66e3619c9e3da9697483f2f04df
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 27, 28]
+    4: [0, 1, 2, 25]
+quality:
+  words: 573
+  known: 0.963
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

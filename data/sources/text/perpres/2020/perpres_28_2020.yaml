@@ -1,0 +1,37 @@
+id: perpres_28_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_28_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122814/Perpres%20Nomor%2028%20Tahun%202020.pdf
+sha256: 2995197907a0e331d68a84cd5822f51abfbd0c84e6c212a1029f6b22eb383c60
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: [1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [31, 32]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 36, 37]
+    7: [32, 33]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 36, 37]
+    11: [0, 1, 2, 35, 36]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 25]
+quality:
+  words: 1612
+  known: 0.979
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

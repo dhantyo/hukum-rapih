@@ -1,0 +1,29 @@
+id: perpres_33_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_33_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/123375/Perpres%20Nomor%2033%20Tahun%202020.pdf
+sha256: 1c1fe509555358002603185dbe5d0dcf54674113d99bae93042bf5679193a429
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 5]
+  edge_rows:
+    1: [0, 1, 2, 22, 23]
+    2: [0, 1, 2, 29, 30]
+    3: [0, 1, 2, 29, 30]
+    4: [28, 29]
+    5: [0, 1, 2, 24]
+quality:
+  words: 555
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,46 @@
+id: perpres_35_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_35_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/123837/Perpres%20Nomor%2035%20Tahun%202020.pdf
+sha256: 6a2f763f23d39eb4035d15a7516ff7b0264b15c74326b0d002fd28a8bd8c51c0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 30, 31]
+    6: [0, 1, 2, 37, 38]
+    7: [33, 34]
+    8: [0, 1, 2, 33, 34]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 34, 35]
+    11: [0, 1, 2, 33, 34]
+    12: [0, 1, 2, 38, 39]
+    13: [0, 1, 2, 33, 34]
+    14: [0, 1, 2, 32, 33]
+    15: [0, 1, 2, 31, 32]
+    16: [0, 1, 2, 30, 31]
+    17: [0, 1, 2, 32, 33]
+    18: [0, 1, 2, 32, 33]
+    19: [0, 1, 2, 31, 32]
+    20: [0, 1, 2, 28, 29]
+    21: [0, 1, 2, 36, 37]
+    22: [0, 1, 2, 25]
+quality:
+  words: 2810
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
