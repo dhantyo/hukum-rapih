@@ -1,18 +1,22 @@
 # PP: stored texts
 
-1,675 of 2,457 files read: ✅ 1,577 · 🟡 98 · 🔴 0 · ⛔ 0.
+2,025 of 2,457 files read: ✅ 1,917 · 🟡 108 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (98)
+## To read again (108)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
+- 🟡 [pp_38_2002](2002/pp_38_2002.txt) · 55 pages · 82.8%: 83% of the words are known; page 16: under 70% of its words known; page 18: under 70% of its words known; page 20: under 70% of its words known; page 22: under 
+- 🟡 [pp_10_2002](2002/pp_10_2002.txt) · 21 pages · 84.1%: 84% of the words are known
 - 🟡 [pp_10_2012](2012/pp_10_2012.txt) · 21 pages · 84.1%: 84% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
+- 🟡 [pp_40_2003](2003/pp_40_2003.txt) · 27 pages · 86.3%: 86% of the words are known; page 17: under 70% of its words known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%: 86% of the words are known; page 5: under 70% of its words known
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
+- 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%: 89% of the words are known
 - 🟡 [pp_17_2014](2014/pp_17_2014.txt) · 242 pages · 88.9%: 89% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
 - 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%: 89% of the words are known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 70% of its words known
@@ -23,6 +27,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 - 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
+- 🟡 [pp_40_2004](2004/pp_40_2004.txt) · 7 pages · 92.2%: page 7: under 70% of its words known
 - 🟡 [pp_50_2020](2020/pp_50_2020.txt) · 14 pages · 92.7%: page 12: under 70% of its words known
 - 🟡 [pp_28_2021_2](2021/pp_28_2021_2.txt) · 214 pages · 93.0%: page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: 
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
@@ -41,7 +46,10 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_76_2010](2010/pp_76_2010.txt) · 21 pages · 96.2%: page 20: under 70% of its words known
 - 🟡 [pp_24_2018_2](2018/pp_24_2018_2.txt) · 146 pages · 96.4%: page 35: a picture and no text
 - 🟡 [pp_9_2024_6](2024/pp_9_2024_6.txt) · 9 pages · 96.5%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
+- 🟡 [pp_34_2003_6](2003/pp_34_2003_6.txt) · 28 pages · 97.1%: page 8: a picture and no text; page 10: a picture and no text; page 15: a picture and no text; page 18: a picture and no text; page 24: a picture and no text; p
 - 🟡 [pp_19_2019_6](2019/pp_19_2019_6.txt) · 9 pages · 97.2%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
+- 🟡 [pp_34_2003_4](2003/pp_34_2003_4.txt) · 39 pages · 97.4%: page 9: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; page 15: a picture and no text; page 18: a picture and no text; p
+- 🟡 [pp_34_2003_5](2003/pp_34_2003_5.txt) · 17 pages · 97.4%: page 6: a picture and no text; page 16: a picture and no text
 - 🟡 [pp_16_2014](2014/pp_16_2014.txt) · 79 pages · 97.8%: page 76: under 70% of its words known; page 77: under 70% of its words known
 - 🟡 [pp_18_2019_6](2019/pp_18_2019_6.txt) · 49 pages · 99.0%: page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; p
 - 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%: page 6: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; p
@@ -73,6 +81,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_19_2019_4](2019/pp_19_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_20_2019_4](2019/pp_20_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_20_2019_5](2019/pp_20_2019_5.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
+- 🟡 [pp_35_2003](2003/pp_35_2003.txt) · 25 pages · 99.8%: page 8: a picture and no text; page 11: a picture and no text; page 19: a picture and no text
 - 🟡 [pp_9_2024_10](2024/pp_9_2024_10.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_88_2014](2014/pp_88_2014.txt) · 18 pages · 99.9%: page 18: a picture and no text
 - 🟡 [pp_33_2015_2](2015/pp_33_2015_2.txt) · 66 pages · 100.0%: page 5: a picture and no text; page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
@@ -83,6 +92,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_33_2015_7](2015/pp_33_2015_7.txt) · 37 pages · 100.0%: page 10: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; page 17: a picture and no text; 
 - 🟡 [pp_33_2015_8](2015/pp_33_2015_8.txt) · 88 pages · 100.0%: page 3: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 10: a picture and no text; page
 - 🟡 [pp_33_2015_9](2015/pp_33_2015_9.txt) · 88 pages · 100.0%: page 3: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 10: a picture and no text; page
+- 🟡 [pp_34_2003_7](2003/pp_34_2003_7.txt) · 21 pages · 100.0%: page 12: a picture and no text; page 18: a picture and no text
 - 🟡 [pp_34_2015_10](2015/pp_34_2015_10.txt) · 128 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
 - 🟡 [pp_34_2015_11](2015/pp_34_2015_11.txt) · 16 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 6: a picture and no text; page 7: a picture and no text; page 
 - 🟡 [pp_34_2015_2](2015/pp_34_2015_2.txt) · 32 pages · 100.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
@@ -1755,7 +1765,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_54_2006](2006/pp_54_2006.txt) · 5 pages · 98.9%
 - ✅ [pp_55_2006](2006/pp_55_2006.txt) · 5 pages · 99.7%
 
-## 2005 (78)
+## 2005 (80)
 
 - ✅ [pp_1_2005](2005/pp_1_2005.txt) · 47 pages · 99.6%
 - ✅ [pp_2_2005](2005/pp_2_2005.txt) · 23 pages · 99.6%
@@ -1764,6 +1774,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_5_2005](2005/pp_5_2005.txt) · 7 pages · 99.6%
 - ✅ [pp_6_2005](2005/pp_6_2005.txt) · 151 pages · 99.1%
 - ✅ [pp_7_2005](2005/pp_7_2005.txt) · 14 pages · 99.8%
+- ✅ [pp_8_2005](2005/pp_8_2005.txt) · 34 pages · 96.1%
+- ✅ [pp_9_2005](2005/pp_9_2005.txt) · 5 pages · 98.5%
 - ✅ [pp_10_2005](2005/pp_10_2005.txt) · 5 pages · 99.6%
 - ✅ [pp_11_2005](2005/pp_11_2005.txt) · 52 pages · 99.5%
 - ✅ [pp_12_2005](2005/pp_12_2005.txt) · 32 pages · 99.8%
@@ -1835,3 +1847,366 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_78_2005](2005/pp_78_2005.txt) · 12 pages · 96.0%
 - ✅ [pp_79_2005](2005/pp_79_2005.txt) · 32 pages · 99.9%
 - ✅ [pp_80_2005](2005/pp_80_2005.txt) · 6 pages · 98.6%
+
+## 2004 (55)
+
+- ✅ [pp_1_2004](2004/pp_1_2004.txt) · 9 pages · 99.8%
+- ✅ [pp_2_2004](2004/pp_2_2004.txt) · 8 pages · 97.8%
+- ✅ [pp_3_2004](2004/pp_3_2004.txt) · 5 pages · 99.1%
+- ✅ [pp_4_2004](2004/pp_4_2004.txt) · 6 pages · 99.7%
+- ✅ [pp_5_2004](2004/pp_5_2004.txt) · 67 pages · 95.0%
+- ✅ [pp_6_2004](2004/pp_6_2004.txt) · 30 pages · 99.8%
+- ✅ [pp_7_2004](2004/pp_7_2004.txt) · 32 pages · 95.2%
+- ✅ [pp_8_2004](2004/pp_8_2004.txt) · 9 pages · 99.6%
+- ✅ [pp_9_2004](2004/pp_9_2004.txt) · 21 pages · 99.8%
+- ✅ [pp_10_2004](2004/pp_10_2004.txt) · 6 pages · 99.7%
+- ✅ [pp_11_2004](2004/pp_11_2004.txt) · 6 pages · 98.3%
+- ✅ [pp_12_2004](2004/pp_12_2004.txt) · 6 pages · 99.2%
+- ✅ [pp_13_2004](2004/pp_13_2004.txt) · 26 pages · 99.6%
+- ✅ [pp_14_2004](2004/pp_14_2004.txt) · 38 pages · 99.9%
+- ✅ [pp_15_2004](2004/pp_15_2004.txt) · 22 pages · 99.7%
+- ✅ [pp_16_2004](2004/pp_16_2004.txt) · 34 pages · 99.9%
+- ✅ [pp_17_2004](2004/pp_17_2004.txt) · 14 pages · 99.9%
+- ✅ [pp_18_2004](2004/pp_18_2004.txt) · 3 pages · 99.6%
+- ✅ [pp_19_2004](2004/pp_19_2004.txt) · 4 pages · 99.9%
+- ✅ [pp_20_2004](2004/pp_20_2004.txt) · 10 pages · 99.2%
+- ✅ [pp_21_2004](2004/pp_21_2004.txt) · 68 pages · 99.5%
+- ✅ [pp_22_2004](2004/pp_22_2004.txt) · 32 pages · 99.4%
+- ✅ [pp_23_2004](2004/pp_23_2004.txt) · 14 pages · 97.7%
+- ✅ [pp_24_2004](2004/pp_24_2004.txt) · 19 pages · 99.9%
+- ✅ [pp_25_2004](2004/pp_25_2004.txt) · 92 pages · 99.9%
+- ✅ [pp_26_2004](2004/pp_26_2004.txt) · 2 pages · 99.8%
+- ✅ [pp_27_2004](2004/pp_27_2004.txt) · 11 pages · 99.4%
+- ✅ [pp_28_2004](2004/pp_28_2004.txt) · 59 pages · 99.7%
+- ✅ [pp_29_2004](2004/pp_29_2004.txt) · 11 pages · 98.7%
+- ✅ [pp_30_2004](2004/pp_30_2004.txt) · 5 pages · 94.9%
+- ✅ [pp_31_2004](2004/pp_31_2004.txt) · 10 pages · 99.3%
+- ✅ [pp_32_2004](2004/pp_32_2004.txt) · 13 pages · 99.8%
+- ✅ [pp_33_2004](2004/pp_33_2004.txt) · 3 pages · 99.1%
+- ✅ [pp_34_2004](2004/pp_34_2004.txt) · 3 pages · 98.2%
+- ✅ [pp_35_2004](2004/pp_35_2004.txt) · 77 pages · 99.5%
+- ✅ [pp_36_2004](2004/pp_36_2004.txt) · 69 pages · 99.8%
+- ✅ [pp_37_2004](2004/pp_37_2004.txt) · 13 pages · 99.3%
+- ✅ [pp_38_2004](2004/pp_38_2004.txt) · 7 pages · 98.0%
+- ✅ [pp_39_2004](2004/pp_39_2004.txt) · 7 pages · 96.4%
+- 🟡 [pp_40_2004](2004/pp_40_2004.txt) · 7 pages · 92.2%
+- ✅ [pp_41_2004](2004/pp_41_2004.txt) · 15 pages · 100.0%
+- ✅ [pp_42_2004](2004/pp_42_2004.txt) · 9 pages · 99.6%
+- ✅ [pp_43_2004](2004/pp_43_2004.txt) · 43 pages · 99.8%
+- ✅ [pp_44_2004](2004/pp_44_2004.txt) · 30 pages · 99.4%
+- ✅ [pp_45_2004](2004/pp_45_2004.txt) · 60 pages · 99.8%
+- ✅ [pp_46_2004](2004/pp_46_2004.txt) · 3 pages · 100.0%
+- ✅ [pp_47_2004](2004/pp_47_2004.txt) · 10 pages · 99.9%
+- ✅ [pp_48_2004](2004/pp_48_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_49_2004](2004/pp_49_2004.txt) · 5 pages · 98.7%
+- ✅ [pp_50_2004](2004/pp_50_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_51_2004](2004/pp_51_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_52_2004](2004/pp_52_2004.txt) · 4 pages · 98.1%
+- ✅ [pp_53_2004](2004/pp_53_2004.txt) · 6 pages · 97.8%
+- ✅ [pp_54_2004](2004/pp_54_2004.txt) · 57 pages · 99.9%
+- ✅ [pp_55_2004](2004/pp_55_2004.txt) · 8 pages · 99.5%
+
+## 2003 (70)
+
+- ✅ [pp_1_2003](2003/pp_1_2003.txt) · 17 pages · 99.8%
+- ✅ [pp_2_2003](2003/pp_2_2003.txt) · 24 pages · 99.8%
+- ✅ [pp_3_2003](2003/pp_3_2003.txt) · 9 pages · 99.9%
+- ✅ [pp_4_2003](2003/pp_4_2003.txt) · 4 pages · 100.0%
+- ✅ [pp_5_2003](2003/pp_5_2003.txt) · 5 pages · 100.0%
+- ✅ [pp_6_2003](2003/pp_6_2003.txt) · 7 pages · 99.2%
+- ✅ [pp_7_2003](2003/pp_7_2003.txt) · 28 pages · 99.9%
+- ✅ [pp_8_2003](2003/pp_8_2003.txt) · 29 pages · 99.9%
+- ✅ [pp_9_2003](2003/pp_9_2003.txt) · 30 pages · 99.3%
+- ✅ [pp_10_2003](2003/pp_10_2003.txt) · 4 pages · 100.0%
+- ✅ [pp_11_2003](2003/pp_11_2003.txt) · 2 pages · 100.0%
+- ✅ [pp_12_2003](2003/pp_12_2003.txt) · 5 pages · 99.8%
+- ✅ [pp_13_2003](2003/pp_13_2003.txt) · 3 pages · 100.0%
+- ✅ [pp_14_2003](2003/pp_14_2003.txt) · 3 pages · 100.0%
+- ✅ [pp_15_2003](2003/pp_15_2003.txt) · 4 pages · 99.7%
+- ✅ [pp_16_2003](2003/pp_16_2003.txt) · 4 pages · 98.4%
+- ✅ [pp_17_2003](2003/pp_17_2003.txt) · 4 pages · 100.0%
+- ✅ [pp_18_2003](2003/pp_18_2003.txt) · 8 pages · 94.1%
+- ✅ [pp_19_2003](2003/pp_19_2003.txt) · 23 pages · 99.4%
+- ✅ [pp_20_2003](2003/pp_20_2003.txt) · 6 pages · 99.9%
+- ✅ [pp_21_2003](2003/pp_21_2003.txt) · 7 pages · 98.2%
+- ✅ [pp_22_2003](2003/pp_22_2003.txt) · 5 pages · 98.0%
+- ✅ [pp_23_2003](2003/pp_23_2003.txt) · 10 pages · 99.4%
+- ✅ [pp_24_2003](2003/pp_24_2003.txt) · 8 pages · 99.9%
+- ✅ [pp_25_2003](2003/pp_25_2003.txt) · 9 pages · 99.6%
+- ✅ [pp_26_2003](2003/pp_26_2003.txt) · 3 pages · 100.0%
+- ✅ [pp_27_2003](2003/pp_27_2003.txt) · 3 pages · 99.7%
+- ✅ [pp_28_2003](2003/pp_28_2003.txt) · 10 pages · 99.6%
+- ✅ [pp_29_2003](2003/pp_29_2003.txt) · 9 pages · 96.1%
+- ✅ [pp_30_2003](2003/pp_30_2003.txt) · 33 pages · 99.7%
+- ✅ [pp_31_2003](2003/pp_31_2003.txt) · 5 pages · 100.0%
+- ✅ [pp_32_2003](2003/pp_32_2003.txt) · 23 pages · 99.2%
+- ✅ [pp_33_2003](2003/pp_33_2003.txt) · 4 pages · 97.6%
+- ✅ [pp_34_2003](2003/pp_34_2003.txt) · 5 pages · 100.0%
+- ✅ [pp_34_2003_2](2003/pp_34_2003_2.txt) · 11 pages · 99.2%
+- ✅ [pp_34_2003_3](2003/pp_34_2003_3.txt) · 8 pages · 99.1%
+- 🟡 [pp_34_2003_4](2003/pp_34_2003_4.txt) · 39 pages · 97.4%
+- 🟡 [pp_34_2003_5](2003/pp_34_2003_5.txt) · 17 pages · 97.4%
+- 🟡 [pp_34_2003_6](2003/pp_34_2003_6.txt) · 28 pages · 97.1%
+- 🟡 [pp_34_2003_7](2003/pp_34_2003_7.txt) · 21 pages · 100.0%
+- 🟡 [pp_35_2003](2003/pp_35_2003.txt) · 25 pages · 99.8%
+- ✅ [pp_36_2003](2003/pp_36_2003.txt) · 3 pages · 100.0%
+- ✅ [pp_37_2003](2003/pp_37_2003.txt) · 3 pages · 100.0%
+- ✅ [pp_38_2003](2003/pp_38_2003.txt) · 12 pages · 99.6%
+- ✅ [pp_39_2003](2003/pp_39_2003.txt) · 4 pages · 99.8%
+- 🟡 [pp_40_2003](2003/pp_40_2003.txt) · 27 pages · 86.3%
+- ✅ [pp_41_2003](2003/pp_41_2003.txt) · 5 pages · 99.9%
+- ✅ [pp_42_2003](2003/pp_42_2003.txt) · 11 pages · 95.8%
+- ✅ [pp_43_2003](2003/pp_43_2003.txt) · 8 pages · 99.8%
+- ✅ [pp_44_2003](2003/pp_44_2003.txt) · 11 pages · 99.7%
+- ✅ [pp_45_2003](2003/pp_45_2003.txt) · 131 pages · 91.3%
+- ✅ [pp_46_2003](2003/pp_46_2003.txt) · 9 pages · 99.4%
+- ✅ [pp_47_2003](2003/pp_47_2003.txt) · 4 pages · 99.4%
+- ✅ [pp_48_2003](2003/pp_48_2003.txt) · 7 pages · 98.7%
+- ✅ [pp_49_2003](2003/pp_49_2003.txt) · 3 pages · 98.0%
+- ✅ [pp_50_2003](2003/pp_50_2003.txt) · 3 pages · 99.1%
+- ✅ [pp_51_2003](2003/pp_51_2003.txt) · 4 pages · 99.8%
+- ✅ [pp_52_2003](2003/pp_52_2003.txt) · 3 pages · 99.1%
+- ✅ [pp_53_2003](2003/pp_53_2003.txt) · 22 pages · 99.7%
+- ✅ [pp_54_2003](2003/pp_54_2003.txt) · 5 pages · 100.0%
+- ✅ [pp_55_2003](2003/pp_55_2003.txt) · 22 pages · 99.2%
+- ✅ [pp_56_2003](2003/pp_56_2003.txt) · 55 pages · 99.8%
+- ✅ [pp_57_2003](2003/pp_57_2003.txt) · 10 pages · 99.7%
+- ✅ [pp_58_2003](2003/pp_58_2003.txt) · 4 pages · 99.6%
+- ✅ [pp_59_2003](2003/pp_59_2003.txt) · 8 pages · 96.9%
+- ✅ [pp_60_2003](2003/pp_60_2003.txt) · 3 pages · 99.1%
+- ✅ [pp_61_2003](2003/pp_61_2003.txt) · 4 pages · 100.0%
+- ✅ [pp_62_2003](2003/pp_62_2003.txt) · 6 pages · 99.8%
+- ✅ [pp_63_2003](2003/pp_63_2003.txt) · 5 pages · 100.0%
+- ✅ [pp_64_2003](2003/pp_64_2003.txt) · 3 pages · 99.8%
+
+## 2002 (68)
+
+- ✅ [pp_1_2002](2002/pp_1_2002.txt) · 5 pages · 99.5%
+- ✅ [pp_2_2002](2002/pp_2_2002.txt) · 8 pages · 99.5%
+- ✅ [pp_3_2002](2002/pp_3_2002.txt) · 8 pages · 100.0%
+- ✅ [pp_4_2002](2002/pp_4_2002.txt) · 4 pages · 100.0%
+- ✅ [pp_5_2002](2002/pp_5_2002.txt) · 4 pages · 100.0%
+- ✅ [pp_6_2002](2002/pp_6_2002.txt) · 6 pages · 99.8%
+- ✅ [pp_7_2002](2002/pp_7_2002.txt) · 10 pages · 99.2%
+- ✅ [pp_8_2002](2002/pp_8_2002.txt) · 4 pages · 97.7%
+- ✅ [pp_9_2002](2002/pp_9_2002.txt) · 5 pages · 100.0%
+- 🟡 [pp_10_2002](2002/pp_10_2002.txt) · 21 pages · 84.1%
+- ✅ [pp_11_2002](2002/pp_11_2002.txt) · 12 pages · 99.9%
+- ✅ [pp_12_2002](2002/pp_12_2002.txt) · 12 pages · 99.9%
+- ✅ [pp_13_2002](2002/pp_13_2002.txt) · 8 pages · 99.4%
+- ✅ [pp_14_2002](2002/pp_14_2002.txt) · 59 pages · 99.4%
+- ✅ [pp_15_2002](2002/pp_15_2002.txt) · 28 pages · 99.0%
+- ✅ [pp_16_2002](2002/pp_16_2002.txt) · 4 pages · 99.3%
+- ✅ [pp_17_2002](2002/pp_17_2002.txt) · 5 pages · 97.2%
+- ✅ [pp_18_2002](2002/pp_18_2002.txt) · 6 pages · 99.1%
+- ✅ [pp_19_2002](2002/pp_19_2002.txt) · 4 pages · 95.7%
+- ✅ [pp_20_2002](2002/pp_20_2002.txt) · 11 pages · 98.4%
+- ✅ [pp_21_2002](2002/pp_21_2002.txt) · 6 pages · 99.4%
+- ✅ [pp_22_2002](2002/pp_22_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_23_2002](2002/pp_23_2002.txt) · 6 pages · 99.0%
+- ✅ [pp_24_2002](2002/pp_24_2002.txt) · 16 pages · 99.9%
+- ✅ [pp_25_2002](2002/pp_25_2002.txt) · 4 pages · 100.0%
+- ✅ [pp_26_2002](2002/pp_26_2002.txt) · 24 pages · 99.4%
+- ✅ [pp_27_2002](2002/pp_27_2002.txt) · 27 pages · 99.3%
+- ✅ [pp_28_2002](2002/pp_28_2002.txt) · 4 pages · 99.9%
+- ✅ [pp_29_2002](2002/pp_29_2002.txt) · 4 pages · 99.5%
+- ✅ [pp_30_2002](2002/pp_30_2002.txt) · 4 pages · 99.0%
+- ✅ [pp_31_2002](2002/pp_31_2002.txt) · 25 pages · 99.9%
+- ✅ [pp_32_2002](2002/pp_32_2002.txt) · 4 pages · 99.5%
+- ✅ [pp_33_2002](2002/pp_33_2002.txt) · 5 pages · 99.4%
+- ✅ [pp_34_2002](2002/pp_34_2002.txt) · 88 pages · 99.4%
+- ✅ [pp_35_2002](2002/pp_35_2002.txt) · 23 pages · 97.7%
+- ✅ [pp_36_2002](2002/pp_36_2002.txt) · 13 pages · 99.8%
+- ✅ [pp_37_2002](2002/pp_37_2002.txt) · 23 pages · 98.6%
+- 🟡 [pp_38_2002](2002/pp_38_2002.txt) · 55 pages · 82.8%
+- ✅ [pp_39_2002](2002/pp_39_2002.txt) · 5 pages · 99.5%
+- ✅ [pp_40_2002](2002/pp_40_2002.txt) · 6 pages · 99.6%
+- ✅ [pp_41_2002](2002/pp_41_2002.txt) · 19 pages · 99.8%
+- ✅ [pp_42_2002](2002/pp_42_2002.txt) · 16 pages · 99.8%
+- ✅ [pp_43_2002](2002/pp_43_2002.txt) · 9 pages · 99.5%
+- ✅ [pp_44_2002](2002/pp_44_2002.txt) · 7 pages · 99.3%
+- ✅ [pp_45_2002](2002/pp_45_2002.txt) · 8 pages · 94.1%
+- ✅ [pp_46_2002](2002/pp_46_2002.txt) · 31 pages · 94.4%
+- ✅ [pp_47_2002](2002/pp_47_2002.txt) · 3 pages · 98.9%
+- ✅ [pp_48_2002](2002/pp_48_2002.txt) · 4 pages · 99.3%
+- ✅ [pp_49_2002](2002/pp_49_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_50_2002](2002/pp_50_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_51_2002](2002/pp_51_2002.txt) · 77 pages · 99.2%
+- ✅ [pp_52_2002](2002/pp_52_2002.txt) · 5 pages · 95.0%
+- ✅ [pp_53_2002](2002/pp_53_2002.txt) · 11 pages · 97.4%
+- ✅ [pp_54_2002](2002/pp_54_2002.txt) · 22 pages · 98.8%
+- ✅ [pp_55_2002](2002/pp_55_2002.txt) · 4 pages · 99.6%
+- ✅ [pp_56_2002](2002/pp_56_2002.txt) · 4 pages · 98.9%
+- ✅ [pp_57_2002](2002/pp_57_2002.txt) · 4 pages · 100.0%
+- ✅ [pp_58_2002](2002/pp_58_2002.txt) · 14 pages · 96.9%
+- ✅ [pp_59_2002](2002/pp_59_2002.txt) · 4 pages · 99.6%
+- ✅ [pp_60_2002](2002/pp_60_2002.txt) · 3 pages · 100.0%
+- ✅ [pp_61_2002](2002/pp_61_2002.txt) · 6 pages · 98.5%
+- ✅ [pp_62_2002](2002/pp_62_2002.txt) · 12 pages · 98.6%
+- ✅ [pp_63_2002](2002/pp_63_2002.txt) · 28 pages · 99.4%
+- ✅ [pp_64_2002](2002/pp_64_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_65_2002](2002/pp_65_2002.txt) · 4 pages · 96.8%
+- ✅ [pp_66_2002](2002/pp_66_2002.txt) · 4 pages · 98.9%
+- ✅ [pp_67_2002](2002/pp_67_2002.txt) · 20 pages · 99.9%
+- ✅ [pp_68_2002](2002/pp_68_2002.txt) · 21 pages · 99.7%
+
+## 2001 (85)
+
+- ✅ [pp_1_2001](2001/pp_1_2001.txt) · 29 pages · 99.8%
+- ✅ [pp_2_2001](2001/pp_2_2001.txt) · 7 pages · 99.8%
+- ✅ [pp_3_2001](2001/pp_3_2001.txt) · 83 pages · 99.7%
+- ✅ [pp_4_2001](2001/pp_4_2001.txt) · 37 pages · 99.8%
+- ✅ [pp_5_2001](2001/pp_5_2001.txt) · 7 pages · 99.7%
+- ✅ [pp_6_2001](2001/pp_6_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_7_2001](2001/pp_7_2001.txt) · 10 pages · 99.2%
+- ✅ [pp_8_2001](2001/pp_8_2001.txt) · 22 pages · 99.7%
+- ✅ [pp_9_2001](2001/pp_9_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_10_2001](2001/pp_10_2001.txt) · 4 pages · 98.8%
+- ✅ [pp_11_2001](2001/pp_11_2001.txt) · 7 pages · 99.7%
+- ✅ [pp_12_2001](2001/pp_12_2001.txt) · 10 pages · 99.3%
+- ✅ [pp_13_2001](2001/pp_13_2001.txt) · 5 pages · 100.0%
+- ✅ [pp_14_2001](2001/pp_14_2001.txt) · 5 pages · 98.6%
+- ✅ [pp_15_2001](2001/pp_15_2001.txt) · 11 pages · 100.0%
+- ✅ [pp_16_2001](2001/pp_16_2001.txt) · 5 pages · 99.8%
+- ✅ [pp_17_2001](2001/pp_17_2001.txt) · 6 pages · 99.8%
+- ✅ [pp_18_2001](2001/pp_18_2001.txt) · 7 pages · 99.3%
+- ✅ [pp_19_2001](2001/pp_19_2001.txt) · 4 pages · 98.1%
+- ✅ [pp_20_2001](2001/pp_20_2001.txt) · 16 pages · 99.8%
+- ✅ [pp_21_2001](2001/pp_21_2001.txt) · 3 pages · 99.0%
+- ✅ [pp_22_2001](2001/pp_22_2001.txt) · 4 pages · 98.5%
+- ✅ [pp_23_2001](2001/pp_23_2001.txt) · 5 pages · 99.9%
+- ✅ [pp_24_2001](2001/pp_24_2001.txt) · 4 pages · 99.6%
+- ✅ [pp_25_2001](2001/pp_25_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_26_2001](2001/pp_26_2001.txt) · 2 pages · 100.0%
+- ✅ [pp_27_2001](2001/pp_27_2001.txt) · 3 pages · 100.0%
+- ✅ [pp_28_2001](2001/pp_28_2001.txt) · 15 pages · 99.7%
+- ✅ [pp_29_2001](2001/pp_29_2001.txt) · 8 pages · 99.5%
+- ✅ [pp_30_2001](2001/pp_30_2001.txt) · 3 pages · 99.8%
+- ✅ [pp_31_2001](2001/pp_31_2001.txt) · 4 pages · 99.7%
+- ✅ [pp_32_2001](2001/pp_32_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_33_2001](2001/pp_33_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_34_2001](2001/pp_34_2001.txt) · 3 pages · 100.0%
+- ✅ [pp_35_2001](2001/pp_35_2001.txt) · 3 pages · 100.0%
+- ✅ [pp_36_2001](2001/pp_36_2001.txt) · 3 pages · 100.0%
+- ✅ [pp_37_2001](2001/pp_37_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_38_2001](2001/pp_38_2001.txt) · 5 pages · 100.0%
+- ✅ [pp_39_2001](2001/pp_39_2001.txt) · 21 pages · 99.8%
+- ✅ [pp_40_2001](2001/pp_40_2001.txt) · 5 pages · 99.7%
+- ✅ [pp_41_2001](2001/pp_41_2001.txt) · 6 pages · 99.9%
+- ✅ [pp_42_2001](2001/pp_42_2001.txt) · 5 pages · 99.8%
+- ✅ [pp_43_2001](2001/pp_43_2001.txt) · 4 pages · 99.8%
+- ✅ [pp_44_2001](2001/pp_44_2001.txt) · 5 pages · 99.8%
+- ✅ [pp_45_2001](2001/pp_45_2001.txt) · 7 pages · 100.0%
+- ✅ [pp_46_2001](2001/pp_46_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_47_2001](2001/pp_47_2001.txt) · 8 pages · 100.0%
+- ✅ [pp_48_2001](2001/pp_48_2001.txt) · 6 pages · 98.5%
+- ✅ [pp_49_2001](2001/pp_49_2001.txt) · 3 pages · 100.0%
+- ✅ [pp_50_2001](2001/pp_50_2001.txt) · 23 pages · 100.0%
+- ✅ [pp_51_2001](2001/pp_51_2001.txt) · 8 pages · 99.6%
+- ✅ [pp_52_2001](2001/pp_52_2001.txt) · 17 pages · 100.0%
+- ✅ [pp_53_2001](2001/pp_53_2001.txt) · 4 pages · 98.4%
+- ✅ [pp_54_2001](2001/pp_54_2001.txt) · 7 pages · 99.0%
+- ✅ [pp_55_2001](2001/pp_55_2001.txt) · 9 pages · 98.2%
+- ✅ [pp_56_2001](2001/pp_56_2001.txt) · 17 pages · 99.8%
+- ✅ [pp_57_2001](2001/pp_57_2001.txt) · 11 pages · 96.9%
+- ✅ [pp_58_2001](2001/pp_58_2001.txt) · 11 pages · 99.3%
+- ✅ [pp_59_2001](2001/pp_59_2001.txt) · 8 pages · 97.2%
+- ✅ [pp_60_2001](2001/pp_60_2001.txt) · 8 pages · 99.9%
+- ✅ [pp_61_2001](2001/pp_61_2001.txt) · 4 pages · 99.7%
+- ✅ [pp_62_2001](2001/pp_62_2001.txt) · 4 pages · 99.8%
+- ✅ [pp_63_2001](2001/pp_63_2001.txt) · 8 pages · 99.7%
+- ✅ [pp_64_2001](2001/pp_64_2001.txt) · 8 pages · 100.0%
+- ✅ [pp_65_2001](2001/pp_65_2001.txt) · 49 pages · 99.8%
+- ✅ [pp_66_2001](2001/pp_66_2001.txt) · 20 pages · 99.8%
+- ✅ [pp_67_2001](2001/pp_67_2001.txt) · 4 pages · 98.7%
+- ✅ [pp_68_2001](2001/pp_68_2001.txt) · 5 pages · 99.8%
+- ✅ [pp_69_2001](2001/pp_69_2001.txt) · 72 pages · 99.7%
+- ✅ [pp_70_2001](2001/pp_70_2001.txt) · 56 pages · 98.6%
+- ✅ [pp_71_2001](2001/pp_71_2001.txt) · 2 pages · 100.0%
+- ✅ [pp_72_2001](2001/pp_72_2001.txt) · 5 pages · 100.0%
+- ✅ [pp_73_2001](2001/pp_73_2001.txt) · 2 pages · 100.0%
+- ✅ [pp_74_2001](2001/pp_74_2001.txt) · 34 pages · 99.4%
+- ✅ [pp_75_2001](2001/pp_75_2001.txt) · 32 pages · 99.8%
+- ✅ [pp_76_2001](2001/pp_76_2001.txt) · 39 pages · 99.7%
+- ✅ [pp_77_2001](2001/pp_77_2001.txt) · 46 pages · 99.6%
+- ✅ [pp_78_2001](2001/pp_78_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_79_2001](2001/pp_79_2001.txt) · 4 pages · 99.2%
+- ✅ [pp_80_2001](2001/pp_80_2001.txt) · 4 pages · 100.0%
+- ✅ [pp_81_2001](2001/pp_81_2001.txt) · 22 pages · 99.5%
+- ✅ [pp_82_2001](2001/pp_82_2001.txt) · 41 pages · 99.3%
+- ✅ [pp_83_2001](2001/pp_83_2001.txt) · 5 pages · 99.8%
+- ✅ [pp_84_2001](2001/pp_84_2001.txt) · 9 pages · 99.3%
+- ✅ [pp_85_2001](2001/pp_85_2001.txt) · 6 pages · 100.0%
+
+## 2000 (70)
+
+- ✅ [pp_1_2000](2000/pp_1_2000.txt) · 6 pages · 99.4%
+- ✅ [pp_10_2000](2000/pp_10_2000.txt) · 13 pages · 99.7%
+- ✅ [pp_11_2000](2000/pp_11_2000.txt) · 4 pages · 97.5%
+- ✅ [pp_12_2000](2000/pp_12_2000.txt) · 14 pages · 99.2%
+- ✅ [pp_13_2000](2000/pp_13_2000.txt) · 6 pages · 99.6%
+- ✅ [pp_14_2000](2000/pp_14_2000.txt) · 7 pages · 98.9%
+- 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%
+- ✅ [pp_16_2000](2000/pp_16_2000.txt) · 4 pages · 100.0%
+- ✅ [pp_17_2000](2000/pp_17_2000.txt) · 5 pages · 99.8%
+- ✅ [pp_18_2000](2000/pp_18_2000.txt) · 7 pages · 99.7%
+- ✅ [pp_19_2000](2000/pp_19_2000.txt) · 13 pages · 99.9%
+- ✅ [pp_20_2000](2000/pp_20_2000.txt) · 7 pages · 98.0%
+- ✅ [pp_21_2000](2000/pp_21_2000.txt) · 5 pages · 98.1%
+- ✅ [pp_22_2000](2000/pp_22_2000.txt) · 4 pages · 98.9%
+- ✅ [pp_100_2000](2000/pp_100_2000.txt) · 17 pages · 99.0%
+- ✅ [pp_101_2000](2000/pp_101_2000.txt) · 21 pages · 93.4%
+- ✅ [pp_102_2000](2000/pp_102_2000.txt) · 22 pages · 97.2%
+- ✅ [pp_103_2000](2000/pp_103_2000.txt) · 24 pages · 97.7%
+- ✅ [pp_104_2000](2000/pp_104_2000.txt) · 12 pages · 99.7%
+- ✅ [pp_105_2000](2000/pp_105_2000.txt) · 32 pages · 99.4%
+- ✅ [pp_106_2000](2000/pp_106_2000.txt) · 13 pages · 99.7%
+- ✅ [pp_107_2000](2000/pp_107_2000.txt) · 18 pages · 99.7%
+- ✅ [pp_108_2000](2000/pp_108_2000.txt) · 18 pages · 99.4%
+- ✅ [pp_109_2000](2000/pp_109_2000.txt) · 11 pages · 99.7%
+- ✅ [pp_110_2000](2000/pp_110_2000.txt) · 15 pages · 99.6%
+- ✅ [pp_111_2000](2000/pp_111_2000.txt) · 3 pages · 100.0%
+- ✅ [pp_112_2000](2000/pp_112_2000.txt) · 7 pages · 99.9%
+- ✅ [pp_113_2000](2000/pp_113_2000.txt) · 5 pages · 100.0%
+- ✅ [pp_114_2000](2000/pp_114_2000.txt) · 2 pages · 100.0%
+- ✅ [pp_115_2000](2000/pp_115_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_116_2000](2000/pp_116_2000.txt) · 21 pages · 99.3%
+- ✅ [pp_117_2000](2000/pp_117_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_118_2000](2000/pp_118_2000.txt) · 21 pages · 99.9%
+- ✅ [pp_119_2000](2000/pp_119_2000.txt) · 20 pages · 99.7%
+- ✅ [pp_120_2000](2000/pp_120_2000.txt) · 20 pages · 99.6%
+- ✅ [pp_121_2000](2000/pp_121_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_122_2000](2000/pp_122_2000.txt) · 21 pages · 99.6%
+- ✅ [pp_123_2000](2000/pp_123_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_124_2000](2000/pp_124_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_125_2000](2000/pp_125_2000.txt) · 21 pages · 99.4%
+- ✅ [pp_126_2000](2000/pp_126_2000.txt) · 21 pages · 99.9%
+- ✅ [pp_127_2000](2000/pp_127_2000.txt) · 21 pages · 99.9%
+- ✅ [pp_128_2000](2000/pp_128_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_129_2000](2000/pp_129_2000.txt) · 16 pages · 99.8%
+- ✅ [pp_130_2000](2000/pp_130_2000.txt) · 6 pages · 99.2%
+- ✅ [pp_131_2000](2000/pp_131_2000.txt) · 10 pages · 99.9%
+- ✅ [pp_132_2000](2000/pp_132_2000.txt) · 5 pages · 100.0%
+- ✅ [pp_133_2000](2000/pp_133_2000.txt) · 24 pages · 99.6%
+- ✅ [pp_134_2000](2000/pp_134_2000.txt) · 7 pages · 99.5%
+- ✅ [pp_135_2000](2000/pp_135_2000.txt) · 12 pages · 99.9%
+- ✅ [pp_136_2000](2000/pp_136_2000.txt) · 6 pages · 99.6%
+- ✅ [pp_137_2000](2000/pp_137_2000.txt) · 15 pages · 99.8%
+- ✅ [pp_138_2000](2000/pp_138_2000.txt) · 17 pages · 99.9%
+- ✅ [pp_139_2000](2000/pp_139_2000.txt) · 9 pages · 99.8%
+- ✅ [pp_140_2000](2000/pp_140_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_141_2000](2000/pp_141_2000.txt) · 9 pages · 96.7%
+- ✅ [pp_142_2000](2000/pp_142_2000.txt) · 6 pages · 98.9%
+- ✅ [pp_143_2000](2000/pp_143_2000.txt) · 23 pages · 99.8%
+- ✅ [pp_144_2000](2000/pp_144_2000.txt) · 9 pages · 99.8%
+- ✅ [pp_145_2000](2000/pp_145_2000.txt) · 10 pages · 99.5%
+- ✅ [pp_146_2000](2000/pp_146_2000.txt) · 5 pages · 99.6%
+- ✅ [pp_147_2000](2000/pp_147_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_148_2000](2000/pp_148_2000.txt) · 8 pages · 99.5%
+- ✅ [pp_149_2000](2000/pp_149_2000.txt) · 6 pages · 99.7%
+- ✅ [pp_150_2000](2000/pp_150_2000.txt) · 21 pages · 99.7%
+- ✅ [pp_151_2000](2000/pp_151_2000.txt) · 28 pages · 99.8%
+- ✅ [pp_152_2000](2000/pp_152_2000.txt) · 21 pages · 99.9%
+- ✅ [pp_153_2000](2000/pp_153_2000.txt) · 24 pages · 99.3%
+- ✅ [pp_154_2000](2000/pp_154_2000.txt) · 25 pages · 99.6%
+- ✅ [pp_155_2000](2000/pp_155_2000.txt) · 30 pages · 99.7%

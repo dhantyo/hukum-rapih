@@ -1,9 +1,9 @@
 # UU: stored texts
 
-1,975 of 2,053 files read: ✅ 1,924 · 🟡 49 · 🔴 2 · ⛔ 0.
+2,053 of 2,053 files read: ✅ 2,000 · 🟡 51 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (51)
+## To read again (53)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
@@ -14,11 +14,13 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_3_2022_2](2022/uu_3_2022_2.txt) · 1 pages · 82.5%: 82% of the words are known
 - 🟡 [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 84.7%: 85% of the words are known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 70% of its words known; page 45: under 
 - 🟡 [uu_1_2021_4](2021/uu_1_2021_4.txt) · 928 pages · 85.1%: 85% of the words are known; page 41: under 70% of its words known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 
+- 🟡 [uu_39_1947](1947/uu_39_1947.txt) · 3 pages · 85.9%: 86% of the words are known
 - 🟡 [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 85.9%: 86% of the words are known; page 333: under 70% of its words known; page 334: under 70% of its words known; page 336: under 70% of its words known; page 417: un
 - 🟡 [uu_9_1957_2](1957/uu_9_1957_2.txt) · 1 pages · 87.5%: 88% of the words are known
 - 🟡 [uu_3_2021_3](2021/uu_3_2021_3.txt) · 512 pages · 87.7%: 88% of the words are known; page 220: under 70% of its words known; page 221: under 70% of its words known; page 222: under 70% of its words known; page 223: un
 - 🟡 [uu_7_2017_6](2017/uu_7_2017_6.txt) · 18 pages · 88.6%: 89% of the words are known
 - 🟡 [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 88.8%: 89% of the words are known; page 6: under 70% of its words known
+- 🟡 [uu_40_1947](1947/uu_40_1947.txt) · 3 pages · 89.6%: 90% of the words are known
 - 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 89.9%: 90% of the words are known; page 16: under 70% of its words known; page 39: under 70% of its words known; page 51: under 70% of its words known; page 158: under
 - 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 90.1%: page 65: under 70% of its words known; page 67: under 70% of its words known; page 190: under 70% of its words known; page 308: under 70% of its words known; pa
 - 🟡 [uu_15_2025_4](2025/uu_15_2025_4.txt) · 104 pages · 90.5%: page 73: under 70% of its words known
@@ -2244,10 +2246,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_11_1949](1949/uu_11_1949.txt) · 3 pages · 97.3%
 - ✅ [uu_12_1949](1949/uu_12_1949.txt) · 7 pages · 99.5%
 
-## 1948 (22)
+## 1948 (35)
 
 - ✅ [uu_1_1948](1948/uu_1_1948.txt) · 1 pages · 99.0%
 - ✅ [uu_2_1948](1948/uu_2_1948.txt) · 4 pages · 90.6%
+- ✅ [uu_3_1948](1948/uu_3_1948.txt) · 10 pages · 98.3%
+- ✅ [uu_4_1948](1948/uu_4_1948.txt) · 2 pages · 97.0%
+- ✅ [uu_5_1948](1948/uu_5_1948.txt) · 2 pages · 98.9%
+- ✅ [uu_6_1948](1948/uu_6_1948.txt) · 2 pages · 100.0%
+- ✅ [uu_7_1948](1948/uu_7_1948.txt) · 2 pages · 100.0%
+- ✅ [uu_8_1948](1948/uu_8_1948.txt) · 4 pages · 99.1%
+- ✅ [uu_9_1948](1948/uu_9_1948.txt) · 4 pages · 98.7%
 - ✅ [uu_10_1948](1948/uu_10_1948.txt) · 2 pages · 97.1%
 - ✅ [uu_11_1948](1948/uu_11_1948.txt) · 1 pages · 99.4%
 - ✅ [uu_12_1948](1948/uu_12_1948.txt) · 10 pages · 99.1%
@@ -2268,3 +2277,83 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_27_1948](1948/uu_27_1948.txt) · 17 pages · 99.4%
 - ✅ [uu_28_1948](1948/uu_28_1948.txt) · 5 pages · 98.9%
 - ✅ [uu_29_1948](1948/uu_29_1948.txt) · 8 pages · 98.3%
+- ✅ [uu_30_1948](1948/uu_30_1948.txt) · 2 pages · 97.7%
+- ✅ [uu_31_1948](1948/uu_31_1948.txt) · 2 pages · 96.2%
+- ✅ [uu_32_1948](1948/uu_32_1948.txt) · 2 pages · 99.6%
+- ✅ [uu_33_1948](1948/uu_33_1948.txt) · 2 pages · 98.9%
+- ✅ [uu_34_1948](1948/uu_34_1948.txt) · 2 pages · 98.7%
+- ✅ [uu_35_1948](1948/uu_35_1948.txt) · 3 pages · 96.1%
+
+## 1947 (41)
+
+- ✅ [uu_1_1947](1947/uu_1_1947.txt) · 2 pages · 100.0%
+- ✅ [uu_2_1947](1947/uu_2_1947.txt) · 2 pages · 100.0%
+- ✅ [uu_3_1947](1947/uu_3_1947.txt) · 1 pages · 100.0%
+- ✅ [uu_4_1947](1947/uu_4_1947.txt) · 1 pages · 94.1%
+- ✅ [uu_5_1947](1947/uu_5_1947.txt) · 2 pages · 96.4%
+- ✅ [uu_6_1947](1947/uu_6_1947.txt) · 3 pages · 100.0%
+- ✅ [uu_7_1947](1947/uu_7_1947.txt) · 4 pages · 98.8%
+- ✅ [uu_8_1947](1947/uu_8_1947.txt) · 2 pages · 99.2%
+- ✅ [uu_9_1947](1947/uu_9_1947.txt) · 2 pages · 92.3%
+- ✅ [uu_10_1947](1947/uu_10_1947.txt) · 2 pages · 99.1%
+- ✅ [uu_11_1947](1947/uu_11_1947.txt) · 4 pages · 99.6%
+- ✅ [uu_12_1947](1947/uu_12_1947.txt) · 3 pages · 99.1%
+- ✅ [uu_13_1947](1947/uu_13_1947.txt) · 3 pages · 99.6%
+- ✅ [uu_14_1947](1947/uu_14_1947.txt) · 7 pages · 99.3%
+- ✅ [uu_15_1947](1947/uu_15_1947.txt) · 1 pages · 99.5%
+- ✅ [uu_16_1947](1947/uu_16_1947.txt) · 11 pages · 97.1%
+- ✅ [uu_17_1947](1947/uu_17_1947.txt) · 9 pages · 95.0%
+- ✅ [uu_18_1947](1947/uu_18_1947.txt) · 2 pages · 100.0%
+- ✅ [uu_19_1947](1947/uu_19_1947.txt) · 3 pages · 100.0%
+- ✅ [uu_20_1947](1947/uu_20_1947.txt) · 7 pages · 99.6%
+- ✅ [uu_21_1947](1947/uu_21_1947.txt) · 5 pages · 98.4%
+- ✅ [uu_22_1947](1947/uu_22_1947.txt) · 2 pages · 99.1%
+- ✅ [uu_23_1947](1947/uu_23_1947.txt) · 4 pages · 95.4%
+- ✅ [uu_24_1947](1947/uu_24_1947.txt) · 1 pages · 91.5%
+- ✅ [uu_25_1947](1947/uu_25_1947.txt) · 1 pages · 93.2%
+- ✅ [uu_26_1947](1947/uu_26_1947.txt) · 1 pages · 91.6%
+- ✅ [uu_27_1947](1947/uu_27_1947.txt) · 1 pages · 96.4%
+- ✅ [uu_28_1947](1947/uu_28_1947.txt) · 14 pages · 99.0%
+- ✅ [uu_29_1947](1947/uu_29_1947.txt) · 4 pages · 98.3%
+- ✅ [uu_30_1947](1947/uu_30_1947.txt) · 1 pages · 100.0%
+- ✅ [uu_31_1947](1947/uu_31_1947.txt) · 2 pages · 99.5%
+- ✅ [uu_32_1947](1947/uu_32_1947.txt) · 6 pages · 99.3%
+- ✅ [uu_33_1947](1947/uu_33_1947.txt) · 20 pages · 99.3%
+- ✅ [uu_34_1947](1947/uu_34_1947.txt) · 2 pages · 99.5%
+- ✅ [uu_35_1947](1947/uu_35_1947.txt) · 1 pages · 100.0%
+- ✅ [uu_36_1947](1947/uu_36_1947.txt) · 2 pages · 99.8%
+- ✅ [uu_37_1947](1947/uu_37_1947.txt) · 2 pages · 100.0%
+- ✅ [uu_38_1947](1947/uu_38_1947.txt) · 4 pages · 98.5%
+- 🟡 [uu_39_1947](1947/uu_39_1947.txt) · 3 pages · 85.9%
+- 🟡 [uu_40_1947](1947/uu_40_1947.txt) · 3 pages · 89.6%
+- ✅ [uu_41_1947](1947/uu_41_1947.txt) · 2 pages · 91.9%
+
+## 1946 (23)
+
+- ✅ [uu_1_1946](1946/uu_1_1946.txt) · 10 pages · 95.7%
+- ✅ [uu_2_1946](1946/uu_2_1946.txt) · 2 pages · 96.7%
+- ✅ [uu_3_1946](1946/uu_3_1946.txt) · 6 pages · 98.8%
+- ✅ [uu_4_1946](1946/uu_4_1946.txt) · 3 pages · 98.8%
+- ✅ [uu_5_1946](1946/uu_5_1946.txt) · 3 pages · 99.3%
+- ✅ [uu_6_1946](1946/uu_6_1946.txt) · 6 pages · 99.9%
+- ✅ [uu_7_1946](1946/uu_7_1946.txt) · 5 pages · 99.7%
+- ✅ [uu_8_1946](1946/uu_8_1946.txt) · 3 pages · 98.9%
+- ✅ [uu_9_1946](1946/uu_9_1946.txt) · 2 pages · 100.0%
+- ✅ [uu_10_1946](1946/uu_10_1946.txt) · 2 pages · 100.0%
+- ✅ [uu_11_1946](1946/uu_11_1946.txt) · 2 pages · 98.5%
+- ✅ [uu_12_1946](1946/uu_12_1946.txt) · 5 pages · 99.1%
+- ✅ [uu_13_1946](1946/uu_13_1946.txt) · 1 pages · 97.5%
+- ✅ [uu_14_1946](1946/uu_14_1946.txt) · 1 pages · 99.5%
+- ✅ [uu_15_1946](1946/uu_15_1946.txt) · 2 pages · 100.0%
+- ✅ [uu_16_1946](1946/uu_16_1946.txt) · 1 pages · 100.0%
+- ✅ [uu_17_1946](1946/uu_17_1946.txt) · 1 pages · 100.0%
+- ✅ [uu_19_1946](1946/uu_19_1946.txt) · 3 pages · 100.0%
+- ✅ [uu_20_1946](1946/uu_20_1946.txt) · 2 pages · 100.0%
+- ✅ [uu_21_1946](1946/uu_21_1946.txt) · 2 pages · 100.0%
+- ✅ [uu_22_1946](1946/uu_22_1946.txt) · 5 pages · 98.8%
+- ✅ [uu_23_1946](1946/uu_23_1946.txt) · 1 pages · 100.0%
+- ✅ [uu_24_1946](1946/uu_24_1946.txt) · 1 pages · 100.0%
+
+## 1945 (1)
+
+- ✅ [uu_1_1945](1945/uu_1_1945.txt) · 11 pages · 91.1%
