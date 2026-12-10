@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,425 of 2,457 files read: ✅ 2,301 · 🟡 124 · 🔴 0 · ⛔ 0.
+2,450 of 2,457 files read: ✅ 2,325 · 🟡 125 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (124)
+## To read again (125)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -32,6 +32,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%: 89% of the words are known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 70% of its words known
 - 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_8](2025/pp_28_2025_8.txt) · 800 pages · 89.2%: 89% of the words are known
+- 🟡 [pp_43_1995](1995/pp_43_1995.txt) · 13 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_6](2025/pp_28_2025_6.txt) · 189 pages · 89.5%: 90% of the words are known; page 171: under 70% of its words known
 - 🟡 [pp_29_2012_2](2012/pp_29_2012_2.txt) · 1 pages · 89.5%: 90% of the words are known
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
@@ -2625,9 +2626,11 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_73_1996](1996/pp_73_1996.txt) · 6 pages · 99.8%
 - ✅ [pp_74_1996](1996/pp_74_1996.txt) · 10 pages · 99.9%
 
-## 1995 (14)
+## 1995 (39)
 
 - ✅ [pp_1_1995](1995/pp_1_1995.txt) · 4 pages · 100.0%
+- ✅ [pp_2_1995](1995/pp_2_1995.txt) · 16 pages · 91.0%
+- ✅ [pp_3_1995](1995/pp_3_1995.txt) · 11 pages · 94.5%
 - ✅ [pp_10_1995](1995/pp_10_1995.txt) · 33 pages · 97.7%
 - ✅ [pp_11_1995](1995/pp_11_1995.txt) · 4 pages · 99.8%
 - ✅ [pp_12_1995](1995/pp_12_1995.txt) · 22 pages · 100.0%
@@ -2641,3 +2644,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_20_1995](1995/pp_20_1995.txt) · 6 pages · 99.8%
 - ✅ [pp_21_1995](1995/pp_21_1995.txt) · 5 pages · 99.6%
 - ✅ [pp_22_1995](1995/pp_22_1995.txt) · 5 pages · 96.7%
+- ✅ [pp_23_1995](1995/pp_23_1995.txt) · 5 pages · 95.0%
+- ✅ [pp_24_1995](1995/pp_24_1995.txt) · 6 pages · 99.6%
+- ✅ [pp_25_1995](1995/pp_25_1995.txt) · 19 pages · 99.3%
+- ✅ [pp_26_1995](1995/pp_26_1995.txt) · 5 pages · 98.9%
+- ✅ [pp_27_1995](1995/pp_27_1995.txt) · 6 pages · 98.7%
+- ✅ [pp_28_1995](1995/pp_28_1995.txt) · 13 pages · 93.9%
+- ✅ [pp_29_1995](1995/pp_29_1995.txt) · 7 pages · 90.9%
+- ✅ [pp_30_1995](1995/pp_30_1995.txt) · 7 pages · 99.7%
+- ✅ [pp_31_1995](1995/pp_31_1995.txt) · 31 pages · 100.0%
+- ✅ [pp_32_1995](1995/pp_32_1995.txt) · 31 pages · 99.9%
+- ✅ [pp_33_1995](1995/pp_33_1995.txt) · 18 pages · 93.9%
+- ✅ [pp_34_1995](1995/pp_34_1995.txt) · 7 pages · 98.4%
+- ✅ [pp_35_1995](1995/pp_35_1995.txt) · 6 pages · 99.3%
+- ✅ [pp_36_1995](1995/pp_36_1995.txt) · 5 pages · 100.0%
+- ✅ [pp_37_1995](1995/pp_37_1995.txt) · 9 pages · 94.0%
+- ✅ [pp_38_1995](1995/pp_38_1995.txt) · 5 pages · 98.5%
+- ✅ [pp_39_1995](1995/pp_39_1995.txt) · 18 pages · 99.9%
+- ✅ [pp_40_1995](1995/pp_40_1995.txt) · 49 pages · 99.8%
+- ✅ [pp_41_1995](1995/pp_41_1995.txt) · 16 pages · 92.1%
+- ✅ [pp_42_1995](1995/pp_42_1995.txt) · 5 pages · 100.0%
+- 🟡 [pp_43_1995](1995/pp_43_1995.txt) · 13 pages · 89.2%
+- ✅ [pp_44_1995](1995/pp_44_1995.txt) · 47 pages · 99.4%
+- ✅ [pp_45_1995](1995/pp_45_1995.txt) · 65 pages · 98.5%
