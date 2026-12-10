@@ -1,0 +1,24 @@
+id: perpres_69_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_69_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63578/Perpres%20Nomor%2069%20Tahun%202017.pdf
+sha256: bd28638d5c48f58ca235dd3ee6f61e9f640dfbbd138276b9e275eb3f3c5522e6
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 573
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

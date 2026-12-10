@@ -1,0 +1,24 @@
+id: perpres_76_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_76_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262332/Perpres%20Nomor%2076%20Tahun%202017.pdf
+sha256: c7bb5d0e0ee2ee9fd0d7c50adda5f043e97667bea1b5221738cb4800e06d09c3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 577
+  known: 0.976
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
