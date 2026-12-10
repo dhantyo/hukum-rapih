@@ -1,0 +1,38 @@
+id: perpres_190_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_190_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367250/Perpres%20Nomor%20190%20Tahun%202024.pdf
+sha256: 5d387dff25bb27d2adf096a05b761313768bbce657879b98afae3abb6fd626fa
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 43, 44]
+    6: [0, 1, 2, 41, 42]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 39, 40]
+    12: [0, 1, 2, 34, 35]
+    13: [0, 1, 2, 35, 36]
+    14: [0, 1, 2, 25]
+quality:
+  words: 2132
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

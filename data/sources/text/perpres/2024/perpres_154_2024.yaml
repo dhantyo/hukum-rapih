@@ -1,0 +1,41 @@
+id: perpres_154_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_154_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366947/Perpres%20Nomor%20154%20Tahun%202024.pdf
+sha256: 9ebfe4917c41e3959c4f16aa9299d8e575219d440343fc0ef49d5f4ce8723a6b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  edge_rows:
+    1: [1, 2, 36, 37]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 33, 34]
+    6: [0, 1, 2, 33, 34]
+    7: [0, 1, 2, 32, 33]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 36, 37]
+    11: [0, 1, 2, 33, 34]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 30, 31]
+    14: [0, 1, 2, 33, 34]
+    15: [0, 1, 2, 31, 32]
+    16: [0, 1, 2, 35, 36]
+    17: [0, 1, 2, 25]
+quality:
+  words: 2282
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

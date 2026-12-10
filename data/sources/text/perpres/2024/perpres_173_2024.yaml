@@ -1,0 +1,45 @@
+id: perpres_173_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_173_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367161/Perpres%20Nomor%20173%20Tahun%202024.pdf
+sha256: 143a6ae29f057f40b59f15f86a9a98cf6100d42b9ac2e2999bde43b2f95c9751
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 30, 31]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 39, 40]
+    8: [0, 1, 2, 37, 38]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 32, 33]
+    11: [0, 1, 2, 33, 34]
+    12: [0, 1, 2, 35, 36]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 36, 37]
+    15: [0, 1, 2, 36, 37]
+    16: [0, 1, 2, 33, 34]
+    17: [0, 1, 2, 35, 36]
+    18: [0, 1, 2, 33, 34]
+    19: [0, 1, 2, 36, 37]
+    20: [0, 1, 2, 32, 33]
+    21: [0, 1, 2, 25]
+quality:
+  words: 3003
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

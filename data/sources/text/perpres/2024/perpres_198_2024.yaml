@@ -1,0 +1,41 @@
+id: perpres_198_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_198_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367272/Perpres%20Nomor%20198%20Tahun%202024.pdf
+sha256: 99126c45a5dcadbaf20363163692956e494b72feea8989ee07967b0af1b5453a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 42, 43]
+    5: [0, 1, 2, 44, 45]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 42, 43]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 43, 44]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 36, 37]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 39, 40]
+    14: [0, 1, 2, 41, 42]
+    15: [0, 1, 2, 42, 43]
+    16: [0, 1, 2, 28, 29]
+    17: [0, 1, 2, 25]
+quality:
+  words: 2740
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

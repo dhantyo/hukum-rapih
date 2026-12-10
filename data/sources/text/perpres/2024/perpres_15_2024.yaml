@@ -1,0 +1,39 @@
+id: perpres_15_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_15_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336091/Perpres%20Nomor%2015%20Tahun%202024.pdf
+sha256: 7dd3dcafca833b7c8e8a9859d7918aa90b0c4602db92517ef6be1159f155d821
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 45, 46]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 41, 42]
+    10: [0, 1, 2, 43, 44]
+    11: [0, 1, 2, 44, 45]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 41, 42]
+    14: [0, 1, 2, 44, 45]
+    15: [0, 1, 2, 25]
+quality:
+  words: 2486
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
