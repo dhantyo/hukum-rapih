@@ -1,12 +1,13 @@
 # PP: stored texts
 
-1,825 of 2,457 files read: ✅ 1,719 · 🟡 106 · 🔴 0 · ⛔ 0.
+1,850 of 2,457 files read: ✅ 1,743 · 🟡 107 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (106)
+## To read again (107)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
+- 🟡 [pp_38_2002](2002/pp_38_2002.txt) · 55 pages · 82.8%: 83% of the words are known; page 16: under 70% of its words known; page 18: under 70% of its words known; page 20: under 70% of its words known; page 22: under 
 - 🟡 [pp_10_2002](2002/pp_10_2002.txt) · 21 pages · 84.1%: 84% of the words are known
 - 🟡 [pp_10_2012](2012/pp_10_2012.txt) · 21 pages · 84.1%: 84% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
@@ -1977,10 +1978,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_63_2003](2003/pp_63_2003.txt) · 5 pages · 100.0%
 - ✅ [pp_64_2003](2003/pp_64_2003.txt) · 3 pages · 99.8%
 
-## 2002 (23)
+## 2002 (48)
 
 - ✅ [pp_1_2002](2002/pp_1_2002.txt) · 5 pages · 99.5%
 - ✅ [pp_2_2002](2002/pp_2_2002.txt) · 8 pages · 99.5%
+- ✅ [pp_3_2002](2002/pp_3_2002.txt) · 8 pages · 100.0%
+- ✅ [pp_4_2002](2002/pp_4_2002.txt) · 4 pages · 100.0%
 - 🟡 [pp_10_2002](2002/pp_10_2002.txt) · 21 pages · 84.1%
 - ✅ [pp_11_2002](2002/pp_11_2002.txt) · 12 pages · 99.9%
 - ✅ [pp_12_2002](2002/pp_12_2002.txt) · 12 pages · 99.9%
@@ -2002,3 +2005,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_28_2002](2002/pp_28_2002.txt) · 4 pages · 99.9%
 - ✅ [pp_29_2002](2002/pp_29_2002.txt) · 4 pages · 99.5%
 - ✅ [pp_30_2002](2002/pp_30_2002.txt) · 4 pages · 99.0%
+- ✅ [pp_31_2002](2002/pp_31_2002.txt) · 25 pages · 99.9%
+- ✅ [pp_32_2002](2002/pp_32_2002.txt) · 4 pages · 99.5%
+- ✅ [pp_33_2002](2002/pp_33_2002.txt) · 5 pages · 99.4%
+- ✅ [pp_34_2002](2002/pp_34_2002.txt) · 88 pages · 99.4%
+- ✅ [pp_35_2002](2002/pp_35_2002.txt) · 23 pages · 97.7%
+- ✅ [pp_36_2002](2002/pp_36_2002.txt) · 13 pages · 99.8%
+- ✅ [pp_37_2002](2002/pp_37_2002.txt) · 23 pages · 98.6%
+- 🟡 [pp_38_2002](2002/pp_38_2002.txt) · 55 pages · 82.8%
+- ✅ [pp_39_2002](2002/pp_39_2002.txt) · 5 pages · 99.5%
+- ✅ [pp_40_2002](2002/pp_40_2002.txt) · 6 pages · 99.6%
+- ✅ [pp_41_2002](2002/pp_41_2002.txt) · 19 pages · 99.8%
+- ✅ [pp_42_2002](2002/pp_42_2002.txt) · 16 pages · 99.8%
+- ✅ [pp_43_2002](2002/pp_43_2002.txt) · 9 pages · 99.5%
+- ✅ [pp_44_2002](2002/pp_44_2002.txt) · 7 pages · 99.3%
+- ✅ [pp_45_2002](2002/pp_45_2002.txt) · 8 pages · 94.1%
+- ✅ [pp_46_2002](2002/pp_46_2002.txt) · 31 pages · 94.4%
+- ✅ [pp_47_2002](2002/pp_47_2002.txt) · 3 pages · 98.9%
+- ✅ [pp_48_2002](2002/pp_48_2002.txt) · 4 pages · 99.3%
+- ✅ [pp_49_2002](2002/pp_49_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_50_2002](2002/pp_50_2002.txt) · 4 pages · 99.8%
+- ✅ [pp_51_2002](2002/pp_51_2002.txt) · 77 pages · 99.2%
+- ✅ [pp_52_2002](2002/pp_52_2002.txt) · 5 pages · 95.0%
+- ✅ [pp_53_2002](2002/pp_53_2002.txt) · 11 pages · 97.4%
