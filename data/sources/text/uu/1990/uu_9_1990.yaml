@@ -1,0 +1,33 @@
+id: uu_9_1990
+jenis: uu
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-1990/uu_9_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35462/UU%20Nomor%209%20Tahun%201990.pdf
+sha256: 57ce08138563cfded6903c749ff6908ac90426aeaff0bacccb399e3c66f2e875
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4347
+  known: 0.666
+  low_pages: [4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  blank_pages: [27]
+  languages: {}
+verdict: bad
+problems: [67% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
+  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70%
+    of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
+  'page 21: under 70% of its words known', 'page 22: under 70% of its words known', 'page 23: under 70%
+    of its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
+  'page 27: a picture and no text']

@@ -1,9 +1,9 @@
 # PP: stored texts
 
-725 of 2,457 files read: ✅ 673 · 🟡 52 · 🔴 0 · ⛔ 0.
+875 of 2,457 files read: ✅ 821 · 🟡 54 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (52)
+## To read again (54)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
@@ -23,6 +23,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_46_2023](2023/pp_46_2023.txt) · 355 pages · 93.3%: page 27: under 70% of its words known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page
 - 🟡 [pp_64_2019_2](2019/pp_64_2019_2.txt) · 241 pages · 93.3%: page 173: under 70% of its words known
+- 🟡 [pp_35_2016](2016/pp_35_2016.txt) · 313 pages · 93.9%: page 204: under 70% of its words known
 - 🟡 [pp_43_2023](2023/pp_43_2023.txt) · 93 pages · 94.2%: page 22: under 70% of its words known; page 25: under 70% of its words known; page 28: under 70% of its words known; page 73: under 70% of its words known; page
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 94.8%: page 63: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 94.9%: page 10: under 70% of its words known
@@ -51,6 +52,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_43_2018](2018/pp_43_2018.txt) · 26 pages · 99.6%: page 25: a picture and no text
 - 🟡 [pp_19_2019_5](2019/pp_19_2019_5.txt) · 72 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_23_2018](2018/pp_23_2018.txt) · 21 pages · 99.7%: page 20: a picture and no text
+- 🟡 [pp_34_2016](2016/pp_34_2016.txt) · 26 pages · 99.7%: page 5: a picture and no text
 - 🟡 [pp_9_2024_5](2024/pp_9_2024_5.txt) · 72 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_9](2024/pp_9_2024_9.txt) · 63 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_19_2019_4](2019/pp_19_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
@@ -761,13 +763,18 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_59_2018](2018/pp_59_2018.txt) · 38 pages · 98.8%
 - ✅ [pp_60_2018](2018/pp_60_2018.txt) · 9 pages · 99.6%
 
-## 2017 (49)
+## 2017 (68)
 
 - ✅ [pp_1_2017](2017/pp_1_2017.txt) · 11 pages · 98.7%
 - ✅ [pp_2_2017](2017/pp_2_2017.txt) · 44 pages · 99.3%
 - ✅ [pp_2_2017_2](2017/pp_2_2017_2.txt) · 22 pages · 99.6%
 - ✅ [pp_3_2017](2017/pp_3_2017.txt) · 66 pages · 99.2%
 - ✅ [pp_4_2017](2017/pp_4_2017.txt) · 10 pages · 98.9%
+- ✅ [pp_5_2017](2017/pp_5_2017.txt) · 10 pages · 96.2%
+- ✅ [pp_6_2017](2017/pp_6_2017.txt) · 34 pages · 99.3%
+- ✅ [pp_7_2017](2017/pp_7_2017.txt) · 84 pages · 97.6%
+- ✅ [pp_8_2017](2017/pp_8_2017.txt) · 14 pages · 99.0%
+- ✅ [pp_9_2017](2017/pp_9_2017.txt) · 25 pages · 97.7%
 - ✅ [pp_10_2017](2017/pp_10_2017.txt) · 4 pages · 99.4%
 - ✅ [pp_11_2017](2017/pp_11_2017.txt) · 253 pages · 97.7%
 - ✅ [pp_12_2017](2017/pp_12_2017.txt) · 80 pages · 96.2%
@@ -812,3 +819,154 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_51_2017](2017/pp_51_2017.txt) · 7 pages · 99.8%
 - ✅ [pp_52_2017](2017/pp_52_2017.txt) · 38 pages · 97.8%
 - ✅ [pp_53_2017](2017/pp_53_2017.txt) · 27 pages · 99.9%
+- ✅ [pp_53_2017_2](2017/pp_53_2017_2.txt) · 12 pages · 99.4%
+- ✅ [pp_54_2017](2017/pp_54_2017.txt) · 109 pages · 99.2%
+- ✅ [pp_55_2017](2017/pp_55_2017.txt) · 4 pages · 100.0%
+- ✅ [pp_56_2017](2017/pp_56_2017.txt) · 4 pages · 100.0%
+- ✅ [pp_57_2017](2017/pp_57_2017.txt) · 4 pages · 100.0%
+- ✅ [pp_58_2017](2017/pp_58_2017.txt) · 4 pages · 100.0%
+- ✅ [pp_59_2017](2017/pp_59_2017.txt) · 5 pages · 100.0%
+- ✅ [pp_60_2017](2017/pp_60_2017.txt) · 18 pages · 99.5%
+- ✅ [pp_61_2017](2017/pp_61_2017.txt) · 7 pages · 95.8%
+- ✅ [pp_62_2017](2017/pp_62_2017.txt) · 4 pages · 97.8%
+- ✅ [pp_63_2017](2017/pp_63_2017.txt) · 4 pages · 99.3%
+- ✅ [pp_64_2017](2017/pp_64_2017.txt) · 8 pages · 97.1%
+- ✅ [pp_65_2017](2017/pp_65_2017.txt) · 4 pages · 99.2%
+- ✅ [pp_66_2017](2017/pp_66_2017.txt) · 6 pages · 98.7%
+
+## 2016 (101)
+
+- ✅ [pp_1_2016](2016/pp_1_2016.txt) · 24 pages · 99.9%
+- ✅ [pp_2_2016](2016/pp_2_2016.txt) · 11 pages · 99.5%
+- ✅ [pp_3_2016](2016/pp_3_2016.txt) · 8 pages · 99.8%
+- ✅ [pp_4_2016](2016/pp_4_2016.txt) · 9 pages · 99.7%
+- ✅ [pp_5_2016](2016/pp_5_2016.txt) · 23 pages · 96.4%
+- ✅ [pp_6_2016](2016/pp_6_2016.txt) · 8 pages · 99.3%
+- ✅ [pp_7_2016](2016/pp_7_2016.txt) · 6 pages · 100.0%
+- ✅ [pp_8_2016](2016/pp_8_2016.txt) · 12 pages · 98.7%
+- ✅ [pp_9_2016](2016/pp_9_2016.txt) · 46 pages · 95.9%
+- ✅ [pp_10_2016](2016/pp_10_2016.txt) · 4 pages · 100.0%
+- ✅ [pp_11_2016](2016/pp_11_2016.txt) · 28 pages · 99.1%
+- ✅ [pp_12_2016](2016/pp_12_2016.txt) · 14 pages · 96.9%
+- ✅ [pp_13_2016](2016/pp_13_2016.txt) · 62 pages · 99.8%
+- ✅ [pp_14_2016](2016/pp_14_2016.txt) · 112 pages · 99.5%
+- ✅ [pp_15_2016](2016/pp_15_2016.txt) · 20 pages · 97.6%
+- ✅ [pp_16_2016](2016/pp_16_2016.txt) · 125 pages · 94.7%
+- ✅ [pp_17_2016](2016/pp_17_2016.txt) · 22 pages · 92.7%
+- ✅ [pp_18_2016](2016/pp_18_2016.txt) · 242 pages · 99.3%
+- ✅ [pp_19_2016](2016/pp_19_2016.txt) · 15 pages · 100.0%
+- ✅ [pp_20_2016](2016/pp_20_2016.txt) · 11 pages · 100.0%
+- ✅ [pp_21_2016](2016/pp_21_2016.txt) · 8 pages · 98.2%
+- ✅ [pp_22_2016](2016/pp_22_2016.txt) · 8 pages · 98.3%
+- ✅ [pp_23_2016](2016/pp_23_2016.txt) · 14 pages · 99.9%
+- ✅ [pp_24_2016](2016/pp_24_2016.txt) · 20 pages · 99.7%
+- ✅ [pp_25_2016](2016/pp_25_2016.txt) · 6 pages · 93.9%
+- ✅ [pp_26_2016](2016/pp_26_2016.txt) · 7 pages · 99.5%
+- ✅ [pp_27_2016](2016/pp_27_2016.txt) · 9 pages · 97.4%
+- ✅ [pp_28_2016](2016/pp_28_2016.txt) · 11 pages · 99.9%
+- ✅ [pp_29_2016](2016/pp_29_2016.txt) · 6 pages · 99.5%
+- ✅ [pp_30_2016](2016/pp_30_2016.txt) · 9 pages · 95.6%
+- ✅ [pp_31_2016](2016/pp_31_2016.txt) · 8 pages · 96.9%
+- ✅ [pp_32_2016](2016/pp_32_2016.txt) · 379 pages · 99.7%
+- ✅ [pp_32_2016_2](2016/pp_32_2016_2.txt) · 2 pages · 99.6%
+- ✅ [pp_33_2016](2016/pp_33_2016.txt) · 60 pages · 98.5%
+- 🟡 [pp_34_2016](2016/pp_34_2016.txt) · 26 pages · 99.7%
+- 🟡 [pp_35_2016](2016/pp_35_2016.txt) · 313 pages · 93.9%
+- ✅ [pp_36_2016](2016/pp_36_2016.txt) · 4 pages · 99.5%
+- ✅ [pp_37_2016](2016/pp_37_2016.txt) · 4 pages · 98.7%
+- ✅ [pp_38_2016](2016/pp_38_2016.txt) · 34 pages · 97.3%
+- ✅ [pp_38_2016_2](2016/pp_38_2016_2.txt) · 14 pages · 98.2%
+- ✅ [pp_39_2016](2016/pp_39_2016.txt) · 12 pages · 99.4%
+- ✅ [pp_40_2016](2016/pp_40_2016.txt) · 8 pages · 96.7%
+- ✅ [pp_41_2016](2016/pp_41_2016.txt) · 7 pages · 99.6%
+- ✅ [pp_42_2016](2016/pp_42_2016.txt) · 3 pages · 99.0%
+- ✅ [pp_43_2016](2016/pp_43_2016.txt) · 4 pages · 98.2%
+- ✅ [pp_44_2016](2016/pp_44_2016.txt) · 3 pages · 99.2%
+- ✅ [pp_45_2016](2016/pp_45_2016.txt) · 59 pages · 99.4%
+- ✅ [pp_46_2016](2016/pp_46_2016.txt) · 34 pages · 97.2%
+- ✅ [pp_47_2016](2016/pp_47_2016.txt) · 26 pages · 99.4%
+- ✅ [pp_48_2016](2016/pp_48_2016.txt) · 42 pages · 99.6%
+- ✅ [pp_49_2016](2016/pp_49_2016.txt) · 10 pages · 99.2%
+- ✅ [pp_50_2016](2016/pp_50_2016.txt) · 3 pages · 98.4%
+- ✅ [pp_51_2016](2016/pp_51_2016.txt) · 4 pages · 99.4%
+- ✅ [pp_52_2016](2016/pp_52_2016.txt) · 7 pages · 96.8%
+- ✅ [pp_53_2016](2016/pp_53_2016.txt) · 6 pages · 97.2%
+- ✅ [pp_54_2016](2016/pp_54_2016.txt) · 12 pages · 99.7%
+- ✅ [pp_55_2016](2016/pp_55_2016.txt) · 43 pages · 99.4%
+- ✅ [pp_56_2016](2016/pp_56_2016.txt) · 11 pages · 99.2%
+- ✅ [pp_57_2016](2016/pp_57_2016.txt) · 23 pages · 98.8%
+- ✅ [pp_58_2016](2016/pp_58_2016.txt) · 35 pages · 99.2%
+- ✅ [pp_59_2016](2016/pp_59_2016.txt) · 23 pages · 99.8%
+- ✅ [pp_60_2016](2016/pp_60_2016.txt) · 22 pages · 98.1%
+- ✅ [pp_61_2016](2016/pp_61_2016.txt) · 7 pages · 97.8%
+- ✅ [pp_62_2016](2016/pp_62_2016.txt) · 4 pages · 98.7%
+- ✅ [pp_63_2016](2016/pp_63_2016.txt) · 23 pages · 99.2%
+- ✅ [pp_64_2016](2016/pp_64_2016.txt) · 20 pages · 98.8%
+- ✅ [pp_65_2016](2016/pp_65_2016.txt) · 3 pages · 99.1%
+- ✅ [pp_66_2016](2016/pp_66_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_67_2016](2016/pp_67_2016.txt) · 3 pages · 98.3%
+- ✅ [pp_68_2016](2016/pp_68_2016.txt) · 3 pages · 97.0%
+- ✅ [pp_69_2016](2016/pp_69_2016.txt) · 3 pages · 99.8%
+- ✅ [pp_70_2016](2016/pp_70_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_71_2016](2016/pp_71_2016.txt) · 3 pages · 99.6%
+- ✅ [pp_72_2016](2016/pp_72_2016.txt) · 11 pages · 99.3%
+- ✅ [pp_73_2016](2016/pp_73_2016.txt) · 13 pages · 99.5%
+- ✅ [pp_74_2016](2016/pp_74_2016.txt) · 64 pages · 100.0%
+- ✅ [pp_75_2016](2016/pp_75_2016.txt) · 23 pages · 90.2%
+- ✅ [pp_76_2016](2016/pp_76_2016.txt) · 6 pages · 98.4%
+- ✅ [pp_77_2016](2016/pp_77_2016.txt) · 11 pages · 95.8%
+- ✅ [pp_78_2016](2016/pp_78_2016.txt) · 4 pages · 99.4%
+- ✅ [pp_79_2016](2016/pp_79_2016.txt) · 4 pages · 99.4%
+- ✅ [pp_80_2016](2016/pp_80_2016.txt) · 4 pages · 99.6%
+- ✅ [pp_81_2016](2016/pp_81_2016.txt) · 3 pages · 99.8%
+- ✅ [pp_82_2016](2016/pp_82_2016.txt) · 20 pages · 95.6%
+- ✅ [pp_83_2016](2016/pp_83_2016.txt) · 3 pages · 99.1%
+- ✅ [pp_84_2016](2016/pp_84_2016.txt) · 4 pages · 98.2%
+- ✅ [pp_85_2016](2016/pp_85_2016.txt) · 3 pages · 99.6%
+- ✅ [pp_86_2016](2016/pp_86_2016.txt) · 3 pages · 96.6%
+- ✅ [pp_87_2016](2016/pp_87_2016.txt) · 3 pages · 98.7%
+- ✅ [pp_88_2016](2016/pp_88_2016.txt) · 5 pages · 95.9%
+- ✅ [pp_89_2016](2016/pp_89_2016.txt) · 4 pages · 99.1%
+- ✅ [pp_90_2016](2016/pp_90_2016.txt) · 5 pages · 98.0%
+- ✅ [pp_91_2016](2016/pp_91_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_92_2016](2016/pp_92_2016.txt) · 3 pages · 99.6%
+- ✅ [pp_93_2016](2016/pp_93_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_94_2016](2016/pp_94_2016.txt) · 4 pages · 99.2%
+- ✅ [pp_95_2016](2016/pp_95_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_96_2016](2016/pp_96_2016.txt) · 3 pages · 99.4%
+- ✅ [pp_97_2016](2016/pp_97_2016.txt) · 8 pages · 96.2%
+- ✅ [pp_98_2016](2016/pp_98_2016.txt) · 4 pages · 98.7%
+- ✅ [pp_99_2016](2016/pp_99_2016.txt) · 20 pages · 99.0%
+
+## 2015 (30)
+
+- ✅ [pp_10_2015](2015/pp_10_2015.txt) · 24 pages · 99.5%
+- ✅ [pp_11_2015](2015/pp_11_2015.txt) · 16 pages · 97.3%
+- ✅ [pp_100_2015](2015/pp_100_2015.txt) · 4 pages · 100.0%
+- ✅ [pp_101_2015](2015/pp_101_2015.txt) · 4 pages · 100.0%
+- ✅ [pp_102_2015](2015/pp_102_2015.txt) · 88 pages · 96.8%
+- ✅ [pp_103_2015](2015/pp_103_2015.txt) · 9 pages · 99.6%
+- ✅ [pp_104_2015](2015/pp_104_2015.txt) · 43 pages · 99.8%
+- ✅ [pp_105_2015](2015/pp_105_2015.txt) · 17 pages · 100.0%
+- ✅ [pp_106_2015](2015/pp_106_2015.txt) · 6 pages · 99.9%
+- ✅ [pp_107_2015](2015/pp_107_2015.txt) · 31 pages · 97.8%
+- ✅ [pp_108_2015](2015/pp_108_2015.txt) · 14 pages · 98.0%
+- ✅ [pp_109_2015](2015/pp_109_2015.txt) · 26 pages · 99.5%
+- ✅ [pp_110_2015](2015/pp_110_2015.txt) · 20 pages · 99.9%
+- ✅ [pp_111_2015](2015/pp_111_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_112_2015](2015/pp_112_2015.txt) · 3 pages · 98.4%
+- ✅ [pp_113_2015](2015/pp_113_2015.txt) · 3 pages · 98.4%
+- ✅ [pp_114_2015](2015/pp_114_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_115_2015](2015/pp_115_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_116_2015](2015/pp_116_2015.txt) · 4 pages · 100.0%
+- ✅ [pp_117_2015](2015/pp_117_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_118_2015](2015/pp_118_2015.txt) · 68 pages · 97.3%
+- ✅ [pp_119_2015](2015/pp_119_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_120_2015](2015/pp_120_2015.txt) · 4 pages · 97.4%
+- ✅ [pp_121_2015](2015/pp_121_2015.txt) · 65 pages · 99.8%
+- ✅ [pp_122_2015](2015/pp_122_2015.txt) · 52 pages · 98.9%
+- ✅ [pp_123_2015](2015/pp_123_2015.txt) · 7 pages · 99.9%
+- ✅ [pp_124_2015](2015/pp_124_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_125_2015](2015/pp_125_2015.txt) · 3 pages · 100.0%
+- ✅ [pp_126_2015](2015/pp_126_2015.txt) · 4 pages · 97.5%
+- ✅ [pp_127_2015](2015/pp_127_2015.txt) · 4 pages · 100.0%

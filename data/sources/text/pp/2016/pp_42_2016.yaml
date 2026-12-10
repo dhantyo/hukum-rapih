@@ -1,0 +1,24 @@
+id: pp_42_2016
+jenis: pp
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2016/pp_42_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/27554/PP%20Nomor%2042%20Tahun%202016.pdf
+sha256: c797bebfb3946442a1e1e9c645323172dd8ee8952c11174811bc52c0375ac02b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 505
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
