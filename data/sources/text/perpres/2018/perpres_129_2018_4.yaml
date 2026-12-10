@@ -1,0 +1,24 @@
+id: perpres_129_2018_4
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_129_2018_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89830/Perpres%20Nomor%20129%20Tahun%202018%20(Lampiran%20III).pdf
+sha256: 778daa9c963608d432303a7669b2436bf14bbec05531dbd19009dfdf51cdb1c0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 0
+  known: 0.0
+  low_pages: []
+  blank_pages: [1]
+  languages: {}
+verdict: bad
+problems: [no text read, 'page 1: a picture and no text']

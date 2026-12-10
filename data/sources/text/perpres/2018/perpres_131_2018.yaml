@@ -1,0 +1,24 @@
+id: perpres_131_2018
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_131_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89853/Perpres%20Nomor%20131%20Tahun%202018.pdf
+sha256: d9feff0ba19cce8c005fb002b25ad8d4bd73430dc24be8c3863e2efb94b474af
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1347
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
