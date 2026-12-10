@@ -1,14 +1,15 @@
 # UU: stored texts
 
-1,325 of 2,053 files read: ✅ 1,278 · 🟡 45 · 🔴 2 · ⛔ 0.
+1,375 of 2,053 files read: ✅ 1,327 · 🟡 46 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (47)
+## To read again (48)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.1%: 78% of the words are known; page 2: under 70% of its words known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 16: under 7
+- 🟡 [uu_23_1968](1968/uu_23_1968.txt) · 2 pages · 78.3%: 78% of the words are known
 - 🟡 [uu_3_2021_4](2021/uu_3_2021_4.txt) · 255 pages · 79.8%: 80% of the words are known; page 11: under 70% of its words known; page 14: under 70% of its words known; page 15: under 70% of its words known; page 16: under 
 - 🟡 [uu_3_2022_2](2022/uu_3_2022_2.txt) · 1 pages · 82.5%: 82% of the words are known
 - 🟡 [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 84.7%: 85% of the words are known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 70% of its words known; page 45: under 
@@ -1535,7 +1536,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_13_1970](1970/uu_13_1970.txt) · 9 pages · 99.8%
 - ✅ [uu_14_1970](1970/uu_14_1970.txt) · 25 pages · 99.4%
 
-## 1969 (14)
+## 1969 (16)
 
 - ✅ [uu_1_1969](1969/uu_1_1969.txt) · 5 pages · 99.3%
 - ✅ [uu_2_1969](1969/uu_2_1969.txt) · 10 pages · 99.1%
@@ -1544,6 +1545,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_5_1969](1969/uu_5_1969.txt) · 7 pages · 100.0%
 - ✅ [uu_6_1969](1969/uu_6_1969.txt) · 5 pages · 100.0%
 - ✅ [uu_7_1969](1969/uu_7_1969.txt) · 4 pages · 99.8%
+- ✅ [uu_8_1969](1969/uu_8_1969.txt) · 5 pages · 99.1%
+- ✅ [uu_9_1969](1969/uu_9_1969.txt) · 10 pages · 99.5%
 - ✅ [uu_10_1969](1969/uu_10_1969.txt) · 14 pages · 98.3%
 - ✅ [uu_11_1969](1969/uu_11_1969.txt) · 21 pages · 98.6%
 - ✅ [uu_12_1969](1969/uu_12_1969.txt) · 13 pages · 99.1%
@@ -1551,3 +1554,60 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_14_1969](1969/uu_14_1969.txt) · 13 pages · 99.2%
 - ✅ [uu_15_1969](1969/uu_15_1969.txt) · 34 pages · 99.6%
 - ✅ [uu_16_1969](1969/uu_16_1969.txt) · 38 pages · 99.6%
+
+## 1968 (27)
+
+- ✅ [uu_1_1968](1968/uu_1_1968.txt) · 2 pages · 99.2%
+- ✅ [uu_2_1968](1968/uu_2_1968.txt) · 4 pages · 99.2%
+- ✅ [uu_3_1968](1968/uu_3_1968.txt) · 4 pages · 99.6%
+- ✅ [uu_4_1968](1968/uu_4_1968.txt) · 8 pages · 97.4%
+- ✅ [uu_5_1968](1968/uu_5_1968.txt) · 6 pages · 99.7%
+- ✅ [uu_6_1968](1968/uu_6_1968.txt) · 15 pages · 99.2%
+- ✅ [uu_7_1968](1968/uu_7_1968.txt) · 3 pages · 97.4%
+- ✅ [uu_8_1968](1968/uu_8_1968.txt) · 2 pages · 100.0%
+- ✅ [uu_9_1968](1968/uu_9_1968.txt) · 5 pages · 99.4%
+- ✅ [uu_10_1968](1968/uu_10_1968.txt) · 4 pages · 99.5%
+- ✅ [uu_11_1968](1968/uu_11_1968.txt) · 2 pages · 99.6%
+- ✅ [uu_12_1968](1968/uu_12_1968.txt) · 4 pages · 98.9%
+- ✅ [uu_13_1968](1968/uu_13_1968.txt) · 27 pages · 99.1%
+- ✅ [uu_14_1968](1968/uu_14_1968.txt) · 11 pages · 99.3%
+- ✅ [uu_15_1968](1968/uu_15_1968.txt) · 5 pages · 99.1%
+- ✅ [uu_16_1968](1968/uu_16_1968.txt) · 4 pages · 97.7%
+- ✅ [uu_17_1968](1968/uu_17_1968.txt) · 18 pages · 99.9%
+- ✅ [uu_18_1968](1968/uu_18_1968.txt) · 17 pages · 99.8%
+- ✅ [uu_19_1968](1968/uu_19_1968.txt) · 17 pages · 99.8%
+- ✅ [uu_20_1968](1968/uu_20_1968.txt) · 18 pages · 99.6%
+- ✅ [uu_21_1968](1968/uu_21_1968.txt) · 19 pages · 99.5%
+- ✅ [uu_22_1968](1968/uu_22_1968.txt) · 18 pages · 99.6%
+- 🟡 [uu_23_1968](1968/uu_23_1968.txt) · 2 pages · 78.3%
+- ✅ [uu_23_1968_2](1968/uu_23_1968_2.txt) · 13 pages · 98.9%
+- ✅ [uu_24_1968](1968/uu_24_1968.txt) · 12 pages · 99.0%
+- ✅ [uu_24_1968_2](1968/uu_24_1968_2.txt) · 2 pages · 90.4%
+- ✅ [uu_25_1968](1968/uu_25_1968.txt) · 4 pages · 98.5%
+
+## 1967 (15)
+
+- ✅ [uu_1_1967](1967/uu_1_1967.txt) · 23 pages · 99.7%
+- ✅ [uu_2_1967](1967/uu_2_1967.txt) · 4 pages · 99.8%
+- ✅ [uu_3_1967](1967/uu_3_1967.txt) · 14 pages · 99.8%
+- ✅ [uu_4_1967](1967/uu_4_1967.txt) · 4 pages · 99.7%
+- ✅ [uu_5_1967](1967/uu_5_1967.txt) · 25 pages · 99.4%
+- ✅ [uu_6_1967](1967/uu_6_1967.txt) · 25 pages · 99.2%
+- ✅ [uu_7_1967](1967/uu_7_1967.txt) · 18 pages · 99.4%
+- ✅ [uu_8_1967](1967/uu_8_1967.txt) · 12 pages · 99.7%
+- ✅ [uu_9_1967](1967/uu_9_1967.txt) · 10 pages · 99.6%
+- ✅ [uu_10_1967](1967/uu_10_1967.txt) · 5 pages · 99.0%
+- ✅ [uu_11_1967](1967/uu_11_1967.txt) · 32 pages · 99.8%
+- ✅ [uu_12_1967](1967/uu_12_1967.txt) · 55 pages · 99.7%
+- ✅ [uu_13_1967](1967/uu_13_1967.txt) · 8 pages · 99.8%
+- ✅ [uu_13_1967_2](1967/uu_13_1967_2.txt) · 8 pages · 99.8%
+- ✅ [uu_14_1967](1967/uu_14_1967.txt) · 37 pages · 99.7%
+
+## 1966 (6)
+
+- ✅ [uu_1_1966](1966/uu_1_1966.txt) · 8 pages · 99.3%
+- ✅ [uu_10_1966](1966/uu_10_1966.txt) · 25 pages · 99.6%
+- ✅ [uu_11_1966](1966/uu_11_1966.txt) · 19 pages · 99.5%
+- ✅ [uu_12_1966](1966/uu_12_1966.txt) · 22 pages · 98.4%
+- ✅ [uu_13_1966](1966/uu_13_1966.txt) · 17 pages · 98.8%
+- ✅ [uu_14_1966](1966/uu_14_1966.txt) · 5 pages · 100.0%
