@@ -1,9 +1,9 @@
 # PP: stored texts
 
-1,100 of 2,457 files read: ✅ 1,010 · 🟡 90 · 🔴 0 · ⛔ 0.
+1,125 of 2,457 files read: ✅ 1,034 · 🟡 91 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (90)
+## To read again (91)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -67,6 +67,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_20_2019_4](2019/pp_20_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_20_2019_5](2019/pp_20_2019_5.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_10](2024/pp_9_2024_10.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
+- 🟡 [pp_88_2014](2014/pp_88_2014.txt) · 18 pages · 99.9%: page 18: a picture and no text
 - 🟡 [pp_33_2015_2](2015/pp_33_2015_2.txt) · 66 pages · 100.0%: page 5: a picture and no text; page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
 - 🟡 [pp_33_2015_3](2015/pp_33_2015_3.txt) · 25 pages · 100.0%: page 12: a picture and no text; page 14: a picture and no text; page 16: a picture and no text; page 18: a picture and no text; page 20: a picture and no text; 
 - 🟡 [pp_33_2015_4](2015/pp_33_2015_4.txt) · 48 pages · 100.0%: page 6: a picture and no text; page 8: a picture and no text; page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; pag
@@ -1150,7 +1151,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_141_2015](2015/pp_141_2015.txt) · 18 pages · 98.6%
 - ✅ [pp_142_2015](2015/pp_142_2015.txt) · 44 pages · 98.5%
 
-## 2014 (82)
+## 2014 (107)
 
 - ✅ [pp_1_2014](2014/pp_1_2014.txt) · 7 pages · 99.1%
 - ✅ [pp_2_2014](2014/pp_2_2014.txt) · 142 pages · 95.7%
@@ -1158,6 +1159,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_4_2014](2014/pp_4_2014.txt) · 37 pages · 98.5%
 - ✅ [pp_5_2014](2014/pp_5_2014.txt) · 24 pages · 99.8%
 - ✅ [pp_6_2014](2014/pp_6_2014.txt) · 7 pages · 94.5%
+- ✅ [pp_7_2014](2014/pp_7_2014.txt) · 4 pages · 99.2%
+- ✅ [pp_8_2014](2014/pp_8_2014.txt) · 8 pages · 96.8%
 - ✅ [pp_10_2014](2014/pp_10_2014.txt) · 6 pages · 99.6%
 - ✅ [pp_11_2014](2014/pp_11_2014.txt) · 27 pages · 99.5%
 - ✅ [pp_11_2014_2](2014/pp_11_2014_2.txt) · 6 pages · 98.6%
@@ -1229,6 +1232,29 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_73_2014](2014/pp_73_2014.txt) · 5 pages · 96.7%
 - ✅ [pp_74_2014](2014/pp_74_2014.txt) · 77 pages · 99.9%
 - ✅ [pp_75_2014](2014/pp_75_2014.txt) · 16 pages · 99.8%
+- ✅ [pp_75_2014_2](2014/pp_75_2014_2.txt) · 6 pages · 99.6%
+- ✅ [pp_76_2014](2014/pp_76_2014.txt) · 17 pages · 97.5%
+- ✅ [pp_77_2014](2014/pp_77_2014.txt) · 34 pages · 96.9%
+- ✅ [pp_78_2014](2014/pp_78_2014.txt) · 26 pages · 96.2%
+- ✅ [pp_79_2014](2014/pp_79_2014.txt) · 36 pages · 98.9%
+- ✅ [pp_80_2014](2014/pp_80_2014.txt) · 3 pages · 97.6%
+- ✅ [pp_81_2014](2014/pp_81_2014.txt) · 3 pages · 97.5%
+- ✅ [pp_82_2014](2014/pp_82_2014.txt) · 3 pages · 97.5%
+- ✅ [pp_83_2014](2014/pp_83_2014.txt) · 3 pages · 100.0%
+- ✅ [pp_84_2014](2014/pp_84_2014.txt) · 21 pages · 99.2%
+- ✅ [pp_85_2014](2014/pp_85_2014.txt) · 7 pages · 94.4%
+- ✅ [pp_86_2014](2014/pp_86_2014.txt) · 3 pages · 99.0%
+- ✅ [pp_87_2014](2014/pp_87_2014.txt) · 65 pages · 99.2%
+- 🟡 [pp_88_2014](2014/pp_88_2014.txt) · 18 pages · 99.9%
+- ✅ [pp_89_2014](2014/pp_89_2014.txt) · 9 pages · 97.3%
+- ✅ [pp_90_2014](2014/pp_90_2014.txt) · 7 pages · 99.3%
+- ✅ [pp_91_2014](2014/pp_91_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_92_2014](2014/pp_92_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_93_2014](2014/pp_93_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_94_2014](2014/pp_94_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_95_2014](2014/pp_95_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_96_2014](2014/pp_96_2014.txt) · 4 pages · 100.0%
+- ✅ [pp_97_2014](2014/pp_97_2014.txt) · 4 pages · 100.0%
 - ✅ [pp_100_2014](2014/pp_100_2014.txt) · 3 pages · 100.0%
 - ✅ [pp_101_2014](2014/pp_101_2014.txt) · 233 pages · 99.5%
 - ✅ [pp_102_2014](2014/pp_102_2014.txt) · 15 pages · 100.0%
