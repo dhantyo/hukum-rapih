@@ -1,0 +1,27 @@
+id: perpres_56_2014_10
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_56_2014_10.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254503/Perpres%20Nomor%2056%20Tahun%202014%20-%20Lampiran%20II%20Nusa%20Tenggara.pdf
+sha256: ef59deb192640d0662c9829797b48027c0d64c264cdcbc39d17ef23bfe437569
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 44
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1098
+  known: 0.841
+  low_pages: [6, 14, 42]
+  blank_pages: []
+  languages:
+    nl: [18]
+verdict: poor
+problems: [84% of the words are known, 'page 6: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 42: under 70% of its words known']
