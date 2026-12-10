@@ -1,0 +1,43 @@
+id: pp_44_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_44_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154644/PP%20Nomor%2044%20Tahun%202021.pdf
+sha256: fb9d1d8b21007db5f2cf67a033b9237bd4084f53b288fde23599f15e08a595cf
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 30, 31]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 36, 37]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 35, 36]
+    11: [0, 1, 2, 39, 40]
+    12: [0, 1, 2, 39, 40]
+    13: [0, 1, 2, 25]
+    14: [33, 34]
+    15: [0, 1, 2, 34, 35]
+    16: [0, 1, 2, 37, 38]
+    17: [0, 1, 2, 38, 39]
+    18: [0, 1, 2, 34, 35]
+    19: [0, 1, 2, 16]
+quality:
+  words: 2770
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

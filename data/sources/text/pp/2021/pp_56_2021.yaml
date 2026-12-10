@@ -1,0 +1,41 @@
+id: pp_56_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_56_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/157247/PP%20Nomor%2056%20Tahun%202021.pdf
+sha256: 6e44b64ce450f128cbed8c299f8b37112867c690b9dd20dc335c0e9aefd803ac
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 46, 47]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 39, 40]
+    11: [0, 1, 2, 37, 38]
+    12: [0, 1, 2, 34, 35]
+    13: [0, 1, 2, 25]
+    14: [36, 37]
+    15: [0, 1, 2, 30, 31]
+    16: [0, 1, 2, 36, 37]
+    17: [0, 1, 2, 8]
+quality:
+  words: 2458
+  known: 0.974
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

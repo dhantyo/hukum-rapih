@@ -1,0 +1,34 @@
+id: pp_60_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_60_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158371/PP%20Nomor%2060%20Tahun%202021.pdf
+sha256: 56a30d844e15a3525223904d57346446464e9d7dee6d2208e26485ad81309943
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10]
+  edge_rows:
+    1: [1, 2, 27, 28]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 30, 31]
+    6: [0, 1, 2, 37, 38]
+    7: [0, 1, 2, 26]
+    8: [28, 29]
+    9: [0, 1, 2, 32, 33]
+    10: [0, 1, 2, 24]
+quality:
+  words: 1361
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

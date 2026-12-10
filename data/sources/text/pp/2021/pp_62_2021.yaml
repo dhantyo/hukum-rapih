@@ -1,0 +1,34 @@
+id: pp_62_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_62_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158854/PP%20Nomor%2062%20Tahun%202021.pdf
+sha256: 15500022b92298c5a3bff17922cffc9c641a0337ae50ffcd4f4de4e10e66003b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 6, 8, 9, 10]
+  edge_rows:
+    1: [1, 2, 27, 28]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 31, 32]
+    5: [29, 30]
+    6: [0, 1, 2, 26]
+    7: [28, 29]
+    8: [0, 1, 2, 28, 29]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 10]
+quality:
+  words: 1186
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

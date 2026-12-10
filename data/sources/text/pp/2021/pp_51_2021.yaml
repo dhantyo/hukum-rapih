@@ -1,0 +1,30 @@
+id: pp_51_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_51_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155178/PP%20Nomor%2051%20Tahun%202021.pdf
+sha256: 59d3e9dd64c80c6441a726730784a9d478a7ad5c4716218f652e05b556a3318f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 44, 45]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 25]
+quality:
+  words: 993
+  known: 0.966
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
