@@ -53,10 +53,16 @@ ocr:
     35: [0, 1, 2, 39]
 quality:
   words: 4523
-  known: 0.96
-  low_pages: [30, 31, 32]
+  known: 0.987
+  low_pages: []
   blank_pages: []
   languages: {}
-verdict: poor
-problems: ['page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page 32:
-    under 70% of its words known']
+checked:
+  by: claude-code (agent session)
+  'on': '2026-12-10'
+  same: [30, 31, 32]
+  read: []
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

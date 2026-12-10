@@ -15,10 +15,17 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 5433
+  words: 5439
   known: 0.96
   low_pages: []
-  blank_pages: [1]
+  blank_pages: []
   languages: {}
-verdict: poor
-problems: ['page 1: a picture and no text']
+checked:
+  by: claude-code (agent session)
+  'on': '2026-12-10'
+  same: []
+  read: [1]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

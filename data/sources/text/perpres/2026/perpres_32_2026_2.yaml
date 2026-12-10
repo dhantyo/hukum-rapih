@@ -19,11 +19,17 @@ ocr:
   edge_rows: {}
 quality:
   words: 24506
-  known: 0.964
-  low_pages: [41, 42, 116]
+  known: 0.974
+  low_pages: []
   blank_pages: []
   languages:
     pt: [43, 115]
-verdict: poor
-problems: ['page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page 116:
-    under 70% of its words known']
+checked:
+  by: claude-code (agent session)
+  'on': '2026-12-10'
+  same: [41, 42, 116]
+  read: []
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

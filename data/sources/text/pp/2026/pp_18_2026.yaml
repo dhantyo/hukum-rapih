@@ -24,11 +24,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 29198
-  known: 0.889
-  low_pages: [180]
+  words: 29193
+  known: 0.891
+  low_pages: []
   blank_pages: []
   languages:
     fr: [181]
+checked:
+  by: claude-code (agent session)
+  'on': '2026-12-10'
+  same: []
+  read: [180]
+  unreadable: []
+  edge_rows:
+    180: [0, 1, 2, 29]
 verdict: poor
-problems: [89% of the words are known, 'page 180: under 70% of its words known']
+problems: [89% of the words are known]
