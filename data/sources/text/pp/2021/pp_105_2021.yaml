@@ -1,0 +1,41 @@
+id: pp_105_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_105_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178106/PP%20Nomor%20105%20Tahun%202021.pdf
+sha256: 3ab092ffb9aa81ecabc6656dddcdcf0093af72fe040afc5bd13fb2abedb287a5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 43, 44]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 38, 39]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 33, 34]
+    7: [39, 40]
+    8: [0, 1, 38, 39]
+    9: [0, 1, 2, 34, 35]
+    10: [0, 1, 2, 29, 30]
+    11: [0, 1, 2, 25]
+    12: [38, 39]
+    13: [0, 1, 2, 44, 45]
+    14: [0, 1, 2, 33, 34]
+    15: [0, 1, 2, 33, 34]
+    16: [0, 1, 2, 37, 38]
+    17: [0, 1, 2, 35]
+quality:
+  words: 2605
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
