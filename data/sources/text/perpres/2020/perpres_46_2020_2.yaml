@@ -1,0 +1,24 @@
+id: perpres_46_2020_2
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_46_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126089/Perpres%20Nomor%2046%20Tahun%202020%20-Lampiran.pdf
+sha256: 23e1fd8d0c41274baf9718c8d05f47ac04137e3040ec58dc2a16e78cc107cda5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 882
+  known: 0.905
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

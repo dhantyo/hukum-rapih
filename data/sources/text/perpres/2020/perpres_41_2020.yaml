@@ -1,0 +1,28 @@
+id: perpres_41_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_41_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/124089/Perpres%20Nomor%2041%20Tahun%202020.pdf
+sha256: 40a922ae5285d78557ac162165db2ecfad020cba310f0803052d31367204b4fd
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 25, 26]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 24]
+quality:
+  words: 445
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

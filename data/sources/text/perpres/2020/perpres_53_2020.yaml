@@ -1,0 +1,38 @@
+id: perpres_53_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_53_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126314/Perpres%20Nomor%2053%20Tahun%202020.pdf
+sha256: 4b7e64da32f0d18db4799ef6a637b3f2dbbdb24f727f245f0cb70a4c298a5299
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 29, 30]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 36, 37]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 30, 31]
+    10: [0, 1, 2, 25]
+    11: [32, 33]
+    12: [0, 1, 2, 40, 41]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 22]
+quality:
+  words: 1988
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
