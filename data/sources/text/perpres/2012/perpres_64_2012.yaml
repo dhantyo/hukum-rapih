@@ -1,0 +1,24 @@
+id: perpres_64_2012
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_64_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262241/Peraturan%20Presiden%20No%2064%20Tahun%202012.pdf
+sha256: 8e4ff23c3ba9fe998133a0fe549fe140aec2c90d955220d1527be07f49359818
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1713
+  known: 0.977
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perpres_56_2012_2
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_56_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250013/Peraturan%20Presiden%20No%2056%20Tahun%202012%20-%20Lampiran.pdf
+sha256: c388e5803689980dbac3fbdde8be3af6a92de148b00b1f60e3ee4b60a8270637
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3467
+  known: 0.706
+  low_pages: [4, 5, 6, 7, 8, 9]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [71% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
+    8: under 70% of its words known', 'page 9: under 70% of its words known']
