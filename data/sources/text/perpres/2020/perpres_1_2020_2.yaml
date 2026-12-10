@@ -1,0 +1,29 @@
+id: perpres_1_2020_2
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_1_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122638/Perpres%20Nomor%201%20Tahun%202020%20-%20Salinan%20Naskah%20Resmi.pdf
+sha256: bd71ac03d571c78d51f6366a7fff98f2e91d1001b05e2924b08da19a7f6ff493
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 68
+ocr:
+  engine: indra
+  version: 1
+  pages: [59]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 20486
+  known: 0.965
+  low_pages: [60, 61, 62, 63, 64, 65, 66, 67, 68]
+  blank_pages: []
+  languages:
+    fr: [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+    es: [23, 30, 32, 33, 34, 24, 25, 26, 27, 28, 29, 31]
+verdict: poor
+problems: ['page 60: under 70% of its words known', 'page 61: under 70% of its words known', 'page 62:
+    under 70% of its words known', 'page 63: under 70% of its words known', 'page 64: under 70% of its
+    words known', 'page 65: under 70% of its words known', 'page 66: under 70% of its words known', 'page
+    67: under 70% of its words known', 'page 68: under 70% of its words known']

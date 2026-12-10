@@ -1,0 +1,28 @@
+id: perpres_21_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_21_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122201/Perpres%20Nomor%2021%20Tahun%202020.pdf
+sha256: 153131981604515ea75ca6c323319c036b8ff2f33e2c0884a550b2786c8ed411
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 26, 27]
+    2: [0, 1, 2, 29, 30]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 24]
+quality:
+  words: 442
+  known: 0.923
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
