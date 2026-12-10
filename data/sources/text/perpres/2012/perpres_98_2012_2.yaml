@@ -1,0 +1,26 @@
+id: perpres_98_2012_2
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_98_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250389/Peraturan%20Presiden%20No%2098%20Tahun%202012%20_Lampiran(Engl).pdf
+sha256: 6a1b40668e4367f9e71d6d8e7f51112a17f0861059d85e7147647cc89a08783b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7499
+  known: 0.901
+  low_pages: [13]
+  blank_pages: []
+  languages:
+    pt: [14]
+verdict: poor
+problems: ['page 13: under 70% of its words known']

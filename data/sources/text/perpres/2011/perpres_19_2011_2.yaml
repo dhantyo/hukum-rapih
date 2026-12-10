@@ -1,0 +1,26 @@
+id: perpres_19_2011_2
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_19_2011_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247888/Perpres_no_19_2011%20-Lampiran-.pdf
+sha256: a1399759f747b19c79a456cd71ea95e8bcc03a62e1af185ffb5cb99655668b4e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9428
+  known: 0.929
+  low_pages: [2, 16, 38]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 2: under 70% of its words known', 'page 16: under 70% of its words known', 'page 38:
+    under 70% of its words known']

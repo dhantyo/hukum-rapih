@@ -1,0 +1,24 @@
+id: perpres_22_2011
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_22_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262013/Perpres_no_22_2011.pdf
+sha256: cb12027aa2d07113b093b3e521e691381bd3fc3ba101a0696323a8d7c411ced3
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 420
+  known: 0.948
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
