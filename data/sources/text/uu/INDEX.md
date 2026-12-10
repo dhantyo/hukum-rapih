@@ -1,9 +1,9 @@
 # UU: stored texts
 
-1,400 of 2,053 files read: ✅ 1,351 · 🟡 47 · 🔴 2 · ⛔ 0.
+1,425 of 2,053 files read: ✅ 1,375 · 🟡 48 · 🔴 2 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (49)
+## To read again (50)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.6%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
@@ -49,6 +49,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_5_2014](2014/uu_5_2014.txt) · 105 pages · 97.0%: page 105: a picture and no text
 - 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%: page 37: under 70% of its words known; page 38: under 70% of its words known; page 39: under 70% of its words known
 - 🟡 [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 98.0%: page 29: under 70% of its words known
+- 🟡 [uu_15_1964](1964/uu_15_1964.txt) · 13 pages · 98.2%: page 3: under 70% of its words known
 - 🟡 [uu_24_2009](2009/uu_24_2009.txt) · 57 pages · 98.5%: page 51: under 70% of its words known; page 52: under 70% of its words known; page 53: a picture and no text; page 54: a picture and no text; page 55: a picture
 - 🟡 [uu_16_2016](2016/uu_16_2016.txt) · 71 pages · 99.0%: page 16: a picture and no text
 - 🟡 [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.1%: page 4: a picture and no text
@@ -1621,12 +1622,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_13_1966](1966/uu_13_1966.txt) · 17 pages · 98.8%
 - ✅ [uu_14_1966](1966/uu_14_1966.txt) · 5 pages · 100.0%
 
-## 1965 (17)
+## 1965 (22)
 
 - ✅ [uu_1_1965](1965/uu_1_1965.txt) · 4 pages · 99.8%
 - 🟡 [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 88.8%
 - ✅ [uu_3_1965](1965/uu_3_1965.txt) · 36 pages · 99.6%
 - ✅ [uu_4_1965](1965/uu_4_1965.txt) · 13 pages · 99.9%
+- ✅ [uu_5_1965](1965/uu_5_1965.txt) · 11 pages · 98.9%
+- ✅ [uu_6_1965](1965/uu_6_1965.txt) · 11 pages · 99.1%
+- ✅ [uu_7_1965](1965/uu_7_1965.txt) · 13 pages · 99.5%
+- ✅ [uu_8_1965](1965/uu_8_1965.txt) · 15 pages · 99.5%
+- ✅ [uu_9_1965](1965/uu_9_1965.txt) · 12 pages · 98.3%
 - ✅ [uu_10_1965](1965/uu_10_1965.txt) · 11 pages · 99.7%
 - ✅ [uu_11_1965](1965/uu_11_1965.txt) · 8 pages · 99.1%
 - ✅ [uu_12_1965](1965/uu_12_1965.txt) · 3 pages · 100.0%
@@ -1640,3 +1646,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_20_1965](1965/uu_20_1965.txt) · 5 pages · 99.8%
 - ✅ [uu_21_1965](1965/uu_21_1965.txt) · 4 pages · 99.6%
 - ✅ [uu_22_1965](1965/uu_22_1965.txt) · 7 pages · 99.6%
+
+## 1964 (20)
+
+- ✅ [uu_1_1964](1964/uu_1_1964.txt) · 13 pages · 99.5%
+- ✅ [uu_10_1964](1964/uu_10_1964.txt) · 4 pages · 100.0%
+- ✅ [uu_11_1964](1964/uu_11_1964.txt) · 5 pages · 100.0%
+- ✅ [uu_12_1964](1964/uu_12_1964.txt) · 9 pages · 99.1%
+- ✅ [uu_13_1964](1964/uu_13_1964.txt) · 16 pages · 99.6%
+- ✅ [uu_14_1964](1964/uu_14_1964.txt) · 13 pages · 99.7%
+- 🟡 [uu_15_1964](1964/uu_15_1964.txt) · 13 pages · 98.2%
+- ✅ [uu_16_1964](1964/uu_16_1964.txt) · 27 pages · 99.3%
+- ✅ [uu_17_1964](1964/uu_17_1964.txt) · 9 pages · 98.9%
+- ✅ [uu_18_1964](1964/uu_18_1964.txt) · 5 pages · 99.6%
+- ✅ [uu_19_1964](1964/uu_19_1964.txt) · 23 pages · 99.6%
+- ✅ [uu_20_1964](1964/uu_20_1964.txt) · 5 pages · 99.8%
+- ✅ [uu_21_1964](1964/uu_21_1964.txt) · 30 pages · 99.5%
+- ✅ [uu_22_1964](1964/uu_22_1964.txt) · 19 pages · 99.6%
+- ✅ [uu_23_1964](1964/uu_23_1964.txt) · 16 pages · 99.1%
+- ✅ [uu_24_1964](1964/uu_24_1964.txt) · 10 pages · 99.4%
+- ✅ [uu_25_1964](1964/uu_25_1964.txt) · 12 pages · 97.9%
+- ✅ [uu_26_1964](1964/uu_26_1964.txt) · 3 pages · 100.0%
+- ✅ [uu_27_1964](1964/uu_27_1964.txt) · 6 pages · 99.7%
+- ✅ [uu_28_1964](1964/uu_28_1964.txt) · 5 pages · 98.7%
