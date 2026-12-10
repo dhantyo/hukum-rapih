@@ -1,0 +1,29 @@
+id: perpres_62_2011_3
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_62_2011_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247576/Perpres_no_62_2011%20-%20Lamp.2.pdf
+sha256: 2f645f1318e995562ca55fbe037e7e674b048c0e84e11a6782f3faabe33d6752
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 56
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1222
+  known: 0.874
+  low_pages: [42, 45, 46]
+  blank_pages: [22, 23, 26, 30, 31]
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 42: under 70% of its words known', 'page 45: under 70% of
+    its words known', 'page 46: under 70% of its words known', 'page 22: a picture and no text', 'page
+    23: a picture and no text', 'page 26: a picture and no text', 'page 30: a picture and no text', 'page
+    31: a picture and no text']
