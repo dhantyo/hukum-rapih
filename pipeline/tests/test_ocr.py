@@ -1,8 +1,10 @@
 """Scanned pages are read with our OCR; typed pages keep their text; no Tesseract -> fallback."""
 
 import pymupdf
+import pytest
 
 from hukum_rapih.pdf import extract
+from hukum_rapih.pdf.ocr_cache import file_sha256
 
 
 def typed_pdf(path):
@@ -48,8 +50,6 @@ def test_scans_fall_back_to_the_text_layer_without_tesseract(tmp_path, monkeypat
 
 
 def test_scans_are_read_with_ocr_when_available(tmp_path):
-    import pytest
-
     if not extract.tessdata():
         pytest.skip("Tesseract language data not installed")
     stats = {}
@@ -107,3 +107,15 @@ def test_engine_named_in_the_version():
     from hukum_rapih.sources.peraturan_go_id import _ocr_engine
 
     assert _ocr_engine(["salinan: left out", "ocr: 3 scanned page(s) read with indra"]) == "indra"
+
+
+@pytest.mark.parametrize(("listed", "ocr_pages"), [(True, 1), (False, 0)])
+def test_a_typed_pdf_listed_with_a_broken_text_layer_is_read_with_ocr(tmp_path, monkeypatch, listed, ocr_pages):
+    # 2026-12-10: perpres_172_2014's layer is cut into tiles ("Kri teria Barang g khu usus")
+    if not extract.tessdata():
+        pytest.skip("Tesseract language data not installed")
+    pdf = typed_pdf(tmp_path / "t.pdf")
+    monkeypatch.setattr(extract, "broken_text_layers", lambda: frozenset({file_sha256(pdf)} if listed else ()))
+    stats = {}
+    assert extract.page_lines(pdf, stats) == [["Pasal 1"]]
+    assert stats["ocr_pages"] == ocr_pages

@@ -15,7 +15,7 @@ from pathlib import Path
 
 from .edges import Row, detect_layout, edge_rows
 from .ocr_cache import OcrCache, file_sha256
-from .ocr_fix import fix_lines
+from .ocr_fix import broken_text_layers, fix_lines
 
 # Signature boxes printed on every page of DPR "draft final" documents.
 HEADER_TOKENS = {
@@ -123,7 +123,8 @@ def note_pages(pages: list[Page], stats: dict) -> list[list[str]]:
 def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[Page]:
     """Every page of ``pdf``. Scanned pages (a picture filling the page) are read with our own
     OCR (``ocr_engine()``), not with the text layer that came with the PDF: BPK's scans carry
-    someone else's OCR ("2OO2", "REPUBUK"; docs/parser-review-2026-11.md). ``stats`` receives
+    someone else's OCR ("2OO2", "REPUBUK"; docs/parser-review-2026-11.md). So is every page of a
+    PDF in ``ocr_rules/broken-text-layers.yaml``. ``stats`` receives
     ``ocr_pages``, ``ocr_engine`` (the engine that read them), ``ocr_cached`` (how many of those
     pages came from the OCR cache, ``ocr_cache.py``, instead of being read again) and, when no
     OCR could run, ``ocr_missing``. Only the engine's raw output is cached; cleaning and the
@@ -134,7 +135,8 @@ def read_pages(pdf: Path, stats: dict | None = None, ocr: bool = True) -> list[P
     stats.setdefault("ocr_pages", 0)
     stats.setdefault("ocr_cached", 0)
     with pymupdf.open(pdf) as doc:
-        scans = [p.number for p in doc if ocr and is_scan(p)] if not stats.get("ocr_missing") else []
+        whole = ocr and file_sha256(pdf) in broken_text_layers()
+        scans = [p.number for p in doc if ocr and (whole or is_scan(p))] if not stats.get("ocr_missing") else []
         read: dict[int, list] = {}
         if scans:
             engines = [ocr_engine()]

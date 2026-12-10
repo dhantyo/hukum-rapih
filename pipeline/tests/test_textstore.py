@@ -216,6 +216,43 @@ def test_a_page_in_another_language_is_not_judged_poorly_read(monkeypatch, forei
     assert (verdict, quality.low_pages) == (("ok", []) if language else ("poor", [2]))
 
 
+PLACES = ["kec", "web", "sota", "waris"]    # district names a too-eager dictionary accepts
+
+
+def test_a_dictionary_knowing_only_a_few_words_of_a_page_does_not_make_it_foreign(monkeypatch):
+    # 2026-12-10: Czech's dictionary took perpres_18_2020_4's tables of districts for Czech
+    monkeypatch.setattr(textstore, "dictionary_words", dictionaries_knowing(cs=PLACES))
+    names = page(*PROSE[:12], *PLACES * 2, *JUNK)           # 20 of 24 known with Czech, 8 by Czech alone
+    quality, _, _ = textstore.judge([mix(80, 0), names], set(), set())
+    assert (quality.languages, quality.low_pages) == ({}, [2])
+
+
+def test_a_page_in_chinese_is_known_by_its_script():
+    # 2026-12-10: perpres_18_2019_3, a maritime convention in Chinese; Hunspell has no Chinese
+    chinese = Page(("船员通过欺诈或伪造文件得以受聘，履行这些条款要求由持有证书或豁免证书的船员履行。",) * 30)
+    quality, verdict, _ = textstore.judge([mix(80, 0), chinese], set(), set())
+    assert (verdict, quality.languages, quality.known) == ("ok", {"zh": [2]}, 1.0)
+
+
+MARKS = ["110° 22' 40\" BT", "110° 23' 0\" BT"]
+SHEET = Page(("LEMBAR : I.a - 007", *MARKS, "Desa Semanget", "KABUPATEN SANGGAU"))   # perpres_66_2023_2 page 10
+BOUNDARY = Page((" ".join(PROSE), "batas wilayah 105° 30' BT sampai 106° BT", " ".join(PROSE)))
+
+
+@pytest.mark.parametrize(("pages", "maps", "verdict"), [
+    ([mix(40, 0), SHEET], [2], "map"),                             # half the pages with text are maps
+    ([mix(40, 0), mix(40, 0), SHEET], [3], "ok"),                  # a third: the rest is judged
+    ([mix(40, 0), mix(40, 0), Page((MARKS[0], "Desa Semanget"))], [], "ok"),  # one mark: not a map
+    ([mix(40, 0), mix(40, 0), Page((*MARKS, " ".join(JUNK * 6)))], [3], "ok"),      # junk around marks
+    ([mix(40, 0), BOUNDARY], [], "ok"),                            # prose with coordinates is judged
+    ([mix(14, 7), SHEET, SHEET], [2, 3], "map"),                   # its poor prose does not matter
+])
+def test_map_sheets_are_left_out_of_the_judging(pages, maps, verdict):
+    # 2026-12-10: 102 of the 112 bad Perpres were border-area spatial plans read as map labels
+    quality, got, _ = textstore.judge(pages, set(), set())
+    assert (quality.maps, got) == (maps, verdict)
+
+
 @pytest.mark.parametrize("missing", ["id_ID,en_US", "nl_NL"])
 def test_without_a_dictionary_nothing_is_downloaded(tmp_path, monkeypatch, missing):
     monkeypatch.setattr(textstore, "dictionary_words",
@@ -316,15 +353,16 @@ def test_the_progress_page_counts_each_type_and_lists_files_to_read_again_worst_
     root = tmp_path / "data/sources/text"
     archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW),
                           "pp_6_2020": pdf_of(tmp_path / "b.pdf", [" ".join(JUNK)] * 12),
-                          "pp_7_2020": pdf_of(tmp_path / "c.pdf", [" ".join(PROSE)] * 12, [" ".join(JUNK)] * 5)})
+                          "pp_7_2020": pdf_of(tmp_path / "c.pdf", [" ".join(PROSE)] * 12, [" ".join(JUNK)] * 5),
+                          "pp_8_2020": pdf_of(tmp_path / "d.pdf", list(SHEET.lines))})
     list(textstore.run(root, ("pp",)))
 
-    page = textstore_report.progress(root, {"pp": 4, "uu": 2}, "https://x/text")
+    page = textstore_report.progress(root, {"pp": 5, "uu": 2}, "https://x/text")
 
-    assert "| [PP](https://x/text/pp/INDEX.md) | ████████░░ 75% | 3 / 4 | ✅ 1 · 🟡 1 · 🔴 1 · ⛔ 0 |" in page
+    assert "| [PP](https://x/text/pp/INDEX.md) | ████████░░ 80% | 4 / 5 | ✅ 1 · 🟡 1 · 🔴 1 · 🗺️ 1 · ⛔ 0 |" in page
     assert "| [UU](https://x/text/uu/INDEX.md) | ░░░░░░░░░░ 0% | 0 / 2 |" in page
     assert page.index("[pp_6_2020](https://x/text/pp/2020/pp_6_2020.txt)") < page.index("[pp_7_2020]")
-    assert "[pp_5_2020]" not in page
+    assert "[pp_5_2020]" not in page and "[pp_8_2020]" not in page    # ok, and a map: nothing to read again
 
 
 def test_the_index_lists_every_stored_file_by_year_newest_first(tmp_path, monkeypatch):

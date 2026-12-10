@@ -34,7 +34,8 @@ Everything else unknown is left as read and counted (``Fixes.suspects``) for a p
 Without Hunspell nothing is corrected.
 
 Data: ``ocr_rules/lexicon.txt`` (``scripts/build_lexicon.py``), ``ocr_rules/lexicon-extra.txt``
-(by hand), ``ocr_rules/confusions.yaml`` (by hand).
+(by hand), ``ocr_rules/confusions.yaml`` (by hand), ``ocr_rules/broken-text-layers.yaml`` (by
+hand: PDFs read with OCR throughout, ``extract.read_pages``).
 """
 
 from __future__ import annotations
@@ -100,6 +101,12 @@ class Fixes:
 def confusions() -> tuple[tuple[str, str], ...]:
     rules = load_yaml((RULES / "confusions.yaml").read_text())
     return tuple((r["read"], r["meant"]) for r in rules)
+
+
+@cache
+def broken_text_layers() -> frozenset[str]:
+    """sha256 of the PDFs whose text layer is cut apart, so every page is OCR'd."""
+    return frozenset(r["sha256"] for r in load_yaml((RULES / "broken-text-layers.yaml").read_text()))
 
 
 @cache
