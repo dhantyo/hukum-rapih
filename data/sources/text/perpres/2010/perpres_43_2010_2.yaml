@@ -1,0 +1,25 @@
+id: perpres_43_2010_2
+jenis: perpres
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_43_2010_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247389/Perpres%20No.43%20tahun%202010%20_lampiran-.pdf
+sha256: c58f2e56c37d21c3081b384d148ddf76418f8df15e37fdc25513327edcb93571
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2537
+  known: 0.756
+  low_pages: [5, 6, 7, 8]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known']
