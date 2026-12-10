@@ -1,0 +1,30 @@
+id: perpres_24_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_24_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158386/Perpres%20Nomor%2024%20Tahun%202021.pdf
+sha256: 24d32b35c700c89d1c684e167e13fe06de0d4c872520eb55f22d25b9a98b51d8
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 6]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 32, 33]
+    5: [33]
+    6: [0, 1, 2, 25]
+quality:
+  words: 710
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

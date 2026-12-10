@@ -1,0 +1,45 @@
+id: perpres_27_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_27_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158593/Perpres%20Nomor%2027%20Tahun%202021.pdf
+sha256: f3cb025a632f5f7f552c4303cd3ec9704f6fc99dd336275c87b07d7eceec4bf0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  edge_rows:
+    1: [0, 1, 2, 39, 40]
+    2: [0, 1, 2, 46, 47]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 43, 44]
+    5: [0, 1, 2, 42, 43]
+    6: [0, 1, 2, 43, 44]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 39, 40]
+    10: [0, 1, 36, 37]
+    11: [0, 1, 2, 41, 42]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 42, 43]
+    14: [0, 1, 2, 41, 42]
+    15: [0, 1, 39, 40]
+    16: [0, 1, 2, 44, 45]
+    17: [0, 1, 2, 41, 42]
+    18: [0, 1, 40, 41]
+    19: [0, 1, 2, 38, 39]
+    20: [0, 1, 2, 32, 33]
+    21: [0, 1, 2, 25]
+quality:
+  words: 3861
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perpres_29_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_29_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159096/Perpres%20Nomor%2029%20Tahun%202021.pdf
+sha256: 28cc03b0a96cbf98a02e4e809c7f27377b991306f8f3c7690ba8984612206739
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [1, 2, 31, 32]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 25]
+quality:
+  words: 322
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

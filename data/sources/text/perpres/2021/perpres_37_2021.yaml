@@ -1,0 +1,28 @@
+id: perpres_37_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_37_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161657/Perpres%20Nomor%2037%20Tahun%202021.pdf
+sha256: aa76a6ad9089c432bd0e2446895c77a171396fe34d0c4b97378f65a0afb00198
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 21]
+    3: [0, 1, 2, 18]
+    4: [0, 1, 2, 25]
+quality:
+  words: 358
+  known: 0.978
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

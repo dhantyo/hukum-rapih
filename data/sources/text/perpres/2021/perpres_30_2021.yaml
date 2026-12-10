@@ -1,0 +1,30 @@
+id: perpres_30_2021
+jenis: perpres
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_30_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159196/Perpres%20Nomor%2030%20Tahun%202021.pdf
+sha256: 92394268d6afd28a3635176df8077087998b8cf432cf53cca196d91933384c74
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [1, 2, 33, 34]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 27, 28]
+    4: [0, 1, 2, 25, 26]
+    5: [0, 1, 2, 26]
+    6: [32]
+quality:
+  words: 705
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
