@@ -1,0 +1,39 @@
+id: pp_54_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_54_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330171/PP%20Nomor%2054%20Tahun%202023.pdf
+sha256: aaf05fe2a07edd41c8174e392e1c995ee7bd7da7d89a9199066ae4ab602fe6d2
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 27, 28]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 38, 39]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 29, 30]
+    10: [0, 1, 2, 25]
+    11: [29, 30]
+    12: [0, 1, 2, 34, 35]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 37, 38]
+    15: [0, 1, 2, 34]
+quality:
+  words: 2158
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
