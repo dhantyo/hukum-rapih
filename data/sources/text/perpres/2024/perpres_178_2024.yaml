@@ -1,0 +1,40 @@
+id: perpres_178_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_178_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367180/Perpres%20Nomor%20178%20Tahun%202024.pdf
+sha256: 967a2a21685179b5fad6e213ddc7c9933a3a4e638ff2238ff5ad56e6f0e970fd
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 40, 41]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 38, 39]
+    11: [0, 1, 2, 41, 42]
+    12: [0, 1, 2, 37, 38]
+    13: [0, 1, 2, 33, 34]
+    14: [0, 1, 2, 35, 36]
+    15: [0, 1, 2, 42, 43]
+    16: [0, 1, 2, 25]
+quality:
+  words: 2398
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
