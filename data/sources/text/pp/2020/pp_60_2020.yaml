@@ -1,0 +1,39 @@
+id: pp_60_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_60_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140934/PP%20Nomor%2060%20Tahun%202020.pdf
+sha256: c189c4ea6616f56455df946a60cbea1e84e2bf2133b18ea5f2dfaf31e9b89f8b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15]
+  edge_rows:
+    1: [0, 1, 2, 23, 24]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 29, 30]
+    6: [0, 1, 2, 33, 34]
+    7: [0, 1, 2, 30, 31]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 28, 29]
+    10: [0, 1, 2, 28, 29]
+    11: [0, 1, 2, 25]
+    12: [35, 36]
+    13: [0, 1, 2, 27, 28]
+    14: [0, 1, 2, 34, 35]
+    15: [0, 1, 2, 28]
+quality:
+  words: 1625
+  known: 0.979
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

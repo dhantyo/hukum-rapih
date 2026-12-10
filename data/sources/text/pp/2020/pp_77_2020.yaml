@@ -1,0 +1,28 @@
+id: pp_77_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_77_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149201/PP%20Nomor%2077%20Tahun%202020.pdf
+sha256: 3bb42bd4c9349c6f6342aa46cef38a745fab909dffeb25de1724dadcc8d3188e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 25]
+quality:
+  words: 615
+  known: 0.98
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

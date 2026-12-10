@@ -1,0 +1,34 @@
+id: pp_41_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_41_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134653/PP%20Nomor%2041%20Tahun%202020.pdf
+sha256: d151099cb298925d5557fb772fef3eca3131e2d0e85094aad1e32aa947a4c562
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 44, 45]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 40, 41]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 31, 32]
+    8: [0, 1, 2, 26, 27]
+    9: [0, 1, 2, 26, 27]
+    10: [0, 1, 2, 25]
+quality:
+  words: 1416
+  known: 0.972
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

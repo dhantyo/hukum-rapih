@@ -1,0 +1,28 @@
+id: pp_83_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_83_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168300/Salinan%20PP%20Nomor%2083%20Tahun%202021.pdf
+sha256: c4d9eb21f6a52d134f5ae5f67873cec1933ec2506788357118ade6a8dc71e5aa
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 25]
+quality:
+  words: 491
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

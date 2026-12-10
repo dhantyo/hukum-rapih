@@ -1,0 +1,28 @@
+id: pp_18_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_18_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125359/PP%20Nomor%2018%20Tahun%202020.pdf
+sha256: 5968f327572eb323480619365f2ca7a87e9116f4d5bd39079539891f4c499950
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 28, 29]
+    2: [0, 1, 2, 27, 28]
+    3: [0, 1, 2, 24]
+    4: [28]
+quality:
+  words: 460
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

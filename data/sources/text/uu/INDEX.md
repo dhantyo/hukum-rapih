@@ -1,9 +1,9 @@
 # UU: stored texts
 
-300 of 2,053 files read: ✅ 277 · 🟡 22 · 🔴 1 · ⛔ 0.
+325 of 2,053 files read: ✅ 301 · 🟡 23 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (23)
+## To read again (24)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -14,6 +14,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 85.9%: 86% of the words are known; page 333: under 70% of its words known; page 334: under 70% of its words known; page 336: under 70% of its words known; page 417: un
 - 🟡 [uu_3_2021_3](2021/uu_3_2021_3.txt) · 512 pages · 87.7%: 88% of the words are known; page 220: under 70% of its words known; page 221: under 70% of its words known; page 222: under 70% of its words known; page 223: un
 - 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 89.9%: 90% of the words are known; page 16: under 70% of its words known; page 39: under 70% of its words known; page 51: under 70% of its words known; page 158: under
+- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 90.1%: page 65: under 70% of its words known; page 67: under 70% of its words known; page 190: under 70% of its words known; page 308: under 70% of its words known; pa
 - 🟡 [uu_15_2025_4](2025/uu_15_2025_4.txt) · 104 pages · 90.5%: page 73: under 70% of its words known
 - 🟡 [uu_60_2024_5](2024/uu_60_2024_5.txt) · 326 pages · 90.9%: page 77: under 70% of its words known; page 78: under 70% of its words known; page 82: under 70% of its words known
 - 🟡 [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 91.2%: page 49: under 70% of its words known; page 50: under 70% of its words known
@@ -348,7 +349,32 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_12_2020](2020/uu_12_2020.txt) · 7 pages · 97.6%
 - ✅ [uu_13_2020](2020/uu_13_2020.txt) · 12 pages · 99.2%
 
-## 2019 (2)
+## 2019 (27)
 
+- ✅ [uu_1_2019](2019/uu_1_2019.txt) · 6 pages · 99.6%
+- ✅ [uu_1_2019_2](2019/uu_1_2019_2.txt) · 43 pages · 98.8%
+- ✅ [uu_2_2019](2019/uu_2_2019.txt) · 7 pages · 99.1%
+- ✅ [uu_2_2019_2](2019/uu_2_2019_2.txt) · 14 pages · 97.6%
+- ✅ [uu_3_2019](2019/uu_3_2019.txt) · 7 pages · 97.6%
 - ✅ [uu_10_2019](2019/uu_10_2019.txt) · 6 pages · 95.2%
 - ✅ [uu_10_2019_2](2019/uu_10_2019_2.txt) · 48 pages · 99.2%
+- ✅ [uu_11_2019](2019/uu_11_2019.txt) · 83 pages · 98.7%
+- ✅ [uu_12_2019](2019/uu_12_2019.txt) · 29 pages · 99.6%
+- ✅ [uu_12_2019_2](2019/uu_12_2019_2.txt) · 365 pages · 96.8%
+- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 90.1%
+- ✅ [uu_13_2019](2019/uu_13_2019.txt) · 9 pages · 99.3%
+- ✅ [uu_14_2019](2019/uu_14_2019.txt) · 29 pages · 99.7%
+- ✅ [uu_14_2019_2](2019/uu_14_2019_2.txt) · 17 pages · 99.9%
+- ✅ [uu_15_2019](2019/uu_15_2019.txt) · 20 pages · 98.5%
+- ✅ [uu_16_2019](2019/uu_16_2019.txt) · 8 pages · 99.2%
+- ✅ [uu_17_2019](2019/uu_17_2019.txt) · 90 pages · 99.5%
+- ✅ [uu_18_2019](2019/uu_18_2019.txt) · 48 pages · 97.6%
+- ✅ [uu_19_2019](2019/uu_19_2019.txt) · 32 pages · 99.9%
+- ✅ [uu_19_2019_2](2019/uu_19_2019_2.txt) · 11 pages · 99.6%
+- ✅ [uu_20_2019](2019/uu_20_2019.txt) · 83 pages · 99.7%
+- ✅ [uu_21_2019](2019/uu_21_2019.txt) · 66 pages · 97.2%
+- ✅ [uu_22_2019](2019/uu_22_2019.txt) · 71 pages · 99.8%
+- ✅ [uu_23_2019](2019/uu_23_2019.txt) · 34 pages · 100.0%
+- ✅ [uu_23_2019_2](2019/uu_23_2019_2.txt) · 20 pages · 100.0%
+- ✅ [uu_24_2019](2019/uu_24_2019.txt) · 13 pages · 99.9%
+- ✅ [uu_24_2019_2](2019/uu_24_2019_2.txt) · 8 pages · 99.7%

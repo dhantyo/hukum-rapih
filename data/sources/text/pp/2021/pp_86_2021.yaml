@@ -1,0 +1,38 @@
+id: pp_86_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_86_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168953/PP%20Nomor%2086%20Tahun%202021.pdf
+sha256: b721329b2d176d8108a8cd8d1fe127f7df9c7286e5bc556308d636eb41864fda
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 22, 23]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 2, 25]
+    10: [31, 32]
+    11: [0, 1, 2, 37, 38]
+    12: [0, 1, 2, 30, 31]
+    13: [0, 1, 2, 33, 34]
+    14: [0, 1, 2, 10]
+quality:
+  words: 1810
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

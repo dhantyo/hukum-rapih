@@ -1,0 +1,28 @@
+id: pp_37_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_37_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132426/PP%20Nomor%2037%20Tahun%202020.pdf
+sha256: b67a81eb40feca2edad2601a69be894a71d2fe0495811a99ea13f8ee19d79928
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 26, 27]
+    4: [0, 1, 2, 25]
+quality:
+  words: 459
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

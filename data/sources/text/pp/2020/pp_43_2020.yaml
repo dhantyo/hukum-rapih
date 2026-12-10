@@ -1,0 +1,45 @@
+id: pp_43_2020
+jenis: pp
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_43_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134173/PP%20Nomor%2043%20Tahun%202020.pdf
+sha256: 991e79900fe1ee73773a6a382c194d592fa1fe63e743cac8dd17e9993dc38f79
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21]
+  edge_rows:
+    1: [0, 1, 2, 42, 43]
+    2: [0, 1, 2, 44]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 46, 47]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 36, 37]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 43, 44]
+    11: [0, 1, 2, 33, 34]
+    12: [0, 1, 2, 37, 38]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 30, 31]
+    15: [0, 1, 2, 25]
+    16: [39, 40]
+    17: [0, 1, 2, 41, 42]
+    18: [0, 1, 2, 32, 33]
+    19: [0, 1, 2, 35, 36]
+    20: [0, 1, 2, 35, 36]
+    21: [0, 1, 2, 27]
+quality:
+  words: 3303
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
