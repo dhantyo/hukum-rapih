@@ -1,0 +1,30 @@
+id: pp_76_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_76_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165692/PP%20Nomor%2076%20Tahun%202021.pdf
+sha256: 25619d190e50b0f6894a4f9f5f3cd6480c21c74d429978a6a97f0e72e0de1fb0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 25, 26]
+    6: [0, 1, 2, 25]
+quality:
+  words: 841
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

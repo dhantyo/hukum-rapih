@@ -1,0 +1,32 @@
+id: perpres_77_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_77_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354158/Perpres%20Nomor%2077%20Tahun%202024.pdf
+sha256: 6c58352193be1c3e160e4c2ef041a6f7e005eb8c89189ac28ca6cc44e038ca7a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 45, 46]
+    3: [0, 1, 40, 41]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 47, 48]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 21]
+    8: [0, 1, 2, 25]
+quality:
+  words: 1211
+  known: 0.987
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

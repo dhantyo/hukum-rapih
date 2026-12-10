@@ -1,0 +1,31 @@
+id: pp_70_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_70_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165203/PP%20Nomor%2070%20Tahun%202021.pdf
+sha256: 83c9e992f4f29ed0ad13b5cdbe78e48be0cec003a75fec9cd1a567b6a41ce513
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 25]
+    6: [38, 39]
+    7: [0, 1, 2, 32]
+quality:
+  words: 1156
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

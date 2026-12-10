@@ -1,0 +1,27 @@
+id: pp_52_2021_2
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_52_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/156150/PP%20Nomor%2052%20Tahun%202021%20-%20Lampiran.pdf
+sha256: 68d37e4850038c46c216f4206b156a5509f49060b156489f230ff5865afa41e0
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 33, 34]
+    2: [0, 1, 2, 35, 36]
+    3: [0, 1, 2]
+quality:
+  words: 280
+  known: 0.939
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
