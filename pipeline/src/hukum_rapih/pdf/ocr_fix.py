@@ -114,11 +114,12 @@ def lexicon() -> dict[str, int]:
     return words
 
 
-def dictionary_words(words: set[str]) -> set[str] | None:
-    """The ``words`` Hunspell accepts, or None when Hunspell or its dictionaries are missing."""
+def dictionary_words(words: set[str], dictionaries: str = DICTIONARIES) -> set[str] | None:
+    """The ``words`` Hunspell accepts with ``dictionaries`` (comma-separated), or None when
+    Hunspell or one of them is missing."""
     if not shutil.which("hunspell"):
         return None
-    run = subprocess.run(["hunspell", "-d", DICTIONARIES, "-G"], input="\n".join(sorted(words)),
+    run = subprocess.run(["hunspell", "-d", dictionaries, "-G"], input="\n".join(sorted(words)),
                          capture_output=True, text=True, check=False)
     if run.returncode != 0 or "Can't open" in run.stderr:
         return None
