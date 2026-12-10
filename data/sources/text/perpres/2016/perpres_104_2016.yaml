@@ -1,0 +1,24 @@
+id: perpres_104_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_104_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33120/Perpres%20Nomor%20104%20Tahun%202016.pdf
+sha256: 43e0d62cd81b5506af95c4a351c70b434062324e8b6b559eb65cfa9759d2a88c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 329
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
