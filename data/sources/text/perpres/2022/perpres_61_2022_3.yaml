@@ -1,0 +1,25 @@
+id: perpres_61_2022_3
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_61_2022_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262359/Perpres%20Nomor%2061%20Tahun%202022%20-%20Naskah%20Resmi.pdf
+sha256: c3b84c7b1fdbb95dbe4a6f3fd33bb7b32bb3e1ab2fd6a614c0bfb35da42a7a21
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4340
+  known: 0.928
+  low_pages: [22, 24]
+  blank_pages: []
+  languages:
+    pt: [23]
+verdict: poor
+problems: ['page 22: under 70% of its words known', 'page 24: under 70% of its words known']

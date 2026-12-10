@@ -1,0 +1,35 @@
+id: perpres_54_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_54_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199772/Perpres%20Nomor%2054%20Tahun%202022.pdf
+sha256: becfc22150e7a2b920a1f8dcedeb7c4307708d1024e7b80cb50b371daf61888c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 29, 30]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 25]
+    8: [45, 46]
+    9: [0, 1, 2, 56]
+    10: [0, 1, 2, 55, 56]
+    11: [0, 1, 2, 50]
+quality:
+  words: 1328
+  known: 0.901
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
