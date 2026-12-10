@@ -1,0 +1,30 @@
+id: perpres_203_2024
+jenis: perpres
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_203_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371129/Perpres%20Nomor%20203%20Tahun%202024.pdf
+sha256: 02137bc5c6f315ff586e7cf4cc1417a454b8344421298496d7df589380a33cac
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 25]
+quality:
+  words: 964
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
