@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-75 of 3,689 mapped files read: ✅ 68 · 🟡 6 · 🔴 1 · ⛔ 0.
+75 of 3,689 files read: ✅ 68 · 🟡 6 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (7)
