@@ -1,0 +1,33 @@
+id: perpres_102_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_102_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392919/Perpres%20Nomor%20102%20Tahun%202025.pdf
+sha256: cbb52c5dc154eaf3996d43ebfa7ea1c3550ab45774b2fab850ca44f005408147
+extract_version: 1
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 28, 29]
+    5: [0, 1, 2, 35, 36]
+    6: [0, 1, 2, 35, 36]
+    7: [0, 1, 2, 38, 39]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 38, 39]
+    11: [0, 1, 2, 25]
+quality:
+  words: 1501
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

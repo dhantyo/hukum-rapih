@@ -5,6 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perppu-2022/perppu
 bpk_url: https://peraturan.bpk.go.id/Download/278453/Perpu%20Nomor%201%20tahun%202022.pdf
 sha256: 719b64500e79a035a89a436f625323bf80ac0270d425ce5fad1c78e50d6a126e
 extract_version: 1
+judge_version: 2
 read_on: '2026-12-10'
 pages: 35
 ocr:
@@ -55,6 +56,7 @@ quality:
   known: 0.96
   low_pages: [30, 31, 32]
   blank_pages: []
+  languages: {}
 verdict: poor
 problems: ['page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page 32:
     under 70% of its words known']

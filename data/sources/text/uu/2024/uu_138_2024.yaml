@@ -1,0 +1,29 @@
+id: uu_138_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_138_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367752/UU%20Nomor%20138%20Tahun%202024.pdf
+sha256: 523ef046eb77be8506b9b75954114cb4fdb273d6d9ae5e3d81b0a2d99ae39f8a
+extract_version: 1
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 7]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 35, 36]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 25]
+    6: [38, 39]
+    7: [0, 1, 2, 25]
+quality:
+  words: 886
+  known: 0.979
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

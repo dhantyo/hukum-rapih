@@ -1,0 +1,27 @@
+id: uu_19_2025
+jenis: uu
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2025/uu_19_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397061/UU%20Nomor%2019%20Tahun%202025.pdf
+sha256: 78329f3f1b7b038c49cab02ac42bc223c568096901a315259051dae64a68d9dc
+extract_version: 1
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 5]
+  edge_rows:
+    1: [0, 1, 2, 39, 40]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 25]
+    4: [40, 41]
+    5: [0, 1, 2, 18]
+quality:
+  words: 737
+  known: 0.98
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

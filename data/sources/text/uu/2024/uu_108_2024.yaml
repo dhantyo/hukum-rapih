@@ -1,0 +1,31 @@
+id: uu_108_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_108_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367793/UU%20Nomor%20108%20Tahun%202024.pdf
+sha256: 124487698c74fc56dd8c0da3067cf8e07dff92785a9b6fb5dbbaeebf06b12416
+extract_version: 1
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 31, 32]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 28, 29]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 25]
+    7: [38, 39]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 2, 12]
+quality:
+  words: 1187
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []

@@ -13,7 +13,7 @@ Run everything with `uv` from this folder. `uv sync --extra ocr` adds Indra OCR;
 - Don't redo good work. A new parser version re-converts only flagged records and texts older than `PARSER_REDO_BELOW` (`OCR_REDO_BELOW` for OCR'd texts). Raise them only for a fix that changes laws passing every check; the self-check gate below keeps a redone text only when no check gets worse. The rule is `text_current` in `sources/peraturan_bpk.py`.
 - A stored text is replaced only by a parse that keeps its pasal and `WORDS_KEPT` of its words, both measured on the stored text itself, not on the record's `pasal_count` (`measure`, `_poorer_than_stored` in `sources/peraturan_go_id.py`), and that fails no self-check the stored text passes; otherwise the record gets `reparse_error`. The self-checks are rows of `CHECKS` in `checks.py` (decision 0026), stored as the version's `checks`; `scripts/check_texts.py` runs them over the stored texts.
 - Bump `OCR_CACHE_VERSION` (`pdf/ocr_cache.py`) when the OCR call changes. OCR rules are data in `pdf/ocr_rules/` (decision 0013).
-- Bump `EXTRACT_VERSION` (`pdf/extract.py`) when what `read_pages` returns changes (rows, `edges.py`, scan detection): the text store (`textstore.py`, decision 0033) then reads every file again.
+- Bump `EXTRACT_VERSION` (`pdf/extract.py`) when what `read_pages` returns changes (rows, `edges.py`, scan detection): the text store (`textstore.py`, decision 0033) then reads every file again. `parse_pdf` reads a PDF's pages from the store when it holds a current text of the same bytes; `HUKUM_RAPIH_TEXT_STORE=off` reads the PDF. Pages a model read or checked from their picture are under `checked` in the stored `.yaml` (`text_queue.py`, decision 0034).
 
 ## Records and Akoma Ntoso
 
