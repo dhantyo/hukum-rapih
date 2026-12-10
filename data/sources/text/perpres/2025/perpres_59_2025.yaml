@@ -1,0 +1,28 @@
+id: perpres_59_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_59_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381962/Perpres%20Nomor%2059%20Tahun%202025.pdf
+sha256: c4c511a76f48c8cffc1cd94f902a8dc226dea9002ba347861daecb596986cc8f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 28, 29]
+    4: [0, 1, 23]
+quality:
+  words: 517
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

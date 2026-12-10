@@ -1,0 +1,31 @@
+id: perpres_30_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_30_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401570/Perpres%20Nomor%2030%20Tahun%202025.pdf
+sha256: 8b66a6664b7baf0978a9e68c93925f8a17920712db62a6302e30f07443556f9d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 38, 39]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 37, 38]
+    6: [0, 1, 2, 25]
+    7: [42]
+quality:
+  words: 1008
+  known: 0.983
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

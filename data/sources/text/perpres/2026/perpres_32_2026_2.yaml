@@ -5,6 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2026/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/413122/Perpres%20No.%2032%20Tahun%202026%20-%20CTC%20Protocol%20Amending.pdf
 sha256: 893e8d70efaefe1aa81e850dffad5ab4292848392034f1b03590e66184359f40
 extract_version: 1
+judge_version: 2
 read_on: '2026-12-10'
 pages: 238
 ocr:
@@ -19,9 +20,10 @@ ocr:
 quality:
   words: 24506
   known: 0.964
-  low_pages: [41, 42, 43, 115, 116]
+  low_pages: [41, 42, 116]
   blank_pages: []
+  languages:
+    pt: [43, 115]
 verdict: poor
-problems: ['page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page 43:
-    under 70% of its words known', 'page 115: under 70% of its words known', 'page 116: under 70% of its
-    words known']
+problems: ['page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page 116:
+    under 70% of its words known']

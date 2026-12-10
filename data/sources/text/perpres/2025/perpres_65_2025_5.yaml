@@ -1,0 +1,27 @@
+id: perpres_65_2025_5
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_65_2025_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382024/Perpres%20Nomor%2065%20Tahun%202025%20Lampiran%204.pdf
+sha256: 554aa83c3cf4910e7d1f369d30f9902ef33d9277a4072025b4021c6b78224be5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 35, 36]
+    2: [0, 1, 2, 47, 48]
+    3: [0, 1, 2, 41]
+quality:
+  words: 504
+  known: 0.962
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

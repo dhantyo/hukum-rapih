@@ -1,0 +1,29 @@
+id: perpres_67_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_67_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382030/Perpres%20Nomor%2067%20Tahun%202025.pdf
+sha256: 85a52d50136915b06877e15e3ece667ec025c73da07acda3183f558a48462e11
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 29, 30]
+    3: [0, 1, 2, 25, 26]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 25]
+quality:
+  words: 710
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,31 @@
+id: perpres_47_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_47_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401488/Perpres%20Nomor%2047%20Tahun%202025.pdf
+sha256: f019d7f8be24f2bac22665f33024c14ffc927a317449398bd3c55f06acb50699
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 38, 39, 40]
+    2: [0, 1, 2, 37, 38, 39]
+    3: [0, 1, 2, 38, 39, 40]
+    4: [0, 1, 2, 37, 38, 39]
+    5: [0, 1, 2, 30, 31, 32]
+    6: [0, 1, 2, 25, 26]
+    7: [39, 40]
+quality:
+  words: 1018
+  known: 0.98
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
