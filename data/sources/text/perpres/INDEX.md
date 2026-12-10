@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-1,974 of 3,689 files read: ✅ 1,675 · 🟡 196 · 🔴 103 · ⛔ 0.
+1,999 of 3,689 files read: ✅ 1,699 · 🟡 197 · 🔴 103 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (299)
+## To read again (300)
 
 - 🔴 [perpres_129_2018_4](2018/perpres_129_2018_4.txt) · 1 pages · 0.0%: no text read; page 1: a picture and no text
 - 🔴 [perpres_18_2019_3](2019/perpres_18_2019_3.txt) · 62 pages · 0.0%: 0% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% o
@@ -304,6 +304,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_99_2025_2](2025/perpres_99_2025_2.txt) · 25 pages · 98.7%: page 25: a picture and no text
 - 🟡 [perpres_18_2019_4](2019/perpres_18_2019_4.txt) · 56 pages · 98.9%: page 2: a picture and no text; page 55: a picture and no text
 - 🟡 [perpres_171_2015](2015/perpres_171_2015.txt) · 35 pages · 99.6%: page 31: under 70% of its words known
+- 🟡 [perpres_45_2015](2015/perpres_45_2015.txt) · 28 pages · 99.6%: page 27: a picture and no text
 
 ## 2026 (45)
 
@@ -2150,9 +2151,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_124_2016](2016/perpres_124_2016.txt) · 8 pages · 99.2%
 - ✅ [perpres_125_2016](2016/perpres_125_2016.txt) · 23 pages · 99.1%
 
-## 2015 (162)
+## 2015 (187)
 
 - ✅ [perpres_1_2015](2015/perpres_1_2015.txt) · 7 pages · 93.2%
+- ✅ [perpres_3_2015](2015/perpres_3_2015.txt) · 5 pages · 99.6%
+- ✅ [perpres_4_2015](2015/perpres_4_2015.txt) · 36 pages · 98.3%
+- ✅ [perpres_5_2015](2015/perpres_5_2015.txt) · 24 pages · 97.6%
 - ✅ [perpres_10_2015](2015/perpres_10_2015.txt) · 18 pages · 99.7%
 - ✅ [perpres_11_2015](2015/perpres_11_2015.txt) · 29 pages · 99.9%
 - ✅ [perpres_12_2015](2015/perpres_12_2015.txt) · 25 pages · 99.8%
@@ -2237,6 +2241,28 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_36_2015_9](2015/perpres_36_2015_9.txt) · 3 pages · 94.8%
 - ✅ [perpres_37_2015](2015/perpres_37_2015.txt) · 10 pages · 99.8%
 - ✅ [perpres_38_2015](2015/perpres_38_2015.txt) · 37 pages · 96.8%
+- ✅ [perpres_39_2015](2015/perpres_39_2015.txt) · 3 pages · 99.4%
+- ✅ [perpres_40_2015](2015/perpres_40_2015.txt) · 22 pages · 99.8%
+- ✅ [perpres_41_2015](2015/perpres_41_2015.txt) · 23 pages · 99.9%
+- ✅ [perpres_42_2015](2015/perpres_42_2015.txt) · 3 pages · 99.5%
+- ✅ [perpres_43_2015](2015/perpres_43_2015.txt) · 25 pages · 99.8%
+- ✅ [perpres_44_2015](2015/perpres_44_2015.txt) · 35 pages · 99.8%
+- 🟡 [perpres_45_2015](2015/perpres_45_2015.txt) · 28 pages · 99.6%
+- ✅ [perpres_46_2015](2015/perpres_46_2015.txt) · 21 pages · 99.2%
+- ✅ [perpres_47_2015](2015/perpres_47_2015.txt) · 17 pages · 99.8%
+- ✅ [perpres_48_2015](2015/perpres_48_2015.txt) · 24 pages · 99.9%
+- ✅ [perpres_49_2015](2015/perpres_49_2015.txt) · 18 pages · 98.5%
+- ✅ [perpres_50_2015](2015/perpres_50_2015.txt) · 4 pages · 99.3%
+- ✅ [perpres_51_2015](2015/perpres_51_2015.txt) · 4 pages · 99.5%
+- ✅ [perpres_52_2015](2015/perpres_52_2015.txt) · 4 pages · 99.6%
+- ✅ [perpres_53_2015](2015/perpres_53_2015.txt) · 3 pages · 98.1%
+- ✅ [perpres_54_2015](2015/perpres_54_2015.txt) · 19 pages · 99.5%
+- ✅ [perpres_55_2015](2015/perpres_55_2015.txt) · 4 pages · 99.6%
+- ✅ [perpres_56_2015](2015/perpres_56_2015.txt) · 34 pages · 99.6%
+- ✅ [perpres_57_2015](2015/perpres_57_2015.txt) · 19 pages · 99.9%
+- ✅ [perpres_58_2015](2015/perpres_58_2015.txt) · 30 pages · 99.9%
+- ✅ [perpres_59_2015](2015/perpres_59_2015.txt) · 18 pages · 99.9%
+- ✅ [perpres_60_2015](2015/perpres_60_2015.txt) · 8 pages · 99.8%
 - ✅ [perpres_100_2015](2015/perpres_100_2015.txt) · 5 pages · 97.9%
 - ✅ [perpres_101_2015](2015/perpres_101_2015.txt) · 5 pages · 99.9%
 - ✅ [perpres_102_2015](2015/perpres_102_2015.txt) · 2 pages · 100.0%
