@@ -1,0 +1,33 @@
+id: uu_35_2024
+jenis: uu
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2024/uu_35_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354545/UU%20Nomor%2035%20Tahun%202024.pdf
+sha256: 8b7e5caadaa83458e464eb51cc926c9c5ea0a8b8450840264d22b0e808736e9e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 37, 38]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 40, 41]
+    6: [0, 1, 2, 25]
+    7: [35, 36]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 16]
+quality:
+  words: 1319
+  known: 0.982
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
