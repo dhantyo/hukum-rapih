@@ -1,0 +1,29 @@
+id: pp_65_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_65_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332943/PP%20Nomor%2065%20Tahun%202023.pdf
+sha256: c4c0a2e306d228b22358c6f6719dfb0e933e9808e727a0d390e33e5a2af01675
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 29, 30]
+    5: [0, 1, 2, 25]
+quality:
+  words: 675
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

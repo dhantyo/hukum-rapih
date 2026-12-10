@@ -1,0 +1,31 @@
+id: pp_8_2024
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_8_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335291/1.%20Salinan%20PP%20Nomor%208%20Tahun%202024.pdf
+sha256: 60dd728c912fb59d4c75a2bd217b5816088d18b3f52f9542111e0b322c2e1d2d
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 40, 41]
+    2: [0, 1, 2, 38, 39]
+    3: [0, 1, 2, 42, 43]
+    4: [0, 1, 2, 41, 42]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 25]
+quality:
+  words: 1208
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

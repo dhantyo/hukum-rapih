@@ -1,0 +1,35 @@
+id: pp_1_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/295370/PP%20Nomor%201%20Tahun%202023.pdf
+sha256: 058e835c7c31d8d30f0c902e9c9711b66deada3478f8e64286619c4fb5ca36e9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 37, 38]
+    7: [0, 1, 2, 42, 43]
+    8: [0, 1, 2, 24]
+    9: [36, 37]
+    10: [0, 1, 2, 41, 42]
+    11: [0, 1, 2, 37]
+quality:
+  words: 1673
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,42 @@
+id: pp_41_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_41_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315398/PP%20Nomor%2041%20Tahun%202023.pdf
+sha256: cdb67ed38952c26deb571ac26e4d10ce3b8561920cdfb370a1d5213dbb51ddf9
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: [1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 39, 40]
+    4: [0, 1, 2, 29, 30]
+    5: [0, 1, 2, 25]
+    6: [35, 36]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 25]
+    9: [33, 34]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 38, 39]
+    12: [0, 1, 2, 34, 35]
+    13: [0, 1, 2, 38, 39]
+    14: [0, 1, 2, 38, 39]
+    15: [0, 1, 2, 38, 39]
+    16: [0, 1, 2, 40, 41]
+    17: [0, 1, 2, 39, 40]
+    18: [0, 1, 2, 18]
+quality:
+  words: 2297
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

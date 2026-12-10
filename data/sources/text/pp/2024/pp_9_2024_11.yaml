@@ -1,0 +1,34 @@
+id: pp_9_2024_11
+jenis: pp
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_9_2024_11.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335393/11.%20Lampiran%20X%20Salinan%20PP%20Nomor%209%20Tahun%202024.pdf
+sha256: ff7a10bebc5d351827726473f0cff9bf58fdc02b2f52e6bcb782ae1da1ec5558
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  edge_rows:
+    1: [0, 1, 2, 49]
+    2: [0, 1, 2, 44]
+    3: [0, 1, 2, 39]
+    4: [0, 1, 2, 34]
+    5: [0, 1, 2, 44]
+    6: [0, 1, 2, 26]
+    7: [0, 1, 2, 44]
+    8: [0, 1, 2, 26]
+    9: [0, 1, 2]
+quality:
+  words: 233
+  known: 0.961
+  low_pages: []
+  blank_pages: [3, 4, 6, 8]
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 8: a picture and no text']

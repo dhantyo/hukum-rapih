@@ -1,0 +1,41 @@
+id: pp_5_2023
+jenis: pp
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297079/PP%20Nomor%205%20Tahun%202023.pdf
+sha256: 08be9374bae5cee6942a841bec1861024529e13e8c74d1c77b9944935478616c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 42, 43]
+    5: [0, 1, 2, 36, 37]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 39, 40]
+    8: [0, 1, 2, 40, 41]
+    9: [0, 1, 2, 42, 43]
+    10: [0, 1, 2, 43, 44]
+    11: [0, 1, 2, 41, 42]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 39, 40]
+    14: [0, 1, 2, 25]
+    15: [39, 40]
+    16: [0, 1, 2, 37, 38]
+    17: [0, 1, 2, 16]
+quality:
+  words: 2868
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
