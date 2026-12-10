@@ -1,0 +1,29 @@
+id: pp_53_2025
+jenis: pp
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2025/pp_53_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407209/PP%20Nomor%2053%20Tahun%202025.pdf
+sha256: 590a8bdbe2879e317cef768be0a53315054ee73808b5d16ccaa86ffd4da3a232
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: [1, 2, 3, 4, 5]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 27]
+    5: [0, 1, 2, 25]
+quality:
+  words: 730
+  known: 0.982
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
