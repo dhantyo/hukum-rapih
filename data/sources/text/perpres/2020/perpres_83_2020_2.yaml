@@ -1,0 +1,27 @@
+id: perpres_83_2020_2
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_83_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134682/Perpres%20Nomor%2083%20Tahun%202020%20-%20Lampiran.pdf
+sha256: e330259d1ab270320ca885c66dd31b242e11c7383fbbd100b81a9f10ca7bfc48
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 55
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3012
+  known: 0.896
+  low_pages: [11, 17, 20, 23]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 11: under 70% of its words known', 'page 17: under 70% of
+    its words known', 'page 20: under 70% of its words known', 'page 23: under 70% of its words known']

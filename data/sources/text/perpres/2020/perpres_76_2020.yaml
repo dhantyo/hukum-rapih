@@ -1,0 +1,36 @@
+id: perpres_76_2020
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_76_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131995/Perpres%20Nomor%2076%20Tahun%202020.pdf
+sha256: 403980e0678bc253b78bca62f0c608b33e03f1539508f1796fe061b7d62e5fa7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 38, 39]
+    4: [0, 1, 2, 32, 33]
+    5: [0, 1, 2, 38, 39]
+    6: [0, 1, 2, 40, 41]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 33, 34]
+    10: [0, 1, 2, 30, 31]
+    11: [0, 1, 2, 28, 29]
+    12: [0, 1, 2, 25]
+quality:
+  words: 1564
+  known: 0.963
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
