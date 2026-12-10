@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,150 of 2,457 files read: ✅ 2,037 · 🟡 113 · 🔴 0 · ⛔ 0.
+2,175 of 2,457 files read: ✅ 2,059 · 🟡 116 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (113)
+## To read again (116)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -14,6 +14,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
 - 🟡 [pp_44_1999](1999/pp_44_1999.txt) · 11 pages · 85.0%: 85% of the words are known; page 7: under 70% of its words known
 - 🟡 [pp_43_1999](1999/pp_43_1999.txt) · 8 pages · 85.4%: 85% of the words are known
+- 🟡 [pp_48_1999](1999/pp_48_1999.txt) · 15 pages · 85.5%: 86% of the words are known
 - 🟡 [pp_21_1999](1999/pp_21_1999.txt) · 12 pages · 86.0%: 86% of the words are known
 - 🟡 [pp_40_2003](2003/pp_40_2003.txt) · 27 pages · 86.3%: 86% of the words are known; page 17: under 70% of its words known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%: 86% of the words are known; page 5: under 70% of its words known
@@ -21,6 +22,8 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_15_2000](2000/pp_15_2000.txt) · 4 pages · 88.6%: 89% of the words are known
+- 🟡 [pp_49_1999](1999/pp_49_1999.txt) · 12 pages · 88.8%: 89% of the words are known
+- 🟡 [pp_50_1999](1999/pp_50_1999.txt) · 16 pages · 88.8%: 89% of the words are known
 - 🟡 [pp_17_2014](2014/pp_17_2014.txt) · 242 pages · 88.9%: 89% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
 - 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%: 89% of the words are known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 70% of its words known
@@ -2301,11 +2304,13 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_154_2000](2000/pp_154_2000.txt) · 25 pages · 99.6%
 - ✅ [pp_155_2000](2000/pp_155_2000.txt) · 30 pages · 99.7%
 
-## 1999 (40)
+## 1999 (65)
 
 - ✅ [pp_1_1999](1999/pp_1_1999.txt) · 5 pages · 100.0%
 - ✅ [pp_2_1999](1999/pp_2_1999.txt) · 48 pages · 99.1%
 - ✅ [pp_3_1999](1999/pp_3_1999.txt) · 4 pages · 99.4%
+- ✅ [pp_4_1999](1999/pp_4_1999.txt) · 5 pages · 98.8%
+- ✅ [pp_5_1999](1999/pp_5_1999.txt) · 8 pages · 99.8%
 - ✅ [pp_10_1999](1999/pp_10_1999.txt) · 11 pages · 98.9%
 - ✅ [pp_11_1999](1999/pp_11_1999.txt) · 3 pages · 99.8%
 - ✅ [pp_12_1999](1999/pp_12_1999.txt) · 5 pages · 100.0%
@@ -2343,3 +2348,26 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_44_1999](1999/pp_44_1999.txt) · 11 pages · 85.0%
 - ✅ [pp_45_1999](1999/pp_45_1999.txt) · 4 pages · 95.1%
 - ✅ [pp_46_1999](1999/pp_46_1999.txt) · 9 pages · 95.0%
+- ✅ [pp_47_1999](1999/pp_47_1999.txt) · 5 pages · 97.1%
+- 🟡 [pp_48_1999](1999/pp_48_1999.txt) · 15 pages · 85.5%
+- 🟡 [pp_49_1999](1999/pp_49_1999.txt) · 12 pages · 88.8%
+- 🟡 [pp_50_1999](1999/pp_50_1999.txt) · 16 pages · 88.8%
+- ✅ [pp_51_1999](1999/pp_51_1999.txt) · 43 pages · 99.6%
+- ✅ [pp_52_1999](1999/pp_52_1999.txt) · 6 pages · 99.6%
+- ✅ [pp_53_1999](1999/pp_53_1999.txt) · 20 pages · 99.7%
+- ✅ [pp_54_1999](1999/pp_54_1999.txt) · 5 pages · 98.0%
+- ✅ [pp_55_1999](1999/pp_55_1999.txt) · 7 pages · 97.8%
+- ✅ [pp_56_1999](1999/pp_56_1999.txt) · 4 pages · 99.5%
+- ✅ [pp_57_1999](1999/pp_57_1999.txt) · 18 pages · 99.5%
+- ✅ [pp_58_1999](1999/pp_58_1999.txt) · 34 pages · 99.7%
+- ✅ [pp_59_1999](1999/pp_59_1999.txt) · 6 pages · 99.6%
+- ✅ [pp_60_1999](1999/pp_60_1999.txt) · 110 pages · 99.6%
+- ✅ [pp_61_1999](1999/pp_61_1999.txt) · 28 pages · 99.3%
+- ✅ [pp_62_1999](1999/pp_62_1999.txt) · 4 pages · 99.6%
+- ✅ [pp_63_1999](1999/pp_63_1999.txt) · 12 pages · 99.5%
+- ✅ [pp_64_1999](1999/pp_64_1999.txt) · 9 pages · 99.6%
+- ✅ [pp_65_1999](1999/pp_65_1999.txt) · 15 pages · 99.1%
+- ✅ [pp_66_1999](1999/pp_66_1999.txt) · 13 pages · 99.5%
+- ✅ [pp_67_1999](1999/pp_67_1999.txt) · 8 pages · 98.5%
+- ✅ [pp_68_1999](1999/pp_68_1999.txt) · 11 pages · 99.6%
+- ✅ [pp_69_1999](1999/pp_69_1999.txt) · 31 pages · 99.4%
