@@ -7,7 +7,7 @@ sha256: 8c8065a25da563fafe850413af67eb8bfd84593eb93c4c77bc9c606eaac2070f
 bpk_sha256: 651df27ebf9d19e18e061ae77e80663d957b888d78af070aa15d58339e4c3f76
 original: missing
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 66
 quality:
@@ -16,6 +16,7 @@ quality:
   low_pages: []
   blank_pages: [5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 21, 23, 24, 25, 27, 28, 29, 30, 32, 33, 34, 35,
     37, 38, 39, 40, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 54, 55, 56, 57, 58, 59, 61, 62, 63, 64, 65]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 5: a picture and no text', 'page 7: a picture and no text', 'page 8: a picture and no

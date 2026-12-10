@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_23_2022
 bpk_url: https://peraturan.bpk.go.id/Download/206139/PP%20Nomor%2023%20Tahun%202022.pdf
 sha256: 4255fcda2afcf74083bb200b90e45a44439fc18c0b150c0e11b9b7804e3e3339
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -39,6 +39,7 @@ quality:
   known: 0.998
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

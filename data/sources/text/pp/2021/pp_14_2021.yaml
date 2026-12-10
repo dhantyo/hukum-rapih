@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_14_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154514/PP%20Nomor%2014%20Tahun%202021.pdf
 sha256: f7be3eb27067863d6b9609cf8561e357f85c9bfee0414aeda8d88176b8722bcd
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 184
 ocr:
@@ -219,6 +219,7 @@ quality:
   known: 0.98
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

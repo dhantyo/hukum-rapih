@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_23_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154528/PP%20Nomor%2023%20Tahun%202021.pdf
 sha256: 96d032524a4714ae9008c8843d1a4bdf06a93cca312a170865370f0d793f32ea
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 218
 ocr:
@@ -255,6 +255,7 @@ quality:
   known: 0.994
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

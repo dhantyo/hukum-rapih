@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_1_2021_
 bpk_url: https://peraturan.bpk.go.id/Download/150177/PP%20Nomor%201%20Tahun%202021%20-%20Penjelasan.pdf
 sha256: c5da9359c70559d64ddcf6ccf6934dddc4a7daa4af56fecdd88b5e9d6dc55222
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 12
 ocr:
@@ -31,6 +31,7 @@ quality:
   known: 0.997
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

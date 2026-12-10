@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_36_2019
 bpk_url: https://peraturan.bpk.go.id/Download/96992/PP%20Nomor%2036%20Tahun%202019.pdf
 sha256: 83a34323613946220f4007b12722709e4142337ba9a5eca754d3909ed8b7fab9
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -35,6 +35,7 @@ quality:
   known: 0.999
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

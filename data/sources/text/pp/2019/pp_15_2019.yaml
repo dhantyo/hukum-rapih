@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_15_2019
 bpk_url: https://peraturan.bpk.go.id/Download/93996/PP%20Nomor%2015%20Tahun%202019.pdf
 sha256: bc40c86750c61f716ddf1f105ff93cc18fb8841cc48576fe89078b5c83879eed
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 5
 ocr:
@@ -23,6 +23,7 @@ quality:
   known: 0.864
   low_pages: [5]
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [86% of the words are known, 'page 5: under 70% of its words known']

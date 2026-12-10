@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2014/pp_15_2014
 bpk_url: https://peraturan.bpk.go.id/Download/30022/PP%20Nomor%2015%20Tahun%202014.pdf
 sha256: 6ac5c979e86c4c5eaefcdb1f47c374524e71e0f537ba74a38a5c023188252dcd
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 71
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.952
   low_pages: []
   blank_pages: [70]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 70: a picture and no text']

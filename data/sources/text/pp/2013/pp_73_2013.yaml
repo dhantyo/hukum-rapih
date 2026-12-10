@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2013/pp_73_2013
 bpk_url: https://peraturan.bpk.go.id/Download/33750/PP%20Nomor%2073%20Tahun%202013.pdf
 sha256: 6bdfbcfe4a3fdbfa7f674e3bb3f04d7f1cde5efe65b9236c0ea6ea0c7423d8db
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 56
 quality:
@@ -13,6 +13,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: [56]
+  maps: []
   languages: {}
 verdict: poor
 problems: ['page 56: a picture and no text']

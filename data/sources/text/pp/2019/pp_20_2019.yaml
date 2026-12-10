@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_20_2019
 bpk_url: https://peraturan.bpk.go.id/Download/94030/PP%20Nomor%2020%20Tahun%202019.pdf
 sha256: 3354d5ee6671173c2c84d9340d0caa874e8da1e401064fc984973401e27cf0c4
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 7
 ocr:
@@ -26,6 +26,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

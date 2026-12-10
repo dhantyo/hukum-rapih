@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_87_2021
 bpk_url: https://peraturan.bpk.go.id/Download/170396/PP%20Nomor%2087%20Tahun%202021.pdf
 sha256: e86f4084c0769e97cb9dffb48e72bc1099bcb3768a96800467d47a09b99b8e98
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 60
 ocr:
@@ -83,6 +83,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

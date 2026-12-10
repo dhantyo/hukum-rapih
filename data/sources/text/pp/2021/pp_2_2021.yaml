@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_2_2021.
 bpk_url: https://peraturan.bpk.go.id/Download/150431/PP%20Nomor%202%20Tahun%202021.pdf
 sha256: ed4d5b63534fe38cb845bcb95a4b1e69a17c0f877404cada1c924629e294ba59
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 35
 ocr:
@@ -56,6 +56,7 @@ quality:
   known: 0.996
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

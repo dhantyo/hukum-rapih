@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_62_2021
 bpk_url: https://peraturan.bpk.go.id/Download/158855/PP%20Nomor%2062%20Tahun%202021%20-%20Lampiran.pdf
 sha256: 47115f427148430678e163dda3a1058d916633cf492cf93fc63af2840317b5d7
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 8
 ocr:
@@ -27,6 +27,7 @@ quality:
   known: 0.898
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: poor
 problems: [90% of the words are known]

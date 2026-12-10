@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_74_2020
 bpk_url: https://peraturan.bpk.go.id/Download/147590/PP%20Nomor%2074%20Tahun%202020.pdf
 sha256: d04e49786d708a0187dc7d1519e64accd01ab4e3afddb819b64d0bbbbcb624b8
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 63
 ocr:
@@ -86,6 +86,7 @@ quality:
   known: 0.973
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []

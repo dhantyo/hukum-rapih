@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_64_2021
 bpk_url: https://peraturan.bpk.go.id/Download/159550/PP%20Nomor%2064%20Tahun%202021.pdf
 sha256: 23af56f2eef669ec2f3037bef96eb36f56e75a2725f1a50ba4ad3ca8761a33a3
 extract_version: 1
-judge_version: 2
+judge_version: 3
 read_on: '2026-12-10'
 pages: 41
 ocr:
@@ -62,6 +62,7 @@ quality:
   known: 0.995
   low_pages: []
   blank_pages: []
+  maps: []
   languages: {}
 verdict: ok
 problems: []
