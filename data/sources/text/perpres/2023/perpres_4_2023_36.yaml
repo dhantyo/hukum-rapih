@@ -1,0 +1,28 @@
+id: perpres_4_2023_36
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_36.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299458/36.%20Lampiran%20IIIG%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+sha256: e0b86e4661af59e2b023220437f47be06754a026ee93361a4285c3f4132e120f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 593
+  known: 0.744
+  low_pages: [4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 19]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [74% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
+    8: under 70% of its words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its
+    words known', 'page 12: under 70% of its words known', 'page 14: under 70% of its words known', 'page
+    16: under 70% of its words known', 'page 19: under 70% of its words known']
