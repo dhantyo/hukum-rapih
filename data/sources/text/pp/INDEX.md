@@ -1,12 +1,13 @@
 # PP: stored texts
 
-500 of 2,457 files read: ✅ 472 · 🟡 28 · 🔴 0 · ⛔ 0.
+525 of 2,457 files read: ✅ 483 · 🟡 42 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (28)
+## To read again (42)
 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 84.6%: 85% of the words are known
+- 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%: 86% of the words are known; page 5: under 70% of its words known
 - 🟡 [pp_28_2025_7](2025/pp_28_2025_7.txt) · 700 pages · 86.4%: 86% of the words are known
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
@@ -25,13 +26,26 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 94.9%: page 10: under 70% of its words known
 - 🟡 [pp_9_2024_11](2024/pp_9_2024_11.txt) · 9 pages · 96.1%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
 - 🟡 [pp_9_2024_6](2024/pp_9_2024_6.txt) · 9 pages · 96.5%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
+- 🟡 [pp_19_2019_6](2019/pp_19_2019_6.txt) · 9 pages · 97.2%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text
+- 🟡 [pp_18_2019_6](2019/pp_18_2019_6.txt) · 49 pages · 99.0%: page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; p
+- 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%: page 6: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; p
+- 🟡 [pp_19_2019_2](2019/pp_19_2019_2.txt) · 30 pages · 99.0%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
 - 🟡 [pp_9_2024_3](2024/pp_9_2024_3.txt) · 25 pages · 99.1%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_18_2019_2](2019/pp_18_2019_2.txt) · 66 pages · 99.2%: page 7: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_18_2019_9](2019/pp_18_2019_9.txt) · 122 pages · 99.2%: page 3: a picture and no text; page 5: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; pag
+- 🟡 [pp_19_2019_3](2019/pp_19_2019_3.txt) · 25 pages · 99.3%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_18_2019_4](2019/pp_18_2019_4.txt) · 48 pages · 99.4%: page 6: a picture and no text; page 8: a picture and no text; page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; pag
 - 🟡 [pp_9_2024_4](2024/pp_9_2024_4.txt) · 63 pages · 99.4%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_8](2024/pp_9_2024_8.txt) · 25 pages · 99.4%: page 4: a picture and no text; page 6: a picture and no text; page 10: a picture and no text; page 11: a picture and no text; page 13: a picture and no text; pa
+- 🟡 [pp_18_2019_3](2019/pp_18_2019_3.txt) · 25 pages · 99.5%: page 12: a picture and no text; page 14: a picture and no text; page 16: a picture and no text; page 18: a picture and no text; page 20: a picture and no text; 
 - 🟡 [pp_9_2024_2](2024/pp_9_2024_2.txt) · 30 pages · 99.5%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
 - 🟡 [pp_9_2024_7](2024/pp_9_2024_7.txt) · 30 pages · 99.5%: page 2: a picture and no text; page 4: a picture and no text; page 5: a picture and no text; page 7: a picture and no text; page 9: a picture and no text; page 
+- 🟡 [pp_18_2019_5](2019/pp_18_2019_5.txt) · 48 pages · 99.6%: page 6: a picture and no text; page 9: a picture and no text; page 11: a picture and no text; page 12: a picture and no text; page 14: a picture and no text; pa
+- 🟡 [pp_18_2019_8](2019/pp_18_2019_8.txt) · 122 pages · 99.6%: page 3: a picture and no text; page 5: a picture and no text; page 8: a picture and no text; page 10: a picture and no text; page 12: a picture and no text; pag
+- 🟡 [pp_19_2019_5](2019/pp_19_2019_5.txt) · 72 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_5](2024/pp_9_2024_5.txt) · 72 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_9](2024/pp_9_2024_9.txt) · 63 pages · 99.7%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
+- 🟡 [pp_19_2019_4](2019/pp_19_2019_4.txt) · 63 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 - 🟡 [pp_9_2024_10](2024/pp_9_2024_10.txt) · 72 pages · 99.8%: page 3: a picture and no text; page 4: a picture and no text; page 6: a picture and no text; page 8: a picture and no text; page 12: a picture and no text; page
 
 ## 2026 (27)
@@ -471,7 +485,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_123_2021](2021/pp_123_2021.txt) · 4 pages · 99.4%
 - ✅ [pp_124_2021](2021/pp_124_2021.txt) · 3 pages · 99.0%
 
-## 2020 (81)
+## 2020 (83)
 
 - ✅ [pp_1_2020](2020/pp_1_2020.txt) · 56 pages · 99.0%
 - ✅ [pp_2_2020](2020/pp_2_2020.txt) · 7 pages · 99.2%
@@ -480,6 +494,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_5_2020](2020/pp_5_2020.txt) · 14 pages · 99.4%
 - ✅ [pp_6_2020](2020/pp_6_2020.txt) · 56 pages · 98.9%
 - ✅ [pp_7_2020](2020/pp_7_2020.txt) · 15 pages · 98.8%
+- ✅ [pp_8_2020](2020/pp_8_2020.txt) · 13 pages · 95.6%
+- ✅ [pp_9_2020](2020/pp_9_2020.txt) · 4 pages · 99.0%
 - ✅ [pp_10_2020](2020/pp_10_2020.txt) · 24 pages · 99.3%
 - ✅ [pp_11_2020](2020/pp_11_2020.txt) · 6 pages · 99.5%
 - ✅ [pp_12_2020](2020/pp_12_2020.txt) · 68 pages · 99.4%
@@ -554,3 +570,29 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_79_2020](2020/pp_79_2020.txt) · 5 pages · 99.1%
 - ✅ [pp_80_2020](2020/pp_80_2020.txt) · 5 pages · 98.0%
 - ✅ [pp_81_2020](2020/pp_81_2020.txt) · 20 pages · 99.6%
+
+## 2019 (23)
+
+- ✅ [pp_10_2019](2019/pp_10_2019.txt) · 6 pages · 98.6%
+- ✅ [pp_11_2019](2019/pp_11_2019.txt) · 8 pages · 99.3%
+- ✅ [pp_12_2019](2019/pp_12_2019.txt) · 184 pages · 98.1%
+- ✅ [pp_13_2019](2019/pp_13_2019.txt) · 27 pages · 96.9%
+- ✅ [pp_14_2019](2019/pp_14_2019.txt) · 30 pages · 96.6%
+- 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 86.4%
+- ✅ [pp_16_2019](2019/pp_16_2019.txt) · 5 pages · 95.7%
+- ✅ [pp_17_2019](2019/pp_17_2019.txt) · 5 pages · 96.9%
+- ✅ [pp_18_2019](2019/pp_18_2019.txt) · 7 pages · 99.3%
+- 🟡 [pp_18_2019_2](2019/pp_18_2019_2.txt) · 66 pages · 99.2%
+- 🟡 [pp_18_2019_3](2019/pp_18_2019_3.txt) · 25 pages · 99.5%
+- 🟡 [pp_18_2019_4](2019/pp_18_2019_4.txt) · 48 pages · 99.4%
+- 🟡 [pp_18_2019_5](2019/pp_18_2019_5.txt) · 48 pages · 99.6%
+- 🟡 [pp_18_2019_6](2019/pp_18_2019_6.txt) · 49 pages · 99.0%
+- 🟡 [pp_18_2019_7](2019/pp_18_2019_7.txt) · 176 pages · 99.0%
+- 🟡 [pp_18_2019_8](2019/pp_18_2019_8.txt) · 122 pages · 99.6%
+- 🟡 [pp_18_2019_9](2019/pp_18_2019_9.txt) · 122 pages · 99.2%
+- ✅ [pp_19_2019](2019/pp_19_2019.txt) · 7 pages · 99.7%
+- 🟡 [pp_19_2019_2](2019/pp_19_2019_2.txt) · 30 pages · 99.0%
+- 🟡 [pp_19_2019_3](2019/pp_19_2019_3.txt) · 25 pages · 99.3%
+- 🟡 [pp_19_2019_4](2019/pp_19_2019_4.txt) · 63 pages · 99.8%
+- 🟡 [pp_19_2019_5](2019/pp_19_2019_5.txt) · 72 pages · 99.7%
+- 🟡 [pp_19_2019_6](2019/pp_19_2019_6.txt) · 9 pages · 97.2%
