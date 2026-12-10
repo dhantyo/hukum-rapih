@@ -1,0 +1,34 @@
+id: pp_82_2019_2
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_82_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118686/PP%20Nomor%2082%20Tahun%202019%20-%20Lamp%20I.pdf
+sha256: a61e91755ff3522f1c25862c5ec1e7ddf74630157f4fe950225e99aa2aa79e10
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 34, 35]
+    3: [0, 1, 2, 29, 30]
+    4: [0, 1, 2, 27, 28]
+    5: [0, 1, 2, 29, 30]
+    6: [0, 1, 2, 30, 31]
+    7: [0, 1, 2, 29, 30]
+    8: [0, 1, 2, 32, 33]
+    9: [0, 1, 2, 32, 33]
+    10: [0, 1, 2, 27]
+quality:
+  words: 993
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

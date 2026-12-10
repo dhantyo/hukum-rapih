@@ -1,0 +1,31 @@
+id: pp_84_2019
+jenis: pp
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_84_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118710/PP%20Nomor%2084%20Tahun%202019.pdf
+sha256: e46845441af78a06a6167676bfd336438c5296fb26040a0e08d4c6b274be57b7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 6]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 41, 42]
+    4: [0, 1, 2, 23]
+    5: [37, 38]
+    6: [0, 1, 2, 32]
+    7: [27]
+quality:
+  words: 947
+  known: 0.97
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

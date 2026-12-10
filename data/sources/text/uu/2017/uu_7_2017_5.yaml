@@ -1,0 +1,25 @@
+id: uu_7_2017_5
+jenis: uu
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-uu-2017/uu_7_2017_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26742/UU_Nomor_7_Tahun_2017_-_Lampiran_II.pdf
+sha256: ba9cd249e509d0c343db424bb0ba83397daf6cf4b8841842f348c48a048ca2ff
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1198
+  known: 0.916
+  low_pages: [17]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']
