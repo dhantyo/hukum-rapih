@@ -1,0 +1,28 @@
+id: pp_62_2022
+jenis: pp
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_62_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287454/PP%20Nomor%2062%20Tahun%202022.pdf
+sha256: e97fca0f071df4355ca2ba56907655d36571aed6c87a1d6ec054a23b2639af33
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: [1, 2, 3, 4]
+  edge_rows:
+    1: [0, 1, 2, 34, 35]
+    2: [0, 1, 2, 32, 33]
+    3: [0, 1, 2, 30, 31]
+    4: [0, 1, 2, 25]
+quality:
+  words: 498
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

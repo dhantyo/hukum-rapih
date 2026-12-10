@@ -1,0 +1,35 @@
+id: pp_103_2021
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_103_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/173478/PP%20Nomor%20103%20Tahun%202021.pdf
+sha256: 66a5670982896dbfae611f794407800b0e16737a05f50ccb7e2935e4ed9f784c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: [1, 2, 3, 4, 6, 7, 8, 9, 10, 11]
+  edge_rows:
+    1: [1, 2, 34, 35]
+    2: [0, 1, 2, 40, 41]
+    3: [0, 1, 2, 32, 33]
+    4: [0, 1, 2, 25]
+    5: [31, 32]
+    6: [0, 1, 2, 43, 44]
+    7: [0, 1, 2, 41, 42]
+    8: [0, 1, 2, 41, 42]
+    9: [0, 1, 2, 40, 41]
+    10: [0, 1, 2, 34, 35]
+    11: [0, 1, 2, 16]
+quality:
+  words: 1538
+  known: 0.964
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
