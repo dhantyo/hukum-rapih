@@ -1,0 +1,24 @@
+id: pp_23_2018
+jenis: pp
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2018/pp_23_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74854/PP%20Nomor%2023%20Tahun%202018.pdf
+sha256: 4667a0445bca983b01af68b81b2b75d95920c5706760f35531eb2aaffd92a53f
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3462
+  known: 0.997
+  low_pages: []
+  blank_pages: [20]
+  languages: {}
+verdict: poor
+problems: ['page 20: a picture and no text']
