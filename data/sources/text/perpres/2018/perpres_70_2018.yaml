@@ -1,0 +1,24 @@
+id: perpres_70_2018
+jenis: perpres
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_70_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80841/Perpres%20Nomor%2070%20Tahun%202018.pdf
+sha256: d1dbf93a902d371d6e7b06be9b0ea57a25800f3059cbb4b0bdc5e40379187f45
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 406
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
