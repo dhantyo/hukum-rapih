@@ -1,0 +1,24 @@
+id: perpres_95_2011_2
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_95_2011_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248894/Perpres_no_95_2011%20-Lampiran1.pdf
+sha256: 7f56ebd70180c8e12a3cef4d972656a9795fee5d281e3710197521ad64909d12
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 691
+  known: 0.968
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
