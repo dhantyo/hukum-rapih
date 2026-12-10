@@ -1,0 +1,25 @@
+id: perpres_94_2014_2
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_94_2014_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256758/Perpres%20Nomor%2094%20Tahun%202014%20-%20Lampiran.pdf
+sha256: a03ab283452af08f6a93ca64a22df9f14914872fa1bd734ac1f08675a792d412
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2606
+  known: 0.975
+  low_pages: []
+  blank_pages: []
+  languages:
+    es: [5, 6, 8, 7, 9]
+verdict: ok
+problems: []

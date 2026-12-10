@@ -1,0 +1,25 @@
+id: perpres_8_2014_2
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_8_2014_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252259/Perpres%20Nomor%2008%20Tahun%202014%20-%20Lampiran.pdf
+sha256: 629695955f9775fd043350e273cb8b9ecd58399f7e3b15033e7948e16f311e77
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2661
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  languages:
+    es: [12, 13, 14, 16, 17, 15]
+verdict: ok
+problems: []
