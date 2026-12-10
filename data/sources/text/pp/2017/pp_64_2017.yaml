@@ -1,0 +1,24 @@
+id: pp_64_2017
+jenis: pp
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2017/pp_64_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394820/PP%20Nomor%2064%20Tahun%202017.pdf
+sha256: b0c95bf9a854708182a83aae23e275aedbb997554ca310ef8a067ffeb596af42
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1032
+  known: 0.971
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
