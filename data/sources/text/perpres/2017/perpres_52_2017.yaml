@@ -1,0 +1,24 @@
+id: perpres_52_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_52_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63405/Perpres%20Nomor%2052%20Tahun%202017.pdf
+sha256: d1f699ca0d242bcaacc6961e1cb5df6a9adc2dbfaebd53bc4b6f3c166d8761dd
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 405
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

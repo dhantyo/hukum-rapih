@@ -1,0 +1,24 @@
+id: perpres_61_2017_2
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_61_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254607/Perpres%20Nomor%2061%20Tahun%202017.pdf
+sha256: 851346294997d8daec2f203fcde512f7c75855df2871a26522872c3c2038fb24
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 472
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
