@@ -1,6 +1,6 @@
 # PERPPU: stored texts
 
-158 of 167 files read: ✅ 157 · 🟡 1 · 🔴 0 · ⛔ 0.
+167 of 167 files read: ✅ 166 · 🟡 1 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (1)
@@ -169,12 +169,17 @@ Written by `text-store.yml` (decision 0033).
 
 - ✅ [perppu_1_1961](1961/perppu_1_1961.txt) · 8 pages · 98.1%
 
-## 1960 (47)
+## 1960 (56)
 
 - ✅ [perppu_1_1960](1960/perppu_1_1960.txt) · 4 pages · 97.4%
 - ✅ [perppu_2_1960](1960/perppu_2_1960.txt) · 5 pages · 99.3%
 - ✅ [perppu_3_1960](1960/perppu_3_1960.txt) · 4 pages · 99.7%
 - ✅ [perppu_4_1960](1960/perppu_4_1960.txt) · 5 pages · 98.7%
+- ✅ [perppu_5_1960](1960/perppu_5_1960.txt) · 3 pages · 100.0%
+- ✅ [perppu_6_1960](1960/perppu_6_1960.txt) · 2 pages · 100.0%
+- ✅ [perppu_7_1960](1960/perppu_7_1960.txt) · 2 pages · 99.5%
+- ✅ [perppu_8_1960](1960/perppu_8_1960.txt) · 6 pages · 99.7%
+- ✅ [perppu_9_1960](1960/perppu_9_1960.txt) · 3 pages · 99.7%
 - ✅ [perppu_10_1960](1960/perppu_10_1960.txt) · 3 pages · 99.8%
 - ✅ [perppu_11_1960](1960/perppu_11_1960.txt) · 3 pages · 99.7%
 - ✅ [perppu_12_1960](1960/perppu_12_1960.txt) · 5 pages · 96.9%
@@ -218,6 +223,10 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perppu_50_1960](1960/perppu_50_1960.txt) · 6 pages · 98.6%
 - ✅ [perppu_51_1960](1960/perppu_51_1960.txt) · 12 pages · 98.6%
 - ✅ [perppu_52_1960](1960/perppu_52_1960.txt) · 4 pages · 99.8%
+- ✅ [perppu_53_1960](1960/perppu_53_1960.txt) · 4 pages · 99.5%
+- ✅ [perppu_54_1960](1960/perppu_54_1960.txt) · 5 pages · 99.6%
+- ✅ [perppu_55_1960](1960/perppu_55_1960.txt) · 20 pages · 99.8%
+- ✅ [perppu_56_1960](1960/perppu_56_1960.txt) · 20 pages · 99.6%
 
 ## 1959 (29)
 
