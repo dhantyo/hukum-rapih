@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,174 of 3,689 files read: ✅ 2,733 · 🟡 329 · 🔴 112 · ⛔ 0.
+3,199 of 3,689 files read: ✅ 2,758 · 🟡 329 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (441)
@@ -3631,12 +3631,14 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_59_2009](2009/perpres_59_2009.txt) · 5 pages · 92.7%
 - ✅ [perpres_60_2009](2009/perpres_60_2009.txt) · 4 pages · 95.3%
 
-## 2008 (44)
+## 2008 (69)
 
 - ✅ [perpres_1_2008](2008/perpres_1_2008.txt) · 19 pages · 97.5%
 - ✅ [perpres_2_2008](2008/perpres_2_2008.txt) · 10 pages · 100.0%
 - ✅ [perpres_3_2008](2008/perpres_3_2008.txt) · 3 pages · 97.9%
 - ✅ [perpres_4_2008](2008/perpres_4_2008.txt) · 14 pages · 100.0%
+- ✅ [perpres_5_2008](2008/perpres_5_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_6_2008](2008/perpres_6_2008.txt) · 3 pages · 98.6%
 - ✅ [perpres_10_2008](2008/perpres_10_2008.txt) · 12 pages · 96.1%
 - ✅ [perpres_11_2008](2008/perpres_11_2008.txt) · 18 pages · 99.8%
 - ✅ [perpres_12_2008](2008/perpres_12_2008.txt) · 32 pages · 99.7%
@@ -3677,3 +3679,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_47_2008](2008/perpres_47_2008.txt) · 96 pages · 98.2%
 - ✅ [perpres_48_2008](2008/perpres_48_2008.txt) · 7 pages · 99.9%
 - ✅ [perpres_49_2008](2008/perpres_49_2008.txt) · 10 pages · 100.0%
+- ✅ [perpres_50_2008](2008/perpres_50_2008.txt) · 5 pages · 99.8%
+- ✅ [perpres_51_2008](2008/perpres_51_2008.txt) · 3 pages · 99.5%
+- ✅ [perpres_52_2008](2008/perpres_52_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_53_2008](2008/perpres_53_2008.txt) · 7 pages · 100.0%
+- ✅ [perpres_54_2008](2008/perpres_54_2008.txt) · 60 pages · 99.0%
+- ✅ [perpres_55_2008](2008/perpres_55_2008.txt) · 10 pages · 99.9%
+- ✅ [perpres_56_2008](2008/perpres_56_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_57_2008](2008/perpres_57_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_58_2008](2008/perpres_58_2008.txt) · 3 pages · 99.5%
+- ✅ [perpres_59_2008](2008/perpres_59_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_60_2008](2008/perpres_60_2008.txt) · 3 pages · 99.0%
+- ✅ [perpres_61_2008](2008/perpres_61_2008.txt) · 22 pages · 98.3%
+- ✅ [perpres_62_2008](2008/perpres_62_2008.txt) · 3 pages · 99.4%
+- ✅ [perpres_63_2008](2008/perpres_63_2008.txt) · 3 pages · 99.6%
+- ✅ [perpres_64_2008](2008/perpres_64_2008.txt) · 3 pages · 100.0%
+- ✅ [perpres_65_2008](2008/perpres_65_2008.txt) · 4 pages · 100.0%
+- ✅ [perpres_66_2008](2008/perpres_66_2008.txt) · 3 pages · 96.7%
+- ✅ [perpres_67_2008](2008/perpres_67_2008.txt) · 4 pages · 98.3%
+- ✅ [perpres_68_2008](2008/perpres_68_2008.txt) · 3 pages · 96.1%
+- ✅ [perpres_69_2008](2008/perpres_69_2008.txt) · 14 pages · 99.7%
+- ✅ [perpres_70_2008](2008/perpres_70_2008.txt) · 4 pages · 100.0%
+- ✅ [perpres_71_2008](2008/perpres_71_2008.txt) · 3 pages · 97.6%
+- ✅ [perpres_72_2008](2008/perpres_72_2008.txt) · 5 pages · 99.7%
