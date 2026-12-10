@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-2,074 of 3,689 files read: ✅ 1,773 · 🟡 198 · 🔴 103 · ⛔ 0.
+2,099 of 3,689 files read: ✅ 1,798 · 🟡 198 · 🔴 103 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (301)
@@ -2396,11 +2396,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_172_2015_2](2015/perpres_172_2015_2.txt) · 3 pages · 99.7%
 - ✅ [perpres_172_2015_3](2015/perpres_172_2015_3.txt) · 24 pages · 96.1%
 
-## 2014 (21)
+## 2014 (46)
 
 - ✅ [perpres_10_2014](2014/perpres_10_2014.txt) · 4 pages · 98.7%
 - ✅ [perpres_10_2014_2](2014/perpres_10_2014_2.txt) · 7 pages · 95.4%
 - ✅ [perpres_10_2014_3](2014/perpres_10_2014_3.txt) · 7 pages · 91.3%
+- ✅ [perpres_11_2014](2014/perpres_11_2014.txt) · 9 pages · 96.9%
 - ✅ [perpres_100_2014](2014/perpres_100_2014.txt) · 10 pages · 99.5%
 - ✅ [perpres_101_2014](2014/perpres_101_2014.txt) · 9 pages · 99.3%
 - ✅ [perpres_101_2014_2](2014/perpres_101_2014_2.txt) · 1 pages · 93.0%
@@ -2419,3 +2420,27 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_108_2014](2014/perpres_108_2014.txt) · 9 pages · 99.3%
 - ✅ [perpres_109_2014](2014/perpres_109_2014.txt) · 9 pages · 99.4%
 - ✅ [perpres_109_2014_2](2014/perpres_109_2014_2.txt) · 1 pages · 95.8%
+- ✅ [perpres_110_2014](2014/perpres_110_2014.txt) · 9 pages · 99.3%
+- ✅ [perpres_110_2014_2](2014/perpres_110_2014_2.txt) · 1 pages · 95.6%
+- ✅ [perpres_111_2014](2014/perpres_111_2014.txt) · 9 pages · 99.3%
+- ✅ [perpres_111_2014_2](2014/perpres_111_2014_2.txt) · 1 pages · 95.5%
+- ✅ [perpres_112_2014](2014/perpres_112_2014.txt) · 9 pages · 99.2%
+- ✅ [perpres_112_2014_2](2014/perpres_112_2014_2.txt) · 1 pages · 97.1%
+- ✅ [perpres_113_2014](2014/perpres_113_2014.txt) · 9 pages · 99.2%
+- ✅ [perpres_113_2014_2](2014/perpres_113_2014_2.txt) · 1 pages · 97.1%
+- ✅ [perpres_114_2014](2014/perpres_114_2014.txt) · 11 pages · 98.8%
+- ✅ [perpres_114_2014_2](2014/perpres_114_2014_2.txt) · 1 pages · 91.7%
+- ✅ [perpres_115_2014](2014/perpres_115_2014.txt) · 9 pages · 99.3%
+- ✅ [perpres_115_2014_2](2014/perpres_115_2014_2.txt) · 1 pages · 94.0%
+- ✅ [perpres_116_2014](2014/perpres_116_2014.txt) · 4 pages · 99.6%
+- ✅ [perpres_117_2014](2014/perpres_117_2014.txt) · 6 pages · 99.4%
+- ✅ [perpres_117_2014_2](2014/perpres_117_2014_2.txt) · 1 pages · 97.6%
+- ✅ [perpres_118_2014](2014/perpres_118_2014.txt) · 11 pages · 97.9%
+- ✅ [perpres_119_2014](2014/perpres_119_2014.txt) · 6 pages · 99.6%
+- ✅ [perpres_120_2014](2014/perpres_120_2014.txt) · 7 pages · 99.7%
+- ✅ [perpres_121_2014](2014/perpres_121_2014.txt) · 7 pages · 99.7%
+- ✅ [perpres_122_2014](2014/perpres_122_2014.txt) · 7 pages · 99.7%
+- ✅ [perpres_123_2014](2014/perpres_123_2014.txt) · 6 pages · 95.1%
+- ✅ [perpres_124_2014](2014/perpres_124_2014.txt) · 4 pages · 99.7%
+- ✅ [perpres_125_2014](2014/perpres_125_2014.txt) · 4 pages · 99.7%
+- ✅ [perpres_126_2014](2014/perpres_126_2014.txt) · 4 pages · 99.7%
