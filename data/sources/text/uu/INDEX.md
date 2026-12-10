@@ -1,9 +1,9 @@
 # UU: stored texts
 
-975 of 2,053 files read: ✅ 932 · 🟡 42 · 🔴 1 · ⛔ 0.
+1,025 of 2,053 files read: ✅ 981 · 🟡 43 · 🔴 1 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (43)
+## To read again (44)
 
 - 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 47.9%: 48% of the words are known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 76.1%: 76% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -39,6 +39,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 95.9%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 159: under 70% of its words known; pag
 - 🟡 [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 96.4%: page 4: under 70% of its words known
 - 🟡 [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 96.4%: page 25: under 70% of its words known
+- 🟡 [uu_22_1997](1997/uu_22_1997.txt) · 92 pages · 96.9%: page 88: under 70% of its words known; page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known
 - 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 97.0%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 92: under 70% of its words known; page
 - 🟡 [uu_5_2014](2014/uu_5_2014.txt) · 105 pages · 97.0%: page 105: a picture and no text
 - 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%: page 37: under 70% of its words known; page 38: under 70% of its words known; page 39: under 70% of its words known
@@ -1068,11 +1069,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_37_2000](2000/uu_37_2000.txt) · 6 pages · 99.4%
 - ✅ [uu_38_2000](2000/uu_38_2000.txt) · 15 pages · 99.6%
 
-## 1999 (37)
+## 1999 (56)
 
 - ✅ [uu_1_1999](1999/uu_1_1999.txt) · 23 pages · 99.5%
 - ✅ [uu_2_1999](1999/uu_2_1999.txt) · 17 pages · 100.0%
 - ✅ [uu_3_1999](1999/uu_3_1999.txt) · 57 pages · 99.0%
+- ✅ [uu_4_1999](1999/uu_4_1999.txt) · 40 pages · 100.0%
+- ✅ [uu_5_1999](1999/uu_5_1999.txt) · 56 pages · 98.0%
+- ✅ [uu_6_1999](1999/uu_6_1999.txt) · 4 pages · 99.8%
+- ✅ [uu_7_1999](1999/uu_7_1999.txt) · 13 pages · 98.9%
+- ✅ [uu_8_1999](1999/uu_8_1999.txt) · 54 pages · 99.9%
+- ✅ [uu_9_1999](1999/uu_9_1999.txt) · 14 pages · 96.6%
 - ✅ [uu_10_1999](1999/uu_10_1999.txt) · 17 pages · 99.2%
 - ✅ [uu_11_1999](1999/uu_11_1999.txt) · 14 pages · 99.4%
 - ✅ [uu_12_1999](1999/uu_12_1999.txt) · 48 pages · 98.9%
@@ -1107,3 +1114,53 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_41_1999](1999/uu_41_1999.txt) · 61 pages · 99.6%
 - ✅ [uu_42_1999](1999/uu_42_1999.txt) · 22 pages · 99.7%
 - ✅ [uu_43_1999](1999/uu_43_1999.txt) · 21 pages · 99.7%
+- ✅ [uu_44_1999](1999/uu_44_1999.txt) · 11 pages · 99.2%
+- ✅ [uu_45_1999](1999/uu_45_1999.txt) · 22 pages · 99.5%
+- ✅ [uu_46_1999](1999/uu_46_1999.txt) · 17 pages · 99.4%
+- ✅ [uu_47_1999](1999/uu_47_1999.txt) · 20 pages · 98.4%
+- ✅ [uu_48_1999](1999/uu_48_1999.txt) · 15 pages · 99.3%
+- ✅ [uu_49_1999](1999/uu_49_1999.txt) · 13 pages · 99.4%
+- ✅ [uu_50_1999](1999/uu_50_1999.txt) · 13 pages · 99.3%
+- ✅ [uu_51_1999](1999/uu_51_1999.txt) · 16 pages · 98.8%
+- ✅ [uu_52_1999](1999/uu_52_1999.txt) · 13 pages · 99.0%
+- ✅ [uu_53_1999](1999/uu_53_1999.txt) · 35 pages · 97.6%
+- ✅ [uu_54_1999](1999/uu_54_1999.txt) · 21 pages · 99.2%
+- ✅ [uu_55_1999](1999/uu_55_1999.txt) · 13 pages · 98.2%
+- ✅ [uu_56_1999](1999/uu_56_1999.txt) · 22 pages · 100.0%
+
+## 1998 (13)
+
+- ✅ [uu_1_1998](1998/uu_1_1998.txt) · 7 pages · 99.1%
+- ✅ [uu_2_1998](1998/uu_2_1998.txt) · 45 pages · 99.9%
+- ✅ [uu_3_1998](1998/uu_3_1998.txt) · 35 pages · 99.5%
+- ✅ [uu_4_1998](1998/uu_4_1998.txt) · 5 pages · 99.1%
+- ✅ [uu_5_1998](1998/uu_5_1998.txt) · 14 pages · 99.5%
+- ✅ [uu_6_1998](1998/uu_6_1998.txt) · 15 pages · 97.3%
+- ✅ [uu_7_1998](1998/uu_7_1998.txt) · 30 pages · 99.9%
+- ✅ [uu_8_1998](1998/uu_8_1998.txt) · 29 pages · 100.0%
+- ✅ [uu_9_1998](1998/uu_9_1998.txt) · 22 pages · 99.6%
+- ✅ [uu_10_1998](1998/uu_10_1998.txt) · 63 pages · 99.6%
+- ✅ [uu_11_1998](1998/uu_11_1998.txt) · 7 pages · 99.7%
+- ✅ [uu_12_1998](1998/uu_12_1998.txt) · 23 pages · 98.7%
+- ✅ [uu_13_1998](1998/uu_13_1998.txt) · 24 pages · 99.7%
+
+## 1997 (18)
+
+- ✅ [uu_1_1997](1997/uu_1_1997.txt) · 25 pages · 99.1%
+- ✅ [uu_10_1997](1997/uu_10_1997.txt) · 34 pages · 99.2%
+- ✅ [uu_11_1997](1997/uu_11_1997.txt) · 32 pages · 99.9%
+- ✅ [uu_12_1997](1997/uu_12_1997.txt) · 27 pages · 99.7%
+- ✅ [uu_13_1997](1997/uu_13_1997.txt) · 44 pages · 99.7%
+- ✅ [uu_14_1997](1997/uu_14_1997.txt) · 29 pages · 100.0%
+- ✅ [uu_15_1997](1997/uu_15_1997.txt) · 37 pages · 99.5%
+- ✅ [uu_16_1997](1997/uu_16_1997.txt) · 34 pages · 99.6%
+- ✅ [uu_17_1997](1997/uu_17_1997.txt) · 72 pages · 99.8%
+- ✅ [uu_18_1997](1997/uu_18_1997.txt) · 59 pages · 99.6%
+- ✅ [uu_19_1997](1997/uu_19_1997.txt) · 59 pages · 99.7%
+- ✅ [uu_20_1997](1997/uu_20_1997.txt) · 33 pages · 99.8%
+- ✅ [uu_21_1997](1997/uu_21_1997.txt) · 44 pages · 99.4%
+- 🟡 [uu_22_1997](1997/uu_22_1997.txt) · 92 pages · 96.9%
+- ✅ [uu_23_1997](1997/uu_23_1997.txt) · 59 pages · 99.6%
+- ✅ [uu_24_1997](1997/uu_24_1997.txt) · 93 pages · 99.7%
+- ✅ [uu_25_1997](1997/uu_25_1997.txt) · 138 pages · 99.9%
+- ✅ [uu_26_1997](1997/uu_26_1997.txt) · 36 pages · 99.3%
