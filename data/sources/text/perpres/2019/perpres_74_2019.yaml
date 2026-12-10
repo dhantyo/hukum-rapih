@@ -1,0 +1,40 @@
+id: perpres_74_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_74_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113566/Perpres%20Nomor%2074%20Tahun%202019.pdf
+sha256: 7533cea63ac1ef7280a2698aee48e5dca148fa46adff1148fac84174c202c74b
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 33, 34]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 27, 28]
+    6: [0, 1, 2, 34, 35]
+    7: [0, 1, 2, 32, 33]
+    8: [0, 1, 2, 31, 32]
+    9: [0, 1, 2, 31, 32]
+    10: [0, 1, 2, 29, 30]
+    11: [0, 1, 2, 32, 33]
+    12: [0, 1, 2, 33, 34]
+    13: [0, 1, 2, 30, 31]
+    14: [0, 1, 2, 36, 37]
+    15: [0, 1, 2, 34, 35]
+    16: [0, 1, 2, 25]
+quality:
+  words: 1939
+  known: 0.978
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

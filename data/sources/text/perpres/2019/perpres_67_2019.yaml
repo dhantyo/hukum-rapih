@@ -1,0 +1,37 @@
+id: perpres_67_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_67_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113537/Perpres%20Nomor%2067%20Tahun%202019.pdf
+sha256: bb6a7686b2123c8403e2b456d1e514d83405ab8dee2bedab763665aeb6b36a7e
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  edge_rows:
+    1: [0, 1, 2, 30, 31]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 31, 32]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 33, 34]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 26, 27]
+    10: [0, 1, 2, 30, 31]
+    11: [0, 1, 2, 33, 34]
+    12: [0, 1, 2, 29, 30]
+    13: [0, 1, 2, 25]
+quality:
+  words: 1532
+  known: 0.998
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

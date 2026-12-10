@@ -1,0 +1,31 @@
+id: perpres_75_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_75_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113569/Perpres%20Nomor%2075%20Tahun%202019.pdf
+sha256: 6b59ba653fc78287e1033e0ac85799559185dc802f2ff50e1b891b4bdc51300a
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6, 7]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 41, 42]
+    6: [0, 1, 2, 30, 31]
+    7: [0, 1, 2, 25]
+quality:
+  words: 1047
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

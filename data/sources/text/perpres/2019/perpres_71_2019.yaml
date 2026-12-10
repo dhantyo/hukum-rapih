@@ -1,0 +1,44 @@
+id: perpres_71_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_71_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114492/Perpres%20Nomor%2071%20Tahun%202019.pdf
+sha256: 01cf67bc43e1899012a08213fd9361870bb697500300563bfa575966862b0e1c
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  edge_rows:
+    1: [0, 1, 2, 32, 33]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 2, 34, 35]
+    4: [0, 1, 2, 27, 28]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 31, 32]
+    7: [0, 1, 2, 34, 35]
+    8: [0, 1, 2, 35, 36]
+    9: [0, 1, 2, 33, 34]
+    10: [0, 1, 2, 35, 36]
+    11: [0, 1, 2, 34, 35]
+    12: [0, 1, 2, 32, 33]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 31, 32]
+    15: [0, 1, 2, 33, 34]
+    16: [0, 1, 2, 32, 33]
+    17: [0, 1, 2, 31, 32]
+    18: [0, 1, 2, 32, 33]
+    19: [0, 1, 2, 38, 39]
+    20: [0, 1, 2, 25]
+quality:
+  words: 2524
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perpres_85_2019
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_85_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/119087/Perpres%20Nomor%2085%20Tahun%202019.pdf
+sha256: 16b4ef0fda475f101bcd7631cd330cd660efa8fa1ff0ca1d9ee0f6d5f60473e6
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 39, 40]
+    3: [0, 1, 2, 25]
+quality:
+  words: 393
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-1,299 of 3,689 files read: ✅ 1,065 · 🟡 144 · 🔴 90 · ⛔ 0.
+1,324 of 3,689 files read: ✅ 1,089 · 🟡 145 · 🔴 90 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (234)
+## To read again (235)
 
 - 🔴 [perpres_18_2019_3](2019/perpres_18_2019_3.txt) · 62 pages · 0.0%: 0% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% o
 - 🔴 [perpres_67_2022_2](2022/perpres_67_2022_2.txt) · 20 pages · 20.6%: 21% of the words are known; page 1: under 70% of its words known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% 
@@ -220,6 +220,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_117_2024](2024/perpres_117_2024.txt) · 152 pages · 95.7%: page 62: under 70% of its words known; page 64: under 70% of its words known; page 70: under 70% of its words known; page 71: under 70% of its words known; page
 - 🟡 [perpres_40_2024_2](2024/perpres_40_2024_2.txt) · 384 pages · 95.8%: page 39: a picture and no text
 - 🟡 [perpres_15_2023_2](2023/perpres_15_2023_2.txt) · 572 pages · 95.9%: page 385: under 70% of its words known; page 494: under 70% of its words known
+- 🟡 [perpres_77_2019](2019/perpres_77_2019.txt) · 110 pages · 95.9%: page 53: under 70% of its words known
 - 🟡 [perpres_90_2021_2](2021/perpres_90_2021_2.txt) · 136 pages · 95.9%: page 12: under 70% of its words known; page 59: under 70% of its words known; page 104: under 70% of its words known
 - 🟡 [perpres_23_2026_2](2026/perpres_23_2026_2.txt) · 39 pages · 96.0%: page 1: a picture and no text
 - 🟡 [perpres_57_2024_8](2024/perpres_57_2024_8.txt) · 378 pages · 96.2%: page 139: under 70% of its words known; page 177: under 70% of its words known; page 180: under 70% of its words known; page 181: under 70% of its words known; 
@@ -1479,13 +1480,15 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_121_2020](2020/perpres_121_2020.txt) · 9 pages · 99.1%
 - ✅ [perpres_123_2020](2020/perpres_123_2020.txt) · 179 pages · 96.8%
 
-## 2019 (81)
+## 2019 (106)
 
 - ✅ [perpres_1_2019](2019/perpres_1_2019.txt) · 25 pages · 98.4%
 - ✅ [perpres_2_2019](2019/perpres_2_2019.txt) · 5 pages · 99.2%
 - ✅ [perpres_3_2019](2019/perpres_3_2019.txt) · 5 pages · 99.3%
 - ✅ [perpres_4_2019](2019/perpres_4_2019.txt) · 5 pages · 99.5%
 - ✅ [perpres_5_2019](2019/perpres_5_2019.txt) · 3 pages · 99.2%
+- ✅ [perpres_6_2019](2019/perpres_6_2019.txt) · 16 pages · 97.2%
+- ✅ [perpres_7_2019](2019/perpres_7_2019.txt) · 13 pages · 96.8%
 - ✅ [perpres_10_2019](2019/perpres_10_2019.txt) · 4 pages · 96.7%
 - ✅ [perpres_11_2019](2019/perpres_11_2019.txt) · 4 pages · 95.3%
 - 🔴 [perpres_11_2019_2](2019/perpres_11_2019_2.txt) · 191 pages · 68.2%
@@ -1562,3 +1565,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_63_2019](2019/perpres_63_2019.txt) · 28 pages · 99.6%
 - ✅ [perpres_64_2019](2019/perpres_64_2019.txt) · 16 pages · 99.3%
 - ✅ [perpres_65_2019](2019/perpres_65_2019.txt) · 24 pages · 94.5%
+- ✅ [perpres_66_2019](2019/perpres_66_2019.txt) · 125 pages · 99.5%
+- ✅ [perpres_67_2019](2019/perpres_67_2019.txt) · 13 pages · 99.8%
+- ✅ [perpres_68_2019](2019/perpres_68_2019.txt) · 46 pages · 99.7%
+- ✅ [perpres_69_2019](2019/perpres_69_2019.txt) · 12 pages · 99.9%
+- ✅ [perpres_70_2019](2019/perpres_70_2019.txt) · 35 pages · 99.4%
+- ✅ [perpres_71_2019](2019/perpres_71_2019.txt) · 20 pages · 99.5%
+- ✅ [perpres_72_2019](2019/perpres_72_2019.txt) · 28 pages · 99.8%
+- ✅ [perpres_73_2019](2019/perpres_73_2019.txt) · 11 pages · 99.7%
+- ✅ [perpres_74_2019](2019/perpres_74_2019.txt) · 16 pages · 97.8%
+- ✅ [perpres_75_2019](2019/perpres_75_2019.txt) · 7 pages · 98.6%
+- ✅ [perpres_76_2019](2019/perpres_76_2019.txt) · 4 pages · 96.4%
+- 🟡 [perpres_77_2019](2019/perpres_77_2019.txt) · 110 pages · 95.9%
+- ✅ [perpres_77_2019_2](2019/perpres_77_2019_2.txt) · 50 pages · 99.6%
+- ✅ [perpres_78_2019](2019/perpres_78_2019.txt) · 12 pages · 99.8%
+- ✅ [perpres_79_2019](2019/perpres_79_2019.txt) · 7 pages · 93.4%
+- ✅ [perpres_80_2019](2019/perpres_80_2019.txt) · 7 pages · 93.8%
+- ✅ [perpres_80_2019_2](2019/perpres_80_2019_2.txt) · 150 pages · 93.5%
+- ✅ [perpres_81_2019](2019/perpres_81_2019.txt) · 17 pages · 99.9%
+- ✅ [perpres_82_2019](2019/perpres_82_2019.txt) · 22 pages · 99.6%
+- ✅ [perpres_83_2019](2019/perpres_83_2019.txt) · 14 pages · 99.8%
+- ✅ [perpres_84_2019](2019/perpres_84_2019.txt) · 6 pages · 99.2%
+- ✅ [perpres_85_2019](2019/perpres_85_2019.txt) · 3 pages · 99.7%
+- ✅ [perpres_86_2019](2019/perpres_86_2019.txt) · 18 pages · 97.4%
