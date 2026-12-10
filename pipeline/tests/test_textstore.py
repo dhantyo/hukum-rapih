@@ -28,7 +28,7 @@ JUNK = ["lWSj", "Ncgara", "Linto", "Jrnbvk"]    # a rotated table read as fragme
 @pytest.fixture(autouse=True)
 def lexicon_only(monkeypatch):
     """Hunspell stands aside: a word is known when our typed texts have it."""
-    monkeypatch.setattr(textstore, "dictionary_words", lambda words: set())
+    monkeypatch.setattr(textstore, "dictionary_words", lambda words, dictionaries="": set())
 
 
 def pdf_of(path: Path, *pages: list[str]) -> Path:
@@ -158,17 +158,57 @@ def mix(known: int, junk: int) -> Page:
     ([Page(())], {0}, "bad", "no text read"),
 ])
 def test_a_text_is_judged_by_the_share_of_its_words_that_are_known(pages, pictures, verdict, problem):
-    _, got, problems = textstore.judge(pages, pictures)
+    _, got, problems = textstore.judge(pages, pictures, set())
     assert got == verdict
     assert (problem in problems) if problem else problems == []
 
 
-def test_without_hunspell_nothing_is_downloaded(tmp_path, monkeypatch):
-    monkeypatch.setattr(textstore, "dictionary_words", lambda words: None)
+SPANISH = ["contratantes", "acuerdo", "miembros", "entre"]
+PORTUGUESE = ["contratantes", "acordo", "membros", "entre"]
+
+
+def dictionaries_knowing(**words: list[str]):
+    """Hunspell, where ``words[lang]`` are the only words the dictionary of LANGUAGES[lang] knows."""
+    by_name = {textstore.LANGUAGES[lang]: set(ws) for lang, ws in words.items()}
+    return lambda ask, dictionaries="": ask & by_name.get(dictionaries, set())
+
+
+@pytest.mark.parametrize(("foreign", "language"), [
+    (SPANISH, "es"),
+    (PORTUGUESE, "pt"),        # each language's dictionary knows "contratantes" and "entre"
+    (JUNK, None),
+])
+def test_a_page_in_another_language_is_not_judged_poorly_read(monkeypatch, foreign, language):
+    monkeypatch.setattr(textstore, "dictionary_words", dictionaries_knowing(es=SPANISH, pt=PORTUGUESE))
+    quality, verdict, _ = textstore.judge([mix(80, 0), page(*foreign * 5)], set(), set())
+    assert quality.languages == ({language: [2]} if language else {})
+    assert (verdict, quality.low_pages) == (("ok", []) if language else ("poor", [2]))
+
+
+@pytest.mark.parametrize("missing", ["id_ID,en_US", "nl_NL"])
+def test_without_a_dictionary_nothing_is_downloaded(tmp_path, monkeypatch, missing):
+    monkeypatch.setattr(textstore, "dictionary_words",
+                        lambda words, dictionaries="id_ID,en_US": None if dictionaries == missing else set())
     fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW)})
     with pytest.raises(RuntimeError, match="Hunspell"):
         list(textstore.run(tmp_path / "data/sources/text", ("pp",)))
     assert fetched == []
+
+
+def test_a_text_judged_by_an_older_version_is_judged_again_without_a_download(tmp_path, monkeypatch):
+    root = tmp_path / "data/sources/text"
+    fetched = archive(monkeypatch, {"pp_5_2020": pdf_of(tmp_path / "a.pdf", LAW + [" ".join(PROSE)] * 4,
+                                                                  [" ".join(PORTUGUESE)] * 5)})
+    list(textstore.run(root, ("pp",)))
+    assert stored(root, "pp_5_2020").verdict == "poor"
+    fetched.clear()
+
+    monkeypatch.setattr(textstore, "dictionary_words", dictionaries_knowing(pt=PORTUGUESE))
+    monkeypatch.setattr(textstore, "JUDGE_VERSION", textstore.JUDGE_VERSION + 1)
+    out = list(textstore.run(root, ("pp",)))
+    assert out[0] == "rejudged 1 stored text(s)"
+    s = stored(root, "pp_5_2020")
+    assert (s.verdict, s.quality.languages, s.judge_version, fetched) == ("ok", {"pt": [2]}, textstore.JUDGE_VERSION, [])
 
 
 # ---- what a run reads ----------------------------------------------------------------------

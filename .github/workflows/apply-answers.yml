@@ -2,9 +2,10 @@ name: Apply the agent's answers
 
 # Runs when an answer PR of the agent routine is merged (decision 0022): moves each answer in
 # data/queue-answers/file-order/ onto its record (`hukum-rapih apply-answers`: bpk.file_order
-# set, the answer file deleted), commits, then starts import-bpk.yml for those laws only, which
-# joins their files in the new order (decision 0023); the self-checks decide whether the new
-# text replaces the stored one (decision 0026). A run waiting for an import is cancelled when
+# set, the answer file deleted) and stores each one in data/queue-answers/text-pages/ in the
+# text store (decision 0034: the pages judged anew), commits, then starts import-bpk.yml for
+# the file-order laws only, which joins their files in the new order (decision 0023); the
+# self-checks decide whether the new text replaces the stored one (decision 0026). A run waiting for an import is cancelled when
 # another run of the group is queued after it; the answers then wait on main until the next
 # answer PR or a manual run.
 on:
@@ -27,7 +28,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
-      - run: cd pipeline && uv sync
+      - name: Install (Hunspell judges the text-store pages again)
+        run: |
+          sudo apt-get install -y -qq hunspell hunspell-id hunspell-en-us \
+            hunspell-nl hunspell-pt-pt hunspell-pt-br hunspell-fr hunspell-es hunspell-de-de >/dev/null   # textstore.LANGUAGES
+          cd pipeline && uv sync
       - name: Apply, commit, start the import
         env:
           GH_TOKEN: ${{ github.token }}
@@ -39,15 +44,17 @@ jobs:
           (cd pipeline && uv run hukum-rapih apply-answers) | tee "$RUNNER_TEMP/apply.log" || status=$?
           cat "$RUNNER_TEMP/apply.log" >> "$GITHUB_STEP_SUMMARY"
           applied=$(grep '^ok' "$RUNNER_TEMP/apply.log" | awk '{print $2}' || true)
-          [ -z "$applied" ] && exit "$status"
+          texts=$(grep -c '^text' "$RUNNER_TEMP/apply.log" || true)
+          [ -z "$applied" ] && [ "$texts" = 0 ] && exit "$status"
           git add data/
-          git commit -qm "data: apply $(echo "$applied" | wc -l) file-order answer(s)"
+          git commit -qm "data: apply $(echo -n "$applied" | grep -c . || true) file-order and $texts text-page answer(s)"
           pushed=no
           for i in 1 2 3 4 5; do
             git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && { pushed=yes; break; }
             sleep $((i * 20))
           done
           [ "$pushed" = yes ] || { echo "::error::could not push the applied answers"; exit 1; }
+          [ -z "$applied" ] && exit "$status"
           # import-bpk takes one type of regulation per run
           for jenis in $(echo "$applied" | cut -d_ -f1 | sort -u); do
             only=$(echo "$applied" | grep "^${jenis}_" | paste -sd, -)

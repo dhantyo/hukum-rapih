@@ -40,6 +40,7 @@ data/
   sources/text/<jenis>/<tahun>/<id>.yaml   where it came from, how it was read, how good it looks
   sources/text/<jenis>/INDEX.md            every stored file of the type by year, with its verdict
   queue-answers/file-order/<id>.yaml       the agent routine's file order, until applied (decision 0022)
+  queue-answers/text-pages/<id>.yaml       what it read on text-store pages, until applied (decision 0034)
 ```
 
 Names follow [NAMING.md](NAMING.md).
@@ -66,8 +67,9 @@ Names follow [NAMING.md](NAMING.md).
 | `amendments.py` | An amending law's Pasal I → numbered instructions and the new wording of each pasal (the corpus export reads `split`) |
 | `history.py` | The versions of an amended law and every change to its pasal → `history` in its record, recomputed with `relations` ([decision 0010](decisions/0010-versions-and-merged-text.md)) |
 | `textstore.py` | The text store ([decision 0033](decisions/0033-text-store.md)): reads each PDF the dharmasastra archive maps for UU, Perppu, PP and Perpres (a child process per file, with a time limit), writes `data/sources/text/`, judges each file `ok` / `poor` / `bad` / `failed` by its known words, and gives `parse_pdf` a stored text of the same bytes as `page_lines` would give it (`stored_lines`; `$HUKUM_RAPIH_TEXT_STORE`, `off` for none). `textstore_report.py`: the progress page (the `text-store` issue) and each type's `INDEX.md` |
+| `text_queue.py` | The text-page queue of the agent routine ([decision 0034](decisions/0034-a-model-reads-the-pages-ocr-could-not.md)): writes `queue/text-pages/` (each poorly read page's rows and picture, worst texts first) on the `queue` branch, checks the answers and stores them in the text store under `checked` |
 | `file_order.py` | The file-order queue of the agent routine (decisions 0022, 0023): writes `queue/file-order/` on the `queue` branch, checks the answers and moves them onto `bpk.file_order`; `files_to_read` in `sources/peraturan_bpk.py` joins the files in that order |
-| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers / text-store` |
+| `cli.py` | `hukum-rapih parse / build-akn (writes XML to check it; the site reads the corpus, not XML) / import-bpk / import-peraturan / reparse-bpk / typed-pdfs / import-pdf / relations / manifest / collect-queue / apply-answers / text-store / text-queue` |
 
 ## Workflows (.github/workflows)
 
@@ -82,7 +84,8 @@ Names follow [NAMING.md](NAMING.md).
 | `import-uploads.yml` | manual | PDFs attached to a GitHub release → manifest line (sha256) + text (`import-pdf`) |
 | `text-store.yml` | daily + manual | the text store ([decision 0033](decisions/0033-text-store.md)): one job per type (`jenis`: all, uu, perppu, pp, perpres), batches of 25 committed as they end, chained; after each batch the body of the open issue labelled `text-store` becomes the progress page and `<jenis>/INDEX.md` is rewritten. `only`, `retry_failed` |
 | `queue-collect.yml` | manual | the file-order queue for the agent routine, pushed to the `queue` branch, never to main ([decision 0022](decisions/0022-agent-routine-for-judgement-calls.md)) |
-| `apply-answers.yml` | push to main touching `data/queue-answers/**` + manual | the routine's merged answers onto their records, then `import-bpk.yml` for those laws |
+| `text-queue.yml` | daily + manual | the text-page queue for the agent routine, pushed to the `queue` branch, never to main ([decision 0034](decisions/0034-a-model-reads-the-pages-ocr-could-not.md)) |
+| `apply-answers.yml` | push to main touching `data/queue-answers/**` + manual | the routine's merged answers: file orders onto their records, then `import-bpk.yml` for those laws; text pages into the text store |
 | ~~`fetch.yml`, `archive-pending.yml`, `archive-retitle.yml`, `archive-delete.yml`~~ | removed 2026-11-24 ([decision 0014](decisions/0014-no-archive-uploads.md)) | download + upload to archive.org, retitle, delete |
 | ~~`probe-bpk.yml`, `explore-bpk.yml`, `probe-bpk-app.yml`~~ | removed 2026-11-24 (last in c3332cfb) | one-off probes: which tool passes BPK's Cloudflare check (Scrapling won, `sources/bpk_session.py`); sample BPK pages (now `pipeline/tests/fixtures/bpk/`); BPK's Android app (never got the APK) |
 
@@ -111,6 +114,8 @@ Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.m
 | Checking the merged UUD 1945 against the MPR's consolidated text (decision 0027) | our own merge (`corpus/merge.py`, the one the site uses) and the PDF parser, in `pipeline/scripts/check_uud.py`; `difflib.SequenceMatcher` for the share of words in common | no second merge was written for the check, so it measures what readers would see |
 | Share of the PDF's words in a parsed text (the `word_coverage` self-check) | `collections.Counter` intersection (standard library) in `pipeline/src/hukum_rapih/checks.py` | checked: a word diff with `rapidiff` (already a dependency) counts order, and a text puts the Lampiran last on purpose; the intersection does not |
 | A law's files in the agent's queue: page count, first and last page (decision 0023) | PyMuPDF (`page_count`, `insert_pdf` to cut one page out) read through our own `pdf/extract.py`, in `file_order.py`; the answer files are checked with the record schema's `FileOrder` model (Pydantic) | the page is cut out so a long scan costs two pages of OCR, not all of them; no queue or job library: the queue is YAML files on a branch the routine clones |
+| Telling a text-store page in another language from a misread one (decision 0033) | Hunspell's system dictionaries (`hunspell-nl`, `-pt-pt`, `-pt-br`, `-fr`, `-es`, `-de-de`) through the same `dictionary_words` call as the OCR spell fix, in `textstore.in_languages` | no language-detection library: the question is whether the page's words are real words of some language we meet, which the dictionaries answer; checked on the first 159 stored texts (2026-12-10) |
+| Pictures of text-store pages for the agent's queue (decision 0034) | PyMuPDF `get_pixmap` (grayscale) and `Pixmap.tobytes('jpeg')`, in `text_queue.py`; answers checked with Pydantic models | no image library added: PyMuPDF already renders and encodes; no queue or job library, as for the file order |
 | Lists in the Penjelasan's prose (rule S36 in `docs/parser-rules.md`) | Bluebell's `BLOCKLIST` / `ITEM` (an Akoma Ntoso `blockList`, the form of the Menimbang and Mengingat lists) in `akn/bluebell.py` | not used: `POINT`, as in the body, puts the list in the entry's hierarchy; the Penjelasan links to the body's points (decision 0021), its own lists are prose |
 | Numbers before and after a Penjelasan change (`pipeline/scripts/penjelasan_report.py`) | `parser_identity.base_parser` (the ref's `structure.py` and `lines.py`), `compare_reparse.pdfs_for` (the mirror's PDFs) and `checks.run_checks` (the import's gate) | no second fetcher or gate was written, so the report counts the replacements an import would refuse |
 | Finding revocations in a law's text (`revocations.py`) | our own reader, measured against BPK's "Mencabut" lists (a hint only, decision 0025) | checked 2026-12-09: LexID (Universitas Indonesia, 2023; `github.com/ninggar17/Lexid`) publishes RDF and an ontology but no extraction code; Laws.Africa's `cobalt` and `bluebell` model a repeal but read no Indonesian text. Relation kinds and their XSD names are reused from Akoma Ntoso (decision 0031) |

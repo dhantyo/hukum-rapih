@@ -61,6 +61,11 @@ BAD = 0.7             # ... and below this bad
 DOWNLOAD_TRIES = 3
 STOP_AFTER = 5        # downloads failed in a row: archive.org is down, stop the run
 WORD = re.compile(r"[^\W\d_]{2,}")
+# Hunspell's dictionaries for pages in another language, read right but unknown to Indonesian and
+# English ones: Dutch in colonial-era texts (perppu_5_1964 page 12, a tariff list), the others in
+# treaties a law ratifies (perpres_30_2026_2: the International Coffee Agreement in Portuguese)
+LANGUAGES = {"nl": "nl_NL", "pt": "pt_PT,pt_BR", "fr": "fr_FR", "es": "es_ES", "de": "de_DE"}
+JUDGE_VERSION = 2     # 2: pages in LANGUAGES. A text judged by an older version is judged again
 Verdict = Literal["ok", "poor", "bad", "failed"]
 
 
@@ -77,6 +82,25 @@ class Quality(BaseModel):
     known: float                                    # share of words that are known
     low_pages: list[int] = Field(default_factory=list)     # pages below PAGE_KNOWN
     blank_pages: list[int] = Field(default_factory=list)   # a picture and no text read
+    languages: dict[str, list[int]] = Field(default_factory=dict)   # language -> pages in it
+
+
+class Checked(BaseModel):
+    """Pages a model compared with their picture (decision 0034): ``same``, read right as they
+    are (a table of medicine names the dictionaries do not know), ``read``, its rows stored instead of
+    what OCR gave, or ``unreadable`` in the picture too. The words of the first two count as
+    known; none of them is queued again."""
+
+    by: str                                         # who compared them, as the answer names it
+    on: str                                         # when the answer was applied
+    same: list[int] = Field(default_factory=list)   # counted from 1
+    read: list[int] = Field(default_factory=list)
+    unreadable: list[int] = Field(default_factory=list)
+    edge_rows: dict[int, list[int]] = Field(default_factory=dict)   # read page -> header/footer rows
+
+    def pages(self) -> set[int]:
+        """The pages whose text a model vouches for."""
+        return {*self.same, *self.read}
 
 
 class StoredText(BaseModel):
@@ -91,10 +115,12 @@ class StoredText(BaseModel):
     # then bpk_sha256), or the mirror lacks it and the repaired copy was read ("missing")
     original: Literal["mirror", "missing"] | None = None
     extract_version: int
+    judge_version: int = 1                          # JUDGE_VERSION of the verdict
     read_on: str
     pages: int = 0
     ocr: Ocr | None = None
     quality: Quality | None = None
+    checked: Checked | None = None
     verdict: Verdict
     problems: list[str] = Field(default_factory=list)
 
@@ -171,20 +197,31 @@ def lines_of(meta: Path, stats: dict) -> list[list[str]]:
     """The stored text whose ``.yaml`` is ``meta`` as the parser takes it from ``page_lines``:
     the lines of each page, and in ``stats`` what ``clean_lines`` and the parser's warnings read
     (added to what earlier files of the same law put there)."""
-    stored = StoredText.model_validate(load_yaml(meta.read_text()))
-    rows = parse(meta.with_suffix(".txt").read_text())
-    ocr = stored.ocr
-    pages = [Page(tuple(r),
-                  frozenset(ocr.edge_rows.get(n, ())) if ocr else frozenset(),
-                  ocr=bool(ocr) and n in ocr.pages,
-                  head_cut=bool(ocr) and n in ocr.head_cut)
-             for n, r in enumerate(rows, 1)]
-    stats["ocr_pages"] = stats.get("ocr_pages", 0) + (len(ocr.pages) if ocr else 0)
+    stored, pages = stored_pages(meta)
+    scanned = sum(p.ocr for p in pages)
+    stats["ocr_pages"] = stats.get("ocr_pages", 0) + scanned
     # every OCR'd page comes from the store, as it would from the OCR cache
-    stats["ocr_cached"] = stats.get("ocr_cached", 0) + (len(ocr.pages) if ocr else 0)
-    if ocr:
-        stats["ocr_engine"] = ocr.engine
+    stats["ocr_cached"] = stats.get("ocr_cached", 0) + scanned
+    if stored.ocr:
+        stats["ocr_engine"] = stored.ocr.engine
     return note_pages(pages, stats)
+
+
+def stored_pages(meta: Path) -> tuple[StoredText, list[Page]]:
+    """The stored text whose ``.yaml`` is ``meta``, and its pages with their header and footer
+    rows; a page a model read (``Checked.read``) is not OCR's."""
+    stored = StoredText.model_validate(load_yaml(meta.read_text()))
+    ocr, checked = stored.ocr, stored.checked
+    read = set(checked.read) if checked else set()
+
+    def page(n: int, rows: list[str]) -> Page:
+        if n in read:
+            return Page(tuple(rows), frozenset(checked.edge_rows.get(n, ())), ocr=False)
+        return Page(tuple(rows), frozenset(ocr.edge_rows.get(n, ())) if ocr else frozenset(),
+                    ocr=bool(ocr) and n in ocr.pages, head_cut=bool(ocr) and n in ocr.head_cut)
+
+    rows = parse(meta.with_suffix(".txt").read_text())
+    return stored, [page(n, r) for n, r in enumerate(rows, 1)]
 
 
 # ---- how good the text looks --------------------------------------------------------------
@@ -200,15 +237,21 @@ def known_words(words: set[str]) -> set[str]:
     return (words - rest) | ok
 
 
-def judge(pages: list[Page], pictures: set[int]) -> tuple[Quality, Verdict, list[str]]:
+def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Quality, Verdict, list[str]]:
+    """How good the text of ``pages`` looks; ``pictures``: pages holding an image (from 0);
+    ``checked``: pages a model compared with their picture (from 1), whose words all count."""
     words = [[w.lower() for w in WORD.findall(" ".join(p.lines))] for p in pages]
     known = known_words({w for ws in words for w in ws})
+    hits = [len(ws) if n in checked else sum(w in known for w in ws) for n, ws in enumerate(words, 1)]
+    low = [n for n, ws in enumerate(words, 1) if len(ws) >= MIN_WORDS and hits[n - 1] / len(ws) < PAGE_KNOWN]
+    foreign = in_languages({n: words[n - 1] for n in low}, known)
+    for n, (_, hit) in foreign.items():
+        hits[n - 1] = hit
+    low = [n for n in low if n not in foreign]
     total = sum(len(ws) for ws in words)
-    hits = sum(w in known for ws in words for w in ws)
-    share = round(hits / total, 3) if total else 0.0
-    low = [n for n, ws in enumerate(words, 1)
-           if len(ws) >= MIN_WORDS and sum(w in known for w in ws) / len(ws) < PAGE_KNOWN]
-    blank = [n + 1 for n in sorted(pictures) if n < len(words) and not words[n]]
+    share = round(sum(hits) / total, 3) if total else 0.0
+    blank = [n + 1 for n in sorted(pictures) if n < len(words) and not words[n] and n + 1 not in checked]
+    languages = {lang: [n for n, (lg, _) in foreign.items() if lg == lang] for lang in LANGUAGES}
     problems = []
     if not total:
         problems.append("no text read")
@@ -217,7 +260,28 @@ def judge(pages: list[Page], pictures: set[int]) -> tuple[Quality, Verdict, list
     problems += [f"page {n}: under {PAGE_KNOWN:.0%} of its words known" for n in low]
     problems += [f"page {n}: a picture and no text" for n in blank]
     verdict: Verdict = "bad" if not total or share < BAD else "poor" if problems else "ok"
-    return Quality(words=total, known=share, low_pages=low, blank_pages=blank), verdict, problems
+    quality = Quality(words=total, known=share, low_pages=low, blank_pages=blank,
+                      languages={lang: ns for lang, ns in languages.items() if ns})
+    return quality, verdict, problems
+
+
+def in_languages(pages: dict[int, list[str]], known: set[str]) -> dict[int, tuple[str, int]]:
+    """Page -> (language, words known) for each of ``pages`` (number -> its words, lower case)
+    whose words ``known`` and the dictionary of one of ``LANGUAGES`` together know at
+    ``PAGE_KNOWN``: the language that knows most of them (Spanish and Portuguese share many)."""
+    if not pages:
+        return {}
+    unknown = {w for ws in pages.values() for w in ws if w not in known}
+    out: dict[int, tuple[str, int]] = {}
+    for lang, dictionaries in LANGUAGES.items():
+        ok = dictionary_words(unknown, dictionaries)
+        if ok is None:
+            raise RuntimeError(f"Hunspell's {dictionaries} dictionary is needed to judge texts")
+        for n, ws in pages.items():
+            hit = sum(w in known or w in ok for w in ws)
+            if hit / len(ws) >= PAGE_KNOWN and hit > out.get(n, ("", 0))[1]:
+                out[n] = (lang, hit)
+    return out
 
 
 # ---- reading one file ---------------------------------------------------------------------
@@ -303,36 +367,72 @@ def store(root: Path, m: Mapping, read: Read | Exception,
     base = {"id": m.id, "jenis": m.jenis, "tahun": m.tahun, "archive_url": m.archive_url or None,
             "bpk_url": m.bpk_url, "sha256": m.bpk_sha256 if original == "mirror" else m.sha256,
             "bpk_sha256": m.bpk_sha256, "original": original,
-            "extract_version": EXTRACT_VERSION, "read_on": datetime.date.today().isoformat()}
-    stored, text = (_failed(base, read), None) if isinstance(read, Exception) else _judged(base, read)
+            "extract_version": EXTRACT_VERSION, "judge_version": JUDGE_VERSION,
+            "read_on": datetime.date.today().isoformat()}
     txt, meta = paths(root, m.jenis, m.tahun, m.id)
+    before = stored_pages(meta) if txt.exists() else None
+    stored, text = (_failed(base, read), None) if isinstance(read, Exception) else _judged(base, read, before)
     meta.parent.mkdir(parents=True, exist_ok=True)
     if text is None:
         txt.unlink(missing_ok=True)
     else:
         txt.write_text(text)
+    _write(meta, stored)
+    return stored
+
+
+def _write(meta: Path, stored: StoredText) -> None:
     meta.write_text(yaml.safe_dump(stored.model_dump(exclude_none=True), sort_keys=False,
                                    allow_unicode=True, width=100, default_flow_style=None))
-    return stored
+
+
+def store_judged(meta: Path, stored: StoredText, pages: list[Page]) -> StoredText:
+    """Write ``pages`` again as the text of ``stored``, judged anew: after a model's answer set
+    its ``checked`` (decision 0034), or by a newer ``JUDGE_VERSION``. Pages that held a picture
+    and no text are taken to hold it still."""
+    pictures = {n - 1 for n in stored.quality.blank_pages} if stored.quality else set()
+    quality, verdict, problems = judge(pages, pictures, stored.checked.pages() if stored.checked else set())
+    kept = [p for p in stored.problems if p.startswith("read with ")]   # an OCR fallback
+    new = stored.model_copy(update={"quality": quality, "verdict": verdict, "problems": problems + kept,
+                                    "judge_version": JUDGE_VERSION})
+    meta.with_suffix(".txt").write_text(dump(pages))
+    _write(meta, new)
+    return new
 
 
 def _failed(base: dict, error: Exception) -> StoredText:
     return StoredText(**base, verdict="failed", problems=[f"{type(error).__name__}: {error}"])
 
 
-def _judged(base: dict, read: Read) -> tuple[StoredText, str | None]:
-    """The record of a file that was read, and its text; failed when the text cannot be stored."""
+def _judged(base: dict, read: Read, before: tuple[StoredText, list[Page]] | None) -> tuple[StoredText, str | None]:
+    """The record of a file that was read, and its text; failed when the text cannot be stored.
+    ``before``: the text stored for the file until now, whose checked pages are kept (``_carry``)."""
     pages = [Page(tuple(p["rows"]), frozenset(p["gone"]), p["ocr"], p["head_cut"]) for p in read.pages]
+    pages, checked = _carry(before, base["sha256"], pages)
     try:
         text = dump(pages)
     except ValueError as e:
         return _failed(base, e), None
-    quality, verdict, problems = judge(pages, set(read.pictures))
+    quality, verdict, problems = judge(pages, set(read.pictures), checked.pages() if checked else set())
     ocr = _ocr(pages, read.stats.get("ocr_engine", ""))
     if ocr and (fallback := read.stats.get("ocr_fallback")):
         problems.append(f"read with {ocr.engine}: {fallback}")
-    return StoredText(**base, pages=len(pages), ocr=ocr, quality=quality, verdict=verdict,
-                      problems=problems), text
+    return StoredText(**base, pages=len(pages), ocr=ocr, quality=quality, checked=checked,
+                      verdict=verdict, problems=problems), text
+
+
+def _carry(before: tuple[StoredText, list[Page]] | None, sha256: str,
+           pages: list[Page]) -> tuple[list[Page], Checked | None]:
+    """What a model checked on an earlier reading of the same bytes, kept on this one: the
+    pages it read, and the pages it found right while they still read the same."""
+    if before is None or before[0].checked is None or before[0].sha256 != sha256 or len(before[1]) != len(pages):
+        return pages, None
+    was, old = before[0].checked, before[1]
+    pages = [old[n - 1] if n in was.read else p for n, p in enumerate(pages, 1)]
+    def kept(ns: list[int]) -> list[int]:
+        return [n for n in ns if pages[n - 1].rows == old[n - 1].rows]
+
+    return pages, was.model_copy(update={"same": kept(was.same), "unreadable": kept(was.unreadable)})
 
 
 def _ocr(pages: list[Page], engine: str) -> Ocr | None:
@@ -342,10 +442,31 @@ def _ocr(pages: list[Page], engine: str) -> Ocr | None:
         return None
     return Ocr(engine=engine, version=OCR_CACHE_VERSION, pages=scanned,
                head_cut=[n for n, p in enumerate(pages, 1) if p.head_cut],
-               edge_rows={n: sorted(p.gone) for n, p in enumerate(pages, 1) if p.gone})
+               edge_rows={n: sorted(p.gone) for n, p in enumerate(pages, 1) if p.gone and p.ocr})
 
 
 # ---- the run ------------------------------------------------------------------------------
+
+def rejudge(root: Path, jenis: tuple[str, ...]) -> int:
+    """Judge again every text of ``jenis`` judged by an older ``JUDGE_VERSION``, from its stored
+    pages (nothing is downloaded); how many."""
+    count = 0
+    for j in jenis:
+        for meta in sorted((root / j).glob("*/*.yaml")):
+            s = StoredText.model_validate(load_yaml(meta.read_text()))
+            if s.verdict != "failed" and s.judge_version < JUDGE_VERSION:
+                store_judged(meta, *stored_pages(meta))
+                count += 1
+    return count
+
+
+def need_dictionaries() -> None:
+    """Stop before any download when a dictionary the verdicts need is missing."""
+    known_words({"dan"})
+    for dictionaries in LANGUAGES.values():
+        if dictionary_words({"de"}, dictionaries) is None:
+            raise RuntimeError(f"Hunspell's {dictionaries} dictionary is needed to judge texts")
+
 
 def stored_texts(root: Path) -> Iterator[StoredText]:
     for meta in sorted(root.glob("*/*/*.yaml")):
@@ -420,7 +541,9 @@ def run(root: Path, jenis: tuple[str, ...] = JENIS, limit: int = 0, only: set[st
         retry_failed: bool = False) -> Iterator[str]:
     """Read and store the due files; one line per file (``ok``, ``FAIL``, ``skip``), ``STOP``
     when archive.org stops answering, ``done`` at the end."""
-    known_words({"dan"})                             # Hunspell missing: stop before any download
+    need_dictionaries()
+    if count := rejudge(root, jenis):
+        yield f"rejudged {count} stored text(s)"
     mappings = all_files(root, jenis)
     due_now = todo(mappings, root, jenis, only or set(), retry_failed)
     yield f"due {len(due_now)} of {sum(m.jenis in jenis for m in mappings)} mapped file(s)"
