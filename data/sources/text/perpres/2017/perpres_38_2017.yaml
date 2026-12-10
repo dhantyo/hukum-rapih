@@ -1,0 +1,24 @@
+id: perpres_38_2017
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_38_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52263/Perpres%20Nomor%2038%20Tahun%202017.pdf
+sha256: d64d4b0216956c42eb8b27334cef5c94517eccbfe688b437fdb85c4efe95d3be
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 552
+  known: 0.995
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

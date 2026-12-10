@@ -1,0 +1,26 @@
+id: perpres_31_2017_2
+jenis: perpres
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_31_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262326/Perpres%20Nomor%2031%20Tahun%202017%20-%20Lampiran.pdf
+sha256: 428f9963416b9e5d3c49376852c7e782aab308b2a9c0aa6d246287c43e6c6aa7
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2463
+  known: 0.771
+  low_pages: [7, 8, 9, 10, 11, 12]
+  blank_pages: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
+    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known']
