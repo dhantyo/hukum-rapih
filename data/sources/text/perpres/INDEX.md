@@ -1,9 +1,9 @@
 # PERPRES: stored texts
 
-2,849 of 3,689 files read: ✅ 2,437 · 🟡 303 · 🔴 109 · ⛔ 0.
+2,874 of 3,689 files read: ✅ 2,459 · 🟡 306 · 🔴 109 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (412)
+## To read again (415)
 
 - 🔴 [perpres_129_2018_4](2018/perpres_129_2018_4.txt) · 1 pages · 0.0%: no text read; page 1: a picture and no text
 - 🔴 [perpres_18_2019_3](2019/perpres_18_2019_3.txt) · 62 pages · 0.0%: 0% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% o
@@ -134,6 +134,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_4_2023_19](2023/perpres_4_2023_19.txt) · 24 pages · 71.0%: 71% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
 - 🟡 [perpres_65_2025_6](2025/perpres_65_2025_6.txt) · 27 pages · 71.1%: 71% of the words are known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 27: under 70% of its words known
 - 🟡 [perpres_70_2014_3](2014/perpres_70_2014_3.txt) · 50 pages · 71.3%: 71% of the words are known; page 15: under 70% of its words known; page 16: under 70% of its words known; page 20: under 70% of its words known; page 22: under 
+- 🟡 [perpres_45_2011_4](2011/perpres_45_2011_4.txt) · 25 pages · 71.4%: 71% of the words are known; page 10: under 70% of its words known; page 4: a picture and no text
 - 🟡 [perpres_33_2015_6](2015/perpres_33_2015_6.txt) · 80 pages · 71.5%: 72% of the words are known; page 1: a picture and no text; page 15: a picture and no text; page 18: a picture and no text; page 26: a picture and no text; page 
 - 🟡 [perpres_4_2023_21](2023/perpres_4_2023_21.txt) · 24 pages · 71.6%: 72% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
 - 🟡 [perpres_4_2023_23](2023/perpres_4_2023_23.txt) · 24 pages · 71.6%: 72% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
@@ -211,6 +212,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_59_2014_9](2014/perpres_59_2014_9.txt) · 2 pages · 82.6%: 83% of the words are known
 - 🟡 [perpres_83_2018_2](2018/perpres_83_2018_2.txt) · 28 pages · 82.6%: 83% of the words are known
 - 🟡 [perpres_57_2014_2](2014/perpres_57_2014_2.txt) · 91 pages · 82.7%: 83% of the words are known; page 66: under 70% of its words known; page 84: under 70% of its words known; page 30: a picture and no text; page 31: a picture and
+- 🟡 [perpres_45_2011_2](2011/perpres_45_2011_2.txt) · 25 pages · 82.8%: 83% of the words are known
 - 🟡 [perpres_97_2017_3](2017/perpres_97_2017_3.txt) · 63 pages · 82.8%: 83% of the words are known; page 11: under 70% of its words known; page 13: under 70% of its words known; page 14: under 70% of its words known; page 44: under 
 - 🟡 [perpres_23_2021_2](2021/perpres_23_2021_2.txt) · 136 pages · 82.9%: 83% of the words are known
 - 🟡 [perpres_34_2015_3](2015/perpres_34_2015_3.txt) · 150 pages · 83.0%: 83% of the words are known; page 10: a picture and no text; page 13: a picture and no text; page 14: a picture and no text; page 15: a picture and no text; page
@@ -416,6 +418,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_18_2013](2013/perpres_18_2013.txt) · 7 pages · 99.6%: page 7: a picture and no text
 - 🟡 [perpres_19_2013](2013/perpres_19_2013.txt) · 7 pages · 99.6%: page 7: a picture and no text
 - 🟡 [perpres_45_2015](2015/perpres_45_2015.txt) · 28 pages · 99.6%: page 27: a picture and no text
+- 🟡 [perpres_49_2011](2011/perpres_49_2011.txt) · 5 pages · 99.6%: page 5: a picture and no text
 - 🟡 [perpres_59_2012](2012/perpres_59_2012.txt) · 24 pages · 99.7%: page 24: a picture and no text
 
 ## 2026 (45)
@@ -3271,11 +3274,13 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_125_2012](2012/perpres_125_2012.txt) · 14 pages · 94.2%
 - ✅ [perpres_126_2012](2012/perpres_126_2012.txt) · 7 pages · 99.5%
 
-## 2011 (41)
+## 2011 (66)
 
 - ✅ [perpres_1_2011](2011/perpres_1_2011.txt) · 4 pages · 100.0%
 - ✅ [perpres_2_2011](2011/perpres_2_2011.txt) · 4 pages · 100.0%
 - ✅ [perpres_3_2011](2011/perpres_3_2011.txt) · 14 pages · 100.0%
+- ✅ [perpres_4_2011](2011/perpres_4_2011.txt) · 4 pages · 99.0%
+- ✅ [perpres_4_2011_2](2011/perpres_4_2011_2.txt) · 28 pages · 98.9%
 - ✅ [perpres_10_2011](2011/perpres_10_2011.txt) · 8 pages · 99.7%
 - ✅ [perpres_11_2011](2011/perpres_11_2011.txt) · 5 pages · 97.0%
 - ✅ [perpres_12_2011](2011/perpres_12_2011.txt) · 5 pages · 99.0%
@@ -3314,3 +3319,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_37_2011_4](2011/perpres_37_2011_4.txt) · 10 pages · 98.0%
 - ✅ [perpres_38_2011](2011/perpres_38_2011.txt) · 4 pages · 95.2%
 - ✅ [perpres_39_2011](2011/perpres_39_2011.txt) · 5 pages · 99.6%
+- ✅ [perpres_40_2011](2011/perpres_40_2011.txt) · 6 pages · 99.6%
+- ✅ [perpres_40_2011_2](2011/perpres_40_2011_2.txt) · 2 pages · 97.6%
+- ✅ [perpres_41_2011](2011/perpres_41_2011.txt) · 5 pages · 99.5%
+- ✅ [perpres_41_2011_2](2011/perpres_41_2011_2.txt) · 2 pages · 96.8%
+- ✅ [perpres_42_2011](2011/perpres_42_2011.txt) · 3 pages · 100.0%
+- ✅ [perpres_42_2011_2](2011/perpres_42_2011_2.txt) · 14 pages · 98.3%
+- ✅ [perpres_42_2011_3](2011/perpres_42_2011_3.txt) · 13 pages · 99.1%
+- ✅ [perpres_42_2011_4](2011/perpres_42_2011_4.txt) · 17 pages · 99.7%
+- ✅ [perpres_43_2011](2011/perpres_43_2011.txt) · 4 pages · 98.5%
+- ✅ [perpres_44_2011](2011/perpres_44_2011.txt) · 3 pages · 98.5%
+- ✅ [perpres_44_2011_2](2011/perpres_44_2011_2.txt) · 6 pages · 99.2%
+- ✅ [perpres_44_2011_3](2011/perpres_44_2011_3.txt) · 5 pages · 98.8%
+- ✅ [perpres_44_2011_4](2011/perpres_44_2011_4.txt) · 8 pages · 99.9%
+- ✅ [perpres_45_2011](2011/perpres_45_2011.txt) · 94 pages · 96.7%
+- 🟡 [perpres_45_2011_2](2011/perpres_45_2011_2.txt) · 25 pages · 82.8%
+- ✅ [perpres_45_2011_3](2011/perpres_45_2011_3.txt) · 39 pages · 92.2%
+- 🟡 [perpres_45_2011_4](2011/perpres_45_2011_4.txt) · 25 pages · 71.4%
+- ✅ [perpres_46_2011](2011/perpres_46_2011.txt) · 4 pages · 99.2%
+- ✅ [perpres_47_2011](2011/perpres_47_2011.txt) · 4 pages · 99.2%
+- ✅ [perpres_48_2011](2011/perpres_48_2011.txt) · 4 pages · 99.2%
+- 🟡 [perpres_49_2011](2011/perpres_49_2011.txt) · 5 pages · 99.6%
+- ✅ [perpres_50_2011](2011/perpres_50_2011.txt) · 43 pages · 99.8%
+- ✅ [perpres_51_2011](2011/perpres_51_2011.txt) · 4 pages · 97.5%
