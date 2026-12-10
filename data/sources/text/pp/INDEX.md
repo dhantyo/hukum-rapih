@@ -1,9 +1,9 @@
 # PP: stored texts
 
-1,600 of 2,457 files read: ✅ 1,503 · 🟡 97 · 🔴 0 · ⛔ 0.
+1,625 of 2,457 files read: ✅ 1,527 · 🟡 98 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (97)
+## To read again (98)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -15,6 +15,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_19](2025/pp_28_2025_19.txt) · 277 pages · 88.5%: 88% of the words are known
 - 🟡 [pp_17_2014](2014/pp_17_2014.txt) · 242 pages · 88.9%: 89% of the words are known
 - 🟡 [pp_18_2026](2026/pp_18_2026.txt) · 211 pages · 88.9%: 89% of the words are known; page 180: under 70% of its words known
+- 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%: 89% of the words are known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 70% of its words known
 - 🟡 [pp_28_2025_10](2025/pp_28_2025_10.txt) · 797 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_8](2025/pp_28_2025_8.txt) · 800 pages · 89.2%: 89% of the words are known
 - 🟡 [pp_28_2025_6](2025/pp_28_2025_6.txt) · 189 pages · 89.5%: 90% of the words are known; page 171: under 70% of its words known
@@ -1754,8 +1755,33 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_54_2006](2006/pp_54_2006.txt) · 5 pages · 98.9%
 - ✅ [pp_55_2006](2006/pp_55_2006.txt) · 5 pages · 99.7%
 
-## 2005 (3)
+## 2005 (28)
 
+- ✅ [pp_1_2005](2005/pp_1_2005.txt) · 47 pages · 99.6%
+- ✅ [pp_2_2005](2005/pp_2_2005.txt) · 23 pages · 99.6%
 - ✅ [pp_10_2005](2005/pp_10_2005.txt) · 5 pages · 99.6%
 - ✅ [pp_11_2005](2005/pp_11_2005.txt) · 52 pages · 99.5%
 - ✅ [pp_12_2005](2005/pp_12_2005.txt) · 32 pages · 99.8%
+- ✅ [pp_13_2005](2005/pp_13_2005.txt) · 34 pages · 99.8%
+- ✅ [pp_14_2005](2005/pp_14_2005.txt) · 21 pages · 99.3%
+- ✅ [pp_15_2005](2005/pp_15_2005.txt) · 64 pages · 99.5%
+- ✅ [pp_16_2005](2005/pp_16_2005.txt) · 70 pages · 99.3%
+- ✅ [pp_17_2005](2005/pp_17_2005.txt) · 21 pages · 99.0%
+- ✅ [pp_18_2005](2005/pp_18_2005.txt) · 4 pages · 99.7%
+- ✅ [pp_19_2005](2005/pp_19_2005.txt) · 95 pages · 98.1%
+- ✅ [pp_20_2005](2005/pp_20_2005.txt) · 24 pages · 99.8%
+- ✅ [pp_21_2005](2005/pp_21_2005.txt) · 39 pages · 95.8%
+- ✅ [pp_22_2005](2005/pp_22_2005.txt) · 23 pages · 99.9%
+- ✅ [pp_23_2005](2005/pp_23_2005.txt) · 46 pages · 99.2%
+- ✅ [pp_24_2005](2005/pp_24_2005.txt) · 8 pages · 96.6%
+- ✅ [pp_25_2005](2005/pp_25_2005.txt) · 14 pages · 99.9%
+- ✅ [pp_26_2005](2005/pp_26_2005.txt) · 7 pages · 99.5%
+- ✅ [pp_27_2005](2005/pp_27_2005.txt) · 6 pages · 99.5%
+- 🟡 [pp_28_2005](2005/pp_28_2005.txt) · 16 pages · 88.9%
+- ✅ [pp_29_2005](2005/pp_29_2005.txt) · 10 pages · 99.9%
+- ✅ [pp_30_2005](2005/pp_30_2005.txt) · 7 pages · 99.9%
+- ✅ [pp_31_2005](2005/pp_31_2005.txt) · 16 pages · 99.8%
+- ✅ [pp_32_2005](2005/pp_32_2005.txt) · 6 pages · 99.2%
+- ✅ [pp_33_2005](2005/pp_33_2005.txt) · 27 pages · 99.2%
+- ✅ [pp_34_2005](2005/pp_34_2005.txt) · 6 pages · 100.0%
+- ✅ [pp_35_2005](2005/pp_35_2005.txt) · 14 pages · 98.8%
