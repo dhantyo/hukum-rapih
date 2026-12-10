@@ -1,0 +1,30 @@
+id: perpres_120_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_120_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/222384/Perpres%20Nomor%20120%20Tahun%202022.pdf
+sha256: 198745252c44000cab9447c7f399683688a1b374aed2faf08c36582d5fa96fe6
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 42, 43]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 34, 35]
+    5: [0, 1, 2, 32, 33]
+    6: [0, 1, 2, 25]
+quality:
+  words: 771
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

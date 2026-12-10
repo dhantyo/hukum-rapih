@@ -1,0 +1,40 @@
+id: perpres_121_2022
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_121_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229804/Perpres%20Nomor%20121%20Tahun%202022.pdf
+sha256: 4241dc60634a95640a2e9309ad6fc8fabda8ce665b58d6567a3fc35d1cd8f9e5
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  edge_rows:
+    1: [0, 1, 2, 35, 36]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 36, 37]
+    4: [0, 1, 2, 36, 37]
+    5: [0, 1, 2, 38, 39]
+    6: [0, 1, 2, 38, 39]
+    7: [37, 38]
+    8: [0, 1, 2, 37, 38]
+    9: [0, 1, 2, 36, 37]
+    10: [0, 1, 2, 36, 37]
+    11: [0, 1, 2, 38, 39]
+    12: [0, 1, 2, 36, 37]
+    13: [0, 1, 2, 37, 38]
+    14: [0, 1, 2, 40, 41]
+    15: [0, 1, 2, 37, 38]
+    16: [0, 1, 2, 24]
+quality:
+  words: 2623
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
