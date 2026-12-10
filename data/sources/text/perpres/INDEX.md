@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,024 of 3,689 files read: ✅ 2,583 · 🟡 329 · 🔴 112 · ⛔ 0.
+3,049 of 3,689 files read: ✅ 2,608 · 🟡 329 · 🔴 112 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (441)
@@ -3468,11 +3468,13 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_96_2011](2011/perpres_96_2011.txt) · 6 pages · 99.4%
 - ✅ [perpres_96_2011_2](2011/perpres_96_2011_2.txt) · 20 pages · 96.0%
 
-## 2010 (51)
+## 2010 (76)
 
 - ✅ [perpres_1_2010](2010/perpres_1_2010.txt) · 4 pages · 98.4%
 - ✅ [perpres_2_2010](2010/perpres_2_2010.txt) · 76 pages · 98.3%
 - ✅ [perpres_3_2010](2010/perpres_3_2010.txt) · 3 pages · 98.5%
+- ✅ [perpres_4_2010](2010/perpres_4_2010.txt) · 7 pages · 99.9%
+- ✅ [perpres_6_2010](2010/perpres_6_2010.txt) · 3 pages · 99.2%
 - ✅ [perpres_10_2010](2010/perpres_10_2010.txt) · 92 pages · 93.7%
 - ✅ [perpres_11_2010](2010/perpres_11_2010.txt) · 11 pages · 100.0%
 - ✅ [perpres_12_2010](2010/perpres_12_2010.txt) · 15 pages · 97.1%
@@ -3521,3 +3523,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_48_2010](2010/perpres_48_2010.txt) · 4 pages · 98.6%
 - ✅ [perpres_48_2010_2](2010/perpres_48_2010_2.txt) · 14 pages · 91.6%
 - ✅ [perpres_49_2010](2010/perpres_49_2010.txt) · 6 pages · 100.0%
+- ✅ [perpres_50_2010](2010/perpres_50_2010.txt) · 8 pages · 92.3%
+- ✅ [perpres_51_2010](2010/perpres_51_2010.txt) · 5 pages · 99.6%
+- ✅ [perpres_52_2010](2010/perpres_52_2010.txt) · 30 pages · 94.2%
+- ✅ [perpres_53_2010](2010/perpres_53_2010.txt) · 5 pages · 99.3%
+- ✅ [perpres_55_2010](2010/perpres_55_2010.txt) · 5 pages · 100.0%
+- ✅ [perpres_57_2010](2010/perpres_57_2010.txt) · 82 pages · 94.7%
+- ✅ [perpres_58_2010](2010/perpres_58_2010.txt) · 45 pages · 99.7%
+- ✅ [perpres_59_2010](2010/perpres_59_2010.txt) · 3 pages · 100.0%
+- ✅ [perpres_59_2010_2](2010/perpres_59_2010_2.txt) · 2 pages · 99.6%
+- ✅ [perpres_60_2010](2010/perpres_60_2010.txt) · 3 pages · 99.5%
+- ✅ [perpres_60_2010_2](2010/perpres_60_2010_2.txt) · 34 pages · 92.4%
+- ✅ [perpres_61_2010](2010/perpres_61_2010.txt) · 5 pages · 100.0%
+- ✅ [perpres_62_2010](2010/perpres_62_2010.txt) · 25 pages · 97.7%
+- ✅ [perpres_63_2010](2010/perpres_63_2010.txt) · 4 pages · 100.0%
+- ✅ [perpres_64_2010](2010/perpres_64_2010.txt) · 4 pages · 100.0%
+- ✅ [perpres_65_2010](2010/perpres_65_2010.txt) · 6 pages · 97.9%
+- ✅ [perpres_66_2010](2010/perpres_66_2010.txt) · 39 pages · 96.5%
+- ✅ [perpres_67_2010](2010/perpres_67_2010.txt) · 5 pages · 99.8%
+- ✅ [perpres_68_2010](2010/perpres_68_2010.txt) · 5 pages · 100.0%
+- ✅ [perpres_69_2010](2010/perpres_69_2010.txt) · 8 pages · 99.9%
+- ✅ [perpres_70_2010](2010/perpres_70_2010.txt) · 8 pages · 99.9%
+- ✅ [perpres_71_2010](2010/perpres_71_2010.txt) · 8 pages · 99.9%
+- ✅ [perpres_72_2010](2010/perpres_72_2010.txt) · 7 pages · 99.9%
