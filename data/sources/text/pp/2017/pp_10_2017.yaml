@@ -1,0 +1,24 @@
+id: pp_10_2017
+jenis: pp
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2017/pp_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261133/PP%20Nomor%2010%20Tahun%202017.pdf
+sha256: 49a37b49daf5cbff452517618c84910b14f4a8db0b080d0b0fa0c214b520bf45
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 467
+  known: 0.994
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
