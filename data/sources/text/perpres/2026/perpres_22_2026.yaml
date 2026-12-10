@@ -1,0 +1,28 @@
+id: perpres_22_2026
+jenis: perpres
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_22_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413109/Perpres%20No.%2022%20Tahun%202026.pdf
+sha256: 9e03e034c09de74769fd8eae93ac9ffd69320383b286f8e17ed0e8fe3d8fcff7
+extract_version: 1
+read_on: '2026-12-10'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 41, 42]
+    3: [0, 1, 2, 37, 38]
+    4: [0, 1, 2, 25, 26]
+    5: [0, 1, 2, 31, 32]
+    6: [0, 1, 2, 25]
+quality:
+  words: 809
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+verdict: ok
+problems: []
