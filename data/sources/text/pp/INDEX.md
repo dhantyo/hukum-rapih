@@ -1,9 +1,9 @@
 # PP: stored texts
 
-1,700 of 2,457 files read: ✅ 1,602 · 🟡 98 · 🔴 0 · ⛔ 0.
+1,725 of 2,457 files read: ✅ 1,626 · 🟡 99 · 🔴 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (98)
+## To read again (99)
 
 - 🟡 [pp_68_2014_3](2014/pp_68_2014_3.txt) · 30 pages · 74.3%: 74% of the words are known; page 19: under 70% of its words known; page 20: under 70% of its words known; page 21: under 70% of its words known; page 22: under 
 - 🟡 [pp_14_2026](2026/pp_14_2026.txt) · 31 pages · 79.9%: 80% of the words are known
@@ -23,6 +23,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_28_2025_2](2025/pp_28_2025_2.txt) · 364 pages · 89.6%: 90% of the words are known
 - 🟡 [pp_28_2025_12](2025/pp_28_2025_12.txt) · 820 pages · 89.7%: 90% of the words are known
 - 🟡 [pp_62_2021_2](2021/pp_62_2021_2.txt) · 8 pages · 89.8%: 90% of the words are known
+- 🟡 [pp_40_2004](2004/pp_40_2004.txt) · 7 pages · 92.2%: page 7: under 70% of its words known
 - 🟡 [pp_50_2020](2020/pp_50_2020.txt) · 14 pages · 92.7%: page 12: under 70% of its words known
 - 🟡 [pp_28_2021_2](2021/pp_28_2021_2.txt) · 214 pages · 93.0%: page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: 
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
@@ -1838,10 +1839,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_79_2005](2005/pp_79_2005.txt) · 32 pages · 99.9%
 - ✅ [pp_80_2005](2005/pp_80_2005.txt) · 6 pages · 98.6%
 
-## 2004 (23)
+## 2004 (48)
 
 - ✅ [pp_1_2004](2004/pp_1_2004.txt) · 9 pages · 99.8%
 - ✅ [pp_2_2004](2004/pp_2_2004.txt) · 8 pages · 97.8%
+- ✅ [pp_3_2004](2004/pp_3_2004.txt) · 5 pages · 99.1%
+- ✅ [pp_4_2004](2004/pp_4_2004.txt) · 6 pages · 99.7%
 - ✅ [pp_10_2004](2004/pp_10_2004.txt) · 6 pages · 99.7%
 - ✅ [pp_11_2004](2004/pp_11_2004.txt) · 6 pages · 98.3%
 - ✅ [pp_12_2004](2004/pp_12_2004.txt) · 6 pages · 99.2%
@@ -1863,3 +1866,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_28_2004](2004/pp_28_2004.txt) · 59 pages · 99.7%
 - ✅ [pp_29_2004](2004/pp_29_2004.txt) · 11 pages · 98.7%
 - ✅ [pp_30_2004](2004/pp_30_2004.txt) · 5 pages · 94.9%
+- ✅ [pp_31_2004](2004/pp_31_2004.txt) · 10 pages · 99.3%
+- ✅ [pp_32_2004](2004/pp_32_2004.txt) · 13 pages · 99.8%
+- ✅ [pp_33_2004](2004/pp_33_2004.txt) · 3 pages · 99.1%
+- ✅ [pp_34_2004](2004/pp_34_2004.txt) · 3 pages · 98.2%
+- ✅ [pp_35_2004](2004/pp_35_2004.txt) · 77 pages · 99.5%
+- ✅ [pp_36_2004](2004/pp_36_2004.txt) · 69 pages · 99.8%
+- ✅ [pp_37_2004](2004/pp_37_2004.txt) · 13 pages · 99.3%
+- ✅ [pp_38_2004](2004/pp_38_2004.txt) · 7 pages · 98.0%
+- ✅ [pp_39_2004](2004/pp_39_2004.txt) · 7 pages · 96.4%
+- 🟡 [pp_40_2004](2004/pp_40_2004.txt) · 7 pages · 92.2%
+- ✅ [pp_41_2004](2004/pp_41_2004.txt) · 15 pages · 100.0%
+- ✅ [pp_42_2004](2004/pp_42_2004.txt) · 9 pages · 99.6%
+- ✅ [pp_43_2004](2004/pp_43_2004.txt) · 43 pages · 99.8%
+- ✅ [pp_44_2004](2004/pp_44_2004.txt) · 30 pages · 99.4%
+- ✅ [pp_45_2004](2004/pp_45_2004.txt) · 60 pages · 99.8%
+- ✅ [pp_46_2004](2004/pp_46_2004.txt) · 3 pages · 100.0%
+- ✅ [pp_47_2004](2004/pp_47_2004.txt) · 10 pages · 99.9%
+- ✅ [pp_48_2004](2004/pp_48_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_49_2004](2004/pp_49_2004.txt) · 5 pages · 98.7%
+- ✅ [pp_50_2004](2004/pp_50_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_51_2004](2004/pp_51_2004.txt) · 4 pages · 98.9%
+- ✅ [pp_52_2004](2004/pp_52_2004.txt) · 4 pages · 98.1%
+- ✅ [pp_53_2004](2004/pp_53_2004.txt) · 6 pages · 97.8%
