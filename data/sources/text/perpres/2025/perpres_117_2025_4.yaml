@@ -5,7 +5,9 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/406773/4.%20Lampiran%20III%20Perpres%20Nomor%20117%20Tahun%202025.pdf
 sha256: 57658fe35d30e682139178c656fb6357ab972069e892d023dd6f6206e02f5881
 bpk_sha256: 8f91b663db24709bdfe7d15a831e1546f41f0f3bd55ffd096d99b83bc3e413a6
+original: missing
 extract_version: 1
+judge_version: 2
 read_on: '2026-12-10'
 pages: 184
 ocr:
@@ -27,5 +29,6 @@ quality:
   known: 0.96
   low_pages: []
   blank_pages: []
+  languages: {}
 verdict: ok
 problems: []

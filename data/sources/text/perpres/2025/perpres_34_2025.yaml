@@ -1,0 +1,31 @@
+id: perpres_34_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_34_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401491/Perpres%20Nomor%2034%20Tahun%202025.pdf
+sha256: 876cc7557ed5e04a8d649a7a748a98a28cdee187a026f772cd37b6c735a00a65
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: [1, 2, 3, 4, 5, 6]
+  edge_rows:
+    1: [0, 1, 2, 37, 38, 39, 40]
+    2: [0, 1, 2, 42, 43, 44, 45]
+    3: [0, 1, 2, 35, 36, 37, 38]
+    4: [0, 1, 2, 38, 39, 40, 41]
+    5: [0, 1, 2, 31, 32, 33, 34]
+    6: [0, 1, 2, 25, 26, 27]
+    7: [40, 41, 42]
+quality:
+  words: 969
+  known: 0.978
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

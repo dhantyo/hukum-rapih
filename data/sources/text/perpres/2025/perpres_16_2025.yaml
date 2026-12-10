@@ -1,0 +1,42 @@
+id: perpres_16_2025
+jenis: perpres
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_16_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378005/Perpres%20Nomor%2016%20Tahun%202025.pdf
+sha256: 6c33d9424cbf0d79e685638c2b34eb41e29bd5f0eb3ebe38dda8756494b6e747
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  edge_rows:
+    1: [0, 1, 2, 36, 37]
+    2: [0, 1, 2, 37, 38]
+    3: [0, 1, 2, 43, 44]
+    4: [0, 1, 2, 37, 38]
+    5: [0, 1, 2, 43, 44]
+    6: [0, 1, 2, 42, 43]
+    7: [0, 1, 2, 40, 41]
+    8: [0, 1, 2, 38, 39]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 37, 38]
+    11: [0, 1, 2, 41, 42]
+    12: [0, 1, 2, 41, 42]
+    13: [0, 1, 2, 42, 43]
+    14: [0, 1, 2, 43, 44]
+    15: [0, 1, 2, 37, 38]
+    16: [0, 1, 2, 37, 38]
+    17: [0, 1, 2, 35, 36]
+    18: [0, 1, 2, 25]
+quality:
+  words: 2951
+  known: 0.953
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
