@@ -1,0 +1,38 @@
+id: perpres_40_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_40_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308583/Perpres%20Nomor%2040%20Tahun%202023.pdf
+sha256: f9f4ad7bf87d9687b8332fb2a3fed86965dd6beb0997b0ee77a4f201781d7b18
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 25, 26]
+    2: [0, 1, 2, 36, 37]
+    3: [0, 1, 2, 40, 41]
+    4: [0, 1, 2, 35, 36]
+    5: [0, 1, 2, 34, 35]
+    6: [0, 1, 2, 36, 37]
+    7: [0, 1, 2, 35, 36]
+    8: [0, 1, 2, 34, 35]
+    9: [0, 1, 2, 38, 39]
+    10: [0, 1, 2, 36, 37]
+    11: [0, 1, 2, 35, 36]
+    12: [0, 1, 2, 40, 41]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 25]
+quality:
+  words: 2239
+  known: 0.965
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []

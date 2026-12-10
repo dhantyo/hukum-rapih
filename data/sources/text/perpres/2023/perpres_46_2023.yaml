@@ -1,0 +1,27 @@
+id: perpres_46_2023
+jenis: perpres
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_46_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312228/Perpres%20Nomor%2046%20Tahun%202023.pdf
+sha256: ab06d1a5eeb52560ebb591252920dd9d58de26cab4ccf537eff6470310298058
+extract_version: 1
+judge_version: 2
+read_on: '2026-12-10'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 26, 27]
+    2: [0, 1, 2, 30, 31]
+    3: [0, 1, 2, 25]
+quality:
+  words: 273
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  languages: {}
+verdict: ok
+problems: []
