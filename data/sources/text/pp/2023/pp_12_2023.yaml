@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2023/pp_12_2023
 bpk_url: https://peraturan.bpk.go.id/Download/300827/PP%20Nomor%2012%20Tahun%202023.pdf
 sha256: 557a9775605bf5dca8bc436401288fd289f85c0ee592f94a4b37588549a4e9bf
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 96
 ocr:
@@ -118,7 +118,7 @@ ocr:
     96: [0, 1, 2, 24]
 quality:
   words: 16147
-  known: 0.993
+  known: 0.998
   low_pages: []
   blank_pages: []
   maps: []

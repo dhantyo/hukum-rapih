@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_20_2022
 bpk_url: https://peraturan.bpk.go.id/Download/204697/PP%20Nomor%2020%20Tahun%202022.pdf
 sha256: 830f39ef2ba5aa653a66832f1a61ab49920684c0517c974421cfd29fcfb6eb2f
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 22
 ocr:
@@ -38,7 +38,7 @@ ocr:
     22: [0, 1, 2, 32]
 quality:
   words: 3018
-  known: 0.996
+  known: 0.998
   low_pages: []
   blank_pages: []
   maps: []

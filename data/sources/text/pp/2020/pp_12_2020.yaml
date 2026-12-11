@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2020/pp_12_2020
 bpk_url: https://peraturan.bpk.go.id/Download/123844/PP%20Nomor%2012%20Tahun%202020.pdf
 sha256: 5f255f55fa1d09aeb10421ae6426e351806d502242f2ca63777aeceb17071607
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 68
 ocr:
@@ -88,7 +88,7 @@ ocr:
     68: [0, 1, 2, 8]
 quality:
   words: 9946
-  known: 0.994
+  known: 0.996
   low_pages: []
   blank_pages: []
   maps: []

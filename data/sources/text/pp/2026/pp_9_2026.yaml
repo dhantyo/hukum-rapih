@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2026/pp_9_2026.
 bpk_url: https://peraturan.bpk.go.id/Download/409079/2026pp009.pdf
 sha256: 2456566ebe179baa17d443ce96c0a8a0f5e82be0dae014d47e14cd7d943086c7
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 41
 ocr:
@@ -59,7 +59,7 @@ ocr:
     41: [0, 1, 2, 31]
 quality:
   words: 7693
-  known: 0.996
+  known: 0.998
   low_pages: []
   blank_pages: []
   maps: []

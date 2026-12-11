@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_35_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154582/PP%20Nomor%2035%20Tahun%202021.pdf
 sha256: d1f40e0c2fe3410631b71241ca98ca071a2c87be5af3c412a8aae24223b7ec20
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 56
 ocr:
@@ -76,7 +76,7 @@ ocr:
     56: [0, 1, 2, 35]
 quality:
   words: 8353
-  known: 0.992
+  known: 0.999
   low_pages: []
   blank_pages: []
   maps: []

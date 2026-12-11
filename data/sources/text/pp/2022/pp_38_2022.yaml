@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2022/pp_38_2022
 bpk_url: https://peraturan.bpk.go.id/Download/241070/PP%20Nomor%2038%20Tahun%202022.pdf
 sha256: 95f68b837f8dae80b8c00a8f85e1f398fd38ba09421b52ce82cd8f62e197b77d
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 80
 ocr:
@@ -102,7 +102,7 @@ ocr:
     80: [0, 1, 2, 24]
 quality:
   words: 10044
-  known: 0.951
+  known: 0.987
   low_pages: []
   blank_pages: []
   maps: []

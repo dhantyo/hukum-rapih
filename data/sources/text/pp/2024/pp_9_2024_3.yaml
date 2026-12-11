@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2024/pp_9_2024_
 bpk_url: https://peraturan.bpk.go.id/Download/335385/3.%20Lampiran%20II%20Salinan%20PP%20Nomor%209%20Tahun%202024.pdf
 sha256: cdd12e79b0194dde88d2ac544b2d96e653f28e7f0626520eb862af99bf975c9c
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 25
 ocr:
@@ -41,13 +41,10 @@ ocr:
     25: [0, 1, 2]
 quality:
   words: 529
-  known: 0.991
+  known: 0.992
   low_pages: []
-  blank_pages: [4, 6, 10, 11, 13, 15, 19, 20, 22, 24]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 4: a picture and no text', 'page 6: a picture and no text', 'page 10: a picture and no
-    text', 'page 11: a picture and no text', 'page 13: a picture and no text', 'page 15: a picture and
-    no text', 'page 19: a picture and no text', 'page 20: a picture and no text', 'page 22: a picture
-    and no text', 'page 24: a picture and no text']
+verdict: ok
+problems: []

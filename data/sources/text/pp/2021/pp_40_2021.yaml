@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_40_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154627/PP%20Nomor%2040%20Tahun%202021.pdf
 sha256: 0b3e9a56f22d8b76069f25d41dfc4e61218cc0f2f46cdc3820f5d004a6afc504
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 127
 ocr:
@@ -153,7 +153,7 @@ ocr:
     127: [0, 1, 2, 26]
 quality:
   words: 17588
-  known: 0.994
+  known: 0.996
   low_pages: []
   blank_pages: []
   maps: []

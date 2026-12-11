@@ -7,27 +7,15 @@ sha256: 2c6d3f267851e4a9af96e34ba92af7be9cc763f8d1c493a720cdb3be88a74bad
 bpk_sha256: 51b1887e4fbffa63fa2057c8a351fd802ca0d54aa7504705fc3e6af7e3daa99b
 original: missing
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 74
 quality:
   words: 1484
   known: 1.0
   low_pages: []
-  blank_pages: [2, 4, 5, 7, 9, 13, 14, 16, 18, 22, 23, 25, 27, 31, 32, 34, 36, 40, 41, 43, 45, 49, 50,
-    52, 54, 58, 59, 61, 63, 67, 68, 70, 72]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 5: a picture and no
-    text', 'page 7: a picture and no text', 'page 9: a picture and no text', 'page 13: a picture and no
-    text', 'page 14: a picture and no text', 'page 16: a picture and no text', 'page 18: a picture and
-    no text', 'page 22: a picture and no text', 'page 23: a picture and no text', 'page 25: a picture
-    and no text', 'page 27: a picture and no text', 'page 31: a picture and no text', 'page 32: a picture
-    and no text', 'page 34: a picture and no text', 'page 36: a picture and no text', 'page 40: a picture
-    and no text', 'page 41: a picture and no text', 'page 43: a picture and no text', 'page 45: a picture
-    and no text', 'page 49: a picture and no text', 'page 50: a picture and no text', 'page 52: a picture
-    and no text', 'page 54: a picture and no text', 'page 58: a picture and no text', 'page 59: a picture
-    and no text', 'page 61: a picture and no text', 'page 63: a picture and no text', 'page 67: a picture
-    and no text', 'page 68: a picture and no text', 'page 70: a picture and no text', 'page 72: a picture
-    and no text']
+verdict: ok
+problems: []

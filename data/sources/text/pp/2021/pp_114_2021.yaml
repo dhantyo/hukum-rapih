@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_114_202
 bpk_url: https://peraturan.bpk.go.id/Download/180717/PP%20Nomor%20114%20Tahun%202021.pdf
 sha256: dbcb5a3440528cd4c112480a13895c5aea87ff7aec4e27c6821c564eb80d772f
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 80
 ocr:
@@ -102,7 +102,7 @@ ocr:
     80: [24]
 quality:
   words: 10176
-  known: 0.95
+  known: 0.988
   low_pages: []
   blank_pages: []
   maps: []
