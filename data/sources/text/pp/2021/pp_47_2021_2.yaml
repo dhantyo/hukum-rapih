@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_47_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154662/PP%20Nomor%2047%20Tahun%202021%20-%20Lampiran.pdf
 sha256: 06bec6fc10cc07b890c224ca047745a785498426a1995d8d858a3167e20b5342
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 101
 ocr:
@@ -123,7 +123,7 @@ ocr:
     101: [0, 1, 20]
 quality:
   words: 10734
-  known: 0.957
+  known: 0.971
   low_pages: [15]
   blank_pages: []
   maps: []

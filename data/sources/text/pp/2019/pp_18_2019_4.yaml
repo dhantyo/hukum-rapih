@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_18_2019
 bpk_url: https://peraturan.bpk.go.id/Download/94017/PP%20Nomor%2018%20Tahun%202019%20-%20Lamp.%20III.pdf
 sha256: c87dc901823cd073321e33c13f9fe692e91fc78e20725b0d8415abd0c9ee2fd6
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 48
 ocr:
@@ -68,18 +68,8 @@ quality:
   words: 469
   known: 0.994
   low_pages: []
-  blank_pages: [6, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 23, 24, 26, 27, 30, 31, 32, 34, 35, 36, 38, 39,
-    40, 42, 43, 44, 46, 47]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 6: a picture and no text', 'page 8: a picture and no text', 'page 9: a picture and no
-    text', 'page 11: a picture and no text', 'page 12: a picture and no text', 'page 14: a picture and
-    no text', 'page 15: a picture and no text', 'page 17: a picture and no text', 'page 18: a picture
-    and no text', 'page 20: a picture and no text', 'page 21: a picture and no text', 'page 23: a picture
-    and no text', 'page 24: a picture and no text', 'page 26: a picture and no text', 'page 27: a picture
-    and no text', 'page 30: a picture and no text', 'page 31: a picture and no text', 'page 32: a picture
-    and no text', 'page 34: a picture and no text', 'page 35: a picture and no text', 'page 36: a picture
-    and no text', 'page 38: a picture and no text', 'page 39: a picture and no text', 'page 40: a picture
-    and no text', 'page 42: a picture and no text', 'page 43: a picture and no text', 'page 44: a picture
-    and no text', 'page 46: a picture and no text', 'page 47: a picture and no text']
+verdict: ok
+problems: []

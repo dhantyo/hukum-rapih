@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_45_2021
 bpk_url: https://peraturan.bpk.go.id/Download/154645/PP%20Nomor%2045%20Tahun%202021.pdf
 sha256: e460fd831aa56ac2dab847496cd269ef1164e1f1f5d590bad776013760818a7d
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 85
 ocr:
@@ -107,7 +107,7 @@ ocr:
     85: [0, 1, 2, 8]
 quality:
   words: 10692
-  known: 0.961
+  known: 0.995
   low_pages: []
   blank_pages: []
   maps: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-1999/pp_50_1999
 bpk_url: https://peraturan.bpk.go.id/Download/244280/PP%20Nomor%2050%20Tahun%201999.pdf
 sha256: 3f3da85495456d5a535adc4ea0d2126e739be40fff936eb639a4d4e90b54d487
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 16
 ocr:
@@ -16,10 +16,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 1737
-  known: 0.888
+  known: 0.904
   low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [89% of the words are known]
+verdict: ok
+problems: []

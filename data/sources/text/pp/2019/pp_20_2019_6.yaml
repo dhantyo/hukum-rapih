@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-pp-2019/pp_20_2019
 bpk_url: https://peraturan.bpk.go.id/Download/94036/PP%20Nomor%2020%20Tahun%202019%20-%20Lamp.%20V.pdf
 sha256: 1043f65baec27041639c644d24640ca901690fefd4eb0c0dfc6a075d242cfd42
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 9
 ocr:
@@ -25,11 +25,10 @@ ocr:
     9: [0, 1, 2, 58]
 quality:
   words: 257
-  known: 0.961
+  known: 0.965
   low_pages: []
-  blank_pages: [3, 4, 6, 8]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
-    text', 'page 8: a picture and no text']
+verdict: ok
+problems: []
