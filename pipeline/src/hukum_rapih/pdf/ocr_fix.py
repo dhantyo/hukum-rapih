@@ -84,7 +84,9 @@ def _latin_lookalike(ch: str) -> str | None:
     return None
 
 
-def _map_lookalikes(word: str) -> str:
+def map_lookalikes(word: str) -> str:
+    """``word`` with each letter of another script that looks like a Latin one made that letter
+    (OCR's dotless "ı" in "Penıngkatan"); a word with no Latin letter is left as it is."""
     if word.isascii() or not LATIN.search(word):
         return word
     return "".join(_latin_lookalike(ch) or ch for ch in word)
@@ -179,7 +181,7 @@ def fix_lines(lines: list[str]) -> tuple[list[str], Fixes]:
     mapped: list[tuple[str, str]] = []
 
     def lookalikes(m: re.Match) -> str:
-        new = _map_lookalikes(m[0])
+        new = map_lookalikes(m[0])
         if new != m[0]:
             mapped.append((m[0], new))
         return new

@@ -47,7 +47,7 @@ from pydantic import BaseModel, Field
 from . import USER_AGENT
 from .pdf.extract import EXTRACT_VERSION, Page, note_pages, ocr_engine, read_pages
 from .pdf.ocr_cache import OCR_CACHE_VERSION, file_sha256
-from .pdf.ocr_fix import broken_text_layers, dictionary_words, lexicon
+from .pdf.ocr_fix import broken_text_layers, dictionary_words, lexicon, map_lookalikes
 from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
 from .yamlio import load_yaml
@@ -80,7 +80,12 @@ SCRIPTS = {"zh": re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")}
 MAP_MARK = re.compile(r"\b(?:BT|BB|LU|LS)\b|LEMBAR\s*:|INDEKS PETA|SUMBER PETA|(?i:\bskala\s*1\s*:)")
 MAP_MARKS = 2
 MAP_SHARE = 0.5       # a file whose pages with text are at least this share maps is a map
-JUDGE_VERSION = 3     # 2: pages in LANGUAGES; 3: cs, SCRIPTS and maps. Older verdicts are judged again
+# An abbreviation printed in capitals ("MFN", "KBLI", "PLTU") counts as known: tariff schedules and
+# tables are full of them, and OCR seldom misreads a word into 2 to 4 capitals (decision 0036)
+ABBREVIATION = re.compile(r"\b[A-Z]{2,4}\b")
+# 2: pages in LANGUAGES; 3: cs, SCRIPTS and maps; 4: numbers, look-alike letters, ABBREVIATION.
+# A text judged by an older version is judged again
+JUDGE_VERSION = 4
 Verdict = Literal["ok", "poor", "bad", "map", "failed"]
 
 
@@ -277,14 +282,20 @@ def known_words(words: set[str]) -> set[str]:
 def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Quality, Verdict, list[str]]:
     """How good the text of ``pages`` looks; ``pictures``: pages holding an image (from 0);
     ``checked``: pages a model compared with their picture (from 1), whose words all count."""
-    words = [[w.lower() for w in WORD.findall(" ".join(p.lines))] for p in pages]
-    known = known_words({w for ws in words for w in ws})
+    texts = [" ".join(p.lines) for p in pages]
+    # as the parser reads OCR'd pages (ocr_fix.fix_lines): "Penıngkatan" is "Peningkatan"
+    words = [[(map_lookalikes(w) if p.ocr else w).lower() for w in WORD.findall(text)]
+             for p, text in zip(pages, texts, strict=True)]
+    plain = known_words({w for ws in words for w in ws})
+    known = plain | {a.lower() for t in texts for a in ABBREVIATION.findall(t)}
     hits = [len(ws) if n in checked else sum(w in known for w in ws) for n, ws in enumerate(words, 1)]
+    # a map sheet's labels are abbreviations too ("KEC", "BT"): it is told by the words alone
+    plain_hits = [sum(w in plain for w in ws) for ws in words]
     script = {n: lang for n, p in enumerate(pages, 1) if n not in checked and (lang := in_script(p.lines))}
     for n in script:
         hits[n - 1] = len(words[n - 1])
     maps = [n for n, p in enumerate(pages, 1)
-            if n not in checked and is_map(p.lines, len(words[n - 1]), hits[n - 1])]
+            if n not in checked and is_map(p.lines, len(words[n - 1]), plain_hits[n - 1])]
     low = [n for n, ws in enumerate(words, 1)
            if n not in maps and len(ws) >= MIN_WORDS and hits[n - 1] / len(ws) < PAGE_KNOWN]
     foreign = in_languages({n: words[n - 1] for n in low}, known)
@@ -294,7 +305,9 @@ def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Qua
     judged = [n for n in range(1, len(words) + 1) if n not in maps]
     total = sum(len(words[n - 1]) for n in judged)
     share = round(sum(hits[n - 1] for n in judged) / total, 3) if total else 0.0
-    blank = [n + 1 for n in sorted(pictures) if n < len(words) and not words[n] and n + 1 not in checked]
+    # a page of numbers (a pension table) is read; a picture with nothing read on it is not
+    blank = [n + 1 for n in sorted(pictures) if n < len(pages) and not "".join(pages[n].lines).strip()
+             and n + 1 not in checked]
     pages_in = {**{n: lang for n, (lang, _) in foreign.items()}, **script}
     languages = {lang: sorted(n for n, lg in pages_in.items() if lg == lang) for lang in [*LANGUAGES, *SCRIPTS]}
     quality = Quality(words=total, known=share, low_pages=low, blank_pages=blank, maps=maps,
