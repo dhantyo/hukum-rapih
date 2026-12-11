@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_29_2022
 bpk_url: https://peraturan.bpk.go.id/Download/277991/UU%20Nomor%2029%20Tahun%202022.pdf
 sha256: 11be614cb68c26ed93438b68d535a852a51d820688fcfdccf30ba2a5a4b799db
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -36,7 +36,7 @@ ocr:
     20: [0, 1, 2, 30]
 quality:
   words: 3200
-  known: 0.992
+  known: 0.995
   low_pages: []
   blank_pages: []
   maps: []

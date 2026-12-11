@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-1984/uu_1_1984_
 bpk_url: https://peraturan.bpk.go.id/Download/315477/UU%20Nomor%201%20Tahun%201984%20_%20Lamp..pdf
 sha256: 73471a06d851165d6359141df77bd8d68cf061965e290f5972d016a3dea0c805
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 15
 ocr:
@@ -16,11 +16,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 988
-  known: 0.959
+  known: 0.962
   low_pages: []
-  blank_pages: [2, 6, 8, 12]
+  blank_pages: [2]
   maps: []
   languages: {}
 verdict: poor
-problems: ['page 2: a picture and no text', 'page 6: a picture and no text', 'page 8: a picture and no
-    text', 'page 12: a picture and no text']
+problems: ['page 2: a picture and no text']

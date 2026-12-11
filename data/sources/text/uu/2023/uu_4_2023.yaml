@@ -7,7 +7,7 @@ sha256: 2be1b1e49af7c729fc2b09c16fcd94da0c601f70b9b6066e81e6b56d980b0e12
 bpk_sha256: 2be1b1e49af7c729fc2b09c16fcd94da0c601f70b9b6066e81e6b56d980b0e12
 original: mirror
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 819
 ocr:
@@ -915,7 +915,7 @@ ocr:
     819: [0, 1, 2, 10]
 quality:
   words: 134340
-  known: 0.993
+  known: 0.997
   low_pages: []
   blank_pages: []
   maps: []

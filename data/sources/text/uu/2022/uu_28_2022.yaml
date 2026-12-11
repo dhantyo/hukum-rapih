@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2022/uu_28_2022
 bpk_url: https://peraturan.bpk.go.id/Download/278662/UU%20Nomor%2028%20Tahun%202022.pdf
 sha256: 49e3562ca03be99633b36e92bfb52477176078168b1785bfcb303e248f608ddf
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 99
 ocr:
@@ -121,7 +121,7 @@ ocr:
     99: [0, 1, 2, 17]
 quality:
   words: 17682
-  known: 0.994
+  known: 0.996
   low_pages: []
   blank_pages: []
   maps: []
