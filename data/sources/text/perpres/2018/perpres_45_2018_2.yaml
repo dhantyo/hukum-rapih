@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/76450/Perpres%20Nomor%2045%20Tahun%202018%20-%20Lampiran%20I.PDF
 sha256: e39f1850ba9eb897ffde71df17b5aa0b81e395f6069135b033d5cc3b45ceec5f
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 51
 ocr:
@@ -17,12 +17,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 500
-  known: 0.77
-  low_pages: [25, 28, 31, 38]
+  known: 0.874
+  low_pages: [25, 31]
   blank_pages: []
   maps: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 29, 30, 32,
     33, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
   languages: {}
 verdict: map
-problems: [77% of the words are known, 'page 25: under 70% of its words known', 'page 28: under 70% of
-    its words known', 'page 31: under 70% of its words known', 'page 38: under 70% of its words known']
+problems: [87% of the words are known, 'page 25: under 70% of its words known', 'page 31: under 70% of
+    its words known']

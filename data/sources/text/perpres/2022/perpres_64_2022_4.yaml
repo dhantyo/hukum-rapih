@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/201672/Perpres%20Nomor%2064%20Tahun%202022%20-%20Lampiran%20X.pdf
 sha256: c095e390163e70e9edae90d5617f16ee78c0a189c033bab508a3ef405aab07b5
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 154
 ocr:
@@ -22,18 +22,14 @@ ocr:
   edge_rows: {}
 quality:
   words: 2260
-  known: 0.794
-  low_pages: [6, 10, 14, 15, 24, 25, 28, 33, 34, 37, 42, 43, 44, 53, 54, 55, 58, 64, 73, 74]
+  known: 0.831
+  low_pages: [6, 24, 28, 33, 34, 37, 42, 58, 64, 73]
   blank_pages: []
   maps: [102, 109]
   languages: {}
 verdict: poor
-problems: [79% of the words are known, 'page 6: under 70% of its words known', 'page 10: under 70% of
-    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
-  'page 24: under 70% of its words known', 'page 25: under 70% of its words known', 'page 28: under 70%
-    of its words known', 'page 33: under 70% of its words known', 'page 34: under 70% of its words known',
-  'page 37: under 70% of its words known', 'page 42: under 70% of its words known', 'page 43: under 70%
-    of its words known', 'page 44: under 70% of its words known', 'page 53: under 70% of its words known',
-  'page 54: under 70% of its words known', 'page 55: under 70% of its words known', 'page 58: under 70%
-    of its words known', 'page 64: under 70% of its words known', 'page 73: under 70% of its words known',
-  'page 74: under 70% of its words known']
+problems: [83% of the words are known, 'page 6: under 70% of its words known', 'page 24: under 70% of
+    its words known', 'page 28: under 70% of its words known', 'page 33: under 70% of its words known',
+  'page 34: under 70% of its words known', 'page 37: under 70% of its words known', 'page 42: under 70%
+    of its words known', 'page 58: under 70% of its words known', 'page 64: under 70% of its words known',
+  'page 73: under 70% of its words known']

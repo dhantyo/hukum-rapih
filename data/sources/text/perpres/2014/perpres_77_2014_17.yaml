@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/256718/Perpres%20Nomor%2077%20Tahun%202014%20-%20Lampiran%20II.1.pdf
 sha256: 4b16e74a9dd05e1702492d1e53f7ef508f7e18e788a648230c211c1ae9d815f1
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 111
 ocr:
@@ -20,10 +20,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 1548
-  known: 0.919
-  low_pages: [33]
-  blank_pages: [66]
+  known: 0.937
+  low_pages: []
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 33: under 70% of its words known', 'page 66: a picture and no text']
+verdict: ok
+problems: []

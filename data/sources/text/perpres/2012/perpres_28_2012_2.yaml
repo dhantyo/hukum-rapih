@@ -7,7 +7,7 @@ sha256: 02e9776f2d86fb7d2e9277eb6397f1b4d94d4a3ad9d2462446b4f93c76b34a45
 bpk_sha256: 3a370fc30c3ce397af4733aae236dad8ce8a0a892b965da44874acd9be08b479
 original: missing
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 10
 ocr:
@@ -18,7 +18,7 @@ ocr:
   edge_rows: {}
 quality:
   words: 405
-  known: 0.909
+  known: 0.926
   low_pages: [7]
   blank_pages: []
   maps: [4, 5, 10]

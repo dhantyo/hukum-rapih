@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/255049/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20II%20Papua.pdf
 sha256: 27a71edbc0625ebe94b9ce50ca1fc4d25413f9f1f6a30c8af06b5e34e5d203ff
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 91
 ocr:
@@ -19,11 +19,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 1706
-  known: 0.843
-  low_pages: [23, 29, 45]
+  known: 0.87
+  low_pages: [23, 29]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [84% of the words are known, 'page 23: under 70% of its words known', 'page 29: under 70% of
-    its words known', 'page 45: under 70% of its words known']
+problems: [87% of the words are known, 'page 23: under 70% of its words known', 'page 29: under 70% of
+    its words known']

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/360211/11.%20Perpres%20Nomor%2066%20Tahun%202023%20Lamp.%20IK.pdf
 sha256: ed542df85df8924284620cd957f9dafe3a1f2d02ffd63f3e95a001b7488bf5f9
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 55
 ocr:
@@ -18,7 +18,7 @@ ocr:
   edge_rows: {}
 quality:
   words: 223
-  known: 0.883
+  known: 0.924
   low_pages: []
   blank_pages: []
   maps: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
@@ -26,4 +26,4 @@ quality:
     54]
   languages: {}
 verdict: map
-problems: [88% of the words are known]
+problems: []

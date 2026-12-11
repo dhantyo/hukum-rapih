@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/76451/Perpres%20Nomor%2045%20Tahun%202018%20-%20Lampiran%20II.PDF
 sha256: bba225164bbfef7656c58d53e2763481d59d019a87dfe7a00b1365c80e7bea2c
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 53
 ocr:
@@ -18,13 +18,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 876
-  known: 0.914
-  low_pages: [30, 33, 41, 42]
+  known: 0.961
+  low_pages: [30]
   blank_pages: [9, 10, 14]
   maps: [7, 8, 11, 12, 13, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 34, 35, 36, 37,
     39, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53]
   languages: {}
 verdict: map
-problems: ['page 30: under 70% of its words known', 'page 33: under 70% of its words known', 'page 41:
-    under 70% of its words known', 'page 42: under 70% of its words known', 'page 9: a picture and no
-    text', 'page 10: a picture and no text', 'page 14: a picture and no text']
+problems: ['page 30: under 70% of its words known', 'page 9: a picture and no text', 'page 10: a picture
+    and no text', 'page 14: a picture and no text']

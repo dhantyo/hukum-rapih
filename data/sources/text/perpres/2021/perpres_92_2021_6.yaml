@@ -5,12 +5,12 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/178121/Perpres%20Nomor%2092%20Tahun%202021%20-%20Lampiran%20Chinese.pdf
 sha256: ff305411378c41272b72003058d0ff62f7b47cc4e2a22d6a6db510fc6f68693a
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 666
 quality:
   words: 56788
-  known: 0.233
+  known: 0.28
   low_pages: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
     29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56,
     57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
@@ -26,28 +26,28 @@ quality:
     274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 295, 296,
     299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318,
     319, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339,
-    340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359,
-    360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379,
-    380, 381, 382, 383, 384, 385, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400,
-    401, 402, 403, 404, 405, 406, 407, 408, 409, 411, 412, 413, 414, 415, 417, 418, 419, 420, 421, 422,
-    423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443,
-    444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463,
-    464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483,
-    484, 485, 486, 487, 488, 490, 491, 492, 493, 494, 496, 497, 499, 500, 501, 502, 503, 504, 505, 506,
-    507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 525, 526, 527,
-    528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547,
-    548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 564, 565, 566, 567, 568,
-    569, 570, 571, 572, 573, 574, 575, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 590, 591,
-    592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611,
-    612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631,
-    632, 633, 634, 635, 637, 638, 639, 640, 641, 642, 643, 644, 645, 649, 650, 651, 652, 653, 654, 655,
-    656, 657, 658, 659, 660, 661, 662, 663]
+    340, 341, 342, 343, 344, 345, 346, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360,
+    361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380,
+    381, 382, 383, 384, 385, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 398, 399, 400, 401, 402,
+    403, 404, 405, 406, 407, 408, 409, 411, 412, 413, 414, 415, 417, 418, 419, 420, 421, 422, 423, 424,
+    425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445,
+    446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465,
+    466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485,
+    486, 487, 488, 490, 491, 492, 493, 494, 496, 497, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508,
+    509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 525, 526, 527, 528, 529,
+    530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549,
+    550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 564, 565, 566, 567, 568, 569, 570,
+    571, 572, 573, 574, 575, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 590, 591, 592, 593,
+    594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613,
+    614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633,
+    634, 635, 637, 638, 639, 640, 641, 642, 643, 644, 645, 649, 650, 651, 652, 653, 654, 655, 656, 657,
+    658, 659, 660, 661, 662, 663]
   blank_pages: []
   maps: [435, 576, 577, 589]
   languages:
     zh: [1, 167, 293, 297, 416, 498, 563, 636, 647]
 verdict: bad
-problems: [23% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+problems: [28% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
     words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page
     9: under 70% of its words known', 'page 10: under 70% of its words known', 'page 11: under 70% of
     its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of its words known',
@@ -181,129 +181,128 @@ problems: [23% of the words are known, 'page 5: under 70% of its words known', '
   'page 340: under 70% of its words known', 'page 341: under 70% of its words known', 'page 342: under
     70% of its words known', 'page 343: under 70% of its words known', 'page 344: under 70% of its words
     known', 'page 345: under 70% of its words known', 'page 346: under 70% of its words known', 'page
-    347: under 70% of its words known', 'page 348: under 70% of its words known', 'page 349: under 70%
-    of its words known', 'page 350: under 70% of its words known', 'page 351: under 70% of its words known',
-  'page 352: under 70% of its words known', 'page 353: under 70% of its words known', 'page 354: under
-    70% of its words known', 'page 355: under 70% of its words known', 'page 356: under 70% of its words
-    known', 'page 357: under 70% of its words known', 'page 358: under 70% of its words known', 'page
-    359: under 70% of its words known', 'page 360: under 70% of its words known', 'page 361: under 70%
-    of its words known', 'page 362: under 70% of its words known', 'page 363: under 70% of its words known',
-  'page 364: under 70% of its words known', 'page 365: under 70% of its words known', 'page 366: under
-    70% of its words known', 'page 367: under 70% of its words known', 'page 368: under 70% of its words
-    known', 'page 369: under 70% of its words known', 'page 370: under 70% of its words known', 'page
-    371: under 70% of its words known', 'page 372: under 70% of its words known', 'page 373: under 70%
-    of its words known', 'page 374: under 70% of its words known', 'page 375: under 70% of its words known',
-  'page 376: under 70% of its words known', 'page 377: under 70% of its words known', 'page 378: under
-    70% of its words known', 'page 379: under 70% of its words known', 'page 380: under 70% of its words
-    known', 'page 381: under 70% of its words known', 'page 382: under 70% of its words known', 'page
-    383: under 70% of its words known', 'page 384: under 70% of its words known', 'page 385: under 70%
-    of its words known', 'page 387: under 70% of its words known', 'page 388: under 70% of its words known',
-  'page 389: under 70% of its words known', 'page 390: under 70% of its words known', 'page 391: under
-    70% of its words known', 'page 392: under 70% of its words known', 'page 393: under 70% of its words
-    known', 'page 394: under 70% of its words known', 'page 395: under 70% of its words known', 'page
-    396: under 70% of its words known', 'page 397: under 70% of its words known', 'page 398: under 70%
-    of its words known', 'page 399: under 70% of its words known', 'page 400: under 70% of its words known',
-  'page 401: under 70% of its words known', 'page 402: under 70% of its words known', 'page 403: under
-    70% of its words known', 'page 404: under 70% of its words known', 'page 405: under 70% of its words
-    known', 'page 406: under 70% of its words known', 'page 407: under 70% of its words known', 'page
-    408: under 70% of its words known', 'page 409: under 70% of its words known', 'page 411: under 70%
-    of its words known', 'page 412: under 70% of its words known', 'page 413: under 70% of its words known',
-  'page 414: under 70% of its words known', 'page 415: under 70% of its words known', 'page 417: under
-    70% of its words known', 'page 418: under 70% of its words known', 'page 419: under 70% of its words
-    known', 'page 420: under 70% of its words known', 'page 421: under 70% of its words known', 'page
-    422: under 70% of its words known', 'page 423: under 70% of its words known', 'page 424: under 70%
-    of its words known', 'page 425: under 70% of its words known', 'page 426: under 70% of its words known',
-  'page 427: under 70% of its words known', 'page 428: under 70% of its words known', 'page 429: under
-    70% of its words known', 'page 430: under 70% of its words known', 'page 431: under 70% of its words
-    known', 'page 432: under 70% of its words known', 'page 433: under 70% of its words known', 'page
-    434: under 70% of its words known', 'page 436: under 70% of its words known', 'page 437: under 70%
-    of its words known', 'page 438: under 70% of its words known', 'page 439: under 70% of its words known',
-  'page 440: under 70% of its words known', 'page 441: under 70% of its words known', 'page 442: under
-    70% of its words known', 'page 443: under 70% of its words known', 'page 444: under 70% of its words
-    known', 'page 445: under 70% of its words known', 'page 446: under 70% of its words known', 'page
-    447: under 70% of its words known', 'page 448: under 70% of its words known', 'page 449: under 70%
-    of its words known', 'page 450: under 70% of its words known', 'page 451: under 70% of its words known',
-  'page 452: under 70% of its words known', 'page 453: under 70% of its words known', 'page 454: under
-    70% of its words known', 'page 455: under 70% of its words known', 'page 456: under 70% of its words
-    known', 'page 457: under 70% of its words known', 'page 458: under 70% of its words known', 'page
-    459: under 70% of its words known', 'page 460: under 70% of its words known', 'page 461: under 70%
-    of its words known', 'page 462: under 70% of its words known', 'page 463: under 70% of its words known',
-  'page 464: under 70% of its words known', 'page 465: under 70% of its words known', 'page 466: under
-    70% of its words known', 'page 467: under 70% of its words known', 'page 468: under 70% of its words
-    known', 'page 469: under 70% of its words known', 'page 470: under 70% of its words known', 'page
-    471: under 70% of its words known', 'page 472: under 70% of its words known', 'page 473: under 70%
-    of its words known', 'page 474: under 70% of its words known', 'page 475: under 70% of its words known',
-  'page 476: under 70% of its words known', 'page 477: under 70% of its words known', 'page 478: under
-    70% of its words known', 'page 479: under 70% of its words known', 'page 480: under 70% of its words
-    known', 'page 481: under 70% of its words known', 'page 482: under 70% of its words known', 'page
-    483: under 70% of its words known', 'page 484: under 70% of its words known', 'page 485: under 70%
-    of its words known', 'page 486: under 70% of its words known', 'page 487: under 70% of its words known',
-  'page 488: under 70% of its words known', 'page 490: under 70% of its words known', 'page 491: under
-    70% of its words known', 'page 492: under 70% of its words known', 'page 493: under 70% of its words
-    known', 'page 494: under 70% of its words known', 'page 496: under 70% of its words known', 'page
-    497: under 70% of its words known', 'page 499: under 70% of its words known', 'page 500: under 70%
-    of its words known', 'page 501: under 70% of its words known', 'page 502: under 70% of its words known',
-  'page 503: under 70% of its words known', 'page 504: under 70% of its words known', 'page 505: under
-    70% of its words known', 'page 506: under 70% of its words known', 'page 507: under 70% of its words
-    known', 'page 508: under 70% of its words known', 'page 509: under 70% of its words known', 'page
-    510: under 70% of its words known', 'page 511: under 70% of its words known', 'page 512: under 70%
-    of its words known', 'page 513: under 70% of its words known', 'page 514: under 70% of its words known',
-  'page 515: under 70% of its words known', 'page 516: under 70% of its words known', 'page 517: under
-    70% of its words known', 'page 518: under 70% of its words known', 'page 519: under 70% of its words
-    known', 'page 520: under 70% of its words known', 'page 521: under 70% of its words known', 'page
-    522: under 70% of its words known', 'page 523: under 70% of its words known', 'page 525: under 70%
-    of its words known', 'page 526: under 70% of its words known', 'page 527: under 70% of its words known',
-  'page 528: under 70% of its words known', 'page 529: under 70% of its words known', 'page 530: under
-    70% of its words known', 'page 531: under 70% of its words known', 'page 532: under 70% of its words
-    known', 'page 533: under 70% of its words known', 'page 534: under 70% of its words known', 'page
-    535: under 70% of its words known', 'page 536: under 70% of its words known', 'page 537: under 70%
-    of its words known', 'page 538: under 70% of its words known', 'page 539: under 70% of its words known',
-  'page 540: under 70% of its words known', 'page 541: under 70% of its words known', 'page 542: under
-    70% of its words known', 'page 543: under 70% of its words known', 'page 544: under 70% of its words
-    known', 'page 545: under 70% of its words known', 'page 546: under 70% of its words known', 'page
-    547: under 70% of its words known', 'page 548: under 70% of its words known', 'page 549: under 70%
-    of its words known', 'page 550: under 70% of its words known', 'page 551: under 70% of its words known',
-  'page 552: under 70% of its words known', 'page 553: under 70% of its words known', 'page 554: under
-    70% of its words known', 'page 555: under 70% of its words known', 'page 556: under 70% of its words
-    known', 'page 557: under 70% of its words known', 'page 558: under 70% of its words known', 'page
-    559: under 70% of its words known', 'page 560: under 70% of its words known', 'page 561: under 70%
-    of its words known', 'page 562: under 70% of its words known', 'page 564: under 70% of its words known',
-  'page 565: under 70% of its words known', 'page 566: under 70% of its words known', 'page 567: under
-    70% of its words known', 'page 568: under 70% of its words known', 'page 569: under 70% of its words
-    known', 'page 570: under 70% of its words known', 'page 571: under 70% of its words known', 'page
-    572: under 70% of its words known', 'page 573: under 70% of its words known', 'page 574: under 70%
-    of its words known', 'page 575: under 70% of its words known', 'page 578: under 70% of its words known',
-  'page 579: under 70% of its words known', 'page 580: under 70% of its words known', 'page 581: under
-    70% of its words known', 'page 582: under 70% of its words known', 'page 583: under 70% of its words
-    known', 'page 584: under 70% of its words known', 'page 585: under 70% of its words known', 'page
-    586: under 70% of its words known', 'page 587: under 70% of its words known', 'page 588: under 70%
-    of its words known', 'page 590: under 70% of its words known', 'page 591: under 70% of its words known',
-  'page 592: under 70% of its words known', 'page 593: under 70% of its words known', 'page 594: under
-    70% of its words known', 'page 595: under 70% of its words known', 'page 596: under 70% of its words
-    known', 'page 597: under 70% of its words known', 'page 598: under 70% of its words known', 'page
-    599: under 70% of its words known', 'page 600: under 70% of its words known', 'page 601: under 70%
-    of its words known', 'page 602: under 70% of its words known', 'page 603: under 70% of its words known',
-  'page 604: under 70% of its words known', 'page 605: under 70% of its words known', 'page 606: under
-    70% of its words known', 'page 607: under 70% of its words known', 'page 608: under 70% of its words
-    known', 'page 609: under 70% of its words known', 'page 610: under 70% of its words known', 'page
-    611: under 70% of its words known', 'page 612: under 70% of its words known', 'page 613: under 70%
-    of its words known', 'page 614: under 70% of its words known', 'page 615: under 70% of its words known',
-  'page 616: under 70% of its words known', 'page 617: under 70% of its words known', 'page 618: under
-    70% of its words known', 'page 619: under 70% of its words known', 'page 620: under 70% of its words
-    known', 'page 621: under 70% of its words known', 'page 622: under 70% of its words known', 'page
-    623: under 70% of its words known', 'page 624: under 70% of its words known', 'page 625: under 70%
-    of its words known', 'page 626: under 70% of its words known', 'page 627: under 70% of its words known',
-  'page 628: under 70% of its words known', 'page 629: under 70% of its words known', 'page 630: under
-    70% of its words known', 'page 631: under 70% of its words known', 'page 632: under 70% of its words
-    known', 'page 633: under 70% of its words known', 'page 634: under 70% of its words known', 'page
-    635: under 70% of its words known', 'page 637: under 70% of its words known', 'page 638: under 70%
-    of its words known', 'page 639: under 70% of its words known', 'page 640: under 70% of its words known',
-  'page 641: under 70% of its words known', 'page 642: under 70% of its words known', 'page 643: under
-    70% of its words known', 'page 644: under 70% of its words known', 'page 645: under 70% of its words
-    known', 'page 649: under 70% of its words known', 'page 650: under 70% of its words known', 'page
-    651: under 70% of its words known', 'page 652: under 70% of its words known', 'page 653: under 70%
-    of its words known', 'page 654: under 70% of its words known', 'page 655: under 70% of its words known',
-  'page 656: under 70% of its words known', 'page 657: under 70% of its words known', 'page 658: under
-    70% of its words known', 'page 659: under 70% of its words known', 'page 660: under 70% of its words
-    known', 'page 661: under 70% of its words known', 'page 662: under 70% of its words known', 'page
-    663: under 70% of its words known']
+    348: under 70% of its words known', 'page 349: under 70% of its words known', 'page 350: under 70%
+    of its words known', 'page 351: under 70% of its words known', 'page 352: under 70% of its words known',
+  'page 353: under 70% of its words known', 'page 354: under 70% of its words known', 'page 355: under
+    70% of its words known', 'page 356: under 70% of its words known', 'page 357: under 70% of its words
+    known', 'page 358: under 70% of its words known', 'page 359: under 70% of its words known', 'page
+    360: under 70% of its words known', 'page 361: under 70% of its words known', 'page 362: under 70%
+    of its words known', 'page 363: under 70% of its words known', 'page 364: under 70% of its words known',
+  'page 365: under 70% of its words known', 'page 366: under 70% of its words known', 'page 367: under
+    70% of its words known', 'page 368: under 70% of its words known', 'page 369: under 70% of its words
+    known', 'page 370: under 70% of its words known', 'page 371: under 70% of its words known', 'page
+    372: under 70% of its words known', 'page 373: under 70% of its words known', 'page 374: under 70%
+    of its words known', 'page 375: under 70% of its words known', 'page 376: under 70% of its words known',
+  'page 377: under 70% of its words known', 'page 378: under 70% of its words known', 'page 379: under
+    70% of its words known', 'page 380: under 70% of its words known', 'page 381: under 70% of its words
+    known', 'page 382: under 70% of its words known', 'page 383: under 70% of its words known', 'page
+    384: under 70% of its words known', 'page 385: under 70% of its words known', 'page 387: under 70%
+    of its words known', 'page 388: under 70% of its words known', 'page 389: under 70% of its words known',
+  'page 390: under 70% of its words known', 'page 391: under 70% of its words known', 'page 392: under
+    70% of its words known', 'page 393: under 70% of its words known', 'page 394: under 70% of its words
+    known', 'page 395: under 70% of its words known', 'page 396: under 70% of its words known', 'page
+    398: under 70% of its words known', 'page 399: under 70% of its words known', 'page 400: under 70%
+    of its words known', 'page 401: under 70% of its words known', 'page 402: under 70% of its words known',
+  'page 403: under 70% of its words known', 'page 404: under 70% of its words known', 'page 405: under
+    70% of its words known', 'page 406: under 70% of its words known', 'page 407: under 70% of its words
+    known', 'page 408: under 70% of its words known', 'page 409: under 70% of its words known', 'page
+    411: under 70% of its words known', 'page 412: under 70% of its words known', 'page 413: under 70%
+    of its words known', 'page 414: under 70% of its words known', 'page 415: under 70% of its words known',
+  'page 417: under 70% of its words known', 'page 418: under 70% of its words known', 'page 419: under
+    70% of its words known', 'page 420: under 70% of its words known', 'page 421: under 70% of its words
+    known', 'page 422: under 70% of its words known', 'page 423: under 70% of its words known', 'page
+    424: under 70% of its words known', 'page 425: under 70% of its words known', 'page 426: under 70%
+    of its words known', 'page 427: under 70% of its words known', 'page 428: under 70% of its words known',
+  'page 429: under 70% of its words known', 'page 430: under 70% of its words known', 'page 431: under
+    70% of its words known', 'page 432: under 70% of its words known', 'page 433: under 70% of its words
+    known', 'page 434: under 70% of its words known', 'page 436: under 70% of its words known', 'page
+    437: under 70% of its words known', 'page 438: under 70% of its words known', 'page 439: under 70%
+    of its words known', 'page 440: under 70% of its words known', 'page 441: under 70% of its words known',
+  'page 442: under 70% of its words known', 'page 443: under 70% of its words known', 'page 444: under
+    70% of its words known', 'page 445: under 70% of its words known', 'page 446: under 70% of its words
+    known', 'page 447: under 70% of its words known', 'page 448: under 70% of its words known', 'page
+    449: under 70% of its words known', 'page 450: under 70% of its words known', 'page 451: under 70%
+    of its words known', 'page 452: under 70% of its words known', 'page 453: under 70% of its words known',
+  'page 454: under 70% of its words known', 'page 455: under 70% of its words known', 'page 456: under
+    70% of its words known', 'page 457: under 70% of its words known', 'page 458: under 70% of its words
+    known', 'page 459: under 70% of its words known', 'page 460: under 70% of its words known', 'page
+    461: under 70% of its words known', 'page 462: under 70% of its words known', 'page 463: under 70%
+    of its words known', 'page 464: under 70% of its words known', 'page 465: under 70% of its words known',
+  'page 466: under 70% of its words known', 'page 467: under 70% of its words known', 'page 468: under
+    70% of its words known', 'page 469: under 70% of its words known', 'page 470: under 70% of its words
+    known', 'page 471: under 70% of its words known', 'page 472: under 70% of its words known', 'page
+    473: under 70% of its words known', 'page 474: under 70% of its words known', 'page 475: under 70%
+    of its words known', 'page 476: under 70% of its words known', 'page 477: under 70% of its words known',
+  'page 478: under 70% of its words known', 'page 479: under 70% of its words known', 'page 480: under
+    70% of its words known', 'page 481: under 70% of its words known', 'page 482: under 70% of its words
+    known', 'page 483: under 70% of its words known', 'page 484: under 70% of its words known', 'page
+    485: under 70% of its words known', 'page 486: under 70% of its words known', 'page 487: under 70%
+    of its words known', 'page 488: under 70% of its words known', 'page 490: under 70% of its words known',
+  'page 491: under 70% of its words known', 'page 492: under 70% of its words known', 'page 493: under
+    70% of its words known', 'page 494: under 70% of its words known', 'page 496: under 70% of its words
+    known', 'page 497: under 70% of its words known', 'page 499: under 70% of its words known', 'page
+    500: under 70% of its words known', 'page 501: under 70% of its words known', 'page 502: under 70%
+    of its words known', 'page 503: under 70% of its words known', 'page 504: under 70% of its words known',
+  'page 505: under 70% of its words known', 'page 506: under 70% of its words known', 'page 507: under
+    70% of its words known', 'page 508: under 70% of its words known', 'page 509: under 70% of its words
+    known', 'page 510: under 70% of its words known', 'page 511: under 70% of its words known', 'page
+    512: under 70% of its words known', 'page 513: under 70% of its words known', 'page 514: under 70%
+    of its words known', 'page 515: under 70% of its words known', 'page 516: under 70% of its words known',
+  'page 517: under 70% of its words known', 'page 518: under 70% of its words known', 'page 519: under
+    70% of its words known', 'page 520: under 70% of its words known', 'page 521: under 70% of its words
+    known', 'page 522: under 70% of its words known', 'page 523: under 70% of its words known', 'page
+    525: under 70% of its words known', 'page 526: under 70% of its words known', 'page 527: under 70%
+    of its words known', 'page 528: under 70% of its words known', 'page 529: under 70% of its words known',
+  'page 530: under 70% of its words known', 'page 531: under 70% of its words known', 'page 532: under
+    70% of its words known', 'page 533: under 70% of its words known', 'page 534: under 70% of its words
+    known', 'page 535: under 70% of its words known', 'page 536: under 70% of its words known', 'page
+    537: under 70% of its words known', 'page 538: under 70% of its words known', 'page 539: under 70%
+    of its words known', 'page 540: under 70% of its words known', 'page 541: under 70% of its words known',
+  'page 542: under 70% of its words known', 'page 543: under 70% of its words known', 'page 544: under
+    70% of its words known', 'page 545: under 70% of its words known', 'page 546: under 70% of its words
+    known', 'page 547: under 70% of its words known', 'page 548: under 70% of its words known', 'page
+    549: under 70% of its words known', 'page 550: under 70% of its words known', 'page 551: under 70%
+    of its words known', 'page 552: under 70% of its words known', 'page 553: under 70% of its words known',
+  'page 554: under 70% of its words known', 'page 555: under 70% of its words known', 'page 556: under
+    70% of its words known', 'page 557: under 70% of its words known', 'page 558: under 70% of its words
+    known', 'page 559: under 70% of its words known', 'page 560: under 70% of its words known', 'page
+    561: under 70% of its words known', 'page 562: under 70% of its words known', 'page 564: under 70%
+    of its words known', 'page 565: under 70% of its words known', 'page 566: under 70% of its words known',
+  'page 567: under 70% of its words known', 'page 568: under 70% of its words known', 'page 569: under
+    70% of its words known', 'page 570: under 70% of its words known', 'page 571: under 70% of its words
+    known', 'page 572: under 70% of its words known', 'page 573: under 70% of its words known', 'page
+    574: under 70% of its words known', 'page 575: under 70% of its words known', 'page 578: under 70%
+    of its words known', 'page 579: under 70% of its words known', 'page 580: under 70% of its words known',
+  'page 581: under 70% of its words known', 'page 582: under 70% of its words known', 'page 583: under
+    70% of its words known', 'page 584: under 70% of its words known', 'page 585: under 70% of its words
+    known', 'page 586: under 70% of its words known', 'page 587: under 70% of its words known', 'page
+    588: under 70% of its words known', 'page 590: under 70% of its words known', 'page 591: under 70%
+    of its words known', 'page 592: under 70% of its words known', 'page 593: under 70% of its words known',
+  'page 594: under 70% of its words known', 'page 595: under 70% of its words known', 'page 596: under
+    70% of its words known', 'page 597: under 70% of its words known', 'page 598: under 70% of its words
+    known', 'page 599: under 70% of its words known', 'page 600: under 70% of its words known', 'page
+    601: under 70% of its words known', 'page 602: under 70% of its words known', 'page 603: under 70%
+    of its words known', 'page 604: under 70% of its words known', 'page 605: under 70% of its words known',
+  'page 606: under 70% of its words known', 'page 607: under 70% of its words known', 'page 608: under
+    70% of its words known', 'page 609: under 70% of its words known', 'page 610: under 70% of its words
+    known', 'page 611: under 70% of its words known', 'page 612: under 70% of its words known', 'page
+    613: under 70% of its words known', 'page 614: under 70% of its words known', 'page 615: under 70%
+    of its words known', 'page 616: under 70% of its words known', 'page 617: under 70% of its words known',
+  'page 618: under 70% of its words known', 'page 619: under 70% of its words known', 'page 620: under
+    70% of its words known', 'page 621: under 70% of its words known', 'page 622: under 70% of its words
+    known', 'page 623: under 70% of its words known', 'page 624: under 70% of its words known', 'page
+    625: under 70% of its words known', 'page 626: under 70% of its words known', 'page 627: under 70%
+    of its words known', 'page 628: under 70% of its words known', 'page 629: under 70% of its words known',
+  'page 630: under 70% of its words known', 'page 631: under 70% of its words known', 'page 632: under
+    70% of its words known', 'page 633: under 70% of its words known', 'page 634: under 70% of its words
+    known', 'page 635: under 70% of its words known', 'page 637: under 70% of its words known', 'page
+    638: under 70% of its words known', 'page 639: under 70% of its words known', 'page 640: under 70%
+    of its words known', 'page 641: under 70% of its words known', 'page 642: under 70% of its words known',
+  'page 643: under 70% of its words known', 'page 644: under 70% of its words known', 'page 645: under
+    70% of its words known', 'page 649: under 70% of its words known', 'page 650: under 70% of its words
+    known', 'page 651: under 70% of its words known', 'page 652: under 70% of its words known', 'page
+    653: under 70% of its words known', 'page 654: under 70% of its words known', 'page 655: under 70%
+    of its words known', 'page 656: under 70% of its words known', 'page 657: under 70% of its words known',
+  'page 658: under 70% of its words known', 'page 659: under 70% of its words known', 'page 660: under
+    70% of its words known', 'page 661: under 70% of its words known', 'page 662: under 70% of its words
+    known', 'page 663: under 70% of its words known']

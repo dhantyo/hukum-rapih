@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/201671/Perpres%20Nomor%2064%20Tahun%202022%20-%20Lampiran%20IX.pdf
 sha256: e572b89d1cfe52204896ba8b74e61ea0b291a18994916d3e6ee2a5b119e00ca5
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 154
 ocr:
@@ -22,12 +22,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 2596
-  known: 0.814
-  low_pages: [127]
+  known: 0.886
+  low_pages: []
   blank_pages: []
   maps: [6, 11, 12, 13, 14, 15, 16, 19, 20, 23, 24, 28, 33, 34, 38, 39, 40, 41, 42, 44, 53, 54, 55, 58,
     63, 69, 89, 90, 91, 92, 112, 113, 114, 115, 116, 117, 119, 122, 128, 129, 132, 133, 134, 135, 136,
     137, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153]
   languages: {}
 verdict: poor
-problems: [81% of the words are known, 'page 127: under 70% of its words known']
+problems: [89% of the words are known]

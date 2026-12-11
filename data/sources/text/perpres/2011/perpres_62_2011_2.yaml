@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/247559/Perpres_no_62_2011%20-%20Lamp.1.pdf
 sha256: c0d1b8c2830d9473a0b3b8c64da08518b89f6167d8199ecad1fd0082b1faecef
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 54
 ocr:
@@ -18,13 +18,13 @@ ocr:
   edge_rows: {}
 quality:
   words: 1169
-  known: 0.738
+  known: 0.755
   low_pages: [21, 23, 24, 25, 26, 28, 29, 43, 44, 46, 47, 50]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [74% of the words are known, 'page 21: under 70% of its words known', 'page 23: under 70% of
+problems: [76% of the words are known, 'page 21: under 70% of its words known', 'page 23: under 70% of
     its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
   'page 26: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70%
     of its words known', 'page 43: under 70% of its words known', 'page 44: under 70% of its words known',

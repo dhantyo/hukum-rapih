@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/222328/Perpres%20Nomor%20118%20Tahun%202022%20-%20Lampiran.pdf
 sha256: 40106070f3575af6b15bd065e3b9bba532421d60e561a31a572dfd3730514be9
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 333
 ocr:
@@ -31,17 +31,16 @@ ocr:
   edge_rows: {}
 quality:
   words: 50239
-  known: 0.896
-  low_pages: [145, 169, 170, 171, 172, 173, 174, 175, 176, 254, 255, 256, 257, 258, 259, 292, 298]
+  known: 0.923
+  low_pages: [169, 170, 171, 172, 173, 174, 175, 176, 254, 255, 256, 257, 258, 259, 292, 298]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [90% of the words are known, 'page 145: under 70% of its words known', 'page 169: under 70%
-    of its words known', 'page 170: under 70% of its words known', 'page 171: under 70% of its words known',
-  'page 172: under 70% of its words known', 'page 173: under 70% of its words known', 'page 174: under
-    70% of its words known', 'page 175: under 70% of its words known', 'page 176: under 70% of its words
-    known', 'page 254: under 70% of its words known', 'page 255: under 70% of its words known', 'page
-    256: under 70% of its words known', 'page 257: under 70% of its words known', 'page 258: under 70%
-    of its words known', 'page 259: under 70% of its words known', 'page 292: under 70% of its words known',
-  'page 298: under 70% of its words known']
+problems: ['page 169: under 70% of its words known', 'page 170: under 70% of its words known', 'page 171:
+    under 70% of its words known', 'page 172: under 70% of its words known', 'page 173: under 70% of its
+    words known', 'page 174: under 70% of its words known', 'page 175: under 70% of its words known',
+  'page 176: under 70% of its words known', 'page 254: under 70% of its words known', 'page 255: under
+    70% of its words known', 'page 256: under 70% of its words known', 'page 257: under 70% of its words
+    known', 'page 258: under 70% of its words known', 'page 259: under 70% of its words known', 'page
+    292: under 70% of its words known', 'page 298: under 70% of its words known']

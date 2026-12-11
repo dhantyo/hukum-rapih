@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2025/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/375626/Perpres%20Nomor%2012%20Tahun%202025%20-%20Lampiran%20III.pdf
 sha256: 3f35f1150cad95eb7bd3b6fee93e37fad8841fc1dfda5f5d94c8b2e2aa34c61f
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 600
 ocr:
@@ -44,14 +44,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 65530
-  known: 0.866
-  low_pages: [64, 67, 68, 301, 330, 333, 335, 336, 337, 338, 339]
+  known: 0.985
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [87% of the words are known, 'page 64: under 70% of its words known', 'page 67: under 70% of
-    its words known', 'page 68: under 70% of its words known', 'page 301: under 70% of its words known',
-  'page 330: under 70% of its words known', 'page 333: under 70% of its words known', 'page 335: under
-    70% of its words known', 'page 336: under 70% of its words known', 'page 337: under 70% of its words
-    known', 'page 338: under 70% of its words known', 'page 339: under 70% of its words known']
+verdict: ok
+problems: []

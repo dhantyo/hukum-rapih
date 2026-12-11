@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/328769/Perpres%20Nomor%2073%20Tahun%202023.pdf
 sha256: 8a8904e64c6407d1393304214e1130754089bfd5c90cf8d8bb855eecb0938dca
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 25
 ocr:
@@ -41,7 +41,7 @@ ocr:
     25: [0, 1, 2, 19]
 quality:
   words: 3915
-  known: 0.962
+  known: 0.986
   low_pages: []
   blank_pages: []
   maps: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/242913/Perpres%20Nomor%20129%20Tahun%202022%20-%20Naskah%20resmi.pdf
 sha256: e9bf618895c4d9f627aa963671d8f53b39482d7807ad1a3511f70f2e0ca8ac5d
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 127
 ocr:
@@ -16,15 +16,13 @@ ocr:
   edge_rows: {}
 quality:
   words: 30098
-  known: 0.949
-  low_pages: [12, 22, 75, 85]
+  known: 0.968
+  low_pages: []
   blank_pages: []
   maps: []
   languages:
-    fr: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 63, 64, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106,
-      126]
+    fr: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 64, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106]
     es: [54, 55, 56, 57, 58, 59, 60, 61, 62, 117, 118, 119, 120, 121, 122, 123, 124, 125]
     zh: [15, 16, 17, 18, 19, 20, 21, 23, 24, 78, 79, 80, 81, 82, 83, 84, 86, 87]
-verdict: poor
-problems: ['page 12: under 70% of its words known', 'page 22: under 70% of its words known', 'page 75:
-    under 70% of its words known', 'page 85: under 70% of its words known']
+verdict: ok
+problems: []

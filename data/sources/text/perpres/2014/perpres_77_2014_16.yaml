@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/256712/Perpres%20Nomor%2077%20Tahun%202014%20-%20Lampiran%20I.2.pdf
 sha256: 5adbaa6c048ba76ca627b8de5ea89bc6f7e40ed56860650580fa8b1f8fb11aaa
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 111
 ocr:
@@ -20,14 +20,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 1349
-  known: 0.897
-  low_pages: [64, 100]
-  blank_pages: [25, 27, 28, 35, 48, 66, 68, 82, 105]
+  known: 0.928
+  low_pages: [64]
+  blank_pages: [27, 28, 35, 48, 68, 82, 105]
   maps: []
   languages: {}
 verdict: poor
-problems: [90% of the words are known, 'page 64: under 70% of its words known', 'page 100: under 70% of
-    its words known', 'page 25: a picture and no text', 'page 27: a picture and no text', 'page 28: a
-    picture and no text', 'page 35: a picture and no text', 'page 48: a picture and no text', 'page 66:
-    a picture and no text', 'page 68: a picture and no text', 'page 82: a picture and no text', 'page
-    105: a picture and no text']
+problems: ['page 64: under 70% of its words known', 'page 27: a picture and no text', 'page 28: a picture
+    and no text', 'page 35: a picture and no text', 'page 48: a picture and no text', 'page 68: a picture
+    and no text', 'page 82: a picture and no text', 'page 105: a picture and no text']

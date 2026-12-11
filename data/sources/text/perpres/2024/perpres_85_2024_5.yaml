@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/360283/Perpres%20Nomor%2085%20Tahun%202024%20Lamp.%20IIIA.pdf
 sha256: c38f2d13a09c29a9eff1cd5a334832c32083ae896a78896fe1b71f607b8e16c1
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 151
 ocr:
@@ -22,16 +22,16 @@ ocr:
   edge_rows: {}
 quality:
   words: 2657
-  known: 0.802
-  low_pages: [43, 44, 65, 68, 70, 74, 84, 87, 90, 92, 95, 96, 98, 100, 101, 103]
+  known: 0.809
+  low_pages: [44, 65, 68, 70, 74, 84, 87, 90, 92, 95, 96, 98, 100, 101, 103]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [80% of the words are known, 'page 43: under 70% of its words known', 'page 44: under 70% of
-    its words known', 'page 65: under 70% of its words known', 'page 68: under 70% of its words known',
-  'page 70: under 70% of its words known', 'page 74: under 70% of its words known', 'page 84: under 70%
-    of its words known', 'page 87: under 70% of its words known', 'page 90: under 70% of its words known',
-  'page 92: under 70% of its words known', 'page 95: under 70% of its words known', 'page 96: under 70%
-    of its words known', 'page 98: under 70% of its words known', 'page 100: under 70% of its words known',
-  'page 101: under 70% of its words known', 'page 103: under 70% of its words known']
+problems: [81% of the words are known, 'page 44: under 70% of its words known', 'page 65: under 70% of
+    its words known', 'page 68: under 70% of its words known', 'page 70: under 70% of its words known',
+  'page 74: under 70% of its words known', 'page 84: under 70% of its words known', 'page 87: under 70%
+    of its words known', 'page 90: under 70% of its words known', 'page 92: under 70% of its words known',
+  'page 95: under 70% of its words known', 'page 96: under 70% of its words known', 'page 98: under 70%
+    of its words known', 'page 100: under 70% of its words known', 'page 101: under 70% of its words known',
+  'page 103: under 70% of its words known']

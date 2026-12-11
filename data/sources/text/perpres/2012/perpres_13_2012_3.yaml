@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/249528/Perpres%200132012%20-%20Lampiran2.pdf
 sha256: 16f5ebe7424cecd6f00aad0fbfbcb69663f1a4e7e18ce1062d2f6497c17733af
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 126
 ocr:
@@ -21,15 +21,13 @@ ocr:
   edge_rows: {}
 quality:
   words: 1647
-  known: 0.716
-  low_pages: [3, 18, 33, 43, 55, 66, 72]
+  known: 0.764
+  low_pages: [3, 33, 55]
   blank_pages: []
   maps: [13, 14, 15, 20, 23, 24, 25, 26, 27, 32, 42, 45, 47, 48, 49, 50, 51, 54, 64, 65, 67, 69, 70, 71,
     74, 75, 77, 79, 81, 83, 85, 87, 93, 95, 97, 99, 101, 103, 104, 105, 107, 109, 111, 113, 115, 116,
     117, 118, 121, 123]
   languages: {}
 verdict: poor
-problems: [72% of the words are known, 'page 3: under 70% of its words known', 'page 18: under 70% of
-    its words known', 'page 33: under 70% of its words known', 'page 43: under 70% of its words known',
-  'page 55: under 70% of its words known', 'page 66: under 70% of its words known', 'page 72: under 70%
-    of its words known']
+problems: [76% of the words are known, 'page 3: under 70% of its words known', 'page 33: under 70% of
+    its words known', 'page 55: under 70% of its words known']

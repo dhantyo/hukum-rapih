@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/201374/Perpres%20Nomor%2060%20Tahun%202022%20-%20Lampiran%20IIIA.pdf
 sha256: f064c2c86619afcc39b51a4fa6701a7f00ca485dc36eee39ad999b8b64f4378c
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 90
 ocr:
@@ -19,14 +19,14 @@ ocr:
   edge_rows: {}
 quality:
   words: 2011
-  known: 0.687
+  known: 0.718
   low_pages: [20, 23, 25, 26, 28, 36, 39, 40, 41, 42, 43, 46, 47, 49, 51, 53, 55, 56, 57, 58, 59, 60,
     65, 72, 73, 75]
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [69% of the words are known, 'page 20: under 70% of its words known', 'page 23: under 70% of
+verdict: poor
+problems: [72% of the words are known, 'page 20: under 70% of its words known', 'page 23: under 70% of
     its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
   'page 28: under 70% of its words known', 'page 36: under 70% of its words known', 'page 39: under 70%
     of its words known', 'page 40: under 70% of its words known', 'page 41: under 70% of its words known',

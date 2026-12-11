@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/218644/Perpres%20Nomor%20106%20Tahun%202022.pdf
 sha256: 904c9abb0248d1b799c7bfe1c99b93fa0ae8310bc68b22c442733438810cec11
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 24
 ocr:
@@ -40,7 +40,7 @@ ocr:
     24: [0, 1, 2, 51]
 quality:
   words: 3639
-  known: 0.996
+  known: 0.997
   low_pages: []
   blank_pages: []
   maps: []

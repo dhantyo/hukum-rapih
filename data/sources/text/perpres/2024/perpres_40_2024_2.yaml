@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/340759/Perpres%20Nomor%2040%20Tahun%202024%20-%20Naskah%20Resmi.pdf
 sha256: 4c83c97b98a51baa2049b362388bbf41decea440c3df087190e06f9d46376cc8
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 384
 ocr:
@@ -34,10 +34,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 63536
-  known: 0.958
+  known: 0.976
   low_pages: []
-  blank_pages: [39]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 39: a picture and no text']
+verdict: ok
+problems: []

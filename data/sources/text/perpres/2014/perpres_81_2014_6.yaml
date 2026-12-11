@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/256752/Perpres%20Nomor%2081%20Tahun%202014%20-%20Lampiran%20II.pdf
 sha256: b5f0cf1c45f122d8a145d4301f73e63d48bebd0cc54d194d836ed59f1207e1ab
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 91
 ocr:
@@ -19,12 +19,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 1136
-  known: 0.804
+  known: 0.826
   low_pages: []
   blank_pages: [42, 47, 49, 50, 51, 52, 61]
   maps: []
   languages: {}
 verdict: poor
-problems: [80% of the words are known, 'page 42: a picture and no text', 'page 47: a picture and no text',
+problems: [83% of the words are known, 'page 42: a picture and no text', 'page 47: a picture and no text',
   'page 49: a picture and no text', 'page 50: a picture and no text', 'page 51: a picture and no text',
   'page 52: a picture and no text', 'page 61: a picture and no text']

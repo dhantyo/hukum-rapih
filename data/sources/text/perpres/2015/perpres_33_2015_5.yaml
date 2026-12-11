@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/258144/Perpres%20Nomor%2033%20Tahun%202015%20-%20Lampiran%201%20-%202.pdf
 sha256: 4f36a31e051de6e941724b1071249b6b34b4cd4aaf458a887510b613d20a1ff2
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 350
 ocr:
@@ -32,22 +32,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 839
-  known: 0.836
+  known: 0.888
   low_pages: []
-  blank_pages: [12, 80, 81, 85, 86, 100, 101, 102, 105, 106, 107, 108, 112, 115, 116, 117, 118, 132, 200,
-    201, 245, 258, 260, 261, 274, 275, 279, 320, 324, 325, 330, 331, 336, 344, 350]
+  blank_pages: [275, 279, 336]
   maps: []
   languages: {}
 verdict: poor
-problems: [84% of the words are known, 'page 12: a picture and no text', 'page 80: a picture and no text',
-  'page 81: a picture and no text', 'page 85: a picture and no text', 'page 86: a picture and no text',
-  'page 100: a picture and no text', 'page 101: a picture and no text', 'page 102: a picture and no text',
-  'page 105: a picture and no text', 'page 106: a picture and no text', 'page 107: a picture and no text',
-  'page 108: a picture and no text', 'page 112: a picture and no text', 'page 115: a picture and no text',
-  'page 116: a picture and no text', 'page 117: a picture and no text', 'page 118: a picture and no text',
-  'page 132: a picture and no text', 'page 200: a picture and no text', 'page 201: a picture and no text',
-  'page 245: a picture and no text', 'page 258: a picture and no text', 'page 260: a picture and no text',
-  'page 261: a picture and no text', 'page 274: a picture and no text', 'page 275: a picture and no text',
-  'page 279: a picture and no text', 'page 320: a picture and no text', 'page 324: a picture and no text',
-  'page 325: a picture and no text', 'page 330: a picture and no text', 'page 331: a picture and no text',
-  'page 336: a picture and no text', 'page 344: a picture and no text', 'page 350: a picture and no text']
+problems: [89% of the words are known, 'page 275: a picture and no text', 'page 279: a picture and no
+    text', 'page 336: a picture and no text']

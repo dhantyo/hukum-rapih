@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/252316/Perpres%20Nomor%2021%20Tahun%202014%20-%20Lampiran%201.pdf
 sha256: c8356762ea2e9b09e0d730999c0e76621892f65418f0a91a141f13ea26b9655e
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 27
 ocr:
@@ -17,11 +17,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 3871
-  known: 0.897
+  known: 0.914
   low_pages: [26, 27]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [90% of the words are known, 'page 26: under 70% of its words known', 'page 27: under 70% of
-    its words known']
+problems: ['page 26: under 70% of its words known', 'page 27: under 70% of its words known']

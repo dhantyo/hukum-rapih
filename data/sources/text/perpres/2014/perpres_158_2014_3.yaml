@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67207/Perpres%20Nomor%20158%20Tahun%202014%20-%20Bahasa%20Indonesia.pdf
 sha256: cae47e732d1d8e2ffbfde6c1c77ec681c814d7296fbcf96b1347de440ae7ddc6
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 252
 ocr:
@@ -16,12 +16,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 35998
-  known: 0.981
-  low_pages: [79, 82, 84, 237, 240]
+  known: 0.983
+  low_pages: [79, 82, 237, 240]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: ['page 79: under 70% of its words known', 'page 82: under 70% of its words known', 'page 84:
-    under 70% of its words known', 'page 237: under 70% of its words known', 'page 240: under 70% of its
-    words known']
+problems: ['page 79: under 70% of its words known', 'page 82: under 70% of its words known', 'page 237:
+    under 70% of its words known', 'page 240: under 70% of its words known']

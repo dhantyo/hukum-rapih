@@ -5,15 +5,15 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/69157/Peraturan%20Presiden%20No%2051%20Tahun%202012.pdf
 sha256: 536bcbd8489dd79c2988814a32248daa6d1d3d77bace90af13807290bd424aca
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 5
 quality:
   words: 463
   known: 0.985
   low_pages: []
-  blank_pages: [5]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 5: a picture and no text']
+verdict: ok
+problems: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2018/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/89830/Perpres%20Nomor%20129%20Tahun%202018%20(Lampiran%20III).pdf
 sha256: 778daa9c963608d432303a7669b2436bf14bbec05531dbd19009dfdf51cdb1c0
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 1
 ocr:
@@ -18,8 +18,8 @@ quality:
   words: 0
   known: 0.0
   low_pages: []
-  blank_pages: [1]
+  blank_pages: []
   maps: []
   languages: {}
 verdict: bad
-problems: [no text read, 'page 1: a picture and no text']
+problems: [no text read]

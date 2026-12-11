@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/344279/Perpres%20Nomor%2059%20Tahun%202024.pdf
 sha256: 2063435307ca083c6b1a4d0b676bd3d2982cfb064257c8005eeea05665f728b5
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 33
 ocr:
@@ -51,7 +51,7 @@ ocr:
     33: [0, 1, 2, 25]
 quality:
   words: 5520
-  known: 0.98
+  known: 0.992
   low_pages: []
   blank_pages: []
   maps: []

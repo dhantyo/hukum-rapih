@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/248846/Perpres_no_88_2011%20-%20Lampiran%209.pdf
 sha256: cf8a21365ee1bde2da64e282ea756c061bc2b66f1d160e6c939f55d66aa7f1c2
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 11
 ocr:
@@ -16,10 +16,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 1730
-  known: 0.887
+  known: 0.939
   low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [89% of the words are known]
+verdict: ok
+problems: []

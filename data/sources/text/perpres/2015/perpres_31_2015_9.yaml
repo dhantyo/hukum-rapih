@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/257720/Perpres%20Nomor%2031%20Tahun%202015%20-%20Lampiran%202%20-%201.pdf
 sha256: 015d5770ca6ca8c8b853c5752e0081f97cba6cf0d3da5aec47b02053c890f92c
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 210
 ocr:
@@ -25,13 +25,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 2880
-  known: 0.751
+  known: 0.755
   low_pages: [108, 126, 169, 183, 196, 201]
-  blank_pages: [64]
+  blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [75% of the words are known, 'page 108: under 70% of its words known', 'page 126: under 70%
+problems: [76% of the words are known, 'page 108: under 70% of its words known', 'page 126: under 70%
     of its words known', 'page 169: under 70% of its words known', 'page 183: under 70% of its words known',
-  'page 196: under 70% of its words known', 'page 201: under 70% of its words known', 'page 64: a picture
-    and no text']
+  'page 196: under 70% of its words known', 'page 201: under 70% of its words known']

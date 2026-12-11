@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/356494/Perpres%20Nomor%2089%20Tahun%202024.pdf
 sha256: 78cd2d19e55bea8afb447a58a9da65a579e80dd03489ee11eb4201fdf0d95fc3
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 205
 ocr:
@@ -25,11 +25,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 36686
-  known: 0.93
-  low_pages: [15, 16, 20]
+  known: 0.949
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 15: under 70% of its words known', 'page 16: under 70% of its words known', 'page 20:
-    under 70% of its words known']
+verdict: ok
+problems: []

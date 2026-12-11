@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/254509/Perpres%20Nomor%2056%20Tahun%202014%20-%20Lampiran%20III%20Nusa%20Tenggara.pdf
 sha256: 9153b3e066ae1192fe3cc41effafc44b44d5aec002439d23e3c3520b763f469b
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 220
 ocr:
@@ -25,12 +25,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 22486
-  known: 0.907
-  low_pages: [4, 8, 9, 106, 107, 108, 132]
+  known: 0.92
+  low_pages: [106, 107, 108, 132]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: ['page 4: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under
-    70% of its words known', 'page 106: under 70% of its words known', 'page 107: under 70% of its words
-    known', 'page 108: under 70% of its words known', 'page 132: under 70% of its words known']
+problems: ['page 106: under 70% of its words known', 'page 107: under 70% of its words known', 'page 108:
+    under 70% of its words known', 'page 132: under 70% of its words known']

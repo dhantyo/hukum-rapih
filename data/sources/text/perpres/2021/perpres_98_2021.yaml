@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/180699/Perpres%20Nomor%2098%20Tahun%202021.pdf
 sha256: cef791dfc9f944b6fe85e1998edf7e0891128482e8dec0539684d222689959c8
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 68
 ocr:
@@ -88,7 +88,7 @@ ocr:
     68: [0, 1, 2, 25]
 quality:
   words: 12125
-  known: 0.964
+  known: 0.996
   low_pages: []
   blank_pages: []
   maps: []

@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/143850/Perpres%20Nomor%20107%20Tahun%202020.pdf
 sha256: 62aabfa3ae1af19ea90368ae5fa579af81ac41c75ac9fa5dbe9269470f3484a5
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 29
 ocr:
@@ -47,7 +47,7 @@ ocr:
     29: [0, 1, 2, 25]
 quality:
   words: 3832
-  known: 0.997
+  known: 0.998
   low_pages: []
   blank_pages: []
   maps: []

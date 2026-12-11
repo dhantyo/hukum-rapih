@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2024/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/343652/Perpres%20Nomor%2057%20Tahun%202024%20-%20Lamp.%20Hlm.%202305%20-%202682_c.pdf
 sha256: 31b081750d90566248367c793cd833b801d7d190a446b4009a6f646c4ea810b4
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 378
 ocr:
@@ -426,13 +426,12 @@ ocr:
     378: [26]
 quality:
   words: 60092
-  known: 0.963
-  low_pages: [135, 177, 180, 181, 183, 184, 185]
+  known: 0.978
+  low_pages: [177, 181, 183, 184, 185]
   blank_pages: []
   maps: [138]
-  languages:
-    cs: [139]
+  languages: {}
 verdict: poor
-problems: ['page 135: under 70% of its words known', 'page 177: under 70% of its words known', 'page 180:
-    under 70% of its words known', 'page 181: under 70% of its words known', 'page 183: under 70% of its
-    words known', 'page 184: under 70% of its words known', 'page 185: under 70% of its words known']
+problems: ['page 177: under 70% of its words known', 'page 181: under 70% of its words known', 'page 183:
+    under 70% of its words known', 'page 184: under 70% of its words known', 'page 185: under 70% of its
+    words known']

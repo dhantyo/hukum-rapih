@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/248510/Perpres_no_81_2011%20-Lampiran2.pdf
 sha256: c1d92854d7d82d3f49fc4a9508822dff40af57067b4890154130084d5197d9ca
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 9
 ocr:
@@ -16,10 +16,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 609
-  known: 0.887
+  known: 0.901
   low_pages: [7]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [89% of the words are known, 'page 7: under 70% of its words known']
+problems: ['page 7: under 70% of its words known']

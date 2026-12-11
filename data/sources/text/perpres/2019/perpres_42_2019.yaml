@@ -7,7 +7,7 @@ sha256: 35bb101d8d60de6cd718b358e5a79bfd5daf0531731d0e659e28a135de38c846
 bpk_sha256: 35bb101d8d60de6cd718b358e5a79bfd5daf0531731d0e659e28a135de38c846
 original: mirror
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 13
 ocr:
@@ -18,11 +18,11 @@ ocr:
   edge_rows: {}
 quality:
   words: 1337
-  known: 0.87
-  low_pages: [9, 10, 11]
+  known: 0.875
+  low_pages: [9, 10]
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [87% of the words are known, 'page 9: under 70% of its words known', 'page 10: under 70% of
-    its words known', 'page 11: under 70% of its words known']
+problems: [88% of the words are known, 'page 9: under 70% of its words known', 'page 10: under 70% of
+    its words known']

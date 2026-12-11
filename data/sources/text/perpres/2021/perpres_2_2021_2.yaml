@@ -5,16 +5,16 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2021/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/151094/Perpres%20Nomor%202%20Tahun%202021%20-%20Naskah%20Resmi.pdf
 sha256: 5d60a7569027dda8c3d67464d3ec162a97f2d2560e7c04e573871623fecc5a8d
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 17
 quality:
   words: 2916
   known: 0.973
   low_pages: []
-  blank_pages: [17]
+  blank_pages: []
   maps: []
   languages:
     fr: [1, 2, 3, 4, 5, 6, 7, 8]
-verdict: poor
-problems: ['page 17: a picture and no text']
+verdict: ok
+problems: []

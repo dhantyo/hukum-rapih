@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/258199/Perpres%20Nomor%2033%20Tahun%202015%20-%20Lampiran%202%20-%201.pdf
 sha256: 569da0e0c66b57492ae310d437929c0b7dee5c2075d2fddb11af9545b2c16c70
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 470
 ocr:
@@ -38,42 +38,30 @@ ocr:
   edge_rows: {}
 quality:
   words: 1466
-  known: 0.892
+  known: 0.914
   low_pages: []
-  blank_pages: [9, 10, 11, 12, 13, 15, 19, 21, 22, 23, 24, 26, 29, 30, 31, 33, 37, 38, 45, 49, 50, 53,
-    54, 55, 56, 57, 61, 62, 65, 66, 69, 73, 75, 76, 77, 78, 79, 80, 81, 84, 85, 86, 87, 88, 91, 92, 94,
-    96, 99, 100, 102, 103, 104, 109, 113, 114, 116, 117, 118, 119, 120, 122, 123, 125, 127, 128, 130,
-    133, 135, 136, 137, 139, 247, 251, 254, 256, 383, 398, 402, 446, 453, 459, 460, 469]
+  blank_pages: [9, 12, 21, 22, 23, 24, 29, 30, 37, 45, 49, 50, 55, 56, 57, 62, 65, 66, 69, 73, 76, 78,
+    79, 80, 81, 84, 85, 87, 88, 91, 92, 94, 99, 100, 102, 104, 113, 114, 116, 117, 119, 120, 122, 123,
+    125, 130, 133, 136, 137, 139, 402, 459]
   maps: [5, 6]
   languages:
     zh: [118]
 verdict: poor
-problems: [89% of the words are known, 'page 9: a picture and no text', 'page 10: a picture and no text',
-  'page 11: a picture and no text', 'page 12: a picture and no text', 'page 13: a picture and no text',
-  'page 15: a picture and no text', 'page 19: a picture and no text', 'page 21: a picture and no text',
-  'page 22: a picture and no text', 'page 23: a picture and no text', 'page 24: a picture and no text',
-  'page 26: a picture and no text', 'page 29: a picture and no text', 'page 30: a picture and no text',
-  'page 31: a picture and no text', 'page 33: a picture and no text', 'page 37: a picture and no text',
-  'page 38: a picture and no text', 'page 45: a picture and no text', 'page 49: a picture and no text',
-  'page 50: a picture and no text', 'page 53: a picture and no text', 'page 54: a picture and no text',
-  'page 55: a picture and no text', 'page 56: a picture and no text', 'page 57: a picture and no text',
-  'page 61: a picture and no text', 'page 62: a picture and no text', 'page 65: a picture and no text',
-  'page 66: a picture and no text', 'page 69: a picture and no text', 'page 73: a picture and no text',
-  'page 75: a picture and no text', 'page 76: a picture and no text', 'page 77: a picture and no text',
-  'page 78: a picture and no text', 'page 79: a picture and no text', 'page 80: a picture and no text',
-  'page 81: a picture and no text', 'page 84: a picture and no text', 'page 85: a picture and no text',
-  'page 86: a picture and no text', 'page 87: a picture and no text', 'page 88: a picture and no text',
-  'page 91: a picture and no text', 'page 92: a picture and no text', 'page 94: a picture and no text',
-  'page 96: a picture and no text', 'page 99: a picture and no text', 'page 100: a picture and no text',
-  'page 102: a picture and no text', 'page 103: a picture and no text', 'page 104: a picture and no text',
-  'page 109: a picture and no text', 'page 113: a picture and no text', 'page 114: a picture and no text',
-  'page 116: a picture and no text', 'page 117: a picture and no text', 'page 118: a picture and no text',
-  'page 119: a picture and no text', 'page 120: a picture and no text', 'page 122: a picture and no text',
-  'page 123: a picture and no text', 'page 125: a picture and no text', 'page 127: a picture and no text',
-  'page 128: a picture and no text', 'page 130: a picture and no text', 'page 133: a picture and no text',
-  'page 135: a picture and no text', 'page 136: a picture and no text', 'page 137: a picture and no text',
-  'page 139: a picture and no text', 'page 247: a picture and no text', 'page 251: a picture and no text',
-  'page 254: a picture and no text', 'page 256: a picture and no text', 'page 383: a picture and no text',
-  'page 398: a picture and no text', 'page 402: a picture and no text', 'page 446: a picture and no text',
-  'page 453: a picture and no text', 'page 459: a picture and no text', 'page 460: a picture and no text',
-  'page 469: a picture and no text']
+problems: ['page 9: a picture and no text', 'page 12: a picture and no text', 'page 21: a picture and
+    no text', 'page 22: a picture and no text', 'page 23: a picture and no text', 'page 24: a picture
+    and no text', 'page 29: a picture and no text', 'page 30: a picture and no text', 'page 37: a picture
+    and no text', 'page 45: a picture and no text', 'page 49: a picture and no text', 'page 50: a picture
+    and no text', 'page 55: a picture and no text', 'page 56: a picture and no text', 'page 57: a picture
+    and no text', 'page 62: a picture and no text', 'page 65: a picture and no text', 'page 66: a picture
+    and no text', 'page 69: a picture and no text', 'page 73: a picture and no text', 'page 76: a picture
+    and no text', 'page 78: a picture and no text', 'page 79: a picture and no text', 'page 80: a picture
+    and no text', 'page 81: a picture and no text', 'page 84: a picture and no text', 'page 85: a picture
+    and no text', 'page 87: a picture and no text', 'page 88: a picture and no text', 'page 91: a picture
+    and no text', 'page 92: a picture and no text', 'page 94: a picture and no text', 'page 99: a picture
+    and no text', 'page 100: a picture and no text', 'page 102: a picture and no text', 'page 104: a picture
+    and no text', 'page 113: a picture and no text', 'page 114: a picture and no text', 'page 116: a picture
+    and no text', 'page 117: a picture and no text', 'page 119: a picture and no text', 'page 120: a picture
+    and no text', 'page 122: a picture and no text', 'page 123: a picture and no text', 'page 125: a picture
+    and no text', 'page 130: a picture and no text', 'page 133: a picture and no text', 'page 136: a picture
+    and no text', 'page 137: a picture and no text', 'page 139: a picture and no text', 'page 402: a picture
+    and no text', 'page 459: a picture and no text']

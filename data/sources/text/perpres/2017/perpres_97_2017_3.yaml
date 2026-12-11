@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2017/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/63711/Perpres%20Nomor%2097%20Tahun%202017%20-%20Lampiran%20II.pdf
 sha256: 32321647acd20fb268c53438a73247dea4fd16b24d9ae8521937d06084c36457
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 63
 ocr:
@@ -18,12 +18,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 4896
-  known: 0.828
-  low_pages: [11, 13, 14, 44, 47]
+  known: 0.893
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
 verdict: poor
-problems: [83% of the words are known, 'page 11: under 70% of its words known', 'page 13: under 70% of
-    its words known', 'page 14: under 70% of its words known', 'page 44: under 70% of its words known',
-  'page 47: under 70% of its words known']
+problems: [89% of the words are known]

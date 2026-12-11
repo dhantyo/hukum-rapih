@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/255268/Perpres%20Nomor%2058%20Tahun%202014%20-%20Lampiran%20I%20Borobudur.pdf
 sha256: bf432b5cff3042a9c2c04864d5e7c4053c088ab92407bff068c27c81a1aa4476
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 12
 ocr:
@@ -16,12 +16,12 @@ ocr:
   edge_rows: {}
 quality:
   words: 462
-  known: 0.688
+  known: 0.762
   low_pages: [5, 6, 8, 9, 10]
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [69% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+verdict: poor
+problems: [76% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
     words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
     10: under 70% of its words known']

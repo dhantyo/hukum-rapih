@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/258217/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%202%20-%202.pdf
 sha256: d5939c39bc3b2e94901568185368f667d5e7f85bf6a583906be4eef23971ef3a
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 143
 ocr:
@@ -22,18 +22,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 199
-  known: 0.854
+  known: 0.905
   low_pages: []
-  blank_pages: [2, 4, 16, 25, 27, 41, 65, 67, 71, 73, 74, 104, 111, 114, 115, 116, 121, 124, 125, 126,
-    136]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [85% of the words are known, 'page 2: a picture and no text', 'page 4: a picture and no text',
-  'page 16: a picture and no text', 'page 25: a picture and no text', 'page 27: a picture and no text',
-  'page 41: a picture and no text', 'page 65: a picture and no text', 'page 67: a picture and no text',
-  'page 71: a picture and no text', 'page 73: a picture and no text', 'page 74: a picture and no text',
-  'page 104: a picture and no text', 'page 111: a picture and no text', 'page 114: a picture and no text',
-  'page 115: a picture and no text', 'page 116: a picture and no text', 'page 121: a picture and no text',
-  'page 124: a picture and no text', 'page 125: a picture and no text', 'page 126: a picture and no text',
-  'page 136: a picture and no text']
+verdict: ok
+problems: []

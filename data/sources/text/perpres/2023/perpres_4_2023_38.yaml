@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2023/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/299460/38.%20Lampiran%20IIII%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
 sha256: 694cc2daa69e97c3432ef9f4bc9cf88f9c257e5dbf8bd3bcad862eac93254dbd
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 20
 ocr:
@@ -16,10 +16,10 @@ ocr:
   edge_rows: {}
 quality:
   words: 265
-  known: 0.872
+  known: 0.928
   low_pages: []
   blank_pages: []
   maps: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19]
   languages: {}
 verdict: map
-problems: [87% of the words are known]
+problems: []

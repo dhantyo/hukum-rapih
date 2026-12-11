@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpr
 bpk_url: https://peraturan.bpk.go.id/Download/67206/Perpres%20Nomor%20158%20Tahun%202014%20-%20Naskah%20asli.pdf
 sha256: 02c06443563719e40e9adefab5e354737ed55f099849f80aa5a8d675a2faef5f
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 334
 ocr:
@@ -18,16 +18,15 @@ ocr:
   edge_rows: {}
 quality:
   words: 92163
-  known: 0.973
-  low_pages: [68, 79, 85, 182, 183, 193, 323, 325]
+  known: 0.979
+  low_pages: [68, 79, 85, 182, 193, 325]
   blank_pages: []
   maps: []
   languages:
-    fr: [55, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 81,
-      82, 83, 84, 86, 169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 181, 184, 185, 186, 187,
+    fr: [55, 57, 58, 59, 61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 81, 82,
+      83, 84, 86, 169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 181, 183, 184, 185, 186, 187,
       188, 189, 190, 191, 192, 194, 195, 196, 197, 198, 199, 200]
 verdict: poor
 problems: ['page 68: under 70% of its words known', 'page 79: under 70% of its words known', 'page 85:
-    under 70% of its words known', 'page 182: under 70% of its words known', 'page 183: under 70% of its
-    words known', 'page 193: under 70% of its words known', 'page 323: under 70% of its words known',
-  'page 325: under 70% of its words known']
+    under 70% of its words known', 'page 182: under 70% of its words known', 'page 193: under 70% of its
+    words known', 'page 325: under 70% of its words known']
