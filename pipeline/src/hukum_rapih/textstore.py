@@ -286,13 +286,16 @@ def judge(pages: list[Page], pictures: set[int], checked: set[int]) -> tuple[Qua
     # as the parser reads OCR'd pages (ocr_fix.fix_lines): "Penıngkatan" is "Peningkatan"
     words = [[(map_lookalikes(w) if p.ocr else w).lower() for w in WORD.findall(text)]
              for p, text in zip(pages, texts, strict=True)]
-    known = known_words({w for ws in words for w in ws}) | {a.lower() for t in texts for a in ABBREVIATION.findall(t)}
+    plain = known_words({w for ws in words for w in ws})
+    known = plain | {a.lower() for t in texts for a in ABBREVIATION.findall(t)}
     hits = [len(ws) if n in checked else sum(w in known for w in ws) for n, ws in enumerate(words, 1)]
+    # a map sheet's labels are abbreviations too ("KEC", "BT"): it is told by the words alone
+    plain_hits = [sum(w in plain for w in ws) for ws in words]
     script = {n: lang for n, p in enumerate(pages, 1) if n not in checked and (lang := in_script(p.lines))}
     for n in script:
         hits[n - 1] = len(words[n - 1])
     maps = [n for n, p in enumerate(pages, 1)
-            if n not in checked and is_map(p.lines, len(words[n - 1]), hits[n - 1])]
+            if n not in checked and is_map(p.lines, len(words[n - 1]), plain_hits[n - 1])]
     low = [n for n, ws in enumerate(words, 1)
            if n not in maps and len(ws) >= MIN_WORDS and hits[n - 1] / len(ws) < PAGE_KNOWN]
     foreign = in_languages({n: words[n - 1] for n in low}, known)

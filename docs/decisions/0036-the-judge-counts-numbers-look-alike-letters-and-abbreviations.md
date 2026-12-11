@@ -14,7 +14,9 @@ next `text-store.yml` run judges every stored text again, with no download.
   Latin ones (`ocr_fix.map_lookalikes`, UTS #39) before it counts words, as the parser does
   (`fix_lines`). Indra writes a dotless "ı" for "i" ("Penıngkatan").
 - **Abbreviations.** A word of 2 to 4 capitals (`ABBREVIATION`: "MFN", "KBLI", "PLTU") counts as
-  known.
+  known. Whether a page is a map sheet (decision 0035) is still told by the other words alone,
+  because a map's labels are capitals too ("KEC", "BT"): with them counted, 113 of the 143 map
+  texts were no longer maps.
 
 ## Why
 
@@ -31,10 +33,13 @@ On 2026-12-11, 467 texts were `poor` and 18 `bad`. Three causes stood out:
   1/2021). Every one of the abbreviations checked by hand in 6 texts that the rule turns `ok`
   was real ("TD", "HPLC", "PLTU"), or an island's name printed in capitals.
 
-Measured on the 485 poor and bad texts: the first two changes make 84 of them `ok`, and all
-three make 176 `ok` and 7 bad ones `poor`.
+Measured on the 485 poor and bad texts, the first two changes alone make 84 of them `ok`.
+All 8,366 stored texts judged again with this version (2026-12-11); no text got a worse verdict:
 
-All 8,366 stored texts judged again with this version (2026-12-11): RESULTS.
+| | ok | poor | bad | map |
+|---|---:|---:|---:|---:|
+| Before | 7,738 | 467 | 18 | 143 |
+| After | 7,917 | 296 | 10 | 143 |
 
 ## What we gave up
 

@@ -268,6 +268,7 @@ BOUNDARY = Page((" ".join(PROSE), "batas wilayah 105° 30' BT sampai 106° BT", 
     ([mix(40, 0), mix(40, 0), Page((*MARKS, " ".join(JUNK * 6)))], [3], "ok"),      # junk around marks
     ([mix(40, 0), BOUNDARY], [], "ok"),                            # prose with coordinates is judged
     ([mix(14, 7), SHEET, SHEET], [2, 3], "map"),                   # its poor prose does not matter
+    ([mix(40, 0), Page((*MARKS, "SWP IAB LQX Nekan " * 6))], [2], "map"),        # labels in capitals too
 ])
 def test_map_sheets_are_left_out_of_the_judging(pages, maps, verdict):
     # 2026-12-10: 102 of the 112 bad Perpres were border-area spatial plans read as map labels
