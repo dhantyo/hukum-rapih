@@ -186,12 +186,34 @@ def mix(known: int, junk: int) -> Page:
     ([mix(420, 0), mix(0, 20)], set(), "poor", "page 2: under 70% of its words known"),
     ([mix(40, 0), Page(())], {1}, "poor", "page 2: a picture and no text"),
     ([mix(40, 0), Page(())], set(), "ok", None),                        # a blank page with no picture
+    ([mix(40, 0), Page(("31 2.014.901 s.d. 2.029.900",))], {1}, "ok", None),   # numbers are read (pp_20_2019_2)
     ([Page(())], {0}, "bad", "no text read"),
 ])
 def test_a_text_is_judged_by_the_share_of_its_words_that_are_known(pages, pictures, verdict, problem):
     _, got, problems = textstore.judge(pages, pictures, set())
     assert got == verdict
     assert (problem in problems) if problem else problems == []
+
+
+# Indra's dotless i, as the store holds it (perpres_104_2021_5: 6,092 of them)
+DOTLESS = ["Informası", "Penıngkatan", "darı", "Provinsı", "Lokası", "Teknıs", "Fasılitas", "Negerı"]
+
+
+@pytest.mark.parametrize(("ocr", "low"), [(True, []), (False, [2])])
+def test_look_alike_letters_of_an_ocrd_page_are_read_as_the_parser_reads_them(ocr, low):
+    quality, _, _ = textstore.judge([mix(80, 0), Page((" ".join(DOTLESS * 3),), ocr=ocr)], set(), set())
+    assert quality.low_pages == low
+
+
+@pytest.mark.parametrize(("token", "low"), [
+    ("MFN", []), ("KBLI", []),         # 2 to 4 capitals: an abbreviation (UU 1/2021's tariff schedules)
+    ("KBLIX", [2]),                    # 5: a word read wrong ("REPUBUK") is not taken for one
+    ("Mfn", [2]),
+])
+def test_an_abbreviation_in_capitals_counts_as_known(token, low):
+    table = page(*[token, "0302.11", "5%", "NT"] * 25)
+    quality, _, _ = textstore.judge([mix(80, 0), table], set(), set())
+    assert quality.low_pages == low
 
 
 SPANISH = ["contratantes", "acuerdo", "miembros", "entre"]
