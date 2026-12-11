@@ -5,7 +5,7 @@ archive_url: https://archive.org/download/peraturan-indonesia-uu-2023/uu_18_2023
 bpk_url: https://peraturan.bpk.go.id/Download/327037/4.%20Lampiran%20Salinan%20UU%20Nomor%2018%20Tahun%202023%20(802-1245).pdf
 sha256: e08812bb4c2042af4ee54c54107ed89db7798c34dc018863dd15cb8d84291507
 extract_version: 1
-judge_version: 3
+judge_version: 4
 read_on: '2026-12-10'
 pages: 444
 ocr:
@@ -496,21 +496,12 @@ ocr:
     444: [0, 1, 16]
 quality:
   words: 83771
-  known: 0.924
-  low_pages: [161, 162, 165, 179, 180, 181, 201, 202, 203, 204, 206, 213, 214, 215, 218, 222, 224, 228,
-    234, 237]
+  known: 0.962
+  low_pages: [165, 214, 237]
   blank_pages: []
   maps: []
   languages:
     nl: [164]
-    pt: [231]
 verdict: poor
-problems: ['page 161: under 70% of its words known', 'page 162: under 70% of its words known', 'page 165:
-    under 70% of its words known', 'page 179: under 70% of its words known', 'page 180: under 70% of its
-    words known', 'page 181: under 70% of its words known', 'page 201: under 70% of its words known',
-  'page 202: under 70% of its words known', 'page 203: under 70% of its words known', 'page 204: under
-    70% of its words known', 'page 206: under 70% of its words known', 'page 213: under 70% of its words
-    known', 'page 214: under 70% of its words known', 'page 215: under 70% of its words known', 'page
-    218: under 70% of its words known', 'page 222: under 70% of its words known', 'page 224: under 70%
-    of its words known', 'page 228: under 70% of its words known', 'page 234: under 70% of its words known',
-  'page 237: under 70% of its words known']
+problems: ['page 165: under 70% of its words known', 'page 214: under 70% of its words known', 'page 237:
+    under 70% of its words known']
