@@ -9,13 +9,18 @@ judge_version: 4
 read_on: '2026-12-10'
 pages: 318
 quality:
-  words: 63828
+  words: 63857
   known: 0.989
   low_pages: []
-  blank_pages: [17, 21, 89, 95, 219, 295, 301]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 17: a picture and no text', 'page 21: a picture and no text', 'page 89: a picture and
-    no text', 'page 95: a picture and no text', 'page 219: a picture and no text', 'page 295: a picture
-    and no text', 'page 301: a picture and no text']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [17, 21, 89, 95, 219, 295, 301]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

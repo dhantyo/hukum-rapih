@@ -9,11 +9,19 @@ judge_version: 4
 read_on: '2026-12-10'
 pages: 178
 quality:
-  words: 27094
-  known: 0.987
-  low_pages: [137]
+  words: 27092
+  known: 0.988
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 137: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [137]
+  unreadable: []
+  edge_rows:
+    137: [9]
+verdict: ok
+problems: []

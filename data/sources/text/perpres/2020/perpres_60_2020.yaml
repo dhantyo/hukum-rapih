@@ -24,10 +24,17 @@ ocr:
   edge_rows: {}
 quality:
   words: 36148
-  known: 0.93
-  low_pages: [35]
+  known: 0.931
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 35: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [35]
+  read: []
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

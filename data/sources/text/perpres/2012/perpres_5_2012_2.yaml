@@ -9,15 +9,28 @@ judge_version: 4
 read_on: '2026-12-10'
 pages: 466
 quality:
-  words: 96187
-  known: 0.967
-  low_pages: [8, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+  words: 96186
+  known: 0.975
+  low_pages: []
   blank_pages: [1]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [8, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+  unreadable: [1]
+  edge_rows:
+    8: [0]
+    22: [0]
+    23: [0]
+    24: [0]
+    25: [0]
+    26: [0]
+    27: [0]
+    28: [0]
+    29: [0]
+    30: [0]
 verdict: poor
-problems: ['page 8: under 70% of its words known', 'page 22: under 70% of its words known', 'page 23:
-    under 70% of its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its
-    words known', 'page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page
-    28: under 70% of its words known', 'page 29: under 70% of its words known', 'page 30: under 70% of
-    its words known', 'page 1: a picture and no text']
+problems: ['page 1: a picture and no text']

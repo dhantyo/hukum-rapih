@@ -28,10 +28,18 @@ ocr:
     12: [0, 1, 2, 54]
 quality:
   words: 1449
-  known: 0.91
-  low_pages: [6]
+  known: 0.945
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 6: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [6]
+  unreadable: []
+  edge_rows:
+    6: [0, 1, 2, 35]
+verdict: ok
+problems: []

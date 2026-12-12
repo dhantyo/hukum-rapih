@@ -33,11 +33,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 65198
-  known: 0.969
-  low_pages: [360]
+  words: 65186
+  known: 0.97
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 360: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [360]
+  unreadable: []
+  edge_rows:
+    360: [0, 1, 2, 32]
+verdict: ok
+problems: []

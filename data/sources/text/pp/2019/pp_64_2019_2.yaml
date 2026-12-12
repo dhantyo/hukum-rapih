@@ -277,11 +277,19 @@ ocr:
     240: [0, 1, 2, 34, 35]
     241: [0, 1, 2, 21]
 quality:
-  words: 24093
-  known: 0.948
-  low_pages: [173]
+  words: 24099
+  known: 0.95
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 173: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [173]
+  unreadable: []
+  edge_rows:
+    173: [0, 1, 2, 28]
+verdict: ok
+problems: []

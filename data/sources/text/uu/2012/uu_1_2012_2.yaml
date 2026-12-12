@@ -10,17 +10,17 @@ read_on: '2026-12-10'
 pages: 191
 quality:
   words: 24336
-  known: 0.965
-  low_pages: [89, 90, 91, 161, 164, 165, 167, 168, 169, 170, 171, 174, 175, 176, 180, 183, 184, 185, 186]
+  known: 0.987
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 89: under 70% of its words known', 'page 90: under 70% of its words known', 'page 91:
-    under 70% of its words known', 'page 161: under 70% of its words known', 'page 164: under 70% of its
-    words known', 'page 165: under 70% of its words known', 'page 167: under 70% of its words known',
-  'page 168: under 70% of its words known', 'page 169: under 70% of its words known', 'page 170: under
-    70% of its words known', 'page 171: under 70% of its words known', 'page 174: under 70% of its words
-    known', 'page 175: under 70% of its words known', 'page 176: under 70% of its words known', 'page
-    180: under 70% of its words known', 'page 183: under 70% of its words known', 'page 184: under 70%
-    of its words known', 'page 185: under 70% of its words known', 'page 186: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [89, 90, 91, 161, 164, 165, 167, 168, 169, 170, 171, 174, 175, 176, 180, 183, 184, 185, 186]
+  read: []
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

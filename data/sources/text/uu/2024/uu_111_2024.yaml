@@ -25,11 +25,19 @@ ocr:
     9: [0, 1, 2, 29, 30]
     10: [0, 1, 2, 10]
 quality:
-  words: 1246
-  known: 0.964
-  low_pages: [4]
+  words: 1247
+  known: 0.984
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 4: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [4]
+  unreadable: []
+  edge_rows:
+    4: [0, 1, 2, 33]
+verdict: ok
+problems: []

@@ -15,12 +15,22 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2566
-  known: 0.79
-  low_pages: [6, 7, 8, 9]
+  words: 2547
+  known: 0.993
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [79% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
-    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [6, 7, 8, 9]
+  unreadable: []
+  edge_rows:
+    6: [0, 26]
+    7: [30]
+    8: [33]
+    9: [25]
+verdict: ok
+problems: []

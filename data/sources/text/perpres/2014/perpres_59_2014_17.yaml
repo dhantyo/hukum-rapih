@@ -47,40 +47,22 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 105608
-  known: 0.926
-  low_pages: [16, 24, 34, 42, 52, 66, 80, 100, 134, 150, 156, 158, 188, 204, 206, 216, 239, 256, 262,
-    264, 276, 278, 286, 292, 314, 336, 340, 344, 348, 360, 390, 392, 394, 396, 408, 412, 428, 440, 450,
-    454, 464, 468, 490, 496, 516, 518, 534, 536, 546, 558, 610, 612, 614, 622, 642, 648, 650, 654, 662,
-    666, 668, 672]
-  blank_pages: [438, 606]
+  words: 106446
+  known: 0.98
+  low_pages: [239, 256, 286]
+  blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [16, 24, 34, 42, 52, 66, 80, 100, 134, 150, 156, 158, 188, 204, 206, 216, 262, 264, 276, 278,
+    292, 314, 336, 340, 344, 348, 360, 390, 392, 394, 396, 408, 412, 428, 438, 440, 450, 454, 464, 468,
+    490, 496, 516, 518, 534, 536, 546, 558, 606, 610, 612, 614, 622, 642, 648, 650, 654, 662, 666, 668,
+    672]
+  unreadable: [239, 256, 286]
+  edge_rows: {}
 verdict: poor
-problems: ['page 16: under 70% of its words known', 'page 24: under 70% of its words known', 'page 34:
-    under 70% of its words known', 'page 42: under 70% of its words known', 'page 52: under 70% of its
-    words known', 'page 66: under 70% of its words known', 'page 80: under 70% of its words known', 'page
-    100: under 70% of its words known', 'page 134: under 70% of its words known', 'page 150: under 70%
-    of its words known', 'page 156: under 70% of its words known', 'page 158: under 70% of its words known',
-  'page 188: under 70% of its words known', 'page 204: under 70% of its words known', 'page 206: under
-    70% of its words known', 'page 216: under 70% of its words known', 'page 239: under 70% of its words
-    known', 'page 256: under 70% of its words known', 'page 262: under 70% of its words known', 'page
-    264: under 70% of its words known', 'page 276: under 70% of its words known', 'page 278: under 70%
-    of its words known', 'page 286: under 70% of its words known', 'page 292: under 70% of its words known',
-  'page 314: under 70% of its words known', 'page 336: under 70% of its words known', 'page 340: under
-    70% of its words known', 'page 344: under 70% of its words known', 'page 348: under 70% of its words
-    known', 'page 360: under 70% of its words known', 'page 390: under 70% of its words known', 'page
-    392: under 70% of its words known', 'page 394: under 70% of its words known', 'page 396: under 70%
-    of its words known', 'page 408: under 70% of its words known', 'page 412: under 70% of its words known',
-  'page 428: under 70% of its words known', 'page 440: under 70% of its words known', 'page 450: under
-    70% of its words known', 'page 454: under 70% of its words known', 'page 464: under 70% of its words
-    known', 'page 468: under 70% of its words known', 'page 490: under 70% of its words known', 'page
-    496: under 70% of its words known', 'page 516: under 70% of its words known', 'page 518: under 70%
-    of its words known', 'page 534: under 70% of its words known', 'page 536: under 70% of its words known',
-  'page 546: under 70% of its words known', 'page 558: under 70% of its words known', 'page 610: under
-    70% of its words known', 'page 612: under 70% of its words known', 'page 614: under 70% of its words
-    known', 'page 622: under 70% of its words known', 'page 642: under 70% of its words known', 'page
-    648: under 70% of its words known', 'page 650: under 70% of its words known', 'page 654: under 70%
-    of its words known', 'page 662: under 70% of its words known', 'page 666: under 70% of its words known',
-  'page 668: under 70% of its words known', 'page 672: under 70% of its words known', 'page 438: a picture
-    and no text', 'page 606: a picture and no text']
+problems: ['page 239: under 70% of its words known', 'page 256: under 70% of its words known', 'page 286:
+    under 70% of its words known']

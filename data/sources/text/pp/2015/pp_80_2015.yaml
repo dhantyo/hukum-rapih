@@ -18,13 +18,22 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 11615
-  known: 0.957
-  low_pages: [74, 75, 76, 77, 78]
+  words: 11600
+  known: 0.972
+  low_pages: [78]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [74, 75, 76, 77]
+  unreadable: [78]
+  edge_rows:
+    74: [0, 1, 2]
+    75: [0, 1, 2, 30]
+    76: [0, 1, 2, 28]
+    77: [0, 1, 2]
 verdict: poor
-problems: ['page 74: under 70% of its words known', 'page 75: under 70% of its words known', 'page 76:
-    under 70% of its words known', 'page 77: under 70% of its words known', 'page 78: under 70% of its
-    words known']
+problems: ['page 78: under 70% of its words known']

@@ -10,12 +10,17 @@ read_on: '2026-12-10'
 pages: 96
 quality:
   words: 16709
-  known: 0.972
-  low_pages: [89, 90, 91, 92, 93, 94]
+  known: 0.992
+  low_pages: [89]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [90, 91, 92, 93, 94]
+  read: []
+  unreadable: [89]
+  edge_rows: {}
 verdict: poor
-problems: ['page 89: under 70% of its words known', 'page 90: under 70% of its words known', 'page 91:
-    under 70% of its words known', 'page 92: under 70% of its words known', 'page 93: under 70% of its
-    words known', 'page 94: under 70% of its words known']
+problems: ['page 89: under 70% of its words known']

@@ -16,11 +16,17 @@ ocr:
   edge_rows: {}
 quality:
   words: 2417
-  known: 0.747
-  low_pages: [5, 6, 7, 8]
+  known: 0.989
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [75% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
-    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [5, 6, 7, 8]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

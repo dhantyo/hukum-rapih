@@ -15,35 +15,36 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 120072
-  known: 0.941
-  low_pages: [17, 18, 19, 20, 21, 22, 23, 162, 191, 223, 224, 225, 226, 235, 236, 237, 238, 239, 241,
-    242, 243, 244, 245, 250, 251, 252, 253, 254, 255]
+  words: 120060
+  known: 0.945
+  low_pages: [235, 236, 237, 238, 239, 241, 242, 243, 244, 245, 250, 251, 252, 253, 254, 255]
   blank_pages: []
   maps: []
   languages: {}
 checked:
   by: claude-code (reading agents)
   'on': '2026-12-12'
-  same: [16, 24, 26, 29, 32, 33, 35, 102, 104, 113]
-  read: [25, 27, 28, 30]
-  unreadable: [237, 238, 239, 241, 242, 243, 244, 245, 250, 251, 252, 253, 254, 255]
+  same: [16, 18, 20, 21, 22, 24, 26, 29, 32, 33, 35, 102, 104, 113, 162]
+  read: [17, 19, 23, 25, 27, 28, 30, 191, 223, 224, 225, 226]
+  unreadable: [235, 236, 237, 238, 239, 241, 242, 243, 244, 245, 250, 251, 252, 253, 254, 255]
   edge_rows:
+    17: [0, 37]
+    19: [0, 35]
+    23: [0, 36]
     25: [0, 37]
     27: [0, 37]
     28: [0, 38]
     30: [0, 31]
+    191: [0, 18]
+    223: [0, 39]
+    224: [0, 51]
+    225: [0, 43]
+    226: [0, 51]
 verdict: poor
-problems: ['page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19:
-    under 70% of its words known', 'page 20: under 70% of its words known', 'page 21: under 70% of its
-    words known', 'page 22: under 70% of its words known', 'page 23: under 70% of its words known', 'page
-    162: under 70% of its words known', 'page 191: under 70% of its words known', 'page 223: under 70%
-    of its words known', 'page 224: under 70% of its words known', 'page 225: under 70% of its words known',
-  'page 226: under 70% of its words known', 'page 235: under 70% of its words known', 'page 236: under
-    70% of its words known', 'page 237: under 70% of its words known', 'page 238: under 70% of its words
-    known', 'page 239: under 70% of its words known', 'page 241: under 70% of its words known', 'page
-    242: under 70% of its words known', 'page 243: under 70% of its words known', 'page 244: under 70%
-    of its words known', 'page 245: under 70% of its words known', 'page 250: under 70% of its words known',
-  'page 251: under 70% of its words known', 'page 252: under 70% of its words known', 'page 253: under
-    70% of its words known', 'page 254: under 70% of its words known', 'page 255: under 70% of its words
-    known']
+problems: ['page 235: under 70% of its words known', 'page 236: under 70% of its words known', 'page 237:
+    under 70% of its words known', 'page 238: under 70% of its words known', 'page 239: under 70% of its
+    words known', 'page 241: under 70% of its words known', 'page 242: under 70% of its words known',
+  'page 243: under 70% of its words known', 'page 244: under 70% of its words known', 'page 245: under
+    70% of its words known', 'page 250: under 70% of its words known', 'page 251: under 70% of its words
+    known', 'page 252: under 70% of its words known', 'page 253: under 70% of its words known', 'page
+    254: under 70% of its words known', 'page 255: under 70% of its words known']

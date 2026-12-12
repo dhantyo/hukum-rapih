@@ -23,11 +23,19 @@ ocr:
     7: [38, 39]
     8: [0, 1, 2, 31]
 quality:
-  words: 977
-  known: 0.958
-  low_pages: [3]
+  words: 978
+  known: 0.988
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 3: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [3]
+  unreadable: []
+  edge_rows:
+    3: [0, 1, 2, 37]
+verdict: ok
+problems: []

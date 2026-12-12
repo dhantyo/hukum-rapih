@@ -183,13 +183,23 @@ ocr:
     159: [26, 27]
     160: [18]
 quality:
-  words: 30413
-  known: 0.947
-  low_pages: [16, 18, 19, 37, 60, 78, 79]
+  words: 30478
+  known: 0.952
+  low_pages: [16, 18, 37]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [19, 60, 78, 79]
+  unreadable: [16, 18, 37]
+  edge_rows:
+    19: [0, 1, 2, 42]
+    60: [0, 1, 2, 32]
+    78: [0, 1, 2, 25]
+    79: [0, 1, 2, 23]
 verdict: poor
-problems: ['page 16: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19:
-    under 70% of its words known', 'page 37: under 70% of its words known', 'page 60: under 70% of its
-    words known', 'page 78: under 70% of its words known', 'page 79: under 70% of its words known']
+problems: ['page 16: under 70% of its words known', 'page 18: under 70% of its words known', 'page 37:
+    under 70% of its words known']

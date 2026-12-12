@@ -47,6 +47,15 @@ quality:
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [220, 221, 222, 223, 224, 225, 240, 299, 305, 337, 338, 339, 340, 341, 342, 343, 344, 345,
+    346, 347, 348, 349, 350, 360, 363, 364, 409, 410, 411, 412, 414, 415, 431, 432, 433, 434, 435, 437,
+    445, 492, 494, 496, 497, 498, 499]
+  edge_rows: {}
 verdict: poor
 problems: ['page 220: under 70% of its words known', 'page 221: under 70% of its words known', 'page 222:
     under 70% of its words known', 'page 223: under 70% of its words known', 'page 224: under 70% of its

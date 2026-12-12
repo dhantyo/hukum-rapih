@@ -21,11 +21,18 @@ quality:
   words: 21120
   known: 0.992
   low_pages: []
-  blank_pages: [89]
+  blank_pages: []
   maps: []
   languages:
     fr: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
     es: [59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72]
     zh: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
-verdict: poor
-problems: ['page 89: a picture and no text']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [89]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

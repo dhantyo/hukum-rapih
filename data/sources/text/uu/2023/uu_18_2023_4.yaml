@@ -496,12 +496,21 @@ ocr:
     444: [0, 1, 16]
 quality:
   words: 83771
-  known: 0.962
-  low_pages: [165, 214, 237]
+  known: 0.964
+  low_pages: []
   blank_pages: []
   maps: []
   languages:
     nl: [164]
-verdict: poor
-problems: ['page 165: under 70% of its words known', 'page 214: under 70% of its words known', 'page 237:
-    under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [165, 214, 237]
+  unreadable: []
+  edge_rows:
+    165: [0, 1, 2, 11]
+    214: [0, 1, 2, 54]
+    237: [0, 1, 2, 49]
+verdict: ok
+problems: []

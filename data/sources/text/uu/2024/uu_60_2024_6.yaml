@@ -35,12 +35,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 50871
-  known: 0.926
-  low_pages: [432]
+  words: 50866
+  known: 0.927
+  low_pages: []
   blank_pages: []
   maps: []
   languages:
     fr: [342]
-verdict: poor
-problems: ['page 432: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [432]
+  unreadable: []
+  edge_rows:
+    432: [0, 1, 2, 44]
+verdict: ok
+problems: []

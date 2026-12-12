@@ -24,14 +24,21 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 26182
-  known: 0.934
-  low_pages: [16, 39, 51, 201, 202, 203, 204, 205]
+  words: 26172
+  known: 0.936
+  low_pages: [39, 51, 201, 202, 203, 204, 205]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [16]
+  unreadable: [39, 51, 201, 202, 203, 204, 205]
+  edge_rows:
+    16: [0, 1, 2, 27]
 verdict: poor
-problems: ['page 16: under 70% of its words known', 'page 39: under 70% of its words known', 'page 51:
-    under 70% of its words known', 'page 201: under 70% of its words known', 'page 202: under 70% of its
-    words known', 'page 203: under 70% of its words known', 'page 204: under 70% of its words known',
-  'page 205: under 70% of its words known']
+problems: ['page 39: under 70% of its words known', 'page 51: under 70% of its words known', 'page 201:
+    under 70% of its words known', 'page 202: under 70% of its words known', 'page 203: under 70% of its
+    words known', 'page 204: under 70% of its words known', 'page 205: under 70% of its words known']

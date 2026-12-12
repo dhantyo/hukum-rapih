@@ -122,11 +122,19 @@ ocr:
     100: [0, 1, 2, 42, 43]
     101: [0, 1, 20]
 quality:
-  words: 10734
-  known: 0.971
-  low_pages: [15]
+  words: 10737
+  known: 0.973
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 15: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [15]
+  unreadable: []
+  edge_rows:
+    15: [0, 1, 2]
+verdict: ok
+problems: []

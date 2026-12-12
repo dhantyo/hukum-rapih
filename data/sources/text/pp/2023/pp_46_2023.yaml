@@ -402,18 +402,28 @@ ocr:
     354: [0, 1, 2, 39]
     355: [0, 1, 2, 23]
 quality:
-  words: 57294
-  known: 0.94
-  low_pages: [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 110, 111, 116, 120, 121, 123, 124]
+  words: 57302
+  known: 0.96
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29:
-    under 70% of its words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its
-    words known', 'page 32: under 70% of its words known', 'page 33: under 70% of its words known', 'page
-    34: under 70% of its words known', 'page 35: under 70% of its words known', 'page 36: under 70% of
-    its words known', 'page 37: under 70% of its words known', 'page 110: under 70% of its words known',
-  'page 111: under 70% of its words known', 'page 116: under 70% of its words known', 'page 120: under
-    70% of its words known', 'page 121: under 70% of its words known', 'page 123: under 70% of its words
-    known', 'page 124: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [28, 29, 31, 36, 37, 120, 123, 124]
+  read: [27, 30, 32, 33, 34, 35, 110, 111, 116, 121]
+  unreadable: []
+  edge_rows:
+    27: [0, 1, 2, 45]
+    30: [0, 1, 2]
+    32: [0, 1, 2]
+    33: [0, 1, 2]
+    34: [0, 1, 2]
+    35: [0, 1, 2]
+    110: [0, 1, 2, 45]
+    111: [0, 1, 2, 45]
+    116: [0, 1, 2, 45]
+    121: [0, 1, 2, 45]
+verdict: ok
+problems: []

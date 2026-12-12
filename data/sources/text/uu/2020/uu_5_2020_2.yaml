@@ -18,12 +18,21 @@ ocr:
   edge_rows: {}
 quality:
   words: 16262
-  known: 0.914
-  low_pages: [49, 50]
+  known: 0.924
+  low_pages: []
   blank_pages: []
   maps: []
   languages:
     de: [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74,
       75, 76]
-verdict: poor
-problems: ['page 49: under 70% of its words known', 'page 50: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [49, 50]
+  unreadable: []
+  edge_rows:
+    49: [23]
+    50: [26]
+verdict: ok
+problems: []

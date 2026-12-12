@@ -15,9 +15,9 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 964
-  known: 0.95
-  low_pages: [7]
+  words: 961
+  known: 0.99
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
@@ -25,9 +25,10 @@ checked:
   by: claude-code (reading agents)
   'on': '2026-12-12'
   same: [8]
-  read: [9]
+  read: [7, 9]
   unreadable: []
   edge_rows:
+    7: [0, 1, 2]
     9: [0, 1, 2]
-verdict: poor
-problems: ['page 7: under 70% of its words known']
+verdict: ok
+problems: []

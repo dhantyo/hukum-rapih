@@ -22,5 +22,12 @@ quality:
   blank_pages: []
   maps: [5, 6, 9, 10, 11, 12, 13, 15, 16, 18, 23, 24, 25, 29, 30, 32, 35, 36, 41, 42, 44, 45, 48]
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [22]
+  edge_rows: {}
 verdict: poor
 problems: [81% of the words are known, 'page 22: under 70% of its words known']

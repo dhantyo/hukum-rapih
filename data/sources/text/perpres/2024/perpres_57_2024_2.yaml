@@ -628,5 +628,12 @@ quality:
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [426, 434]
+  edge_rows: {}
 verdict: poor
 problems: ['page 426: under 70% of its words known', 'page 434: under 70% of its words known']

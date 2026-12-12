@@ -12,8 +12,16 @@ quality:
   words: 35251
   known: 1.0
   low_pages: []
-  blank_pages: [212]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 212: a picture and no text']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [212]
+  unreadable: []
+  edge_rows:
+    212: [0, 1]
+verdict: ok
+problems: []

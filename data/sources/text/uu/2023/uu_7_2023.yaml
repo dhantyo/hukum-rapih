@@ -59,12 +59,19 @@ ocr:
     41: [0, 1, 2, 38]
     42: [0, 1, 2, 34]
 quality:
-  words: 5480
-  known: 0.971
-  low_pages: [37, 38, 39]
+  words: 5477
+  known: 0.993
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 37: under 70% of its words known', 'page 38: under 70% of its words known', 'page 39:
-    under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [38, 39]
+  read: [37]
+  unreadable: []
+  edge_rows:
+    37: [0, 1, 36]
+verdict: ok
+problems: []

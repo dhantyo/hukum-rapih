@@ -51,12 +51,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 81592
+  words: 81588
   known: 0.986
-  low_pages: [20, 36, 41]
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 20: under 70% of its words known', 'page 36: under 70% of its words known', 'page 41:
-    under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [20, 36]
+  read: [41]
+  unreadable: []
+  edge_rows:
+    41: [0, 1, 2, 30]
+verdict: ok
+problems: []

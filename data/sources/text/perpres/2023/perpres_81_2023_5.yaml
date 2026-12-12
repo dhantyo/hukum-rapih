@@ -46,6 +46,13 @@ quality:
   blank_pages: [245, 289, 302]
   maps: [4]
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [245, 289, 302]
+  edge_rows: {}
 verdict: poor
 problems: ['page 245: a picture and no text', 'page 289: a picture and no text', 'page 302: a picture
     and no text']

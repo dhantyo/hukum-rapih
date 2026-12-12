@@ -22,8 +22,15 @@ quality:
   words: 18168
   known: 0.974
   low_pages: []
-  blank_pages: [37]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 37: a picture and no text']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [37]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

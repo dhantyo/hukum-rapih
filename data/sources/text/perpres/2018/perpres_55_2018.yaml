@@ -18,11 +18,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 13761
-  known: 0.911
-  low_pages: [29, 30]
+  words: 13764
+  known: 0.919
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 29: under 70% of its words known', 'page 30: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [29, 30]
+  unreadable: []
+  edge_rows:
+    29: [0, 1, 2]
+    30: [0, 1, 2]
+verdict: ok
+problems: []

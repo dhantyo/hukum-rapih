@@ -50,9 +50,9 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 113287
+  words: 113282
   known: 0.951
-  low_pages: [618]
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
@@ -60,7 +60,7 @@ checked:
   by: claude-code (reading agents)
   'on': '2026-12-12'
   same: []
-  read: [243, 460, 494, 570, 607, 652, 661, 665, 666]
+  read: [243, 460, 494, 570, 607, 618, 652, 661, 665, 666]
   unreadable: []
   edge_rows:
     243: [0, 1, 2, 5]
@@ -68,9 +68,10 @@ checked:
     494: [0, 1, 2, 6]
     570: [0, 1, 2, 6]
     607: [0, 1, 2, 9]
+    618: [0, 1, 2, 7]
     652: [0, 1, 2, 7]
     661: [0, 1, 2, 7]
     665: [0, 1, 2, 5]
     666: [0, 1, 2, 7]
-verdict: poor
-problems: ['page 618: under 70% of its words known']
+verdict: ok
+problems: []
