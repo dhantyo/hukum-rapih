@@ -27,6 +27,13 @@ quality:
   blank_pages: [3, 70, 101, 104, 117, 124, 135, 141]
   maps: [11, 14, 16, 17, 18, 27, 28, 29, 31, 32, 75, 76, 80, 87, 88, 102, 105, 113, 121, 139]
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [3, 70, 101, 104, 117, 124, 135, 141]
+  edge_rows: {}
 verdict: poor
 problems: ['page 3: a picture and no text', 'page 70: a picture and no text', 'page 101: a picture and
     no text', 'page 104: a picture and no text', 'page 117: a picture and no text', 'page 124: a picture

@@ -15,13 +15,18 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2343
-  known: 0.784
-  low_pages: [7, 8, 9, 10, 11, 12]
+  words: 2342
+  known: 0.967
+  low_pages: [12]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [7, 10]
+  read: [8, 9, 11]
+  unreadable: [12]
+  edge_rows: {}
 verdict: poor
-problems: [78% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
-    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
-    11: under 70% of its words known', 'page 12: under 70% of its words known']
+problems: ['page 12: under 70% of its words known']

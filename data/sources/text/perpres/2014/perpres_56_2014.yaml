@@ -22,6 +22,13 @@ quality:
   blank_pages: [9, 43]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [9]
+  edge_rows: {}
 verdict: poor
 problems: [89% of the words are known, 'page 14: under 70% of its words known', 'page 9: a picture and
     no text', 'page 43: a picture and no text']

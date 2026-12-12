@@ -30,17 +30,33 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 50239
-  known: 0.923
-  low_pages: [169, 170, 171, 172, 173, 174, 175, 176, 254, 255, 256, 257, 258, 259, 292, 298]
+  words: 50164
+  known: 0.934
+  low_pages: [292]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [169, 170, 171, 172, 173, 174, 175, 176, 254, 255, 256, 257, 258, 259, 298]
+  unreadable: [292]
+  edge_rows:
+    169: [0, 1, 2, 28]
+    170: [0, 1, 2, 28]
+    171: [0, 1, 2, 28]
+    172: [0, 1, 2, 28]
+    173: [0, 1, 2, 28]
+    174: [0, 1, 2, 27]
+    175: [0, 1, 2, 26]
+    176: [0, 1, 2, 28]
+    254: [0, 1, 2, 28]
+    255: [0, 1, 2, 28]
+    256: [0, 1, 2, 28]
+    257: [0, 1, 2, 28]
+    258: [0, 1, 2, 8]
+    259: [0, 1, 2, 8]
+    298: [0, 1, 2, 8]
 verdict: poor
-problems: ['page 169: under 70% of its words known', 'page 170: under 70% of its words known', 'page 171:
-    under 70% of its words known', 'page 172: under 70% of its words known', 'page 173: under 70% of its
-    words known', 'page 174: under 70% of its words known', 'page 175: under 70% of its words known',
-  'page 176: under 70% of its words known', 'page 254: under 70% of its words known', 'page 255: under
-    70% of its words known', 'page 256: under 70% of its words known', 'page 257: under 70% of its words
-    known', 'page 258: under 70% of its words known', 'page 259: under 70% of its words known', 'page
-    292: under 70% of its words known', 'page 298: under 70% of its words known']
+problems: ['page 292: under 70% of its words known']

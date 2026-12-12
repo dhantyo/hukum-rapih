@@ -147,12 +147,19 @@ ocr:
     121: [0, 1, 2, 25, 26]
     122: [0, 1, 2, 25]
 quality:
-  words: 20767
-  known: 0.958
-  low_pages: [16, 26, 27, 28]
+  words: 20768
+  known: 0.97
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 16: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:
-    under 70% of its words known', 'page 28: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [26, 27, 28]
+  read: [16]
+  unreadable: []
+  edge_rows:
+    16: [0, 1, 2, 37]
+verdict: ok
+problems: []

@@ -25,6 +25,13 @@ quality:
     69, 70, 72, 73, 74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 88, 89]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [28, 78]
+  edge_rows: {}
 verdict: poor
 problems: [79% of the words are known, 'page 4: under 70% of its words known', 'page 71: under 70% of
     its words known', 'page 8: a picture and no text', 'page 18: a picture and no text', 'page 19: a picture

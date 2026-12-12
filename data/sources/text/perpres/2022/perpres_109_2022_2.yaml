@@ -15,12 +15,18 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2526
+  words: 2532
   known: 0.99
   low_pages: []
-  blank_pages: [1, 7, 13]
+  blank_pages: [7, 13]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [1]
+  unreadable: [7, 13]
+  edge_rows: {}
 verdict: poor
-problems: ['page 1: a picture and no text', 'page 7: a picture and no text', 'page 13: a picture and no
-    text']
+problems: ['page 7: a picture and no text', 'page 13: a picture and no text']

@@ -17,12 +17,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1337
-  known: 0.875
-  low_pages: [9, 10]
+  words: 1327
+  known: 0.922
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [88% of the words are known, 'page 9: under 70% of its words known', 'page 10: under 70% of
-    its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [9, 10]
+  unreadable: []
+  edge_rows:
+    9: [0, 1, 2, 28]
+    10: [0, 1, 2, 27]
+verdict: ok
+problems: []

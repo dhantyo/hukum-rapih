@@ -15,23 +15,47 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 196883
-  known: 0.953
-  low_pages: [49, 50, 51, 52, 120, 121, 122, 123, 124, 191, 192, 193, 194, 195, 232, 233, 343, 344, 409,
-    410, 411, 507, 597, 598, 599, 600, 601, 602]
+  words: 196850
+  known: 0.969
+  low_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 49: under 70% of its words known', 'page 50: under 70% of its words known', 'page 51:
-    under 70% of its words known', 'page 52: under 70% of its words known', 'page 120: under 70% of its
-    words known', 'page 121: under 70% of its words known', 'page 122: under 70% of its words known',
-  'page 123: under 70% of its words known', 'page 124: under 70% of its words known', 'page 191: under
-    70% of its words known', 'page 192: under 70% of its words known', 'page 193: under 70% of its words
-    known', 'page 194: under 70% of its words known', 'page 195: under 70% of its words known', 'page
-    232: under 70% of its words known', 'page 233: under 70% of its words known', 'page 343: under 70%
-    of its words known', 'page 344: under 70% of its words known', 'page 409: under 70% of its words known',
-  'page 410: under 70% of its words known', 'page 411: under 70% of its words known', 'page 507: under
-    70% of its words known', 'page 597: under 70% of its words known', 'page 598: under 70% of its words
-    known', 'page 599: under 70% of its words known', 'page 600: under 70% of its words known', 'page
-    601: under 70% of its words known', 'page 602: under 70% of its words known']
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [49, 50, 51, 52, 120, 121, 122, 123, 124, 191, 192, 193, 194, 195, 232, 233, 343, 344, 409, 410,
+    411, 507, 597, 598, 599, 600, 601, 602]
+  unreadable: []
+  edge_rows:
+    49: [0, 1, 2]
+    50: [0, 1, 2]
+    51: [0, 1, 2]
+    52: [0, 1, 2]
+    120: [0, 1, 2]
+    121: [0, 1, 2]
+    122: [0, 1, 2]
+    123: [0, 1, 2]
+    124: [0, 1, 2]
+    191: [0, 1, 2]
+    192: [0, 1, 2]
+    193: [0, 1, 2]
+    194: [0, 1, 2]
+    195: [0, 1, 2]
+    232: [0, 1, 2]
+    233: [0, 1, 2]
+    343: [0, 1, 2]
+    344: [0, 1, 2]
+    409: [0, 1, 2]
+    410: [0, 1, 2]
+    411: [0, 1, 2]
+    507: [0, 1, 2]
+    597: [0, 1, 2]
+    598: [0, 1, 2]
+    599: [0, 1, 2]
+    600: [0, 1, 2]
+    601: [0, 1, 2]
+    602: [0, 1, 2]
+verdict: ok
+problems: []

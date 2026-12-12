@@ -36,6 +36,13 @@ quality:
     242, 243, 247, 248, 251, 252, 255, 256, 259, 262, 263, 266, 267, 268, 271, 272, 273]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [103, 164]
+  edge_rows: {}
 verdict: poor
 problems: [82% of the words are known, 'page 31: a picture and no text', 'page 42: a picture and no text',
   'page 53: a picture and no text', 'page 84: a picture and no text', 'page 85: a picture and no text',

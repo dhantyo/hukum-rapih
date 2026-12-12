@@ -25,5 +25,12 @@ quality:
   blank_pages: [25]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [25]
+  edge_rows: {}
 verdict: poor
 problems: ['page 25: a picture and no text']

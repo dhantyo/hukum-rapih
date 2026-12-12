@@ -153,19 +153,27 @@ ocr:
     127: [0, 1, 2, 29]
     128: [0, 1, 2, 19]
 quality:
-  words: 10058
-  known: 0.491
+  words: 10056
+  known: 0.496
   low_pages: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
     28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
     54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78,
     79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102,
-    103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122,
-    123, 124, 125, 126, 127]
+    103, 104, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123,
+    124, 125, 126, 127]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [105]
+  unreadable: []
+  edge_rows:
+    105: [0, 1, 2, 19]
 verdict: bad
-problems: [49% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
+problems: [50% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
     words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
     8: under 70% of its words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its
     words known', 'page 11: under 70% of its words known', 'page 12: under 70% of its words known', 'page
@@ -205,14 +213,13 @@ problems: [49% of the words are known, 'page 4: under 70% of its words known', '
     of its words known', 'page 97: under 70% of its words known', 'page 98: under 70% of its words known',
   'page 99: under 70% of its words known', 'page 100: under 70% of its words known', 'page 101: under
     70% of its words known', 'page 102: under 70% of its words known', 'page 103: under 70% of its words
-    known', 'page 104: under 70% of its words known', 'page 105: under 70% of its words known', 'page
-    106: under 70% of its words known', 'page 107: under 70% of its words known', 'page 108: under 70%
-    of its words known', 'page 109: under 70% of its words known', 'page 110: under 70% of its words known',
-  'page 111: under 70% of its words known', 'page 112: under 70% of its words known', 'page 113: under
-    70% of its words known', 'page 114: under 70% of its words known', 'page 115: under 70% of its words
-    known', 'page 116: under 70% of its words known', 'page 117: under 70% of its words known', 'page
-    118: under 70% of its words known', 'page 119: under 70% of its words known', 'page 120: under 70%
-    of its words known', 'page 121: under 70% of its words known', 'page 122: under 70% of its words known',
-  'page 123: under 70% of its words known', 'page 124: under 70% of its words known', 'page 125: under
-    70% of its words known', 'page 126: under 70% of its words known', 'page 127: under 70% of its words
-    known']
+    known', 'page 104: under 70% of its words known', 'page 106: under 70% of its words known', 'page
+    107: under 70% of its words known', 'page 108: under 70% of its words known', 'page 109: under 70%
+    of its words known', 'page 110: under 70% of its words known', 'page 111: under 70% of its words known',
+  'page 112: under 70% of its words known', 'page 113: under 70% of its words known', 'page 114: under
+    70% of its words known', 'page 115: under 70% of its words known', 'page 116: under 70% of its words
+    known', 'page 117: under 70% of its words known', 'page 118: under 70% of its words known', 'page
+    119: under 70% of its words known', 'page 120: under 70% of its words known', 'page 121: under 70%
+    of its words known', 'page 122: under 70% of its words known', 'page 123: under 70% of its words known',
+  'page 124: under 70% of its words known', 'page 125: under 70% of its words known', 'page 126: under
+    70% of its words known', 'page 127: under 70% of its words known']

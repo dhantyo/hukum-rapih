@@ -10,13 +10,23 @@ read_on: '2026-12-10'
 pages: 82
 quality:
   words: 6710
-  known: 0.865
-  low_pages: [16, 17, 18, 20, 22]
+  known: 0.885
+  low_pages: []
   blank_pages: []
   maps: []
   languages:
     pt: [21]
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [16, 17, 18, 20, 22]
+  unreadable: []
+  edge_rows:
+    16: [0, 1, 2]
+    17: [0, 1, 2]
+    18: [0, 1, 2]
+    20: [0, 1, 2]
+    22: [0, 1, 2]
 verdict: poor
-problems: [86% of the words are known, 'page 16: under 70% of its words known', 'page 17: under 70% of
-    its words known', 'page 18: under 70% of its words known', 'page 20: under 70% of its words known',
-  'page 22: under 70% of its words known']
+problems: [88% of the words are known]

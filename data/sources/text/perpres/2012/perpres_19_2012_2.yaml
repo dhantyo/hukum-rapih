@@ -17,16 +17,18 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 16706
-  known: 0.796
-  low_pages: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+  words: 16713
+  known: 0.966
+  low_pages: [29]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 33, 34, 35]
+  unreadable: [29]
+  edge_rows: {}
 verdict: poor
-problems: [80% of the words are known, 'page 22: under 70% of its words known', 'page 23: under 70% of
-    its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
-  'page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page 28: under 70%
-    of its words known', 'page 29: under 70% of its words known', 'page 30: under 70% of its words known',
-  'page 31: under 70% of its words known', 'page 32: under 70% of its words known', 'page 33: under 70%
-    of its words known', 'page 34: under 70% of its words known', 'page 35: under 70% of its words known']
+problems: ['page 29: under 70% of its words known']

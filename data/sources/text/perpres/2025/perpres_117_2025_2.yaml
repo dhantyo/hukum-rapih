@@ -423,6 +423,16 @@ quality:
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [56, 78, 103, 108, 124, 137, 160, 161, 162, 163, 174, 184, 186, 188, 195, 196, 208, 209,
+    213, 221, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 238, 239, 240, 241, 242, 243, 248, 249,
+    250, 252, 255, 256, 257, 258, 260, 262, 265, 266, 267, 268, 269, 270, 272, 275, 276, 281, 282, 283,
+    284, 285, 286, 303]
+  edge_rows: {}
 verdict: poor
 problems: [87% of the words are known, 'page 56: under 70% of its words known', 'page 78: under 70% of
     its words known', 'page 103: under 70% of its words known', 'page 108: under 70% of its words known',

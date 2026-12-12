@@ -28,6 +28,14 @@ quality:
     133, 134, 135, 138, 139, 140, 141, 142]
   maps: [14, 16, 27, 28, 29, 31, 39, 54, 60, 90, 92, 100, 105, 114, 124, 129]
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: []
+  unreadable: [3, 6, 48, 71, 73, 80, 83, 84, 85, 86, 93, 102, 104, 106, 111, 115, 117, 118, 125, 131,
+    133, 134, 135, 138, 139, 140, 141, 142]
+  edge_rows: {}
 verdict: poor
 problems: [86% of the words are known, 'page 3: a picture and no text', 'page 6: a picture and no text',
   'page 48: a picture and no text', 'page 71: a picture and no text', 'page 73: a picture and no text',
