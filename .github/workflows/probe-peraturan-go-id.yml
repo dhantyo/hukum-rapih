@@ -11,6 +11,9 @@ on:
       sample:
         description: "PDFs to download and inspect"
         default: "20"
+      laws:
+        description: "Instead: regulation ids (perpres_32_2015,...) whose every PDF to download and measure"
+        default: ""
 
 permissions:
   contents: read
@@ -30,7 +33,8 @@ jobs:
         timeout-minutes: 85
         env:
           SAMPLE: ${{ inputs.sample }}
-        run: uv run --with socksio python scripts/probe_peraturan_go_id.py --sample "$SAMPLE" --out "$RUNNER_TEMP/probe"
+          LAWS: ${{ inputs.laws }}
+        run: uv run --with socksio python scripts/probe_peraturan_go_id.py --sample "$SAMPLE" ${LAWS:+--laws "$LAWS"} --out "$RUNNER_TEMP/probe"
       - name: Report
         if: always()
         run: cat "$RUNNER_TEMP/probe/report.md" >> "$GITHUB_STEP_SUMMARY" || echo "No report written." >> "$GITHUB_STEP_SUMMARY"

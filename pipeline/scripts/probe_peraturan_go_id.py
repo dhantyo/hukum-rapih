@@ -3,6 +3,11 @@ free Indonesian proxies reach it, how complete its listing is against our record
 its PDFs carry a text layer.
 
     uv run --with socksio python scripts/probe_peraturan_go_id.py [--sample N] [--out DIR]
+    uv run --with socksio python scripts/probe_peraturan_go_id.py --laws perpres_32_2015,... [--out DIR]
+
+``--laws`` skips the listing walk: it downloads every PDF each regulation's page links, keeps
+them in DIR/pdfs for the run's artifact, and reports how sharp their pages are (the pixels of
+the largest picture on a page), to find sharper copies of BPK's shrunken scans.
 
 peraturan.go.id answers Indonesian IPs only (docs/sources.md). The proxies and their safeguards
 are those of the typed-pdfs command (src/hukum_rapih/sources/proxies.py); each stage has a time
@@ -76,6 +81,43 @@ def text_layer(pdf: bytes) -> tuple[int, float]:
     return doc.page_count, chars / max(doc.page_count, 1)
 
 
+def sharpness(pdf: bytes) -> tuple[int, int]:
+    """Pages, and the median over pages of the long side in pixels of the page's largest picture
+    (0 for a page without one)."""
+    import pymupdf
+
+    doc = pymupdf.open(stream=pdf, filetype="pdf")
+    sides = sorted(max((max(i[2], i[3]) for i in page.get_images(full=True)), default=0) for page in doc)
+    return doc.page_count, sides[len(sides) // 2] if sides else 0
+
+
+def law_pdfs(client: Rotating, laws: list[str], out: Path) -> list[dict]:
+    """Every PDF the page of each regulation in ``laws`` links, saved in ``out``, with its pages,
+    text layer and sharpness."""
+    rows, until = [], time.monotonic() + 3 * STAGE_MINUTES * 60
+    for law in laws:
+        if time.monotonic() > until:
+            break
+        jenis, nomor, tahun = law.split("_")
+        r = get(client, f"/id/{jenis}-no-{nomor}-tahun-{tahun}")
+        if r is None:
+            rows.append({"id": law, "pdf": "not reached"})
+            continue
+        links = sorted(set(re.findall(r'href="(/files/[^"]+\.pdf)"', r.text, re.IGNORECASE)))
+        if not links:
+            rows.append({"id": law, "pdf": "no PDF link"})
+        for link in links:
+            got = get(client, link)
+            if got is None or not got.content.startswith(b"%PDF"):
+                rows.append({"id": law, "pdf": link, "pages": "download failed"})
+                continue
+            (out / link.rsplit("/", 1)[1]).write_bytes(got.content)
+            pages, side = sharpness(got.content)
+            rows.append({"id": law, "pdf": link, "pages": pages, "chars_per_page": round(text_layer(got.content)[1]),
+                         "picture_px": side, "sha256": hashlib.sha256(got.content).hexdigest()})
+    return rows
+
+
 def sample_pdfs(client: Rotating, records: dict[str, dict], ids: list[str]) -> list[dict]:
     hashes, rows, until = known_hashes(), [], time.monotonic() + STAGE_MINUTES * 60
     for law in ids:
@@ -131,6 +173,21 @@ def main(argv: list[str]) -> int:
         return 1
 
     client = Rotating(route)
+    if "--laws" in argv:
+        pdfs = out / "pdfs"
+        pdfs.mkdir(exist_ok=True)
+        try:
+            rows = law_pdfs(client, argv[argv.index("--laws") + 1].split(","), pdfs)
+        except Blocked as e:
+            rows = []
+            lines.append(f"Stopped: the site refused us ({e}).")
+        report["laws"] = rows
+        lines += ["| Regulation | PDF | Pages | Text chars per page | Picture long side (px, median) |",
+                  "|---|---|---:|---:|---:|"]
+        lines += [f"| {r['id']} | {r['pdf']} | {r.get('pages', '')} | {r.get('chars_per_page', '')} | "
+                  f"{r.get('picture_px', '')} |" for r in rows]
+        write()
+        return 0
     try:
         lines += ["| Type | On the site | Ours | Both | Only the site | Only ours | Pages read | Walk complete |",
                   "|---|---:|---:|---:|---:|---:|---:|---|"]
