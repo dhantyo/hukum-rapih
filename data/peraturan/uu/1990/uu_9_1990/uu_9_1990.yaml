@@ -22,14 +22,7 @@ relationships:
   - uu_10_2009
   enacts: []
   enacted_by: []
-versions:
-- id: uu_9_1990_1990
-  kind: asli
-  source: official
-  date: null
-  date_basis: tanggal_penetapan
-  text: uu_9_1990_1990.txt
-  pasal_count: 16
+versions: []
 pdf_sha256: 610da871ab9c84e616c6b5651b601fd0e91e05f807cd542ace1d6025b140924b
 tanggal_pengundangan: '1990-10-18'
 tanggal_berlaku: '1990-10-18'
@@ -57,14 +50,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38598/uu-no-10-tahun-2009
       note: null
 uji_materi: null
-reparse_error: 'v21: new text has 1 pasal, stored text 16'
-recheck: 'missed heading in penjelasan 4; watermark 6; closing: no date of signing'
-relations:
-- mod: textualMod
-  type: repeal
-  target: uu_6_1956
-  citation: Undang-undang Nomor 6 Tahun 1956
-  at: Pasal 16
-  evidence:
-  - body
-  confidence: clean
