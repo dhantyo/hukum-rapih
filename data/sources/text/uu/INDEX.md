@@ -1,11 +1,10 @@
 # UU: stored texts
 
-2,053 of 2,053 files read: ✅ 2,003 · 🟡 48 · 🔴 2 · 🗺️ 0 · ⛔ 0.
+2,053 of 2,053 files read: ✅ 2,037 · 🟡 15 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (50)
+## To read again (16)
 
-- 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 49.1%: 49% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.7%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.2%: 78% of the words are known; page 2: under 70% of its words known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 16: under 7
 - 🟡 [uu_23_1968](1968/uu_23_1968.txt) · 2 pages · 78.3%: 78% of the words are known
@@ -13,48 +12,15 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_3_2022_2](2022/uu_3_2022_2.txt) · 1 pages · 84.1%: 84% of the words are known
 - 🟡 [uu_39_1947](1947/uu_39_1947.txt) · 3 pages · 85.9%: 86% of the words are known
 - 🟡 [uu_9_1957_2](1957/uu_9_1957_2.txt) · 1 pages · 87.5%: 88% of the words are known
-- 🟡 [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 88.8%: 89% of the words are known; page 6: under 70% of its words known
 - 🟡 [uu_7_2017_6](2017/uu_7_2017_6.txt) · 18 pages · 89.2%: 89% of the words are known
 - 🟡 [uu_40_1947](1947/uu_40_1947.txt) · 3 pages · 89.6%: 90% of the words are known
 - 🟡 [uu_3_2021_3](2021/uu_3_2021_3.txt) · 512 pages · 90.0%: page 220: under 70% of its words known; page 221: under 70% of its words known; page 222: under 70% of its words known; page 223: under 70% of its words known; 
-- 🟡 [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 91.4%: page 49: under 70% of its words known; page 50: under 70% of its words known
-- 🟡 [uu_7_2017_5](2017/uu_7_2017_5.txt) · 32 pages · 91.6%: page 17: under 70% of its words known
-- 🟡 [uu_7_2017_4](2017/uu_7_2017_4.txt) · 32 pages · 92.4%: page 17: under 70% of its words known
-- 🟡 [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 92.6%: page 432: under 70% of its words known
-- 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.4%: page 16: under 70% of its words known; page 39: under 70% of its words known; page 51: under 70% of its words known; page 201: under 70% of its words known; pag
-- 🟡 [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 93.4%: page 42: under 70% of its words known; page 43: under 70% of its words known; page 44: under 70% of its words known; page 45: under 70% of its words known; page
-- 🟡 [uu_21_2012](2012/uu_21_2012.txt) · 26 pages · 93.5%: page 19: under 70% of its words known; page 20: under 70% of its words known
-- 🟡 [uu_1_2021_4](2021/uu_1_2021_4.txt) · 928 pages · 93.6%: page 41: under 70% of its words known; page 42: under 70% of its words known; page 43: under 70% of its words known; page 45: under 70% of its words known; page
-- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.3%: page 190: under 70% of its words known; page 376: under 70% of its words known; page 392: under 70% of its words known
-- 🟡 [uu_8_2013](2013/uu_8_2013.txt) · 28 pages · 94.4%: page 6: under 70% of its words known; page 22: under 70% of its words known
-- 🟡 [uu_60_2024_5](2024/uu_60_2024_5.txt) · 326 pages · 94.8%: page 77: under 70% of its words known; page 78: under 70% of its words known
-- 🟡 [uu_1_2012_3](2012/uu_1_2012_3.txt) · 65 pages · 95.2%: page 30: under 70% of its words known; page 56: under 70% of its words known; page 57: under 70% of its words known; page 58: under 70% of its words known; page
+- 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.6%: page 39: under 70% of its words known; page 51: under 70% of its words known; page 201: under 70% of its words known; page 202: under 70% of its words known; pa
+- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.5%: page 392: under 70% of its words known
 - 🟡 [uu_1_2017_2](2017/uu_1_2017_2.txt) · 22 pages · 95.7%: page 1: a picture and no text
-- 🟡 [uu_99_2024](2024/uu_99_2024.txt) · 11 pages · 95.7%: page 4: under 70% of its words known
-- 🟡 [uu_130_2024](2024/uu_130_2024.txt) · 8 pages · 95.8%: page 3: under 70% of its words known
-- 🟡 [uu_24_2012](2012/uu_24_2012.txt) · 28 pages · 95.8%: page 22: under 70% of its words known
-- 🟡 [uu_3_2013](2013/uu_3_2013.txt) · 28 pages · 95.8%: page 22: under 70% of its words known
-- 🟡 [uu_102_2024](2024/uu_102_2024.txt) · 10 pages · 95.9%: page 4: under 70% of its words known
-- 🟡 [uu_110_2024](2024/uu_110_2024.txt) · 11 pages · 95.9%: page 4: under 70% of its words known
-- 🟡 [uu_5_1996](1996/uu_5_1996.txt) · 17 pages · 95.9%: page 12: under 70% of its words known
-- 🟡 [uu_18_2023_4](2023/uu_18_2023_4.txt) · 444 pages · 96.2%: page 165: under 70% of its words known; page 214: under 70% of its words known; page 237: under 70% of its words known
-- 🟡 [uu_1_1984_2](1984/uu_1_1984_2.txt) · 15 pages · 96.2%: page 2: a picture and no text
-- 🟡 [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 96.4%: page 4: under 70% of its words known
-- 🟡 [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 96.5%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 161: under 70% of its words known; pag
-- 🟡 [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 96.5%: page 25: under 70% of its words known
-- 🟡 [uu_18_2023_3](2023/uu_18_2023_3.txt) · 401 pages · 96.9%: page 360: under 70% of its words known
-- 🟡 [uu_22_1997](1997/uu_22_1997.txt) · 92 pages · 96.9%: page 88: under 70% of its words known; page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known
-- 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%: page 37: under 70% of its words known; page 38: under 70% of its words known; page 39: under 70% of its words known
-- 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 97.2%: page 89: under 70% of its words known; page 90: under 70% of its words known; page 91: under 70% of its words known; page 92: under 70% of its words known; page
-- 🟡 [uu_116_2024](2024/uu_116_2024.txt) · 10 pages · 97.3%: page 4: under 70% of its words known
-- 🟡 [uu_116_2024_2](2024/uu_116_2024_2.txt) · 10 pages · 97.3%: page 4: under 70% of its words known
 - 🟡 [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 98.0%: page 29: under 70% of its words known
-- 🟡 [uu_15_1964](1964/uu_15_1964.txt) · 13 pages · 98.2%: page 3: under 70% of its words known
-- 🟡 [uu_22_2023_3](2023/uu_22_2023_3.txt) · 96 pages · 98.3%: page 1: a picture and no text
-- 🟡 [uu_24_2009](2009/uu_24_2009.txt) · 57 pages · 98.6%: page 51: under 70% of its words known; page 52: under 70% of its words known
-- 🟡 [uu_16_2016](2016/uu_16_2016.txt) · 71 pages · 99.0%: page 16: a picture and no text
-- 🟡 [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.2%: page 4: a picture and no text
-- 🟡 [uu_8_2012](2012/uu_8_2012.txt) · 212 pages · 100.0%: page 212: a picture and no text
+- 🟡 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 98.1%: page 76: under 70% of its words known
+- 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 99.2%: page 89: under 70% of its words known
 
 ## 2026 (7)
 
@@ -87,7 +53,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 78.5%
 - ✅ [uu_15_2025_4](2025/uu_15_2025_4.txt) · 104 pages · 97.3%
 - ✅ [uu_15_2025_5](2025/uu_15_2025_5.txt) · 900 pages · 97.8%
-- 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.4%
+- 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.6%
 - ✅ [uu_16_2025](2025/uu_16_2025.txt) · 81 pages · 99.8%
 - ✅ [uu_17_2025](2025/uu_17_2025.txt) · 88 pages · 99.7%
 - ✅ [uu_17_2025_2](2025/uu_17_2025_2.txt) · 11 pages · 98.8%
@@ -162,8 +128,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_60_2024_2](2024/uu_60_2024_2.txt) · 423 pages · 98.7%
 - ✅ [uu_60_2024_3](2024/uu_60_2024_3.txt) · 491 pages · 96.5%
 - ✅ [uu_60_2024_4](2024/uu_60_2024_4.txt) · 274 pages · 96.6%
-- 🟡 [uu_60_2024_5](2024/uu_60_2024_5.txt) · 326 pages · 94.8%
-- 🟡 [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 92.6%
+- ✅ [uu_60_2024_5](2024/uu_60_2024_5.txt) · 326 pages · 95.2%
+- ✅ [uu_60_2024_6](2024/uu_60_2024_6.txt) · 434 pages · 92.7%
 - ✅ [uu_60_2024_7](2024/uu_60_2024_7.txt) · 417 pages · 97.7%
 - ✅ [uu_60_2024_8](2024/uu_60_2024_8.txt) · 338 pages · 98.0%
 - ✅ [uu_61_2024](2024/uu_61_2024.txt) · 8 pages · 99.5%
@@ -204,10 +170,10 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_96_2024](2024/uu_96_2024.txt) · 9 pages · 98.4%
 - ✅ [uu_97_2024](2024/uu_97_2024.txt) · 10 pages · 97.1%
 - ✅ [uu_98_2024](2024/uu_98_2024.txt) · 8 pages · 98.9%
-- 🟡 [uu_99_2024](2024/uu_99_2024.txt) · 11 pages · 95.7%
+- ✅ [uu_99_2024](2024/uu_99_2024.txt) · 11 pages · 97.5%
 - ✅ [uu_100_2024](2024/uu_100_2024.txt) · 9 pages · 98.5%
 - ✅ [uu_101_2024](2024/uu_101_2024.txt) · 10 pages · 97.7%
-- 🟡 [uu_102_2024](2024/uu_102_2024.txt) · 10 pages · 95.9%
+- ✅ [uu_102_2024](2024/uu_102_2024.txt) · 10 pages · 97.9%
 - ✅ [uu_103_2024](2024/uu_103_2024.txt) · 10 pages · 97.3%
 - ✅ [uu_104_2024](2024/uu_104_2024.txt) · 10 pages · 97.6%
 - ✅ [uu_105_2024](2024/uu_105_2024.txt) · 10 pages · 97.5%
@@ -215,14 +181,14 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_107_2024](2024/uu_107_2024.txt) · 10 pages · 97.3%
 - ✅ [uu_108_2024](2024/uu_108_2024.txt) · 9 pages · 99.1%
 - ✅ [uu_109_2024](2024/uu_109_2024.txt) · 10 pages · 97.2%
-- 🟡 [uu_110_2024](2024/uu_110_2024.txt) · 11 pages · 95.9%
-- 🟡 [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 96.4%
+- ✅ [uu_110_2024](2024/uu_110_2024.txt) · 11 pages · 97.7%
+- ✅ [uu_111_2024](2024/uu_111_2024.txt) · 10 pages · 98.4%
 - ✅ [uu_112_2024](2024/uu_112_2024.txt) · 10 pages · 97.2%
 - ✅ [uu_113_2024](2024/uu_113_2024.txt) · 10 pages · 95.8%
 - ✅ [uu_114_2024](2024/uu_114_2024.txt) · 10 pages · 95.0%
 - ✅ [uu_115_2024](2024/uu_115_2024.txt) · 10 pages · 97.0%
-- 🟡 [uu_116_2024](2024/uu_116_2024.txt) · 10 pages · 97.3%
-- 🟡 [uu_116_2024_2](2024/uu_116_2024_2.txt) · 10 pages · 97.3%
+- ✅ [uu_116_2024](2024/uu_116_2024.txt) · 10 pages · 98.9%
+- ✅ [uu_116_2024_2](2024/uu_116_2024_2.txt) · 10 pages · 98.9%
 - ✅ [uu_117_2024](2024/uu_117_2024.txt) · 10 pages · 97.8%
 - ✅ [uu_118_2024](2024/uu_118_2024.txt) · 10 pages · 97.5%
 - ✅ [uu_119_2024](2024/uu_119_2024.txt) · 10 pages · 95.4%
@@ -236,7 +202,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_127_2024](2024/uu_127_2024.txt) · 9 pages · 98.3%
 - ✅ [uu_128_2024](2024/uu_128_2024.txt) · 8 pages · 98.6%
 - ✅ [uu_129_2024](2024/uu_129_2024.txt) · 8 pages · 98.4%
-- 🟡 [uu_130_2024](2024/uu_130_2024.txt) · 8 pages · 95.8%
+- ✅ [uu_130_2024](2024/uu_130_2024.txt) · 8 pages · 98.8%
 - ✅ [uu_131_2024](2024/uu_131_2024.txt) · 9 pages · 98.2%
 - ✅ [uu_132_2024](2024/uu_132_2024.txt) · 9 pages · 97.9%
 - ✅ [uu_133_2024](2024/uu_133_2024.txt) · 9 pages · 96.9%
@@ -270,7 +236,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_5_2023](2023/uu_5_2023.txt) · 6 pages · 98.3%
 - ✅ [uu_5_2023_2](2023/uu_5_2023_2.txt) · 40 pages · 98.3%
 - ✅ [uu_6_2023](2023/uu_6_2023.txt) · 1127 pages · 99.8%
-- 🟡 [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 97.1%
+- ✅ [uu_7_2023](2023/uu_7_2023.txt) · 42 pages · 99.3%
 - ✅ [uu_8_2023](2023/uu_8_2023.txt) · 10 pages · 98.2%
 - ✅ [uu_9_2023](2023/uu_9_2023.txt) · 9 pages · 99.2%
 - ✅ [uu_10_2023](2023/uu_10_2023.txt) · 9 pages · 98.6%
@@ -283,15 +249,15 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_17_2023](2023/uu_17_2023.txt) · 300 pages · 99.4%
 - ✅ [uu_18_2023](2023/uu_18_2023.txt) · 29 pages · 99.6%
 - ✅ [uu_18_2023_2](2023/uu_18_2023_2.txt) · 416 pages · 98.4%
-- 🟡 [uu_18_2023_3](2023/uu_18_2023_3.txt) · 401 pages · 96.9%
-- 🟡 [uu_18_2023_4](2023/uu_18_2023_4.txt) · 444 pages · 96.2%
+- ✅ [uu_18_2023_3](2023/uu_18_2023_3.txt) · 401 pages · 97.0%
+- ✅ [uu_18_2023_4](2023/uu_18_2023_4.txt) · 444 pages · 96.4%
 - ✅ [uu_18_2023_5](2023/uu_18_2023_5.txt) · 186 pages · 98.0%
 - ✅ [uu_19_2023](2023/uu_19_2023.txt) · 94 pages · 99.7%
 - ✅ [uu_20_2023](2023/uu_20_2023.txt) · 44 pages · 99.5%
 - ✅ [uu_21_2023](2023/uu_21_2023.txt) · 56 pages · 99.4%
 - ✅ [uu_22_2023](2023/uu_22_2023.txt) · 11 pages · 99.0%
 - ✅ [uu_22_2023_2](2023/uu_22_2023_2.txt) · 12 pages · 98.3%
-- 🟡 [uu_22_2023_3](2023/uu_22_2023_3.txt) · 96 pages · 98.3%
+- ✅ [uu_22_2023_3](2023/uu_22_2023_3.txt) · 96 pages · 98.3%
 
 ## 2022 (33)
 
@@ -327,15 +293,15 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_27_2022](2022/uu_27_2022.txt) · 50 pages · 99.8%
 - ✅ [uu_28_2022](2022/uu_28_2022.txt) · 99 pages · 99.6%
 - ✅ [uu_29_2022](2022/uu_29_2022.txt) · 20 pages · 99.5%
-- 🔴 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 49.1%
+- 🟡 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 98.1%
 
 ## 2021 (23)
 
 - ✅ [uu_1_2021](2021/uu_1_2021.txt) · 7 pages · 99.1%
 - ✅ [uu_1_2021_2](2021/uu_1_2021_2.txt) · 71 pages · 99.2%
 - ✅ [uu_1_2021_3](2021/uu_1_2021_3.txt) · 77 pages · 98.9%
-- 🟡 [uu_1_2021_4](2021/uu_1_2021_4.txt) · 928 pages · 93.6%
-- 🟡 [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 93.4%
+- ✅ [uu_1_2021_4](2021/uu_1_2021_4.txt) · 928 pages · 94.3%
+- ✅ [uu_1_2021_5](2021/uu_1_2021_5.txt) · 893 pages · 94.1%
 - ✅ [uu_2_2021](2021/uu_2_2021.txt) · 40 pages · 99.9%
 - ✅ [uu_3_2021](2021/uu_3_2021.txt) · 31 pages · 99.5%
 - ✅ [uu_3_2021_2](2021/uu_3_2021_2.txt) · 326 pages · 98.1%
@@ -365,7 +331,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_4_2020](2020/uu_4_2020.txt) · 4 pages · 97.0%
 - ✅ [uu_4_2020_2](2020/uu_4_2020_2.txt) · 15 pages · 99.1%
 - ✅ [uu_5_2020](2020/uu_5_2020.txt) · 6 pages · 98.9%
-- 🟡 [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 91.4%
+- ✅ [uu_5_2020_2](2020/uu_5_2020_2.txt) · 76 pages · 92.4%
 - ✅ [uu_6_2020](2020/uu_6_2020.txt) · 15 pages · 99.3%
 - ✅ [uu_7_2020](2020/uu_7_2020.txt) · 17 pages · 99.8%
 - ✅ [uu_8_2020](2020/uu_8_2020.txt) · 30 pages · 99.6%
@@ -397,7 +363,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_11_2019](2019/uu_11_2019.txt) · 83 pages · 98.9%
 - ✅ [uu_12_2019](2019/uu_12_2019.txt) · 29 pages · 99.7%
 - ✅ [uu_12_2019_2](2019/uu_12_2019_2.txt) · 365 pages · 98.5%
-- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.3%
+- 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.5%
 - ✅ [uu_13_2019](2019/uu_13_2019.txt) · 9 pages · 99.4%
 - ✅ [uu_14_2019](2019/uu_14_2019.txt) · 29 pages · 99.7%
 - ✅ [uu_14_2019_2](2019/uu_14_2019_2.txt) · 17 pages · 99.9%
@@ -443,8 +409,8 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_7_2017](2017/uu_7_2017.txt) · 150 pages · 99.9%
 - ✅ [uu_7_2017_2](2017/uu_7_2017_2.txt) · 167 pages · 99.9%
 - ✅ [uu_7_2017_3](2017/uu_7_2017_3.txt) · 116 pages · 99.8%
-- 🟡 [uu_7_2017_4](2017/uu_7_2017_4.txt) · 32 pages · 92.4%
-- 🟡 [uu_7_2017_5](2017/uu_7_2017_5.txt) · 32 pages · 91.6%
+- ✅ [uu_7_2017_4](2017/uu_7_2017_4.txt) · 32 pages · 93.3%
+- ✅ [uu_7_2017_5](2017/uu_7_2017_5.txt) · 32 pages · 92.4%
 - 🟡 [uu_7_2017_6](2017/uu_7_2017_6.txt) · 18 pages · 89.2%
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.2%
 - ✅ [uu_8_2017](2017/uu_8_2017.txt) · 35 pages · 99.9%
@@ -483,7 +449,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_14_2016](2016/uu_14_2016.txt) · 13 pages · 100.0%
 - ✅ [uu_14_2016_2](2016/uu_14_2016_2.txt) · 15 pages · 100.0%
 - ✅ [uu_15_2016](2016/uu_15_2016.txt) · 12 pages · 99.8%
-- 🟡 [uu_16_2016](2016/uu_16_2016.txt) · 71 pages · 99.0%
+- ✅ [uu_16_2016](2016/uu_16_2016.txt) · 71 pages · 99.0%
 - ✅ [uu_17_2016](2016/uu_17_2016.txt) · 17 pages · 99.3%
 - ✅ [uu_18_2016](2016/uu_18_2016.txt) · 77 pages · 99.7%
 - ✅ [uu_19_2016](2016/uu_19_2016.txt) · 21 pages · 99.3%
@@ -542,7 +508,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_25_2014](2014/uu_25_2014.txt) · 44 pages · 99.7%
 - ✅ [uu_26_2014](2014/uu_26_2014.txt) · 54 pages · 98.6%
 - ✅ [uu_27_2014](2014/uu_27_2014.txt) · 54 pages · 100.0%
-- 🟡 [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.2%
+- ✅ [uu_28_2014](2014/uu_28_2014.txt) · 84 pages · 99.2%
 - ✅ [uu_29_2014](2014/uu_29_2014.txt) · 64 pages · 99.7%
 - ✅ [uu_30_2014](2014/uu_30_2014.txt) · 99 pages · 99.9%
 - ✅ [uu_31_2014](2014/uu_31_2014.txt) · 37 pages · 100.0%
@@ -562,12 +528,12 @@ Written by `text-store.yml` (decision 0033).
 
 - ✅ [uu_1_2013](2013/uu_1_2013.txt) · 23 pages · 98.7%
 - ✅ [uu_2_2013](2013/uu_2_2013.txt) · 28 pages · 95.3%
-- 🟡 [uu_3_2013](2013/uu_3_2013.txt) · 28 pages · 95.8%
+- ✅ [uu_3_2013](2013/uu_3_2013.txt) · 28 pages · 97.2%
 - ✅ [uu_4_2013](2013/uu_4_2013.txt) · 26 pages · 97.8%
 - ✅ [uu_5_2013](2013/uu_5_2013.txt) · 27 pages · 98.2%
 - ✅ [uu_6_2013](2013/uu_6_2013.txt) · 26 pages · 94.7%
 - ✅ [uu_7_2013](2013/uu_7_2013.txt) · 28 pages · 94.7%
-- 🟡 [uu_8_2013](2013/uu_8_2013.txt) · 28 pages · 94.4%
+- ✅ [uu_8_2013](2013/uu_8_2013.txt) · 28 pages · 98.1%
 - ✅ [uu_9_2013](2013/uu_9_2013.txt) · 49 pages · 99.9%
 - ✅ [uu_10_2013](2013/uu_10_2013.txt) · 11 pages · 98.3%
 - ✅ [uu_11_2013](2013/uu_11_2013.txt) · 13 pages · 98.7%
@@ -588,8 +554,8 @@ Written by `text-store.yml` (decision 0033).
 ## 2012 (31)
 
 - ✅ [uu_1_2012](2012/uu_1_2012.txt) · 12 pages · 99.7%
-- 🟡 [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 96.5%
-- 🟡 [uu_1_2012_3](2012/uu_1_2012_3.txt) · 65 pages · 95.2%
+- ✅ [uu_1_2012_2](2012/uu_1_2012_2.txt) · 191 pages · 98.7%
+- ✅ [uu_1_2012_3](2012/uu_1_2012_3.txt) · 65 pages · 97.8%
 - ✅ [uu_2_2012](2012/uu_2_2012.txt) · 43 pages · 100.0%
 - ✅ [uu_3_2012](2012/uu_3_2012.txt) · 8 pages · 99.9%
 - ✅ [uu_4_2012](2012/uu_4_2012.txt) · 63 pages · 99.9%
@@ -598,7 +564,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_6_2012](2012/uu_6_2012.txt) · 7 pages · 99.9%
 - ✅ [uu_6_2012_2](2012/uu_6_2012_2.txt) · 108 pages · 99.7%
 - ✅ [uu_7_2012](2012/uu_7_2012.txt) · 45 pages · 99.7%
-- 🟡 [uu_8_2012](2012/uu_8_2012.txt) · 212 pages · 100.0%
+- ✅ [uu_8_2012](2012/uu_8_2012.txt) · 212 pages · 100.0%
 - ✅ [uu_8_2012_2](2012/uu_8_2012_2.txt) · 20 pages · 96.7%
 - ✅ [uu_9_2012](2012/uu_9_2012.txt) · 11 pages · 99.6%
 - ✅ [uu_9_2012_2](2012/uu_9_2012_2.txt) · 6 pages · 99.4%
@@ -614,10 +580,10 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_18_2012](2012/uu_18_2012.txt) · 83 pages · 99.9%
 - ✅ [uu_19_2012](2012/uu_19_2012.txt) · 74 pages · 100.0%
 - ✅ [uu_20_2012](2012/uu_20_2012.txt) · 30 pages · 99.0%
-- 🟡 [uu_21_2012](2012/uu_21_2012.txt) · 26 pages · 93.5%
+- ✅ [uu_21_2012](2012/uu_21_2012.txt) · 26 pages · 96.2%
 - ✅ [uu_22_2012](2012/uu_22_2012.txt) · 27 pages · 98.1%
 - ✅ [uu_23_2012](2012/uu_23_2012.txt) · 29 pages · 98.4%
-- 🟡 [uu_24_2012](2012/uu_24_2012.txt) · 28 pages · 95.8%
+- ✅ [uu_24_2012](2012/uu_24_2012.txt) · 28 pages · 97.6%
 
 ## 2011 (24)
 
@@ -687,7 +653,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_21_2009](2009/uu_21_2009.txt) · 89 pages · 99.1%
 - ✅ [uu_22_2009](2009/uu_22_2009.txt) · 203 pages · 99.9%
 - ✅ [uu_23_2009](2009/uu_23_2009.txt) · 18 pages · 99.9%
-- 🟡 [uu_24_2009](2009/uu_24_2009.txt) · 57 pages · 98.6%
+- ✅ [uu_24_2009](2009/uu_24_2009.txt) · 57 pages · 99.5%
 - ✅ [uu_25_2009](2009/uu_25_2009.txt) · 77 pages · 99.8%
 - ✅ [uu_26_2009](2009/uu_26_2009.txt) · 49 pages · 99.9%
 - ✅ [uu_27_2009](2009/uu_27_2009.txt) · 239 pages · 100.0%
@@ -698,7 +664,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_32_2009](2009/uu_32_2009.txt) · 110 pages · 99.6%
 - ✅ [uu_33_2009](2009/uu_33_2009.txt) · 64 pages · 99.7%
 - ✅ [uu_34_2009](2009/uu_34_2009.txt) · 11 pages · 100.0%
-- 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 97.2%
+- 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 99.2%
 - ✅ [uu_36_2009](2009/uu_36_2009.txt) · 111 pages · 99.7%
 - ✅ [uu_37_2009](2009/uu_37_2009.txt) · 10 pages · 100.0%
 - ✅ [uu_38_2009](2009/uu_38_2009.txt) · 30 pages · 99.8%
@@ -727,7 +693,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_6_2008](2008/uu_6_2008.txt) · 21 pages · 99.5%
 - ✅ [uu_7_2008](2008/uu_7_2008.txt) · 21 pages · 99.6%
 - ✅ [uu_8_2008](2008/uu_8_2008.txt) · 21 pages · 99.8%
-- 🟡 [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 96.5%
+- ✅ [uu_9_2008](2008/uu_9_2008.txt) · 27 pages · 97.5%
 - ✅ [uu_10_2008](2008/uu_10_2008.txt) · 201 pages · 99.8%
 - ✅ [uu_11_2008](2008/uu_11_2008.txt) · 38 pages · 99.6%
 - ✅ [uu_12_2008](2008/uu_12_2008.txt) · 37 pages · 100.0%
@@ -1173,7 +1139,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_19_1997](1997/uu_19_1997.txt) · 59 pages · 99.7%
 - ✅ [uu_20_1997](1997/uu_20_1997.txt) · 33 pages · 99.8%
 - ✅ [uu_21_1997](1997/uu_21_1997.txt) · 44 pages · 99.4%
-- 🟡 [uu_22_1997](1997/uu_22_1997.txt) · 92 pages · 96.9%
+- ✅ [uu_22_1997](1997/uu_22_1997.txt) · 92 pages · 99.3%
 - ✅ [uu_23_1997](1997/uu_23_1997.txt) · 59 pages · 99.6%
 - ✅ [uu_24_1997](1997/uu_24_1997.txt) · 93 pages · 99.7%
 - ✅ [uu_25_1997](1997/uu_25_1997.txt) · 138 pages · 99.9%
@@ -1191,7 +1157,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_2_1996](1996/uu_2_1996.txt) · 31 pages · 99.7%
 - ✅ [uu_3_1996](1996/uu_3_1996.txt) · 32 pages · 99.6%
 - ✅ [uu_4_1996](1996/uu_4_1996.txt) · 43 pages · 99.6%
-- 🟡 [uu_5_1996](1996/uu_5_1996.txt) · 17 pages · 95.9%
+- ✅ [uu_5_1996](1996/uu_5_1996.txt) · 17 pages · 97.0%
 - ✅ [uu_6_1996](1996/uu_6_1996.txt) · 36 pages · 99.6%
 - ✅ [uu_7_1996](1996/uu_7_1996.txt) · 45 pages · 99.4%
 - ✅ [uu_8_1996](1996/uu_8_1996.txt) · 49 pages · 98.2%
@@ -1353,7 +1319,7 @@ Written by `text-store.yml` (decision 0033).
 ## 1984 (10)
 
 - ✅ [uu_1_1984](1984/uu_1_1984.txt) · 8 pages · 100.0%
-- 🟡 [uu_1_1984_2](1984/uu_1_1984_2.txt) · 15 pages · 96.2%
+- ✅ [uu_1_1984_2](1984/uu_1_1984_2.txt) · 15 pages · 96.2%
 - ✅ [uu_2_1984](1984/uu_2_1984.txt) · 3 pages · 99.5%
 - ✅ [uu_3_1984](1984/uu_3_1984.txt) · 5 pages · 100.0%
 - ✅ [uu_4_1984](1984/uu_4_1984.txt) · 16 pages · 99.7%
@@ -1625,7 +1591,7 @@ Written by `text-store.yml` (decision 0033).
 ## 1965 (22)
 
 - ✅ [uu_1_1965](1965/uu_1_1965.txt) · 4 pages · 99.8%
-- 🟡 [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 88.8%
+- ✅ [uu_2_1965](1965/uu_2_1965.txt) · 8 pages · 98.6%
 - ✅ [uu_3_1965](1965/uu_3_1965.txt) · 36 pages · 99.6%
 - ✅ [uu_4_1965](1965/uu_4_1965.txt) · 13 pages · 99.9%
 - ✅ [uu_5_1965](1965/uu_5_1965.txt) · 11 pages · 98.9%
@@ -1663,7 +1629,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_12_1964](1964/uu_12_1964.txt) · 9 pages · 99.1%
 - ✅ [uu_13_1964](1964/uu_13_1964.txt) · 16 pages · 99.7%
 - ✅ [uu_14_1964](1964/uu_14_1964.txt) · 13 pages · 99.7%
-- 🟡 [uu_15_1964](1964/uu_15_1964.txt) · 13 pages · 98.2%
+- ✅ [uu_15_1964](1964/uu_15_1964.txt) · 13 pages · 99.2%
 - ✅ [uu_16_1964](1964/uu_16_1964.txt) · 27 pages · 99.3%
 - ✅ [uu_17_1964](1964/uu_17_1964.txt) · 9 pages · 98.9%
 - ✅ [uu_18_1964](1964/uu_18_1964.txt) · 5 pages · 99.6%
