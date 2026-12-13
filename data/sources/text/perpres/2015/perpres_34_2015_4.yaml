@@ -33,6 +33,13 @@ quality:
   blank_pages: [3, 5, 6, 7, 10, 14, 19, 23, 26, 27, 28, 31, 32, 36, 37, 42, 43, 46, 47, 51]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [3, 5, 6, 7, 10, 14, 19, 23, 26, 27, 28, 31, 32, 36, 37, 42, 43, 46, 47, 51]
+  edge_rows: {}
 verdict: poor
 problems: [76% of the words are known, 'page 3: a picture and no text', 'page 5: a picture and no text',
   'page 6: a picture and no text', 'page 7: a picture and no text', 'page 10: a picture and no text',

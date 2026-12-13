@@ -37,6 +37,13 @@ quality:
   blank_pages: [275, 279, 336]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [275, 279, 336]
+  edge_rows: {}
 verdict: poor
 problems: [89% of the words are known, 'page 275: a picture and no text', 'page 279: a picture and no
     text', 'page 336: a picture and no text']

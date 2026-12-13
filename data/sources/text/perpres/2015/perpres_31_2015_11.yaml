@@ -32,6 +32,13 @@ quality:
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [83, 85, 145, 219, 221, 224, 239]
+  edge_rows: {}
 verdict: poor
 problems: [74% of the words are known, 'page 83: under 70% of its words known', 'page 85: under 70% of
     its words known', 'page 145: under 70% of its words known', 'page 219: under 70% of its words known',

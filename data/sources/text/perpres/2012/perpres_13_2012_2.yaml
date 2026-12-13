@@ -27,6 +27,13 @@ quality:
   maps: [11, 13, 14, 15, 25, 26, 27, 32, 36, 49, 50, 53, 71, 73, 77, 79, 83, 89, 105, 106, 107, 118, 120,
     121, 123, 126]
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [22, 29, 44, 46, 55, 57, 66, 115]
+  edge_rows: {}
 verdict: poor
 problems: [85% of the words are known, 'page 22: under 70% of its words known', 'page 29: under 70% of
     its words known', 'page 44: under 70% of its words known', 'page 46: under 70% of its words known',

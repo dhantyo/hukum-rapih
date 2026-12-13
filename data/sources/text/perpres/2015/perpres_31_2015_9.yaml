@@ -30,6 +30,13 @@ quality:
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [108, 126, 169, 183, 196, 201]
+  edge_rows: {}
 verdict: poor
 problems: [76% of the words are known, 'page 108: under 70% of its words known', 'page 126: under 70%
     of its words known', 'page 169: under 70% of its words known', 'page 183: under 70% of its words known',

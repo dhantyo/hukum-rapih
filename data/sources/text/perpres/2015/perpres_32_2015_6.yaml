@@ -30,6 +30,13 @@ quality:
   blank_pages: [81, 87, 88, 93, 94, 97]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [81, 87, 88, 93, 94, 97, 121]
+  edge_rows: {}
 verdict: poor
 problems: [90% of the words are known, 'page 121: under 70% of its words known', 'page 81: a picture and
     no text', 'page 87: a picture and no text', 'page 88: a picture and no text', 'page 93: a picture

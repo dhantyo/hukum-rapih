@@ -25,6 +25,13 @@ quality:
   blank_pages: [27, 28, 35, 48, 68, 82, 105]
   maps: []
   languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-13'
+  same: []
+  read: []
+  unreadable: [27, 28, 35, 48, 64, 68, 82, 105]
+  edge_rows: {}
 verdict: poor
 problems: ['page 64: under 70% of its words known', 'page 27: a picture and no text', 'page 28: a picture
     and no text', 'page 35: a picture and no text', 'page 48: a picture and no text', 'page 68: a picture
