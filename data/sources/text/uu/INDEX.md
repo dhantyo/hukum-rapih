@@ -1,9 +1,9 @@
 # UU: stored texts
 
-2,053 of 2,053 files read: ✅ 2,037 · 🟡 15 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+2,053 of 2,053 files read: ✅ 2,039 · 🟡 13 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (16)
+## To read again (14)
 
 - 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.7%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.2%: 78% of the words are known; page 2: under 70% of its words known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 16: under 7
@@ -18,8 +18,6 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.6%: page 39: under 70% of its words known; page 51: under 70% of its words known; page 201: under 70% of its words known; page 202: under 70% of its words known; pa
 - 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.5%: page 392: under 70% of its words known
 - 🟡 [uu_1_2017_2](2017/uu_1_2017_2.txt) · 22 pages · 95.7%: page 1: a picture and no text
-- 🟡 [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 98.0%: page 29: under 70% of its words known
-- 🟡 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 98.1%: page 76: under 70% of its words known
 - 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 99.2%: page 89: under 70% of its words known
 
 ## 2026 (7)
@@ -293,7 +291,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_27_2022](2022/uu_27_2022.txt) · 50 pages · 99.8%
 - ✅ [uu_28_2022](2022/uu_28_2022.txt) · 99 pages · 99.6%
 - ✅ [uu_29_2022](2022/uu_29_2022.txt) · 20 pages · 99.5%
-- 🟡 [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 98.1%
+- ✅ [uu_29_2022_2](2022/uu_29_2022_2.txt) · 128 pages · 98.6%
 
 ## 2021 (23)
 
@@ -493,7 +491,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_11_2014](2014/uu_11_2014.txt) · 42 pages · 96.2%
 - ✅ [uu_12_2014](2014/uu_12_2014.txt) · 50 pages · 99.9%
 - ✅ [uu_13_2014](2014/uu_13_2014.txt) · 8 pages · 100.0%
-- 🟡 [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 98.0%
+- ✅ [uu_13_2014_2](2014/uu_13_2014_2.txt) · 34 pages · 99.0%
 - ✅ [uu_14_2014](2014/uu_14_2014.txt) · 27 pages · 96.7%
 - ✅ [uu_15_2014](2014/uu_15_2014.txt) · 27 pages · 97.4%
 - ✅ [uu_16_2014](2014/uu_16_2014.txt) · 27 pages · 97.7%
