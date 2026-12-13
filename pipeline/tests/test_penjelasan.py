@@ -36,6 +36,17 @@ def test_penjelasan_with_lettered_sections():                       # UU 6/1967
         "penjelasan", "umum", "pasal_demi_pasal", "p_pasal"]
 
 
+def test_spaced_penjelasan_heading_after_a_copy_certification():     # UU 9/1990 (v22)
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "isi.", "Diundangkan di Jakarta",
+                       "pada tanggal 18 Oktober 1990", "Salinan sesuai dengan aslinya",
+                       "SEKRETARIAT KABINET RI", "Kepala Biro Hukum", "P E N J E L A S A N", "A T A S",
+                       "UNDANG-UNDANG REPUBLIK INDONESIA", "NOMOR 9 TAHUN 1990", "TENTANG",
+                       "KEPARIWISATAAN", "UMUM", "Tuhan Yang Maha Esa telah menganugerahi bangsa.",
+                       "PASAL DEMI PASAL", "Pasal 1", "Cukup jelas"])
+    assert [b.kind for b in doc.blocks if b.kind in {"penjelasan", "umum", "pasal_demi_pasal", "p_pasal"}] == [
+        "penjelasan", "umum", "pasal_demi_pasal", "p_pasal"]
+
+
 def test_penjelasan_may_skip_pasal():
     from hukum_rapih.pdf.structure import parse_lines
 

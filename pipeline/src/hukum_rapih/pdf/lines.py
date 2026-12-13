@@ -180,10 +180,12 @@ RULES = (
     Rule(Kind.CREST_CAPTION, ("L15",), "UU 6/1964 (v5)", "test_headings::test_crest_caption_is_not_the_title",
          lambda text: () if text.upper() in CREST_CAPTION else None),
     # "PENJELASAN ATAS UNDANG-UNDANG No. 6 TAHUN 1967": the citation in capitals may follow on
-    # the same line, its "No." not in capitals
-    Rule(Kind.PENJELASAN, ("L16",), "UU 1/1945, 3/1949, 4/1956, 6/1967 (v3, v7)",
-         "test_penjelasan::test_penjelasan_heading_with_a_full_stop, test_penjelasan_with_lettered_sections",
-         _regex(r"^(?:RANCANGAN\s+|MEMORI\s+)?PEND?JELASAN\.?(?:\s+ATAS)?(?:\s+(?:[A-Z0-9 .,/()-]|No\.)+)?$")),
+    # the same line, its "No." not in capitals; typed letter-spaced, "P E N J E L A S A N"
+    Rule(Kind.PENJELASAN, ("L16",), "UU 1/1945, 3/1949, 4/1956, 6/1967 (v3, v7); UU 9/1990 (v22)",
+         "test_penjelasan::test_penjelasan_heading_with_a_full_stop, test_penjelasan_with_lettered_sections, "
+         "test_spaced_penjelasan_heading_after_a_copy_certification",
+         _regex(r"^(?:RANCANGAN\s+|MEMORI\s+)?(?:PEND?JELASAN|P E N (?:D )?J E L A S A N)\.?(?:\s+ATAS)?"
+                r"(?:\s+(?:[A-Z0-9 .,/()-]|No\.)+)?$")),
     Rule(Kind.PENJELASAN_UMUM, ("L17",), "UU 25/1956 (v5)", "test_penjelasan::test_penjelasan_umum_on_one_line",
          _regex(r"^(PEND?JELASAN)\s+UMUM\.?$")),
     # the part of a Penjelasan a line names: "" for a numeral on its own line before the name
