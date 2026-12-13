@@ -16,13 +16,33 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35462/UU%20Nomor%209%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes:
-  - uu_6_1956
+  revokes: []
   revoked_by:
   - uu_10_2009
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_9_1990_1990-10-18
+  kind: asli
+  source: official
+  date: '1990-10-18'
+  date_basis: tanggal_penetapan
+  text: uu_9_1990_1990-10-18.txt
+  pasal_count: 40
+  parser_version: 22
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57ce08138563cfded6903c749ff6908ac90426aeaff0bacccb399e3c66f2e875
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 34
+  ocr_unknown: 90
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9959
+    ocr_unknown_rate: 0.0189
 pdf_sha256: 610da871ab9c84e616c6b5651b601fd0e91e05f807cd542ace1d6025b140924b
 tanggal_pengundangan: '1990-10-18'
 tanggal_berlaku: '1990-10-18'
