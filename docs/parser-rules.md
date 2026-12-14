@@ -168,6 +168,8 @@ Run these from `pipeline/`.
 3. Make the change in the layer that owns it.
    - A line class (what one line is on its own): add or change a `Rule` in `pdf/lines.py`, with
      its inventory ids, cause and a test in `tests/test_line_classes.py` or the topic's file.
+   - Another wording of a Pembukaan head, an opening line or a closing line (L13, L14, L21): add a
+     row to `pdf/vocabulary.py`, with where it was found and a test.
    - Structure (what a line means after what came before): add or change a `Cell` (guard,
      action, next state) in the row of `TABLE` it belongs to, in `pdf/structure.py`. Never an
      `if` in the driver or in an action (the ratchet test fails it). Add a table test with lines

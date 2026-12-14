@@ -151,8 +151,9 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
 (decision 0026) show no law worse than before.
 
 1. **Decision record** of this plan: decision 0037 (done).
-2. **Vocabulary tables** (section 3), read by the existing line rules. Change no output; checked
-   with `scripts/parser_identity.py`.
+2. **Vocabulary tables** (section 3), read by the existing line rules. Done 2026-12-14:
+   `pdf/vocabulary.py` holds L13, L14 and L21's wordings. Every distinct line of the stored texts
+   (4,688,960) got the same classes as before.
 3. **Notes not law text** (section 4). Furniture is dropped and notes are kept apart, for UU and
    Perppu. Check: word coverage stays, and `missed_heading` and `pasal_gap` do not rise.
 4. **The Pembukaan split** (recitals, citations, formulas, jabatan) and the preface marks, through the
