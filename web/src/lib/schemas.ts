@@ -100,3 +100,26 @@ export const compareSearch = v.object({
 });
 
 export const searchPage = v.object({ q: v.optional(searchText, "") });
+
+export const regulationJenis = v.picklist(["", "uu", "ruu"]);
+
+export const regulationStatus = v.picklist([
+  "",
+  "berlaku",
+  "diubah",
+  "tidak_berlaku",
+  "ruu",
+]);
+
+/** The `/peraturan/` filters and page; a value that does not parse falls back to its default. */
+export const regulationsSearch = v.object({
+  jenis: v.fallback(regulationJenis, ""),
+  tahun: v.fallback(year, ""),
+  status: v.fallback(regulationStatus, ""),
+  halaman: v.fallback(
+    v.pipe(v.string(), v.regex(/^[1-9]\d*$/u), v.transform(Number)),
+    1
+  ),
+});
+
+export type RegulationsSearch = v.InferOutput<typeof regulationsSearch>;
