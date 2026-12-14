@@ -12,9 +12,16 @@ export const lawUrl = (params: { nomor: string; tahun: string }) =>
 export const lampiranUrl = (law: string, number: number, page = 1) =>
   `${law}lampiran/${number}/${page > 1 ? `${page}/` : ""}`;
 
+/** The path a bill's pages live under. */
+export const DRAFT_PREFIX = "/ruu";
+
+/** A bill's address, or the address of one of its documents. */
+export const draftUrl = (draft: string, document?: string) =>
+  `${DRAFT_PREFIX}/${draft}/${document === undefined ? "" : `${document}/`}`;
+
 /** A bill's comparison of two of its documents, left then right (decision 0043). */
 export const draftCompareUrl = (draft: string, ids: readonly string[]) =>
-  `/ruu/${draft}/?v=${ids.join(",")}`;
+  `${draftUrl(draft)}?v=${ids.join(",")}`;
 
 /** The version a law's address shows with no version segment: its newest text. */
 export const LATEST = "latest";

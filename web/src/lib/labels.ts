@@ -1,4 +1,5 @@
 import type { Change } from "./change.ts";
+import type { SiteJenis } from "./schemas.ts";
 
 const MONTHS = [
   "Januari",
@@ -14,6 +15,11 @@ const MONTHS = [
   "November",
   "Desember",
 ];
+
+/** What each kind of law with pages on the site is called (`SITE_JENIS`). */
+export const JENIS_LABEL = {
+  uu: "Undang-Undang",
+} as const satisfies Record<SiteJenis, string>;
 
 /** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
 export const tanggal = (date: string) => {

@@ -6,10 +6,11 @@ import type {
   Collection,
   CollectionComparisonView,
 } from "../lib/collections.ts";
+import { firstToLatestHref } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
 import { PERATURAN_PATH, regulationsUrl } from "../lib/regulations.ts";
 import { useSpanText } from "../lib/span-text.ts";
-import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
+import { CollectionCompare } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
 import { DocLayout } from "./doc-layout.tsx";
 import { LawText } from "./law-text.tsx";

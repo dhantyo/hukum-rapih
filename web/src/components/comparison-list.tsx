@@ -5,6 +5,7 @@ import { createMemo, createSignal, For, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
 import type { SpanEntry } from "../lib/compare-span.ts";
+import { columnsHref } from "../lib/compare.ts";
 import type { Comparison } from "../lib/compare.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import { button } from "../styles/button.ts";
@@ -14,7 +15,7 @@ import { onlyChanged } from "../styles/markers.stylex.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { versionName } from "./collection-version-picker.tsx";
-import { columnsHref, CompareBar } from "./compare-bar.tsx";
+import { CompareBar } from "./compare-bar.tsx";
 import { ChapterDivider, isLabelled, PasalBlock } from "./compare-block.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
 import { ScrollRow } from "./scroll-row.tsx";

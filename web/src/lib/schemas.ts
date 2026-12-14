@@ -1,5 +1,14 @@
 import * as v from "valibot";
 
+/**
+ * The kinds of law the site has pages for, in their order on `/peraturan/` (decision 0046). A law's
+ * address is `/<jenis>/<nomor>/<tahun>/`, so adding a kind here (and its name in `JENIS_LABEL`)
+ * is the web's side of publishing it; the pipeline must write its pages first.
+ */
+export const SITE_JENIS = ["uu"] as const;
+
+export type SiteJenis = (typeof SITE_JENIS)[number];
+
 const LAW_PATH = String.raw`/uu/\d+/\d{4}/`;
 const SLUG = "[a-z0-9-]+";
 const DRAFT_DOCUMENT_ID = "[a-z0-9_-]+";

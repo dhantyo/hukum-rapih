@@ -2,6 +2,7 @@ import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createMemo, createSignal, For, Show } from "solid-js";
 
+import { columnsHref } from "../lib/compare.ts";
 import type { LawComparison } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
 import type { ComparedLaw } from "../lib/law-page.ts";
@@ -16,7 +17,7 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
-import { columnsHref, CompareBar } from "./compare-bar.tsx";
+import { CompareBar } from "./compare-bar.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
 import { DocLayout } from "./doc-layout.tsx";
 import { Facts } from "./law-panel.tsx";
