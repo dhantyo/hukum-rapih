@@ -337,7 +337,9 @@ export const CollectionCompare = (props: {
     <Show when={shown()}>
       <div
         class={css(onlyChanged)}
-        data-cmp-only-on={onlyChangedOn() ? "" : undefined}
+        data-cmp-only-on={
+          props.text !== undefined && onlyChangedOn() ? "" : undefined
+        }
         aria-busy={pending() ? "true" : "false"}
       >
         <CompareBar

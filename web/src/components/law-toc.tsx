@@ -1,5 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { For, onCleanup, onSettled, Show } from "solid-js";
+import { createEffect, For, onCleanup, Show } from "solid-js";
 
 import type { LawComparison, Mark } from "../lib/compare.ts";
 import { pasalKey } from "../lib/display.ts";
@@ -235,7 +235,7 @@ const listLink = (links: Links, id: string | undefined) => {
   let listed: HTMLElement | undefined;
 
   onCleanup(() => {
-    if (id !== undefined && links.get(id) === listed) {
+    if (isPresent(id) && links.get(id) === listed) {
       links.delete(id);
     }
   });
@@ -243,7 +243,7 @@ const listLink = (links: Links, id: string | undefined) => {
   return (link: HTMLElement) => {
     listed = link;
 
-    if (id !== undefined) {
+    if (isPresent(id)) {
       links.set(id, link);
     }
   };
@@ -444,7 +444,10 @@ export const Toc = (props: {
         )
       : [];
 
-  onSettled(() => followReading(links));
+  createEffect(
+    () => [props.text, props.comparison] as const,
+    () => followReading(links)
+  );
 
   const targets = () =>
     cellsOf(

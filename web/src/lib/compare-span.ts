@@ -148,9 +148,9 @@ const versionOfHref = (slug: string, href: string) => {
 
 /**
  * Which text holds the unchanged pasal. Any chosen version will do, because a pasal no row names
- * reads the same in all of them: the page's own text when its version is a column (nothing to
- * load), else the newest column's version, found in the versions the page lists by date.
- * Undefined when the columns' versions have no text to read.
+ * reads the same in all of them: the page's own version (read on demand through
+ * `collectionTextQuery`) when its version is a column, else the newest column's version, found in
+ * the versions the page lists by date. Undefined when the columns' versions have no text to read.
  */
 export const textSource = (
   slug: string,

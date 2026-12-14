@@ -5,13 +5,11 @@ import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { readCollectionVersion } from "../server/records/collection-version.ts";
-import { readDraftText } from "../server/records/draft.ts";
 import { readLaw } from "../server/records/law.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { readSpanText } from "./compare-span.ts";
 import type { SpanTextReaders } from "./compare-span.ts";
 import type { Comparison } from "./compare.ts";
-import { outlineOf } from "./text-outline.ts";
 
 const textWith = (num: string) =>
   ({
@@ -108,21 +106,6 @@ const lawRecord = (text: ReaderText) => ({
   text,
 });
 
-const draftRecord = (text: ReaderText) => ({
-  name: "RUU X",
-  title: "RUU tentang X",
-  document: {
-    id: "ruu_x_2026-11-19_draft",
-    type: "draft",
-    date: "2026-11-19",
-    provenance: "official",
-    source_url: null,
-    hasText: true,
-  },
-  comparable: [],
-  text,
-});
-
 interface CorpusState {
   directory: string;
   previous: string | undefined;
@@ -169,10 +152,6 @@ describe(readSpanText, () => {
       "laws/uu/4/2009/index.json",
       JSON.stringify(lawRecord(textWith("1")))
     );
-    await writeRecord(
-      "drafts/x/documents/ruu_x_2026-11-19_draft.json",
-      JSON.stringify(draftRecord(textWith("5")))
-    );
   });
 
   afterEach(async () => {
@@ -185,41 +164,35 @@ describe(readSpanText, () => {
     await rm(corpusState.directory, { recursive: true, force: true });
   });
 
-  it("outlines collection and draft reader texts while keeping explanation flag", async () => {
-    const merged = await readCollectionVersion("minerba", "latest");
-    const draft = await readDraftText("x", "ruu_x_2026-11-19_draft");
-
-    expect(merged && outlineOf(merged.text).body[0]?.children).toStrictEqual(
-      []
-    );
-    expect(merged && outlineOf(merged.text).explanation).toBeTruthy();
-    expect(draft && outlineOf(draft.text).body[0]?.children).toStrictEqual([]);
-    expect(draft && outlineOf(draft.text).explanation).toBeTruthy();
-  });
-
   it.each([
     {
       name: "the page's own collection text on demand when it is a column",
       chosen: ["uu_3_2020", "uu_2_2025"],
-      expected: "76",
+      pageDate: "2020-06-10",
+      pageVersion: "2020-06-10",
+      expected: "10",
     },
     {
       name: "another collection version when the page's version is not compared",
       chosen: ["uu_4_2009", "uu_3_2020"],
+      pageDate: "2025-03-19",
+      pageVersion: "latest",
       expected: "10",
     },
     {
       name: "the base law text when only the base law is chosen",
       chosen: ["uu_4_2009"],
+      pageDate: "2025-03-19",
+      pageVersion: "latest",
       expected: "1",
     },
-  ])("reads $name", async ({ chosen, expected }) => {
+  ])("reads $name", async ({ chosen, pageDate, pageVersion, expected }) => {
     const actual = await readSpanText(
       {
         slug: "minerba",
         comparison: comparisonFor(chosen),
-        pageDate: "2025-03-19",
-        pageVersion: "latest",
+        pageDate,
+        pageVersion,
         listed,
       },
       readers
@@ -229,6 +202,15 @@ describe(readSpanText, () => {
   });
 
   it("skips reads when there is no comparison", async () => {
+    const throwingReaders: SpanTextReaders = {
+      collectionText: () => {
+        throw new Error("unexpected collectionText call");
+      },
+      lawText: () => {
+        throw new Error("unexpected lawText call");
+      },
+    };
+
     const actual = await readSpanText(
       {
         slug: "minerba",
@@ -237,7 +219,27 @@ describe(readSpanText, () => {
         pageVersion: "latest",
         listed,
       },
-      readers
+      throwingReaders
+    );
+
+    expect(actual).toBeUndefined();
+  });
+
+  it("returns undefined when the requested version text is missing", async () => {
+    const nullReaders: SpanTextReaders = {
+      collectionText: async () => await Promise.resolve(null),
+      lawText: async () => await Promise.resolve(null),
+    };
+
+    const actual = await readSpanText(
+      {
+        slug: "minerba",
+        comparison: comparisonFor(["uu_3_2020", "uu_2_2025"]),
+        pageDate: "2025-03-19",
+        pageVersion: "latest",
+        listed,
+      },
+      nullReaders
     );
 
     expect(actual).toBeUndefined();

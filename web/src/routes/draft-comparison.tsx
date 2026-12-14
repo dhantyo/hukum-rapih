@@ -45,9 +45,13 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
     async () => await draftComparisonQuery(props.params.slug, props.params.pair)
   );
 
-  const [showSameRows, setShowSameRows] = createSignal(
-    () => `${props.params.slug}/${props.params.pair}` === ""
-  );
+  const pairKey = () => `${props.params.slug}/${props.params.pair}`;
+
+  const [showSameRows, setShowSameRows] = createSignal(() => {
+    pairKey();
+
+    return false;
+  });
 
   return (
     <Show when={comparison()} fallback={<NotFound />} keyed>

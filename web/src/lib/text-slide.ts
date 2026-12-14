@@ -23,8 +23,11 @@ const byPlaceOnPage = (first: HTMLElement, second: HTMLElement) => {
     return 0;
   }
 
-  return first.compareDocumentPosition(second) ===
-    Node.DOCUMENT_POSITION_FOLLOWING
+  return Math.floor(
+    first.compareDocumentPosition(second) / Node.DOCUMENT_POSITION_FOLLOWING
+  ) %
+    2 ===
+    1
     ? -1
     : 1;
 };
@@ -63,8 +66,9 @@ const centreOf = (element: HTMLElement) => {
  * follows the text column of its version, so each pill and its column move as one.
  *
  * `keys` are the columns in the order the page shows them, `chooser` is the element that holds
- * the pills. Call `follow` with the order the pills show now, `pointerDown` when a handle is
- * pressed, and `reset` when the page has loaded the new order.
+ * the pills. Attach `pillRef()` as the ref of each pill element, call `follow` with the order
+ * the pills show now, `pointerDown` when a handle is pressed, and `reset` when the page has
+ * loaded the new order.
  */
 export const createTextSlide = (
   keys: () => string[],
