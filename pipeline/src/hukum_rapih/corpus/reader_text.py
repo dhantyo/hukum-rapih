@@ -9,7 +9,7 @@ text; an element parsed back from the generated XML gives the same tree.
 from __future__ import annotations
 
 import re
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from itertools import groupby
 from typing import Any
@@ -51,6 +51,9 @@ def _node(element: etree._Element) -> Node:
         node["eId"] = element.get("eId")
     if node["tag"] == "p":
         node["text"] = _text(element)
+        links = [{"text": _text(ref), "href": ref.get("href")} for ref in element.iterfind("{*}ref")]
+        if links:
+            node["links"] = links
         return node
     for name, child in _children(element):
         if name == "num":
@@ -140,6 +143,9 @@ def read_document(document: etree._Element) -> Document:
                     _part(root, "conclusions"), _penjelasan(root))
 
 
+PARTS = ("preface", "preamble", "body", "conclusions", "penjelasan")
+
+
 def reader_text_of(document: Document) -> dict[str, Any]:
     """The ``text`` of a law's reader record."""
     return {
@@ -155,3 +161,27 @@ def reader_text_of(document: Document) -> dict[str, Any]:
 def reader_text(document: etree._Element) -> dict[str, Any]:
     """The ``text`` of a law's reader record, from the ``akomaNtoso`` element."""
     return reader_text_of(read_document(document))
+
+
+def resolve_text_links(text: dict[str, Any], site_path: Callable[[str], str | None]) -> dict[str, Any]:
+    """``resolve_links`` over every part of a reader text; returns the text."""
+    for part in PARTS:
+        resolve_links(text[part], site_path)
+    return text
+
+
+def resolve_links(nodes: list[Node], site_path: Callable[[str], str | None]) -> None:
+    """Point each paragraph's links (an Akoma Ntoso Work, ``#pasal-5`` optional) at the site's
+    page for it; a link to a regulation without a page is dropped, its words stay text."""
+    for node in nodes:
+        if "links" in node:
+            kept = []
+            for link in node["links"]:
+                work, _, anchor = link["href"].partition("#")
+                if (path := site_path(work)) is not None:
+                    kept.append({**link, "href": path + (f"#{anchor}" if anchor else "")})
+            if kept:
+                node["links"] = kept
+            else:
+                del node["links"]
+        resolve_links(node["children"], site_path)

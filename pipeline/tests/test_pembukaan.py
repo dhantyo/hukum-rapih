@@ -83,10 +83,11 @@ def test_named_parts_become_formula_recitals_and_citations():
 
 
 def shown(text: str) -> list:
-    """The preamble as the reader shows it, without the element ids (the site uses none there)."""
+    """The preamble as the reader shows it, without the element ids (the site uses none there)
+    and the links a named Mengingat or Menimbang adds (tests/test_cites.py)."""
     def without_ids(node):
         if isinstance(node, dict):
-            return {k: without_ids(v) for k, v in node.items() if k != "eId"}
+            return {k: without_ids(v) for k, v in node.items() if k not in ("eId", "links")}
         return [without_ids(v) for v in node] if isinstance(node, list) else node
 
     return without_ids(read_document(to_akn_tree(text, URI)).preamble)

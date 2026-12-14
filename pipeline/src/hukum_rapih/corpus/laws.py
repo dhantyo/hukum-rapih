@@ -16,8 +16,16 @@ from typing import Any
 from .. import amendments
 from ..akn.build import to_akn_tree
 from .koleksi import Collections, Koleksi, ordinal
-from .reader_text import reader_text
-from .regulations import SITE_TYPES, STATUS_LABEL, Regulation, Regulations, cite_id, source_name
+from .reader_text import reader_text, resolve_text_links
+from .regulations import (
+    PAGE_TYPES,
+    SITE_TYPES,
+    STATUS_LABEL,
+    Regulation,
+    Regulations,
+    cite_id,
+    source_name,
+)
 from .search import SearchRecords
 from .titles import law_heading
 from .versions import version_rows
@@ -224,7 +232,7 @@ def _missing_text(law: Regulation) -> str:
 def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
     """Write ``laws/**/index.json`` for every UU into ``stage``, and add the texts to
     ``search``; one law's reader text is built from its Bluebell text in a worker process."""
-    laws = [law for law in laws_data.regulations.all if law.type == "uu"]
+    laws = [law for law in laws_data.regulations.all if law.type in PAGE_TYPES]
     if not laws:
         raise ValueError("The corpus contains no laws")
     for law in laws:
@@ -241,6 +249,8 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
                 if not LAW_PATH.fullmatch(f"/{law.path}"):
                     raise ValueError(f"Invalid law path: {law.path}")
                 text = next(texts) if law.text_version else None
+                if text is not None:
+                    resolve_text_links(text, laws_data.regulations.page_of_work)
                 write_json(scratch / law.path / "index.json", laws_data.reader_law(law, text))
                 if text is not None:
                     search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text)
