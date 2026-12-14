@@ -1,4 +1,4 @@
-"""What a single cleaned line is, read from its text alone: rules L1-L26 of
+"""What a single cleaned line is, read from its text alone: rules L1-L27 of
 ``docs/parser-rules.md`` ("Line classification").
 
 Two registries, each entry carrying its inventory ids, the law that caused it and its test:
@@ -19,7 +19,15 @@ from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from enum import StrEnum
 
-from .vocabulary import CLOSING_LINES, OPENING_LINES, PEMBUKAAN_HEADS, alternatives
+from .vocabulary import (
+    CLOSING_LINES,
+    NOTE_FOLLOWS,
+    NOTE_HEADS,
+    NOTE_OPENS,
+    OPENING_LINES,
+    PEMBUKAAN_HEADS,
+    alternatives,
+)
 
 Fields = tuple[str, ...]
 
@@ -43,6 +51,7 @@ class Kind(StrEnum):
     SALINAN = "salinan"
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
+    NOTE = "note"
 
 
 @dataclass(frozen=True)
@@ -151,7 +160,7 @@ def normalise(lines: list[str]) -> list[str]:
     return out
 
 
-# --------------------------------------------------------------------------- classes (L6-L26)
+# --------------------------------------------------------------------------- classes (L6-L27)
 
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
 # a number in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
@@ -222,6 +231,12 @@ RULES = (
     # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
     Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
          _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
+    # a note about the copy (plan section 4): its role is "opens", "head" (opens next to another
+    # note line) or "follows" (a note only under a head)
+    Rule(Kind.NOTE, ("L27",), "UU 5/1968, UU 14/1969, UU 27/1954 (v23)", "test_notes::test_copy_notes_leave_the_law_text",
+         _first(_regex(rf"^(?:{alternatives(NOTE_OPENS)})", lambda m: ("opens",)),
+                _regex(rf"^(?:{alternatives(NOTE_HEADS)})", lambda m: ("head",)),
+                _regex(rf"^(?:{alternatives(NOTE_FOLLOWS)})", lambda m: ("follows",)))),
 )
 
 

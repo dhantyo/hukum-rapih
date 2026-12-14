@@ -22,7 +22,7 @@ from ..textstore import StoredPdf, stored_lines
 from .lines import Kind, Line, classify, normalise
 from .ocr_fix import Fixes
 
-PARSER_VERSION = 22  # 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
+PARSER_VERSION = 23  # 23: notes about the copy (BPK's "CATATAN", "Kutipan:", "Sumber: LN", a picture Lampiran's menu text, an erratum under "CATATAN") are kept apart as Catatan, not law text (2026-12-14: UU 5/1968, UU 14/1969, UU 10/1970; plan step 3). 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
 #                    Penjelasan of amending laws (Pasal I/II), OCR '1. UMUM'.
 #                   7: amending laws keep quoted articles in Pasal I, white (hidden)
 #                    text dropped, salinan certification left out, MEMORI PENJELASAN;
@@ -170,14 +170,15 @@ class State(StrEnum):
     AMENDING = "amending"                   # an amending law's Pasal I, II: quoted wording is text
     CLOSING = "closing"                     # Disahkan … LN lines, over the part it closes
     SALINAN = "salinan"                     # the copy's certification, left out, over a part
+    CATATAN = "catatan"                     # notes about the copy, kept apart, over a part
     PENJELASAN_UMUM = "penjelasan_umum"     # the Penjelasan before its first pasal
     PENJELASAN_PASAL = "penjelasan_pasal"   # Pasal demi Pasal
     PENJELASAN_PASAL_I = "penjelasan_pasal_i"   # Pasal demi Pasal of an amending law: Pasal I, II
     LAMPIRAN = "lampiran"
 
 
-# CLOSING and SALINAN lie over a part of the document and give way to it (``settle``)
-OVER = frozenset({State.CLOSING, State.SALINAN})
+# CLOSING, SALINAN and CATATAN lie over a part of the document and give way to it (``settle``)
+OVER = frozenset({State.CLOSING, State.SALINAN, State.CATATAN})
 
 Lists = tuple[tuple[str, str], ...]
 
@@ -866,6 +867,46 @@ def take_salinan_line(ctx: Context, line: Line, view: View) -> int:
     return 1
 
 
+def rule(line: Line) -> bool:
+    """The rule printed above "CATATAN": a note head of dashes."""
+    return line.get(Kind.NOTE) == ("head",) and line.text.startswith("-")
+
+
+def is_rule(ctx: Context, line: Line, view: View) -> bool:
+    return rule(line)
+
+
+def under_rule(view: View) -> bool:
+    return view.at > 0 and rule(view.lines[view.at - 1])
+
+
+def note_starts(ctx: Context, line: Line, view: View) -> bool:
+    """A note opens on an opening line, or on a head next to another note line: the rule above
+    a note line, "CATATAN" under the rule or above a note line, a Lampiran heading or nothing
+    (S41). "CATATAN:" above a numbered list is the Penjelasan's own text (UU 27/1954)."""
+    role, after = line.get(Kind.NOTE)[0], view.ahead(1)
+    return role == "opens" or role == "head" and (
+        not after or under_rule(view) or Kind.NOTE in after[0] or Kind.LAMPIRAN in after[0])
+
+
+def rule_starts(ctx: Context, line: Line, view: View) -> bool:
+    return rule(line) and note_starts(ctx, line, view)
+
+
+def take_note(ctx: Context, line: Line, view: View) -> int:
+    emit(ctx, Block("catatan", text=line.text))
+    return 1
+
+
+def continue_note(ctx: Context, line: Line, view: View) -> int:
+    ctx.cur.text = join(ctx.cur.text, line.text)
+    return 1
+
+
+def note_ends(ctx: Context, line: Line, view: View) -> bool:
+    return Kind.PENJELASAN in line or Kind.LAMPIRAN in line
+
+
 # --------------------------------------------------------------------------- the cells
 
 BAB_BEFORE_PASAL = Cell("bab_before_pasal", ("S5", "S6"), Kind.BAB, bab_follows, take_bab, State.PREAMBLE)
@@ -899,10 +940,15 @@ ATTESTATION_OPENS = Cell("attestation_opens", ("S38",), Kind.ATTESTATION, always
 CLOSING_OPENS = Cell("closing_opens", ("S16",), Kind.CLOSING, always, take_closing_line, State.CLOSING)
 LAMPIRAN_OPENS = Cell("lampiran_opens", ("S23",), Kind.LAMPIRAN, always, take_lampiran, State.LAMPIRAN)
 SALINAN_OPENS = Cell("salinan_opens", ("S24",), Kind.SALINAN, always, take_salinan, State.SALINAN)
+# the rule above "CATATAN" is left out; the note opens on the line under it
+NOTE_OPENS = (
+    Cell("note_rule", ("S41",), Kind.NOTE, rule_starts, skip, State.CATATAN),
+    Cell("note_opens", ("S41",), Kind.NOTE, note_starts, take_note, State.CATATAN),
+)
 OPENERS = (
     Cell("penjelasan_opens", ("S18",), Kind.PENJELASAN, penjelasan_to_come, take_penjelasan_heading,
          State.PENJELASAN_UMUM),
-    CLOSING_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS,
+    CLOSING_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
 )
 # a joined file, once the law's own text has ended (its closing read, its Penjelasan open); in
 # the body or a Lampiran a file goes on with it (a body or a Lampiran in parts)
@@ -952,8 +998,15 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("closing_in_salinan", ("S16",), Kind.CLOSING, always, take_closing_line),
         Cell("salinan_line", ("S24",), None, always, take_salinan_line),
     ),
+    State.CATATAN: (
+        Cell("note_ends_at_file", ("S41",), None, file_starts, read_again, settle),
+        Cell("note_ends", ("S41",), None, note_ends, read_again, settle),
+        Cell("rule_in_note", ("S41",), Kind.NOTE, is_rule, skip),
+        Cell("note_in_note", ("S41",), Kind.NOTE, always, take_note),
+        Cell("note_line", ("S41",), None, always, continue_note),
+    ),
     State.PENJELASAN_UMUM: (
-        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS,
+        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
         Cell("part_numeral", ("S32",), Kind.PENJELASAN_PART, numeral_alone, skip),
         Cell("part", ("S32",), Kind.PENJELASAN_PART, always, take_part),
         P_PASAL_I, P_PASAL, FATSAL,
@@ -963,12 +1016,12 @@ TABLE: dict[State, tuple[Cell, ...]] = {
         Cell("text_after_heading", ("S22", "S39"), None, after_heading, take_paragraph), TEXT,
     ),
     State.PENJELASAN_PASAL: (
-        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, P_PASAL_I, P_PASAL,
-        FATSAL, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
+        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
+        P_PASAL_I, P_PASAL, FATSAL, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
     ),
     State.PENJELASAN_PASAL_I: (
-        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, P_PASAL_I,
-        P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
+        FILE_OPENS_LAMPIRAN, CLOSING_OPENS, ATTESTATION_OPENS, LAMPIRAN_OPENS, SALINAN_OPENS, *NOTE_OPENS,
+        P_PASAL_I, P_LABEL, P_AYAT, P_ITEM, PARAGRAPH, TEXT,
     ),
     # a Lampiran (maps, tables, schedules, a drafting guide) keeps its lines as printed
     State.LAMPIRAN: (
