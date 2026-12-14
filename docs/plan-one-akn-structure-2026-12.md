@@ -179,7 +179,14 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    change numbered `(1)`). Left: omnibus laws, whose quotes stand in their Arabic pasal
    (UU 7/2021, UU 6/2023); `mod` and `quotedStructure` in place of `embeddedStructure`; a
    Perppu inside a Lampiran.
-6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables).
+6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables). Lampiran
+   headings are done (2026-12-14, parser v27, rule S43): a Lampiran printed after the closing in a
+   form L23 does not read (`LAMPIRAN 1`, `LAMPIRAN A`, `LAMPIRAN UNDANG-UNDANG 1950 No. 12`) is one,
+   and a map Lampiran numbered `LAMPIRAN 2` after `LAMPIRAN 1` the next; an attachment keeps its
+   Roman number (`Lampiran II`, was `Lampiran Ii`). Measured on the stored page texts of every UU
+   and Perppu: 18 laws gain 42 Lampiran that were closing text, no word is lost, no
+   self-check gets worse. Left: a placeholder and link for a Lampiran the law names but the text
+   lacks, pictures (decision 0024) and tables.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
