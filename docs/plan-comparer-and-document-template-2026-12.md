@@ -46,5 +46,5 @@ Each step is buildable and checked by tests, `tsc` and a browser pass.
 ## Ideas not yet decided
 
 - Compare on its own address, such as `/uu/11/2008/bandingkan/?v=a,b`, with the page a prerendered shell and the comparison fetched in the browser behind a loading boundary. The law page then never reads `?v` and the hydration gate in `lib/after-hydration.ts` goes. The cost: a comparison would no longer be placed inside the law's own text (`placeInText`) but listed, as merged texts and bills are now.
-- Whether `?v=` on a bill is ever prerendered for the default pair. Decided no for now (decision 0045): a bill pair file is about 178 KB, a risk on the Worker's CPU limit.
+- Whether `?v=` on a bill is ever prerendered for the default pair. Decided no for now (decision 0045): a bill pair file holds every pasal of both documents, a risk on the Worker's CPU limit (not measured).
 - The server-component law text keeps its comparison reading the full text from `getLawText`; any comparer change must keep that path.

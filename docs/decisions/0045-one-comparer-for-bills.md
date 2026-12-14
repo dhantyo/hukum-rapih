@@ -46,4 +46,5 @@ matches, split pasal), and those are fields of the row, not a separate view.
   nomornya tidak berubah"): they are runs that open to their text.
 - A bill compares two documents, not three or more; both eIds on every row and a `label` on each
   document are pipeline work still to do, so `draftVersionName` (`lib/labels.ts`) names a document.
-- The default pair is not prerendered (a pair file is about 178 KB; Worker CPU).
+- The default pair is not prerendered: a bill's pair file holds every pasal of both documents, and
+  mapping it on the Worker is a risk for its CPU limit (not measured).
