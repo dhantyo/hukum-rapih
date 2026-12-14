@@ -22,17 +22,12 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - On a law page comparison, the "= tidak berubah" tag on unchanged pasal assumes the first version is the law's own text; check it on amending-law pages such as `/uu/3/2020/?v=…`.
 - Collections without a merged text still list only the changed pasal in the comparison, with no unchanged rows.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
-- Performance, next steps (`docs/performance.md`): replace the `<html>`-anchored `:has()` rules that restyle the whole document on every insert (about 0.5 s on UU 11/2020).
-- Server components for the other texts: a law's own text ships as markup only (decision in `docs/performance.md`, 2026-12-09), but merged-text (collection) and draft texts still render under `NoHydration` and still send their text in the hydration data. Give each an outline and a baked text, as `getLaw` and `getLawText` do. Measure the largest merged text and draft first, and watch the file count (about 10.7k of the 20k limit).
 - One comparer for laws and bills, and one page template for every jenis: plan, build order and open questions in `docs/plan-comparer-and-document-template-2026-12.md`.
 - One list of regulations (`/peraturan/`) with jenis, year and status as filters; "Sedang dibahas" becomes a shortcut to it (bills filtered), not a separate section. Today `/uu/` is a short overview and `/ruu/` is its own list.
 - Perppu, then PP and Perda: the pipeline writes only `uu` (`corpus/laws.py`, `corpus/catalog.py`), and the web's routes, path schemas and crumbs are written for `/uu/`. Ask before adding a regulation type (`AGENTS.md`); ministry rules are not imported.
-- Remove the `querySelector` calls where the app already knows the answer. Likely: `revealHash` in `components/law-fold.tsx` (current browsers open a closed `<details>` for a fragment link; check in the supported browsers first), the `[data-cmp-bar]` and `[aria-expanded]` lookups (the latter is done), and a registry filled by refs for the animation code in `lib/column-shift.ts`, `lib/text-slide.ts` and `components/law-toc.tsx`. The law-text parts moved from outside (`lib/law-text-preferences.ts`) can go if the Penjelasan is rendered in both places and chosen with CSS. Keep `closest` on a click target (event delegation).
-- `modernHeading` and `modernLabel` in `web/src/lib/display.ts` re-case headings and labels in the reader, against decision 0040. Move the clean-up to the pipeline or drop the modern form.
 - Undecided: whether search keeps the old results or clears them while new ones load.
 - Undecided: whether a law page shows a computed status (in force, revoked, not binding by MK ruling) for each pasal as well as for the whole law; decide once relations are mapped (decision 0031).
 - Map attachments: spatial-plan Perpres such as Perpres 32/2015 print their maps as sheets cut from one grid, numbered like `I-210-1-01`, `-02`, with coordinate ticks on the edges. Show each map as one picture on the law page, stitched from its sheets in sheet-number order and lined up by the ticks, kept in R2 (decision 0024); the sheets' text pages are answered `unreadable` in the text store.
-- `docs/solid-migration-handover.md` still describes the rewrite as in progress; bring it up to date or retire it.
 - Export a law or version as PDF (replaces print CSS, which was removed).
 - Production domain: attach it to the `web` Worker (whether a plain CNAME works for a Worker is not yet known).
 

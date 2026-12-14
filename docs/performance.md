@@ -54,7 +54,7 @@ Hydrating the plain law text created a reactive owner for each DOM node. On UU 1
 - **Behaviour on the text stays document-level.** A server component cannot hold handlers, so the fold listener (`useFolds`) and the preference effects (`useLawTextPreferences`) stay in `LawText`, outside the view, and work on the server markup. Moving the Penjelasan under each pasal moves DOM nodes that the server rendered.
 - **Measured on UU 11/2020** (static files, the harness above, median of 5, alternating): HTML 7.16 MB to 4.07 MB (895 KB to 420 KB gzip, 413 KB to 270 KB brotli); hydration data 3.2 MB to 85 KB; blocking time 1.85 s to 1.32 s; long tasks 2.26 s to 1.72 s; JS heap 7.2 MB to 4.0 MB; first paint about 1.16 s to 0.39 s. A merged-text address sheds the unused law text too (`/uu/11/2008/`: hydration data 282 KB to 156 KB).
 - **The cost.** The build writes two more files per law with a text (the view and the full text in `_static/`): 6,854 to 10,735 files and 739 MB to 841 MB for the corpus of 2026-12-09, against Cloudflare's 20,000-file limit. A client navigation to a law reads `getLaw`, then the view, one after the other.
-- **Not yet.** Collection and draft texts still use `NoHydration` and still send their text in the hydration data.
+- **Collections and drafts (2026-12-14).** Merged collection and draft texts now ship as prerendered server components too: `getCollectionTextView` (`web/src/lib/collection-text-view.tsx`) and `getDraftTextView` (`web/src/lib/draft-text-view.tsx`), with outlined `getCollection` and `getDraftText`, and `collectionTextQuery` loaded on demand by `useSpanText` (`web/src/lib/span-text.ts`) when a collection comparison renders unchanged runs. Measured (alternating 5-run median on static `dist/client`, `7bbb2ac9d` vs integrated `HEAD`, with items 11–14): on the largest merged collection (`/uu/4/2023/`), HTML 6.42 MB to 4.11 MB (779 KB to 438 KB gzip, 336 KB to 221 KB brotli), inline hydration script 2.77 MB to 573 KB, TBT 2.40 s to 1.65 s, FCP 848 ms to 412 ms, LCP 1.06 s to 412 ms, JS heap 10.43 MB to 6.66 MB; on the largest draft (`perampasan-aset` final), HTML 607 KB to 415 KB (71 KB to 40 KB gzip, 40 KB to 30 KB brotli), inline hydration script 202 KB to 16.5 KB, TBT 276 ms to 266 ms, FCP and LCP 232 ms to 180 ms. Total `dist/client` grew from 8,240 files (823 MB) to 10,925 files (871 MB), within Cloudflare's 20,000-file limit.
 
 ### Native elements beat a component per node
 
@@ -82,7 +82,7 @@ After #36, about 68% of what remained on UU 11/2020 was native style and layout:
 - **Let ui-sdk use constructed sheets.** A `csp-nonce` meta in `web/src/document.tsx` switches it to adopted stylesheets, and `@layer ui-sdk, reset;` in `web/src/styles/stylex.css` keeps the cascade order. Layout time on UU 11/2020 went from 3.5 s to 0.8 s.
 - **Write page-level state only when it changes.** header-follow wrote a root custom property equal to its default at start-up (`web/src/lib/header-follow.ts`); it now writes only on a change.
 - **Measure what a suspect costs before you fix it.** Rewriting the `<html>` preference attributes with the same values measured free. Patching out Resizable's measurement saved about 90 ms, within noise. Neither was changed.
-- **Next limit.** Rules anchored on `<html>` with `:has()` (`COMPARING`, `FOLDED`, `COLUMNS`, `ONLY_CHANGED`, `SHOW_SAME`) make any insert anywhere restyle the whole document. Stripping them saved about 0.5 s more on UU 11/2020, but they set the comparison layout from the DOM, so replacing them with state is its own task.
+- **Replaced (2026-12-14).** Replaced all five `<html>`-anchored `:has()` rules (`COMPARING`, `FOLDED`, `COLUMNS`, `ONLY_CHANGED`, `SHOW_SAME`) with explicit `DocLayout` props (`comparing`, `wideColumns`), reactive Solid signals via `LabelledCheckbox`, and local StyleX markers (`onlyChanged`, `showSame` in `web/src/styles/markers.stylex.ts`). On `/uu/11/2020/` (alternating 5-run median on static `dist/client`, `7bbb2ac9d` vs integrated `HEAD`), TBT went from 1.18 s (1.17–1.22 s) to 0.96 s (0.94–1.00 s) and long tasks from 5 (1.43 s) to 2 (1.06 s). Dropping the broad `ScrollArea` `:has()` rule also restored the `s5` start gutter on non-comparing pages with a `VersionStrip`.
 
 ## Measured numbers
 
@@ -110,5 +110,13 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | Page | `NoHydration` (TBT, heap) | Server component (TBT, heap) |
 |---|---|---|
 | /uu/11/2020/ | 1.85 s, 7.2 MB | 1.32 s, 4.0 MB |
+
+2026-12-14, PR #76 (`7bbb2ac9d` vs integrated `feat/redesign` with web items 11–14, alternating 5-run median on static `dist/client`):
+
+| Page | Before (TBT, heap) | After (TBT, heap) | Notes |
+|---|---|---|---|
+| /uu/11/2020/ | 1.18 s, 5.22 MB | 0.96 s, 6.45 MB | `:has()` rules removed, re-casing spans dropped (DOM nodes 42,984 to 36,995) |
+| /uu/4/2023/ | 2.40 s, 10.43 MB | 1.65 s, 6.66 MB | Merged collection text server component (`getCollectionTextView`); hydration script 2.77 MB to 573 KB |
+| draft (perampasan-aset final) | 0.28 s, 5.01 MB | 0.27 s, 5.26 MB | Draft text server component (`getDraftTextView`); hydration script 202 KB to 16.5 KB |
 
 Add a row when a change moves one of these numbers, and give the date and the PR.

@@ -141,8 +141,8 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     hangs in the left margin (before the heading on narrow screens). A folded pasal shows its
     first words. Folded content uses `hidden="until-found"` so find-in-page still finds it.
   - Penjelasan at the end, under each pasal (thin left rule, interface type, label
-    "Penjelasan"), or hidden; "Cukup jelas" can be hidden; labels "Ayat (1)", "Huruf d",
-    "Angka 3" shown as (1), d., 3. in Modern.
+    "Penjelasan"), or hidden; "Cukup jelas" can be hidden; labels such as "Ayat (1)", "Huruf d"
+    and "Angka 3" are shown as printed (decision 0040), with a `max-content` grid track so they stay on one line.
   - Each pasal has a short anchor `#pasal-27` (first pasal with that number) beside its Akoma
     Ntoso eId; "#" after the heading links to it (on hover; always on touch screens).
   - Long laws use `content-visibility: auto` per chapter.
