@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1971_1971-05-18.txt
   pasal_count: 5
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 95804f6757a3bbde7ef189a9cb5bf048f8638fdcad7e1415b0b478429af26f32
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9971
 pdf_sha256: 95804f6757a3bbde7ef189a9cb5bf048f8638fdcad7e1415b0b478429af26f32
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47620/uu-no-5-tahun-1970
       note: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

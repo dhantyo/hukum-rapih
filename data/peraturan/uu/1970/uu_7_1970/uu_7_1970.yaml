@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1970_1970-07-31.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 584ef8e4ca90ba0e70e06d841b0a811543ce8cb614d5414a5d561799c8bc96df
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9969
 pdf_sha256: 584ef8e4ca90ba0e70e06d841b0a811543ce8cb614d5414a5d561799c8bc96df
@@ -73,4 +73,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: copy_notes 2 note(s)

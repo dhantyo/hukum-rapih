@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1971_1971-05-18.txt
   pasal_count: 13
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 286d6b8fdb4b616826cd9f355d9efecdbe7865433547ffc61e2959e0c5d6aff1
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
 pdf_sha256: 286d6b8fdb4b616826cd9f355d9efecdbe7865433547ffc61e2959e0c5d6aff1
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38788/uu-no-43-tahun-2009
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

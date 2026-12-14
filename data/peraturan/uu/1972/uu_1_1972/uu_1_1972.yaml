@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1972_1972-03-06.txt
   pasal_count: 8
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5e8f902a27af786f1b85053884b3e40f646d24d315b93598a059d6eae6403d09
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9982
 pdf_sha256: 5e8f902a27af786f1b85053884b3e40f646d24d315b93598a059d6eae6403d09
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47429/uu-no-4-tahun-1973
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

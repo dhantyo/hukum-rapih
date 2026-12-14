@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1971_1971-10-16.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d51b5437a9c056e8a38d3945b99ffa4af1d17f94d2ace1ead6b0baa32b91db91
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9931
 pdf_sha256: d51b5437a9c056e8a38d3945b99ffa4af1d17f94d2ace1ead6b0baa32b91db91
@@ -68,4 +68,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50327/uu-no-17-tahun-1964
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

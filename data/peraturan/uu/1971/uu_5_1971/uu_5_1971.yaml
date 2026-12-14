@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1971_1971-03-29.txt
   pasal_count: 9
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4c3b2248078d5bf870b8fb849b599fbe0ab4ce36dd1c794b46773029fd5230f0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
 pdf_sha256: 4c3b2248078d5bf870b8fb849b599fbe0ab4ce36dd1c794b46773029fd5230f0
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47548/uu-no-2-tahun-1972
       note: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

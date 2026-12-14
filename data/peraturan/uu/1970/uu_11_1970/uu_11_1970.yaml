@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1970_1970-08-07.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e6d6d0ec20b885e8b1cd72ad980964d8757ba228e077c588aa3fed6b15da6652
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9981
 pdf_sha256: e6d6d0ec20b885e8b1cd72ad980964d8757ba228e077c588aa3fed6b15da6652
@@ -75,4 +75,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49513/uu-no-1-tahun-1967
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

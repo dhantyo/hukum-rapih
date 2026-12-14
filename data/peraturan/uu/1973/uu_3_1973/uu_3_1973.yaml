@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1973_1973-03-14.txt
   pasal_count: 8
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 833ffca1de092acb2563e256fe501bd22d06cd173a7be547f8e2e98ef5f3c74b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9983
 pdf_sha256: 833ffca1de092acb2563e256fe501bd22d06cd173a7be547f8e2e98ef5f3c74b
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47410/uu-no-3-tahun-1974
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

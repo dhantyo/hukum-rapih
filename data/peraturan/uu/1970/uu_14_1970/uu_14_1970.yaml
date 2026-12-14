@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1970_1970-12-17.txt
   pasal_count: 41
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd333ee42223e3beafa4a6ee58be7e784ea5f2416be19a28a2257435f6bb7216
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 15->17
@@ -91,4 +91,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: copy_notes 1 note(s)

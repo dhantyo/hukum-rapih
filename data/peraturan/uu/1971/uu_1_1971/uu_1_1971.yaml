@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1971_1971-03-10.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 09d8be9094572fc2c9785bb9e0f05b1c7a9a42af9ef5742a583579fc8258a3fd
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 09d8be9094572fc2c9785bb9e0f05b1c7a9a42af9ef5742a583579fc8258a3fd
@@ -74,4 +74,3 @@ relations:
   evidence:
   - body
   confidence: clean
-recheck: copy_notes 2 note(s)

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1971_1971-03-10.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7fa87ec0fe9180e1720c82fbcb047cf5e82faa4205b397a4719b821f18afeade
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9965
 pdf_sha256: 7fa87ec0fe9180e1720c82fbcb047cf5e82faa4205b397a4719b821f18afeade
@@ -58,4 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

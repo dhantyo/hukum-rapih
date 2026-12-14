@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1974_1974-12-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a77ee8294622df54222ad8fa649f1415958bd86404a0c2a0177977c583fca199
   ocr: true
@@ -38,7 +38,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
     ocr_unknown_rate: 0.0
@@ -67,4 +67,3 @@ typed_pdf:
   outcome: scan
   note: 'https://peraturan.go.id/files/UU+Nomor+9+Tahun+1974-.pdf: no text layer'
   parser_version: 20
-recheck: copy_notes 3 note(s)

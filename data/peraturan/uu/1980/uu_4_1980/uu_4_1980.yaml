@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1980_1980-07-05.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e1f3324aee811a48d09fa098d786baf78756e72f2c2e7ab19d06fc28ccf8773b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9915
 pdf_sha256: aa36cbb04e922ab2f493bb9205c8f22fda448c12b7882e2acc220fa0eb6d1222
@@ -57,4 +57,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

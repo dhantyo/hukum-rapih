@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1970_1970-08-07.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ac8b3dd5056d92b83beea56d01b667a278083bb28919f827d53c6bd9f6d36788
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9982
 pdf_sha256: ac8b3dd5056d92b83beea56d01b667a278083bb28919f827d53c6bd9f6d36788
@@ -75,4 +75,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49144/uu-no-6-tahun-1968
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

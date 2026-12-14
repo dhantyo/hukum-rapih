@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1972_1972-11-09.txt
   pasal_count: 17
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a32df32606b24fc789a509df061f2d9325654d4b8edabc3861c8f66b29b1d313
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 4
@@ -132,4 +132,3 @@ relations:
   - body
   confidence: reported
   note: no record of the target
-recheck: copy_notes 2 note(s)

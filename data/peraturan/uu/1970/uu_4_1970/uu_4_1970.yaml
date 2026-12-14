@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1970_1970-03-27.txt
   pasal_count: 15
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: efb7c979dbdb825f2f60f760717de454e8acf758a7104d89271f75c17e11b01d
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9972
 pdf_sha256: efb7c979dbdb825f2f60f760717de454e8acf758a7104d89271f75c17e11b01d
@@ -65,4 +65,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46960/uu-no-10-tahun-1985
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)
