@@ -24,10 +24,12 @@ export type TextSource =
   | { from: "collection"; version: string }
   | { from: "law"; path: string };
 
-/** A version the page lists, as the collection record gives it. */
+/** A version the page lists, as the collection record gives it. `ids` are the laws the row stands
+ * for: the base law, or the amending laws a merged version applies. */
 export interface ListedVersion {
   date: string | null;
   href?: string;
+  ids: readonly string[];
 }
 
 const LATEST = "latest";
@@ -149,9 +151,10 @@ const versionOfHref = (slug: string, href: string) => {
 /**
  * Which text holds the unchanged pasal. Any chosen version will do, because a pasal no row names
  * reads the same in all of them: the page's own version (read on demand through
- * `collectionTextQuery`) when its version is a column, else the newest column whose version the
- * page lists, by date, with an address to read. A merged version without text has no address, so
- * an older column then stands in. Undefined when no column's version has text to read.
+ * `collectionTextQuery`) when its row lists a column's id, else the newest column whose listed
+ * row has an address to read. A column is matched to its row by id, not date: a column carries
+ * its law's own date and a row its merged version's. A merged version without text has no
+ * address, so an older column then stands in. Undefined when no column has text to read.
  */
 export const textSource = (
   slug: string,
@@ -163,19 +166,20 @@ export const textSource = (
     comparison.chosen.includes(version.id)
   );
 
-  if (
-    isPresent(pageDate) &&
-    columns.some((version) => version.date === pageDate)
-  ) {
+  const rowOf = (id: string) => listed.find((row) => row.ids.includes(id));
+
+  const pageRow = isPresent(pageDate)
+    ? listed.find((row) => row.date === pageDate)
+    : undefined;
+
+  if (columns.some((column) => pageRow?.ids.includes(column.id) === true)) {
     return { from: "page" } satisfies TextSource;
   }
 
   return columns
     .toReversed()
     .map((column) => {
-      const href = listed.find(
-        (version) => isPresent(column.date) && version.date === column.date
-      )?.href;
+      const href = rowOf(column.id)?.href;
 
       return isPresent(href) ? versionOfHref(slug, href) : undefined;
     })

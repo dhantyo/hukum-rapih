@@ -138,9 +138,13 @@ describe(textSource, () => {
   ];
 
   const listed = [
-    { date: "2009-01-12", href: "/uu/4/2009/" },
-    { date: "2020-06-10", href: "/koleksi/minerba/2020-06-10/" },
-    { date: "2025-03-19", href: "/koleksi/minerba/" },
+    { date: "2009-01-12", href: "/uu/4/2009/", ids: ["uu_4_2009"] },
+    {
+      date: "2020-06-10",
+      href: "/koleksi/minerba/2020-06-10/",
+      ids: ["uu_3_2020"],
+    },
+    { date: "2025-03-19", href: "/koleksi/minerba/", ids: ["uu_2_2025"] },
   ];
 
   const pick = (chosen: string[], pageDate: string | null) =>
@@ -152,7 +156,9 @@ describe(textSource, () => {
       { chosen, versions },
       null,
       listed.map((entry) =>
-        withText.includes(entry.date) ? entry : { date: entry.date }
+        withText.includes(entry.date)
+          ? entry
+          : { date: entry.date, ids: entry.ids }
       )
     );
 
@@ -210,6 +216,43 @@ describe(textSource, () => {
         )
       ).toStrictEqual({ from: "collection", version: "2020-06-10" });
     });
+  });
+
+  it("finds a column whose date differs from its row's date", () => {
+    const shifted = [
+      { date: "2008-04-21", href: "/uu/4/2009/", ids: ["uu_4_2009"] },
+      {
+        date: "2016-11-25",
+        href: "/koleksi/minerba/",
+        ids: ["uu_3_2020"],
+      },
+    ];
+
+    const comparison = { chosen: ["uu_4_2009", "uu_3_2020"], versions };
+
+    expect(textSource("minerba", comparison, null, shifted)).toStrictEqual({
+      from: "collection",
+      version: "latest",
+    });
+    expect(
+      textSource("minerba", comparison, "2016-11-25", shifted)
+    ).toStrictEqual({ from: "page" });
+  });
+
+  it("lets a row that stands for two laws cover either column", () => {
+    const both = [
+      {
+        date: "2025-03-19",
+        href: "/koleksi/minerba/",
+        ids: ["uu_3_2020", "uu_2_2025"],
+      },
+    ];
+
+    for (const id of ["uu_3_2020", "uu_2_2025"]) {
+      expect(
+        textSource("minerba", { chosen: [id], versions }, null, both)
+      ).toStrictEqual({ from: "collection", version: "latest" });
+    }
   });
 
   it("has no source without columns, and reads a law when the page has no date", () => {

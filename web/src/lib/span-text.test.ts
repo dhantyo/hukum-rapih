@@ -29,9 +29,13 @@ const textWith = (num: string) =>
   }) satisfies ReaderText;
 
 const listed = [
-  { date: "2009-01-12", href: "/uu/4/2009/" },
-  { date: "2020-06-10", href: "/koleksi/minerba/2020-06-10/" },
-  { date: "2025-03-19", href: "/koleksi/minerba/" },
+  { date: "2009-01-12", href: "/uu/4/2009/", ids: ["uu_4_2009"] },
+  {
+    date: "2020-06-10",
+    href: "/koleksi/minerba/2020-06-10/",
+    ids: ["uu_3_2020"],
+  },
+  { date: "2025-03-19", href: "/koleksi/minerba/", ids: ["uu_2_2025"] },
 ];
 
 const versions = [
