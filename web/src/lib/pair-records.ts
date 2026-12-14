@@ -1,7 +1,6 @@
 import * as v from "valibot";
 
 import { publishedChange } from "./change.ts";
-import type { Change } from "./change.ts";
 import { diffLine } from "./diff-line.ts";
 
 export const comparedVersion = v.object({
@@ -62,29 +61,8 @@ const draftRow = v.object({
 });
 
 /** The part of a bill's pair file the comparer reads (`drafts/<slug>/comparisons/<pair>.json`):
- * every pasal of the two documents, paired by content in the pipeline (decision 0006), and the
- * totals the pipeline counted. */
+ * every pasal of the two documents, paired by content in the pipeline (decision 0006). */
 export const draftPairFile = v.object({
-  counts: v.pipe(
-    v.object({
-      sama: v.number(),
-      berubah: v.number(),
-      baru: v.number(),
-      dihapus: v.number(),
-      renumbered: v.number(),
-      moved: v.number(),
-    }),
-    v.transform(({ sama, berubah, baru, dihapus, renumbered, moved }) => ({
-      ...({
-        same: sama,
-        mod: berubah,
-        ins: baru,
-        del: dihapus,
-      } satisfies Record<Change, number>),
-      renumbered,
-      moved,
-    }))
-  ),
   rows: v.array(draftRow),
 });
 

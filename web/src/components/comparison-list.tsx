@@ -129,7 +129,7 @@ const remember = (text: string) => {
 };
 
 /** A quick choice of the two versions: its words and the ids it opens. */
-export interface Preset {
+interface Preset {
   label: string;
   ids: string[];
 }

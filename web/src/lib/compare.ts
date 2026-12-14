@@ -171,9 +171,7 @@ const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
 const citationsOf = (versions: CollectionVersions, columns: Columns) =>
   [versions[columns[0]].cite, versions[columns[1]].cite] as const;
 
-/** The comparison of the two columns of `selection`, with the pasal an adapter made of them
- * (`rows`, empty when no pair is shown). */
-export const comparisonOf = (
+const comparisonOf = (
   versions: CollectionVersions,
   selection: ColumnSelection,
   rows: ComparedPasal[]

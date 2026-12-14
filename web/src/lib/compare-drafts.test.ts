@@ -6,12 +6,25 @@ import { describe, expect, it } from "vitest";
 import { compareDrafts, draftVersions, selectColumns } from "./compare.ts";
 import { draftPairFile } from "./pair-records.ts";
 
-const pair = v.parse(
-  draftPairFile,
-  JSON.parse(
-    readFileSync(new URL("draft-pair.fixture.json", import.meta.url), "utf-8")
-  )
+const raw: unknown = JSON.parse(
+  readFileSync(new URL("draft-pair.fixture.json", import.meta.url), "utf-8")
 );
+
+const pair = v.parse(draftPairFile, raw);
+
+const counted = v.parse(
+  v.object({
+    counts: v.object({
+      sama: v.number(),
+      berubah: v.number(),
+      baru: v.number(),
+      dihapus: v.number(),
+      renumbered: v.number(),
+      moved: v.number(),
+    }),
+  }),
+  raw
+).counts;
 
 const documents = [
   { id: "newer", type: "draft-final", date: "2026-11-19", hasText: true },
@@ -53,22 +66,22 @@ describe(compareDrafts, () => {
     const { rows } = compare("older,newer");
 
     expect(rows).toHaveLength(
-      pair.counts.same + pair.counts.mod + pair.counts.ins + pair.counts.del
+      counted.sama + counted.berubah + counted.baru + counted.dihapus
     );
-    expect(count(rows, "same")).toBe(pair.counts.same);
-    expect(count(rows, "mod")).toBe(pair.counts.mod);
-    expect(count(rows, "ins")).toBe(pair.counts.ins);
-    expect(count(rows, "del")).toBe(pair.counts.del);
+    expect(count(rows, "same")).toBe(counted.sama);
+    expect(count(rows, "mod")).toBe(counted.berubah);
+    expect(count(rows, "ins")).toBe(counted.baru);
+    expect(count(rows, "del")).toBe(counted.dihapus);
   });
 
   it("flags as many rows renumbered and moved as the pipeline counted", () => {
     const { rows } = compare("older,newer");
 
     expect(rows.filter((row) => row.renumbered === true)).toHaveLength(
-      pair.counts.renumbered
+      counted.renumbered
     );
     expect(rows.filter((row) => row.moved === true)).toHaveLength(
-      pair.counts.moved
+      counted.moved
     );
   });
 

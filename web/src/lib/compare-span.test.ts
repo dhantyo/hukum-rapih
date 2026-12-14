@@ -351,10 +351,7 @@ const billEntries = (
     { id: "b", type: "draft-final", date: "2026-11", hasText: true },
   ]);
 
-  const pair = {
-    counts: { same: 0, mod: 0, ins: 0, del: 0, renumbered: 0, moved: 0 },
-    rows,
-  } satisfies DraftPair;
+  const pair = { rows } satisfies DraftPair;
 
   const { rows: compared } = compareDrafts(
     versions,

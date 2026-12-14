@@ -196,10 +196,7 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
  * record gives one (a bill's pair file does). */
 export type PublishedLine = DiffLine & { ref?: LineRef };
 
-/** The lines of one column of a pasal. `bothSides` is whether both versions have the pasal, so
- * a line the other lacks leaves a gap rather than nothing. The pointer to a counterpart elsewhere
- * is drawn on the side where the line stands alone. */
-export const cellLines = (
+const cellLines = (
   lines: readonly PublishedLine[],
   side: Side,
   bothSides: boolean
@@ -219,8 +216,7 @@ export const cellLines = (
     } satisfies CompareLine;
   });
 
-/** Both sides of every line in one run. */
-export const mergedLines = (lines: readonly PublishedLine[]) =>
+const mergedLines = (lines: readonly PublishedLine[]) =>
   lines.map((row) => {
     const place = row.b ?? row.a;
 
@@ -233,8 +229,7 @@ export const mergedLines = (lines: readonly PublishedLine[]) =>
     } satisfies CompareLine;
   });
 
-/** Why a column has no text for a pasal, when it has none. */
-export const absence = (state: PasalState, older: boolean) => {
+const absence = (state: PasalState, older: boolean) => {
   if (state === "unreadable") {
     return "teks belum terbaca dari PDF";
   }
@@ -250,8 +245,7 @@ export const absence = (state: PasalState, older: boolean) => {
   return "";
 };
 
-/** The note of a pasal: what each column that has no text for it says, led by its version. */
-export const noteOf = (
+const noteOf = (
   cells: readonly CompareCell[],
   sides: readonly Side[],
   citations: readonly string[]
