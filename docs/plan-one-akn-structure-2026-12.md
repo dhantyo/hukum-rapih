@@ -189,8 +189,15 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    several (`corpus/lampiran.py`, `web/docs/document-pages.md`). A Lampiran the law's body names
    ("tercantum dalam Lampiran Undang-Undang ini") but its text lacks gets a page that says so and
    links the official PDF (`named_lampiran`; 219 UU and Perppu on 2026-12-14, most of them budgets
-   of the 1950s); the AKN XML does not carry this placeholder yet. Left: pictures (decision 0024)
-   and tables.
+   of the 1950s); the AKN XML does not carry this placeholder yet. Pictures (decision 0024):
+   `lampiran-pictures.yml` measured on 2026-12-14 which Lampiran pages of the 390 UU and Perppu
+   with a Lampiran hold one. Worth keeping: 23 laws, 31 pages, all with a text layer: one map
+   each for the new regions of 2012–2014 and UU 9/2001, and UU 24/2009's emblem, flag and anthem.
+   The rest are not pictures to keep: scanned budget reports, tables drawn in lines, and pages
+   whose whole text is a picture. Some copies lost their pictures before us: UU 5/2003's BPK copy
+   holds broken-image boxes where its four maps were. Next: cut each kept picture (the page
+   clipped to its images, WebP at about 200 dpi) into R2 under `pictures/`, listed in `data/`,
+   and show it on its Lampiran page; then `{{IMG}}` in the text for the AKN `img`. Left: tables.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
