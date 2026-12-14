@@ -1,11 +1,10 @@
 # UU: stored texts
 
-2,053 of 2,053 files read: ✅ 2,039 · 🟡 13 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+2,053 of 2,053 files read: ✅ 2,039 · 🟡 14 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (14)
 
-- 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.7%: 67% of the words are known; page 4: under 70% of its words known; page 6: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% 
 - 🟡 [uu_7_2017_7](2017/uu_7_2017_7.txt) · 33 pages · 78.2%: 78% of the words are known; page 2: under 70% of its words known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 16: under 7
 - 🟡 [uu_23_1968](1968/uu_23_1968.txt) · 2 pages · 78.3%: 78% of the words are known
 - 🟡 [uu_15_2025_3](2025/uu_15_2025_3.txt) · 96 pages · 78.5%: 78% of the words are known; page 28: under 70% of its words known; page 29: under 70% of its words known; page 30: under 70% of its words known; page 31: under 
@@ -18,6 +17,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [uu_15_2025_6](2025/uu_15_2025_6.txt) · 205 pages · 93.6%: page 39: under 70% of its words known; page 51: under 70% of its words known; page 201: under 70% of its words known; page 202: under 70% of its words known; pa
 - 🟡 [uu_12_2019_3](2019/uu_12_2019_3.txt) · 403 pages · 94.5%: page 392: under 70% of its words known
 - 🟡 [uu_1_2017_2](2017/uu_1_2017_2.txt) · 22 pages · 95.7%: page 1: a picture and no text
+- 🟡 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 97.0%: page 19: under 70% of its words known
 - 🟡 [uu_35_2009](2009/uu_35_2009.txt) · 96 pages · 99.2%: page 89: under 70% of its words known
 
 ## 2026 (7)
@@ -1251,7 +1251,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [uu_6_1990](1990/uu_6_1990.txt) · 11 pages · 98.2%
 - ✅ [uu_7_1990](1990/uu_7_1990.txt) · 11 pages · 98.5%
 - ✅ [uu_8_1990](1990/uu_8_1990.txt) · 15 pages · 98.9%
-- 🔴 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 66.7%
+- 🟡 [uu_9_1990](1990/uu_9_1990.txt) · 29 pages · 97.0%
 - ✅ [uu_10_1990](1990/uu_10_1990.txt) · 6 pages · 98.9%
 - ✅ [uu_11_1990](1990/uu_11_1990.txt) · 14 pages · 98.5%
 
