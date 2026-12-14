@@ -1,0 +1,29 @@
+name: Lampiran tables
+
+# Counts the Lampiran tables of the UU and Perppu that PyMuPDF's find_tables reads, and the
+# Lampiran pages read with OCR, where it finds none (pipeline/scripts/lampiran_tables.py; plan
+# step 6). Read-only: the PDFs are fetched and dropped, nothing is committed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - name: Measure
+        run: |
+          uv run python scripts/lampiran_tables.py "$RUNNER_TEMP/tables" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lampiran-tables
+          path: ${{ runner.temp }}/tables
