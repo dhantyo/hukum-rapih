@@ -23,6 +23,9 @@ def notes(doc):
     # UU 14/1969: Kutipan alone opens the note
     (["Kutipan : LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN", "1969 YANG TELAH DICETAK ULANG"],
      ["Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1969 YANG TELAH DICETAK ULANG"]),
+    # UU 15/1958: the picture Lampiran is in the printed copy, with the DPR's approval under it
+    (["LAMPIRAN GAMBAR LIHAT FISIK", "*) Disetujui D.P.R. dalam rapat pleno terbuka ke-20"],
+     ["LAMPIRAN GAMBAR LIHAT FISIK", "*) Disetujui D.P.R. dalam rapat pleno terbuka ke-20"]),
     # UU 1/1950: an erratum quoting a pasal; its "Pasal 126" is no heading of the law
     (["CATATAN", "RALAT.", "Dalam Undang-undang Nomor 1 Tahun 1950 pasal 126 harus berbunyi:", "Pasal 126",
       "(1) Selambat-lambatnya satu bulan."],

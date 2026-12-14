@@ -18,7 +18,7 @@ from __future__ import annotations
 import re
 from itertools import groupby
 
-from ..pdf.structure import Block, Document
+from ..pdf.structure import LAMPIRAN_NUMBER_RE, Block, Document
 from .pembukaan import mark
 
 # Words that start a Bluebell block when they open a line; text that happens to start with one
@@ -110,7 +110,7 @@ def to_bluebell(doc: Document) -> str:
     if penjelasan:
         _penjelasan(w, penjelasan)
     for group in lampiran:
-        w.line(0, f"ATTACHMENT {escape(group[0].label.title())}")
+        w.line(0, f"ATTACHMENT {escape(attachment_name(group[0].label))}")
         w.line(1, f"PART - {escape(group[0].label)}")
         for b in group[1:]:
             w.para(2, b.text)
@@ -119,6 +119,14 @@ def to_bluebell(doc: Document) -> str:
         for b in notes:
             w.para(1, b.text)
     return mark("\n".join(w.out).rstrip() + "\n")
+
+
+def attachment_name(label: str) -> str:
+    """A Lampiran's short name from its printed heading: "Lampiran" and its number as printed
+    ("LAMPIRAN II" is "Lampiran II", "LAMPIRAN. 1" "Lampiran 1"); a longer heading ("LAMPIRAN
+    UNDANG-UNDANG 1950 No. 12") is the PART under it."""
+    number = LAMPIRAN_NUMBER_RE.match(label)
+    return f"Lampiran {number[1]}" if number else "Lampiran"
 
 
 def _structure(w: Writer, blocks: list[Block], base: int, inside: bool = False) -> None:

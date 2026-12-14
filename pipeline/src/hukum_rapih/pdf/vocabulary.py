@@ -69,6 +69,7 @@ NOTE_OPENS = (
     Wording("lampiran_gambar", r"Di (?:dalam dokumen ini|bawah ini) terdapat lampiran",
             "the menu text of a picture Lampiran (UU 5/1968, Perppu 1/1964)"),
     Wording("lampiran_gambar", r"CATATAN\s*:?\s*TERDAPAT LAMPIRAN", "'CATATAN: TERDAPAT LAMPIRAN FILE GAMBAR' (UU 23/1957)"),
+    Wording("lampiran_gambar", r"LAMPIRAN GAMBAR LIHAT FISIK", "the picture Lampiran is in the printed copy (UU 15/1958)"),
 )
 # A note's head opens a note only next to another note line: "CATATAN:" also heads real text
 # under a Penjelasan's table (UU 27/1954)
