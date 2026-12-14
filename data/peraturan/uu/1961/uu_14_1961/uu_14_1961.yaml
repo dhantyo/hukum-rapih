@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1961_1961-06-30.txt
   pasal_count: 14
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b53df8c77ce608a9817d518b9be5b0c628f255cc354d21ccae7696548aab7e64
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9984
 pdf_sha256: b53df8c77ce608a9817d518b9be5b0c628f255cc354d21ccae7696548aab7e64
@@ -71,4 +71,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47551/uu-no-4-tahun-1972
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

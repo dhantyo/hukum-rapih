@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_1968_1968-12-27.txt
   pasal_count: 17
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 96068591f52cb088d997f3273bce69080f2bf13b604a58e0cf0a0a730dee22b2
   extra_pdf_sha256:
@@ -44,10 +44,10 @@ versions:
   ocr_fixed: 3
   ocr_unknown: 45
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9997
-    ocr_unknown_rate: 0.0128
+    ocr_unknown_rate: 0.0127
 pdf_sha256: 96068591f52cb088d997f3273bce69080f2bf13b604a58e0cf0a0a730dee22b2
 tanggal_pengundangan: '1968-12-27'
 tanggal_berlaku: '1968-10-01'
@@ -102,4 +102,3 @@ typed_pdf:
   outcome: scan
   note: 'https://peraturan.go.id/files/UU+Nomor+23+Tahun+1968-.pdf: no text layer'
   parser_version: 20
-recheck: copy_notes 2 note(s)

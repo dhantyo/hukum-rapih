@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_1968_1968-12-17.txt
   pasal_count: 5
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c5f4f39ac7f77f72ad88716170eeeec8073147050bb308545b76c6d4d1fac598
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9968
 pdf_sha256: c5f4f39ac7f77f72ad88716170eeeec8073147050bb308545b76c6d4d1fac598
@@ -58,4 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

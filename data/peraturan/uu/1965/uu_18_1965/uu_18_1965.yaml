@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_1965_1965-09-01.txt
   pasal_count: 89
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 41c5851a6eb7bac455f5e15a3a596c6481f085b65cfc6c7c7b3ddf8791992940
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 30->32
@@ -100,4 +100,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

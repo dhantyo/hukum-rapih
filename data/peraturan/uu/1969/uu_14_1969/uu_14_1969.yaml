@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1969_1969-11-19.txt
   pasal_count: 19
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: baaa894b77f0dc5ffd76e28bcfbe253cf706057466f23e34d6f389668e4398b3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9987
 pdf_sha256: baaa894b77f0dc5ffd76e28bcfbe253cf706057466f23e34d6f389668e4398b3
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46026/uu-no-25-tahun-1997
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

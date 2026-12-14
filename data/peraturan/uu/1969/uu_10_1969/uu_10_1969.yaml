@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1969_1969-08-01.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c94881bc3368403d0e0271336a50fa60360b9ae7837f0573ef5d22cffa4450d1
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9979
 pdf_sha256: c94881bc3368403d0e0271336a50fa60360b9ae7837f0573ef5d22cffa4450d1
@@ -82,4 +82,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: copy_notes 1 note(s)

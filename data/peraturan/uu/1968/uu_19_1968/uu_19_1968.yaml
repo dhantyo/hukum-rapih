@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_1968_1968-12-18.txt
   pasal_count: 28
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 839f7f92dbaa0523ad573941d7da62f4810845b091e5845a51f4148e4584bfbe
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 839f7f92dbaa0523ad573941d7da62f4810845b091e5845a51f4148e4584bfbe
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46599/uu-no-7-tahun-1992
       note: Pasal 54 UU Nomor 7 Tahun 1992 mencabut UU ini
 uji_materi: null
-recheck: copy_notes 3 note(s)

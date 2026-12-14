@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1970_1970-08-07.txt
   pasal_count: 1
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c322a0f33757d139b29f1052aace0778c12748444d7307c03bc20c71ceba2ead
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 1, penjelasan 6
@@ -73,4 +73,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49103/uu-no-7-tahun-1969
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

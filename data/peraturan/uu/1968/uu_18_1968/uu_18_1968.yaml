@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_1968_1968-12-18.txt
   pasal_count: 27
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 47a0f2fdd763f627c1da76709fcdcf460551654e902f7701e56fba42dc43971c
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 25->27
@@ -74,4 +74,3 @@ relations:
   evidence:
   - body
   confidence: clean
-recheck: copy_notes 3 note(s)
