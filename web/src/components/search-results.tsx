@@ -210,7 +210,7 @@ const CollectionItem = (props: { collection: SearchCollection }) => (
 export const CollectionResults = (props: {
   collections: SearchCollection[];
 }) => (
-  <SearchGroup title="Beserta perubahannya">
+  <SearchGroup title="Dikenal sebagai">
     <ul class={css(searchStyles.list)}>
       <For each={props.collections}>
         {(collection) => <CollectionItem collection={collection} />}

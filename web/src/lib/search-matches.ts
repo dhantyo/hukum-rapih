@@ -184,6 +184,20 @@ export type SearchCollection = ReturnType<typeof toSearchCollection>;
 
 export type SearchArticle = ReturnType<typeof articleMatches>[number];
 
+/** The query-specific shortcuts above the list: a pasal of a named law and the collections a query names. */
+export const shortcutMatches = (query: string, catalog: Catalog) => {
+  const byId = new Map(catalog.laws.map((law) => [law.id, law]));
+
+  const collections = isPresent(citeOf(query))
+    ? []
+    : matchingCollections(catalog, matchesWords(query));
+
+  return {
+    articles: articleMatches(query, catalog),
+    collections: collections.map((group) => toSearchCollection(group, byId)),
+  };
+};
+
 export const searchMatches = (query: string, catalog: Catalog) => {
   const cite = citeOf(query);
   const matches = matchesWords(query);

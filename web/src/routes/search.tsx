@@ -134,7 +134,10 @@ const SearchPage = (props: RouteProps<"/cari">) => {
           <FullTextSearch
             release={corpusRelease()}
             query={query()}
-            catalogMissed={catalogMissed()}
+            jenis=""
+            tahun=""
+            status=""
+            othersEmpty={catalogMissed()}
           />
         </div>
       </Show>

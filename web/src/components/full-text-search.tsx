@@ -2,7 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, createMemo, createSignal, For, Show } from "solid-js";
 import * as v from "valibot";
 
-import { loadPagefind } from "../lib/pagefind.ts";
+import { loadPagefind, pagefindFilters } from "../lib/pagefind.ts";
 import type { PagefindResult, SearchHit } from "../lib/pagefind.ts";
 import { searchHitLink } from "../lib/schemas.ts";
 import {
@@ -15,12 +15,7 @@ import {
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
-import {
-  SearchExamples,
-  SearchGroup,
-  SearchMore,
-  searchStyles,
-} from "./search-results.tsx";
+import { SearchGroup, SearchMore, searchStyles } from "./search-results.tsx";
 
 interface SearchPage {
   url: string;
@@ -95,15 +90,20 @@ const groupByPage = (hits: SearchHit[]) => {
   return [...pages.values()];
 };
 
-const findResults = async (release: string, query: string) => {
+const findResults = async (
+  release: string,
+  query: string,
+  selected: Record<string, string>
+) => {
   const pagefind = await loadPagefind(release);
+  const options = { filters: pagefindFilters(selected) };
   const words = searchWords(query);
   const isLoose = words.length > 1 && !query.includes('"');
 
   const [phrase, loose] = await Promise.all([
-    pagefind.search(isLoose ? `"${query.trim()}"` : query),
+    pagefind.search(isLoose ? `"${query.trim()}"` : query, options),
     isLoose
-      ? pagefind.search(words.join(" "))
+      ? pagefind.search(words.join(" "), options)
       : Promise.resolve({ results: [] }),
   ]);
 
@@ -201,10 +201,18 @@ const SearchResult = (props: { page: SearchPage }) => (
   </li>
 );
 
+/**
+ * The full-text hits for `query`, narrowed by the jenis, tahun and status the page has selected
+ * ("" is no filter). `othersEmpty` says that nothing else on the page matched, so a search with no
+ * hits shows the one "no results" message.
+ */
 export const FullTextSearch = (props: {
   release: string;
   query: string;
-  catalogMissed: boolean;
+  jenis: string;
+  tahun: string;
+  status: string;
+  othersEmpty: boolean;
 }) => {
   const [hits, setHits] = createSignal<SearchHit[]>([]);
   const [found, setFound] = createSignal<Found | undefined>(undefined);
@@ -215,12 +223,15 @@ export const FullTextSearch = (props: {
   const [finished, setFinished] = createSignal<string | undefined>(undefined);
   const [failed, setFailed] = createSignal<string | undefined>(undefined);
 
+  const key = () =>
+    JSON.stringify([props.query, props.jenis, props.tahun, props.status]);
+
   const state = () => {
-    if (failed() === props.query) {
+    if (failed() === key()) {
       return "error";
     }
 
-    return finished() === props.query ? "done" : "loading";
+    return finished() === key() ? "done" : "loading";
   };
 
   const pages = createMemo(() => groupByPage(hits()));
@@ -236,13 +247,22 @@ export const FullTextSearch = (props: {
   };
 
   createEffect(
-    () => ({ release: props.release, query: props.query }),
-    ({ release, query }) => {
+    () => ({
+      release: props.release,
+      query: props.query,
+      selected: {
+        jenis: props.jenis,
+        tahun: props.tahun,
+        status: props.status,
+      },
+      key: key(),
+    }),
+    ({ release, query, selected, key: searched }) => {
       let cancelled = false;
 
       const search = async () => {
         try {
-          const result = await findResults(release, query);
+          const result = await findResults(release, query, selected);
 
           if (cancelled) {
             return;
@@ -263,7 +283,7 @@ export const FullTextSearch = (props: {
           });
 
           if (!cancelled) {
-            setFinished(query);
+            setFinished(searched);
           }
         } catch (error) {
           if (cancelled) {
@@ -272,7 +292,7 @@ export const FullTextSearch = (props: {
 
           console.error("Pagefind search failed", error);
           setHits([]);
-          setFailed(query);
+          setFailed(searched);
         }
       };
 
@@ -317,18 +337,17 @@ export const FullTextSearch = (props: {
         <output>Pencarian teks gagal. Coba lagi.</output>
       </Show>
       <Show
-        when={state() === "done" && pages().length === 0 && props.catalogMissed}
+        when={state() === "done" && pages().length === 0 && props.othersEmpty}
       >
         <output class={css(searchStyles.results)}>
           <p>
             Tidak ada hasil untuk &quot;{props.query}&quot;. Periksa ejaannya,
             coba kata lain, atau cari dengan nomor (mis. 4/2009).
           </p>
-          <SearchExamples />
         </output>
       </Show>
       <Show when={pages().length > 0}>
-        <SearchGroup title="Isi peraturan">
+        <SearchGroup title="Teks lengkap">
           <Show when={found()} keyed>
             {(current) => (
               <output class={css(styles.count)}>{countText(current)}</output>
