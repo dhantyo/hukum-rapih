@@ -1,12 +1,11 @@
-"""How many Lampiran tables of the UU and Perppu PyMuPDF's ``find_tables`` reads (plan step 6,
-ARCHITECTURE "Tables in a Lampiran"): for each stored file of a law with a Lampiran, counts the
-Lampiran pages read with OCR (no text layer, so no tables found) and the tables found on the
-others, and writes the first table of each file as Markdown for a look. Read-only.
+"""Read the Lampiran tables of stored files (plan step 6, rule S44, ``hukum_rapih.pdf.tables``):
+fetches each file's PDF and writes the tables of its Lampiran pages, with the stored rows each
+stands for, to data/sources/tables/<kind>/<year>/<file>.yaml.
 
-    uv run python scripts/lampiran_tables.py OUT_DIR
+    uv run python scripts/lampiran_tables.py FILE_ID...
 
-writes OUT_DIR/tables.tsv (law, file, Lampiran pages, OCR'd pages, pages with a table, tables,
-rows, cells) and OUT_DIR/samples/<file>.md, and prints a summary.
+2026-12-14: started with UU 23/2014; `lampiran-tables.yml` measured which other laws have
+tables find_tables reads, and how well (docs/plan-one-akn-structure-2026-12.md, step 6).
 """
 
 from __future__ import annotations
@@ -16,63 +15,37 @@ import tempfile
 from pathlib import Path
 
 import pymupdf
-from lampiran_pictures import DATA, files_of, laws_with_lampiran
 
+from hukum_rapih.pdf.tables import Tables, read_tables, write_tables
 from hukum_rapih.pictures import lampiran_start
 from hukum_rapih.text_queue import fetch
 from hukum_rapih.textstore import stored_pages
 
-SAMPLE_ROWS = 25
+DATA = Path(__file__).resolve().parents[2] / "data"
 
 
-def measure(meta: Path, samples: Path) -> list[int] | None:
-    """[Lampiran pages, OCR'd ones, pages with a table, tables, rows, cells] of one stored file."""
+def tables_of(meta: Path, pdf: Path) -> Tables:
+    """The tables on the Lampiran pages of the stored file ``meta``, read from its ``pdf``."""
     stored, pages = stored_pages(meta)
-    start = lampiran_start(pages)
-    if start is None:
-        return None
-    lampiran = range(start, len(pages) + 1)
-    scanned = [n for n in lampiran if pages[n - 1].ocr]
-    counts = [len(lampiran), len(scanned), 0, 0, 0, 0]
-    if len(scanned) == len(lampiran):
-        return counts
-    with tempfile.TemporaryDirectory() as tmp:
-        pdf = Path(tmp) / "file.pdf"
-        try:
+    start = lampiran_start(pages) or len(pages) + 1
+    with pymupdf.open(pdf) as doc:
+        found = [t for n in range(start, min(len(doc), len(pages)) + 1) if not pages[n - 1].ocr
+                 for t in read_tables(doc[n - 1], list(pages[n - 1].rows))]
+    return Tables(id=meta.stem, sha256=stored.sha256, tables=found)
+
+
+def main(file_ids: list[str]) -> None:
+    for file_id in file_ids:
+        kind, _, year = file_id.split("_")[:3]
+        meta = DATA / "sources" / "text" / kind / year / f"{file_id}.yaml"
+        stored, _ = stored_pages(meta)
+        with tempfile.TemporaryDirectory() as tmp:
+            pdf = Path(tmp) / "file.pdf"
             fetch(stored, pdf, DATA)
-        except ValueError as e:
-            print(f"{meta.stem}: {e}", file=sys.stderr)
-            return None
-        with pymupdf.open(pdf) as doc:
-            for n in (n for n in lampiran if not pages[n - 1].ocr and n <= len(doc)):
-                tables = doc[n - 1].find_tables().tables
-                counts[2] += bool(tables)
-                counts[3] += len(tables)
-                counts[4] += sum(t.row_count for t in tables)
-                counts[5] += sum(t.row_count * t.col_count for t in tables)
-                sample = samples / f"{meta.stem}.md"
-                if tables and not sample.exists():
-                    rows = tables[0].extract()[:SAMPLE_ROWS]
-                    sample.write_text(f"# {meta.stem} page {n}\n\n" + "\n".join(
-                        "| " + " | ".join((c or "").replace("\n", " ") for c in row) + " |" for row in rows) + "\n")
-    return counts
-
-
-def main(out: Path) -> None:
-    samples = out / "samples"
-    samples.mkdir(parents=True, exist_ok=True)
-    lines, total = [], [0] * 6
-    for law in laws_with_lampiran():
-        for meta in files_of(law.name):
-            counts = measure(meta, samples)
-            if counts:
-                lines.append("\t".join([law.name, meta.stem, *map(str, counts)]))
-                total = [a + b for a, b in zip(total, counts, strict=True)]
-    (out / "tables.tsv").write_text("law\tfile\tpages\tocr\twith_table\ttables\trows\tcells\n" + "\n".join(lines) + "\n")
-    with_tables = len({line.split("\t")[0] for line in lines if line.split("\t")[5] != "0"})
-    print(f"Lampiran pages {total[0]}, read with OCR {total[1]}; pages with a table {total[2]}: "
-          f"{total[3]} tables, {total[4]} rows, {total[5]} cells, in {with_tables} laws")
+            tables = tables_of(meta, pdf)
+        write_tables(DATA / "sources" / "tables", kind, year, tables)
+        print(f"{file_id}: {len(tables.tables)} page table(s)")
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(sys.argv[1:])

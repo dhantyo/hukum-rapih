@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 
 from hukum_rapih.pdf.lines import JOIN_PASAL, REPAIRS, RULES, Kind, classify
+from hukum_rapih.pdf.tables import MARK
 
 CASES = [
     # (law, line, class, fields)
@@ -73,6 +74,7 @@ CASES = [
     ("UU 5/1968", "CATATAN", Kind.NOTE, ("head",)),
     ("UU 23/1957", "CATATAN: TERDAPAT LAMPIRAN FILE GAMBAR", Kind.NOTE, ("opens",)),
     ("UU 1/1955", "*) Disetujui D.P.R. dalam rapat pleno terbuka ke-2", Kind.NOTE, ("follows",)),
+    ("UU 23/2014", f'{MARK}{{"header": 0, "rows": [["1."]]}}', Kind.TABLE, ('{"header": 0, "rows": [["1."]]}',)),
 ]
 
 
@@ -115,7 +117,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 28)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 29)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

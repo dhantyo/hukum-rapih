@@ -29,6 +29,7 @@ import httpx
 from .. import USER_AGENT
 from ..akn.quotes import drop_quotes
 from ..manifest import ManifestEntry, entry_for_file, manifest_path
+from ..pdf.tables import printed
 from ..records import load_record, save_record
 from .proxies import NotReached
 
@@ -227,7 +228,7 @@ def convert_pdf(pdf: Path | StoredPdf, rec: dict, folder: Path, source: str,
                 rec["reparse_error"] = f"v{PARSER_VERSION}: {reason}"
                 return f"kept old text ({reason})"
         to_akn(text, rec["akn"], "act")                    # validates structure and markup
-        pdf_words = words("\n".join(stats["lines"]))
+        pdf_words = words("\n".join(map(printed, stats["lines"])))
         ocr_unknown = len(doc.ocr_fixes.suspects) if doc.ocr_fixes else None
         checks = run_checks(rec, text, pdf_words, ocr_unknown)
         if old and (folder / old[0]["text"]).exists():

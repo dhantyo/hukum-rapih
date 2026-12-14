@@ -48,6 +48,7 @@ from . import USER_AGENT
 from .pdf.extract import EXTRACT_VERSION, Page, note_pages, ocr_engine, read_pages
 from .pdf.ocr_cache import OCR_CACHE_VERSION, file_sha256
 from .pdf.ocr_fix import broken_text_layers, dictionary_words, lexicon, map_lookalikes
+from .pdf.tables import stored_tables, with_tables
 from .sources import dharmasastra
 from .sources.dharmasastra import Mapping
 from .yamlio import load_yaml
@@ -246,7 +247,9 @@ def lines_of(meta: Path, stats: dict) -> list[list[str]]:
     stats["ocr_cached"] = stats.get("ocr_cached", 0) + scanned
     if stored.ocr:
         stats["ocr_engine"] = stored.ocr.engine
-    return note_pages(pages, stats)
+    # data/sources/tables beside data/sources/text (S44)
+    tables = stored_tables(meta.parents[3] / "tables", stored.jenis, stored.tahun, stored.id, stored.sha256)
+    return note_pages(with_tables(pages, tables), stats)
 
 
 def stored_pages(meta: Path) -> tuple[StoredText, list[Page]]:

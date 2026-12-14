@@ -23,6 +23,7 @@ from .write import js_object
 _CONTAINERS = frozenset([
     "chapter", "part", "subpart", "article", "paragraph", "point", "item", "blockList", "intro",
     "content", "wrapUp", "mainBody", "body", "preface", "preamble", "conclusions", "p",
+    "table", "tr", "th", "td",
 ])
 _NOT_KEY = re.compile(r"[^0-9a-z]+")
 

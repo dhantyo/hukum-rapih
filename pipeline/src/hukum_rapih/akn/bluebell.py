@@ -15,6 +15,7 @@ Indonesian structure -> Akoma Ntoso:
 
 from __future__ import annotations
 
+import json
 import re
 from itertools import groupby
 
@@ -88,7 +89,7 @@ def to_bluebell(doc: Document) -> str:
             notes.append(b)
         elif b.kind == "lampiran":
             lampiran.append([b])
-        elif b.kind == "lampiran_text" and lampiran:
+        elif b.kind in {"lampiran_text", "lampiran_table"} and lampiran:
             lampiran[-1].append(b)
         else:
             blocks.append(b)
@@ -113,12 +114,29 @@ def to_bluebell(doc: Document) -> str:
         w.line(0, f"ATTACHMENT {escape(attachment_name(group[0].label))}")
         w.line(1, f"PART - {escape(group[0].label)}")
         for b in group[1:]:
-            w.para(2, b.text)
+            LAMPIRAN_WRITERS[b.kind](w, b)
     if notes:
         w.line(0, "ATTACHMENT Catatan")
         for b in notes:
             w.para(1, b.text)
     return mark("\n".join(w.out).rstrip() + "\n")
+
+
+def _table(w: Writer, b: Block) -> None:
+    """A Lampiran table (S44): its header rows as TH cells, the rest TC, a cell's lines each a
+    paragraph; an empty cell stays empty."""
+    table = json.loads(b.text)
+    w.line(2, "TABLE")
+    for k, row in enumerate(table["rows"]):
+        w.line(3, "TR")
+        for cell in row:
+            w.line(4, "TH" if k < table["header"] else "TC")
+            for text in cell.split("\n"):
+                w.para(5, text)
+    w.line(2)
+
+
+LAMPIRAN_WRITERS = {"lampiran_text": lambda w, b: w.para(2, b.text), "lampiran_table": _table}
 
 
 def attachment_name(label: str) -> str:
