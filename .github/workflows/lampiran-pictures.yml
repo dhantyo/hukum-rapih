@@ -1,0 +1,29 @@
+name: Lampiran pictures
+
+# Lists the Lampiran pages of the UU and Perppu that hold a picture, with a small rendering of
+# each (pipeline/scripts/lampiran_pictures.py; decision 0024, plan step 6). Read-only: the PDFs
+# are fetched and dropped, nothing is committed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - name: Measure
+        run: |
+          uv run python scripts/lampiran_pictures.py "$RUNNER_TEMP/pictures" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lampiran-pictures
+          path: ${{ runner.temp }}/pictures
