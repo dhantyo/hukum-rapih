@@ -149,8 +149,9 @@ const versionOfHref = (slug: string, href: string) => {
 /**
  * Which text holds the unchanged pasal. Any chosen version will do, because a pasal no row names
  * reads the same in all of them: the page's own version (read on demand through
- * `collectionTextQuery`) when its version is a column, else the newest column's version, found in
- * the versions the page lists by date. Undefined when the columns' versions have no text to read.
+ * `collectionTextQuery`) when its version is a column, else the newest column whose version the
+ * page lists, by date, with an address to read. A merged version without text has no address, so
+ * an older column then stands in. Undefined when no column's version has text to read.
  */
 export const textSource = (
   slug: string,
@@ -169,13 +170,16 @@ export const textSource = (
     return { from: "page" } satisfies TextSource;
   }
 
-  const newest = columns.at(-1);
+  return columns
+    .toReversed()
+    .map((column) => {
+      const href = listed.find(
+        (version) => isPresent(column.date) && version.date === column.date
+      )?.href;
 
-  const entry = listed.find(
-    (version) => isPresent(newest?.date) && version.date === newest.date
-  );
-
-  return isPresent(entry?.href) ? versionOfHref(slug, entry.href) : undefined;
+      return isPresent(href) ? versionOfHref(slug, href) : undefined;
+    })
+    .find((source) => source !== undefined);
 };
 
 export interface SpanTextInput {

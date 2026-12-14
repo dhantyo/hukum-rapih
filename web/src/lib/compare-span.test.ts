@@ -146,6 +146,16 @@ describe(textSource, () => {
   const pick = (chosen: string[], pageDate: string | null) =>
     textSource("minerba", { chosen, versions }, pageDate, listed);
 
+  const pickFrom = (chosen: string[], withText: string[]) =>
+    textSource(
+      "minerba",
+      { chosen, versions },
+      null,
+      listed.map((entry) =>
+        withText.includes(entry.date) ? entry : { date: entry.date }
+      )
+    );
+
   it("uses the page's own text when its version is a column", () => {
     expect(pick(["uu_3_2020", "uu_2_2025"], "2025-03-19")).toStrictEqual({
       from: "page",
@@ -170,6 +180,35 @@ describe(textSource, () => {
     expect(pick(["uu_4_2009", "uu_2_2025"], "2020-06-10")).toStrictEqual({
       from: "collection",
       version: "latest",
+    });
+  });
+
+  describe("when the newest column's version has no text", () => {
+    it("reads the law of an older column", () => {
+      expect(
+        pickFrom(["uu_4_2009", "uu_3_2020"], ["2009-01-12"])
+      ).toStrictEqual({ from: "law", path: "/uu/4/2009/" });
+    });
+
+    it("reads a dated merged version of an older column", () => {
+      expect(
+        pickFrom(["uu_3_2020", "uu_2_2025"], ["2020-06-10"])
+      ).toStrictEqual({ from: "collection", version: "2020-06-10" });
+    });
+
+    it("has no source when no column has text", () => {
+      expect(
+        pickFrom(["uu_4_2009", "uu_3_2020"], ["2025-03-19"])
+      ).toBeUndefined();
+    });
+
+    it("still prefers the newest column that has text", () => {
+      expect(
+        pickFrom(
+          ["uu_4_2009", "uu_3_2020", "uu_2_2025"],
+          ["2009-01-12", "2020-06-10"]
+        )
+      ).toStrictEqual({ from: "collection", version: "2020-06-10" });
     });
   });
 
