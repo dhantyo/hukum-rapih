@@ -1,18 +1,26 @@
 name: Lampiran tables
 
-# Counts the Lampiran tables of the UU and Perppu that PyMuPDF's find_tables reads, and the
-# Lampiran pages read with OCR, where it finds none (pipeline/scripts/lampiran_tables.py; plan
-# step 6). Read-only: the PDFs are fetched and dropped, nothing is committed.
+# Reads the Lampiran tables of the stored files named (pipeline/scripts/lampiran_tables.py,
+# hukum_rapih/pdf/tables.py; plan step 6, rule S44) and commits them to
+# data/sources/tables on main. The PDFs are fetched and dropped. A law takes its tables at its
+# next reparse.
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Stored file ids, space-separated (e.g. uu_23_2014)"
+        required: true
 
 permissions:
-  contents: read
+  contents: write # pushes data/sources/tables
+
+concurrency:
+  group: lampiran-tables
 
 jobs:
-  measure:
+  read:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 60
     defaults:
       run:
         working-directory: pipeline
@@ -20,10 +28,23 @@ jobs:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
       - run: uv sync
-      - name: Measure
+      - name: Read the tables
+        env:
+          ONLY: ${{ inputs.only }}
         run: |
-          uv run python scripts/lampiran_tables.py "$RUNNER_TEMP/tables" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: lampiran-tables
-          path: ${{ runner.temp }}/tables
+          read -ra ids <<< "$ONLY"
+          uv run python scripts/lampiran_tables.py "${ids[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit them
+        run: |
+          git config user.name "hukum-rapih bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ../data/sources/tables
+          if git diff --cached --quiet; then
+            echo "No table changed"
+            exit 0
+          fi
+          git commit -qm "tables: Lampiran tables of $(git diff --cached --name-only | wc -l) file(s)"
+          for attempt in 1 2 3; do
+            git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
+            sleep $((attempt * 10))
+          done

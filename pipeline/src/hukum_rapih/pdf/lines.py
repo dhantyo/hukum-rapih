@@ -19,6 +19,7 @@ from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from enum import StrEnum
 
+from .tables import MARK
 from .vocabulary import (
     CLOSING_LINES,
     NOTE_FOLLOWS,
@@ -52,6 +53,7 @@ class Kind(StrEnum):
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
     NOTE = "note"
+    TABLE = "table"
 
 
 @dataclass(frozen=True)
@@ -237,6 +239,9 @@ RULES = (
          _first(_regex(rf"^(?:{alternatives(NOTE_OPENS)})", lambda m: ("opens",)),
                 _regex(rf"^(?:{alternatives(NOTE_HEADS)})", lambda m: ("head",)),
                 _regex(rf"^(?:{alternatives(NOTE_FOLLOWS)})", lambda m: ("follows",)))),
+    # a Lampiran table read from the PDF (pdf/tables.py) put back as one line: its JSON
+    Rule(Kind.TABLE, ("L28",), "UU 23/2014 (v28)", "test_tables::test_the_tables_of_consecutive_pages_are_one_table",
+         _regex(rf"^{MARK}(.+)$")),
 )
 
 

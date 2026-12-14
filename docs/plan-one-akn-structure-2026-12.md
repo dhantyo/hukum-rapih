@@ -48,7 +48,7 @@ Penjelasan and the Lampiran. The plan keeps this and fills in what the survey fo
 | Lampiran with text | `attachment` → `doc name="lampiran"` | ATTACHMENT | partly |
 | Lampiran that is a regulation (a Perppu in a UU) | `attachment` holding its own `preface`, `preamble`, `body`, `conclusions` | ATTACHMENT with PREFACE … | flat |
 | Lampiran not in the text (pictures, a missing treaty) | `attachment` with one placeholder `p` and a link | ATTACHMENT + `{{IMG}}` or a link | absent |
-| Tables | `table` | TABLE / TR / TC | planned (ARCHITECTURE) |
+| Tables | `table` | TABLE / TR / TH / TC | UU 23/2014 (rule S44) |
 | Lines that are not law text | `remark` in a component named `catatan` | see section 4 | mixed in |
 
 Every row is a known Akoma Ntoso element. What the Bluebell grammar cannot say is added by a step
@@ -207,6 +207,12 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    between words ("WhollyObtained"), UU 23/2014's grid has empty columns and its lettered items
    run together ("a Penetapan standar . nasional pendidikan . b"), UU 29/2022's PDF holds a poor
    OCR of its own, and a typewriter table drawn with `!` and `_` (UU 17/1947) is not found as one.
+   UU 23/2014's tables are done (2026-12-14, parser v28, rules L28 and S44): `lampiran-tables.yml`
+   reads a stored file's Lampiran tables (`pdf/tables.py`: its doubled ruling snapped into five
+   columns, each cell's lines a paragraph at each list marker, the heading printed over two lines
+   one row) into `data/sources/tables/`, the parser reads them as one table per section, over its
+   pages, and writes a Bluebell `TABLE`; the Lampiran page shows them as tables. Left: the other
+   34 laws, each checked by eye before its tables are kept.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).

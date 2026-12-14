@@ -415,6 +415,31 @@ const styles = stylex.create({
       [stylex.when.ancestor(PER_PASAL)]: space.s4,
     },
   },
+  tableScroll: {
+    marginBlockEnd: space.s4,
+    overflowX: "auto",
+  },
+  table: {
+    borderCollapse: "collapse",
+    fontSize: size.sm,
+    inlineSize: "100%",
+    lineHeight: 1.5,
+    minInlineSize: "36rem",
+  },
+  cell: {
+    borderColor: color.line,
+    borderStyle: "solid",
+    borderWidth: 1,
+    paddingBlock: space.s1,
+    paddingInline: space.s2,
+    textAlign: "start",
+    verticalAlign: "top",
+  },
+  headCell: {
+    backgroundColor: color.backgroundSubtle,
+    fontFamily: font.ui,
+    fontWeight: 600,
+  },
   cukupJelas: {
     display: {
       default: null,
@@ -757,6 +782,39 @@ const ExplanationEntry = (props: {
   );
 };
 
+const TableCell = (props: { cell: AknNode }) => (
+  <Show
+    when={props.cell.tag === "th"}
+    fallback={
+      <td class={css(styles.cell)}>
+        <DocumentNodes nodes={props.cell.children} />
+      </td>
+    }
+  >
+    <th class={css(styles.cell, styles.headCell)} scope="col">
+      <DocumentNodes nodes={props.cell.children} />
+    </th>
+  </Show>
+);
+
+const LawTable = (props: { node: AknNode }) => (
+  <div class={css(styles.tableScroll)}>
+    <table class={css(styles.table)}>
+      <tbody>
+        <For each={props.node.children}>
+          {(row) => (
+            <tr>
+              <For each={row.children}>
+                {(cell) => <TableCell cell={cell} />}
+              </For>
+            </tr>
+          )}
+        </For>
+      </tbody>
+    </table>
+  </div>
+);
+
 const noteOf = (
   alias: string | undefined,
   node: AknNode,
@@ -843,6 +901,9 @@ const DocumentNode = (
             }
           </For>
         </p>
+      </Match>
+      <Match when={props.node.tag === "table"}>
+        <LawTable node={props.node} />
       </Match>
       <Match when={props.node.tag === "quote"}>
         <blockquote class={css(styles.quote)}>{children()}</blockquote>
