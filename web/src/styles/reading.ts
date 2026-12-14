@@ -47,18 +47,6 @@ export const reading = stylex.create({
     },
     lineHeight: 1.65,
   },
-  originalLabel: {
-    display: {
-      default: "none",
-      [stylex.when.ancestor(ASLI)]: "inline",
-    },
-  },
-  modernLabel: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
-  },
 });
 
 export const readerClass = css(reading.reader, stylex.defaultMarker());

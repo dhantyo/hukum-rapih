@@ -12,9 +12,9 @@ A clean-up that readers would want (a heading that is easier to read, a consiste
 made in `pipeline/` and ships in `data/` and the records, where it is tested, versioned and
 reviewed with the source. If the pipeline cannot do it, the text stays as printed.
 
-Known exception to remove: the "modern" heading and label forms in `web/src/lib/display.ts`
-(`modernHeading`, `modernLabel`) re-case headings in the reader. They move to the pipeline or
-go.
+The reader once had "modern" heading and label forms (`modernHeading`, `modernLabel`,
+`ReadingLabel`, and "BAB" shown as "Bab") that re-cased headings. They were removed on
+2026-12-14; a heading or label now shows as the record prints it.
 
 We give up a nicer-looking heading until the pipeline provides it. We keep one source of truth,
 and the web never disagrees with the data.

@@ -2,14 +2,13 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
-import { cukupJelas, modernHeading, pasalKey } from "../lib/display.ts";
+import { cukupJelas, pasalKey } from "../lib/display.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
-import { ReadingLabel } from "./reading-label.tsx";
 
 const ASLI = ':is([data-format="asli"])';
 const PER_PASAL = ':is([data-penjelasan="pasal"])';
@@ -115,12 +114,7 @@ export const ExplanationHeading = (props: {
           {isPresent(heading()) && (
             <>
               {" "}
-              <span class={css(lawText.headingSub)}>
-                <ReadingLabel
-                  original={heading()}
-                  modern={modernHeading(heading())}
-                />
-              </span>
+              <span class={css(lawText.headingSub)}>{heading()}</span>
             </>
           )}
         </h2>

@@ -3,7 +3,6 @@ import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
-import { modernLabel } from "../lib/display.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -18,7 +17,6 @@ import {
   ExplanationHeading,
 } from "./explanation-sections.tsx";
 import { HeadingSection } from "./heading-section.tsx";
-import { ReadingLabel } from "./reading-label.tsx";
 
 const ASLI = ':is([data-format="asli"])';
 
@@ -29,6 +27,13 @@ const styles = stylex.create({
     gridTemplateColumns: {
       default: `${size.hang} minmax(0, 1fr)`,
       [media.phone]: `${size.hangSm} minmax(0, 1fr)`,
+    },
+  },
+  numberedExplanation: {
+    columnGap: space.s2,
+    gridTemplateColumns: {
+      default: `minmax(${size.hang}, max-content) minmax(0, 1fr)`,
+      [media.phone]: `minmax(${size.hangSm}, max-content) minmax(0, 1fr)`,
     },
   },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
@@ -175,16 +180,14 @@ const DocumentNode = (
       fallback={
         <div
           id={id()}
-          class={css(isPresent(props.node.num) && styles.numbered)}
+          class={css(
+            isPresent(props.node.num) && styles.numbered,
+            isPresent(props.node.num) &&
+              explanation() &&
+              styles.numberedExplanation
+          )}
         >
-          <Show when={props.node.num}>
-            {(num) => (
-              <ReadingLabel
-                original={num()}
-                modern={explanation() ? modernLabel(num()) : num()}
-              />
-            )}
-          </Show>
+          {props.node.num}
           <div>{children()}</div>
         </div>
       }

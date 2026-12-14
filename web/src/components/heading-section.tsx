@@ -1,14 +1,12 @@
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 
-import { modernHeading } from "../lib/display.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { Fold, FoldChevron } from "./law-fold.tsx";
-import { ReadingLabel } from "./reading-label.tsx";
 
 const ASLI = ':is([data-format="asli"])';
 
@@ -72,11 +70,9 @@ export const HeadingSection = (props: {
   top: boolean;
   children: JSX.Element;
 }) => {
-  const numbered = (label: string) =>
-    isPresent(props.node.num) ? `${label} ${props.node.num}` : undefined;
+  const number = () =>
+    isPresent(props.node.num) ? `${props.label} ${props.node.num}` : undefined;
 
-  const original = () => numbered(props.label);
-  const modern = () => numbered(props.label === "BAB" ? "Bab" : props.label);
   const heading = () => props.node.heading;
 
   return (
@@ -93,18 +89,11 @@ export const HeadingSection = (props: {
           )}
         >
           <FoldChevron />
-          <span class={css(styles.headingNumber)}>
-            <ReadingLabel original={original() ?? ""} modern={modern() ?? ""} />
-          </span>
+          <span class={css(styles.headingNumber)}>{number()}</span>
           {isPresent(heading()) && (
             <>
               {" "}
-              <span class={css(lawText.headingSub)}>
-                <ReadingLabel
-                  original={heading() ?? ""}
-                  modern={modernHeading(heading() ?? "")}
-                />
-              </span>
+              <span class={css(lawText.headingSub)}>{heading()}</span>
             </>
           )}
         </h2>
