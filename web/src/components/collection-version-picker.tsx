@@ -74,7 +74,7 @@ export const VersionPicker = (props: {
   onPick?: (id: string) => void;
 }) => (
   <Select
-    defaultValue={props.value}
+    value={props.value}
     items={props.versions.map((version) => ({
       value: version.id,
       label: version.cite,
