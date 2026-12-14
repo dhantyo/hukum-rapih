@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_19_1960_1960-04-30.txt
   pasal_count: 36
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4a19071b0acc04c0cb1c1ff6e16b58d0fccdc6219cf13d55dc5630a59353204
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.999
 tanggal_pengundangan: '1960-04-30'
@@ -63,4 +63,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

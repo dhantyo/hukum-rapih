@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1960_1960-02-02.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 18d462243e6fcd17e20e763a74d4e17a709a88b64199846d58d16b8821534cce
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '1960-02-02'
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52990/uudrt-no-7-tahun-1955
       note: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_12_1959_1959-09-26.txt
   pasal_count: 28
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3a6b3bad0c4066495207bb4e8befe42bf33bfea0ed3ecfa82967e650379f7120
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9996
 tanggal_pengundangan: '1959-09-29'
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53616/perpu-no-53-tahun-1960
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

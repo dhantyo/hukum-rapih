@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1959_1959-09-14.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0923861787322f276b7ce0901ba7f6d4176f985c08deb3ce09a8af05241d98b6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9947
 tanggal_pengundangan: '1959-09-19'
@@ -59,4 +59,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

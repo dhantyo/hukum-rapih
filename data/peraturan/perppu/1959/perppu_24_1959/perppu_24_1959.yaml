@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_24_1959_1959-12-21.txt
   pasal_count: 11
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d32b0f8520fe26426605ff3fbf1ea3d42dbaacb1268bfa803432af7d84f87124
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 5
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53639/perpu-no-54-tahun-1960
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

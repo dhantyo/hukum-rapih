@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_21_1960_1960-05-25.txt
   pasal_count: 18
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 033c061dfe649b59f85a2d7f9b18fa753b932137accb2f657df99442bf917e98
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
 tanggal_pengundangan: '1960-05-25'
@@ -64,4 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53694/perpu-no-17-tahun-1962
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

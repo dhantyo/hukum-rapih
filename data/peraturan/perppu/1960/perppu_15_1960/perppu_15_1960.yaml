@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_15_1960_1960-04-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d113b9a4666b10a71b39cea560f0e1ed1c9a8f786cf16ea8fc3ec5f89c329f17
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9942
 tanggal_pengundangan: '1960-04-07'
@@ -61,4 +61,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52872/uu-no-78-tahun-1958
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

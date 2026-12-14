@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_30_1960_1960-08-16.txt
   pasal_count: 5
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0f0451fa4a827ea2890ed05a10ced011c9ed707810cff05f5cd67489bb233883
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9957
 tanggal_pengundangan: '1960-08-16'
@@ -61,4 +61,3 @@ relations:
   - body
   confidence: reported
   note: no record of the target
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'
