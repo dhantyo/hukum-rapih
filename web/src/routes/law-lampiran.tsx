@@ -143,10 +143,12 @@ const LampiranPage = (
             })}
             title={`${nameOf(lampiran)} ${lampiran.cite}`}
             headMeta={
-              <p class={css(styles.muted)}>
-                Teks ini diambil otomatis dari PDF resmi dan bisa memuat
-                kesalahan baca.
-              </p>
+              <Show when={!lampiran.missing}>
+                <p class={css(styles.muted)}>
+                  Teks ini diambil otomatis dari PDF resmi dan bisa memuat
+                  kesalahan baca.
+                </p>
+              </Show>
             }
             panelLabel="Lampiran"
             panel={<Panel lampiran={lampiran} />}
