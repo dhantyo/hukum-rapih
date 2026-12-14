@@ -1,8 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
 
+import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { SEARCH_PATH } from "../lib/search-form.ts";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -65,7 +65,7 @@ const styles = stylex.create({
 
 /**
  * The big search field. The page that holds it searches as you type and handles the submit. A
- * submit before the scripts load goes to `/cari/?q=`, which searches once it hydrates.
+ * submit before the scripts load goes to `/peraturan/?q=`, which searches once it hydrates.
  */
 export const SearchBox = (props: {
   query: string;
@@ -75,7 +75,7 @@ export const SearchBox = (props: {
   <search aria-label="Cari teks hukum">
     <form
       method="get"
-      action={SEARCH_PATH}
+      action={PERATURAN_PATH}
       onSubmit={(event) => {
         if (props.onSubmit !== undefined) {
           event.preventDefault();

@@ -12,8 +12,9 @@ import {
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
+import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
+import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
@@ -158,12 +159,17 @@ const SectionLink = (props: { href: string; label: string }) => {
   );
 };
 
-/** The home page has its own search field, so the header drops its own. */
+/** The home page and the Peraturan page have their own search field, so the header drops its own. */
 export const SiteHeader = (props: { pending: boolean }) => {
   const location = useLocation();
   const submitSearch = useSearchSubmit();
   const [readerText] = useContext(ReaderViewContext);
-  const hasSearch = () => location.pathname !== Router.paths();
+
+  const hasSearch = () =>
+    location.pathname !== Router.paths() &&
+    location.pathname.replace(TRAILING_SLASH, "") !==
+      Router.paths.peraturan.toString();
+
   const [settingsOpen, setSettingsOpen] = createSignal(false);
   let slot!: HTMLDivElement;
   let header!: HTMLElement;
@@ -195,7 +201,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
               <search class={css(styles.search)} aria-label="Cari cepat">
                 <form
                   class={css(styles.form)}
-                  action={SEARCH_PATH}
+                  action={PERATURAN_PATH}
                   method="get"
                   onSubmit={submitSearch}
                 >

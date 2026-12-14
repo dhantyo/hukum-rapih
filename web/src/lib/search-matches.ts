@@ -7,7 +7,6 @@ import { baseIdOf } from "./catalog-record.ts";
 import { citeOf, norm, pasalOf } from "./search-query.ts";
 import { isPresent } from "./text.ts";
 
-const LAW_LIMIT = 48;
 const ARTICLE_LIMIT = 3;
 const COLLECTION_LIMIT = 6;
 
@@ -88,21 +87,6 @@ const matchesWords = (query: string) => {
   };
 };
 
-const lawTexts = new WeakMap<LawCatalogEntry, string>();
-
-const lawText = (law: LawCatalogEntry) => {
-  const known = lawTexts.get(law);
-
-  if (known !== undefined) {
-    return known;
-  }
-
-  const text = `${law.c} ${law.t} ${law.s ?? ""} nomor ${law.n} tahun ${law.y}`;
-  lawTexts.set(law, text);
-
-  return text;
-};
-
 const hasCitation = (law: LawCatalogEntry, citation: string) =>
   law.c.toLowerCase().endsWith(` ${citation}`);
 
@@ -167,7 +151,6 @@ const matchingCollections = (
 
 export const tokenise = (catalog: Catalog) => {
   for (const law of catalog.laws) {
-    tokensOf(lawText(law));
     tokensOf(law.s ?? "");
   }
 
@@ -195,38 +178,5 @@ export const shortcutMatches = (query: string, catalog: Catalog) => {
   return {
     articles: articleMatches(query, catalog),
     collections: collections.map((group) => toSearchCollection(group, byId)),
-  };
-};
-
-export const searchMatches = (query: string, catalog: Catalog) => {
-  const cite = citeOf(query);
-  const matches = matchesWords(query);
-
-  const collections = isPresent(cite)
-    ? []
-    : matchingCollections(catalog, matches);
-
-  const shown = new Set(
-    collections.flatMap((group) => group.mem.map(([id]) => id))
-  );
-
-  const laws = catalog.laws
-    .filter(
-      (law) =>
-        !shown.has(law.id) &&
-        (isPresent(cite) ? hasCitation(law, cite) : matches(lawText(law)))
-    )
-    .map((law) => ({ law, named: Number(matches(law.s ?? "")) }))
-    .toSorted(
-      (left, right) => right.named - left.named || right.law.y - left.law.y
-    )
-    .map(({ law }) => law);
-
-  const byId = new Map(catalog.laws.map((law) => [law.id, law]));
-
-  return {
-    articles: articleMatches(query, catalog),
-    collections: collections.map((group) => toSearchCollection(group, byId)),
-    laws: laws.slice(0, LAW_LIMIT).map(toSearchLaw),
   };
 };

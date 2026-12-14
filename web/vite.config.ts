@@ -62,7 +62,7 @@ export default defineConfig({
     prerender({
       mode: "hybrid",
       emitPages: true,
-      pages: ["/", "/tentang/", "/cari/", "/peraturan/"],
+      pages: ["/", "/tentang/", "/peraturan/"],
       concurrency: 4,
       filter: (path) => v.is(staticPagePath, slashed(path)),
       failOnError: false,

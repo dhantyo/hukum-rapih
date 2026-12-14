@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { Catalog } from "./catalog-record.ts";
-import { searchMatches, tokenise } from "./search-matches.ts";
+import { shortcutMatches, tokenise } from "./search-matches.ts";
 
 const catalog: Catalog = {
   laws: [
@@ -60,9 +60,9 @@ const catalog: Catalog = {
   ],
 };
 
-describe(searchMatches, () => {
+describe(shortcutMatches, () => {
   it("lists a collection with the laws inside it, resolved from the catalog", () => {
-    const [collection] = searchMatches("ite", catalog).collections;
+    const [collection] = shortcutMatches("ite", catalog).collections;
 
     expect(collection).toMatchObject({
       name: "UU ITE",
@@ -88,29 +88,14 @@ describe(searchMatches, () => {
     ]);
   });
 
-  it("does not list a law again that its collection already shows", () => {
-    expect(searchMatches("ite", catalog).laws).toStrictEqual([]);
-  });
-
-  it("finds a law by its citation", () => {
-    const { laws, collections } = searchMatches("uu 4/2009", catalog);
-
-    expect(collections).toStrictEqual([]);
-
-    expect(laws).toStrictEqual([
-      {
-        url: "/uu/4/2009/",
-        name: "Pertambangan Mineral dan Batubara",
-        cite: "UU 4/2009",
-        title: null,
-        status: null,
-        changed: 0,
-      },
-    ]);
+  it("shows no collection for a query that is a citation", () => {
+    expect(shortcutMatches("uu 11/2008", catalog).collections).toStrictEqual(
+      []
+    );
   });
 
   it("goes straight to a pasal of a named law", () => {
-    const [article] = searchMatches("pasal 27 ite", catalog).articles;
+    const [article] = shortcutMatches("pasal 27 ite", catalog).articles;
 
     expect(article).toMatchObject({
       label: "Pasal 27 UU ITE",
@@ -127,14 +112,14 @@ describe(searchMatches, () => {
 describe("tokenising the catalog ahead of a search", () => {
   it("leaves every answer as it was", () => {
     const before = ["ite", "uu 4/2009", "pasal 27 ite", "tambang"].map(
-      (query) => searchMatches(query, catalog)
+      (query) => shortcutMatches(query, catalog)
     );
 
     tokenise(catalog);
 
     expect(
       ["ite", "uu 4/2009", "pasal 27 ite", "tambang"].map((query) =>
-        searchMatches(query, catalog)
+        shortcutMatches(query, catalog)
       )
     ).toStrictEqual(before);
   });

@@ -52,7 +52,6 @@ describe("the path of a page built ahead of time", () => {
     for (const path of [
       "/",
       "/tentang/",
-      "/cari/",
       "/peraturan/",
       "/uu/11/2008/",
       "/uu/19/2003/asli/",
@@ -67,7 +66,7 @@ describe("the path of a page built ahead of time", () => {
 
   it("refuses what the Worker answers", () => {
     for (const path of [
-      "/cari/laws.json",
+      "/cari/",
       "/uu/11/2008",
       "/koleksi/bumn/perubahan.json",
       "/koleksi/bumn/",

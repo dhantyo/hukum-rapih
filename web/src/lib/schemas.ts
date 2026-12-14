@@ -80,7 +80,7 @@ export const publicDocumentPath = v.union([
 
 export const staticPagePath = v.union([
   publicDocumentPath,
-  matching("/(?:tentang/|cari/|peraturan/)?"),
+  matching("/(?:tentang/|peraturan/)?"),
   matching(`/ruu/${SLUG}/`),
 ]);
 
@@ -97,8 +97,6 @@ export const compareSearch = v.object({
   v: v.fallback(v.optional(v.string()), undefined),
   pasal: v.fallback(v.optional(v.string()), undefined),
 });
-
-export const searchPage = v.object({ q: v.optional(searchText, "") });
 
 export const regulationJenis = v.picklist(["", "uu", "ruu"]);
 

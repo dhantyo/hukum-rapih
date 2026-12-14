@@ -1,9 +1,7 @@
-import { useNavigate } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { createSignal, For, Show } from "solid-js";
+import { For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
 
-import { searchUrl } from "../lib/search-form.ts";
 import type {
   SearchArticle,
   SearchCollection,
@@ -13,16 +11,6 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { Badge } from "./badge.tsx";
-
-const FIRST_LAWS = 8;
-const MORE_LAWS = 20;
-
-const EXAMPLES = [
-  "minerba",
-  "4/2009",
-  "perseroan terbatas",
-  "pencemaran nama baik",
-];
 
 export const searchStyles = stylex.create({
   results: { maxInlineSize: "52rem" },
@@ -104,11 +92,6 @@ export const searchStyles = stylex.create({
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
-  },
-  hint: {
-    color: color.textMuted,
-    fontSize: size.sm,
-    marginBlockStart: space.s2,
   },
 });
 
@@ -218,51 +201,3 @@ export const CollectionResults = (props: {
     </ul>
   </SearchGroup>
 );
-
-export const LawResults = (props: { laws: SearchLaw[] }) => {
-  const [shown, setShown] = createSignal(FIRST_LAWS);
-
-  return (
-    <SearchGroup title="Nomor dan judul">
-      <ul class={css(searchStyles.list)}>
-        <For each={props.laws.slice(0, shown())}>
-          {(law) => <LawItem law={law} />}
-        </For>
-      </ul>
-      <Show when={props.laws.length > shown()}>
-        <SearchMore
-          onClick={() => {
-            setShown((count) => count + MORE_LAWS);
-          }}
-        />
-      </Show>
-    </SearchGroup>
-  );
-};
-
-export const SearchExamples = () => {
-  const navigate = useNavigate();
-
-  return (
-    <p class={css(searchStyles.hint)}>
-      Contoh:{" "}
-      <For each={EXAMPLES}>
-        {(example, index) => (
-          <>
-            <Show when={index() > 0}>{", "}</Show>
-            <a
-              class={css(linkStyles.base)}
-              href={searchUrl(example)}
-              onClick={(event) => {
-                event.preventDefault();
-                navigate(searchUrl(example));
-              }}
-            >
-              {example}
-            </a>
-          </>
-        )}
-      </For>
-    </p>
-  );
-};

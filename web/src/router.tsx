@@ -12,13 +12,8 @@ import {
   lampiranQuery,
   overviewQuery,
 } from "./lib/queries.ts";
-import {
-  compareSearch,
-  lawVersion,
-  regulationsSearch,
-  searchPage,
-} from "./lib/schemas.ts";
-import { prefetchCatalog, prefetchSearch } from "./lib/search-data.ts";
+import { compareSearch, lawVersion, regulationsSearch } from "./lib/schemas.ts";
+import { prefetchCatalog } from "./lib/search-data.ts";
 
 export const Router = createRouter({
   routes: [
@@ -99,12 +94,6 @@ export const Router = createRouter({
         void draftBillQuery(params.slug);
       },
     }),
-    {
-      path: "/cari",
-      search: searchPage,
-      component: lazy(async () => await import("./routes/search.tsx")),
-      preload: prefetchSearch,
-    },
     {
       path: "/tentang",
       component: lazy(async () => await import("./routes/about.tsx")),

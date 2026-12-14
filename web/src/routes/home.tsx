@@ -5,9 +5,9 @@ import { createMemo } from "solid-js";
 import { DraftRows, LawRows } from "../components/law-rows.tsx";
 import { slashed } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
-import { BILLS_URL } from "../lib/regulations.ts";
+import { BILLS_URL, PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
+import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
@@ -70,7 +70,7 @@ const Home = () => {
         <search>
           <form
             class={css(styles.search)}
-            action={SEARCH_PATH}
+            action={PERATURAN_PATH}
             method="get"
             onSubmit={submitSearch}
           >
