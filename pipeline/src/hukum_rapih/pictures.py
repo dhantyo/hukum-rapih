@@ -4,8 +4,10 @@ file hold one worth keeping, the picture cut from its page, and the list of a fi
 ``pictures/``, never in git.
 
 Measured on 2026-12-14 (``scripts/lampiran_pictures.py``): a kept picture is a map or an emblem
-on a page with a text layer; a scanned page, a page whose whole text is a picture and a table
-drawn in lines are not kept.
+on a page with a text layer; a scanned page and a table drawn in lines are not kept. A page whose
+text is printed as a picture looks like a kept one: its file goes in
+``ocr_rules/broken-text-layers.yaml``, so that its pages are read with OCR and no longer kept
+(2026-12-14: UU 13/2022's Lampiran II).
 """
 
 from __future__ import annotations
