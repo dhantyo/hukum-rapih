@@ -26,17 +26,6 @@ const styles = stylex.create({
 
 const GONE = new Set(["dicabut", "tidak_berlaku"]);
 
-/** The years a document changed in: of every version after the first that has a date, oldest first, each once. */
-export const changeYears = (versions: { date: string | null }[]) => [
-  ...new Set(
-    versions
-      .slice(1)
-      .flatMap((version) =>
-        version.date === null ? [] : [version.date.slice(0, 4)]
-      )
-  ),
-];
-
 /** Laws named in a line: "UU 1/2024", "UU 1/2024 dan UU 2/2025", each a link when it has one. */
 export const Names = (props: { items: { label: string; href?: string }[] }) => (
   <For each={props.items}>

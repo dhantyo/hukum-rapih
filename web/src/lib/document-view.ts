@@ -190,3 +190,39 @@ export const changeYears = (versions: { date: string | null }[]) => [
       )
   ),
 ];
+
+/**
+ * `build` that remembers its result for each input object. A part of a view that reads one
+ * record keeps its identity while the view is rebuilt for another input, so a `<For>` over it
+ * does not mount its items again.
+ */
+export const stableBy = <Input extends object, Output>(
+  build: (input: Input) => Output
+) => {
+  const results = new WeakMap<Input, Output>();
+
+  return (input: Input) => {
+    const kept = results.get(input);
+
+    if (kept !== undefined) {
+      return kept;
+    }
+
+    const made = build(input);
+    results.set(input, made);
+
+    return made;
+  };
+};
+
+/** Whether a view part (a status, a panel section, a body) is of the `kind` asked for. */
+export const isKind = <T extends { kind: string }, K extends T["kind"]>(
+  value: T,
+  kind: K
+): value is Extract<T, { kind: K }> => value.kind === kind;
+
+/** The view part when it is of the `kind` asked for, else undefined: for a `<Match when>`. */
+export const ofKind = <T extends { kind: string }, K extends T["kind"]>(
+  value: T,
+  kind: K
+) => (isKind(value, kind) ? value : undefined);

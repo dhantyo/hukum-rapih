@@ -8,6 +8,7 @@ import {
 } from "@ui-sdk/solid/scroll-area";
 import { For, Show } from "solid-js";
 
+import type { StripVersion } from "../lib/document-view.ts";
 import { lawAddress } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import { button } from "../styles/button.ts";
@@ -82,14 +83,6 @@ const styles = stylex.create({
   label: { color: color.textMuted, fontSize: size.xs, whiteSpace: "nowrap" },
   here: { color: color.accent },
 });
-
-export interface StripVersion {
-  label: string;
-  date: string | null;
-  href?: string;
-  missing: boolean;
-  here: boolean;
-}
 
 const yearOf = (version: StripVersion) =>
   isPresent(version.date) ? version.date.slice(0, 4) : "?";

@@ -24,6 +24,7 @@ import {
   useContext,
 } from "solid-js";
 
+import type { Crumb } from "../lib/document-view.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
@@ -220,11 +221,6 @@ const styles = stylex.create({
     outlineWidth: { default: null, ":focus-visible": 2 },
   },
 });
-
-export interface Crumb {
-  href?: string;
-  label: string;
-}
 
 export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
   <nav
