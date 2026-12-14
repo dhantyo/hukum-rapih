@@ -9,8 +9,9 @@ from __future__ import annotations
 import re
 
 from ..akn.pembukaan import strip_mark
+from ..akn.quotes import QUOTE
 
-SECTIONS = {"PREFACE", "PREAMBLE", "BODY", "CONCLUSIONS", "BLOCKLIST"}
+SECTIONS = {"PREFACE", "PREAMBLE", "BODY", "CONCLUSIONS", "BLOCKLIST", QUOTE}
 HEADINGS = {"CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf", "ART": "Pasal"}
 HEADING_RE = re.compile(r"^(CHAPTER|PART|SUBPART|ART) (\S+) -(?: (.*))?$")
 MARKER_RE = re.compile(r"^(?:PARA|POINT|ITEM) (.+)$")

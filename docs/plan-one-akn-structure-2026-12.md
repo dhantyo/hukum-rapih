@@ -170,7 +170,15 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    (`akn/preface.py`): `docType`, `docNumber` and `docTitle` at build, for every title with a type, a
    number and a year; a `Presiden Republik Indonesia,` run into 172 old titles is the jabatan again.
 5. **Quoted structure** in amending and omnibus laws (QUOTE, `mod`), and a Perppu inside a
-   Lampiran. Check: `scripts/amendment_report.py` and the count of a host's own pasal.
+   Lampiran. Check: `scripts/amendment_report.py` and the count of a host's own pasal. Amending
+   laws are done (2026-12-14, parser v26, rule S42): the wording Pasal I quotes is its own
+   structure in a QUOTE under the change, Bluebell's `embeddedStructure` in the XML; the reader
+   shows it as a `quote`. Measured on the 293 amending laws' stored page texts: own pasal and the
+   Penjelasan unchanged in all, words unchanged but for spacing and four `BAGIAN` now a `PART`,
+   the 206 that read quoted ayat as Pasal I's own down to 21 (their own Pasal II's ayat, or a
+   change numbered `(1)`). Left: omnibus laws, whose quotes stand in their Arabic pasal
+   (UU 7/2021, UU 6/2023); `mod` and `quotedStructure` in place of `embeddedStructure`; a
+   Perppu inside a Lampiran.
 6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables).
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).

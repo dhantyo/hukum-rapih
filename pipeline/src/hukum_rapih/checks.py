@@ -19,6 +19,7 @@ from typing import Literal, NamedTuple
 
 from .akn.bluebell import KEYWORDS
 from .akn.build import to_akn
+from .akn.quotes import drop_quotes
 from .closing import conclusions, parse
 from .pdf.vocabulary import NOTE_FOLLOWS, NOTE_OPENS, alternatives
 
@@ -94,11 +95,12 @@ class Text:
 
     @cached_property
     def arts(self) -> list[str]:
-        return ART.findall(self.body)
+        """The law's own pasal: not those an amending law quotes (rule S42)."""
+        return ART.findall(drop_quotes(self.body))
 
     @property
     def amending(self) -> bool:
-        """Its own pasal are I, II …; the pasal, ayat and lists it quotes stay in Pasal I."""
+        """Its own pasal are I, II …; the wording it quotes is in a QUOTE under the change."""
         return bool(self.arts) and bool(re.fullmatch(r"[IVXLC]+", self.arts[0]))
 
 

@@ -62,7 +62,16 @@ def _node(element: etree._Element) -> Node:
             node["heading"] = _text(child)
         elif name in _CONTAINERS:
             node["children"].append(_node(child))
+        elif name == "block" and child.get("name") == "quote":
+            node["children"].append(_quote(child))
     return node
+
+
+def _quote(block: etree._Element) -> Node:
+    """The wording an amending law quotes (Bluebell's QUOTE, rule S42): its own structure, shown
+    under the change that brings it."""
+    return {"tag": "quote", "children": [_node(child) for _, structure in _children(block)
+                                         for name, child in _children(structure) if name in _CONTAINERS]}
 
 
 def _part(root: etree._Element, name: str) -> list[Node]:
@@ -107,7 +116,7 @@ def pasal_key(num: str) -> str:
 
 def article_aliases(body: list[Node]) -> dict[str, str]:
     """eId of every article -> its short anchor ("pasal-45a"); a repeated number keeps the
-    first article's anchor only."""
+    first article's anchor only. A pasal an amending law quotes is the amended law's: no anchor."""
     aliases: dict[str, str] = {}
     taken: set[str] = set()
 
@@ -118,7 +127,8 @@ def article_aliases(body: list[Node]) -> dict[str, str]:
                 taken.add(alias)
                 aliases[node["eId"]] = alias
         for child in node["children"]:
-            visit(child)
+            if child["tag"] != "quote":
+                visit(child)
 
     for node in body:
         visit(node)

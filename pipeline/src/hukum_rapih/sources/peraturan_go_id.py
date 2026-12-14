@@ -27,6 +27,7 @@ from typing import TYPE_CHECKING, NamedTuple
 import httpx
 
 from .. import USER_AGENT
+from ..akn.quotes import drop_quotes
 from ..manifest import ManifestEntry, entry_for_file, manifest_path
 from ..records import load_record, save_record
 from .proxies import NotReached
@@ -291,7 +292,8 @@ def measure(text: str) -> Counts:
     _, _, rest = text.partition("ATTACHMENT Penjelasan")
     end = PENJELASAN_END.search(rest)
     penjelasan = rest[:end.start()] if end else rest
-    return Counts(len(re.findall(r"^\s*ART\b", body, re.MULTILINE)), _words(text), _words(penjelasan))
+    own = len(re.findall(r"^\s*ART\b", drop_quotes(body), re.MULTILINE))       # not the pasal a law quotes
+    return Counts(own, _words(text), _words(penjelasan))
 
 
 def _words(text: str) -> int:
