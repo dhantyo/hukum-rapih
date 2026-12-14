@@ -186,12 +186,9 @@ export const buildCatalogItems = (
 
 const matchesStatus = (item: RegulationItem, status: string) => {
   switch (status) {
-    case "berlaku": {
-      return item.statusKey === "berlaku";
-    }
-
+    case "berlaku":
     case "diubah": {
-      return item.statusKey === "diubah" || item.changed > 0;
+      return item.statusKey === status;
     }
 
     case "tidak_berlaku": {
@@ -199,7 +196,7 @@ const matchesStatus = (item: RegulationItem, status: string) => {
     }
 
     case "ruu": {
-      return item.jenis === "ruu" || item.statusKey === DRAFT_STATUS_KEY;
+      return item.jenis === "ruu";
     }
 
     default: {
@@ -254,6 +251,10 @@ export const paginateRegulations = (
 
 export const regulationsUrl = (filters: Partial<RegulationsSearch>) => {
   const params = new URLSearchParams();
+
+  if (isPresent(filters.q)) {
+    params.set("q", filters.q);
+  }
 
   if (isPresent(filters.jenis)) {
     params.set("jenis", filters.jenis);

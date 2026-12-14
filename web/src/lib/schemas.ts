@@ -110,8 +110,9 @@ export const regulationStatus = v.picklist([
   "ruu",
 ]);
 
-/** The `/peraturan/` filters and page; a value that does not parse falls back to its default. */
+/** The `/peraturan/` search text, filters and page; a value that does not parse falls back to its default. */
 export const regulationsSearch = v.object({
+  q: v.optional(searchText, ""),
   jenis: v.fallback(regulationJenis, ""),
   tahun: v.fallback(year, ""),
   status: v.fallback(regulationStatus, ""),

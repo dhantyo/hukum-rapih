@@ -85,6 +85,7 @@ const overviewOf = (recent: LawRow[]) => ({ recent }) satisfies LawOverview;
 describe("the /peraturan/ search params", () => {
   it("defaults every field when the query is empty", () => {
     expect(v.parse(regulationsSearch, {})).toStrictEqual({
+      q: "",
       jenis: "",
       tahun: "",
       status: "",
@@ -95,12 +96,14 @@ describe("the /peraturan/ search params", () => {
   it("keeps valid values", () => {
     expect(
       v.parse(regulationsSearch, {
+        q: "  minerba ",
         jenis: "ruu",
         tahun: "2026",
         status: "tidak_berlaku",
         halaman: "2",
       })
     ).toStrictEqual({
+      q: "minerba",
       jenis: "ruu",
       tahun: "2026",
       status: "tidak_berlaku",
@@ -116,7 +119,13 @@ describe("the /peraturan/ search params", () => {
         status: "invalid",
         halaman: "abc",
       })
-    ).toStrictEqual({ jenis: "", tahun: "", status: "", halaman: 1 });
+    ).toStrictEqual({ q: "", jenis: "", tahun: "", status: "", halaman: 1 });
+  });
+
+  it("limits the search text to 200 characters", () => {
+    expect(v.parse(regulationsSearch, { q: "a".repeat(300) }).q).toHaveLength(
+      200
+    );
   });
 
   it.each(["0", "-1", "-2", "1.5", "abc", ""])(
@@ -431,11 +440,8 @@ describe(filterRegulations, () => {
     ]);
   });
 
-  it("filters diubah by the status key or an amendment count", () => {
-    expect(paths({ ...none, status: "diubah" })).toStrictEqual([
-      "/uu/2/2021/",
-      "/uu/3/2022/",
-    ]);
+  it("filters diubah by the status key alone, whatever the amendment count", () => {
+    expect(paths({ ...none, status: "diubah" })).toStrictEqual(["/uu/2/2021/"]);
   });
 
   it("filters tidak_berlaku to repealed and no-longer-in-force laws", () => {
@@ -454,7 +460,7 @@ describe(filterRegulations, () => {
 
   it("combines the filters", () => {
     expect(
-      paths({ jenis: "uu", tahun: "2022", status: "diubah" })
+      paths({ jenis: "uu", tahun: "2022", status: "berlaku" })
     ).toStrictEqual(["/uu/3/2022/"]);
     expect(paths({ jenis: "ruu", tahun: "2022", status: "" })).toStrictEqual(
       []
@@ -554,5 +560,12 @@ describe(regulationsUrl, () => {
       })
     ).toBe("/peraturan/?jenis=uu&tahun=2026&status=diubah&halaman=3");
     expect(regulationsUrl({ jenis: "ruu" })).toBe("/peraturan/?jenis=ruu");
+  });
+
+  it("carries the search text first, encoded", () => {
+    expect(regulationsUrl({ q: "uu 11/2020", jenis: "uu" })).toBe(
+      "/peraturan/?q=uu+11%2F2020&jenis=uu"
+    );
+    expect(regulationsUrl({ q: "" })).toBe("/peraturan/");
   });
 });
