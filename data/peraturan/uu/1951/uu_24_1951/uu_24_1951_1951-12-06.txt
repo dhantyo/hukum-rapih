@@ -2,9 +2,9 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 24 TAHUN 1951 TENTANG NASIONALISASI DE JAVASCHE BANK N.V. Presiden Republik Indonesia,
 
 PREAMBLE
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Republik Indonesia sebagai Negara yang merdeka dan berdaulat harus mempunyai bank sentral yang bersifat nasional;
 
@@ -17,20 +17,20 @@ PREAMBLE
     ITEM d.
       bahwa untuk mengakhiri kedudukan De Javasche Bank N.V. yang demikian itu lembaga ini harus dinasionalisasi;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       pasal 27 dan pasal 89 Undang-undang Dasar Sementara Republik Indonesia;
 
     ITEM b.
       pasal 3 dan pasal 18 ayat (8) Persetujuan Keuangan dan Perekonomian pada Konperensi Meja Bundar;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia;
 
-  Memutuskan:
+  P{name keputusan} Memutuskan:
 
-  Menetapkan: UNDANG-UNDANG TENTANG NASIONALISASI DE JAVASCHE BANK N.V.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG NASIONALISASI DE JAVASCHE BANK N.V.
 
 BODY
   ART 1 -

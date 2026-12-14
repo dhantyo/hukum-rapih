@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1972 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1972/1973
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Anggaran Pendapatan dan Belanja Negara untuk Tahun Anggaran 1972/1973 perlu ditetapkan dengan Undang-undang;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa untuk lebih menjaga kelangsungan jalannya pembangunan perlu saldo-anggaran lebih dan sisa kredit anggaran proyek-proyek pada Anggaran Pembangunan tahun 1972/1973 diatur dalam Undang-undang ini.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-Undang Dasar 1945 Pasal 5 ayat (1) jo. Pasal 23 ayat (1);
 
@@ -39,11 +39,11 @@ PREAMBLE
     ITEM 4.
       Indische Comptabiliteitswet sebagaimana diubah dan ditambah terakhir dengan Undang-undang No. 9 tahun 1968 tentang Perubahan Pasal 7 Indische Comptabiliteitswet (Lembaran Negara Republik Indonesia tahun 1968 No. 53).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1972/1973.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1972/1973.
 
 BODY
   ART 1 -

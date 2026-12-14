@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1983 TENTANG KETENTUAN UMUM DAN TATA CARA PERPAJAKAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA Presiden Republik Indonesia,
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA Presiden Republik Indonesia,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Negara Republik Indonesia adalah negara hukum berdasarkan Pancasila dan Undang-Undang Dasar 1945 yang menjunjung tinggi hak dan kewajiban warga negara, karena itu menempatkan perpajakan sebagai salah satu perwujudan kewajiban kenegaraan bagi para warganya yang merupakan sarana peran serta dalam pembiayaan negara dan pembangunan nasional;
 
@@ -22,9 +22,9 @@ PREAMBLE
     ITEM e.
       bahwa untuk dapat mencapai maksud tersebut di atas, perlu diadakan pembaharuan dan penggantian peraturan perundang-undangan perpajakan yang selama ini berlaku;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), dari Pasal 23 ayat (2), Undang-Undang Dasar 1945;
 
@@ -40,11 +40,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Tahun 1981 Nomor 76, Tambahan Lembaran Negara Nomor 3209);
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
 
-  MEMUTUSKAN: Dengan mencabut: 1. Ordonansi Pajak Perseroan 1925 (Staatsblad Tahun 1925 Nomor 319) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 8 Tahun 1970 tentang Perubahan dan Tambahan Ordonansi Pajak Perseroan 1925 (Lembaran Negara Tahun 1970 Nomor 43, Tambahan Lembaran Negara Nomor 2940); 2. Ordonansi Pajak Pendapatan, 1944 (Staatsblad Tahun 1944 Nomor 17) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 9 Tahun 1970 tentang Perubahan dan Tambahan Ordonansi Pajak Pendapatan 1944 (Lembaran Negara Tahun 1970 Nomor 44, Tambahan Lembaran Negara Nomor 2941); 3. Undang-undang Nomor 8 Tahun 1967 tentang Perubahan dan Penyempurnaan, Tata Cara Pemungutan Pajak Pendapatan 1944, Pajak Kekayaan 1932, dan Pajak Perseroan 1925 (Lembaran Negara Tahun 1967 Nomor 18, Tambahan Lembaran Negara Nomor 2827); kecuali ketentuan-ketentuan mengenai tata cara pemungutan Pajak Kekayaan; 4. Undang-undang Nomor 10 Tahun 1970 tentang Pajak atas Bunga, Dividen dan Royalti 1970 (Lembaran Negara Tahun 1970 Nomor 45, Tambahan Lembaran Negara Nomor 2942);
+  P{name keputusan} MEMUTUSKAN: Dengan mencabut: 1. Ordonansi Pajak Perseroan 1925 (Staatsblad Tahun 1925 Nomor 319) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 8 Tahun 1970 tentang Perubahan dan Tambahan Ordonansi Pajak Perseroan 1925 (Lembaran Negara Tahun 1970 Nomor 43, Tambahan Lembaran Negara Nomor 2940); 2. Ordonansi Pajak Pendapatan, 1944 (Staatsblad Tahun 1944 Nomor 17) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 9 Tahun 1970 tentang Perubahan dan Tambahan Ordonansi Pajak Pendapatan 1944 (Lembaran Negara Tahun 1970 Nomor 44, Tambahan Lembaran Negara Nomor 2941); 3. Undang-undang Nomor 8 Tahun 1967 tentang Perubahan dan Penyempurnaan, Tata Cara Pemungutan Pajak Pendapatan 1944, Pajak Kekayaan 1932, dan Pajak Perseroan 1925 (Lembaran Negara Tahun 1967 Nomor 18, Tambahan Lembaran Negara Nomor 2827); kecuali ketentuan-ketentuan mengenai tata cara pemungutan Pajak Kekayaan; 4. Undang-undang Nomor 10 Tahun 1970 tentang Pajak atas Bunga, Dividen dan Royalti 1970 (Lembaran Negara Tahun 1970 Nomor 45, Tambahan Lembaran Negara Nomor 2942);
 
-  Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN UMUM DAN TATA CARA PERPAJAKAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN UMUM DAN TATA CARA PERPAJAKAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

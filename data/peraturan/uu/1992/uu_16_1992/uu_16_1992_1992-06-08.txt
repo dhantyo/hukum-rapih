@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 16 TAHUN 1992 TENTANG KARANTINA HEWAN, IKAN, DAN TUMBUHAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa tanah air Indonesia dikaruniai Tuhan Yang Maha Esa berbagai jenis sumberdaya alam hayati berupa aneka ragam jenis hewan, ikan, dan tumbuhan yang perlu dijaga dan dilindungi kelestariannya;
 
@@ -33,9 +33,9 @@ PREAMBLE
     ITEM h.
       bahwa sehubungan dengan hal-hal diatas, perlu ditetapkan ketentuan tentang karantina hewan, ikan, dan tumbuhan dalam suatu Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 33 ayat (3) Undang-Undang Dasar 1945;
 
@@ -51,11 +51,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 5 Tahun 1990 tentang Konservasi Sumber-daya Alam Hayati dan Ekosistemnya (Lembaran Negara Tahun 1990 Nomor 49, Tambahan Lembaran Negara Nomor 3419);
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG KARANTINA HEWAN, IKAN, DAN TUMBUHAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KARANTINA HEWAN, IKAN, DAN TUMBUHAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 41 TAHUN 2007 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Anggaran Pendapatan dan Belanja Negara disusun dalam rangka mewujudkan perekonomian nasional yang berdasarkan atas demokrasi ekonomi dengan prinsip kebersamaan, berkeadilan, berkelanjutan, berwawasan lingkungan, dan kemandirian, guna mencapai Indonesia yang aman dan damai, adil dan demokratis, serta meningkatkan kesejahteraan rakyat;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, b, c, dan d, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 18 Tahun 2006 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2007;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (2) dan ayat (4), Pasal 23, Pasal 31 ayat (4), dan Pasal 34 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -81,13 +81,13 @@ PREAMBLE
     ITEM 18.
       Undang-Undang Nomor 18 Tahun 2006 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2007 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4662);
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007.
 
 BODY
   ART I -

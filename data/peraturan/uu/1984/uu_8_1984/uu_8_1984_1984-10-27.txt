@@ -2,9 +2,9 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 8 TAHUN 1984 TENTANG PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 1984 TENTANG PENANGGUHAN MULAI BERLAKUNYA UNDANG-UNDANG PAJAK PERTAMBAHAN NILAI 1984 MENJADI UNDANG-UNDANG DENGAN RAHMAT TUHAN YANG MAHA IESA Presiden Republik Indonesia,
 
 PREAMBLE
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa berdasarkan Pasal 22 ayat (1) Undang-Undang Dasar 1945, Pemerintah telah menetapkan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1984 tentang Penangguhan Mulai Berlakunya Undang-undang Pajak Pertambahan Nilai 1984;
 
@@ -14,13 +14,13 @@ PREAMBLE
     ITEM c.
       bahwa peraturan yang termaktub dalam Peraturan Pemerintah Pengganti Undang-undang tersebut huruf a perlu ditetapkan menjadi Undang-undang;
 
-  Mengingat: Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 22 ayat (2) Undang-Undang Dasar 1945;
+  P{name mengingat} Mengingat: Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 22 ayat (2) Undang-Undang Dasar 1945;
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBIJK INDONESIA
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBIJK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 1984 TENTANG PENANGGUHAN MULAI BERLAKUNYA UNDANG-UNDANG PAJAK PERTAMBAHAN NILAI 1984 MENJADI UNDANG-UNDANG.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 1984 TENTANG PENANGGUHAN MULAI BERLAKUNYA UNDANG-UNDANG PAJAK PERTAMBAHAN NILAI 1984 MENJADI UNDANG-UNDANG.
 
 BODY
   ART I -

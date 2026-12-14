@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1966 TENTANG PEMBERIAN PENSIUN, TUNJANGAN BERSIFAT PENSIUN DAN TUNJANGAN KEPADA MILITER SUKARELA DENGAN RAKHMAT TUHAN YANG MAHA ESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dalam Undang-undang No. 2 Tahun 1959 yang mengatur pemberitan pensiun dan onderstand kepada anggota tentara Angkatan Darat, Angkatan Laut dan Angkatan Udara, ternyata terdapat hal-hal yang tidak sesuai lagi dengan persyaratan dalam bidang kepegawaian;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa berhubung dengan itu Undang-undang tersebut di atas perlu ditinjau kembali dan selanjutnya perlu dikeluarkan suatu Undang-undang baru yang mengatur pemberian pensiun, tunjangan bersifat pensiun dan tunjangan kepada Militer Sukarela;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Ketetapan-ketetapan Majelis Permusyawaratan Rakyat Sementara No. I/MPRS/1960, No. II/MPRS/1960 dan No. XXIV/MPRS/1966;
 
@@ -40,11 +40,11 @@ PREAMBLE
     ITEM 7.
       Peraturan Pemerintah No. 52 Tahun 1958 (Lembaran Negara Tahun 1958 No. 130) tentang Ikatan Dinas dan Kedudukan Hukum Militer Sukarela.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
 
-  MEMUTUSKAN: Dengan mencabut segala ketentuan-ketentuan yang bertentangan dengan Undang-undang ini;
+  P{name keputusan} MEMUTUSKAN: Dengan mencabut segala ketentuan-ketentuan yang bertentangan dengan Undang-undang ini;
 
-  Menetapkan: UNDANG-UNDANG TENTANG PEMBERIAN PENSIUN, TUNJANGAN BERSIFAT PENSIUN DAN TUNJANGAN KEPADA MILITER SUKARELA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PEMBERIAN PENSIUN, TUNJANGAN BERSIFAT PENSIUN DAN TUNJANGAN KEPADA MILITER SUKARELA.
 
 BODY
   CHAPTER I - KETENTUAN UMUM.
