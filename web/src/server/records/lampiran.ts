@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { lawPath } from "../../lib/schemas.ts";
+import { lawPath, picturePath } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerNodes } from "./reader-text.ts";
 
@@ -15,6 +15,16 @@ const lampiran = v.object({
   subject: v.string(),
   pdf: v.optional(v.string()),
   missing: v.boolean(),
+  pictures: v.optional(
+    v.array(
+      v.object({
+        src: picturePath,
+        page: v.number(),
+        width: v.number(),
+        height: v.number(),
+      })
+    )
+  ),
   names: v.array(v.string()),
   nodes: readerNodes,
 });

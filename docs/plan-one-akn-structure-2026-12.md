@@ -195,9 +195,10 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    each for the new regions of 2012–2014 and UU 9/2001, and UU 24/2009's emblem, flag and anthem.
    The rest are not pictures to keep: scanned budget reports, tables drawn in lines, and pages
    whose whole text is a picture. Some copies lost their pictures before us: UU 5/2003's BPK copy
-   holds broken-image boxes where its four maps were. Next: cut each kept picture (the page
-   clipped to its images, WebP at about 200 dpi) into R2 under `pictures/`, listed in `data/`,
-   and show it on its Lampiran page; then `{{IMG}}` in the text for the AKN `img`. Left: tables.
+   holds broken-image boxes where its four maps were. `lampiran-pictures.yml` cuts each kept
+   picture (the page clipped to its images, WebP at 200 dpi) into R2 under `pictures/`, lists it
+   in `data/sources/pictures/` (`hukum_rapih/pictures.py`), and the site shows it on its
+   Lampiran page, served at `/gambar/`. Left: `{{IMG}}` in the text for the AKN `img`, and tables.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).

@@ -30,6 +30,8 @@ const styles = stylex.create({
     fontSize: size.sm,
   },
   here: { fontWeight: 600 },
+  figure: { margin: 0, marginBlock: space.s4 },
+  picture: { display: "block", height: "auto", maxWidth: "100%" },
 });
 
 const nameOf = (lampiran: LampiranRecord) =>
@@ -110,6 +112,29 @@ const Missing = (props: { pdf: string | undefined }) => (
   </p>
 );
 
+const Pictures = (props: { lampiran: LampiranRecord }) => (
+  <For each={props.lampiran.pictures ?? []}>
+    {(picture) => (
+      <figure class={css(styles.figure)}>
+        <img
+          class={css(styles.picture)}
+          src={picture.src}
+          width={picture.width}
+          height={picture.height}
+          loading="lazy"
+          alt={`Gambar ${nameOf(props.lampiran)} ${props.lampiran.cite}, halaman ${picture.page} PDF resmi`}
+        />
+        <figcaption class={css(styles.muted)}>
+          Gambar dari halaman {picture.page} PDF resmi.
+        </figcaption>
+      </figure>
+    )}
+  </For>
+);
+
+const hasPictures = (lampiran: LampiranRecord) =>
+  (lampiran.pictures?.length ?? 0) > 0;
+
 const LampiranPage = (
   props: RouteProps<"/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?">
 ) => {
@@ -154,10 +179,11 @@ const LampiranPage = (
             panel={<Panel lampiran={lampiran} />}
           >
             <Show
-              when={!lampiran.missing}
+              when={!lampiran.missing || hasPictures(lampiran)}
               fallback={<Missing pdf={lampiran.pdf} />}
             >
               <PageLinks lampiran={lampiran} />
+              <Pictures lampiran={lampiran} />
               <LampiranText nodes={lampiran.nodes} />
               <PageLinks lampiran={lampiran} />
             </Show>

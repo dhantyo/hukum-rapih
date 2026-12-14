@@ -15,8 +15,9 @@ from typing import Any
 
 from .. import amendments
 from ..akn.build import to_akn_tree
+from ..pictures import read_manifests
 from .koleksi import Collections, Koleksi, ordinal
-from .lampiran import lampiran_pages, named_lampiran
+from .lampiran import PICTURES_PATH, lampiran_pages, named_lampiran
 from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
 from .regulations import (
     PAGE_TYPES,
@@ -66,8 +67,19 @@ class Laws:
     def __init__(self, data_dir: Path, types: frozenset[str] | None = SITE_TYPES) -> None:
         self.regulations = Regulations(data_dir, types)
         self.collections = Collections(data_dir, self.regulations)
+        self._pictures_root = data_dir / "sources" / "pictures"
         self._amending: dict[str, dict | None] = {}
         self._rows: dict[str, list] = {}
+
+    def pictures(self, law: Regulation) -> dict[str, list[dict]]:
+        """The kept pictures of a law's Lampiran (decision 0024), by the Lampiran's name."""
+        found: dict[str, list[dict]] = {}
+        for listed in read_manifests(self._pictures_root, law.type, str(law.year), law.id):
+            for picture in listed.pictures:
+                found.setdefault(picture.lampiran, []).append(
+                    {"src": f"{PICTURES_PATH}{picture.image}", "page": picture.page,
+                     "width": picture.width, "height": picture.height})
+        return found
 
     # -- links and names -------------------------------------------------------------------
 
@@ -261,7 +273,8 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
                            laws_data.reader_law(law, text, [part.name for part in lampiran]))
                 shown = {"cite": law.short_cite, "year": law.year, "subject": law.subject,
                          "pdf": _undefined_if_none(law.source_pdf_url)}
-                for file, page in lampiran_pages(f"/{law.path}", shown, lampiran).items():
+                pictures = laws_data.pictures(law)
+                for file, page in lampiran_pages(f"/{law.path}", shown, lampiran, pictures).items():
                     write_json(scratch / law.path / file, page)
                 if text is not None:
                     search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text)

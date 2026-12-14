@@ -88,6 +88,10 @@ export const readActiveRelease = async () => {
 export const readReleaseObject = async (release: string, key: string) =>
   await readCorpusObject(`releases/${release}/${key}`);
 
+/** A kept picture of a Lampiran, kept apart from the releases, so it outlives them. */
+export const readPicture = async (image: string) =>
+  await readCorpusObject(`pictures/${image}`);
+
 export const readActiveReleaseText = async (key: string) => {
   const object = await readReleaseObject(await readActiveRelease(), key);
 

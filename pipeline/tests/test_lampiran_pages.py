@@ -1,6 +1,8 @@
 """A law's Lampiran are read out of its Akoma Ntoso for pages of their own, apart from the law's
 reader text (a treaty or a budget runs to MBs)."""
 
+import json
+
 import pytest
 
 from hukum_rapih.akn.build import to_akn_tree
@@ -67,3 +69,19 @@ def test_a_lampiran_the_body_names_but_the_text_lacks_gets_a_placeholder(body, p
     from hukum_rapih.corpus.lampiran import UNREAD, named_lampiran
 
     assert named_lampiran(f"BODY\n  ART 1 -\n    {body}\n") == ([UNREAD] if placeholder else [])
+
+
+def test_pictures_show_on_their_lampiran_s_first_page_and_unmatched_ones_on_the_first(monkeypatch):
+    from hukum_rapih.corpus import lampiran
+    from hukum_rapih.corpus.reader_text import Lampiran
+    from hukum_rapih.corpus.write import dumps
+
+    monkeypatch.setattr(lampiran, "PAGE_BYTES", 60)
+    parts = [Lampiran("Lampiran I", [_p("a" * 50), _p("b" * 50)]), Lampiran("Lampiran II", [_p("c")])]
+    pictures = {"Lampiran II": [{"src": "/gambar/b.webp"}], "Lampiran": [{"src": "/gambar/x.webp"}]}
+
+    pages = lampiran.lampiran_pages("/uu/1/2000/", {}, parts, pictures)
+
+    assert pages["lampiran/1/index.json"]["pictures"] == [{"src": "/gambar/x.webp"}]
+    assert "pictures" not in json.loads(dumps(pages["lampiran/1/2/index.json"]))
+    assert pages["lampiran/2/index.json"]["pictures"] == [{"src": "/gambar/b.webp"}]

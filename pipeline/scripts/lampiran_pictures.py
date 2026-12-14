@@ -1,11 +1,11 @@
-"""Which Lampiran pages of the UU and Perppu hold a picture (decision 0024, plan step 6): reads
-each stored file of a law that has a Lampiran, or names one its text lacks, and lists its
-Lampiran pages that hold a picture, with a small rendering of each for a look. Read-only.
+"""Cut the kept pictures of every UU and Perppu Lampiran (decision 0024, ``hukum_rapih.pictures``):
+reads each stored file of a law that has a Lampiran, or names one its text lacks, fetches its
+PDF, and writes each kept picture as a PNG and each file's list of them.
 
-    uv run python scripts/lampiran_pictures.py OUT_DIR
+    uv run python scripts/lampiran_pictures.py IMAGES_DIR
 
-writes OUT_DIR/pictures.tsv (law, file, page, scan, picture share, drawings, words) and
-OUT_DIR/thumbs/<file>-<page>.png, and prints a summary.
+writes IMAGES_DIR/<kind>/<year>/<file>-<page>.png (``lampiran-pictures.yml`` makes them WebP and
+copies them to R2 under ``pictures/``) and data/sources/pictures/<kind>/<year>/<file>.yaml.
 """
 
 from __future__ import annotations
@@ -18,26 +18,30 @@ from pathlib import Path
 import pymupdf
 
 from hukum_rapih.corpus.lampiran import named_lampiran
-from hukum_rapih.pdf.structure import LOOSE_LAMPIRAN_RE
+from hukum_rapih.pictures import (
+    Picture,
+    Pictures,
+    cut,
+    kept_pages,
+    lampiran_of,
+    lampiran_start,
+    write_manifest,
+)
 from hukum_rapih.text_queue import fetch
 from hukum_rapih.textstore import stored_pages
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 KINDS = ("uu", "perppu")
-LOGO = 0.02            # an image smaller than this share of the page is a logo or a broken-image mark
-PICTURE = 0.15         # a page whose images cover this share of it holds a picture
-DRAWINGS = 300         # a page drawn with at least this many vector paths may hold a map
-SCAN_WORDS = 40        # a scanned page with fewer words read is mostly picture
-HEAD_ROWS = 12         # a Lampiran heading is in the first rows of its page
 
 
-def laws_with_lampiran() -> list[str]:
+def laws_with_lampiran() -> list[Path]:
+    """The folder of every UU and Perppu whose text has a Lampiran or names one."""
     found = []
     for kind in KINDS:
         for text in sorted((DATA / "peraturan" / kind).glob("*/*/*.txt")):
             bluebell = text.read_text(encoding="utf-8")
             if re.search(r"^ATTACHMENT Lampiran", bluebell, re.MULTILINE) or named_lampiran(bluebell):
-                found.append(text.parent.name)
+                found.append(text.parent)
     return sorted(set(found))
 
 
@@ -47,51 +51,38 @@ def files_of(law: str) -> list[Path]:
     return sorted(p for p in folder.glob(f"{law}*.yaml") if re.fullmatch(rf"{law}(_\d+)?", p.stem))
 
 
-def lampiran_start(rows_by_page: list[tuple[str, ...]]) -> int | None:
-    """The first page (from 1) with a Lampiran heading in its first rows."""
-    return next((n for n, rows in enumerate(rows_by_page, 1)
-                 if any(LOOSE_LAMPIRAN_RE.match(r.strip()) for r in rows[:HEAD_ROWS])), None)
-
-
-def picture_share(page: pymupdf.Page) -> float:
-    area = page.rect.width * page.rect.height
-    rects = [r for img in page.get_images(full=True) for r in page.get_image_rects(img[0])]
-    return sum(r.width * r.height for r in rects if r.width * r.height >= LOGO * area) / area
-
-
-def profile(law: str, meta: Path, out: Path, rows: list[str]) -> None:
+def cut_file(meta: Path, images: Path) -> int:
+    """Cut the kept pictures of one stored file; returns how many."""
     stored, pages = stored_pages(meta)
-    start = lampiran_start([p.rows for p in pages])
-    if start is None:
-        return
+    if lampiran_start(pages) is None:
+        return 0
     with tempfile.TemporaryDirectory() as tmp:
         pdf = Path(tmp) / "file.pdf"
         try:
             fetch(stored, pdf, DATA)
         except ValueError as e:
             print(f"{meta.stem}: {e}", file=sys.stderr)
-            return
+            return 0
         with pymupdf.open(pdf) as doc:
-            for n in range(start, min(len(doc), len(pages)) + 1):
-                page, words = doc[n - 1], sum(len(r.split()) for r in pages[n - 1].rows)
-                scan, share, drawings = pages[n - 1].ocr, picture_share(doc[n - 1]), len(page.get_drawings())
-                if (scan and words < SCAN_WORDS) or (not scan and (share >= PICTURE or drawings >= DRAWINGS)):
-                    rows.append(f"{law}\t{meta.stem}\t{n}\t{int(scan)}\t{share:.2f}\t{drawings}\t{words}")
-                    page.get_pixmap(dpi=30, colorspace=pymupdf.csGRAY).save(out / "thumbs" / f"{meta.stem}-{n}.png")
+            kept = []
+            for n in kept_pages(doc, pages):
+                image = f"{stored.jenis}/{stored.tahun}/{meta.stem}-{n}"
+                (images / image).parent.mkdir(parents=True, exist_ok=True)
+                width, height = cut(doc, n, images / f"{image}.png")
+                kept.append(Picture(page=n, lampiran=lampiran_of(pages, n), image=f"{image}.webp",
+                                    width=width, height=height))
+    if kept:
+        write_manifest(DATA / "sources" / "pictures", stored.jenis, stored.tahun,
+                       Pictures(id=meta.stem, sha256=stored.sha256, pictures=kept))
+    return len(kept)
 
 
-def main(out: Path) -> None:
-    (out / "thumbs").mkdir(parents=True, exist_ok=True)
-    laws = laws_with_lampiran()
-    rows: list[str] = []
-    for law in laws:
-        for meta in files_of(law):
-            profile(law, meta, out, rows)
-    (out / "pictures.tsv").write_text("law\tfile\tpage\tscan\tshare\tdrawings\twords\n" + "\n".join(rows) + "\n")
-    with_pictures = {r.split("\t")[0] for r in rows}
-    scanned = sum(r.split("\t")[3] == "1" for r in rows)
-    print(f"{len(laws)} laws with a Lampiran; {len(with_pictures)} have picture pages: "
-          f"{len(rows)} pages, {scanned} of them scanned")
+def main(images: Path) -> None:
+    counts = {law.name: sum(cut_file(meta, images) for meta in files_of(law.name)) for law in laws_with_lampiran()}
+    kept = {law: n for law, n in counts.items() if n}
+    print(f"{len(counts)} laws with a Lampiran; {len(kept)} with kept pictures, {sum(kept.values())} in all")
+    for law, n in kept.items():
+        print(f"  {law}: {n}")
 
 
 if __name__ == "__main__":

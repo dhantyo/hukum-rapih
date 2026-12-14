@@ -1,7 +1,7 @@
 import * as v from "valibot";
 import { describe, expect, it } from "vitest";
 
-import { comparisonFilePath, staticPagePath } from "./schemas.ts";
+import { comparisonFilePath, picturePath, staticPagePath } from "./schemas.ts";
 
 const RELEASE = "c501581381b8c443";
 
@@ -25,6 +25,25 @@ describe("the published comparison file path", () => {
     `/data/${RELEASE}/collections/ITE/comparisons/index.json`,
   ])("rejects %s", (path) => {
     expect(v.is(comparisonFilePath, path)).toBeFalsy();
+  });
+});
+
+describe("the path of a kept Lampiran picture", () => {
+  it.each([
+    "/gambar/uu/2013/uu_12_2013-29.webp",
+    "/gambar/uu/2017/uu_1_2017_2-4.webp",
+  ])("accepts %s", (path) => {
+    expect(v.is(picturePath, path)).toBeTruthy();
+  });
+
+  it.each([
+    "/gambar/uu/2013/../../active-release",
+    "/gambar/uu/2013/uu_12_2013-29.webp/",
+    "/gambar/uu/2013/uu_12_2013-0.webp",
+    "/gambar/pp/2013/pp_12_2013-29.webp",
+    "/gambar/uu/2013/uu_12_2013-29.png",
+  ])("rejects %s", (path) => {
+    expect(v.is(picturePath, path)).toBeFalsy();
   });
 });
 

@@ -12,6 +12,7 @@ import re
 from typing import Any
 
 from .reader_text import Lampiran, Node
+from .write import UNDEFINED
 
 # 2026-12-14, dev server: UU 12/2011's Lampiran II (465 KB of HTML) renders in 0.7 s; UU 60/2024's
 # one Lampiran (9.8 MB of JSON) did not render at all
@@ -24,6 +25,7 @@ NAMES_ITS_LAMPIRAN = re.compile(
     r"(?i)\blampiran(?:-lampiran)?\b[^.;]{0,60}?"
     r"\b(?:undang-undang|peraturan pemerintah pengganti undang-undang)\s+ini\b")
 UNREAD = Lampiran("Lampiran", [], missing=True)
+PICTURES_PATH = "/gambar/"          # the site serves R2's ``pictures/<image>`` here
 
 
 def _size(node: Node) -> int:
@@ -59,10 +61,14 @@ def named_lampiran(bluebell: str) -> list[Lampiran]:
     return [UNREAD] if NAMES_ITS_LAMPIRAN.search(" ".join(body.split())) else []
 
 
-def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran]) -> dict[str, dict]:
+def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran],
+                   pictures: dict[str, list[dict]]) -> dict[str, dict]:
     """Every page of a law's Lampiran, by its file under the law's folder ``path``. ``record`` holds
-    the law's fields each page shows (cite, year, subject, pdf)."""
+    the law's fields each page shows (cite, year, subject, pdf); ``pictures`` the kept pictures
+    by Lampiran name, shown on its first page; one whose Lampiran the text names otherwise is
+    shown on the first Lampiran."""
     names = [part.name for part in lampiran]
+    elsewhere = [p for name, listed in pictures.items() if name not in names for p in listed]
     files = {}
     for number, part in enumerate(lampiran, start=1):
         pages = split(part.nodes)
@@ -70,5 +76,8 @@ def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran]) 
             folder = f"lampiran/{number}/" + (f"{page}/" if page > 1 else "")
             files[f"{folder}index.json"] = {**record, "path": path, "number": number, "page": page,
                                             "pages": len(pages), "names": names, "nodes": nodes,
-                                            "missing": part.missing}
+                                            "missing": part.missing,
+                                            "pictures": [*pictures.get(part.name, []),
+                                                         *(elsewhere if number == 1 else [])]
+                                            if page == 1 else UNDEFINED}
     return files
