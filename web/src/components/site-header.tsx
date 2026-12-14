@@ -12,7 +12,6 @@ import {
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
-import { BILLS_URL } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
@@ -133,7 +132,6 @@ const TRAILING_SLASH = /\/$/u;
 
 const sections = [
   { href: slashed(Router.paths.peraturan), label: "Peraturan" },
-  { href: BILLS_URL, label: "Sedang dibahas" },
   { href: slashed(Router.paths.tentang), label: "Tentang" },
 ];
 
