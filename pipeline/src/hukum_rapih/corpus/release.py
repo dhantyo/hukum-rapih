@@ -112,7 +112,7 @@ def _store(stage: Path, corpus: Path, scratch: Path) -> str:
 
 
 def _validate(directory: Path) -> None:
-    if not any(directory.glob("laws/uu/*/*/index.json")):
+    if not any(directory.glob("laws/*/*/*/index.json")):
         raise ReleaseError("The release contains no law documents")
     entry_file = directory / "pagefind" / "pagefind-entry.json"
     if not entry_file.is_file() or not (directory / "pagefind" / "pagefind.js").is_file():

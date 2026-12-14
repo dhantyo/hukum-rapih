@@ -20,6 +20,10 @@ const MONTHS = [
 /** What each kind of law with pages on the site (`SITE_JENIS`) is called in full and in a citation. */
 export const JENIS = {
   uu: { label: "Undang-Undang", cite: "UU" },
+  perppu: {
+    label: "Peraturan Pemerintah Pengganti Undang-Undang",
+    cite: "Perppu",
+  },
 } as const satisfies Record<SiteJenis, { label: string; cite: string }>;
 
 /** The citation of each kind of law in lower case ("uu"): the word that opens "UU 4/2009" and is on nearly every record of its kind. */

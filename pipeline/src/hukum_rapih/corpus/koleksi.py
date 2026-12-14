@@ -57,8 +57,6 @@ class TimelineEvent:
 
 
 def _not_imported(law_id: str) -> str:
-    if law_id.startswith("perppu_"):
-        return "Perppu belum kami impor; baru undang-undang yang tersedia."
     if law_id.startswith("uu-drt_"):
         return "Undang-undang darurat belum kami impor."
     return "Disebut dalam data sumber, tetapi belum ada di koleksi kami."

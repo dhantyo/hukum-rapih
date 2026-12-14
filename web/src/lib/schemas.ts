@@ -2,10 +2,10 @@ import * as v from "valibot";
 
 /**
  * The kinds of law the site has pages for, in their order on `/peraturan/` (decision 0046). A law's
- * address is `/<jenis>/<nomor>/<tahun>/`, so adding a kind here (and its name in `JENIS_LABEL`)
+ * address is `/<jenis>/<nomor>/<tahun>/`, so adding a kind here (and its label and citation word in `JENIS`)
  * is the web's side of publishing it; the pipeline must write its pages first.
  */
-export const SITE_JENIS = ["uu"] as const;
+export const SITE_JENIS = ["uu", "perppu"] as const;
 
 export type SiteJenis = (typeof SITE_JENIS)[number];
 

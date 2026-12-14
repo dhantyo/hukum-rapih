@@ -66,6 +66,12 @@ describe(hitTitle, () => {
     );
   });
 
+  it("names a Perppu by its own citation word", () => {
+    expect(hitTitle("/perppu/2/2022/", "Cipta Kerja")).toBe(
+      "Perppu 2/2022 tentang Cipta Kerja"
+    );
+  });
+
   it("leaves the title of anything else", () => {
     expect(hitTitle("/koleksi/ite/", "UU ITE")).toBe("UU ITE");
   });

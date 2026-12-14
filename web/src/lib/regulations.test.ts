@@ -114,7 +114,7 @@ describe("the /peraturan/ search params", () => {
   it("falls back to the defaults for invalid values", () => {
     expect(
       v.parse(regulationsSearch, {
-        jenis: "perppu",
+        jenis: "pp",
         tahun: "26",
         status: "invalid",
         halaman: "abc",
@@ -141,7 +141,7 @@ describe("the /peraturan/ search params", () => {
 });
 
 describe(buildCatalogItems, () => {
-  it("keeps only /uu/ catalog laws and takes bills from the drafts", () => {
+  it("keeps the catalog laws of every jenis with pages and takes bills from the drafts", () => {
     const items = buildCatalogItems(
       catalogOf([
         entry({}),
@@ -149,15 +149,18 @@ describe(buildCatalogItems, () => {
           id: "perppu_1_2022",
           c: "Perppu 1/2022",
           u: "/perppu/1/2022/",
+          y: 2022,
         }),
+        entry({ id: "pp_1_2022", c: "PP 1/2022", u: "/pp/1/2022/", y: 2022 }),
         entry({ id: "ruu_x", c: "RUU", st: "ruu", u: "/ruu/x/", y: 0 }),
       ]),
       [draft({})]
     );
 
-    expect(items.map((found) => found.u)).toStrictEqual([
-      "/ruu/perampasan-aset/",
-      "/uu/1/2020/",
+    expect(items.map((found) => [found.u, found.jenis])).toStrictEqual([
+      ["/ruu/perampasan-aset/", "ruu"],
+      ["/perppu/1/2022/", "perppu"],
+      ["/uu/1/2020/", "uu"],
     ]);
   });
 
@@ -413,6 +416,12 @@ describe(filterRegulations, () => {
     item({ u: "/uu/3/2022/", statusKey: "berlaku", year: 2022, changed: 2 }),
     item({ u: "/uu/4/2023/", statusKey: "tidak_berlaku", year: 2023 }),
     item({ u: "/uu/5/2024/", statusKey: "dicabut", year: 2024 }),
+    item({
+      u: "/perppu/6/2023/",
+      jenis: "perppu",
+      statusKey: "diubah",
+      year: 2023,
+    }),
     item({ u: "/ruu/x/", jenis: "ruu", statusKey: "ruu", year: 2026 }),
     item({ u: "/ruu/y/", jenis: "ruu", statusKey: null, year: 0 }),
   ];
@@ -430,6 +439,9 @@ describe(filterRegulations, () => {
       "/ruu/y/",
     ]);
     expect(paths({ ...none, jenis: "uu" })).toHaveLength(5);
+    expect(paths({ ...none, jenis: "perppu" })).toStrictEqual([
+      "/perppu/6/2023/",
+    ]);
   });
 
   it("filters by year and never matches an item without one", () => {

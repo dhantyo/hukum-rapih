@@ -93,6 +93,25 @@ describe(lawView, () => {
     expect(view.title).toBe("Informasi dan Transaksi Elektronik");
   });
 
+  it("names the kind of a Perppu from its path, as the table does", () => {
+    const view = lawView({
+      ...law,
+      path: "/perppu/2/2022/",
+      cite: "Perppu 2/2022",
+      family: undefined,
+    });
+
+    expect(view.jenis).toMatchObject({
+      prefix: "/perppu",
+      label: "Peraturan Pemerintah Pengganti Undang-Undang",
+    });
+    expect(view.crumbs[0]).toStrictEqual({
+      href: "/peraturan/",
+      label: "Peraturan",
+    });
+    expect(view.crumbs.at(-1)).toStrictEqual({ label: "Perppu 2/2022" });
+  });
+
   it("says where a law stands and strips its versions", () => {
     const view = lawView(law);
 

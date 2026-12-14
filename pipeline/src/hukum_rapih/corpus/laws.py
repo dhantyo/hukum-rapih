@@ -20,7 +20,6 @@ from .koleksi import Collections, Koleksi, ordinal
 from .lampiran import PICTURES_PATH, lampiran_pages, named_lampiran
 from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
 from .regulations import (
-    PAGE_TYPES,
     SITE_TYPES,
     STATUS_LABEL,
     Regulation,
@@ -33,7 +32,7 @@ from .titles import law_heading
 from .versions import version_rows
 from .write import UNDEFINED, js_object, write_json
 
-LAW_PATH = re.compile(r"/uu/[0-9]+/[0-9]{4}/")
+LAW_PATH = re.compile(rf"/(?:{'|'.join(sorted(SITE_TYPES))})/[0-9]+/[0-9]{{4}}/")
 _ORDINALS = ["", "", "Kedua", "Ketiga", "Keempat", "Kelima", "Keenam", "Ketujuh", "Kedelapan",
              "Kesembilan", "Kesepuluh"]
 
@@ -162,6 +161,8 @@ class Laws:
         rows = [("mengubah", a["id"], _change_count(a.get("changes")), True) for a in related["amends"]]
         rows += [("mencabut", i, 0, False) for i in related["revokes"]]
         rows += [("menetapkan menjadi undang-undang", i, 0, False) for i in related["enacts"]]
+        rows += [("ditetapkan menjadi undang-undang dengan", i, 0, False)
+                 for i in related["enacted_by"]]
         return [{"verb": verb, "count": count, "history": history, **self._linked(i)}
                 for verb, i, count, history in rows]
 
@@ -248,9 +249,10 @@ def _missing_text(law: Regulation) -> str:
 
 
 def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
-    """Write ``laws/**/index.json`` for every UU into ``stage``, and add the texts to
-    ``search``; one law's reader text is built from its Bluebell text in a worker process."""
-    laws = [law for law in laws_data.regulations.all if law.type in PAGE_TYPES]
+    """Write ``laws/**/index.json`` for every law of a ``SITE_TYPES`` type into ``stage``, and
+    add the texts to ``search``; one law's reader text is built from its Bluebell text in a
+    worker process."""
+    laws = [law for law in laws_data.regulations.all if law.type in SITE_TYPES]
     if not laws:
         raise ValueError("The corpus contains no laws")
     for law in laws:
@@ -278,7 +280,7 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
                     write_json(scratch / law.path / file, page)
                 if text is not None:
                     search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text,
-                                   law.year, law.status)
+                                   law.type, law.year, law.status)
         os.rename(scratch, stage / "laws")
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
