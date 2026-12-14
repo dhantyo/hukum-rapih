@@ -276,6 +276,24 @@ const lawStatus = (older: PasalState, newer: PasalState) => {
 
 const linesOf = (pasal: PairPasal) => pasal.numbered ?? pasal.lines;
 
+const columnsOf = (
+  lines: readonly PublishedLine[],
+  sides: readonly [Side, Side],
+  citations: readonly [string, string],
+  cellOf: (side: Side) => CompareCell
+) => {
+  const cells: [CompareCell, CompareCell] = [
+    cellOf(sides[0]),
+    cellOf(sides[1]),
+  ];
+
+  return {
+    cells,
+    note: noteOf(cells, sides, citations),
+    merged: mergedLines(lines),
+  };
+};
+
 /**
  * A pasal that differs between two versions of a law, from its published pair, in the order of
  * the two columns (`sides`, which one is older) and with `citations` as the columns' versions
@@ -295,18 +313,11 @@ export const fromLawPair = (
       lines: cellLines(lines, side, bothSides),
     }) satisfies CompareCell;
 
-  const cells: [CompareCell, CompareCell] = [
-    cellOf(sides[0]),
-    cellOf(sides[1]),
-  ];
-
   return {
     num: pasal.num,
     key: pasalKey(pasal.num),
     status: lawStatus(pasal.before, pasal.after),
-    note: noteOf(cells, sides, citations),
-    cells,
-    merged: mergedLines(lines),
+    ...columnsOf(lines, sides, citations, cellOf),
   } satisfies ComparedPasal;
 };
 
@@ -370,22 +381,15 @@ export const fromDraftPair = (
     } satisfies CompareCell;
   };
 
-  const cells: [CompareCell, CompareCell] = [
-    cellOf(sides[0]),
-    cellOf(sides[1]),
-  ];
-
   return {
     num: numberOf((row.b ?? row.a)?.label ?? row.anchor),
     key: row.anchor,
     eId: row.anchor.slice(ANCHOR_SIDE.length),
     status: row.status,
-    note: noteOf(cells, sides, citations),
     renumbered: row.renumbered,
     moved: row.moved,
     weak: row.weak,
     chapter: row.chapter,
-    cells,
-    merged: mergedLines(lines),
+    ...columnsOf(lines, sides, citations, cellOf),
   } satisfies ComparedPasal;
 };

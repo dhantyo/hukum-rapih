@@ -9,6 +9,7 @@ import {
 import type {
   ComparedPasal,
   Columns,
+  Side,
   VersionChoice,
 } from "./compared-pasal.ts";
 import { docTypeLabel, draftVersionName } from "./labels.ts";
@@ -167,6 +168,9 @@ const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
   date,
 });
 
+const citationsOf = (versions: CollectionVersions, columns: Columns) =>
+  [versions[columns[0]].cite, versions[columns[1]].cite] as const;
+
 /** The comparison of the two columns of `selection`, with the pasal an adapter made of them
  * (`rows`, empty when no pair is shown). */
 export const comparisonOf = (
@@ -204,19 +208,19 @@ export const compareColumns = (
 ) => {
   const { columns } = selection;
 
-  const citations =
-    columns === null
-      ? undefined
-      : ([versions[columns[0]].cite, versions[columns[1]].cite] as const);
+  if (columns === null || pair === null) {
+    return comparisonOf(versions, selection, []);
+  }
+
+  const sides = sidesOfColumns(columns);
+  const citations = citationsOf(versions, columns);
 
   return comparisonOf(
     versions,
     selection,
-    columns === null || citations === undefined || pair === null
-      ? []
-      : pair.pasal
-          .toSorted((x, y) => byNumber(x.num, y.num))
-          .map((row) => fromLawPair(row, sidesOfColumns(columns), citations))
+    pair.pasal
+      .toSorted((x, y) => byNumber(x.num, y.num))
+      .map((row) => fromLawPair(row, sides, citations))
   );
 };
 
@@ -262,25 +266,21 @@ export const compareDrafts = (
     return comparisonOf(versions, selection, []);
   }
 
-  const [older, newer] =
-    columns[0] < columns[1] ? columns : [columns[1], columns[0]];
+  const sides = sidesOfColumns(columns);
 
-  const years = {
-    older: versions[older].date?.slice(0, YEAR) ?? versions[older].cite,
-    newer: versions[newer].date?.slice(0, YEAR) ?? versions[newer].cite,
+  const yearOf = (side: Side) => {
+    const version = versions[columns[sides.indexOf(side)]];
+
+    return version.date?.slice(0, YEAR) ?? version.cite;
   };
 
-  const citations = [
-    versions[columns[0]].cite,
-    versions[columns[1]].cite,
-  ] as const;
+  const citations = citationsOf(versions, columns);
+  const years = { older: yearOf("older"), newer: yearOf("newer") };
 
   return comparisonOf(
     versions,
     selection,
-    pair.rows.map((row) =>
-      fromDraftPair(row, sidesOfColumns(columns), citations, years)
-    )
+    pair.rows.map((row) => fromDraftPair(row, sides, citations, years))
   );
 };
 
