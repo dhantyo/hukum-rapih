@@ -17,7 +17,7 @@ import {
   provenanceKey,
   tanggal,
 } from "../lib/labels.ts";
-import { slashed } from "../lib/paths.ts";
+import { draftCompareUrl, slashed } from "../lib/paths.ts";
 import { draftTextQuery } from "../lib/queries.ts";
 import { BILLS_URL } from "../lib/regulations.ts";
 import { isPresent } from "../lib/text.ts";
@@ -84,8 +84,17 @@ const documentFacts = (document: DraftDocumentRecord) => [
   },
 ];
 
+interface Dated {
+  id: string;
+  date: string;
+}
+
+const chronological = (self: Dated, other: Dated) =>
+  other.date < self.date ? [other.id, self.id] : [self.id, other.id];
+
 const CompareLinks = (props: {
   slug: string;
+  document: Dated;
   others: DraftDocumentView["comparable"];
 }) => (
   <For each={props.others}>
@@ -93,7 +102,10 @@ const CompareLinks = (props: {
       <p class={css(styles.compare)}>
         <a
           class={linkClass}
-          href={slashed(Router.paths.ruu(props.slug).beda(other.pair))}
+          href={draftCompareUrl(
+            props.slug,
+            chronological(props.document, other)
+          )}
         >
           Bandingkan dengan {docTypeLabel(other.type)} ({tanggal(other.date)})
         </a>
@@ -136,6 +148,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
                 <Facts title="Dokumen" facts={documentFacts(record.document)}>
                   <CompareLinks
                     slug={props.params.slug}
+                    document={record.document}
                     others={record.comparable}
                   />
                 </Facts>

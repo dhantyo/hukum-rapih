@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { draftDocumentId, draftPair, webLink } from "../../lib/schemas.ts";
+import { draftDocumentId, webLink } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerText } from "./reader-text.ts";
 
@@ -45,7 +45,6 @@ const draft = v.object({
       id: draftDocumentId,
       type: v.string(),
       date: v.string(),
-      pair: draftPair,
     })
   ),
   text: readerText,

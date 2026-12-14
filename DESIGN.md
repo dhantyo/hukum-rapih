@@ -149,8 +149,16 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Format (Modern/Asli), Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes the accent border.
 - **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing
   everything turns the text into an outline of BAB and Pasal.
-- **Synopsis (comparison)**: two columns, old left, new right, one row per pasal pair;
-  deletions `del*`, insertions `ins*`; one inline column on phones.
+- **A bill's comparison** (decision 0045; replaces the synopsis of decision 0006): the same
+  bar, two columns and marks as "Comparing versions in place" below, on the bill's own address
+  (`/ruu/<slug>/?v=a,b`), listed in the page's text area. One row per pasal pair, in the order of
+  the pair file, not of the numbers: under the row's mark and the word of its status ("Berubah",
+  "Baru", "Dihapus", "Tidak berubah") come muted tags where they apply ("nomor berubah", "dipindah",
+  "kemiripan rendah"), then a heading per column with the label each document gives the pasal (the
+  older one struck when the number changed). A pasal with no partner says so in its note and points
+  a line with no partner to its counterpart ("≈ Pasal 7 (2026)"). Pasal that read the same under the
+  same number are one quiet row that opens to the text; "Yang berubah saja" hides them. Each BAB is
+  a muted divider. Sideways scroll, like the merged text, on a phone.
 - **Comparing versions in place** (`web/src/components/compare-bar.tsx`, decision 0010; replaces the
   Perubahan page). Always the whole law, and the reader stays put: "Diubah oleh UU 3/2020" under
   a pasal compares the version before that amendment with the one it made, keeping that pasal

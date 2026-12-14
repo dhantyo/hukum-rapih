@@ -3,22 +3,14 @@ import * as v from "valibot";
 import { draftPairFile } from "../../lib/pair-records.ts";
 import { parseRecord } from "../../lib/parse-record.ts";
 import { readActiveReleaseText } from "../corpus.ts";
-import { draftDocument } from "./draft.ts";
 
 const comparison = v.object({
-  name: v.string(),
-  title: v.string(),
-  older: draftDocument,
-  newer: draftDocument,
+  older: v.object({ id: v.string() }),
+  newer: v.object({ id: v.string() }),
   ...draftPairFile.entries,
 });
 
-export type DraftComparison = v.InferOutput<typeof comparison>;
-
-export type DraftComparisonRow = DraftComparison["rows"][number];
-
-export type DraftComparisonLine = DraftComparisonRow["lines"][number];
-
+/** A bill's pair file, `pair` being `<older>...<newer>`; null when the bill has none. */
 export const readDraftComparison = async (billSlug: string, pair: string) => {
   const text = await readActiveReleaseText(
     `drafts/${billSlug}/comparisons/${pair}.json`

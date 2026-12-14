@@ -7,7 +7,6 @@ import { preloadLawAddress } from "./lib/law-page.ts";
 import { LATEST, lawUrl } from "./lib/paths.ts";
 import {
   draftBillsQuery,
-  draftComparisonQuery,
   draftTextQuery,
   lampiranQuery,
   overviewQuery,
@@ -69,15 +68,6 @@ export const Router = createRouter({
           LATEST,
           v.parse(compareSearch, location.query)
         );
-      },
-    }),
-    defineRoute({
-      path: "/ruu/:slug/beda/:pair",
-      component: lazy(
-        async () => await import("./routes/draft-comparison.tsx")
-      ),
-      preload: ({ params }) => {
-        void draftComparisonQuery(params.slug, params.pair);
       },
     }),
     defineRoute({

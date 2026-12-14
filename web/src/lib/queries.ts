@@ -15,7 +15,6 @@ import type { CompareRequest } from "./compare.ts";
 import {
   getDraftBill,
   getDraftBillComparison,
-  getDraftComparison,
   getDraftReaderText,
   getDraftText,
   listDraftBills,
@@ -75,9 +74,4 @@ const fetchDraftComparison = async (slug: string, request: CompareRequest) => {
 export const draftBillComparisonQuery = query(
   fetchDraftComparison,
   "draft-bill-comparison"
-);
-
-export const draftComparisonQuery = query(
-  getDraftComparison,
-  "draft-comparison"
 );

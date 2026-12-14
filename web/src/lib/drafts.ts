@@ -3,12 +3,11 @@ import { GET } from "@solidjs/web/server-functions";
 import * as v from "valibot";
 
 import { readDraftBillComparison } from "../server/draft-comparison.ts";
-import { readDraftComparison } from "../server/records/draft-comparison.ts";
 import type { DraftRecord } from "../server/records/draft.ts";
 import { readDraftBill, readDraftText } from "../server/records/draft.ts";
 import { readDraftListings } from "../server/records/listings.ts";
 import type { CompareRequest } from "./compare.ts";
-import { draftDocumentId, draftPair, slug } from "./schemas.ts";
+import { draftDocumentId, slug } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
 import type { TextOutline } from "./text-outline.ts";
 
@@ -69,17 +68,5 @@ export const getDraftBillComparison = GET(
     return v.is(slug, billSlug)
       ? await readDraftBillComparison(billSlug, request)
       : null;
-  }
-);
-
-export const getDraftComparison = prerendered(
-  async (billSlug: string, pair: string) => {
-    "use server";
-
-    if (!v.is(slug, billSlug) || !v.is(draftPair, pair)) {
-      return null;
-    }
-
-    return await readDraftComparison(billSlug, pair);
   }
 );

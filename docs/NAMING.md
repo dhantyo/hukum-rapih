@@ -109,7 +109,8 @@ the links stay in `archive_url` fields.
 | Regulations: list, filters and search | `/peraturan/?q=minerba&jenis=uu&tahun=2009&status=berlaku&halaman=2` |
 | Regulation (latest version) | `/uu/11/2008` |
 | One version | `/uu/11/2008/2016-11-25` |
-| Compare versions | `/uu/11/2008/beda/2008-04-21...2024-01-02` |
+| Compare versions of a law | `/uu/11/2008/?v=uu_11_2008,uu_19_2016` |
+| Compare two documents of a RUU | `/ruu/perampasan-aset/?v=ruu_perampasan-aset_2023-05_draft_pemerintah,ruu_perampasan-aset_2026-11-19_draft-final` |
 | RUU | `/ruu/perampasan-aset` |
 | RUU document | `/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final` |
 

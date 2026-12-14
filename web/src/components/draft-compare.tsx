@@ -31,10 +31,17 @@ const totalsOf = (rows: Comparison["rows"]) => {
 };
 
 const summaryOf = (
-  rows: Comparison["rows"],
+  comparison: Comparison,
   entries: SpanEntry[],
   pasal: string
 ) => {
+  const { rows } = comparison;
+  const same = new Set(comparison.chosen).size < 2;
+
+  if (same) {
+    return "Dua versi yang sama.";
+  }
+
   if (pasal === "") {
     return totalsOf(rows);
   }
@@ -58,9 +65,7 @@ export const DraftCompare = (props: {
     entries={(pasal) =>
       draftSpanEntries(props.comparison.rows, props.text, pasal)
     }
-    summary={(entries, pasal) =>
-      summaryOf(props.comparison.rows, entries, pasal)
-    }
+    summary={(entries, pasal) => summaryOf(props.comparison, entries, pasal)}
     presets={presetsOf(props.comparison.versions)}
     hideable={hasUnchanged(props.comparison.rows)}
   />

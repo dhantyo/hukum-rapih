@@ -16,7 +16,6 @@ export const lampiranNumber = matching(String.raw`[1-9]\d{0,2}`);
 export const year = matching(String.raw`\d{4}`);
 export const slug = matching(SLUG);
 export const draftDocumentId = matching(DRAFT_DOCUMENT_ID);
-export const draftPair = matching(DRAFT_PAIR);
 export const collectionVersion = matching(`(?:latest|${VERSION_DATE})`);
 
 /** The version segment of a law's address: its original text or a merged version's date. */
@@ -76,7 +75,6 @@ export const publicDocumentPath = v.union([
   matching(`${LAW_PATH}(?:(?:asli|${VERSION_DATE})/)?`),
   matching(String.raw`${LAW_PATH}lampiran/[1-9]\d{0,2}/(?:[1-9]\d{0,2}/)?`),
   matching(`/ruu/${SLUG}/${DRAFT_DOCUMENT_ID}/`),
-  matching(`/ruu/${SLUG}/beda/${DRAFT_PAIR}/`),
 ]);
 
 export const staticPagePath = v.union([
