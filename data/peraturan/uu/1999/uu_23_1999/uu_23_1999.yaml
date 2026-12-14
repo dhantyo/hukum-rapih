@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - perppu_2_2008
-  revokes: []
+  revokes:
+  - uu_13_1968
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -119,3 +120,13 @@ history:
     instruction: 1
     point: uu_23_1999_2008-10-13
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_1968
+  citation: Undang-undang Nomor 13 Tahun 1968
+  at: Pasal 78
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

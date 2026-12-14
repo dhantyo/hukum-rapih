@@ -75,11 +75,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1994_1994-11-09.txt
   pasal_count: 4
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b686436cedfb60991ec33bb1f6206e4939b85c629bcab220d4553fd0e3b8deae
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9998
 pdf_sha256: b686436cedfb60991ec33bb1f6206e4939b85c629bcab220d4553fd0e3b8deae

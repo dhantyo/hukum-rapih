@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_2005_2005-04-27.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dc80ed23110835a9c87df290a1c40c34ee7937b08037e6e41d79b7ae73b57708
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9835
 tanggal_pengundangan: '2005-04-27'

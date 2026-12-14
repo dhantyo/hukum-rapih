@@ -21,7 +21,8 @@ relationships:
   - uu_42_2014
   - uu_2_2018
   - uu_13_2019
-  revokes: []
+  revokes:
+  - uu_27_2009
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -529,3 +530,13 @@ history:
     instruction: 2
     point: uu_17_2014_2019-09-30
     wording: none
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_27_2009
+  citation: Undang-Undang Nomor 27 Tahun 2009
+  at: Pasal 427
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

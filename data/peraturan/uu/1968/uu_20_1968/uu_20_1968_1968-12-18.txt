@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA (UU) NOMOR 20 TAHUN 1968 (20/1968) TENTANG BANK TABUNGAN NEGARA DENGAN RAKHMAT TUHAN YANG MAHA ESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dengan dikeluarkannya, Undang-undang Bank Indonesia 1968 perlu segera mendirikan suatu Bank milik Negara yang akan menampung segala hak dan kewajiban serta kekayaan dan perlengkapan dari Bank Negara Indonesia Unit V;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa tugas dan fungsi Bank Tabungan milik Negara ini perlu diatur sedemikian rupa hingga dapat meningkatkan pengerahan dana-dana dari masyarakat, terutama dalam bentuk tabungan guna perbaikan ekonomi rakyat dan pembangunan ekonomi nasional, berdasarkan ketentuan-ketentuan dalam Undang-undang Perbankan 1967.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1, Pasal 23 dan Pasal 33 Undang-undang Dasar 2945;
 
@@ -34,11 +34,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 13 tahun 1968 tentang Bank Sentral (Lembaran-Negara tahun 1968 Nomor 63, Tambahan Lembaran-Negara Nomor 2865).
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG BANK TABUNGAN NEGARA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG BANK TABUNGAN NEGARA.
 
 BODY
   CHAPTER I - KETENTUAN PENDIRIAN.
@@ -759,4 +759,11 @@ ATTACHMENT Penjelasan
       Cukup jelas.
 
     ART 30 -
-      Saat berlakunya Undang-undang ini perlu ditetapkan oleh Menteri Keuangan oleh karena persiapan-persiapan yang diperlukan untuk menampung akibat-akibat dari peralihan Bank Negara Unit V kedalam Bank Tabungan Negara harus selesai tepat pada waktunya sehingga pada saat mulai berlakunya Undang-undang tersebut, Bank Tabungan Negara berdasarkan Undang-undang ini dapat melakukan tugasnya dengan lancar. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG Sumber: LN 1968/73; TLN NO. 2873
+      Saat berlakunya Undang-undang ini perlu ditetapkan oleh Menteri Keuangan oleh karena persiapan-persiapan yang diperlukan untuk menampung akibat-akibat dari peralihan Bank Negara Unit V kedalam Bank Tabungan Negara harus selesai tepat pada waktunya sehingga pada saat mulai berlakunya Undang-undang tersebut, Bank Tabungan Negara berdasarkan Undang-undang ini dapat melakukan tugasnya dengan lancar.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG
+
+  Sumber: LN 1968/73; TLN NO. 2873

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28699/UU%2023%20Tahun%20201
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_38_1999
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -84,3 +85,13 @@ uji_materi:
     orang, perseorangan tokoh umat Islam (alim ulama), atau pengurus/takmir masjid/musholla
     di suatu komunitas dan wilayah yang belum terjangkau oleh BAZ dan LAZ, dan telah
     memberitahukan kegiatan pengelolaan zakat dimaksud kepada pejabat yang berwenang”
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_38_1999
+  citation: Undang-Undang Nomor 38 Tahun 1999
+  at: Pasal 45
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

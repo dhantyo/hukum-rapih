@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35654/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_13_1965
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -76,3 +77,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50194/uu-no-13-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_1965
+  citation: Undang-undang Nomor 13 Tahun 1965
+  at: Pasal 70
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

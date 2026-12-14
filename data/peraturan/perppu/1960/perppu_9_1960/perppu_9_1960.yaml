@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_9_1960_1960-03-23.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 60f97e5587d061c757eaca3c711e97562164a71615a9c6be4bcd8754c783a018
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9927
 tanggal_pengundangan: '1960-03-23'

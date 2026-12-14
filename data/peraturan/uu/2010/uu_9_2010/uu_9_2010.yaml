@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27795/UU%20Nomor%209%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_8_1987
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -62,3 +63,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46828/uu-no-8-tahun-1987
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_8_1987
+  citation: Undang-Undang Nomor 8 Tahun 1987
+  at: Pasal 37
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

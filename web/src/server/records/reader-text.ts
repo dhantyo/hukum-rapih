@@ -1,7 +1,14 @@
 import * as v from "valibot";
 
+/** Words of a `p` that cite another law or pasal, and the page they open. */
+export interface TextLink {
+  text: string;
+  href: string;
+}
+
 /** One element of a law text in the shape the reader shows: `tag` is the Akoma Ntoso element
- * (chapter, article, paragraph, point, p, ...). */
+ * (chapter, article, paragraph, point, p, ...), or `quote` for the wording an amending law
+ * quotes. */
 export interface AknNode {
   tag: string;
   eId?: string;
@@ -9,6 +16,8 @@ export interface AknNode {
   heading?: string;
   /** for a `p` */
   text?: string;
+  /** for a `p`: its citations, in the order they stand in `text` */
+  links?: TextLink[];
   children: AknNode[];
 }
 
@@ -20,10 +29,17 @@ const node: v.GenericSchema<AknNode> = v.object({
   num: optionalText,
   heading: optionalText,
   text: optionalText,
+  links: v.optional(v.array(v.object({ text: v.string(), href: v.string() }))),
   children: v.array(v.lazy(() => node)),
 });
 
 const nodes = v.array(node);
+
+/** A list of nodes checked without being rebuilt, as `readerText` (a Lampiran runs to MBs). */
+export const readerNodes = v.custom<AknNode[]>(
+  (input) => v.is(nodes, input),
+  "Invalid reader nodes"
+);
 
 const text = v.object({
   preface: nodes,

@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - perppu_3_1963
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_32_1960_1960-08-24.txt
   pasal_count: 10
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 284fcc61e5a89ed56e886339783a28e85ea1da86311c556989e8b4f3bde0204e
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.998
 tanggal_pengundangan: '1960-08-24'

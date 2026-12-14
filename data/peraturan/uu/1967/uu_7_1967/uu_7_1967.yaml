@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/38850/UU%20Nomor%207%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_15_1965
+  revoked_by:
+  - uu_15_2012
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50198/uu-no-15-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1965
+  citation: Undang-undang No. 15 tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

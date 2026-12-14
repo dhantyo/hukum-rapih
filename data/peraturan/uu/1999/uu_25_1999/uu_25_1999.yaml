@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33837/UU%20Nomor%2025%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_32_1956
+  revoked_by:
+  - uu_33_2004
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51174/uu-no-32-tahun-1956
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_32_1956
+  citation: Undang-undang Nomor 32 Tahun 1956
+  at: Pasal 32
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

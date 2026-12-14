@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28453/UU%20Nomor%2011%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -67,3 +68,13 @@ uji_materi:
   amar: Pasal 99 Undang-Undang Nomor 11 Tahun 2012 tentang Sistem Peradilan Pidana
     Anak bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum
     mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1997
+  citation: Undang-Undang Nomor 3 Tahun 1997
+  at: Pasal 106
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

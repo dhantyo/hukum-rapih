@@ -16,7 +16,22 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27921/UU%20Nomor%2020%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_30_1954
+  - uu_65_1958
+  - uu_70_1958
+  - uu_20_1959
+  - uu_21_1959
+  - uu_23_1959
+  - uu_14_1961
+  - uu_5_1963
+  - uu_8_1964
+  - uu_14_1968
+  - uu_23_1968
+  - uu_24_1968
+  - uu_13_1971
+  - uu_4_1972
+  - uu_10_1980
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -145,3 +160,160 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50499/uu-no-30-tahun-1954
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_30_1954
+  citation: Undang-Undang Nomor 30 Tahun 1954
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_65_1958
+  citation: Undang-Undang Nomor 65 Tahun 1958
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_20_1959
+  citation: Undang-Undang Nomor 20 Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_70_1958
+  citation: Undang-Undang Nomor 70 Tahun 1958
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu-drt_4_1959
+  citation: Undang-Undang Nomor 4 Drt Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_5_1959
+  citation: Undang-Undang Nomor 5 Drt Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu-drt_6_1959
+  citation: Undang-Undang Nomor 6 Drt Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_21_1959
+  citation: Undang-Undang Nomor 21 Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_8_1964
+  citation: Undang-Undang Nomor 8 Tahun 1964
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu-drt_7_1958
+  citation: Undang-undang Darurat No. 7 Tahun 1958
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_23_1959
+  citation: Undang-Undang Nomor 23 Tahun 1959
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_14_1961
+  citation: Undang-Undang Nomor 14 Tahun 1961
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_5_1963
+  citation: Undang-Undang Nomor 5 Tahun 1963
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_14_1968
+  citation: Undang-Undang Nomor 14 Tahun 1968
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_23_1968
+  citation: Undang-Undang Nomor 23 Tahun 1968
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_24_1968
+  citation: Undang-Undang Nomor 24 Tahun 1968
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_13_1971
+  citation: Undang-Undang Nomor 13 Tahun 1971
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_4_1972
+  citation: Undang-Undang Nomor 4 Tahun 1972
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_10_1980
+  citation: Undang-Undang Nomor 10 Tahun 1980
+  at: Pasal 43
+  evidence:
+  - body
+  confidence: clean

@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 41 TAHUN 1960 TENTANG BANK KOPERASI, TANI DAN NELAYAN
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa perlu diperkembangkan usaha-usaha koperasi kearah perwujudan perekonomian rakyat berdasarkan azas kekeluargaan dan usaha-usaha untuk meninggikan taraf hidup kaum tani dan kaum nelayan;
 
@@ -19,11 +19,13 @@ PREAMBLE
     ITEM d.
       bahwa karena keadaan mendesak soal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang.
 
-  Mengingat: pasal 22 ayat (1) dan pasal 33 ayat (1) dan ayat (2)Undang-undang Dasar; Mendengar: Musyawarah Kabinet Kerja pada tanggal 18 Oktober 1960;
+  P{name mengingat} Mengingat: pasal 22 ayat (1) dan pasal 33 ayat (1) dan ayat (2)Undang-undang Dasar;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Musyawarah Kabinet Kerja pada tanggal 18 Oktober 1960;
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Bank Koperasi Tani dan Nelayan.
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Bank Koperasi Tani dan Nelayan.
 
 BODY
   CHAPTER I - KETENTUAN UMUM.
@@ -442,10 +444,7 @@ ATTACHMENT Penjelasan
 
   TAMBAHAN LEMBARAN NEGARA NOMOR 2065.
 
-  --------------------------------
-
+ATTACHMENT Catatan
   CATATAN
 
-  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA
-
-  TAHUN 1960 YANG TELAH DICETAK ULANG
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1960 YANG TELAH DICETAK ULANG

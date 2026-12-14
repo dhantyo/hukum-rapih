@@ -4,10 +4,12 @@ import { For, Match, Show, Switch } from "solid-js";
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
 import { modernLabel } from "../lib/display.ts";
+import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
-import { media, size, space } from "../styles/tokens.stylex.ts";
+import { linkClass } from "../styles/link.ts";
+import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
 import { ArticleSection } from "./article-section.tsx";
 import { AddedPasal } from "./compare-block.tsx";
@@ -35,6 +37,39 @@ const styles = stylex.create({
       default: space.s3,
       [stylex.when.ancestor(ASLI)]: space.s2,
     },
+  },
+  quote: {
+    margin: 0,
+    borderInlineStartColor: color.line,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 2,
+    marginBlockEnd: space.s2,
+    paddingInlineStart: space.s4,
+  },
+  tableScroll: {
+    marginBlockEnd: space.s4,
+    overflowX: "auto",
+  },
+  table: {
+    borderCollapse: "collapse",
+    fontSize: size.sm,
+    inlineSize: "100%",
+    lineHeight: 1.5,
+    minInlineSize: "36rem",
+  },
+  cell: {
+    borderColor: color.line,
+    borderStyle: "solid",
+    borderWidth: 1,
+    paddingBlock: space.s1,
+    paddingInline: space.s2,
+    textAlign: "start",
+    verticalAlign: "top",
+  },
+  headCell: {
+    backgroundColor: color.backgroundSubtle,
+    fontFamily: font.ui,
+    fontWeight: 600,
   },
 });
 
@@ -66,6 +101,39 @@ const noteOf = (
   Object.hasOwn(notes, node.num)
     ? notes[node.num]
     : undefined;
+
+const TableCell = (props: { cell: AknNode }) => (
+  <Show
+    when={props.cell.tag === "th"}
+    fallback={
+      <td class={css(styles.cell)}>
+        <DocumentNodes nodes={props.cell.children} />
+      </td>
+    }
+  >
+    <th class={css(styles.cell, styles.headCell)} scope="col">
+      <DocumentNodes nodes={props.cell.children} />
+    </th>
+  </Show>
+);
+
+const LawTable = (props: { node: AknNode }) => (
+  <div class={css(styles.tableScroll)}>
+    <table class={css(styles.table)}>
+      <tbody>
+        <For each={props.node.children}>
+          {(row) => (
+            <tr>
+              <For each={row.children}>
+                {(cell) => <TableCell cell={cell} />}
+              </For>
+            </tr>
+          )}
+        </For>
+      </tbody>
+    </table>
+  </div>
+);
 
 const DocumentNode = (
   props: Omit<DocumentNodesProps, "nodes"> & { node: AknNode; first: boolean }
@@ -129,8 +197,24 @@ const DocumentNode = (
             props.spaced === true && styles.spacedParagraph
           )}
         >
-          {props.node.text}
+          <For each={linkedParts(props.node.text ?? "", props.node.links)}>
+            {(part) =>
+              part.href === undefined ? (
+                part.text
+              ) : (
+                <a class={linkClass} href={part.href}>
+                  {part.text}
+                </a>
+              )
+            }
+          </For>
         </p>
+      </Match>
+      <Match when={props.node.tag === "table"}>
+        <LawTable node={props.node} />
+      </Match>
+      <Match when={props.node.tag === "quote"}>
+        <blockquote class={css(styles.quote)}>{children()}</blockquote>
       </Match>
       <Match when={props.node.tag === "article" && explanation()}>
         <ExplanationEntry node={props.node} id={id()}>

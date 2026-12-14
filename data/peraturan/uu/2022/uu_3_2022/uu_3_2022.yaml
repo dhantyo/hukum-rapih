@@ -246,3 +246,19 @@ history:
     instruction: 17
     point: uu_3_2022_2023-10-31
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_29_2007
+  citation: ketentuan Pasal 3, Pasal 4 kecuali fungsi sebagai daerah otonom, dan Pasal
+    5 Undang-Undang Nomor 29 Tahun 2007
+  pasal:
+  - '3'
+  - '4'
+  - '5'
+  at: Pasal 41
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

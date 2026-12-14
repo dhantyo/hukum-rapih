@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_5_1974
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_1965_1965-09-01.txt
   pasal_count: 89
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 41c5851a6eb7bac455f5e15a3a596c6481f085b65cfc6c7c7b3ddf8791992940
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 30->32
@@ -70,3 +71,32 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52381/uu-no-1-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 6 tahun 1959 (disempurnakan)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 2 tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Penetapan Presiden No. 5 tahun 1960 (disempurnakan) juncto Penetapan Presiden
+    No. 7 tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

@@ -22,7 +22,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_20_2009
   enacts: []
   enacted_by: []
 versions:
@@ -33,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_4_1972_1972-11-09.txt
   pasal_count: 17
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a32df32606b24fc789a509df061f2d9325654d4b8edabc3861c8f66b29b1d313
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 4
@@ -118,3 +119,16 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52337/uu-no-65-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_4_1959
+  citation: Pasal 6 ayat (1), (2) dan (3) Undang-undang Nomor 4 Drt. Tahun 1959
+  pasal:
+  - '6'
+  at: Pasal XIII
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28122/UU%20Nomor%2048%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_2004
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -68,3 +69,13 @@ uji_materi:
   amar: Pasal 29 ayat (1) huruf e Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan
     Kehakiman bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan
     hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_2004
+  citation: Undang-Undang Nomor 4 Tahun 2004
+  at: Pasal 62
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

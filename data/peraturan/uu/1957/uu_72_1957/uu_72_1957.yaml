@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_72_1957_1957-11-19.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c1fae67c4314582eaa4de7e7ff529cba5b6d392976e4ba6499590f58a778922d
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9936
 tanggal_pengundangan: '1957-11-29'

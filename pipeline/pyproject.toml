@@ -16,11 +16,13 @@ dependencies = [
     "pyyaml>=6.0.3",
     "rapidiff>=0.3.0",
     "regex>=2026.11.24",
+    # one PDF out of a zip of the Hugging Face mirror of BPK by range requests (import, text store)
+    "remotezip>=0.12.6",
 ]
 
 [project.optional-dependencies]
 # peraturan.bpk.go.id: a stealth browser clears Cloudflare once, curl_cffi downloads
-bpk = ["scrapling[fetchers]>=0.5.1", "curl-cffi>=0.17.0", "remotezip>=0.12"]
+bpk = ["scrapling[fetchers]>=0.5.1", "curl-cffi>=0.17.0"]
 # OCR of scanned pages with Indra OCR (decision 0012); without it, Tesseract reads them
 ocr = ["indra-ocr>=1.1.2"]
 
@@ -32,7 +34,6 @@ dev = [
     "huggingface-hub>=2.4.0",
     "lxml>=5",
     "pytest>=8",
-    "remotezip>=0.12.6",
     "ruff>=0.6",
 ]
 

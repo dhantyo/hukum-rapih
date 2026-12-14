@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36534/UU%20Nomor%203%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - perppu_29_1960
+  revoked_by:
+  - uu_15_1997
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1972_1972-07-28.txt
   pasal_count: 27
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0cb69b1195c5e6161bbafd876b841200e19ef4f0c5318366ec6f560b72b6bf93
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 pdf_sha256: 0cb69b1195c5e6161bbafd876b841200e19ef4f0c5318366ec6f560b72b6bf93
@@ -62,3 +64,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45942/uu-no-15-tahun-1997
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_29_1960
+  citation: Undang-undang Nomor 29 Prp. Tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,7 +17,9 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_20_2002
+  - uu_30_2009
   enacts: []
   enacted_by: []
 versions:
@@ -67,3 +69,20 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44467/uu-no-20-tahun-2002
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: Ordonansi tanggal 13 September 1890
+  scope: Pemasangan dan Penggunaan Saluran untuk Penerangan Listrik dan Pemindahan
+    Tenaga dengan Listrik di Indonesia ("Bepalingen omtrent den aanleg en het gebruik
+    van geleidingen voor electrische verlichting en het overbrengen van kracht door
+    middel van electriciteit in Nederlandsch-Indie") yang dimuat dalam Staatsblad
+    Tahun 1890 Nomor 190 yang telah beberapa kali diubah, terakhir dengan Ordonansi
+    tanggal 8 Pebruari 1934 yang dimuat dalam Staatsblad Tahun 1934 Nomor 63
+  at: Pasal 26
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

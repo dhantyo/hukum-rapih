@@ -23,7 +23,8 @@ relationships:
   amended_by:
   - perppu_1_1964
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_20_2009
   enacts:
   - uu-drt_7_1958
   enacted_by: []
@@ -35,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 99e50cd30ed929d4168ff0bc710a9a2da5f041e12e544f0c0ce721af6e088170
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9973
 pdf_sha256: 99e50cd30ed929d4168ff0bc710a9a2da5f041e12e544f0c0ce721af6e088170

@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/40406/UU%20Nomor%208%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_8_1951
+  revoked_by:
+  - uu_13_2003
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39840/uu-no-8-tahun-1951
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_8_1951
+  citation: Undang-undang Nomor 8 tahun 1951
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

@@ -22,7 +22,7 @@ const releaseObjectOf = (pathname: string) => {
   };
 };
 
-const isUnchanged = (request: Request, etag: string) =>
+export const isUnchanged = (request: Request, etag: string) =>
   request.headers
     .get("If-None-Match")
     ?.split(",")

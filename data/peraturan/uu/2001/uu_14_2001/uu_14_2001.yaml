@@ -16,8 +16,11 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/26633/UU%20Nomor%2014%20tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_6_1989
+  - uu_13_1997
+  revoked_by:
+  - uu_13_2016
   enacts: []
   enacted_by: []
 versions:
@@ -73,3 +76,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37565/uu-no-6-tahun-1989
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1989
+  citation: Undang-undang Nomor 6 Tahun 1989
+  at: Pasal 138
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_13_1997
+  citation: Undang-undang Nomor 13 Tahun 1997
+  at: Pasal 138
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

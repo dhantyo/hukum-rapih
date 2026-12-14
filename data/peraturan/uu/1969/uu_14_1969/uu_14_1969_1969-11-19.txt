@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 14 TAHUN 1969 TENTANG KETENTUAN-KETENTUAN POKOK MENGENAI TENAGA KERJA DENGAN RAHMAT TUHAN YANG MAHA ESA.
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa tenaga kerja merupakan modal utama serta pelaksanaan dari pada pembangunan masyarakat Pancasila;
 
@@ -19,20 +19,20 @@ PREAMBLE
     ITEM d.
       bahwa berhubung dengan itu perlu diadakan Undang-undang yang memuat ketentuan-ketentuan pokok tentang tenaga kerja.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal-pasal 5 ayat (1), 20 ayat (1), 27 ayat (2) dan pasal,28 Undang-undang Dasar 1945;
 
     ITEM 2.
       Ketetapan Majelis Permusyawaratan Rakyat Sementara No. XXII/MPRS/1966, No. XXIII/MPRS/1966 pasal-pasal 6, 8, 9, 10 dan 14 dan No. XXVIII/MPRS/ 1966 pasal 2.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: Undang-undang tentang Ketentuan-ketentuan Pokok mengenai Tenaga Kerja. BAB 1 PENGERTIAN DAN AZAS.
+  P{name keputusan} Menetapkan: Undang-undang tentang Ketentuan-ketentuan Pokok mengenai Tenaga Kerja. BAB 1 PENGERTIAN DAN AZAS.
 
 BODY
   ART 1 -
@@ -291,4 +291,5 @@ ATTACHMENT Penjelasan
     ART 19 -
       Cukup jelas.
 
-      Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1969 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1969 YANG TELAH DICETAK ULANG

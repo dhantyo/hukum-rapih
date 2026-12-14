@@ -21,7 +21,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_19_2022
   enacts:
   - uu-drt_19_1957
   enacted_by: []
@@ -33,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_61_1958_1958-07-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4e282c92dd3e6fe26d77f0f142f75b8ac46fb9baddaa0a98809eb71fa98a81b1
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 pdf_sha256: fbe86dd3fe6c823e5d397b643ed351fae7787e5fa1de982dbd3e3b506772e566

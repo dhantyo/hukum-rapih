@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1981 TENTANG WAJIB LAPOR KETENAGA KERJAAN DI PERUSAHAAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dalam melaksanakan kebijaksanaan di bidang perluasan kesempatan kerja dan perlindungan tenaga kerja, sebagai kebijaksanaan pokok yang bersifat menyeluruh, diperlukan data yang dapat memberikan gambaran mengenai ketenaga kerjaan di perusahaan;
 
@@ -21,9 +21,9 @@ PREAMBLE
     ITEM d.
       bahwa oleh karena itu Undang-undang Nomor 23 Tahun 1953 perlu diganti;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) dan Pasal 27 ayat (1) Undang-Undang Dasar 1945;
 
@@ -33,11 +33,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang Nomor 14 Tahun 1969 tentang Ketentuan-ketentuan Pokok Mengenai Tenaga Kerja (Lembaran Negara Tahun 1969 Nomor 55, Tambahan Lembaran Negara Nomor 2912);
 
-  Dengan Persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan Persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN: Dengan mencabut Undang-undang Nomor 23 Tahun 1953 tentang Kewajiban Melaporkan Perusahaan (Lembaran Negara Tahun 1953 Nomor 70, Tambahan Lembaran Negara Nomor 471);
+  P{name keputusan} MEMUTUSKAN: Dengan mencabut Undang-undang Nomor 23 Tahun 1953 tentang Kewajiban Melaporkan Perusahaan (Lembaran Negara Tahun 1953 Nomor 70, Tambahan Lembaran Negara Nomor 471);
 
-  Menetapkan: UNDANG-UNDANG TENTANG WAJIB LAPOR KETENAGA KERJAAN DIPERUSAHAAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG WAJIB LAPOR KETENAGA KERJAAN DIPERUSAHAAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

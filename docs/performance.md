@@ -20,8 +20,19 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 On the free plan a Worker gets 10 ms of CPU per request. An uncached render of UU 11/2020 took about 1,074 ms, and BUMN about 220 ms, so both failed with Error 1102. No tuning of a render gets 100× faster.
 
 - **Prerender every public page at build and serve it as a static asset** (decision 0019). Cloudflare serves the file without running the Worker. Use Solid's own `prerender-crawler`; do not write a crawler.
-- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). JavaScript is required (decision 0035), so no page renders on the Worker per request.
+- **Move per-request work into the browser when it cannot be prerendered.** Comparisons build from published pair files (decision 0018). Search runs over the catalog and Pagefind (decision 0020). JavaScript is required (decision 0042), so no page renders on the Worker per request.
 - **An edge cache does not rescue a render that fails.** The first, uncached request still runs into the limit. The Cache API also does nothing on `*.workers.dev`.
+
+### A search page on the Worker never fit the limit (2026-12-09)
+
+The no-JavaScript search page (`/cari/hasil/`) cost 5 to 14 ms of CPU at the median and up to 148 ms on a fresh isolate on Cloudflare. A sharded rewrite got warm requests to about 1 ms, but fresh isolates still took 6 to 25 ms, and a Worker starts fresh often. We dropped the page in favour of `/cari/?q=` (decision 0042): a browser-side search answers the same query once the scripts load. When a render cannot be made cheap on a cold isolate, remove it or move it into the browser rather than tuning the warm path.
+
+### A Lampiran gets pages of its own (2026-12-14)
+
+A Lampiran is not part of the law page: a budget law's (UU 60/2024) is 9.8 MB of JSON, more than the
+whole of UU 11/2020's page, and in the dev server it did not render at all. Each Lampiran has its own
+page and a long one is cut into pages of `PAGE_BYTES` (`pipeline/src/hukum_rapih/corpus/lampiran.py`);
+UU 60/2024's became 27 pages of under 1 MB of HTML each, rendered in under 0.7 s in dev.
 
 ### Ship precomputed results, not engines (2026-11-26)
 
@@ -92,7 +103,7 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 | /uu/11/2020/ | 1,074 ms | static asset, no Worker CPU |
 | /koleksi/bumn/ | 220 ms | static asset |
 | /cari/?q=… | 18–28 ms | static page, search in the browser |
-| /cari/hasil/?q=… (no JavaScript) | 5–14 ms median, up to 148 ms on a fresh isolate (Cloudflare) | removed, decision 0035 |
+| /cari/hasil/?q=… (no JavaScript) | 5–14 ms median, up to 148 ms on a fresh isolate (Cloudflare) | removed, decision 0042 |
 
 2026-12-09, the server-component text on another machine, so compare the two columns with each other, not with the table above:
 

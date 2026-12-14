@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/27961/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_14_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -86,3 +87,13 @@ uji_materi:
   amar: Pasal 47 ayat (2) huruf e bagian c Undang-Undang Nomor 22 Tahun 2009 tentang
     Lalu Lintas dan Angkutan Jalan bertentangan dengan UUD NRI Tahun 1945 dan tidak
     mempunyai kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_14_1992
+  citation: Undang-Undang Nomor 14 Tahun 1992
+  at: Pasal 325
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

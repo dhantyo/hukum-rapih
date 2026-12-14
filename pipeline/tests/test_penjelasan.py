@@ -36,6 +36,17 @@ def test_penjelasan_with_lettered_sections():                       # UU 6/1967
         "penjelasan", "umum", "pasal_demi_pasal", "p_pasal"]
 
 
+def test_spaced_penjelasan_heading_after_a_copy_certification():     # UU 9/1990 (v22)
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "isi.", "Diundangkan di Jakarta",
+                       "pada tanggal 18 Oktober 1990", "Salinan sesuai dengan aslinya",
+                       "SEKRETARIAT KABINET RI", "Kepala Biro Hukum", "P E N J E L A S A N", "A T A S",
+                       "UNDANG-UNDANG REPUBLIK INDONESIA", "NOMOR 9 TAHUN 1990", "TENTANG",
+                       "KEPARIWISATAAN", "UMUM", "Tuhan Yang Maha Esa telah menganugerahi bangsa.",
+                       "PASAL DEMI PASAL", "Pasal 1", "Cukup jelas"])
+    assert [b.kind for b in doc.blocks if b.kind in {"penjelasan", "umum", "pasal_demi_pasal", "p_pasal"}] == [
+        "penjelasan", "umum", "pasal_demi_pasal", "p_pasal"]
+
+
 def test_penjelasan_may_skip_pasal():
     from hukum_rapih.pdf.structure import parse_lines
 
@@ -199,6 +210,28 @@ def test_closing_formula_quoted_in_a_lampiran_stays_in_the_lampiran():
                              "Agar setiap orang mengetahuinya, memerintahkan pengundangan …", "Disahkan di Jakarta",
                              "pada tanggal …"])
     assert [b.text for b in kinds(doc, "closing")] == ["Disahkan di Jakarta"]
+
+
+def test_numbered_lampiran_after_the_signatures_are_read_one_by_one():   # UU 5/2003's maps, rule S43
+    from hukum_rapih.akn.bluebell import to_bluebell
+
+    doc = parse_lines(LAW + ["Disahkan di Jakarta", "MEGAWATI SOEKARNOPUTRI", "LAMPIRAN 1", "PETA KABUPATEN BANGKA SELATAN",
+                             "LAMPIRAN 3", "LAMPIRAN 2", "PETA KABUPATEN BANGKA TENGAH"])
+    assert [b.text for b in kinds(doc, "closing")][-1] == "MEGAWATI SOEKARNOPUTRI"
+    assert [b.label for b in kinds(doc, "lampiran")] == ["LAMPIRAN 1", "LAMPIRAN 2"]   # "LAMPIRAN 3" is no next one
+    heads = [ln for ln in to_bluebell(doc).splitlines() if ln.startswith("ATTACHMENT")]
+    assert heads == ["ATTACHMENT Lampiran 1", "ATTACHMENT Lampiran 2"]
+
+
+@pytest.mark.parametrize(("label", "name"), [
+    ("LAMPIRAN II", "Lampiran II"),                         # was "Lampiran Ii" (UU 12/2011)
+    ("LAMPIRAN. 1", "Lampiran 1"),                          # UU 12/1953
+    ("LAMPIRAN UNDANG-UNDANG 1950 No. 12", "Lampiran"),     # UU 12/1950: the heading is the PART under it
+])
+def test_lampiran_is_named_by_its_printed_number(label, name):
+    from hukum_rapih.akn.bluebell import attachment_name
+
+    assert attachment_name(label) == name
 
 
 @pytest.mark.xfail(strict=True, reason="known gap: a quoted LAMPIRAN heading starts a new Lampiran")

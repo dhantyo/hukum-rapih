@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_5_2010
-  revokes: []
+  revokes:
+  - uu_3_1950
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -122,3 +123,13 @@ history:
     instruction: 5
     point: uu_22_2002_2010-08-23
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1950
+  citation: Undang-Undang Nomor 3 Tahun 1950
+  at: Pasal 16
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

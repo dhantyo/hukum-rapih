@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 36 TAHUN 1960 TENTANG PERUBAHAN DAN TAMBAHAN UNDANG-UNDANG DARURAT NO. 7 TAHUN 1955 TENTANG PENGUSUTAN, PENUNTUTAN DAN PERADILAN TINDAK-PIDANA EKONOMI
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa ternyata Pengadilan Tinggi Ekonomi pada Pengadilan Tinggi Jakarta saja tidak cukup untuk menyelesaikan permohon-permohonan banding dalam perkara-perkara tindak pidana ekonomi;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa karena keadaan memaksa, soal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 22 ayat (1) Undang-undang Dasar;
 
@@ -26,15 +26,20 @@ PREAMBLE
       Undang-undang Darurat No. 7 tahun 1955 (Lembaran-Negara tahun 1955 No. 27);
 
     ITEM 3.
-      Peraturan Pemerintah Pengganti Undang-undang No. 10 tahun 1960; Mendengar: Musyawarah Kabinet Kerja pada tanggal 6 Oktober 1960.
+      Peraturan Pemerintah Pengganti Undang-undang No. 10 tahun 1960;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Musyawarah Kabinet Kerja pada tanggal 6 Oktober 1960.
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan dan tambahan Undang-undang Darurat No. 7 tahun 1955 tentang pengusutan, penuntunan dan peradilan tindak pidana ekonomi.
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan dan tambahan Undang-undang Darurat No. 7 tahun 1955 tentang pengusutan, penuntunan dan peradilan tindak pidana ekonomi.
 
 BODY
   ART I -
-    Pasal 41 ayat (1) Undang-undang Darurat No. 7 tahun 1955 (Lembaran-Negara 195 5 No. 27) diubah sehingga berbunyi sebagai berikut: "Pada tiap-tiap Pengadilan Tinggi, untuk daerah hukumnya masing-masing, diadakan Pengadilan Tinggi Ekonomi yang diberi tugas mengadili perkara-perkara pidana ekonomi dalam tingkat banding".
+    Pasal 41 ayat (1) Undang-undang Darurat No. 7 tahun 1955 (Lembaran-Negara 195 5 No. 27) diubah sehingga berbunyi sebagai berikut:
+
+    QUOTE
+      "Pada tiap-tiap Pengadilan Tinggi, untuk daerah hukumnya masing-masing, diadakan Pengadilan Tinggi Ekonomi yang diberi tugas mengadili perkara-perkara pidana ekonomi dalam tingkat banding".
 
   ART II -
     Segera setelah peraturan ini berlaku Pengadilan Tinggi Ekonomi di Jakarta menyerahkan berkas perkara-perkara pidana ekonomi yang telah dimohonkan banding dan belum diputus kepada Pengadilan-pengadilan Tinggi Ekonomi yang bersangkutan untuk diselesaikan.
@@ -85,10 +90,7 @@ ATTACHMENT Penjelasan
 
   TAMBAHAN LEMBARAN NEGARA NOMOR 2054.
 
-  --------------------------------
-
+ATTACHMENT Catatan
   CATATAN
 
-  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA
-
-  TAHUN 1960 YANG TELAH DICETAK ULANG
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1960 YANG TELAH DICETAK ULANG

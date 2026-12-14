@@ -102,7 +102,7 @@ In this order (L12 160-173, L10 134-147):
 |---|---|---|
 | Perintah pengundangan | `Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.` | L12 161, L10 135 |
 | Pengesahan (right) | `Disahkan di Jakarta` / `pada tanggal …` / `PRESIDEN REPUBLIK INDONESIA,` / signature (`ttd.` in copies) / name in capitals | L12 164-166 |
-| Pengundangan (left) | `Diundangkan di Jakarta` / `pada tanggal …` / `MENTERI HUKUM DAN HAK ASASI MANUSIA` / `REPUBLIK INDONESIA,` / `ttd.` / name | L12 167-169 |
+| Pengundangan (left) | `Diundangkan di Jakarta` / `pada tanggal …` / `MENTERI HUKUM DAN HAK ASASI MANUSIA` / `REPUBLIK INDONESIA,` / `ttd.` / name; from 2019 another minister (UU 15/2019, UU 13/2022 change Pasal 85; [research-regulation-layout-2026-12.md](research-regulation-layout-2026-12.md), section 2) | L12 167-169 |
 | Unsigned law | `Undang-Undang ini dinyatakan sah berdasarkan ketentuan Pasal 20 ayat (5) …` after the minister's name | L12 170 |
 | Lembaran Negara | `LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 82`, capitals | L12 172-173, L10 146-147 |
 

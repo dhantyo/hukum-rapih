@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_23_1959_1959-12-16.txt
   pasal_count: 62
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2df5f3596cf4392ce5d40281c7d2c40bc79f2328cf680c82a4c360426dae4082
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9998
 tanggal_pengundangan: '1959-12-16'
@@ -70,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53491/perpu-no-22-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_74_1957
+  citation: Undang-undang No. 74 tahun 1957
+  at: Memutuskan
+  evidence:
+  - body
+  - title
+  confidence: clean

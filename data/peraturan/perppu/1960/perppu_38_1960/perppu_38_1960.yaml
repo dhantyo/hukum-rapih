@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_38_1960_1960-10-14.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 112134fed0d42d3c434339ca07c38512b0355ac717d25bf145410849036a1b45
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 tanggal_pengundangan: '1960-10-14'

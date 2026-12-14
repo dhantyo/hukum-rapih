@@ -18,8 +18,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28087/UU%20Nomor%2027%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_22_2003
+  revoked_by:
+  - uu_17_2014
   enacts: []
   enacted_by: []
 versions:
@@ -97,3 +99,13 @@ uji_materi:
     dengan norma dalam Pasal 403 Undang-Undang a quo yaitu, “Menentukan bilangan pembagi
     pemilih berdasarkan hasil pemilihan umum di daerah pemilihan kabupaten/kota induk
     dan kabupaten/kota yang dibentuk sebelum pemilihan umum”
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_22_2003
+  citation: Undang-Undang Nomor 22 Tahun 2003
+  at: Pasal 407
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -2,20 +2,20 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 25 TAHUN 1960 TENTANG PERUBAHAN UNDANG-UNDANG DARURAT NO. 3 TAHUN 1958 (LEMBARAN NEGARA 1958 NO. 43)
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa berhubung dengan perkembangan ketatanegaraan semenjak berlakunya Undang-undang Darurat No. 3 tahun 1958, perlu diadakan perubahan dalam peraturan Negara tersebut;
 
     ITEM b.
       bahwa karena keadaan yang memaksa soal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar pasal 22 ayat (1);
 
@@ -29,11 +29,13 @@ PREAMBLE
       Undang-undang No. 1 tahun 1957 jo. Penetapan Presiden Republik Indonesia No. 6 tahun 1959;
 
     ITEM 5.
-      Peraturan Pemerintah Pengganti Undang-undang No. 10 tahun 1960; Mendengar: Musyawarah Kabinet Kerja pada tanggal 3 Juni 1960;
+      Peraturan Pemerintah Pengganti Undang-undang No. 10 tahun 1960;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Musyawarah Kabinet Kerja pada tanggal 3 Juni 1960;
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan Undang-undang Darurat No. 3 tahun 1958 (Lembaran-Negara tahun 1958 No. 43).
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan Undang-undang Darurat No. 3 tahun 1958 (Lembaran-Negara tahun 1958 No. 43).
 
 BODY
   ART 1 -

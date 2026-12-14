@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1998_1998-10-01.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 601ff992ccd9742432c597e1847a820c669923b05885e2df32306318b82ae900
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9994
 pdf_sha256: 601ff992ccd9742432c597e1847a820c669923b05885e2df32306318b82ae900

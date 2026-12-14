@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 41 TAHUN 2007 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Anggaran Pendapatan dan Belanja Negara disusun dalam rangka mewujudkan perekonomian nasional yang berdasarkan atas demokrasi ekonomi dengan prinsip kebersamaan, berkeadilan, berkelanjutan, berwawasan lingkungan, dan kemandirian, guna mencapai Indonesia yang aman dan damai, adil dan demokratis, serta meningkatkan kesejahteraan rakyat;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, b, c, dan d, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 18 Tahun 2006 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2007;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (2) dan ayat (4), Pasal 23, Pasal 31 ayat (4), dan Pasal 34 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -81,134 +81,304 @@ PREAMBLE
     ITEM 18.
       Undang-Undang Nomor 18 Tahun 2006 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2007 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4662);
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 18 TAHUN 2006 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2007.
 
 BODY
   ART I -
     Beberapa ketentuan dalam Undang-Undang Nomor 18 Tahun 2006 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2007 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4662) diubah sebagai berikut:
 
     POINT 1.
-      Ketentuan Pasal 1 angka 16 dan 24 diubah, sehingga Pasal 1 angka 16 dan 24 berbunyi sebagai berikut: Pasal 1 16. Belanja Hibah adalah semua pengeluaran negara dalam bentuk uang, barang, atau jasa dari Pemerintah kepada Pemerintah Daerah, Badan Usaha Milik Negara, Badan Usaha Milik Daerah, Pemerintah Negara lain, atau Lembaga/Organisasi Internasional yang tidak perlu dibayar kembali, bersifat tidak wajib dan tidak mengikat, serta tidak secara terus menerus. 24. Dana Otonomi Khusus dan Penyesuaian adalah dana yang dialokasikan untuk membiayai pelaksanaan otonomi khusus suatu daerah, sebagaimana ditetapkan dalam Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Papua, dan penyesuaian untuk beberapa daerah tertentu yang menerima DAU lebih kecil dari tahun anggaran sebelumnya, serta untuk membantu daerah dalam melaksanakan kebijakan Pemerintah Pusat.
+      Ketentuan Pasal 1 angka 16 dan 24 diubah, sehingga Pasal 1 angka 16 dan 24 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 1 -
+          16. Belanja Hibah adalah semua pengeluaran negara dalam bentuk uang, barang, atau jasa dari Pemerintah kepada Pemerintah Daerah, Badan Usaha Milik Negara, Badan Usaha Milik Daerah, Pemerintah Negara lain, atau Lembaga/Organisasi Internasional yang tidak perlu dibayar kembali, bersifat tidak wajib dan tidak mengikat, serta tidak secara terus menerus. 24. Dana Otonomi Khusus dan Penyesuaian adalah dana yang dialokasikan untuk membiayai pelaksanaan otonomi khusus suatu daerah, sebagaimana ditetapkan dalam Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Papua, dan penyesuaian untuk beberapa daerah tertentu yang menerima DAU lebih kecil dari tahun anggaran sebelumnya, serta untuk membantu daerah dalam melaksanakan kebijakan Pemerintah Pusat.
 
     POINT 2.
-      Ketentuan Pasal 2 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 2 berbunyi sebagai berikut: Pasal 2
+      Ketentuan Pasal 2 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 2 berbunyi sebagai berikut:
 
-    PARA (1)
-      Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 diperoleh dari sumber-sumber:
+      QUOTE
+        ART 2 -
+          PARA (1)
+            Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 diperoleh dari sumber-sumber:
 
-      POINT a.
-        Penerimaan Perpajakan;
+            POINT a.
+              Penerimaan Perpajakan;
 
-      POINT b.
-        Penerimaan Negara Bukan Pajak; dan
+            POINT b.
+              Penerimaan Negara Bukan Pajak; dan
 
-      POINT c.
-        Penerimaan Hibah.
+            POINT c.
+              Penerimaan Hibah.
 
-    PARA (2)
-      Penerimaan Perpajakan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp492.010.893.000.000,00 (empat ratus sembilan puluh dua triliun sepuluh miliar delapan ratus sembilan puluh tiga juta rupiah).
+          PARA (2)
+            Penerimaan Perpajakan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp492.010.893.000.000,00 (empat ratus sembilan puluh dua triliun sepuluh miliar delapan ratus sembilan puluh tiga juta rupiah).
 
-    PARA (3)
-      Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp198.253.670.829.000,00 (seratus sembilan puluh delapan triliun dua ratus lima puluh tiga miliar enam ratus tujuh puluh juta delapan ratus dua puluh sembilan ribu rupiah).
+          PARA (3)
+            Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp198.253.670.829.000,00 (seratus sembilan puluh delapan triliun dua ratus lima puluh tiga miliar enam ratus tujuh puluh juta delapan ratus dua puluh sembilan ribu rupiah).
 
-    PARA (4)
-      Penerimaan Hibah sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp3.823.317.683.000,00 (tiga triliun delapan ratus dua puluh tiga miliar tiga ratus tujuh belas juta enam ratus delapan puluh tiga ribu rupiah).
+          PARA (4)
+            Penerimaan Hibah sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp3.823.317.683.000,00 (tiga triliun delapan ratus dua puluh tiga miliar tiga ratus tujuh belas juta enam ratus delapan puluh tiga ribu rupiah).
 
-    PARA (5)
-      Jumlah Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) sampai dengan ayat (4) diperkirakan sebesar Rp694.087.881.512.000,00 (enam ratus sembilan puluh empat triliun delapan puluh tujuh miliar delapan ratus delapan puluh satu juta lima ratus dua belas ribu rupiah). 3. Ketentuan Pasal 3 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 3 berbunyi sebagai berikut: Pasal 3 (1) Penerimaan Perpajakan sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf a terdiri dari:
+          PARA (5)
+            Jumlah Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) sampai dengan ayat (4) diperkirakan sebesar Rp694.087.881.512.000,00 (enam ratus sembilan puluh empat triliun delapan puluh tujuh miliar delapan ratus delapan puluh satu juta lima ratus dua belas ribu rupiah).
 
-      POINT a.
-        Pajak dalam negeri; dan
+    POINT 3.
+      Ketentuan Pasal 3 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 3 berbunyi sebagai berikut:
 
-      POINT b.
-        Pajak perdagangan internasional. (2) Penerimaan pajak dalam negeri sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp474.550.950.000.000,00 (empat ratus tujuh puluh empat triliun lima ratus lima puluh miliar sembilan ratus lima puluh juta rupiah). (3) Penerimaan pajak perdagangan internasional sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp17.459.943.000.000,00 (tujuh belas triliun empat ratus lima puluh sembilan miliar sembilan ratus empat puluh tiga juta rupiah). (4) Rincian penerimaan perpajakan Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) dan ayat (3) adalah sebagaimana tercantum dalam Penjelasan ayat ini. 4. Ketentuan Pasal 4 diubah, dan di antara ayat (4) dan ayat (5) disisipkan 1 (satu) ayat, yakni ayat (4a), sehingga keseluruhan Pasal 4 berbunyi sebagai berikut: Pasal 4 (1) Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf b terdiri dari:
+      QUOTE
+        ART 3 -
+          PARA (1)
+            Penerimaan Perpajakan sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf a terdiri dari:
 
-      POINT a.
-        Penerimaan sumber daya alam;
+            POINT a.
+              Pajak dalam negeri; dan
 
-      POINT b.
-        Bagian pemerintah atas laba Badan Usaha Milik Negara;
+            POINT b.
+              Pajak perdagangan internasional.
 
-      POINT c.
-        Penerimaan Negara Bukan Pajak lainnya; dan
+          PARA (2)
+            Penerimaan pajak dalam negeri sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp474.550.950.000.000,00 (empat ratus tujuh puluh empat triliun lima ratus lima puluh miliar sembilan ratus lima puluh juta rupiah).
 
-      POINT d.
-        Pendapatan bagian pemerintah dari sisa surplus Bank Indonesia. (2) Penerimaan sumber daya alam sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp115.053.273.200.000,00 (seratus lima belas triliun lima puluh tiga miliar dua ratus tujuh puluh tiga juta dua ratus ribu rupiah). (3) Bagian pemerintah atas laba Badan Usaha Milik Negara sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp21.800.000.000.000,00 (dua puluh satu triliun delapan ratus miliar rupiah). (4) Penerimaan Negara Bukan Pajak lainnya sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp47.731.076.905.000,00 (empat puluh tujuh triliun tujuh ratus tiga puluh satu miliar tujuh puluh enam juta sembilan ratus lima ribu rupiah). (4a) Pendapatan bagian pemerintah dari sisa surplus Bank Indonesia sebagaimana dimaksud pada ayat (1) huruf d diperkirakan sebesar Rp13.669.320.724.000,00 (tiga belas triliun enam ratus enam puluh sembilan miliar tiga ratus dua puluh juta tujuh ratus dua puluh empat ribu rupiah). (5) Rincian Penerimaan Negara Bukan Pajak Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2), ayat (3), ayat (4), dan ayat (4a) adalah sebagaimana tercantum dalam Penjelasan ayat ini. 5. Ketentuan Pasal 5 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 5 berbunyi sebagai berikut: Pasal 5 (1) Anggaran Belanja Negara Tahun Anggaran 2007 terdiri dari:
+          PARA (3)
+            Penerimaan pajak perdagangan internasional sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp17.459.943.000.000,00 (tujuh belas triliun empat ratus lima puluh sembilan miliar sembilan ratus empat puluh tiga juta rupiah).
 
-      POINT a.
-        Anggaran belanja pemerintah pusat; dan
+          PARA (4)
+            Rincian penerimaan perpajakan Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) dan ayat (3) adalah sebagaimana tercantum dalam Penjelasan ayat ini.
 
-      POINT b.
-        Anggaran belanja ke daerah. (2) Anggaran belanja pemerintah pusat sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah). (3) Anggaran belanja ke daerah sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp254.201.014.938.000,00 (dua ratus lima puluh empat triliun dua ratus satu miliar empat belas juta sembilan ratus tiga puluh delapan ribu rupiah). (4) Jumlah Anggaran Belanja Negara Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) dan ayat (3) diperkirakan sebesar Rp752.373.176.788.000,00 (tujuh ratus lima puluh dua triliun tiga ratus tujuh puluh tiga miliar seratus tujuh puluh enam juta tujuh ratus delapan puluh delapan ribu rupiah). 6. Ketentuan Pasal 6 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 6 berbunyi sebagai berikut: Pasal 6 (1) Anggaran belanja pemerintah pusat sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dikelompokan atas:
+    POINT 4.
+      Ketentuan Pasal 4 diubah, dan di antara ayat (4) dan ayat (5) disisipkan 1 (satu) ayat, yakni ayat (4a), sehingga keseluruhan Pasal 4 berbunyi sebagai berikut:
 
-      POINT a.
-        Belanja pemerintah pusat menurut organisasi;
+      QUOTE
+        ART 4 -
+          PARA (1)
+            Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf b terdiri dari:
 
-      POINT b.
-        Belanja pemerintah pusat menurut fungsi; dan
+            POINT a.
+              Penerimaan sumber daya alam;
 
-      POINT c.
-        Belanja pemerintah pusat menurut jenis belanja. (2) Belanja pemerintah pusat menurut organisasi sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah). (3) Belanja pemerintah pusat menurut fungsi sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah). (4) Belanja pemerintah pusat menurut jenis belanja sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah). (5) Belanja pemerintah pusat menurut unit organisasi, fungsi, dan jenis belanja sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah) sebagaimana dimaksud pada Pasal 6 ayat (2), ayat (3), dan ayat (4) berasal dari perubahan asumsi makro, perkiraan daya serap alamiah kementerian negara/lembaga sekitar 90% (sembilan puluh persen) dari pagu anggaran kementerian negara/lembaga dalam APBN Tahun Anggaran 2007 dan tambahan anggaran belanja pemerintah pusat sebesar Rp28.158.633.197.500,00 (dua puluh delapan triliun seratus lima puluh delapan miliar enam ratus tiga puluh tiga juta seratus sembilan puluh tujuh ribu lima ratus rupiah) 7. Ketentuan Pasal 7 diubah, sehingga keseluruhan Pasal 7 berbunyi sebagai berikut: Pasal 7 (1) Tambahan anggaran belanja pemerintah pusat menurut jenis belanja sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf c terdiri dari:
+            POINT b.
+              Bagian pemerintah atas laba Badan Usaha Milik Negara;
 
-      POINT a.
-        Belanja pegawai;
+            POINT c.
+              Penerimaan Negara Bukan Pajak lainnya; dan
 
-      POINT b.
-        Belanja barang;
+            POINT d.
+              Pendapatan bagian pemerintah dari sisa surplus Bank Indonesia.
 
-      POINT c.
-        Belanja modal;
+          PARA (2)
+            Penerimaan sumber daya alam sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp115.053.273.200.000,00 (seratus lima belas triliun lima puluh tiga miliar dua ratus tujuh puluh tiga juta dua ratus ribu rupiah).
 
-      POINT d.
-        Pembayaran bunga utang;
+          PARA (3)
+            Bagian pemerintah atas laba Badan Usaha Milik Negara sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp21.800.000.000.000,00 (dua puluh satu triliun delapan ratus miliar rupiah).
 
-      POINT e.
-        Subsidi;
+          PARA (4)
+            Penerimaan Negara Bukan Pajak lainnya sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp47.731.076.905.000,00 (empat puluh tujuh triliun tujuh ratus tiga puluh satu miliar tujuh puluh enam juta sembilan ratus lima ribu rupiah). (4a) Pendapatan bagian pemerintah dari sisa surplus Bank Indonesia sebagaimana dimaksud pada ayat (1) huruf d diperkirakan sebesar Rp13.669.320.724.000,00 (tiga belas triliun enam ratus enam puluh sembilan miliar tiga ratus dua puluh juta tujuh ratus dua puluh empat ribu rupiah).
 
-      POINT f.
-        Belanja hibah;
+          PARA (5)
+            Rincian Penerimaan Negara Bukan Pajak Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2), ayat (3), ayat (4), dan ayat (4a) adalah sebagaimana tercantum dalam Penjelasan ayat ini.
 
-      POINT g.
-        Bantuan sosial; dan
+    POINT 5.
+      Ketentuan Pasal 5 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 5 berbunyi sebagai berikut:
 
-      POINT h.
-        Belanja lain-lain. (2) Tambahan Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2007 sebagaimana dimaksud dalam Pasal 6 ayat (5) dirinci lebih lanjut dalam Satuan Anggaran Per Satuan Kerja (SAPSK). 8. Di antara Pasal 7 dan Pasal 8 disisipkan 1 (satu) Pasal, yakni Pasal 7A, sehingga keseluruhan Pasal 7A berbunyi sebagai berikut: Pasal 7A (1) Sisa anggaran dalam Daftar Isian Pelaksanaan Anggaran (DIPA) Tahun Anggaran 2007 untuk pelaksanaan Rehabilitasi dan Rekonstruksi Provinsi Nanggroe Aceh Darussalam (NAD) dan Kepulauan Nias Provinsi Sumatera Utara dapat diluncurkan sampai dengan akhir April 2008 sebagai anggaran belanja tambahan Tahun Anggaran 2008. (2) Pendanaan untuk pelaksanaan program/kegiatan sebagaimana dimaksud pada ayat (1) bersumber dari Sisa Anggaran Lebih (SAL) Tahun 2007. (3) Pengajuan usulan luncuran sisa anggaran sebagaimana dimaksud pada ayat (1) disampaikan kepada Menteri Keuangan dalam bentuk konsep DIPA paling lambat pada tanggal 16 Januari 2008. (4) Pengaturan lebih lanjut pelaksanaan luncuran sebagaimana dimaksud pada ayat (1), penggunaan SAL sebagaimana dimaksud pada ayat (2), dan pengajuan usulan luncuran sebagaimana dimaksud pada ayat (3), ditetapkan oleh Pemerintah. 9. Ketentuan Pasal 9 ayat (2) diubah, sehingga keseluruhan Pasal 9 berbunyi sebagai berikut: Pasal 9 (1) Anggaran belanja ke daerah sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b terdiri dari:
+      QUOTE
+        ART 5 -
+          PARA (1)
+            Anggaran Belanja Negara Tahun Anggaran 2007 terdiri dari:
 
-      POINT a.
-        Dana Perimbangan; dan
+            POINT a.
+              Anggaran belanja pemerintah pusat; dan
 
-      POINT b.
-        Dana Otonomi Khusus dan Penyesuaian. (2) Dana Perimbangan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp244.607.806.138.000,00 (dua ratus empat puluh empat triliun enam ratus tujuh miliar delapan ratus enam juta seratus tiga puluh delapan ribu rupiah). (3) Dana Otonomi Khusus dan Penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp9.593.208.800.000,00 (sembilan triliun lima ratus sembilan puluh tiga miliar dua ratus delapan juta delapan ratus ribu rupiah). 10. Ketentuan Pasal 10 ayat (2) dan ayat (6) diubah, sehingga keseluruhan Pasal 10 berbunyi sebagai berikut: Pasal 10 (1) Dana perimbangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a terdiri dari:
+            POINT b.
+              Anggaran belanja ke daerah.
 
-      POINT a.
-        Dana Bagi Hasil;
+          PARA (2)
+            Anggaran belanja pemerintah pusat sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah).
 
-      POINT b.
-        Dana Alokasi Umum; dan
+          PARA (3)
+            Anggaran belanja ke daerah sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp254.201.014.938.000,00 (dua ratus lima puluh empat triliun dua ratus satu miliar empat belas juta sembilan ratus tiga puluh delapan ribu rupiah).
 
-      POINT c.
-        Dana Alokasi Khusus. (2) Dana Bagi Hasil sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp62.726.306.138.000,00 (enam puluh dua triliun tujuh ratus dua puluh enam miliar tiga ratus enam juta seratus tiga puluh delapan ribu rupiah). (3) Dana Alokasi Umum sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp164.787.400.000.000,00 (seratus enam puluh empat triliun tujuh ratus delapan puluh tujuh miliar empat ratus juta rupiah). (4) Dana Alokasi Khusus sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp17.094.100.000.000,00 (tujuh belas triliun sembilan puluh empat miliar seratus juta rupiah). (5) Pembagian lebih lanjut dana perimbangan dilakukan sesuai dengan ketentuan dalam Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah.
+          PARA (4)
+            Jumlah Anggaran Belanja Negara Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) dan ayat (3) diperkirakan sebesar Rp752.373.176.788.000,00 (tujuh ratus lima puluh dua triliun tiga ratus tujuh puluh tiga miliar seratus tujuh puluh enam juta tujuh ratus delapan puluh delapan ribu rupiah).
 
-    PARA (6)
-      Rincian Dana Perimbangan Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2), ayat (3), dan ayat (4) adalah sebagaimana tercantum dalam Penjelasan ayat ini. 11. Ketentuan Pasal 11 ayat (3) diubah, sehingga keseluruhan Pasal 11 berbunyi sebagai berikut: Pasal 11 (1) Dana Otonomi Khusus dan penyesuaian sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b terdiri dari:
+    POINT 6.
+      Ketentuan Pasal 6 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 6 berbunyi sebagai berikut:
 
-      POINT a.
-        Dana Otonomi Khusus; dan
+      QUOTE
+        ART 6 -
+          PARA (1)
+            Anggaran belanja pemerintah pusat sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dikelompokan atas:
 
-      POINT b.
-        Dana Penyesuaian. (2) Dana Otonomi Khusus sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp4.045.748.000.000,00 (empat triliun empat puluh lima miliar tujuh ratus empat puluh delapan juta rupiah). (3) Dana Penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp5.547.460.800.000,00 (lima triliun lima ratus empat puluh tujuh miliar empat ratus enam puluh juta delapan ratus ribu rupiah). 12. Ketentuan Pasal 12 ayat (1) dan ayat (2) diubah, sehingga keseluruhan Pasal 12 berbunyi sebagai berikut: Pasal 12 (1) Jumlah Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 sebesar Rp694.087.881.512.000,00 (enam ratus sembilan puluh empat triliun delapan puluh tujuh miliar delapan ratus delapan puluh satu juta lima ratus dua belas ribu rupiah) sebagaimana dimaksud dalam Pasal 2 ayat (5), lebih kecil dari jumlah Anggaran Belanja Negara Tahun Anggaran 2007 sebesar Rp752.373.176.788.000,00 (tujuh ratus lima puluh dua triliun tiga ratus tujuh puluh tiga miliar seratus tujuh puluh enam juta tujuh ratus delapan puluh delapan ribu rupiah) sebagaimana dimaksud dalam Pasal 5 ayat (4), sehingga dalam Tahun Anggaran 2007 diperkirakan terdapat Defisit Anggaran sebesar Rp58.285.295.276.000,00 (lima puluh delapan triliun dua ratus delapan puluh lima miliar dua ratus sembilan puluh lima juta dua ratus tujuh puluh enam ribu rupiah), yang akan dibiayai dari Pembiayaan Defisit Anggaran Tahun Anggaran 2007. (2) Pembiayaan Defisit Anggaran Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (1) diperoleh dari sumber-sumber:
+            POINT a.
+              Belanja pemerintah pusat menurut organisasi;
 
-      POINT a.
-        Pembiayaan dalam negeri sebesar Rp70.825.681.176.000,00 (tujuh puluh triliun delapan ratus dua puluh lima miliar enam ratus delapan puluh satu juta seratus tujuh puluh enam ribu rupiah); dan
+            POINT b.
+              Belanja pemerintah pusat menurut fungsi; dan
 
-      POINT b.
-        Pembiayaan luar negeri (neto) sebesar negatif Rp12.540.385.900.000,00 (dua belas triliun lima ratus empat puluh miliar tiga ratus delapan puluh lima juta sembilan ratus ribu rupiah). (3) Rincian Pembiayaan Defisit Anggaran Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) adalah sebagaimana tercantum dalam Penjelasan ayat ini.
+            POINT c.
+              Belanja pemerintah pusat menurut jenis belanja.
+
+          PARA (2)
+            Belanja pemerintah pusat menurut organisasi sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah).
+
+          PARA (3)
+            Belanja pemerintah pusat menurut fungsi sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah).
+
+          PARA (4)
+            Belanja pemerintah pusat menurut jenis belanja sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah).
+
+          PARA (5)
+            Belanja pemerintah pusat menurut unit organisasi, fungsi, dan jenis belanja sebesar Rp498.172.161.850.000,00 (empat ratus sembilan puluh delapan triliun seratus tujuh puluh dua miliar seratus enam puluh satu juta delapan ratus lima puluh ribu rupiah) sebagaimana dimaksud pada Pasal 6 ayat (2), ayat (3), dan ayat (4) berasal dari perubahan asumsi makro, perkiraan daya serap alamiah kementerian negara/lembaga sekitar 90% (sembilan puluh persen) dari pagu anggaran kementerian negara/lembaga dalam APBN Tahun Anggaran 2007 dan tambahan anggaran belanja pemerintah pusat sebesar Rp28.158.633.197.500,00 (dua puluh delapan triliun seratus lima puluh delapan miliar enam ratus tiga puluh tiga juta seratus sembilan puluh tujuh ribu lima ratus rupiah)
+
+    POINT 7.
+      Ketentuan Pasal 7 diubah, sehingga keseluruhan Pasal 7 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 7 -
+          PARA (1)
+            Tambahan anggaran belanja pemerintah pusat menurut jenis belanja sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf c terdiri dari:
+
+            POINT a.
+              Belanja pegawai;
+
+            POINT b.
+              Belanja barang;
+
+            POINT c.
+              Belanja modal;
+
+            POINT d.
+              Pembayaran bunga utang;
+
+            POINT e.
+              Subsidi;
+
+            POINT f.
+              Belanja hibah;
+
+            POINT g.
+              Bantuan sosial; dan
+
+            POINT h.
+              Belanja lain-lain.
+
+          PARA (2)
+            Tambahan Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2007 sebagaimana dimaksud dalam Pasal 6 ayat (5) dirinci lebih lanjut dalam Satuan Anggaran Per Satuan Kerja (SAPSK).
+
+    POINT 8.
+      Di antara Pasal 7 dan Pasal 8 disisipkan 1 (satu) Pasal, yakni Pasal 7A, sehingga keseluruhan Pasal 7A berbunyi sebagai berikut:
+
+      QUOTE
+        ART 7A -
+          PARA (1)
+            Sisa anggaran dalam Daftar Isian Pelaksanaan Anggaran (DIPA) Tahun Anggaran 2007 untuk pelaksanaan Rehabilitasi dan Rekonstruksi Provinsi Nanggroe Aceh Darussalam (NAD) dan Kepulauan Nias Provinsi Sumatera Utara dapat diluncurkan sampai dengan akhir April 2008 sebagai anggaran belanja tambahan Tahun Anggaran 2008.
+
+          PARA (2)
+            Pendanaan untuk pelaksanaan program/kegiatan sebagaimana dimaksud pada ayat (1) bersumber dari Sisa Anggaran Lebih (SAL) Tahun 2007.
+
+          PARA (3)
+            Pengajuan usulan luncuran sisa anggaran sebagaimana dimaksud pada ayat (1) disampaikan kepada Menteri Keuangan dalam bentuk konsep DIPA paling lambat pada tanggal 16 Januari 2008.
+
+          PARA (4)
+            Pengaturan lebih lanjut pelaksanaan luncuran sebagaimana dimaksud pada ayat (1), penggunaan SAL sebagaimana dimaksud pada ayat (2), dan pengajuan usulan luncuran sebagaimana dimaksud pada ayat (3), ditetapkan oleh Pemerintah.
+
+    POINT 9.
+      Ketentuan Pasal 9 ayat (2) diubah, sehingga keseluruhan Pasal 9 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 9 -
+          PARA (1)
+            Anggaran belanja ke daerah sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b terdiri dari:
+
+            POINT a.
+              Dana Perimbangan; dan
+
+            POINT b.
+              Dana Otonomi Khusus dan Penyesuaian.
+
+          PARA (2)
+            Dana Perimbangan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp244.607.806.138.000,00 (dua ratus empat puluh empat triliun enam ratus tujuh miliar delapan ratus enam juta seratus tiga puluh delapan ribu rupiah).
+
+          PARA (3)
+            Dana Otonomi Khusus dan Penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp9.593.208.800.000,00 (sembilan triliun lima ratus sembilan puluh tiga miliar dua ratus delapan juta delapan ratus ribu rupiah).
+
+    POINT 10.
+      Ketentuan Pasal 10 ayat (2) dan ayat (6) diubah, sehingga keseluruhan Pasal 10 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 10 -
+          PARA (1)
+            Dana perimbangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a terdiri dari:
+
+            POINT a.
+              Dana Bagi Hasil;
+
+            POINT b.
+              Dana Alokasi Umum; dan
+
+            POINT c.
+              Dana Alokasi Khusus.
+
+          PARA (2)
+            Dana Bagi Hasil sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp62.726.306.138.000,00 (enam puluh dua triliun tujuh ratus dua puluh enam miliar tiga ratus enam juta seratus tiga puluh delapan ribu rupiah).
+
+          PARA (3)
+            Dana Alokasi Umum sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp164.787.400.000.000,00 (seratus enam puluh empat triliun tujuh ratus delapan puluh tujuh miliar empat ratus juta rupiah).
+
+          PARA (4)
+            Dana Alokasi Khusus sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp17.094.100.000.000,00 (tujuh belas triliun sembilan puluh empat miliar seratus juta rupiah).
+
+          PARA (5)
+            Pembagian lebih lanjut dana perimbangan dilakukan sesuai dengan ketentuan dalam Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah.
+
+          PARA (6)
+            Rincian Dana Perimbangan Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2), ayat (3), dan ayat (4) adalah sebagaimana tercantum dalam Penjelasan ayat ini.
+
+    POINT 11.
+      Ketentuan Pasal 11 ayat (3) diubah, sehingga keseluruhan Pasal 11 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 11 -
+          PARA (1)
+            Dana Otonomi Khusus dan penyesuaian sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b terdiri dari:
+
+            POINT a.
+              Dana Otonomi Khusus; dan
+
+            POINT b.
+              Dana Penyesuaian.
+
+          PARA (2)
+            Dana Otonomi Khusus sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp4.045.748.000.000,00 (empat triliun empat puluh lima miliar tujuh ratus empat puluh delapan juta rupiah).
+
+          PARA (3)
+            Dana Penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp5.547.460.800.000,00 (lima triliun lima ratus empat puluh tujuh miliar empat ratus enam puluh juta delapan ratus ribu rupiah).
+
+    POINT 12.
+      Ketentuan Pasal 12 ayat (1) dan ayat (2) diubah, sehingga keseluruhan Pasal 12 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 12 -
+          PARA (1)
+            Jumlah Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2007 sebesar Rp694.087.881.512.000,00 (enam ratus sembilan puluh empat triliun delapan puluh tujuh miliar delapan ratus delapan puluh satu juta lima ratus dua belas ribu rupiah) sebagaimana dimaksud dalam Pasal 2 ayat (5), lebih kecil dari jumlah Anggaran Belanja Negara Tahun Anggaran 2007 sebesar Rp752.373.176.788.000,00 (tujuh ratus lima puluh dua triliun tiga ratus tujuh puluh tiga miliar seratus tujuh puluh enam juta tujuh ratus delapan puluh delapan ribu rupiah) sebagaimana dimaksud dalam Pasal 5 ayat (4), sehingga dalam Tahun Anggaran 2007 diperkirakan terdapat Defisit Anggaran sebesar Rp58.285.295.276.000,00 (lima puluh delapan triliun dua ratus delapan puluh lima miliar dua ratus sembilan puluh lima juta dua ratus tujuh puluh enam ribu rupiah), yang akan dibiayai dari Pembiayaan Defisit Anggaran Tahun Anggaran 2007.
+
+          PARA (2)
+            Pembiayaan Defisit Anggaran Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (1) diperoleh dari sumber-sumber:
+
+            POINT a.
+              Pembiayaan dalam negeri sebesar Rp70.825.681.176.000,00 (tujuh puluh triliun delapan ratus dua puluh lima miliar enam ratus delapan puluh satu juta seratus tujuh puluh enam ribu rupiah); dan
+
+            POINT b.
+              Pembiayaan luar negeri (neto) sebesar negatif Rp12.540.385.900.000,00 (dua belas triliun lima ratus empat puluh miliar tiga ratus delapan puluh lima juta sembilan ratus ribu rupiah).
+
+          PARA (3)
+            Rincian Pembiayaan Defisit Anggaran Tahun Anggaran 2007 sebagaimana dimaksud pada ayat (2) adalah sebagaimana tercantum dalam Penjelasan ayat ini.
 
   ART II -
     Undang-Undang ini mulai berlaku pada tanggal diundangkan.

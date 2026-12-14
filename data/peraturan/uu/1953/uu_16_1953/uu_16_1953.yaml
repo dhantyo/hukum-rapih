@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_2_1988
   enacts: []
   enacted_by: []
 versions:
@@ -70,3 +71,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77039/pp-no-3-tahun-1950
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Peraturan Pemerintah Nomor 3 tahun 1950 beserta perubahan-perubahannya
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

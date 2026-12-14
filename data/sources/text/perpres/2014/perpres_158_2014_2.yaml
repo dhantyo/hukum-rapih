@@ -1,0 +1,42 @@
+id: perpres_158_2014_2
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_158_2014_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67206/Perpres%20Nomor%20158%20Tahun%202014%20-%20Naskah%20asli.pdf
+sha256: 02c06443563719e40e9adefab5e354737ed55f099849f80aa5a8d675a2faef5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 334
+ocr:
+  engine: indra
+  version: 1
+  pages: [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77,
+    78, 79, 80, 81, 82, 83, 84, 85, 86, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181,
+    182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 92145
+  known: 0.98
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages:
+    fr: [55, 57, 58, 59, 61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 81, 82,
+      83, 84, 86, 169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 181, 183, 184, 185, 186, 187,
+      188, 189, 190, 191, 192, 194, 195, 196, 197, 198, 199, 200]
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [325]
+  read: [68, 79, 85, 182, 193]
+  unreadable: []
+  edge_rows:
+    68: [6, 7]
+    79: [7, 8]
+    85: [7, 8]
+    182: [6, 7]
+    193: [7, 8]
+verdict: ok
+problems: []

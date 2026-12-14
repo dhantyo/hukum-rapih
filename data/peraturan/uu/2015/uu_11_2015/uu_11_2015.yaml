@@ -65,3 +65,14 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53224/perpu-no-4-tahun-2008
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_4_2008
+  citation: Peraturan Pemerintah Pengganti Undang-Undang Nomor 4 Tahun 2008
+  at: Pasal 1
+  evidence:
+  - body
+  - title
+  - menimbang
+  confidence: clean

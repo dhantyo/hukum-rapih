@@ -1,4 +1,4 @@
-"""What a single cleaned line is, read from its text alone: rules L1-L26 of
+"""What a single cleaned line is, read from its text alone: rules L1-L27 of
 ``docs/parser-rules.md`` ("Line classification").
 
 Two registries, each entry carrying its inventory ids, the law that caused it and its test:
@@ -18,6 +18,17 @@ import re
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from enum import StrEnum
+
+from .tables import MARK
+from .vocabulary import (
+    CLOSING_LINES,
+    NOTE_FOLLOWS,
+    NOTE_HEADS,
+    NOTE_OPENS,
+    OPENING_LINES,
+    PEMBUKAAN_HEADS,
+    alternatives,
+)
 
 Fields = tuple[str, ...]
 
@@ -41,6 +52,8 @@ class Kind(StrEnum):
     SALINAN = "salinan"
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
+    NOTE = "note"
+    TABLE = "table"
 
 
 @dataclass(frozen=True)
@@ -149,7 +162,7 @@ def normalise(lines: list[str]) -> list[str]:
     return out
 
 
-# --------------------------------------------------------------------------- classes (L6-L26)
+# --------------------------------------------------------------------------- classes (L6-L27)
 
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
 # a number in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
@@ -174,16 +187,18 @@ RULES = (
          _first(_regex(r"^([a-z])\.\s*(.*)$", lambda m: ("letter", m[1], m[2])),
                 _regex(r"^(\d{1,3})\.\s*(.*)$", lambda m: ("number", m[1], m[2])))),
     Rule(Kind.PREAMBLE, ("L13",), "all", "test_headings::test_preamble_lists_on_the_label_line_and_after_a_colon",
-         _regex(r"^(Menimbang|Mengingat|Menetapkan|MEMUTUSKAN|Memutuskan|Dengan [Pp]ersetujuan(?: [Bb]ersama)?)\s*:?\s*(.*)$")),
+         _regex(rf"^({alternatives(PEMBUKAAN_HEADS)})\s*:?\s*(.*)$")),
     Rule(Kind.OPENING, ("L14",), "all", "test_headings::test_enacting_formula_lines_are_preamble_not_title",
-         _regex(r"^(?:DENGAN RAHMAT TUHAN YANG MAHA ESA|PRESIDEN REPUBLIK INDONESIA,?)$")),
+         _regex(rf"^(?:{alternatives(OPENING_LINES)})$")),
     Rule(Kind.CREST_CAPTION, ("L15",), "UU 6/1964 (v5)", "test_headings::test_crest_caption_is_not_the_title",
          lambda text: () if text.upper() in CREST_CAPTION else None),
     # "PENJELASAN ATAS UNDANG-UNDANG No. 6 TAHUN 1967": the citation in capitals may follow on
-    # the same line, its "No." not in capitals
-    Rule(Kind.PENJELASAN, ("L16",), "UU 1/1945, 3/1949, 4/1956, 6/1967 (v3, v7)",
-         "test_penjelasan::test_penjelasan_heading_with_a_full_stop, test_penjelasan_with_lettered_sections",
-         _regex(r"^(?:RANCANGAN\s+|MEMORI\s+)?PEND?JELASAN\.?(?:\s+ATAS)?(?:\s+(?:[A-Z0-9 .,/()-]|No\.)+)?$")),
+    # the same line, its "No." not in capitals; typed letter-spaced, "P E N J E L A S A N"
+    Rule(Kind.PENJELASAN, ("L16",), "UU 1/1945, 3/1949, 4/1956, 6/1967 (v3, v7); UU 9/1990 (v22)",
+         "test_penjelasan::test_penjelasan_heading_with_a_full_stop, test_penjelasan_with_lettered_sections, "
+         "test_spaced_penjelasan_heading_after_a_copy_certification",
+         _regex(r"^(?:RANCANGAN\s+|MEMORI\s+)?(?:PEND?JELASAN|P E N (?:D )?J E L A S A N)\.?(?:\s+ATAS)?"
+                r"(?:\s+(?:[A-Z0-9 .,/()-]|No\.)+)?$")),
     Rule(Kind.PENJELASAN_UMUM, ("L17",), "UU 25/1956 (v5)", "test_penjelasan::test_penjelasan_umum_on_one_line",
          _regex(r"^(PEND?JELASAN)\s+UMUM\.?$")),
     # the part of a Penjelasan a line names: "" for a numeral on its own line before the name
@@ -203,10 +218,7 @@ RULES = (
     # old spelling (Ejaan Lama) and OCR: "Djakarta, tanggal 23 Nopember 1945", "Disjahkan di"
     Rule(Kind.CLOSING, ("L21", "L22"), "UU 4/2009, 25/1956, 1/1945 (v3, v5); old spelling, OCR",
          "test_closing::test_closing_kept_line_by_line, test_closing_variants_end_the_last_pasal",
-         _regex(r"^(?:Agar (?:supaya )?setiap orang (?:dapat )?mengetahui(?:nja|nya)|Disahka[nh] di|Disjahkan di|"
-                r"Diundangkan di|Diundangkan pada|Diumumkan|Ditetapkan di|Dikeluarkan di|"
-                r"D[j]?akarta,? (?:pada )?tanggal|"
-                r"LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN|TAMBAHAN LEMBARAN NEGARA)")),
+         _regex(rf"^(?:{alternatives(CLOSING_LINES)})")),
     Rule(Kind.LAMPIRAN, ("L23",), "UU 14/2013 (v7)", "test_penjelasan::test_lampiran_after_the_penjelasan",
          _regex(r"^LAMPIRAN(?:\s+[IVXLC]+)?$")),
     Rule(Kind.SALINAN, ("L24",), "UU 14/2013, 2/2025 (v7)",
@@ -221,6 +233,15 @@ RULES = (
     # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
     Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
          _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
+    # a note about the copy (plan section 4): its role is "opens", "head" (opens next to another
+    # note line) or "follows" (a note only under a head)
+    Rule(Kind.NOTE, ("L27",), "UU 5/1968, UU 14/1969, UU 27/1954 (v23)", "test_notes::test_copy_notes_leave_the_law_text",
+         _first(_regex(rf"^(?:{alternatives(NOTE_OPENS)})", lambda m: ("opens",)),
+                _regex(rf"^(?:{alternatives(NOTE_HEADS)})", lambda m: ("head",)),
+                _regex(rf"^(?:{alternatives(NOTE_FOLLOWS)})", lambda m: ("follows",)))),
+    # a Lampiran table read from the PDF (pdf/tables.py) put back as one line: its JSON
+    Rule(Kind.TABLE, ("L28",), "UU 23/2014 (v28)", "test_tables::test_the_tables_of_consecutive_pages_are_one_table",
+         _regex(rf"^{MARK}(.+)$")),
 )
 
 

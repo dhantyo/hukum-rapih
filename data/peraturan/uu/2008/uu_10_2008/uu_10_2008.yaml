@@ -20,8 +20,10 @@ relationships:
   amended_by:
   - perppu_1_2009
   - uu_17_2009
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_12_2003
+  revoked_by:
+  - uu_8_2012
   enacts: []
   enacted_by: []
 versions:
@@ -171,3 +173,13 @@ history:
     instruction: 2
     point: uu_10_2008_2009-02-26
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_12_2003
+  citation: Undang-Undang Nomor 12 Tahun 2003
+  at: Pasal 319
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

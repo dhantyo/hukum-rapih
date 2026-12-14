@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 8 TAHUN 1960 TENTANG MENGUBAH DAN MENAMBAH UNDANG-UNDANG TENTANG PENETAPAN ANGGARAN BELANJA DAN SUMBER-SUMBER PENDAPATAN REPUBLIK INDONESIA UNTUK TAHUN DINAS 1959
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Rancangan Anggaran Pendapatan dan Belanja Tambahan tahun 1959 belum ditetapkan sebagai Undang-undang oleh Dewan Perwakilan Rakyat;
 
@@ -19,11 +19,13 @@ PREAMBLE
     ITEM d.
       bahwa karena keadaan yang memaksa Anggaran Tambahan tahun 1959 tersebut perlu dengan segera diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat: Pasal 23 ayat (1) dan pasal 22 Undang-undang Dasar 1945; Mendengar: Menteri Pertama dan Menteri Keuangan;
+  P{name mengingat} Mengingat: Pasal 23 ayat (1) dan pasal 22 Undang-undang Dasar 1945;
 
-  MEMUTUSKAN:
+  P{name mendengar} Mendengar: Menteri Pertama dan Menteri Keuangan;
 
-  Menetapkan: PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG TENTANG MENGUBAH DAN MENAMBAH UNDANG-UNDANG TENTANG PENETAPAN ANGGARAN BELANJA DAN SUMBER-SUMBER PENDAPATAN REPUBLIK INDONESIA UNTUK TAHUN DINAS 1959.
+  P{name keputusan} MEMUTUSKAN:
+
+  P{name keputusan} Menetapkan: PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG TENTANG MENGUBAH DAN MENAMBAH UNDANG-UNDANG TENTANG PENETAPAN ANGGARAN BELANJA DAN SUMBER-SUMBER PENDAPATAN REPUBLIK INDONESIA UNTUK TAHUN DINAS 1959.
 
 BODY
   ART 1 -

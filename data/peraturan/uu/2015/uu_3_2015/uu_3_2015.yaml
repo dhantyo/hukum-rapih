@@ -51,11 +51,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2015_2015-03-06.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1a85636ed6f86fe03161ee68aadd0047a0dca1a9372ec888149345fccefabdbb
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: f84e229e03fb89a11674c87954e3a18d220ff21cbb74daaa5ca10c8ba6903d1d

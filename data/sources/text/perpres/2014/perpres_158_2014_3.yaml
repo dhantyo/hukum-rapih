@@ -1,0 +1,36 @@
+id: perpres_158_2014_3
+jenis: perpres
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_158_2014_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67207/Perpres%20Nomor%20158%20Tahun%202014%20-%20Bahasa%20Indonesia.pdf
+sha256: cae47e732d1d8e2ffbfde6c1c77ec681c814d7296fbcf96b1347de440ae7ddc6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 252
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 35998
+  known: 0.984
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [79, 82, 237, 240]
+  unreadable: []
+  edge_rows:
+    79: [10]
+    82: [9]
+    237: [10]
+    240: [9]
+verdict: ok
+problems: []

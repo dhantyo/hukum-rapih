@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_28_1959_1959-12-21.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2683402924548b11b2f1bb6d2a0f46cd29875b6d38f6578adfc013f820108f05
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.991
 tanggal_pengundangan: '1959-12-21'

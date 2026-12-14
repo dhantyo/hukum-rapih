@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1959_1959-08-24.txt
   pasal_count: 4
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c37304dd722452b80b817e47526a275f2625fd08ccc553471b0e675e86018fbb
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9953
 tanggal_pengundangan: '1959-08-24'

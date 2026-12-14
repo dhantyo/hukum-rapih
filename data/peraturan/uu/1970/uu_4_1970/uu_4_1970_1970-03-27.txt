@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 4 TAHUN 1970 TENTANG PEMBENTUKAN DAERAH PERDAGANGAN BEBAS DENGAN PELABUHAN BEBAS SABANG
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa semenjak Sabang dinyatakan sebagai Pelabuhan Bebas berdasarkan Penetapan Presiden No. 10 tahun 1963 dan Peraturan Presiden No. 22 tahun 1964, pelabuhan tersebut telah dapat berkembang sebagai sarana ekonomi yang menunjang kegiatan ekonomi nasional, terutama bagi ekonomi daerah;
 
@@ -30,9 +30,9 @@ PREAMBLE
     ITEM g.
       bahwa berdasarkan pasal 14 ayat (1) Undang-undang No. 3 tahun 1970 tentang Ketentuan-ketentuan Pokok Daerah Perdagangan Bebas dan Pelabuhan Bebas perlu menetapkan pembentukan Daerah Perdagangan Bebas dengan Pelabuhan Bebas Sabang dengan Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 5 ayat (1), pasal 20 ayat (1), pasal 21 ayat (1), pasal 23 dan pasal 33;
 
@@ -48,11 +48,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang No. 3 tahun 1970.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: Undang-undang tentang Pembentukan Daerah Perdagangan Bebas dengan Pelabuhan Bebas Sabang.
+  P{name keputusan} Menetapkan: Undang-undang tentang Pembentukan Daerah Perdagangan Bebas dengan Pelabuhan Bebas Sabang.
 
 BODY
   CHAPTER I - KETENTUAN-KETENTUAN PEMBENTUKAN.
@@ -241,4 +241,5 @@ ATTACHMENT Penjelasan
     ART 15 -
       Pelaksanaan dari pasal ini diatur dengan Peraturan Pemerintah selambat-lambatnya enam bulan setelah berlakunya Undang-undang ini.
 
-      Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

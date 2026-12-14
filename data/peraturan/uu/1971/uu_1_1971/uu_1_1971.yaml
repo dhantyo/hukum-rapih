@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36542/UU%20Nomor%201%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1971_1971-03-10.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 09d8be9094572fc2c9785bb9e0f05b1c7a9a42af9ef5742a583579fc8258a3fd
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 09d8be9094572fc2c9785bb9e0f05b1c7a9a42af9ef5742a583579fc8258a3fd
@@ -64,3 +65,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51308/uu-no-4-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1960
+  citation: Undang-undang No. 4 Tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

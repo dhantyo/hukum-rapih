@@ -1,0 +1,62 @@
+name: Lampiran pictures
+
+# Cuts the kept pictures of the UU and Perppu Lampiran (pipeline/scripts/lampiran_pictures.py,
+# hukum_rapih/pictures.py; decision 0024, plan step 6), copies them as WebP to R2 under
+# pictures/, and commits their lists in data/sources/pictures to main. The PDFs are fetched and
+# dropped. Safe to re-run: the same pictures get the same names.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # pushes data/sources/pictures
+
+concurrency:
+  group: lampiran-pictures
+
+jobs:
+  cut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - name: Install cwebp and rclone
+        run: |
+          sudo apt-get install -y -q webp
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+      - name: Cut the pictures
+        run: |
+          uv run python scripts/lampiran_pictures.py "$RUNNER_TEMP/pictures" | tee -a "$GITHUB_STEP_SUMMARY"
+          find "$RUNNER_TEMP/pictures" -name '*.png' -print0 | while IFS= read -r -d '' png; do
+            cwebp -quiet -q 80 "$png" -o "${png%.png}.webp" && rm "$png"
+          done
+      - name: Copy them to R2
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_REGION: auto
+          RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          export RCLONE_CONFIG_R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          rclone copy "$RUNNER_TEMP/pictures" r2:hukum-bersih-corpus/pictures --header-upload "Content-Type: image/webp"
+      - name: Commit the lists
+        run: |
+          git config user.name "hukum-rapih bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ../data/sources/pictures
+          if git diff --cached --quiet; then
+            echo "No list changed"
+            exit 0
+          fi
+          git commit -qm "pictures: lists of the kept Lampiran pictures"
+          for attempt in 1 2 3; do
+            git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
+            sleep $((attempt * 10))
+          done

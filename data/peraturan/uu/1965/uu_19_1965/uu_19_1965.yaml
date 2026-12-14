@@ -19,7 +19,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_5_1979
   enacts: []
   enacted_by: []
 versions:
@@ -30,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_1965_1965-09-01.txt
   pasal_count: 69
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c8ffa458f56786d14bacddcb777478ba68e0170f59635ce80ca11b3da6d7d340
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9998
 pdf_sha256: c8ffa458f56786d14bacddcb777478ba68e0170f59635ce80ca11b3da6d7d340

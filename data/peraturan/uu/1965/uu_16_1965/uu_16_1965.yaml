@@ -68,3 +68,14 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52872/uu-no-78-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_78_1958
+  citation: Undang-undang No. 78 tahun 1958
+  at: Pasal 1
+  evidence:
+  - body
+  - title
+  - menimbang
+  confidence: clean

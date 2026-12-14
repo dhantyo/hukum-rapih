@@ -25,6 +25,8 @@ JENIS = {
 # The types the site has pages for; the UUD 1945, its amendments and Keppres 150/1959 are in
 # data/ (decision 0027) but not shown yet.
 SITE_TYPES = frozenset({"uu", "perppu"})
+# The types with a page of their own (``export_laws``); a Perppu is read but has no page yet.
+PAGE_TYPES = frozenset({"uu"})
 STATUS_LABEL = {
     "berlaku": "Berlaku",
     "diubah": "Diubah",
@@ -183,9 +185,15 @@ class Regulations:
                     found.append(_from_record(rec, path.parent, archived))
         self.all = sorted(found, key=lambda r: (-r.year, -_leading_int(r.number)))
         self._by_id = {r.id: r for r in self.all}
+        self._by_work = {r.akn: r for r in self.all}
 
     def get(self, law_id: str) -> Regulation | None:
         return self._by_id.get(law_id)
+
+    def page_of_work(self, akn: str) -> str | None:
+        """Site page (``/uu/6/2011/``) of the regulation with this Akoma Ntoso Work, if it has one."""
+        law = self._by_work.get(akn)
+        return f"/{law.path}" if law and law.type in PAGE_TYPES else None
 
     def path_of(self, law_id: str) -> str | None:
         """Site path for a regulation id, if we have its page."""

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28100/UU%20Nomor%2032%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_23_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -93,3 +94,13 @@ uji_materi:
     dan/atau perusakan lingkungan hidup. Perlindungan ini dimaksudkan untuk mencegah
     tindakan pembalasan melalui pemidanaan, gugatan perdata dan/atau upaya hukum lainnya
     dengan tetap memperhatikan kemandirian peradilan.”'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_23_1997
+  citation: Undang-Undang Nomor 23 Tahun 1997
+  at: Pasal 125
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

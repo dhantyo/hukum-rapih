@@ -17,7 +17,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30131/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_22_1957
+  - uu_12_1964
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -29,6 +31,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_2004_2004-01-14.txt
   pasal_count: 126
+  parser_version: 27
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4668a56e9e027fde5c363e8626cc957d866ff30ea445a5c80f2d82d29a6c605
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
 pdf_sha256: ffc8d30b213306bfe3b2ed6366add708038c74335fb43c6ea68ccdbf900d4b25
 tanggal_pengundangan: '2004-01-14'
 tanggal_berlaku: '2005-01-14'
@@ -92,5 +101,22 @@ uji_materi:
     kesepakatan penyelesaian perselisihan hubungan industrial melalui konsiliasi,
     maka konsiliator mengeluarkan anjuran tertulis dalam bentuk risalah penyelesaian
     melalui konsiliasi."
-reparse_error: 'v21: new Penjelasan has 0 words, stored 3271'
-recheck: 'watermark 18; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_22_1957
+  citation: Undang-undang Nomor 22 Tahun 1957
+  at: Pasal 125
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_12_1964
+  citation: Undang-undang Nomor 12 Tahun 1964
+  at: Pasal 125
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

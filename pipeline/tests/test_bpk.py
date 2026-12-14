@@ -270,7 +270,8 @@ COPY = "https://archive.org/download/peraturan-indonesia-uu-2026/uu_5_2026.pdf"
 
 
 def mappings(*maps: dict) -> bytes:
-    """A tarball of the archive's repository holding these mapping files."""
+    """A tarball of the archive's repository holding these mapping files, laid out as the
+    archive lays them out: ``data/mapping/<jenis>/<tahun>/<id>.yaml``."""
     import io
     import tarfile
 
@@ -279,8 +280,9 @@ def mappings(*maps: dict) -> bytes:
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
         for n, m in enumerate(maps):
+            m = {"id": f"uu_{n}_2026", **m}
             data = yaml.safe_dump(m).encode()
-            info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/uu/m{n}.yaml")
+            info = tarfile.TarInfo(f"idn-dharmasastra-archive-main/data/mapping/uu/2026/{m['id']}.yaml")
             info.size = len(data)
             tar.addfile(info, io.BytesIO(data))
     return buf.getvalue()

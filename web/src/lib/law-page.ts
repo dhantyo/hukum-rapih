@@ -77,7 +77,7 @@ export const useLawComparison = (
   });
 };
 
-/** The collection whose merged text a law's address shows: its own, when the law is the base of a collection with a merged text (decision 0031). */
+/** The collection whose merged text a law's address shows: its own, when the law is the base of a collection with a merged text (decision 0038). */
 export const mergedSlug = (law: OutlinedLaw) =>
   law.family?.isBase === true && isPresent(law.family.latestHref)
     ? law.family.slug

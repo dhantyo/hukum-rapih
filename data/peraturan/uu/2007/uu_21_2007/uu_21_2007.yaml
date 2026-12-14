@@ -84,3 +84,17 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25029/uu-no-1-tahun-1946
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_1_1946
+  citation: Pasal 297 dan Pasal 324 Undang-Undang Nomor 1 Tahun 1946
+  pasal:
+  - '297'
+  - '324'
+  at: Pasal 65
+  evidence:
+  - body
+  confidence: reported
+  note: no Pasal 297, 324 in the target's text

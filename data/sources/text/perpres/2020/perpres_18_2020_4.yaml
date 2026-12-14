@@ -1,0 +1,61 @@
+id: perpres_18_2020_4
+jenis: perpres
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_18_2020_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122198/Perpres%20Nomor%2018%20Tahun%202020%20-%20Lamp.%20IV.pdf
+sha256: 3214cf9d8fe9d7dc3717b5d8aeff2568beb1c70443836f0019e60a80e2e900af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 710
+ocr:
+  engine: indra
+  version: 1
+  pages: [710]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 196850
+  known: 0.969
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [49, 50, 51, 52, 120, 121, 122, 123, 124, 191, 192, 193, 194, 195, 232, 233, 343, 344, 409, 410,
+    411, 507, 597, 598, 599, 600, 601, 602]
+  unreadable: []
+  edge_rows:
+    49: [0, 1, 2]
+    50: [0, 1, 2]
+    51: [0, 1, 2]
+    52: [0, 1, 2]
+    120: [0, 1, 2]
+    121: [0, 1, 2]
+    122: [0, 1, 2]
+    123: [0, 1, 2]
+    124: [0, 1, 2]
+    191: [0, 1, 2]
+    192: [0, 1, 2]
+    193: [0, 1, 2]
+    194: [0, 1, 2]
+    195: [0, 1, 2]
+    232: [0, 1, 2]
+    233: [0, 1, 2]
+    343: [0, 1, 2]
+    344: [0, 1, 2]
+    409: [0, 1, 2]
+    410: [0, 1, 2]
+    411: [0, 1, 2]
+    507: [0, 1, 2]
+    597: [0, 1, 2]
+    598: [0, 1, 2]
+    599: [0, 1, 2]
+    600: [0, 1, 2]
+    601: [0, 1, 2]
+    602: [0, 1, 2]
+verdict: ok
+problems: []

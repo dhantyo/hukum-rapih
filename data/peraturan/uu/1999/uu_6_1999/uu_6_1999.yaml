@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33778/UU%20Nomor%206%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_5_1985
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -60,3 +61,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46924/uu-no-5-tahun-1985
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1985
+  citation: Undang-undang Nomor 5 Tahun 1985
+  at: Pasal I
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

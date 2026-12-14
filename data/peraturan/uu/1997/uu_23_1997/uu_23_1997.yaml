@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34572/UU%20Nomor%2023%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_4_1982
+  revoked_by:
+  - uu_32_2009
   enacts: []
   enacted_by: []
 versions:
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46998/uu-no-4-tahun-1982
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1982
+  citation: Undang-undang Nomor 4 Tahun 1982
+  at: Pasal 51
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

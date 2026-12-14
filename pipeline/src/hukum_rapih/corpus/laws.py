@@ -15,9 +15,19 @@ from typing import Any
 
 from .. import amendments
 from ..akn.build import to_akn_tree
+from ..pictures import read_manifests
 from .koleksi import Collections, Koleksi, ordinal
-from .reader_text import reader_text
-from .regulations import SITE_TYPES, STATUS_LABEL, Regulation, Regulations, cite_id, source_name
+from .lampiran import PICTURES_PATH, lampiran_pages, named_lampiran
+from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
+from .regulations import (
+    PAGE_TYPES,
+    SITE_TYPES,
+    STATUS_LABEL,
+    Regulation,
+    Regulations,
+    cite_id,
+    source_name,
+)
 from .search import SearchRecords
 from .titles import law_heading
 from .versions import version_rows
@@ -32,10 +42,12 @@ def _undefined_if_none(value: Any) -> Any:
     return UNDEFINED if value is None else value
 
 
-def _tree_text(job: tuple[Path, str]) -> dict[str, Any]:
-    """The reader text of one stored Bluebell text (runs in a worker process)."""
+def _tree_text(job: tuple[Path, str]) -> tuple[dict[str, Any], list[Lampiran]]:
+    """The reader text and the Lampiran of one stored Bluebell text (runs in a worker process)."""
     path, akn = job
-    return reader_text(to_akn_tree(path.read_text(encoding="utf-8"), akn))
+    bluebell = path.read_text(encoding="utf-8")
+    tree = to_akn_tree(bluebell, akn)
+    return reader_text(tree), read_lampiran(tree) or named_lampiran(bluebell)
 
 
 @dataclass(frozen=True)
@@ -55,8 +67,19 @@ class Laws:
     def __init__(self, data_dir: Path, types: frozenset[str] | None = SITE_TYPES) -> None:
         self.regulations = Regulations(data_dir, types)
         self.collections = Collections(data_dir, self.regulations)
+        self._pictures_root = data_dir / "sources" / "pictures"
         self._amending: dict[str, dict | None] = {}
         self._rows: dict[str, list] = {}
+
+    def pictures(self, law: Regulation) -> dict[str, list[dict]]:
+        """The kept pictures of a law's Lampiran (decision 0024), by the Lampiran's name."""
+        found: dict[str, list[dict]] = {}
+        for listed in read_manifests(self._pictures_root, law.type, str(law.year), law.id):
+            for picture in listed.pictures:
+                found.setdefault(picture.lampiran, []).append(
+                    {"src": f"{PICTURES_PATH}{picture.image}", "page": picture.page,
+                     "width": picture.width, "height": picture.height})
+        return found
 
     # -- links and names -------------------------------------------------------------------
 
@@ -185,8 +208,10 @@ class Laws:
             "steps": self._steps(law, koleksi),
         }
 
-    def reader_law(self, law: Regulation, text: dict[str, Any] | None) -> dict[str, Any]:
-        """The record of one law; ``text`` is its reader text, None when it has none."""
+    def reader_law(self, law: Regulation, text: dict[str, Any] | None,
+                   lampiran: list[str]) -> dict[str, Any]:
+        """The record of one law; ``text`` is its reader text, None when it has none;
+        ``lampiran`` the names of its Lampiran, each on a page of its own."""
         regs = self.regulations
         has_text = text is not None
         koleksi = self.collections.of(law.id)
@@ -205,6 +230,7 @@ class Laws:
             "source": law.source_url, "sourceName": source_name(law.source_url),
             "pdf": law.source_pdf_url, "archive": _undefined_if_none(law.archive_url),
             "text": text, "missingText": UNDEFINED if has_text else _missing_text(law),
+            "lampiran": lampiran or UNDEFINED,
             "revokedBy": self._revokers(law), "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),
@@ -224,7 +250,7 @@ def _missing_text(law: Regulation) -> str:
 def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
     """Write ``laws/**/index.json`` for every UU into ``stage``, and add the texts to
     ``search``; one law's reader text is built from its Bluebell text in a worker process."""
-    laws = [law for law in laws_data.regulations.all if law.type == "uu"]
+    laws = [law for law in laws_data.regulations.all if law.type in PAGE_TYPES]
     if not laws:
         raise ValueError("The corpus contains no laws")
     for law in laws:
@@ -240,8 +266,16 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
             for law in laws:
                 if not LAW_PATH.fullmatch(f"/{law.path}"):
                     raise ValueError(f"Invalid law path: {law.path}")
-                text = next(texts) if law.text_version else None
-                write_json(scratch / law.path / "index.json", laws_data.reader_law(law, text))
+                text, lampiran = next(texts) if law.text_version else (None, [])
+                if text is not None:
+                    resolve_text_links(text, laws_data.regulations.page_of_work)
+                write_json(scratch / law.path / "index.json",
+                           laws_data.reader_law(law, text, [part.name for part in lampiran]))
+                shown = {"cite": law.short_cite, "year": law.year, "subject": law.subject,
+                         "pdf": _undefined_if_none(law.source_pdf_url)}
+                pictures = laws_data.pictures(law)
+                for file, page in lampiran_pages(f"/{law.path}", shown, lampiran, pictures).items():
+                    write_json(scratch / law.path / file, page)
                 if text is not None:
                     search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text)
         os.rename(scratch, stage / "laws")

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305773/UU%20Nomor%2015%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_64_1958
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -70,3 +71,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52333/uu-no-64-tahun-1958
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_64_1958
+  citation: Undang-Undang Nomor 64 Tahun 1958
+  at: Pasal 11
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

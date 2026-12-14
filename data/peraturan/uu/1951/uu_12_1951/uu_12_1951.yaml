@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1951_1951-08-29.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0ea8357f89e5c08c9c92a40f213154a3366696db6229c0e95989c4481cc59f08
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9941
 pdf_sha256: 64097fdca333e1c8866377e4b7cc63cfb390f5dd3c3082537ff91e8fc1a79650
@@ -95,3 +95,17 @@ history:
     instruction: 1
     point: uu_12_1951_1960-04-07
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: null
+  citation: ordonansi tersebut dalam Staatsblad 1934 No. 82, menetapkan, bahwa badan
+    hukum "Algemeene Volkscredietbank" yang didirikan dengan ordonansi tersebut, dihapuskan,
+    dengan pengertian, bahwa "Algemeene Vo
+  scope: pasal 19 ayat (2) ordonansi itu, yang tidak berlaku lagi.
+  at: Pasal 1
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

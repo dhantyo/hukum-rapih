@@ -16,8 +16,11 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35395/UU%20Nomor%205%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_15_1961
+  - uu_16_1961
+  revoked_by:
+  - uu_16_2004
   enacts: []
   enacted_by: []
 versions:
@@ -73,3 +76,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51237/uu-no-15-tahun-1961
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1961
+  citation: Undang-undang Nomor 15 Tahun 1961
+  at: Pasal 35
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_16_1961
+  citation: Undang-undang Nomor 16 Tahun 1961
+  at: Pasal 35
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

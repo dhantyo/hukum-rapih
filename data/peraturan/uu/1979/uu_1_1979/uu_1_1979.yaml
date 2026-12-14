@@ -72,3 +72,13 @@ bpk:
     skip: []
     reason: the law, then its Lampiran
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Koninklijk Besluit van 8 Mei 1883 No. 26 (Staatsblad 1883-188)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

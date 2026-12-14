@@ -20,7 +20,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - perppu_43_1960
   enacts:
   - uu-drt_18_1957
   enacted_by: []
@@ -32,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_77_1958_1958-09-02.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd449aae24e463c12c39015fcafa839c48892141d784f2c740a06a9bbbc209c7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 8162cbef2aaac3bb8fd6c94f058bc68f9a32e27028f22783a84db3ff99206eda

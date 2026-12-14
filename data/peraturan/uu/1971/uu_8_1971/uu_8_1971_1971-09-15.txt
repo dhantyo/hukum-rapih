@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 8 TAHUN 1971 TENTANG PERUSAHAAN PERTAMBANGAN MINYAK DAN GAS BUMI NEGARA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa minyak dan gas bumi adalah bahan galian strategis, baik untuk perekonomian negara maupun untuk kepentingan pertahanan dan keamanan Nasional;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa guna kelancaran dan terjaminnya pelaksanaan pengusahaan minyak dan gas bumi secara ekonomis di satu fihak dan agar diperoleh manfaat yang sebesar-besarnya dari pengusahaan tersebut untuk rakyat, bangsa dan negara di lain fihak, maka dianggap perlu untuk mengatur kembali perusahaan milik negara yang ditugaskan untuk menyelenggarakan pengusahaan pertambangan minyak dan gas bumi dengan suatu Undang-undang.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), pasal 20 ayat (1) dan pasal 33 ayat (2) dan ayat (3) Undang-Undang Dasar 1945;
 
@@ -34,11 +34,11 @@ PREAMBLE
     ITEM 5.
       Pasal 1 Undang-undang Republik Indonesia Nomor 9 Tahun 1969 (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 40, Tambahan Lembaran Negara Republik Indonesia Nomor 2904).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: Undang-undang tentang Perusahaan Pertambangan Minyak dan Gas Bumi Negara.
+  P{name keputusan} Menetapkan: Undang-undang tentang Perusahaan Pertambangan Minyak dan Gas Bumi Negara.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
@@ -867,4 +867,9 @@ ATTACHMENT Penjelasan
       PARA Ayat (2)
         .
 
-        Pelaksanaan dari Undang-undang ini secara effectif diatur dengan Peraturan Pemerintah. (Termasuk Lembaran-Negara Republik Indonesia tahun 1971 No. 76). -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG
+        Pelaksanaan dari Undang-undang ini secara effectif diatur dengan Peraturan Pemerintah. (Termasuk Lembaran-Negara Republik Indonesia tahun 1971 No. 76).
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG

@@ -2,20 +2,20 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA (UU) NOMOR 24 TAHUN 1968 (24/1968) TENTANG TANDA KEHORMATAN BINTANG SWA BHUWANA PAKSA DENGAN RAKHMAT TUHAN YANG MAHA ESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa untuk menghargai kesetiaan, kemampuan, kebijaksanaan dan jasa-jasa luar biasa serta melebihi kewajiban dibidang tugas kemiliteran untuk kepentingan Negara, Nusa dan Bangsa, baik yang ditunjukkan oleh Anggota Angkatan Udara khususnya, maupun oleh Warganegara Republik Indonesia bukan Anggota Angkatan Udara pada umumnya, perlu diadakan suatu peraturan tentang Tanda Kehormatan;
 
     ITEM b.
       Bahwa Tanda Kehormatan tersebut akan merupakan suatu dorongan untuk membangkitkan dan memupuk sifat-sifat keprajuritan serta kesadaran berbakti dari tiap-tiap Anggota Angkatan Udara maupun Warga Negara Republik Indonesia bukan Anggota Angkatan Udara dalam membela dan mengabdi kepada Negara, Nusa dan Bangsa.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) dan Pasal 15 Undang-undang Dasar 1945
 
@@ -25,11 +25,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang Nomor 70 tahun 1958 (Lembaran-Negara tahun 1958 Nomor 124) tentang Tanda-tanda Penghargaan untuk Anggota-Angkatan Perang.
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG REPUBLIK INDONESIA TENTANG TANDA KEHORMATAN BINTANG SWA BHUWANA PAKSA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG REPUBLIK INDONESIA TENTANG TANDA KEHORMATAN BINTANG SWA BHUWANA PAKSA.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
@@ -238,10 +238,35 @@ ATTACHMENT Penjelasan
       Cukup jelas.
 
     ART 2 -
-      Ketentuan ini ada hubungannya Pasal 3 ayat (2) Bintang Swa Bhuwana Paksa kelas satu tingkatannya lebih tinggi daripada Bintang Swa Bhuwana Paksa kelas dua. Bintang Swa Bhuwana Paksa kelas dua lebih tinggi daripada Bintang Swa Bhuwana Paksa kelas tiga.
+      Ketentuan ini ada hubungannya Pasal 3 ayat (2) Bintang Swa Bhuwana Paksa kelas satu tingkatannya lebih tinggi daripada Bintang Swa Bhuwana Paksa kelas dua.
+
+      Bintang Swa Bhuwana Paksa kelas dua lebih tinggi daripada Bintang Swa Bhuwana Paksa kelas tiga.
 
     ART 3 -
-      (1) Dengan tugas-tugas kemiliteran sebagaimana yang dimaksud tugas Militer yang termuat dalam TRI DHARMA SAKTI. Yang merupakan kesatuan Tri Tunggal yang tidak dapat dipisah-pisahkan. Mengenai hal tersebut diatas tercakup di dalamnya pengertian Doktrin Dasar yaitu: 1.A.U.R.I. sebagai alat Revolusi. 2.A.U.R.I. sebagai alat Pertahanan. 3. A.U.R.I. sebagai pelopor Pembinaan Dirgantara Nasional. Syarat-syarat pokok yang ditentukan adalah Kesetiaan, kemampuan serta kebijaksanaan dan jasa-jasa luar biasa yang melebihi panggilan kewajiban. (2)Cukup jelas. (3) Ketentuan ini adalah sesuai dengan ketentuan Pasal 3 Undang-undang Nomor 4 Drt. tahun 1959 (4)Cukup jelas. (5) Cukup jelas. Mengenai penganugerahan Bintang Swa Bhuwana Paksa kepada pejabat fungsionil A.U.R.I. pengusulannya kepada Presiden oleh Panglima Angkatan Udara. Mengenai kata-kata tanpa merugikan tugas pokok dimaksudkan untuk mencegah sikap: "biar merugikan tugas pokok asal memperoleh Tanda Kehormatan." Yang dimaksud syarat-syarat umum untuk mendapatkan Bintang adalah seperti yang termuat dalam Pasal 7 (2) sub 1 Undang-undang nomor 4 Drt tahun 1959. Untuk jasa yang sama dari serang dalam suatu peristiwa hanyalah diberi satu Tanda Kehormatan.
+      PARA (1)
+        Dengan tugas-tugas kemiliteran sebagaimana yang dimaksud tugas Militer yang termuat dalam TRI DHARMA SAKTI. Yang merupakan kesatuan Tri Tunggal yang tidak dapat dipisah-pisahkan.
+
+        Mengenai hal tersebut diatas tercakup di dalamnya pengertian Doktrin Dasar yaitu:
+
+        BLOCKLIST
+          ITEM 1.
+            A.U.R.I. sebagai alat Revolusi.
+
+          ITEM 2.
+            A.U.R.I. sebagai alat Pertahanan.
+
+          ITEM 3.
+            A.U.R.I. sebagai pelopor Pembinaan Dirgantara Nasional.
+
+        Syarat-syarat pokok yang ditentukan adalah Kesetiaan, kemampuan serta kebijaksanaan dan jasa-jasa luar biasa yang melebihi panggilan kewajiban.
+
+      PARA (2)
+        Cukup jelas.
+
+      PARA (3)
+        Ketentuan ini adalah sesuai dengan ketentuan Pasal 3 Undang-undang Nomor 4 Drt. tahun 1959 (4)Cukup jelas. (5) Cukup jelas. Mengenai penganugerahan Bintang Swa Bhuwana Paksa kepada pejabat fungsionil A.U.R.I. pengusulannya kepada Presiden oleh Panglima Angkatan Udara.
+
+        Mengenai kata-kata tanpa merugikan tugas pokok dimaksudkan untuk mencegah sikap: "biar merugikan tugas pokok asal memperoleh Tanda Kehormatan." Yang dimaksud syarat-syarat umum untuk mendapatkan Bintang adalah seperti yang termuat dalam Pasal 7 (2) sub 1 Undang-undang nomor 4 Drt tahun 1959. Untuk jasa yang sama dari serang dalam suatu peristiwa hanyalah diberi satu Tanda Kehormatan.
 
     ART 4 -
       Ini dimaksud supaya kepada seluruh lapisan masyarakat Indonesia diberikan dorongan untuk membantu dalam usahanya membangun demi kemajuan Angkatan Udara.
@@ -250,13 +275,19 @@ ATTACHMENT Penjelasan
       Menurut kebijaksanaan yang lazim Tanda Kehormatan dapat diberikan secara anumerta.
 
     ART 6 -
-      Bentuk dan lukisan pada Bintang Swa Bhuwana Paksa mempunyai arti sebagai berikut: -Sudut tujuh belas berarti tanggal 17 hari Proklamasi Kemerdekaan Indonesia. -Kapas delapan (kiri dan kanan), berarti bulan 8 atau bulan Agustus ialah bulan Proklamasi Kemerdekaan Indonesia. -Rangkaian butir-butir padi berjumlah 45, hal ini menunjukkan tahun 1945 atau tahun pernyataan Kemerdekaan Indonesia. -Lambang Swa Bhuwana Paksa, diletakkan di depan perisai, hal ini mengartikan: Sesuai dengan arti Swa Bhuwana Paksa yaitu sebagai "Sayap Tanah Air" maka Angkatan Udara siap siaga untuk menjaga segala kemungkinan yang mengancam keamanan Negara. Di belakang perisai dilukiskan Segi Lima sebagai Symbol dari Angkatan Udara Republik Indonesia, ini diartikan bahwa Kesaksian Pancasila ada di bawah perlindungan Swa Bhuwana Paksa. Perisai berbentuk bulat, yaitu menafsirkan Kebulatan Tekad. - Warna kuning emas seluruhnya, ini mengartikan bahwa Angkatan Udara harus selalu berusaha mencapai kemajuan untuk menuju kepada jaman keemasannya.
+      Bentuk dan lukisan pada Bintang Swa Bhuwana Paksa mempunyai arti sebagai berikut: -Sudut tujuh belas berarti tanggal 17 hari Proklamasi Kemerdekaan Indonesia. -Kapas delapan (kiri dan kanan), berarti bulan 8 atau bulan Agustus ialah bulan Proklamasi Kemerdekaan Indonesia. -Rangkaian butir-butir padi berjumlah 45, hal ini menunjukkan tahun 1945 atau tahun pernyataan Kemerdekaan Indonesia. -Lambang Swa Bhuwana Paksa, diletakkan di depan perisai, hal ini mengartikan: Sesuai dengan arti Swa Bhuwana Paksa yaitu sebagai "Sayap Tanah Air" maka Angkatan Udara siap siaga untuk menjaga segala kemungkinan yang mengancam keamanan Negara.
+
+      Di belakang perisai dilukiskan Segi Lima sebagai Symbol dari Angkatan Udara Republik Indonesia, ini diartikan bahwa Kesaksian Pancasila ada di bawah perlindungan Swa Bhuwana Paksa.
+
+      Perisai berbentuk bulat, yaitu menafsirkan Kebulatan Tekad. - Warna kuning emas seluruhnya, ini mengartikan bahwa Angkatan Udara harus selalu berusaha mencapai kemajuan untuk menuju kepada jaman keemasannya.
 
     ART 7 -
       Cukup jelas menurut Undang-undang nomor 4 Drt tahun 1959 Pasal 14.
 
     ART 8 -
-      Pisau Pusaka Bhuwana Paksa Sakti diadakan khusus dalam rangka pemberian anugerah Bintang Swa Bhuwana Paksa dan diberikan hanya kepada personil Militer Angkatan Udara Republik Indonesia/Angkatan Bersenjata Republik Indonesia. Pengadaan dan tata-cara pemakaian Pisau Pusaka Bhuwana Paksa Sakti diatur oleh Panglima Angkatan Udara.
+      Pisau Pusaka Bhuwana Paksa Sakti diadakan khusus dalam rangka pemberian anugerah Bintang Swa Bhuwana Paksa dan diberikan hanya kepada personil Militer Angkatan Udara Republik Indonesia/Angkatan Bersenjata Republik Indonesia.
+
+      Pengadaan dan tata-cara pemakaian Pisau Pusaka Bhuwana Paksa Sakti diatur oleh Panglima Angkatan Udara.
 
     ART 9 -
       Sudah selayaknya bahwa mereka yang memperoleh Tanda Kehormatan mendapat perlakuan penghormatan yang istimewa (mengenai hadiah diatur dengan Surat Keputusan Panglima Angkatan Udara disesuaikan dengan keadaan dan kemampuan Angkatan Udara). Untuk anugerah Bintang Swa Bhuwana Paksa kedua kali dan seterusnya tidak diberikan hadiah tersebut.
@@ -274,13 +305,89 @@ ATTACHMENT Penjelasan
       Karena pemberian anugerah Bintang Swa Bhuwana Paksa ini merupakan suatu kehormatan sudah selayaknya Tanda Kehormatan ini tidak boleh dipakai pada waktu yang menerimanya sedang menjalani hukuman.
 
     ART 14 -
-      Ini dimaksudkan agar supaya Tanda Kehormatan Bintang Swa Bhuwana Paksa tidak dicemarkan namanya karena kelakuan-kelakuan mereka yang telah memperoleh anugerah. Merusak martabat A.U.R.I dimaksudkan segala perbuatan yang bertentangan dengan Sapta Marga dan Sumpah Prajurit antara lain tabiat dan tindakan yang nyata-nyata merugikan atau dapat merugikan/membahayakan disiplin dan dinas tentara seluruh A.U.R.I./A.B.R.I. Yang dimaksud dengan hukuman pidana selama satu tahun adalah hukuman penjara, jadi yang mendapat hukuman kurungan satu tahun masih dapat dipertimbangkan untuk tidak dicabut haknya atas Tanda-tanda Kehormatan yang telah dimiliki/ dipakai.
+      Ini dimaksudkan agar supaya Tanda Kehormatan Bintang Swa Bhuwana Paksa tidak dicemarkan namanya karena kelakuan-kelakuan mereka yang telah memperoleh anugerah.
+
+      Merusak martabat A.U.R.I dimaksudkan segala perbuatan yang bertentangan dengan Sapta Marga dan Sumpah Prajurit antara lain tabiat dan tindakan yang nyata-nyata merugikan atau dapat merugikan/membahayakan disiplin dan dinas tentara seluruh A.U.R.I./A.B.R.I.
+
+      Yang dimaksud dengan hukuman pidana selama satu tahun adalah hukuman penjara, jadi yang mendapat hukuman kurungan satu tahun masih dapat dipertimbangkan untuk tidak dicabut haknya atas Tanda-tanda Kehormatan yang telah dimiliki/ dipakai.
 
     ART 15 -
-      (1) Disamping apa yang telah dijelaskan dalam pasal 3 dan 4 dianggap perlu bahwa Warga Negara Republik Indonesia atau Asing yang telah berjasa luar biasa dalam lapangan kemajuan dan pembangunan Angkatan Udara, diberikan kemungkinan pula untuk memperoleh anugerah Bintang Swa Bhuwana Paksa. Kemudian Majelis Permusyawaratan Rakyat Sementara dalam Ketetapan Nomor XXXIX/MPRS/1968 mengingatkan Pemerintah bersama-sama Dewan Perwakilan Rakyat Gotong Royong supaya pelaksanaan Ketetapan Majelis Permusyawaratan rakyat (2)Cukup jelas. (3) Mengenai pengertian tanpa cacad dimaksudkan tidak pernah dihukum karena pelanggaran kejahatan, pelanggaran disiplin militer yang bersifat berat dan tidak pernah mengkhianati Republik Indonesia, pengabdian diri dalam dinas A.U.R.I. selama paling sedikit 24 tahun dihitung sejak ia masuk Angkatan Udara. Bagi Anggota A.U.R.I. yang berasal dari Angkatan lain yang kemudian menggabungkan diri pada Organiaasi A.U.R.I. dan tidak terputus perjuangannya serta memenuhi persyaratan-persyaratan di atas diberikan anugerah Bintang Swa Bhuwana Paksa. (4) Ketentuan ini ada hubungannya dengan Pasal 2 ayat (1). Ini dimaksudkan, bahwa pemberian anugerah Bintang Swa-Bhuwana Paksa terbuka kemungkinan secara ulangan dalam kelas yang sama dan tidak menghilangkan hak atas penganugerahan Bintang dengan kelas yang lebih tinggi/lebih rendah. Pemenuhan syarat-syarat tersebut dalam Pasal-pasal 3, 4 dan 15 (1) dengan ketentuan bahwa tindakan-tindakan prestasi atau tugasnya untuk mana diberikan anugerah tidak ada hubungannya, sangkut-pautnya ataupun merupakan kelanjutan dari tindakan, prestasi atau tugasnya yang telah mendapat suatu anugerah. Hal ini berdasarkan pendirian, bahwa suatu tindakan atau prestasi/jasa yang sama tidak dapat dihargai dua kali atau lebih.
+      PARA (1)
+        Disamping apa yang telah dijelaskan dalam pasal 3 dan 4 dianggap perlu bahwa Warga Negara Republik Indonesia atau Asing yang telah berjasa luar biasa dalam lapangan kemajuan dan pembangunan Angkatan Udara, diberikan kemungkinan pula untuk memperoleh anugerah Bintang Swa Bhuwana Paksa.
+
+        Kemudian Majelis Permusyawaratan Rakyat Sementara dalam Ketetapan Nomor XXXIX/MPRS/1968 mengingatkan Pemerintah bersama-sama Dewan Perwakilan Rakyat Gotong Royong supaya pelaksanaan Ketetapan Majelis Permusyawaratan rakyat (2)Cukup jelas. (3) Mengenai pengertian tanpa cacad dimaksudkan tidak pernah dihukum karena pelanggaran kejahatan, pelanggaran disiplin militer yang bersifat berat dan tidak pernah mengkhianati Republik Indonesia, pengabdian diri dalam dinas A.U.R.I. selama paling sedikit 24 tahun dihitung sejak ia masuk Angkatan Udara. Bagi Anggota A.U.R.I. yang berasal dari Angkatan lain yang kemudian menggabungkan diri pada Organiaasi A.U.R.I. dan tidak terputus perjuangannya serta memenuhi persyaratan-persyaratan di atas diberikan anugerah Bintang Swa Bhuwana Paksa. (4) Ketentuan ini ada hubungannya dengan Pasal 2 ayat (1). Ini dimaksudkan, bahwa pemberian anugerah Bintang Swa-Bhuwana Paksa terbuka kemungkinan secara ulangan dalam kelas yang sama dan tidak menghilangkan hak atas penganugerahan Bintang dengan kelas yang lebih tinggi/lebih rendah.
+
+        Pemenuhan syarat-syarat tersebut dalam Pasal-pasal 3, 4 dan 15 (1) dengan ketentuan bahwa tindakan-tindakan prestasi atau tugasnya untuk mana diberikan anugerah tidak ada hubungannya, sangkut-pautnya ataupun merupakan kelanjutan dari tindakan, prestasi atau tugasnya yang telah mendapat suatu anugerah.
+
+        Hal ini berdasarkan pendirian, bahwa suatu tindakan atau prestasi/jasa yang sama tidak dapat dihargai dua kali atau lebih.
 
     ART 16 -
       Cukup jelas.
 
     ART 17 -
-      Cukup jelas. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG Sumber: LN 1968/78; TLN NO. 2878
+      Cukup jelas.
+
+ATTACHMENT Lampiran
+  PART - LAMPIRAN
+    24 24/1068
+
+    BINTANG
+
+    SWABHUWANA PAKSA
+
+    BINTANG SWA BHUWANA PAKSA
+
+    UTAMA
+
+    21 BINTANG SWA BHUWANA PAKSA BINTANG SWA BHUWANA PAKSA
+
+    PRATAMA NARARYA
+
+    a sen en
+
+    Tanda Rehormatan
+
+    Fresiden Republik Indonesia
+
+    menganugerahkan
+
+    Tanda Kehormatan Bintang Sua Buana Baksa
+
+    Altama
+
+    kepada,
+
+    Rama:
+
+    Dangkat:
+
+    Jabatan:
+
+    sesuai dengan Undang-Undang No. 24 1968 sebagai penghargaan atas
+
+    jasa -jasanya yang luar biasa dengan melebihi panggilan kewajiban,
+
+    kebijaksanaan dan kemampuannya yang disumbangkan untuk kemajuan
+
+    dan pembangunan Tentara Nasional Indonesia - Angkatan Udara
+
+    (KEPPRES R.I. No. TKTAHUN)
+
+    Jakarta.
+
+    Presiden Republik Indonesia
+
+    A ge
+
+    C 6 C 2
+
+    1 4
+
+    Piagam asli berukuran: 40 cm x 30 cm
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG
+
+  Sumber: LN 1968/78; TLN NO. 2878

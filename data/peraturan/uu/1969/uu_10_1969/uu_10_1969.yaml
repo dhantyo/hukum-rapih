@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/38381/UU%20Nomor%2010%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_6_1961
+  revoked_by:
+  - uu_11_1976
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1969_1969-08-01.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c94881bc3368403d0e0271336a50fa60360b9ae7837f0573ef5d22cffa4450d1
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9979
 pdf_sha256: c94881bc3368403d0e0271336a50fa60360b9ae7837f0573ef5d22cffa4450d1
@@ -70,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51141/uu-no-6-tahun-1961
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1961
+  citation: Undang-undang No. 6 tahun 1961
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

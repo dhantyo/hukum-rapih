@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32160/UU%20Nomor%2020%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_2_1989
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -99,3 +100,13 @@ uji_materi:
   amar: Penjelasan Pasal 49 ayat (1) Undang-undang Republik Indonesia Nomor 20 Tahun
     2003 tentang Sistem Pendidikan Nasional bertentangan dengan UUD NRI Tahun 1945
     dan tidak mempunyai kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1989
+  citation: Undang-undang Nomor 2 Tahun 1989
+  at: Pasal 76
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

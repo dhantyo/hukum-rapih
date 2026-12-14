@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_65_2024
-  revokes: []
+  revokes:
+  - uu_14_2001
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -408,3 +409,13 @@ typed_pdf:
   outcome: scan
   note: 'https://peraturan.go.id/files/UU+13+2016+Indonesia.pdf: no text layer'
   parser_version: 20
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_14_2001
+  citation: Undang-Undang Nomor 14 Tahun 2001
+  at: Pasal 171
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

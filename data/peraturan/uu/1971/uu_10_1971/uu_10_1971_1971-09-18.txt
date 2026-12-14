@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 10 TAHUN 1971 TENTANG PERUBAHAN TERHADAP UNDANG-UNDANG NO. 9 TAHUN 1953 TENTANG PEMBERIAN TUNJANGAN YANG BERSIFAT PENSIUN KEPADA BEKAS KETUA DAN BEKAS ANGGOTA DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang: bahwa untuk memberi penghargaan atas jasa-jasa dan pengabdian Anggota Dewan Perwakilan Rakyat dan sambil menunggu peninjauan masalah pensiun bagi Lembaga Negara secara keseluruhan, dianggap perlu mengadakan perubahan dalam angka-angka persentasi jumlah pensiun yang ditentukan dalam pasal 2 ayat (1) Undang-undang No. 9 Tahun 1953 tersebut diatas, sesuai dengan kebutuhan dan perkembangan pembangunan;
+  P{name menimbang} Menimbang: bahwa untuk memberi penghargaan atas jasa-jasa dan pengabdian Anggota Dewan Perwakilan Rakyat dan sambil menunggu peninjauan masalah pensiun bagi Lembaga Negara secara keseluruhan, dianggap perlu mengadakan perubahan dalam angka-angka persentasi jumlah pensiun yang ditentukan dalam pasal 2 ayat (1) Undang-undang No. 9 Tahun 1953 tersebut diatas, sesuai dengan kebutuhan dan perkembangan pembangunan;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) Pasal 21 ayat (1) Undang-undang Dasar 1945;
 
@@ -18,11 +18,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang No.10 Tahun l966;
 
-  Dengan persetujuan: Dewan Pewakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Pewakilan Rakyat Gotong Royong;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: Undang-undang tentang perubahan terhadap Undang-undang No. 9 tahun 1953 tentang pemberian tunjangan yang bersifat pensiun kepada bekas Ketua dan bekas Anggota Dewan Perwakilan Rakyat Republik Indonesia.
+  P{name keputusan} Menetapkan: Undang-undang tentang perubahan terhadap Undang-undang No. 9 tahun 1953 tentang pemberian tunjangan yang bersifat pensiun kepada bekas Ketua dan bekas Anggota Dewan Perwakilan Rakyat Republik Indonesia.
 
 BODY
   ART 1 -
@@ -70,4 +70,7 @@ ATTACHMENT Penjelasan
   PART II - PASAL DEMI PASAL
     Cukup jelas. (Termasuk Lembaran-Negara Republik Indonesia tahun 1971 No. 78).
 
-    CATATAN Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG

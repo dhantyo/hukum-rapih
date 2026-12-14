@@ -160,3 +160,16 @@ uji_materi:
     dimaksud pada ayat (1) dan ayat (2) diatur dengan atau berdasarkan Peraturan Menteri
     Keuangan, sepanjang tidak mengatur hal-hal yang berkaitan dengan upaya paksa dan
     melanggar hak asasi wajib pajak”.
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: perppu_1_2020
+  citation: Ketentuan Pasal 5 ayat (1) huruf b Peraturan Pemerintah Pengganti Undang-Undang
+    Nomor 1 Tahun 2020
+  pasal:
+  - '5'
+  at: Pasal 18
+  evidence:
+  - body
+  confidence: clean

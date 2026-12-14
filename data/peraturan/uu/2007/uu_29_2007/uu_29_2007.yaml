@@ -18,8 +18,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29517/UU%20Nomor%2029%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_34_1999
+  revoked_by:
+  - uu_2_2024
   enacts: []
   enacted_by: []
 versions:
@@ -71,3 +73,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45355/uu-no-34-tahun-1999
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_34_1999
+  citation: Undang-Undang Nomor 34 Tahun 1999
+  at: Pasal 35
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -18,7 +18,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/40405/UU%20Nomor%2024%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_5_1950
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47412/uu-no-4-tahun-1974
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_5_1950
+  citation: Peraturan Pemerintah Pengganti Undang-undang No. 5 tahun 1950
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

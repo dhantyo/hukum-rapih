@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_20_2009
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1968_1968-12-07.txt
   pasal_count: 17
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5188462429113d356750f70b44f7fad4ddb29f64038693f3dd2cd51e5ad76c0b
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 4->15 15->6

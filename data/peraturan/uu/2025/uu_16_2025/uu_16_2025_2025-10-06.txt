@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 16 TAHUN 2025 TENTANG PERUBAHAN KEEMPAT ATAS UNDANG-UNDANG NOMOR 19 TAHUN 2003 TENTANG BADAN USAHA MILIK NEGARA
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dalam rangka menjaga kedaulatan ekonomi sebagai bagian dari pembangunan ekonomi nasional, cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat sehingga negara bertanggung jawab untuk mewujudkan kesejahteraan masyarakat melalui Badan Usaha Milik Negara sebagai kepanjangan tangan dari negara;
 
@@ -21,9 +21,9 @@ PREAMBLE
     ITEM d.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perubahan Keempat atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20, Pasal 21, dan Pasal 33 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -33,13 +33,13 @@ PREAMBLE
     ITEM 3.
       Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 4297) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 1 Tahun 2025 tentang Perubahan Ketiga atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 25, Tambahan Lembaran Negara Republik Indonesia Nomor 7097);
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN KEEMPAT ATAS UNDANG-UNDANG NOMOR 19 TAHUN 2003 TENTANG BADAN USAHA MILIK NEGARA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN KEEMPAT ATAS UNDANG-UNDANG NOMOR 19 TAHUN 2003 TENTANG BADAN USAHA MILIK NEGARA.
 
 BODY
   ART I -
@@ -54,719 +54,1686 @@ BODY
     POINT c.
       Nomor 1 Tahun 2025 tentang Perubahan Ketiga atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 25, Tambahan Lembaran Negara Republik Indonesia Nomor 7097); diubah sebagai berikut:
 
-      POINT 1.
-        Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Pasal 1 Dalam Undang-Undang ini yang dimaksud dengan:
-
     POINT 1.
-      Badan Usaha Milik Negara yang selanjutnya disingkat BUMN adalah badan usaha yang memenuhi minimal salah satu ketentuan berikut:
+      Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        seluruh atau sebagian besar modalnya dimiliki oleh Negara Republik Indonesia melalui penyertaan langsung; atau
+      QUOTE
+        ART 1 -
+          Dalam Undang-Undang ini yang dimaksud dengan:
 
-      POINT b.
-        terdapat hak istimewa yang dimiliki Negara Republik Indonesia.
+          POINT 1.
+            Badan Usaha Milik Negara yang selanjutnya disingkat BUMN adalah badan usaha yang memenuhi minimal salah satu ketentuan berikut:
+
+            POINT a.
+              seluruh atau sebagian besar modalnya dimiliki oleh Negara Republik Indonesia melalui penyertaan langsung; atau
+
+            POINT b.
+              terdapat hak istimewa yang dimiliki Negara Republik Indonesia.
+
+          POINT 2.
+            Anak Usaha BUMN adalah anak perusahaan BUMN dan turunannya yang didirikan oleh BUMN dalam rangka memenuhi kepentingan usaha BUMN.
+
+          POINT 3.
+            Perusahaan Perseroan yang selanjutnya disebut Persero adalah BUMN yang berbentuk perseroan terbatas yang tujuan utamanya memperoleh keuntungan.
+
+          POINT 4.
+            Perusahaan Perseroan Terbuka yang selanjutnya disebut Persero Terbuka adalah Persero yang modal dan jumlah pemegang sahamnya memenuhi kriteria tertentu atau Persero yang melakukan penawaran umum sesuai dengan ketentuan peraturan perundang-undangan di bidang pasar modal.
+
+          POINT 5.
+            Perusahaan Umum yang selanjutnya disebut Perum adalah BUMN yang seluruh modalnya dimiliki Negara Republik Indonesia dan tidak terbagi atas saham, yang tujuan utamanya untuk menyediakan dan menjamin ketersediaan barang dan/atau jasa bagi kemanfaatan umum dalam rangka pemenuhan hajat hidup orang banyak atau untuk kebutuhan strategis berdasarkan prinsip pengelolaan perusahaan.
+
+          POINT 6.
+            Anggaran Pendapatan dan Belanja Negara yang selanjutnya disingkat APBN adalah rencana keuangan tahunan pemerintahan negara yang disetujui oleh Dewan Perwakilan Rakyat Republik Indonesia.
+
+          POINT 7.
+            Dewan Komisaris adalah organ Persero yang bertugas melakukan pengawasan sebagaimana dimaksud dalam undang-undang mengenai perseroan terbatas.
+
+          POINT 8.
+            Dewan Pengawas adalah organ Perum yang bertugas melakukan pengawasan secara umum dan/atau khusus sesuai dengan anggaran dasar serta memberi nasihat kepada Direksi.
+
+          POINT 9.
+            Direksi adalah organ BUMN yang berwenang dan bertanggung jawab penuh atas pengurusan BUMN untuk kepentingan BUMN, sesuai dengan maksud dan tujuan BUMN, baik di dalam maupun di luar pengadilan sesuai dengan ketentuan anggaran dasar.
+
+          POINT 10.
+            Aset BUMN adalah segala bentuk barang atau bentuk kekayaan yang dimiliki oleh BUMN yang dapat dinilai dengan uang dan memiliki nilai tukar dan/atau nilai ekonomi.
+
+          POINT 11.
+            Restrukturisasi adalah perbuatan hukum yang dilakukan dalam rangka peningkatan kinerja, penambahan nilai, penyehatan, atau penyelamatan perusahaan.
+
+          POINT 12.
+            Penggabungan adalah perbuatan hukum yang dilakukan oleh 1 (satu) BUMN atau lebih untuk menggabungkan diri dengan BUMN lain yang telah ada yang mengakibatkan aktiva dan pasiva dari BUMN yang menggabungkan diri beralih karena hukum kepada BUMN yang menerima penggabungan dan selanjutnya status badan hukum BUMN yang menggabungkan diri berakhir karena hukum.
+
+          POINT 13.
+            Peleburan adalah perbuatan hukum yang dilakukan oleh 2 (dua) BUMN atau lebih untuk meleburkan diri dengan cara mendirikan 1 (satu) BUMN baru yang karena hukum memperoleh aktiva dan pasiva dari BUMN yang meleburkan diri dan status badan hukum BUMN yang meleburkan diri berakhir karena hukum.
+
+          POINT 14.
+            Pengambilalihan adalah perbuatan hukum yang dilakukan oleh BUMN dalam rangka mengambil alih saham BUMN dan/atau perseroan terbatas lain yang mengakibatkan beralihnya pengendalian BUMN atau perseroan terbatas lain tersebut.
+
+          POINT 15.
+            Pemisahan adalah perbuatan hukum yang dilakukan oleh BUMN untuk memisahkan usaha yang mengakibatkan seluruh aktiva dan pasiva BUMN beralih karena hukum kepada 2 (dua) BUMN atau lebih atau sebagian aktiva dan pasiva BUMN beralih karena hukum kepada 1 (satu) BUMN atau lebih.
+
+          POINT 16.
+            Privatisasi adalah penjualan saham milik Negara Republik Indonesia pada Persero, baik sebagian maupun seluruhnya, kepada pihak lain.
+
+          POINT 17.
+            Rapat Umum Pemegang Saham yang selanjutnya disingkat RUPS adalah organ Perseroan yang mempunyai wewenang yang tidak diberikan kepada Direksi atau Dewan Komisaris dalam batas yang ditentukan sebagaimana dimaksud dalam undang-undang mengenai perseroan terbatas.
+
+          POINT 18.
+            Hari adalah hari kerja.
+
+          POINT 19.
+            Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+          POINT 20.
+            Dewan Perwakilan Rakyat Republik Indonesia yang selanjutnya disingkat DPR RI adalah Dewan Perwakilan Rakyat Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+          POINT 21.
+            Badan Pengaturan BUMN yang selanjutnya disebut BP BUMN adalah lembaga pemerintah yang menyelenggarakan tugas pemerintahan di bidang pengaturan BUMN.
+
+          POINT 22.
+            Menteri Keuangan adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
+
+          POINT 23.
+            Badan Pengelola Investasi Daya Anagata Nusantara yang selanjutnya disebut Badan adalah badan yang melaksanakan tugas pemerintah di bidang pengelolaan BUMN sebagaimana diatur dalam Undang-Undang ini.
+
+          POINT 24.
+            Perusahaan Induk Investasi yang selanjutnya disebut Holding Investasi adalah perusahaan yang mempunyai tugas untuk melakukan pengelolaan dividen dan/atau pemberdayaan Aset BUMN serta tugas lain yang ditetapkan oleh Badan.
+
+          POINT 25.
+            Perusahaan Induk Operasional yang selanjutnya disebut Holding Operasional adalah perusahaan yang mempunyai tugas untuk melakukan pengawasan terhadap kegiatan operasional BUMN serta tugas lain yang ditetapkan oleh Badan.
 
     POINT 2.
-      Anak Usaha BUMN adalah anak perusahaan BUMN dan turunannya yang didirikan oleh BUMN dalam rangka memenuhi kepentingan usaha BUMN.
+      Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 2 -
+          PARA (1)
+            Tujuan pendirian BUMN adalah:
+
+            POINT a.
+              memperoleh keuntungan;
+
+            POINT b.
+              memberikan kontribusi bagi perkembangan perekonomian nasional pada umumnya dan penerimaan negara pada khususnya;
+
+            POINT c.
+              menjadi perintis kegiatan usaha yang belum dapat dilaksanakan oleh sektor swasta dan koperasi;
+
+            POINT d.
+              melakukan pemberdayaan, mendukung, dan membangun kemitraan dengan usaha mikro, kecil, menengah, koperasi, serta masyarakat;
+
+            POINT e.
+              sebagai Persero, menyediakan dan menjamin ketersediaan barang dan/atau jasa yang bermutu dan berdaya saing tinggi;
+
+            POINT f.
+              sebagai Perum, menjamin ketersediaan barang dan/atau jasa bagi kemanfaatan umum dalam rangka pemenuhan hajat hidup orang banyak dan untuk kebutuhan strategis; dan 8. membangun industri strategis yang berbasis riset, inovasi, dan teknologi yang bersinergi dengan negara lain.
+
+          PARA (2)
+            Kegiatan BUMN harus sesuai dengan tujuan serta tidak bertentangan dengan peraturan perundang-undangan, ketertiban umum, dan/atau kesusilaan.
+
+          PARA (3)
+            Negara Republik Indonesia memiliki saham 1% (satu persen) pada BUMN yang merupakan saham seri A Dwiwarna melalui kepala BP BUMN dan 99% (sembilan puluh sembilan persen) pada BUMN yang merupakan saham seri B melalui Badan.
 
     POINT 3.
-      Perusahaan Perseroan yang selanjutnya disebut Persero adalah BUMN yang berbentuk perseroan terbatas yang tujuan utamanya memperoleh keuntungan.
+      Ketentuan Pasal 3A diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 3A -
+          PARA (1)
+            Presiden selaku Kepala Pemerintahan memegang kekuasaan pengelolaan BUMN sebagai bagian dari kekuasaan pemerintahan negara dalam bidang pengelolaan keuangan negara.
+
+          PARA (2)
+            Kekuasaan sebagaimana dimaksud pada ayat (1) termasuk kepemilikan kekayaan negara yang dipisahkan pada BUMN.
+
+          PARA (3)
+            Presiden membentuk BP BUMN.
+
+          PARA (4)
+            BP BUMN sebagaimana dimaksud pada ayat (3) berada di bawah dan bertanggung jawab kepada Presiden.
+
+          PARA (5)
+            Kekuasaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dikuasakan kepada BP BUMN dan/atau Badan sebagai pemegang saham, selaku wakil Pemerintah Pusat dalam kepemilikan kekayaan negara yang dipisahkan.
+
+          PARA (6)
+            Ketentuan mengenai pembentukan BP BUMN sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Presiden.
 
     POINT 4.
-      Perusahaan Perseroan Terbuka yang selanjutnya disebut Persero Terbuka adalah Persero yang modal dan jumlah pemegang sahamnya memenuhi kriteria tertentu atau Persero yang melakukan penawaran umum sesuai dengan ketentuan peraturan perundang-undangan di bidang pasar modal.
+      Ketentuan Pasal 3B diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 3B -
+          Kepala BP BUMN selaku wakil Pemerintah Pusat sebagai regulator bertugas untuk menetapkan kebijakan, mengatur, membina, mengoordinasikan, dan mengawasi penyelenggaraan kebijakan pengelolaan BUMN.
 
     POINT 5.
-      Perusahaan Umum yang selanjutnya disebut Perum adalah BUMN yang seluruh modalnya dimiliki Negara Republik Indonesia dan tidak terbagi atas saham, yang tujuan utamanya untuk menyediakan dan menjamin ketersediaan barang dan/atau jasa bagi kemanfaatan umum dalam rangka pemenuhan hajat hidup orang banyak atau untuk kebutuhan strategis berdasarkan prinsip pengelolaan perusahaan.
+      Ketentuan Pasal 3C diubah sehingga berbunyi sebagai berikut:
 
-    POINT 6.
-      Anggaran Pendapatan dan Belanja Negara yang selanjutnya disingkat APBN adalah rencana keuangan tahunan pemerintahan negara yang disetujui oleh Dewan Perwakilan Rakyat Republik Indonesia.
-
-    POINT 7.
-      Dewan Komisaris adalah organ Persero yang bertugas melakukan pengawasan sebagaimana dimaksud dalam undang-undang mengenai perseroan terbatas.
-
-    POINT 8.
-      Dewan Pengawas adalah organ Perum yang bertugas melakukan pengawasan secara umum dan/atau khusus sesuai dengan anggaran dasar serta memberi nasihat kepada Direksi.
-
-    POINT 9.
-      Direksi adalah organ BUMN yang berwenang dan bertanggung jawab penuh atas pengurusan BUMN untuk kepentingan BUMN, sesuai dengan maksud dan tujuan BUMN, baik di dalam maupun di luar pengadilan sesuai dengan ketentuan anggaran dasar.
-
-    POINT 10.
-      Aset BUMN adalah segala bentuk barang atau bentuk kekayaan yang dimiliki oleh BUMN yang dapat dinilai dengan uang dan memiliki nilai tukar dan/atau nilai ekonomi.
-
-    POINT 11.
-      Restrukturisasi adalah perbuatan hukum yang dilakukan dalam rangka peningkatan kinerja, penambahan nilai, penyehatan, atau penyelamatan perusahaan.
-
-    POINT 12.
-      Penggabungan adalah perbuatan hukum yang dilakukan oleh 1 (satu) BUMN atau lebih untuk menggabungkan diri dengan BUMN lain yang telah ada yang mengakibatkan aktiva dan pasiva dari BUMN yang menggabungkan diri beralih karena hukum kepada BUMN yang menerima penggabungan dan selanjutnya status badan hukum BUMN yang menggabungkan diri berakhir karena hukum.
-
-    POINT 13.
-      Peleburan adalah perbuatan hukum yang dilakukan oleh 2 (dua) BUMN atau lebih untuk meleburkan diri dengan cara mendirikan 1 (satu) BUMN baru yang karena hukum memperoleh aktiva dan pasiva dari BUMN yang meleburkan diri dan status badan hukum BUMN yang meleburkan diri berakhir karena hukum.
-
-    POINT 14.
-      Pengambilalihan adalah perbuatan hukum yang dilakukan oleh BUMN dalam rangka mengambil alih saham BUMN dan/atau perseroan terbatas lain yang mengakibatkan beralihnya pengendalian BUMN atau perseroan terbatas lain tersebut.
-
-    POINT 15.
-      Pemisahan adalah perbuatan hukum yang dilakukan oleh BUMN untuk memisahkan usaha yang mengakibatkan seluruh aktiva dan pasiva BUMN beralih karena hukum kepada 2 (dua) BUMN atau lebih atau sebagian aktiva dan pasiva BUMN beralih karena hukum kepada 1 (satu) BUMN atau lebih.
-
-    POINT 16.
-      Privatisasi adalah penjualan saham milik Negara Republik Indonesia pada Persero, baik sebagian maupun seluruhnya, kepada pihak lain.
-
-    POINT 17.
-      Rapat Umum Pemegang Saham yang selanjutnya disingkat RUPS adalah organ Perseroan yang mempunyai wewenang yang tidak diberikan kepada Direksi atau Dewan Komisaris dalam batas yang ditentukan sebagaimana dimaksud dalam undang-undang mengenai perseroan terbatas.
-
-    POINT 18.
-      Hari adalah hari kerja.
-
-    POINT 19.
-      Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
-
-    POINT 20.
-      Dewan Perwakilan Rakyat Republik Indonesia yang selanjutnya disingkat DPR RI adalah Dewan Perwakilan Rakyat Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
-
-    POINT 21.
-      Badan Pengaturan BUMN yang selanjutnya disebut BP BUMN adalah lembaga pemerintah yang menyelenggarakan tugas pemerintahan di bidang pengaturan BUMN.
-
-    POINT 22.
-      Menteri Keuangan adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
-
-    POINT 23.
-      Badan Pengelola Investasi Daya Anagata Nusantara yang selanjutnya disebut Badan adalah badan yang melaksanakan tugas pemerintah di bidang pengelolaan BUMN sebagaimana diatur dalam Undang-Undang ini.
-
-    POINT 24.
-      Perusahaan Induk Investasi yang selanjutnya disebut Holding Investasi adalah perusahaan yang mempunyai tugas untuk melakukan pengelolaan dividen dan/atau pemberdayaan Aset BUMN serta tugas lain yang ditetapkan oleh Badan.
-
-    POINT 25.
-      Perusahaan Induk Operasional yang selanjutnya disebut Holding Operasional adalah perusahaan yang mempunyai tugas untuk melakukan pengawasan terhadap kegiatan operasional BUMN serta tugas lain yang ditetapkan oleh Badan. 2. Ketentuan Pasal 2 diubah sehingga berbunyi sebagai berikut: Pasal 2
-
-    PARA (1)
-      Tujuan pendirian BUMN adalah:
-
-      POINT a.
-        memperoleh keuntungan;
-
-      POINT b.
-        memberikan kontribusi bagi perkembangan perekonomian nasional pada umumnya dan penerimaan negara pada khususnya;
-
-      POINT c.
-        menjadi perintis kegiatan usaha yang belum dapat dilaksanakan oleh sektor swasta dan koperasi;
-
-      POINT d.
-        melakukan pemberdayaan, mendukung, dan membangun kemitraan dengan usaha mikro, kecil, menengah, koperasi, serta masyarakat;
-
-      POINT e.
-        sebagai Persero, menyediakan dan menjamin ketersediaan barang dan/atau jasa yang bermutu dan berdaya saing tinggi;
-
-      POINT f.
-        sebagai Perum, menjamin ketersediaan barang dan/atau jasa bagi kemanfaatan umum dalam rangka pemenuhan hajat hidup orang banyak dan untuk kebutuhan strategis; dan 8. membangun industri strategis yang berbasis riset, inovasi, dan teknologi yang bersinergi dengan negara lain.
-
-    PARA (2)
-      Kegiatan BUMN harus sesuai dengan tujuan serta tidak bertentangan dengan peraturan perundang-undangan, ketertiban umum, dan/atau kesusilaan.
-
-    PARA (3)
-      Negara Republik Indonesia memiliki saham 1% (satu persen) pada BUMN yang merupakan saham seri A Dwiwarna melalui kepala BP BUMN dan 99% (sembilan puluh sembilan persen) pada BUMN yang merupakan saham seri B melalui Badan. 3. Ketentuan Pasal 3A diubah sehingga berbunyi sebagai berikut: Pasal 3A (1) Presiden selaku Kepala Pemerintahan memegang kekuasaan pengelolaan BUMN sebagai bagian dari kekuasaan pemerintahan negara dalam bidang pengelolaan keuangan negara. (2) Kekuasaan sebagaimana dimaksud pada ayat (1) termasuk kepemilikan kekayaan negara yang dipisahkan pada BUMN. (3) Presiden membentuk BP BUMN.
-
-    PARA (4)
-      BP BUMN sebagaimana dimaksud pada ayat (3) berada di bawah dan bertanggung jawab kepada Presiden.
-
-    PARA (5)
-      Kekuasaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dikuasakan kepada BP BUMN dan/atau Badan sebagai pemegang saham, selaku wakil Pemerintah Pusat dalam kepemilikan kekayaan negara yang dipisahkan.
-
-    PARA (6)
-      Ketentuan mengenai pembentukan BP BUMN sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Presiden. 4. Ketentuan Pasal 3B diubah sehingga berbunyi sebagai berikut: Pasal 3B Kepala BP BUMN selaku wakil Pemerintah Pusat sebagai regulator bertugas untuk menetapkan kebijakan, mengatur, membina, mengoordinasikan, dan mengawasi penyelenggaraan kebijakan pengelolaan BUMN. 5. Ketentuan Pasal 3C diubah sehingga berbunyi sebagai berikut: Pasal 3C Untuk melaksanakan tugas sebagaimana dimaksud dalam Pasal 3B, kepala BP BUMN selaku wakil Pemerintah Pusat dengan persetujuan Presiden berwenang:
-
-      POINT a.
-        menetapkan arah kebijakan umum BUMN;
-
-      POINT b.
-        menetapkan kebijakan tata kelola BUMN;
-
-      POINT c.
-        menetapkan peta jalan BUMN dan menyampaikan kepada alat kelengkapan DPR RI yang membidangi BUMN;
-
-      POINT d.
-        mengatur dan memberikan penugasan kepada BUMN;
-
-      POINT e.
-        mengatur tata cara dan isi pokok indikator kinerja utama;
-
-      POINT f.
-        menetapkan kriteria hapus buku dan hapus tagih atas Aset BUMN;
-
-      POINT g.
-        membentuk BUMN;
-
-      POINT h.
-        melakukan pemeriksaan terhadap BUMN;
-
-      POINT i.
-        mengusulkan rencana Privatisasi kepada komite privatisasi;
-
-      POINT j.
-        menyetujui rencana kerja Badan;
-
-      POINT k.
-        mengoptimalkan peran BUMN sebagai agen pembangunan ekonomi dan sosial sejalan dengan prioritas pembangunan nasional;
-
-        POINT 1.
-          melakukan pengawasan atas kepatuhan BUMN terhadap kebijakan tata kelola, indikator kinerja, dan penugasan pemerintah; dan m. melaksanakan kewenangan lain yang ditetapkan oleh Presiden. 6. Ketentuan Pasal 3D diubah sehingga berbunyi sebagai berikut: Pasal 3D Ketentuan lebih lanjut mengenai tugas kepala BP BUMN selaku wakil Pemerintah Pusat sebagai regulator sebagaimana dimaksud dalam Pasal 3B dan kewenangan kepala BP BUMN selaku wakil Pemerintah Pusat sebagaimana dimaksud dalam Pasal 3C diatur dalam Peraturan Pemerintah. 7. Ketentuan Pasal 3E diubah sehingga berbunyi sebagai berikut: Pasal 3E (1) Dalam melaksanakan pengelolaan BUMN, Presiden melimpahkan sebagian kewenangannya kepada Badan yang dibentuk dengan Undang-Undang ini. (2) Badan sebagaimana dimaksud pada ayat (1) merupakan badan hukum Indonesia yang sepenuhnya dimiliki oleh Pemerintah Indonesia. (3) Badan sebagaimana dimaksud pada ayat (2) bertujuan untuk meningkatkan dan mengoptimalkan investasi dan operasional BUMN serta sumber dana lain. (4) Badan sebagaimana dimaksud pada ayat (1) bertanggung jawab kepada Presiden. (5) Dalam rangka memastikan kontribusi dividen untuk pengelolaaninvestasi, kepala_ BP BUMN menempatkan perwakilannya di Badan, Holding Investasi, dan Holding Operasional atas persetujuan Presiden. 8. Ketentuan Pasal 3F diubah sehingga berbunyi sebagai berikut: Pasal 3F (1) Badan bertugas untuk melakukan pengelolaan BUMN. (2) Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (1), Badan berwenang:
+      QUOTE
+        ART 3C -
+          Untuk melaksanakan tugas sebagaimana dimaksud dalam Pasal 3B, kepala BP BUMN selaku wakil Pemerintah Pusat dengan persetujuan Presiden berwenang:
 
           POINT a.
-            mengelola dividen Holding Investasi, dividen Holding Operasional, dan dividen BUMN sesuai dengan kepemilikan saham yang dimiliki;
+            menetapkan arah kebijakan umum BUMN;
 
           POINT b.
-            menyetujui penambahan dan/atau pengurangan penyertaan modal pada BUMN yang bersumber dari pengelolaan dividen Holding Investasi, Holding Operasional, dan BUMN sebagaimana dimaksud dalam huruf a;
+            menetapkan kebijakan tata kelola BUMN;
 
           POINT c.
-            membentuk Holding Investasi dan Holding Operasional;
+            menetapkan peta jalan BUMN dan menyampaikan kepada alat kelengkapan DPR RI yang membidangi BUMN;
 
           POINT d.
-            menyetujui usulan hapus buku dan/atau hapus tagih atas Aset BUMN yang diusulkan oleh Holding Investasi atau Holding Operasional;
+            mengatur dan memberikan penugasan kepada BUMN;
 
           POINT e.
-            memberikan pinjaman, menerima pinjaman, dan mengagunkan aset dengan persetujuan Presiden;
+            mengatur tata cara dan isi pokok indikator kinerja utama;
 
           POINT f.
-            bertindak sebagai penjamin Holding Investasi dengan persetujuan dewan pengawas;
+            menetapkan kriteria hapus buku dan hapus tagih atas Aset BUMN;
 
           POINT g.
-            mengesahkan dan mengonsultasikan kepada alat kelengkapan DPR RI yang membidangi BUMN atas rencana kerja dan anggaran perusahaan Holding Investasi dan Holding Operasional; dan
+            membentuk BUMN;
 
           POINT h.
-            menetapkan pedoman/kebijakan strategis dalam bidang:
+            melakukan pemeriksaan terhadap BUMN;
+
+          POINT i.
+            mengusulkan rencana Privatisasi kepada komite privatisasi;
+
+          POINT j.
+            menyetujui rencana kerja Badan;
+
+          POINT k.
+            mengoptimalkan peran BUMN sebagai agen pembangunan ekonomi dan sosial sejalan dengan prioritas pembangunan nasional;
 
             POINT 1.
-              akuntansi dan keuangan;
+              melakukan pengawasan atas kepatuhan BUMN terhadap kebijakan tata kelola, indikator kinerja, dan penugasan pemerintah; dan m. melaksanakan kewenangan lain yang ditetapkan oleh Presiden.
 
-            POINT 2.
-              pengembangan dan investasi;
+    POINT 6.
+      Ketentuan Pasal 3D diubah sehingga berbunyi sebagai berikut:
 
-            POINT 3.
-              operasional dan pengadaan barang dan/atau jasa;
+      QUOTE
+        ART 3D -
+          Ketentuan lebih lanjut mengenai tugas kepala BP BUMN selaku wakil Pemerintah Pusat sebagai regulator sebagaimana dimaksud dalam Pasal 3B dan kewenangan kepala BP BUMN selaku wakil Pemerintah Pusat sebagaimana dimaksud dalam Pasal 3C diatur dalam Peraturan Pemerintah.
 
-            POINT 4.
-              informasi teknologi;
+    POINT 7.
+      Ketentuan Pasal 3E diubah sehingga berbunyi sebagai berikut:
 
-            POINT 5.
-              sumber daya manusia;
+      QUOTE
+        ART 3E -
+          PARA (1)
+            Dalam melaksanakan pengelolaan BUMN, Presiden melimpahkan sebagian kewenangannya kepada Badan yang dibentuk dengan Undang-Undang ini.
 
-            POINT 6.
-              manajemen risiko dan pengawasan internal;
+          PARA (2)
+            Badan sebagaimana dimaksud pada ayat (1) merupakan badan hukum Indonesia yang sepenuhnya dimiliki oleh Pemerintah Indonesia.
 
-            POINT 7.
-              hukum dan kepatuhan;
+          PARA (3)
+            Badan sebagaimana dimaksud pada ayat (2) bertujuan untuk meningkatkan dan mengoptimalkan investasi dan operasional BUMN serta sumber dana lain.
 
-            POINT 8.
-              program tanggung jawab sosial dan lingkungan; dan
+          PARA (4)
+            Badan sebagaimana dimaksud pada ayat (1) bertanggung jawab kepada Presiden.
 
-            POINT 9.
-              program environmental, social, and governance (ESG). 9. Ketentuan Pasal 3G diubah sehingga berbunyi sebagai berikut: Pasal 3G (1) Modal Badan bersumber dari:
+          PARA (5)
+            Dalam rangka memastikan kontribusi dividen untuk pengelolaaninvestasi, kepala_ BP BUMN menempatkan perwakilannya di Badan, Holding Investasi, dan Holding Operasional atas persetujuan Presiden.
 
-              POINT a.
-                penyertaan modal negara; dan/atau
+    POINT 8.
+      Ketentuan Pasal 3F diubah sehingga berbunyi sebagai berikut:
 
-              POINT b.
-                sumber lain. (2) Penyertaan modal negara sebagaimana dimaksud pada ayat (1) huruf a dapat berasal dari:
+      QUOTE
+        ART 3F -
+          PARA (1)
+            Badan bertugas untuk melakukan pengelolaan BUMN.
 
-      POINT a.
-        dana tunai;
+          PARA (2)
+            Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (1), Badan berwenang:
 
-      POINT b.
-        barang milik negara yang berasal dari APBN atau perolehan lain yang sah; dan/atau
+            POINT a.
+              mengelola dividen Holding Investasi, dividen Holding Operasional, dan dividen BUMN sesuai dengan kepemilikan saham yang dimiliki;
 
-      POINT c.
-        saham milik negara. (3) Modal Badan ditetapkan paling sedikit sebesar Rp1.000.000.000.000.000,00 (seribu triliun rupiah). (4) Modal Badan sebagaimana dimaksud pada ayat (3) dapat dilakukan penambahan melalui penyertaan modal negara dan/atau sumber lain. 10. Ketentuan Pasal 3H diubah sehingga berbunyi sebagai berikut: Pasal 3H (1) Badan dapat melakukan investasi, baik secara langsung maupun tidak langsung, dan melakukan kerja sama dengan pihak ketiga. (2) Keuntungan atau kerugian yang dialami Badan dalam melaksanakan investasi sebagaimana dimaksud pada ayat (1) merupakan keuntungan atau kerugian Badan sebelum dilakukannya pencadangan. (3) Dalam hal Badan mengalami keuntungan sebagaimana dimaksud pada ayat (2), sebagian keuntungan ditetapkan sebagai laba ke negara untuk disetorkan ke kas negara, setelah dilakukan pencadangan untuk menutup atau menanggung risiko kerugian dalam berinvestasi dan/atau melakukan akumulasi modal. (4) Ketentuan lebih lanjut mengenai pencadangan untuk menutup atau menanggung risiko kerugian dalam berinvestasi dan/atau melakukan akumulasi modal sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah. 11. Ketentuan Pasal 3N diubah sehingga berbunyi sebagai berikut: Pasal 3N (1) Dewan pengawas terdiri atas:
+            POINT b.
+              menyetujui penambahan dan/atau pengurangan penyertaan modal pada BUMN yang bersumber dari pengelolaan dividen Holding Investasi, Holding Operasional, dan BUMN sebagaimana dimaksud dalam huruf a;
 
-      POINT a.
-        ketua merangkap anggota;
+            POINT c.
+              membentuk Holding Investasi dan Holding Operasional;
 
-      POINT b.
-        wakil ketua merangkap anggota;
+            POINT d.
+              menyetujui usulan hapus buku dan/atau hapus tagih atas Aset BUMN yang diusulkan oleh Holding Investasi atau Holding Operasional;
 
-      POINT c.
-        perwakilan dari kementerian yang menyelenggarakan sinkronisasi dan koordinasi serta pengendalian pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang investasi, dan BP BUMN sebagai anggota; dan
+            POINT e.
+              memberikan pinjaman, menerima pinjaman, dan mengagunkan aset dengan persetujuan Presiden;
 
-      POINT d.
-        pejabat negara atau pihak lain sebagai anggota. (2) Ketua, wakil ketua, dan anggota dewan pengawas sebagaimana dimaksud pada ayat (1) diangkat dan diberhentikan oleh Presiden. (3) Ketua, wakil ketua, dan anggota dewan pengawas sebagaimana dimaksud pada ayat (1) diangkat untuk masa jabatan 5 (lima) tahun dan hanya dapat diangkat kembali untuk 1 (satu) kali masa jabatan berikutnya. 12. Ketentuan Pasal 3X diubah sehingga berbunyi sebagai berikut: Pasal 3X (1) Organ dan pegawai Badan tunduk pada peraturan perundang-undangan yang mengatur mengenai tata kelola pemerintahan dan bisnis yang baik. (2) Badan menetapkan sistem kepegawaian, sistem penggajian, penghargaan, program pensiun dan tunjangan hari tua, serta penghasilan lain bagi pegawai Badan. (3) Badan tidak dapat dipailitkan, kecuali dapat dibuktikan dalam keadaan insolven. 13. Ketentuan Pasal 3Y diubah sehingga berbunyi sebagai berikut: Pasal 3Y Kepala BP BUMN serta organ dan pegawai Badan, tidak dapat dimintai pertanggungjawaban hukum atas kerugian jika dapat membuktikan:
+            POINT f.
+              bertindak sebagai penjamin Holding Investasi dengan persetujuan dewan pengawas;
 
-      POINT a.
-        kerugian sebagaimana dimaksud dalam Pasal 3H ayat (2) bukan karena kesalahan atau kelalaiannya;
+            POINT g.
+              mengesahkan dan mengonsultasikan kepada alat kelengkapan DPR RI yang membidangi BUMN atas rencana kerja dan anggaran perusahaan Holding Investasi dan Holding Operasional; dan
 
-      POINT b.
-        telah melakukan pengurusan dengan iktikad baik dan kehati-hatian sesuai dengan maksud dan tujuan investasi dan tata kelola pemerintahan dan bisnis yang baik;
+            POINT h.
+              menetapkan pedoman/kebijakan strategis dalam bidang:
 
-      POINT c.
-        tidak memiliki benturan kepentingan, baik langsung maupun tidak langsung atas tindakan pengelolaan investasi; dan
+              POINT 1.
+                akuntansi dan keuangan;
 
-      POINT d.
-        tidak memperoleh keuntungan pribadi secara tidak sah. 14. Ketentuan Pasal 3AA diubah sehingga berbunyi sebagai berikut: Pasal 3AA (1) Ketentuan lebih lanjut mengenai tata kelola Badan sebagaimana dimaksud dalam Pasal 3E sampai dengan Pasal 3Z diatur dengan Peraturan Pemerintah. (2) Sepanjang telah diatur khusus dalam Undang-Undang ini, ketentuan peraturan perundang-undangan yang mengatur mengenai pengelolaan keuangan negara yang dipisahkan pada BUMN, perbendaharaan negara, penerimaan negara bukan pajak, dan perseroan terbatas, tidak berlaku terhadap Badan dengan tetap memperhatikan tata kelola pemerintahan dan bisnis yang baik. 15. Ketentuan Pasal 3AB diubah sehingga berbunyi sebagai berikut: Pasal 3AB (1) Dalam menjalankan kewenangan Badan sebagaimana dimaksud dalam Pasal 3F ayat (2), Badan mendirikan Holding Investasi. (2) Holding Investasi mempunyai tugas untuk:
+              POINT 2.
+                pengembangan dan investasi;
 
-      POINT a.
-        melakukan pengelolaan investasi;
+              POINT 3.
+                operasional dan pengadaan barang dan/atau jasa;
 
-      POINT b.
-        melakukan pemberdayaan aset dalam rangka peningkatan nilai investasi; dan
+              POINT 4.
+                informasi teknologi;
 
-      POINT c.
-        melaksanakan tugas lain yang ditetapkan oleh Badan. (3) Holding Investasi merupakan badan hukum berbentuk perseroan terbatas. (4) Seluruh saham Holding Investasi dimiliki oleh Badan. 16. Ketentuan Pasal 3AC diubah sehingga berbunyi sebagai berikut: Pasal 3AC Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3AB ayat (2), Holding Investasi berwenang melakukan tindakan sebagai berikut:
+              POINT 5.
+                sumber daya manusia;
 
-      POINT a.
-        menyusun dan mengusulkan rencana kerja dan anggaran perusahaan Holding Investasi;
+              POINT 6.
+                manajemen risiko dan pengawasan internal;
 
-      POINT b.
-        melakukan pengelolaan dividen BUMN;
+              POINT 7.
+                hukum dan kepatuhan;
 
-      POINT c.
-        melakukan pemberdayaan aset;
+              POINT 8.
+                program tanggung jawab sosial dan lingkungan; dan
 
-      POINT d.
-        menerbitkan surat utang dan/atau menerima pinjaman;
+              POINT 9.
+                program environmental, social, and governance (ESG).
 
-      POINT e.
-        memberikan pinjaman dan/atau penjaminan kepada Holding Operasional, BUMN, atau Anak Usaha BUMN;
+    POINT 9.
+      Ketentuan Pasal 3G diubah sehingga berbunyi sebagai berikut:
 
-      POINT f.
-        melakukan pengelolaan dan penatausahaan atas aset Holding Investasi;
+      QUOTE
+        ART 3G -
+          PARA (1)
+            Modal Badan bersumber dari:
 
-      POINT g.
-        mengusulkan hapus buku dan/atau hapus tagih atas aset Holding Investasi kepada Badan;
+            POINT a.
+              penyertaan modal negara; dan/atau
 
-      POINT h.
-        mengusulkan kontrak manajemen kepada Badan untuk mendapatkan persetujuan; dan
+            POINT b.
+              sumber lain.
 
-      POINT i.
-        tindakan lain yang ditetapkan oleh kepala BP BUMN atau Badan atau diatur dalam anggaran dasar Holding Investasi. 17. Ketentuan Pasal 3AE diubah sehingga berbunyi sebagai berikut: Pasal 3AE (1) Untuk dapat diangkat sebagai Direksi Holding Investasi, seseorang harus memenuhi persyaratan:
+          PARA (2)
+            Penyertaan modal negara sebagaimana dimaksud pada ayat (1) huruf a dapat berasal dari:
 
-      POINT a.
-        warga negara Indonesia;
+            POINT a.
+              dana tunai;
 
-      POINT b.
-        mampu melakukan perbuatan hukum;
+            POINT b.
+              barang milik negara yang berasal dari APBN atau perolehan lain yang sah; dan/atau
 
-      POINT c.
-        sehat jasmani dan rohani;
+            POINT c.
+              saham milik negara.
 
-      POINT d.
-        berusia paling tinggi 60 (enam puluh) tahun pada saat pengangkatan pertama;
+          PARA (3)
+            Modal Badan ditetapkan paling sedikit sebesar Rp1.000.000.000.000.000,00 (seribu triliun rupiah).
 
-      POINT e.
-        bukan pengurus dan/atau anggota partai politik;
+          PARA (4)
+            Modal Badan sebagaimana dimaksud pada ayat (3) dapat dilakukan penambahan melalui penyertaan modal negara dan/atau sumber lain.
 
-      POINT f.
-        memiliki pengalaman dan/atau keahlian di bidang investasi, ekonomi, keuangan, perbankan, hukum, dan/atau manajemen perusahaan paling singkat 15 (lima belas) tahun;
+    POINT 10.
+      Ketentuan Pasal 3H diubah sehingga berbunyi sebagai berikut:
 
-      POINT g.
-        tidak pernah dipidana penjara karena melakukan tindak pidana;
+      QUOTE
+        ART 3H -
+          PARA (1)
+            Badan dapat melakukan investasi, baik secara langsung maupun tidak langsung, dan melakukan kerja sama dengan pihak ketiga.
 
-      POINT h.
-        tidak pernah dinyatakan pailit atau tidak pernah menjadi pengurus perusahaan yang menyebabkan perusahaan tersebut pailit; dan
+          PARA (2)
+            Keuntungan atau kerugian yang dialami Badan dalam melaksanakan investasi sebagaimana dimaksud pada ayat (1) merupakan keuntungan atau kerugian Badan sebelum dilakukannya pencadangan.
 
-      POINT i.
-        tidak dinyatakan sebagai orang perseorangan yang tercela di bidang investasi dan bidang lain berdasarkan ketentuan peraturan perundang-undangan. (2) Direksi Holding Investasi dilarang saling memiliki hubungan keluarga sampai dengan derajat kedua atau besan dengan:
+          PARA (3)
+            Dalam hal Badan mengalami keuntungan sebagaimana dimaksud pada ayat (2), sebagian keuntungan ditetapkan sebagai laba ke negara untuk disetorkan ke kas negara, setelah dilakukan pencadangan untuk menutup atau menanggung risiko kerugian dalam berinvestasi dan/atau melakukan akumulasi modal.
 
-      POINT a.
-        anggota Direksi Holding Investasi yang lain;
+          PARA (4)
+            Ketentuan lebih lanjut mengenai pencadangan untuk menutup atau menanggung risiko kerugian dalam berinvestasi dan/atau melakukan akumulasi modal sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
 
-      POINT b.
-        anggota Dewan Komisaris Holding Investasi;
+    POINT 11.
+      Ketentuan Pasal 3N diubah sehingga berbunyi sebagai berikut:
 
-      POINT c.
-        pegawai Holding Investasi;
+      QUOTE
+        ART 3N -
+          PARA (1)
+            Dewan pengawas terdiri atas:
 
-      POINT d.
-        dewan pengawas Badan; dan/atau
+            POINT a.
+              ketua merangkap anggota;
 
-      POINT e.
-        badan pelaksana Badan. (3) Ketentuan lebih lanjut mengenai persyaratan Direksi Holding Investasi sebagaimana dimaksud pada ayat (1) dan larangan Direksi Holding Investasi sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan BP BUMN. 18. Ketentuan Pasal 3AH diubah sehingga berbunyi sebagai berikut: Pasal 3AH (1) Dewan Komisaris Holding Investasi terdiri atas 1 (satu) komisaris utama dan paling sedikit 1 (satu) anggota Dewan Komisaris dan 1 (satu) anggota Dewan Komisaris independen. (2) Anggota Dewan Komisaris independen berasal dari unsur profesional. 19. Ketentuan Pasal 3AI diubah sehingga berbunyi sebagai berikut: Pasal 3AI (1) Untuk dapat diangkat menjadi anggota Dewan Komisaris independen Holding Investasi, calon anggota Dewan Komisaris independen Holding Investasi harus memenuhi persyaratan:
+            POINT b.
+              wakil ketua merangkap anggota;
 
-      POINT a.
-        warga negara Indonesia;
+            POINT c.
+              perwakilan dari kementerian yang menyelenggarakan sinkronisasi dan koordinasi serta pengendalian pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang investasi, dan BP BUMN sebagai anggota; dan
 
-      POINT b.
-        mampu melakukan perbuatan hukum;
+            POINT d.
+              pejabat negara atau pihak lain sebagai anggota.
 
-      POINT c.
-        sehat jasmani dan rohani;
+          PARA (2)
+            Ketua, wakil ketua, dan anggota dewan pengawas sebagaimana dimaksud pada ayat (1) diangkat dan diberhentikan oleh Presiden.
 
-      POINT d.
-        berusia paling tinggi 65 (enam puluh lima) tahun pada saat pengangkatan pertama;
+          PARA (3)
+            Ketua, wakil ketua, dan anggota dewan pengawas sebagaimana dimaksud pada ayat (1) diangkat untuk masa jabatan 5 (lima) tahun dan hanya dapat diangkat kembali untuk 1 (satu) kali masa jabatan berikutnya.
 
-      POINT e.
-        bukan pengurus dan/atau anggota partai politik;
+    POINT 12.
+      Ketentuan Pasal 3X diubah sehingga berbunyi sebagai berikut:
 
-      POINT f.
-        memiliki pengalaman dan/atau keahlian di bidanginvestasi, ekonomi, keuangan, perbankan, hukum, dan/atau manajemen perusahaan paling singkat 30 (tiga puluh) tahun;
+      QUOTE
+        ART 3X -
+          PARA (1)
+            Organ dan pegawai Badan tunduk pada peraturan perundang-undangan yang mengatur mengenai tata kelola pemerintahan dan bisnis yang baik.
 
-      POINT g.
-        tidak pernah dipidana penjara karena melakukan tindak pidana;
+          PARA (2)
+            Badan menetapkan sistem kepegawaian, sistem penggajian, penghargaan, program pensiun dan tunjangan hari tua, serta penghasilan lain bagi pegawai Badan.
 
-      POINT h.
-        tidak pernah dinyatakan pailit atau tidak pernah menjadi pengurus perusahaan yang menyebabkan perusahaan tersebut pailit;
+          PARA (3)
+            Badan tidak dapat dipailitkan, kecuali dapat dibuktikan dalam keadaan insolven.
 
-      POINT i.
-        tidak dinyatakan sebagai orang perseorangan yang tercela di bidang investasi dan bidang lainnya berdasarkan ketentuan peraturan perundang-undangan; dan
+    POINT 13.
+      Ketentuan Pasal 3Y diubah sehingga berbunyi sebagai berikut:
 
-      POINT j.
-        persyaratan lain berdasarkan ketentuan peraturan perundang-undangan mengenai perseroan terbatas dan mengenai BUMN. (2) Anggota Dewan Komisaris Holding Investasi dilarang saling memiliki hubungan keluarga sampai dengan derajat kedua atau besan dengan:
+      QUOTE
+        ART 3Y -
+          Kepala BP BUMN serta organ dan pegawai Badan, tidak dapat dimintai pertanggungjawaban hukum atas kerugian jika dapat membuktikan:
 
-      POINT a.
-        anggota Direksi Holding Investasi;
+          POINT a.
+            kerugian sebagaimana dimaksud dalam Pasal 3H ayat (2) bukan karena kesalahan atau kelalaiannya;
 
-      POINT b.
-        anggota Dewan Komisaris Holding Investasi yang lain;
+          POINT b.
+            telah melakukan pengurusan dengan iktikad baik dan kehati-hatian sesuai dengan maksud dan tujuan investasi dan tata kelola pemerintahan dan bisnis yang baik;
 
-      POINT c.
-        pegawai Holding Investasi;
+          POINT c.
+            tidak memiliki benturan kepentingan, baik langsung maupun tidak langsung atas tindakan pengelolaan investasi; dan
 
-      POINT d.
-        dewan pengawas Badan; dan/atau
+          POINT d.
+            tidak memperoleh keuntungan pribadi secara tidak sah.
 
-      POINT e.
-        badan pelaksana Badan. (3) Ketentuan lebih lanjut mengenai persyaratan Dewan Komisaris Holding Investasi sebagaimana dimaksud pada ayat (1) dan larangan Dewan Komisaris Holding Investasi sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan BP BUMN. 20. Ketentuan Pasal 3AK diubah sehingga berbunyi sebagai berikut: Pasal 3AK (1) Dalam menjalankan kewenangan Badan sebagaimana dimaksud dalam Pasal 3F ayat (2), Badan mendirikan Holding Operasional. (2) Holding Operasional mempunyai tugas untuk:
+    POINT 14.
+      Ketentuan Pasal 3AA diubah sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        melakukan pengelolaan operasional BUMN; dan
+      QUOTE
+        Pasal 3AA (1) Ketentuan lebih lanjut mengenai tata kelola Badan sebagaimana dimaksud dalam Pasal 3E sampai dengan Pasal 3Z diatur dengan Peraturan Pemerintah.
 
-      POINT b.
-        melaksanakan tugas lain yang ditetapkan oleh Badan. (3) Holding Operasional merupakan badan hukum berbentuk perseroan terbatas. (4) Seluruh saham Holding Operasional dimiliki oleh Badan. 21. Ketentuan Pasal 3AL diubah sehingga berbunyi sebagai berikut: Pasal 3AL Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3AK ayat (2), Holding Operasional berwenang melakukan tindakan sebagai berikut:
+        (2) Sepanjang telah diatur khusus dalam Undang-Undang ini, ketentuan peraturan perundang-undangan yang mengatur mengenai pengelolaan keuangan negara yang dipisahkan pada BUMN, perbendaharaan negara, penerimaan negara bukan pajak, dan perseroan terbatas, tidak berlaku terhadap Badan dengan tetap memperhatikan tata kelola pemerintahan dan bisnis yang baik.
 
-      POINT a.
-        menyusun dan mengusulkan rencana kerja dan anggaran perusahaan Holding Operasional;
+    POINT 15.
+      Ketentuan Pasal 3AB diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        menerbitkan surat utang dan/atau menerima pinjaman;
+      QUOTE
+        Pasal 3AB (1) Dalam menjalankan kewenangan Badan sebagaimana dimaksud dalam Pasal 3F ayat (2), Badan mendirikan Holding Investasi.
 
-      POINT c.
-        memberikan pinjaman dan/atau penjaminan kepada BUMN atau Anak Usaha BUMN;
+        (2) Holding Investasi mempunyai tugas untuk:
 
-      POINT d.
-        melakukan pengelolaan dan penatausahaan atas aset Holding Operasional, BUMN, dan Anak Usaha BUMN;
+        a. melakukan pengelolaan investasi;
 
-      POINT e.
-        mengusulkan hapus buku dan/atau hapus tagih atas aset Holding Operasional, dan/atau BUMN kepada Badan;
+        b. melakukan pemberdayaan aset dalam rangka peningkatan nilai investasi; dan
 
-      POINT f.
-        mengusulkan kontrak manajemen Holding Operasional kepada Badan untuk mendapatkan persetujuan; dan
+        c. melaksanakan tugas lain yang ditetapkan oleh Badan.
 
-      POINT g.
-        tindakan lain yang ditetapkan oleh kepala BP BUMN atau Badan atau diatur dalam anggaran dasar Holding Operasional. 22. Pasal 3AM dihapus. 23. Ketentuan Pasal 4A diubah sehingga berbunyi sebagai berikut: Pasal 4A (1) Setiap penyertaan modal negara dalam rangka pendirian Badan dan BUMN yang dananya berasal dari APBN sebagaimana dimaksud dalam Pasal 4 ayat (3) ditetapkan dengan Peraturan Pemerintah. (2) Setiap perubahan penyertaan modal negara yang dananya berasal dari APBN sebagaimana dimaksud dalam Pasal 4 ayat (3), berupa penambahan atau pengurangan modal, termasuk perubahan struktur kepemilikan negara atas saham Persero ditetapkan dengan Peraturan Pemerintah. (3) Kepala BP BUMN mengajukan penyertaan modal negara dalam rangka:
+        (3) Holding Investasi merupakan badan hukum berbentuk perseroan terbatas.
 
-      POINT a.
-        pendirian Badan dan BUMN sebagaimana dimaksud pada ayat (1);
+        (4) Seluruh saham Holding Investasi dimiliki oleh Badan.
 
-      POINT b.
-        perubahan penyertaan modal negara kepada Badan sebagaimana dimaksud pada ayat (2);
+    POINT 16.
+      Ketentuan Pasal 3AC diubah sehingga berbunyi sebagai berikut:
 
-      POINT c.
-        penambahan penyertaan modal negara kepada Badan; dan/atau
+      QUOTE
+        Pasal 3AC Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3AB ayat (2), Holding Investasi berwenang melakukan tindakan sebagai berikut:
 
-      POINT d.
-        penugasan Pemerintah Pusat, kepada alat kelengkapan DPR RI yang membidangi BUMN untuk mendapat persetujuan. (4) Penyertaan modal negara dalam rangka pendirian BUMN sebagaimana dimaksud pada ayat (1) dan perubahan penyertaan modal negara kepada BUMN sebagaimana dimaksud pada ayat (2) dilaksanakan oleh kepala BP BUMN. (5) Modal negara pada BUMN yang berasal dari penyertaan modal baik dalam rangka pendirian BUMN maupun perubahan, merupakan kekayaan BUMN yang menjadi milik dan tanggung jawab BUMN. (6) Ketentuan lebih lanjut mengenai tata cara penyertaan modal negara dalam rangka pendirian BUMN sebagaimana dimaksud pada ayat (1) dan perubahan penyertaan modal negara sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah. 24. Ketentuan Pasal 4B diubah sehingga berbunyi sebagai berikut: Pasal 4B Keuntungan sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf a atau kerugian yang dialami oleh BUMN merupakan keuntungan atau kerugian pada BUMN. 25. Ketentuan Pasal 4C diubah sehingga berbunyi sebagai berikut: Pasal 4C (1) Negara Republik Indonesia memiliki saham seri A Dwiwarna dengan hak istimewa pada BUMN. (2) Kepemilikan saham seri A Dwiwarna dengan hak istimewa yang dimiliki Negara Republik Indonesia sebagaimana dimaksud pada ayat (1) melalui BP BUMN dan dividennya dapat dikelola secara langsung oleh BP BUMN setelah mendapatkan persetujuan dari Presiden. (3) Saham seri A Dwiwarna dengan hak istimewa sebagaimana dimaksud pada ayat (1) memiliki hak-hak istimewa paling sedikit sebagai berikut:
+        a. menyusun dan mengusulkan rencana kerja dan anggaran perusahaan Holding Investasi;
 
-      POINT a.
-        hak untuk menyetujui dalam RUPS;
+        b. melakukan pengelolaan dividen BUMN;
 
-      POINT b.
-        hak untuk mengusulkan agenda RUPS;
+        c. melakukan pemberdayaan aset;
 
-      POINT c.
-        hak untuk meminta dan mengakses data dan dokumen perusahaan sesuai dengan ketentuan peraturan perundang-undangan;
+        d. menerbitkan surat utang dan/atau menerima pinjaman;
 
-      POINT d.
-        hak untuk mengangkat dan memberhentikan Direksi dan Dewan Komisaris atas persetujuan Presiden; dan
+        e. memberikan pinjaman dan/atau penjaminan kepada Holding Operasional, BUMN, atau Anak Usaha BUMN;
 
-      POINT e.
-        hak lain yang ditetapkan dalam anggaran dasar. (4) Ketentuan lebih lanjut mengenai hak istimewa sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah. 26. Pasal 9G dihapus. 27. Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut: Pasal 10 (1) Pendirian dan penyelenggaraan Persero dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai perseroan terbatas, kecuali ditentukan lain dalam Undang-Undang ini. (2) Pendirian Persero diusulkan oleh kepala BP BUMN kepada Presiden disertai dengan kajian pendirian Persero. 28. Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut: Pasal 14 (1) Kepala BP BUMN menghadiri RUPS selaku pemegang saham negara pada Persero. (2) Kepala BP BUMN bertindak selaku RUPS dalam hal seluruh saham Persero dimiliki oleh negara atau bertindak selaku pemegang saham pada Persero dalam hal tidak seluruh sahamnya dimiliki oleh negara. 29. Ketentuan Pasal 15A diubah sehingga berbunyi sebagai berikut: Pasal 15A (1) Untuk dapat diangkat menjadi anggota Direksi Persero, calon anggota Direksi Persero harus memenuhi persyaratan:
+        f. melakukan pengelolaan dan penatausahaan atas aset Holding Investasi;
 
-      POINT a.
-        warga negara Indonesia;
+        g. mengusulkan hapus buku dan/atau hapus tagih atas aset Holding Investasi kepada Badan;
 
-      POINT b.
-        sehat jasmani dan rohani;
+        h. mengusulkan kontrak manajemen kepada Badan untuk mendapatkan persetujuan; dan
 
-      POINT c.
-        tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Persero dan Dewan Komisaris;
+        i. tindakan lain yang ditetapkan oleh kepala BP BUMN atau Badan atau diatur dalam anggaran dasar Holding Investasi.
 
-      POINT d.
-        memiliki keahlian dan pengalaman dalam mengelola Persero atau perseroan paling singkat 5 (lima) tahun;
+    POINT 17.
+      Ketentuan Pasal 3AE diubah sehingga berbunyi sebagai berikut:
 
-      POINT e.
-        memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Persero;
+      QUOTE
+        Pasal 3AE (1) Untuk dapat diangkat sebagai Direksi Holding Investasi, seseorang harus memenuhi persyaratan:
 
-      POINT f.
-        dapat melaksanakan tugas secara penuh waktu; dan
+        a. warga negara Indonesia;
 
-      POINT g.
-        persyaratan lain berdasarkan ketentuan peraturan perundang-undangan mengenai perseroan terbatas. (2) Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Direksi Persero adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+        b. mampu melakukan perbuatan hukum;
 
-      POINT a.
-        dinyatakan pailit;
+        c. sehat jasmani dan rohani;
 
-      POINT b.
-        menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum_ tetap dinyatakan sebagai penyebab suatu Persero atau Perum dinyatakan pailit; atau
+        d. berusia paling tinggi 60 (enam puluh) tahun pada saat pengangkatan pertama;
 
-      POINT c.
-        dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun. (3) Persyaratan sebagaimana dimaksud pada ayat (1) huruf a dapat ditentukan lain oleh BP BUMN. 30. Penjelasan Pasal 15B diubah sebagaimana tercantum dalam penjelasan. 31. Ketentuan Pasal 15C diubah sehingga berbunyi sebagai berikut: Pasal 15C (1) Anggota Direksi Persero wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Direksi Persero. (2) Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Direksi Persero kepada kepala BP BUMN, kepala badan pelaksana, dan/atau RUPS. 32. Ketentuan Pasal 15G diubah sehingga berbunyi sebagai berikut: Pasal 15G (1) Direksi Persero wajib menyiapkan rencana kerja jangka panjang yang merupakan rencana strategis yang memuat sasaran dan tujuan Persero yang hendak dicapai dalam jangka waktu 5 (lima) tahun. (2) Rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) yang telah ditandatangani bersama dengan Dewan Komisaris disampaikan kepada RUPS untuk mendapatkan persetujuan. (3) Direksi Persero wajib menyusun rencana kerja tahunan sebelum dimulainya tahun buku yang akan datang. (4) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) memuat juga anggaran tahunan Persero untuk tahun buku yang akan datang. (5) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) disampaikan kepada RUPS untuk mendapatkan persetujuan. (6) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) harus ditelaah terlebih dahulu oleh Dewan Komisaris sebelum disampaikan kepada RUPS.
+        e. bukan pengurus dan/atau anggota partai politik;
 
-    PARA (7)
-      Dalam hal rencana kerja tahunan yang disampaikan belum mendapatkan persetujuan dari RUPS, rencana kerja tahunan tahun yang lampau diberlakukan.
+        f. memiliki pengalaman dan/atau keahlian di bidang investasi, ekonomi, keuangan, perbankan, hukum, dan/atau manajemen perusahaan paling singkat 15 (lima belas) tahun;
 
-    PARA (8)
-      Ketentuan lebih lanjut mengenai rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) dan rencana kerja tahunan sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN. 33. Ketentuan Pasal 15I diubah sehingga berbunyi sebagai berikut: Pasal 151 Ketentuan lebih lanjut mengenai rencana kerja sebagaimana dimaksud dalam Pasal 15G dan laporan tahunan Persero sebagaimana dimaksud dalam Pasal 15H diatur dalam Peraturan BP BUMN. 34. Ketentuan Pasal 27 diubah sehingga berbunyi sebagai berikut: Pasal 27 (1) Pengangkatan dan pemberhentian Dewan Komisaris dilakukan oleh RUPS. (2) Dalam hal kepala BP BUMN bertindak selaku RUPS, pengangkatan dan pemberhentian Dewan Komisaris ditetapkan oleh kepala BP BUMN. 35. Penjelasan Pasal 27B diubah sebagaimana tercantum dalam penjelasan. 36. Ketentuan Pasal 27C diubah sehingga berbunyi sebagai berikut: Pasal 27C (1) Dewan Komisaris wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai Dewan Komisaris. (2) Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Dewan Komisaris kepada kepala BP BUMN, kepala badan pelaksana, dan/atau RUPS. 37. Ketentuan Pasal 35 diubah sehingga berbunyi sebagai berikut: Pasal 35 (1) Pendirian Perum harus memenuhi kriteria antara lain:
+        g. tidak pernah dipidana penjara karena melakukan tindak pidana;
 
-      POINT a.
-        bidang usaha atau kegiatannya berkaitan dengan kepentingan orang banyak;
+        h. tidak pernah dinyatakan pailit atau tidak pernah menjadi pengurus perusahaan yang menyebabkan perusahaan tersebut pailit; dan
 
-      POINT b.
-        didirikan tidak semata-mata untuk memperoleh keuntungan; dan
+        i. tidak dinyatakan sebagai orang perseorangan yang tercela di bidang investasi dan bidang lain berdasarkan ketentuan peraturan perundang-undangan.
 
-      POINT c.
-        berdasarkan pengkajian memenuhi persyaratan ekonomis yang diperlukan bagi berdirinya suatu badan usaha. (2) Kekuasaan Presiden sebagaimana dimaksud dalam Pasal 3A, dikuasakan kepada kepala BP BUMN selaku pemilik modal pada Perum. (3) Pendirian Perum diusulkan oleh kepala BP BUMN kepada Presiden disertai dengan kajian pendirian Perum. (4) Pendirian Perum sebagaimana dimaksud pada ayat (1) dan ayat (2) memperoleh status badan hukum terhitung sejak diundangkannya Peraturan Pemerintah tentang pendiriannya. (5) Peraturan Pemerintah tentang pendirian Perum sebagaimana dimaksud pada ayat (3) memuat antara lain:
+        (2) Direksi Holding Investasi dilarang saling memiliki hubungan keluarga sampai dengan derajat kedua atau besan dengan:
 
-      POINT a.
-        penetapan pendirian Perum;
+        a. anggota Direksi Holding Investasi yang lain;
 
-      POINT b.
-        anggaran dasar; dan
+        b. anggota Dewan Komisaris Holding Investasi;
 
-      POINT c.
-        kepala BP BUMN sebagai pemilik modal. 38. Ketentuan Pasal 37 diubah sehingga berbunyi sebagai berikut: Pasal 37 Organ Perum terdiri atas:
+        c. pegawai Holding Investasi;
 
-      POINT a.
-        kepala BP BUMN;
+        d. dewan pengawas Badan; dan/atau
 
-      POINT b.
-        Direksi Perum; dan
+        e. badan pelaksana Badan.
 
-      POINT c.
-        Dewan Pengawas. 39. Ketentuan Pasal 38 diubah sehingga berbunyi sebagai berikut: Pasal 38 (1) Kepala BP BUMN memberikan persetujuan atas kebijakan pengembangan usaha Perum yang diusulkan oleh Direksi Perum. (2) Kebijakan pengembangan usaha Perum sebagaimana dimaksud pada ayat (1) diusulkan oleh Direksi Perum kepada kepala BP BUMN setelah mendapat persetujuan dari Dewan Pengawas. (3) Kebijakan sebagaimana dimaksud pada ayat (1) ditetapkan sesuai dengan tujuan Perum yang bersangkutan. 40. Ketentuan Pasal 39 diubah sehingga berbunyi sebagai berikut: Pasal 39 Kepala BP BUMN tidak bertanggung jawab atas segala akibat perbuatan hukum yang dibuat Perum dan tidak bertanggung jawab atas kerugian Perum melebihi nilai kekayaan negara dalam Perum, kecuali apabila kepala BP BUMN:
+        (3) Ketentuan lebih lanjut mengenai persyaratan Direksi Holding Investasi sebagaimana dimaksud pada ayat (1) dan larangan Direksi Holding Investasi sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan BP BUMN.
 
-      POINT a.
-        baik langsung maupun tidak langsung dengan iktikad buruk memanfaatkan Perum semata-mata untuk kepentingan pribadi;
+    POINT 18.
+      Ketentuan Pasal 3AH diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        terlibat dalam perbuatan melawan hukum yang dilakukan oleh Perum; atau
+      QUOTE
+        Pasal 3AH (1) Dewan Komisaris Holding Investasi terdiri atas 1 (satu) komisaris utama dan paling sedikit 1 (satu) anggota Dewan Komisaris dan 1 (satu) anggota Dewan Komisaris independen.
 
-      POINT c.
-        baik langsung maupun tidak langsung secara melawan hukum menggunakan kekayaan Perum. 41. Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut: Pasal 40 Ketentuan mengenai tata cara pemindahtanganan, pembebanan atas aktiva tetap Perum, serta penerimaan pinjaman jangka menengah/panjang dan pemberian pinjaman dalam bentuk dan cara apa pun, serta tidak menagih lagi dan menghapuskan dari pembukuan piutang dan persediaan barang oleh Perum diatur dengan Peraturan BP BUMN. 42. Ketentuan Pasal 43 diubah sehingga berbunyi sebagai berikut: Pasal 43 Penggunaan laba bersih Perum termasuk penentuan jumlah penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 42 ditetapkan oleh kepala BP BUMN. 43. Ketentuan Pasal 43A diubah sehingga berbunyi sebagai berikut: Pasal 43A (1) Direksi Perum terdiri atas 1 (satu) orang anggota Direksi Perum atau lebih. (2) Dalam hal Direksi Perum terdiri atas 2 (dua) anggota Direksi Perum atau lebih, pembagian tugas dan wewenang pengurusan di antara anggota Direksi Perum ditetapkan oleh kepala BP BUMN. 44. Ketentuan Pasal 43B diubah sehingga berbunyi sebagai berikut: Pasal 43B Pengangkatan dan pemberhentian anggota Direksi Perum ditetapkan oleh kepala BP BUMN. 45. Ketentuan Pasal 43C diubah sehingga berbunyi sebagai berikut: Pasal 43C (1) Untuk dapat diangkat menjadi anggota Direksi Perum harus memenuhi persyaratan:
+        (2) Anggota Dewan Komisaris independen berasal dari unsur profesional.
 
-      POINT a.
-        warga negara Indonesia;
+    POINT 19.
+      Ketentuan Pasal 3AI diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        sehat jasmani dan rohani;
+      QUOTE
+        Pasal 3AI (1) Untuk dapat diangkat menjadi anggota Dewan Komisaris independen Holding Investasi, calon anggota Dewan Komisaris independen Holding Investasi harus memenuhi persyaratan:
 
-      POINT c.
-        tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Perum dan Dewan Pengawas;
+        a. warga negara Indonesia;
 
-      POINT d.
-        memiliki keahlian dan pengalaman dalam mengelola perusahaan paling singkat 5 (lima) tahun;
+        b. mampu melakukan perbuatan hukum;
 
-      POINT e.
-        memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Perum;
+        c. sehat jasmani dan rohani;
 
-      POINT f.
-        dapat melaksanakan tugas secara penuh waktu; dan 8. persyaratan lain berdasarkan ketentuan peraturan perundang-undangan. (2) Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Direksi Perum adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+        d. berusia paling tinggi 65 (enam puluh lima) tahun pada saat pengangkatan pertama;
 
-      POINT a.
-        dinyatakan pailit;
+        e. bukan pengurus dan/atau anggota partai politik;
 
-      POINT b.
-        menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum tetap dinyatakan sebagai penyebab suatu Perseroan atau Perum dinyatakan pailit; atau
+        f. memiliki pengalaman dan/atau keahlian di bidanginvestasi, ekonomi, keuangan, perbankan, hukum, dan/atau manajemen perusahaan paling singkat 30 (tiga puluh) tahun;
 
-      POINT c.
-        dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun. (3) Ketentuan lebih lanjut mengenai persyaratan Direksi Perum sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN. 46. Penjelasan Pasal 43D diubah sebagaimana tercantum dalam penjelasan. 47. Ketentuan Pasal 43E diubah sehingga berbunyi sebagai berikut: Pasal 43E (1) Anggota Direksi Perum wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Direksi Perum. (2) Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Direksi Perum kepada kepala BP BUMN. 48. Ketentuan Pasal 43F diubah sehingga berbunyi sebagai berikut: Pasal 43F Masa jabatan anggota Direksi Perum ditetapkan oleh kepala BP BUMN. 49. Ketentuan Pasal 43G diubah sehingga berbunyi sebagai berikut: Pasal 43G (1) Jabatan Direksi Perum berhenti apabila:
+        g. tidak pernah dipidana penjara karena melakukan tindak pidana;
 
-      POINT a.
-        meninggal dunia atau berhalangan tetap;
+        h. tidak pernah dinyatakan pailit atau tidak pernah menjadi pengurus perusahaan yang menyebabkan perusahaan tersebut pailit;
 
-      POINT b.
-        masa jabatannya berakhir; atau
+        i. tidak dinyatakan sebagai orang perseorangan yang tercela di bidang investasi dan bidang lainnya berdasarkan ketentuan peraturan perundang-undangan; dan
 
-      POINT c.
-        diberhentikan sebelum masa jabatannya berakhir karena tidak lagi memenuhi persyaratan sebagai Direksi Perum sebagaimana dimaksud dalam Pasal 43C atau diberhentikan oleh kepala BP BUMN. (2) Dalam hal anggota Direksi Perum diberhentikan sebelum jabatannya berakhir sebagaimana dimaksud pada ayat (1) huruf c, kepala BP BUMN wajib memberi kesempatan pada Direksi Perum yang bersangkutan untuk membela diri. 50. Ketentuan Pasal 43I diubah sehingga berbunyi sebagai berikut: Pasal 431 (1) Direksi Perum wajib menyiapkan rencana kerja jangka panjang yang merupakan rencana strategis yang memuat sasaran dan tujuan Perum yang hendak dicapai dalam jangka waktu 5 (lima) tahun. (2) Rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) yang telah ditandatangani bersama Dewan Pengawas disampaikan kepada kepala BP BUMN untuk mendapatkan persetujuan. (3) Direksi Perum wajib menyusun rencana kerja tahunan sebelum dimulainya tahun buku yang akan datang. (4) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) memuat juga anggaran tahunan Perum untuk tahun buku yang akan datang. (5) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) disampaikan kepada kepala BP BUMN untuk mendapatkan persetujuan. (6) Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) harus ditelaah terlebih dahulu oleh Dewan Pengawas sebelum disampaikan kepada kepala BP BUMN. (7) Dalam hal rencana kerja tahunan yang disampaikan belum mendapatkan persetujuan dari kepala BP BUMN, rencana kerja tahunan tahun yang lampau diberlakukan. (8) Ketentuan lebih lanjut mengenai rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) dan rencana kerja tahunan sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN. 51. Ketentuan Pasal 43J diubah sehingga berbunyi sebagai berikut: Pasal 43J (1) Direksi Perum wajib menyampaikan laporan tahunan kepada kepala BP BUMN dalam jangka waktu paling lama 6 (enam) bulan setelah tahun buku Perum berakhir untuk memperoleh persetujuan. (2) Laporan tahunan sebagaimana dimaksud pada ayat (1) paling sedikit memuat:
+        j. persyaratan lain berdasarkan ketentuan peraturan perundang-undangan mengenai perseroan terbatas dan mengenai BUMN.
 
-      POINT a.
-        laporan keuangan baik konsolidasi maupun nonkonsolidasi yang paling sedikit terdiri atas neraca akhir tahun buku yang baru lampau dalam perbandingan dengan tahun buku sebelumnya, laporan laba rugi dari tahun buku yang bersangkutan, laporan arus kas, dan laporan perubahan ekuitas, serta catatan atas laporan keuangan tersebut;
+        (2) Anggota Dewan Komisaris Holding Investasi dilarang saling memiliki hubungan keluarga sampai dengan derajat kedua atau besan dengan:
 
-      POINT b.
-        laporan mengenai kegiatan Perum;
+        a. anggota Direksi Holding Investasi;
 
-      POINT c.
-        laporan pelaksanaan tanggung jawab sosial dan lingkungan;
+        b. anggota Dewan Komisaris Holding Investasi yang lain;
 
-      POINT d.
-        rincian masalah yang timbul selama tahun buku yang mempengaruhi kegiatan usaha Perum;
+        c. pegawai Holding Investasi;
 
-      POINT e.
-        laporan mengenai tugas pengawasan yang telah dilaksanakan oleh Dewan Pengawas selama tahun buku yang baru lampau;
+        d. dewan pengawas Badan; dan/atau
 
-      POINT f.
-        nama anggota Direksi Perum dan anggota Dewan Pengawas; dan
+        e. badan pelaksana Badan.
 
-      POINT g.
-        gaji dan tunjangan bagi anggota Direksi Perum dan gaji atau honorarium dan tunjangan bagi anggota Dewan Pengawas untuk tahun yang baru lampau. (3) Laporan tahunan sebagaimana dimaksud pada ayat (1) ditandatangani oleh semua anggota Direksi Perum dan semua anggota Dewan Pengawas yang menjabat pada tahun buku yang bersangkutan. (4) Dalam hal terdapat anggota Direksi Perum atau anggota Dewan Pengawas tidak menandatangani laporan tahunan sebagaimana dimaksud pada ayat (3), harus disebutkan alasan secara tertulis atau alasan tersebut dinyatakan oleh Direksi Perum dan Dewan Pengawas dalam surat tersendiri yang dilekatkan dalam laporan tahunan. (5) Dalam hal terdapat anggota Direksi Perum atau anggota Dewan Pengawas yang tidak menandatangani laporan tahunan sebagaimana dimaksud pada ayat (3) dan tidak memberi alasan secara tertulis, yang bersangkutan dianggap telah menyetujui isi laporan tahunan. 52. Ketentuan Pasal 43K diubah sehingga berbunyi sebagai berikut: Pasal 43K Ketentuan lebih lanjut mengenai rencana kerja sebagaimana dimaksud dalam Pasal 43I dan laporan tahunan Perum sebagaimana dimaksud dalam Pasal 43J diatur dalam Peraturan BP BUMN. 53. Ketentuan Pasal 43M diubah sehingga berbunyi sebagai berikut: Pasal 43M (1) Direksi Perum hanya dapat mengajukan permohonan ke pengadilan negeri agar Perum dinyatakan pailit berdasarkan persetujuan kepala BP BUMN. (2) Dalam hal kepailitan terjadi karena kesalahan atau kelalaian Direksi Perum dan kekayaan Perum tidak cukup untuk menutup kerugian akibat kepailitan tersebut, setiap anggota Direksi Perum secara tanggung renteng bertanggung jawab atas kerugian tersebut. (3) Anggota Direksi Perum yang dapat membuktikan bahwa kepailitan bukan karena kesalahan atau kelalaiannya tidak bertanggung jawab secara tanggung renteng atas kerugian tersebut. (4) Dalam hal kesalahan atau kelalaian Direksi Perum sebagaimana dimaksud pada ayat (2) menimbulkan kerugian bagi Perum, kepala BP BUMN mewakili Perum melakukan tuntutan atau gugatan terhadap Direksi Perum melalui pengadilan. 54. Ketentuan Pasal 56 diubah sehingga berbunyi sebagai berikut: Pasal 56 Pengangkatan dan pemberhentian Dewan Pengawas dilakukan oleh kepala BP BUMN. 55. Ketentuan Pasal 56A diubah sehingga berbunyi sebagai berikut: Pasal 56A (1) Untuk dapat diangkat menjadi Dewan Pengawas harus memenuhi persyaratan:
+        (3) Ketentuan lebih lanjut mengenai persyaratan Dewan Komisaris Holding Investasi sebagaimana dimaksud pada ayat (1) dan larangan Dewan Komisaris Holding Investasi sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan BP BUMN.
 
-      POINT a.
-        warga negara Indonesia;
+    POINT 20.
+      Ketentuan Pasal 3AK diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        sehat jasmani dan rohani;
+      QUOTE
+        Pasal 3AK (1) Dalam menjalankan kewenangan Badan sebagaimana dimaksud dalam Pasal 3F ayat (2), Badan mendirikan Holding Operasional.
 
-      POINT c.
-        tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Perum dan Dewan Pengawas;
+        (2) Holding Operasional mempunyai tugas untuk:
 
-      POINT d.
-        memiliki pengetahuan yang memadai pada salah satu kegiatan bidang usaha Perum tersebut;
+        a. melakukan pengelolaan operasional BUMN; dan
 
-      POINT e.
-        memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Perum; dan
+        b. melaksanakan tugas lain yang ditetapkan oleh Badan.
 
-      POINT f.
-        persyaratan lain berdasarkan ketentuan peraturan perundang-undangan. (2) Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Dewan Pengawas adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+        (3) Holding Operasional merupakan badan hukum berbentuk perseroan terbatas.
 
-      POINT a.
-        dinyatakan pailit;
+        (4) Seluruh saham Holding Operasional dimiliki oleh Badan.
 
-      POINT b.
-        menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum tetap dinyatakan sebagai penyebab suatu Perseroan atau Perum dinyatakan pailit; atau
+    POINT 21.
+      Ketentuan Pasal 3AL diubah sehingga berbunyi sebagai berikut:
 
-      POINT c.
-        dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun. (3) Ketentuan lebih lanjut mengenai persyaratan Dewan Pengawas sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN. 56. Penjelasan Pasal 56B diubah sebagaimana tercantum dalam penjelasan. 57. Ketentuan Pasal 56C diubah sehingga berbunyi sebagai berikut: Pasal 56C (1) Anggota Dewan Pengawas wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Dewan Pengawas. (2) Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Dewan Pengawas kepada kepala BP BUMN. 58. Ketentuan Pasal 56D diubah sehingga berbunyi sebagai berikut: Pasal 56D Masa jabatan anggota Dewan Pengawas ditetapkan oleh kepala BP BUMN. 59. Ketentuan Pasal 56E diubah sehingga berbunyi sebagai berikut: Pasal 56E (1) Jabatan anggota Dewan Pengawas berhenti apabila:
+      QUOTE
+        Pasal 3AL Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3AK ayat (2), Holding Operasional berwenang melakukan tindakan sebagai berikut:
 
-      POINT a.
-        meninggal dunia atau berhalangan tetap;
+        a. menyusun dan mengusulkan rencana kerja dan anggaran perusahaan Holding Operasional;
 
-      POINT b.
-        masa jabatannya berakhir; atau
+        b. menerbitkan surat utang dan/atau menerima pinjaman;
 
-      POINT c.
-        diberhentikan sebelum masa jabatannya berakhir karena tidak lagi memenuhi persyaratan sebagai Dewan Pengawas sebagaimana dimaksud dalam Pasal 56A atau diberhentikan oleh kepala BP BUMN. (2) Dalam hal anggota Dewan Pengawas diberhentikan sebelum jabatannya berakhir sebagaimana dimaksud pada ayat (1) huruf c, kepala BP BUMN wajib memberi kesempatan pada Dewan Pengawas yang bersangkutan untuk membela diri. 60. Ketentuan Pasal 56H diubah sehingga berbunyi sebagai berikut: Pasal 56H Dewan Pengawas wajib:
+        c. memberikan pinjaman dan/atau penjaminan kepada BUMN atau Anak Usaha BUMN;
 
-      POINT a.
-        membuat risalah rapat Dewan Pengawas dan menyimpan salinannya;
+        d. melakukan pengelolaan dan penatausahaan atas aset Holding Operasional, BUMN, dan Anak Usaha BUMN;
 
-      POINT b.
-        melaporkan kepada Perum mengenai kepemilikan sahamnya dan/atau keluarganya pada perseroan; dan
+        e. mengusulkan hapus buku dan/atau hapus tagih atas aset Holding Operasional, dan/atau BUMN kepada Badan;
 
-      POINT c.
-        memberikan laporan tentang tugas pengawasan yang telah dilakukan selama tahun buku yang baru lampau kepada kepala BP BUMN. 61. Ketentuan Pasal 62A diubah sehingga berbunyi sebagai berikut: Pasal 62A (1) Aset BUMN wajib dikelola oleh BUMN dengan prinsip tata kelola perusahaan yang baik. (2) Pengurusan Aset BUMN sebagaimana dimaksud pada ayat (1) dilakukan oleh Direksi berdasarkan mekanisme yang diatur oleh Direksi dengan memperhatikan pembatasan kewenangan Direksi yang diatur dalam ketentuan peraturan perundang-undangan, anggaran dasar, dan/atau keputusan RUPS/kepala BP BUMN. (3) Aset BUMN sebagaimana dimaksud pada ayat (1) dapat dipindahtangankan, dijaminkan, dan/atau dikerjasamakan dengan pihak ketiga. (4) Aset BUMN yang dapat dipindahtangankan dengan pihak ketiga sebagaimana dimaksud pada ayat (3) tidak termasuk Aset BUMN yang berada pada cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak serta Aset BUMN yang berupa bumi, air, dan kekayaan alam yang terkandung di dalamnya. 62. Ketentuan Pasal 62B diubah sehingga berbunyi sebagai berikut: Pasal 62B (1) Kepala BP BUMN mengusulkan pendirian BUMN pengelola aset kepada Presiden disertai dengan kajian pendirian BUMN. (2) BUMN pengelola aset sebagaimana dimaksud pada ayat (1) memiliki kewenangan:
+        f. mengusulkan kontrak manajemen Holding Operasional kepada Badan untuk mendapatkan persetujuan; dan
 
-      POINT a.
-        pengelolaan Aset BUMN;
+        g. tindakan lain yang ditetapkan oleh kepala BP BUMN atau Badan atau diatur dalam anggaran dasar Holding Operasional.
 
-      POINT b.
-        Restrukturisasi baik bidang keuangan maupun bisnis dan/atau revitalisasi BUMN;
+    POINT 22.
+      Pasal 3AM dihapus.
 
-      POINT c.
-        pengelolaan aset bermasalah pada BUMN;
+    POINT 23.
+      Ketentuan Pasal 4A diubah sehingga berbunyi sebagai berikut:
 
-      POINT d.
-        pengelolaan aset produktif milik negara; dan
+      QUOTE
+        ART 4A -
+          PARA (1)
+            Setiap penyertaan modal negara dalam rangka pendirian Badan dan BUMN yang dananya berasal dari APBN sebagaimana dimaksud dalam Pasal 4 ayat (3) ditetapkan dengan Peraturan Pemerintah.
 
-      POINT e.
-        pengelolaan aset yang berasal dari pihak lain. (3) Pemerintah Pusat dapat memberikan dukungan kepada BUMN pengelola aset sebagaimana dimaksud pada ayat (1) dalam bentuk penambahan modal baik tunai maupun nontunai, pembelian surat berharga BUMN pengelola aset maupun surat berharga yang dikelola oleh BUMN pengelola aset, dan/atau pemberian penjaminan. (4) Ketentuan lebih lanjut mengenai BUMN pengelola aset sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan BP BUMN. 63. Ketentuan Pasal 62C diubah sehingga berbunyi sebagai berikut: Pasal 62C Ketentuan lebih lanjut mengenai pengelolaan Aset BUMN sebagaimana dimaksud dalam Pasal 62A dan BUMN pengelola aset sebagaimana dimaksud dalam Pasal 62B diatur dalam Peraturan BP BUMN. 64. Ketentuan Pasal 62E diubah sehingga berbunyi sebagai berikut: Pasal 62E BUMN dapat melakukan hapus tagih piutang yang telah dihapus buku dengan persetujuan kepala BP BUMN untuk Perum dan Badan untuk Persero. 65. Ketentuan Pasal 62F diubah sehingga berbunyi sebagai berikut: Pasal 62F (1) BUMN melaporkan pelaksanaan hapus buku dan hapus tagih kepada kepala BP BUMN dan Badan. (2) Laporan pelaksanaan sebagaimana dimaksud pada ayat (1) disampaikan dalam laporan tahunan BUMN dan/atau sewaktu-waktu apabila diperlukan. 66. Ketentuan Pasal 62H diubah sehingga berbunyi sebagai berikut: Pasal 62H Ketentuan lebih lanjut mengenai tata cara hapus buku atas Aset BUMN sebagaimana dimaksud dalam Pasal 62D dan hapus tagih sebagaimana dimaksud dalam Pasal 62E, serta tata cara pelaporan sebagaimana dimaksud dalam Pasal 62F ditetapkan dalam Peraturan BP BUMN. 67. Ketentuan Pasal 62I diubah sehingga berbunyi sebagai berikut: Pasal 621 (1) Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN diusulkan oleh kepala BP BUMN kepada Presiden. (2) Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN ditetapkan dengan Peraturan Pemerintah. 68. Ketentuan Pasal 62J diubah sehingga berbunyi sebagai berikut: Pasal 62J (1) Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN dilaksanakan oleh kepala BP BUMN setelah ditetapkan Peraturan Pemerintah mengenai Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN. (2) Rencana dan pelaksanaan Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan_ BUMN sebagaimana dimaksud pada ayat (1) dilaporkan kepada alat kelengkapan DPR RI yang membidangi BUMN. (3) Terhitung sejak berlakunya Penggabungan atau Peleburan BUMN sebagaimana dimaksud pada ayat (1), segala kekayaan, hak, dan kewajiban BUMN yang menggabungkan diri atau meleburkan diri beralih karena hukum kepada BUMN yang menerima Penggabungan atau BUMN hasil Peleburan. 69. Ketentuan Pasal 620 diubah sehingga berbunyi sebagai berikut: Pasal 620 Ketentuan lebih lanjut mengenai pembentukan Anak Usaha BUMN sebagaimana dimaksud dalam Pasal 62M dan Pasal 62N diatur dalam Peraturan BP BUMN. 70. Ketentuan Pasal 70 diubah sehingga berbunyi sebagai berikut: Pasal 70 (1) Dewan Komisaris atau Dewan Pengawas wajib membentuk komite audit yang bekerja secara kolektif dan berfungsi membantu Dewan Komisaris atau Dewan Pengawas dalam melaksanakan tugasnya. (2) Komite audit sebagaimana dimaksud pada ayat (1) dipimpin oleh seorang ketua yang bertanggung jawab kepada Dewan Komisaris atau Dewan Pengawas. (3) Selain komite audit sebagaimana dimaksud pada ayat (1), Dewan Komisaris atau Dewan Pengawas dapat membentuk komite lain. (4) Ketentuan lebih lanjut mengenai komite audit sebagaimana dimaksud pada ayat (1) dan komite lain sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN. 71. Ketentuan Pasal 71 diubah sehingga berbunyi sebagai berikut: Pasal 71 (1) Pemeriksaan laporan keuangan perusahaan tahunan dilakukan oleh akuntan publik yang ditetapkan oleh RUPS untuk Persero dan ditetapkan oleh kepala BP BUMN untuk Perum. (2) Badan Pemeriksa Keuangan berwenang melakukan pemeriksaan terhadap BUMN sesuai dengan ketentuan peraturan perundang-undangan. 72. Ketentuan Pasal 72 diubah sehingga berbunyi sebagai berikut: Pasal 72 (1) Maksud dari Restrukturisasi BUMN adalah untuk melakukan:
+          PARA (2)
+            Setiap perubahan penyertaan modal negara yang dananya berasal dari APBN sebagaimana dimaksud dalam Pasal 4 ayat (3), berupa penambahan atau pengurangan modal, termasuk perubahan struktur kepemilikan negara atas saham Persero ditetapkan dengan Peraturan Pemerintah.
 
-      POINT a.
-        peningkatan kinerja;
+          PARA (3)
+            Kepala BP BUMN mengajukan penyertaan modal negara dalam rangka:
 
-      POINT b.
-        penambahan nilai;
+            POINT a.
+              pendirian Badan dan BUMN sebagaimana dimaksud pada ayat (1);
 
-      POINT c.
-        penyehatan; atau
+            POINT b.
+              perubahan penyertaan modal negara kepada Badan sebagaimana dimaksud pada ayat (2);
 
-      POINT d.
-        penyelamatan. (2) Keputusan Restrukturisasi untuk melakukan penyehatan sebagaimana dimaksud pada ayat (1) huruf c ditetapkan oleh kepala BP BUMN, dengan paling sedikit memperhatikan asas manfaat yang diperoleh dan/atau biaya. (3) Keputusan Restrukturisasi untuk melakukan penyelamatan sebagaimana dimaksud pada ayat (1) huruf d ditetapkan oleh komite penyelamatan BUMN, dengan paling sedikit memperhatikan asas manfaat yang diperoleh. (4) BUMN ditetapkan untuk disehatkan jika dipenuhi persyaratan sebagai berikut:
+            POINT c.
+              penambahan penyertaan modal negara kepada Badan; dan/atau
 
-      POINT a.
-        BUMN menunjukkan prospek usaha yang baik; dan/atau
+            POINT d.
+              penugasan Pemerintah Pusat, kepada alat kelengkapan DPR RI yang membidangi BUMN untuk mendapat persetujuan.
 
-      POINT b.
-        perkiraan biaya penyehatan lebih rendah dari perkiraan biaya tidak melakukan penyehatan BUMN dimaksud. (5) BUMN ditetapkan untuk diselamatkan jika dipenuhi persyaratan sebagai berikut:
+          PARA (4)
+            Penyertaan modal negara dalam rangka pendirian BUMN sebagaimana dimaksud pada ayat (1) dan perubahan penyertaan modal negara kepada BUMN sebagaimana dimaksud pada ayat (2) dilaksanakan oleh kepala BP BUMN.
 
-      POINT a.
-        memiliki dampak sosial ekonomi yang luas untuk negara; dan/atau
+          PARA (5)
+            Modal negara pada BUMN yang berasal dari penyertaan modal baik dalam rangka pendirian BUMN maupun perubahan, merupakan kekayaan BUMN yang menjadi milik dan tanggung jawab BUMN.
 
-      POINT b.
-        memiliki manfaat bagi hidup orang banyak. (6) BUMN ditetapkan untuk dibubarkan jika tidak dipenuhi satu atau lebih persyaratan sebagaimana dimaksud pada ayat (4) atau ayat (5). (7) Ketentuan lebih lanjut mengenai persyaratan Restrukturisasi BUMN sebagaimana dimaksud pada ayat (4) dan ayat (5) diatur dalam Peraturan Pemerintah. 73. Ketentuan Pasal 73A diubah sehingga berbunyi sebagai berikut: Pasal 73A (1) Untuk mengkaji dan memutuskan penyelamatan BUMN, Pemerintah Pusat membentuk komite penyelamatan. (2) Komite penyelamatan dipimpin oleh kepala BP BUMN, dengan beranggotakan Menteri Keuangan dan menteri teknis. (3) Keanggotaan komite penyelamatan sebagaimana dimaksud pada ayat (2) ditetapkan dengan Keputusan Presiden. 74. Ketentuan Pasal 78B diubah sehingga berbunyi sebagai berikut: Pasal 78B Rencana Privatisasi sebagaimana dimaksud dalam Pasal 78A harus dituangkan dalam program tahunan Privatisasi yang disusun oleh kepala BP BUMN. 75. Ketentuan Pasal 79 diubah sehingga berbunyi sebagai berikut: Pasal 79 (1) Untuk membahas dan memutuskan kebijakan tentang Privatisasi, sehubungan dengan kebijakan lintas sektoral, Presiden membentuk sebuah komite privatisasi sebagai wadah koordinasi. (2) Komite privatisasi dipimpin oleh kepala BP BUMN dengan beranggotakan Menteri Keuangan dan menteri teknis. (3) Keanggotaan komite privatisasi sebagaimana dimaksud pada ayat (2) ditetapkan dengan Keputusan Presiden. 76. Ketentuan Pasal 81 diubah sehingga berbunyi sebagai berikut: Pasal 81 (1) Dalam melaksanakan Privatisasi, kepala BP BUMN bertugas untuk:
+          PARA (6)
+            Ketentuan lebih lanjut mengenai tata cara penyertaan modal negara dalam rangka pendirian BUMN sebagaimana dimaksud pada ayat (1) dan perubahan penyertaan modal negara sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
 
-      POINT a.
-        menyusun program tahunan Privatisasi;
+    POINT 24.
+      Ketentuan Pasal 4B diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        mengajukan program tahunan Privatisasi kepada komite privatisasi untuk memperoleh arahan; dan
+      QUOTE
+        ART 4B -
+          Keuntungan sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf a atau kerugian yang dialami oleh BUMN merupakan keuntungan atau kerugian pada BUMN.
 
-      POINT c.
-        melaksanakan Privatisasi. (2) Dalam rangka melaksanakan Privatisasi sebagaimana dimaksud pada ayat (1), kepala BP BUMN mengambil langkah meliputi:
+    POINT 25.
+      Ketentuan Pasal 4C diubah sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        menetapkan BUMN yang akan di-Privatisasi;
+      QUOTE
+        ART 4C -
+          PARA (1)
+            Negara Republik Indonesia memiliki saham seri A Dwiwarna dengan hak istimewa pada BUMN.
 
-      POINT b.
-        menetapkan metode Privatisasi yang akan digunakan;
+          PARA (2)
+            Kepemilikan saham seri A Dwiwarna dengan hak istimewa yang dimiliki Negara Republik Indonesia sebagaimana dimaksud pada ayat (1) melalui BP BUMN dan dividennya dapat dikelola secara langsung oleh BP BUMN setelah mendapatkan persetujuan dari Presiden.
 
-      POINT c.
-        menetapkan jenis serta rentangan jumlah saham yang akan dilepas;
+          PARA (3)
+            Saham seri A Dwiwarna dengan hak istimewa sebagaimana dimaksud pada ayat (1) memiliki hak-hak istimewa paling sedikit sebagai berikut:
 
-      POINT d.
-        menetapkan rentangan harga jual saham; dan
+            POINT a.
+              hak untuk menyetujui dalam RUPS;
 
-      POINT e.
-        menyiapkan perkiraan nilai yang dapat diperoleh dari program Privatisasi suatu BUMN. 77. Ketentuan Pasal 86C diubah sehingga berbunyi sebagai berikut: Pasal 86C Pembubaran Persero yang dilakukan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 86B ayat (1) huruf a dilaporkan oleh kepala BP BUMN kepada Presiden. 78. Ketentuan Pasal 86E diubah sehingga berbunyi sebagai berikut: Pasal 86E (1) Perum dapat dibubarkan karena:
+            POINT b.
+              hak untuk mengusulkan agenda RUPS;
 
-      POINT a.
-        ditetapkan oleh Peraturan Pemerintah berdasarkan usulan Pemerintah Pusat;
+            POINT c.
+              hak untuk meminta dan mengakses data dan dokumen perusahaan sesuai dengan ketentuan peraturan perundang-undangan;
 
-      POINT b.
-        jangka waktu berdiri yang ditetapkan dalam anggaran dasar telah berakhir;
+            POINT d.
+              hak untuk mengangkat dan memberhentikan Direksi dan Dewan Komisaris atas persetujuan Presiden; dan
 
-      POINT c.
-        penetapan pengadilan;
+            POINT e.
+              hak lain yang ditetapkan dalam anggaran dasar.
 
-      POINT d.
-        dicabutnya putusan pernyataan pailit oleh Pengadilan Niaga sebab harta pailit Perum tidak cukup untuk membayar biaya kepailitan; dan/atau
+          PARA (4)
+            Ketentuan lebih lanjut mengenai hak istimewa sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
 
-      POINT e.
-        Perum dalam keadaan tidak mampu membayar sebagaimana diatur dalam ketentuan peraturan perundang-undangan di bidang kepailitan. (2) Pembubaran Perum sebagaimana dimaksud pada ayat (1) diikuti dengan likuidasi. (3) Likuidasi sebagaimana dimaksud pada ayat (2) dilakukan oleh likuidator yang ditunjuk oleh kepala BP BUMN. (4) Pembubaran Perum sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah. 79. Ketentuan Pasal 86F diubah sehingga berbunyi sebagai berikut: Pasal 86F Pembubaran Perum yang dilakukan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 86E ayat (1) huruf a diusulkan oleh kepala BP BUMN kepada Presiden setelah berkonsultasi dengan alat kelengkapan DPR RI yang membidangi BUMN. 80. Ketentuan Pasal 86G diubah sehingga berbunyi sebagai berikut: Pasal 86G Pengadilan dapat membubarkan Perum sebagaimana dimaksud dalam Pasal 86E ayat (1) huruf c atas permohonan kepala BP BUMN. 81. Ketentuan Pasal 86K diubah sehingga berbunyi sebagai berikut: Pasal 86K (1) Perum yang sudah dinyatakan bubar hanya dapat melakukan perbuatan hukum untuk melakukan pemberesan kekayaan dalam proses likuidasi. (2) Pemberesan kekayaan sebagaimana dimaksud pada ayat (1) meliputi:
+    POINT 26.
+      Pasal 9G dihapus.
 
-      POINT a.
-        pencatatan dan pengumpulan kekayaan;
+    POINT 27.
+      Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        penentuan tata cara pembagian kekayaan;
+      QUOTE
+        ART 10 -
+          PARA (1)
+            Pendirian dan penyelenggaraan Persero dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai perseroan terbatas, kecuali ditentukan lain dalam Undang-Undang ini.
 
-      POINT c.
-        pembayaran kepada para kreditor;
+          PARA (2)
+            Pendirian Persero diusulkan oleh kepala BP BUMN kepada Presiden disertai dengan kajian pendirian Persero.
 
-      POINT d.
-        pembayaran sisa kekayaan hasil likuidasi kepada kepala BP BUMN; dan
+    POINT 28.
+      Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut:
 
-      POINT e.
-        tindakan lain yang perlu dilakukan dalam pelaksanaan pemberesan kekayaan. 82. Ketentuan Pasal 87 diubah sehingga berbunyi sebagai berikut: Pasal 87 (1) Dalam penyelenggaraan BUMN, BUMN didukung oleh sumber daya manusia yang profesional dan berdaya saing global. (2) Sumber daya manusia sebagaimana dimaksud pada ayat (1) merupakan karyawan BUMN yang pengangkatan, pemberhentian, kedudukan, hak, dan kewajibannya ditetapkan berdasarkan peraturan perusahaan atau perjanjian kerja bersama yang minimal sesuai dengan ketentuan peraturan perundang-undangan di bidang ketenagakerjaan. (3) Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat berasal dari masyarakat setempat dan/atau penyandang disabilitas sesuai dengan ketentuan peraturan perundang-undangan. (4) Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat menduduki posisi jabatan Direksi, Dewan Komisaris, Dewan Pengawas, atau jabatan manajerial lain di BUMN dengan mendasarkan pada kesetaraan gender. (5) Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat ditugaskan dan/atau diperbantukan ke BUMN lain untuk jangka waktu tertentu. (6) Karyawan BUMN sebagaimana dimaksud pada ayat (2) harus memenuhi standar kompetensi yang ditentukan oleh peraturan perusahaan. (7) Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat membentuk serikat pekerja sesuai dengan ketentuan peraturan perundang-undangan. (8) Ketentuan mengenai karyawan BUMN sebagaimana dimaksud pada ayat (2) sampai dengan ayat (4) diatur dalam Peraturan BP BUMN. 83. Ketentuan Pasal 87B diubah sehingga berbunyi sebagai berikut: Pasal 87B (1) Untuk meningkatkan kompetensi sumber daya manusia BUMN, BP BUMN dan/atau Badan mengembangkan pendidikan dan pelatihan sumber daya manusia termasuk pengembangan pembentukan entitas yang menyelenggarakan kegiatan pengembangan kompetensi pada BUMN. (2) Ketentuan lebih lanjut mengenai pendidikan dan pelatihan sumber daya manusia sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN. 84. Ketentuan Pasal 87C diubah sehingga berbunyi sebagai berikut: Pasal 87C (1) Pemerintah Pusat dapat memberikan penugasan khusus kepada BUMN atau Anak Usaha BUMN untuk menyelenggarakan fungsi kemanfaatan umum, penelitian dan pengembangan, serta inovasi nasional. (2) Penugasan khusus sebagaimana dimaksud pada ayat (1) ditetapkan oleh Presiden. (3) Penugasan khusus sebagaimana dimaksud pada ayat (1) dilakukan dengan tetap memperhatikan tujuan BUMN serta mempertimbangkan kemampuan BUMN atau Anak Usaha BUMN. (4) Dalam hal penugasan khusus sebagaimana dimaksud pada ayat (1) membutuhkan pendanaan dan/atau secara finansial tidak layak, Pemerintah Pusat memberikan pendanaan. (5) BUMN atau Anak Usaha BUMN yang diberikan penugasan khusus oleh Pemerintah Pusat sebagaimana dimaksud pada ayat (1) melakukan pencatatan administratif atau pembukuan yang terpisah mengenai penugasan tersebut dari pembukuan dalam rangka pencapaian sasaran usaha perusahaan. (6) Ketentuan lebih lanjut mengenai penugasan khusus sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan Pemerintah. 85. Ketentuan Pasal 87D diubah sehingga berbunyi sebagai berikut: Pasal 87D (1) Dalam rangka penugasan khusus sebagaimana dimaksud dalam Pasal 87C, kepala BP BUMN melakukan koordinasi dengan Menteri Keuangan dan menteri teknis. (2) Koordinasi kepala BP BUMN dengan Menteri Keuangan dan menteri teknis sebagaimana dimaksud pada ayat (1) ditetapkan dengan surat keputusan bersama. 86. Ketentuan Pasal 87E diubah sehingga berbunyi sebagai berikut: Pasal 87E (1) BUMN, Anak Usaha BUMN, dan turunannya wajib melaksanakan tanggung jawab sosial dan lingkungan. (2) Tanggung jawab sosial dan lingkungan sebagaimana dimaksud pada ayat (1) dilaksanakan melalui:
+      QUOTE
+        ART 14 -
+          PARA (1)
+            Kepala BP BUMN menghadiri RUPS selaku pemegang saham negara pada Persero.
 
-      POINT a.
-        pembinaan, pelatihan, pemberdayaan, dan kerja sama dengan usaha mikro, kecil, menengah, dan koperasi, serta lembaga lain; dan
+          PARA (2)
+            Kepala BP BUMN bertindak selaku RUPS dalam hal seluruh saham Persero dimiliki oleh negara atau bertindak selaku pemegang saham pada Persero dalam hal tidak seluruh sahamnya dimiliki oleh negara.
 
-      POINT b.
-        pembinaan masyarakat di seluruh wilayah Negara Kesatuan Republik Indonesia dengan mengutamakan masyarakat di wilayah sekitar BUMN berada. (3) Sumber dana pembinaan dan kerja sama dengan usaha mikro, kecil, dan menengah serta koperasi dan pembinaan masyarakat sebagaimana dimaksud pada ayat (2) meliputi:
+    POINT 29.
+      Ketentuan Pasal 15A diubah sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        penyisihan sebagian laba bersih BUMN pada tahun anggaran sebelumnya;
+      QUOTE
+        ART 15A -
+          PARA (1)
+            Untuk dapat diangkat menjadi anggota Direksi Persero, calon anggota Direksi Persero harus memenuhi persyaratan:
 
-      POINT b.
-        anggaran kegiatan yang diperhitungkan sebagai biaya pada BUMN dalam tahun anggaran berjalan; dan/atau
+            POINT a.
+              warga negara Indonesia;
 
-      POINT c.
-        sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan. (4) Pembinaan masyarakat sebagaimana dimaksud pada ayat (2) huruf b dilaksanakan oleh BUMN yang bersangkutan dan dapat bekerja sama dengan pihak lain. (5) BUMN dalam batas kepatutan dapat memberikan donasi untuk amal atau tujuan sosial sesuai dengan ketentuan peraturan perundang-undangan. (6) Ketentuan lebih lanjut mengenai pelaksanaan tanggung jawab sosial dan lingkungan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan BP BUMN. 87. Di antara Pasal 88 dan Pasal 89 disisipkan 1 (satu) pasal, yakni Pasal 89A sehingga berbunyi sebagai berikut: Pasal 89A Perlakuan perpajakan atas transaksi yang melibatkan Badan, Holding Investasi, Holding Operasional, dan entitas yang dimilikinya, serta pihak ketiga yang bertransaksi dengan Badan, Holding Investasi, Holding Operasional, dan entitas yang dimilikinya diatur dengan atau berdasarkan Peraturan Pemerintah. 88. Ketentuan Pasal 93 diubah sehingga berbunyi sebagai berikut: Pasal 93 (1) Segala penugasan yang telah ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN dan menteri teknis sebelum Undang-Undang ini berlaku tetap dapat dilaksanakan sampai dengan berakhirnya jangka waktu penugasan. (2) Tugas penyelenggaraan urusan pemerintahan di bidang BUMN tetap dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN sampai dengan dibentuknya BP BUMN berdasarkan Undang-Undang ini. (3) Menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN tetap melaksanakan tugas pengelolaan BUMN sampai ditetapkannya pimpinan BP BUMN. (4) Pada saat BP BUMN dibentuk, maka:
+            POINT b.
+              sehat jasmani dan rohani;
 
-      POINT a.
-        kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN dibubarkan sesuai dengan ketentuan peraturan perundang-undangan;
+            POINT c.
+              tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Persero dan Dewan Komisaris;
 
-      POINT b.
-        pegawai kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN dialihkan menjadi pegawai BP BUMN sesuai dengan ketentuan peraturan perundang-undangan; dan
+            POINT d.
+              memiliki keahlian dan pengalaman dalam mengelola Persero atau perseroan paling singkat 5 (lima) tahun;
 
-      POINT c.
-        kepemilikan saham pada BUMN yang tercatat atas nama menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN beralih kepada BP BUMN. 89. Di antara Pasal 94B dan Pasal 95 disisipkan 4 (empat) pasal, yakni Pasal 94C, Pasal 94D, Pasal 94E, dan Pasal 94F sehingga berbunyi sebagai berikut: Pasal 94C Pada saat BP BUMN dibentuk, Pasal 5 ayat (3) Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara yang mengatur mengenai urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah di bidang BUMN dicabut dan dinyatakan tidak berlaku. Pasal 94D Dengan berlakunya Undang-Undang ini, semua nomenklatur menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN dimaknai sebagai kepala BP BUMN. Pasal 94E BP BUMN dibentuk paling lambat 3 (tiga) bulan terhitung sejak Undang-Undang ini mulai berlaku. Pasal 94F Pengalihan kepemilikan 1% (satu persen) saham seri A Dwiwarna pada Holding Investasi dan Holding Operasional kepada Badan dilakukan paling lambat 3 (tiga) bulan terhitung sejak Undang-Undang ini mulai berlaku.
+            POINT e.
+              memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Persero;
+
+            POINT f.
+              dapat melaksanakan tugas secara penuh waktu; dan
+
+            POINT g.
+              persyaratan lain berdasarkan ketentuan peraturan perundang-undangan mengenai perseroan terbatas.
+
+          PARA (2)
+            Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Direksi Persero adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+
+            POINT a.
+              dinyatakan pailit;
+
+            POINT b.
+              menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum_ tetap dinyatakan sebagai penyebab suatu Persero atau Perum dinyatakan pailit; atau
+
+            POINT c.
+              dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun.
+
+          PARA (3)
+            Persyaratan sebagaimana dimaksud pada ayat (1) huruf a dapat ditentukan lain oleh BP BUMN.
+
+    POINT 30.
+      Penjelasan Pasal 15B diubah sebagaimana tercantum dalam penjelasan.
+
+    POINT 31.
+      Ketentuan Pasal 15C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 15C -
+          PARA (1)
+            Anggota Direksi Persero wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Direksi Persero.
+
+          PARA (2)
+            Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Direksi Persero kepada kepala BP BUMN, kepala badan pelaksana, dan/atau RUPS.
+
+    POINT 32.
+      Ketentuan Pasal 15G diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 15G -
+          PARA (1)
+            Direksi Persero wajib menyiapkan rencana kerja jangka panjang yang merupakan rencana strategis yang memuat sasaran dan tujuan Persero yang hendak dicapai dalam jangka waktu 5 (lima) tahun.
+
+          PARA (2)
+            Rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) yang telah ditandatangani bersama dengan Dewan Komisaris disampaikan kepada RUPS untuk mendapatkan persetujuan.
+
+          PARA (3)
+            Direksi Persero wajib menyusun rencana kerja tahunan sebelum dimulainya tahun buku yang akan datang.
+
+          PARA (4)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) memuat juga anggaran tahunan Persero untuk tahun buku yang akan datang.
+
+          PARA (5)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) disampaikan kepada RUPS untuk mendapatkan persetujuan.
+
+          PARA (6)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) harus ditelaah terlebih dahulu oleh Dewan Komisaris sebelum disampaikan kepada RUPS.
+
+          PARA (7)
+            Dalam hal rencana kerja tahunan yang disampaikan belum mendapatkan persetujuan dari RUPS, rencana kerja tahunan tahun yang lampau diberlakukan.
+
+          PARA (8)
+            Ketentuan lebih lanjut mengenai rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) dan rencana kerja tahunan sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN.
+
+    POINT 33.
+      Ketentuan Pasal 15I diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 151 -
+          Ketentuan lebih lanjut mengenai rencana kerja sebagaimana dimaksud dalam Pasal 15G dan laporan tahunan Persero sebagaimana dimaksud dalam Pasal 15H diatur dalam Peraturan BP BUMN.
+
+    POINT 34.
+      Ketentuan Pasal 27 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 27 -
+          PARA (1)
+            Pengangkatan dan pemberhentian Dewan Komisaris dilakukan oleh RUPS.
+
+          PARA (2)
+            Dalam hal kepala BP BUMN bertindak selaku RUPS, pengangkatan dan pemberhentian Dewan Komisaris ditetapkan oleh kepala BP BUMN.
+
+    POINT 35.
+      Penjelasan Pasal 27B diubah sebagaimana tercantum dalam penjelasan.
+
+    POINT 36.
+      Ketentuan Pasal 27C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 27C -
+          PARA (1)
+            Dewan Komisaris wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai Dewan Komisaris.
+
+          PARA (2)
+            Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Dewan Komisaris kepada kepala BP BUMN, kepala badan pelaksana, dan/atau RUPS.
+
+    POINT 37.
+      Ketentuan Pasal 35 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 35 -
+          PARA (1)
+            Pendirian Perum harus memenuhi kriteria antara lain:
+
+            POINT a.
+              bidang usaha atau kegiatannya berkaitan dengan kepentingan orang banyak;
+
+            POINT b.
+              didirikan tidak semata-mata untuk memperoleh keuntungan; dan
+
+            POINT c.
+              berdasarkan pengkajian memenuhi persyaratan ekonomis yang diperlukan bagi berdirinya suatu badan usaha.
+
+          PARA (2)
+            Kekuasaan Presiden sebagaimana dimaksud dalam Pasal 3A, dikuasakan kepada kepala BP BUMN selaku pemilik modal pada Perum.
+
+          PARA (3)
+            Pendirian Perum diusulkan oleh kepala BP BUMN kepada Presiden disertai dengan kajian pendirian Perum.
+
+          PARA (4)
+            Pendirian Perum sebagaimana dimaksud pada ayat (1) dan ayat (2) memperoleh status badan hukum terhitung sejak diundangkannya Peraturan Pemerintah tentang pendiriannya.
+
+          PARA (5)
+            Peraturan Pemerintah tentang pendirian Perum sebagaimana dimaksud pada ayat (3) memuat antara lain:
+
+            POINT a.
+              penetapan pendirian Perum;
+
+            POINT b.
+              anggaran dasar; dan
+
+            POINT c.
+              kepala BP BUMN sebagai pemilik modal.
+
+    POINT 38.
+      Ketentuan Pasal 37 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 37 -
+          Organ Perum terdiri atas:
+
+          POINT a.
+            kepala BP BUMN;
+
+          POINT b.
+            Direksi Perum; dan
+
+          POINT c.
+            Dewan Pengawas.
+
+    POINT 39.
+      Ketentuan Pasal 38 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 38 -
+          PARA (1)
+            Kepala BP BUMN memberikan persetujuan atas kebijakan pengembangan usaha Perum yang diusulkan oleh Direksi Perum.
+
+          PARA (2)
+            Kebijakan pengembangan usaha Perum sebagaimana dimaksud pada ayat (1) diusulkan oleh Direksi Perum kepada kepala BP BUMN setelah mendapat persetujuan dari Dewan Pengawas.
+
+          PARA (3)
+            Kebijakan sebagaimana dimaksud pada ayat (1) ditetapkan sesuai dengan tujuan Perum yang bersangkutan.
+
+    POINT 40.
+      Ketentuan Pasal 39 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 39 -
+          Kepala BP BUMN tidak bertanggung jawab atas segala akibat perbuatan hukum yang dibuat Perum dan tidak bertanggung jawab atas kerugian Perum melebihi nilai kekayaan negara dalam Perum, kecuali apabila kepala BP BUMN:
+
+          POINT a.
+            baik langsung maupun tidak langsung dengan iktikad buruk memanfaatkan Perum semata-mata untuk kepentingan pribadi;
+
+          POINT b.
+            terlibat dalam perbuatan melawan hukum yang dilakukan oleh Perum; atau
+
+          POINT c.
+            baik langsung maupun tidak langsung secara melawan hukum menggunakan kekayaan Perum.
+
+    POINT 41.
+      Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 40 -
+          Ketentuan mengenai tata cara pemindahtanganan, pembebanan atas aktiva tetap Perum, serta penerimaan pinjaman jangka menengah/panjang dan pemberian pinjaman dalam bentuk dan cara apa pun, serta tidak menagih lagi dan menghapuskan dari pembukuan piutang dan persediaan barang oleh Perum diatur dengan Peraturan BP BUMN.
+
+    POINT 42.
+      Ketentuan Pasal 43 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43 -
+          Penggunaan laba bersih Perum termasuk penentuan jumlah penyisihan untuk cadangan sebagaimana dimaksud dalam Pasal 42 ditetapkan oleh kepala BP BUMN.
+
+    POINT 43.
+      Ketentuan Pasal 43A diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43A -
+          PARA (1)
+            Direksi Perum terdiri atas 1 (satu) orang anggota Direksi Perum atau lebih.
+
+          PARA (2)
+            Dalam hal Direksi Perum terdiri atas 2 (dua) anggota Direksi Perum atau lebih, pembagian tugas dan wewenang pengurusan di antara anggota Direksi Perum ditetapkan oleh kepala BP BUMN.
+
+    POINT 44.
+      Ketentuan Pasal 43B diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43B -
+          Pengangkatan dan pemberhentian anggota Direksi Perum ditetapkan oleh kepala BP BUMN.
+
+    POINT 45.
+      Ketentuan Pasal 43C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43C -
+          PARA (1)
+            Untuk dapat diangkat menjadi anggota Direksi Perum harus memenuhi persyaratan:
+
+            POINT a.
+              warga negara Indonesia;
+
+            POINT b.
+              sehat jasmani dan rohani;
+
+            POINT c.
+              tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Perum dan Dewan Pengawas;
+
+            POINT d.
+              memiliki keahlian dan pengalaman dalam mengelola perusahaan paling singkat 5 (lima) tahun;
+
+            POINT e.
+              memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Perum;
+
+            POINT f.
+              dapat melaksanakan tugas secara penuh waktu; dan 8. persyaratan lain berdasarkan ketentuan peraturan perundang-undangan.
+
+          PARA (2)
+            Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Direksi Perum adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+
+            POINT a.
+              dinyatakan pailit;
+
+            POINT b.
+              menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum tetap dinyatakan sebagai penyebab suatu Perseroan atau Perum dinyatakan pailit; atau
+
+            POINT c.
+              dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun.
+
+          PARA (3)
+            Ketentuan lebih lanjut mengenai persyaratan Direksi Perum sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN.
+
+    POINT 46.
+      Penjelasan Pasal 43D diubah sebagaimana tercantum dalam penjelasan.
+
+    POINT 47.
+      Ketentuan Pasal 43E diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43E -
+          PARA (1)
+            Anggota Direksi Perum wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Direksi Perum.
+
+          PARA (2)
+            Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Direksi Perum kepada kepala BP BUMN.
+
+    POINT 48.
+      Ketentuan Pasal 43F diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43F -
+          Masa jabatan anggota Direksi Perum ditetapkan oleh kepala BP BUMN.
+
+    POINT 49.
+      Ketentuan Pasal 43G diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43G -
+          PARA (1)
+            Jabatan Direksi Perum berhenti apabila:
+
+            POINT a.
+              meninggal dunia atau berhalangan tetap;
+
+            POINT b.
+              masa jabatannya berakhir; atau
+
+            POINT c.
+              diberhentikan sebelum masa jabatannya berakhir karena tidak lagi memenuhi persyaratan sebagai Direksi Perum sebagaimana dimaksud dalam Pasal 43C atau diberhentikan oleh kepala BP BUMN.
+
+          PARA (2)
+            Dalam hal anggota Direksi Perum diberhentikan sebelum jabatannya berakhir sebagaimana dimaksud pada ayat (1) huruf c, kepala BP BUMN wajib memberi kesempatan pada Direksi Perum yang bersangkutan untuk membela diri.
+
+    POINT 50.
+      Ketentuan Pasal 43I diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 431 -
+          PARA (1)
+            Direksi Perum wajib menyiapkan rencana kerja jangka panjang yang merupakan rencana strategis yang memuat sasaran dan tujuan Perum yang hendak dicapai dalam jangka waktu 5 (lima) tahun.
+
+          PARA (2)
+            Rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) yang telah ditandatangani bersama Dewan Pengawas disampaikan kepada kepala BP BUMN untuk mendapatkan persetujuan.
+
+          PARA (3)
+            Direksi Perum wajib menyusun rencana kerja tahunan sebelum dimulainya tahun buku yang akan datang.
+
+          PARA (4)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) memuat juga anggaran tahunan Perum untuk tahun buku yang akan datang.
+
+          PARA (5)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) disampaikan kepada kepala BP BUMN untuk mendapatkan persetujuan.
+
+          PARA (6)
+            Rencana kerja tahunan sebagaimana dimaksud pada ayat (3) harus ditelaah terlebih dahulu oleh Dewan Pengawas sebelum disampaikan kepada kepala BP BUMN.
+
+          PARA (7)
+            Dalam hal rencana kerja tahunan yang disampaikan belum mendapatkan persetujuan dari kepala BP BUMN, rencana kerja tahunan tahun yang lampau diberlakukan.
+
+          PARA (8)
+            Ketentuan lebih lanjut mengenai rencana kerja jangka panjang sebagaimana dimaksud pada ayat (1) dan rencana kerja tahunan sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN.
+
+    POINT 51.
+      Ketentuan Pasal 43J diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43J -
+          PARA (1)
+            Direksi Perum wajib menyampaikan laporan tahunan kepada kepala BP BUMN dalam jangka waktu paling lama 6 (enam) bulan setelah tahun buku Perum berakhir untuk memperoleh persetujuan.
+
+          PARA (2)
+            Laporan tahunan sebagaimana dimaksud pada ayat (1) paling sedikit memuat:
+
+            POINT a.
+              laporan keuangan baik konsolidasi maupun nonkonsolidasi yang paling sedikit terdiri atas neraca akhir tahun buku yang baru lampau dalam perbandingan dengan tahun buku sebelumnya, laporan laba rugi dari tahun buku yang bersangkutan, laporan arus kas, dan laporan perubahan ekuitas, serta catatan atas laporan keuangan tersebut;
+
+            POINT b.
+              laporan mengenai kegiatan Perum;
+
+            POINT c.
+              laporan pelaksanaan tanggung jawab sosial dan lingkungan;
+
+            POINT d.
+              rincian masalah yang timbul selama tahun buku yang mempengaruhi kegiatan usaha Perum;
+
+            POINT e.
+              laporan mengenai tugas pengawasan yang telah dilaksanakan oleh Dewan Pengawas selama tahun buku yang baru lampau;
+
+            POINT f.
+              nama anggota Direksi Perum dan anggota Dewan Pengawas; dan
+
+            POINT g.
+              gaji dan tunjangan bagi anggota Direksi Perum dan gaji atau honorarium dan tunjangan bagi anggota Dewan Pengawas untuk tahun yang baru lampau.
+
+          PARA (3)
+            Laporan tahunan sebagaimana dimaksud pada ayat (1) ditandatangani oleh semua anggota Direksi Perum dan semua anggota Dewan Pengawas yang menjabat pada tahun buku yang bersangkutan.
+
+          PARA (4)
+            Dalam hal terdapat anggota Direksi Perum atau anggota Dewan Pengawas tidak menandatangani laporan tahunan sebagaimana dimaksud pada ayat (3), harus disebutkan alasan secara tertulis atau alasan tersebut dinyatakan oleh Direksi Perum dan Dewan Pengawas dalam surat tersendiri yang dilekatkan dalam laporan tahunan.
+
+          PARA (5)
+            Dalam hal terdapat anggota Direksi Perum atau anggota Dewan Pengawas yang tidak menandatangani laporan tahunan sebagaimana dimaksud pada ayat (3) dan tidak memberi alasan secara tertulis, yang bersangkutan dianggap telah menyetujui isi laporan tahunan.
+
+    POINT 52.
+      Ketentuan Pasal 43K diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43K -
+          Ketentuan lebih lanjut mengenai rencana kerja sebagaimana dimaksud dalam Pasal 43I dan laporan tahunan Perum sebagaimana dimaksud dalam Pasal 43J diatur dalam Peraturan BP BUMN.
+
+    POINT 53.
+      Ketentuan Pasal 43M diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 43M -
+          PARA (1)
+            Direksi Perum hanya dapat mengajukan permohonan ke pengadilan negeri agar Perum dinyatakan pailit berdasarkan persetujuan kepala BP BUMN.
+
+          PARA (2)
+            Dalam hal kepailitan terjadi karena kesalahan atau kelalaian Direksi Perum dan kekayaan Perum tidak cukup untuk menutup kerugian akibat kepailitan tersebut, setiap anggota Direksi Perum secara tanggung renteng bertanggung jawab atas kerugian tersebut.
+
+          PARA (3)
+            Anggota Direksi Perum yang dapat membuktikan bahwa kepailitan bukan karena kesalahan atau kelalaiannya tidak bertanggung jawab secara tanggung renteng atas kerugian tersebut.
+
+          PARA (4)
+            Dalam hal kesalahan atau kelalaian Direksi Perum sebagaimana dimaksud pada ayat (2) menimbulkan kerugian bagi Perum, kepala BP BUMN mewakili Perum melakukan tuntutan atau gugatan terhadap Direksi Perum melalui pengadilan.
+
+    POINT 54.
+      Ketentuan Pasal 56 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56 -
+          Pengangkatan dan pemberhentian Dewan Pengawas dilakukan oleh kepala BP BUMN.
+
+    POINT 55.
+      Ketentuan Pasal 56A diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56A -
+          PARA (1)
+            Untuk dapat diangkat menjadi Dewan Pengawas harus memenuhi persyaratan:
+
+            POINT a.
+              warga negara Indonesia;
+
+            POINT b.
+              sehat jasmani dan rohani;
+
+            POINT c.
+              tidak memiliki hubungan keluarga baik sedarah maupun semenda dalam garis keturunan lurus dan/atau ke samping sampai dengan derajat kedua dengan Direksi Perum dan Dewan Pengawas;
+
+            POINT d.
+              memiliki pengetahuan yang memadai pada salah satu kegiatan bidang usaha Perum tersebut;
+
+            POINT e.
+              memiliki integritas, kepemimpinan, pengalaman, kejujuran, perilaku yang baik, serta dedikasi yang tinggi untuk memajukan dan mengembangkan Perum; dan
+
+            POINT f.
+              persyaratan lain berdasarkan ketentuan peraturan perundang-undangan.
+
+          PARA (2)
+            Selain syarat sebagaimana dimaksud pada ayat (1), untuk dapat diangkat menjadi anggota Dewan Pengawas adalah orang perseorangan yang cakap melakukan perbuatan hukum, kecuali dalam waktu 5 (lima) tahun sebelum pengangkatannya pernah:
+
+            POINT a.
+              dinyatakan pailit;
+
+            POINT b.
+              menjadi anggota Direksi, Dewan Komisaris, atau Dewan Pengawas yang berdasarkan putusan pengadilan berkekuatan hukum tetap dinyatakan sebagai penyebab suatu Perseroan atau Perum dinyatakan pailit; atau
+
+            POINT c.
+              dihukum karena melakukan tindak pidana yang merugikan keuangan negara dan/atau yang berkaitan dengan sektor keuangan, dan/atau tindak pidana lain dengan ancaman hukuman paling singkat 5 (lima) tahun.
+
+          PARA (3)
+            Ketentuan lebih lanjut mengenai persyaratan Dewan Pengawas sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN.
+
+    POINT 56.
+      Penjelasan Pasal 56B diubah sebagaimana tercantum dalam penjelasan.
+
+    POINT 57.
+      Ketentuan Pasal 56C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56C -
+          PARA (1)
+            Anggota Dewan Pengawas wajib menandatangani kontrak manajemen dan pakta integritas sebelum ditetapkan pengangkatannya sebagai anggota Dewan Pengawas.
+
+          PARA (2)
+            Kontrak manajemen sebagaimana dimaksud pada ayat (1) disampaikan oleh anggota Dewan Pengawas kepada kepala BP BUMN.
+
+    POINT 58.
+      Ketentuan Pasal 56D diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56D -
+          Masa jabatan anggota Dewan Pengawas ditetapkan oleh kepala BP BUMN.
+
+    POINT 59.
+      Ketentuan Pasal 56E diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56E -
+          PARA (1)
+            Jabatan anggota Dewan Pengawas berhenti apabila:
+
+            POINT a.
+              meninggal dunia atau berhalangan tetap;
+
+            POINT b.
+              masa jabatannya berakhir; atau
+
+            POINT c.
+              diberhentikan sebelum masa jabatannya berakhir karena tidak lagi memenuhi persyaratan sebagai Dewan Pengawas sebagaimana dimaksud dalam Pasal 56A atau diberhentikan oleh kepala BP BUMN.
+
+          PARA (2)
+            Dalam hal anggota Dewan Pengawas diberhentikan sebelum jabatannya berakhir sebagaimana dimaksud pada ayat (1) huruf c, kepala BP BUMN wajib memberi kesempatan pada Dewan Pengawas yang bersangkutan untuk membela diri.
+
+    POINT 60.
+      Ketentuan Pasal 56H diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 56H -
+          Dewan Pengawas wajib:
+
+          POINT a.
+            membuat risalah rapat Dewan Pengawas dan menyimpan salinannya;
+
+          POINT b.
+            melaporkan kepada Perum mengenai kepemilikan sahamnya dan/atau keluarganya pada perseroan; dan
+
+          POINT c.
+            memberikan laporan tentang tugas pengawasan yang telah dilakukan selama tahun buku yang baru lampau kepada kepala BP BUMN.
+
+    POINT 61.
+      Ketentuan Pasal 62A diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62A -
+          PARA (1)
+            Aset BUMN wajib dikelola oleh BUMN dengan prinsip tata kelola perusahaan yang baik.
+
+          PARA (2)
+            Pengurusan Aset BUMN sebagaimana dimaksud pada ayat (1) dilakukan oleh Direksi berdasarkan mekanisme yang diatur oleh Direksi dengan memperhatikan pembatasan kewenangan Direksi yang diatur dalam ketentuan peraturan perundang-undangan, anggaran dasar, dan/atau keputusan RUPS/kepala BP BUMN.
+
+          PARA (3)
+            Aset BUMN sebagaimana dimaksud pada ayat (1) dapat dipindahtangankan, dijaminkan, dan/atau dikerjasamakan dengan pihak ketiga.
+
+          PARA (4)
+            Aset BUMN yang dapat dipindahtangankan dengan pihak ketiga sebagaimana dimaksud pada ayat (3) tidak termasuk Aset BUMN yang berada pada cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak serta Aset BUMN yang berupa bumi, air, dan kekayaan alam yang terkandung di dalamnya.
+
+    POINT 62.
+      Ketentuan Pasal 62B diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62B -
+          PARA (1)
+            Kepala BP BUMN mengusulkan pendirian BUMN pengelola aset kepada Presiden disertai dengan kajian pendirian BUMN.
+
+          PARA (2)
+            BUMN pengelola aset sebagaimana dimaksud pada ayat (1) memiliki kewenangan:
+
+            POINT a.
+              pengelolaan Aset BUMN;
+
+            POINT b.
+              Restrukturisasi baik bidang keuangan maupun bisnis dan/atau revitalisasi BUMN;
+
+            POINT c.
+              pengelolaan aset bermasalah pada BUMN;
+
+            POINT d.
+              pengelolaan aset produktif milik negara; dan
+
+            POINT e.
+              pengelolaan aset yang berasal dari pihak lain.
+
+          PARA (3)
+            Pemerintah Pusat dapat memberikan dukungan kepada BUMN pengelola aset sebagaimana dimaksud pada ayat (1) dalam bentuk penambahan modal baik tunai maupun nontunai, pembelian surat berharga BUMN pengelola aset maupun surat berharga yang dikelola oleh BUMN pengelola aset, dan/atau pemberian penjaminan.
+
+          PARA (4)
+            Ketentuan lebih lanjut mengenai BUMN pengelola aset sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan BP BUMN.
+
+    POINT 63.
+      Ketentuan Pasal 62C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62C -
+          Ketentuan lebih lanjut mengenai pengelolaan Aset BUMN sebagaimana dimaksud dalam Pasal 62A dan BUMN pengelola aset sebagaimana dimaksud dalam Pasal 62B diatur dalam Peraturan BP BUMN.
+
+    POINT 64.
+      Ketentuan Pasal 62E diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62E -
+          BUMN dapat melakukan hapus tagih piutang yang telah dihapus buku dengan persetujuan kepala BP BUMN untuk Perum dan Badan untuk Persero.
+
+    POINT 65.
+      Ketentuan Pasal 62F diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62F -
+          PARA (1)
+            BUMN melaporkan pelaksanaan hapus buku dan hapus tagih kepada kepala BP BUMN dan Badan.
+
+          PARA (2)
+            Laporan pelaksanaan sebagaimana dimaksud pada ayat (1) disampaikan dalam laporan tahunan BUMN dan/atau sewaktu-waktu apabila diperlukan.
+
+    POINT 66.
+      Ketentuan Pasal 62H diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62H -
+          Ketentuan lebih lanjut mengenai tata cara hapus buku atas Aset BUMN sebagaimana dimaksud dalam Pasal 62D dan hapus tagih sebagaimana dimaksud dalam Pasal 62E, serta tata cara pelaporan sebagaimana dimaksud dalam Pasal 62F ditetapkan dalam Peraturan BP BUMN.
+
+    POINT 67.
+      Ketentuan Pasal 62I diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 621 -
+          PARA (1)
+            Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN diusulkan oleh kepala BP BUMN kepada Presiden.
+
+          PARA (2)
+            Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN ditetapkan dengan Peraturan Pemerintah.
+
+    POINT 68.
+      Ketentuan Pasal 62J diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 62J -
+          PARA (1)
+            Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN dilaksanakan oleh kepala BP BUMN setelah ditetapkan Peraturan Pemerintah mengenai Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan BUMN.
+
+          PARA (2)
+            Rencana dan pelaksanaan Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan_ BUMN sebagaimana dimaksud pada ayat (1) dilaporkan kepada alat kelengkapan DPR RI yang membidangi BUMN.
+
+          PARA (3)
+            Terhitung sejak berlakunya Penggabungan atau Peleburan BUMN sebagaimana dimaksud pada ayat (1), segala kekayaan, hak, dan kewajiban BUMN yang menggabungkan diri atau meleburkan diri beralih karena hukum kepada BUMN yang menerima Penggabungan atau BUMN hasil Peleburan.
+
+    POINT 69.
+      Ketentuan Pasal 620 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 620 -
+          Ketentuan lebih lanjut mengenai pembentukan Anak Usaha BUMN sebagaimana dimaksud dalam Pasal 62M dan Pasal 62N diatur dalam Peraturan BP BUMN.
+
+    POINT 70.
+      Ketentuan Pasal 70 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 70 -
+          PARA (1)
+            Dewan Komisaris atau Dewan Pengawas wajib membentuk komite audit yang bekerja secara kolektif dan berfungsi membantu Dewan Komisaris atau Dewan Pengawas dalam melaksanakan tugasnya.
+
+          PARA (2)
+            Komite audit sebagaimana dimaksud pada ayat (1) dipimpin oleh seorang ketua yang bertanggung jawab kepada Dewan Komisaris atau Dewan Pengawas.
+
+          PARA (3)
+            Selain komite audit sebagaimana dimaksud pada ayat (1), Dewan Komisaris atau Dewan Pengawas dapat membentuk komite lain.
+
+          PARA (4)
+            Ketentuan lebih lanjut mengenai komite audit sebagaimana dimaksud pada ayat (1) dan komite lain sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan BP BUMN.
+
+    POINT 71.
+      Ketentuan Pasal 71 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 71 -
+          PARA (1)
+            Pemeriksaan laporan keuangan perusahaan tahunan dilakukan oleh akuntan publik yang ditetapkan oleh RUPS untuk Persero dan ditetapkan oleh kepala BP BUMN untuk Perum.
+
+          PARA (2)
+            Badan Pemeriksa Keuangan berwenang melakukan pemeriksaan terhadap BUMN sesuai dengan ketentuan peraturan perundang-undangan.
+
+    POINT 72.
+      Ketentuan Pasal 72 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 72 -
+          PARA (1)
+            Maksud dari Restrukturisasi BUMN adalah untuk melakukan:
+
+            POINT a.
+              peningkatan kinerja;
+
+            POINT b.
+              penambahan nilai;
+
+            POINT c.
+              penyehatan; atau
+
+            POINT d.
+              penyelamatan.
+
+          PARA (2)
+            Keputusan Restrukturisasi untuk melakukan penyehatan sebagaimana dimaksud pada ayat (1) huruf c ditetapkan oleh kepala BP BUMN, dengan paling sedikit memperhatikan asas manfaat yang diperoleh dan/atau biaya.
+
+          PARA (3)
+            Keputusan Restrukturisasi untuk melakukan penyelamatan sebagaimana dimaksud pada ayat (1) huruf d ditetapkan oleh komite penyelamatan BUMN, dengan paling sedikit memperhatikan asas manfaat yang diperoleh.
+
+          PARA (4)
+            BUMN ditetapkan untuk disehatkan jika dipenuhi persyaratan sebagai berikut:
+
+            POINT a.
+              BUMN menunjukkan prospek usaha yang baik; dan/atau
+
+            POINT b.
+              perkiraan biaya penyehatan lebih rendah dari perkiraan biaya tidak melakukan penyehatan BUMN dimaksud.
+
+          PARA (5)
+            BUMN ditetapkan untuk diselamatkan jika dipenuhi persyaratan sebagai berikut:
+
+            POINT a.
+              memiliki dampak sosial ekonomi yang luas untuk negara; dan/atau
+
+            POINT b.
+              memiliki manfaat bagi hidup orang banyak.
+
+          PARA (6)
+            BUMN ditetapkan untuk dibubarkan jika tidak dipenuhi satu atau lebih persyaratan sebagaimana dimaksud pada ayat (4) atau ayat (5).
+
+          PARA (7)
+            Ketentuan lebih lanjut mengenai persyaratan Restrukturisasi BUMN sebagaimana dimaksud pada ayat (4) dan ayat (5) diatur dalam Peraturan Pemerintah.
+
+    POINT 73.
+      Ketentuan Pasal 73A diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 73A -
+          PARA (1)
+            Untuk mengkaji dan memutuskan penyelamatan BUMN, Pemerintah Pusat membentuk komite penyelamatan.
+
+          PARA (2)
+            Komite penyelamatan dipimpin oleh kepala BP BUMN, dengan beranggotakan Menteri Keuangan dan menteri teknis.
+
+          PARA (3)
+            Keanggotaan komite penyelamatan sebagaimana dimaksud pada ayat (2) ditetapkan dengan Keputusan Presiden.
+
+    POINT 74.
+      Ketentuan Pasal 78B diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 78B -
+          Rencana Privatisasi sebagaimana dimaksud dalam Pasal 78A harus dituangkan dalam program tahunan Privatisasi yang disusun oleh kepala BP BUMN.
+
+    POINT 75.
+      Ketentuan Pasal 79 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 79 -
+          PARA (1)
+            Untuk membahas dan memutuskan kebijakan tentang Privatisasi, sehubungan dengan kebijakan lintas sektoral, Presiden membentuk sebuah komite privatisasi sebagai wadah koordinasi.
+
+          PARA (2)
+            Komite privatisasi dipimpin oleh kepala BP BUMN dengan beranggotakan Menteri Keuangan dan menteri teknis.
+
+          PARA (3)
+            Keanggotaan komite privatisasi sebagaimana dimaksud pada ayat (2) ditetapkan dengan Keputusan Presiden.
+
+    POINT 76.
+      Ketentuan Pasal 81 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 81 -
+          PARA (1)
+            Dalam melaksanakan Privatisasi, kepala BP BUMN bertugas untuk:
+
+            POINT a.
+              menyusun program tahunan Privatisasi;
+
+            POINT b.
+              mengajukan program tahunan Privatisasi kepada komite privatisasi untuk memperoleh arahan; dan
+
+            POINT c.
+              melaksanakan Privatisasi.
+
+          PARA (2)
+            Dalam rangka melaksanakan Privatisasi sebagaimana dimaksud pada ayat (1), kepala BP BUMN mengambil langkah meliputi:
+
+            POINT a.
+              menetapkan BUMN yang akan di-Privatisasi;
+
+            POINT b.
+              menetapkan metode Privatisasi yang akan digunakan;
+
+            POINT c.
+              menetapkan jenis serta rentangan jumlah saham yang akan dilepas;
+
+            POINT d.
+              menetapkan rentangan harga jual saham; dan
+
+            POINT e.
+              menyiapkan perkiraan nilai yang dapat diperoleh dari program Privatisasi suatu BUMN.
+
+    POINT 77.
+      Ketentuan Pasal 86C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 86C -
+          Pembubaran Persero yang dilakukan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 86B ayat (1) huruf a dilaporkan oleh kepala BP BUMN kepada Presiden.
+
+    POINT 78.
+      Ketentuan Pasal 86E diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 86E -
+          PARA (1)
+            Perum dapat dibubarkan karena:
+
+            POINT a.
+              ditetapkan oleh Peraturan Pemerintah berdasarkan usulan Pemerintah Pusat;
+
+            POINT b.
+              jangka waktu berdiri yang ditetapkan dalam anggaran dasar telah berakhir;
+
+            POINT c.
+              penetapan pengadilan;
+
+            POINT d.
+              dicabutnya putusan pernyataan pailit oleh Pengadilan Niaga sebab harta pailit Perum tidak cukup untuk membayar biaya kepailitan; dan/atau
+
+            POINT e.
+              Perum dalam keadaan tidak mampu membayar sebagaimana diatur dalam ketentuan peraturan perundang-undangan di bidang kepailitan.
+
+          PARA (2)
+            Pembubaran Perum sebagaimana dimaksud pada ayat (1) diikuti dengan likuidasi.
+
+          PARA (3)
+            Likuidasi sebagaimana dimaksud pada ayat (2) dilakukan oleh likuidator yang ditunjuk oleh kepala BP BUMN.
+
+          PARA (4)
+            Pembubaran Perum sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah.
+
+    POINT 79.
+      Ketentuan Pasal 86F diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 86F -
+          Pembubaran Perum yang dilakukan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 86E ayat (1) huruf a diusulkan oleh kepala BP BUMN kepada Presiden setelah berkonsultasi dengan alat kelengkapan DPR RI yang membidangi BUMN.
+
+    POINT 80.
+      Ketentuan Pasal 86G diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 86G -
+          Pengadilan dapat membubarkan Perum sebagaimana dimaksud dalam Pasal 86E ayat (1) huruf c atas permohonan kepala BP BUMN.
+
+    POINT 81.
+      Ketentuan Pasal 86K diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 86K -
+          PARA (1)
+            Perum yang sudah dinyatakan bubar hanya dapat melakukan perbuatan hukum untuk melakukan pemberesan kekayaan dalam proses likuidasi.
+
+          PARA (2)
+            Pemberesan kekayaan sebagaimana dimaksud pada ayat (1) meliputi:
+
+            POINT a.
+              pencatatan dan pengumpulan kekayaan;
+
+            POINT b.
+              penentuan tata cara pembagian kekayaan;
+
+            POINT c.
+              pembayaran kepada para kreditor;
+
+            POINT d.
+              pembayaran sisa kekayaan hasil likuidasi kepada kepala BP BUMN; dan
+
+            POINT e.
+              tindakan lain yang perlu dilakukan dalam pelaksanaan pemberesan kekayaan.
+
+    POINT 82.
+      Ketentuan Pasal 87 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 87 -
+          PARA (1)
+            Dalam penyelenggaraan BUMN, BUMN didukung oleh sumber daya manusia yang profesional dan berdaya saing global.
+
+          PARA (2)
+            Sumber daya manusia sebagaimana dimaksud pada ayat (1) merupakan karyawan BUMN yang pengangkatan, pemberhentian, kedudukan, hak, dan kewajibannya ditetapkan berdasarkan peraturan perusahaan atau perjanjian kerja bersama yang minimal sesuai dengan ketentuan peraturan perundang-undangan di bidang ketenagakerjaan.
+
+          PARA (3)
+            Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat berasal dari masyarakat setempat dan/atau penyandang disabilitas sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (4)
+            Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat menduduki posisi jabatan Direksi, Dewan Komisaris, Dewan Pengawas, atau jabatan manajerial lain di BUMN dengan mendasarkan pada kesetaraan gender.
+
+          PARA (5)
+            Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat ditugaskan dan/atau diperbantukan ke BUMN lain untuk jangka waktu tertentu.
+
+          PARA (6)
+            Karyawan BUMN sebagaimana dimaksud pada ayat (2) harus memenuhi standar kompetensi yang ditentukan oleh peraturan perusahaan.
+
+          PARA (7)
+            Karyawan BUMN sebagaimana dimaksud pada ayat (2) dapat membentuk serikat pekerja sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (8)
+            Ketentuan mengenai karyawan BUMN sebagaimana dimaksud pada ayat (2) sampai dengan ayat (4) diatur dalam Peraturan BP BUMN.
+
+    POINT 83.
+      Ketentuan Pasal 87B diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 87B -
+          PARA (1)
+            Untuk meningkatkan kompetensi sumber daya manusia BUMN, BP BUMN dan/atau Badan mengembangkan pendidikan dan pelatihan sumber daya manusia termasuk pengembangan pembentukan entitas yang menyelenggarakan kegiatan pengembangan kompetensi pada BUMN.
+
+          PARA (2)
+            Ketentuan lebih lanjut mengenai pendidikan dan pelatihan sumber daya manusia sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan BP BUMN.
+
+    POINT 84.
+      Ketentuan Pasal 87C diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 87C -
+          PARA (1)
+            Pemerintah Pusat dapat memberikan penugasan khusus kepada BUMN atau Anak Usaha BUMN untuk menyelenggarakan fungsi kemanfaatan umum, penelitian dan pengembangan, serta inovasi nasional.
+
+          PARA (2)
+            Penugasan khusus sebagaimana dimaksud pada ayat (1) ditetapkan oleh Presiden.
+
+          PARA (3)
+            Penugasan khusus sebagaimana dimaksud pada ayat (1) dilakukan dengan tetap memperhatikan tujuan BUMN serta mempertimbangkan kemampuan BUMN atau Anak Usaha BUMN.
+
+          PARA (4)
+            Dalam hal penugasan khusus sebagaimana dimaksud pada ayat (1) membutuhkan pendanaan dan/atau secara finansial tidak layak, Pemerintah Pusat memberikan pendanaan.
+
+          PARA (5)
+            BUMN atau Anak Usaha BUMN yang diberikan penugasan khusus oleh Pemerintah Pusat sebagaimana dimaksud pada ayat (1) melakukan pencatatan administratif atau pembukuan yang terpisah mengenai penugasan tersebut dari pembukuan dalam rangka pencapaian sasaran usaha perusahaan.
+
+          PARA (6)
+            Ketentuan lebih lanjut mengenai penugasan khusus sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan Pemerintah.
+
+    POINT 85.
+      Ketentuan Pasal 87D diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 87D -
+          PARA (1)
+            Dalam rangka penugasan khusus sebagaimana dimaksud dalam Pasal 87C, kepala BP BUMN melakukan koordinasi dengan Menteri Keuangan dan menteri teknis.
+
+          PARA (2)
+            Koordinasi kepala BP BUMN dengan Menteri Keuangan dan menteri teknis sebagaimana dimaksud pada ayat (1) ditetapkan dengan surat keputusan bersama.
+
+    POINT 86.
+      Ketentuan Pasal 87E diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 87E -
+          PARA (1)
+            BUMN, Anak Usaha BUMN, dan turunannya wajib melaksanakan tanggung jawab sosial dan lingkungan.
+
+          PARA (2)
+            Tanggung jawab sosial dan lingkungan sebagaimana dimaksud pada ayat (1) dilaksanakan melalui:
+
+            POINT a.
+              pembinaan, pelatihan, pemberdayaan, dan kerja sama dengan usaha mikro, kecil, menengah, dan koperasi, serta lembaga lain; dan
+
+            POINT b.
+              pembinaan masyarakat di seluruh wilayah Negara Kesatuan Republik Indonesia dengan mengutamakan masyarakat di wilayah sekitar BUMN berada.
+
+          PARA (3)
+            Sumber dana pembinaan dan kerja sama dengan usaha mikro, kecil, dan menengah serta koperasi dan pembinaan masyarakat sebagaimana dimaksud pada ayat (2) meliputi:
+
+            POINT a.
+              penyisihan sebagian laba bersih BUMN pada tahun anggaran sebelumnya;
+
+            POINT b.
+              anggaran kegiatan yang diperhitungkan sebagai biaya pada BUMN dalam tahun anggaran berjalan; dan/atau
+
+            POINT c.
+              sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (4)
+            Pembinaan masyarakat sebagaimana dimaksud pada ayat (2) huruf b dilaksanakan oleh BUMN yang bersangkutan dan dapat bekerja sama dengan pihak lain.
+
+          PARA (5)
+            BUMN dalam batas kepatutan dapat memberikan donasi untuk amal atau tujuan sosial sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (6)
+            Ketentuan lebih lanjut mengenai pelaksanaan tanggung jawab sosial dan lingkungan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan BP BUMN.
+
+    POINT 87.
+      Di antara Pasal 88 dan Pasal 89 disisipkan 1 (satu) pasal, yakni Pasal 89A sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 89A -
+          Perlakuan perpajakan atas transaksi yang melibatkan Badan, Holding Investasi, Holding Operasional, dan entitas yang dimilikinya, serta pihak ketiga yang bertransaksi dengan Badan, Holding Investasi, Holding Operasional, dan entitas yang dimilikinya diatur dengan atau berdasarkan Peraturan Pemerintah.
+
+    POINT 88.
+      Ketentuan Pasal 93 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 93 -
+          PARA (1)
+            Segala penugasan yang telah ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN dan menteri teknis sebelum Undang-Undang ini berlaku tetap dapat dilaksanakan sampai dengan berakhirnya jangka waktu penugasan.
+
+          PARA (2)
+            Tugas penyelenggaraan urusan pemerintahan di bidang BUMN tetap dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN sampai dengan dibentuknya BP BUMN berdasarkan Undang-Undang ini.
+
+          PARA (3)
+            Menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN tetap melaksanakan tugas pengelolaan BUMN sampai ditetapkannya pimpinan BP BUMN.
+
+          PARA (4)
+            Pada saat BP BUMN dibentuk, maka:
+
+            POINT a.
+              kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN dibubarkan sesuai dengan ketentuan peraturan perundang-undangan;
+
+            POINT b.
+              pegawai kementerian yang menyelenggarakan urusan pemerintahan di bidang BUMN dialihkan menjadi pegawai BP BUMN sesuai dengan ketentuan peraturan perundang-undangan; dan
+
+            POINT c.
+              kepemilikan saham pada BUMN yang tercatat atas nama menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN beralih kepada BP BUMN.
+
+    POINT 89.
+      Di antara Pasal 94B dan Pasal 95 disisipkan 4 (empat) pasal, yakni Pasal 94C, Pasal 94D, Pasal 94E, dan Pasal 94F sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 94C -
+          Pada saat BP BUMN dibentuk, Pasal 5 ayat (3) Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara yang mengatur mengenai urusan pemerintahan dalam rangka penajaman, koordinasi, dan sinkronisasi program pemerintah di bidang BUMN dicabut dan dinyatakan tidak berlaku.
+
+        ART 94D -
+          Dengan berlakunya Undang-Undang ini, semua nomenklatur menteri yang menyelenggarakan urusan pemerintahan di bidang BUMN dimaknai sebagai kepala BP BUMN.
+
+        ART 94E -
+          BP BUMN dibentuk paling lambat 3 (tiga) bulan terhitung sejak Undang-Undang ini mulai berlaku.
+
+        ART 94F -
+          Pengalihan kepemilikan 1% (satu persen) saham seri A Dwiwarna pada Holding Investasi dan Holding Operasional kepada Badan dilakukan paling lambat 3 (tiga) bulan terhitung sejak Undang-Undang ini mulai berlaku.
 
   ART II -
     POINT 1.

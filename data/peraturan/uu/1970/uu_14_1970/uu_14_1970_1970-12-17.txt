@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 14 TAHUN 1970 TENTANG KETENTUAN-KETENTUAN POKOK KEKUASAAN KEHAKIMAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Undang-undang No. 19 tahun 1964 tentang Ketentuan-ketentuan Pokok Kekuasaan Kehakiman (Lembaran-Negara tahun 1964 No. 107) tidak merupakan pelaksanaan murni dan pasal 24 Undang-undang Dasar 1945, karena memuat ketentuan-ketentuan yang bertentangan dengan Undang-undang Dasar 1945,
 
@@ -18,9 +18,9 @@ PREAMBLE
     ITEM c.
       bahwa berhubung dengan hal-hal tersebut diatas perlu ditetapkan Undang undang baru mengenai Ketentuan-ketentuan Pokok Kekuasaan Kehakiman yang sesuai dengan Pancasila dan Undang-Undang Dasar 1945;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), pasal 20 ayat (1), pasal 24 dan pasal 25 Undang-undang Dasar 1945;
 
@@ -30,11 +30,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang No. 6 tahun 1969;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong,
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong,
 
-  MEMUTUSKAN: Pertama: Mencabut: Undang-undang No. 19 tahun 1964 tentang Ketentuan-ketentuan Pokok Kekuasaan Kehakiman. Kedua:
+  P{name keputusan} MEMUTUSKAN: Pertama: Mencabut: Undang-undang No. 19 tahun 1964 tentang Ketentuan-ketentuan Pokok Kekuasaan Kehakiman. Kedua:
 
-  Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK KEKUASAAN KEHAKIMAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK KEKUASAAN KEHAKIMAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM.
@@ -595,4 +595,7 @@ ATTACHMENT Penjelasan
 
       Cukup jelas.
 
-      CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

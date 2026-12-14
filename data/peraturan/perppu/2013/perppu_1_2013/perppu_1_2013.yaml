@@ -43,11 +43,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2013_2013-10-17.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3f8379d2e3e34b28f243114e5fd99b928b13ff3324f79eb30657f7eee04b7e29
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.994
 tanggal_pengundangan: '2013-10-17'

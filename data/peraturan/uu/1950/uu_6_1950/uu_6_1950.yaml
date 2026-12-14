@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1950_1950-07-20.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fb99c97e43f7b689c519aec5b566ebbd5cd005312602f9e2b5cac704642fe3c4
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9987
 pdf_sha256: ce36f30974b7e3c18e64ed7455630a5de8aeaacd7596b8485ce89633a2cb152f

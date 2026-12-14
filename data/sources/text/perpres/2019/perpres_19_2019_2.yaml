@@ -1,0 +1,36 @@
+id: perpres_19_2019_2
+jenis: perpres
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_19_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98830/Perpres%20Nomor%2019%20Tahun%202019%20-%20Lampiran.pdf
+sha256: 3c9c6793b0f41dc6fdf801691f2ea01f324e13bd8e258c4c947b9f913c3daa05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2547
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [6, 7, 8, 9]
+  unreadable: []
+  edge_rows:
+    6: [0, 26]
+    7: [30]
+    8: [33]
+    9: [25]
+verdict: ok
+problems: []

@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA (UU) NOMOR11 TAHUN 1968 (11/1968) TENTANG CHARTER OF THE SOUTHEAST ASIAN MINISTERS OF EDUCATION ORGANIZATION DENGAN RACHMAT TUHAN YANG MAHA ESA.
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa pada tanggal 6 sampai dengan tanggal 8, bulan Pebruari 1968 Republik Indonesia telah mengirimkan Wakil-wakilnya untuk menghadiri Third Conference of the Southeast Asian Ministers of Education Council di Singapura;
 
@@ -19,20 +19,20 @@ PREAMBLE
     ITEM d.
       bahwa sehubungan dengan huruf a sampai dengan huruf c tersebut diatas, Pemerintah Republik Indonesia tidak berkeberatan untuk menyetujui menerima Charter tersebut.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 11 dan Pasal 20 ajat (1) Undang-undang Dasar 1945;
 
     ITEM 2.
       Ketentuan Majelis Permusyawaratan Rakyat Sementara Republik Indonesia Nomor XII/MPRS/1966;
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG CHARTER OF THE SOUTHEAST ASIAN MINISTERS OF EDUCATION ORGANIZATION.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG CHARTER OF THE SOUTHEAST ASIAN MINISTERS OF EDUCATION ORGANIZATION.
 
 BODY
   ART 1 -
@@ -67,8 +67,7 @@ CONCLUSIONS
 
   Mayor Jenderal TNI.
 
-  --------------------------------
-
+ATTACHMENT Catatan
   CATATAN
 
   Kutipan:LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG

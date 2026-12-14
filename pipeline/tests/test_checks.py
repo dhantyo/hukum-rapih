@@ -79,6 +79,13 @@ def test_page_furniture_in_the_text():
     assert failed(law(body))["page_furniture"] == "page no. 1, watermark 1"
 
 
+def test_copy_notes_left_in_the_penjelasan_fail_and_pass_in_their_attachment():    # UU 5/1968
+    note = "CATATAN Di dalam dokumen ini terdapat lampiran dalam format gambar. Kutipan: LEMBARAN NEGARA"
+    penjelasan = "ATTACHMENT Penjelasan\n  PART II - PASAL DEMI PASAL\n    ART 1 -\n      Cukup jelas.{}\n"
+    assert failed(law(after=penjelasan.format(" -------------------------------- " + note)))["copy_notes"] == "3 note(s)"
+    assert "copy_notes" not in failed(law(after=penjelasan.format("") + f"\nATTACHMENT Catatan\n  {note}\n"))
+
+
 @pytest.mark.parametrize(("front", "detail"), [
     ("", "no title"),
     # files joined in the wrong order: the Penjelasan or a Lampiran first, or a body's second

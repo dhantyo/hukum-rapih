@@ -93,3 +93,13 @@ uji_materi:
     kata “ayat (3)” UU Nomor 37 Tahun 2004 tentang Kepailitan Dan Penundaan Kewajiban
     Pembayaran Utang bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan
     hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Pada saat Undang-Undang ini mulai berlaku, Undang-Undang
+  at: Pasal 307
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

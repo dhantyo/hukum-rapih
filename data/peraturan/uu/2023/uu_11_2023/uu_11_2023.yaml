@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305729/UU%20Nomor%2011%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_10_1950
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -69,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38118/uu-no-10-tahun-1950
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_10_1950
+  citation: Undang-Undang Nomor 10 Tahun 1950
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

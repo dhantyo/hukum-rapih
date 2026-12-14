@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36042/UU%20Nomor%205%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_19_1965
+  revoked_by:
+  - uu_22_1999
   enacts: []
   enacted_by: []
 versions:
@@ -69,3 +71,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50215/uu-no-19-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_19_1965
+  citation: Undang-undang Nomor 19 Tahun 1965
+  at: Pasal 39
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

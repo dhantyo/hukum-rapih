@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1970 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1970/1971.
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM 1.
       bahwa Anggaran Pendapatan dan Belanja Negara untuk tahun anggaran 1970/1971 perlu ditetapkan dengan Undang-undang;
 
@@ -21,9 +21,9 @@ PREAMBLE
     ITEM 4.
       bahwa Anggaran Pendapatan dan Belanja Negara 1970/1971 selain mengutamakan perampungan usaha pembangunan yang telah dilaksanakan dalam tahun anggaran 1969/1970, juga merupakan landasan bagi usaha-usaha pembangunan selanjutnya dalam rangka Pembangunan Lima Tahun
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 5 ayat (1) jo pasal 23 ayat (1);
 
@@ -36,11 +36,11 @@ PREAMBLE
     ITEM 4.
       Indische Comptabiliteitswet sebagaimana diubah dan ditambah terakhir dengan Undang-undang No. 9 tahun 1968 tentang Perubahan pasal 7 Indische Comptabiliteitswet (Lembaran Negara Republik Indonesia tahun 1968 No. 53).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1970/1971.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1970/1971.
 
 BODY
   ART 1 -
@@ -255,6 +255,9 @@ ATTACHMENT Penjelasan
     ART 7 -
       Cukup jelas.
 
-      CATATAN Di dalam dokumen ini terdapat lampiran dalam format gambar.
+ATTACHMENT Catatan
+  CATATAN
 
-      Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+  Di dalam dokumen ini terdapat lampiran dalam format gambar.
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

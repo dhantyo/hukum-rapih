@@ -19,7 +19,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_8_1995
   enacts: []
   enacted_by: []
 versions:
@@ -30,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_1952_1952-09-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e33e297902a35694b37c819be8f723875d9cce93b163f8b0ddbf7342f5f499c3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9972
 pdf_sha256: 0bbb04f945308e1d73f95d128d67686bb79447799fa90d728805b9cd36e5262b

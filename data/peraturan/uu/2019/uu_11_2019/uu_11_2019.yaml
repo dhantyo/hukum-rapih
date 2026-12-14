@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/107926/UU%20Nomor%2011%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_18_2002
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -89,3 +90,13 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu11-2019bt.pdf
   - https://peraturan.go.id/files/uu11-2019pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_18_2002
+  citation: Undang-Undang Nomor 18 Tahun 2002
+  at: Pasal 97
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

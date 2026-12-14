@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_16_2023
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1973_1973-01-06.txt
   pasal_count: 14
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ffbe7e2456ec5d1a50f8e3b562732e9b694b7f4ddc3bb14db6cc5ba5a00250c6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9983
 pdf_sha256: ffbe7e2456ec5d1a50f8e3b562732e9b694b7f4ddc3bb14db6cc5ba5a00250c6

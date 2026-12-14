@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_16_1997
   enacts: []
   enacted_by: []
 versions:
@@ -60,3 +61,14 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45944/uu-no-16-tahun-1997
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 'Volkstelling Ordonnantie 1930 (Staatsblad 1930 No. 128) dan Menetapkan:
+    UNDANG-UNDANG TENTANG SENSUS.'
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

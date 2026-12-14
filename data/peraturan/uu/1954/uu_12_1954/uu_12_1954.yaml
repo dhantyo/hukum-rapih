@@ -20,7 +20,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_2_1989
   enacts: []
   enacted_by: []
 versions:
@@ -58,5 +59,5 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46794/uu-no-2-tahun-1989
       note: null
 uji_materi: null
-reparse_error: 'v21: new text has 280 words, stored text 3448'
+reparse_error: 'v28: new text has 298 words, stored text 3466'
 recheck: 'missed heading in body 17; closing: no date of signing'

@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33782/UU%20Nomor%2010%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_6_1951
+  revoked_by:
+  - uu_2_1954
   enacts: []
   enacted_by: []
 versions:
@@ -72,3 +74,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39831/uu-no-6-tahun-1951
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1951
+  citation: Undang-undang Nomor 6 tahun 1951
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

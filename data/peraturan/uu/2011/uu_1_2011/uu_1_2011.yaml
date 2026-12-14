@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28534/UU%201%20Tahun%202011
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46596/uu-no-4-tahun-1992
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1992
+  citation: Undang-Undang Nomor 4 Tahun 1992
+  at: Pasal 166
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1962_1962-05-12.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: faab0f8f05e4945a846788e71a722e85ab4759d8026061ba610dd8e25028e28f
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9949
 tanggal_pengundangan: '1962-05-12'

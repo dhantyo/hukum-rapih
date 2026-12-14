@@ -2,20 +2,20 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA (UU) NOMOR 16 TAHUN 1968 (16/1968) TENTANG PEMBENTUKAN PENGADILAN TINGGI DI BANDA ACEH DAN PERUBAHAN DAERAH HUKUM PENGADILAN TINGGI DI MEDAN DENGAN RAKHMAT TUHAN YANG MAHA ESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa perlu diadakan Pengadilan Tinggi untuk Propinsi Daerah Istimewa Aceh yang sekarang termasuk Daerah Hukum Pengadilan Tinggi di Medan;
 
     ITEM b.
       bahwa berhubung dengan huruf a diatas perlu diadakan perubahan pada Daerah Hukum Pengadilan Tinggi di Medan.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) dan Pasal 20 ayat (1) Undang-undang Dasar 1945;
 
@@ -28,11 +28,11 @@ PREAMBLE
     ITEM 4.
       Undang-undang Nomor 13 tahun 1965 tentang Pengadilan dalam lingkungan Peradilan Umum dan Mahkamah Agung (Lembaran-Negara tahun 1965 Nomor 70).
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
 
-  MEMUTUSKAN: Dengan mencabut segala peraturan-peraturan atau pasal-pasal yang bertentangan dengan Undang-undang ini.
+  P{name keputusan} MEMUTUSKAN: Dengan mencabut segala peraturan-peraturan atau pasal-pasal yang bertentangan dengan Undang-undang ini.
 
-  Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN PENGADILAN TINGGI DI BANDA ACEH DAN PERUBAHAN DAERAH HUKUM PENGADILAN TINGGI DI MEDAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN PENGADILAN TINGGI DI BANDA ACEH DAN PERUBAHAN DAERAH HUKUM PENGADILAN TINGGI DI MEDAN.
 
 BODY
   ART 1 -
@@ -97,4 +97,11 @@ ATTACHMENT Penjelasan
 
       Pasal 3, 4 dan 5.
 
-      Cukup jelas. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG Sumber: LN 1968/69; TLN NO. 2869
+      Cukup jelas.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG
+
+  Sumber: LN 1968/69; TLN NO. 2869

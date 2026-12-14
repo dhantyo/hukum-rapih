@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33857/UU%20Nomor%2036%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1989
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46798/uu-no-3-tahun-1989
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1989
+  citation: Undang-undang Nomor 3 Tahun 1989
+  at: Pasal 63
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

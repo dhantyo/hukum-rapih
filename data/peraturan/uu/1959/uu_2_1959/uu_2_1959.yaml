@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1959_1959-02-12.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 09279cab11728deca480bec19219b454db441c4115bd5a334b2416175ed6a81a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: 8c2e3c4b6e7a609aad62fee6aa4d8d31a4708dc85fe89db94dfa0cd1a53dd7bc

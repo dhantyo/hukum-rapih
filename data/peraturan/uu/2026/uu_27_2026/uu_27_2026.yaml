@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/425330/UU%20Nomor%2027%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_13_2003
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,25 @@ bpk:
       note: Bab IV Bagian Kesatu Pasal 80 huruf a dan Bagian Kedua Pasal 81 dalam
         Lampiran Undang-Undang Nomor 6 Tahun 2023, dicabut dan dinyatakan tidak berlaku
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_2003
+  citation: Undang-Undang Nomor 13 Tahun 2003
+  at: Pasal 311
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_2023
+  citation: Bab IV Bagian Kesatu Pasal 80 huruf a dan Bagian Kedua Pasal 81 dalam
+    Lampiran Undang-Undang Nomor 6 Tahun 2023
+  scope: Bab IV Bagian Kesatu Pasal 80 huruf a dan Bagian Kedua Pasal 81
+  at: Pasal 311
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_2008_2008-12-31.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1a1ffe96d6ea8289871d513e63554a8f192ae44c2746fed5ac591801a0f2f8a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9798
 tanggal_pengundangan: '2008-12-31'

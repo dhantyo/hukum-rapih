@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 11 TAHUN 1971 TENTANG PERHITUNGAN ANGGARAN TAHUN 1967
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang: bahwa perhitungan Anggaran tahun 1967 perlu ditetapkan dengan Undang-undang;
+  P{name menimbang} Menimbang: bahwa perhitungan Anggaran tahun 1967 perlu ditetapkan dengan Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 23 (5);
 
@@ -16,13 +16,15 @@ PREAMBLE
       Undang-undang Perbendaharaan Indonesia (I.C.W.) sebagaimana beberapa kali diubah dan ditambah;
 
     ITEM 3.
-      Undang-undang No. 14 Tahun 1966 pasal 6. Memperhatikan: Ketetapan Badan Pemeriksa Keuangan No. A/BPK/ 1968 jo. Surat Badan Pemeriksa Keuangan No. I.752/F/8/1971;
+      Undang-undang No. 14 Tahun 1966 pasal 6.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name memperhatikan} Memperhatikan: Ketetapan Badan Pemeriksa Keuangan No. A/BPK/ 1968 jo. Surat Badan Pemeriksa Keuangan No. I.752/F/8/1971;
 
-  MEMUTUSKAN:
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  Menetapkan: Undang-undang tentang Perhitungan Anggaran Tahun 1967.
+  P{name keputusan} MEMUTUSKAN:
+
+  P{name keputusan} Menetapkan: Undang-undang tentang Perhitungan Anggaran Tahun 1967.
 
 BODY
   ART 1 -
@@ -79,4 +81,7 @@ ATTACHMENT Penjelasan
     ART 2 -
       Cukup jelas. (Termasuk Lembaran-Negara Republik Indonesia tahun 1971 No. 79).
 
-      CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG

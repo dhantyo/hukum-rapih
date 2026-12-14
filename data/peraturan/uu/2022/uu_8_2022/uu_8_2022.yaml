@@ -83,3 +83,25 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51157/uu-no-25-tahun-1956
       note: Ketentuan yang mengatur mengenai Provinsi Kalimantan Selatan
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_25_1956
+  citation: Undang-Undang Nomor 25 Tahun 1956
+  scope: Provinsi Kalimantan Selatan
+  at: Pasal 7
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_21_1958
+  citation: Undang-Undang Nomor 21 Tahun 1958
+  scope: Provinsi Kalimantan Selatan
+  at: Pasal 7
+  evidence:
+  - body
+  confidence: clean

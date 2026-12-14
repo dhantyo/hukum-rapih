@@ -10,6 +10,9 @@ const matching = (source: string, flags = "u") =>
   v.pipe(v.string(), v.regex(new RegExp(`^${source}$`, flags)));
 
 export const lawPath = matching(LAW_PATH);
+
+/** A law's Lampiran, numbered from 1 in printed order, or one of the pages of a long one. */
+export const lampiranNumber = matching(String.raw`[1-9]\d{0,2}`);
 export const year = matching(String.raw`\d{4}`);
 export const slug = matching(SLUG);
 export const draftDocumentId = matching(DRAFT_DOCUMENT_ID);
@@ -24,6 +27,11 @@ const RELEASE_ID = "[a-z0-9][a-z0-9-]{0,63}";
 const COMPARISON_FILE = `(?:index|${VERSION_ID}\\.\\.\\.${VERSION_ID})`;
 
 export const releaseId = matching(RELEASE_ID);
+
+/** A kept picture of a Lampiran (decision 0024), served from the corpus bucket's `pictures/`. */
+export const picturePath = matching(
+  String.raw`/gambar/(?:uu|perppu)/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
+);
 
 /** A published file of a collection's comparison, served to the browser from a release's own
  * address: `index` (the versions) or `<older>...<newer>` (the pasal that differ between two). */
@@ -65,6 +73,7 @@ export const collectionComparisonPath = matching(
 
 export const publicDocumentPath = v.union([
   matching(`${LAW_PATH}(?:(?:asli|${VERSION_DATE})/)?`),
+  matching(String.raw`${LAW_PATH}lampiran/[1-9]\d{0,2}/(?:[1-9]\d{0,2}/)?`),
   matching(`/ruu/${SLUG}/${DRAFT_DOCUMENT_ID}/`),
   matching(`/ruu/${SLUG}/beda/${DRAFT_PAIR}/`),
 ]);

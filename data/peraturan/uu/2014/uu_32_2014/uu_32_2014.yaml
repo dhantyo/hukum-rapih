@@ -88,3 +88,15 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu32-2014bt.pdf
   - https://peraturan.go.id/files/uu32-2014pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_6_1996
+  citation: ketentuan mengenai pembentukan badan koordinasi sebagaimana diatur dalam
+    Pasal 24 ayat (3) Undang-Undang Nomor 6 Tahun 1996
+  scope: pembentukan badan koordinasi sebagaimana diatur dalam Pasal 24 ayat (3)
+  at: Pasal 72
+  evidence:
+  - body
+  confidence: clean

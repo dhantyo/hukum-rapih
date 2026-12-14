@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fda7000f29b4a9ce62536a2a72e6c5af89011ce6d62b09e8a304a9ff3e21c444
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9974
 pdf_sha256: fda7000f29b4a9ce62536a2a72e6c5af89011ce6d62b09e8a304a9ff3e21c444

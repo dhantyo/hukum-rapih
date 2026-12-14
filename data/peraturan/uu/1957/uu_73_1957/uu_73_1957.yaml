@@ -63,3 +63,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52381/uu-no-1-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_8_1957
+  citation: Undang-undang Darurat No. 8 tahun 1957
+  at: Pasal 2
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target

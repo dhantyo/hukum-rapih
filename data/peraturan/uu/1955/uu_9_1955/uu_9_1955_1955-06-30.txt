@@ -1,10 +1,12 @@
 PREFACE
-  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 1955 TENTANG PENGUBAHAN UNDANG-UNDANG NO. 3 JO. NO. 19 TAHUN 1950 TENTANG PEMBENTUKAN DAERAH ISTIMEWA YOGYAKARTA *) Presiden Republik Indonesia,
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 9 TAHUN 1955 TENTANG PENGUBAHAN UNDANG-UNDANG NO. 3 JO. NO. 19 TAHUN 1950 TENTANG PEMBENTUKAN DAERAH ISTIMEWA YOGYAKARTA *)
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM 1.
       bahwa menurut ketentuan dalam pasal 3 ayat 2 Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah Istimewa Yogyakarta, anggota-anggota Dewan Perwakilan Rakyat Daerah Istimewa Yogyakarta, yang pertama terbentuk dengan Undang-undang pemilihan, meletakkan jabatannya bersama-sama pada tanggal 15 Juli 1955.
 
@@ -17,9 +19,9 @@ PREAMBLE
     ITEM 4.
       bahwa berhubung dengan hal-hal tersebut pada sub 1 s/d sub 3 diatas dan untuk menghindarkan satu kekosongan dalam pemerintahan kolegial yang mungkin akan terjadi, maka ketentuan dalam pasal 3 ayat 2 Undang-undang Pembentukan Daerah Istimewa Yogyakarta perlu segera diubah;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       Undang-xndang Dasar Sementara pasal 89, 131 dan 142.
 
@@ -29,15 +31,18 @@ PREAMBLE
     ITEM c.
       Undang-undang No. 3 jo No. 19 tahun 1950.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat.
 
-  Memutuskan:
+  P{name keputusan} Memutuskan:
 
-  Menetapkan: Undang-undang tentang Perubahan Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah Istimewa Yogyakarta.
+  P{name keputusan} Menetapkan: Undang-undang tentang Perubahan Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah Istimewa Yogyakarta.
 
 BODY
   ART I -
-    Pasal 3 ayat 2 Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah istimewa Yogyakarta diubah sehingga berbunyi sebagai berikut: "(2) Anggota-anggota Dewan Perwakilan Rakyat Daerah Istimewa Yogyakarta yang pertama terbentuk dengan Undang-undang pemilihan, meletakkan jabatannya bersama-sama paling lama sehabis masa-kerjanya seperti tersebut dalam pasal 3 ayat 2 Undang-undang No. 22 tahun 1948, terhitung mulai hari pelantikannya'.
+    Pasal 3 ayat 2 Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah istimewa Yogyakarta diubah sehingga berbunyi sebagai berikut:
+
+    QUOTE
+      "(2) Anggota-anggota Dewan Perwakilan Rakyat Daerah Istimewa Yogyakarta yang pertama terbentuk dengan Undang-undang pemilihan, meletakkan jabatannya bersama-sama paling lama sehabis masa-kerjanya seperti tersebut dalam pasal 3 ayat 2 Undang-undang No. 22 tahun 1948, terhitung mulai hari pelantikannya'.
 
   ART II -
     Undang-undang ini mulai berlaku pada hari diundangkan.

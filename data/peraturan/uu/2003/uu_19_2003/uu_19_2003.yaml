@@ -18,7 +18,9 @@ relationships:
   amended_by:
   - uu_1_2025
   - uu_16_2025
-  revokes: []
+  revokes:
+  - perppu_19_1960
+  - uu_9_1969
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -2270,3 +2272,31 @@ history:
     point: uu_19_2003_2025-10-06
     wording: read
 reparse_error: 'v21: check page_furniture worse'
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Indonesische Bedrijvenwet (Staatsblad Tahun 1927 Nomor 419) sebagaimana
+    telah beberapa kali diubah dan ditambah terakhir dengan Undang-undang Nomor 12
+    Tahun 1955
+  at: Pasal 94
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: perppu_19_1960
+  citation: Undang-undang Nomor 19 Prp Tahun 1960
+  at: Pasal 94
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_9_1969
+  citation: Undang-undang Nomor 9 Tahun 1969
+  at: Pasal 94
+  evidence:
+  - body
+  confidence: clean

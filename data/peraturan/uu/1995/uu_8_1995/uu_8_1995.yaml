@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34758/UU%20Nomor%208%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_15_1952
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -71,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40254/uu-no-15-tahun-1952
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1952
+  citation: Undang-undang Nomor 15 Tahun 1952
+  at: Pasal 115
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

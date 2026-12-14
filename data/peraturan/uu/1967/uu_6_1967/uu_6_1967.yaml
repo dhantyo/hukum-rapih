@@ -29,12 +29,14 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1967_1967-07-08.txt
   pasal_count: 27
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bd913f9fe14f406ad5f485a18493ac24d688da6aede088769c916539b34f77ef
   checks:
-    version: 2
-    failed: []
+    version: 3
+    failed:
+    - name: copy_notes
+      detail: 1 note(s)
     word_coverage: 0.9996
 pdf_sha256: bd913f9fe14f406ad5f485a18493ac24d688da6aede088769c916539b34f77ef
 tanggal_pengundangan: '1967-07-08'

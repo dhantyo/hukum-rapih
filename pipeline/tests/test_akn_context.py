@@ -121,4 +121,10 @@ def test_fields_the_record_lacks_give_no_element(akn):
     xml = akn("perppu_2_1960")           # "LL SETNEG : 5 HLM": no Lembaran Negara; no signer
     assert xpath(xml, "//a:publication") == []
     assert xpath(xml, "//a:TLCPerson | //a:TLCOrganization[@eId='pemrakarsa']") == []
-    assert xpath(xml, "//a:FRBRalias[@name='short'] | //a:analysis") == []
+    assert xpath(xml, "//a:FRBRalias[@name='short'] | //a:activeModifications") == []
+
+
+def test_a_revocation_stated_in_the_text_is_a_passive_repeal(akn):
+    xml = akn("perppu_2_1960")           # UU 7/2014's closing provisions revoke it
+    mods = xpath(xml, "//a:passiveModifications/a:textualMod")
+    assert [m.get("type") for m in mods] == ["repeal"]

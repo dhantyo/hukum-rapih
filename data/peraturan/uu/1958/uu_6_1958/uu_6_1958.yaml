@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1958_1958-02-10.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a1fbeacc6b51bdf0e5431f8d887cd48ffe73683087af203de7afc17b6df4b758
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.997
 pdf_sha256: 8216f2e6dfcca80ac94c671756d5c6375f79ace1a998ad72fc5d181efe1a4320

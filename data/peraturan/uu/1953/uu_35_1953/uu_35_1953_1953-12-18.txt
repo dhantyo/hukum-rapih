@@ -1,23 +1,25 @@
 PREFACE
-  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 35 TAHUN 1953 TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NOMOR 19 TAHUN 1951, TENTANG PEMUNGUTAN PAJAK PENJUALAN" (LEMBARAN-NEGARA NOMOR 94 TAHUN 1951) SEBAGAI UNDANG-UNDANG Presiden Republik Indonesia,
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 35 TAHUN 1953 TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NOMOR 19 TAHUN 1951, TENTANG PEMUNGUTAN PAJAK PENJUALAN" (LEMBARAN-NEGARA NOMOR 94 TAHUN 1951) SEBAGAI UNDANG-UNDANG
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM a.
       bahwa Pemerintah berdasarkan pasal 96 ayat 1 Undang-undang Dasar Sementara Republik Indonesia telah menetapkan Undang-undang Darurat No. 19 tahun 1951 tentang pemungutan pajak penjualan (Lembaran Negara No. 94 tahun 1951);
 
     ITEM b.
       bahwa peraturan yang termaktub dalam Undang-undang Darurat tersebut perlu ditetapkan sebagai Undang-undang;
 
-  Mengingat: pasal 97, 89 dan 117 Undang-undang Dasar Sementara Republik Indonesia;
+  P{name mengingat} Mengingat: pasal 97, 89 dan 117 Undang-undang Dasar Sementara Republik Indonesia;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat,
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat,
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG--UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT No. 19 TAHUN 1951 TENTANG PEMUNGUTAN PAJAK PENJUALAN" (LEMBARAN NEGARA No. 94 TAHUN 1951) SEBAGAI UNDANG-UNDANG.
+  P{name keputusan} Menetapkan: UNDANG--UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT No. 19 TAHUN 1951 TENTANG PEMUNGUTAN PAJAK PENJUALAN" (LEMBARAN NEGARA No. 94 TAHUN 1951) SEBAGAI UNDANG-UNDANG.
 
 BODY
   ART 1 -
@@ -988,7 +990,7 @@ ATTACHMENT Penjelasan
     ART 50 -
       Oleh karena waktu berlakunya Undang-undang Pajak Peredaran 1950 berakhir mulai 1 Oktober 1951, maka dirasa perlu menetapkan saat berlakunya pajak pemakaian yang baru ini jatuh bersama dengan saat pengakhiran waktu berlakunya Undang-undang tersebut di atas.
 
-      Diketahui: MENTERI KEHAKIMAN, DJODY GONDOKUSUMO. -------------------------------- CATATAN
+      Diketahui: MENTERI KEHAKIMAN, DJODY GONDOKUSUMO.
 
 ATTACHMENT Lampiran
   PART - LAMPIRAN
@@ -2267,3 +2269,6 @@ ATTACHMENT Lampiran
     Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA
 
     TAHUN 1953 YANG TELAH DICETAK ULANG
+
+ATTACHMENT Catatan
+  CATATAN

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1950_1950-08-08.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2b026b3c77bf9fcaff29106281ed8e81383b470cf6d662befb5d30c365434900
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '1950-08-08'

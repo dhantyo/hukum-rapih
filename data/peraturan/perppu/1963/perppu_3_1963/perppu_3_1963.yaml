@@ -19,7 +19,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/43127/Perpu%20No.%20003%20T
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_32_1960
+  - perppu_34_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -31,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_1963_1963-05-22.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0502be5d4636133e41cc6d77bd7a4554b05cff24a3b607b68c08e59c65e9113a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9925
 tanggal_pengundangan: '1963-05-26'
@@ -64,3 +66,20 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53539/perpu-no-32-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_32_1960
+  citation: Undang-undang No. 32 Prp tahun 1960
+  at: Pasal II
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: perppu_34_1960
+  citation: Undang-undang No. 34 Prp tahun 1960
+  at: Pasal II
+  evidence:
+  - body
+  confidence: clean

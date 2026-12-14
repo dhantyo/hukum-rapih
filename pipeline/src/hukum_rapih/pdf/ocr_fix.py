@@ -34,7 +34,8 @@ Everything else unknown is left as read and counted (``Fixes.suspects``) for a p
 Without Hunspell nothing is corrected.
 
 Data: ``ocr_rules/lexicon.txt`` (``scripts/build_lexicon.py``), ``ocr_rules/lexicon-extra.txt``
-(by hand), ``ocr_rules/confusions.yaml`` (by hand).
+(by hand), ``ocr_rules/confusions.yaml`` (by hand), ``ocr_rules/broken-text-layers.yaml`` (by
+hand: PDFs read with OCR throughout, ``extract.read_pages``).
 """
 
 from __future__ import annotations
@@ -83,7 +84,9 @@ def _latin_lookalike(ch: str) -> str | None:
     return None
 
 
-def _map_lookalikes(word: str) -> str:
+def map_lookalikes(word: str) -> str:
+    """``word`` with each letter of another script that looks like a Latin one made that letter
+    (OCR's dotless "ı" in "Penıngkatan"); a word with no Latin letter is left as it is."""
     if word.isascii() or not LATIN.search(word):
         return word
     return "".join(_latin_lookalike(ch) or ch for ch in word)
@@ -103,6 +106,12 @@ def confusions() -> tuple[tuple[str, str], ...]:
 
 
 @cache
+def broken_text_layers() -> frozenset[str]:
+    """sha256 of the PDFs whose text layer is cut apart, so every page is OCR'd."""
+    return frozenset(r["sha256"] for r in load_yaml((RULES / "broken-text-layers.yaml").read_text()))
+
+
+@cache
 def lexicon() -> dict[str, int]:
     words = {}
     for line in (RULES / "lexicon.txt").read_text().splitlines():
@@ -114,11 +123,12 @@ def lexicon() -> dict[str, int]:
     return words
 
 
-def dictionary_words(words: set[str]) -> set[str] | None:
-    """The ``words`` Hunspell accepts, or None when Hunspell or its dictionaries are missing."""
+def dictionary_words(words: set[str], dictionaries: str = DICTIONARIES) -> set[str] | None:
+    """The ``words`` Hunspell accepts with ``dictionaries`` (comma-separated), or None when
+    Hunspell or one of them is missing."""
     if not shutil.which("hunspell"):
         return None
-    run = subprocess.run(["hunspell", "-d", DICTIONARIES, "-G"], input="\n".join(sorted(words)),
+    run = subprocess.run(["hunspell", "-d", dictionaries, "-G"], input="\n".join(sorted(words)),
                          capture_output=True, text=True, check=False)
     if run.returncode != 0 or "Can't open" in run.stderr:
         return None
@@ -171,7 +181,7 @@ def fix_lines(lines: list[str]) -> tuple[list[str], Fixes]:
     mapped: list[tuple[str, str]] = []
 
     def lookalikes(m: re.Match) -> str:
-        new = _map_lookalikes(m[0])
+        new = map_lookalikes(m[0])
         if new != m[0]:
             mapped.append((m[0], new))
         return new

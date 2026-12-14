@@ -19,10 +19,12 @@ from typing import Literal, NamedTuple
 
 from .akn.bluebell import KEYWORDS
 from .akn.build import to_akn
+from .akn.quotes import drop_quotes
 from .closing import conclusions, parse
+from .pdf.vocabulary import NOTE_FOLLOWS, NOTE_OPENS, alternatives
 
-CHECKS_VERSION = 2   # raise it when a check changes, so results of older checks show as stale
-#                      2: front_matter
+CHECKS_VERSION = 3   # raise it when a check changes, so results of older checks show as stale
+#                      2: front_matter; 3: copy_notes
 
 # Lowest share of the PDF's words a text must keep to pass. 2026-11-28: the regression set
 # (tests/regression.yaml) on CI ran from 0.9798 (UU 3/2019) to 0.9997, every law with its
@@ -41,6 +43,9 @@ LEAKS = {
     "SK No": re.compile(r"\bSK\s*No\b"),
     "browser": re.compile(r"\d{1,2}:\d{2}\s*[AP]M\b|https?://"),
 }
+# a note about the copy left in the law text; older texts glued it to the line before:
+# "Cukup jelas. -------------------------------- CATATAN Di dalam dokumen ini …" (UU 5/1968)
+COPY_NOTE = re.compile(rf"{alternatives(NOTE_OPENS)}|-{{20,}}\s*CATATAN|CATATAN\s*:?\s+(?:{alternatives(NOTE_FOLLOWS)})")
 ART = re.compile(r"^ *ART ([0-9]+[A-Z]?|[IVXLC]+) -", re.MULTILINE)
 # a heading the parser missed shows as "Pasal N" glued into the text after a sentence:
 # "… Cukup jelas. Pasal 5: Cukup jelas." (UU 147/2024), "… perundang-undangan. ' Pasal 8 Pada"
@@ -90,11 +95,12 @@ class Text:
 
     @cached_property
     def arts(self) -> list[str]:
-        return ART.findall(self.body)
+        """The law's own pasal: not those an amending law quotes (rule S42)."""
+        return ART.findall(drop_quotes(self.body))
 
     @property
     def amending(self) -> bool:
-        """Its own pasal are I, II …; the pasal, ayat and lists it quotes stay in Pasal I."""
+        """Its own pasal are I, II …; the wording it quotes is in a QUOTE under the change."""
         return bool(self.arts) and bool(re.fullmatch(r"[IVXLC]+", self.arts[0]))
 
 
@@ -155,6 +161,12 @@ def _missed_heading(t: Text) -> str | None:
 def _page_furniture(t: Text) -> str | None:
     found = [f"{name} {n}" for name, rx in LEAKS.items() if (n := len(rx.findall(t.body)))]
     return ", ".join(found) or None
+
+
+def _copy_notes(t: Text) -> str | None:
+    """Notes about the copy belong in the Catatan attachment, not in the law or its Penjelasan."""
+    n = len(COPY_NOTE.findall(t.body)) + len(COPY_NOTE.findall(t.penjelasan))
+    return f"{n} note(s)" if n else None
 
 
 def _no_closing_date(t: Text) -> str | None:
@@ -236,6 +248,7 @@ CHECKS = (
     CheckSpec("pasal_gap", "text", _pasal_gap),
     CheckSpec("missed_heading", "text", _missed_heading),
     CheckSpec("page_furniture", "text", _page_furniture),
+    CheckSpec("copy_notes", "text", _copy_notes),
     CheckSpec("no_closing_date", "text", _no_closing_date),
     CheckSpec("ayat_order", "text", _ayat_order),
     CheckSpec("list_order", "text", _list_order),

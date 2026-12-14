@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305751/UU%20Nomor%2012%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_2_1950
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -76,3 +77,13 @@ bpk:
       url: null
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1950
+  citation: Undang-Undang Nomor 2 Tahun 1950
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -1,7 +1,7 @@
 import * as v from "valibot";
 import { describe, expect, it } from "vitest";
 
-import { comparisonFilePath, staticPagePath } from "./schemas.ts";
+import { comparisonFilePath, picturePath, staticPagePath } from "./schemas.ts";
 
 const RELEASE = "c501581381b8c443";
 
@@ -28,6 +28,25 @@ describe("the published comparison file path", () => {
   });
 });
 
+describe("the path of a kept Lampiran picture", () => {
+  it.each([
+    "/gambar/uu/2013/uu_12_2013-29.webp",
+    "/gambar/uu/2017/uu_1_2017_2-4.webp",
+  ])("accepts %s", (path) => {
+    expect(v.is(picturePath, path)).toBeTruthy();
+  });
+
+  it.each([
+    "/gambar/uu/2013/../../active-release",
+    "/gambar/uu/2013/uu_12_2013-29.webp/",
+    "/gambar/uu/2013/uu_12_2013-0.webp",
+    "/gambar/pp/2013/pp_12_2013-29.webp",
+    "/gambar/uu/2013/uu_12_2013-29.png",
+  ])("rejects %s", (path) => {
+    expect(v.is(picturePath, path)).toBeFalsy();
+  });
+});
+
 describe("the path of a page built ahead of time", () => {
   it("accepts every page the build writes", () => {
     for (const path of [
@@ -39,6 +58,8 @@ describe("the path of a page built ahead of time", () => {
       "/uu/11/2008/",
       "/uu/19/2003/asli/",
       "/uu/19/2003/2025-02-24/",
+      "/uu/60/2024/lampiran/1/",
+      "/uu/60/2024/lampiran/1/2/",
       "/ruu/",
       "/ruu/perampasan-aset/",
     ]) {

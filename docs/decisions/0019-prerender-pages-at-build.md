@@ -29,16 +29,14 @@ workflow.
   page and its pair files are of one release. The preview workflow keeps only the new release and
   the previous one in the bucket (`.github/scripts/prune-releases.sh`), enough to roll back by
   redeploying the previous Worker. Hydration renders the plain page first, so it
-  matches the HTML; the Node server does the same (decision 0035).
+  matches the HTML; the Node server does the same (decision 0042).
 - **Worker.** `wrangler.jsonc` keeps `run_worker_first: false`: a request that matches an asset
   never runs the Worker, with or without a query string. What has no asset reaches the Worker:
-  `/data/<release>/...` of a comparison file,
-  `/_server` for a call that was not baked and every 404 (decision 0020 moved `/cari/`, the
-  catalog and the search index to assets).
+  `/data/<release>/...` of a comparison file, `/_server` for a call that was not baked and every
+  404 (decision 0020 moved `/cari/`, the catalog and the search index to assets; decision 0042
+  removed the no-JavaScript search page).
   `@solidjs/prerender` is aliased to its server build in the Worker bundle, because wrangler
   resolves the package's `browser` entry and fails at start.
-- **Search CPU.** The catalog is parsed once per isolate for each active release
-  (`server/records/catalog.ts`) and the search text is tokenised once (`lib/search-matches.ts`).
 
 ## Why
 
@@ -58,5 +56,5 @@ largest 7.87 MB.
   version at 20,000 files: the corpus can grow about four times before that binds.
 - Build time grows with the corpus (about one minute for 2,135 pages on a laptop).
 - Search results were still rendered by the Worker, which can cross the CPU limit; decision 0020
-  moves them to the browser and decision 0035 drops the Worker page.
+  moves them to the browser and decision 0042 drops the Worker page.
 - `server/middleware/public-law-cache.ts` rarely runs now (an asset answers first).

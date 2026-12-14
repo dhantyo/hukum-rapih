@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2004_2004-03-11.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 400a9a42c0962097d80131c8b1703b3d484389fe8f519af80a9c175598bd4858
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9765
 tanggal_pengundangan: '2004-03-11'

@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 21 TAHUN 2023 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 3 TAHUN 2022 TENTANG IBU KOTA NEGARA
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dalam rangka mempercepat pelaksanaan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara di cakupan wilayah Ibu Kota Nusantara yang baru, perlu dilakukan penguatan penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, peningkatan ekosistem investasi untuk memaksimalkan kontribusi investor, dan penguatan jaminan keberlanjutan tahapan pembangunan Ibu Kota Nusantara;
 
@@ -21,22 +21,22 @@ PREAMBLE
     ITEM d.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 4 ayat (1), Pasal 5 ayat (1), Pasal 18 ayat (1), Pasal 18B ayat (1), Pasal 20, dan Pasal 22D ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
     ITEM 2.
       Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6766);
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 3 TAHUN 2022 TENTANG IBU KOTA NEGARA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 3 TAHUN 2022 TENTANG IBU KOTA NEGARA.
 
 BODY
   ART I -
@@ -49,238 +49,618 @@ BODY
       Penjelasan huruf j ayat (1) dan huruf b ayat (2) Pasal 3 diubah sebagaimana tercantum dalam penjelasan.
 
     POINT 3.
-      Ketentuan ayat (1), ayat (2), dan ayat (3) Pasal 6 diubah dan ditambahkan 1 (satu) ayat, yakni ayat (6) sehingga Pasal 6 berbunyi sebagai berikut: Pasal 6
+      Ketentuan ayat (1), ayat (2), dan ayat (3) Pasal 6 diubah dan ditambahkan 1 (satu) ayat, yakni ayat (6) sehingga Pasal 6 berbunyi sebagai berikut:
 
-    PARA (1)
-      Posisi Ibu Kota Nusantara secara geografis terletak pada:
+      QUOTE
+        ART 6 -
+          PARA (1)
+            Posisi Ibu Kota Nusantara secara geografis terletak pada:
 
-      POINT a.
-        Bagian Utara pada 117° O’ 20,102” Bujur Timur dan 0° 38’ 20,578” Lintang Selatan;
+            POINT a.
+              Bagian Utara pada 117° O’ 20,102” Bujur Timur dan 0° 38’ 20,578” Lintang Selatan;
 
-      POINT b.
-        Bagian Selatan pada 117° 11’ 51,546” Bujur Timur dan 1° 15’ 31,780” Lintang Selatan;
+            POINT b.
+              Bagian Selatan pada 117° 11’ 51,546” Bujur Timur dan 1° 15’ 31,780” Lintang Selatan;
 
-      POINT c.
-        Bagian Barat pada 116° 31’ 31,180” Bujur Timur dan 1° 0’ 14,822” Lintang Selatan; dan
+            POINT c.
+              Bagian Barat pada 116° 31’ 31,180” Bujur Timur dan 1° 0’ 14,822” Lintang Selatan; dan
 
-      POINT d.
-        Bagian Timur pada 117° 18’ 25,590” Bujur Timur dan 1° 6’ 32,773” Lintang Selatan.
+            POINT d.
+              Bagian Timur pada 117° 18’ 25,590” Bujur Timur dan 1° 6’ 32,773” Lintang Selatan.
 
-    PARA (2)
-      Ibu Kota Nusantara meliputi wilayah daratan seluas kurang lebih 252.660 ha (dua ratus lima puluh dua ribu enam ratus enam puluh hektare) dan wilayah perairan laut seluas kurang lebih 69.769 ha (enam puluh sembilan ribu tujuh ratus enam puluh sembilan hektare), dengan batas wilayah:
+          PARA (2)
+            Ibu Kota Nusantara meliputi wilayah daratan seluas kurang lebih 252.660 ha (dua ratus lima puluh dua ribu enam ratus enam puluh hektare) dan wilayah perairan laut seluas kurang lebih 69.769 ha (enam puluh sembilan ribu tujuh ratus enam puluh sembilan hektare), dengan batas wilayah:
 
-      POINT a.
-        sebelah selatan berbatasan dengan Kecamatan Penajam Kabupaten Penajam Paser Utara, Teluk Balikpapan, Kecamatan Balikpapan Barat, Kecamatan Balikpapan Utara, dan Kecamatan Balikpapan Timur Kota Balikpapan;
+            POINT a.
+              sebelah selatan berbatasan dengan Kecamatan Penajam Kabupaten Penajam Paser Utara, Teluk Balikpapan, Kecamatan Balikpapan Barat, Kecamatan Balikpapan Utara, dan Kecamatan Balikpapan Timur Kota Balikpapan;
 
-      POINT b.
-        sebelah barat berbatasan dengan Kecamatan Loa Kulu Kabupaten Kutai Kartanegara dan Kecamatan Sepaku Kabupaten Penajam Paser Utara;
+            POINT b.
+              sebelah barat berbatasan dengan Kecamatan Loa Kulu Kabupaten Kutai Kartanegara dan Kecamatan Sepaku Kabupaten Penajam Paser Utara;
 
-      POINT c.
-        sebelah utara berbatasan dengan Kecamatan Loa Kulu, Kecamatan Loa Janan, dan Kecamatan Sanga-Sanga Kabupaten Kutai Kartanegara; dan
+            POINT c.
+              sebelah utara berbatasan dengan Kecamatan Loa Kulu, Kecamatan Loa Janan, dan Kecamatan Sanga-Sanga Kabupaten Kutai Kartanegara; dan
 
-      POINT d.
-        sebelah timur berbatasan dengan Selat Makassar.
+            POINT d.
+              sebelah timur berbatasan dengan Selat Makassar.
 
-    PARA (3)
-      Luas wilayah darat Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) meliputi:
+          PARA (3)
+            Luas wilayah darat Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) meliputi:
 
-      POINT a.
-        kawasan Ibu Kota Nusantara seluas kurang lebih 56.159 ha (lima puluh enam ribu seratus lima puluh sembilan hektare); dan
+            POINT a.
+              kawasan Ibu Kota Nusantara seluas kurang lebih 56.159 ha (lima puluh enam ribu seratus lima puluh sembilan hektare); dan
 
-      POINT b.
-        kawasan pengembangan Ibu Kota Nusantara seluas kurang lebih 196.501 ha (seratus sembilan puluh enam ribu lima ratus satu hektare).
+            POINT b.
+              kawasan pengembangan Ibu Kota Nusantara seluas kurang lebih 196.501 ha (seratus sembilan puluh enam ribu lima ratus satu hektare).
 
-    PARA (4)
-      Kawasan Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) huruf a termasuk kawasan inti pusat pemerintahan dengan luas wilayah yang mengacu pada Rencana Induk Ibu Kota Nusantara dan Rencana Tata Ruang KSN Ibu Kota Nusantara.
+          PARA (4)
+            Kawasan Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) huruf a termasuk kawasan inti pusat pemerintahan dengan luas wilayah yang mengacu pada Rencana Induk Ibu Kota Nusantara dan Rencana Tata Ruang KSN Ibu Kota Nusantara.
 
-    PARA (5)
-      Cakupan dan batas wilayah sebagaimana dimaksud pada ayat (2) tercantum dalam Lampiran I Peta Delineasi dan Koordinat Ibu Kota Nusantara yang merupakan bagian tidak terpisahkan dari Undang-Undang ini dan ditetapkan sebagai KSN Ibu Kota Nusantara.
+          PARA (5)
+            Cakupan dan batas wilayah sebagaimana dimaksud pada ayat (2) tercantum dalam Lampiran I Peta Delineasi dan Koordinat Ibu Kota Nusantara yang merupakan bagian tidak terpisahkan dari Undang-Undang ini dan ditetapkan sebagai KSN Ibu Kota Nusantara.
 
-    PARA (6)
-      Otorita Ibu Kota Nusantara menyelenggarakan urusan pemerintahan pusat dan urusan pemerintahan daerah khusus di dalam cakupan dan batas wilayah sebagaimana dimaksud pada ayat (5) berdasarkan kewenangan khusus Otorita Ibu Kota Nusantara yang diatur dalam Undang-Undang ini. 4. Ketentuan ayat (1), ayat (2), dan ayat (3) Pasal 12 diubah dan ditambahkan 2 (dua) ayat, yakni ayat (4) dan ayat (5) sehingga Pasal 12 berbunyi sebagai berikut: Pasal 12 (1) Otorita Ibu Kota Nusantara diberikan kewenangan khusus atas urusan pemerintahan pusat dan urusan pemerintahan daerah dalam rangka pelaksanaan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, kecuali yang oleh peraturan perundang-undangan ditentukan sebagai urusan pemerintahan absolut. (2) Kekhususan sebagaimana dimaksud pada ayat (1) termasuk antara lain kewenangan pemberian perizinan investasi, kemudahan berusaha, serta pemberian fasilitas khusus kepada pihak yang mendukung pembiayaan dalam rangka kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta pengembangan Ibu Kota Nusantara dan daerah mitra Ibu Kota Nusantara. (3) Ketentuan lebih lanjut mengenai kewenangan khusus sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah. (4) Dalam melaksanakan kewenangan khusus sebagaimana dimaksud pada ayat (1), Otorita Ibu Kota Nusantara menetapkan norma, standar, prosedur, dan kriteria untuk kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. (5) Norma, standar, prosedur, dan kriteria sebagaimana dimaksud pada ayat (4) ditetapkan dengan Peraturan Kepala Otorita Ibu Kota Nusantara. 5. Ketentuan Pasal 15 ditambah 7 (tujuh) ayat, yakni ayat (5), ayat (6), ayat (7), ayat (8), ayat (9), ayat (10), dan ayat (11) sehingga Pasal 15 berbunyi sebagai berikut: Pasal 15 (1) Penataan ruang Ibu Kota Nusantara mengacu pada:
+          PARA (6)
+            Otorita Ibu Kota Nusantara menyelenggarakan urusan pemerintahan pusat dan urusan pemerintahan daerah khusus di dalam cakupan dan batas wilayah sebagaimana dimaksud pada ayat (5) berdasarkan kewenangan khusus Otorita Ibu Kota Nusantara yang diatur dalam Undang-Undang ini.
 
-      POINT a.
-        Rencana Tata Ruang Wilayah Nasional;
+    POINT 4.
+      Ketentuan ayat (1), ayat (2), dan ayat (3) Pasal 12 diubah dan ditambahkan 2 (dua) ayat, yakni ayat (4) dan ayat (5) sehingga Pasal 12 berbunyi sebagai berikut:
 
-      POINT b.
-        Rencana Zonasi Kawasan Antarwilayah Selat Makassar;
+      QUOTE
+        ART 12 -
+          PARA (1)
+            Otorita Ibu Kota Nusantara diberikan kewenangan khusus atas urusan pemerintahan pusat dan urusan pemerintahan daerah dalam rangka pelaksanaan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, kecuali yang oleh peraturan perundang-undangan ditentukan sebagai urusan pemerintahan absolut.
 
-      POINT c.
-        Rencana Tata Ruang Pulau Kalimantan;
+          PARA (2)
+            Kekhususan sebagaimana dimaksud pada ayat (1) termasuk antara lain kewenangan pemberian perizinan investasi, kemudahan berusaha, serta pemberian fasilitas khusus kepada pihak yang mendukung pembiayaan dalam rangka kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta pengembangan Ibu Kota Nusantara dan daerah mitra Ibu Kota Nusantara.
 
-      POINT d.
-        Rencana Tata Ruang KSN Ibu Kota Nusantara; dan
+          PARA (3)
+            Ketentuan lebih lanjut mengenai kewenangan khusus sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.
 
-      POINT e.
-        Rencana Detail Tata Ruang Ibu Kota Nusantara. (2) Ketentuan mengenai Rencana Tata Ruang KSN Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d diatur dengan Peraturan Presiden. (3) Rencana Tata Ruang KSN Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d disusun sesuai kedalaman muatan Rencana Tata Ruang Wilayah Kota dengan skala 1:25.000. (4) Ketentuan mengenai Rencana Detail Tata Ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf e diatur dengan Peraturan Kepala Otorita Ibu Kota Nusantara. (5) Pemanfaatan ruang pada setiap bidang Tanah di dalam cakupan wilayah Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 6 wajib sesuai dengan ketentuan penataan ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1). (6) Otorita Ibu Kota Nusantara berwenang melakukan penataan ulang Tanah di dalam wilayah Ibu Kota Nusantara melalui mekanisme:
+          PARA (4)
+            Dalam melaksanakan kewenangan khusus sebagaimana dimaksud pada ayat (1), Otorita Ibu Kota Nusantara menetapkan norma, standar, prosedur, dan kriteria untuk kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara.
 
-      POINT a.
-        pengadaan Tanah bagi pembangunan untuk kepentingan umum, pengadaan Tanah secara langsung, dan/atau relokasi dalam hal Tanah tidak difungsikan; dan
+          PARA (5)
+            Norma, standar, prosedur, dan kriteria sebagaimana dimaksud pada ayat (4) ditetapkan dengan Peraturan Kepala Otorita Ibu Kota Nusantara.
 
-      POINT b.
-        konsolidasi Tanah dalam hal Tanah difungsikan, sesuai dengan ketentuan penataan ruang sebagaimana dimaksud pada ayat (1).
+    POINT 5.
+      Ketentuan Pasal 15 ditambah 7 (tujuh) ayat, yakni ayat (5), ayat (6), ayat (7), ayat (8), ayat (9), ayat (10), dan ayat (11) sehingga Pasal 15 berbunyi sebagai berikut:
 
-    PARA (7)
-      Pendanaan yang dibutuhkan dalam rangka penataan ulang Tanah sebagaimana dimaksud pada ayat (6) diusulkan kepada Presiden dan dapat dialokasikan dalam Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan.
+      QUOTE
+        ART 15 -
+          PARA (1)
+            Penataan ruang Ibu Kota Nusantara mengacu pada:
 
-    PARA (8)
-      Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d dan huruf e dapat dilakukan peninjauan kembali sesuai kebutuhan Ibu Kota Nusantara.
+            POINT a.
+              Rencana Tata Ruang Wilayah Nasional;
 
-    PARA (9)
-      Dalam hal peninjauan kembali sebagaimana dimaksud pada ayat (8) mengakibatkan perubahan Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara, kegiatan pemanfaatan ruang yang tidak sesuai dengan Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara hasil peninjauan kembali yang ditetapkan, dilakukan kegiatan penyesuaian pemanfaatan ruang sesuai dengan ketentuan peraturan perundang-undangan.
+            POINT b.
+              Rencana Zonasi Kawasan Antarwilayah Selat Makassar;
 
-    PARA (10)
-      Ketentuan lebih lanjut mengenai penataan ulang Tanah sebagaimana dimaksud pada ayat (6) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara.
+            POINT c.
+              Rencana Tata Ruang Pulau Kalimantan;
 
-    PARA (11)
-      Ketentuan lebih lanjut mengenai pendanaan dalam rangka penataan ulang Tanah sebagaimana dimaksud pada ayat (7) diatur dalam Peraturan Pemerintah. 6. Di antara Pasal 15 dan Pasal 16 disisipkan 1 (satu) pasal, yakni Pasal 15A sehingga berbunyi sebagai berikut: Pasal 15A (1) Tanah di Ibu Kota Nusantara terdiri dari:
+            POINT d.
+              Rencana Tata Ruang KSN Ibu Kota Nusantara; dan
 
-      POINT a.
-        Barang Milik Negara;
+            POINT e.
+              Rencana Detail Tata Ruang Ibu Kota Nusantara.
 
-      POINT b.
-        barang milik Otorita Ibu Kota Nusantara;
+          PARA (2)
+            Ketentuan mengenai Rencana Tata Ruang KSN Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d diatur dengan Peraturan Presiden.
 
-      POINT c.
-        Tanah milik masyarakat; dan
+          PARA (3)
+            Rencana Tata Ruang KSN Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d disusun sesuai kedalaman muatan Rencana Tata Ruang Wilayah Kota dengan skala 1:25.000.
 
-      POINT d.
-        Tanah negara. (2) Tanah yang ditetapkan sebagai Barang Milik Negara sebagaimana dimaksud pada ayat (1) huruf a merupakan Tanah yang terkaitdengan penyelenggaraan urusan Pemerintah Pusat dan diberikan hak pakai. (3) Tanah yang ditetapkan sebagai barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf b merupakan Tanah yang tidak terkait dengan penyelenggaraan urusan Pemerintah Pusat dan diberikan hak pengelolaan kepada Otorita Ibu Kota Nusantara. (4) HAT dapat diberikan di atas Tanah hak pengelolaan Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) sesuai dengan ketentuan peraturan perundang-undangan. (5) Tanah milik masyarakat sebagaimana dimaksud pada ayat (1) huruf c merupakan Tanah dengan HAT berupa hak milik, hak guna usaha, hak guna bangunan, hak pakai, dan Tanah yang dikuasai oleh pihak yang berhak, sesuai dengan ketentuan peraturan perundang-undangan di bidang pertanahan. (6) HAT sebagaimana dimaksud pada ayat (5) berupa hak guna usaha, hak guna bangunan, dan hak pakai dapat diberikan di atas Tanah negara, Tanah hak milik, atau Tanah hak pengelolaan, sesuai dengan ketentuan peraturan perundang-undangan di bidang pertanahan. (7) Penetapan Tanah di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a dan huruf b:
+          PARA (4)
+            Ketentuan mengenai Rencana Detail Tata Ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf e diatur dengan Peraturan Kepala Otorita Ibu Kota Nusantara.
 
-      POINT a.
-        dengan peraturan perundang-undangan mengenai Barang Milik Negara untuk ketentuan sebagaimana dimaksud pada ayat (1) huruf a; atau
+          PARA (5)
+            Pemanfaatan ruang pada setiap bidang Tanah di dalam cakupan wilayah Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 6 wajib sesuai dengan ketentuan penataan ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1).
 
-      POINT b.
-        dengan Peraturan Kepala Otorita Ibu Kota Nusantara untuk ketentuan sebagaimana dimaksud pada ayat (1) huruf b. (8) Otorita Ibu Kota Nusantara dapat melepaskan hak pengelolaan sebagaimana dimaksud pada ayat (3). (9) Hak pengelolaan sebagaimana dimaksud pada ayat (8) dapat dilepaskan dalam hal diberikan hak milik, dilepaskan untuk kepentingan umum, atau berdasarkan ketentuan yang diatur dalam Peraturan Presiden. 7. Di antara Pasal 16 dan Pasal 17 disisipkan 1 (satu) pasal, yakni Pasal 16A sehingga berbunyi sebagai berikut: Pasal 16A (1) Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak guna usaha, diberikan untuk jangka waktu paling lama 95 (sembilan puluh lima) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali untuk 1 (satu) siklus kedua dengan jangka waktu paling lama 95 (sembilan puluh lima) tahun berdasarkan kriteria dan tahapan evaluasi. (2) Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak guna bangunan, diberikan untuk jangka waktu paling lama 80 (delapan puluh) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali melalui 1 (satu) siklus kedua dengan jangka waktu paling lama 80 (delapan puluh) tahun berdasarkan kriteria dan tahapan evaluasi. (3) Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak pakai, diberikan untuk jangka waktu paling lama 80 (delapan puluh) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali melalui 1 (satu) siklus kedua dengan jangka waktu paling lama 80 (delapan puluh) tahun berdasarkan kriteria dan tahapan evaluasi. (4) Dalam hal Otorita Ibu Kota Nusantara melepaskan hak pengelolaan sebagaimana dimaksud dalam Pasal 15A ayat (8), jangka waktu HAT sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) tetap berlaku sesuai dengan ketentuan Undang-Undang ini. (5) Evaluasi sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) dilakukan 2 (dua) tahun sebelum berakhirnya setiap tahapan dengan kriteria:
+          PARA (6)
+            Otorita Ibu Kota Nusantara berwenang melakukan penataan ulang Tanah di dalam wilayah Ibu Kota Nusantara melalui mekanisme:
 
-      POINT a.
-        Tanah masih diusahakan dan dimanfaatkan dengan baik sesuai dengan keadaan, sifat, dan tujuan pemberian hak;
+            POINT a.
+              pengadaan Tanah bagi pembangunan untuk kepentingan umum, pengadaan Tanah secara langsung, dan/atau relokasi dalam hal Tanah tidak difungsikan; dan
 
-      POINT b.
-        pemegang hak masih memenuhi syarat sebagai pemegang hak;
+            POINT b.
+              konsolidasi Tanah dalam hal Tanah difungsikan, sesuai dengan ketentuan penataan ruang sebagaimana dimaksud pada ayat (1).
 
-      POINT c.
-        syarat pemberian hak dipenuhi dengan baik oleh pemegang hak;
+          PARA (7)
+            Pendanaan yang dibutuhkan dalam rangka penataan ulang Tanah sebagaimana dimaksud pada ayat (6) diusulkan kepada Presiden dan dapat dialokasikan dalam Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan.
 
-      POINT d.
-        pemanfaatan Tanah masih sesuai dengan rencana tata ruang; dan
+          PARA (8)
+            Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf d dan huruf e dapat dilakukan peninjauan kembali sesuai kebutuhan Ibu Kota Nusantara.
 
-      POINT e.
-        Tanah tidak terindikasi telantar. (6) Ketentuan lebih lanjut mengenai kriteria dan tahapan evaluasi, hak, kewajiban, larangan, dan peralihan HAT di wilayah Ibu Kota Nusantara diatur dalam Peraturan Pemerintah. 8. Ketentuan Pasal 23 diubah sehingga berbunyi sebagai berikut: Pasal 23 (1) Dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, Presiden selaku Kepala Pemerintahan yang memegang kekuasaan pengelolaan keuangan negara sebagai bagian dari kekuasaan pemerintahan, memberikan kuasa kepada Kepala Otorita Ibu Kota Nusantara selaku pengguna anggaran/pengguna barang untuk Ibu Kota Nusantara. (2) Setelah dilakukannya pemindahan dan penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, Presiden selaku Kepala Pemerintahan yang memegang kekuasaan pengelolaan keuangan negara sebagai bagian dari kekuasaan pemerintahan, menyerahkan pengelolaan keuangan daerah khusus Ibu Kota Nusantara kepada Kepala Otorita Ibu Kota Nusantara selaku kepala Pemerintahan Daerah Khusus Ibu Kota Nusantara, termasuk untuk mewakili Otorita Ibu Kota Nusantara dalam kepemilikan kekayaan Ibu Kota Nusantara yang dipisahkan. 9. Ketentuan Pasal 24 diubah sehingga berbunyi sebagai berikut: Pasal 24 (1) Pendanaan untuk persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara bersumber dari:
+          PARA (9)
+            Dalam hal peninjauan kembali sebagaimana dimaksud pada ayat (8) mengakibatkan perubahan Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara, kegiatan pemanfaatan ruang yang tidak sesuai dengan Rencana Tata Ruang KSN Ibu Kota Nusantara dan/atau Rencana Detail Tata Ruang Ibu Kota Nusantara hasil peninjauan kembali yang ditetapkan, dilakukan kegiatan penyesuaian pemanfaatan ruang sesuai dengan ketentuan peraturan perundang-undangan.
 
-      POINT a.
-        Anggaran Pendapatan dan Belanja Negara;
+          PARA (10)
+            Ketentuan lebih lanjut mengenai penataan ulang Tanah sebagaimana dimaksud pada ayat (6) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara.
 
-      POINT b.
-        Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan/atau
+          PARA (11)
+            Ketentuan lebih lanjut mengenai pendanaan dalam rangka penataan ulang Tanah sebagaimana dimaksud pada ayat (7) diatur dalam Peraturan Pemerintah.
 
-      POINT c.
-        sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan. (2) Alokasi pendanaan sebagaimana dimaksud pada ayat (1) dilakukan dengan:
+    POINT 6.
+      Di antara Pasal 15 dan Pasal 16 disisipkan 1 (satu) pasal, yakni Pasal 15A sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        berpedoman pada Rencana Induk Ibu Kota Nusantara dan Rencana Pembangunan Jangka Menengah Nasional;
+      QUOTE
+        ART 15A -
+          PARA (1)
+            Tanah di Ibu Kota Nusantara terdiri dari:
 
-      POINT b.
-        berdasarkan ketentuan peraturan perundang-undangan mengenai Anggaran Pendapatan dan Belanja Negara untuk pendanaan yang bersumber dari Anggaran Pendapatan dan Belanja Negara;
+            POINT a.
+              Barang Milik Negara;
 
-      POINT c.
-        berdasarkan ketentuan peraturan perundang-undangan mengenai Ibu Kota Negara untuk pendanaan yang bersumber dari Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan
+            POINT b.
+              barang milik Otorita Ibu Kota Nusantara;
 
-      POINT d.
-        berdasarkan ketentuan peraturan perundang-undangan untuk pendanaan yang berasal dari sumber lain yang sah. (3) Persiapan, pembangunan, dan pemindahan Ibu Kota Negara sebagaimana dimaksud pada ayat (1) ditetapkan sebagai program prioritas nasional paling singkat 10 (sepuluh) tahun sejak berlakunya Undang-Undang ini dengan memperhatikan pelaksanaan dan/atau penyelesaian pembangunan Ibu Kota Nusantara sesuai tujuan sebagaimana dimaksud dalam Pasal 2. (4) Dalam rangka pendanaan untuk penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1), Otorita Ibu Kota Nusantara dapat melakukan pemungutan pajak daerah khusus Ibu Kota Nusantara dan/atau retribusi daerah khusus Ibu Kota Nusantara. (5) Ketentuan mengenai pajak daerah dan retribusi daerah sebagaimana diatur dalam peraturan perundang-undangan berlaku secara mutatis mutandis terhadap pajak daerah khusus Ibu Kota Nusantara dan/atau retribusi daerah khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (4). (6) Ketentuan mengenai dasar pelaksanaan pemungutan pajak daerah khusus Ibu Kota Nusantara dan retribusi daerah khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) diatur dengan Peraturan Kepala Otorita Ibu Kota Nusantara setelah mendapatkan persetujuan DPR. (7) Pendanaan untuk persiapan, pembangunan, dan pemindahan Ibu Kota Negara yang bersumber dari Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1) huruf a, yang dapat berupa pemberian tambahan penyertaan modal negara kepada badan usaha Otorita Ibu Kota Nusantara, dilakukan melalui mekanisme Anggaran Pendapatan dan Belanja Negara. (8) Ketentuan lebih lanjut mengenai pendanaan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (7) diatur dalam Peraturan Pemerintah. 10. Di antara Pasal 24 dan Pasal 25 disisipkan 2 (dua) pasal, yakni Pasal 24A dan Pasal 24B yang berbunyi sebagai berikut: Pasal 24A (1) Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 24 ayat (1) huruf b terdiri atas anggaran pendapatan, anggaran belanja, dan pembiayaan. (2) Pendapatan Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) terdiri atas:
+            POINT c.
+              Tanah milik masyarakat; dan
 
-      POINT a.
-        pendapatan asli Ibu Kota Nusantara yang meliputi:
+            POINT d.
+              Tanah negara.
 
-        POINT 1.
-          pajak daerah khusus Ibu Kota Nusantara;
+          PARA (2)
+            Tanah yang ditetapkan sebagai Barang Milik Negara sebagaimana dimaksud pada ayat (1) huruf a merupakan Tanah yang terkaitdengan penyelenggaraan urusan Pemerintah Pusat dan diberikan hak pakai.
 
-        POINT 2.
-          retribusi daerah khusus Ibu Kota Nusantara; dan
+          PARA (3)
+            Tanah yang ditetapkan sebagai barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf b merupakan Tanah yang tidak terkait dengan penyelenggaraan urusan Pemerintah Pusat dan diberikan hak pengelolaan kepada Otorita Ibu Kota Nusantara.
 
-        POINT 3.
-          pendapatan asli Ibu Kota Nusantara lainnya yang sah sesuai dengan ketentuan peraturan perundang-undangan;
+          PARA (4)
+            HAT dapat diberikan di atas Tanah hak pengelolaan Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) sesuai dengan ketentuan peraturan perundang-undangan.
 
-      POINT b.
-        pendapatan transfer ke Ibu Kota Nusantara; dan
+          PARA (5)
+            Tanah milik masyarakat sebagaimana dimaksud pada ayat (1) huruf c merupakan Tanah dengan HAT berupa hak milik, hak guna usaha, hak guna bangunan, hak pakai, dan Tanah yang dikuasai oleh pihak yang berhak, sesuai dengan ketentuan peraturan perundang-undangan di bidang pertanahan.
 
-      POINT c.
-        pendapatan lain Ibu Kota Nusantara yang sah. (3) Pendapatan asli Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) huruf a dan pendapatan lain Ibu Kota Nusantara yang sah sebagaimana dimaksud pada ayat (2) huruf c digunakan untuk belanja dan pembiayaan terkait dengan pelayanan masyarakat dalam rangka penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. (4) Pendapatan transfer ke Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) huruf b digunakan untuk kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. (5) Transfer dari Anggaran Pendapatan dan Belanja Negara ke Anggaran Pendapatan dan Belanja Ibu Kota Nusantara dapat bersifat khusus. (6) Usulan transfer sebagaimana dimaksud pada ayat (5) diajukan oleh Kepala Otorita Ibu Kota Nusantara kepada Presiden dan Presiden menunjuk menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara untuk menindaklanjuti. (7) Ketentuan lebih lanjut mengenai Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dalam Peraturan Pemerintah. Pasal 24B (1) Pembiayaan utang Ibu Kota Nusantara terdiri atas:
+          PARA (6)
+            HAT sebagaimana dimaksud pada ayat (5) berupa hak guna usaha, hak guna bangunan, dan hak pakai dapat diberikan di atas Tanah negara, Tanah hak milik, atau Tanah hak pengelolaan, sesuai dengan ketentuan peraturan perundang-undangan di bidang pertanahan.
 
-      POINT a.
-        pinjaman Otorita Ibu Kota Nusantara;
+          PARA (7)
+            Penetapan Tanah di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a dan huruf b:
 
-      POINT b.
-        obligasi yang diterbitkan oleh Otorita Ibu Kota Nusantara; dan
+            POINT a.
+              dengan peraturan perundang-undangan mengenai Barang Milik Negara untuk ketentuan sebagaimana dimaksud pada ayat (1) huruf a; atau
 
-      POINT c.
-        sukuk yang diterbitkan oleh Otorita Ibu Kota Nusantara. (2) Pembiayaan utang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) digunakan untuk membiayai persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. (3) Pemerintah Pusat dapat memberikan jaminan atas pembiayaan utang Otorita Ibu Kota Nusantara sesuai dengan mekanisme Anggaran Pendapatan dan Belanja Negara. (4) Pinjaman Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a bersumber dari:
+            POINT b.
+              dengan Peraturan Kepala Otorita Ibu Kota Nusantara untuk ketentuan sebagaimana dimaksud pada ayat (1) huruf b.
 
-      POINT a.
-        Pemerintah Pusat;
+          PARA (8)
+            Otorita Ibu Kota Nusantara dapat melepaskan hak pengelolaan sebagaimana dimaksud pada ayat (3).
 
-      POINT b.
-        pemerintah daerah lain;
+          PARA (9)
+            Hak pengelolaan sebagaimana dimaksud pada ayat (8) dapat dilepaskan dalam hal diberikan hak milik, dilepaskan untuk kepentingan umum, atau berdasarkan ketentuan yang diatur dalam Peraturan Presiden.
 
-      POINT c.
-        lembaga keuangan bank; dan/atau
+    POINT 7.
+      Di antara Pasal 16 dan Pasal 17 disisipkan 1 (satu) pasal, yakni Pasal 16A sehingga berbunyi sebagai berikut:
 
-      POINT d.
-        lembaga keuangan bukan bank. (5) Pinjaman Otorita Ibu Kota Nusantara yang bersumber dari Pemerintah Pusat sebagaimana dimaksud pada ayat (4) huruf a diberikan melalui menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara setelah mendapatkan pertimbangan dari menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional. (6) Otorita Ibu Kota Nusantara dapat menerima pinjaman dari luar negeri melalui menteri yang menyelenggarakan urusan pemerintahan bidang keuangan negara. (7) Penerbitan obligasi dan sukuk sebagaimana dimaksud pada ayat (1) huruf b dan huruf c dilakukan dengan memperhatikan kemampuan fiskal dengan persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara. (8) Ketentuan mengenai tata kelola hubungan keuangan pusat dan daerah berlaku secara mutatis mutandis terhadap pendanaan dan pembiayaan Ibu Kota Nusantara. (9) Ketentuan lebih lanjut mengenai penerbitan obligasi dan/atau sukuk sebagaimana dimaksud pada ayat (1) huruf b dan huruf c diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara. (10) Ketentuan lebih lanjut mengenai pembiayaan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) diatur dalam Peraturan Pemerintah. 11. Ketentuan Pasal 25 diubah sehingga berbunyi sebagai berikut: Pasal 25 (1) Kepala Otorita Ibu Kota Nusantara yang berkedudukan sebagai pengguna anggaran/pengguna barang sebagaimana dimaksud dalam Pasal 23 ayat (1) menyusun rencana kerja dan anggaran Ibu Kota Nusantara. (2) Dalam hal Otorita Ibu Kota Nusantara memperoleh pendapatan dari sumber lain yang sah sebagaimana dimaksud dalam Pasal 24 ayat (1) huruf c, Kepala Otorita Ibu Kota Nusantara menyusun rencana pendapatan Ibu Kota Nusantara. (3) Kepala Otorita Ibu Kota Nusantara selaku pengelola keuangan daerah khusus Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 23 ayat (2) menyusun Anggaran Pendapatan dan Belanja Ibu Kota Nusantara. (4) Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3), setiap tahun ditetapkan dengan Peraturan Kepala Otorita Ibu Kota Nusantara setelah mendapatkan persetujuan Presiden dan setelah dilakukan pembahasan dengan DPR. (5) Persetujuan sebagaimana dimaksud pada ayat (4) diberikan setelah Kepala Otorita Ibu Kota Nusantara mengajukan Rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara, yang disertai dengan penjelasan dan dokumen pendukungnya kepada Presiden. (6) Rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) mencakup pula pendapatan yang berasal dari transfer sebagaimana dimaksud dalam Pasal 24A ayat (2) huruf b. (7) Alokasi transfer sebagaimana dimaksud pada ayat (6) ditetapkan sesuai mekanisme Anggaran Pendapatan dan Belanja Negara. (8) Ketentuan mengenai penyusunan anggaran pendapatan dan belanja daerah berlaku secara mutatis mutandis terhadap penyusunan rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara. (9) Ketentuan lebih lanjut mengenai penyusunan rencana kerja dan anggaran Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) dan penyusunan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah. 12. Ketentuan Pasal 26 diubah sehingga berbunyi sebagai berikut: Pasal 26 (1) Pelaksanaan dan pertanggungjawaban anggaran Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 25 ayat (1) dan ayat (2) dilakukan sesuai tata kelola anggaran Ibu Kota Nusantara. (2) Pelaksanaan dan pertanggungjawaban Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 25 ayat (3) disampaikan kepada Presiden dan dilakukan sesuai dengan tata kelola Anggaran Pendapatan dan Belanja Ibu Kota Nusantara. (3) Ketentuan mengenai pelaksanaan dan pertanggungjawaban anggaran pendapatan dan belanja daerah berlaku secara mutatis mutandis terhadap pelaksanaan dan pertanggungjawaban Anggaran Pendapatan dan Belanja Ibu Kota Nusantara. (4) Ketentuan lebih lanjut mengenai tata cara pelaksanaan dan pertanggungjawaban anggaran sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Pemerintah. 13. Ketentuan Pasal 32 diubah sehingga berbunyi sebagai berikut: Pasal 32 (1) Barang Milik Daerah yang berada di Ibu Kota Nusantara dialihkan kepada Pemerintah Pusat dan ditetapkan sebagai:
+      QUOTE
+        ART 16A -
+          PARA (1)
+            Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak guna usaha, diberikan untuk jangka waktu paling lama 95 (sembilan puluh lima) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali untuk 1 (satu) siklus kedua dengan jangka waktu paling lama 95 (sembilan puluh lima) tahun berdasarkan kriteria dan tahapan evaluasi.
 
-      POINT a.
-        Barang Milik Negara; dan/atau
+          PARA (2)
+            Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak guna bangunan, diberikan untuk jangka waktu paling lama 80 (delapan puluh) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali melalui 1 (satu) siklus kedua dengan jangka waktu paling lama 80 (delapan puluh) tahun berdasarkan kriteria dan tahapan evaluasi.
 
-      POINT b.
-        aset dalam penguasaan Otorita Ibu Kota Nusantara. (2) Setelah pengalihan kedudukan Otorita Ibu Kota Nusantara sebagai pengelola keuangan daerah sebagaimana dimaksud dalam Pasal 23 ayat (2), Barang Milik Daerah yang berada di Ibu Kota Nusantara dialihkan menjadi:
+          PARA (3)
+            Dalam hal HAT yang diperjanjikan sebagaimana dimaksud dalam Pasal 16 ayat (7) dalam bentuk hak pakai, diberikan untuk jangka waktu paling lama 80 (delapan puluh) tahun melalui 1 (satu) siklus pertama dan dapat dilakukan pemberian kembali melalui 1 (satu) siklus kedua dengan jangka waktu paling lama 80 (delapan puluh) tahun berdasarkan kriteria dan tahapan evaluasi.
 
-      POINT a.
-        Barang Milik Negara; dan/atau
+          PARA (4)
+            Dalam hal Otorita Ibu Kota Nusantara melepaskan hak pengelolaan sebagaimana dimaksud dalam Pasal 15A ayat (8), jangka waktu HAT sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) tetap berlaku sesuai dengan ketentuan Undang-Undang ini.
 
-      POINT b.
-        barang milik Otorita Ibu Kota Nusantara. (3) Pengalihan sebagaimana dimaksud pada ayat (2) ditetapkan sesuai dengan ketentuan yang diatur dalam:
+          PARA (5)
+            Evaluasi sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) dilakukan 2 (dua) tahun sebelum berakhirnya setiap tahapan dengan kriteria:
 
-      POINT a.
-        peraturan perundang-undangan mengenai Barang Milik Negara untuk ketentuan sebagaimana dimaksud pada ayat (2) huruf a; atau
+            POINT a.
+              Tanah masih diusahakan dan dimanfaatkan dengan baik sesuai dengan keadaan, sifat, dan tujuan pemberian hak;
 
-      POINT b.
-        Peraturan Kepala Otorita Ibu Kota Nusantara untuk ketentuan sebagaimana dimaksud pada ayat (2) huruf b. 14. Ketentuan Pasal 36 diubah sehingga berbunyi sebagai berikut: Pasal 36 (1) Kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara dikoordinasikan dan dilakukan oleh Otorita Ibu Kota Nusantara dengan berpedoman pada Rencana Induk Ibu Kota Nusantara. (2) Kementerian/lembaga dapat melaksanakan kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara sebagaimana dimaksud pada ayat (1) sesuai tugas dan fungsinya masing-masing. (3) Kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara yang sebelumnya dilaksanakan oleh kementerian/lembaga dapat dialihkan kepada Otorita Ibu Kota Nusantara atau tetap dilanjutkan oleh kementerian/lembaga tersebut. (4) Barang Milik Negara yang dihasilkan oleh kementerian/lembaga dalam rangka kegiatan pembangunan di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) dan ayat (3) dapat dialihkan kepada Otorita Ibu Kota Nusantara, kecuali ditentukan lain oleh menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara. (5) Pengelolaan Barang Milik Negara yang dialihkan kepada Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (4) menjadi tanggung jawab Otorita Ibu Kota Nusantara. (6) Ketentuan lebih lanjut mengenai kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara dan pengalihan Barang Milik Negara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan Pemerintah. 15. Di antara Bagian Ketiga BAB VII dan BAB VIII disisipkan 1 (satu) bagian, yakni Bagian Keempat yang berbunyi sebagai berikut: Bagian Keempat Tata Kelola Barang Milik Otorita dan Penyelenggaraan Perumahan 16. Di antara Pasal 36 dan Pasal 37 disisipkan 2 (dua) pasal, yakni Pasal 36A dan Pasal 36B sehingga berbunyi sebagai berikut: Pasal 36A (1) Kepala Otorita Ibu Kota Nusantara merupakan pengelola barang milik Otorita Ibu Kota Nusantara. (2) Sebagai pengelola barang milik Otorita Ibu Kota Nusantara, Kepala Otorita Ibu Kota Nusantara berwenang untuk:
+            POINT b.
+              pemegang hak masih memenuhi syarat sebagai pemegang hak;
 
-      POINT a.
-        menetapkan kebijakan pengelolaan barang milik Otorita Ibu Kota Nusantara; dan
+            POINT c.
+              syarat pemberian hak dipenuhi dengan baik oleh pemegang hak;
 
-      POINT b.
-        melakukan pengelolaan dan penatausahaan barang milik Otorita Ibu Kota Nusantara. (3) Pengelolaan barang milik Otorita Ibu Kota Nusantara sebagaimana yang dimaksud pada ayat (2) huruf b dapat dilakukan dengan:
+            POINT d.
+              pemanfaatan Tanah masih sesuai dengan rencana tata ruang; dan
 
-      POINT a.
-        pemindahtanganan; dan/atau
+            POINT e.
+              Tanah tidak terindikasi telantar.
 
-      POINT b.
-        pemanfaatan. (4) Barang milik Otorita Ibu Kota Nusantara yang dibutuhkan oleh Otorita Ibu Kota Nusantara dalamrangka mendukung penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara diperoleh melalui:
+          PARA (6)
+            Ketentuan lebih lanjut mengenai kriteria dan tahapan evaluasi, hak, kewajiban, larangan, dan peralihan HAT di wilayah Ibu Kota Nusantara diatur dalam Peraturan Pemerintah.
 
-      POINT a.
-        Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan/atau
+    POINT 8.
+      Ketentuan Pasal 23 diubah sehingga berbunyi sebagai berikut:
 
-      POINT b.
-        perolehan lainnya yang sah sesuai dengan ketentuan peraturan perundang-undangan. (5) Barang milik Otorita Ibu Kota Nusantara dapat dilakukan pemindahtanganan dengan cara dijual, dipertukarkan, dihibahkan, dan/atau disertakan sebagai penyertaan modal Otorita Ibu Kota Nusantara. (6) Pemindahtanganan barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5), dilakukan sepanjang tidak mengganggu kelancaran penyelenggaraan tugas Pemerintahan Daerah Khusus Ibu Kota Nusantara. (7) Pertanggungjawaban pemindahtanganan barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) disampaikan oleh Kepala Otorita Ibu Kota Nusantara kepada Presiden. (8) Ketentuan lebih lanjut mengenai barang milik Otorita Ibu Kota Nusantara diatur dalam Peraturan Pemerintah. Pasal 36B (1) Otorita Ibu Kota Nusantara bertanggung jawab dalam penyelenggaraan perumahan di Ibu Kota Nusantara. (2) Tanggung jawab sebagaimana dimaksud pada ayat (1) meliputi perencanaan, pengaturan, pengendalian, dan pengawasan sebagaimana diatur dalam ketentuan peraturan perundang-undangan mengenai Ibu Kota Negara. (3) Penyelenggaraan perumahan di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) memperhatikan karakteristik wilayah, lingkungan hidup, dan penduduk Ibu Kota Nusantara. (4) Ketentuan mengenai penyelenggaraan perumahan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara yang mengatur mengenai Rencana Detail Tata Ruang Ibu Kota Nusantara. (5) Tanah yang diperoleh masyarakat dan dimanfaatkan sebagai tempat tinggal diberikan HAT berupa hak milik sesuai dengan ketentuan peraturan perundang-undangan. (6) Dalam hal hak guna bangunan sebagaimana dimaksud dalam Pasal 16A ayat (2) dimanfaatkan untuk pembangunan dan pengembangan perumahan, hak guna bangunan tersebut merupakan hak guna bangunan di atas hak pengelolaan Otorita Ibu Kota Nusantara atau hak guna bangunan di atas Tanah negara. (7) Hak guna bangunan sebagaimana dimaksud pada ayat (6) dapat ditingkatkan menjadi hak milik apabila tiap satuan unit rumah beralih menjadi milik masyarakat perorangan sesuai dengan ketentuan peraturan perundang-undangan. (8) Pengecualian dari ketentuan peraturan perundang-undangan di bidang perumahan dan kawasan permukiman, ketentuan mengenai kewajiban hunian berimbang bagi pelaku usaha di bidang perumahan yang melakukan pembangunan perumahan di:
+      QUOTE
+        ART 23 -
+          PARA (1)
+            Dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, Presiden selaku Kepala Pemerintahan yang memegang kekuasaan pengelolaan keuangan negara sebagai bagian dari kekuasaan pemerintahan, memberikan kuasa kepada Kepala Otorita Ibu Kota Nusantara selaku pengguna anggaran/pengguna barang untuk Ibu Kota Nusantara.
 
-      POINT a.
-        luar wilayah Ibu Kota Nusantara dan belum melaksanakan hunian berimbang, dapat melaksanakan pembangunan hunian berimbang di Ibu Kota Nusantara dalam periode tertentu dan bentuk yang ditentukan oleh Otorita Ibu Kota Nusantara dengan memperhatikan Rencana Detail Tata Ruang Ibu Kota Nusantara; dan
+          PARA (2)
+            Setelah dilakukannya pemindahan dan penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, Presiden selaku Kepala Pemerintahan yang memegang kekuasaan pengelolaan keuangan negara sebagai bagian dari kekuasaan pemerintahan, menyerahkan pengelolaan keuangan daerah khusus Ibu Kota Nusantara kepada Kepala Otorita Ibu Kota Nusantara selaku kepala Pemerintahan Daerah Khusus Ibu Kota Nusantara, termasuk untuk mewakili Otorita Ibu Kota Nusantara dalam kepemilikan kekayaan Ibu Kota Nusantara yang dipisahkan.
 
-      POINT b.
-        dalam wilayah Ibu Kota Nusantara, melaksanakan ketentuan hunian berimbang sesuai dengan Rencana Detail Tata Ruang Ibu Kota Nusantara. (9) Pelaku usaha di bidang perumahan yang melaksanakan pembangunan kewajiban hunian berimbang di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (8) diberikan insentif. (10) Dalam rangka percepatan penyediaan hunian berimbang di Ibu Kota Nusantara, Kepala Otorita Ibu Kota Nusantara dapat mengajukan penggunaan dana konversi hunian berimbang kepada menteri yang menyelenggarakan urusan pemerintahan di bidang perumahan rakyat. (11) Ketentuan lebih lanjut mengenai tanggung jawab Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) dan pelaksanaan hunian berimbang sebagaimana dimaksud pada ayat (8) sampai dengan ayat (10) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara. 17. Ketentuan Pasal 42 diubah sehingga berbunyi sebagai berikut: Pasal 42 (1) Pada saat Undang-Undang ini mulai berlaku, dalam hal kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara:
+    POINT 9.
+      Ketentuan Pasal 24 diubah sehingga berbunyi sebagai berikut:
 
-      POINT a.
-        seluruh ketentuan peraturan perundang-undangan yang bertentangan dengan kebijakan pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara; dan
+      QUOTE
+        ART 24 -
+          PARA (1)
+            Pendanaan untuk persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara bersumber dari:
 
-      POINT b.
-        peraturan perundang-undangan yang mengatur tentang pemerintahan daerah, dinyatakan tidak berlaku. (2) Pada saat Undang-Undang ini mulai berlaku, peraturan pelaksanaan Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6766) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini dan wajib disesuaikan paling lama 2 (dua) bulan sejak Undang-Undang ini diundangkan. (3) Ketentuan lebih lanjut mengenai kebijakan pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a diatur dalam peraturan pelaksanaan Undang-Undang ini. (4) Pengecualian dari ketentuan peraturan perundang-undangan mengenai aparatur sipil negara, Kepala Otorita Ibu Kota Nusantara dapat mengangkat pejabat pimpinan tinggi pratama dari sumber daya manusia yang tidak berstatus pegawai negeri sipil dalam struktur organisasi dan untuk pengisian jabatan di lingkungan Otorita Ibu Kota Nusantara sesuai dengan ketentuan peraturan perundang-undangan. (5) Sejak Kepala Otorita Ibu Kota Nusantara mulai melaksanakan pengelolaan keuangan daerah khusus Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 23 ayat (2):
+            POINT a.
+              Anggaran Pendapatan dan Belanja Negara;
 
-      POINT a.
-        ketentuan Pasal 23 ayat (1), Pasal 25 ayat (1) dan ayat (2), dan Pasal 26 ayat (1), Pasal 30, Pasal 32 ayat (1), dan Pasal 33, dicabut dan dinyatakan tidak berlaku; dan REPUBLIK INDONESIA
+            POINT b.
+              Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan/atau
 
-      POINT b.
-        ketentuan Pasal 15A ayat (1) huruf b, ayat (3), dan ayat (7) huruf b, Pasal 24A, Pasal 24B, Pasal 25 ayat (3) sampai dengan ayat (8), Pasal 26 ayat (2) dan ayat (3), Pasal 32 ayat (2) dan ayat (3), dan Pasal 36A dinyatakan mulai berlaku. (6) Sejak Otorita Ibu Kota Nusantara mulai menyelenggarakan Pemerintahan Daerah Khusus Ibu Kota Nusantara, setiap perjanjian yang dibuat oleh Otorita Ibu Kota Nusantara yang sumber pendanaannya berasal dari Anggaran Pendapatan dan Belanja Negara tetap mendapatkan pendanaan dari Anggaran Pendapatan dan Belanja Negara sampai dengan berakhirnya perjanjian tersebut. (7) Pada saat Undang-Undang ini mulai berlaku, DPR melalui alat kelengkapan dewan yang membidangi pemerintahan mengadakan pengawasan, pemantauan, dan peninjauan atas penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. 18. Ketentuan mengenai luas dan batas wilayah sebagaimana tercantum dalam Lampiran I Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara diubah sehingga menjadi sebagaimana tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Undang-Undang ini.
+            POINT c.
+              sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (2)
+            Alokasi pendanaan sebagaimana dimaksud pada ayat (1) dilakukan dengan:
+
+            POINT a.
+              berpedoman pada Rencana Induk Ibu Kota Nusantara dan Rencana Pembangunan Jangka Menengah Nasional;
+
+            POINT b.
+              berdasarkan ketentuan peraturan perundang-undangan mengenai Anggaran Pendapatan dan Belanja Negara untuk pendanaan yang bersumber dari Anggaran Pendapatan dan Belanja Negara;
+
+            POINT c.
+              berdasarkan ketentuan peraturan perundang-undangan mengenai Ibu Kota Negara untuk pendanaan yang bersumber dari Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan
+
+            POINT d.
+              berdasarkan ketentuan peraturan perundang-undangan untuk pendanaan yang berasal dari sumber lain yang sah.
+
+          PARA (3)
+            Persiapan, pembangunan, dan pemindahan Ibu Kota Negara sebagaimana dimaksud pada ayat (1) ditetapkan sebagai program prioritas nasional paling singkat 10 (sepuluh) tahun sejak berlakunya Undang-Undang ini dengan memperhatikan pelaksanaan dan/atau penyelesaian pembangunan Ibu Kota Nusantara sesuai tujuan sebagaimana dimaksud dalam Pasal 2.
+
+          PARA (4)
+            Dalam rangka pendanaan untuk penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1), Otorita Ibu Kota Nusantara dapat melakukan pemungutan pajak daerah khusus Ibu Kota Nusantara dan/atau retribusi daerah khusus Ibu Kota Nusantara.
+
+          PARA (5)
+            Ketentuan mengenai pajak daerah dan retribusi daerah sebagaimana diatur dalam peraturan perundang-undangan berlaku secara mutatis mutandis terhadap pajak daerah khusus Ibu Kota Nusantara dan/atau retribusi daerah khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (4).
+
+          PARA (6)
+            Ketentuan mengenai dasar pelaksanaan pemungutan pajak daerah khusus Ibu Kota Nusantara dan retribusi daerah khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) diatur dengan Peraturan Kepala Otorita Ibu Kota Nusantara setelah mendapatkan persetujuan DPR.
+
+          PARA (7)
+            Pendanaan untuk persiapan, pembangunan, dan pemindahan Ibu Kota Negara yang bersumber dari Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1) huruf a, yang dapat berupa pemberian tambahan penyertaan modal negara kepada badan usaha Otorita Ibu Kota Nusantara, dilakukan melalui mekanisme Anggaran Pendapatan dan Belanja Negara.
+
+          PARA (8)
+            Ketentuan lebih lanjut mengenai pendanaan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (7) diatur dalam Peraturan Pemerintah.
+
+    POINT 10.
+      Di antara Pasal 24 dan Pasal 25 disisipkan 2 (dua) pasal, yakni Pasal 24A dan Pasal 24B yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 24A -
+          PARA (1)
+            Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 24 ayat (1) huruf b terdiri atas anggaran pendapatan, anggaran belanja, dan pembiayaan.
+
+          PARA (2)
+            Pendapatan Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+            POINT a.
+              pendapatan asli Ibu Kota Nusantara yang meliputi:
+
+              POINT 1.
+                pajak daerah khusus Ibu Kota Nusantara;
+
+              POINT 2.
+                retribusi daerah khusus Ibu Kota Nusantara; dan
+
+              POINT 3.
+                pendapatan asli Ibu Kota Nusantara lainnya yang sah sesuai dengan ketentuan peraturan perundang-undangan;
+
+            POINT b.
+              pendapatan transfer ke Ibu Kota Nusantara; dan
+
+            POINT c.
+              pendapatan lain Ibu Kota Nusantara yang sah.
+
+          PARA (3)
+            Pendapatan asli Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) huruf a dan pendapatan lain Ibu Kota Nusantara yang sah sebagaimana dimaksud pada ayat (2) huruf c digunakan untuk belanja dan pembiayaan terkait dengan pelayanan masyarakat dalam rangka penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara.
+
+          PARA (4)
+            Pendapatan transfer ke Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) huruf b digunakan untuk kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara.
+
+          PARA (5)
+            Transfer dari Anggaran Pendapatan dan Belanja Negara ke Anggaran Pendapatan dan Belanja Ibu Kota Nusantara dapat bersifat khusus.
+
+          PARA (6)
+            Usulan transfer sebagaimana dimaksud pada ayat (5) diajukan oleh Kepala Otorita Ibu Kota Nusantara kepada Presiden dan Presiden menunjuk menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara untuk menindaklanjuti.
+
+          PARA (7)
+            Ketentuan lebih lanjut mengenai Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dalam Peraturan Pemerintah.
+
+        ART 24B -
+          PARA (1)
+            Pembiayaan utang Ibu Kota Nusantara terdiri atas:
+
+            POINT a.
+              pinjaman Otorita Ibu Kota Nusantara;
+
+            POINT b.
+              obligasi yang diterbitkan oleh Otorita Ibu Kota Nusantara; dan
+
+            POINT c.
+              sukuk yang diterbitkan oleh Otorita Ibu Kota Nusantara.
+
+          PARA (2)
+            Pembiayaan utang Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) digunakan untuk membiayai persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara.
+
+          PARA (3)
+            Pemerintah Pusat dapat memberikan jaminan atas pembiayaan utang Otorita Ibu Kota Nusantara sesuai dengan mekanisme Anggaran Pendapatan dan Belanja Negara.
+
+          PARA (4)
+            Pinjaman Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a bersumber dari:
+
+            POINT a.
+              Pemerintah Pusat;
+
+            POINT b.
+              pemerintah daerah lain;
+
+            POINT c.
+              lembaga keuangan bank; dan/atau
+
+            POINT d.
+              lembaga keuangan bukan bank.
+
+          PARA (5)
+            Pinjaman Otorita Ibu Kota Nusantara yang bersumber dari Pemerintah Pusat sebagaimana dimaksud pada ayat (4) huruf a diberikan melalui menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara setelah mendapatkan pertimbangan dari menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional.
+
+          PARA (6)
+            Otorita Ibu Kota Nusantara dapat menerima pinjaman dari luar negeri melalui menteri yang menyelenggarakan urusan pemerintahan bidang keuangan negara.
+
+          PARA (7)
+            Penerbitan obligasi dan sukuk sebagaimana dimaksud pada ayat (1) huruf b dan huruf c dilakukan dengan memperhatikan kemampuan fiskal dengan persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
+
+          PARA (8)
+            Ketentuan mengenai tata kelola hubungan keuangan pusat dan daerah berlaku secara mutatis mutandis terhadap pendanaan dan pembiayaan Ibu Kota Nusantara.
+
+          PARA (9)
+            Ketentuan lebih lanjut mengenai penerbitan obligasi dan/atau sukuk sebagaimana dimaksud pada ayat (1) huruf b dan huruf c diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara.
+
+          PARA (10)
+            Ketentuan lebih lanjut mengenai pembiayaan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) diatur dalam Peraturan Pemerintah.
+
+    POINT 11.
+      Ketentuan Pasal 25 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 25 -
+          PARA (1)
+            Kepala Otorita Ibu Kota Nusantara yang berkedudukan sebagai pengguna anggaran/pengguna barang sebagaimana dimaksud dalam Pasal 23 ayat (1) menyusun rencana kerja dan anggaran Ibu Kota Nusantara.
+
+          PARA (2)
+            Dalam hal Otorita Ibu Kota Nusantara memperoleh pendapatan dari sumber lain yang sah sebagaimana dimaksud dalam Pasal 24 ayat (1) huruf c, Kepala Otorita Ibu Kota Nusantara menyusun rencana pendapatan Ibu Kota Nusantara.
+
+          PARA (3)
+            Kepala Otorita Ibu Kota Nusantara selaku pengelola keuangan daerah khusus Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 23 ayat (2) menyusun Anggaran Pendapatan dan Belanja Ibu Kota Nusantara.
+
+          PARA (4)
+            Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3), setiap tahun ditetapkan dengan Peraturan Kepala Otorita Ibu Kota Nusantara setelah mendapatkan persetujuan Presiden dan setelah dilakukan pembahasan dengan DPR.
+
+          PARA (5)
+            Persetujuan sebagaimana dimaksud pada ayat (4) diberikan setelah Kepala Otorita Ibu Kota Nusantara mengajukan Rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara, yang disertai dengan penjelasan dan dokumen pendukungnya kepada Presiden.
+
+          PARA (6)
+            Rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) mencakup pula pendapatan yang berasal dari transfer sebagaimana dimaksud dalam Pasal 24A ayat (2) huruf b.
+
+          PARA (7)
+            Alokasi transfer sebagaimana dimaksud pada ayat (6) ditetapkan sesuai mekanisme Anggaran Pendapatan dan Belanja Negara.
+
+          PARA (8)
+            Ketentuan mengenai penyusunan anggaran pendapatan dan belanja daerah berlaku secara mutatis mutandis terhadap penyusunan rancangan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara.
+
+          PARA (9)
+            Ketentuan lebih lanjut mengenai penyusunan rencana kerja dan anggaran Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) dan penyusunan Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
+
+    POINT 12.
+      Ketentuan Pasal 26 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 26 -
+          PARA (1)
+            Pelaksanaan dan pertanggungjawaban anggaran Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 25 ayat (1) dan ayat (2) dilakukan sesuai tata kelola anggaran Ibu Kota Nusantara.
+
+          PARA (2)
+            Pelaksanaan dan pertanggungjawaban Anggaran Pendapatan dan Belanja Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 25 ayat (3) disampaikan kepada Presiden dan dilakukan sesuai dengan tata kelola Anggaran Pendapatan dan Belanja Ibu Kota Nusantara.
+
+          PARA (3)
+            Ketentuan mengenai pelaksanaan dan pertanggungjawaban anggaran pendapatan dan belanja daerah berlaku secara mutatis mutandis terhadap pelaksanaan dan pertanggungjawaban Anggaran Pendapatan dan Belanja Ibu Kota Nusantara.
+
+          PARA (4)
+            Ketentuan lebih lanjut mengenai tata cara pelaksanaan dan pertanggungjawaban anggaran sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Pemerintah.
+
+    POINT 13.
+      Ketentuan Pasal 32 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 32 -
+          PARA (1)
+            Barang Milik Daerah yang berada di Ibu Kota Nusantara dialihkan kepada Pemerintah Pusat dan ditetapkan sebagai:
+
+            POINT a.
+              Barang Milik Negara; dan/atau
+
+            POINT b.
+              aset dalam penguasaan Otorita Ibu Kota Nusantara.
+
+          PARA (2)
+            Setelah pengalihan kedudukan Otorita Ibu Kota Nusantara sebagai pengelola keuangan daerah sebagaimana dimaksud dalam Pasal 23 ayat (2), Barang Milik Daerah yang berada di Ibu Kota Nusantara dialihkan menjadi:
+
+            POINT a.
+              Barang Milik Negara; dan/atau
+
+            POINT b.
+              barang milik Otorita Ibu Kota Nusantara.
+
+          PARA (3)
+            Pengalihan sebagaimana dimaksud pada ayat (2) ditetapkan sesuai dengan ketentuan yang diatur dalam:
+
+            POINT a.
+              peraturan perundang-undangan mengenai Barang Milik Negara untuk ketentuan sebagaimana dimaksud pada ayat (2) huruf a; atau
+
+            POINT b.
+              Peraturan Kepala Otorita Ibu Kota Nusantara untuk ketentuan sebagaimana dimaksud pada ayat (2) huruf b.
+
+    POINT 14.
+      Ketentuan Pasal 36 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 36 -
+          PARA (1)
+            Kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara dikoordinasikan dan dilakukan oleh Otorita Ibu Kota Nusantara dengan berpedoman pada Rencana Induk Ibu Kota Nusantara.
+
+          PARA (2)
+            Kementerian/lembaga dapat melaksanakan kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara sebagaimana dimaksud pada ayat (1) sesuai tugas dan fungsinya masing-masing.
+
+          PARA (3)
+            Kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara yang sebelumnya dilaksanakan oleh kementerian/lembaga dapat dialihkan kepada Otorita Ibu Kota Nusantara atau tetap dilanjutkan oleh kementerian/lembaga tersebut.
+
+          PARA (4)
+            Barang Milik Negara yang dihasilkan oleh kementerian/lembaga dalam rangka kegiatan pembangunan di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) dan ayat (3) dapat dialihkan kepada Otorita Ibu Kota Nusantara, kecuali ditentukan lain oleh menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
+
+          PARA (5)
+            Pengelolaan Barang Milik Negara yang dialihkan kepada Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (4) menjadi tanggung jawab Otorita Ibu Kota Nusantara.
+
+          PARA (6)
+            Ketentuan lebih lanjut mengenai kegiatan persiapan, pembangunan, dan/atau pemindahan Ibu Kota Negara dan pengalihan Barang Milik Negara sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) diatur dalam Peraturan Pemerintah.
+
+    POINT 15.
+      Di antara Bagian Ketiga BAB VII dan BAB VIII disisipkan 1 (satu) bagian, yakni Bagian Keempat yang berbunyi sebagai berikut:
+
+      QUOTE
+        PART Keempat - Tata Kelola Barang Milik Otorita dan
+
+          Penyelenggaraan Perumahan
+
+    POINT 16.
+      Di antara Pasal 36 dan Pasal 37 disisipkan 2 (dua) pasal, yakni Pasal 36A dan Pasal 36B sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 36A -
+          PARA (1)
+            Kepala Otorita Ibu Kota Nusantara merupakan pengelola barang milik Otorita Ibu Kota Nusantara.
+
+          PARA (2)
+            Sebagai pengelola barang milik Otorita Ibu Kota Nusantara, Kepala Otorita Ibu Kota Nusantara berwenang untuk:
+
+            POINT a.
+              menetapkan kebijakan pengelolaan barang milik Otorita Ibu Kota Nusantara; dan
+
+            POINT b.
+              melakukan pengelolaan dan penatausahaan barang milik Otorita Ibu Kota Nusantara.
+
+          PARA (3)
+            Pengelolaan barang milik Otorita Ibu Kota Nusantara sebagaimana yang dimaksud pada ayat (2) huruf b dapat dilakukan dengan:
+
+            POINT a.
+              pemindahtanganan; dan/atau
+
+            POINT b.
+              pemanfaatan.
+
+          PARA (4)
+            Barang milik Otorita Ibu Kota Nusantara yang dibutuhkan oleh Otorita Ibu Kota Nusantara dalamrangka mendukung penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara diperoleh melalui:
+
+            POINT a.
+              Anggaran Pendapatan dan Belanja Ibu Kota Nusantara; dan/atau
+
+            POINT b.
+              perolehan lainnya yang sah sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (5)
+            Barang milik Otorita Ibu Kota Nusantara dapat dilakukan pemindahtanganan dengan cara dijual, dipertukarkan, dihibahkan, dan/atau disertakan sebagai penyertaan modal Otorita Ibu Kota Nusantara.
+
+          PARA (6)
+            Pemindahtanganan barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5), dilakukan sepanjang tidak mengganggu kelancaran penyelenggaraan tugas Pemerintahan Daerah Khusus Ibu Kota Nusantara.
+
+          PARA (7)
+            Pertanggungjawaban pemindahtanganan barang milik Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (5) disampaikan oleh Kepala Otorita Ibu Kota Nusantara kepada Presiden.
+
+          PARA (8)
+            Ketentuan lebih lanjut mengenai barang milik Otorita Ibu Kota Nusantara diatur dalam Peraturan Pemerintah.
+
+        ART 36B -
+          PARA (1)
+            Otorita Ibu Kota Nusantara bertanggung jawab dalam penyelenggaraan perumahan di Ibu Kota Nusantara.
+
+          PARA (2)
+            Tanggung jawab sebagaimana dimaksud pada ayat (1) meliputi perencanaan, pengaturan, pengendalian, dan pengawasan sebagaimana diatur dalam ketentuan peraturan perundang-undangan mengenai Ibu Kota Negara.
+
+          PARA (3)
+            Penyelenggaraan perumahan di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) memperhatikan karakteristik wilayah, lingkungan hidup, dan penduduk Ibu Kota Nusantara.
+
+          PARA (4)
+            Ketentuan mengenai penyelenggaraan perumahan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara yang mengatur mengenai Rencana Detail Tata Ruang Ibu Kota Nusantara.
+
+          PARA (5)
+            Tanah yang diperoleh masyarakat dan dimanfaatkan sebagai tempat tinggal diberikan HAT berupa hak milik sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (6)
+            Dalam hal hak guna bangunan sebagaimana dimaksud dalam Pasal 16A ayat (2) dimanfaatkan untuk pembangunan dan pengembangan perumahan, hak guna bangunan tersebut merupakan hak guna bangunan di atas hak pengelolaan Otorita Ibu Kota Nusantara atau hak guna bangunan di atas Tanah negara.
+
+          PARA (7)
+            Hak guna bangunan sebagaimana dimaksud pada ayat (6) dapat ditingkatkan menjadi hak milik apabila tiap satuan unit rumah beralih menjadi milik masyarakat perorangan sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (8)
+            Pengecualian dari ketentuan peraturan perundang-undangan di bidang perumahan dan kawasan permukiman, ketentuan mengenai kewajiban hunian berimbang bagi pelaku usaha di bidang perumahan yang melakukan pembangunan perumahan di:
+
+            POINT a.
+              luar wilayah Ibu Kota Nusantara dan belum melaksanakan hunian berimbang, dapat melaksanakan pembangunan hunian berimbang di Ibu Kota Nusantara dalam periode tertentu dan bentuk yang ditentukan oleh Otorita Ibu Kota Nusantara dengan memperhatikan Rencana Detail Tata Ruang Ibu Kota Nusantara; dan
+
+            POINT b.
+              dalam wilayah Ibu Kota Nusantara, melaksanakan ketentuan hunian berimbang sesuai dengan Rencana Detail Tata Ruang Ibu Kota Nusantara.
+
+          PARA (9)
+            Pelaku usaha di bidang perumahan yang melaksanakan pembangunan kewajiban hunian berimbang di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (8) diberikan insentif.
+
+          PARA (10)
+            Dalam rangka percepatan penyediaan hunian berimbang di Ibu Kota Nusantara, Kepala Otorita Ibu Kota Nusantara dapat mengajukan penggunaan dana konversi hunian berimbang kepada menteri yang menyelenggarakan urusan pemerintahan di bidang perumahan rakyat.
+
+          PARA (11)
+            Ketentuan lebih lanjut mengenai tanggung jawab Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (2) dan pelaksanaan hunian berimbang sebagaimana dimaksud pada ayat (8) sampai dengan ayat (10) diatur dalam Peraturan Kepala Otorita Ibu Kota Nusantara.
+
+    POINT 17.
+      Ketentuan Pasal 42 diubah sehingga berbunyi sebagai berikut:
+
+      QUOTE
+        ART 42 -
+          PARA (1)
+            Pada saat Undang-Undang ini mulai berlaku, dalam hal kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara:
+
+            POINT a.
+              seluruh ketentuan peraturan perundang-undangan yang bertentangan dengan kebijakan pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara; dan
+
+            POINT b.
+              peraturan perundang-undangan yang mengatur tentang pemerintahan daerah, dinyatakan tidak berlaku.
+
+          PARA (2)
+            Pada saat Undang-Undang ini mulai berlaku, peraturan pelaksanaan Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6766) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini dan wajib disesuaikan paling lama 2 (dua) bulan sejak Undang-Undang ini diundangkan.
+
+          PARA (3)
+            Ketentuan lebih lanjut mengenai kebijakan pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) huruf a diatur dalam peraturan pelaksanaan Undang-Undang ini.
+
+          PARA (4)
+            Pengecualian dari ketentuan peraturan perundang-undangan mengenai aparatur sipil negara, Kepala Otorita Ibu Kota Nusantara dapat mengangkat pejabat pimpinan tinggi pratama dari sumber daya manusia yang tidak berstatus pegawai negeri sipil dalam struktur organisasi dan untuk pengisian jabatan di lingkungan Otorita Ibu Kota Nusantara sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (5)
+            Sejak Kepala Otorita Ibu Kota Nusantara mulai melaksanakan pengelolaan keuangan daerah khusus Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 23 ayat (2):
+
+            POINT a.
+              ketentuan Pasal 23 ayat (1), Pasal 25 ayat (1) dan ayat (2), dan Pasal 26 ayat (1), Pasal 30, Pasal 32 ayat (1), dan Pasal 33, dicabut dan dinyatakan tidak berlaku; dan REPUBLIK INDONESIA
+
+            POINT b.
+              ketentuan Pasal 15A ayat (1) huruf b, ayat (3), dan ayat (7) huruf b, Pasal 24A, Pasal 24B, Pasal 25 ayat (3) sampai dengan ayat (8), Pasal 26 ayat (2) dan ayat (3), Pasal 32 ayat (2) dan ayat (3), dan Pasal 36A dinyatakan mulai berlaku.
+
+          PARA (6)
+            Sejak Otorita Ibu Kota Nusantara mulai menyelenggarakan Pemerintahan Daerah Khusus Ibu Kota Nusantara, setiap perjanjian yang dibuat oleh Otorita Ibu Kota Nusantara yang sumber pendanaannya berasal dari Anggaran Pendapatan dan Belanja Negara tetap mendapatkan pendanaan dari Anggaran Pendapatan dan Belanja Negara sampai dengan berakhirnya perjanjian tersebut.
+
+          PARA (7)
+            Pada saat Undang-Undang ini mulai berlaku, DPR melalui alat kelengkapan dewan yang membidangi pemerintahan mengadakan pengawasan, pemantauan, dan peninjauan atas penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara. 18. Ketentuan mengenai luas dan batas wilayah sebagaimana tercantum dalam Lampiran I Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara diubah sehingga menjadi sebagaimana tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Undang-Undang ini.
 
   ART II -
     POINT 1.

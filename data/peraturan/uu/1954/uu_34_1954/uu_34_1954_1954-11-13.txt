@@ -1,23 +1,25 @@
 PREFACE
-  epkumham.go.id UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 34 TAHUN 1954 TENTANG PEMAKAIAN GELAR "AKUNTAN" ("ACCONTANT") Presiden Republik Indonesia,
+  epkumham.go.id UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 34 TAHUN 1954 TENTANG PEMAKAIAN GELAR "AKUNTAN" ("ACCONTANT")
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM a.
       bahwa perlu menetapkan ketentuan-ketentuan untuk mengatur urusan akuntansi;
 
     ITEM b.
       bahwa dirasa perlu memperlindungi gelar "akuntan" ("accountan") dengan undang-undang;
 
-  Mengingat: pasal 89 Undang-undang Dasar Sementara Republik Indonesia;
+  P{name mengingat} Mengingat: pasal 89 Undang-undang Dasar Sementara Republik Indonesia;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PEMAKAIAN GELAR "AKUNTAN" ("ACCOUNTANT").
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PEMAKAIAN GELAR "AKUNTAN" ("ACCOUNTANT").
 
 BODY
   ART 1 -
@@ -162,10 +164,9 @@ ATTACHMENT Penjelasan
 
   epkumham.go.id -------------------------------
 
+ATTACHMENT Catatan
   CATATAN
 
-  Kutipan: LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1954 YANG
-
-  TELAH DICETAK ULANG
+  Kutipan: LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1954 YANG TELAH DICETAK ULANG
 
   Sumber: LN 1954/103, TLN NO. 705

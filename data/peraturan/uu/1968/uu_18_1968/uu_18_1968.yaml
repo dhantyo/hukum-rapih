@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/38460/UU%20Nomor%2018%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_13_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -28,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_1968_1968-12-18.txt
   pasal_count: 27
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 47a0f2fdd763f627c1da76709fcdcf460551654e902f7701e56fba42dc43971c
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 25->27
@@ -64,3 +65,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46599/uu-no-7-tahun-1992
       note: Pasal 54 UU Nomor 7 Tahun 1992 mencabut UU ini
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_13_1960
+  citation: Undang-undang Nomor 13 Prp. Tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

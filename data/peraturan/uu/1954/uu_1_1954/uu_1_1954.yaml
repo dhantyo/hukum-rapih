@@ -35,13 +35,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1954_1953-12-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4919ea7e2c0795a370fb23d1b3f8169e54b9d6051317151d4a864b0bf1bbebde
   extra_pdf_sha256:
   - ae75922a504ac385a47f00ce1af4525d14d95cb3a3e7a0c287ef24ccf6feee81
   checks:
-    version: 2
+    version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing

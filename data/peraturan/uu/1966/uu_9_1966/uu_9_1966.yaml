@@ -21,7 +21,8 @@ relationships:
   amends: []
   amended_by:
   - uu_2_1967
-  revokes: []
+  revokes:
+  - uu_1_1966
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -106,3 +107,12 @@ history:
     instruction: 1
     point: uu_9_1966_1967-01-10
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1966
+  citation: Undang-undang No. 1 Tahun 1966
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: clean

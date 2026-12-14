@@ -1,13 +1,14 @@
 import { prerendered } from "@solidjs/prerender";
 import * as v from "valibot";
 
+import { readLampiran } from "../server/records/lampiran.ts";
 import type { LawRecord } from "../server/records/law.ts";
 import { readLaw } from "../server/records/law.ts";
 import {
   readLawOverview,
   readYearListing,
 } from "../server/records/listings.ts";
-import { lawPath, year } from "./schemas.ts";
+import { lampiranNumber, lawPath, year } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
 import type { TextOutline } from "./text-outline.ts";
 
@@ -53,3 +54,15 @@ export const getLawText = prerendered(async (path: string) => {
 
   return law?.text ? { text: law.text, notes: law.notes } : null;
 });
+
+export const getLampiran = prerendered(
+  async (path: string, number: string, page: string) => {
+    "use server";
+
+    return v.is(lawPath, path) &&
+      v.is(lampiranNumber, number) &&
+      v.is(lampiranNumber, page)
+      ? await readLampiran(path, number, page)
+      : null;
+  }
+);

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28205/UU%20Nomor%2052%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_10_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -65,3 +66,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46602/uu-no-10-tahun-1992
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_10_1992
+  citation: Undang-Undang Nomor 10 Tahun 1992
+  at: Pasal 60
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

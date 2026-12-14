@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28112/UU%20Nomor%2038%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_6_1984
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46976/uu-no-6-tahun-1984
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_6_1984
+  citation: Undang-Undang Nomor 6 Tahun 1984
+  at: Pasal 52
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

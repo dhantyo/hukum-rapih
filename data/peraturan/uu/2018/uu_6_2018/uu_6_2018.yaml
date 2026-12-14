@@ -16,8 +16,11 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/80915/UU%20Nomor%206%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_1_1962
+  - uu_2_1962
+  revoked_by:
+  - uu_17_2023
   enacts: []
   enacted_by: []
 versions:
@@ -85,3 +88,22 @@ typed_pdf:
   parser_version: 20
   files:
   - https://peraturan.go.id/files/uu6-2018bt.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1962
+  citation: Undang-Undang Nomor 1 Tahun 1962
+  at: Pasal 97
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_2_1962
+  citation: Undang-Undang Nomor 2 Tahun 1962
+  at: Pasal 97
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

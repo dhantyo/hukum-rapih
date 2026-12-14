@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32739/UU%20Nomor%2020%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_15_1985
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -66,3 +67,13 @@ uji_materi:
   url: https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan001021022PUUI2003.pdf
   amar: UU No. 20 Tahun 2002 tentang Ketenagalistrikan bertentangan dengan UUD NRI
     Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1985
+  citation: Undang-undang Nomor 15 Tahun 1985
+  at: Pasal 70
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

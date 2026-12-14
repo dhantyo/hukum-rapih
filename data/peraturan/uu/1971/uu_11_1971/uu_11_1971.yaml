@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1971_1971-09-24.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e54d89480fcb90f206e4ef1621e08aaa350f8dce588a1069a06dbceda0824395
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9926
 pdf_sha256: e54d89480fcb90f206e4ef1621e08aaa350f8dce588a1069a06dbceda0824395

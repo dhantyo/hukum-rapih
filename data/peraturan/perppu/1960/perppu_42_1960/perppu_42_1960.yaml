@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_42_1960_1960-10-26.txt
   pasal_count: 5
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 01d85d957fe0f2f596d360198b7b2c9a157b9dffe472f8fed16dda390bb700e0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.996
 tanggal_pengundangan: '1960-10-26'
@@ -67,3 +67,14 @@ bpk:
       url: null
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Peraturan Pemerintah No. 25 tahun 1951 (lembaran-Negara tahun 1951 No.
+    37)
+  at: Memutuskan
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

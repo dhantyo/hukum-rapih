@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34600/UU%20Nomor%2028%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_13_1961
+  revoked_by:
+  - uu_2_2002
   enacts: []
   enacted_by: []
 versions:
@@ -71,3 +73,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51233/uu-no-13-tahun-1961
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_1961
+  citation: Undang-undang Nomor 13 Tahun 1961
+  at: Pasal 30
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

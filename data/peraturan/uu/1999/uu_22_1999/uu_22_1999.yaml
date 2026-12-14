@@ -16,8 +16,11 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33829/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_5_1974
+  - uu_5_1979
+  revoked_by:
+  - uu_32_2004
   enacts: []
   enacted_by: []
 versions:
@@ -71,3 +74,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47413/uu-no-5-tahun-1974
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1974
+  citation: Undang-undang Nomor 5 Tahun 1974
+  at: Pasal 131
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_5_1979
+  citation: Undang-undang Nomor 5 Tahun 1979
+  at: Pasal 131
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

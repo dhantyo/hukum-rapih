@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 46 TAHUN 1960 TENTANG PERUBAHAN NAMA DAN KEDUDUKAN HUKUM SERTA PEMINDAHAN TEMPAT KEDUDUKAN "N.V. NEDERLANDCHE-INDISCHE AARDOLIE MAATSCHAAPPIJ"
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa semua perusahaan minyak bumi, yang kini sedang berusaha dalam lapangan pertambangan minyak bumi di Indonesia, seharusnya mempunyai tempat kedudukan (domisili) di Indonesia dan tunduk sepenuhnya kepada hukum Indonesia;
 
@@ -19,11 +19,13 @@ PREAMBLE
     ITEM d.
       bahwa karena keadaan memaksa soal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat: Pasal 33 ayat (2) dan (3) dan pasal 22 ayat (1) Undang-undang Dasar; Mendengar: Musyawarah Kabinet Kerja pada tanggal 29 Nopember 1960;
+  P{name mengingat} Mengingat: Pasal 33 ayat (2) dan (3) dan pasal 22 ayat (1) Undang-undang Dasar;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Musyawarah Kabinet Kerja pada tanggal 29 Nopember 1960;
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan nama dan kedudukan hukum serta pemindahan tempat kedudukan "N.V. Nederlandsche-Indische Aardolie Maat-schappij".
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang perubahan nama dan kedudukan hukum serta pemindahan tempat kedudukan "N.V. Nederlandsche-Indische Aardolie Maat-schappij".
 
 BODY
   ART 1 -
@@ -102,10 +104,7 @@ ATTACHMENT Penjelasan
 
   TAMBAHAN LEMBARAN NEGARA NOMOR 2100.
 
-  --------------------------------
-
+ATTACHMENT Catatan
   CATATAN
 
-  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA
-
-  TAHUN 1960 YANG TELAH DICETAK ULANG
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1960 YANG TELAH DICETAK ULANG

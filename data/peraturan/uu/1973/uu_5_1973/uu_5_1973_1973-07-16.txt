@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1973 TENTANG BADAN PEMERIKSA KEUANGAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dianggap perlu untuk mendudukkan Badan Pemeriksa Keuangan pada posisi dan fungsinya sesuai dengan Undang-Undang Dasar 1945;
 
@@ -18,9 +18,9 @@ PREAMBLE
     ITEM c.
       bahwa berhubung dengan hal-hal tersebut pada ad. a dan b diatas, dianggap perlu untuk meninjau kembali Undang-undang Nomor 17 Tahun 1965 tersebut dan menetapkan Undang-undang baru tentang Badan Pemeriksa Keuangan.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5, Pasal 70 dan Pasal 23 Undang-Undang Dasar 1945;
 
@@ -30,9 +30,9 @@ PREAMBLE
     ITEM 3.
       Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet, Stbl. 1925 No. 448), sebagaimana telah diubah dan ditambah. Dengan persetujuan Dewan Perwakilan Rakyat Republik Indonesia.
 
-  MEMUTUSKAN: Mencabut: Undang-undang Nomor 17 Tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 tentang Pembentukan Badan Pemeriksa Keuangan (Lembaran Negara Tahun 1964 Nomor 41) menjadi Undang-undang (Lembaran Negara Tahun 1965 Nomor 79).
+  P{name keputusan} MEMUTUSKAN: Mencabut: Undang-undang Nomor 17 Tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 tentang Pembentukan Badan Pemeriksa Keuangan (Lembaran Negara Tahun 1964 Nomor 41) menjadi Undang-undang (Lembaran Negara Tahun 1965 Nomor 79).
 
-  Menetapkan: UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG BADAN PEMERIKSA KEUANGAN.
 
 BODY
   CHAPTER I - KEDUDUKAN
@@ -412,4 +412,9 @@ ATTACHMENT Penjelasan
       Yang dimaksud dengan peraturan perundangan yang berlaku ialah Undang-undang ini dan antara lain Indische Comptabiliteitswet (Stbl. 1925 No. 448) sebagaimana telah diubah dan ditambah dan Instructie voor de Algemene Rekenkamer (Stbl. 1898 No. 164 dengan perubahan-perubahannya) kecuali Pasal 43 sampai dengan Pasal 53 dari ICW. serta Pasal 2 Instructie voor de Algemene Rekenkamer yang dicabut oleh Peraturan Pemerintah Pengganti Undang-undang Nomor 6 Tahun 1964 jo. Undang-undang Nomor 17 Tahun 1965.
 
     ART 22 -
-      Cukup jelas. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1973 YANG TELAH DICETAK ULANG
+      Cukup jelas.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1973 YANG TELAH DICETAK ULANG

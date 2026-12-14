@@ -1,6 +1,6 @@
 # One comparer and one page template (plan, 2026-12-09)
 
-Status: planned, not started. Decision 0031 made one address per law; 0017 made one comparer for laws and merged texts; 0035 made JavaScript required. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
+Status: planned, not started. Decision 0038 made one address per law; 0017 made one comparer for laws and merged texts; 0042 made JavaScript required. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
 
 ## Where the two comparers differ
 

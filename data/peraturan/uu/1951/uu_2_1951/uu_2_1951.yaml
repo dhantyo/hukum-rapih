@@ -19,7 +19,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_3_1992
   enacts: []
   enacted_by: []
 versions:
@@ -30,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1951_1951-01-06.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 40befadefa1cad2d1398f5b4bb34324094b9682be02767996e39b756375bdfb3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9994
 pdf_sha256: e73ffd6cbfa006fef437271bbcafe39cbe2c3db55399367f3c0f688dbb56070a

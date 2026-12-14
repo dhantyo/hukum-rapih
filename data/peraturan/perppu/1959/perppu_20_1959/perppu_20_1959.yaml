@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_20_1959_1959-09-26.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 84eb870e5dd9c8062aa894420e8fac155eaa3408c6e6902af1afe64b34c015aa
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 4

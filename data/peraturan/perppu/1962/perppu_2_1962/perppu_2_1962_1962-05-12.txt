@@ -1,19 +1,21 @@
 PREFACE
-  PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 2 TAHUN 1962 TENTANG KEWAJIBAN PERUSAHAAN MINYAK MEMENUHI KEBUTUHAN DALAM NEGERI Presiden Republik Indonesia,
+  PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 2 TAHUN 1962 TENTANG KEWAJIBAN PERUSAHAAN MINYAK MEMENUHI KEBUTUHAN DALAM NEGERI
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM a.
       bahwa minyak bumi dan hasil-hasilnya merupakan bahan yang sangat panting buat rakyat dan negara;
 
     ITEM b.
       bahwa karena itu menganggap perlu mewajibkan semua perusahaan minyak di Indonesia ikut serta memenuhi kebutuhan dalam negeri akan minyak bumi dan hasil-hasilnya
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       Pasal 22 Undang-undang Dasar;
 
@@ -24,11 +26,13 @@ PREAMBLE
       Keputusan Presiden No. 476 tanggal 28 Agustus 1961;
 
     ITEM d.
-      Surat Keputusan Menteri Perindustrian Dasar/Pertambangan tanggal 26 Mei 1961 No. 1559/M/Perdataan/61 tentang Peraturan Lapangan/Tugas Pekerjaan, Susunan dan Pimpinan Departemen Perindustrian Dasar/Pertambangan; Mendengar: Pimpinan Dewan Perwakilan Rakyat Gotong Royong.
+      Surat Keputusan Menteri Perindustrian Dasar/Pertambangan tanggal 26 Mei 1961 No. 1559/M/Perdataan/61 tentang Peraturan Lapangan/Tugas Pekerjaan, Susunan dan Pimpinan Departemen Perindustrian Dasar/Pertambangan;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Pimpinan Dewan Perwakilan Rakyat Gotong Royong.
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentangKewajiban Perusahaan Minyak memenuhi kebutuhan dalam negeri. Pasal 1. …
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentangKewajiban Perusahaan Minyak memenuhi kebutuhan dalam negeri. Pasal 1. …
 
 BODY
   ART 1 -

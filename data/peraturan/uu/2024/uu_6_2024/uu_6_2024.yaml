@@ -69,3 +69,17 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52943/uudrt-no-7-tahun-1956
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu-drt_7_1956
+  citation: ketentuan yang mengatur mengenai Kabupaten Aceh Besar dalam Undang-Undang
+    Darurat Nomor 7 Tahun 1956
+  scope: Kabupaten Aceh Besar
+  at: Pasal 9
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

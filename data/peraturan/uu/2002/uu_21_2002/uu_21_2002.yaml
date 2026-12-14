@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2002_2002-10-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4d143612227119d24812aa42e2fbd4584244671a93d8e9ea1a1fad3c67605bf
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9996
 pdf_sha256: f4d143612227119d24812aa42e2fbd4584244671a93d8e9ea1a1fad3c67605bf

@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 43 TAHUN 1960 TENTANG PELEBURAN PERSEROAN TERBATAS BANK TANI DAN NELAYAN
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa lapangan usaha Bank Tani dan Nelayan hanya merupakan sebagian dan karena itu sudah diliputi oleh tugas dari Bank Koperasi, Tani dan Nelayan;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa karena keadaan mendesak soal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 22 ayat (1) Undang-undang Dasar;
 
@@ -26,11 +26,13 @@ PREAMBLE
       Undang-undang No. 77 tahun 1958 (Lembaran-Negara tahun 1958 No. 136) juncto Surat Keputusan Menteri Pertanian No. 217/Um/'57 tanggal 23 Nopember 1957 dengan lampirannya;
 
     ITEM 3.
-      Peraturan Pemerintah Pengganti Undang-undang No. 41 tahun 1960 (Lembaran-Negara tahun 1960 No. 128); Mendengar: Musyawarah Kabinet Kerja pada tanggal 18 Oktober 1960;
+      Peraturan Pemerintah Pengganti Undang-undang No. 41 tahun 1960 (Lembaran-Negara tahun 1960 No. 128);
 
-  Memutuskan: Mencabut: Undang-undang No. 77 tahun 1958 tentang Bank Tani dan Nelayan (Lembaran-Negara tahun 1958 No. 136) dan;
+  P{name mendengar} Mendengar: Musyawarah Kabinet Kerja pada tanggal 18 Oktober 1960;
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang peleburan Perseroan Terbatas Bank Tani dan Nelayan kedalam Bank Koperasi, Tani dan Nelayan.
+  P{name keputusan} Memutuskan: Mencabut: Undang-undang No. 77 tahun 1958 tentang Bank Tani dan Nelayan (Lembaran-Negara tahun 1958 No. 136) dan;
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang peleburan Perseroan Terbatas Bank Tani dan Nelayan kedalam Bank Koperasi, Tani dan Nelayan.
 
 BODY
   ART 1 -
@@ -100,10 +102,7 @@ ATTACHMENT Penjelasan
 
   TAMBAHAN LEMBARAN NEGARA NOMOR 2067.
 
-  --------------------------------
-
+ATTACHMENT Catatan
   CATATAN
 
-  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA
-
-  TAHUN 1960 YANG TELAH DICETAK ULANG
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1960 YANG TELAH DICETAK ULANG

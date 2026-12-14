@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33760/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_3_1975
+  revoked_by:
+  - uu_31_2002
   enacts: []
   enacted_by: []
 versions:
@@ -72,3 +74,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47402/uu-no-3-tahun-1975
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1975
+  citation: Undang-undang Nomor 3 Tahun 1975
+  at: Pasal 21
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

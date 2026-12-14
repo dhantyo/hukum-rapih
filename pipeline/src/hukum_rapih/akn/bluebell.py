@@ -10,13 +10,17 @@ Indonesian structure -> Akoma Ntoso:
     Bagian -> part          huruf a. / angka 1. -> point (nested by level)
     Paragraf -> subpart     Penjelasan -> attachment (Umum / Pasal demi Pasal as parts)
     Menimbang / Mengingat -> preamble     signature block -> conclusions
+    the wording an amending law quotes -> QUOTE (embeddedStructure), under the change's text
 """
 
 from __future__ import annotations
 
+import json
 import re
+from itertools import groupby
 
-from ..pdf.structure import Block, Document
+from ..pdf.structure import LAMPIRAN_NUMBER_RE, Block, Document
+from .pembukaan import mark
 
 # Words that start a Bluebell block when they open a line; text that happens to start with one
 # must be escaped.
@@ -56,6 +60,7 @@ def num(label: str) -> str:
 class Writer:
     def __init__(self) -> None:
         self.out: list[str] = []
+        self.depth = 0      # of the last paragraph written: a quote goes under it
 
     def line(self, depth: int, text: str = "") -> None:
         self.out.append(f"{INDENT * depth}{text}".rstrip())
@@ -64,6 +69,7 @@ class Writer:
         if text:
             self.line(depth, escape(text))
             self.line(depth)
+            self.depth = depth
 
     def heading(self, depth: int, keyword: str, label: str, title: str = "") -> None:
         self.line(depth, f"{keyword} {num(label)} -{(' ' + escape(title)) if title else ''}")
@@ -75,12 +81,15 @@ def _strip(label: str, prefix: str) -> str:
 
 def to_bluebell(doc: Document) -> str:
     w = Writer()
-    # Lampiran (annexes) are written as attachments after everything else, wherever they stood
-    blocks, lampiran = [], []
+    # Lampiran (annexes) are written as attachments after everything else, wherever they stood;
+    # notes about the copy last, as a Catatan attachment (plan section 4)
+    blocks, lampiran, notes = [], [], []
     for b in doc.blocks:
-        if b.kind == "lampiran":
+        if b.kind == "catatan":
+            notes.append(b)
+        elif b.kind == "lampiran":
             lampiran.append([b])
-        elif b.kind == "lampiran_text" and lampiran:
+        elif b.kind in {"lampiran_text", "lampiran_table"} and lampiran:
             lampiran[-1].append(b)
         else:
             blocks.append(b)
@@ -89,55 +98,11 @@ def to_bluebell(doc: Document) -> str:
     _front(w, blocks[:body_start])
 
     w.line(0, "BODY")
-    depth = {"bab": 1, "bagian": 1, "paragraf": 1, "pasal": 1}
-    level = 1      # depth of the current container's children
-    pasal_depth = 1
-    ayat_depth: int | None = None
-    in_pasal = False     # a list or text between a heading and the first Pasal is plain text
-    closing: list[Block] = []
-    penjelasan: list[Block] = []
-    for k, b in enumerate(blocks[body_start:], start=body_start):
-        if b.kind == "penjelasan":
-            penjelasan = blocks[k:]
-            break
-        if b.kind == "closing":
-            closing.append(b)
-            continue
-        if b.kind == "bab":
-            depth = {"bab": 1, "bagian": 2, "paragraf": 2, "pasal": 2}
-            w.heading(1, "CHAPTER", _strip(b.label, "BAB"), b.text)
-            w.line(0)
-            in_pasal, ayat_depth, level = False, None, 2
-        elif b.kind == "bagian":
-            d = depth["bagian"]
-            depth["paragraf"] = depth["pasal"] = d + 1
-            w.heading(d, "PART", _strip(b.label, "Bagian"), b.text)
-            w.line(0)
-            in_pasal, ayat_depth, level = False, None, d + 1
-        elif b.kind == "paragraf":
-            d = depth["paragraf"]
-            depth["pasal"] = d + 1
-            w.heading(d, "SUBPART", _strip(b.label, "Paragraf"), b.text)
-            w.line(0)
-            in_pasal, ayat_depth, level = False, None, d + 1
-        elif b.kind == "pasal":
-            pasal_depth = depth["pasal"]
-            w.heading(pasal_depth, "ART", _strip(b.label, "Pasal"))
-            level, ayat_depth, in_pasal = pasal_depth + 1, None, True
-        elif not in_pasal:
-            w.para(level, f"{b.label} {b.text}".strip() if b.kind != "text" else b.text)
-        elif b.kind == "ayat":
-            ayat_depth = pasal_depth + 1
-            w.line(ayat_depth, f"PARA {b.label}")
-            w.para(ayat_depth + 1, b.text)
-            level = ayat_depth + 1
-        elif b.kind == "item":
-            base = (ayat_depth + 1) if ayat_depth is not None else pasal_depth + 1
-            d = base + b.level - 1
-            w.line(d, f"POINT {b.label}")
-            w.para(d + 1, b.text)
-        elif b.kind == "text":
-            w.para(level if ayat_depth is None else ayat_depth + 1, b.text)
+    rest = blocks[body_start:]
+    end = next((k for k, b in enumerate(rest) if b.kind == "penjelasan"), len(rest))
+    penjelasan = rest[end:]
+    closing = [b for b in rest[:end] if b.kind == "closing"]
+    _structure(w, [b for b in rest[:end] if b.kind != "closing"], 1)
 
     if closing:
         w.line(0, "CONCLUSIONS")
@@ -146,11 +111,92 @@ def to_bluebell(doc: Document) -> str:
     if penjelasan:
         _penjelasan(w, penjelasan)
     for group in lampiran:
-        w.line(0, f"ATTACHMENT {escape(group[0].label.title())}")
+        w.line(0, f"ATTACHMENT {escape(attachment_name(group[0].label))}")
         w.line(1, f"PART - {escape(group[0].label)}")
         for b in group[1:]:
-            w.para(2, b.text)
-    return "\n".join(w.out).rstrip() + "\n"
+            LAMPIRAN_WRITERS[b.kind](w, b)
+    if notes:
+        w.line(0, "ATTACHMENT Catatan")
+        for b in notes:
+            w.para(1, b.text)
+    return mark("\n".join(w.out).rstrip() + "\n")
+
+
+def _table(w: Writer, b: Block) -> None:
+    """A Lampiran table (S44): its header rows as TH cells, the rest TC, a cell's lines each a
+    paragraph; an empty cell stays empty."""
+    table = json.loads(b.text)
+    w.line(2, "TABLE")
+    for k, row in enumerate(table["rows"]):
+        w.line(3, "TR")
+        for cell in row:
+            w.line(4, "TH" if k < table["header"] else "TC")
+            for text in cell.split("\n"):
+                w.para(5, text)
+    w.line(2)
+
+
+LAMPIRAN_WRITERS = {"lampiran_text": lambda w, b: w.para(2, b.text), "lampiran_table": _table}
+
+
+def attachment_name(label: str) -> str:
+    """A Lampiran's short name from its printed heading: "Lampiran" and its number as printed
+    ("LAMPIRAN II" is "Lampiran II", "LAMPIRAN. 1" "Lampiran 1"); a longer heading ("LAMPIRAN
+    UNDANG-UNDANG 1950 No. 12") is the PART under it."""
+    number = LAMPIRAN_NUMBER_RE.match(label)
+    return f"Lampiran {number[1]}" if number else "Lampiran"
+
+
+def _structure(w: Writer, blocks: list[Block], base: int, inside: bool = False) -> None:
+    """Headings, pasal, ayat, items and text from depth ``base``. A run of the wording an
+    amending law quotes goes in a QUOTE under the paragraph before it, written the same way
+    (``inside`` the quote, a block not quoted would end it)."""
+    depth = {"bab": base, "bagian": base, "paragraf": base, "pasal": base}
+    level = base      # depth of the current container's children
+    pasal_depth = base
+    ayat_depth: int | None = None
+    in_pasal = False     # a list or text between a heading and the first Pasal is plain text
+    for other, run in groupby(blocks, key=lambda b: b.quoted != inside):
+        if other:
+            under = w.depth
+            w.line(under, "QUOTE")
+            _structure(w, list(run), under + 1, not inside)
+            continue
+        for b in run:
+            if b.kind == "bab":
+                depth = {"bab": base, "bagian": base + 1, "paragraf": base + 1, "pasal": base + 1}
+                w.heading(base, "CHAPTER", _strip(b.label, "BAB"), b.text)
+                w.line(0)
+                in_pasal, ayat_depth, level = False, None, base + 1
+            elif b.kind == "bagian":
+                d = depth["bagian"]
+                depth["paragraf"] = depth["pasal"] = d + 1
+                w.heading(d, "PART", _strip(b.label, "Bagian"), b.text)
+                w.line(0)
+                in_pasal, ayat_depth, level = False, None, d + 1
+            elif b.kind == "paragraf":
+                d = depth["paragraf"]
+                depth["pasal"] = d + 1
+                w.heading(d, "SUBPART", _strip(b.label, "Paragraf"), b.text)
+                w.line(0)
+                in_pasal, ayat_depth, level = False, None, d + 1
+            elif b.kind == "pasal":
+                pasal_depth = depth["pasal"]
+                w.heading(pasal_depth, "ART", _strip(b.label, "Pasal"))
+                level, ayat_depth, in_pasal = pasal_depth + 1, None, True
+            elif not in_pasal:
+                w.para(level, f"{b.label} {b.text}".strip() if b.kind != "text" else b.text)
+            elif b.kind == "ayat":
+                ayat_depth = pasal_depth + 1
+                w.line(ayat_depth, f"PARA {b.label}")
+                w.para(ayat_depth + 1, b.text)
+                level = ayat_depth + 1
+            elif b.kind == "item":
+                d = (ayat_depth + 1 if ayat_depth is not None else pasal_depth + 1) + b.level - 1
+                w.line(d, f"POINT {b.label}")
+                w.para(d + 1, b.text)
+            elif b.kind == "text":
+                w.para(level if ayat_depth is None else ayat_depth + 1, b.text)
 
 
 def _front(w: Writer, blocks: list[Block]) -> None:

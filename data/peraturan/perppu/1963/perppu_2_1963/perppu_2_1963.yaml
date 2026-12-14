@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - perppu_5_1964
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1963_1963-05-22.txt
   pasal_count: 4
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5d09649f2f077358d2fbef2f382699db0bbc19c96e20ca36cf1a6c950aad996
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 2->4

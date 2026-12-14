@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33386/UU%20Nomor%2026%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_1_1999
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -68,3 +69,26 @@ uji_materi:
   amar: Penjelasan Pasal 43 ayat (2) Undang-Undang Nomor 26 Tahun 2000 tentang Pengadilan
     Hak Asasi Manusia sepanjang mengenai kata ”dugaan” bertentangan dengan UUD NRI
     Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_31_1997
+  citation: Ketentuan mengenai kewenangan Atasan Yang Berhak Menghukum dan Perwira
+    Penyerah Perkara sebagaimana dimaksud dalam Pasal 74 dan Pasal 123 Undang-undang
+    Nomor 31 Tahun 1997
+  scope: kewenangan Atasan Yang Berhak Menghukum dan Perwira Penyerah Perkara sebagaimana
+    dimaksud dalam Pasal 74 dan Pasal 123
+  at: Pasal 49
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: perppu_1_1999
+  citation: Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1999
+  at: Pasal 50
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

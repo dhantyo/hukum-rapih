@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_31_1960_1960-08-23.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a2f0ffae61a57882259825d0ecf2e92a18413aa7ebdf1a28ad01d3e58d38a67a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9958
 tanggal_pengundangan: '1960-08-23'

@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_151_2024
-  revokes: []
+  revokes:
+  - uu_29_2007
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -122,3 +123,13 @@ history:
     instruction: 1
     point: uu_2_2024_2024-11-30
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_29_2007
+  citation: Undang-Undang Nomor 29 Tahun 2007
+  at: Pasal 70
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

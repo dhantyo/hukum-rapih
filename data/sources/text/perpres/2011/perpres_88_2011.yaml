@@ -1,0 +1,27 @@
+id: perpres_88_2011
+jenis: perpres
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69656/Perpres_no_88_2011.PDF
+sha256: 85b70d50bb20bf7ba768dc4ec8fcaabc0ae8b16e8c4b8aa05ad454c07749651d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 152
+quality:
+  words: 27037
+  known: 0.956
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [30, 62]
+  read: [29]
+  unreadable: []
+  edge_rows:
+    29: [0, 1, 2]
+verdict: ok
+problems: []

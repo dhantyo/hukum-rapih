@@ -4,7 +4,7 @@ Date: 2026-11-26 · Decided by: the operator; change by Claude
 
 ## What
 
-A visit to a `?v=` address of a comparison is rendered in the browser after load (decision 0035
+A visit to a `?v=` address of a comparison is rendered in the browser after load (decision 0042
 stopped the server rendering it; on Cloudflare it never did, because an asset matches on the path
 alone). A change made on the page (pick, add, remove, swap, drag, keys, a quick choice) does not
 call the server renderer either. The browser

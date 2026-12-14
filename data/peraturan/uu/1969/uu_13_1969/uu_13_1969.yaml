@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/38386/UU%20Nomor%2013%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_5_1961
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -28,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1969_1969-10-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3b45e2171f111f34a2e79c73acf47f9b750e4e1a3a3087faeea798d9ca62c2a6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9976
 pdf_sha256: 3b45e2171f111f34a2e79c73acf47f9b750e4e1a3a3087faeea798d9ca62c2a6
@@ -62,3 +63,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51137/uu-no-5-tahun-1961
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1961
+  citation: Undang-undang No. 5 tahun 1961
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

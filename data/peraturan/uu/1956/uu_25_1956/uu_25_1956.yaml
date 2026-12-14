@@ -20,7 +20,8 @@ relationships:
   amended_by:
   - uu_21_1958
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_14_2023
   enacts: []
   enacted_by: []
 versions:
@@ -124,3 +125,14 @@ history:
       affects_wording: true
     complete: false
   changes: []
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu-drt_2_1953
+  citation: Undang-undang Darurat No. 2 tahun 1953
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

@@ -16,7 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/305768/UU%20Nomor%2014%20Ta
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_25_1956
+  - uu_21_1958
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +81,22 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51157/uu-no-25-tahun-1956
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_25_1956
+  citation: Undang-Undang Nomor 25 Tahun 1956
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_21_1958
+  citation: Undang-Undang Nomor 21 Tahun 1958
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

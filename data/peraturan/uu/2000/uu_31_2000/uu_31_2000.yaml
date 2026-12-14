@@ -56,3 +56,15 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_5_1984
+  citation: ketentuan Pasal 17 Undang-undang Nomor 5 Tahun 1984
+  pasal:
+  - '17'
+  at: Pasal 56
+  evidence:
+  - body
+  confidence: clean

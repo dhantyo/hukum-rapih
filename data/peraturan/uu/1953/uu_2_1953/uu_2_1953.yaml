@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1953_1953-01-07.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1aac328c8881ba7883d58ee477054920ebe137bc0791f5800c5ae601ce83c779
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: e83892adac5a8802135eea8573e055ccb34c2b326ebc2cce58f6f4b83c02179f

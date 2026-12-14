@@ -1,0 +1,28 @@
+id: pp_58_2015
+jenis: pp
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2015/pp_58_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29007/PP%20Nomor%2058%20Tahun%202015.pdf
+sha256: c25968373e16c8a20fe3d2d0da869b8406089afe213fbe957dd1306654be5b1c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 142
+quality:
+  words: 16290
+  known: 0.964
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [116]
+  read: [103, 111]
+  unreadable: []
+  edge_rows:
+    103: [0, 1, 2]
+    111: [0, 1, 2]
+verdict: ok
+problems: []

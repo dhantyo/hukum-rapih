@@ -29,13 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2002_2002-04-10.txt
   pasal_count: 20
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fbb5a2ae475d3fcca4a3004e2c8a9e17cbfe2cbe461b51d38985c6786836bfa1
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.981
+    word_coverage: 0.9815
 pdf_sha256: fbb5a2ae475d3fcca4a3004e2c8a9e17cbfe2cbe461b51d38985c6786836bfa1
 tanggal_pengundangan: '2002-04-10'
 tanggal_berlaku: '2002-04-10'

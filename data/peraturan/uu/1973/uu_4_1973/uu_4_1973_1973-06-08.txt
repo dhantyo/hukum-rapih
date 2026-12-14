@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 4 TAHUN 1973 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN 1972/1973 DENGAN RAHMAT TUHAN YANG MAHAESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa untuk lebih menyesuaikan dan menyempurnakan pelaksanaan program Pemerintah dalam Tahun Anggaran 1972/1973 diperlukan tambahan-tambahan dan perubahan-perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1972/1973 termaksud dalam Undang-undang Nomor 1 Tahun 1972;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa tambahan dan perubahan dimaksud perlu diatur dengan Undang-undang.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) jo. Pasal 23 ayat (1) Undang-Undang Dasar 1945;
 
@@ -28,11 +28,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang Nomor 1 Tahun 1972 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1972 /1973 (Lembaran Negara Republik Indonesia Tahun 1972 Nomor 14).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1972/1973.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1972/1973.
 
 BODY
   ART 1 -
@@ -129,4 +129,5 @@ ATTACHMENT Penjelasan
 
     Pasal 5 Cukup jelas.
 
-    Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1973 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1973 YANG TELAH DICETAK ULANG

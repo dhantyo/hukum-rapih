@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_25_1959_1959-12-21.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4a251e5a58574850ab7f2d5f9081df7ce2e8d2a5d6050c14844da4ccfc0b37e7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.988
 tanggal_pengundangan: '1959-12-21'

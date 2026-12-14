@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1982 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Anggaran Pendapatan dan Belanja Negara untuk Tahun Anggaran 1982/1983 perlu ditetapkan dengan Undang-undang;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa untuk lebih menjaga kelangsungan jalannya pembangunan, maka saldo anggaran lebih dan sisa kredit anggaran-anggaran proyek-proyek pada anggaran pembangunan Tahun 1982/1983 perlu diatur dalam Undang-undang ini.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) jo. Pasal 23 ayat (1) Undang-Undang Dasar 1945;
 
@@ -39,11 +39,11 @@ PREAMBLE
     ITEM 4.
       Indische Comptabiliteitswet (Staatsblad tahun 1925 Nomor 448)'Sebagaimana telah beberapa kali diubah dan ditambah, terakhir dengan Undang-undang Nomor 9 Tahun 1968tentang Perubahan Pasal 7 Indische Comptabiliteitswet (Lembaran Negara Republik Indonesia Tahun 1968 Nomor 53).
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1982/1983.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1982/1983.
 
 BODY
   ART 1 -
@@ -250,4 +250,11 @@ ATTACHMENT Penjelasan
       Cukup jelas.
 
     ART 8 -
-      Cukup jelas. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1982 YANG TELAH DICETAK ULANG Sumber: LN 1982/13; TLN NO. 3216
+      Cukup jelas.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1982 YANG TELAH DICETAK ULANG
+
+  Sumber: LN 1982/13; TLN NO. 3216

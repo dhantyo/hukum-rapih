@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 1999 TENTANG PEMILIHAN UMUM
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa berdasarkan Undang-undang Dasar 1945, negara Republik Indonesia adalah negara yang berkedaulatan rakyat;
 
@@ -27,9 +27,9 @@ PREAMBLE
     ITEM f.
       bahwa sehubungan dengan hal-hal tersebut pada huruf a, b, c, d, dan e, perlu ditetapkan Undang-undang tentang Pemilihan Umum;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 1 ayat (2), Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 27 ayat (1) Undang-Undang Dasar 1945;
 
@@ -42,11 +42,11 @@ PREAMBLE
     ITEM 4.
       ndang-undang Nomor 4 Tahun 1999 tentang Susunan dan Kedudukan Majelis Permusyawaratan, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Tahun 1999 Nomor 24, Tambahan Lembaran Negara Nomor 3811);
 
-  Dengan Persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan Persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PEMILIHAN UMUM.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PEMILIHAN UMUM.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

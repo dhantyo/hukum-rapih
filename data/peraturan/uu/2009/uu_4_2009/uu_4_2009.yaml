@@ -18,7 +18,8 @@ relationships:
   amended_by:
   - uu_3_2020
   - uu_2_2025
-  revokes: []
+  revokes:
+  - uu_11_1967
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -1213,3 +1214,13 @@ history:
     instruction: 27
     point: uu_4_2009_2025-03-19
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_11_1967
+  citation: Undang-Undang Nomor 11 Tahun 1967
+  at: Pasal 173
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

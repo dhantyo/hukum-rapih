@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 1960 TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa didalam Negara Republik Indonesia yang susunan kehidupan rakyatnya, termasuk perekonomiannya, terutama masih bercorak agraris, bumi, air dan ruang angkasa, sebagai karunia Tuhan Yang Maha Esa mempunyai fungsi yang amat penting untuk membangun masyarakat yang adil dan makmur;
 
@@ -20,11 +20,13 @@ PREAMBLE
       bahwa bagi rakyat asli hukum agraria penjajahan itu tidak menjamin kepastian hukum; Berpendapat: a. bahwa berhubung dengan apa yang tersebut dalam pertimbangan-pertimbangan diatas perlu adanya hukum agraria nasional, yang berdasar atas hukum adat tentang tanah, yang sederhana dan menjamin kepastian hukum bagi seluruh rakyat Indonesia, dengan tidak mengabaikan unsur-unsur yang bersandar pada hukum agama; b. bahwa hukum agraria nasional harus memberi kemungkinan akan tercapainya,fungsi bumi, air dan ruang angkasa, sebagai yang dimaksud diatas dan harus sesuai dengan kepentingan rakyat Indonesia serta memenuhi pula keperluannya menurut permintaan zaman dalam segala soal agraria; c. bahwa hukum agraria nasional itu harus mewujudkan penjelmaan dari pada Ketuhanan Yang Maha Esa, Perikemanusiaan. Kebangsaan, Kerakyatan dan Keadilan Sosial, sebagai azas kerokhanian Negara dan cita-cita bangsa, seperti yang tercantum didalam Pembukaan Undang-undang Dasar. d. bahwa hukum agraria tersebut harus pula merupakan pelaksanaan dari pada Dekrit Presiden tanggal 5 Juli 1959, ketentuan dalam pasal 33 Undang-undang Dasar dan Manifesto Politik Republik Indonesia, sebagai yang ditegaskan dalam pidato Presiden tanggal 17 Agustus 1960, yang mewajibkan Negara untuk mengatur pemilikan tanah dan memimpin penggunaannya, hingga semua tanah diseluruh wilayah kedaulatan bangsa dipergunakan untuk sebesar-besar kemakmuran rakyat, baik secara perseorangan maupun secara gotong-royong;
 
     ITEM e.
-      bahwa berhubung dengan segala sesuatu itu perlu diletakkan sendi-sendi dan disusun ketentuan-ketentuan pokok baru dalam bentuk Undang-undang yang akan merupakan dasar bagi penyusunan hukum agraria nasional tersebut diatas; Memperhatikan: Usul Dewan Pertimbangan Agung Sementara Republik Indonesia No. I/Kpts/Sd/II/60 tentang Perombakan Hak Tanah dan Penggunaan Tanah;
+      bahwa berhubung dengan segala sesuatu itu perlu diletakkan sendi-sendi dan disusun ketentuan-ketentuan pokok baru dalam bentuk Undang-undang yang akan merupakan dasar bagi penyusunan hukum agraria nasional tersebut diatas;
 
-  Mengingat:
+  P{name memperhatikan} Memperhatikan: Usul Dewan Pertimbangan Agung Sementara Republik Indonesia No. I/Kpts/Sd/II/60 tentang Perombakan Hak Tanah dan Penggunaan Tanah;
 
-  BLOCKLIST
+  BLOCKLIST{name mengingat}
+    Mengingat:
+
     ITEM a.
       Dekrit Presiden tanggal 5 Juli 1959;
 
@@ -37,11 +39,11 @@ PREAMBLE
     ITEM d.
       Pasal 5 jo. 20 Undang-undang Dasar;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
 
-  Memutuskan: Dengan mencabut:
+  P{name keputusan} Memutuskan: Dengan mencabut:
 
-  BLOCKLIST
+  BLOCKLIST{name keputusan}
     ITEM 1.
       "Agrarische Wet" (Staatsblad 1870 No. 55), sebagai yang termuat dalam pasal 51 "Wet op de Staatsinrichting van Nederlands Indie" (Staatsblad 1925 No. 447) dan ketentuan dalam ayat-ayat lainnya dari pasal itu;
 
@@ -54,7 +56,7 @@ PREAMBLE
     ITEM 4.
       Buku ke-II Kitab Undang-undang Hukum Perdata Indonesia sepanjang yang mengenai bumi, air serta kekayaan alam yang terkandung didalamnya, kecuali ketentuan-ketentuan mengenai hypotheek yang masih berlaku pada mulai berlakunya Undang-undang ini;
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA. PERTAMA
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERATURAN DASAR POKOK-POKOK AGRARIA. PERTAMA
 
 BODY
   CHAPTER I - DASAR-DASAR DAN KETENTUAN-KETENTUAN POKOK.

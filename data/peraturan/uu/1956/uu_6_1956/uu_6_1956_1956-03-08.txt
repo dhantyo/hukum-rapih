@@ -1,10 +1,12 @@
 PREFACE
-  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1956 TENTANG PEMBENTUKAN MAJELIS ILMU PENGETAHUAN INDONESIA *) Presiden Republik Indonesia,
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1956 TENTANG PEMBENTUKAN MAJELIS ILMU PENGETAHUAN INDONESIA *)
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM a.
       bahwa untuk melaksanakan tugas sebagaimana ditentukan dalam pasal 40 Undang-undang Dasar Sementara, perlu dibentuk badan sebagai pusat koordinasi dalam membimbing usaha memajukan ilmu pengetahuan di wilayah Republik Indonesia.
 
@@ -14,13 +16,13 @@ PREAMBLE
     ITEM c.
       bahwa memajukan dan membimbing ilmu pengetahuan hendaklah berlangsung dengan asas nasional yang melindungi kebebasan mengusahakan ilmu pengetahuan dengan berpedoman kepada kepentingan nasional dan kepentingan perdamaian dan umat manusia;
 
-  Mengingat: pasal 40 dan 89 Undang-undang Dasar Sementara Republik Indonesia,
+  P{name mengingat} Mengingat: pasal 40 dan 89 Undang-undang Dasar Sementara Republik Indonesia,
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  MEMUTUSKAN: I. Mencabut:
+  P{name keputusan} MEMUTUSKAN: I. Mencabut:
 
-  BLOCKLIST
+  BLOCKLIST{name keputusan}
     ITEM a.
       "Ordonansi pembentukan "Natuurwetenschappelijke Raad voor Nederlandsch Indie" (Staatsblad 1928 No. 57);
 

@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_5_2026
-  revokes: []
+  revokes:
+  - uu_28_1997
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -218,3 +219,13 @@ history:
     instruction: 14
     point: uu_2_2002_2026-06-17
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_28_1997
+  citation: Undang-Undang Nomor 28 Tahun 1997
+  at: Pasal 44
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1970 TENTANG PENGHAPUSAN PENGADILAN LANDREFORM DENGAN RAHMAT TUHAN YANG MAHA ESA.
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa susunan Pengadilan Landreform yang antara lain terdiri dari 3 (tiga) orang Wakil Organisasi Massa Tani yang duduk sebagai Hakim Anggota untuk mencerminkan kegotong-royongan Nasional berporoskan nasakom adalah bertentangan dengan Ketetapan Majelis Permusyawaratan Rakyat Sementara No. XXV/MPRS/1966 dan No.XXXVIII/MPRS/ 1968;
 
@@ -22,9 +22,9 @@ PREAMBLE
     ITEM e.
       bahwa berhubung dengan hal-hal tersebut diatas dan untuk effisiensi, perlu menghapuskan Pengadilan Landreform dan mengalihkan wewenang mengadili perkara-perkara Landreform kepada Pengadilan-pengadilan dalam lingkungan Peradilan Umum.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), pasal 20 ayat (1) dan pasal 24 Undang-undang Dasar 1945,
 
@@ -37,11 +37,11 @@ PREAMBLE
     ITEM 4.
       Undang-undang No. 6 tahun 1969.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN: Mencabut: Undang-undang No. 21 tahun 1964 tentang Pengadilan Landrefom.
+  P{name keputusan} MEMUTUSKAN: Mencabut: Undang-undang No. 21 tahun 1964 tentang Pengadilan Landrefom.
 
-  Menetapkan: Undang-undang tentang Penghapusan Pengadilan Landreform.
+  P{name keputusan} Menetapkan: Undang-undang tentang Penghapusan Pengadilan Landreform.
 
 BODY
   ART 1 -
@@ -145,4 +145,9 @@ ATTACHMENT Penjelasan
 
       Pasal 4 sampai dengan pasal 6.
 
-      Cukup jelas. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+      Cukup jelas.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

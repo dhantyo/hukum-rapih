@@ -36,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2004_2004-04-02.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c669350f138aef32595f44fd32f5b1af07e033a16fedbf09eb41dd063ee30d7a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9873
 tanggal_pengundangan: '2004-04-02'

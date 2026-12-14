@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - perppu_1_2000
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1970_1970-03-27.txt
   pasal_count: 27
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a8fb1497d37b9a11848b155e27532a04bc8c4b2711dc23cc2f8fef9fde49c7f9
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 pdf_sha256: a8fb1497d37b9a11848b155e27532a04bc8c4b2711dc23cc2f8fef9fde49c7f9

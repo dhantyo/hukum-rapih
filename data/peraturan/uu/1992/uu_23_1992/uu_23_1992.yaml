@@ -16,8 +16,18 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35354/UU%20Nomor%2023%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_3_1953
+  - uu_18_1953
+  - uu_9_1960
+  - uu_11_1962
+  - uu_6_1963
+  - uu_7_1963
+  - uu_18_1964
+  - uu_2_1966
+  - uu_3_1966
+  revoked_by:
+  - uu_36_2009
   enacts: []
   enacted_by: []
 versions:
@@ -110,3 +120,76 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45311/uu-no-18-tahun-1953
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1953
+  citation: Undang-undang Nomor 3 Tahun 1953
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_18_1953
+  citation: Undang-undang Nomor 18 Tahun 1953
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_9_1960
+  citation: Undang-undang Nomor 9 Tahun 1960
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_11_1962
+  citation: Undang-undang Nomor 11 Tahun 1962
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_6_1963
+  citation: Undang-undang Nomor 6 Tahun 1963
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_7_1963
+  citation: Undang-undang Nomor 7 Tahun 1963
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_18_1964
+  citation: Undang-undang Nomor 18 Tahun 1964
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_2_1966
+  citation: Undang-undang Nomor 2 Tahun 1966
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_3_1966
+  citation: Undang-undang Nomor 3 Tahun 1966
+  at: Pasal 89
+  evidence:
+  - body
+  confidence: clean

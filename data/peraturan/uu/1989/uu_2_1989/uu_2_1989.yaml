@@ -16,8 +16,12 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35566/UU%20Nomor%202%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_4_1950
+  - uu_12_1954
+  - uu_22_1961
+  revoked_by:
+  - uu_20_2003
   enacts: []
   enacted_by: []
 versions:
@@ -75,3 +79,41 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47953/uu-no-12-tahun-1954
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1950
+  citation: Undang-undang Nomor 4 Tahun 1950
+  at: Pasal 58
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_12_1954
+  citation: Undang-undang Nomor 12 Tahun 1954
+  at: Pasal 58
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_22_1961
+  citation: Undang-undang Nomor 22 Tahun 1961
+  at: Pasal 58
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: pnps_19_1965
+  citation: Undang-undang Nomor 19 PNPS Tahun 1965
+  at: Pasal 58
+  evidence:
+  - body
+  - menimbang
+  confidence: reported
+  note: no record of the target

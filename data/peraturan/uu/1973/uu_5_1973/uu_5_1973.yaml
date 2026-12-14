@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36408/UU%20Nomor%205%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_17_1965
+  revoked_by:
+  - uu_15_2006
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1973_1973-07-16.txt
   pasal_count: 22
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 81455a4f01fdfa5124c2fd55c69d288bb5df25f55e556e7cfe263e32d7d2dddf
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 81455a4f01fdfa5124c2fd55c69d288bb5df25f55e556e7cfe263e32d7d2dddf
@@ -70,3 +72,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50205/uu-no-17-tahun-1965
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_17_1965
+  citation: Undang-undang Nomor 17 Tahun 1965
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

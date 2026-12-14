@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_14_1967
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_23_1960_1960-06-09.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9268a19267311ce69662efa1e0b840b37aaef83ce0527a9617ab4135c218cb6c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9976
 tanggal_pengundangan: '1960-06-09'

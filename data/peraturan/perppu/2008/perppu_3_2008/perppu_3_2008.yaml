@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_3_2008_2008-10-13.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 30058fa9f4f00ce05344eb74a58f31f866cc2e2179d0238d87411a46a148a934
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9775
 tanggal_pengundangan: '2008-10-13'

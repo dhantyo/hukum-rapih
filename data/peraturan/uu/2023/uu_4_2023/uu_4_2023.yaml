@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by:
   - uu_4_2026
-  revokes: []
+  revokes:
+  - uu_11_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -1550,3 +1551,24 @@ history:
     instruction: 149
     point: uu_4_2023_2026-06-17
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_37_2004
+  citation: Pasal 223, Undang-Undang Nomor 37 Tahun 2004
+  pasal:
+  - '223'
+  scope: mengenai
+  at: Pasal 327
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_11_1992
+  citation: Undang-Undang Nomor 11 Tahun 1992
+  at: Pasal 330
+  evidence:
+  - body
+  confidence: clean

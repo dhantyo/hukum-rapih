@@ -20,8 +20,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/39052/UU%20Nomor%201%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_5_1954
+  revoked_by:
+  - uu_9_1966
   enacts: []
   enacted_by: []
 versions:
@@ -76,3 +78,12 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47915/uu-no-5-tahun-1954
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1954
+  citation: Undang-undang No. 5 Tahun 1954
+  at: Pasal 1
+  evidence:
+  - body
+  confidence: clean

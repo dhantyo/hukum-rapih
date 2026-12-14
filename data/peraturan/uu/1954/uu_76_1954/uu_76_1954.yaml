@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_76_1954_1954-12-30.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 76e6e8e1be255982b7cb378dd38c861f1588b17db1a4daed620f5addd5931f3c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9978
 pdf_sha256: 0763ebd4607406739e97102915c3951d9a2a2948688ddbbc592df81c33d2001d

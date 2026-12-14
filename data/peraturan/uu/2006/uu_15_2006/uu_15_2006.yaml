@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29819/UU%20Nomor%2015%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_5_1973
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -69,3 +70,13 @@ uji_materi:
     ayat (4) dan Pasal 22 ayat (5) Undang-Undang Nomor 15 Tahun 2006 tentang Badan
     Pemeriksa Keuangan bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai
     kekuatan hukum mengikat.
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_5_1973
+  citation: Undang-Undang Nomor 5 Tahun 1973
+  at: Pasal 38
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

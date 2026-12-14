@@ -16,7 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33266/UU%20Nomor%2022%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_44_1960
+  - uu_15_1962
+  - uu_8_1971
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -100,3 +103,31 @@ uji_materi:
     Fungsi dan tugas Badan Pelaksana Minyak dan Gas BUmi dilaksanakan oleh Pemerintah,
     c.q.Kementerian terkait, sampai diundangkannya Undang-Undang yang baru mengatur
     hal tersebut.
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_44_1960
+  citation: Undang-Undang Nomor 44 Prp. Tahun 1960
+  at: Pasal 66
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_15_1962
+  citation: Undang-Undang Nomor 15 Tahun 1962
+  at: Pasal 66
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_8_1971
+  citation: Undang-Undang Nomor 8 Tahun 1971
+  at: Pasal 66
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

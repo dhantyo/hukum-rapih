@@ -1,0 +1,27 @@
+id: perpres_33_2015
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_33_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/70453/Perpres%20Nomor%2033%20Tahun%202015.pdf
+sha256: eef331f8219634edef70accd880dee1a3d6472b8b8770401080bbc6eb32dfc19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 158
+quality:
+  words: 27902
+  known: 0.945
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [64, 65]
+  read: [46]
+  unreadable: []
+  edge_rows:
+    46: [0, 1, 2]
+verdict: ok
+problems: []

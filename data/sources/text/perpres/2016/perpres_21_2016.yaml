@@ -1,0 +1,34 @@
+id: perpres_21_2016
+jenis: perpres
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_21_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225902/Perpres%20Nomor%2021%20Tahun%202016-.pdf
+sha256: 93fbda7297c7dc961520ef5a7b6c20f9dfbaa3755a0457eedd3f273a8ace1252
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 961
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: [8]
+  read: [7, 9]
+  unreadable: []
+  edge_rows:
+    7: [0, 1, 2]
+    9: [0, 1, 2]
+verdict: ok
+problems: []

@@ -16,8 +16,13 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34580/UU%20Nomor%2025%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_1_1951
+  - uu_21_1954
+  - uu_3_1958
+  - uu_14_1969
+  revoked_by:
+  - uu_13_2003
   enacts: []
   enacted_by: []
 versions:
@@ -92,3 +97,91 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39807/uu-no-1-tahun-1951
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi tanggal 17 Desember 1925 Peraturan
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Tahun 1926 Peraturan mengenai Kerja Anak-anak Dan Orang Muda
+    Di Atas Kapal (Staatsblad Tahun 1926 Nomor 87)
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi tanggal 4 Mei 1936
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Nomor 9 Tahun 1949
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: uu_1_1951
+  citation: Undang-undang Nomor 1 Tahun 1951
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_21_1954
+  citation: Undang-undang Nomor 21 Tahun 1954
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_3_1958
+  citation: Undang-undang Nomor 3 Tahun 1958
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: pnps_7_1963
+  citation: Undang-undang Nomor 7 pnps Tahun 1963
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: reported
+  note: no record of the target
+- mod: textualMod
+  type: repeal
+  target: uu_14_1969
+  citation: Undang-undang Nomor 14 Tahun 1969
+  at: Pasal 198
+  evidence:
+  - body
+  confidence: clean

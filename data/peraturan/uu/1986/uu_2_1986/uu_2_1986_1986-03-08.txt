@@ -2,13 +2,13 @@ PREFACE
   epkumham.go UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 1986 TENTANG PERADILAN UMUM
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa negara Republik Indonesia, sebagai negara hukum yang berdasarkan Pancasila dan Undang-Undang Dasar 1945, bertujuan mewujudkan tata kehidupan bangsa yang sejahtera, aman, tenteram, dan tertib;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa untuk melaksanakan Undang-undang Nomor 14 Tahun 1970, dipandang perlu menetapkan undang-undang yang mengatur susunan dan kekuasaan Peradilan Umum;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), Pasal 24, dan Pasal 25 Undang-Undang Dasar 1945;
 
@@ -36,11 +36,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Tahun 1985 Nomor 73, Tambahan Lembaran Negara Nomor 3316);
 
-  Dengan persetujuan: epkumham.go DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan persetujuan: epkumham.go DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERADILAN UMUM.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERADILAN UMUM.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

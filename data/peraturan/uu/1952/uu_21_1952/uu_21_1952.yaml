@@ -22,7 +22,8 @@ relationships:
   amended_by:
   - uu_17_1961
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_8_1974
   enacts: []
   enacted_by: []
 versions:
@@ -33,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1952_1952-10-24.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 24518ea2f57c33c37a5e153cc798802affcc978bf6474c88cf103a42245f3d63
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9971
 pdf_sha256: ee91c470a7f5a3a4af2907e81d56ced5f41bec2664d5a68b9fb7c44c464c25f6

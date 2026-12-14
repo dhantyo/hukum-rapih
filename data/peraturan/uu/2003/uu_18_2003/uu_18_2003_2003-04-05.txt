@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 18 TAHUN 2003 TENTANG ADVOKAT
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Negara Republik Indonesia, sebagai negara hukum berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, bertujuan mewujudkan tata kehidupan bangsa yang sejahtera, aman, tenteram, tertib, dan berkeadilan;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu membentuk Undang-Undang tentang Advokat.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -60,13 +60,13 @@ PREAMBLE
     ITEM 11.
       Undang-Undang Nomor 30 Tahun 1999 tentang Arbitrase dan Alternatif Penyelesaian Sengketa (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 138, Tambahan Lembaran Negara Republik Indonesia Nomor 3872).
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG ADVOKAT.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG ADVOKAT.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

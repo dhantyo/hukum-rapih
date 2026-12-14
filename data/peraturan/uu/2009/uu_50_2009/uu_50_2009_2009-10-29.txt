@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 50 TAHUN 2009 TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 7 TAHUN 1989 TENTANG PERADILAN AGAMA
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa kekuasaan kehakiman adalah kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan sehingga perlu diwujudkan adanya lembaga peradilan yang bersih dan berwibawa dalam memenuhi rasa keadilan dalam masyarakat;
 
@@ -18,9 +18,9 @@ PREAMBLE
     ITEM c.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b perlu membentuk Undang-Undang tentang Perubahan Kedua Atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 20, Pasal 21, Pasal 24, dan Pasal 25 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -33,323 +33,666 @@ PREAMBLE
     ITEM 4.
       Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 7 TAHUN 1989 TENTANG PERADILAN AGAMA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 7 TAHUN 1989 TENTANG PERADILAN AGAMA.
 
 BODY
   ART I -
     Beberapa ketentuan dalam Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 1989 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3400) sebagaimana yang telah diubah dengan Undang-Undang Nomor 3 Tahun 2006 tentang Perubahan Atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 4611), diubah sebagai berikut:
 
     POINT 1.
-      Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut: Pasal 1 Dalam Undang-Undang ini yang dimaksud dengan:
+      Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut:
 
-    POINT 1.
-      Peradilan Agama adalah peradilan bagi orang-orang yang beragama Islam.
+      QUOTE
+        ART 1 -
+          Dalam Undang-Undang ini yang dimaksud dengan:
+
+          POINT 1.
+            Peradilan Agama adalah peradilan bagi orang-orang yang beragama Islam.
+
+          POINT 2.
+            Pengadilan adalah pengadilan agama dan pengadilan tinggi agama di lingkungan peradilan agama.
+
+          POINT 3.
+            Hakim adalah hakim pada pengadilan agama dan hakim pada pengadilan tinggi agama.
+
+          POINT 4.
+            Pegawai Pencatat Nikah adalah pegawai pencatat nikah pada kantor urusan agama.
+
+          POINT 5.
+            Juru Sita dan/atau Juru Sita Pengganti adalah juru sita dan/atau juru sita pengganti pada pengadilan agama.
+
+          POINT 6.
+            Mahkamah Agung adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+          POINT 7.
+            Komisi Yudisial adalah lembaga negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+          POINT 8.
+            Pengadilan Khusus adalah pengadilan yang mempunyai kewenangan untuk memeriksa, mengadili, dan memutus perkara tertentu yang hanya dapat dibentuk dalam salah satu lingkungan badan peradilan yang berada di bawah Mahkamah Agung yang diatur dalam undang-undang.
+
+          POINT 9.
+            Hakim ad hoc adalah hakim yang bersifat sementara yang memiliki keahlian dan pengalaman di bidang tertentu untuk memeriksa, mengadili, dan memutus suatu perkara yang pengangkatannya diatur dalam undang-undang.
 
     POINT 2.
-      Pengadilan adalah pengadilan agama dan pengadilan tinggi agama di lingkungan peradilan agama.
+      Ketentuan Pasal 3A diubah sehingga Pasal 3A berbunyi sebagai berikut:
+
+      QUOTE
+        ART 3A -
+          PARA (1)
+            Di lingkungan peradilan agama dapat dibentuk pengadilan khusus yang diatur dengan undang-undang.
+
+          PARA (2)
+            Peradilan Syari’ah Islam di Provinsi Nanggroe Aceh Darussalam merupakan pengadilan khusus dalam lingkungan peradilan agama sepanjang kewenangannya menyangkut kewenangan peradilan agama, dan merupakan pengadilan khusus dalam lingkungan peradilan umum sepanjang kewenangannya menyangkut kewenangan peradilan umum.
+
+          PARA (3)
+            Pada pengadilan khusus dapat diangkat hakim ad hoc untuk memeriksa, mengadili, dan memutus perkara, yang membutuhkan keahlian dan pengalaman dalam bidang tertentu dan dalam jangka waktu tertentu.
+
+          PARA (4)
+            Ketentuan mengenai syarat, tata cara pengangkatan, dan pemberhentian serta tunjangan hakim ad hoc diatur dalam peraturan perundang-undangan.
 
     POINT 3.
-      Hakim adalah hakim pada pengadilan agama dan hakim pada pengadilan tinggi agama.
+      Di antara Pasal 12 dan Pasal 13 disisipkan 6 (enam) pasal, yakni Pasal 12A, Pasal 12B, Pasal 12C, Pasal 12D, Pasal 12E, dan Pasal 12F yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 12A -
+          PARA (1)
+            Pengawasan internal atas tingkah laku hakim dilakukan oleh Mahkamah Agung.
+
+          PARA (2)
+            Selain pengawasan sebagaimana dimaksud pada ayat (1), untuk menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim, pengawasan eksternal atas perilaku hakim dilakukan oleh Komisi Yudisial.
+
+        ART 12B -
+          PARA (1)
+            Hakim harus memiliki integritas dan kepribadian tidak tercela, jujur, adil, profesional, bertakwa, dan berakhlak mulia, serta berpengalaman di bidang hukum.
+
+          PARA (2)
+            Hakim wajib menaati Kode Etik dan Pedoman Perilaku Hakim.
+
+        ART 12C -
+          PARA (1)
+            Dalam melakukan pengawasan hakim sebagaimana dimaksud dalam Pasal 12, Komisi Yudisial melakukan koordinasi dengan Mahkamah Agung.
+
+          PARA (2)
+            Dalam hal terdapat perbedaan antara hasil pengawasan internal yang dilakukan oleh Mahkamah Agung dan hasil pengawasan eksternal yang dilakukan oleh Komisi Yudisial, pemeriksaan dilakukan bersama oleh Mahkamah Agung dan Komisi Yudisial.
+
+        ART 12D -
+          PARA (1)
+            Dalam melaksanakan pengawasan eksternal sebagaimana dimaksud dalam Pasal 12A ayat (2), Komisi Yudisial mempunyai tugas melakukan pengawasan terhadap perilaku hakim berdasarkan Kode Etik dan Pedoman Perilaku Hakim.
+
+          PARA (2)
+            Dalam melaksanakan pengawasan sebagaimana dimaksud pada ayat (1), Komisi Yudisial berwenang:
+
+            POINT a.
+              menerima dan menindaklanjuti pengaduan masyarakat dan/atau informasi tentang dugaan pelanggaran Kode Etik dan Pedoman Perilaku Hakim;
+
+            POINT b.
+              memeriksa dan memutus dugaan pelanggaran atas Kode Etik dan Pedoman Perilaku Hakim;
+
+            POINT c.
+              dapat menghadiri persidangan di pengadilan;
+
+            POINT d.
+              menerima dan menindaklanjuti pengaduan Mahkamah Agung dan badan-badan peradilan di bawah Mahkamah Agung atas dugaan pelanggaran Kode Etik dan Pedoman Perilaku Hakim;
+
+            POINT e.
+              melakukan verifikasi terhadap pengaduan sebagaimana dimaksud dalam huruf a dan huruf d;
+
+            POINT f.
+              meminta keterangan atau data kepada Mahkamah Agung dan/atau pengadilan;
+
+            POINT g.
+              melakukan pemanggilan dan meminta keterangan dari hakim yang diduga melanggar Kode Etik dan Pedoman Perilaku Hakim untuk kepentingan pemeriksaan; dan/atau
+
+            POINT h.
+              menetapkan keputusan berdasarkan hasil pemeriksaan sebagaimana dimaksud dalam huruf b.
+
+        ART 12E -
+          PARA (1)
+            Dalam melaksanakan pengawasan sebagaimana dimaksud dalam Pasal 12A, Komisi Yudisial dan/atau Mahkamah Agung wajib:
+
+            POINT a.
+              menaati norma dan peraturan perundang-undangan;
+
+            POINT b.
+              menaati Kode Etik dan Pedoman Perilaku Hakim; dan
+
+            POINT c.
+              menjaga kerahasiaan keterangan atau informasi yang diperoleh.
+
+          PARA (2)
+            Kode Etik dan Pedoman Perilaku Hakim sebagaimana dimaksud pada ayat (1) ditetapkan oleh Komisi Yudisial dan Mahkamah Agung.
+
+          PARA (3)
+            Pelaksanaan tugas sebagaimana dimaksud pada ayat (1) tidak boleh mengurangi kebebasan hakim dalam memeriksa dan memutus perkara.
+
+          PARA (4)
+            Ketentuan mengenai pengawasan eksternal dan pengawasan internal hakim diatur dalam undang-undang.
+
+        ART 12F -
+          Dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim, Komisi Yudisial dapat menganalisis putusan pengadilan yang telah memperoleh kekuatan hukum tetap sebagai dasar rekomendasi untuk melakukan mutasi hakim.
 
     POINT 4.
-      Pegawai Pencatat Nikah adalah pegawai pencatat nikah pada kantor urusan agama.
+      Ketentuan Pasal 13 diubah sehingga Pasal 13 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 13 -
+          PARA (1)
+            Untuk dapat diangkat sebagai hakim pengadilan agama, seseorang harus memenuhi syarat sebagai berikut:
+
+            POINT a.
+              warga negara Indonesia;
+
+            POINT b.
+              beragama Islam;
+
+            POINT c.
+              bertakwa kepada Tuhan Yang Maha Esa;
+
+            POINT d.
+              setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+
+            POINT e.
+              sarjana syari’ah, sarjana hukum Islam atau sarjana hukum yang menguasai hukum Islam;
+
+            POINT f.
+              lulus pendidikan hakim;
+
+            POINT g.
+              mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban;
+
+            POINT h.
+              berwibawa, jujur, adil, dan berkelakuan tidak tercela;
+
+            POINT i.
+              berusia paling rendah 25 (dua puluh lima) tahun dan paling tinggi 40 (empat puluh) tahun; dan
+
+            POINT j.
+              tidak pernah dijatuhi pidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap.
+
+          PARA (2)
+            Untuk dapat diangkat menjadi ketua atau wakil ketua pengadilan agama, hakim harus berpengalaman paling singkat 7 (tujuh) tahun sebagai hakim pengadilan agama.
 
     POINT 5.
-      Juru Sita dan/atau Juru Sita Pengganti adalah juru sita dan/atau juru sita pengganti pada pengadilan agama.
+      Di antara Pasal 13 dan Pasal 14 disisipkan 2 (dua) pasal, yakni Pasal 13A dan Pasal 13B yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 13A -
+          PARA (1)
+            Pengangkatan hakim pengadilan agama dilakukan melalui proses seleksi yang transparan, akuntabel, dan partisipatif.
+
+          PARA (2)
+            Proses seleksi pengangkatan hakim pengadilan agama dilakukan bersama oleh Mahkamah Agung dan Komisi Yudisial.
+
+          PARA (3)
+            Ketentuan lebih lanjut mengenai proses seleksi diatur oleh Mahkamah Agung dan Komisi Yudisial.
+
+        ART 13B -
+          PARA (1)
+            Untuk dapat diangkat sebagai hakim ad hoc, seseorang harus memenuhi syarat sebagaimana dimaksud dalam Pasal 13 ayat (1), kecuali huruf e dan huruf f.
+
+          PARA (2)
+            Larangan sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf c tetap berlaku kecuali undang-undang menentukan lain.
+
+          PARA (3)
+            Tata cara pelaksanaan ketentuan ayat (1) diatur dalam peraturan perundang-undangan.
 
     POINT 6.
-      Mahkamah Agung adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+      Ketentuan Pasal 14 ayat (1) diubah sehingga Pasal 14 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 14 -
+          PARA (1)
+            Untuk dapat diangkat menjadi hakim pengadilan tinggi agama, seorang hakim harus memenuhi syarat sebagai berikut:
+
+            POINT a.
+              syarat sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf a, huruf b, huruf c, huruf d, huruf g, dan huruf j;
+
+            POINT b.
+              berumur paling rendah 40 (empat puluh) tahun;
+
+            POINT c.
+              berpengalaman paling singkat 5 (lima) tahun sebagai ketua, wakil ketua, pengadilan agama, atau 15 (lima belas) tahun sebagai hakim pengadilan agama;
+
+            POINT d.
+              lulus eksaminasi yang dilakukan oleh Mahkamah Agung; dan
+
+            POINT e.
+              tidak pernah dijatuhi sanksi pemberhentian sementara akibat melakukan pelanggaran Kode Etik dan Pedoman Perilaku Hakim.
+
+          PARA (2)
+            Untuk dapat diangkat menjadi ketua pengadilan tinggi agama harus berpengalaman paling singkat 5 (lima) tahun sebagai hakim pengadilan tinggi agama atau 3 (tiga) tahun bagi hakim pengadilan tinggi agama yang pernah menjabat ketua pengadilan agama.
+
+          PARA (3)
+            Untuk dapat diangkat menjadi wakil ketua pengadilan tinggi agama harus berpengalaman paling singkat 4 (empat) tahun sebagai hakim pengadilan tinggi agama atau 2 (dua) tahun bagi hakim pengadilan tinggi agama yang pernah menjabat ketua pengadilan agama.
 
     POINT 7.
-      Komisi Yudisial adalah lembaga negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+      Ketentuan Pasal 15 ayat (1) diubah dan di antara ayat (1) dan ayat (2) disisipkan 2 (dua) ayat, yakni ayat (1a) dan ayat (1b) sehingga Pasal 15 yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 15 -
+          PARA (1)
+            Hakim pengadilan diangkat oleh Presiden atas usul Ketua Mahkamah Agung. (1a) Hakim pengadilan diberhentikan oleh Presiden atas usul Ketua Mahkamah Agung dan/atau Komisi Yudisial melalui Ketua Mahkamah Agung. (1b) Usul pemberhentian hakim yang dilakukan oleh Komisi Yudisial sebagaimana dimaksud pada ayat (1a) hanya dapat dilakukan apabila hakim yang bersangkutan melanggar Kode Etik dan Pedoman Perilaku Hakim.
+
+          PARA (2)
+            Ketua dan wakil ketua pengadilan diangkat dan diberhentikan oleh Ketua Mahkamah Agung.
 
     POINT 8.
-      Pengadilan Khusus adalah pengadilan yang mempunyai kewenangan untuk memeriksa, mengadili, dan memutus perkara tertentu yang hanya dapat dibentuk dalam salah satu lingkungan badan peradilan yang berada di bawah Mahkamah Agung yang diatur dalam undang-undang.
+      Ketentuan Pasal 18 ayat (1) diubah sehingga Pasal 18 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 18 -
+          PARA (1)
+            Ketua, wakil ketua, dan hakim pengadilan diberhentikan dengan hormat dari jabatannya karena:
+
+            POINT a.
+              atas permintaan sendiri secara tertulis;
+
+            POINT b.
+              sakit jasmani atau rohani secara terus-menerus;
+
+            POINT c.
+              telah berumur 65 (enam puluh lima) tahun bagi ketua, wakil ketua, dan hakim pengadilan agama, dan 67 (enam puluh tujuh) tahun bagi ketua, wakil ketua, dan hakim pengadilan tinggi agama; atau
+
+            POINT d.
+              ternyata tidak cakap dalam menjalankan tugasnya.
+
+          PARA (2)
+            Ketua, wakil ketua, dan hakim pengadilan yang meninggal dunia dengan sendirinya diberhentikan dengan hormat dari jabatannya oleh Presiden.
 
     POINT 9.
-      Hakim ad hoc adalah hakim yang bersifat sementara yang memiliki keahlian dan pengalaman di bidang tertentu untuk memeriksa, mengadili, dan memutus suatu perkara yang pengangkatannya diatur dalam undang-undang. 2. Ketentuan Pasal 3A diubah sehingga Pasal 3A berbunyi sebagai berikut: Pasal 3A
+      Ketentuan Pasal 19 diubah sehingga Pasal 19 berbunyi sebagai berikut:
 
-    PARA (1)
-      Di lingkungan peradilan agama dapat dibentuk pengadilan khusus yang diatur dengan undang-undang.
+      QUOTE
+        ART 19 -
+          PARA (1)
+            Ketua, wakil ketua, dan hakim pengadilan diberhentikan tidak dengan hormat dari jabatannya dengan alasan:
 
-    PARA (2)
-      Peradilan Syari’ah Islam di Provinsi Nanggroe Aceh Darussalam merupakan pengadilan khusus dalam lingkungan peradilan agama sepanjang kewenangannya menyangkut kewenangan peradilan agama, dan merupakan pengadilan khusus dalam lingkungan peradilan umum sepanjang kewenangannya menyangkut kewenangan peradilan umum.
+            POINT a.
+              dipidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap;
 
-    PARA (3)
-      Pada pengadilan khusus dapat diangkat hakim ad hoc untuk memeriksa, mengadili, dan memutus perkara, yang membutuhkan keahlian dan pengalaman dalam bidang tertentu dan dalam jangka waktu tertentu.
+            POINT b.
+              melakukan perbuatan tercela;
 
-    PARA (4)
-      Ketentuan mengenai syarat, tata cara pengangkatan, dan pemberhentian serta tunjangan hakim ad hoc diatur dalam peraturan perundang-undangan. 3. Di antara Pasal 12 dan Pasal 13 disisipkan 6 (enam) pasal, yakni Pasal 12A, Pasal 12B, Pasal 12C, Pasal 12D, Pasal 12E, dan Pasal 12F yang berbunyi sebagai berikut: Pasal 12A (1) Pengawasan internal atas tingkah laku hakim dilakukan oleh Mahkamah Agung. (2) Selain pengawasan sebagaimana dimaksud pada ayat (1), untuk menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim, pengawasan eksternal atas perilaku hakim dilakukan oleh Komisi Yudisial. Pasal 12B (1) Hakim harus memiliki integritas dan kepribadian tidak tercela, jujur, adil, profesional, bertakwa, dan berakhlak mulia, serta berpengalaman di bidang hukum. (2) Hakim wajib menaati Kode Etik dan Pedoman Perilaku Hakim. Pasal 12C (1) Dalam melakukan pengawasan hakim sebagaimana dimaksud dalam Pasal 12, Komisi Yudisial melakukan koordinasi dengan Mahkamah Agung. (2) Dalam hal terdapat perbedaan antara hasil pengawasan internal yang dilakukan oleh Mahkamah Agung dan hasil pengawasan eksternal yang dilakukan oleh Komisi Yudisial, pemeriksaan dilakukan bersama oleh Mahkamah Agung dan Komisi Yudisial. Pasal 12D (1) Dalam melaksanakan pengawasan eksternal sebagaimana dimaksud dalam Pasal 12A ayat (2), Komisi Yudisial mempunyai tugas melakukan pengawasan terhadap perilaku hakim berdasarkan Kode Etik dan Pedoman Perilaku Hakim. (2) Dalam melaksanakan pengawasan sebagaimana dimaksud pada ayat (1), Komisi Yudisial berwenang:
+            POINT c.
+              melalaikan kewajiban dalam menjalankan tugas pekerjaannya terus-menerus selama 3 (tiga) bulan;
 
-      POINT a.
-        menerima dan menindaklanjuti pengaduan masyarakat dan/atau informasi tentang dugaan pelanggaran Kode Etik dan Pedoman Perilaku Hakim;
+            POINT d.
+              melanggar sumpah atau janji jabatan;
 
-      POINT b.
-        memeriksa dan memutus dugaan pelanggaran atas Kode Etik dan Pedoman Perilaku Hakim;
+            POINT e.
+              melanggar larangan sebagaimana dimaksud dalam Pasal 17; dan/atau
 
-      POINT c.
-        dapat menghadiri persidangan di pengadilan;
+            POINT f.
+              melanggar Kode Etik dan Pedoman Perilaku Hakim.
 
-      POINT d.
-        menerima dan menindaklanjuti pengaduan Mahkamah Agung dan badan-badan peradilan di bawah Mahkamah Agung atas dugaan pelanggaran Kode Etik dan Pedoman Perilaku Hakim;
+          PARA (2)
+            Usul pemberhentian sebagaimana dimaksud pada ayat (1) huruf a diajukan oleh Ketua Mahkamah Agung kepada Presiden.
 
-      POINT e.
-        melakukan verifikasi terhadap pengaduan sebagaimana dimaksud dalam huruf a dan huruf d;
+          PARA (3)
+            Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf b diajukan oleh Mahkamah Agung dan/atau Komisi Yudisial.
 
-      POINT f.
-        meminta keterangan atau data kepada Mahkamah Agung dan/atau pengadilan;
+          PARA (4)
+            Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf c, huruf d, dan huruf e diajukan oleh Mahkamah Agung.
 
-      POINT g.
-        melakukan pemanggilan dan meminta keterangan dari hakim yang diduga melanggar Kode Etik dan Pedoman Perilaku Hakim untuk kepentingan pemeriksaan; dan/atau
+          PARA (5)
+            Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf f diajukan oleh Komisi Yudisial.
 
-      POINT h.
-        menetapkan keputusan berdasarkan hasil pemeriksaan sebagaimana dimaksud dalam huruf b. Pasal 12E (1) Dalam melaksanakan pengawasan sebagaimana dimaksud dalam Pasal 12A, Komisi Yudisial dan/atau Mahkamah Agung wajib:
+          PARA (6)
+            Sebelum Mahkamah Agung dan/atau Komisi Yudisial mengajukan usul pemberhentian karena alasan sebagaimana dimaksud pada ayat (3), ayat (4), dan ayat (5), hakim pengadilan mempunyai hak untuk membela diri di hadapan Majelis Kehormatan Hakim.
 
-      POINT a.
-        menaati norma dan peraturan perundang-undangan;
+          PARA (7)
+            Majelis Kehormatan Hakim sebagaimana dimaksud pada ayat (6) diatur sesuai dengan peraturan perundang-undangan.
 
-      POINT b.
-        menaati Kode Etik dan Pedoman Perilaku Hakim; dan
+    POINT 10.
+      Ketentuan Pasal 20 diubah sehingga Pasal 20 berbunyi sebagai berikut:
 
-      POINT c.
-        menjaga kerahasiaan keterangan atau informasi yang diperoleh. (2) Kode Etik dan Pedoman Perilaku Hakim sebagaimana dimaksud pada ayat (1) ditetapkan oleh Komisi Yudisial dan Mahkamah Agung. (3) Pelaksanaan tugas sebagaimana dimaksud pada ayat (1) tidak boleh mengurangi kebebasan hakim dalam memeriksa dan memutus perkara. (4) Ketentuan mengenai pengawasan eksternal dan pengawasan internal hakim diatur dalam undang-undang. Pasal 12F Dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim, Komisi Yudisial dapat menganalisis putusan pengadilan yang telah memperoleh kekuatan hukum tetap sebagai dasar rekomendasi untuk melakukan mutasi hakim. 4. Ketentuan Pasal 13 diubah sehingga Pasal 13 berbunyi sebagai berikut: Pasal 13 (1) Untuk dapat diangkat sebagai hakim pengadilan agama, seseorang harus memenuhi syarat sebagai berikut:
+      QUOTE
+        ART 20 -
+          Dalam hal ketua atau wakil ketua pengadilan diberhentikan dengan hormat dari jabatannya karena atas permintaan sendiri secara tertulis sebagaimana dimaksud dalam Pasal 18 ayat (1) huruf a, tidak dengan sendirinya diberhentikan sebagai hakim.
 
-      POINT a.
-        warga negara Indonesia;
+    POINT 11.
+      Di antara ayat (1) dan ayat (2) Pasal 21 disisipkan 1 (satu) ayat, yakni ayat (1a) yang berbunyi sebagai berikut:
 
-      POINT b.
-        beragama Islam;
+      QUOTE
+        ART 21 -
+          PARA (1)
+            Ketua, wakil ketua, dan hakim pengadilan sebelum diberhentikan tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 ayat (1) huruf b, huruf c, huruf d, huruf e, dan huruf f dapat diberhentikan sementara dari jabatannya oleh Ketua Mahkamah Agung. (1a) Pemberhentian sementara sebagaimana dimaksud pada ayat (1) dapat diusulkan oleh Komisi Yudisial.
 
-      POINT c.
-        bertakwa kepada Tuhan Yang Maha Esa;
+          PARA (2)
+            Terhadap pemberhentian sementara sebagaimana dimaksud pada ayat (1) berlaku juga ketentuan sebagaimana dimaksud dalam Pasal 19 ayat (2).
 
-      POINT d.
-        setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+          PARA (3)
+            Pemberhentian sementara sebagaimana dimaksud pada ayat (1) berlaku paling lama 6 (enam) bulan.
 
-      POINT e.
-        sarjana syari’ah, sarjana hukum Islam atau sarjana hukum yang menguasai hukum Islam;
+    POINT 12.
+      Ketentuan Pasal 24 diubah sehingga Pasal 24 berbunyi sebagai berikut:
 
-      POINT f.
-        lulus pendidikan hakim;
+      QUOTE
+        ART 24 -
+          PARA (1)
+            Kedudukan protokol hakim pengadilan diatur dengan peraturan perundang-undangan.
 
-      POINT g.
-        mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban;
+          PARA (2)
+            Selain mempunyai kedudukan protokoler, hakim pengadilan berhak memperoleh gaji pokok, tunjangan, biaya dinas, pensiun dan hak-hak lainnya.
 
-      POINT h.
-        berwibawa, jujur, adil, dan berkelakuan tidak tercela;
+          PARA (3)
+            Tunjangan sebagaimana dimaksud pada ayat (2) berupa:
 
-      POINT i.
-        berusia paling rendah 25 (dua puluh lima) tahun dan paling tinggi 40 (empat puluh) tahun; dan
+            POINT a.
+              tunjangan jabatan; dan
 
-      POINT j.
-        tidak pernah dijatuhi pidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap. (2) Untuk dapat diangkat menjadi ketua atau wakil ketua pengadilan agama, hakim harus berpengalaman paling singkat 7 (tujuh) tahun sebagai hakim pengadilan agama. 5. Di antara Pasal 13 dan Pasal 14 disisipkan 2 (dua) pasal, yakni Pasal 13A dan Pasal 13B yang berbunyi sebagai berikut: Pasal 13A (1) Pengangkatan hakim pengadilan agama dilakukan melalui proses seleksi yang transparan, akuntabel, dan partisipatif. (2) Proses seleksi pengangkatan hakim pengadilan agama dilakukan bersama oleh Mahkamah Agung dan Komisi Yudisial. (3) Ketentuan lebih lanjut mengenai proses seleksi diatur oleh Mahkamah Agung dan Komisi Yudisial. Pasal 13B (1) Untuk dapat diangkat sebagai hakim ad hoc, seseorang harus memenuhi syarat sebagaimana dimaksud dalam Pasal 13 ayat (1), kecuali huruf e dan huruf f. (2) Larangan sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf c tetap berlaku kecuali undang-undang menentukan lain. (3) Tata cara pelaksanaan ketentuan ayat (1) diatur dalam peraturan perundang-undangan. 6. Ketentuan Pasal 14 ayat (1) diubah sehingga Pasal 14 berbunyi sebagai berikut: Pasal 14 (1) Untuk dapat diangkat menjadi hakim pengadilan tinggi agama, seorang hakim harus memenuhi syarat sebagai berikut:
+            POINT b.
+              tunjangan lain berdasarkan peraturan perundang-undangan.
 
-      POINT a.
-        syarat sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf a, huruf b, huruf c, huruf d, huruf g, dan huruf j;
+          PARA (4)
+            Hak-hak lainnya sebagaimana dimaksud pada ayat (2) berupa:
 
-      POINT b.
-        berumur paling rendah 40 (empat puluh) tahun;
+            POINT a.
+              rumah jabatan milik negara;
 
-      POINT c.
-        berpengalaman paling singkat 5 (lima) tahun sebagai ketua, wakil ketua, pengadilan agama, atau 15 (lima belas) tahun sebagai hakim pengadilan agama;
+            POINT b.
+              jaminan kesehatan; dan
 
-      POINT d.
-        lulus eksaminasi yang dilakukan oleh Mahkamah Agung; dan
+            POINT c.
+              sarana transportasi milik negara.
 
-      POINT e.
-        tidak pernah dijatuhi sanksi pemberhentian sementara akibat melakukan pelanggaran Kode Etik dan Pedoman Perilaku Hakim. (2) Untuk dapat diangkat menjadi ketua pengadilan tinggi agama harus berpengalaman paling singkat 5 (lima) tahun sebagai hakim pengadilan tinggi agama atau 3 (tiga) tahun bagi hakim pengadilan tinggi agama yang pernah menjabat ketua pengadilan agama. (3) Untuk dapat diangkat menjadi wakil ketua pengadilan tinggi agama harus berpengalaman paling singkat 4 (empat) tahun sebagai hakim pengadilan tinggi agama atau 2 (dua) tahun bagi hakim pengadilan tinggi agama yang pernah menjabat ketua pengadilan agama. 7. Ketentuan Pasal 15 ayat (1) diubah dan di antara ayat (1) dan ayat (2) disisipkan 2 (dua) ayat, yakni ayat (1a) dan ayat (1b) sehingga Pasal 15 yang berbunyi sebagai berikut: Pasal 15 (1) Hakim pengadilan diangkat oleh Presiden atas usul Ketua Mahkamah Agung. (1a) Hakim pengadilan diberhentikan oleh Presiden atas usul Ketua Mahkamah Agung dan/atau Komisi Yudisial melalui Ketua Mahkamah Agung. (1b) Usul pemberhentian hakim yang dilakukan oleh Komisi Yudisial sebagaimana dimaksud pada ayat (1a) hanya dapat dilakukan apabila hakim yang bersangkutan melanggar Kode Etik dan Pedoman Perilaku Hakim. (2) Ketua dan wakil ketua pengadilan diangkat dan diberhentikan oleh Ketua Mahkamah Agung. 8. Ketentuan Pasal 18 ayat (1) diubah sehingga Pasal 18 berbunyi sebagai berikut: Pasal 18 (1) Ketua, wakil ketua, dan hakim pengadilan diberhentikan dengan hormat dari jabatannya karena:
+          PARA (5)
+            Hakim pengadilan diberi jaminan keamanan dalam melaksanakan tugasnya.
 
-      POINT a.
-        atas permintaan sendiri secara tertulis;
+          PARA (6)
+            Ketentuan lebih lanjut mengenai gaji pokok, tunjangan, dan hak-hak lainnya beserta jaminan keamanan bagi ketua, wakil ketua, dan hakim pengadilan diatur dengan peraturan perundang-undangan.
 
-      POINT b.
-        sakit jasmani atau rohani secara terus-menerus;
+    POINT 13.
+      Ketentuan Pasal 27 diubah sehingga Pasal 27 berbunyi sebagai berikut:
 
-      POINT c.
-        telah berumur 65 (enam puluh lima) tahun bagi ketua, wakil ketua, dan hakim pengadilan agama, dan 67 (enam puluh tujuh) tahun bagi ketua, wakil ketua, dan hakim pengadilan tinggi agama; atau
+      QUOTE
+        ART 27 -
+          Untuk dapat diangkat menjadi panitera pengadilan agama, seorang calon harus memenuhi syarat sebagai berikut:
 
-      POINT d.
-        ternyata tidak cakap dalam menjalankan tugasnya. (2) Ketua, wakil ketua, dan hakim pengadilan yang meninggal dunia dengan sendirinya diberhentikan dengan hormat dari jabatannya oleh Presiden. 9. Ketentuan Pasal 19 diubah sehingga Pasal 19 berbunyi sebagai berikut: Pasal 19 (1) Ketua, wakil ketua, dan hakim pengadilan diberhentikan tidak dengan hormat dari jabatannya dengan alasan:
+          POINT a.
+            warga negara Indonesia;
 
-      POINT a.
-        dipidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap;
+          POINT b.
+            beragama Islam;
 
-      POINT b.
-        melakukan perbuatan tercela;
+          POINT c.
+            bertakwa kepada Tuhan Yang Maha Esa;
 
-      POINT c.
-        melalaikan kewajiban dalam menjalankan tugas pekerjaannya terus-menerus selama 3 (tiga) bulan;
+          POINT d.
+            setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
-      POINT d.
-        melanggar sumpah atau janji jabatan;
+          POINT e.
+            berijazah sarjana syari’ah, sarjana hukum Islam, atau sarjana hukum yang menguasai hukum Islam;
 
-      POINT e.
-        melanggar larangan sebagaimana dimaksud dalam Pasal 17; dan/atau
+          POINT f.
+            berpengalaman paling singkat 3 (tiga) tahun sebagai wakil panitera, 5 (lima) tahun sebagai panitera muda pengadilan agama, atau menjabat wakil panitera pengadilan tinggi agama; dan
 
-      POINT f.
-        melanggar Kode Etik dan Pedoman Perilaku Hakim. (2) Usul pemberhentian sebagaimana dimaksud pada ayat (1) huruf a diajukan oleh Ketua Mahkamah Agung kepada Presiden. (3) Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf b diajukan oleh Mahkamah Agung dan/atau Komisi Yudisial. (4) Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf c, huruf d, dan huruf e diajukan oleh Mahkamah Agung.
+          POINT g.
+            mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban.
 
-    PARA (5)
-      Usul pemberhentian dengan alasan sebagaimana dimaksud pada ayat (1) huruf f diajukan oleh Komisi Yudisial.
+    POINT 14.
+      Ketentuan Pasal 30 diubah sehingga Pasal 30 berbunyi sebagai berikut:
 
-    PARA (6)
-      Sebelum Mahkamah Agung dan/atau Komisi Yudisial mengajukan usul pemberhentian karena alasan sebagaimana dimaksud pada ayat (3), ayat (4), dan ayat (5), hakim pengadilan mempunyai hak untuk membela diri di hadapan Majelis Kehormatan Hakim.
+      QUOTE
+        ART 30 -
+          Untuk dapat diangkat menjadi wakil panitera pengadilan tinggi agama, seorang calon harus memenuhi syarat sebagai berikut:
 
-    PARA (7)
-      Majelis Kehormatan Hakim sebagaimana dimaksud pada ayat (6) diatur sesuai dengan peraturan perundang-undangan. 10. Ketentuan Pasal 20 diubah sehingga Pasal 20 berbunyi sebagai berikut: Pasal 20 Dalam hal ketua atau wakil ketua pengadilan diberhentikan dengan hormat dari jabatannya karena atas permintaan sendiri secara tertulis sebagaimana dimaksud dalam Pasal 18 ayat (1) huruf a, tidak dengan sendirinya diberhentikan sebagai hakim. 11. Di antara ayat (1) dan ayat (2) Pasal 21 disisipkan 1 (satu) ayat, yakni ayat (1a) yang berbunyi sebagai berikut: Pasal 21 (1) Ketua, wakil ketua, dan hakim pengadilan sebelum diberhentikan tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 ayat (1) huruf b, huruf c, huruf d, huruf e, dan huruf f dapat diberhentikan sementara dari jabatannya oleh Ketua Mahkamah Agung. (1a) Pemberhentian sementara sebagaimana dimaksud pada ayat (1) dapat diusulkan oleh Komisi Yudisial. (2) Terhadap pemberhentian sementara sebagaimana dimaksud pada ayat (1) berlaku juga ketentuan sebagaimana dimaksud dalam Pasal 19 ayat (2). (3) Pemberhentian sementara sebagaimana dimaksud pada ayat (1) berlaku paling lama 6 (enam) bulan. 12. Ketentuan Pasal 24 diubah sehingga Pasal 24 berbunyi sebagai berikut: Pasal 24 (1) Kedudukan protokol hakim pengadilan diatur dengan peraturan perundang-undangan. (2) Selain mempunyai kedudukan protokoler, hakim pengadilan berhak memperoleh gaji pokok, tunjangan, biaya dinas, pensiun dan hak-hak lainnya. (3) Tunjangan sebagaimana dimaksud pada ayat (2) berupa:
+          POINT a.
+            syarat sebagaimana dimaksud dalam Pasal 27 huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g;
 
-      POINT a.
-        tunjangan jabatan; dan
+          POINT b.
+            dihapus.
 
-      POINT b.
-        tunjangan lain berdasarkan peraturan perundang-undangan. (4) Hak-hak lainnya sebagaimana dimaksud pada ayat (2) berupa:
+          POINT c.
+            berpengalaman paling singkat 2 (dua) tahun sebagai panitera muda pengadilan tinggi agama, 5 (lima) tahun sebagai panitera muda pengadilan tinggi agama, atau 3 (tiga) tahun sebagai wakil panitera pengadilan agama, atau menjabat sebagai panitera pengadilan agama.
 
-      POINT a.
-        rumah jabatan milik negara;
+    POINT 15.
+      Ketentuan Pasal 35 diubah sehingga Pasal 35 berbunyi sebagai berikut:
 
-      POINT b.
-        jaminan kesehatan; dan
+      QUOTE
+        ART 35 -
+          Panitera tidak boleh merangkap menjadi:
 
-      POINT c.
-        sarana transportasi milik negara. (5) Hakim pengadilan diberi jaminan keamanan dalam melaksanakan tugasnya. (6) Ketentuan lebih lanjut mengenai gaji pokok, tunjangan, dan hak-hak lainnya beserta jaminan keamanan bagi ketua, wakil ketua, dan hakim pengadilan diatur dengan peraturan perundang-undangan. 13. Ketentuan Pasal 27 diubah sehingga Pasal 27 berbunyi sebagai berikut: Pasal 27 Untuk dapat diangkat menjadi panitera pengadilan agama, seorang calon harus memenuhi syarat sebagai berikut:
+          POINT a.
+            wali;
 
-      POINT a.
-        warga negara Indonesia;
+          POINT b.
+            pengampu;
 
-      POINT b.
-        beragama Islam;
+          POINT c.
+            advokat; dan/atau
 
-      POINT c.
-        bertakwa kepada Tuhan Yang Maha Esa;
+          POINT d.
+            pejabat peradilan yang lain.
 
-      POINT d.
-        setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+    POINT 16.
+      Di antara Pasal 38 dan Pasal 39 disisipkan 2 (dua) pasal, yakni Pasal 38A dan Pasal 38B yang berbunyi sebagai berikut:
 
-      POINT e.
-        berijazah sarjana syari’ah, sarjana hukum Islam, atau sarjana hukum yang menguasai hukum Islam;
+      QUOTE
+        ART 38A -
+          Panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan diberhentikan dengan hormat dengan alasan:
 
-      POINT f.
-        berpengalaman paling singkat 3 (tiga) tahun sebagai wakil panitera, 5 (lima) tahun sebagai panitera muda pengadilan agama, atau menjabat wakil panitera pengadilan tinggi agama; dan
+          POINT a.
+            meninggal dunia;
 
-      POINT g.
-        mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban. 14. Ketentuan Pasal 30 diubah sehingga Pasal 30 berbunyi sebagai berikut: Pasal 30 Untuk dapat diangkat menjadi wakil panitera pengadilan tinggi agama, seorang calon harus memenuhi syarat sebagai berikut:
+          POINT b.
+            atas permintaan sendiri secara tertulis;
 
-      POINT a.
-        syarat sebagaimana dimaksud dalam Pasal 27 huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g;
+          POINT c.
+            sakit jasmani atau rohani secara terus-menerus;
 
-      POINT b.
-        dihapus.
+          POINT d.
+            telah berumur 60 (enam puluh) tahun bagi panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan agama;
 
-      POINT c.
-        berpengalaman paling singkat 2 (dua) tahun sebagai panitera muda pengadilan tinggi agama, 5 (lima) tahun sebagai panitera muda pengadilan tinggi agama, atau 3 (tiga) tahun sebagai wakil panitera pengadilan agama, atau menjabat sebagai panitera pengadilan agama. 15. Ketentuan Pasal 35 diubah sehingga Pasal 35 berbunyi sebagai berikut: Pasal 35 Panitera tidak boleh merangkap menjadi:
+          POINT e.
+            telah berumur 62 (enam puluh dua) tahun bagi panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan tinggi agama; dan/atau
 
-      POINT a.
-        wali;
+          POINT f.
+            ternyata tidak cakap dalam menjalankan tugasnya.
 
-      POINT b.
-        pengampu;
+        ART 38B -
+          Panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan diberhentikan tidak dengan hormat dengan alasan:
 
-      POINT c.
-        advokat; dan/atau
+          POINT a.
+            dipidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap;
 
-      POINT d.
-        pejabat peradilan yang lain. 16. Di antara Pasal 38 dan Pasal 39 disisipkan 2 (dua) pasal, yakni Pasal 38A dan Pasal 38B yang berbunyi sebagai berikut: Pasal 38A Panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan diberhentikan dengan hormat dengan alasan:
+          POINT b.
+            melakukan perbuatan tercela;
 
-      POINT a.
-        meninggal dunia;
+          POINT c.
+            melalaikan kewajiban dalam menjalankan tugas pekerjaannya terus menerus selama 3 (tiga) bulan;
 
-      POINT b.
-        atas permintaan sendiri secara tertulis;
+          POINT d.
+            melanggar sumpah atau janji jabatan;
 
-      POINT c.
-        sakit jasmani atau rohani secara terus-menerus;
+          POINT e.
+            melanggar larangan sebagaimana dimaksud dalam Pasal 35; dan/atau
 
-      POINT d.
-        telah berumur 60 (enam puluh) tahun bagi panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan agama;
+          POINT f.
+            melanggar kode etik panitera.
 
-      POINT e.
-        telah berumur 62 (enam puluh dua) tahun bagi panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan tinggi agama; dan/atau
+    POINT 17.
+      Ketentuan Pasal 39 diubah sehingga Pasal 39 berbunyi sebagai berikut:
 
-      POINT f.
-        ternyata tidak cakap dalam menjalankan tugasnya. Pasal 38B Panitera, wakil panitera, panitera muda, dan panitera pengganti pengadilan diberhentikan tidak dengan hormat dengan alasan:
+      QUOTE
+        ART 39 -
+          PARA (1)
+            Untuk dapat diangkat menjadi juru sita, seorang calon harus memenuhi syarat sebagai berikut:
 
-      POINT a.
-        dipidana penjara karena melakukan kejahatan berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap;
+            POINT a.
+              warga negara Indonesia;
 
-      POINT b.
-        melakukan perbuatan tercela;
+            POINT b.
+              beragama Islam;
 
-      POINT c.
-        melalaikan kewajiban dalam menjalankan tugas pekerjaannya terus menerus selama 3 (tiga) bulan;
+            POINT c.
+              bertakwa kepada Tuhan Yang Maha Esa;
 
-      POINT d.
-        melanggar sumpah atau janji jabatan;
+            POINT d.
+              setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
-      POINT e.
-        melanggar larangan sebagaimana dimaksud dalam Pasal 35; dan/atau
+            POINT e.
+              berijazah pendidikan menengah;
 
-      POINT f.
-        melanggar kode etik panitera. 17. Ketentuan Pasal 39 diubah sehingga Pasal 39 berbunyi sebagai berikut: Pasal 39 (1) Untuk dapat diangkat menjadi juru sita, seorang calon harus memenuhi syarat sebagai berikut:
+            POINT f.
+              berpengalaman paling singkat 3 (tiga) tahun sebagai juru sita pengganti; dan
 
-      POINT a.
-        warga negara Indonesia;
+            POINT g.
+              mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban.
 
-      POINT b.
-        beragama Islam;
+          PARA (2)
+            Untuk dapat diangkat menjadi juru sita pengganti, seorang calon harus memenuhi syarat sebagai berikut:
 
-      POINT c.
-        bertakwa kepada Tuhan Yang Maha Esa;
+            POINT a.
+              syarat sebagaimana dimaksud pada ayat (1) huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g; dan
 
-      POINT d.
-        setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+            POINT b.
+              berpengalaman paling singkat 3 (tiga) tahun sebagai pegawai negeri pada pengadilan agama.
 
-      POINT e.
-        berijazah pendidikan menengah;
+    POINT 18.
+      Ketentuan Pasal 44 dihapus.
 
-      POINT f.
-        berpengalaman paling singkat 3 (tiga) tahun sebagai juru sita pengganti; dan
+    POINT 19.
+      Ketentuan Pasal 45 diubah sehingga Pasal 45 berbunyi sebagai berikut:
 
-      POINT g.
-        mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban. (2) Untuk dapat diangkat menjadi juru sita pengganti, seorang calon harus memenuhi syarat sebagai berikut:
+      QUOTE
+        ART 45 -
+          Untuk dapat diangkat menjadi sekretaris dan wakil sekretaris pengadilan agama, seorang calon harus memenuhi syarat sebagai berikut:
 
-      POINT a.
-        syarat sebagaimana dimaksud pada ayat (1) huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g; dan
+          POINT a.
+            warga negara Indonesia;
 
-      POINT b.
-        berpengalaman paling singkat 3 (tiga) tahun sebagai pegawai negeri pada pengadilan agama. 18. Ketentuan Pasal 44 dihapus. 19. Ketentuan Pasal 45 diubah sehingga Pasal 45 berbunyi sebagai berikut: Pasal 45 Untuk dapat diangkat menjadi sekretaris dan wakil sekretaris pengadilan agama, seorang calon harus memenuhi syarat sebagai berikut:
+          POINT b.
+            beragama Islam;
 
-      POINT a.
-        warga negara Indonesia;
+          POINT c.
+            bertakwa kepada Tuhan Yang Maha Esa;
 
-      POINT b.
-        beragama Islam;
+          POINT d.
+            setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
-      POINT c.
-        bertakwa kepada Tuhan Yang Maha Esa;
+          POINT e.
+            berijazah sarjana syari’ah, sarjana hukum Islam, sarjana hukum yang menguasai hukum Islam, atau sarjana administrasi;
 
-      POINT d.
-        setia kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+          POINT f.
+            berpengalaman paling singkat 2 (dua) tahun di bidang administrasi peradilan; dan
 
-      POINT e.
-        berijazah sarjana syari’ah, sarjana hukum Islam, sarjana hukum yang menguasai hukum Islam, atau sarjana administrasi;
+          POINT g.
+            mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban.
 
-      POINT f.
-        berpengalaman paling singkat 2 (dua) tahun di bidang administrasi peradilan; dan
+    POINT 20.
+      Ketentuan Pasal 46 diubah sehingga Pasal 46 berbunyi sebagai berikut:
 
-      POINT g.
-        mampu secara rohani dan jasmani untuk menjalankan tugas dan kewajiban. 20. Ketentuan Pasal 46 diubah sehingga Pasal 46 berbunyi sebagai berikut: Pasal 46 Untuk dapat diangkat menjadi sekretaris dan wakil sekretaris pengadilan tinggi agama, seorang calon harus memenuhi syarat-syarat sebagai berikut:
+      QUOTE
+        ART 46 -
+          Untuk dapat diangkat menjadi sekretaris dan wakil sekretaris pengadilan tinggi agama, seorang calon harus memenuhi syarat-syarat sebagai berikut:
 
-      POINT a.
-        syarat-syarat sebagaimana dimaksud dalam Pasal 45 huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g; dan
+          POINT a.
+            syarat-syarat sebagaimana dimaksud dalam Pasal 45 huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf g; dan
 
-      POINT b.
-        berpengalaman paling singkat 4 (empat) tahun di bidang administrasi peradilan. 21. Ketentuan Pasal 53 diubah sehingga Pasal 53 berbunyi sebagai berikut: Pasal 53 (1) Ketua pengadilan melakukan pengawasan atas pelaksanaan tugas hakim. (2) Ketua pengadilan selain melakukan pengawasan sebagaimana dimaksud pada ayat (1) juga mengadakan pengawasan terhadap pelaksanaan tugas dan perilaku panitera, sekretaris, dan juru sita di daerah hukumnya. (3) Selain tugas melakukan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan tinggi agama di daerah hukumnya melakukan pengawasan terhadap jalannya peradilan di tingkat pengadilan agama dan menjaga agar peradilan diselenggarakan dengan seksama dan sewajarnya. (4) Dalam melakukan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan dapat memberikan petunjuk, teguran, dan peringatan, yang dipandang perlu. (5) Pengawasan sebagaimana yang dimaksud pada ayat (1), ayat (2), dan ayat (3), tidak boleh mengurangi kebebasan hakim dalam memeriksa dan memutus perkara. 22. Di antara Pasal 60 dan Pasal 61 disisipkan 3 (tiga) pasal, yakni Pasal 60A, Pasal 60B dan Pasal 60C yang berbunyi sebagai berikut: Pasal 60A (1) Dalam memeriksa dan memutus perkara, hakim harus bertanggung jawab atas penetapan dan putusan yang dibuatnya. (2) Penetapan dan putusan sebagaimana dimaksud pada ayat (1) harus memuat pertimbangan hukum hakim yang didasarkan pada alasan dan dasar hukum yang tepat dan benar. Pasal 60B (1) Setiap orang yang tersangkut perkara berhak memperoleh bantuan hukum. (2) Negara menanggung biaya perkara bagi pencari keadilan yang tidak mampu. (3) Pihak yang tidak mampu sebagaimana dimaksud pada ayat (2) harus melampirkan surat keterangan tidak mampu dari kelurahan tempat domisili yang bersangkutan. Pasal 60C (1) Pada setiap pengadilan agama dibentuk pos bantuan hukum untuk pencari keadilan yang tidak mampu dalam memperoleh bantuan hukum. (2) Bantuan hukum sebagaimana dimaksud pada ayat (1) diberikan secara cuma-cuma kepada semua tingkat peradilan sampai putusan terhadap perkara tersebut memperoleh kekuatan hukum tetap. (3) Bantuan hukum dan pos bantuan hukum sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan peraturan perundang-undangan. 23. Di antara Pasal 64 dan Pasal 65 disisipkan 1 (satu) pasal, yakni Pasal 64A yang berbunyi sebagai berikut: Pasal 64A (1) Pengadilan wajib memberikan akses kepada masyarakat untuk memperoleh informasi yang berkaitan dengan putusan dan biaya perkara dalam proses persidangan. (2) Pengadilan wajib menyampaikan salinan putusan kepada para pihak dalam jangka waktu paling lambat 14 (empat belas) hari kerja sejak putusan diucapkan. (3) Apabila pengadilan tidak melaksanakan ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan dikenai sanksi sebagaimana diatur dalam peraturan perundang-undangan. 24. Di antara Pasal 91 dan Pasal 92 disisipkan 2 (dua) pasal yakni Pasal 91A dan 91B yang berbunyi sebagai berikut: Pasal 91A (1) Dalam menjalankan tugas peradilan, peradilan agama dapat menarik biaya perkara. (2) Penarikan biaya perkara sebagaimana dimaksud pada ayat (1) wajib disertai dengan tanda bukti pembayaran yang sah. (3) Biaya perkara sebagaimana dimaksud pada ayat (1) meliputi biaya kepaniteraan dan biaya proses penyelesaian perkara. (4) Biaya kepaniteraan sebagaimana dimaksud pada ayat (3) merupakan penerimaan negara bukan pajak, yang ditetapkan sesuai dengan peraturan perundang-undangan. (5) Biaya proses penyelesaian perkara sebagaimana dimaksud pada ayat (3) dibebankan pada pihak atau para pihak yang berperkara yang ditetapkan oleh Mahkamah Agung. (6) Pengelolaan dan pertanggungjawaban atas penarikan biaya perkara sebagaimana dimaksud pada ayat (1), diperiksa oleh Badan Pemeriksa Keuangan sesuai dengan peraturan perundang-undangan. Pasal 91B (1) Setiap pejabat peradilan dilarang menarik biaya selain biaya perkara sebagaimana dimaksud dalam Pasal 91A ayat (3). (2) Pelanggaran terhadap ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi pemberhentian tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 dan Pasal 38B.
+          POINT b.
+            berpengalaman paling singkat 4 (empat) tahun di bidang administrasi peradilan.
+
+    POINT 21.
+      Ketentuan Pasal 53 diubah sehingga Pasal 53 berbunyi sebagai berikut:
+
+      QUOTE
+        ART 53 -
+          PARA (1)
+            Ketua pengadilan melakukan pengawasan atas pelaksanaan tugas hakim.
+
+          PARA (2)
+            Ketua pengadilan selain melakukan pengawasan sebagaimana dimaksud pada ayat (1) juga mengadakan pengawasan terhadap pelaksanaan tugas dan perilaku panitera, sekretaris, dan juru sita di daerah hukumnya.
+
+          PARA (3)
+            Selain tugas melakukan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan tinggi agama di daerah hukumnya melakukan pengawasan terhadap jalannya peradilan di tingkat pengadilan agama dan menjaga agar peradilan diselenggarakan dengan seksama dan sewajarnya.
+
+          PARA (4)
+            Dalam melakukan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan dapat memberikan petunjuk, teguran, dan peringatan, yang dipandang perlu.
+
+          PARA (5)
+            Pengawasan sebagaimana yang dimaksud pada ayat (1), ayat (2), dan ayat (3), tidak boleh mengurangi kebebasan hakim dalam memeriksa dan memutus perkara.
+
+    POINT 22.
+      Di antara Pasal 60 dan Pasal 61 disisipkan 3 (tiga) pasal, yakni Pasal 60A, Pasal 60B dan Pasal 60C yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 60A -
+          PARA (1)
+            Dalam memeriksa dan memutus perkara, hakim harus bertanggung jawab atas penetapan dan putusan yang dibuatnya.
+
+          PARA (2)
+            Penetapan dan putusan sebagaimana dimaksud pada ayat (1) harus memuat pertimbangan hukum hakim yang didasarkan pada alasan dan dasar hukum yang tepat dan benar.
+
+        ART 60B -
+          PARA (1)
+            Setiap orang yang tersangkut perkara berhak memperoleh bantuan hukum.
+
+          PARA (2)
+            Negara menanggung biaya perkara bagi pencari keadilan yang tidak mampu.
+
+          PARA (3)
+            Pihak yang tidak mampu sebagaimana dimaksud pada ayat (2) harus melampirkan surat keterangan tidak mampu dari kelurahan tempat domisili yang bersangkutan.
+
+        ART 60C -
+          PARA (1)
+            Pada setiap pengadilan agama dibentuk pos bantuan hukum untuk pencari keadilan yang tidak mampu dalam memperoleh bantuan hukum.
+
+          PARA (2)
+            Bantuan hukum sebagaimana dimaksud pada ayat (1) diberikan secara cuma-cuma kepada semua tingkat peradilan sampai putusan terhadap perkara tersebut memperoleh kekuatan hukum tetap.
+
+          PARA (3)
+            Bantuan hukum dan pos bantuan hukum sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan peraturan perundang-undangan.
+
+    POINT 23.
+      Di antara Pasal 64 dan Pasal 65 disisipkan 1 (satu) pasal, yakni Pasal 64A yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 64A -
+          PARA (1)
+            Pengadilan wajib memberikan akses kepada masyarakat untuk memperoleh informasi yang berkaitan dengan putusan dan biaya perkara dalam proses persidangan.
+
+          PARA (2)
+            Pengadilan wajib menyampaikan salinan putusan kepada para pihak dalam jangka waktu paling lambat 14 (empat belas) hari kerja sejak putusan diucapkan.
+
+          PARA (3)
+            Apabila pengadilan tidak melaksanakan ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2), ketua pengadilan dikenai sanksi sebagaimana diatur dalam peraturan perundang-undangan.
+
+    POINT 24.
+      Di antara Pasal 91 dan Pasal 92 disisipkan 2 (dua) pasal yakni Pasal 91A dan 91B yang berbunyi sebagai berikut:
+
+      QUOTE
+        ART 91A -
+          PARA (1)
+            Dalam menjalankan tugas peradilan, peradilan agama dapat menarik biaya perkara.
+
+          PARA (2)
+            Penarikan biaya perkara sebagaimana dimaksud pada ayat (1) wajib disertai dengan tanda bukti pembayaran yang sah.
+
+          PARA (3)
+            Biaya perkara sebagaimana dimaksud pada ayat (1) meliputi biaya kepaniteraan dan biaya proses penyelesaian perkara.
+
+          PARA (4)
+            Biaya kepaniteraan sebagaimana dimaksud pada ayat (3) merupakan penerimaan negara bukan pajak, yang ditetapkan sesuai dengan peraturan perundang-undangan.
+
+          PARA (5)
+            Biaya proses penyelesaian perkara sebagaimana dimaksud pada ayat (3) dibebankan pada pihak atau para pihak yang berperkara yang ditetapkan oleh Mahkamah Agung.
+
+          PARA (6)
+            Pengelolaan dan pertanggungjawaban atas penarikan biaya perkara sebagaimana dimaksud pada ayat (1), diperiksa oleh Badan Pemeriksa Keuangan sesuai dengan peraturan perundang-undangan.
+
+        ART 91B -
+          PARA (1)
+            Setiap pejabat peradilan dilarang menarik biaya selain biaya perkara sebagaimana dimaksud dalam Pasal 91A ayat (3).
+
+          PARA (2)
+            Pelanggaran terhadap ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi pemberhentian tidak dengan hormat sebagaimana dimaksud dalam Pasal 19 dan Pasal 38B.
 
   ART II -
     Undang-Undang ini mulai berlaku pada tanggal diundangkan.

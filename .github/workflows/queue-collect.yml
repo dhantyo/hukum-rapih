@@ -17,7 +17,7 @@ permissions:
   contents: write # pushes the queue branch
 
 concurrency:
-  group: queue-collect # one writer of the queue branch at a time
+  group: queue-branch # one writer of the queue branch at a time (text-queue.yml too)
   cancel-in-progress: false
 
 jobs:

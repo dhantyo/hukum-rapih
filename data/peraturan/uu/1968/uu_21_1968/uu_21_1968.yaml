@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1968_1968-12-18.txt
   pasal_count: 28
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3209d3e641ea3f8ec5ee1b47f21d5b394f4e8674ce598ea397c6d87cbcfcc6fe
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 3209d3e641ea3f8ec5ee1b47f21d5b394f4e8674ce598ea397c6d87cbcfcc6fe

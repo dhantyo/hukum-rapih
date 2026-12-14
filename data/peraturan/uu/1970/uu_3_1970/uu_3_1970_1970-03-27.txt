@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 1970 TENTANG KETENTUAN-KETENTUAN POKOK DAERAH PERDAGANGAN BEBAS DAN PELABUHAN BEBAS
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa banyak kegiatan-kegiatan disektor perdagangan, perindustrian, pelayaran dan kegiatan-kegiatan lainnya dibidang ekonomi dilakukan diluar negeri khususnya di Daerah Perdagangan Bebas dan Pelabuhan Bebas, yang sebenarnya dapat dan lebih baik dilakukan didalam negeri, asal mendapat kesempatan yang luas;
 
@@ -30,9 +30,9 @@ PREAMBLE
     ITEM g.
       bahwa untuk mencapai tujuan tersebut, dipandang perlu untuk menetapkan ketentuan-ketentuan pokok tentang Daerah Perdagangan Bebas dan Pelabuhan Bebas dalam suatu Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 5 ayat (1), pasal 20 ayat (1), pasal 23 dan pasal 33;
 
@@ -45,11 +45,11 @@ PREAMBLE
     ITEM 4.
       Indische Tariefwet Stbl. 1873 No. 35, sebagaimana telah ditambah dan diubah terakhir dengan Stbl. 1949 No. 383 dan LN. No. 44 tahun 1952;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK DAERAH PERDAGANGAN BEBAS DAN PELABUHAN BEBAS.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK DAERAH PERDAGANGAN BEBAS DAN PELABUHAN BEBAS.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
@@ -624,4 +624,9 @@ ATTACHMENT Penjelasan
       Cukup jelas.
 
     ART 27 -
-      Cukup jelas. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+      Cukup jelas.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

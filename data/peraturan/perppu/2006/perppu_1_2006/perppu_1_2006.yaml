@@ -37,11 +37,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2006_2006-03-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6bc8bac2865db2482c77cbdf7be64b10b2ce9a994fe5d7e5e97627570b071432
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9849
 tanggal_pengundangan: '2006-03-07'

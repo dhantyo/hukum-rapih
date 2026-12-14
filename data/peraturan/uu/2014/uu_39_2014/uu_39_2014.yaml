@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28143/UU%20Nomor%2039%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_18_2004
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -92,3 +93,13 @@ typed_pdf:
   outcome: no_pdf
   note: its page on peraturan.go.id links no PDF
   parser_version: 20
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_18_2004
+  citation: Undang-Undang Nomor 18 Tahun 2004
+  at: Pasal 115
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

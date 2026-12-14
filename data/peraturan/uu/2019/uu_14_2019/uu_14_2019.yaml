@@ -82,3 +82,17 @@ bpk:
     skip: []
     reason: the law first, then its Penjelasan
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_11_2009
+  citation: ketentuan yang mengatur mengenai pekerja sosial profesional dalam Pasal
+    1 angka 4, Pasal 33 ayat (2), Pasal 52 ayat (3) sampai dengan ayat (6) Undang-Undang
+    Nomor 11 Tahun 2009
+  scope: pekerja sosial profesional dalam Pasal 1 angka 4, Pasal 33 ayat (2), Pasal
+    52 ayat (3) sampai dengan ayat (6)
+  at: Pasal 66
+  evidence:
+  - body
+  confidence: clean

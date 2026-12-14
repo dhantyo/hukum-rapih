@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 11 TAHUN 1970 TENTANG PERUBAHAN DAN TAMBAHAN UNDANG-UNDANG NO. 1 TAHUN 1967 TENTANG PENANAMAN MODAL ASING DENGAN RAHMAT TUHAN YANG MAHA ESA.
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa garis besar politik perpajakan Negara dalam menghadapi pembangunan meliputi: peningkatan tabungan Pemerintah melalui peningkaan penerimaan, merangsang tabungan masyarakat, mendorong invenstasi dan produksi serta membantu redistribusi penghasilan kearah yang lebih seimbang dan mudah didalam administrasinya,
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa berhubung dengan perubahan-perubahan yang dilakukan dalam Ordonansi Pajak Perseroan 1925, maka Undang-undang No.1 tahun 1967 tentang Penanaman Modal Asing perlu disesuaikan dengan perubahan-perubahan tersebut.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 5 ayat (1), pasal 20 ayat (1) dan pasal 23 ayat (2);
 
@@ -31,11 +31,11 @@ PREAMBLE
     ITEM 4.
       Ordonansi Pajak Perseroan 1925 sebagaimana telah diubah dan ditambah, terakhir dengan Undang-undang No. 8 tahun 1970 (Lembaran Negara tahun 1970 No. 43).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN DAN TAMBAHAN UNDANG-UNDANG NO.1 TAHUN 1967 TENTANG PENANAMAN MODAL ASING.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN DAN TAMBAHAN UNDANG-UNDANG NO.1 TAHUN 1967 TENTANG PENANAMAN MODAL ASING.
 
 BODY
   ART 1 -
@@ -173,4 +173,5 @@ ATTACHMENT Penjelasan
     ART 3 -
       Cukup jelas.
 
-      Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG

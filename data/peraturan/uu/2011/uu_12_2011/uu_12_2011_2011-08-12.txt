@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 12 TAHUN 2011 TENTANG PEMBENTUKAN PERATURAN PERUNDANG-UNDANGAN
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa untuk mewujudkan Indonesia sebagai negara hukum, negara berkewajiban melaksanakan pembangunan hukum nasional yang dilakukan secara terencana, terpadu, dan berkelanjutan dalam sistem hukum nasional yang menjamin pelindungan hak dan kewajiban segenap rakyat Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -21,15 +21,15 @@ PREAMBLE
     ITEM d.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Pembentukan Peraturan Perundang-undangan;
 
-  Mengingat: Pasal 20, Pasal 21, dan Pasal 22A Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+  P{name mengingat} Mengingat: Pasal 20, Pasal 21, dan Pasal 22A Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
-  Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan Persetujuan Bersama: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN PERATURAN PERUNDANG-UNDANGAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN PERATURAN PERUNDANG-UNDANGAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
@@ -2711,7 +2711,7 @@ ATTACHMENT Lampiran I
 
     DR. H. SUSILO BAMBANG YUDHOYONO
 
-ATTACHMENT Lampiran Ii
+ATTACHMENT Lampiran II
   PART - LAMPIRAN II
     UNDANG–UNDANG REPUBLIK INDONESIA
 
@@ -5947,7 +5947,7 @@ ATTACHMENT Lampiran Ii
 
     Contoh: LAMPIRAN I
 
-ATTACHMENT Lampiran Ii
+ATTACHMENT Lampiran II
   PART - LAMPIRAN II
     195. Judul lampiran ditulis seluruhnya dengan huruf kapital yang
 

@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 1972 TENTANG KETENTUAN-KETENTUAN POKOK TRANSMIGRASI
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dengan adanya pertambahan jumlah penduduk dan penyebaran penduduk yang tidak seimbang, baik dengan jumlah lapangan kerja yang tersedia maupun dengan potensi kekayaan alam Indonesia perlu diselenggarakan transmigrasi yang merupakan tanggung-jawab Nasional, sebagai salah satu jalan untuk suksesnya Pembangunan, Ketahanan dan Persatuan Nasional.
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa Undang-undang Nomor 29 Prp. Tahun 1960 tentang Pokok-pokok Penyelenggaraan Transmigrasi, Undang-undang Nomor 5 Prps. Tahun 1965 tentang Gerakan Nasional Transmigrasi tidak sesuai lagi dengan perkembangan Pembangunan Nasional serta Regional dan oleh karena itu perlu segera dicabut.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), Pasal 27 ayat (2), Pasal 30 ayat (1) dan Pasal 33 ayat (3) Undang-Undang Dasar 1945
 
@@ -37,11 +37,11 @@ PREAMBLE
     ITEM 6.
       Undang-undang Nomor 12 Tahun 1967 tentang Pokok-pokok Perkoperasian (Lembaran Negara Tahun 1967 Nomor 23; Tambahan Lembaran Negara Nomor 2832).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia
 
-  MEMUTUSKAN: Mencabut: 1. Undang-undang Nomor 29 Prp. Tahun 1960 tentang Pokok-pokok Penyelenggaraan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 86) jo. Undang-undang Nomor 1 Tahun 1961; 2. Undang-undang Nomor 5 Prps. Tahun 1965 Tentang Gerakan Nasional Transmigrasi (Lembaran Negara Republik Indonesia Tahun 1965 Nomor 33) jo. Undang-undang Nomor 5 Tahun 1969.
+  P{name keputusan} MEMUTUSKAN: Mencabut: 1. Undang-undang Nomor 29 Prp. Tahun 1960 tentang Pokok-pokok Penyelenggaraan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 86) jo. Undang-undang Nomor 1 Tahun 1961; 2. Undang-undang Nomor 5 Prps. Tahun 1965 Tentang Gerakan Nasional Transmigrasi (Lembaran Negara Republik Indonesia Tahun 1965 Nomor 33) jo. Undang-undang Nomor 5 Tahun 1969.
 
-  Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK TRANSMIGRASI.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK TRANSMIGRASI.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
@@ -494,4 +494,9 @@ ATTACHMENT Penjelasan
       Cukup jelas.
 
     ART 27 -
-      Pengertian sebutan Pokok di dalam Pasal ini bukan merupakan status. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1972 YANG TELAH DICETAK ULANG
+      Pengertian sebutan Pokok di dalam Pasal ini bukan merupakan status.
+
+ATTACHMENT Catatan
+  CATATAN
+
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1972 YANG TELAH DICETAK ULANG

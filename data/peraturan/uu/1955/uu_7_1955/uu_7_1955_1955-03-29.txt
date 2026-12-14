@@ -1,10 +1,12 @@
 PREFACE
-  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1955 TENTANG PENETAPAN UNDANG-UNDANG DARURAT NO. 33 TAHUN 1950 UNTUK MENCABUT KEMBALI UNDANG-UNDANG DARURAT REPUBLIK INDONESIA SERIKAT NO.6 TAHUN 1950 TENTANG PEMBENTUKAN JABATAN GUBERNUR MILITER IBU KOTA, SEBAGAI UNDANG-UNDANG *) Presiden Republik Indonesia,
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1955 TENTANG PENETAPAN UNDANG-UNDANG DARURAT NO. 33 TAHUN 1950 UNTUK MENCABUT KEMBALI UNDANG-UNDANG DARURAT REPUBLIK INDONESIA SERIKAT NO.6 TAHUN 1950 TENTANG PEMBENTUKAN JABATAN GUBERNUR MILITER IBU KOTA, SEBAGAI UNDANG-UNDANG *)
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM 1.
       bahwa Pemerintah Republik Indonesia Serikat dengan mempergunakan haknya yang termaktub dalam pasal 139 Konstitusi Republik Indonesia Serikat telah menetapkan Undang-undang Darurat Republik Indonesia Serikat No. 6 tahun 1950 (Lembaran Negara Republik Indonesia Serikat tahun 1950 No. 7) tentang pembentukan jabatan Gubernur Militer Ibu Kota;
 
@@ -14,30 +16,38 @@ PREAMBLE
     ITEM 3.
       bahwa peraturan-peraturan yang termaktub dalam undang-undang darurat tersebut perlu ditetapkan sebagai undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       pasal 127 dan 140 Konstitusi Republik Indonesia Serikat;
 
     ITEM b.
       pasal 89 dan 97 Undang-undang Dasar Sementara Republik Indonesia;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN UNDANG-UNDANG DARURAT No. 33 TAHUN 1950 UNTUK MENCABUT KEMBALI UNDANG-UNDANG DARURAT REPUBLIK INDONESIA SERIKAT No. 6 TAHUN 1950 TENTANG PEMBENTUKAN JABATAN GUBERNUR MILITER IBU KOTA, SEBAGAI UNDANG-UNDANG.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN UNDANG-UNDANG DARURAT No. 33 TAHUN 1950 UNTUK MENCABUT KEMBALI UNDANG-UNDANG DARURAT REPUBLIK INDONESIA SERIKAT No. 6 TAHUN 1950 TENTANG PEMBENTUKAN JABATAN GUBERNUR MILITER IBU KOTA, SEBAGAI UNDANG-UNDANG.
 
 BODY
   ART I -
-    Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 33 tahun 1950 untuk mencabut kembali Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, ditetapkan sebagai undang-undang, yang berbunyi sebagai berikut: Pasal 1 Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, seperti yang termuat dalam lampiran, dicabut kembali terhitung mulai tanggal 1 Nopember 1950. Pasal 2
+    Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 33 tahun 1950 untuk mencabut kembali Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, ditetapkan sebagai undang-undang, yang berbunyi sebagai berikut:
 
-    PARA (1)
-      Kekuasaan-kekuasaan dan kewajiban-kewajiban yang ada pada Gubernur Militer Ibu Kota diserahkan kepada instansi-instansi sipil, sekedar kekuasaan-kekuasaan dan kewajiban-kewajiban itu tidak bersifat militer seperti yang termaksud dalam ayat 2 pasal ini.
+    QUOTE
+      ART 1 -
+        Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, seperti yang termuat dalam lampiran, dicabut kembali terhitung mulai tanggal 1 Nopember 1950.
 
-    PARA (2)
-      Kekuasaan-kekuasan dan kewajiban-kewajiban yang bersifat militer diserahkan kepada instansi-instansi militer yang ditunjuk oleh Menteri Pertahanan untuk memegang "Kekuasaan Militer" (Militer Gezag) di daerah bekas Gewes Jakarta dan Daerah-daerah sekitarnya. Pasal 3 Peraturan-peraturan dan instruksi-instruksi yang telah dikeluarkan oleh Gubernur Militer Ibu Kota, lagi pula "Verordening Militer Gezag" yang diterbitkan oleh pemegang "Kekuasaan Militer" di daerah bekas Gewes Jakarta dan Daerah-daerah di sekitarnya selain Gubernur Ibu Kota, dan yang pada waktu dicabut kembali Undang-undang Darurat No. 6 tahun 1950 masih berlaku, tetap berlaku sampai dirubah, ditambah atau dicabut oleh instansi yang berhak, sebagaimana termaksud dalam ayat 2 pasal 2.
+      ART 2 -
+        PARA (1)
+          Kekuasaan-kekuasaan dan kewajiban-kewajiban yang ada pada Gubernur Militer Ibu Kota diserahkan kepada instansi-instansi sipil, sekedar kekuasaan-kekuasaan dan kewajiban-kewajiban itu tidak bersifat militer seperti yang termaksud dalam ayat 2 pasal ini.
+
+        PARA (2)
+          Kekuasaan-kekuasan dan kewajiban-kewajiban yang bersifat militer diserahkan kepada instansi-instansi militer yang ditunjuk oleh Menteri Pertahanan untuk memegang "Kekuasaan Militer" (Militer Gezag) di daerah bekas Gewes Jakarta dan Daerah-daerah sekitarnya.
+
+      ART 3 -
+        Peraturan-peraturan dan instruksi-instruksi yang telah dikeluarkan oleh Gubernur Militer Ibu Kota, lagi pula "Verordening Militer Gezag" yang diterbitkan oleh pemegang "Kekuasaan Militer" di daerah bekas Gewes Jakarta dan Daerah-daerah di sekitarnya selain Gubernur Ibu Kota, dan yang pada waktu dicabut kembali Undang-undang Darurat No. 6 tahun 1950 masih berlaku, tetap berlaku sampai dirubah, ditambah atau dicabut oleh instansi yang berhak, sebagaimana termaksud dalam ayat 2 pasal 2.
 
   ART II -
     Undang-undang ini mulai berlaku pada hari diundangkan.

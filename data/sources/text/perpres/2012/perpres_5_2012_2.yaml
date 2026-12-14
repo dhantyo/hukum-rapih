@@ -1,0 +1,36 @@
+id: perpres_5_2012_2
+jenis: perpres
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_5_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/68822/Peraturan%20Presiden%20No%205%20Tahun%202012%20-%20Lampiran%20Eng.pdf
+sha256: 976829d6ceab645b63acb7a921f3349430d207d5b6955e560edab1cfee9d1875
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-10'
+pages: 466
+quality:
+  words: 96186
+  known: 0.975
+  low_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+checked:
+  by: claude-code (reading agents)
+  'on': '2026-12-12'
+  same: []
+  read: [8, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+  unreadable: [1]
+  edge_rows:
+    8: [0]
+    22: [0]
+    23: [0]
+    24: [0]
+    25: [0]
+    26: [0]
+    27: [0]
+    28: [0]
+    29: [0]
+    30: [0]
+verdict: poor
+problems: ['page 1: a picture and no text']

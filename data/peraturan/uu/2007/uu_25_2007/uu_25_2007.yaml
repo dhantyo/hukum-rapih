@@ -16,7 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/29494/UU%20Nomor%2025%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_1_1967
+  - uu_6_1968
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -113,3 +115,22 @@ uji_materi:
     “di muka sekaligus”; 3. Pasal 22 Ayat (4) sepanjang menyangkut kata-kata “sekaligus
     di muka”; Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal bertentangan
     dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1967
+  citation: Undang-Undang Nomor 1 Tahun 1967
+  at: Pasal 38
+  evidence:
+  - body
+  - menimbang
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  target: uu_6_1968
+  citation: Undang-Undang Nomor 6 Tahun 1968
+  at: Pasal 38
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

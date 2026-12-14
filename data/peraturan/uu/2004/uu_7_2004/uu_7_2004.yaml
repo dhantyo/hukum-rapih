@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30178/UU%20Nomor%207%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_11_1974
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -67,3 +68,13 @@ uji_materi:
     Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang Nomor
     7 Tahun 2004 tentang Sumber Daya tidak memiliki kekuatan hukum mengikat; 3. Undang-Undang
     Nomor 11 Tahun 1974 tentang Pengairan berlaku kembali
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_11_1974
+  citation: Undang-undang Nomor 11 Tahun 1974
+  at: Pasal 99
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

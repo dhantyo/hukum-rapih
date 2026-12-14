@@ -17,8 +17,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33855/UU%20Nomor%2034%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_11_1990
+  revoked_by:
+  - uu_29_2007
   enacts: []
   enacted_by: []
 versions:
@@ -69,3 +71,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46741/uu-no-11-tahun-1990
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_11_1990
+  citation: Undang-undang Nomor 11 Tahun 1990
+  at: Pasal 37
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

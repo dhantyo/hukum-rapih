@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1952_1952-08-02.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 42d3a0ba041e35ca709ba947632f9efa33703de4c4c84e108b5c48aaebeddb5d
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9899
 pdf_sha256: 426d211d7c6b599c0e1ce99e1c47f8c0f3097fa5e012c789c5be8ae86cabcd43

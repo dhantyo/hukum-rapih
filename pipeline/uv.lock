@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12"
 
 [[package]]
@@ -640,12 +640,12 @@ dependencies = [
     { name = "pyyaml" },
     { name = "rapidiff" },
     { name = "regex" },
+    { name = "remotezip" },
 ]
 
 [package.optional-dependencies]
 bpk = [
     { name = "curl-cffi" },
-    { name = "remotezip" },
     { name = "scrapling", extra = ["fetchers"] },
 ]
 ocr = [
@@ -657,7 +657,6 @@ dev = [
     { name = "huggingface-hub" },
     { name = "lxml" },
     { name = "pytest" },
-    { name = "remotezip" },
     { name = "ruff" },
 ]
 
@@ -676,7 +675,7 @@ requires-dist = [
     { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "rapidiff", specifier = ">=0.3.0" },
     { name = "regex", specifier = ">=2026.11.24" },
-    { name = "remotezip", marker = "extra == 'bpk'", specifier = ">=0.12" },
+    { name = "remotezip", specifier = ">=0.12.6" },
     { name = "scrapling", extras = ["fetchers"], marker = "extra == 'bpk'", specifier = ">=0.5.1" },
 ]
 provides-extras = ["bpk", "ocr"]
@@ -686,7 +685,6 @@ dev = [
     { name = "huggingface-hub", specifier = ">=2.4.0" },
     { name = "lxml", specifier = ">=5" },
     { name = "pytest", specifier = ">=8" },
-    { name = "remotezip", specifier = ">=0.12.6" },
     { name = "ruff", specifier = ">=0.6" },
 ]
 

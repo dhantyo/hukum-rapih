@@ -21,7 +21,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_2_1988
   enacts: []
   enacted_by: []
 versions:
@@ -32,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1953_1953-05-20.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c3b9b332a9ea5f486b4a74bf92bff1842aa7a972281f804b22fcc1e08f7d4748
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9973
 tanggal_pengundangan: '1953-06-11'

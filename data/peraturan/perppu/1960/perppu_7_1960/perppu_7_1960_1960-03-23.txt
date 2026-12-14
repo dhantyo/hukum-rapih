@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 7 TAHUN 1960 TENTANG PENETAPAN BAGIAN-BAGIAN PERUSAHAAN NEGARA BERDASARKAN I.B.W., DARI ANGGARAN REPUBLIK INDONESIA UNTUK TAHUN 1960
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa berhubung dengan belum ditetapkannya Rancangan Anggaran Perusahaan-perusahaan I.B.W. tahun 1960 sebagai Undang-undang oleh Dewan Perwakilan Rakyat, Pemerintah untuk tahun 1960 sementara menjalankan anggaran tahun 1959;
 
@@ -19,18 +19,20 @@ PREAMBLE
     ITEM d.
       bahwa karena keadaan yang memaksa Anggaran Perusahaan tersebut perlu dengan segera diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       pasal 22 Undang-undang Dasar 1945;
 
     ITEM 2.
-      pasal 1 Undang-undang Perusahaan I.B.W. (Lembaran Negara tahun 1927 No. 419 jo Lembaran Negara tahun 1930 No. 226) jo Peraturan Peralihan, pasal II Undang-undang Dasar 1945; Mendengar: Menteri Pertama dan Menteri Keuangan;
+      pasal 1 Undang-undang Perusahaan I.B.W. (Lembaran Negara tahun 1927 No. 419 jo Lembaran Negara tahun 1930 No. 226) jo Peraturan Peralihan, pasal II Undang-undang Dasar 1945;
 
-  Memutuskan:
+  P{name mendengar} Mendengar: Menteri Pertama dan Menteri Keuangan;
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Penetapan Bagian-bagian Perusahaan Negara berdasarkan I.B.W. dari Anggaran Republik Indonesia untuk tahun 1960.
+  P{name keputusan} Memutuskan:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Penetapan Bagian-bagian Perusahaan Negara berdasarkan I.B.W. dari Anggaran Republik Indonesia untuk tahun 1960.
 
 BODY
   ART 1 -

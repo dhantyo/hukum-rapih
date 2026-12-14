@@ -17,17 +17,32 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_10_2009
   enacts: []
   enacted_by: []
 versions:
-- id: uu_9_1990_1990
+- id: uu_9_1990_1990-10-18
   kind: asli
   source: official
-  date: null
+  date: '1990-10-18'
   date_basis: tanggal_penetapan
-  text: uu_9_1990_1990.txt
-  pasal_count: 16
+  text: uu_9_1990_1990-10-18.txt
+  pasal_count: 40
+  parser_version: 22
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57ce08138563cfded6903c749ff6908ac90426aeaff0bacccb399e3c66f2e875
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 34
+  ocr_unknown: 90
+  checks:
+    version: 2
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9959
+    ocr_unknown_rate: 0.0189
 pdf_sha256: 610da871ab9c84e616c6b5651b601fd0e91e05f807cd542ace1d6025b140924b
 tanggal_pengundangan: '1990-10-18'
 tanggal_berlaku: '1990-10-18'
@@ -55,5 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38598/uu-no-10-tahun-2009
       note: null
 uji_materi: null
-reparse_error: 'v21: new text has 1 pasal, stored text 16'
-recheck: 'missed heading in penjelasan 4; watermark 6; closing: no date of signing'

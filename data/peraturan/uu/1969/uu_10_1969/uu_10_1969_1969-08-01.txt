@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 10 TAHUN 1969 TENTANG KONVENSI INTERNATIONAL TELECOMUNICATION UNION DI MONTREUX 1965
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Republik Indonesia sebagai anggota International Telecommunication Union, pada tanggal 12 Nopember 1965 telah menandatangani Konvensi International Telecommunication Union di Montreux, Swiss;
 
@@ -18,20 +18,20 @@ PREAMBLE
     ITEM c.
       bahwa dengan berlakunya Konvensi International Telecommunication Union pada tanggal 1 Januari 1967, maka Konvensi yang lama yang ditetapkan di Geneva pada tanggal 21 Desember 1959 dan diratipisir oleh Republik Indonesia dengan Undang-undang No. 6 tahun 1961 (Lembaran-Negara tahun 1961 No. 21), perlu mencabut Undang-undang No. 6 tahun 1961 tersebut.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Undang-undang Dasar 1945 pasal 5 ayat (1), pasal 11 dan pasal 20;
 
     ITEM 2.
       Konvensi International Telecommunication Union 1965 pasal 18 dan 19.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong.
 
-  MEMUTUSKAN: Mencabut: Undang-undang No. 6 tahun 1961 tentang Perjanjian Internasional mengenai Pengiriman Berita Jarak Jauh (Lembaran-Negara tahun 1961 No. 21).
+  P{name keputusan} MEMUTUSKAN: Mencabut: Undang-undang No. 6 tahun 1961 tentang Perjanjian Internasional mengenai Pengiriman Berita Jarak Jauh (Lembaran-Negara tahun 1961 No. 21).
 
-  Menetapkan: Undang-undang tentang Konvensi International Telecommunication Union di Montreux 1965.
+  P{name keputusan} Menetapkan: Undang-undang tentang Konvensi International Telecommunication Union di Montreux 1965.
 
 BODY
   ART 1 -
@@ -370,4 +370,5 @@ ATTACHMENT Penjelasan
 
     Opinion 2: Memuat hal-hal mengenai study dari pada telekomunikasi ruang angkasa.
 
-    Di bawah ini terdapat lampiran dalam format gambar.
+ATTACHMENT Catatan
+  Di bawah ini terdapat lampiran dalam format gambar.

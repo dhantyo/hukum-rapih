@@ -1,10 +1,12 @@
 PREFACE
-  PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 10 TAHUN 1962 TENTANG PENCABUTAN UNDANG-UNDANG KRISIS IMPOR 1933 Presiden Republik Indonesia,
+  PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 10 TAHUN 1962 TENTANG PENCABUTAN UNDANG-UNDANG KRISIS IMPOR 1933
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM 1.
       bahwa dalam rangka pelaksanaan Ekonomi Terpimpin dan Komando Tertinggi Operasi Ekonomi, perlu segera diambil tindakan-tindakan penertiban mengenai peraturan-peraturan yang tidak sesuai lagi dengan keadaan dewasa ini;
 
@@ -14,9 +16,9 @@ PREAMBLE
     ITEM 3.
       bahwa karena keadaan memaksa, hal tersebut diatur dengan Peraturan Pemerintah Pengganti Undang-undang.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 22 dan pasal 33 Undang-undang Dasar;
 
@@ -29,9 +31,9 @@ PREAMBLE
     ITEM 4.
       Undang-undang Krisis Import 1933.
 
-  Memutuskan:
+  P{name keputusan} Memutuskan:
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pencabutan Undang-undang Krisis Impor 1933. Pasal 1. …
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pencabutan Undang-undang Krisis Impor 1933. Pasal 1. …
 
 BODY
   ART 1 -

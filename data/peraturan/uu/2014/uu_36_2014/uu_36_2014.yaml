@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_17_2023
   enacts: []
   enacted_by: []
 versions:
@@ -75,3 +76,29 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu36-2014bt.pdf
   - https://peraturan.go.id/files/uu36-2014pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Pada saat Undang-Undang ini mulai berlaku, Peraturan Pemerintah Nomor
+    32 Tahun 1996
+  at: Pasal 92
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_29_2004
+  citation: Pasal 4 ayat (2), Pasal 17, Pasal 20 ayat (4), dan Pasal 21 Undang-Undang
+    Nomor 29 Tahun 2004
+  pasal:
+  - '4'
+  - '17'
+  - '20'
+  - '21'
+  at: Pasal 94
+  evidence:
+  - body
+  confidence: clean

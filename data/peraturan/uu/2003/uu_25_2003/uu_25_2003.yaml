@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_25_2003_2003-10-13.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7048c0644b96cb6cbda8030e93791eb12feb3a62ac0b69f7d292a014cbcfd25a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.999
 pdf_sha256: 7048c0644b96cb6cbda8030e93791eb12feb3a62ac0b69f7d292a014cbcfd25a

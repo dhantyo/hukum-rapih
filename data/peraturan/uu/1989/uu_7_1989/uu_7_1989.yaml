@@ -74,3 +74,33 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/76867/pp-no-45-tahun-1957
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Peraturan
+  at: Pasal 107
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Peraturan Pemerintah Nomor 45 Tahun 1957
+  at: Pasal 107
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_1_1974
+  citation: Ketentuan sebagaimana yang dimaksud dalam Pasal 63 ayat (2) Undang-undang
+    Nomor 1 Tahun 1974
+  scope: sebagaimana yang dimaksud dalam Pasal 63 ayat (2)
+  at: Pasal 107
+  evidence:
+  - body
+  confidence: clean

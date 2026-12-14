@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1969_1969-07-05.txt
   pasal_count: 4
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3ab1fe2d7535b74416ae53325340edd156eeaf87673bd71fb8b07fae0c0a0daf
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9956
 pdf_sha256: 3ab1fe2d7535b74416ae53325340edd156eeaf87673bd71fb8b07fae0c0a0daf

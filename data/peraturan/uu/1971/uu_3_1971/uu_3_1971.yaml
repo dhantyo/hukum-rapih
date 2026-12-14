@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/36545/UU%20Nomor%203%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - perppu_24_1960
+  revoked_by:
+  - uu_31_1999
   enacts: []
   enacted_by: []
 versions:
@@ -28,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1971_1971-03-29.txt
   pasal_count: 37
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9506827bfa2ebb60d44ad61093c063d74998d67013e5b22a5c2325ae1b15381b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: 9506827bfa2ebb60d44ad61093c063d74998d67013e5b22a5c2325ae1b15381b
@@ -68,3 +70,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53496/perpu-no-24-tahun-1960
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_24_1960
+  citation: Undang-undang No. 24 Prp. tahun 1960
+  at: Memutuskan
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

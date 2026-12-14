@@ -18,8 +18,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33769/UU%20Nomor%204%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_16_1969
+  revoked_by:
+  - uu_22_2003
   enacts: []
   enacted_by: []
 versions:
@@ -95,3 +97,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49123/uu-no-16-tahun-1969
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_16_1969
+  citation: Undang-undang Nomor 16 Tahun 1969
+  at: Pasal 47
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_14_2025
-  revokes: []
+  revokes:
+  - uu_13_2008
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -867,3 +868,13 @@ typed_pdf:
   files:
   - https://peraturan.go.id/files/uu8-2019bt.pdf
   - https://peraturan.go.id/files/uu8-2019pjl.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_13_2008
+  citation: Undang-Undang Nomor 13 Tahun 2008
+  at: Pasal 130
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

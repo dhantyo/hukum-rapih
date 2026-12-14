@@ -225,3 +225,15 @@ history:
     instruction: 18
     point: uu_14_1985_2009-01-12
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_13_1965
+  citation: Undang-undang Nomor 13 Tahun 1965
+  scope: ketentuan tentang Mahkamah Agung
+  at: Pasal 81
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

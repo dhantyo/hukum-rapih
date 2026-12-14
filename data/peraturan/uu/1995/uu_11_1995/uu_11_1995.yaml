@@ -111,3 +111,59 @@ typed_pdf:
   outcome: replaced
   note: 'https://peraturan.go.id/files/uu11-1995.pdf: 72 pasal'
   parser_version: 20
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Cukai Minyak Tanah (Ordonnantie Van 27 Desember 1886 Stbl. 1886
+    No. 249 dan Ordonnantie Van 11 Mai 1908 Stbl. 1908 No. 361), sebagaimana telah
+    beberapa kali diubah dan ditambah, terakhir den
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Cukai Alkohol Sulingan (Ordonnantie Van 27 Februari 1898 Stbl.
+    1898 No. 90 en 92 dan Ordonnantie Van 10 Juli 1923 Stbl. 1923 No. 344), sebagaimana
+    telah beberapa kali diubah dan ditambah, te
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Cukai Bir (Bieraccijns Ordonnantie Stbl. 1931 No. 488 en 489),
+    sebagaimana telah beberapa kali diubah dan ditambah, terakhir dengan Peraturan
+    Pemerintah Pengganti Undang-undang Nomor 2 Prp T
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: Ordonansi Cukai Tembakau (Tabacsaccijn Ordonnantie Stbl. 1932 No. 517)
+    sebagaimana telah beberapa kali diubah dan ditambah, terakhir dengan Peraturan
+    Pemerintah Pengganti Undang-undang Nomor 2 Prp Tah
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 'Ordonansi Cukai Gula (Suikeraccijns Ordonnantie Stbl. 1933 No. 351) sebagaimana
+    telah beberapa kali diubah dan ditambah, terakhir dengan Peraturan Pemerintah
+    Pengganti Undang-undang Nomor 2 Prp Tahun '
+  at: Pasal 71
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu

@@ -38,11 +38,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2009_2009-07-17.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 02d2cac5cf66d19b241e8b2f27d9aa67388290b38483e8397e48eade78bad752
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9758
 tanggal_pengundangan: '2009-07-17'

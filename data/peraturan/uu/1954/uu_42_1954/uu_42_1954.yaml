@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_42_1954_1954-11-29.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 9ca160b6b157a19267fb8d4484fe6d602c3bc4025de322352560893fd96a0cf3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 9ca160b6b157a19267fb8d4484fe6d602c3bc4025de322352560893fd96a0cf3

@@ -20,7 +20,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_20_2009
   enacts:
   - perppu_2_1971
   enacted_by: []
@@ -32,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1971_1971-12-11.txt
   pasal_count: 17
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 044e135f1713484c0f1fd55b3a2006c093ac796e2903741b8325d591ecb01cc3
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: body 1

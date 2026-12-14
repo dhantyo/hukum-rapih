@@ -18,7 +18,8 @@ relationships:
   amended_by:
   - perppu_2_2017
   - uu_16_2017
-  revokes: []
+  revokes:
+  - uu_8_1985
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -269,3 +270,13 @@ history:
     instruction: 28
     point: uu_17_2013_2017-07-10
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_8_1985
+  citation: Undang-Undang Nomor 8 Tahun 1985
+  at: Pasal 85
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

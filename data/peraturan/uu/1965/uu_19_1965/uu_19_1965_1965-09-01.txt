@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 19 TAHUN 1965 TENTANG DESAPRAJA SEBAGAI BENTUK PERALIHAN UNTUK MEMPERCEPAT TERWUJUDNYA DAERAH TINGKAT III DI SELURUH WILAYAH REPUBLIK INDONESIA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa berhubung dengan perkembangan ketata-negaraan menurut Undang-undang Dasar 1945 yang berlaku kembali sejak Dekrit Presiden Republik Indonesia tanggal 5 Juli 1959, maka segala peraturan-perundangan tata-perdesaan umumnya, yang masih mengandung unsur-unsur dan sifat-sifat kolonial-feodal harus diganti dengan satu Undang-undang Nasional kedesaan yang berlaku untuk seluruh wilayah Republik Indonesia;
 
@@ -14,11 +14,20 @@ PREAMBLE
       bahwa Undang-undang Nasional termaksud harus menjamin tataperdesaan yang lebih dinamis dan penuh daya-guna dalam rangka menyelesaikan Revolusi Nasional yang Demokratis dan Pembangunan Nasional Semesta, sesuai dengan isi dan jiwa Manifesto Politik sebagai Garis-garis Besar Haluan Negara dan pedoman-pedoman pelaksanaannya yang telah diperkuat dengan Ketetapan Majelis Permusyawaratan Rakyat Sementara No. I/MPRS/1960 dan No. II/MPRS/1960 tentang Garis-garis Besar Pola Pembangunan Nasional Semesta Berencana Tahapan Pertama 1961-1969;
 
     ITEM c.
-      bahwa berpedoman pada pidato Presiden Republik Indonesia tanggal 17 Agustus 1964 (TAVIP) dan Undang-undang tentang Pokok-pokok Pemerintahan Daerah, maka Undang-undang Nasional termaksud dalam sub b haruslah menjamin bahwa semua kesatuan masyarakat hukum yang ada sekarang dapat selekas mungkin dijadikan atau ditingkatkan menjadi Daerah tingkat III, dengan atau tanpa melalui bentuk peralihan Desapraja. Memperhatikan: a. Usul Panitia Negara yang dibentuk dengan Keputusan Presiden Republik Indonesia No. 514 tahun 1961 dan No. 547 tahun 1961; b. Amanat Politik Presiden/Pemimpin Besar Revolusi Mandataris M.P.R.S. dimuka Sidang Umum ke III Majelis Permusyawarat-an Rakyat Sementara tanggal 11 April 1965.
+      bahwa berpedoman pada pidato Presiden Republik Indonesia tanggal 17 Agustus 1964 (TAVIP) dan Undang-undang tentang Pokok-pokok Pemerintahan Daerah, maka Undang-undang Nasional termaksud dalam sub b haruslah menjamin bahwa semua kesatuan masyarakat hukum yang ada sekarang dapat selekas mungkin dijadikan atau ditingkatkan menjadi Daerah tingkat III, dengan atau tanpa melalui bentuk peralihan Desapraja.
 
-  Mengingat:
+  BLOCKLIST{name memperhatikan}
+    Memperhatikan:
 
-  BLOCKLIST
+    ITEM a.
+      Usul Panitia Negara yang dibentuk dengan Keputusan Presiden Republik Indonesia No. 514 tahun 1961 dan No. 547 tahun 1961;
+
+    ITEM b.
+      Amanat Politik Presiden/Pemimpin Besar Revolusi Mandataris M.P.R.S. dimuka Sidang Umum ke III Majelis Permusyawarat-an Rakyat Sementara tanggal 11 April 1965.
+
+  BLOCKLIST{name mengingat}
+    Mengingat:
+
     ITEM 1.
       Pasal 1 ayat (1), pasal 5 ayat (1), pasal 18 dan pasal 20 ayat (1) Undang-undang Dasar;
 
@@ -29,13 +38,15 @@ PREAMBLE
       Undang-undang No. 18 tahun 1965 tentang Pokok-pokok Pemerintahan Daerah (Lembaran-Negara tahun 1965 No. 83);
 
     ITEM 4.
-      Undang-undang No. 5 tahun 1960 tentang Peraturan Dasar Pokok-pokok Agraria (Lembaran-Negara tahun 1960 No. 104) Ketetapan Ketiga. Mendengar: Presidium Kabinet Republik Indonesia.
+      Undang-undang No. 5 tahun 1960 tentang Peraturan Dasar Pokok-pokok Agraria (Lembaran-Negara tahun 1960 No. 104) Ketetapan Ketiga.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name mendengar} Mendengar: Presidium Kabinet Republik Indonesia.
 
-  Memutuskan: KESATU: Mencabut:
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  BLOCKLIST
+  P{name keputusan} Memutuskan: KESATU: Mencabut:
+
+  BLOCKLIST{name keputusan}
     ITEM 1.
       Inlandsche Gemeente Ordonnantie Java en Madoera (Stbld. 1906 No. 83) dengan segala perubahan dan tambahannya;
 
@@ -60,7 +71,7 @@ PREAMBLE
     ITEM 8.
       Semua peraturan-perundangan dan peraturan-peraturan lainnya tentang kedesaan, baik dari Pemerintah Pusat, maupun dari sesuatu Pemerintah Daerah yang bertentangan dengan Undang-undang ini. KEDUA:
 
-  Menetapkan: Undang-undang tentang Desapraja sebagai bentuk peralihan untuk mempercepat terwujudnya daerah tingkat III di seluruh wilayah Republik Indonesia.
+  P{name keputusan} Menetapkan: Undang-undang tentang Desapraja sebagai bentuk peralihan untuk mempercepat terwujudnya daerah tingkat III di seluruh wilayah Republik Indonesia.
 
 BODY
   CHAPTER I - KETENTUAN UMUM.

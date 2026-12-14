@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_3_2025
-  revokes: []
+  revokes:
+  - uu_2_1988
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -133,3 +134,13 @@ history:
     instruction: 7
     point: uu_34_2004_2025-03-26
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_2_1988
+  citation: Undang-Undang Nomor 2 Tahun 1988
+  at: Pasal 77
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

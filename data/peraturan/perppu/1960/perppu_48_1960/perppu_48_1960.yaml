@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_48_1960_1960-12-14.txt
   pasal_count: 21
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4312b830d810f6910a36fcce56b9908a992004b4cd1cb13657c6fcd15dc9ab02
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.999
 tanggal_pengundangan: '1960-12-14'

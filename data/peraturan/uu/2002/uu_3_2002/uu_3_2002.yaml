@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/32692/UU%20Nomor%203%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_20_1982
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -68,3 +69,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47031/uu-no-20-tahun-1982
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_20_1982
+  citation: Undang-Undang Nomor 20 Tahun 1982
+  at: Pasal 28
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

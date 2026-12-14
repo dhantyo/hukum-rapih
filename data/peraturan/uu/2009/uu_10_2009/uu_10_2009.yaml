@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_18_2025
-  revokes: []
+  revokes:
+  - uu_9_1990
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -704,3 +705,13 @@ history:
     instruction: 58
     point: uu_10_2009_2025-10-29
     wording: read
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_9_1990
+  citation: Undang-Undang Nomor 9 Tahun 1990
+  at: Pasal 68
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

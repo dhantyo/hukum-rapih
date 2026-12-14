@@ -8,7 +8,7 @@ How a page is added, reads its data and links to others. Source paths (`routes/`
 
 ## A law's address
 
-A law has one address (decision 0031). `routes/law.tsx` (`/uu/:nomor/:tahun`) and `routes/law-version.tsx` (`/uu/:nomor/:tahun/:versi`, `versi` matching `lawVersion`) both render `LawAddress`: the base law of a collection with a merged text shows that merged text (`mergedSlug` in `lib/law-page.ts`), `asli/` its own text and a date a dated merged version; any other law shows its own text and has no version segment. `preloadLawAddress` reads the law first and then preloads the text it will show. A `/koleksi/...` link in a record is turned into the law's address where it is rendered, with `lawAddress` from `lib/paths.ts`; there are no `/koleksi/` pages and no redirects.
+A law has one address (decision 0038). `routes/law.tsx` (`/uu/:nomor/:tahun`) and `routes/law-version.tsx` (`/uu/:nomor/:tahun/:versi`, `versi` matching `lawVersion`) both render `LawAddress`: the base law of a collection with a merged text shows that merged text (`mergedSlug` in `lib/law-page.ts`), `asli/` its own text and a date a dated merged version; any other law shows its own text and has no version segment. `preloadLawAddress` reads the law first and then preloads the text it will show. A `/koleksi/...` link in a record is turned into the law's address where it is rendered, with `lawAddress` from `lib/paths.ts`; there are no `/koleksi/` pages and no redirects.
 
 ## Search params
 

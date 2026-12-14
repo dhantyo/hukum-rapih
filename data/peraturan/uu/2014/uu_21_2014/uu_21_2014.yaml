@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/28012/UU%20Nomor%2021%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_27_2003
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -79,3 +80,13 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44080/uu-no-27-tahun-2003
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_27_2003
+  citation: Undang-Undang Nomor 27 Tahun 2003
+  at: Pasal 87
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

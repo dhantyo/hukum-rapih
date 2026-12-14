@@ -188,7 +188,7 @@ def sample(tmp_path_factory):
     stage, search = root / "stage", SearchRecords()
     export_laws(Laws(root / "data"), stage, search)
     laws = {}
-    for path in (stage / "laws").rglob("index.json"):
+    for path in (stage / "laws" / "uu").glob("*/*/index.json"):
         law = json.loads(path.read_text(encoding="utf-8"))
         laws[law["path"]] = law
     return laws, list(search)

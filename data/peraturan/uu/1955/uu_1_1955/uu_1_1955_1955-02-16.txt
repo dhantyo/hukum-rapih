@@ -1,27 +1,51 @@
 PREFACE
-  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1955 TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NOMOR 2 TAHUN 1954 (LEMBARAN-NEGARA NOMOR 5 TAHUN 1954) TENTANG MENCABUT SIFAT SEBAGAI ALAT PEMBAYAR YANG SYAH DARI UANG KERTAS PEMERINTAH YANG DIKELUARKAN SEBELUM PENYERAHAN KEDAULATAN" SEBAGAI UNDANG-UNDANG *) Presiden Republik Indonesia,
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 1 TAHUN 1955 TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NOMOR 2 TAHUN 1954 (LEMBARAN-NEGARA NOMOR 5 TAHUN 1954) TENTANG MENCABUT SIFAT SEBAGAI ALAT PEMBAYAR YANG SYAH DARI UANG KERTAS PEMERINTAH YANG DIKELUARKAN SEBELUM PENYERAHAN KEDAULATAN" SEBAGAI UNDANG-UNDANG *)
 
 PREAMBLE
-  Menimbang:
+  P{name jabatan} Presiden Republik Indonesia,
 
-  BLOCKLIST
+  BLOCKLIST{name menimbang}
+    Menimbang:
+
     ITEM a.
       bahwa Pemerintah dengan menggunakan haknya termaktub dalam pasal 96 ayat 1 Undang-undang Dasar Sementara Republik Indonesia telah menetapkan "Undang-undang Darurat No. 2 tahun 1954 tentang mencabut sifat sebagai alat pembayar yang syah dari uang kertas Pemerintah yang dikeluarkan sebelum penyerahan kedaulatan";
 
     ITEM b.
       bahwa peraturan-peraturan yang termaktub dalam undang-undang darurat tersebut perlu ditetapkan sebagai undang-undang;
 
-  Mengingat: pasal 97 ayat 1 jo pasal 89 dan pasal 109 Undang-undang Dasar Sementara Republik Indonesia;
+  P{name mengingat} Mengingat: pasal 97 ayat 1 jo pasal 89 dan pasal 109 Undang-undang Dasar Sementara Republik Indonesia;
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT No. 2 TAHUN 1954 TENTANG MENCABUT SIFAT SEBAGAI ALAT PEMBAYAR YANG SYAH DARI UANG KERTAS PEMERINTAH YANG DIKELUARKAN SEBELUM PENYERAHAN KEDAULATAN" SEBAGAI UNDANG-UNDANG.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT No. 2 TAHUN 1954 TENTANG MENCABUT SIFAT SEBAGAI ALAT PEMBAYAR YANG SYAH DARI UANG KERTAS PEMERINTAH YANG DIKELUARKAN SEBELUM PENYERAHAN KEDAULATAN" SEBAGAI UNDANG-UNDANG.
 
 BODY
   ART I -
-    Peraturan-peraturan yang termaktub dalam "Undang-undang Darurat No. 2 tahun 1954 tentang mencabut sifat sebagai alat pembayar yang syah dari uang kertas Pemerintah yang dikeluarkan sebelum penyerahan kedaulatan" ditetapkan sebagai undang-undang yang berbunyi sebagai berikut: Pasal 1 Uang-uang kertas Pemerintah dari Rp. 0.50,-, Rp. 1,- dan Rp. 2.50,- yang dikeluarkan sebelum penyerahan kedaulatan, yang ditarik kembali dari peredaran mulai dari tanggal 1 Januari 1954 dicabut sifatnya sebagai alat pembayar yang syah. Pasal 2 Mulai dari tanggal 1 Januari 1954 tidak seorangpun diwajibkan memberi atau menerima uang-uang kertas Pemerintah termaksud dalam pasal 1 sebagai pembayaran. Pasal 3 Uang-uang kertas Pemerintah termaksud dalam pasal 1 dapat ditukarkan seharga nominalnya dengan alat pembayar yang syah sampai dengan tanggal 30 Juni 1954 pada Kas-kas Negara atau Kantor-kantor pos yang diserahi pekerjaan-pekerjaan Kas Negeri, ataupun lain-lain Badan Pemerintah yang ditunjuk oleh Menteri keuangan. Pasal 4 Sesudah tanggal 30 Juni 1954 segala hak-tagihan dari pemilik uang-uang kertas Pemerintah atau bagian dari uang-uang kertas Pemerintah termaksud dalam pasal 1 menjadi hilang dan tidak akan diberi penggantian lagi berupa apapun juga. Pasal 5 Uang-uang kertas Pemerintah dari Rp. 0,25,- dan Rp. 0,10,- hilang sifatnya sebagai alat pembayar yang syah mulai pada hari uang-uang kertas itu ditarik kembali dari peredaran oleh Menteri Keuangan, segala sesuatu dengan akibat seperti tersebut dalam pasal 2 mulai hari yang akan ditetapkan. Pasal 6 Uang-uang kertas Pemerintah termaksud dalam pasal 5 mulai dari hari yang akan ditetapkan itu masih boleh ditukarkan selama 6 bulan sesuai dengan pasal 3, dan sesudah jangka waktu itu akibat yang dimaksudkan dalam pasal 4 akan dijalankan dengan tidak mengindahkan apakah uang-uang kertas itu dikeluarkan sebelum atau sesudah penyerahan kedaulatan. Pasal 7 Peraturan-peraturan yang dianggap perlu berhubung dengan penukaran termaksud dalam pasal 3 dan pasal 6, akan ditetapkan oleh Menteri Keuangan.
+    Peraturan-peraturan yang termaktub dalam "Undang-undang Darurat No. 2 tahun 1954 tentang mencabut sifat sebagai alat pembayar yang syah dari uang kertas Pemerintah yang dikeluarkan sebelum penyerahan kedaulatan" ditetapkan sebagai undang-undang yang berbunyi sebagai berikut:
+
+    QUOTE
+      ART 1 -
+        Uang-uang kertas Pemerintah dari Rp. 0.50,-, Rp. 1,- dan Rp. 2.50,- yang dikeluarkan sebelum penyerahan kedaulatan, yang ditarik kembali dari peredaran mulai dari tanggal 1 Januari 1954 dicabut sifatnya sebagai alat pembayar yang syah.
+
+      ART 2 -
+        Mulai dari tanggal 1 Januari 1954 tidak seorangpun diwajibkan memberi atau menerima uang-uang kertas Pemerintah termaksud dalam pasal 1 sebagai pembayaran.
+
+      ART 3 -
+        Uang-uang kertas Pemerintah termaksud dalam pasal 1 dapat ditukarkan seharga nominalnya dengan alat pembayar yang syah sampai dengan tanggal 30 Juni 1954 pada Kas-kas Negara atau Kantor-kantor pos yang diserahi pekerjaan-pekerjaan Kas Negeri, ataupun lain-lain Badan Pemerintah yang ditunjuk oleh Menteri keuangan.
+
+      ART 4 -
+        Sesudah tanggal 30 Juni 1954 segala hak-tagihan dari pemilik uang-uang kertas Pemerintah atau bagian dari uang-uang kertas Pemerintah termaksud dalam pasal 1 menjadi hilang dan tidak akan diberi penggantian lagi berupa apapun juga.
+
+      ART 5 -
+        Uang-uang kertas Pemerintah dari Rp. 0,25,- dan Rp. 0,10,- hilang sifatnya sebagai alat pembayar yang syah mulai pada hari uang-uang kertas itu ditarik kembali dari peredaran oleh Menteri Keuangan, segala sesuatu dengan akibat seperti tersebut dalam pasal 2 mulai hari yang akan ditetapkan.
+
+      ART 6 -
+        Uang-uang kertas Pemerintah termaksud dalam pasal 5 mulai dari hari yang akan ditetapkan itu masih boleh ditukarkan selama 6 bulan sesuai dengan pasal 3, dan sesudah jangka waktu itu akibat yang dimaksudkan dalam pasal 4 akan dijalankan dengan tidak mengindahkan apakah uang-uang kertas itu dikeluarkan sebelum atau sesudah penyerahan kedaulatan.
+
+      ART 7 -
+        Peraturan-peraturan yang dianggap perlu berhubung dengan penukaran termaksud dalam pasal 3 dan pasal 6, akan ditetapkan oleh Menteri Keuangan.
 
   ART II -
     Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia.
@@ -75,4 +99,7 @@ ATTACHMENT Penjelasan
 
     Untuk uang-uang kertas pemerintah dari Rp. 0,15 dan Rp. 0,10 yang sebagian dikeluarkan sebelum dan sebagian lagi sesudah penyerahan kedaulatan, penukaran seluruhnya dengan mata uang dari 25 dan 10 sen sekarang belum cukup terjamin. Oleh sebab itu dalam undang-undang untuk uang-uang kertas Pemerintah ini ada ditentukan peraturan yang sama tentang pernyataan tidak sah, akan tetapi akibat-akibatnya baru mulai berlaku setelah pada waktunya Menteri Keuangan menarik kembali dari peredaran uang-uang kertas Pemerintah termaksud ini.
 
-    CATATAN *) Disetujui D.P.R. dalam rapat pleno terbuka ke-2 pada hari Rabu tanggal 19 Januari 1955, P.106/1954
+ATTACHMENT Catatan
+  CATATAN
+
+  \*) Disetujui D.P.R. dalam rapat pleno terbuka ke-2 pada hari Rabu tanggal 19 Januari 1955, P.106/1954

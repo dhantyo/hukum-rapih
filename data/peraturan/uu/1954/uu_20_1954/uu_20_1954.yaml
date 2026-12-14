@@ -36,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_1954_1954-04-15.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2c3dc8456ed1268ff86534e3e31b6cb9cb50948843653dec360c4cf414676cf8
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 2c3dc8456ed1268ff86534e3e31b6cb9cb50948843653dec360c4cf414676cf8

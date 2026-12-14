@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1951_1951-01-31.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1ed754e994beeb02e14d7e526fdf2754bd373ed74d94d22b42de4c3b20dc3574
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9896
 pdf_sha256: a5ebb4ee66782a1a4c2a5b7d838193af209d548c1d708dabb6ddedf51ba78645

@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/44082/UU%20Nomor%201%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_15_1992
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -80,5 +81,15 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46609/uu-no-15-tahun-1992
       note: null
 uji_materi: null
-reparse_error: 'v21: new text has 465 pasal, stored text 466'
+reparse_error: 'v28: new text has 465 pasal, stored text 466'
 recheck: 'page-turn 13; watermark 155; closing: no date of signing'
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_15_1992
+  citation: Undang-Undang Nomor 15 Tahun 1992
+  at: Pasal 465
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

@@ -57,6 +57,7 @@ const MergedText = (props: {
   version: string;
   title: string;
   search: () => CompareSearch;
+  lampiran?: { law: string; names: readonly string[] };
 }) => {
   const page = useCollection(
     () => props.slug,
@@ -73,6 +74,7 @@ const MergedText = (props: {
             collection={record}
             version={record.merged}
             comparison={page.comparison() ?? null}
+            lampiran={props.lampiran}
           />
         </>
       )}
@@ -80,7 +82,7 @@ const MergedText = (props: {
   );
 };
 
-/** A law's one address (decision 0031): the merged text when the law has one, else its own text; `asli/` and a date pick another version. */
+/** A law's one address (decision 0038): the merged text when the law has one, else its own text; `asli/` and a date pick another version. */
 export const LawAddress = (props: {
   path: string;
   version: string;
@@ -106,6 +108,10 @@ export const LawAddress = (props: {
                   version={props.version}
                   title={versionTitle(law, props.version)}
                   search={props.search}
+                  lampiran={{
+                    law: law.path,
+                    names: law.lampiran ?? [],
+                  }}
                 />
               )
             }

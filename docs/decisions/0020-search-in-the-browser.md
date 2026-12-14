@@ -2,6 +2,8 @@
 
 Date: 2026-11-26 · Decided by: the operator; change by Claude
 
+The no-JavaScript part (`/cari/hasil/`) is superseded by [0042](0042-javascript-is-required.md).
+
 ## What
 
 `/cari/` is a prerendered page like every other (decision 0019). With JavaScript it searches in
@@ -25,11 +27,12 @@ the browser as you type and the Worker sees no search request.
   folder copy puts them in `dist/client` and serves them in dev, and `pnpm run start` serves
   `dist/client`, so no plugin or middleware is involved. The committed `public/_headers` makes both
   immutable. Cloudflare serves them without the Worker. The R2 release no longer needs
-  `pagefind/` (nothing reads it from the bucket), so `upload-release.sh` leaves it out.
+  `pagefind/` (nothing reads it from the bucket), so `upload-release.sh` leaves it out; the
+  catalog stays in R2 for the Worker's collection data.
 - **Prefetch.** Focus on a search field (header, home, `/cari/`) and a hover or focus of a link to
   `/cari/` (the route preload) load the catalog and start Pagefind (`prefetchSearch`,
   `lib/search-data.ts`), once.
-- **Without JavaScript.** Decision 0035 drops the Worker-rendered `/cari/hasil/` that stood here:
+- **Without JavaScript.** Decision 0042 drops the Worker-rendered `/cari/hasil/` that stood here:
   search needs JavaScript. Every search form still submits to `/cari/?q=`.
 
 ## Why

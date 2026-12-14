@@ -2,16 +2,25 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 32 TAHUN 1956 TENTANG PERIMBANGAN KEUANGAN ANTARA NEGARA DENGAN DAERAH-DAERAH, YANG BERHAK MENGURUS RUMAH-TANGGANYA SENDIRI
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa untuk melaksanakan otonomi seluas-luasnya didaerah-daerah, yang berhak mengurus rumah-tangganya sendiri, harus ada kesanggupan keuangan yang seluas-luasnya pula;
 
     ITEM b.
-      bahwa perlu ditetapkan undang-undang untuk mengatur perimbangan keuangan antara Negara dengan daerah-daerah, yang berhak mengurus rumah-tangganya sendiri. Memperhatikan: a. Undang-undang No. 22 tahun 1948 Republik Indonesia; b. Undang-undang tercantum dalam Lembaran-Negara Negara Indonesia Timur No. 44 tahun 1950;
+      bahwa perlu ditetapkan undang-undang untuk mengatur perimbangan keuangan antara Negara dengan daerah-daerah, yang berhak mengurus rumah-tangganya sendiri.
+
+  BLOCKLIST{name memperhatikan}
+    Memperhatikan:
+
+    ITEM a.
+      Undang-undang No. 22 tahun 1948 Republik Indonesia;
+
+    ITEM b.
+      Undang-undang tercantum dalam Lembaran-Negara Negara Indonesia Timur No. 44 tahun 1950;
 
     ITEM c.
       Undang-undang No. 1 tahun 1956 Republik Indonesia;
@@ -19,13 +28,13 @@ PREAMBLE
     ITEM d.
       "Stadsgemeenteordonnantie Buitengewesten" (Staatsblad 1938 No. 131).
 
-  Mengingat: Pasal 131 juncto 89 dan 142 Undang-undang Dasar Sementara Republik Indonesia.
+  P{name mengingat} Mengingat: Pasal 131 juncto 89 dan 142 Undang-undang Dasar Sementara Republik Indonesia.
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  Memutuskan: Pertama: Menarik kembali:
+  P{name keputusan} Memutuskan: Pertama: Menarik kembali:
 
-  BLOCKLIST
+  BLOCKLIST{name keputusan}
     ITEM a.
       "Ordonnantie Financieele Verhouding Java en Madura" (Staatsblad 1938 No. 170);
 

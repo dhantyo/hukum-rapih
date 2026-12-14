@@ -76,11 +76,12 @@ const MergedHeadMeta = (props: {
   );
 };
 
-/** A merged version of a collection on its base law's address (decision 0031). */
+/** A merged version of a collection on its base law's address (decision 0038). */
 export const CollectionReader = (props: {
   collection: Collection;
   version: NonNullable<Collection["merged"]>;
   comparison: CollectionComparisonView | null;
+  lampiran?: { law: string; names: readonly string[] };
 }) => {
   const spanText = useSpanText(() => ({
     slug: props.collection.slug,
@@ -114,7 +115,7 @@ export const CollectionReader = (props: {
       panelLabel="Daftar isi"
       panel={
         <>
-          <Toc text={outlineOf(props.version.text)} />
+          <Toc text={outlineOf(props.version.text)} lampiran={props.lampiran} />
           <CollectionFacts facts={props.version.facts} />
         </>
       }

@@ -17,7 +17,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/90567/UU%20Nomor%2013%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_4_1990
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -75,3 +76,13 @@ typed_pdf:
   parser_version: 20
   files:
   - https://peraturan.go.id/files/uu13-2018bt.pdf
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_4_1990
+  citation: Undang-Undang Nomor 4 Tahun 1990
+  at: Pasal 34
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

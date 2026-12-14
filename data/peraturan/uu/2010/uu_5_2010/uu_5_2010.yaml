@@ -38,11 +38,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2010_2010-08-20.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6c7ca554f260dd5a44ff275c6be75abd2161fcce01b8d3486a4defe75fff56e7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9831
 pdf_sha256: 141d9c40778cf8c595ad2a18f24fc31e69827c5e78c32b7d749b3f5e9dccdf31

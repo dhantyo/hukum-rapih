@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_3_1971
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_24_1960_1960-06-09.txt
   pasal_count: 25
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4665c47f693c89094354205149d720f630f2d94244d8fc2784e25ee50b97212b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9994
 tanggal_pengundangan: '1960-06-09'

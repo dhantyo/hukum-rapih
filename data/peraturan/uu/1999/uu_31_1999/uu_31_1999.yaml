@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33850/UU%20Nomor%2031%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - uu_3_1971
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -116,3 +117,13 @@ uji_materi:
     kehidupan sosial dalam masyarakat, maka perbuatan tersebut dapat dipidana” bertentangan
     dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat dan bertentangan
     dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_3_1971
+  citation: Undang-undang Nomor 3 Tahun 1971
+  at: Pasal 44
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

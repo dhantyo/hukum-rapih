@@ -7,6 +7,11 @@ export const slashed = (path: { toString: () => string }) => {
 export const lawUrl = (params: { nomor: string; tahun: string }) =>
   `/uu/${params.nomor}/${params.tahun}/`;
 
+/** The page of a law's Lampiran ``number`` (from 1), and of its ``page`` (from 1) when it is
+ * long; ``law`` is the law's path. */
+export const lampiranUrl = (law: string, number: number, page = 1) =>
+  `${law}lampiran/${number}/${page > 1 ? `${page}/` : ""}`;
+
 export const draftChangesUrl = (
   draft: string,
   changes: { from: string; to: string }
@@ -22,7 +27,7 @@ const COLLECTION_PAGE =
   /^\/koleksi\/[a-z0-9-]+\/(?:(?<date>\d{4}-\d{2}-\d{2})\/)?$/u;
 
 /**
- * One address per law (decision 0031): a collection's page and its dated versions live under the
+ * One address per law (decision 0038): a collection's page and its dated versions live under the
  * base law's path, and when that path shows the merged text the original moves to `asli/`. Any
  * other link is returned as it is.
  */

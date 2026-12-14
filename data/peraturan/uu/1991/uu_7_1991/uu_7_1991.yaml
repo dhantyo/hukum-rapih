@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1991_1991-12-30.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 183dd8aac7a58c3b1231669f0e5648b59dc4b474ed7327fbcece4086f40a5cf7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 183dd8aac7a58c3b1231669f0e5648b59dc4b474ed7327fbcece4086f40a5cf7

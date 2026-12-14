@@ -20,7 +20,7 @@ it pairs by content similarity, not by number.
   position, so "8. Dihapus." could sit beside a different item. Every pair is read older version
   first, whichever column each version stands in, because only those files carry `numbered`;
   the columns are then filled from the side each version stands for.
-- **Address.** One query for both pages: `?v=a,b,c`, the versions left to right (decision 0035
+- **Address.** One query for both pages: `?v=a,b,c`, the versions left to right (decision 0042
   stops reading a repeated field). One version stands for it against the version before
   it (the first against the next); an empty `?v=` stands for the first against the latest.
   `?pasal=` narrows a collection page to one pasal. The old forms (`?bandingkan`, `?dari`) and

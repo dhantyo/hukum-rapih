@@ -260,7 +260,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2025_2025-02-24.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 94c44baa989346b321835a35686fc0ff0002458e4bad012bcbe8bb2165ee3d5c
   ocr: true
@@ -268,7 +268,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 25
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9984
     ocr_unknown_rate: 0.0011

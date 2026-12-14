@@ -2,11 +2,11 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 1971 TENTANG PENCABUTAN UNDANG-UNDANG NO. 17 TAHUN 1964 TENTANG LARANGAN PENARIKAN CEK KOSONG
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Undang-undang No, 17 tahun 1964 tentang larangan penarikan cek kosong pada kenyataannya menghambat kelancaran lalu-lintas perekonomian pada umumnya dan dunia perbankan pada khususnya;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa karena keadaan mendesak pencabutan tersebut perlu dilakukan dengan Peraturan Pemerintah Pengganti Undang-undang.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 22 ayat (1) Undang-undang Dasar 1945;
 
@@ -26,11 +26,13 @@ PREAMBLE
       Undang-undang No. 7 Drt. tahun 1955 tentang Tindak Pidana Ekonomi dengan segala perubahannya;
 
     ITEM 3.
-      Kitab Undang-undang Hukum Dagang (S. 1847 No. 23) Bab VII. Mendengar: Pimpinan Dewan Perwakilan Rakyat Gotong Royong.
+      Kitab Undang-undang Hukum Dagang (S. 1847 No. 23) Bab VII.
 
-  MEMUTUSKAN:
+  P{name mendengar} Mendengar: Pimpinan Dewan Perwakilan Rakyat Gotong Royong.
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pencabutan Undang-undang No. 17 tahun 1964 tentang Larangan Penarikan Cek Kosong.
+  P{name keputusan} MEMUTUSKAN:
+
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pencabutan Undang-undang No. 17 tahun 1964 tentang Larangan Penarikan Cek Kosong.
 
 BODY
   ART 1 -
@@ -93,4 +95,5 @@ ATTACHMENT Penjelasan
     ART 1 -
       Cukup jelas. (Termasuk Lembaran-Negara Republik Indonesia tahun 1971 No. 55).
 
-      Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG
+ATTACHMENT Catatan
+  Kutipan: LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG

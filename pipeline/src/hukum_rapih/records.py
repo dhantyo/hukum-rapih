@@ -8,13 +8,13 @@ wrote before the schema existed (``allow_unicode=True, sort_keys=False``).
 
 Derived from the 1,930 records in ``data/`` and from the code that writes them
 (``sources/peraturan_bpk.py``, ``sources/peraturan_go_id.py``, ``relations.py``,
-``history.py``, ``uploads.py``). A new key goes in here first, then in the code that writes it.
+``revocations.py``, ``history.py``, ``uploads.py``). A new key goes in here first, then in the code that writes it.
 """
 from pathlib import Path
 from typing import Annotated, Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, StringConstraints
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_validator
 
 from .yamlio import load_yaml
 
@@ -130,6 +130,48 @@ class Relationships(_Model):
     ended_by: list[str] = []
 
 
+# Akoma Ntoso 3.0's modification groups and their types (the OASIS XSD's TextualMods,
+# MeaningMods, …); relation kinds are named only by these (decision 0031).
+AKN_MODS: dict[str, frozenset[str]] = {
+    "textualMod": frozenset({"repeal", "substitution", "insertion", "replacement", "renumbering",
+                             "split", "join"}),
+    "meaningMod": frozenset({"variation", "termModification", "authenticInterpretation"}),
+    "scopeMod": frozenset({"exceptionOfScope", "extensionOfScope"}),
+    "forceMod": frozenset({"entryIntoForce", "endOfEnactment", "postponementOfEntryIntoForce",
+                           "prorogationOfForce", "reEnactment", "unconstitutionality"}),
+    "efficacyMod": frozenset({"entryIntoEfficacy", "endOfEfficacy", "inapplication",
+                              "retroactivity", "extraefficacy", "postponementOfEfficacy",
+                              "prorogationOfEfficacy"}),
+    "legalSystemMod": frozenset({"staticReference", "implementation", "ratification",
+                                 "application", "legislativeDelegation", "deregulation",
+                                 "conversion", "expiration", "reiteration", "remaking",
+                                 "republication", "coordination"}),
+}
+
+
+class Relation(_Model):
+    """What this regulation's own text says it does to another one (decision 0031). Written
+    on the regulation that says it; the other side is derived (``relationships``)."""
+    mod: Literal["textualMod", "meaningMod", "scopeMod", "forceMod", "efficacyMod",
+                 "legalSystemMod"]
+    type: str
+    subtype: str | None = None       # e.g. "ditarik_kembali", "sebagian"
+    target: str | None               # the regulation acted on; None when the words name no id
+    citation: str                    # the words that name it, as printed
+    pasal: list[str] | None = None   # only these pasal of the target
+    scope: str | None = None         # only what "ketentuan yang mengatur mengenai …" names
+    at: str                          # where this regulation says it: "Pasal 409"
+    evidence: list[Literal["body", "title", "menimbang"]]
+    confidence: Literal["clean", "reported"]
+    note: str | None = None          # why it is only reported
+
+    @model_validator(mode="after")
+    def _akn_type(self) -> "Relation":
+        if self.type not in AKN_MODS[self.mod]:
+            raise ValueError(f"{self.type!r} is not a type of {self.mod}")
+        return self
+
+
 class FailedCheck(_Model):
     name: str                  # a row of CHECKS in checks.py
     detail: str
@@ -237,6 +279,8 @@ class Record(_Model):
     source_pdf_url: str | None
     relationships: Relationships
     versions: list[Version]
+    # --- written by relations.py: what this law's text says it does to others (decision 0031) ---
+    relations: list[Relation] | None = None
     # --- added by BPK's detail page ---
     lembaran_negara: str | None = None
     subjek: str | None = None

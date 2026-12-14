@@ -16,7 +16,8 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/34652/UU%20Nomor%206%20Tahu
 relationships:
   amends: []
   amended_by: []
-  revokes: []
+  revokes:
+  - perppu_4_1960
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -70,3 +71,13 @@ bpk:
       url: null
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: perppu_4_1960
+  citation: Undang-undang Nomor 4 prp. Tahun 1960
+  at: Pasal 26
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

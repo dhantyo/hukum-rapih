@@ -69,3 +69,16 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52323/uu-no-61-tahun-1958
       note: Mencabut ketentuan yang mengatur mengenai Provinsi Sumatera Barat
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_61_1958
+  citation: ketentuan yang mengatur mengenai Provinsi Sumatera Barat dalam Undang-Undang
+    Nomor 61 Tahun 1958
+  scope: Provinsi Sumatera Barat
+  at: Pasal 8
+  evidence:
+  - body
+  - menimbang
+  confidence: clean

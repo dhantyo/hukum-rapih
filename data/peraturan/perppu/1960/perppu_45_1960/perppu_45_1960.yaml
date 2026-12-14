@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_45_1960_1960-10-29.txt
   pasal_count: 13
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ab62f6e29c1cb77febfb184c1fad18cac329abf2dc8d1c8a8a76141c542712a1
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9976
 tanggal_pengundangan: '1960-10-29'

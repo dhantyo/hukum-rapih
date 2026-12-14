@@ -18,7 +18,8 @@ relationships:
   amends: []
   amended_by: []
   revokes: []
-  revoked_by: []
+  revoked_by:
+  - uu_19_2003
   enacts: []
   enacted_by: []
 versions:
@@ -29,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_19_1960_1960-04-30.txt
   pasal_count: 36
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4a19071b0acc04c0cb1c1ff6e16b58d0fccdc6219cf13d55dc5630a59353204
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.999
 tanggal_pengundangan: '1960-04-30'
@@ -51,3 +52,14 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: '"Indonesiche Bedrijvenwet" (I.B.W.) Staatsblad 1927 No. 419 tidak berlaku
+    lagi bagi perusahaan negara yang bersangkutan'
+  at: Pasal 33
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
