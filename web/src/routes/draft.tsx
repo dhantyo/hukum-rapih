@@ -1,5 +1,6 @@
 import type { RouteProps } from "@solidjs/router";
-import { createMemo, Show } from "solid-js";
+import * as stylex from "@stylexjs/stylex";
+import { createMemo, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
 import { DocLayout } from "../components/doc-layout.tsx";
@@ -23,7 +24,13 @@ import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftBill } from "../server/records/draft.ts";
+import { css } from "../styles/css.ts";
+import { color, size } from "../styles/tokens.stylex.ts";
 import NotFound from "./not-found.tsx";
+
+const styles = stylex.create({
+  loading: { color: color.textMuted, fontSize: size.sm },
+});
 
 const HeadMeta = (props: { draft: DraftBill; slug: string }) => {
   const documents = () =>
@@ -98,6 +105,7 @@ const DraftBillPage = (props: RouteProps<"/ruu/:slug">) => {
   );
 
   const text = useDraftUnchangedText(() => props.params.slug, comparison);
+  const loading = () => isPending(() => comparison());
 
   return (
     <Show when={bill()} fallback={<NotFound />} keyed>
@@ -120,6 +128,9 @@ const DraftBillPage = (props: RouteProps<"/ruu/:slug">) => {
             panelLabel="Keterangan"
             panel={<Facts title="Keterangan" facts={draftFacts(draft)} />}
           >
+            <Show when={loading()}>
+              <output class={css(styles.loading)}>Memuat perbandingan…</output>
+            </Show>
             <Show
               when={comparison()}
               keyed

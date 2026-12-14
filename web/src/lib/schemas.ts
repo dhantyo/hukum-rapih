@@ -33,10 +33,11 @@ export const picturePath = matching(
   String.raw`/gambar/(?:uu|perppu)/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
 );
 
-/** A published file of a collection's comparison, served to the browser from a release's own
- * address: `index` (the versions) or `<older>...<newer>` (the pasal that differ between two). */
+/** A published file of a comparison, served to the browser from a release's own address: a
+ * collection's `index` (the versions) or `<older>...<newer>` (the pasal that differ between two),
+ * or a bill's `<older>...<newer>` (every pasal of the two documents). */
 export const comparisonFilePath = matching(
-  `/data/${RELEASE_ID}/collections/${SLUG}/comparisons/${COMPARISON_FILE}\\.json`
+  `/data/${RELEASE_ID}/(?:collections/${SLUG}/comparisons/${COMPARISON_FILE}|drafts/${SLUG}/comparisons/${DRAFT_PAIR})\\.json`
 );
 
 const compareVersions = v.pipe(

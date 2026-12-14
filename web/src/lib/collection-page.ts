@@ -34,6 +34,7 @@ export const useCollection = (
     const name = slug();
 
     return noteShown(
+      "collections",
       name,
       await collectionComparisonQuery(name, comparisonRequest(hydratedSearch()))
     );

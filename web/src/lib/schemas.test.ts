@@ -9,6 +9,7 @@ describe("the published comparison file path", () => {
   it.each([
     `/data/${RELEASE}/collections/ite/comparisons/index.json`,
     `/data/${RELEASE}/collections/ite/comparisons/uu_11_2008...uu_1_2024.json`,
+    `/data/${RELEASE}/drafts/perampasan-aset/comparisons/ruu_x_2023-05_draft...ruu_x_2026-11-19_draft-final.json`,
   ])("accepts %s", (path) => {
     expect(v.is(comparisonFilePath, path)).toBeTruthy();
   });
@@ -23,6 +24,10 @@ describe("the published comparison file path", () => {
     `/data/.${RELEASE}/collections/ite/comparisons/index.json`,
     `/data/UPPER/collections/ite/comparisons/index.json`,
     `/data/${RELEASE}/collections/ITE/comparisons/index.json`,
+    `/data/${RELEASE}/drafts/perampasan-aset/comparisons/index.json`,
+    `/data/${RELEASE}/drafts/perampasan-aset/documents/ruu_x_2023-05_draft.json`,
+    `/data/${RELEASE}/drafts/../comparisons/a...b.json`,
+    `/data/${RELEASE}/ruu/perampasan-aset/comparisons/a...b.json`,
   ])("rejects %s", (path) => {
     expect(v.is(comparisonFilePath, path)).toBeFalsy();
   });

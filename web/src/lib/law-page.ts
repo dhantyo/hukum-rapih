@@ -62,6 +62,7 @@ export const useLawComparison = (
       asked === undefined
         ? null
         : noteShown(
+            "collections",
             asked.slug,
             await collectionComparisonQuery(asked.slug, asked.request)
           );

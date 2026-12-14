@@ -1,12 +1,16 @@
 import { query } from "@solidjs/router";
 import { isServer } from "@solidjs/web";
 
-import { compareInBrowser } from "./browser-comparison.ts";
+import {
+  compareDraftInBrowser,
+  compareInBrowser,
+} from "./browser-comparison.ts";
 import {
   getCollection,
   getCollectionComparison,
   getCollectionText,
 } from "./collections";
+import { draftVersions } from "./compare.ts";
 import type { CompareRequest } from "./compare.ts";
 import {
   getDraftBill,
@@ -51,8 +55,25 @@ export const draftReaderTextQuery = query(
   "draft-reader-text"
 );
 
+const fetchDraftComparison = async (slug: string, request: CompareRequest) => {
+  if (isServer) {
+    return await getDraftBillComparison(slug, request);
+  }
+
+  const bill = await draftBillQuery(slug);
+
+  return bill === null
+    ? null
+    : await compareDraftInBrowser(
+        slug,
+        request,
+        draftVersions(bill.documents),
+        async () => await getDraftBillComparison(slug, request)
+      );
+};
+
 export const draftBillComparisonQuery = query(
-  getDraftBillComparison,
+  fetchDraftComparison,
   "draft-bill-comparison"
 );
 

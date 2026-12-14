@@ -42,6 +42,7 @@ export const useDraftComparison = (
     return asked.v === undefined
       ? null
       : noteShown(
+          "drafts",
           slug(),
           await draftBillComparisonQuery(slug(), comparisonRequest(asked))
         );
