@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_20_2001_2001-11-21.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cee68ff5d2c0877a7e2f611dbcc24c009c1358a09cc260caedc287b993bba0b4
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 pdf_sha256: cee68ff5d2c0877a7e2f611dbcc24c009c1358a09cc260caedc287b993bba0b4
@@ -90,5 +90,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

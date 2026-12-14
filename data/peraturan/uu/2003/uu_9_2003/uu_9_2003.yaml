@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2003_2003-02-25.txt
   pasal_count: 20
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a768d24ad8dfcdbc487ef8db3485244374dc9660e849287882bdccd3034a84a5
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: a768d24ad8dfcdbc487ef8db3485244374dc9660e849287882bdccd3034a84a5
@@ -58,5 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'lampiran_after_closing: a Lampiran printed after the closing is read as
-  one (parser v27, rule S43)'

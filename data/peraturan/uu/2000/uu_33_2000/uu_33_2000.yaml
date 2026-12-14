@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_33_2000_2000-12-20.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d39a834f0f83c364228ac40f33e851db574256d9dc49bd6877c655b0186d3c7b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9978
 pdf_sha256: d39a834f0f83c364228ac40f33e851db574256d9dc49bd6877c655b0186d3c7b
@@ -64,5 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44939/uu-no-2-tahun-2000
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

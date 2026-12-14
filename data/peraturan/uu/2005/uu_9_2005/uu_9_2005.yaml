@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2005_2005-10-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6bfd6052251ed34c1e1075cdb915c11b200b090398d3e18b507a6d5b669e53cd
   checks:
-    version: 2
+    version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -70,5 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40782/uu-no-36-tahun-2004
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

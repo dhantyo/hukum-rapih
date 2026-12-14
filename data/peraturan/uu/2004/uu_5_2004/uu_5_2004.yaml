@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2004_2004-01-15.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b4d4dcc2de5a96065d2f7fc81bbf07c1fdc845242cde3e8e704cf29283966b15
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 501f31aaf144e9461a26659757976e7b7d9451d1d0bb4dd021a45a6acf1271fa
@@ -70,5 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46965/uu-no-14-tahun-1985
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

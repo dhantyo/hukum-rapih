@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_18_2000_2000-08-02.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 95ec3495ab804cdc696bd1b11306c8602a3403646d31b6e4316caf369ca69879
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9997
 pdf_sha256: 95ec3495ab804cdc696bd1b11306c8602a3403646d31b6e4316caf369ca69879
@@ -71,5 +71,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46990/uu-no-8-tahun-1983
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

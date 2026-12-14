@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bc9f1b4dff4574b681e60c803a8e9759e40a3172f19501184fc3e3970646f5a4
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9965
 pdf_sha256: bc9f1b4dff4574b681e60c803a8e9759e40a3172f19501184fc3e3970646f5a4
@@ -63,5 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45390/uu-no-49-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

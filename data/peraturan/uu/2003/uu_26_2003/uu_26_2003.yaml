@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_2003_2003-10-22.txt
   pasal_count: 1
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0cded412b471846579f926d673bd524b8cb7b324e8c22c02f2c695b2ecbed00a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9984
 pdf_sha256: 0cded412b471846579f926d673bd524b8cb7b324e8c22c02f2c695b2ecbed00a
@@ -64,5 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44490/uu-no-29-tahun-2002
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

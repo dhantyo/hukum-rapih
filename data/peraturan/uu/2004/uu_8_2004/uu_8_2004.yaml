@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2004_2004-03-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cc7c77c62b288590fc765fedefe35e9b886b9293b3cfe166898ce0abd9676e37
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 pdf_sha256: cc7c77c62b288590fc765fedefe35e9b886b9293b3cfe166898ce0abd9676e37
@@ -63,5 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46874/uu-no-2-tahun-1986
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'
