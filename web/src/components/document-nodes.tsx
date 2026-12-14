@@ -3,7 +3,6 @@ import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
-import { modernLabel } from "../lib/display.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -18,7 +17,6 @@ import {
   ExplanationHeading,
 } from "./explanation-sections.tsx";
 import { HeadingSection } from "./heading-section.tsx";
-import { ReadingLabel } from "./reading-label.tsx";
 
 const ASLI = ':is([data-format="asli"])';
 
@@ -177,14 +175,7 @@ const DocumentNode = (
           id={id()}
           class={css(isPresent(props.node.num) && styles.numbered)}
         >
-          <Show when={props.node.num}>
-            {(num) => (
-              <ReadingLabel
-                original={num()}
-                modern={explanation() ? modernLabel(num()) : num()}
-              />
-            )}
-          </Show>
+          {props.node.num}
           <div>{children()}</div>
         </div>
       }

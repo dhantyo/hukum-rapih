@@ -49,8 +49,8 @@ each a `light-dark()` pair; that file holds every value, this section holds the 
   each format: Source Serif 4, Literata, Public Sans, Atkinson Hyperlegible Next; size normal
   or large (shared). Components keep using `--font-law` / `--fs-law`, which the choice
   overrides.
-- The table of contents always uses Modern labels ("Bab I · Ketentuan Umum"): it is
-  navigation, not the law text.
+- The table of contents shows the number and heading as printed ("BAB I", "KETENTUAN UMUM");
+  it is navigation, not the law text.
 
 | Token | Size / line height | Use |
 |---|---|---|
@@ -121,7 +121,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Law text**: serif, hanging numbers for ayat/huruf/angka. Two formats, chosen by the reader
   ([decision 0009](docs/decisions/0009-law-view-asli-modern.md)); the text is the same, only
   the layout changes:
-  - *Modern* (default): headings left-aligned in the interface font and normal capitals, one
+  - *Modern* (default): headings left-aligned in the interface font, one
     token step per level, anchored on the text (17.5px; phones one step smaller):
 
     | Level | Desktop | Phone | vs text |

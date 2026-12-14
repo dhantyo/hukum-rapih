@@ -1,42 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import {
-  cukupJelas,
-  modernHeading,
-  modernLabel,
-  openingSummary,
-  pasalKey,
-  preview,
-} from "./display.ts";
+import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
 import { tanggal } from "./labels.ts";
 import { citeOf, norm, pasalOf } from "./search-query.ts";
-
-describe(modernHeading, () => {
-  it("writes a heading in capitals as a title, keeping acronyms and small words", () => {
-    expect(modernHeading("PELINDUNGAN SAKSI DAN KORBAN")).toBe(
-      "Pelindungan Saksi dan Korban"
-    );
-    expect(modernHeading("KETENTUAN UMUM UU ITE")).toBe(
-      "Ketentuan Umum UU ITE"
-    );
-  });
-
-  it("leaves a heading that is not in capitals as printed", () => {
-    expect(modernHeading("Ketentuan umum")).toBe("Ketentuan umum");
-  });
-});
-
-describe(modernLabel, () => {
-  it.each([
-    ["Ayat (1)", "(1)"],
-    ["Ayat ( 2a )", "(2a)"],
-    ["Huruf d", "d."],
-    ["Angka 3", "3."],
-    ["Pasal 5", "Pasal 5"],
-  ])("shows %s as %s", (label, shown) => {
-    expect(modernLabel(label)).toBe(shown);
-  });
-});
 
 describe(pasalKey, () => {
   it("lowers the case and drops everything but letters and digits", () => {

@@ -2,7 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import { For, onSettled, Show } from "solid-js";
 
 import type { LawComparison, Mark } from "../lib/compare.ts";
-import { modernHeading, pasalKey } from "../lib/display.ts";
+import { pasalKey } from "../lib/display.ts";
 import { lampiranUrl } from "../lib/paths.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
@@ -267,11 +267,9 @@ const Chapter = (props: {
             class={css(linkStyles.base, styles.chapterLink)}
             data-ch-link={props.chapter.eId}
           >
-            <span class={css(styles.label)}>Bab {props.chapter.num}</span>
+            <span class={css(styles.label)}>BAB {props.chapter.num}</span>
             {isPresent(props.chapter.heading) && (
-              <span class={css(styles.block)}>
-                {modernHeading(props.chapter.heading)}
-              </span>
+              <span class={css(styles.block)}>{props.chapter.heading}</span>
             )}
             {cells().length > 0 && (
               <span class={css(styles.range)}>{range(cells())}</span>
