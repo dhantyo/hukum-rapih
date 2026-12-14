@@ -11,7 +11,11 @@ import {
   lampiranQuery,
   overviewQuery,
 } from "./lib/queries.ts";
-import { compareSearch, lawVersion, regulationsSearch } from "./lib/schemas.ts";
+import {
+  compareSearch,
+  lawRouteFilters,
+  regulationsSearch,
+} from "./lib/schemas.ts";
 import { prefetchCatalog } from "./lib/search-data.ts";
 
 export const Router = createRouter({
@@ -35,7 +39,8 @@ export const Router = createRouter({
       },
     },
     defineRoute({
-      path: "/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?",
+      path: "/:jenis/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?",
+      matchFilters: { jenis: lawRouteFilters.jenis },
       component: lazy(async () => await import("./routes/law-lampiran.tsx")),
       preload: ({ params }) => {
         void lampiranQuery(
@@ -46,26 +51,14 @@ export const Router = createRouter({
       },
     }),
     defineRoute({
-      path: "/uu/:nomor/:tahun/:versi",
-      matchFilters: { versi: (versi: string) => v.is(lawVersion, versi) },
-      search: compareSearch,
-      component: lazy(async () => await import("./routes/law-version.tsx")),
-      preload: ({ params, location }) => {
-        preloadLawAddress(
-          lawUrl(params),
-          params.versi,
-          v.parse(compareSearch, location.query)
-        );
-      },
-    }),
-    defineRoute({
-      path: "/uu/:nomor/:tahun",
+      path: "/:jenis/:nomor/:tahun/:versi?",
+      matchFilters: lawRouteFilters,
       search: compareSearch,
       component: lazy(async () => await import("./routes/law.tsx")),
       preload: ({ params, location }) => {
         preloadLawAddress(
           lawUrl(params),
-          LATEST,
+          params.versi ?? LATEST,
           v.parse(compareSearch, location.query)
         );
       },

@@ -1,7 +1,15 @@
 import * as v from "valibot";
 import { describe, expect, it } from "vitest";
 
-import { comparisonFilePath, picturePath, staticPagePath } from "./schemas.ts";
+import {
+  comparisonFilePath,
+  lawPath,
+  lawRouteFilters,
+  picturePath,
+  regulationJenis,
+  SITE_JENIS,
+  staticPagePath,
+} from "./schemas.ts";
 
 const RELEASE = "c501581381b8c443";
 
@@ -81,5 +89,54 @@ describe("the path of a page built ahead of time", () => {
     ]) {
       expect(v.is(staticPagePath, path)).toBeFalsy();
     }
+  });
+});
+
+describe("the kinds of law with pages", () => {
+  it.each(SITE_JENIS)(
+    "%s is a law's address, its version and its Lampiran",
+    (jenis) => {
+      expect(v.is(lawPath, `/${jenis}/11/2008/`)).toBeTruthy();
+      expect(v.is(staticPagePath, `/${jenis}/11/2008/asli/`)).toBeTruthy();
+      expect(
+        v.is(staticPagePath, `/${jenis}/11/2008/lampiran/1/`)
+      ).toBeTruthy();
+      expect(lawRouteFilters.jenis(jenis)).toBeTruthy();
+      expect(
+        v.is(picturePath, `/gambar/${jenis}/2013/${jenis}_12_2013-29.webp`)
+      ).toBeTruthy();
+    }
+  );
+
+  it.each(["xx", "ruu", "peraturan", "tentang", "koleksi"])(
+    "/%s/ is no kind of law",
+    (segment) => {
+      expect(v.is(lawPath, `/${segment}/11/2008/`)).toBeFalsy();
+      expect(lawRouteFilters.jenis(segment)).toBeFalsy();
+      expect(
+        v.is(staticPagePath, `/${segment}/11/2008/lampiran/1/`)
+      ).toBeFalsy();
+    }
+  );
+
+  it("is not a law's address for the pages of the site", () => {
+    expect(v.is(lawPath, "/peraturan/")).toBeFalsy();
+    expect(v.is(lawPath, "/ruu/perampasan-aset/")).toBeFalsy();
+    expect(v.is(lawPath, "/")).toBeFalsy();
+  });
+
+  it("is the jenis filter of /peraturan/ with the bills", () => {
+    for (const jenis of ["", "ruu", ...SITE_JENIS]) {
+      expect(v.is(regulationJenis, jenis)).toBeTruthy();
+    }
+
+    expect(v.is(regulationJenis, "xx")).toBeFalsy();
+  });
+
+  it("asks of the version segment a text's name or a date", () => {
+    expect(lawRouteFilters.versi("asli")).toBeTruthy();
+    expect(lawRouteFilters.versi("2020-06-10")).toBeTruthy();
+    expect(lawRouteFilters.versi("lampiran")).toBeFalsy();
+    expect(lawRouteFilters.versi("terbaru")).toBeFalsy();
   });
 });

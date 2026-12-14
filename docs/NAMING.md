@@ -107,11 +107,11 @@ the links stay in `archive_url` fields.
 | Page | URL |
 |---|---|
 | Regulations: list, filters and search | `/peraturan/?q=minerba&jenis=uu&tahun=2009&status=berlaku&halaman=2` |
-| Regulation (latest version) | `/uu/11/2008` |
+| Regulation (latest version) | `/<jenis>/11/2008` (`/uu/11/2008`; `jenis` is one of `SITE_JENIS`) |
 | One version | `/uu/11/2008/2016-11-25` |
 | Compare versions of a law | `/uu/11/2008/?v=uu_11_2008,uu_19_2016` |
 | Compare two documents of a RUU | `/ruu/perampasan-aset/?v=ruu_perampasan-aset_2023-05_draft_pemerintah,ruu_perampasan-aset_2026-11-19_draft-final` |
-| RUU | `/ruu/perampasan-aset` |
+| RUU (its newest text, with stages and documents beside it) | `/ruu/perampasan-aset` |
 | RUU document | `/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final` |
 
 ## Worked examples

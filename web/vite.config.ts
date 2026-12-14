@@ -10,7 +10,7 @@ import { prerender } from "prerender-crawler/vite";
 import * as v from "valibot";
 import { defineConfig } from "vitest/config";
 
-import { staticPagePath } from "./src/lib/schemas.ts";
+import { siteJenis, staticPagePath } from "./src/lib/schemas.ts";
 
 const corpusRelease = () => {
   const directory = process.env.HUKUM_CORPUS_DIR;
@@ -23,7 +23,9 @@ const corpusRelease = () => {
 const everyLinkedPageRenders = {
   name: "every-linked-page-renders",
   teardown: ({ skipped }: { skipped: readonly { path: string }[] }) => {
-    const failed = skipped.filter(({ path }) => !path.startsWith("/perppu/"));
+    const failed = skipped.filter(
+      ({ path }) => !(path.startsWith("/perppu/") && !v.is(siteJenis, "perppu"))
+    );
 
     if (failed.length > 0) {
       throw new Error(

@@ -1,3 +1,7 @@
+import * as v from "valibot";
+
+import { CITE_WORDS, JENIS } from "./labels.ts";
+import { SITE_JENIS, siteJenis } from "./schemas.ts";
 import { norm } from "./search-query.ts";
 
 interface ExcerptPart {
@@ -68,13 +72,16 @@ export const isRelated = (excerpt: string, queryWords: string[]) =>
     queryWords.some((word) => sameWord(marked, word))
   );
 
-/** The words of a query that say what to find: "uu" and "pasal" are on nearly every record. */
+/** The words of a query that say what to find: a kind of law's citation ("uu") and "pasal" are on nearly every record. */
 export const searchWords = (query: string) =>
   norm(query)
     .split(" ")
-    .filter((word) => word !== "" && word !== "uu" && word !== "pasal");
+    .filter((word) => word !== "" && !CITE_WORDS.has(word) && word !== "pasal");
 
-const LAW_URL = /^\/uu\/(?<number>\d+)\/(?<year>\d{4})\//u;
+const LAW_URL = new RegExp(
+  `^/(?<jenis>${SITE_JENIS.join("|")})/(?<number>\\d+)/(?<year>\\d{4})/`,
+  "u"
+);
 
 /** "/uu/3/2011/" with "Transfer Dana" -> "UU 3/2011 tentang Transfer Dana", as the catalog names a law. */
 export const hitTitle = (url: string, title: string) => {
@@ -82,5 +89,5 @@ export const hitTitle = (url: string, title: string) => {
 
   return found === undefined
     ? title
-    : `UU ${found.number}/${found.year} tentang ${title}`;
+    : `${JENIS[v.parse(siteJenis, found.jenis)].cite} ${found.number}/${found.year} tentang ${title}`;
 };

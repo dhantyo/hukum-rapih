@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
 
 import { selectColumns } from "./compare.ts";
-import { draftCompareUrl, hasMergedVersion, lawAddress } from "./paths.ts";
+import {
+  draftCompareUrl,
+  hasMergedVersion,
+  isLawHref,
+  jenisOf,
+  lawAddress,
+  lawUrl,
+} from "./paths.ts";
 
 const BASE = "/uu/11/2008/";
 
@@ -39,5 +46,20 @@ describe(draftCompareUrl, () => {
     expect(
       selectColumns(["doc_a", "doc_b"], { v: query }).columns
     ).toStrictEqual([0, 1]);
+  });
+});
+
+describe("a law's address by kind", () => {
+  it("builds the address from its kind, number and year, and reads the kind back", () => {
+    const path = lawUrl({ jenis: "uu", nomor: "11", tahun: "2008" });
+
+    expect(path).toBe("/uu/11/2008/");
+    expect(jenisOf(path)).toBe("uu");
+  });
+
+  it("takes an address of a kind of law for a law's, and nothing else", () => {
+    expect(isLawHref("/uu/4/2009/asli/")).toBeTruthy();
+    expect(isLawHref("/ruu/perampasan-aset/")).toBeFalsy();
+    expect(isLawHref("/koleksi/ite/")).toBeFalsy();
   });
 });

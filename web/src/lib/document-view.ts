@@ -1,14 +1,11 @@
-import * as v from "valibot";
-
 import type { DraftBill } from "../server/records/draft.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import type { CollectionComparisonView, Collection } from "./collections.ts";
 import type { Comparison, LawComparison } from "./compare.ts";
-import { JENIS_LABEL } from "./labels.ts";
+import { JENIS } from "./labels.ts";
 import type { ComparedLaw } from "./law-page.ts";
-import { DRAFT_PREFIX } from "./paths.ts";
+import { DRAFT_PREFIX, jenisOf } from "./paths.ts";
 import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
-import { SITE_JENIS } from "./schemas.ts";
 import type { TextOutline } from "./text-outline.ts";
 
 export interface Crumb {
@@ -51,14 +48,12 @@ export interface Jenis {
   prefix: string;
 }
 
-const siteJenis = v.picklist(SITE_JENIS);
-
 /** The kind of a law from its path (`/uu/11/2008/`), which `lawPath` has checked. */
 export const lawJenis = (path: string) => {
-  const jenis = v.parse(siteJenis, path.split("/")[1]);
+  const jenis = jenisOf(path);
 
   return {
-    label: JENIS_LABEL[jenis],
+    label: JENIS[jenis].label,
     root: { href: PERATURAN_PATH, label: "Peraturan" },
     prefix: `/${jenis}`,
   } satisfies Jenis;

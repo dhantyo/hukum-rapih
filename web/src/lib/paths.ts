@@ -1,11 +1,25 @@
+import * as v from "valibot";
+
+import { SITE_JENIS, siteJenis } from "./schemas.ts";
+
 export const slashed = (path: { toString: () => string }) => {
   const href = path.toString();
 
   return href.endsWith("/") ? href : `${href}/`;
 };
 
-export const lawUrl = (params: { nomor: string; tahun: string }) =>
-  `/uu/${params.nomor}/${params.tahun}/`;
+export const lawUrl = (params: {
+  jenis: string;
+  nomor: string;
+  tahun: string;
+}) => `/${params.jenis}/${params.nomor}/${params.tahun}/`;
+
+/** Whether `href` is an address of one of the kinds of law the site has pages for. */
+export const isLawHref = (href: string) =>
+  SITE_JENIS.some((jenis) => href.startsWith(`/${jenis}/`));
+
+/** The kind of a law from its address (`/uu/11/2008/`), which `lawPath` has checked. */
+export const jenisOf = (path: string) => v.parse(siteJenis, path.split("/")[1]);
 
 /** The page of a law's Lampiran ``number`` (from 1), and of its ``page`` (from 1) when it is
  * long; ``law`` is the law's path. */

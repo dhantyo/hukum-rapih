@@ -117,7 +117,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   from ("Dokumen dan versi") are in the side panel, with the table of contents and the facts;
   `/ruu/<slug>/<document>/` is the page of one document, its provenance under the title. A bill with no
   document text lists its stages and documents in the page.
-- **One address per law** (decision 0038): `/uu/<nomor>/<tahun>/` opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
+- **One address per law** (decision 0038): `/<jenis>/<nomor>/<tahun>/` (only `uu` has pages so far) opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
 - **Fact list** (side panel): label above value, `--fs-sm`.

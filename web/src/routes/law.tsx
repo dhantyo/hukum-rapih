@@ -133,10 +133,10 @@ export const LawAddress = (props: {
   );
 };
 
-const LawPage = (props: RouteProps<"/uu/:nomor/:tahun">) => (
+const LawPage = (props: RouteProps<"/:jenis/:nomor/:tahun/:versi?">) => (
   <LawAddress
     path={lawUrl(props.params)}
-    version={LATEST}
+    version={props.params.versi ?? LATEST}
     search={() => v.parse(compareSearch, props.location.query)}
   />
 );

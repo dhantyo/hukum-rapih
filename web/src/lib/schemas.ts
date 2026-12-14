@@ -9,7 +9,10 @@ export const SITE_JENIS = ["uu"] as const;
 
 export type SiteJenis = (typeof SITE_JENIS)[number];
 
-const LAW_PATH = String.raw`/uu/\d+/\d{4}/`;
+export const siteJenis = v.picklist(SITE_JENIS);
+
+const JENIS_PATTERN = SITE_JENIS.join("|");
+const LAW_PATH = String.raw`/(?:${JENIS_PATTERN})/\d+/\d{4}/`;
 const SLUG = "[a-z0-9-]+";
 const DRAFT_DOCUMENT_ID = "[a-z0-9_-]+";
 const DRAFT_PAIR = `${DRAFT_DOCUMENT_ID}\\.\\.\\.${DRAFT_DOCUMENT_ID}`;
@@ -30,6 +33,12 @@ export const collectionVersion = matching(`(?:latest|${VERSION_DATE})`);
 /** The version segment of a law's address: its original text or a merged version's date. */
 export const lawVersion = matching(`(?:asli|${VERSION_DATE})`);
 
+/** What the router asks of the first and the last segment of a law's address, `/<jenis>/<nomor>/<tahun>/<versi>?`, so no other page of the site is taken for a law. */
+export const lawRouteFilters = {
+  jenis: (jenis: string) => v.is(siteJenis, jenis),
+  versi: (versi: string) => v.is(lawVersion, versi),
+};
+
 const VERSION_ID = "[a-z0-9_-]+";
 const RELEASE_ID = "[a-z0-9][a-z0-9-]{0,63}";
 const COMPARISON_FILE = `(?:index|${VERSION_ID}\\.\\.\\.${VERSION_ID})`;
@@ -38,7 +47,7 @@ export const releaseId = matching(RELEASE_ID);
 
 /** A kept picture of a Lampiran (decision 0024), served from the corpus bucket's `pictures/`. */
 export const picturePath = matching(
-  String.raw`/gambar/(?:uu|perppu)/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
+  String.raw`/gambar/(?:${JENIS_PATTERN})/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
 );
 
 /** A published file of a comparison, served to the browser from a release's own address: a
@@ -72,7 +81,7 @@ export const lawAnchorLink = matching(
 export const webLink = v.pipe(v.string(), v.url(), v.regex(/^https?:\/\//u));
 
 export const searchHitLink = matching(
-  "/(?:uu|koleksi|ruu)/[a-z0-9./_-]+(?:#[a-z0-9_.:%-]+)?",
+  `/(?:${JENIS_PATTERN}|koleksi|ruu)/[a-z0-9./_-]+(?:#[a-z0-9_.:%-]+)?`,
   "iu"
 );
 
@@ -106,7 +115,7 @@ export const compareSearch = v.object({
   pasal: v.fallback(v.optional(v.string()), undefined),
 });
 
-export const regulationJenis = v.picklist(["", "uu", "ruu"]);
+export const regulationJenis = v.picklist(["", ...SITE_JENIS, "ruu"]);
 
 export const regulationStatus = v.picklist([
   "",

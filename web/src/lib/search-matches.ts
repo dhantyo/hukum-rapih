@@ -4,6 +4,7 @@ import type {
   LawCatalogEntry,
 } from "./catalog-record.ts";
 import { baseIdOf } from "./catalog-record.ts";
+import { CITE_WORDS } from "./labels.ts";
 import { citeOf, norm, pasalOf } from "./search-query.ts";
 import { isPresent } from "./text.ts";
 
@@ -75,7 +76,7 @@ const tokensOf = (text: string) => {
 const matchesWords = (query: string) => {
   const words = norm(query)
     .split(" ")
-    .filter((word) => word !== "" && word !== "uu");
+    .filter((word) => word !== "" && !CITE_WORDS.has(word));
 
   return (text: string) => {
     const candidates = tokensOf(text);
