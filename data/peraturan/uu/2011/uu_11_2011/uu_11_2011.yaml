@@ -57,11 +57,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2011_2011-08-10.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 90e591d6e2cfcbeafa03e84ac77b7ee170e8d72f3810ca646bad9a6ca22c60f3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 90e591d6e2cfcbeafa03e84ac77b7ee170e8d72f3810ca646bad9a6ca22c60f3
@@ -91,5 +91,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38551/uu-no-10-tahun-2010
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

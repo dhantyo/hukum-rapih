@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_16_2008_2008-05-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 125ee16210c2c7a662449063514caf1fd225385e891c37f69a74961ecd1a1c37
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 46be5b25e0bfd926a532a5f0823c9d9c0ec5ae406b86d8b16ccd2ef53ed87e24
@@ -64,5 +64,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39976/uu-no-45-tahun-2007
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

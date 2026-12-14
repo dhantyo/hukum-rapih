@@ -67,11 +67,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_24_2013_2013-12-24.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6b05dc36efeca7a03aa927d21bd7bc491fc04c96afc50891a7464aa76f4eb399
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9991
 pdf_sha256: 38e21d31ed59d746014dafe7930487a0fbe1ae2e0812ed1b3e6ffe103ae41bf6
@@ -101,5 +101,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40202/uu-no-23-tahun-2006
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

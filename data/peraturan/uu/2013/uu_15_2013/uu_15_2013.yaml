@@ -44,11 +44,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_2013_2013-06-18.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 684589cc56bd6b29f5611870bdd5fa65389d41c32a4e29c87b85e39658e54fe0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9987
 pdf_sha256: 8c8a83b5a47af85faf3cfa41c6b03e11c1639aa833265247d862ef3797018119
@@ -81,5 +81,3 @@ uji_materi:
     ada padanya harus dapat menjamin dan memastikan pelunasan ganti kerugian sebagaimana
     mestinya terhadao masyarakat di dalam wilayah Peta Area Terdampak oleh perusahaan
     yang bertanggung jawab untuk itu.
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

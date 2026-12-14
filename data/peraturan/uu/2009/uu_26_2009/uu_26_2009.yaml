@@ -48,11 +48,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_26_2009_2009-08-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1d3a1a3bf94a92dd3163330dffc48aa44ee6ff7c4aa879eab0841cb2a6fd4daf
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 pdf_sha256: 2997f218ed6b9c4b87f9a925d8f4e36b2c53fce383e8a7711d5a4a54814117a0
@@ -82,5 +82,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39736/uu-no-41-tahun-2008
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

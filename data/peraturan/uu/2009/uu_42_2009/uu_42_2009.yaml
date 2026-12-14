@@ -54,11 +54,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_42_2009_2009-10-15.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 17bb1512014f0eda9364f84baa33d0439633ac1cdd48801c134d105e6b58d444
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 pdf_sha256: aea74684ce4537cf243e7f98e30a0b66de874d92b0b20423a6d45d7e68135531
@@ -110,5 +110,3 @@ uji_materi:
     "barang kebutuhan pokok yang sangat dibutuhkan rakyat banyak" yang termuat dalam
     Penjelasan Pasal 4A ayat (2) huruf b Undang-Undang Nomor 42 Tahun 2009 tersebut
     diartikan limitatif.
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

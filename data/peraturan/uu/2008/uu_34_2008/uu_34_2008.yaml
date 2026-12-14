@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_34_2008_2008-07-21.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bab07c42d15b1420df5e2f6b3694e842ca88b67103908ab44cd32babc02061d5
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9853
 pdf_sha256: 4d78797d0dcd7be40bdf41faf9470d64c3e46f0791af49512ac90ad3c035ac3b
@@ -85,5 +85,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45399/uu-no-53-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

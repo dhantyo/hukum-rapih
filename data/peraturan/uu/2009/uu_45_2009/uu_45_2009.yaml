@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_45_2009_2009-10-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5c7944e6c7c36164b1cc0a1285aeb07c1386c0418342bd3bfc422539b77d8e77
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: e8456852d13bb02cab845aa490f4b964ec5d07a84069bc76943e8379b8310d31
@@ -80,5 +80,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40763/uu-no-31-tahun-2004
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

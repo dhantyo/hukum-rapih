@@ -59,7 +59,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_2018_2018-06-21.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 41395f938a86a60fa231a1b2aaed0b8e21a7fec815601079c9a4e05e8ada7ec0
   ocr: true
@@ -67,10 +67,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 19
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9959
-    ocr_unknown_rate: 0.0028
+    ocr_unknown_rate: 0.0027
 pdf_sha256: cdeca9445fc109f476e206df9b29adc63ee5139705ed3b4296e58072ee73453a
 tanggal_pengundangan: '2018-06-22'
 tanggal_berlaku: '2018-06-22'
@@ -132,5 +132,3 @@ typed_pdf:
   parser_version: 20
   files:
   - https://peraturan.go.id/files/uu5-2018bt.pdf
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

@@ -86,13 +86,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2019_2019.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bba883849f22f655228e3b077ce9b71b8d2c312c41b33fb95cc7e767c4afbc58
   extra_pdf_sha256:
   - f28456ee7d7b5f0164d09031a6ba2df17cc1df88b645f265e555924c41e035a2
   checks:
-    version: 2
+    version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -248,5 +248,3 @@ uji_materi:
     penggeledahan dan penyitaan atas izin tertulis dari Dewan Pengawas”, menjadi selengkapnya
     berbunyi “Dalam proses penyidikan, penyidik dapat melakukan penggeledahan dan
     penyitaan dengan memberitahukan kepada Dewan Pengawas.”
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

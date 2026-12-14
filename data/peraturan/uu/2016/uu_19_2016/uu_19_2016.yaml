@@ -42,13 +42,18 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_2016_2016-12-25.txt
   pasal_count: 2
-  parser_version: 20
-  pdf_source: peraturan.go.id
-  pdf_sha256: d412325d49f6c61beb403f69c4ed5c4b6df9ab216c72531054ff75988f5f170a
+  parser_version: 27
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ecbeed2f762355a13b31691d19b474cb02b4912b445762c4f354c9a4ba5a1d0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 27
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9945
+    word_coverage: 0.9942
+    ocr_unknown_rate: 0.0063
 pdf_sha256: d412325d49f6c61beb403f69c4ed5c4b6df9ab216c72531054ff75988f5f170a
 tanggal_penetapan_bpk: '2016-11-25'
 tanggal_pengundangan: '2016-11-25'
@@ -98,5 +103,3 @@ typed_pdf:
   parser_version: 20
   files:
   - https://peraturan.go.id/files/UU+19+Tahun+2016.pdf
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'
