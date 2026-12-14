@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1951_1951-06-30.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 007d9236cedf83184e1e68f48ee2e656c8304332118af5e8cdf1d388d0c2fb8b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9919
 pdf_sha256: 009128a37c0c7e859c26c1b42a1656bbcd9a87906433eda5e56db154429c47bf
@@ -65,4 +65,3 @@ bpk:
       note: null
   tanggal_pengundangan: '1951-07-31'
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

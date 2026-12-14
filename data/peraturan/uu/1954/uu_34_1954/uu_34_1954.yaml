@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_34_1954_1954-11-13.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c52a08677607006a447c1628f9b355185c91d82311534988c9d2397c5bef7a1c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: c52a08677607006a447c1628f9b355185c91d82311534988c9d2397c5bef7a1c
@@ -72,4 +72,3 @@ bpk:
         the scan
     reason: two copies of the same law with its Penjelasan; keep the text-layer copy
 uji_materi: null
-recheck: copy_notes 3 note(s)

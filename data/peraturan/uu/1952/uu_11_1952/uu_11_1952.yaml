@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_1952_1952-08-11.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: abeffbdbeafce06c06f098b0be935704dbdeef5067470afb59639e106e638613
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.99
 pdf_sha256: 5d9329ed1c32fe309a1472c0368292d3100fa0c9e652681951ed557899057d50
@@ -67,5 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40249/uu-no-13-tahun-1952
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1952_1952-05-04.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 38c38609251a686dfc96ab6ba879d2afbdef0104fa6162d6551dd580e4a1889f
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9889
 pdf_sha256: 1d66b040e1a6e4bd18a4a0797bf07d80652ed84e2a111a7ec348a8a8735320e6
@@ -58,5 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

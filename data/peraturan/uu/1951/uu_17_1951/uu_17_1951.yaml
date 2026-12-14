@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_17_1951_1951-10-12.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0b5e93bb87540e2041e9603b2d114c8429202383244c4121dcd867bc371e5649
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9913
 pdf_sha256: 9606eb829d7b1a1bf53e5be4f76ec403ede1daf37b08c3e1bff37796ffeb17f6
@@ -67,5 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53370/perpu-no-5-tahun-1960
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

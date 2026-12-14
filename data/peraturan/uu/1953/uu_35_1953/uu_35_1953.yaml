@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_1953_1953-12-18.txt
   pasal_count: 50
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 86653ba331f63c801042ef160cf4b96460739b490c8a7532e27a9246582fa7f7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9998
 pdf_sha256: e5426336ca6b78b021e9db5447031c5f265b743e78f083bf2f947acbc5ef7659
@@ -73,4 +73,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49130/uu-no-2-tahun-1968
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

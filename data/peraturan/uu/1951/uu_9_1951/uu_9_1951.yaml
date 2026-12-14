@@ -29,14 +29,12 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1951_1951-06-30.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1452c31cf010dbf94554a552832205735661fbcbc94d2867a877dcfead1adb8c
   checks:
-    version: 2
-    failed:
-    - name: missed_heading
-      detail: body 1
+    version: 3
+    failed: []
     word_coverage: 0.9953
 pdf_sha256: df2e943108361e243da90edab4ab127f50d78a590f806f88ded1c5702d86958d
 tanggal_pengundangan: '1951-07-13'
@@ -65,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50620/uu-no-6-tahun-1963
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_44_1954_1954-11-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f8f7ae44be3fb73365cd2cb54d4123978707e9441e2d86ebaaca982b6cf9d0e6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: f8f7ae44be3fb73365cd2cb54d4123978707e9441e2d86ebaaca982b6cf9d0e6
@@ -65,4 +65,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52412/uu-no-10-tahun-1957
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)
