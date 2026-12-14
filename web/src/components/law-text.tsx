@@ -424,6 +424,7 @@ const styles = stylex.create({
     fontSize: size.sm,
     inlineSize: "100%",
     lineHeight: 1.5,
+    minInlineSize: "36rem",
   },
   cell: {
     borderColor: color.line,
