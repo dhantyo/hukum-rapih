@@ -1,12 +1,13 @@
+import { dynamic } from "@solidjs/web";
 import { Show } from "solid-js";
 
+import { getCollectionTextView } from "../lib/collection-text-view.tsx";
 import type {
   Collection,
   CollectionComparisonView,
 } from "../lib/collections.ts";
 import { tanggal } from "../lib/labels.ts";
 import { useSpanText } from "../lib/span-text.ts";
-import { outlineOf } from "../lib/text-outline.ts";
 import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
 import { DocLayout } from "./doc-layout.tsx";
@@ -87,9 +88,17 @@ export const CollectionReader = (props: {
     slug: props.collection.slug,
     comparison: props.comparison,
     pageDate: props.version.date,
-    pageText: props.version.text,
+    pageVersion: props.collection.version,
     listed: props.version.versions,
   }));
+
+  const Served = dynamic(
+    async () =>
+      await getCollectionTextView(
+        props.collection.slug,
+        props.collection.version
+      )
+  );
 
   const comparing = () => (props.comparison?.chosen.length ?? 0) > 0;
 
@@ -110,12 +119,12 @@ export const CollectionReader = (props: {
           }
         />
       }
-      text={outlineOf(props.version.text)}
+      text={props.version.text}
       comparing={props.comparison?.requested === true}
       panelLabel="Daftar isi"
       panel={
         <>
-          <Toc text={outlineOf(props.version.text)} lampiran={props.lampiran} />
+          <Toc text={props.version.text} lampiran={props.lampiran} />
           <CollectionFacts facts={props.version.facts} />
         </>
       }
@@ -129,7 +138,7 @@ export const CollectionReader = (props: {
         />
       )}
       <Show when={!comparing()}>
-        <LawText text={props.version.text} notes={props.version.notes} />
+        <LawText served={Served} />
       </Show>
     </DocLayout>
   );

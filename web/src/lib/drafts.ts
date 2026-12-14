@@ -2,9 +2,12 @@ import { prerendered } from "@solidjs/prerender";
 import * as v from "valibot";
 
 import { readDraftComparison } from "../server/records/draft-comparison.ts";
+import type { DraftRecord } from "../server/records/draft.ts";
 import { readDraftBill, readDraftText } from "../server/records/draft.ts";
 import { readDraftListings } from "../server/records/listings.ts";
 import { draftDocumentId, draftPair, slug } from "./schemas.ts";
+import { outlineOf } from "./text-outline.ts";
+import type { TextOutline } from "./text-outline.ts";
 
 export const listDraftBills = prerendered(async () => {
   "use server";
@@ -18,6 +21,11 @@ export const getDraftBill = prerendered(async (billSlug: string) => {
   return v.is(slug, billSlug) ? await readDraftBill(billSlug) : null;
 });
 
+/** A draft document's page without its text, which ships as the markup of `getDraftTextView`. */
+export type OutlinedDraftText = Omit<DraftRecord, "text"> & {
+  text: TextOutline;
+};
+
 export const getDraftText = prerendered(
   async (billSlug: string, id: string) => {
     "use server";
@@ -26,7 +34,14 @@ export const getDraftText = prerendered(
       return null;
     }
 
-    return await readDraftText(billSlug, id);
+    const record = await readDraftText(billSlug, id);
+
+    return record === null
+      ? null
+      : ({
+          ...record,
+          text: outlineOf(record.text),
+        } satisfies OutlinedDraftText);
   }
 );
 

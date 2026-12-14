@@ -1,4 +1,5 @@
 import type { RouteProps } from "@solidjs/router";
+import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createMemo, For, Show } from "solid-js";
 
@@ -9,6 +10,7 @@ import { Facts } from "../components/law-panel.tsx";
 import { LawText } from "../components/law-text.tsx";
 import { Toc } from "../components/law-toc.tsx";
 import { PageTitle } from "../components/page-title.tsx";
+import { getDraftTextView } from "../lib/draft-text-view.tsx";
 import {
   docTypeLabel,
   PROVENANCE,
@@ -17,7 +19,6 @@ import {
 } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftTextQuery } from "../lib/queries.ts";
-import { outlineOf } from "../lib/text-outline.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftDocument as DraftDocumentRecord } from "../server/records/draft.ts";
@@ -105,6 +106,10 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
     async () => await draftTextQuery(props.params.slug, props.params.doc)
   );
 
+  const Served = dynamic(
+    async () => await getDraftTextView(props.params.slug, props.params.doc)
+  );
+
   return (
     <Show when={draft()} fallback={<NotFound />} keyed>
       {(record) => (
@@ -123,7 +128,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
             title={`${docTypeLabel(record.document.type)}, ${tanggal(record.document.date)}`}
             subtitle={record.document.ruu_title ?? record.title}
             headMeta={<Provenance document={record.document} />}
-            text={outlineOf(record.text)}
+            text={record.text}
             panelLabel="Keterangan"
             panel={
               <>
@@ -133,7 +138,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
                     others={record.comparable}
                   />
                 </Facts>
-                <Toc text={outlineOf(record.text)} />
+                <Toc text={record.text} />
               </>
             }
           >
@@ -141,7 +146,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
               Teks diambil otomatis dari PDF dan bisa memuat kesalahan baca;
               PDF-nya yang berlaku.
             </p>
-            <LawText text={record.text} />
+            <LawText served={Served} />
           </DocLayout>
         </>
       )}

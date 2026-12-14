@@ -6,6 +6,7 @@ import {
   getCollection,
   getCollectionComparison,
   getCollections,
+  getCollectionText,
 } from "./collections";
 import type { CompareRequest } from "./compare.ts";
 import {
@@ -29,6 +30,7 @@ export const overviewQuery = query(getLawOverview, "overview");
 export const yearQuery = query(getLawYear, "year");
 export const collectionsQuery = query(getCollections, "collections");
 export const collectionQuery = query(getCollection, "collection");
+export const collectionTextQuery = query(getCollectionText, "collection-text");
 
 const fetchComparison = async (slug: string, request: CompareRequest) => {
   if (isServer) {
