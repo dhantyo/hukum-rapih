@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1950_1950-07-01.txt
   pasal_count: 15
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 72b46f477c50fba6282b9f14a3d1f80722de321bca79779e4c7a268f3b5e2dd4
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: d83cc1371a1188df1793849d553736d3f32afad070bd0e558bfc6426a63ffb84
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44471/uu-no-22-tahun-2002
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

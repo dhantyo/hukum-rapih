@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_2008_2008-04-16.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 92c056d39f3278111524b168f923e9cd079551879d7aa573777db090bf0f2e38
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9885
 tanggal_pengundangan: '2008-04-16'
@@ -73,5 +73,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44901/uu-no-21-tahun-2001
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

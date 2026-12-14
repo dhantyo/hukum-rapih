@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_1950_1950-08-15.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 307bf7849fc7dcc0ca712edc63b8c27f1e4608f5e24acaa1ea97af0a38cc7e39
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9999
 pdf_sha256: bd9ba0fc2a626869711d71ae7986987d4bec909bdd96f001e7dab70244cf5603
@@ -66,5 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51105/uu-no-19-tahun-1956
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

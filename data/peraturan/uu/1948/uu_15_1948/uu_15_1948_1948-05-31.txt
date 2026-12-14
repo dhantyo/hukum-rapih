@@ -4,7 +4,16 @@ PREFACE
 PREAMBLE
   P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  P{name menimbang} Menimbang: bahwa untuk kepentingan Keuangan Negara, dipandang perlu, menetapkan dengan tegas macamnya barang-barang yang dikenakan bea keluar 30% dari harganya; Memperhatikan: a. pasal 2 ayat a dari Peraturan Pemerintah No. 1 tahun 1947 (Undang-undang No. 3 tahun 1947); b. pasal 1 Peraturan Dewan Pertahanan Negara No. 24 tahun 1946;
+  P{name menimbang} Menimbang: bahwa untuk kepentingan Keuangan Negara, dipandang perlu, menetapkan dengan tegas macamnya barang-barang yang dikenakan bea keluar 30% dari harganya;
+
+  BLOCKLIST{name memperhatikan}
+    Memperhatikan:
+
+    ITEM a.
+      pasal 2 ayat a dari Peraturan Pemerintah No. 1 tahun 1947 (Undang-undang No. 3 tahun 1947);
+
+    ITEM b.
+      pasal 1 Peraturan Dewan Pertahanan Negara No. 24 tahun 1946;
 
   P{name mengingat} Mengingat: pasal 20 ayat 1, pasal 23 ayat 2 dan pasalIV Aturan Peralihan Undang-undang Dasar serta Maklumat Wakil Presiden tanggal 16 Oktober 1945 No. X;
 

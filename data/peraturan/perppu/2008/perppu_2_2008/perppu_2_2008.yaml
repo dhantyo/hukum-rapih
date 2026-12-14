@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2008_2008-10-13.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dc2be2212b6eb4c3884946d30f00c92f7c0145b738deb469d8e1a30def917eb2
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9821
 tanggal_pengundangan: '2008-10-13'
@@ -58,5 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

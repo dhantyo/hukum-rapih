@@ -40,7 +40,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2020_2020-05-04.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 78532a7178fc8528b773760828af6a6ca9c328a8ad9a22b91b551d14f5d16ce0
   ocr: true
@@ -48,10 +48,10 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 2
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9877
-    ocr_unknown_rate: 0.0014
+    ocr_unknown_rate: 0.0013
 tanggal_pengundangan: '2020-05-04'
 tanggal_berlaku: '2020-05-04'
 lembaran_negara: 'LN.2020/NO.128, TLN NO.6512, JDIH.SETKAB.GO.ID : 6 HLM.'
@@ -91,5 +91,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37341/uu-no-1-tahun-2015
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

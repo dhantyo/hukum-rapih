@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1984_1984-06-16.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f941f87c12d3136e1a0928473d2d721ac596df887fc5982cd48f106479d0001e
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9987
 tanggal_pengundangan: '1984-06-16'
@@ -53,4 +53,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: copy_notes 3 note(s)

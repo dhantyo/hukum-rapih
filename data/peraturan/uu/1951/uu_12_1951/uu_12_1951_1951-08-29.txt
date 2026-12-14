@@ -22,7 +22,16 @@ PREAMBLE
     ITEM e.
       bahwa kurang ketentuan keadaan ini menimbulkan keragu-keraguan dan berbagai pertentangan yang tidak dapat dipertahankan lagi;
 
-  P{name mengingat} Mengingat: pasal 89 Undang-undang Dasar Sementara Republik Indonesia; Mendengar: a. Dewan Menteri dalam sidangnya ke-27 tanggal 21 Desember 1950; b. Dewan Ekonomi Keuangan dalam sidangnya ke-II tahun 1951 tanggal 11 Januari 1951;
+  P{name mengingat} Mengingat: pasal 89 Undang-undang Dasar Sementara Republik Indonesia;
+
+  BLOCKLIST{name mendengar}
+    Mendengar:
+
+    ITEM a.
+      Dewan Menteri dalam sidangnya ke-27 tanggal 21 Desember 1950;
+
+    ITEM b.
+      Dewan Ekonomi Keuangan dalam sidangnya ke-II tahun 1951 tanggal 11 Januari 1951;
 
   P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Republik Indonesia.
 

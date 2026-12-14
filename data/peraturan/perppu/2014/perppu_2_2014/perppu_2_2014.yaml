@@ -35,13 +35,13 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_2014_2014-10-02.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 869b184ecfa7c60c0b9a7e1623d66b80bfde1bbd27dabadfe62175cf76926ce3
   extra_pdf_sha256:
   - a35295ad76851b32caeb8411394f9cf135e9124c226806058e9e6bdac52bda0e
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '2014-10-02'
@@ -75,5 +75,3 @@ bpk:
     skip: []
     reason: the law first, then its Penjelasan
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

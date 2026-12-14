@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1971_1971-07-30.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 695c69f762e1d7b8fc0d61bd91309018ccc1c37a5401f58f35e5ec5808a48199
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.996
 tanggal_pengundangan: '1971-07-31'
@@ -67,4 +67,3 @@ relations:
   - title
   - menimbang
   confidence: clean
-recheck: copy_notes 1 note(s)

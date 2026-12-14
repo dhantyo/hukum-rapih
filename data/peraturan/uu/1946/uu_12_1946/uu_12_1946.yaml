@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_1946_1946-07-08.txt
   pasal_count: 21
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 83a8fe9c08801a393dba93367a8be5806a62f2623157fb4279370de10ce85e72
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.998
 pdf_sha256: ae7a63f4593c7e1714fcc08615abc2c629db50a0f73243d523edd336fc1d5aff
@@ -67,5 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/62749/pp-no-2-tahun-1946
       note: null
 uji_materi: null
-recheck: 'lampiran_after_closing: a Lampiran printed after the closing is read as
-  one (parser v27, rule S43)'
