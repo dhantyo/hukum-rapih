@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_27_1999_1999-05-19.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e1cd191795c821dfc460fd57794bc295b561d7e7b5a62b7e63e3070fbb34b1a7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9974
 pdf_sha256: e1cd191795c821dfc460fd57794bc295b561d7e7b5a62b7e63e3070fbb34b1a7
@@ -81,5 +81,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25029/uu-no-1-tahun-1946
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

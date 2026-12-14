@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1998_1998-11-10.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: c2fbb457d4417e2324c4b002b9158fb3d3e832e2341adde4fdcbda7a46d45548
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9997
 pdf_sha256: c2fbb457d4417e2324c4b002b9158fb3d3e832e2341adde4fdcbda7a46d45548
@@ -105,5 +105,3 @@ uji_materi:
     secara sukarela oleh pemilik agunan atau berdasarkan kuasa untuk menjual di luar
     lelang dari pemilik agunan dalam hal Nasabah Debitur tidak memenuhi kewajibannya
     kepada bank, dengan ketentuan agunan yang dibeli tersebut wajib dicairkan secepatnya."
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

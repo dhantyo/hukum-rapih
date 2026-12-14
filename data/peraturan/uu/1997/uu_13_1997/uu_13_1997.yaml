@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_13_1997_1997-05-07.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: cf22a75d5b54e375d2f9c952bb6533cea122e8860f65e1d0dcfb12e6a44a8c12
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9997
 pdf_sha256: cf22a75d5b54e375d2f9c952bb6533cea122e8860f65e1d0dcfb12e6a44a8c12
@@ -69,5 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37565/uu-no-6-tahun-1989
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

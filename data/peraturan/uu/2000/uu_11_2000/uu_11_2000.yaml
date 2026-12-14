@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_11_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: d4c76d981e2e1d5a3dd0c528d0a0b3b323d35d024443d6223636a242072117f0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9971
 pdf_sha256: d4c76d981e2e1d5a3dd0c528d0a0b3b323d35d024443d6223636a242072117f0
@@ -65,5 +65,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45394/uu-no-51-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

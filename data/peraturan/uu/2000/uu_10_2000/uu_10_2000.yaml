@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2000_2000-06-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5af1f2dd65a21fcd9bffe7b15c9ac17631b5dae55c1722a7ce49c887364c8b7b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9965
 pdf_sha256: 5af1f2dd65a21fcd9bffe7b15c9ac17631b5dae55c1722a7ce49c887364c8b7b
@@ -63,5 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45392/uu-no-50-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

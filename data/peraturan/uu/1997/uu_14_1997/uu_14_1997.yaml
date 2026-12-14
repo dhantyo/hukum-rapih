@@ -28,11 +28,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_1997_1997-05-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5908a1f77587fe2e6b67ff5ca40a7704a67e7b46fdaf083b9e1fa0ba7ed0ce7c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9996
 pdf_sha256: 5908a1f77587fe2e6b67ff5ca40a7704a67e7b46fdaf083b9e1fa0ba7ed0ce7c
@@ -68,5 +68,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46616/uu-no-19-tahun-1992
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

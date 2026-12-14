@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_35_1999_1999-08-31.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f05b82ec65e22fbafc221bae90098600a8cba85f97f25f99a393918736f8b9e0
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9978
 pdf_sha256: f05b82ec65e22fbafc221bae90098600a8cba85f97f25f99a393918736f8b9e0
@@ -67,5 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47929/uu-no-14-tahun-1970
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1995_1995-07-03.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4f4b93714b908bb02f9bf5d453e958417dd13351607e7e9ab4ea6fbaeae29d34
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9977
 pdf_sha256: 4f4b93714b908bb02f9bf5d453e958417dd13351607e7e9ab4ea6fbaeae29d34
@@ -91,5 +91,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/49123/uu-no-16-tahun-1969
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'
