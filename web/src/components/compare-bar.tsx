@@ -1,13 +1,11 @@
 import { useLocation, useNavigate } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createEffect, createSignal, For, Show } from "solid-js";
+import { createEffect, Show } from "solid-js";
 
-import { BASIS_RULE } from "../lib/column-basis.ts";
-import { GLIDE_MS } from "../lib/column-shift.ts";
+import { createColumnSwap } from "../lib/column-swap.ts";
 import type { VersionChoice } from "../lib/compare.ts";
-import { createTextSlide } from "../lib/text-slide.ts";
-import { pillRange } from "../styles/column-shift.stylex.ts";
+import { slide } from "../styles/column-shift.stylex.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -15,12 +13,11 @@ import { motion } from "../styles/motion.stylex.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
 import { VersionPicker } from "./collection-version-picker.tsx";
-import { Column, Grip, Handle, Root } from "./column-parts.tsx";
 import { Legend } from "./compare-block.tsx";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
 const GRABBED = ":is([data-grabbed])";
-const MIN_COLUMNS = 2;
+const SLIDING = ":is([data-cmp-sliding])";
 const SEPARATOR = ",";
 const RAIL_THICKNESS = "2px";
 
@@ -68,35 +65,20 @@ const styles = stylex.create({
     display: "inline-flex",
     minBlockSize: space.s6,
   },
-  add: {
-    borderColor: color.accent,
-    borderRadius: size.radius,
-    borderStyle: "dashed",
-    borderWidth: 1,
-    paddingBlock: space.s1,
-    paddingInline: space.s3,
-    textDecoration: "none",
-    alignItems: "center",
-    display: "inline-flex",
-    fontWeight: 600,
-    minBlockSize: space.s6,
-  },
   chooser: {
     marginBlockStart: space.s3,
     position: "relative",
   },
   slots: {
+    margin: 0,
+    padding: 0,
+    borderWidth: 0,
     alignItems: "center",
     display: "grid",
     gridAutoColumns: "minmax(0, 1fr)",
     gridAutoFlow: "column",
+    minInlineSize: 0,
   },
-  stacked: {
-    gap: space.s2,
-    gridAutoFlow: { default: "column", [media.phone]: "row" },
-  },
-  stackedRail: { display: { default: "grid", [media.phone]: "none" } },
-  stackedSlot: { justifySelf: { default: "center", [media.phone]: "stretch" } },
   slot: {
     borderColor: color.lineStrong,
     borderRadius: size.radius,
@@ -108,6 +90,8 @@ const styles = stylex.create({
     paddingInline: `${space.s1} ${space.s2}`,
     transition: {
       default: motion.liftTransition,
+      [stylex.when.ancestor(SLIDING)]:
+        `${motion.liftTransition}, translate ${slide.glide} ${motion.glideEasing}`,
       [motion.reduced]: "none",
     },
     alignItems: "center",
@@ -121,12 +105,20 @@ const styles = stylex.create({
     outlineWidth: 1,
     position: "relative",
     scale: { [GRABBED]: 1.04, default: 1 },
-    translate: {
-      [GRABBED]: `clamp(${pillRange.least}, var(--drag-x, 0px), ${pillRange.most}) 0`,
-      default: null,
-    },
     userSelect: "none",
     zIndex: { [GRABBED]: 3, default: 1 },
+  },
+  slot0: {
+    translate: {
+      default: null,
+      [stylex.when.ancestor(SLIDING)]: `${slide.pill} 0`,
+    },
+  },
+  slot1: {
+    translate: {
+      default: null,
+      [stylex.when.ancestor(SLIDING)]: `calc(${slide.pill} * -1) 0`,
+    },
   },
   handle: {
     padding: 0,
@@ -149,36 +141,20 @@ const styles = stylex.create({
     outlineWidth: 3,
     touchAction: "none",
   },
-  remove: {
-    borderRadius: size.radius,
-    placeItems: "center",
-    textDecoration: "none",
-    backgroundColor: { default: null, ":hover": color.delBackground },
-    blockSize: space.s6,
-    color: { default: color.textMuted, ":hover": color.delText },
-    display: "grid",
-    flexShrink: 0,
-    fontSize: size.lg,
-    inlineSize: space.s6,
-  },
   rail: {
     inset: 0,
     alignItems: "center",
     display: "grid",
-    gridAutoColumns: "minmax(0, 1fr)",
-    gridAutoFlow: "column",
     pointerEvents: "none",
     position: "absolute",
     zIndex: 0,
   },
-  rule: { margin: 0, color: color.textMuted, marginBlockStart: space.s2 },
-  segment: {
+  line: {
+    marginInline: "25%",
     backgroundColor: color.lineStrong,
     blockSize: RAIL_THICKNESS,
     position: "relative",
   },
-  segmentFirst: { marginInlineStart: "50%" },
-  segmentLast: { marginInlineEnd: "50%" },
   swap: {
     borderColor: {
       default: color.lineStrong,
@@ -196,41 +172,20 @@ const styles = stylex.create({
     display: { default: "grid", [media.tablet]: "none" },
     inlineSize: space.s6,
     insetBlockStart: "50%",
-    insetInlineEnd: 0,
+    insetInlineStart: "50%",
     outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
     pointerEvents: "auto",
     position: "absolute",
-    transform: "translate(50%, -50%)",
+    transform: "translate(-50%, -50%)",
     zIndex: 2,
   },
 });
 
-const columnKeys = (ids: string[]) =>
-  ids.map((id, index) => (ids.indexOf(id) === index ? id : `${id}~${index}`));
-
-const nextVersion = (versions: VersionChoice[], ids: string[]) => {
-  const last = versions.findIndex((entry) => entry.id === ids.at(-1));
-
-  return (
-    versions.find((entry, index) => index > last && !ids.includes(entry.id)) ??
-    versions.find((entry) => !ids.includes(entry.id))
-  );
-};
-
-const swapped = <Item,>(items: Item[], index: number) =>
-  items.map((item, position) => {
-    if (position === index) {
-      return items[index + 1];
-    }
-
-    return position === index + 1 ? items[index] : item;
-  });
-
-/** The address for a choice of columns, as a person would type it: `?v=a,b,c`, then `&pasal=5`
- * when a filter is set. */
+/** The address for a choice of the two versions, as a person would type it: `?v=a,b`, then
+ * `&pasal=5` when a filter is set. */
 export const columnsHref = (ids: string[], pasal = "") => {
   const query = new URLSearchParams({ v: ids.join(SEPARATOR) });
 
@@ -254,26 +209,59 @@ const SwapIcon = () => (
   </svg>
 );
 
-const segmentStyle = (index: number, count: number) => [
-  styles.segment,
-  index === 0 && styles.segmentFirst,
-  index === count - 1 && styles.segmentLast,
-];
+const Grip = () => (
+  <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
+    <g fill="currentColor">
+      <circle cx="3" cy="4" r="1.2" />
+      <circle cx="7" cy="4" r="1.2" />
+      <circle cx="3" cy="8" r="1.2" />
+      <circle cx="7" cy="8" r="1.2" />
+      <circle cx="3" cy="12" r="1.2" />
+      <circle cx="7" cy="12" r="1.2" />
+    </g>
+  </svg>
+);
 
-const OrderWatch = (props: {
-  order: readonly string[];
-  from: readonly string[];
-  onOrder: (order: readonly string[], from: readonly string[]) => void;
-}) => {
-  createEffect(
-    () => ({ order: [...props.order], from: [...props.from] }),
-    ({ order, from }) => {
-      props.onOrder(order, from);
-    }
-  );
-
-  return null;
-};
+const Pill = (props: {
+  place: 0 | 1;
+  versions: VersionChoice[];
+  id: string;
+  swap: ReturnType<typeof createColumnSwap>;
+  onPick: (id: string) => void;
+}) => (
+  <div
+    class={css(styles.slot, props.place === 0 ? styles.slot0 : styles.slot1)}
+    data-pill
+  >
+    <button
+      type="button"
+      class={css(styles.handle)}
+      title="Geser untuk mengubah urutan kolom"
+      tabindex="-1"
+      aria-hidden="true"
+      onPointerDown={(event) => {
+        props.swap.grab(event, props.place);
+      }}
+      onPointerMove={(event) => {
+        props.swap.move(event);
+      }}
+      onPointerUp={() => {
+        props.swap.drop();
+      }}
+      onPointerCancel={() => {
+        props.swap.drop();
+      }}
+    >
+      <Grip />
+    </button>
+    <VersionPicker
+      label={`Versi kolom ${props.place + 1}`}
+      versions={props.versions}
+      value={props.id}
+      onPick={props.onPick}
+    />
+  </div>
+);
 
 const Columns = (props: {
   versions: VersionChoice[];
@@ -282,16 +270,11 @@ const Columns = (props: {
 }) => {
   const navigate = useNavigate();
   const location = useLocation();
-  const keys = () => columnKeys(props.ids);
-  const [order, setOrder] = createSignal<string[]>(() => keys());
-
-  const idOf = (key: string) => props.ids[keys().indexOf(key)] ?? key;
+  const first = () => props.ids[0];
+  const second = () => props.ids[1];
 
   const citeOf = (id: string) =>
     props.versions.find((entry) => entry.id === id)?.cite ?? id;
-
-  const labels = () =>
-    Object.fromEntries(keys().map((key) => [key, citeOf(idOf(key))]));
 
   const open = (ids: string[]) => {
     navigate(`${location.pathname}${props.href(ids)}`, { scroll: false });
@@ -299,133 +282,73 @@ const Columns = (props: {
 
   let chooser: HTMLElement | undefined;
 
-  const slide = createTextSlide(keys, () => chooser);
+  const columns = createColumnSwap(
+    () => chooser,
+    () => {
+      open([second(), first()]);
+    }
+  );
 
   createEffect(
     () => props.ids.join(SEPARATOR),
     () => {
-      slide.reset();
+      columns.reset();
     }
   );
 
-  const reorder = (next: string[]) => {
-    setOrder(next);
-
-    setTimeout(() => {
-      open(next.map(idOf));
-    }, GLIDE_MS);
-  };
-
-  const crowded = () => props.ids.length > MIN_COLUMNS;
-
-  const without = (index: number) =>
-    props.ids.filter((_id, position) => position !== index);
-
   return (
-    <>
-      <div
-        class={css(styles.chooser)}
-        ref={(element) => {
-          chooser = element;
-          element.addEventListener("pointerdown", slide.pointerDown, true);
-        }}
-      >
-        <Root
-          class={css(styles.slots, crowded() && styles.stacked)}
-          aria-label="Versi yang dibandingkan"
-          orientation="horizontal"
-          value={order()}
-          labels={labels()}
-          onValueChange={reorder}
-        >
-          {(state) => (
-            <>
-              <OrderWatch
-                order={state.order}
-                from={keys()}
-                onOrder={slide.follow}
-              />
-              <For each={state.order}>
-                {(key, index) => (
-                  <Column
-                    ref={slide.pillRef()}
-                    value={key}
-                    data-version={key}
-                    class={css(styles.slot, crowded() && styles.stackedSlot)}
-                  >
-                    <Handle
-                      value={key}
-                      class={css(styles.handle)}
-                      aria-label={`Pindahkan kolom ${citeOf(idOf(key))}`}
-                      title="Geser untuk mengubah urutan kolom"
-                    >
-                      <Grip />
-                    </Handle>
-                    <VersionPicker
-                      label={`Versi kolom ${index() + 1}`}
-                      versions={props.versions}
-                      value={idOf(key)}
-                      onPick={(id) => {
-                        open(
-                          props.ids.map((current, position) =>
-                            position === keys().indexOf(key) ? id : current
-                          )
-                        );
-                      }}
-                    />
-                    <Show when={crowded()}>
-                      <a
-                        class={css(linkStyles.base, styles.remove)}
-                        href={props.href(without(keys().indexOf(key)))}
-                        aria-label={`Hapus kolom ${citeOf(idOf(key))}`}
-                        title="Hapus kolom"
-                        noscroll
-                      >
-                        ×
-                      </a>
-                    </Show>
-                  </Column>
-                )}
-              </For>
-            </>
-          )}
-        </Root>
-        <div class={css(styles.rail, crowded() && styles.stackedRail)}>
-          <For each={props.ids}>
-            {(_id, index) => (
-              <div class={css(segmentStyle(index(), props.ids.length))}>
-                <Show when={index() < props.ids.length - 1}>
-                  <a
-                    class={css(linkStyles.base, styles.swap)}
-                    href={props.href(swapped(props.ids, index()))}
-                    aria-label={`Tukar kolom ${citeOf(idOf(order()[index()] ?? ""))} dan ${citeOf(idOf(order()[index() + 1] ?? ""))}`}
-                    title="Tukar kolom"
-                    noscroll
-                    target="_self"
-                    onClick={(event) => {
-                      event.preventDefault();
-                      reorder(swapped(order(), index()));
-                    }}
-                  >
-                    <SwapIcon />
-                  </a>
-                </Show>
-              </div>
-            )}
-          </For>
+    <div
+      class={css(styles.chooser)}
+      ref={(element) => {
+        chooser = element;
+      }}
+    >
+      <fieldset class={css(styles.slots)} aria-label="Versi yang dibandingkan">
+        <Pill
+          place={0}
+          versions={props.versions}
+          id={first()}
+          swap={columns}
+          onPick={(id) => {
+            open([id, second()]);
+          }}
+        />
+        <Pill
+          place={1}
+          versions={props.versions}
+          id={second()}
+          swap={columns}
+          onPick={(id) => {
+            open([first(), id]);
+          }}
+        />
+      </fieldset>
+      <div class={css(styles.rail)}>
+        <div class={css(styles.line)}>
+          <a
+            class={css(linkStyles.base, styles.swap)}
+            href={props.href([second(), first()])}
+            aria-label={`Tukar kolom ${citeOf(first())} dan ${citeOf(second())}`}
+            title="Tukar kolom"
+            noscroll
+            target="_self"
+            onClick={(event) => {
+              event.preventDefault();
+              columns.swap();
+            }}
+          >
+            <SwapIcon />
+          </a>
         </div>
       </div>
-      <Show when={crowded()}>
-        <p class={css(styles.rule)}>{BASIS_RULE}</p>
-      </Show>
-    </>
+    </div>
   );
 };
 
 /**
- * The bar of every comparison: its title and summary, the chooser of versions, what the marks
- * mean. `children` are more controls (a filter, quick choices); `href` is the address of a choice
- * of columns.
+ * The bar of every comparison: its title and summary, the chooser of the two versions, what the
+ * marks mean. `children` are more controls (a filter, quick choices); `href` is the address of a
+ * choice of the two versions.
  */
 export const CompareBar = (props: {
   versions: VersionChoice[];
@@ -441,59 +364,44 @@ export const CompareBar = (props: {
   /** Offers a way back to the page without the comparison. */
   closable?: boolean;
   children?: JSX.Element;
-}) => {
-  const addition = () => nextVersion(props.versions, props.ids);
-
-  return (
-    <section
-      class={css(
-        styles.root,
-        props.sticky === true && [styles.sticky, underHeader.offset]
-      )}
-      aria-labelledby="cmp-title"
-      data-cmp-bar
-    >
-      <div class={css(styles.top)}>
-        <h2 id="cmp-title" class={css(styles.title)}>
-          Bandingkan versi
-        </h2>
-        <output class={css(styles.summary)}>{props.summary}</output>
-        <div class={css(styles.actions)}>
-          <Show when={props.onOnlyChanged !== undefined}>
-            <LabelledCheckbox
-              flush
-              label="Yang berubah saja"
-              checked={props.onlyChanged === true}
-              onChange={(next) => {
-                props.onOnlyChanged?.(next);
-              }}
-            />
-          </Show>
-          <Show when={addition()}>
-            {(next) => (
-              <a
-                class={css(linkStyles.base, styles.add)}
-                noscroll
-                href={props.href([...props.ids, next().id])}
-              >
-                + Tambah versi
-              </a>
-            )}
-          </Show>
-          <Show when={props.closable}>
-            <a
-              class={css(linkStyles.base, styles.close)}
-              href="./"
-              target="_self"
-            >
-              Tutup
-            </a>
-          </Show>
-        </div>
+}) => (
+  <section
+    class={css(
+      styles.root,
+      props.sticky === true && [styles.sticky, underHeader.offset]
+    )}
+    aria-labelledby="cmp-title"
+    data-cmp-bar
+  >
+    <div class={css(styles.top)}>
+      <h2 id="cmp-title" class={css(styles.title)}>
+        Bandingkan versi
+      </h2>
+      <output class={css(styles.summary)}>{props.summary}</output>
+      <div class={css(styles.actions)}>
+        <Show when={props.onOnlyChanged !== undefined}>
+          <LabelledCheckbox
+            flush
+            label="Yang berubah saja"
+            checked={props.onlyChanged === true}
+            onChange={(next) => {
+              props.onOnlyChanged?.(next);
+            }}
+          />
+        </Show>
+        <Show when={props.closable}>
+          <a
+            class={css(linkStyles.base, styles.close)}
+            href="./"
+            target="_self"
+          >
+            Tutup
+          </a>
+        </Show>
       </div>
-      <Columns versions={props.versions} ids={props.ids} href={props.href} />
-      <Legend />
-      {props.children}
-    </section>
-  );
-};
+    </div>
+    <Columns versions={props.versions} ids={props.ids} href={props.href} />
+    <Legend />
+    {props.children}
+  </section>
+);

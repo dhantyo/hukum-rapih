@@ -4,8 +4,6 @@ import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
 import { createMemo, createSignal, For, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
-import { columnBasis } from "../lib/column-basis.ts";
-import { columnRef } from "../lib/column-shift.ts";
 import { spanEntries } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
@@ -15,10 +13,11 @@ import { button } from "../styles/button.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
+import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { versionName } from "./collection-version-picker.tsx";
 import { columnsHref, CompareBar } from "./compare-bar.tsx";
-import { columnsStyle, columnsWidth, PasalBlock } from "./compare-block.tsx";
+import { PasalBlock } from "./compare-block.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
 import { ScrollRow } from "./scroll-row.tsx";
 import { UnchangedRun } from "./unchanged-run.tsx";
@@ -95,14 +94,15 @@ const styles = stylex.create({
   },
   grid: { transition: "opacity 0.15s ease" },
   busy: { opacity: 0.6 },
-  basis: { color: color.textMuted, display: "block", fontWeight: 400 },
   head: {
     paddingBlock: space.s2,
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 2,
+    columnGap: pairColumns.gap,
     display: "grid",
     fontSize: size.sm,
+    gridTemplateColumns: pairColumns.grid,
   },
   row: {
     containIntrinsicSize: "auto 12rem",
@@ -149,7 +149,6 @@ const Presets = (props: {
       label: "Asli dan terbaru",
       ids: [ids()[0] ?? "", ids().at(-1) ?? ""],
     },
-    { label: "Semua versi", ids: ids() },
     { label: "Perubahan terakhir", ids: ids().slice(-2) },
   ];
 
@@ -202,13 +201,13 @@ const PasalFilter = (props: {
   </label>
 );
 
-const summaryOf = (count: number, columns: number, pasal: string) => {
+const summaryOf = (count: number, pasal: string) => {
   if (pasal === "") {
-    return `${count} pasal berbeda di antara ${columns} versi ini.`;
+    return `${count} pasal berbeda di antara 2 versi ini.`;
   }
 
   return count > 0
-    ? `Pasal ${pasal} dalam ${columns} versi.`
+    ? `Pasal ${pasal} dalam 2 versi.`
     : `Pasal ${pasal} tidak berubah di antara perubahan yang kami punya.`;
 };
 
@@ -230,7 +229,7 @@ const GridEntry = (props: { entry: SpanEntry }) => (
           <h3 class={css(styles.title)} aria-hidden="true">
             Pasal {row().num}
           </h3>
-          <PasalBlock row={row()} labels={[]} fits={false} />
+          <PasalBlock row={row()} fits={false} />
         </section>
       )}
     </Show>
@@ -262,27 +261,15 @@ const Grid = (props: {
       <ScrollRow
         class={css(styles.grid, props.busy && styles.busy)}
         label="Pasal tiap versi, satu kolom tiap versi"
-        minWidth={columnsWidth(props.comparison.chosen.length)}
+        minWidth={pairColumns.width}
         head={() => (
-          <div
-            class={css(styles.head)}
-            style={columnsStyle(props.comparison.chosen.length)}
-          >
-            <For each={columns()} keyed={false}>
-              {(version, index) => (
-                <strong
-                  class={css(slidingColumn(index))}
-                  ref={columnRef(() => index)}
-                >
-                  {versionName(version())}
-                  <Show when={columns().length > 2}>
-                    <span class={css(styles.basis)}>
-                      {columnBasis(columns().map(versionName), index)}
-                    </span>
-                  </Show>
-                </strong>
-              )}
-            </For>
+          <div class={css(styles.head)}>
+            <strong class={css(slidingColumn(0))} data-cmp-column={0}>
+              {versionName(columns()[0])}
+            </strong>
+            <strong class={css(slidingColumn(1))} data-cmp-column={1}>
+              {versionName(columns()[1])}
+            </strong>
           </div>
         )}
       >
@@ -293,10 +280,9 @@ const Grid = (props: {
 };
 
 /**
- * Compare any number of versions of a collection, a pasal at a time: one column per version,
- * marked against its neighbour. The reader changes the columns in the shared bar, takes a quick
- * choice and narrows the rows to one pasal. The choice lives in the address
- * (`?v=a,b,c&pasal=5`), so a view can be shared and every control is a link or a handler. The
+ * Compare two versions of a collection, a pasal at a time, side by side. The reader changes the
+ * versions in the shared bar, takes a quick choice and narrows the rows to one pasal. The choice
+ * lives in the address (`?v=a,b&pasal=5`), so a view can be shared and every control is a link or a handler. The
  * browser builds the pasal that differ from the published files, on a visit to the address and on
  * every change made on the page.
  */
@@ -355,7 +341,7 @@ export const CollectionCompare = (props: {
           href={(next) => columnsHref(next, pasal())}
           summary={
             props.comparison.chosen.length > 0
-              ? summaryOf(counted(), props.comparison.chosen.length, pasal())
+              ? summaryOf(counted(), pasal())
               : ""
           }
           closable={props.onDemand}

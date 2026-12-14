@@ -1,26 +1,17 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
-import { columnBasis } from "../lib/column-basis.ts";
-import { columnRef } from "../lib/column-shift.ts";
-import type {
-  CompareCell,
-  CompareLine,
-  CompareRow,
-  Mark,
-  Piece,
-} from "../lib/compare.ts";
+import type { CompareLine, CompareRow, Mark, Piece } from "../lib/compare.ts";
 import { isPresent } from "../lib/text.ts";
 import { changes } from "../styles/changes.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
+import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 
 const WIDE = "@media (min-width: 961px)";
 const FITS = "@container (min-width: 42rem)";
-const COLUMN_WIDTH = "17rem";
-const COLUMN_GAP = "1rem";
 
 const styles = stylex.create({
   ins: { color: color.ok },
@@ -85,22 +76,10 @@ const styles = stylex.create({
     },
     marginBlockEnd: `calc(-1 * ${space.s2})`,
   },
-  many: {
-    columnGap: space.s6,
-    display: "grid",
-    gridTemplateColumns: `repeat(auto-fit, minmax(${COLUMN_WIDTH}, 1fr))`,
-    rowGap: space.s3,
+  pairScrolling: {
+    columnGap: pairColumns.gap,
+    gridTemplateColumns: pairColumns.grid,
   },
-  stack: { minInlineSize: 0 },
-  columnLabel: {
-    margin: 0,
-    color: color.textMuted,
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    fontWeight: 600,
-    marginBlockEnd: space.s1,
-  },
-  basis: { fontWeight: 400 },
   cell: {
     margin: 0,
     alignSelf: "start",
@@ -259,20 +238,18 @@ const indentStyle = (indent: number) => {
 
 const Line = (props: {
   line: CompareLine;
-  column?: 1 | 2;
-  side: "left" | "right" | "one" | "stack";
+  column?: 0 | 1;
+  side: "left" | "right" | "one";
 }) => (
   <p
     class={css(
       styles.cell,
-      props.column === 1 && styles.firstColumn,
-      props.column === 2 && styles.secondColumn,
+      props.column === 0 && styles.firstColumn,
+      props.column === 1 && styles.secondColumn,
       indentStyle(props.line.indent),
-      props.column !== undefined && slidingColumn(props.column - 1)
+      props.column !== undefined && slidingColumn(props.column)
     )}
-    ref={columnRef(() =>
-      props.column === undefined ? undefined : props.column - 1
-    )}
+    data-cmp-column={props.column}
     data-side={props.side}
     data-kind={props.line.kind}
   >
@@ -285,27 +262,19 @@ const Line = (props: {
   </p>
 );
 
-/** The grid columns of a row of versions that scrolls sideways instead of giving way. */
-export const columnsStyle = (count: number) => ({
-  "column-gap": COLUMN_GAP,
-  "grid-template-columns": `repeat(${count}, minmax(${COLUMN_WIDTH}, 1fr))`,
-});
-
-/** The width `count` columns need side by side. */
-export const columnsWidth = (count: number) =>
-  `calc(${count} * ${COLUMN_WIDTH} + ${count - 1} * ${COLUMN_GAP})`;
-
 const Pair = (props: { row: CompareRow; fits: boolean }) => (
   <div
-    class={css(styles.pair, props.fits ? styles.pairFits : styles.pairAlways)}
-    style={props.fits ? undefined : columnsStyle(2)}
+    class={css(
+      styles.pair,
+      props.fits ? styles.pairFits : [styles.pairAlways, styles.pairScrolling]
+    )}
   >
     <For each={props.row.cells[0].lines}>
       {(line, index) => (
         <>
-          <Line line={line} column={1} side="left" />
+          <Line line={line} column={0} side="left" />
           <Show when={props.row.cells[1].lines[index()]}>
-            {(other) => <Line line={other()} column={2} side="right" />}
+            {(other) => <Line line={other()} column={1} side="right" />}
           </Show>
         </>
       )}
@@ -313,44 +282,13 @@ const Pair = (props: { row: CompareRow; fits: boolean }) => (
   </div>
 );
 
-const Stack = (props: {
-  cell: CompareCell;
-  column: number;
-  label?: string;
-  basis?: string;
-}) => (
-  <div
-    class={css(styles.stack, slidingColumn(props.column))}
-    ref={columnRef(() => props.column)}
-  >
-    <Show when={isPresent(props.label)}>
-      <p class={css(styles.columnLabel)}>
-        {props.label}
-        <Show when={isPresent(props.basis)}>
-          <span class={css(styles.basis)}>{` · ${props.basis}`}</span>
-        </Show>
-      </p>
-    </Show>
-    <Show when={props.cell.state === "text"}>
-      <For each={props.cell.lines}>
-        {(line) => <Line line={line} side="stack" />}
-      </For>
-    </Show>
-  </div>
-);
-
 /**
- * One pasal across the compared versions. Two versions sit side by side with their lines level
- * (paired by number), or as one merged run where the container is too narrow for two; more
- * versions are a column each. `fits` is true inside the reading view, where the container
- * decides; false in a row of columns that scrolls sideways, which always shows every column.
+ * One pasal across the two compared versions: side by side with their lines level (paired by
+ * number), or as one merged run where the container is too narrow for two. `fits` is true
+ * inside the reading view, where the container decides; false in a row of columns that scrolls
+ * sideways, which always shows both columns.
  */
-export const PasalBlock = (props: {
-  row: CompareRow;
-  /** One name per column, shown over the columns when there are more than two. */
-  labels: string[];
-  fits: boolean;
-}) => (
+export const PasalBlock = (props: { row: CompareRow; fits: boolean }) => (
   <div
     class={css(
       styles.block,
@@ -363,42 +301,19 @@ export const PasalBlock = (props: {
     <Show when={isPresent(props.row.note)}>
       <p class={css(styles.note)}>{props.row.note}</p>
     </Show>
-    <Show
-      when={props.row.cells.length === 2}
-      fallback={
-        <div
-          class={css(styles.many)}
-          style={props.fits ? undefined : columnsStyle(props.row.cells.length)}
-        >
-          <For each={props.row.cells}>
-            {(cell, index) => (
-              <Stack
-                cell={cell}
-                column={index()}
-                label={props.fits ? props.labels[index()] : undefined}
-                basis={
-                  props.fits ? columnBasis(props.labels, index()) : undefined
-                }
-              />
-            )}
-          </For>
-        </div>
-      }
-    >
-      <Pair row={props.row} fits={props.fits} />
-      <Show when={props.fits}>
-        <div class={css(styles.merged)}>
-          <For each={props.row.merged}>
-            {(line) => <Line line={line} side="one" />}
-          </For>
-        </div>
-      </Show>
+    <Pair row={props.row} fits={props.fits} />
+    <Show when={props.fits}>
+      <div class={css(styles.merged)}>
+        <For each={props.row.merged}>
+          {(line) => <Line line={line} side="one" />}
+        </For>
+      </div>
     </Show>
   </div>
 );
 
 /** A changed pasal the text does not have, placed after the pasal before it. */
-export const AddedPasal = (props: { row: CompareRow; labels: string[] }) => (
+export const AddedPasal = (props: { row: CompareRow }) => (
   <section
     id={`cmp-pasal-${props.row.key}`}
     data-num={props.row.num}
@@ -406,6 +321,6 @@ export const AddedPasal = (props: { row: CompareRow; labels: string[] }) => (
     class={css(styles.added)}
   >
     <h3 class={css(styles.addedHeading)}>Pasal {props.row.num}</h3>
-    <PasalBlock row={props.row} labels={props.labels} fits />
+    <PasalBlock row={props.row} fits />
   </section>
 );

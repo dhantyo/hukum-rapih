@@ -30,17 +30,13 @@ const comparison = (chosen: string[]) =>
   }) satisfies LawComparison;
 
 describe(indexComparison, () => {
-  it("labels each column with its version's citation, keeping an unknown id as is", () => {
-    expect(
-      indexComparison(comparison(["uu_1_2024", "uu_0_0000"])).labels
-    ).toStrictEqual(["UU 1/2024", "uu_0_0000"]);
-  });
-
   it("tells whether the law's own version is one of the columns", () => {
     expect(
       indexComparison(comparison(["uu_11_2008", "uu_1_2024"])).ownChosen
     ).toBeTruthy();
-    expect(indexComparison(comparison(["uu_1_2024"])).ownChosen).toBeFalsy();
+    expect(
+      indexComparison(comparison(["uu_1_2024", "uu_19_2016"])).ownChosen
+    ).toBeFalsy();
   });
 
   it("finds a row by pasal number and the added rows after an element, skipping unknown numbers", () => {

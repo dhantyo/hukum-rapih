@@ -1,6 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 
-import { columnDim, columnGlide, columnShift } from "./column-shift.stylex.ts";
+import { slide } from "./column-shift.stylex.ts";
 import { motion } from "./motion.stylex.ts";
 
 const SLIDING = ":is([data-cmp-sliding])";
@@ -8,26 +8,23 @@ const PROPERTIES = "translate, opacity";
 
 const styles = stylex.create({
   column0: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim0 },
+    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: slide.dim0 },
     transitionDuration: {
       default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide0,
+      [stylex.when.ancestor(SLIDING)]: slide.glide,
     },
     transitionProperty: {
       default: null,
       [stylex.when.ancestor(SLIDING)]: PROPERTIES,
     },
     transitionTimingFunction: motion.glideEasing,
-    translate: {
-      default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift0,
-    },
+    translate: { default: "none", [stylex.when.ancestor(SLIDING)]: slide.text },
   },
   column1: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim1 },
+    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: slide.dim1 },
     transitionDuration: {
       default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide1,
+      [stylex.when.ancestor(SLIDING)]: slide.glide,
     },
     transitionProperty: {
       default: null,
@@ -36,86 +33,15 @@ const styles = stylex.create({
     transitionTimingFunction: motion.glideEasing,
     translate: {
       default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift1,
-    },
-  },
-  column2: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim2 },
-    transitionDuration: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide2,
-    },
-    transitionProperty: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: PROPERTIES,
-    },
-    transitionTimingFunction: motion.glideEasing,
-    translate: {
-      default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift2,
-    },
-  },
-  column3: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim3 },
-    transitionDuration: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide3,
-    },
-    transitionProperty: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: PROPERTIES,
-    },
-    transitionTimingFunction: motion.glideEasing,
-    translate: {
-      default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift3,
-    },
-  },
-  column4: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim4 },
-    transitionDuration: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide4,
-    },
-    transitionProperty: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: PROPERTIES,
-    },
-    transitionTimingFunction: motion.glideEasing,
-    translate: {
-      default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift4,
-    },
-  },
-  column5: {
-    opacity: { default: 1, [stylex.when.ancestor(SLIDING)]: columnDim.dim5 },
-    transitionDuration: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: columnGlide.glide5,
-    },
-    transitionProperty: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: PROPERTIES,
-    },
-    transitionTimingFunction: motion.glideEasing,
-    translate: {
-      default: "none",
-      [stylex.when.ancestor(SLIDING)]: columnShift.shift5,
+      [stylex.when.ancestor(SLIDING)]: `calc(${slide.text} * -1)`,
     },
   },
 });
 
-const byColumn = [
-  styles.column0,
-  styles.column1,
-  styles.column2,
-  styles.column3,
-  styles.column4,
-  styles.column5,
-];
-
 /**
- * The style that lets the text column `index` (from 0) move with its version's pill while the
- * reader drags it (`lib/column-shift.ts` sets the values); a column past the sixth stays put.
+ * The style that lets the left (0) or the right (1) text column move with its version's pill
+ * while the reader moves it (`lib/column-swap.ts` sets the values). Mark the element with
+ * `data-cmp-column` so the swap can find where the column is.
  */
-export const slidingColumn = (index: number) => byColumn[index] ?? null;
+export const slidingColumn = (column: 0 | 1) =>
+  column === 0 ? styles.column0 : styles.column1;

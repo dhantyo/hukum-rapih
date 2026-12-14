@@ -147,7 +147,6 @@ const DocumentNode = (
   const id = () => elementId(props.node, explanation());
   const alias = () => aliasOf(id(), props.anchors);
   const label = () => headingLabels.get(props.node.tag);
-  const labels = () => props.comparison?.labels ?? [];
 
   const compare = () =>
     alias() !== undefined && isPresent(props.node.num)
@@ -231,16 +230,13 @@ const DocumentNode = (
           alias={alias()}
           compare={compare()}
           same={same()}
-          labels={labels()}
           first={props.first}
           top={props.top === true}
           notes={noteOf(alias(), props.node, props.notes)}
         >
           {children()}
         </ArticleSection>
-        <For each={added()}>
-          {(row) => <AddedPasal row={row} labels={labels()} />}
-        </For>
+        <For each={added()}>{(row) => <AddedPasal row={row} />}</For>
       </Match>
       <Match when={label() !== undefined && explanation()}>
         <ExplanationHeading node={props.node} label={label() ?? ""} id={id()}>

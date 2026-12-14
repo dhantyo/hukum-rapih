@@ -1,39 +1,15 @@
 import * as stylex from "@stylexjs/stylex";
 
 /**
- * Where each compared text column is while the reader moves a version pill, one entry per column
- * (`lib/column-shift.ts` writes them on `<html>`, `components/compare-block.tsx` reads them):
- * how far it is moved sideways, how faint it is, and how long its change of place takes.
+ * Where the two compared columns are while the reader moves a version pill (`lib/column-swap.ts`
+ * writes them on `<html>`, `styles/column-slide.ts` reads them): how far the left text column and
+ * the left pill are moved sideways (the right one moves the same way back), how faint each text
+ * column is, and how long a change of place takes.
  */
-export const columnShift = stylex.defineVars({
-  shift0: "0px",
-  shift1: "0px",
-  shift2: "0px",
-  shift3: "0px",
-  shift4: "0px",
-  shift5: "0px",
-});
-
-export const columnDim = stylex.defineVars({
+export const slide = stylex.defineVars({
+  text: "0px",
+  pill: "0px",
   dim0: "1",
   dim1: "1",
-  dim2: "1",
-  dim3: "1",
-  dim4: "1",
-  dim5: "1",
-});
-
-export const columnGlide = stylex.defineVars({
-  glide0: "0s",
-  glide1: "0s",
-  glide2: "0s",
-  glide3: "0s",
-  glide4: "0s",
-  glide5: "0s",
-});
-
-/** The room a held pill may travel: the writer sets both on the pill itself. */
-export const pillRange = stylex.defineVars({
-  least: "0px",
-  most: "0px",
+  glide: "0s",
 });

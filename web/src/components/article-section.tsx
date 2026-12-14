@@ -74,7 +74,6 @@ export const ArticleSection = (props: {
   notes?: PasalNote[];
   compare?: CompareRow;
   same: boolean;
-  labels: string[];
   first: boolean;
   top: boolean;
   children: JSX.Element;
@@ -141,7 +140,7 @@ export const ArticleSection = (props: {
           </div>
         }
       >
-        {(row) => <PasalBlock row={row()} labels={props.labels} fits />}
+        {(row) => <PasalBlock row={row()} fits />}
       </Show>
     </Fold>
   );
