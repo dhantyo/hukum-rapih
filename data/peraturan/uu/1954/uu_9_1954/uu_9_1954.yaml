@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1954_1954-02-27.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ea612095e5cd1b01c4dae3896160674cff04d0bc323e1bf49a13cd91db417018
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
 pdf_sha256: 033ab2515a06b194927b336ea8477baf80f8e8b10781d4ebeed5dae803e2ea9c
@@ -66,5 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52000/uudrt-no-24-tahun-1951
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

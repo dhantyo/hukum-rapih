@@ -30,13 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_34_1958_1958-06-21.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2dfbdf5a565975d65e7b1490a3696253664eeac0f3f7f9da48c1c59a1331112c
   extra_pdf_sha256:
   - db15ff9185c36f57dee90ebbc3580464a5dbeb1f1b8db6be6805f74e009ca2d3
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9973
 pdf_sha256: f428b312c9a24e9c30a8dd9d708a70687472fa3f370ec828f392b5a2bde64dc9
@@ -74,4 +74,3 @@ bpk:
     skip: []
     reason: law first, then Lampiran
 uji_materi: null
-recheck: copy_notes 1 note(s)

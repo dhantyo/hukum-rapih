@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_47_1954_1954-11-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 51d640b0718ab42ce1f817def16db9c3354652f05c53023815fcd915fbfa7581
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 51d640b0718ab42ce1f817def16db9c3354652f05c53023815fcd915fbfa7581
@@ -65,4 +65,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52416/uu-no-13-tahun-1957
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)

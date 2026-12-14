@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1956_1956-09-01.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 258286980de1f91372048932f98240ad6a7de59111e2d97d24b1dce1f133102e
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9926
 pdf_sha256: 258286980de1f91372048932f98240ad6a7de59111e2d97d24b1dce1f133102e
@@ -66,5 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51852/uudrt-no-30-tahun-1950
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

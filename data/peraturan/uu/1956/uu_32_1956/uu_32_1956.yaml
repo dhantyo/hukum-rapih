@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_32_1956_1956-12-31.txt
   pasal_count: 13
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 556830af0c69748328e2f276f6b162a9d0de9d7f42efaafd5c12dc818fff1b2d
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9969
 pdf_sha256: d177cc5459571bdd52a643ae8119658e46deeec3bcb351a8cf80d5b6657d4a3d
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45950/uu-no-18-tahun-1997
       note: Mencabut Pasal 3 ayat (1) huruf e, huruf f, huruf g, dan huruf h
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

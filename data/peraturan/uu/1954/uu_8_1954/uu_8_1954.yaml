@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_1954_1954-02-27.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e15d00dba405fff17ff96adb44012532e0e24e363cfce26f393449b169ddbd9f
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9945
 pdf_sha256: 502a52e213c3df527f80e7850d8a161c08737f14a0fb6583f90383ae345e42b2
@@ -66,5 +66,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51838/uudrt-no-23-tahun-1950
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

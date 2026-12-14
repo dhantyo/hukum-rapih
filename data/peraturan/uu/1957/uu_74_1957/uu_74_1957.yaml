@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_74_1957_1957-10-30.txt
   pasal_count: 61
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 832a7b817a99fe13ee0c3d14154f4e61e62c3f8fd5f0525041e66a40f8205412
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 tanggal_pengundangan: '1957-12-17'
@@ -95,4 +95,3 @@ relations:
   evidence:
   - body
   confidence: clean
-recheck: copy_notes 3 note(s)
