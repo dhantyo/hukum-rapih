@@ -22,6 +22,18 @@ A bill genuinely differs in these ways, and the shared comparer shows them: a pa
 - One document page (`DocumentPage`) fed by a view per document, with the jenis as data. `DocLayout` stays as the frame.
 - Routes: laws at `/:jenis/:nomor/:tahun[/:versi]`, with the jenis from a list (`SITE_JENIS`). `/uu/11/2008/` keeps its address. Bills stay at `/ruu/:slug` because they are keyed by slug.
 
+## Addresses
+
+The jenis is part of a document's address and a filter on the list. The two never share a path.
+
+| Kind | Address | Notes |
+|---|---|---|
+| The list and search | `/peraturan/?q=&jenis=&tahun=&status=&halaman=` | Filters are query params only (decision 0044). No `/peraturan/<jenis>/` or `/<jenis>/` list. |
+| One law | `/:jenis/:nomor/:tahun[/:versi]` | The jenis is a path segment, taken from `SITE_JENIS`. |
+| One bill | `/ruu/:slug/` | Keyed by slug, since a bill has no nomor or tahun. `/ruu/` alone is a 404. |
+
+`?jenis=` takes the values of `SITE_JENIS` plus `ruu`, and one table gives each its label. Adding a jenis is then one entry in that table, plus the pipeline writing its pages.
+
 ## Build order
 
 Each step is buildable and checked by tests, `tsc` and a browser pass.
