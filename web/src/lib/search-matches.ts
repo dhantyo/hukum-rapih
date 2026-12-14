@@ -4,8 +4,9 @@ import type {
   LawCatalogEntry,
 } from "./catalog-record.ts";
 import { baseIdOf } from "./catalog-record.ts";
-import { CITE_WORDS } from "./labels.ts";
-import { citeOf, norm, pasalOf } from "./search-query.ts";
+import { CITE_WORDS, JENIS } from "./labels.ts";
+import type { SiteJenis } from "./schemas.ts";
+import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
 import { isPresent } from "./text.ts";
 
 const ARTICLE_LIMIT = 3;
@@ -88,8 +89,14 @@ const matchesWords = (query: string) => {
   };
 };
 
-const hasCitation = (law: LawCatalogEntry, citation: string) =>
-  law.c.toLowerCase().endsWith(` ${citation}`);
+const hasCitation = (
+  law: LawCatalogEntry,
+  citation: string,
+  jenis: SiteJenis | undefined
+) =>
+  law.c.toLowerCase().endsWith(` ${citation}`) &&
+  (jenis === undefined ||
+    law.c.toLowerCase().startsWith(`${JENIS[jenis].cite.toLowerCase()} `));
 
 const articleMatches = (query: string, catalog: Catalog) => {
   const article = pasalOf(query);
@@ -98,7 +105,7 @@ const articleMatches = (query: string, catalog: Catalog) => {
     return [];
   }
 
-  const cite = citeOf(article.rest);
+  const cite = parseCite(article.rest);
   const match = matchesWords(article.rest);
 
   const bases = new Set(
@@ -110,8 +117,8 @@ const articleMatches = (query: string, catalog: Catalog) => {
   );
 
   const matchesLaw = (law: LawCatalogEntry) => {
-    if (isPresent(cite)) {
-      return hasCitation(law, cite);
+    if (cite !== undefined) {
+      return hasCitation(law, cite.citation, cite.jenis);
     }
 
     return (

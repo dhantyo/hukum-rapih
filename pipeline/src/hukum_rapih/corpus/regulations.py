@@ -22,11 +22,10 @@ JENIS = {
     "pp": ("Peraturan Pemerintah", "PP"),
     "perpres": ("Peraturan Presiden", "Perpres"),
 }
-# The types the site has pages for; the UUD 1945, its amendments and Keppres 150/1959 are in
-# data/ (decision 0027) but not shown yet.
+# The types the site has pages for, as ``SITE_JENIS`` in ``web/src/lib/schemas.ts`` (decision
+# 0047); the UUD 1945, its amendments and Keppres 150/1959 are in data/ (decision 0027) but not
+# shown yet.
 SITE_TYPES = frozenset({"uu", "perppu"})
-# The types with a page of their own (``export_laws``); a Perppu is read but has no page yet.
-PAGE_TYPES = frozenset({"uu"})
 STATUS_LABEL = {
     "berlaku": "Berlaku",
     "diubah": "Diubah",
@@ -205,7 +204,7 @@ class Regulations:
     def page_of_work(self, akn: str) -> str | None:
         """Site page (``/uu/6/2011/``) of the regulation with this Akoma Ntoso Work, if it has one."""
         law = self._by_work.get(akn)
-        return f"/{law.path}" if law and law.type in PAGE_TYPES else None
+        return f"/{law.path}" if law and law.type in SITE_TYPES else None
 
     def path_of(self, law_id: str) -> str | None:
         """Site path for a regulation id, if we have its page."""

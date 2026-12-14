@@ -1,6 +1,6 @@
 # One comparer and one page template (plan, 2026-12-09)
 
-Status: phase 1 (steps 1 to 6, one comparer for bills, decision 0045) and phase 2 (steps 7 to 9, one document page, decision 0046) are done; step 10 needs the owner's go and pipeline work. Decision 0038 made one address per law; 0017 made one comparer for laws and merged texts; 0042 made JavaScript required; 0043 made every comparison two versions. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
+Status: phase 1 (steps 1 to 6, one comparer for bills, decision 0045), phase 2 (steps 7 to 9, one document page, decision 0046) and step 10 for Perppu (decision 0047) are done; PP and Perda still need the owner's go. Decision 0038 made one address per law; 0017 made one comparer for laws and merged texts; 0042 made JavaScript required; 0043 made every comparison two versions. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
 
 ## Where a bill differs from a law
 
@@ -47,13 +47,13 @@ Each step is buildable and checked by tests, `tsc` and a browser pass.
 7. `DocumentPage` and the view builders for law, merged and bill pages. Done (`711cc2358` the view and builders, `75efd0f37` law and merged text through `DocumentPage`).
 8. `/ruu/:slug/` shows the newest text, with stages and documents in the panel. Done (`4fd7ee238`, with the bill document page).
 9. `/:jenis/...` routes with a one-item jenis list; delete `law-version.tsx`. Done (`740c4ae83`); the other hard-coded `/uu/` in `web/src` went through `SITE_JENIS`, `lawUrl` and `JENIS` in the same commit.
-10. After the pipeline writes more jenis: extend the list and the path schemas. Needs the owner's go and the pipeline work below; decision 0046 lists what else a new jenis changes in `web/`.
+10. After the pipeline writes more jenis: extend the list and the path schemas. Done for Perppu (decision 0047); PP and Perda need the owner's go. Decision 0046 lists what else a new jenis changes in `web/`.
 
 ## Pipeline work
 
 - A `label` (and `cite`) on each draft document, so the web's `draftVersionName` can go.
 - Both eIds on every draft row, for placing bill rows in a text (and for more than two bill columns, which decision 0043 does not want for now). Today the web reads the eId of a row from its `anchor` (`<side>-<eId>`), to find the text of a pasal that did not change.
-- Writing laws of other jenis: `export_laws` writes `uu` only (`corpus/laws.py`) and the catalog hard-codes `/uu/` (`corpus/catalog.py`). This blocks Perppu, PP and Perda. Ask before adding a regulation type (`AGENTS.md`).
+- Writing laws of other jenis: `export_laws` and the catalog read `SITE_TYPES` (`corpus/regulations.py`), which holds `uu` and `perppu` (decision 0047). PP and Perda are not yet in it; ask before adding a regulation type (`AGENTS.md`).
 
 ## Ideas not yet decided
 

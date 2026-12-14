@@ -13,7 +13,7 @@ from typing import Any
 from .drafts import load_ruus, versions
 from .koleksi import ORDINALS, Koleksi
 from .laws import Laws
-from .regulations import STATUS_LABEL, Regulation, cite_id
+from .regulations import SITE_TYPES, STATUS_LABEL, Regulation, cite_id
 from .titles import tanggal
 from .write import write_json
 
@@ -97,8 +97,8 @@ def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:
 
 def _written_paths(stage: Path) -> set[str]:
     """The site paths of the laws and drafts that ``stage`` holds."""
-    laws = {f"/uu/{index.parent.parent.name}/{index.parent.name}/"
-            for index in (stage / "laws" / "uu").glob("*/*/index.json")}
+    laws = {"/" + index.parent.relative_to(stage / "laws").as_posix() + "/"
+            for index in (stage / "laws").glob("*/*/*/index.json")}
     if not laws:
         raise ValueError("The release contains no exported law documents")
     return laws | {f"/ruu/{index.parent.name}/" for index in (stage / "drafts").glob("*/index.json")}
@@ -109,7 +109,7 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
     ``drafts/``. A release that lacks some law lists only the pages it has."""
     regulations = laws.regulations
     paths = _written_paths(stage)
-    complete = all(f"/{law.path}" in paths for law in regulations.all if law.type == "uu")
+    complete = all(f"/{law.path}" in paths for law in regulations.all if law.type in SITE_TYPES)
     bills = load_ruus(data_dir)
 
     catalog = [*(_law_entry(laws, law) for law in regulations.all), *map(_draft_entry, bills)]
@@ -121,7 +121,7 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
     write_json(stage / "law-catalog.json", published)
 
     listed = [law for law in regulations.all
-              if law.type == "uu" and (complete or f"/{law.path}" in paths)]
+              if law.type in SITE_TYPES and (complete or f"/{law.path}" in paths)]
     listings = stage / "listings"
     write_json(listings / "overview.json", _overview(laws, listed))
     write_json(listings / "drafts.json",

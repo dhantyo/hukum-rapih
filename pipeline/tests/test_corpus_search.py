@@ -118,7 +118,7 @@ def test_the_laws_come_last_path_first_then_the_drafts_by_slug_with_documents_in
     body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
     search = SearchRecords()
     for page in ("/uu/9/2024/", "/uu/90/2024/", "/uu/9/2025/"):
-        search.add_law(page, "Judul", body, 2024, "berlaku")
+        search.add_law(page, "Judul", body, "uu", 2024, "berlaku")
     search.add_draft_document("a", "/ruu/a/2023/", "Draf", body, "2023")
     search.add_draft_document("b", "/ruu/b/2023/", "Draf", body, "2023")
     search.add_draft_document("a", "/ruu/a/2026/", "Draf", body, "2023")
@@ -140,16 +140,25 @@ def test_the_status_filter_follows_the_catalog_status_key_alone():
 def test_a_law_record_carries_its_jenis_year_and_status():
     body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
     search = SearchRecords()
-    search.add_law("/uu/4/2009/", "Judul", body, 2009, "dicabut")
+    search.add_law("/uu/4/2009/", "Judul", body, "uu", 2009, "dicabut")
 
     assert [r.filters for r in search] == [
         {"jenis": ["uu"], "tahun": ["2009"], "status": ["tidak_berlaku"]}]
 
 
+def test_a_perppu_record_carries_the_jenis_perppu():
+    body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
+    search = SearchRecords()
+    search.add_law("/perppu/2/2022/", "Judul", body, "perppu", 2022, "berlaku")
+
+    assert [r.filters for r in search] == [
+        {"jenis": ["perppu"], "tahun": ["2022"], "status": ["berlaku"]}]
+
+
 def test_a_law_with_no_status_has_no_status_filter():
     body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
     search = SearchRecords()
-    search.add_law("/uu/4/2009/", "Judul", body, 2009, None)
+    search.add_law("/uu/4/2009/", "Judul", body, "uu", 2009, None)
 
     assert [r.filters for r in search] == [{"jenis": ["uu"], "tahun": ["2009"]}]
 

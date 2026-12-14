@@ -8,7 +8,7 @@ Browsing, filtering and searching regulations on `/peraturan/`. Source paths (`r
 
 ## Matching
 
-`rankRegulations` matches uFuzzy over `${cite} ${short} ${title}` (one typo per word, any word order, "uu 4 2009" for UU 4/2009), best first; a query uFuzzy cannot use leaves the items as they are. The status filter equals the index's: `matchesStatus` reads the catalog status key alone (decision 0044).
+`rankRegulations` matches uFuzzy over `${cite} ${short} ${title}` (one typo per word, any word order, "uu 4 2009" for UU 4/2009), best first; a query uFuzzy cannot use leaves the items as they are. A number and a year belong to a UU and to a Perppu alike (123 pairs in 2026-12), so `parseCite` (`lib/search-query.ts`) reads the citation word that opens a citation ("uu", "perppu" or the full name, from the `JENIS` table) and `shortcutMatches` goes only to that jenis; with no word it goes to every jenis that has the number and year. The status filter equals the index's: `matchesStatus` reads the catalog status key alone (decision 0044).
 
 ## Full text
 

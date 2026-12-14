@@ -93,7 +93,7 @@ def _block_label(node: Node) -> str:
 
 
 def search_filters(jenis: str, year: int | str | None, status: str | None) -> dict[str, list[str]]:
-    """The Pagefind filters of a page's records: ``jenis`` (``uu`` or ``ruu``), ``tahun`` and
+    """The Pagefind filters of a page's records: ``jenis`` (a law's type or ``ruu``), ``tahun`` and
     ``status`` (``search_status``), each left out when unknown."""
     values = {"jenis": jenis, "tahun": year, "status": status}
     return {name: [str(value)] for name, value in values.items() if value}
@@ -141,10 +141,10 @@ class SearchRecords:
         self._drafts: dict[str, list[Record]] = {}        # by draft slug, in document order
         self.pages = 0
 
-    def add_law(self, page: str, title: str, text: dict[str, Any], year: int,
+    def add_law(self, page: str, title: str, text: dict[str, Any], jenis: str, year: int,
                 status: str | None) -> None:
-        """``status`` is the law's catalog status key."""
-        filters = search_filters("uu", year, search_status(status))
+        """``jenis`` is the law's type (``uu``, ``perppu``), ``status`` its catalog status key."""
+        filters = search_filters(jenis, year, search_status(status))
         self._laws[page] = text_records(page, title, text, filters)
         self.pages += 1
 

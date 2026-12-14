@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
 import { tanggal } from "./labels.ts";
-import { citeOf, norm, pasalOf } from "./search-query.ts";
+import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
 
 describe(pasalKey, () => {
   it("lowers the case and drops everything but letters and digits", () => {
@@ -88,9 +88,20 @@ describe("search query", () => {
     ["uu 4/2009", "4/2009"],
     ["uu no 4 tahun 2009", "4/2009"],
     ["4 2009", "4/2009"],
+    ["perppu 2/2022", "2/2022"],
     ["ite", undefined],
   ])("reads the citation of %s", (query, citation) => {
     expect(citeOf(query)).toBe(citation);
+  });
+
+  it.each([
+    ["uu 4/2009", "uu"],
+    ["undang undang 4/2009", "uu"],
+    ["perppu no 2 tahun 2022", "perppu"],
+    ["Peraturan Pemerintah Pengganti Undang-Undang 2/2022", "perppu"],
+    ["4/2009", undefined],
+  ])("reads the jenis a citation names in %s", (query, jenis) => {
+    expect(parseCite(query)?.jenis).toBe(jenis);
   });
 
   it.each([

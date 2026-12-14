@@ -1,8 +1,8 @@
 """A law's Lampiran on pages of their own, apart from the law's reader text: a treaty or a budget
 runs to MBs, so a long Lampiran is cut into pages of about ``PAGE_BYTES``.
 
-    laws/uu/<n>/<year>/lampiran/<k>/index.json        the first page of the k-th Lampiran (from 1)
-    laws/uu/<n>/<year>/lampiran/<k>/<p>/index.json    its p-th page, from 2
+    laws/<jenis>/<n>/<year>/lampiran/<k>/index.json   the first page of the k-th Lampiran (from 1)
+    laws/<jenis>/<n>/<year>/lampiran/<k>/<p>/index.json its p-th page, from 2
 """
 
 from __future__ import annotations

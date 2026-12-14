@@ -14,7 +14,7 @@ One file per JSON object in `server/records/`: a valibot schema, an inferred typ
 
 Define each once in `lib/schemas.ts` and reuse it with `v.is` or inside a record. Never write the pattern again in a route or middleware.
 
-The kinds of law with pages are `SITE_JENIS` in `lib/schemas.ts`; its label and citation word are the `JENIS` table in `lib/labels.ts`. Build a law's link with `lawUrl`, read its kind with `jenisOf`, test an address with `isLawHref` (`lib/paths.ts`); never write `/uu/` in `web/src`.
+The kinds of law with pages are `SITE_JENIS` in `lib/schemas.ts`; its label and citation word are the `JENIS` table in `lib/labels.ts`. Build a law's link with `lawUrl`, read its kind with `jenisOf`, test an address with `isLawHref` (`lib/paths.ts`); never write `/uu/` in `web/src`. A new kind needs its pipeline pages first (`SITE_TYPES` in `pipeline/src/hukum_rapih/corpus/regulations.py`), then one line in `SITE_JENIS` and one in `JENIS` (decision 0047).
 
 A document page is built in `lib/`, not in a route: `lawView` (`lib/law-view.ts`), `mergedView` (`lib/merged-view.ts`) and `billView` (`lib/bill-view.ts`) return one `DocumentView` (`lib/document-view.ts`), and `components/document-page.tsx` renders it (decision 0046).
 

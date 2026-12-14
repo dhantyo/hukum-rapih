@@ -57,6 +57,14 @@ describe("a law's address by kind", () => {
     expect(jenisOf(path)).toBe("uu");
   });
 
+  it("does the same for a Perppu", () => {
+    const path = lawUrl({ jenis: "perppu", nomor: "2", tahun: "2022" });
+
+    expect(path).toBe("/perppu/2/2022/");
+    expect(jenisOf(path)).toBe("perppu");
+    expect(isLawHref(path)).toBeTruthy();
+  });
+
   it("takes an address of a kind of law for a law's, and nothing else", () => {
     expect(isLawHref("/uu/4/2009/asli/")).toBeTruthy();
     expect(isLawHref("/ruu/perampasan-aset/")).toBeFalsy();

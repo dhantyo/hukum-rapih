@@ -40,6 +40,8 @@ law a one-line change in `web/` once the pipeline writes it.
 
 ## What stays out
 
+Decision [0047](0047-perppu-is-published.md) adds Perppu and the pipeline work below.
+
 - No jenis but `uu` is added, and `pipeline/` is not touched. Writing other jenis is pipeline work
   (`corpus/laws.py` exports `uu` only; `corpus/catalog.py` hard-codes `/uu/`), and a new regulation type
   needs the owner's go.
