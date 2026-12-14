@@ -82,14 +82,18 @@ def test_named_parts_become_formula_recitals_and_citations():
     assert "".join(recitals.find("{*}intro").itertext()) == "Menimbang:"
 
 
-def test_the_reader_and_the_parser_read_a_marked_text_as_before():
+def shown(text: str) -> list:
+    """The preamble as the reader shows it, without the element ids (the site uses none there)."""
     def without_ids(node):
         if isinstance(node, dict):
             return {k: without_ids(v) for k, v in node.items() if k != "eId"}
         return [without_ids(v) for v in node] if isinstance(node, list) else node
 
-    before, after = read_document(to_akn_tree(TEXT, URI)), read_document(to_akn_tree(mark(TEXT), URI))
-    assert without_ids(after.preamble) == without_ids(before.preamble)
+    return without_ids(read_document(to_akn_tree(text, URI)).preamble)
+
+
+def test_the_reader_and_the_parser_read_a_marked_text_as_before():
+    assert shown(mark(TEXT)) == shown(TEXT)
     assert printed_lines(mark(TEXT)) == printed_lines(TEXT)
 
 
@@ -97,3 +101,15 @@ def test_mendengar_opens_its_own_part_after_mengingat():                        
     doc = parse_lines(["Mengingat : 1. Pasal 5 Undang-Undang Dasar;", "2. Undang-undang No. 74 tahun 1957;",
                        "Mendengar : Musyawarah Kabinet Kerja;", "MEMUTUSKAN :", "Pasal 1", "Isi."])
     assert [b.label for b in doc.blocks if b.kind == "preamble"] == ["Mengingat", "Mendengar", "MEMUTUSKAN"]
+
+
+def test_a_list_under_memutuskan_and_a_repeated_head_read_as_before():
+    """A numbered decision stays a list in its formula (UU 20/1952); a second "Menimbang:" opens
+    recitals of its own, keeping its head (UU 26/2009 prints it over its Mengingat list)."""
+    text = TEXT.replace("  Mengingat: Pasal 20, Pasal 21, dan Pasal 22A Undang-Undang Dasar Negara Republik "
+                        "Indonesia Tahun 1945;\n",
+                        "  Menimbang:\n\n  BLOCKLIST\n    ITEM 1.\n      Pasal 5 ayat (1);\n\n").replace(
+        "  MEMUTUSKAN:\n", "  MEMUTUSKAN:\n\n  BLOCKLIST\n    ITEM a.\n      Membatalkan peraturan lama.\n\n")
+    tree = to_akn_tree(mark(text), URI)
+    assert [el.get("class") for el in tree.iter("{*}recitals")] == ["menimbang", "menimbang"]
+    assert shown(mark(text)) == shown(text)

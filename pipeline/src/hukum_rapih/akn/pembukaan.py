@@ -4,7 +4,7 @@
 Bluebell's block attributes: ``P{name menimbang} …``, ``BLOCKLIST{name mengingat}``. A part opens
 on a line of ``pdf/vocabulary.py`` (a Pembukaan head or an opening line); a paragraph or list that
 opens none goes on with the part before it. The head line of a list ("Menimbang:") becomes the
-list's introduction. ``akn/build.py`` turns the named blocks into Akoma Ntoso's ``formula``,
+list's introduction (of recitals and citations; a formula keeps its own). ``akn/build.py`` turns the named blocks into Akoma Ntoso's ``formula``,
 ``recitals`` and ``citations`` (``FORMULA``, ``RECITALS``, ``CITATIONS``).
 
 ``strip_mark`` gives a marked line back as it was, for the readers of the stored text.
@@ -13,7 +13,6 @@ list's introduction. ``akn/build.py`` turns the named blocks into Akoma Ntoso's 
 from __future__ import annotations
 
 import re
-from itertools import groupby
 
 from lxml import etree
 
@@ -85,7 +84,7 @@ def _mark_units(units: list[list[str]]) -> list[str]:
             out += _named(unit, current, [])
         else:
             current = _part_of(unit[0].strip(), current)
-            heads_list = k + 1 < len(units) and _is_list(units[k + 1]) and current is not None
+            heads_list = k + 1 < len(units) and _is_list(units[k + 1]) and current in RECITALS | CITATIONS
             out += _named(units[k + 1], current, unit) if heads_list else _named(unit, current, [])
             k += heads_list
         k += 1
@@ -169,11 +168,23 @@ def shape(xml: etree._Element) -> None:
     for child in blocks:
         preamble.remove(child)
     counts: dict[str, int] = {}
-    for part, run in groupby(blocks, key=lambda b: b.get("name") if b.get("name") in _SHAPE else None):
-        run = list(run)
+    for part, run in _runs(blocks):
         if part is None:
             preamble.extend(run)
             continue
         tag = _SHAPE[part][0]
         counts[tag] = counts.get(tag, 0) + 1
         preamble.append(_container(part, run, counts[tag]))
+
+
+def _runs(blocks: list[etree._Element]) -> list[tuple[str | None, list[etree._Element]]]:
+    """Blocks of one part in a row, a new run at each list with its own head: UU 26/2009 prints
+    "Menimbang:" twice, each over its list."""
+    runs: list[tuple[str | None, list[etree._Element]]] = []
+    for block in blocks:
+        part = block.get("name") if block.get("name") in _SHAPE else None
+        if runs and runs[-1][0] == part and _intro(block) is None:
+            runs[-1][1].append(block)
+        else:
+            runs.append((part, [block]))
+    return runs

@@ -75,7 +75,7 @@ def _flat(tag: str, element: etree._Element) -> list[Node]:
     recitals and citations as their introduction and a list of their numbered entries, or the
     paragraphs of entries without a number, as they were before the Pembukaan was marked."""
     if tag == "formula":
-        return [_node(p) for name, p in _children(element) if name == "p"]
+        return [_node(block) for name, block in _children(element) if name in _CONTAINERS]
     if tag not in ("recitals", "citations"):
         return [_node(element)] if tag in _CONTAINERS else []
     out = [_node(p) for name, intro in _children(element) if name == "intro"
