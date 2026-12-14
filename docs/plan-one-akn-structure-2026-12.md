@@ -199,6 +199,14 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    picture (the page clipped to its images, WebP at 200 dpi) into R2 under `pictures/`, lists it
    in `data/sources/pictures/` (`hukum_rapih/pictures.py`), and the site shows it on its
    Lampiran page, served at `/gambar/`. Left: `{{IMG}}` in the text for the AKN `img`, and tables.
+   Tables, measured by `lampiran-tables.yml` on 2026-12-14 over the 146 UU and Perppu whose
+   stored pages show a Lampiran heading: 9,748 of their 11,821 Lampiran pages were read with OCR
+   (budget reports above all: UU 60/2024, UU 15/2025, UU 18/2023), where `find_tables` finds
+   nothing. On the rest it finds 1,172 tables in 35 laws, 830 of them in UU 1/2021 and 144 in
+   UU 23/2014. Its cells need work before they are text as printed: UU 1/2021's lose the space
+   between words ("WhollyObtained"), UU 23/2014's grid has empty columns and its lettered items
+   run together ("a Penetapan standar . nasional pendidikan . b"), UU 29/2022's PDF holds a poor
+   OCR of its own, and a typewriter table drawn with `!` and `_` (UU 17/1947) is not found as one.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
