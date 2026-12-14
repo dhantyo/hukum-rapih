@@ -1,7 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 import { createEffect, For, onCleanup, Show } from "solid-js";
 
-import type { LawComparison, Mark } from "../lib/compare.ts";
+import type { LawComparison } from "../lib/compare.ts";
+import type { Mark } from "../lib/compared-pasal.ts";
 import { pasalKey } from "../lib/display.ts";
 import { lampiranUrl } from "../lib/paths.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
@@ -179,7 +180,11 @@ const cellsOf = (
   anchors: TextOutline["anchors"],
   comparison: LawComparison | undefined
 ) => {
-  const marks = new Map(comparison?.rows.map((row) => [row.num, row.mark]));
+  const marks = new Map(
+    comparison?.rows.flatMap((row) =>
+      row.status === "same" ? [] : [[row.num, row.status] as const]
+    )
+  );
 
   return nodes
     .filter((node) => isPresent(node.num))

@@ -1,68 +1,15 @@
 import * as v from "valibot";
 
 import type { ReaderText } from "../server/records/reader-text.ts";
-import type { Change } from "./change.ts";
-import type { DiffLine, DiffPart } from "./diff-line.ts";
-import { pasalKey } from "./display.ts";
+import { fromLawPair, sidesOfColumns } from "./compared-pasal.ts";
 import type {
-  CollectionVersions,
-  PairPasal,
-  PasalState,
-  VersionPair,
-} from "./pair-records.ts";
+  ComparedPasal,
+  Columns,
+  VersionChoice,
+} from "./compared-pasal.ts";
+import type { CollectionVersions, VersionPair } from "./pair-records.ts";
 import { compareRequest } from "./schemas.ts";
 import { isPresent } from "./text.ts";
-
-/**
- * How a piece of a changed ayat is shown. `same`, `ins`, `del` and `mod` are a `Change`; a
- * reworded stretch is two `mod` pieces, one for the `old` side and one for the `new`. Two more
- * kinds are not changes but shown on their own: `repealed` is the newer text of a line that now
- * reads "Dihapus." (set apart from struck text), and `gap` stands in the column that has no
- * counterpart for a line its neighbour has.
- */
-export type Piece =
-  | { kind: "same" | "ins" | "del" | "repealed" | "gap"; value: string }
-  | { kind: "mod"; side: "old" | "new"; value: string };
-
-/** One ayat, huruf or angka as one column shows it. */
-export interface CompareLine {
-  kind: Change;
-  indent: number;
-  num?: string;
-  pieces: Piece[];
-}
-
-/** One pasal in one column: how it stands in that version and the lines it shows. A column
- * with no text for the pasal still has a blank line for each line its neighbour has, so two
- * columns stay level. */
-export interface CompareCell {
-  state: PasalState;
-  lines: CompareLine[];
-}
-
-/** What happened to a pasal: a `Change` other than `same`, since only a changed pasal is listed. */
-export type Mark = Exclude<Change, "same">;
-
-export interface CompareRow {
-  num: string;
-  key: string;
-  /** What happened to the pasal between the oldest and the newest of the columns. */
-  mark: Mark;
-  /** Where a column has no text for the pasal, and why. */
-  note: string;
-  /** The left and the right column. The lines of both sides are paired by number first, so line
-   * `i` of one cell sits beside line `i` of the other. */
-  cells: [CompareCell, CompareCell];
-  /** Both sides merged into one run of lines, for a place too narrow for two columns. */
-  merged: CompareLine[];
-}
-
-export interface VersionChoice {
-  id: string;
-  label: string;
-  cite: string;
-  date: string | null;
-}
 
 export interface Comparison {
   versions: VersionChoice[];
@@ -73,7 +20,7 @@ export interface Comparison {
   /** Ids of the two columns, left to right; empty unless a comparison is shown. */
   chosen: string[];
   /** The pasal that differ between the two columns, in number order. */
-  rows: CompareRow[];
+  rows: ComparedPasal[];
   /** Amendments between the first and last version shown that the collection does not record. */
   gap: number;
   /** The browser could not load the comparison the address asks for; this is the one that was on
@@ -93,9 +40,6 @@ export interface LawComparison extends Comparison {
   after: Record<string, string[]>;
 }
 
-/** The versions of the left and the right column, as indexes into the versions. */
-export type Columns = readonly [left: number, right: number];
-
 export interface ColumnSelection {
   requested: boolean;
   unknown: boolean;
@@ -110,7 +54,6 @@ export interface CompareRequest {
 
 const SEPARATOR = ",";
 const MOST_COLUMNS = 2;
-const REPEALED = /^dihapus\.?$/iu;
 const NUMBER = /^(?<digits>\d+)(?<suffix>[A-Za-z]*)$/u;
 
 /** The request a server function is asked for. Its arguments travel as JSON, which cannot carry
@@ -208,207 +151,6 @@ export const byNumber = (x: string, y: string) => {
   );
 };
 
-const textOf = (line: DiffLine, side: "a" | "b") =>
-  line.parts
-    .filter((part) => !(side === "a" ? part.added : part.removed))
-    .map((part) => part.value)
-    .join("");
-
-const pieces = (parts: DiffPart[]) => {
-  const out: Piece[] = [];
-
-  for (let index = 0; index < parts.length; index += 1) {
-    const part = parts[index];
-    const next = parts[index + 1];
-
-    if (part.removed && next?.added) {
-      out.push(
-        { kind: "mod", side: "old", value: part.value },
-        { kind: "mod", side: "new", value: next.value }
-      );
-      index += 1;
-    } else if (part.added) {
-      out.push({ kind: "ins", value: part.value });
-    } else if (part.removed) {
-      out.push({ kind: "del", value: part.value });
-    } else {
-      out.push({ kind: "same", value: part.value });
-    }
-  }
-
-  return out;
-};
-
-const whole = (kind: Exclude<Piece["kind"], "mod">, value: string) =>
-  [{ kind, value }] satisfies Piece[];
-
-const unpaired: Piece[] = [{ kind: "gap", value: "" }];
-
-const isRepealed = (line: DiffLine, side: "a" | "b") =>
-  line[side] !== undefined && REPEALED.test(textOf(line, side).trim());
-
-const wordSides = (row: DiffLine) => {
-  const all = pieces(row.parts);
-
-  return {
-    old: all.filter(
-      (piece) =>
-        piece.kind !== "ins" && !(piece.kind === "mod" && piece.side === "new")
-    ),
-    current: all.filter(
-      (piece) =>
-        piece.kind !== "del" && !(piece.kind === "mod" && piece.side === "old")
-    ),
-    merged: all,
-  };
-};
-
-const repealedSides = (row: DiffLine, gap: Piece[]) => {
-  const before = row.a ? whole("del", textOf(row, "a")) : gap;
-  const current = whole("repealed", textOf(row, "b"));
-
-  return {
-    old: before,
-    current,
-    merged: [...(row.a ? [...before, ...whole("same", " ")] : []), ...current],
-  };
-};
-
-const sidesOf = (row: DiffLine, gap: Piece[]) => {
-  if (isRepealed(row, "b") && !isRepealed(row, "a")) {
-    return repealedSides(row, gap);
-  }
-
-  if (row.kind === "same") {
-    const same = whole("same", textOf(row, "b"));
-
-    return {
-      old: whole("same", textOf(row, "a")),
-      current: same,
-      merged: same,
-    };
-  }
-
-  if (row.kind === "ins") {
-    const added = whole("ins", textOf(row, "b"));
-
-    return { old: gap, current: added, merged: added };
-  }
-
-  if (row.kind === "del") {
-    const removed = whole("del", textOf(row, "a"));
-
-    return { old: removed, current: gap, merged: removed };
-  }
-
-  return wordSides(row);
-};
-
-type PairRow = PairPasal;
-
-type Side = "older" | "newer";
-
-const linesOf = (link: PairRow) => link.numbered ?? link.lines;
-
-const sideLines = (link: PairRow, side: Side) => {
-  const bothSides = link.before === "text" && link.after === "text";
-
-  return linesOf(link).map((row) => {
-    const place = row.b ?? row.a;
-    const sides = sidesOf(row, bothSides ? unpaired : []);
-
-    return {
-      kind: row.kind,
-      indent: place?.indent ?? 0,
-      num: (side === "older" ? row.a : row.b)?.num,
-      pieces: side === "older" ? sides.old : sides.current,
-    } satisfies CompareLine;
-  });
-};
-
-const mergedLines = (link: PairRow) =>
-  linesOf(link).map((row) => {
-    const place = row.b ?? row.a;
-
-    return {
-      kind: row.kind,
-      indent: place?.indent ?? 0,
-      num: place?.num,
-      pieces: sidesOf(row, []).merged,
-    } satisfies CompareLine;
-  });
-
-const absence = (state: PasalState, older: boolean) => {
-  if (state === "unreadable") {
-    return "teks belum terbaca dari PDF";
-  }
-
-  if (state === "deleted") {
-    return "pasal ini dihapus";
-  }
-
-  if (state === "absent") {
-    return older ? "pasal ini belum ada" : "pasal ini tidak ada";
-  }
-
-  return "";
-};
-
-const markOf = (older: PasalState, newer: PasalState) => {
-  if (older !== "text" && newer === "text") {
-    return "ins" satisfies Mark;
-  }
-
-  return newer === "deleted" && older !== "deleted"
-    ? ("del" satisfies Mark)
-    : ("mod" satisfies Mark);
-};
-
-const stateOf = (row: PairPasal, side: Side) =>
-  side === "older" ? row.before : row.after;
-
-const cellOf = (row: PairPasal, side: Side) =>
-  ({
-    state: stateOf(row, side),
-    lines: sideLines(row, side),
-  }) satisfies CompareCell;
-
-const rowOf = (
-  row: PairPasal,
-  columns: Columns,
-  versions: CollectionVersions
-) => {
-  const [left, right]: [Side, Side] =
-    columns[0] < columns[1] ? ["older", "newer"] : ["newer", "older"];
-
-  const cells: [CompareCell, CompareCell] = [
-    cellOf(row, left),
-    cellOf(row, right),
-  ];
-
-  const compared: CompareRow = {
-    num: row.num,
-    key: pasalKey(row.num),
-    mark: markOf(row.before, row.after),
-    note: cells
-      .flatMap((cell, index) => {
-        const reason = absence(
-          cell.state,
-          (index === 0 ? left : right) === "older"
-        );
-
-        return reason === ""
-          ? []
-          : [`${versions[columns[index]].cite}: ${reason}`];
-      })
-      .join(" · "),
-    cells,
-    merged: mergedLines(row),
-  };
-
-  return compared;
-};
-
 const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
   id,
   label,
@@ -416,15 +158,12 @@ const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
   date,
 });
 
-/**
- * The pasal that differ between the two columns, each with both columns' text. `pair` is the
- * published comparison of the two, stored older version first (null when both columns are the
- * same version).
- */
-export const compareColumns = (
+/** The comparison of the two columns of `selection`, with the pasal an adapter made of them
+ * (`rows`, empty when no pair is shown). */
+export const comparisonOf = (
   versions: CollectionVersions,
   selection: ColumnSelection,
-  pair: VersionPair | null
+  rows: ComparedPasal[]
 ) => {
   const { columns } = selection;
 
@@ -434,12 +173,7 @@ export const compareColumns = (
     unknown: selection.unknown,
     chosen:
       columns === null ? [] : columns.map((column) => versions[column].id),
-    rows:
-      columns === null || pair === null
-        ? []
-        : pair.pasal
-            .toSorted((x, y) => byNumber(x.num, y.num))
-            .map((row) => rowOf(row, columns, versions)),
+    rows,
     gap:
       columns === null
         ? 0
@@ -447,6 +181,34 @@ export const compareColumns = (
             .slice(Math.min(...columns) + 1, Math.max(...columns) + 1)
             .reduce((total, version) => total + version.gap, 0),
   } satisfies Comparison;
+};
+
+/**
+ * The pasal of a law that differ between the two columns, each with both columns' text. `pair`
+ * is the published comparison of the two, stored older version first (null when both columns
+ * are the same version).
+ */
+export const compareColumns = (
+  versions: CollectionVersions,
+  selection: ColumnSelection,
+  pair: VersionPair | null
+) => {
+  const { columns } = selection;
+
+  const citations =
+    columns === null
+      ? undefined
+      : ([versions[columns[0]].cite, versions[columns[1]].cite] as const);
+
+  return comparisonOf(
+    versions,
+    selection,
+    columns === null || citations === undefined || pair === null
+      ? []
+      : pair.pasal
+          .toSorted((x, y) => byNumber(x.num, y.num))
+          .map((row) => fromLawPair(row, sidesOfColumns(columns), citations))
+  );
 };
 
 const articleNumbers = (text: ReaderText) => {

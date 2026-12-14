@@ -4,7 +4,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, Show } from "solid-js";
 
 import { createColumnSwap } from "../lib/column-swap.ts";
-import type { VersionChoice } from "../lib/compare.ts";
+import type { VersionChoice } from "../lib/compared-pasal.ts";
 import { slide } from "../styles/column-shift.stylex.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";

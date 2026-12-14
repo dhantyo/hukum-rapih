@@ -2,7 +2,7 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
-import type { CompareRow } from "../lib/compare.ts";
+import type { ComparedPasal } from "../lib/compared-pasal.ts";
 import { preview } from "../lib/display.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -72,7 +72,7 @@ export const ArticleSection = (props: {
   id?: string;
   alias?: string;
   notes?: PasalNote[];
-  compare?: CompareRow;
+  compare?: ComparedPasal;
   same: boolean;
   first: boolean;
   top: boolean;

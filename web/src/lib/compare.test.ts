@@ -8,7 +8,7 @@ import {
   selectColumns,
   unknownSelection,
 } from "./compare.ts";
-import type { Piece } from "./compare.ts";
+import type { Piece } from "./compared-pasal.ts";
 import type { DiffLine } from "./diff-line.ts";
 import type {
   CollectionVersions,
@@ -281,7 +281,7 @@ describe(compareColumns, () => {
     const pair: VersionPair = { pasal: [pasalOne, pasalTwo, pasalThree] };
     const view = compareColumns(versions, columns([0, 1]), pair);
 
-    expect(view.rows.map((row) => row.mark)).toStrictEqual([
+    expect(view.rows.map((row) => row.status)).toStrictEqual([
       "mod",
       "ins",
       "del",

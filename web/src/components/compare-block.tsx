@@ -1,7 +1,12 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
-import type { CompareLine, CompareRow, Mark, Piece } from "../lib/compare.ts";
+import type {
+  CompareLine,
+  ComparedPasal,
+  Mark,
+  Piece,
+} from "../lib/compared-pasal.ts";
 import { isPresent } from "../lib/text.ts";
 import { changes } from "../styles/changes.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
@@ -262,7 +267,7 @@ const Line = (props: {
   </p>
 );
 
-const Pair = (props: { row: CompareRow; fits: boolean }) => (
+const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
   <div
     class={css(
       styles.pair,
@@ -288,7 +293,7 @@ const Pair = (props: { row: CompareRow; fits: boolean }) => (
  * inside the reading view, where the container decides; false in a row of columns that scrolls
  * sideways, which always shows both columns.
  */
-export const PasalBlock = (props: { row: CompareRow; fits: boolean }) => (
+export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
   <div
     class={css(
       styles.block,
@@ -296,7 +301,7 @@ export const PasalBlock = (props: { row: CompareRow; fits: boolean }) => (
       !props.fits && reading.law
     )}
     data-cmp-block
-    data-mark={props.row.mark}
+    data-mark={props.row.status}
   >
     <Show when={isPresent(props.row.note)}>
       <p class={css(styles.note)}>{props.row.note}</p>
@@ -313,7 +318,7 @@ export const PasalBlock = (props: { row: CompareRow; fits: boolean }) => (
 );
 
 /** A changed pasal the text does not have, placed after the pasal before it. */
-export const AddedPasal = (props: { row: CompareRow }) => (
+export const AddedPasal = (props: { row: ComparedPasal }) => (
   <section
     id={`cmp-pasal-${props.row.key}`}
     data-num={props.row.num}

@@ -1,6 +1,7 @@
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { byNumber } from "./compare.ts";
-import type { CompareRow, Comparison } from "./compare.ts";
+import type { Comparison } from "./compare.ts";
+import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
 import { isPresent } from "./text.ts";
 
@@ -14,7 +15,7 @@ export interface UnchangedPasal {
 /** One stop in the comparison, in pasal order: a pasal that differs, or a run of neighbouring
  * pasal that do not. */
 export type SpanEntry =
-  | { kind: "changed"; row: CompareRow }
+  | { kind: "changed"; row: ComparedPasal }
   | { kind: "same"; pasal: UnchangedPasal[] };
 
 /** Where the text of the unchanged pasal comes from: the text the page already shows, another
@@ -53,7 +54,7 @@ const articlesOf = (nodes: readonly AknNode[]) => {
   return found;
 };
 
-const unchangedIn = (text: ReaderText, rows: readonly CompareRow[]) => {
+const unchangedIn = (text: ReaderText, rows: readonly ComparedPasal[]) => {
   const changed = new Set(rows.map((row) => row.num));
   const seen = new Set<string>();
 
@@ -103,7 +104,7 @@ const joinRuns = (entries: readonly SpanEntry[]) => {
  * remain.
  */
 export const spanEntries = (
-  rows: readonly CompareRow[],
+  rows: readonly ComparedPasal[],
   text: ReaderText | undefined,
   pasal: string
 ) => {

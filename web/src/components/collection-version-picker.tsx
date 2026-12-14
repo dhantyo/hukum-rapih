@@ -9,7 +9,7 @@ import {
 } from "@ui-sdk/solid/select";
 import { For } from "solid-js";
 
-import type { VersionChoice } from "../lib/compare.ts";
+import type { VersionChoice } from "../lib/compared-pasal.ts";
 import { tanggal } from "../lib/labels.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";

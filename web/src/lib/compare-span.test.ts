@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { runName, spanEntries, textSource } from "./compare-span.ts";
 import { compareColumns } from "./compare.ts";
-import type { CompareCell, CompareRow } from "./compare.ts";
+import type { CompareCell, ComparedPasal } from "./compared-pasal.ts";
 
 const article = (num: string) =>
   ({
@@ -31,15 +31,15 @@ const textOf = (...nums: string[]) =>
 
 const blank = { state: "text", lines: [] } satisfies CompareCell;
 
-const row = (num: string, mark: CompareRow["mark"] = "mod") =>
+const row = (num: string, status: ComparedPasal["status"] = "mod") =>
   ({
     num,
     key: num.toLowerCase(),
-    mark,
+    status,
     note: "",
     cells: [blank, blank],
     merged: [],
-  }) satisfies CompareRow;
+  }) satisfies ComparedPasal;
 
 const order = (entries: ReturnType<typeof spanEntries>) =>
   entries.map((entry) =>

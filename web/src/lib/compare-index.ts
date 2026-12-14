@@ -1,10 +1,11 @@
-import type { CompareRow, LawComparison } from "./compare.ts";
+import type { LawComparison } from "./compare.ts";
+import type { ComparedPasal } from "./compared-pasal.ts";
 
 /** A comparison keyed for placing its rows in the law text. */
 export interface CompareIndex {
   ownChosen: boolean;
-  blocks: ReadonlyMap<string, CompareRow>;
-  after: Readonly<Record<string, CompareRow[]>>;
+  blocks: ReadonlyMap<string, ComparedPasal>;
+  after: Readonly<Record<string, ComparedPasal[]>>;
 }
 
 /** Indexes a comparison by pasal number and by the element its added pasal follow. */
