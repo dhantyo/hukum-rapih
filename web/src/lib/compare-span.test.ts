@@ -427,18 +427,20 @@ describe(draftSpanEntries, () => {
     ]);
   });
 
-  it("finds a renumbered pasal by the number of either column", () => {
+  it.each([
+    ["the older number", "7", ["~2", "~7"]],
+    ["the newer number", "2", ["~2"]],
+    ["a number no column gives it", "3", []],
+  ])("finds a renumbered pasal by %s", (_name, typed, found) => {
     const rows = [
       billRow("1", "same"),
       billRow("2", "same", { renumbered: true, a: { label: "Pasal 7" } }),
       billRow("7", "mod"),
     ];
 
-    const text = billText("1", "2", "7");
-
-    expect(order(billEntries(rows, text, "7"))).toStrictEqual(["~2", "~7"]);
-    expect(order(billEntries(rows, text, "2"))).toStrictEqual(["~2"]);
-    expect(order(billEntries(rows, text, "3"))).toStrictEqual([]);
+    expect(
+      order(billEntries(rows, billText("1", "2", "7"), typed))
+    ).toStrictEqual(found);
   });
 
   it("names a pasal of a run by the address of its row", () => {
