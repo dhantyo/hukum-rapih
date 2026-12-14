@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { runName, spanEntries, textSource } from "./compare-span.ts";
 import { compareColumns } from "./compare.ts";
-import type { CompareRow } from "./compare.ts";
+import type { CompareCell, CompareRow } from "./compare.ts";
 
 const article = (num: string) =>
   ({
@@ -29,13 +29,16 @@ const textOf = (...nums: string[]) =>
     anchors: {},
   }) satisfies ReaderText;
 
+const blank = { state: "text", lines: [] } satisfies CompareCell;
+
 const row = (num: string, mark: CompareRow["mark"] = "mod") =>
   ({
     num,
     key: num.toLowerCase(),
     mark,
     note: "",
-    cells: [],
+    cells: [blank, blank],
+    merged: [],
   }) satisfies CompareRow;
 
 const order = (entries: ReturnType<typeof spanEntries>) =>
@@ -282,27 +285,11 @@ describe("spanEntries over compareColumns", () => {
 
   const text = textOf("1", "2", "3", "4", "5");
 
-  it("treats a pasal changed in either neighbouring pair as changed (three columns)", () => {
-    const { rows } = compareColumns(
-      listedVersions,
-      { requested: true, unknown: false, columns: [0, 1, 2] },
-      [pairOf("2"), pairOf("4")]
-    );
-
-    expect(order(spanEntries(rows, text, ""))).toStrictEqual([
-      "=1",
-      "~2",
-      "=3",
-      "~4",
-      "=5",
-    ]);
-  });
-
-  it("lists every other pasal as unchanged (two columns)", () => {
+  it("lists every other pasal as unchanged", () => {
     const { rows } = compareColumns(
       listedVersions,
       { requested: true, unknown: false, columns: [0, 2] },
-      [pairOf("3")]
+      pairOf("3")
     );
 
     expect(order(spanEntries(rows, text, ""))).toStrictEqual([

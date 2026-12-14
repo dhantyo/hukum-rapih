@@ -41,11 +41,11 @@ export const comparisonFilePath = matching(
 
 const compareVersions = v.pipe(
   v.string(),
-  v.regex(new RegExp(`^(?:${VERSION_ID}(?:,${VERSION_ID})*)?$`, "u")),
+  v.regex(new RegExp(`^(?:${VERSION_ID}(?:,${VERSION_ID})?)?$`, "u")),
   v.maxLength(1024)
 );
 
-/** The versions a page compares: `v` lists any number of them, one column each, left to right.
+/** The versions a page compares: `v` lists at most two, left to right (more is not valid).
  * One version stands for it against the one before it; an empty `v` for the first against the
  * latest. */
 export const compareRequest = v.object({ v: v.optional(compareVersions) });

@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 
 import { indexComparison } from "./compare-index.ts";
-import type { CompareRow, LawComparison } from "./compare.ts";
+import type { CompareCell, CompareRow, LawComparison } from "./compare.ts";
+
+const blank = { state: "text", lines: [] } satisfies CompareCell;
 
 const row = (num: string) =>
   ({
@@ -9,7 +11,8 @@ const row = (num: string) =>
     key: num,
     mark: "mod",
     note: "",
-    cells: [],
+    cells: [blank, blank],
+    merged: [],
   }) satisfies CompareRow;
 
 const comparison = (chosen: string[]) =>

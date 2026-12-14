@@ -3,8 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import {
   compareColumns,
-  neighbourPairs,
-  pickColumns,
+  pairOf,
   placeInText,
   selectColumns,
   unknownSelection,
@@ -100,57 +99,46 @@ const pasalThree = {
 
 const kinds = (pieces: Piece[]) => pieces.map((piece) => piece.kind);
 
-const columns = (picked: number[]) => ({
+const columns = (picked: [number, number] | null) => ({
   requested: true,
   unknown: false,
   columns: picked,
 });
 
-describe(pickColumns, () => {
+describe(selectColumns, () => {
   it("shows nothing when the address does not ask for a comparison", () => {
-    expect(pickColumns(ids, {})).toStrictEqual({
+    expect(selectColumns(ids, {})).toStrictEqual({
       requested: false,
       unknown: false,
-      columns: [],
+      columns: null,
     });
   });
 
-  it("takes the versions of a comma list, in order", () => {
-    expect(pickColumns(ids, { v: "d,a,c" }).columns).toStrictEqual([3, 0, 2]);
+  it("takes the two versions of a comma list, in order", () => {
+    expect(selectColumns(ids, { v: "d,a" }).columns).toStrictEqual([3, 0]);
+    expect(selectColumns(ids, { v: "a,c" }).columns).toStrictEqual([0, 2]);
+  });
+
+  it("takes three or more versions for an unknown selection", () => {
+    expect(selectColumns(ids, { v: "a,b,c" })).toStrictEqual(unknownSelection);
+    expect(selectColumns(ids, { v: "a,b,c,d" })).toStrictEqual(
+      unknownSelection
+    );
   });
 
   it("sets one version against the one before it, the first against the next", () => {
-    expect(pickColumns(ids, { v: "c" }).columns).toStrictEqual([1, 2]);
-    expect(pickColumns(ids, { v: "a" }).columns).toStrictEqual([0, 1]);
+    expect(selectColumns(ids, { v: "c" }).columns).toStrictEqual([1, 2]);
+    expect(selectColumns(ids, { v: "a" }).columns).toStrictEqual([0, 1]);
   });
 
   it("sets the first version against the latest when nothing is named", () => {
-    expect(pickColumns(ids, { v: "" }).columns).toStrictEqual([0, 3]);
-    expect(pickColumns(["a"], { v: "" })).toStrictEqual(unknownSelection);
+    expect(selectColumns(ids, { v: "" }).columns).toStrictEqual([0, 3]);
+    expect(selectColumns(["a"], { v: "" })).toStrictEqual(unknownSelection);
   });
 
   it("refuses a version the collection does not have", () => {
-    expect(pickColumns(ids, { v: "a,zzz" })).toStrictEqual(unknownSelection);
-    expect(pickColumns(ids, { v: "zzz" })).toStrictEqual(unknownSelection);
-  });
-});
-
-describe(neighbourPairs, () => {
-  it("names each published pair older version first, whichever way the columns run", () => {
-    expect(neighbourPairs(ids, columns([0, 2, 1]))).toStrictEqual([
-      ["a", "c"],
-      ["b", "c"],
-    ]);
-  });
-
-  it("has no pair for two columns of the same version", () => {
-    expect(neighbourPairs(ids, columns([3, 3]))).toStrictEqual([null]);
-  });
-});
-
-describe(selectColumns, () => {
-  it("picks the columns of a valid request", () => {
-    expect(selectColumns(ids, { v: "a,c" }).columns).toStrictEqual([0, 2]);
+    expect(selectColumns(ids, { v: "a,zzz" })).toStrictEqual(unknownSelection);
+    expect(selectColumns(ids, { v: "zzz" })).toStrictEqual(unknownSelection);
   });
 
   it("treats a request that is not valid as an unknown version", () => {
@@ -158,10 +146,22 @@ describe(selectColumns, () => {
   });
 });
 
+describe(pairOf, () => {
+  it("names the published pair older version first, whichever way the columns run", () => {
+    expect(pairOf(ids, columns([0, 2]))).toStrictEqual(["a", "c"]);
+    expect(pairOf(ids, columns([2, 0]))).toStrictEqual(["a", "c"]);
+  });
+
+  it("has no pair for two columns of the same version or for none", () => {
+    expect(pairOf(ids, columns([3, 3]))).toBeNull();
+    expect(pairOf(ids, columns(null))).toBeNull();
+  });
+});
+
 describe(compareColumns, () => {
   it("lists the pasal that differ between two columns in number order, paired line by line", () => {
     const pair: VersionPair = { pasal: [pasalThree, pasalOne, pasalTwo] };
-    const view = compareColumns(versions, columns([0, 1]), [pair]);
+    const view = compareColumns(versions, columns([0, 1]), pair);
 
     expect(view.chosen).toStrictEqual(["a", "b"]);
     expect(view.rows.map((row) => row.num)).toStrictEqual(["1", "2", "3"]);
@@ -169,9 +169,9 @@ describe(compareColumns, () => {
   });
 
   it("shows each side of a reworded ayat, and both merged for a narrow place", () => {
-    const view = compareColumns(versions, columns([0, 1]), [
-      { pasal: [pasalOne] },
-    ]);
+    const view = compareColumns(versions, columns([0, 1]), {
+      pasal: [pasalOne],
+    });
 
     const [one] = view.rows;
 
@@ -181,7 +181,7 @@ describe(compareColumns, () => {
       "ins",
       "same",
     ]);
-    expect(one.merged?.[0].num).toBe("(1)");
+    expect(one.merged[0].num).toBe("(1)");
   });
 
   it("shows a reworded stretch as mod, struck on the old side and plain on the new", () => {
@@ -192,16 +192,16 @@ describe(compareColumns, () => {
       parts: [part("lama", false, true), part("baru", true)],
     } satisfies DiffLine;
 
-    const [row] = compareColumns(versions, columns([0, 1]), [
-      { pasal: [changed("1", [line])] },
-    ]).rows;
+    const [row] = compareColumns(versions, columns([0, 1]), {
+      pasal: [changed("1", [line])],
+    }).rows;
 
     const oldPiece = { kind: "mod", side: "old", value: "lama" };
     const newPiece = { kind: "mod", side: "new", value: "baru" };
 
     expect(row.cells[0].lines[0].pieces).toStrictEqual([oldPiece]);
     expect(row.cells[1].lines[0].pieces).toStrictEqual([newPiece]);
-    expect(row.merged?.[0].pieces).toStrictEqual([oldPiece, newPiece]);
+    expect(row.merged[0].pieces).toStrictEqual([oldPiece, newPiece]);
   });
 
   it("sets a line that now reads Dihapus apart from struck text", () => {
@@ -212,9 +212,9 @@ describe(compareColumns, () => {
       parts: [part("Pajak dibayar.", false, true), part("Dihapus.", true)],
     } satisfies DiffLine;
 
-    const [row] = compareColumns(versions, columns([0, 1]), [
-      { pasal: [changed("1", [line])] },
-    ]).rows;
+    const [row] = compareColumns(versions, columns([0, 1]), {
+      pasal: [changed("1", [line])],
+    }).rows;
 
     expect(row.cells[0].lines[0].pieces).toStrictEqual([
       { kind: "del", value: "Pajak dibayar." },
@@ -230,9 +230,9 @@ describe(compareColumns, () => {
   });
 
   it("leaves a gap in the column that has no counterpart for a line", () => {
-    const [row] = compareColumns(versions, columns([0, 1]), [
-      { pasal: [changed("1", [inserted])] },
-    ]).rows;
+    const [row] = compareColumns(versions, columns([0, 1]), {
+      pasal: [changed("1", [inserted])],
+    }).rows;
 
     expect(row.cells[0].lines[0].pieces).toStrictEqual([
       { kind: "gap", value: "" },
@@ -256,9 +256,9 @@ describe(compareColumns, () => {
       numbered: [sameLine("(1)", "satu"), sameLine("(2)", "dua")],
     });
 
-    const view = compareColumns(versions, columns([0, 1]), [
-      { pasal: [byNumber] },
-    ]);
+    const view = compareColumns(versions, columns([0, 1]), {
+      pasal: [byNumber],
+    });
 
     expect(view.rows[0].cells.map((cell) => cell.lines.length)).toStrictEqual([
       2, 2,
@@ -271,7 +271,7 @@ describe(compareColumns, () => {
 
   it("marks colours by age and puts the newer version on the left when asked to", () => {
     const pair: VersionPair = { pasal: [pasalOne] };
-    const [row] = compareColumns(versions, columns([1, 0]), [pair]).rows;
+    const [row] = compareColumns(versions, columns([1, 0]), pair).rows;
 
     expect(kinds(row.cells[0].lines[0].pieces)).toContain("ins");
     expect(kinds(row.cells[1].lines[0].pieces)).not.toContain("ins");
@@ -279,7 +279,7 @@ describe(compareColumns, () => {
 
   it("marks a pasal inserted, repealed or reworded, and says where a column lacks it", () => {
     const pair: VersionPair = { pasal: [pasalOne, pasalTwo, pasalThree] };
-    const view = compareColumns(versions, columns([0, 1]), [pair]);
+    const view = compareColumns(versions, columns([0, 1]), pair);
 
     expect(view.rows.map((row) => row.mark)).toStrictEqual([
       "mod",
@@ -290,30 +290,8 @@ describe(compareColumns, () => {
     expect(view.rows[2].note).toBe("B: pasal ini dihapus");
   });
 
-  it("builds a column for each version and keeps the text of a column that did not change", () => {
-    const pairs: VersionPair[] = [{ pasal: [pasalOne] }, { pasal: [pasalTwo] }];
-
-    const view = compareColumns(versions, columns([0, 1, 2]), pairs);
-    const [one, two] = view.rows;
-
-    expect(one.cells.map((cell) => cell.state)).toStrictEqual([
-      "text",
-      "text",
-      "text",
-    ]);
-    expect(one.cells[2].lines[0].pieces).toStrictEqual([
-      { kind: "same", value: "Pajak tepat waktu dibayar." },
-    ]);
-    expect(two.cells.map((cell) => cell.state)).toStrictEqual([
-      "absent",
-      "absent",
-      "text",
-    ]);
-    expect(view.gap).toBe(1);
-  });
-
   it("shows no pasal when both columns are the same version", () => {
-    const view = compareColumns(versions, columns([2, 2]), [null]);
+    const view = compareColumns(versions, columns([2, 2]), null);
 
     expect(view.rows).toStrictEqual([]);
     expect(view.chosen).toStrictEqual(["c", "c"]);
@@ -349,7 +327,7 @@ describe(placeInText, () => {
       pasal: [pasalOne, pasalTwo, changed("3A", [reworded]), changed("0", [])],
     };
 
-    const view = compareColumns(versions, columns([0, 1]), [pair]);
+    const view = compareColumns(versions, columns([0, 1]), pair);
     const placed = placeInText(view, text);
 
     expect(placed.after).toStrictEqual({ art_1: ["2"], art_3: ["3A"] });

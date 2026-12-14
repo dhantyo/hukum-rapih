@@ -1,6 +1,6 @@
 import { isServer } from "@solidjs/web";
 
-import { compareColumns, neighbourPairs, selectColumns } from "./compare.ts";
+import { compareColumns, pairOf, selectColumns } from "./compare.ts";
 import type {
   CompareRequest,
   PairIds,
@@ -112,11 +112,8 @@ const buildComparison = async (
   const ids = versions.map((version) => version.id);
   const selection = selectColumns(ids, request);
 
-  const loaded = await Promise.all(
-    neighbourPairs(ids, selection).map(async (pair) =>
-      pair === null ? null : await loadPair(release, slug, pair)
-    )
-  );
+  const named = pairOf(ids, selection);
+  const loaded = named === null ? null : await loadPair(release, slug, named);
 
   return { ...compareColumns(versions, selection, loaded), release };
 };

@@ -50,11 +50,11 @@ export interface CompareRow {
   mark: Mark;
   /** Where a column has no text for the pasal, and why. */
   note: string;
-  /** One cell per column, left to right. With two columns the lines of both sides are paired
-   * by number first, so line `i` of one cell sits beside line `i` of the other. */
-  cells: CompareCell[];
-  /** Two columns only: both sides merged into one run of lines, for a place too narrow for two. */
-  merged?: CompareLine[];
+  /** The left and the right column. The lines of both sides are paired by number first, so line
+   * `i` of one cell sits beside line `i` of the other. */
+  cells: [CompareCell, CompareCell];
+  /** Both sides merged into one run of lines, for a place too narrow for two columns. */
+  merged: CompareLine[];
 }
 
 export interface VersionChoice {
@@ -70,9 +70,9 @@ export interface Comparison {
   requested: boolean;
   /** The address named a version the collection does not have. */
   unknown: boolean;
-  /** Ids of the columns, left to right; empty unless a comparison is shown. */
+  /** Ids of the two columns, left to right; empty unless a comparison is shown. */
   chosen: string[];
-  /** The pasal that differ between neighbouring columns, in number order. */
+  /** The pasal that differ between the two columns, in number order. */
   rows: CompareRow[];
   /** Amendments between the first and last version shown that the collection does not record. */
   gap: number;
@@ -93,11 +93,14 @@ export interface LawComparison extends Comparison {
   after: Record<string, string[]>;
 }
 
+/** The versions of the left and the right column, as indexes into the versions. */
+export type Columns = readonly [left: number, right: number];
+
 export interface ColumnSelection {
   requested: boolean;
   unknown: boolean;
-  /** Indexes into the versions, one per column. */
-  columns: readonly number[];
+  /** Null unless a comparison is shown. */
+  columns: Columns | null;
 }
 
 /** The `v` of the search: a comma list. */
@@ -106,6 +109,7 @@ export interface CompareRequest {
 }
 
 const SEPARATOR = ",";
+const MOST_COLUMNS = 2;
 const REPEALED = /^dihapus\.?$/iu;
 const NUMBER = /^(?<digits>\d+)(?<suffix>[A-Za-z]*)$/u;
 
@@ -117,17 +121,17 @@ export const comparisonRequest = (request: CompareRequest) =>
 const notAsked = {
   requested: false,
   unknown: false,
-  columns: [],
+  columns: null,
 } satisfies ColumnSelection;
 
 /** The address named something that is not a version, or the request was not valid. */
 export const unknownSelection = {
   requested: true,
   unknown: true,
-  columns: [],
+  columns: null,
 } satisfies ColumnSelection;
 
-const shown = (columns: number[]) =>
+const shown = (columns: Columns) =>
   ({ requested: true, unknown: false, columns }) satisfies ColumnSelection;
 
 const adjacent = (index: number, count: number) => {
@@ -139,9 +143,9 @@ const adjacent = (index: number, count: number) => {
 };
 
 /**
- * Which versions the address asks for, one column each, left to right (`?v=a,b,c`). A single
- * version stands for that version against the one before it (the first against the next); `?v`
- * with nothing in it stands for the first version against the latest.
+ * Which versions the address asks for, left to right (`?v=a,b`). A single version stands for
+ * that version against the one before it (the first against the next); `?v` with nothing in it
+ * stands for the first version against the latest; more than two are an unknown selection.
  */
 export const pickColumns = (ids: string[], request: CompareRequest) => {
   if (request.v === undefined) {
@@ -152,7 +156,7 @@ export const pickColumns = (ids: string[], request: CompareRequest) => {
 
   const columns = named.map((id) => ids.indexOf(id));
 
-  if (columns.includes(-1)) {
+  if (columns.includes(-1) || columns.length > MOST_COLUMNS) {
     return unknownSelection;
   }
 
@@ -162,7 +166,7 @@ export const pickColumns = (ids: string[], request: CompareRequest) => {
 
   return columns.length === 1
     ? adjacent(columns[0], ids.length)
-    : shown(columns);
+    : shown([columns[0], columns[1]]);
 };
 
 /** `pickColumns` for a request that came from the address, which is checked first. */
@@ -180,14 +184,15 @@ const oldestFirst = (ids: string[], from: number, to: number) =>
     ? ([ids[from], ids[to]] satisfies PairIds)
     : ([ids[to], ids[from]] satisfies PairIds);
 
-/** The published pair behind each two neighbouring columns, older version first as it is
- * stored (null when both columns are the same version). */
-export const neighbourPairs = (ids: string[], selection: ColumnSelection) =>
-  selection.columns.slice(1).map((to, index) => {
-    const from = selection.columns[index];
+/** The published pair behind the two columns, older version first as it is stored (null when
+ * no comparison is shown or both columns are the same version). */
+export const pairOf = (ids: string[], { columns }: ColumnSelection) => {
+  if (columns === null || columns[0] === columns[1]) {
+    return null;
+  }
 
-    return from === to ? null : oldestFirst(ids, from, to);
-  });
+  return oldestFirst(ids, columns[0], columns[1]);
+};
 
 const number = (num: string) => NUMBER.exec(num)?.groups;
 
@@ -333,22 +338,6 @@ const mergedLines = (link: PairRow) =>
     } satisfies CompareLine;
   });
 
-const plainLines = (link: PairRow, side: Side) =>
-  linesOf(link).flatMap((row) => {
-    const place = row[side === "older" ? "a" : "b"];
-
-    return place === undefined
-      ? []
-      : [
-          {
-            kind: "same",
-            indent: place.indent,
-            num: place.num,
-            pieces: whole("same", textOf(row, side === "older" ? "a" : "b")),
-          } satisfies CompareLine,
-        ];
-  });
-
 const absence = (state: PasalState, older: boolean) => {
   if (state === "unreadable") {
     return "teks belum terbaca dari PDF";
@@ -375,102 +364,49 @@ const markOf = (older: PasalState, newer: PasalState) => {
     : ("mod" satisfies Mark);
 };
 
-interface Link {
-  rows: ReadonlyMap<string, PairRow>;
-  olderIsLeft: boolean;
-}
-
-const sideOfColumn = (link: Link, column: "left" | "right") =>
-  (column === "left") === link.olderIsLeft ? "older" : "newer";
-
-const stateOf = (row: PairRow, side: Side) =>
+const stateOf = (row: PairPasal, side: Side) =>
   side === "older" ? row.before : row.after;
 
-const unmarkedCell = (link: Link, row: PairRow, column: "left" | "right") => {
-  const side = sideOfColumn(link, column);
-  const state = stateOf(row, side);
-
-  return {
-    state,
-    lines: state === "text" ? plainLines(row, side) : [],
-  } satisfies CompareCell;
-};
-
-const changedAt = (links: (Link | undefined)[], num: string, at: number) => {
-  const link = links[at];
-  const row = link?.rows.get(num);
-
-  return link !== undefined && row !== undefined ? { link, row } : undefined;
-};
-
-const cellAt = (links: (Link | undefined)[], num: string, index: number) => {
-  const own = changedAt(links, num, index === 0 ? 0 : index - 1);
-
-  if (own !== undefined) {
-    const side = sideOfColumn(own.link, index === 0 ? "left" : "right");
-
-    return {
-      state: stateOf(own.row, side),
-      lines: sideLines(own.row, side),
-    } satisfies CompareCell;
-  }
-
-  for (let at = Math.min(index, links.length) - 1; at >= 0; at -= 1) {
-    const found = changedAt(links, num, at);
-
-    if (found !== undefined) {
-      return unmarkedCell(found.link, found.row, "right");
-    }
-  }
-
-  for (let at = index; at < links.length; at += 1) {
-    const found = changedAt(links, num, at);
-
-    if (found !== undefined) {
-      return unmarkedCell(found.link, found.row, "left");
-    }
-  }
-
-  return { state: "absent", lines: [] } satisfies CompareCell;
-};
-
-const noteOf = (cells: CompareCell[], cites: string[], newest: number) =>
-  cells
-    .flatMap((cell, index) => {
-      const reason = absence(cell.state, index !== newest);
-
-      return reason === "" ? [] : [`${cites[index]}: ${reason}`];
-    })
-    .join(" · ");
+const cellOf = (row: PairPasal, side: Side) =>
+  ({
+    state: stateOf(row, side),
+    lines: sideLines(row, side),
+  }) satisfies CompareCell;
 
 const rowOf = (
-  num: string,
-  links: (Link | undefined)[],
-  columns: readonly number[],
+  row: PairPasal,
+  columns: Columns,
   versions: CollectionVersions
 ) => {
-  const cells = columns.map((_, index) => cellAt(links, num, index));
-  const oldest = columns.indexOf(Math.min(...columns));
-  const newest = columns.lastIndexOf(Math.max(...columns));
-  const first = links[0]?.rows.get(num);
+  const [left, right]: [Side, Side] =
+    columns[0] < columns[1] ? ["older", "newer"] : ["newer", "older"];
 
-  const row: CompareRow = {
-    num,
-    key: pasalKey(num),
-    mark: markOf(cells[oldest].state, cells[newest].state),
-    note: noteOf(
-      cells,
-      columns.map((column) => versions[column].cite),
-      newest
-    ),
+  const cells: [CompareCell, CompareCell] = [
+    cellOf(row, left),
+    cellOf(row, right),
+  ];
+
+  const compared: CompareRow = {
+    num: row.num,
+    key: pasalKey(row.num),
+    mark: markOf(row.before, row.after),
+    note: cells
+      .flatMap((cell, index) => {
+        const reason = absence(
+          cell.state,
+          (index === 0 ? left : right) === "older"
+        );
+
+        return reason === ""
+          ? []
+          : [`${versions[columns[index]].cite}: ${reason}`];
+      })
+      .join(" · "),
     cells,
+    merged: mergedLines(row),
   };
 
-  if (columns.length === 2 && first !== undefined) {
-    row.merged = mergedLines(first);
-  }
-
-  return row;
+  return compared;
 };
 
 const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
@@ -481,44 +417,34 @@ const choiceOf = ({ id, label, cite, date }: CollectionVersions[number]) => ({
 });
 
 /**
- * The pasal that differ between neighbouring columns, each with every column's text. `pairs`
- * holds the published comparison of each neighbouring pair of columns, stored older version
- * first (null when both columns are the same version).
+ * The pasal that differ between the two columns, each with both columns' text. `pair` is the
+ * published comparison of the two, stored older version first (null when both columns are the
+ * same version).
  */
 export const compareColumns = (
   versions: CollectionVersions,
   selection: ColumnSelection,
-  pairs: (VersionPair | null)[]
+  pair: VersionPair | null
 ) => {
   const { columns } = selection;
-
-  const links = pairs.map((pair, index) =>
-    pair === null
-      ? undefined
-      : ({
-          rows: new Map(pair.pasal.map((row) => [row.num, row])),
-          olderIsLeft: columns[index] < columns[index + 1],
-        } satisfies Link)
-  );
-
-  const nums = new Set(links.flatMap((link) => [...(link?.rows.keys() ?? [])]));
-
-  const first = Math.min(...columns);
-  const last = Math.max(...columns);
 
   return {
     versions: versions.map(choiceOf),
     requested: selection.requested,
     unknown: selection.unknown,
-    chosen: columns.map((column) => versions[column].id),
-    rows: [...nums]
-      .toSorted(byNumber)
-      .map((num) => rowOf(num, links, columns, versions)),
+    chosen:
+      columns === null ? [] : columns.map((column) => versions[column].id),
+    rows:
+      columns === null || pair === null
+        ? []
+        : pair.pasal
+            .toSorted((x, y) => byNumber(x.num, y.num))
+            .map((row) => rowOf(row, columns, versions)),
     gap:
-      columns.length === 0
+      columns === null
         ? 0
         : versions
-            .slice(first + 1, last + 1)
+            .slice(Math.min(...columns) + 1, Math.max(...columns) + 1)
             .reduce((total, version) => total + version.gap, 0),
   } satisfies Comparison;
 };
