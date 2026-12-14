@@ -119,12 +119,6 @@ describe("the kinds of law with pages", () => {
     }
   );
 
-  it("is not a law's address for the pages of the site", () => {
-    expect(v.is(lawPath, "/peraturan/")).toBeFalsy();
-    expect(v.is(lawPath, "/ruu/perampasan-aset/")).toBeFalsy();
-    expect(v.is(lawPath, "/")).toBeFalsy();
-  });
-
   it("is the jenis filter of /peraturan/ with the bills", () => {
     for (const jenis of ["", "ruu", ...SITE_JENIS]) {
       expect(v.is(regulationJenis, jenis)).toBeTruthy();

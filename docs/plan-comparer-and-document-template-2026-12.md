@@ -1,6 +1,6 @@
 # One comparer and one page template (plan, 2026-12-09)
 
-Status: phase 1 (steps 1 to 6, one comparer for bills, decision 0045) is done; steps 7 to 10 are planned. Decision 0038 made one address per law; 0017 made one comparer for laws and merged texts; 0042 made JavaScript required; 0043 made every comparison two versions. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
+Status: phase 1 (steps 1 to 6, one comparer for bills, decision 0045) and phase 2 (steps 7 to 9, one document page, decision 0046) are done; step 10 needs the owner's go and pipeline work. Decision 0038 made one address per law; 0017 made one comparer for laws and merged texts; 0042 made JavaScript required; 0043 made every comparison two versions. This plan finishes the job for bills and other jenis. Paths are under `web/src/` unless noted. Read `web/docs/comparer.md` and `web/docs/document-pages.md` first.
 
 ## Where a bill differs from a law
 
@@ -19,8 +19,8 @@ A bill genuinely differs in these ways, and the shared comparer shows them: a pa
 - One row type (`ComparedPasal` in `lib/compared-pasal.ts`: key, a cell per column with its label, state and lines, `status: Change`, flags for renumbered, moved and weak, chapter, optional line refs). Two adapters build it, `fromLawPair` and `fromDraftPair`; `Change` is in `lib/change.ts`. Done.
 - One component, drawing through `PasalBlock`, `CompareBar` and `ComparisonList`. Every comparison is two columns (decision 0043); more columns for bills would need both eIds on every row first. Done.
 - One address model for comparing. `/ruu/:slug/beda/:pair` is deleted, with no redirect. Done.
-- One document page (`DocumentPage`) fed by a view per document, with the jenis as data. `DocLayout` stays as the frame.
-- Routes: laws at `/:jenis/:nomor/:tahun[/:versi]`, with the jenis from a list (`SITE_JENIS`). `/uu/11/2008/` keeps its address. Bills stay at `/ruu/:slug` because they are keyed by slug.
+- One document page (`DocumentPage`) fed by a view per document, with the jenis as data. `DocLayout` stays as the frame. Done.
+- Routes: laws at `/:jenis/:nomor/:tahun[/:versi]`, with the jenis from a list (`SITE_JENIS`). `/uu/11/2008/` keeps its address. Bills stay at `/ruu/:slug` because they are keyed by slug. Done.
 
 ## Build order
 
@@ -32,10 +32,10 @@ Each step is buildable and checked by tests, `tsc` and a browser pass.
 4. The draft comparison renders through the shared list inside `DocLayout`; delete `synopsis-row.tsx`, `styles/synopsis.ts` and the unchanged-rows toggle. Output changes on purpose. Done (`0c183f5e2`); the deletions are in the commit of step 6, because the old route used them until its links moved.
 5. The browser can fetch draft pair files (`comparisonFilePath` in `lib/schemas.ts`, `server/middleware/release-data.ts`). Done (`4f9bfb034`).
 6. Bill pages take `?v=`; delete the `beda` route and its helpers. Output changes on purpose. Done (`699d513a2`). The `?v=` page came first (step 4's list needs an address), then step 5, then the deletion of the route and the links moving.
-7. `DocumentPage` and the view builders for law, merged and bill pages.
-8. `/ruu/:slug/` shows the newest text, with stages and documents in the panel.
-9. `/:jenis/...` routes with a one-item jenis list; delete `law-version.tsx`.
-10. After the pipeline writes more jenis: extend the list and the path schemas.
+7. `DocumentPage` and the view builders for law, merged and bill pages. Done (`711cc2358` the view and builders, `75efd0f37` law and merged text through `DocumentPage`).
+8. `/ruu/:slug/` shows the newest text, with stages and documents in the panel. Done (`4fd7ee238`, with the bill document page).
+9. `/:jenis/...` routes with a one-item jenis list; delete `law-version.tsx`. Done (`740c4ae83`); the other hard-coded `/uu/` in `web/src` went through `SITE_JENIS`, `lawUrl` and `JENIS` in the same commit.
+10. After the pipeline writes more jenis: extend the list and the path schemas. Needs the owner's go and the pipeline work below; decision 0046 lists what else a new jenis changes in `web/`.
 
 ## Pipeline work
 
