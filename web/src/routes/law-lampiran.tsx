@@ -8,6 +8,7 @@ import { LampiranLinks } from "../components/law-toc.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { lampiranUrl, lawUrl } from "../lib/paths.ts";
 import { lampiranQuery } from "../lib/queries.ts";
+import { regulationsUrl } from "../lib/regulations.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { LampiranRecord } from "../server/records/lampiran.ts";
 import { css } from "../styles/css.ts";
@@ -156,7 +157,7 @@ const LampiranPage = (
             crumbs={[
               { href: "/peraturan/", label: "Peraturan" },
               {
-                href: `/uu/tahun/${lampiran.year}/`,
+                href: regulationsUrl({ tahun: String(lampiran.year) }),
                 label: String(lampiran.year),
               },
               { href: lampiran.path, label: lampiran.cite },

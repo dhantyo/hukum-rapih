@@ -53,14 +53,12 @@ describe("the path of a page built ahead of time", () => {
       "/",
       "/tentang/",
       "/cari/",
-      "/uu/",
-      "/uu/tahun/2008/",
+      "/peraturan/",
       "/uu/11/2008/",
       "/uu/19/2003/asli/",
       "/uu/19/2003/2025-02-24/",
       "/uu/60/2024/lampiran/1/",
       "/uu/60/2024/lampiran/1/2/",
-      "/ruu/",
       "/ruu/perampasan-aset/",
     ]) {
       expect(v.is(staticPagePath, path)).toBeTruthy();

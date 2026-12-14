@@ -5,7 +5,6 @@ import { compareInBrowser } from "./browser-comparison.ts";
 import {
   getCollection,
   getCollectionComparison,
-  getCollections,
   getCollectionText,
 } from "./collections";
 import type { CompareRequest } from "./compare.ts";
@@ -15,20 +14,12 @@ import {
   getDraftText,
   listDraftBills,
 } from "./drafts";
-import {
-  getLampiran,
-  getLaw,
-  getLawOverview,
-  getLawText,
-  getLawYear,
-} from "./laws";
+import { getLampiran, getLaw, getLawOverview, getLawText } from "./laws";
 
 export const lawQuery = query(getLaw, "law");
 export const lawTextQuery = query(getLawText, "law-text");
 export const lampiranQuery = query(getLampiran, "lampiran");
 export const overviewQuery = query(getLawOverview, "overview");
-export const yearQuery = query(getLawYear, "year");
-export const collectionsQuery = query(getCollections, "collections");
 export const collectionQuery = query(getCollection, "collection");
 export const collectionTextQuery = query(getCollectionText, "collection-text");
 

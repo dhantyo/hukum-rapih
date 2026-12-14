@@ -23,7 +23,6 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - Collections without a merged text still list only the changed pasal in the comparison, with no unchanged rows.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
 - One comparer for laws and bills, and one page template for every jenis: plan, build order and open questions in `docs/plan-comparer-and-document-template-2026-12.md`.
-- `/peraturan/` is the one list of regulations (`web/src/routes/peraturan.tsx`: jenis, year and status filters, 50 per page); the header and the "Sedang dibahas" link point to it (`BILLS_URL`). Still open: retire the `/uu/` overview and `/ruu/` list (or redirect them), and have the home page link bills to the filtered list.
 - Perppu, then PP and Perda: the pipeline writes only `uu` (`corpus/laws.py`, `corpus/catalog.py`), and the web's routes, path schemas and crumbs are written for `/uu/`. Ask before adding a regulation type (`AGENTS.md`); ministry rules are not imported.
 - Undecided: whether search keeps the old results or clears them while new ones load.
 - Undecided: whether a law page shows a computed status (in force, revoked, not binding by MK ruling) for each pasal as well as for the whole law; decide once relations are mapped (decision 0031).

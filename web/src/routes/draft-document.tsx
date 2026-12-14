@@ -19,6 +19,7 @@ import {
 } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftTextQuery } from "../lib/queries.ts";
+import { BILLS_URL } from "../lib/regulations.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftDocument as DraftDocumentRecord } from "../server/records/draft.ts";
@@ -117,7 +118,7 @@ const DraftDocument = (props: RouteProps<"/ruu/:slug/:doc">) => {
           <PageTitle>{`${record.name}: ${draftVersionName(record.document)}`}</PageTitle>
           <DocLayout
             crumbs={[
-              { href: slashed(Router.paths.ruu), label: "RUU" },
+              { href: BILLS_URL, label: "RUU" },
               {
                 href: slashed(Router.paths.ruu(props.params.slug)),
                 label: record.name,

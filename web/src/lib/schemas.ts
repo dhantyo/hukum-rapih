@@ -80,8 +80,7 @@ export const publicDocumentPath = v.union([
 
 export const staticPagePath = v.union([
   publicDocumentPath,
-  matching("/(?:tentang/|cari/|peraturan/|uu/|ruu/)?"),
-  matching(String.raw`/uu/tahun/\d{4}/`),
+  matching("/(?:tentang/|cari/|peraturan/)?"),
   matching(`/ruu/${SLUG}/`),
 ]);
 

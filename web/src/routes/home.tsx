@@ -5,6 +5,7 @@ import { createMemo } from "solid-js";
 import { DraftRows, LawRows } from "../components/law-rows.tsx";
 import { slashed } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
+import { BILLS_URL } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
@@ -95,6 +96,11 @@ const Home = () => {
         <section>
           <h2>Sedang dibahas</h2>
           <DraftRows drafts={drafts()} />
+          <p class={css(styles.small)}>
+            <a class={linkClass} href={BILLS_URL}>
+              Semua yang sedang dibahas
+            </a>
+          </p>
         </section>
         <section>
           <h2>Terbaru</h2>

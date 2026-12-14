@@ -11,7 +11,6 @@ import {
   draftTextQuery,
   lampiranQuery,
   overviewQuery,
-  yearQuery,
 } from "./lib/queries.ts";
 import {
   compareSearch,
@@ -41,20 +40,6 @@ export const Router = createRouter({
         prefetchCatalog();
       },
     },
-    {
-      path: "/uu",
-      component: lazy(async () => await import("./routes/law-overview.tsx")),
-      preload: () => {
-        void overviewQuery();
-      },
-    },
-    defineRoute({
-      path: "/uu/tahun/:tahun",
-      component: lazy(async () => await import("./routes/law-year.tsx")),
-      preload: ({ params }) => {
-        void yearQuery(params.tahun);
-      },
-    }),
     defineRoute({
       path: "/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?",
       component: lazy(async () => await import("./routes/law-lampiran.tsx")),
@@ -91,13 +76,6 @@ export const Router = createRouter({
         );
       },
     }),
-    {
-      path: "/ruu",
-      component: lazy(async () => await import("./routes/draft-index.tsx")),
-      preload: () => {
-        void draftBillsQuery();
-      },
-    },
     defineRoute({
       path: "/ruu/:slug/beda/:pair",
       component: lazy(

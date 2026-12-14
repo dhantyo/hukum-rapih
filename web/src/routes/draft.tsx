@@ -12,6 +12,7 @@ import { VersionStrip } from "../components/version-strip.tsx";
 import { stageLabel, tanggal } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftBillQuery } from "../lib/queries.ts";
+import { BILLS_URL } from "../lib/regulations.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftBill } from "../server/records/draft.ts";
@@ -106,7 +107,7 @@ const DraftBillPage = (props: RouteProps<"/ruu/:slug">) => {
           <PageTitle>{draft.name}</PageTitle>
           <DocLayout
             crumbs={[
-              { href: slashed(Router.paths.ruu), label: "Sedang dibahas" },
+              { href: BILLS_URL, label: "Sedang dibahas" },
               { label: draft.name },
             ]}
             eyebrow="Rancangan Undang-Undang"

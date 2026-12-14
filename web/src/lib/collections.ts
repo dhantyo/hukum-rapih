@@ -6,7 +6,6 @@ import { readComparison } from "../server/comparison.ts";
 import { readCatalog } from "../server/records/catalog.ts";
 import type { CollectionVersion } from "../server/records/collection-version.ts";
 import { readCollectionVersion } from "../server/records/collection-version.ts";
-import { baseIdOf } from "./catalog-record.ts";
 import type { CompareRequest } from "./compare.ts";
 import { collectionVersion, slug } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
@@ -19,26 +18,6 @@ export type OutlinedCollectionVersion = Omit<
 > & {
   text: TextOutline;
 };
-
-export const getCollections = prerendered(async () => {
-  "use server";
-
-  const catalog = await readCatalog();
-  const laws = new Map(catalog.laws.map((law) => [law.id, law]));
-
-  return catalog.koleksi.map((group) => {
-    const baseId = baseIdOf(group);
-    const base = baseId === undefined ? undefined : laws.get(baseId);
-
-    return {
-      ...group,
-      u: base?.u ?? group.u,
-      cite: base?.c ?? baseId ?? "",
-      year: base?.y ?? 0,
-      laws: group.mem.filter(([, role]) => role !== "digantikan").length,
-    };
-  });
-});
 
 export const getCollection = prerendered(
   async (collectionSlug: string, version = "latest") => {

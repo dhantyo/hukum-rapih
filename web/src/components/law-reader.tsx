@@ -8,6 +8,7 @@ import type { ComparedLaw } from "../lib/law-page.ts";
 import { getLawTextView } from "../lib/law-text-view.tsx";
 import type { OutlinedLaw } from "../lib/laws.ts";
 import { hasMergedVersion } from "../lib/paths.ts";
+import { regulationsUrl } from "../lib/regulations.ts";
 import { isPresent } from "../lib/text.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { Family } from "../server/records/law.ts";
@@ -58,7 +59,10 @@ const missingReason = {
 
 const crumbs = (law: OutlinedLaw) => [
   { href: "/peraturan/", label: "Peraturan" },
-  { href: `/uu/tahun/${law.year}/`, label: String(law.year) },
+  {
+    href: regulationsUrl({ tahun: String(law.year) }),
+    label: String(law.year),
+  },
   { label: law.cite },
 ];
 

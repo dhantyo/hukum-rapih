@@ -10,6 +10,7 @@ import { SynopsisRow } from "../components/synopsis-row.tsx";
 import { PROVENANCE, provenanceKey } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftComparisonQuery } from "../lib/queries.ts";
+import { BILLS_URL } from "../lib/regulations.ts";
 import { Router } from "../router.tsx";
 import type { DraftDocument } from "../server/records/draft.ts";
 import { css } from "../styles/css.ts";
@@ -65,7 +66,7 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
               <Breadcrumbs
                 flush
                 crumbs={[
-                  { href: slashed(Router.paths.ruu), label: "RUU" },
+                  { href: BILLS_URL, label: "RUU" },
                   {
                     href: slashed(Router.paths.ruu(props.params.slug)),
                     label: record.name,

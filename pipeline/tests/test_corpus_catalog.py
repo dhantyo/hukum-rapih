@@ -105,36 +105,17 @@ def test_a_draft_is_in_the_catalog_after_the_laws_newest_first(stage):
                            "k": 0, "u": "/ruu/contoh/"}
 
 
-def test_a_repealed_law_shows_its_status_label_and_a_partial_date(stage):
-    (row,) = _read(stage, "listings/years/1950.json")["rows"]
+def test_the_overview_lists_the_newest_laws_with_status_label_and_partial_date(stage):
+    rows = _read(stage, "listings/overview.json")["recent"]
 
-    assert row == {
-        "u": "/uu/1/1950/", "title": "Peraturan Lama", "short": None, "cite": "UU 1/1950",
-        "status": {"key": "dicabut", "label": "Dicabut"}, "date": "17 Mei 1950", "changed": 0,
-        "amends": [], "hasText": False}
-
-
-def test_a_year_page_lists_the_laws_of_that_year(tmp_path):
-    _, stage = _release(tmp_path)
-
-    assert _read(stage, "listings/years/2020.json") == {"year": 2020, "rows": [{
+    assert [row["cite"] for row in rows] == ["UU 3/2020", "UU 4/2009", "UU 1/1950"]
+    assert rows[0] == {
         "u": "/uu/3/2020/", "title": "Perubahan atas Undang-Undang Nomor 4 Tahun 2009",
         "short": "Perubahan Kedua UU Minerba", "cite": "UU 3/2020",
         "status": {"key": "berlaku", "label": "Berlaku"}, "date": "10 Juni 2020", "changed": 0,
-        "amends": ["UU 4/2009"], "hasText": True}]}
-
-
-def test_the_overview_counts_laws_by_source_and_decade(stage):
-    overview = _read(stage, "listings/overview.json")
-
-    assert (overview["total"], overview["withText"]) == (3, 2)
-    assert overview["sources"] == [{"host": "peraturan.bpk.go.id", "name": "JDIH BPK"},
-                                   {"host": "peraturan.go.id", "name": "peraturan.go.id"}]
-    assert overview["decades"] == [
-        {"decade": 2020, "years": [{"year": 2020, "count": 1}]},
-        {"decade": 2000, "years": [{"year": 2009, "count": 1}]},
-        {"decade": 1950, "years": [{"year": 1950, "count": 1}]}]
-    assert [row["cite"] for row in overview["recent"]] == ["UU 3/2020", "UU 4/2009", "UU 1/1950"]
+        "amends": ["UU 4/2009"], "hasText": True}
+    assert rows[2]["status"] == {"key": "dicabut", "label": "Dicabut"}
+    assert rows[2]["date"] == "17 Mei 1950"
 
 
 def test_the_drafts_listing_gives_the_last_stage_and_the_versions_to_compare(stage):
@@ -150,8 +131,7 @@ def test_a_release_missing_a_law_lists_only_the_pages_it_has(tmp_path):
     catalog = _read(stage, "law-catalog.json")
     assert [e["id"] for e in catalog["laws"]] == ["uu_4_2009", "ruu_contoh"]
     assert catalog["koleksi"] == []
-    assert _read(stage, "listings/overview.json")["total"] == 1
-    assert sorted(p.name for p in (stage / "listings" / "years").iterdir()) == ["2009.json"]
+    assert [row["cite"] for row in _read(stage, "listings/overview.json")["recent"]] == ["UU 4/2009"]
 
 
 def test_a_release_with_no_laws_is_refused(tmp_path):

@@ -8,14 +8,13 @@ and ``drafts/`` folders, so they never point at a page that was not written.
 
 from __future__ import annotations
 
-from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 from .drafts import load_ruus, versions
 from .koleksi import ORDINALS, Koleksi
 from .laws import Laws
-from .regulations import SOURCE_NAMES, STATUS_LABEL, Regulation, cite_id, source_host
+from .regulations import STATUS_LABEL, Regulation, cite_id
 from .titles import tanggal
 from .write import write_json
 
@@ -77,40 +76,8 @@ def _law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
     }
 
 
-def _sources(listed: list[Regulation]) -> list[dict[str, Any]]:
-    """The hosts the laws come from, the one with most laws first."""
-    counts: dict[str, int] = {}
-    for law in listed:
-        host = source_host(law.source_url)
-        if host is not None:
-            counts[host] = counts.get(host, 0) + 1
-    return [{"host": host, "name": SOURCE_NAMES.get(host, host)}
-            for host in sorted(counts, key=lambda h: -counts[h])]
-
-
-def _decades(listed: list[Regulation]) -> list[dict[str, Any]]:
-    per_year: dict[int, int] = defaultdict(int)
-    for law in listed:
-        per_year[law.year] += 1
-    decades: dict[int, list[dict[str, int]]] = {}
-    for year in sorted(per_year, reverse=True):
-        decades.setdefault(year // 10 * 10, []).append({"year": year, "count": per_year[year]})
-    return [{"decade": decade, "years": years} for decade, years in decades.items()]
-
-
 def _overview(laws: Laws, listed: list[Regulation]) -> dict[str, Any]:
-    return {
-        "total": len(listed), "withText": sum(_has_text(law) for law in listed),
-        "sources": _sources(listed), "decades": _decades(listed),
-        "recent": [_law_row(laws, law) for law in listed[:RECENT_LAWS]],
-    }
-
-
-def _year_pages(laws: Laws, listed: list[Regulation]) -> dict[int, dict[str, Any]]:
-    rows: dict[int, list[dict[str, Any]]] = {}
-    for law in listed:
-        rows.setdefault(law.year, []).append(_law_row(laws, law))
-    return {year: {"year": year, "rows": year_rows} for year, year_rows in rows.items()}
+    return {"recent": [_law_row(laws, law) for law in listed[:RECENT_LAWS]]}
 
 
 def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:
@@ -158,8 +125,6 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
               if law.type == "uu" and (complete or f"/{law.path}" in paths)]
     listings = stage / "listings"
     write_json(listings / "overview.json", _overview(laws, listed))
-    for year, page in _year_pages(laws, listed).items():
-        write_json(listings / "years" / f"{year}.json", page)
     write_json(listings / "drafts.json",
                [_draft_row(bill) for bill in bills if f"/ruu/{bill['slug']}/" in paths])
     return f"Listed {len(published['laws'])} laws, {len(published['koleksi'])} collections"
