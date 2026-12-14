@@ -12,10 +12,9 @@ export const lawUrl = (params: { nomor: string; tahun: string }) =>
 export const lampiranUrl = (law: string, number: number, page = 1) =>
   `${law}lampiran/${number}/${page > 1 ? `${page}/` : ""}`;
 
-export const draftChangesUrl = (
-  draft: string,
-  changes: { from: string; to: string }
-) => `/ruu/${draft}/beda/${changes.from}...${changes.to}/`;
+/** A bill's comparison of two of its documents, left then right (decision 0043). */
+export const draftCompareUrl = (draft: string, ids: readonly string[]) =>
+  `/ruu/${draft}/?v=${ids.join(",")}`;
 
 /** The version a law's address shows with no version segment: its newest text. */
 export const LATEST = "latest";

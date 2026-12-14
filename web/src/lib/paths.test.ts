@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { hasMergedVersion, lawAddress } from "./paths.ts";
+import { selectColumns } from "./compare.ts";
+import { draftCompareUrl, hasMergedVersion, lawAddress } from "./paths.ts";
 
 const BASE = "/uu/11/2008/";
 
@@ -28,5 +29,21 @@ describe(hasMergedVersion, () => {
 
   it("finds none when every version is a law's own text", () => {
     expect(hasMergedVersion([{ href: BASE }, {}])).toBeFalsy();
+  });
+});
+
+describe(draftCompareUrl, () => {
+  it("names the two documents left then right on the bill's own address", () => {
+    expect(draftCompareUrl("perampasan-aset", ["doc_a", "doc_b"])).toBe(
+      "/ruu/perampasan-aset/?v=doc_a,doc_b"
+    );
+  });
+
+  it("opens the same two columns selectColumns reads back", () => {
+    const [, query] = draftCompareUrl("x", ["doc_a", "doc_b"]).split("?v=");
+
+    expect(
+      selectColumns(["doc_a", "doc_b"], { v: query }).columns
+    ).toStrictEqual([0, 1]);
   });
 });

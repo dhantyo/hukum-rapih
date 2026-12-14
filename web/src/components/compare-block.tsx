@@ -330,7 +330,7 @@ const Line = (props: {
 
 const markOf = (status: Change) => (status === "same" ? undefined : status);
 
-const isLabelled = (row: ComparedPasal) =>
+export const isLabelled = (row: ComparedPasal) =>
   row.cells.some((cell) => cell.label !== undefined);
 
 const RowHead = (props: { row: ComparedPasal }) => (

@@ -1,48 +1,41 @@
 import type { RouteProps } from "@solidjs/router";
 import { createMemo, Show } from "solid-js";
+import * as v from "valibot";
 
 import { DocLayout } from "../components/doc-layout.tsx";
+import { DraftCompare } from "../components/draft-compare.tsx";
 import { DraftDocuments } from "../components/draft-documents.tsx";
 import { DraftStages } from "../components/draft-stages.tsx";
 import { Facts } from "../components/law-panel.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { StatusRow } from "../components/status-row.tsx";
 import { VersionStrip } from "../components/version-strip.tsx";
+import { draftVersions } from "../lib/compare.ts";
+import {
+  useDraftComparison,
+  useDraftUnchangedText,
+} from "../lib/draft-page.ts";
 import { draftVersionName, stageLabel, tanggal } from "../lib/labels.ts";
-import { slashed } from "../lib/paths.ts";
+import { draftCompareUrl, slashed } from "../lib/paths.ts";
 import { draftBillQuery } from "../lib/queries.ts";
 import { BILLS_URL } from "../lib/regulations.ts";
+import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import { Router } from "../router.tsx";
 import type { DraftBill } from "../server/records/draft.ts";
 import NotFound from "./not-found.tsx";
-
-const comparedVersions = (draft: DraftBill) => {
-  const versions = draft.documents
-    .filter((document) => document.hasText)
-    .toSorted((a, b) => a.date.localeCompare(b.date));
-
-  const [oldest, newest] = [versions.at(0), versions.at(-1)];
-
-  return oldest === undefined || newest === undefined || oldest === newest
-    ? null
-    : { oldest, newest };
-};
 
 const HeadMeta = (props: { draft: DraftBill; slug: string }) => {
   const documents = () =>
     props.draft.documents.toSorted((a, b) => a.date.localeCompare(b.date));
 
   const compareHref = () => {
-    const compared = comparedVersions(props.draft);
+    const versions = draftVersions(props.draft.documents);
+    const [oldest, newest] = [versions.at(0), versions.at(-1)];
 
-    return compared === null
+    return oldest === undefined || newest === undefined || oldest === newest
       ? undefined
-      : slashed(
-          Router.paths
-            .ruu(props.slug)
-            .beda(`${compared.oldest.id}...${compared.newest.id}`)
-        );
+      : draftCompareUrl(props.slug, [oldest.id, newest.id]);
   };
 
   return (
@@ -99,11 +92,20 @@ const draftFacts = (draft: DraftBill) => [
 const DraftBillPage = (props: RouteProps<"/ruu/:slug">) => {
   const bill = createMemo(async () => await draftBillQuery(props.params.slug));
 
+  const comparison = useDraftComparison(
+    () => props.params.slug,
+    () => v.parse(compareSearch, props.location.query)
+  );
+
+  const text = useDraftUnchangedText(() => props.params.slug, comparison);
+
   return (
     <Show when={bill()} fallback={<NotFound />} keyed>
       {(draft) => (
         <>
-          <PageTitle>{draft.name}</PageTitle>
+          <PageTitle>
+            {comparison() ? `${draft.name}: perbandingan` : draft.name}
+          </PageTitle>
           <DocLayout
             crumbs={[
               { href: BILLS_URL, label: "Sedang dibahas" },
@@ -113,16 +115,30 @@ const DraftBillPage = (props: RouteProps<"/ruu/:slug">) => {
             title={draft.name}
             subtitle={draft.title}
             headMeta={<HeadMeta draft={draft} slug={props.params.slug} />}
+            comparing={comparison()?.requested === true}
+            wideColumns={(comparison()?.chosen.length ?? 0) > 0}
             panelLabel="Keterangan"
             panel={<Facts title="Keterangan" facts={draftFacts(draft)} />}
           >
-            <h2>Perjalanan</h2>
-            <DraftStages stages={draft.stages} />
-            <h2>Dokumen dan versi</h2>
-            <DraftDocuments
-              slug={props.params.slug}
-              documents={draft.documents}
-            />
+            <Show
+              when={comparison()}
+              keyed
+              fallback={
+                <>
+                  <h2>Perjalanan</h2>
+                  <DraftStages stages={draft.stages} />
+                  <h2>Dokumen dan versi</h2>
+                  <DraftDocuments
+                    slug={props.params.slug}
+                    documents={draft.documents}
+                  />
+                </>
+              }
+            >
+              {(compared) => (
+                <DraftCompare comparison={compared} text={text()} />
+              )}
+            </Show>
           </DocLayout>
         </>
       )}

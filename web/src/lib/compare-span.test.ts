@@ -1,9 +1,20 @@
 import { describe, expect, it } from "vitest";
 
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
-import { runName, spanEntries, textSource } from "./compare-span.ts";
-import { compareColumns } from "./compare.ts";
+import {
+  draftSpanEntries,
+  runName,
+  spanEntries,
+  textSource,
+} from "./compare-span.ts";
+import {
+  compareDrafts,
+  draftVersions,
+  selectColumns,
+  compareColumns,
+} from "./compare.ts";
 import type { CompareCell, ComparedPasal } from "./compared-pasal.ts";
+import type { DraftPair, DraftPairRow } from "./pair-records.ts";
 
 const article = (num: string) =>
   ({
@@ -42,11 +53,15 @@ const row = (num: string, status: ComparedPasal["status"] = "mod") =>
   }) satisfies ComparedPasal;
 
 const order = (entries: ReturnType<typeof spanEntries>) =>
-  entries.map((entry) =>
-    entry.kind === "changed"
+  entries.map((entry) => {
+    if (entry.kind === "chapter") {
+      return `#${entry.title}`;
+    }
+
+    return entry.kind === "changed"
       ? `~${entry.row.num}`
-      : `=${entry.pasal.map((one) => one.num).join(",")}`
-  );
+      : `=${entry.pasal.map((one) => one.num).join(",")}`;
+  });
 
 describe(spanEntries, () => {
   it("lists unchanged pasal between changed ones, joined into runs", () => {
@@ -297,5 +312,130 @@ describe("spanEntries over compareColumns", () => {
       "~3",
       "=4,5",
     ]);
+  });
+});
+
+const billRow = (
+  num: string,
+  status: DraftPairRow["status"],
+  more: Partial<DraftPairRow> = {}
+) =>
+  ({
+    anchor: `b-art_${num}`,
+    status,
+    renumbered: false,
+    moved: false,
+    weak: false,
+    a: status === "ins" ? undefined : { label: `Pasal ${num}` },
+    b: status === "del" ? undefined : { label: `Pasal ${num}` },
+    lines: [],
+    ...more,
+  }) satisfies DraftPairRow;
+
+const billText = (...nums: string[]) =>
+  ({
+    ...textOf(),
+    body: nums.map((num) => ({
+      ...article(num),
+      eId: `art_${num}`,
+    })),
+  }) satisfies ReaderText;
+
+const billEntries = (
+  rows: DraftPairRow[],
+  text: ReaderText | undefined,
+  pasal = ""
+) => {
+  const versions = draftVersions([
+    { id: "a", type: "draft", date: "2023-05", hasText: true },
+    { id: "b", type: "draft-final", date: "2026-11", hasText: true },
+  ]);
+
+  const pair = {
+    counts: { same: 0, mod: 0, ins: 0, del: 0, renumbered: 0, moved: 0 },
+    rows,
+  } satisfies DraftPair;
+
+  const { rows: compared } = compareDrafts(
+    versions,
+    selectColumns(["a", "b"], { v: "a,b" }),
+    pair
+  );
+
+  return draftSpanEntries(compared, text, pasal);
+};
+
+describe(draftSpanEntries, () => {
+  it("keeps the pair file's order, with the same pasal as runs between the rows that changed", () => {
+    const entries = billEntries(
+      [
+        billRow("1", "same"),
+        billRow("2", "same"),
+        billRow("3", "mod"),
+        billRow("4", "same"),
+        billRow("5", "ins"),
+        billRow("9", "del"),
+      ],
+      billText("1", "2", "3", "4", "5")
+    );
+
+    expect(order(entries)).toStrictEqual(["=1,2", "~3", "=4", "~5", "~9"]);
+  });
+
+  it("draws a pasal whose number changed but not its words as a row", () => {
+    const entries = billEntries(
+      [
+        billRow("1", "same"),
+        billRow("2", "same", {
+          renumbered: true,
+          a: { label: "Pasal 7" },
+        }),
+      ],
+      billText("1", "2")
+    );
+
+    expect(order(entries)).toStrictEqual(["=1", "~2"]);
+  });
+
+  it("keeps the BAB of a pasal that is not drawn, and a BAB ends a run", () => {
+    const entries = billEntries(
+      [
+        billRow("1", "same", { chapter: "BAB I" }),
+        billRow("2", "same", { chapter: "BAB II" }),
+        billRow("3", "same"),
+      ],
+      billText("1", "2", "3")
+    );
+
+    expect(order(entries)).toStrictEqual(["#BAB I", "=1", "#BAB II", "=2,3"]);
+  });
+
+  it("lists only the rows that are drawn until a text is read", () => {
+    const entries = billEntries(
+      [billRow("1", "same"), billRow("2", "mod")],
+      undefined
+    );
+
+    expect(order(entries)).toStrictEqual(["~2"]);
+  });
+
+  it("narrows to one number and leaves the BAB out", () => {
+    const rows = [
+      billRow("1", "same", { chapter: "BAB I" }),
+      billRow("2", "mod"),
+    ];
+
+    expect(order(billEntries(rows, billText("1", "2"), "1"))).toStrictEqual([
+      "=1",
+    ]);
+  });
+
+  it("names a pasal of a run by the address of its row", () => {
+    const [run] = billEntries([billRow("1", "same")], billText("1"));
+
+    expect(run).toMatchObject({
+      kind: "same",
+      pasal: [{ num: "1", key: "b-art_1" }],
+    });
   });
 });

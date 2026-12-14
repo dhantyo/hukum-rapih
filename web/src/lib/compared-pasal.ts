@@ -57,6 +57,8 @@ export type Mark = Exclude<Change, "same">;
 export interface ComparedPasal {
   num: string;
   key: string;
+  /** Where the pasal's text is in the document that has it (a bill's rows only). */
+  eId?: string;
   /** What happened to the pasal between the older and the newer of the columns. */
   status: Change;
   /** Where a column has no text for the pasal, and why. */
@@ -308,6 +310,8 @@ export const fromLawPair = (
   } satisfies ComparedPasal;
 };
 
+const ANCHOR_SIDE = "a-";
+
 const LABEL = /^pasal\s+(?<num>.+)$/iu;
 
 const numberOf = (label: string) => LABEL.exec(label)?.groups?.num ?? label;
@@ -374,6 +378,7 @@ export const fromDraftPair = (
   return {
     num: numberOf((row.b ?? row.a)?.label ?? row.anchor),
     key: row.anchor,
+    eId: row.anchor.slice(ANCHOR_SIDE.length),
     status: row.status,
     note: noteOf(cells, sides, citations),
     renumbered: row.renumbered,

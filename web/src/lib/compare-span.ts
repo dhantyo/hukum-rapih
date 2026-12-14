@@ -12,11 +12,12 @@ export interface UnchangedPasal {
   node: AknNode;
 }
 
-/** One stop in the comparison, in pasal order: a pasal that differs, or a run of neighbouring
- * pasal that do not. */
+/** One stop in the comparison, in pasal order: a pasal that differs, a run of neighbouring pasal
+ * that do not, or (a bill's) the BAB the pasal after it opens. */
 export type SpanEntry =
   | { kind: "changed"; row: ComparedPasal }
-  | { kind: "same"; pasal: UnchangedPasal[] };
+  | { kind: "same"; pasal: UnchangedPasal[] }
+  | { kind: "chapter"; title: string };
 
 /** Where the text of the unchanged pasal comes from: the text the page already shows, another
  * version of the collection, or the first version's own law. */
@@ -71,8 +72,13 @@ const unchangedIn = (text: ReaderText, rows: readonly ComparedPasal[]) => {
   });
 };
 
-const entryNum = (entry: SpanEntry) =>
-  entry.kind === "changed" ? entry.row.num : (entry.pasal[0]?.num ?? "");
+const entryNum = (entry: SpanEntry) => {
+  if (entry.kind === "chapter") {
+    return "";
+  }
+
+  return entry.kind === "changed" ? entry.row.num : (entry.pasal[0]?.num ?? "");
+};
 
 const inPasalOrder = (entries: readonly SpanEntry[]) =>
   entries.toSorted((x, y) => byNumber(entryNum(x), entryNum(y)));
@@ -122,6 +128,56 @@ export const spanEntries = (
   );
 
   return joinRuns(inPasalOrder([...changed, ...same]));
+};
+
+const isDrawn = (row: ComparedPasal) =>
+  row.status !== "same" || row.renumbered === true;
+
+/** Whether a bill's pair has pasal that read the same under the same number, which are not
+ * drawn as rows but as runs. */
+export const hasUnchanged = (rows: readonly ComparedPasal[]) =>
+  rows.some((row) => !isDrawn(row));
+
+/**
+ * Every pasal of a bill's pair in the pair file's order: the rows that changed, or only their
+ * number, as they are; the others (the same words under the same number) gathered into runs of
+ * neighbours, their text taken from `text` (one of the two compared documents, found by the
+ * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens. `pasal` narrows the
+ * rows to one number ("" keeps all) and drops the BAB.
+ */
+export const draftSpanEntries = (
+  rows: readonly ComparedPasal[],
+  text: ReaderText | undefined,
+  pasal: string
+) => {
+  const articles = new Map(
+    articlesOf(text?.body ?? []).map((node) => [node.eId, node])
+  );
+
+  const entries: SpanEntry[] = [];
+
+  for (const row of rows) {
+    if (pasal !== "" && row.num.toUpperCase() !== pasal) {
+      continue;
+    }
+
+    if (pasal === "" && isPresent(row.chapter)) {
+      entries.push({ kind: "chapter", title: row.chapter });
+    }
+
+    const node = row.eId === undefined ? undefined : articles.get(row.eId);
+
+    if (isDrawn(row)) {
+      entries.push({ kind: "changed", row });
+    } else if (node !== undefined) {
+      entries.push({
+        kind: "same",
+        pasal: [{ num: node.num ?? row.num, key: row.key, node }],
+      });
+    }
+  }
+
+  return joinRuns(entries);
 };
 
 /** "Pasal 76", or "Pasal 76–80" for a run. */

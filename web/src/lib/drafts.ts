@@ -1,10 +1,13 @@
 import { prerendered } from "@solidjs/prerender";
+import { GET } from "@solidjs/web/server-functions";
 import * as v from "valibot";
 
+import { readDraftBillComparison } from "../server/draft-comparison.ts";
 import { readDraftComparison } from "../server/records/draft-comparison.ts";
 import type { DraftRecord } from "../server/records/draft.ts";
 import { readDraftBill, readDraftText } from "../server/records/draft.ts";
 import { readDraftListings } from "../server/records/listings.ts";
+import type { CompareRequest } from "./compare.ts";
 import { draftDocumentId, draftPair, slug } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
 import type { TextOutline } from "./text-outline.ts";
@@ -42,6 +45,30 @@ export const getDraftText = prerendered(
           ...record,
           text: outlineOf(record.text),
         } satisfies OutlinedDraftText);
+  }
+);
+
+/** A draft document's whole text, for the pasal a comparison of the bill leaves unchanged. */
+export const getDraftReaderText = prerendered(
+  async (billSlug: string, id: string) => {
+    "use server";
+
+    const record =
+      v.is(slug, billSlug) && v.is(draftDocumentId, id)
+        ? await readDraftText(billSlug, id)
+        : null;
+
+    return record === null ? null : { text: record.text };
+  }
+);
+
+export const getDraftBillComparison = GET(
+  async (billSlug: string, request: CompareRequest) => {
+    "use server";
+
+    return v.is(slug, billSlug)
+      ? await readDraftBillComparison(billSlug, request)
+      : null;
   }
 );
 

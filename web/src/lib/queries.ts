@@ -10,7 +10,9 @@ import {
 import type { CompareRequest } from "./compare.ts";
 import {
   getDraftBill,
+  getDraftBillComparison,
   getDraftComparison,
+  getDraftReaderText,
   getDraftText,
   listDraftBills,
 } from "./drafts";
@@ -43,6 +45,16 @@ export const collectionComparisonQuery = query(
 export const draftBillsQuery = query(listDraftBills, "drafts");
 export const draftBillQuery = query(getDraftBill, "draft");
 export const draftTextQuery = query(getDraftText, "draft-text");
+
+export const draftReaderTextQuery = query(
+  getDraftReaderText,
+  "draft-reader-text"
+);
+
+export const draftBillComparisonQuery = query(
+  getDraftBillComparison,
+  "draft-bill-comparison"
+);
 
 export const draftComparisonQuery = query(
   getDraftComparison,
