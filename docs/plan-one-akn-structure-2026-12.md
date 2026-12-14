@@ -166,7 +166,9 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    `formula`, `recitals` and `citations`, and the reader shows them as before. `Mendengar` and
    `Memperhatikan` are heads of their own. The links are done too (`akn/cites.py`): each law and
    `Pasal N` a Menimbang or Mengingat entry names is a `ref` to the Work, and the site links it
-   when the law has a page (a UU; not yet the UUD, a Perppu or a PP). Left: the preface marks.
+   when the law has a page (a UU; not yet the UUD, a Perppu or a PP). The preface marks are done
+   (`akn/preface.py`): `docType`, `docNumber` and `docTitle` at build, for every title with a type, a
+   number and a year; a `Presiden Republik Indonesia,` run into 172 old titles is the jabatan again.
 5. **Quoted structure** in amending and omnibus laws (QUOTE, `mod`), and a Perppu inside a
    Lampiran. Check: `scripts/amendment_report.py` and the count of a host's own pasal.
 6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables).
