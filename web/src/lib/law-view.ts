@@ -1,5 +1,5 @@
 import type { Family } from "../server/records/law.ts";
-import { changeYears, lawJenis, stableBy } from "./document-view.ts";
+import { changeYears, lawJenis } from "./document-view.ts";
 import type {
   DocumentView,
   PanelSection,
@@ -18,30 +18,17 @@ const familyBase = (law: OutlinedLaw, family: Family) =>
     ? law.path
     : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
 
-const crumbsOf = stableBy((law: OutlinedLaw) => [
-  lawJenis(law.path).root,
-  {
-    href: regulationsUrl({ tahun: String(law.year) }),
-    label: String(law.year),
-  },
-  { label: law.cite },
-]);
-
-const stripVersions = stableBy((family: Family) =>
-  family.versions.map((version) => ({
-    label: version.label,
-    date: version.date,
-    href: version.href,
-    missing: version.kind === "missing",
-    here: version.here,
-  }))
-);
-
 const stripOf = (law: OutlinedLaw, family: Family) =>
   family.versions.length === 0
     ? undefined
     : ({
-        versions: stripVersions(family),
+        versions: family.versions.map((version) => ({
+          label: version.label,
+          date: version.date,
+          href: version.href,
+          missing: version.kind === "missing",
+          here: version.here,
+        })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
         compareHref: family.comparable && law.text !== null ? "?v=" : undefined,
@@ -100,7 +87,14 @@ export const lawView = (law: OutlinedLaw, compared?: ComparedLaw) => {
 
   return {
     jenis,
-    crumbs: crumbsOf(law),
+    crumbs: [
+      jenis.root,
+      {
+        href: regulationsUrl({ tahun: String(law.year) }),
+        label: String(law.year),
+      },
+      { label: law.cite },
+    ],
     eyebrow: law.title,
     title: lawHeading(law),
     status: {

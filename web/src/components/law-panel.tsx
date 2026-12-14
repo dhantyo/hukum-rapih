@@ -33,17 +33,20 @@ export const Facts = (props: {
 }) => (
   <PanelBlock title={props.title}>
     <dl class={css(styles.factList)}>
-      <For each={props.facts.filter((fact) => isPresent(fact.value))}>
+      <For
+        each={props.facts.filter((fact) => isPresent(fact.value))}
+        keyed={false}
+      >
         {(fact) => (
           <div class={css(styles.fact)}>
-            <dt class={css(styles.term)}>{fact.label}</dt>
+            <dt class={css(styles.term)}>{fact().label}</dt>
             <dd class={css(styles.definition)}>
-              {isPresent(fact.href) ? (
-                <a class={linkClass} href={fact.href}>
-                  {fact.value}
+              {isPresent(fact().href) ? (
+                <a class={linkClass} href={fact().href ?? undefined}>
+                  {fact().value}
                 </a>
               ) : (
-                fact.value
+                fact().value
               )}
             </dd>
           </div>

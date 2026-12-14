@@ -12,7 +12,7 @@ A law has one address (decision 0038). `routes/law.tsx` (`/uu/:nomor/:tahun`) an
 
 ## A bill's address
 
-A bill (`/ruu/:slug/`) takes the same `?v=a,b` as a law (`compareSearch`, decision 0045): two document ids, one for it against the document before, or an empty `v`. A link to a bill's comparison is `draftCompareUrl(slug, [older, newer])` in `lib/paths.ts`. There is no page of its own for a comparison and no redirect from the old `/ruu/:slug/beda/:pair/`, which is a 404.
+A bill (`/ruu/:slug/`) shows the text of its newest document with text, as a law's address shows its latest text (decision 0046): its stages and its documents are in the side panel. `/ruu/:slug/:doc/` is the page of one document (the analogue of a law's dated version). A bill with no document text shows its stages and documents in the page instead. A bill's address reads its record, and the newest document's text record (`useNewestDraftText` in `lib/draft-page.ts`, preloaded by `preloadDraft`). It takes the same `?v=a,b` as a law (`compareSearch`, decision 0045): two document ids, one for it against the document before, or an empty `v`. A link to a bill's comparison is `draftCompareUrl(slug, [older, newer])` in `lib/paths.ts`. There is no page of its own for a comparison and no redirect from the old `/ruu/:slug/beda/:pair/`, which is a 404.
 
 ## Search params
 

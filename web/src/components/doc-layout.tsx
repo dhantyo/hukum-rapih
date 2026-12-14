@@ -227,15 +227,15 @@ export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
     class={css(styles.crumbs, props.flush === true && styles.crumbsFlush)}
     aria-label="Lokasi"
   >
-    <For each={props.crumbs}>
+    <For each={props.crumbs} keyed={false}>
       {(crumb, index) => (
         <>
-          {index() > 0 && <span aria-hidden="true">›</span>}
-          {crumb.href === undefined ? (
-            <span>{crumb.label}</span>
+          {index > 0 && <span aria-hidden="true">›</span>}
+          {crumb().href === undefined ? (
+            <span>{crumb().label}</span>
           ) : (
-            <a class={css(linkStyles.base, styles.crumb)} href={crumb.href}>
-              {crumb.label}
+            <a class={css(linkStyles.base, styles.crumb)} href={crumb().href}>
+              {crumb().label}
             </a>
           )}
         </>

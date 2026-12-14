@@ -84,6 +84,9 @@ const styles = stylex.create({
   here: { color: color.accent },
 });
 
+const addressOf = (version: StripVersion, base: string, merged: boolean) =>
+  isPresent(version.href) ? lawAddress(version.href, base, merged) : undefined;
+
 const yearOf = (version: StripVersion) =>
   isPresent(version.date) ? version.date.slice(0, 4) : "?";
 
@@ -148,16 +151,12 @@ export const VersionStrip = (props: {
       <ScrollAreaViewport class={css(styles.viewport)}>
         <ScrollAreaContent>
           <ol class={css(styles.axis)}>
-            <For each={props.versions}>
+            <For each={props.versions} keyed={false}>
               {(version, index) => (
                 <Point
-                  version={version}
-                  last={index() === props.versions.length - 1}
-                  href={
-                    isPresent(version.href)
-                      ? lawAddress(version.href, props.base, props.merged)
-                      : undefined
-                  }
+                  version={version()}
+                  last={index === props.versions.length - 1}
+                  href={addressOf(version(), props.base, props.merged)}
                 />
               )}
             </For>

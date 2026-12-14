@@ -1,8 +1,12 @@
 import * as stylex from "@stylexjs/stylex";
-import { For, Match, Show, Switch } from "solid-js";
+import { createMemo, For, Match, Show, Switch } from "solid-js";
 
 import { ofKind } from "../lib/document-view.ts";
-import type { DocumentView, StatusView } from "../lib/document-view.ts";
+import type {
+  DocumentView,
+  PanelSection,
+  StatusView,
+} from "../lib/document-view.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { size, space } from "../styles/tokens.stylex.ts";
@@ -15,6 +19,8 @@ import { Toc } from "./law-toc.tsx";
 import { Provenance } from "./provenance.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
+
+type TocPart = Extract<PanelSection, { kind: "toc" }>;
 
 const styles = stylex.create({
   compare: { fontSize: size.sm, marginBlockStart: space.s3 },
@@ -55,6 +61,21 @@ const Status = (props: { status: StatusView }) => (
   </Switch>
 );
 
+// WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop passes through a memo.
+const TocSection = (props: { section: TocPart }) => {
+  const text = createMemo(() => props.section.text);
+  const comparison = createMemo(() => props.section.comparison);
+
+  const lampiran = createMemo(() => props.section.lampiran, {
+    equals: (a, b) =>
+      a?.law === b?.law &&
+      a?.names.length === b?.names.length &&
+      (a?.names.every((name, index) => name === b?.names[index]) ?? true),
+  });
+
+  return <Toc text={text()} comparison={comparison()} lampiran={lampiran()} />;
+};
+
 const PanelSections = (props: {
   sections: DocumentView["panel"]["sections"];
 }) => (
@@ -62,13 +83,7 @@ const PanelSections = (props: {
     {(section) => (
       <Switch>
         <Match when={ofKind(section(), "toc")}>
-          {(toc) => (
-            <Toc
-              text={toc().text}
-              comparison={toc().comparison}
-              lampiran={toc().lampiran}
-            />
-          )}
+          {(toc) => <TocSection section={toc()} />}
         </Match>
         <Match when={ofKind(section(), "facts")}>
           {(block) => (

@@ -77,8 +77,10 @@ anchored on the text (see "Law text").
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
 anything tapped (buttons, the gear). Page width 100rem (`--page`, the same in every mode so nothing shifts when comparing); reading column 42rem; side panel 17rem; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
-Document pages: breadcrumbs, title block, then two columns: side panel (Versi, table of
-contents, facts; sticky) and the text (`web/src/components/doc-layout.tsx`). On wide screens the
+Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
+text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
+panel (table of contents, facts and, for a bill, its stages and documents; sticky) and the text
+(`web/src/components/doc-layout.tsx`). On wide screens the
 panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
 sits in the same place for everyone. Up to 960px (and, on a page that compares versions,
 up to 1499px) the panel is a
@@ -110,6 +112,11 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dicabut oleh X", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. No banner boxes; "belum lengkap" is one short note naming what is missing.
 - **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. Data: each record's `history` (decision 0010).
+- **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
+  law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
+  from ("Dokumen dan versi") are in the side panel, with the table of contents and the facts;
+  `/ruu/<slug>/<document>/` is the page of one document, its provenance under the title. A bill with no
+  document text lists its stages and documents in the page.
 - **One address per law** (decision 0038): `/uu/<nomor>/<tahun>/` opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
