@@ -26,12 +26,12 @@ A bill genuinely differs in these ways, and the shared comparer shows them: a pa
 
 Each step is buildable and checked by tests, `tsc` and a browser pass.
 
-1. The row type and the law adapter; `compareColumns` reads it. No output change. Done (the rendered law and merged-text comparisons were byte-identical).
-2. The draft adapter, with a test that row and count totals match the published `counts`. Done.
-3. `PasalBlock` draws side labels, tags, refs and a struck renumbered line number when the fields are present. Done. A BAB heading is not drawn by `PasalBlock` but is its own entry in the list (`ChapterDivider`), so it survives when its first pasal is in a hidden run of unchanged pasal.
-4. The draft comparison renders through the shared list inside `DocLayout`; delete `synopsis-row.tsx`, `styles/synopsis.ts` and the unchanged-rows toggle. Output changes on purpose. Done; the deletions are in the commit of step 6, because the old route used them until its links moved.
-5. The browser can fetch draft pair files (`comparisonFilePath` in `lib/schemas.ts`, `server/middleware/release-data.ts`). Done.
-6. Bill pages take `?v=`; delete the `beda` route and its helpers. Output changes on purpose. Done. The `?v=` page came first (step 4's list needs an address), then step 5, then the deletion of the route and the links moving.
+1. The row type and the law adapter; `compareColumns` reads it. No output change. Done (`9d33e1199`) (the rendered law and merged-text comparisons were byte-identical).
+2. The draft adapter, with a test that row and count totals match the published `counts`. Done (`1b404e914`).
+3. `PasalBlock` draws side labels, tags, refs and a struck renumbered line number when the fields are present. Done (`be55e2621`). A BAB heading is not drawn by `PasalBlock` but is its own entry in the list (`ChapterDivider`), so it survives when its first pasal is in a hidden run of unchanged pasal.
+4. The draft comparison renders through the shared list inside `DocLayout`; delete `synopsis-row.tsx`, `styles/synopsis.ts` and the unchanged-rows toggle. Output changes on purpose. Done (`0c183f5e2`); the deletions are in the commit of step 6, because the old route used them until its links moved.
+5. The browser can fetch draft pair files (`comparisonFilePath` in `lib/schemas.ts`, `server/middleware/release-data.ts`). Done (`4f9bfb034`).
+6. Bill pages take `?v=`; delete the `beda` route and its helpers. Output changes on purpose. Done (`699d513a2`). The `?v=` page came first (step 4's list needs an address), then step 5, then the deletion of the route and the links moving.
 7. `DocumentPage` and the view builders for law, merged and bill pages.
 8. `/ruu/:slug/` shows the newest text, with stages and documents in the panel.
 9. `/:jenis/...` routes with a one-item jenis list; delete `law-version.tsx`.
