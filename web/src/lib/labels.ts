@@ -95,6 +95,16 @@ export const draftVersionName = (document: { type: string; date: string }) =>
 /** "pembicaraan_tingkat_i" -> "Pembicaraan Tingkat I"; a stage with no label is shown as it is. */
 export const stageLabel = (stage: string) => stages.get(stage) ?? stage;
 
+/** What a bill's pair file says of a pasal beyond how its words changed, as a short tag. */
+export const TAGS = {
+  renumbered: { label: "nomor berubah" },
+  moved: { label: "dipindah" },
+  weak: {
+    label: "kemiripan rendah",
+    hint: "Dicocokkan otomatis berdasarkan isi; kemiripannya rendah, periksa kedua teks.",
+  },
+} as const;
+
 export const STATUS = {
   same: "Tidak berubah",
   mod: "Berubah",

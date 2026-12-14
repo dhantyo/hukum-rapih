@@ -40,6 +40,8 @@ export interface CompareLine {
 export interface CompareCell {
   state: PasalState;
   label?: string;
+  /** The label is the older version's, and the other column gives the pasal another number. */
+  renumbered?: boolean;
   lines: CompareLine[];
 }
 
@@ -353,6 +355,9 @@ export const fromDraftPair = (
     return {
       state: own === undefined ? "absent" : "text",
       label: own?.label,
+      ...(side === "older" &&
+        row.renumbered &&
+        row.a?.label !== row.b?.label && { renumbered: true }),
       lines: cellLines(lines, side, bothSides).map((line, index) =>
         side === "older" && numberChanged(lines[index])
           ? { ...line, renumbered: true }

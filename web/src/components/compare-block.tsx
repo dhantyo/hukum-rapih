@@ -1,16 +1,20 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
+import type { Change } from "../lib/change.ts";
 import type {
+  CompareCell,
   CompareLine,
   ComparedPasal,
   Mark,
   Piece,
 } from "../lib/compared-pasal.ts";
+import { STATUS, TAGS } from "../lib/labels.ts";
 import { isPresent } from "../lib/text.ts";
 import { changes } from "../styles/changes.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
+import { linkStyles } from "../styles/link.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
@@ -123,6 +127,44 @@ const styles = stylex.create({
       default: `calc(4 * ${size.hang})`,
       [media.phone]: `calc(4 * ${size.hangSm})`,
     },
+  },
+  head: {
+    margin: 0,
+    alignItems: "center",
+    columnGap: space.s3,
+    display: "flex",
+    flexWrap: "wrap",
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    fontWeight: 600,
+    marginBlockEnd: space.s2,
+  },
+  statusPlain: { color: color.textMuted },
+  tag: { color: color.textMuted, fontWeight: 400 },
+  heading: {
+    margin: 0,
+    fontFamily: font.ui,
+    fontSize: size.base,
+    marginBlockEnd: space.s2,
+  },
+  ref: {
+    color: color.textMuted,
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    marginInlineStart: space.s2,
+  },
+  refLink: { color: "inherit" },
+  chapter: {
+    marginBlock: `${space.s6} ${space.s1}`,
+    paddingBlock: space.s2,
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    color: color.textMuted,
+    fontFamily: font.ui,
+    fontSize: size.xs,
+    fontWeight: 600,
+    letterSpacing: "0.04em",
   },
   added: { margin: 0 },
   addedHeading: {
@@ -258,14 +300,101 @@ const Line = (props: {
     data-side={props.side}
     data-kind={props.line.kind}
   >
-    <span class={css(styles.number)}>{props.line.num ?? ""}</span>
+    <span class={css(styles.number)}>
+      <Show when={props.line.renumbered === true} fallback={props.line.num}>
+        <del class={css(changes.del)}>{props.line.num}</del>
+      </Show>
+    </span>
     <span>
       <For each={props.line.pieces}>
         {(piece) => <PieceText piece={piece} />}
       </For>
+      <Show when={props.line.ref} keyed>
+        {(ref) => (
+          <span class={css(styles.ref)}>
+            ≈{" "}
+            <a
+              class={css(linkStyles.base, styles.refLink)}
+              href={`#pasal-${ref.anchor}`}
+              target="_self"
+            >
+              {ref.label}
+            </a>{" "}
+            ({ref.version})
+          </span>
+        )}
+      </Show>
     </span>
   </p>
 );
+
+const markOf = (status: Change) => (status === "same" ? undefined : status);
+
+const isLabelled = (row: ComparedPasal) =>
+  row.cells.some((cell) => cell.label !== undefined);
+
+const RowHead = (props: { row: ComparedPasal }) => (
+  <p class={css(styles.head)}>
+    <Show when={markOf(props.row.status)}>
+      {(kind) => <MarkIcon kind={kind()} />}
+    </Show>
+    <span class={css(props.row.status === "same" && styles.statusPlain)}>
+      {STATUS[props.row.status]}
+    </span>
+    <Show when={props.row.renumbered === true}>
+      <span class={css(styles.tag)}>{TAGS.renumbered.label}</span>
+    </Show>
+    <Show when={props.row.moved === true}>
+      <span class={css(styles.tag)}>{TAGS.moved.label}</span>
+    </Show>
+    <Show when={props.row.weak === true}>
+      <span class={css(styles.tag)} title={TAGS.weak.hint}>
+        {TAGS.weak.label}
+      </span>
+    </Show>
+  </p>
+);
+
+const CellHeading = (props: { cell: CompareCell; column: 0 | 1 }) => (
+  <Show when={props.cell.label} keyed>
+    {(label) => (
+      <h4
+        class={css(
+          styles.heading,
+          props.column === 0 ? styles.firstColumn : styles.secondColumn,
+          slidingColumn(props.column)
+        )}
+        data-cmp-column={props.column}
+      >
+        <Show when={props.cell.renumbered === true} fallback={label}>
+          <del class={css(changes.del)}>{label}</del>
+        </Show>
+      </h4>
+    )}
+  </Show>
+);
+
+const MergedHeading = (props: { row: ComparedPasal }) => {
+  const struck = () => props.row.cells.find((cell) => cell.renumbered === true);
+
+  const current = () =>
+    props.row.cells.find(
+      (cell) => cell.renumbered !== true && isPresent(cell.label)
+    );
+
+  return (
+    <h4 class={css(styles.heading)}>
+      <Show when={struck()?.label} keyed>
+        {(label) => (
+          <>
+            <del class={css(changes.del)}>{label}</del>{" "}
+          </>
+        )}
+      </Show>
+      {current()?.label}
+    </h4>
+  );
+};
 
 const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
   <div
@@ -274,6 +403,8 @@ const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
       props.fits ? styles.pairFits : [styles.pairAlways, styles.pairScrolling]
     )}
   >
+    <CellHeading cell={props.row.cells[0]} column={0} />
+    <CellHeading cell={props.row.cells[1]} column={1} />
     <For each={props.row.cells[0].lines}>
       {(line, index) => (
         <>
@@ -291,7 +422,8 @@ const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
  * One pasal across the two compared versions: side by side with their lines level (paired by
  * number), or as one merged run where the container is too narrow for two. `fits` is true
  * inside the reading view, where the container decides; false in a row of columns that scrolls
- * sideways, which always shows both columns.
+ * sideways, which always shows both columns. A pasal the record names (a bill's) also shows what
+ * happened to it, its tags and what each version calls it.
  */
 export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
   <div
@@ -303,18 +435,29 @@ export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
     data-cmp-block
     data-mark={props.row.status}
   >
+    <Show when={isLabelled(props.row)}>
+      <RowHead row={props.row} />
+    </Show>
     <Show when={isPresent(props.row.note)}>
       <p class={css(styles.note)}>{props.row.note}</p>
     </Show>
     <Pair row={props.row} fits={props.fits} />
     <Show when={props.fits}>
       <div class={css(styles.merged)}>
+        <Show when={isLabelled(props.row)}>
+          <MergedHeading row={props.row} />
+        </Show>
         <For each={props.row.merged}>
           {(line) => <Line line={line} side="one" />}
         </For>
       </div>
     </Show>
   </div>
+);
+
+/** The BAB a bill's pasal opens, as a divider in the list of pasal. */
+export const ChapterDivider = (props: { title: string }) => (
+  <div class={css(styles.chapter)}>{props.title}</div>
 );
 
 /** A changed pasal the text does not have, placed after the pasal before it. */
