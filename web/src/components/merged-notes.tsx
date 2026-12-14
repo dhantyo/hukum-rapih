@@ -1,8 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
+import type { OutlinedCollectionVersion } from "../lib/collections.ts";
 import { pasalKey } from "../lib/display.ts";
-import type { CollectionVersion } from "../server/records/collection-version.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -30,7 +30,7 @@ const styles = stylex.create({
   },
 });
 
-type Citation = CollectionVersion["amendments"][number];
+type Citation = OutlinedCollectionVersion["amendments"][number];
 
 const CitationLink = (props: { citation: Citation }) => (
   <Show when={props.citation.href} fallback={props.citation.label} keyed>
@@ -42,7 +42,7 @@ const CitationLink = (props: { citation: Citation }) => (
   </Show>
 );
 
-const Completeness = (props: { version: CollectionVersion }) => (
+const Completeness = (props: { version: OutlinedCollectionVersion }) => (
   <ul class={css(styles.list)}>
     {props.version.missing > 0 && (
       <li class={css(styles.item)}>
@@ -85,7 +85,7 @@ const Completeness = (props: { version: CollectionVersion }) => (
 );
 
 /** Under a merged text's head: "Belum lengkap" and what is missing when the merge is incomplete, and where its Penjelasan comes from. */
-export const MergedNotes = (props: { version: CollectionVersion }) => (
+export const MergedNotes = (props: { version: OutlinedCollectionVersion }) => (
   <>
     <Show when={props.version.incomplete}>
       <aside class={css(styles.incomplete)} aria-label="Belum lengkap">
@@ -93,7 +93,7 @@ export const MergedNotes = (props: { version: CollectionVersion }) => (
         <Completeness version={props.version} />
       </aside>
     </Show>
-    <Show when={props.version.text.penjelasan.length > 0}>
+    <Show when={props.version.text.explanation}>
       <p class={css(styles.note)}>
         Penjelasan menurut teks asli {props.version.base.label}.
       </p>

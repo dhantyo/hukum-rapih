@@ -18,7 +18,7 @@ The three main parts (Pembukaan, Batang tubuh, Pengesahan dan pengundangan) are 
 
 ## How the text ships
 
-A law's own text is the server component `getLawTextView` (`lib/law-text-view.tsx`), rendered at build, wrapped in `dynamic()` by `LawReader` and placed by `LawText`; the page carries its markup and no data for it (`docs/performance.md`, 2026-12-09). The page's `getLaw` record has an outline instead of the text (`lib/text-outline.ts`), and a comparison reads the full text from `getLawText`. Collection, draft and Lampiran texts render in `LawText` / `LampiranText` under `NoHydration`. Either way nothing inside the text runs script, so behaviour on it is a document-level listener or an effect in `LawText` that works on the markup. A link or find-in-page into a part opens it (`revealHash` opens every closed ancestor).
+Law, merged-version and draft texts ship as server components, rendered at build, wrapped in `dynamic()` and placed by `LawText`: `getLawTextView` (`lib/law-text-view.tsx`) in `LawReader`, `getCollectionTextView` (`lib/collection-text-view.tsx`) in `CollectionReader`, and `getDraftTextView` (`lib/draft-text-view.tsx`) in `routes/draft-document.tsx`. Each page carries the text's markup and no data for it (`docs/performance.md`): `getLaw`, `getCollection` and `getDraftText` return a `TextOutline` instead of the body (`lib/text-outline.ts`), and comparisons read full texts on demand from `getLawText` or `getCollectionText`. Lampiran texts render in `LampiranText` under `NoHydration`. Either way nothing inside the text runs script, so behaviour on it is a document-level listener or an effect in `LawText` that works on the markup. A link or find-in-page into a part opens it (`revealHash` opens every closed ancestor).
 
 ## Collapsibles
 

@@ -177,3 +177,55 @@ export const textSource = (
 
   return isPresent(entry?.href) ? versionOfHref(slug, entry.href) : undefined;
 };
+
+export interface SpanTextInput {
+  slug: string;
+  comparison: Comparison | null;
+  pageDate: string | null;
+  pageVersion: string;
+  listed: readonly ListedVersion[];
+}
+
+export interface SpanTextReaders {
+  collectionText: (
+    slug: string,
+    version: string
+  ) => Promise<{ text: ReaderText } | null>;
+  lawText: (path: string) => Promise<{ text: ReaderText } | null>;
+}
+
+const readSource = async (
+  input: SpanTextInput,
+  source: NonNullable<ReturnType<typeof textSource>>,
+  readers: SpanTextReaders
+) => {
+  if (source.from === "law") {
+    const law = await readers.lawText(source.path);
+
+    return law?.text ?? undefined;
+  }
+
+  const version = source.from === "page" ? input.pageVersion : source.version;
+  const collection = await readers.collectionText(input.slug, version);
+
+  return collection?.text;
+};
+
+/**
+ * Reads the text that holds the pasal a comparison leaves unchanged: the page's own or another
+ * collection version's text, or the first version's own law. Undefined when there is no
+ * comparison or its columns have no text to read.
+ */
+export const readSpanText = async (
+  input: SpanTextInput,
+  readers: SpanTextReaders
+) => {
+  const source =
+    input.comparison === null
+      ? undefined
+      : textSource(input.slug, input.comparison, input.pageDate, input.listed);
+
+  return source === undefined
+    ? undefined
+    : await readSource(input, source, readers);
+};

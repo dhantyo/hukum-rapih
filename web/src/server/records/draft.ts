@@ -55,6 +55,8 @@ export type DraftBill = v.InferOutput<typeof bill>;
 
 export type DraftDocument = v.InferOutput<typeof draftDocument>;
 
+export type DraftRecord = v.InferOutput<typeof draft>;
+
 export const readDraftBill = async (slug: string) => {
   const text = await readActiveReleaseText(`drafts/${slug}/index.json`);
 
