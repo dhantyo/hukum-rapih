@@ -21,6 +21,7 @@ import re
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 
+from .akn.pembukaan import strip_mark
 from .amendments import flatten
 from .relations import _num, from_title
 
@@ -154,7 +155,7 @@ def units(bluebell: str) -> list[tuple[str, str]]:
         if raw[:1].isalpha():                         # PREFACE, BODY, CONCLUSIONS …
             section, current = raw.split()[0], None
             continue
-        line = re.sub(r"\\(.)", r"\1", raw.strip())
+        line = re.sub(r"\\(.)", r"\1", strip_mark(raw).strip())
         if section not in ("BODY", "PREAMBLE") or not line or line == "BLOCKLIST":
             continue
         if section == "PREAMBLE":

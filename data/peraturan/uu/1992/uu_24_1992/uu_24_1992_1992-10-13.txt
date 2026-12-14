@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 24 TAHUN 1992 TENTANG PENATAAN RUANG
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa ruang wilayah negara kesatuan Republik Indonesia sebagai karunia Tuhan Yang Maha Esa kepada bangsa Indonesia dengan letak dan kedudukan yang strategis sebagai negara kepulauan dengan keanekaragaman ekosistemnya merupakan sumber daya alam yang perlu disyukuri, dilindungi, dan dikelola untuk mewujudkan tujuan pembangunan nasional sebagai pengamalan Pancasila;
 
@@ -18,9 +18,9 @@ PREAMBLE
     ITEM c.
       bahwa peraturan perundang-undangan yang berkaitan dengan pemanfaatan ruang belum menampung tuntutan perkembangan pembangunan, sehingga perlu ditetapkan undang-undang tentang penataan ruang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 33 ayat (3) Undang-Undang Dasar 1945;
 
@@ -36,11 +36,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 20 Tahun 1982 tentang Ketentuan-ketentuan Pokok Pertahanan Kcamanan Negara Republik Indonesia (Lembaran Negara Tahun 1982 Nomor 51, Tambahan Lembaran Negara Nomor 3234), sebagaimana telah diubah dengan Undang-undang Nomor 1 Tahun 1988 (Lembaran Negara Tahun 1988 Nomor 3, Tambahan Lembaran Negara Nomor 3368);
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PENATAAN RUANG.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PENATAAN RUANG.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

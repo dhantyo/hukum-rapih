@@ -62,6 +62,7 @@ Names follow [NAMING.md](NAMING.md).
 | `pdf/structure.py` | Lines → structural blocks (BAB … Pasal, ayat, huruf/angka, Penjelasan) |
 | `akn/bluebell.py` | Blocks → Bluebell text (stored in `data/`) |
 | `akn/build.py` | Bluebell → Akoma Ntoso XML (Laws.Africa's `bluebell` parser) |
+| `akn/pembukaan.py` | The Pembukaan's parts named in the stored Bluebell (`P{name menimbang}`, `BLOCKLIST{name mengingat}`) and built into `formula`, `recitals` and `citations`; `strip_mark` for the readers of the stored text ([decision 0037](decisions/0037-one-akoma-ntoso-shape-for-every-regulation.md)) |
 | `akn/meta.py` | The law's context in the AKN meta block, from its record ([decision 0021](decisions/0021-akn-carries-where-a-law-sits.md)) |
 | `relations.py` | Amends / revokes / enacts links from titles, the pasal an amending law changes and the laws a UU or Perppu revokes (from its text) → `relationships` in each record ([decision 0008](decisions/0008-law-history.md)) |
 | `revocations.py` | What a UU's or Perppu's closing provisions and decision clause revoke, whole or in part, each checked against the records → `relations` in the revoking law's record ([decision 0031](decisions/0031-relation-kinds-from-akoma-ntoso.md)) |

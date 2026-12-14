@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import re
 
+from ..akn.pembukaan import strip_mark
+
 SECTIONS = {"PREFACE", "PREAMBLE", "BODY", "CONCLUSIONS", "BLOCKLIST"}
 HEADINGS = {"CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf", "ART": "Pasal"}
 HEADING_RE = re.compile(r"^(CHAPTER|PART|SUBPART|ART) (\S+) -(?: (.*))?$")
@@ -18,7 +20,7 @@ PENJELASAN_PART = {"PART I - UMUM": "I. UMUM", "PART II - PASAL DEMI PASAL": "II
 def printed_lines(text: str) -> list[str]:
     out, marker = [], ""
     for raw in text.splitlines():
-        line = raw.strip().removeprefix("\\")
+        line = strip_mark(raw).strip().removeprefix("\\")
         if not line or line in SECTIONS or line.startswith("ATTACHMENT "):
             continue
         if line in PENJELASAN_PART:

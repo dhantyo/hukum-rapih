@@ -2,31 +2,31 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 14 TAHUN 1959 TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NO. 40 TAHUN 1950 TENTANG SURAT PERJALANAN REPUBLIK INDONESIA (LEMBARAN-NEGARA TAHUN 1950 NO. 82), SEBAGAI UNDANG-UNDANG *)
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Pemerintah berdasarkan pasal 96 ayat 1 Undang-undang Dasar Sementara Republik Indonesia telah menetapkan Undang-undang Darurat No. 40 tahun 1950 tentang Surat Perjalanan Republik Indonesia;
 
     ITEM b.
       bahwa peraturan-peraturan yang termaktub dalam Undang-undang Darurat tersebut perlu ditetapkan sebagai Undang-undang dengan beberapa perubahan;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       pasal-pasal 33, 97 dan 89 Undang-undang Dasar Sementara Republik Indonesia;
 
     ITEM b.
       Undang-undang No. 29 tahun 1957 (Lembaran-Negara tahun 1957 No. 101);
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat;
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NO. 40 TAHUN 1950 TENTANG SURAT PENJELASAN REPUBLIK INDONESIA (LEMBARAN-NEGARA TAHUN 1950 NO. 82)" SEBAGAI UNDANG-UNDANG.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PENETAPAN "UNDANG-UNDANG DARURAT NO. 40 TAHUN 1950 TENTANG SURAT PENJELASAN REPUBLIK INDONESIA (LEMBARAN-NEGARA TAHUN 1950 NO. 82)" SEBAGAI UNDANG-UNDANG.
 
 BODY
   ART I -

@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 1969 TENTANG ANGGARAN DAN PENDAPATAN BELANJA NEGARA TAHUN 1969/1970
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM 1.
       bahwa Anggaran Pendapatan dan Belanja Negara untuk tahun 1969/1970 perlu ditetapkan dengan Undang-undang;
 
@@ -19,9 +19,9 @@ PREAMBLE
     ITEM 4.
       bahwa Anggaran Pendapatan dan Belanja Negara tahun 1969/1970 selain merupakan kelanjutan daripada hasil-hasil yang telah dicapai dalam tahun sebelumnya, juga merupakan landasan pelaksanaan pembangunan untuk tahun-tahun berikutnya.
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1) jo. pasal 23 ayat (1) Undang-undang Dasar 1945;
 
@@ -34,11 +34,11 @@ PREAMBLE
     ITEM 4.
       Undang-undang No. 9 tahun 1968 tentang Perubahan pasal 7 Indische Comptabiliteitswet (Lembaran-Negara Republik Indonesia tahun 1968 No. 53).
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: Undang-undang tentang Anggaran Pendapatan dan Belanja Negara Tahun 1969/1970.
+  P{name keputusan} Menetapkan: Undang-undang tentang Anggaran Pendapatan dan Belanja Negara Tahun 1969/1970.
 
 BODY
   ART 1 -

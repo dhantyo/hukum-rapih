@@ -2,13 +2,13 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 2002 TENTANG KEPOLISIAN NEGARA REPUBLIK INDONESIA
 
 PREAMBLE
-  DENGAN RAHMAT TUHAN YANG MAHA ESA
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
 
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa keamanan dalam negeri merupakan syarat utama mendukung terwujudnya masyarakat madani yang adil, makmur, dan beradab berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -24,9 +24,9 @@ PREAMBLE
     ITEM e.
       sebagaimana dimaksud dalam huruf a, b, c, dan d, perlu dibentuk Undang-Undang tentang Kepolisian Negara Republik Indonesia;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20, dan Pasal 30 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
@@ -39,11 +39,11 @@ PREAMBLE
     ITEM 4.
       Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Tahun 1999 Nomor 169, Tambahan Lembaran Negara Nomor 3890);
 
-  Dengan persetujuan bersama: antara DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA DAN PRESIDEN REPUBLIK INDONESIA
+  P{name persetujuan} Dengan persetujuan bersama: antara DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA DAN PRESIDEN REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG KEPOLISIAN NEGARA REPUBLIK INDONESIA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KEPOLISIAN NEGARA REPUBLIK INDONESIA.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

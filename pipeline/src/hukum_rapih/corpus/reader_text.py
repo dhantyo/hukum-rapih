@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 from collections.abc import Iterator
 from dataclasses import dataclass
+from itertools import groupby
 from typing import Any
 
 from lxml import etree
@@ -63,7 +64,29 @@ def _node(element: etree._Element) -> Node:
 
 def _part(root: etree._Element, name: str) -> list[Node]:
     element = next((child for tag, child in _children(root) if tag == name), None)
-    return _node(element)["children"] if element is not None else []
+    if element is None:
+        return []
+    return [n for tag, child in _children(element) for n in _flat(tag, child)] if name == "preamble" \
+        else _node(element)["children"]
+
+
+def _flat(tag: str, element: etree._Element) -> list[Node]:
+    """A preamble block as the reader shows it (akn/pembukaan.py): a formula as its paragraphs,
+    recitals and citations as their introduction and a list of their numbered entries, or the
+    paragraphs of entries without a number, as they were before the Pembukaan was marked."""
+    if tag == "formula":
+        return [_node(block) for name, block in _children(element) if name in _CONTAINERS]
+    if tag not in ("recitals", "citations"):
+        return [_node(element)] if tag in _CONTAINERS else []
+    out = [_node(p) for name, intro in _children(element) if name == "intro"
+           for inner, p in _children(intro) if inner == "p"]
+    entries = [child for name, child in _children(element) if name in ("recital", "citation")]
+    for numbered, run in groupby(entries, key=lambda e: e.find("{*}num") is not None):
+        if numbered:
+            out.append({"tag": "blockList", "children": [{**_node(e), "tag": "item"} for e in run]})
+        else:
+            out += [_node(p) for e in run for name, p in _children(e) if name == "p"]
+    return out
 
 
 def _penjelasan(root: etree._Element) -> list[Node]:

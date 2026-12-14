@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1960 TENTANG STASTISTIK
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa guna melaksanakan pembangunan semesta oleh Negara serta untuk lain-lain keperluan kebijaksanaan Pemerintah dan masyarakat pada umumnya perlu tersedia statistik-statistik yang memberikan gambaran berupa angka yang wajar dari segenap ciri-ciri, kegiatan dan keadaan masyarakat Indonesia,
 
@@ -19,9 +19,9 @@ PREAMBLE
     ITEM d.
       bahwa mutu statistik nasional perlu dipertinggi;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       Musyawarah Dewan Menteri tanggal 8 Januari 1960:
 
@@ -31,11 +31,11 @@ PREAMBLE
     ITEM c.
       Peraturan Pemerintah Pengganti Undang-undang No. 10 tahun 1960 (Lembaran-Negara tahun 1960 No. 31);
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong;
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong;
 
-  Memutuskan: Mencabut "Statistiek Ordonnantie 1934" (Staatsblad 1934 No. 508) sebagaimana dilengkapi dengan Keputusan-keputusan Menteri Perekonomian/Perdagangan dan
+  P{name keputusan} Memutuskan: Mencabut "Statistiek Ordonnantie 1934" (Staatsblad 1934 No. 508) sebagaimana dilengkapi dengan Keputusan-keputusan Menteri Perekonomian/Perdagangan dan
 
-  Menetapkan: UNDANG-UNDANG TENTANG STATISTIK.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG STATISTIK.
 
 BODY
   CHAPTER I - UMUM.

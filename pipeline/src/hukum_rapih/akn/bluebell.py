@@ -17,6 +17,7 @@ from __future__ import annotations
 import re
 
 from ..pdf.structure import Block, Document
+from .pembukaan import mark
 
 # Words that start a Bluebell block when they open a line; text that happens to start with one
 # must be escaped.
@@ -157,7 +158,7 @@ def to_bluebell(doc: Document) -> str:
         w.line(0, "ATTACHMENT Catatan")
         for b in notes:
             w.para(1, b.text)
-    return "\n".join(w.out).rstrip() + "\n"
+    return mark("\n".join(w.out).rstrip() + "\n")
 
 
 def _front(w: Writer, blocks: list[Block]) -> None:

@@ -2,9 +2,9 @@ PREFACE
   PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 1962 TENTANG PEMANGGILAN DAN PENGERAHAN SEMUA WARGA NEGARA DALAM RANGKA MOBILISASI UMUM UNTUK KEPENTINGAN KEAMANAN DAN PERTAHANAN NEGARA Presiden Republik Indonesia,
 
 PREAMBLE
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM 1.
       bahwa untuk mempertinggi serta menggalang kewaspadaan Nasional dalam rangka keamanan dan pertahanan Negara perlu menggalang dan mengerahkan semua potensi nasional dari seluruh lapisan masyarakat kearah perjoangan Negara, sesuai dengan program Pemerintah serta sifat dan azas pertahanan Negara, yaitu pertahanan rakyat total, yang terlatih dan teratur dibawah pimpinan Pemerintah;
 
@@ -20,9 +20,9 @@ PREAMBLE
     ITEM 5.
       bahwa karena keadaan yang memaksa soal tersebut perlu diatur dengan Peraturan Pemerintah Pengganti Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       Pasal 22 dan 30 Undang-undang Dasar;
 
@@ -35,9 +35,9 @@ PREAMBLE
     ITEM d.
       Keputusan Presiden Republik Indonesia No. 618 tahun 1961 tanggal 11 Desember 1961 tentang Pembentukan Dewan Pertahanan Nasional; Mendengar Musyawarah Kabinet Kerja pada tanggal 24 Januari 1962;
 
-  Memutuskan:
+  P{name keputusan} Memutuskan:
 
-  Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pemanggilan dan Pengerahan semua Warga Negara dalam rangka Mobilisasi Umum untuk kepentingan Keamanan dan Pertahanan Negara.
+  P{name keputusan} Menetapkan: Peraturan Pemerintah Pengganti Undang-undang tentang Pemanggilan dan Pengerahan semua Warga Negara dalam rangka Mobilisasi Umum untuk kepentingan Keamanan dan Pertahanan Negara.
 
 BODY
   CHAPTER I - TUJUAN DAN KETENTUAN UMUM.

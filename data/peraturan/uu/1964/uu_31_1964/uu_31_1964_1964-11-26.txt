@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 31 TAHUN 1964 TENTANG KETENTUAN-KETENTUAN POKOK TENAGA ATOM
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa penggunaan dan perkembangan tenaga atom di lapangan ilmu pengetahuan dan teknologi merupakan soal yang mutlak dalam usaha kemajuan dunia zaman sekarang;
 
@@ -28,9 +28,9 @@ PREAMBLE
     ITEM g.
       bahwa oleh karena itu perlu diletakkan sendi-sendi dan ditetapkan ketentuan-ketentuan pokok dalam bentuk Undang-undang, yang akan merupakan dasar bagi penyusunan hukum tenaga atom tersebut di atas;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 jo pasal 20, 23 dan 33 Undang-Undang Dasar;
 
@@ -40,11 +40,11 @@ PREAMBLE
     ITEM 3.
       Undang-undang No. 3 Prp. tahun 1960 tentang Pertambangan;
 
-  Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
+  P{name persetujuan} Dengan Persetujuan: Dewan Perwakilan Rakyat Gotong Royong;
 
-  Memutuskan:
+  P{name keputusan} Memutuskan:
 
-  Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK TENAGA ATOM.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KETENTUAN-KETENTUAN POKOK TENAGA ATOM.
 
 BODY
   CHAPTER I - KETENTUAN UMUM.

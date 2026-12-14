@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA (UU) NOMOR 17 TAHUN 1968 (17/1968) TENTANG BANK NEGARA INDONESIA 1946 DENGAN RAKHMAT TUHAN YANG MAHA ESA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa dengan dikeluarkannya Undang-undang Bank Indonesia 1968 perlu segera mendirikan suatu Bank Negara yang akan menampung segala hak dan kewajiban serta kekayaan dan perlengkapan dari Bank Negara Indonesia Unit III;
 
@@ -16,9 +16,9 @@ PREAMBLE
     ITEM c.
       bahwa tugas dan fungsi Bank milik Negara ini, disamping sebagai bank umum dalam arti-kata seluas-luasnya perlu diarahkan kepada pelayanan sektor industri dan disesuaikan dengan Undang-undang Perbankan 1967,
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), Pasal 23 dan Pasal 33 Undang-undang Dasar 1945;
 
@@ -34,11 +34,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 13 tahun 1968 tentang Bank Sentral; (Lembaran-Negara Republik Indonesia tahun 1968 No. 63, Tambahan Lembaran-Negara No. 2865).
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat Gotong-Royong.
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG BANK NEGARA INDONESIA 1946.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG BANK NEGARA INDONESIA 1946.
 
 BODY
   CHAPTER I - KETENTUAN PENDIRIAN.

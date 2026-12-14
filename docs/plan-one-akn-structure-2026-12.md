@@ -161,7 +161,11 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    and the `copy_notes` self-check finds stored texts that still hold them. Page furniture was
    already dropped by `pdf/extract.py`; what older stored texts still hold goes at their reparse.
 4. **The Pembukaan split** (recitals, citations, formulas, jabatan) and the preface marks, through the
-   build step. Check: the OASIS schema and Mengingat counts against today's.
+   build step. Check: the OASIS schema and Mengingat counts against today's. The split is done
+   (2026-12-14, `akn/pembukaan.py`): the stored texts carry the parts' names, the build makes
+   `formula`, `recitals` and `citations`, and the reader shows them as before. `Mendengar` and
+   `Memperhatikan` are heads of their own. Left: the links from Mengingat and from `untuk
+   melaksanakan ketentuan Pasal …` (decision 0037), and the preface marks.
 5. **Quoted structure** in amending and omnibus laws (QUOTE, `mod`), and a Perppu inside a
    Lampiran. Check: `scripts/amendment_report.py` and the count of a host's own pasal.
 6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables).

@@ -2,9 +2,9 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1983 TENTANG PAJAK PENGHASILAN DENGAN RAKHMAT TUHAN YANG MAHA ESA Presiden Republik Indonesia,
 
 PREAMBLE
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa Negara Republik Indonesia adalah negara hukum berdasarkan Pancasila dan Undang-Undang Dasar 1945 yang menjunjung tinggi hak dan kewajiban warga negara, karena itu perpajakan sebagai salah satu perwujudan kewajiban kenegaraan merupakan sarana peran serta dalam pembiayaan negara dan pembangunan nasional;
 
@@ -17,9 +17,9 @@ PREAMBLE
     ITEM d.
       bahwa pajak merupakan salah satu sumber penerimaan negara yang harus berkembang dan meningkat, sesuai dengan perkembangan kemampuan riil rakyat dan laju pembangunan nasional; c. bahwa sistem dan peraturan perundang-undangan perpajakan yang merupakan landasan pelaksanaan pemungutan pajak negara yang selama ini berlaku perlu diperbaharui dan disesuaikan dengan Pancasila dan Undang-Undang Dasar 1945; f. bahwa oleh karena itu sistem dan peraturan perundang-undangan perpajakan pada umumnya, pajak perseroan, pajak pendapatan, dan pajak atas bunga, dividen din royalti yang berlaku dewasa ini pada khususnya perlu diperbaharui dan disesuaikan sehingga lebih memberikan kepastian hukum, sederhana, mudah pelaksanaannya, serta lebih adil dan merata; g. bahwa untuk dapat mencapai maksud tersebut di atas perlu disusun Undang-undang tentang Pajak Penghasilan;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 23 ayat (2) Undang-Undang Dasar 1945;
 
@@ -29,18 +29,18 @@ PREAMBLE
     ITEM 3.
       Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (Lembaran Negara Tahun 1983 Nomor 49 Tambahan Lembaran Negara Nomor 3262);
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
 
-  MEMUTUSKAN: Dengan mencabut:
+  P{name keputusan} MEMUTUSKAN: Dengan mencabut:
 
-  BLOCKLIST
+  BLOCKLIST{name keputusan}
     ITEM 1.
       Pasal 15 ke 4 dan ke 5 dan Pasal 16 Undang-undang Nomor 1 Tahun 1967 tentang Penanaman Modal Asing (Lembaran Negara Tahun 1967 Nomor 1, Tambahan Lembaran Negara Nomor 2818) sebagaimana telah diubah, dengan Undang-undang Nomor 11 Tahun 1970 tentang Perubahan dan Tambahan Undang-undang Nomor 1 Tahun 1967 tentang Penanaman Modal Asing (Lembaran Negara Tahun 1970 Nomor 46, Tambahan Lembaran Negara Nomor 2943);
 
     ITEM 2.
       Pasal 9, Pasal 12 ke 4 dan ke 5, Pasal 13, dan Pasal 14 Undang-undang Nomor 6 Tahun 1968 tentang Penanaman Modal Dalam Negeri (Lembaran Negara Tahun 1968 Nomor 33, Tambahan Lembaran Negara Nomor 2853) sebagaimana telah diubah dengan Undang-undang Nomor 12 Tahun 1970 tentang Perubahan dan Tambahan Undang-undang Nomor 6 Tahun 1968 tentang Penanaman Modal Dalam Negeri (Lembaran Negara Tahun 1970 Nomor 47, Tambahan Lembaran Negara Nomor 2944);
 
-  Menetapkan: UNDANG-UNDANG TENTANG PAJAK PENGHASILAN.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG PAJAK PENGHASILAN.
 
 BODY
   CHAPTER I - KETENTUAN UMUM

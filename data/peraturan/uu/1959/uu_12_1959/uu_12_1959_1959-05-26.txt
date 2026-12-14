@@ -2,20 +2,20 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 12 TAHUN 1959 TENTANG KEDUDUKAN KEUANGAN PERDANA MENTERI, WAKIL-WAKIL PERDANA MENTERI, MENTERI DAN MENTERI MUDA REPUBLIK INDONESIA
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa gaji, biaya perjalanan, biaya penginapan dan lain-lain tunjangan bagi Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda Republik Indonesia, kini masih diatur dalam pelbagai Peraturan Pemerintah;
 
     ITEM b.
       bahwa dianggap perlu untuk menyusun ketentuan yang berhubungan dengan kedudukan keuangan pejabat-pejabat tersebut dalam suatu Undang-undang;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM a.
       Peraturan Pemerintah No. 4 tahun 1950 (Lembaran Negara tahun 1950 No. 15);
 
@@ -37,11 +37,11 @@ PREAMBLE
     ITEM g.
       Undang-undang No. 29 tahun 1957 (Lembaran Negara tahun 1957 No. 101);
 
-  Dengan persetujuan: Dewan Perwakilan Rakyat.
+  P{name persetujuan} Dengan persetujuan: Dewan Perwakilan Rakyat.
 
-  MEMUTUSKAN: Mencabut Peraturan-peraturan tersebut dalam:
+  P{name keputusan} MEMUTUSKAN: Mencabut Peraturan-peraturan tersebut dalam:
 
-  BLOCKLIST
+  BLOCKLIST{name keputusan}
     ITEM a.
       Peraturan Pemerintah No. 4 tahun 1950 (Lembaran Negara tahun 1950 No. 15);
 
@@ -57,7 +57,7 @@ PREAMBLE
     ITEM e.
       Peraturan Pemerintah No. 14 tahun 1957 (Lembaran Negara tahun 1957 No. 23);
 
-  Menetapkan: UNDANG-UNDANG TENTANG KEDUDUKAN KEUANGAN PERDANA MENTERI, WAKIL PERDANA MENTERI, MENTERI DAN MENTERI-MUDA REPUBLIK INDONESIA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG KEDUDUKAN KEUANGAN PERDANA MENTERI, WAKIL PERDANA MENTERI, MENTERI DAN MENTERI-MUDA REPUBLIK INDONESIA.
 
 BODY
   ART 1 -

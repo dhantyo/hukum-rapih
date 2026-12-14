@@ -2,11 +2,11 @@ PREFACE
   UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 24 TAHUN 2002 TENTANG SURAT UTANG NEGARA DENGAN RAHMAT TUHAN YANG MAHA ESA,
 
 PREAMBLE
-  PRESIDEN REPUBLIK INDONESIA,
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
 
-  Menimbang:
+  BLOCKLIST{name menimbang}
+    Menimbang:
 
-  BLOCKLIST
     ITEM a.
       bahwa guna mewujudkan masyarakat adil dan makmur sesuai dengan cita-cita dan tujuan nasional yang berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, perlu ditingkatkan kemampuan dan kemandirian untuk melaksanakan pembangunan ekonomi nasional secara berkesinambungan dengan bertumpu pada kekuatan masyarakat;
 
@@ -22,9 +22,9 @@ PREAMBLE
     ITEM e.
       bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, c, dan d perlu membentuk Undang-undang tentang Surat Utang Negara;
 
-  Mengingat:
+  BLOCKLIST{name mengingat}
+    Mengingat:
 
-  BLOCKLIST
     ITEM 1.
       Pasal 5 ayat (1), Pasal 20 ayat (1) dan ayat (2), Pasal 20 A, Pasal 23, Pasal 23 A, Pasal 23 B, Pasal 23 C, dan Pasal 23 D Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Keempat Undang-Undang Dasar 1945;
 
@@ -40,11 +40,11 @@ PREAMBLE
     ITEM 5.
       Undang-undang Nomor 23 Tahun 1999 tentang Bank Indonesia (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 66, Tambahan Lembaran Negara Nomor 3843);
 
-  Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+  P{name persetujuan} Dengan persetujuan: DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
 
-  MEMUTUSKAN:
+  P{name keputusan} MEMUTUSKAN:
 
-  Menetapkan: UNDANG-UNDANG TENTANG SURAT UTANG NEGARA.
+  P{name keputusan} Menetapkan: UNDANG-UNDANG TENTANG SURAT UTANG NEGARA.
 
 BODY
   CHAPTER I - KETENTUAN UMUM
