@@ -103,7 +103,6 @@ export const regulationJenis = v.picklist(["", "uu", "ruu"]);
 export const regulationStatus = v.picklist([
   "",
   "berlaku",
-  "diubah",
   "tidak_berlaku",
   "ruu",
 ]);

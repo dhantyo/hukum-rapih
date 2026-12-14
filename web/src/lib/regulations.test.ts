@@ -122,6 +122,10 @@ describe("the /peraturan/ search params", () => {
     ).toStrictEqual({ q: "", jenis: "", tahun: "", status: "", halaman: 1 });
   });
 
+  it("has no diubah status to filter by", () => {
+    expect(v.parse(regulationsSearch, { status: "diubah" }).status).toBe("");
+  });
+
   it("limits the search text to 200 characters", () => {
     expect(v.parse(regulationsSearch, { q: "a".repeat(300) }).q).toHaveLength(
       200
@@ -440,10 +444,6 @@ describe(filterRegulations, () => {
     ]);
   });
 
-  it("filters diubah by the status key alone, whatever the amendment count", () => {
-    expect(paths({ ...none, status: "diubah" })).toStrictEqual(["/uu/2/2021/"]);
-  });
-
   it("filters tidak_berlaku to repealed and no-longer-in-force laws", () => {
     expect(paths({ ...none, status: "tidak_berlaku" })).toStrictEqual([
       "/uu/4/2023/",
@@ -554,11 +554,11 @@ describe(regulationsUrl, () => {
     expect(
       regulationsUrl({
         halaman: 3,
-        status: "diubah",
+        status: "tidak_berlaku",
         tahun: "2026",
         jenis: "uu",
       })
-    ).toBe("/peraturan/?jenis=uu&tahun=2026&status=diubah&halaman=3");
+    ).toBe("/peraturan/?jenis=uu&tahun=2026&status=tidak_berlaku&halaman=3");
     expect(regulationsUrl({ jenis: "ruu" })).toBe("/peraturan/?jenis=ruu");
   });
 

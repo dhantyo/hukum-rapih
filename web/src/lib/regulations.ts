@@ -19,7 +19,6 @@ export const REGULATION_JENIS = [
 
 export const REGULATION_STATUSES = [
   { value: "berlaku", label: "Berlaku" },
-  { value: "diubah", label: "Diubah" },
   { value: "tidak_berlaku", label: "Tidak berlaku" },
   { value: "ruu", label: "Sedang dibahas" },
 ] as const;
@@ -186,9 +185,8 @@ export const buildCatalogItems = (
 
 const matchesStatus = (item: RegulationItem, status: string) => {
   switch (status) {
-    case "berlaku":
-    case "diubah": {
-      return item.statusKey === status;
+    case "berlaku": {
+      return item.statusKey === "berlaku";
     }
 
     case "tidak_berlaku": {
