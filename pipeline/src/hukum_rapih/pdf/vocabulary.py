@@ -26,6 +26,8 @@ class Wording:
 PEMBUKAAN_HEADS = (
     Wording("menimbang", "Menimbang", "all"),
     Wording("mengingat", "Mengingat", "all"),
+    Wording("mendengar", "Mendengar", "5 of 10 Perppu and Perpres of 1959-1965, Perppu 44/1960 (survey section 1)"),
+    Wording("memperhatikan", "Memperhatikan", "Perpres 15/1964 (survey section 1)"),
     Wording("keputusan", "Menetapkan", "all"),
     Wording("keputusan", "MEMUTUSKAN|Memutuskan", "all"),
     Wording("persetujuan", r"Dengan [Pp]ersetujuan(?: [Bb]ersama)?",

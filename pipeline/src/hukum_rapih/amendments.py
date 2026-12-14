@@ -29,6 +29,7 @@ import re
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+from .akn.pembukaan import strip_mark
 from .relations import _num
 
 PASAL = r"[Pp]as[ai]l"
@@ -175,7 +176,7 @@ def flatten(bluebell: str, sections: tuple[str, ...] = ("BODY",)) -> str:
     out: list[str] = []
     inside = False
     for raw in bluebell.splitlines():
-        line = raw.strip()
+        line = strip_mark(raw).strip()
         if raw[:1].isalpha():                   # PREFACE, PREAMBLE, BODY, CONCLUSIONS ...
             if inside and raw.split()[0] not in sections:
                 break
