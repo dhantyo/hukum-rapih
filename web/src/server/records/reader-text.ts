@@ -7,7 +7,8 @@ export interface TextLink {
 }
 
 /** One element of a law text in the shape the reader shows: `tag` is the Akoma Ntoso element
- * (chapter, article, paragraph, point, p, ...). */
+ * (chapter, article, paragraph, point, p, ...), or `quote` for the wording an amending law
+ * quotes. */
 export interface AknNode {
   tag: string;
   eId?: string;

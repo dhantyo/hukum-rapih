@@ -7,6 +7,10 @@ def kinds(doc, kind):
     return [b for b in doc.blocks if b.kind == kind]
 
 
+def own_pasal(doc):
+    return [b.label for b in kinds(doc, "pasal") if not b.quoted]
+
+
 def test_amending_law_is_recognised_from_its_first_pasal():
     from hukum_rapih.pdf.structure import Block, Document
 
@@ -23,10 +27,12 @@ def test_amending_law_keeps_quoted_pasal_inside_pasal_i():          # UU 18/2025
                        "2. Di antara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi:",
                        "BAB IVA", "PARIWISATA BERKELANJUTAN", "Pasal 2", "isi",
                        "Pasal II", "Undang-Undang ini mulai berlaku pada tanggal diundangkan."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal I", "Pasal II"]
-    assert kinds(doc, "bab") == []
-    body = " ".join(b.text for b in doc.blocks)
-    assert "BAB IVA PARIWISATA BERKELANJUTAN Pasal 2 isi" in body
+    assert own_pasal(doc) == ["Pasal I", "Pasal II"]
+    # the quoted wording keeps its own headings, marked as quoted (S42)
+    assert [(b.kind, b.label, b.text) for b in doc.blocks if b.quoted] == [
+        ("pasal", "Pasal 1", ""), ("text", "", "Dalam Undang-Undang ini yang dimaksud dengan:"),
+        ("text", "", "BAB IVA PARIWISATA BERKELANJUTAN"), ("pasal", "Pasal 2", ""), ("text", "", "isi")]
+    assert [b.label for b in kinds(doc, "item")] == ["a.", "1.", "2."]       # Menimbang, then the changes
 
 
 def test_ocr_reads_pasal_i_as_pasal_1():                              # UU 18/2025 (scan)
@@ -35,7 +41,7 @@ def test_ocr_reads_pasal_i_as_pasal_1():                              # UU 18/20
                        "Beberapa ketentuan dalam Undang-Undang Nomor 10 Tahun 2009 diubah sebagai berikut:",
                        "1. Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut:", "Pasal 1", "isi",
                        "Pasal II", "Undang-Undang ini mulai berlaku."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal I", "Pasal II"]
+    assert own_pasal(doc) == ["Pasal I", "Pasal II"]
     assert any("Pasal I" in w for w in doc.warnings)
 
 
@@ -44,11 +50,11 @@ def test_own_pasal_2_after_amendments_in_pasal_i():                 # UU 2/1953,
                        "XXVI.Pasal 44 akan berbunyi sebagai berikut:", "Pasal 44", "(1) Di mana dalam ordonansi ini.",
                        "XXVII. Pasal 46 dihapuskan.", "Pasal 2", "(1) Pemungutan pajak tidak dilakukan.",
                        "Pasal 3", "Undang-undang ini mulai berlaku pada tanggal 1 Januari 1953."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal I", "Pasal 2", "Pasal 3"]
+    assert own_pasal(doc) == ["Pasal I", "Pasal 2", "Pasal 3"]
     # an amending law that quotes Pasal 1 and Pasal 2 in one instruction keeps both quoted
     doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal I", "1. Ketentuan Pasal 1 dan Pasal 2 diubah sehingga berbunyi sebagai berikut:",
                        "Pasal 1", "Satu.", "Pasal 2", "Dua.", "Pasal II", "Berlaku."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal I", "Pasal II"]
+    assert own_pasal(doc) == ["Pasal I", "Pasal II"]
 
 
 def test_quoted_pasal_of_an_amended_law_is_not_taken_as_a_skipped_number():
@@ -83,3 +89,28 @@ def test_amending_penjelasan_puts_angka_above_ayat():
     text = to_bluebell(doc)
     assert "      PARA Angka 10" in text and "        PARA Ayat (1)" in text
     to_akn(text, "/akn/id/act/uu/2022/13", "act")
+
+
+def test_quoted_wording_is_written_as_a_quote_under_its_change():               # UU 16/2019
+    from hukum_rapih.akn.bluebell import to_bluebell
+    from hukum_rapih.akn.build import to_akn_tree
+    from hukum_rapih.akn.quotes import drop_quotes
+    from hukum_rapih.corpus.reader_text import reader_text
+    from hukum_rapih.sources.peraturan_go_id import measure
+
+    doc = parse_lines(["UNDANG-UNDANG NOMOR 16 TAHUN 2019", "Menimbang : a. bahwa x;", "Pasal I",
+                       "Beberapa ketentuan dalam Undang-Undang Nomor 1 Tahun 1974 diubah sebagai berikut:",
+                       "1. Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:", "Pasal 7",
+                       "(1) Perkawinan hanya diizinkan.", "(2) Dispensasi.", "2. Pasal 9 dihapus.",
+                       "Pasal II", "Undang-Undang ini mulai berlaku pada tanggal diundangkan."])
+    text = to_bluebell(doc)
+    body = text[text.index("BODY"):]
+    assert "      Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut:\n\n      QUOTE\n        ART 7 -\n" \
+           "          PARA (1)\n" in body
+    assert "    POINT 2.\n      Pasal 9 dihapus." in body
+    assert "ART 7" not in drop_quotes(text) and measure(text).pasal == 2
+    read = reader_text(to_akn_tree(text, "/akn/id/act/uu/2019/16"))
+    point = read["body"][0]["children"][1]["children"][0]
+    assert [n["tag"] for n in point["children"]] == ["p", "quote"]
+    assert point["children"][1]["children"][0]["num"] == "7"
+    assert read["anchors"] == {"art_I": "pasal-i", "art_II": "pasal-ii"}     # Pasal 7 is the amended law's

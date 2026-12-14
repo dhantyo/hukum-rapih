@@ -58,6 +58,14 @@ const styles = stylex.create({
     },
   },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
+  quote: {
+    margin: 0,
+    borderInlineStartColor: color.line,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 2,
+    marginBlockEnd: space.s2,
+    paddingInlineStart: space.s4,
+  },
   alias: { display: "block", scrollMarginBlockStart: space.s4 },
   article: { scrollMarginBlockStart: space.s4 },
   sameTag: {
@@ -835,6 +843,9 @@ const DocumentNode = (
             }
           </For>
         </p>
+      </Match>
+      <Match when={props.node.tag === "quote"}>
+        <blockquote class={css(styles.quote)}>{children()}</blockquote>
       </Match>
       <Match when={props.node.tag === "article" && explanation()}>
         <ExplanationEntry node={props.node} id={id()}>

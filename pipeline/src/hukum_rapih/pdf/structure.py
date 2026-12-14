@@ -22,7 +22,7 @@ from ..textstore import StoredPdf, stored_lines
 from .lines import Kind, Line, classify, normalise
 from .ocr_fix import Fixes
 
-PARSER_VERSION = 25  # 25: "Presiden Republik Indonesia," in small letters is the jabatan, no longer run into the title (2026-12-14: UU 7/1951 and 171 other old laws). 24: "Mendengar" and "Memperhatikan" are Pembukaan heads, no longer run into the Mengingat list; the Pembukaan's parts are named in the stored text (akn/pembukaan.py, decision 0037; 2026-12-14: Perppu 44/1960). 23: notes about the copy (BPK's "CATATAN", "Kutipan:", "Sumber: LN", a picture Lampiran's menu text, an erratum under "CATATAN") are kept apart as Catatan, not law text (2026-12-14: UU 5/1968, UU 14/1969, UU 10/1970; plan step 3). 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
+PARSER_VERSION = 26  # 26: an amending law's quoted wording is read as its own structure in a QUOTE under the change that brings it, no longer as Pasal I's text and ayat (rule S42, plan step 5; 2026-12-14: UU 16/2019 and 206 other amending laws read quoted ayat as their own). 25: "Presiden Republik Indonesia," in small letters is the jabatan, no longer run into the title (2026-12-14: UU 7/1951 and 171 other old laws). 24: "Mendengar" and "Memperhatikan" are Pembukaan heads, no longer run into the Mengingat list; the Pembukaan's parts are named in the stored text (akn/pembukaan.py, decision 0037; 2026-12-14: Perppu 44/1960). 23: notes about the copy (BPK's "CATATAN", "Kutipan:", "Sumber: LN", a picture Lampiran's menu text, an erratum under "CATATAN") are kept apart as Catatan, not law text (2026-12-14: UU 5/1968, UU 14/1969, UU 10/1970; plan step 3). 22: a letter-spaced "P E N J E L A S A N" is the Penjelasan heading and ends a copy certification (2026-12-13: UU 9/1990 lost its Penjelasan after "Salinan sesuai dengan aslinya"). 21: the Penjelasan's structure (decision 0021): "(2)" printed without "Ayat", "Ayat (2a)" and "Huruf 1" are labels; a list after a colon is read as items; "Angka 1" with no Pasal I printed opens Pasal I; "Fatsal pertama. …" run into its text is a pasal; the heading keeps only its title and a paragraph starts at each sentence end under a pasal too; "Mengetahui:" and djpp footers leave the last entry (2026-11-28: UU 1/1974 "(2)", Perppu 2/2022 "Huruf 1", UU 13/1997, UU 1/1945, UU 13/1952 one block, UU 30/1964, UU 9/1976). 20: a joined file (decision 0023) with no Penjelasan or Lampiran heading of its own starts a Lampiran once the law's own text has ended, and a copy certification ends with its file; "PARA PEJABAT" in a text is no longer taken for leaked markup (2026-11-28: UU 13/2014 and 17 other ratification laws had the treaty, a file of its own, as Penjelasan or closing text; UU 2/2023). 19: a treaty's ARTICLE or PART line printed in a Lampiran no longer fails the AKN leak check (2026-11-28: UU 15/2009, UU 21/2009, UU 26/2014 kept their old text). 18: in a Lampiran, only a Penjelasan heading naming the law itself opens its Penjelasan; an enacted Perppu's stays in the Lampiran (2026-11-27: UU 9/2017 had the Perppu's heading for its Penjelasan, its own lost in the Lampiran). 17: a heading after "… berbunyi sebagai berikut:" is the amended law's quoted pasal, never a skipped or misprinted number of the law's own (UU 7/2021 lost Pasal 5 and 8). 16: page header and footer of scanned pages removed by where the OCR put them, not by their (misread) text (pdf/edges.py). 15: misread words of scanned pages corrected when the spell check is confident (pdf/ocr_fix.py, decision 0013). 14: scanned pages read with Indra OCR instead of Tesseract (decision 0012; parser unchanged). 13: misprinted pasal numbers confirmed by the next heading ("Pasal 9" twice, UU 19/1948). 12: OCR letters for digits in heading numbers ("Pasal S1"), spaced marks ("Pasal 84 ,"); amending Penjelasan: Angka above Ayat (UU 11, 12, 13/2022). 11: OCR specks after a Pasal heading ("Pasal 4 :", UU 29/2024); parallel OCR (same words). 10: OCR speck before a Pasal heading ("' Pasal 8", UU 135/2024). 9: browser print headers/footers dropped; separate Penjelasan PDF read (UU 19/2003). 8: v7 dropped a Penjelasan after a copy certification (UU 2/2025): fixed;
 #                    Penjelasan of amending laws (Pasal I/II), OCR '1. UMUM'.
 #                   7: amending laws keep quoted articles in Pasal I, white (hidden)
 #                    text dropped, salinan certification left out, MEMORI PENJELASAN;
@@ -65,6 +65,10 @@ PENJELASAN_PARTS = {"umum": "Umum", "pasal_demi_pasal": "Pasal demi Pasal"}
 TITLE_SMALL_RE = re.compile(r"\bN[or]\.|\btentang\b")
 # a paragraph of an old Penjelasan numbered "8. Seperti dimaklumi …" (UU 24/1956, S22)
 NUMBERED_PARAGRAPH_RE = re.compile(r"^\d{1,3}\.\s*[A-Z]")
+# an amending law's numbered change says what it does to the amended law (S42, UU 16/2019)
+AMENDMENT_VERB_RE = re.compile(r"\b(?:diubah|disisipkan|dihapus|ditambah(?:kan)?)\b")
+# the words before the new wording an amending law quotes ("… sehingga berbunyi sebagai berikut:")
+QUOTE_DUE_RE = re.compile(r"\bberbunyi\b[^.;]{0,40}:\s*$")
 
 
 @dataclass
@@ -74,6 +78,7 @@ class Block:
     label: str = ""
     text: str = ""
     level: int = 0      # list nesting for items
+    quoted: bool = False    # the amended law's wording, quoted in an amending law (S42)
 
 
 @dataclass
@@ -84,7 +89,7 @@ class Document:
 
     @property
     def pasal_count(self) -> int:
-        return sum(1 for b in self.blocks if b.kind == "pasal")
+        return sum(1 for b in self.blocks if b.kind == "pasal" and not b.quoted)
 
     @property
     def amending(self) -> bool:
@@ -95,7 +100,7 @@ class Document:
 
     @property
     def bab_count(self) -> int:
-        return sum(1 for b in self.blocks if b.kind == "bab")
+        return sum(1 for b in self.blocks if b.kind == "bab" and not b.quoted)
 
 
 def join(a: str, b: str) -> str:
@@ -167,7 +172,8 @@ class State(StrEnum):
     FRONT = "front"                         # the title, before any preamble line or heading
     PREAMBLE = "preamble"                   # Menimbang … Menetapkan, and headings before Pasal 1
     BODY = "body"
-    AMENDING = "amending"                   # an amending law's Pasal I, II: quoted wording is text
+    AMENDING = "amending"                   # an amending law's Pasal I, II and their numbered changes
+    QUOTED = "quoted"                       # the amended law's wording quoted in one of them (S42)
     CLOSING = "closing"                     # Disahkan … LN lines, over the part it closes
     SALINAN = "salinan"                     # the copy's certification, left out, over a part
     CATATAN = "catatan"                     # notes about the copy, kept apart, over a part
@@ -199,6 +205,8 @@ class Context:
     p_last_pasal: int = 0           # the Penjelasan's last pasal
     p_last_ayat: int = 0            # its last "(n)" label under that pasal (S35)
     quoted_one: bool = False        # Pasal I has quoted the amended law's Pasal 1 (S29)
+    quoting: bool = False           # the blocks now read are quoted wording (S42)
+    points: int = 0                 # the last numbered change of the amending law's pasal (S42)
     amending_law: bool = False      # the body was AMENDING when the Penjelasan opened (S21)
     salinan_lines: int = 0          # lines of the certification left out so far (S25)
 
@@ -279,13 +287,14 @@ def step(ctx: Context, view: View, observe: Observer = ignore) -> int:
 
 
 def emit(ctx: Context, block: Block) -> None:
+    block.quoted = ctx.quoting
     ctx.doc.blocks.append(block)
 
 
 def append(ctx: Context, text: str) -> None:
     """The line continues the open block (S11); after a heading it starts a text block."""
     cur = ctx.cur
-    if cur is None or cur.kind in {"bab", "bagian", "paragraf", "pasal", "p_pasal"}:
+    if cur is None or cur.kind in {"bab", "bagian", "paragraf", "pasal", "p_pasal"} or cur.quoted != ctx.quoting:
         emit(ctx, Block("text", text=text))
     else:
         cur.text = join(cur.text, text)
@@ -379,7 +388,7 @@ def misprinted(view: View, n: int, last: int) -> bool:
 
 def amends_so_far(doc: Document) -> bool:
     """Pasal I so far contains amendment wording (S28)."""
-    k = max(i for i, b in enumerate(doc.blocks) if b.kind == "pasal")
+    k = max(i for i, b in enumerate(doc.blocks) if b.kind == "pasal" and not b.quoted)
     text = " ".join(b.text for b in doc.blocks[k:])
     return bool(re.search(r"diubah|disisipkan|dihapus|ditambah|sebagai berikut|berbunyi", text))
 
@@ -468,7 +477,7 @@ def take_pasal(ctx: Context, line: Line, view: View, num: str = "") -> int:
     if n != ctx.last_pasal + 1 and not (num[-1].isalpha() and n == ctx.last_pasal):
         n = ctx.last_pasal + 1 if next_heading(view) == ctx.last_pasal + 2 else n
         ctx.doc.warnings.append(f"'Pasal {num}' printed where Pasal {n} belongs; kept as printed")
-    ctx.last_pasal = n
+    ctx.last_pasal, ctx.points = n, 0
     emit(ctx, Block("pasal", label=f"Pasal {num}"))
     ctx.last_ayat, ctx.lists = 0, ()
     return 1
@@ -542,14 +551,82 @@ def is_pasal_1(ctx: Context, line: Line, view: View) -> bool:
 
 def take_quoted_pasal_1(ctx: Context, line: Line, view: View) -> int:
     ctx.quoted_one = True
-    return take_text(ctx, line, view)
+    return open_quote(ctx, line, view)
 
 
 def quoted_heading(ctx: Context, line: Line, view: View) -> bool:
-    """BAB, Bagian, Paragraf and Arabic Pasal inside Pasal I are the amended law's quoted wording."""
+    """BAB, Bagian, Paragraf and Arabic Pasal inside Pasal I are the amended law's quoted wording,
+    when they stand where a heading can (a cross-reference wrapped onto its own line cannot)."""
     pasal = line.get(Kind.PASAL)
     return (Kind.BAB in line or Kind.BAGIAN in line or Kind.PARAGRAF in line
-            or bool(pasal and pasal[0][0].isdigit()))
+            or bool(pasal and pasal[0][0].isdigit())) and after_sentence(view)
+
+
+def quote_due(ctx: Context, line: Line, view: View) -> bool:
+    """The change read so far ends "… berbunyi sebagai berikut:": its new wording follows (S42)."""
+    cur = ctx.cur
+    return cur is not None and not cur.quoted and bool(QUOTE_DUE_RE.search(cur.text))
+
+
+def open_quote(ctx: Context, line: Line, view: View) -> int:
+    ctx.quoting = True
+    return 0
+
+
+def close_quote(ctx: Context, line: Line, view: View) -> int:
+    ctx.quoting, ctx.last_ayat = False, 0       # the quote's ayat are not the amending law's
+    return 0
+
+
+def next_amendment_point(ctx: Context, line: Line, view: View) -> bool:
+    """The amending law's next numbered change: the number after the last one, and the line or
+    the next says what it does ("2. Di antara Pasal 65 dan Pasal 66 disisipkan …", S42). A
+    numbered item of the quoted wording is neither."""
+    kind, number, text = line.get(Kind.LIST_ITEM)
+    said = " ".join([text, *(ahead.text for ahead in view.ahead(1))])
+    return kind == "number" and int(number) == ctx.points + 1 and bool(AMENDMENT_VERB_RE.search(said))
+
+
+def take_amendment_point(ctx: Context, line: Line, view: View) -> int:
+    item = line.get(Kind.LIST_ITEM)
+    ctx.points, ctx.lists = int(item[1]), ((item[0], item[1]),)
+    emit_item(ctx, item, 1)
+    return 1
+
+
+def own_roman_pasal(ctx: Context, line: Line, view: View) -> bool:
+    """The amending law's own next pasal ("Pasal II") ends the quoted wording before it."""
+    return not line.get(Kind.PASAL)[0][0].isdigit() and pasal_follows(ctx, line, view)
+
+
+def opener_takes(ctx: Context, line: Line, view: View) -> bool:
+    """A line that opens another part (the Penjelasan, the closing, a Lampiran) ends a quote."""
+    return any((cell.kind is None or cell.kind in line) and cell.guard(ctx, line, view) for cell in OPENERS)
+
+
+# the quoted wording's own headings: the line class, the block, the printed word, a title in capitals
+QUOTED_HEADINGS = ((Kind.BAB, "bab", "BAB", True), (Kind.BAGIAN, "bagian", "Bagian", False),
+                   (Kind.PARAGRAF, "paragraf", "Paragraf", False))
+
+
+def take_quoted_heading(ctx: Context, line: Line, view: View) -> int:
+    """A heading of the quoted wording, as printed: its number is the amended law's, not counted."""
+    kind, block, word, caps = next(row for row in QUOTED_HEADINGS if row[0] in line)
+    title, used = take_title(view, caps=caps)
+    emit(ctx, Block(block, label=f"{word} {line.get(kind)[0]}", text=title))
+    return used
+
+
+def take_quoted_pasal(ctx: Context, line: Line, view: View) -> int:
+    num = line.get(Kind.PASAL)[0]
+    emit(ctx, Block("pasal", label=f"Pasal {num}"))
+    # a law quoted whole from its Pasal 1 (an enacted UU Darurat, UU 13/1953): its Pasal 2 is quoted too
+    ctx.last_ayat, ctx.lists, ctx.quoted_one = 0, (), ctx.quoted_one or num == "1"
+    return 1
+
+
+def heading_stands(ctx: Context, line: Line, view: View) -> bool:
+    return after_sentence(view)
 
 
 def penjelasan_to_come(ctx: Context, line: Line, view: View) -> bool:
@@ -980,10 +1057,24 @@ TABLE: dict[State, tuple[Cell, ...]] = {
     State.AMENDING: (
         *OPENERS,
         Cell("own_pasal_2", ("S28", "S29"), Kind.PASAL, own_pasal_2, read_again, State.BODY),
-        Cell("quoted_pasal_1", ("S27", "S29"), Kind.PASAL, is_pasal_1, take_quoted_pasal_1),
-        Cell("quoted_heading", ("S27",), None, quoted_heading, take_text),
+        Cell("amendment_point", ("S42",), Kind.LIST_ITEM, next_amendment_point, take_amendment_point),
+        Cell("quoted_pasal_1", ("S27", "S29"), Kind.PASAL, is_pasal_1, take_quoted_pasal_1, State.QUOTED),
+        Cell("quoted_heading", ("S27", "S42"), None, quoted_heading, open_quote, State.QUOTED),
         Cell("pasal_of_amending_law", ("S1", "S26"), Kind.PASAL, pasal_follows, take_pasal),
+        Cell("quote_opens", ("S42",), None, quote_due, open_quote, State.QUOTED),
         AYAT, LIST_ITEM, TEXT,
+    ),
+    State.QUOTED: (
+        Cell("quote_ends_at_part", ("S42",), None, opener_takes, close_quote, State.AMENDING),
+        Cell("quote_ends_at_own_pasal_2", ("S29", "S42"), Kind.PASAL, own_pasal_2, close_quote, State.AMENDING),
+        Cell("quote_ends_at_own_pasal", ("S42",), Kind.PASAL, own_roman_pasal, close_quote, State.AMENDING),
+        Cell("quote_ends_at_point", ("S42",), Kind.LIST_ITEM, next_amendment_point, close_quote, State.AMENDING),
+        Cell("quoted_bab", ("S42",), Kind.BAB, heading_stands, take_quoted_heading),
+        Cell("quoted_bagian", ("S42",), Kind.BAGIAN, heading_stands, take_quoted_heading),
+        Cell("quoted_paragraf", ("S42",), Kind.PARAGRAF, heading_stands, take_quoted_heading),
+        Cell("quoted_pasal", ("S42",), Kind.PASAL, heading_stands, take_quoted_pasal),
+        Cell("quoted_ayat", ("S42",), Kind.AYAT, heading_stands, take_ayat),
+        LIST_ITEM, TEXT,
     ),
     State.CLOSING: (
         FILE_OPENS_LAMPIRAN, *OPENERS,

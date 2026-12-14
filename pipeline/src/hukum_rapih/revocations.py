@@ -22,6 +22,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, replace
 
 from .akn.pembukaan import strip_mark
+from .akn.quotes import drop_quotes
 from .amendments import flatten
 from .relations import _num, from_title
 
@@ -151,7 +152,7 @@ def units(bluebell: str) -> list[tuple[str, str]]:
     out: list[tuple[str, list[str]]] = []
     current: list[str] | None = None
     section = ""
-    for raw in bluebell.splitlines():
+    for raw in drop_quotes(bluebell).splitlines():
         if raw[:1].isalpha():                         # PREFACE, BODY, CONCLUSIONS …
             section, current = raw.split()[0], None
             continue
