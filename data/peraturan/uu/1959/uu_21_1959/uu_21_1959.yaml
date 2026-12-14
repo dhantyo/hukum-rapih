@@ -36,11 +36,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 99e50cd30ed929d4168ff0bc710a9a2da5f041e12e544f0c0ce721af6e088170
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9973
 pdf_sha256: 99e50cd30ed929d4168ff0bc710a9a2da5f041e12e544f0c0ce721af6e088170
@@ -116,4 +116,3 @@ history:
     instruction: 1
     point: uu_21_1959_1964-01-06
     wording: none
-recheck: copy_notes 1 note(s)

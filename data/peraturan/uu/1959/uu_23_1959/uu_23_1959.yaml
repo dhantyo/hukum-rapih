@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_23_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 63e2440e2313023a4c8804c8e36d43e954baa19cc80834f84645181a1817996c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
 pdf_sha256: 63e2440e2313023a4c8804c8e36d43e954baa19cc80834f84645181a1817996c
@@ -69,5 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/38640/uu-no-20-tahun-2009
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

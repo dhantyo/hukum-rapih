@@ -33,11 +33,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_19_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bf33fac90ec477e656a193febcb527822def9e388497a00dad7a036344230cf6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9991
 pdf_sha256: bf33fac90ec477e656a193febcb527822def9e388497a00dad7a036344230cf6
@@ -80,5 +80,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/25253/uu-no-12-tahun-1947
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

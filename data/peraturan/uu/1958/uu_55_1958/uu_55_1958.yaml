@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_55_1958_1958-07-17.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 485f7c9354dbcb73f5d7eda3187681b7e96e70988ffbac55b1b1be0a3852341e
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9945
 pdf_sha256: 318f3117ec02479d59ffc71c2b9034945dd6001354b59493c78c0d4a702c46e5
@@ -69,4 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46808/uu-no-2-tahun-1988
       note: null
 uji_materi: null
-recheck: copy_notes 1 note(s)
