@@ -26,6 +26,7 @@ import {
   preview,
 } from "../lib/display.ts";
 import { format, penjelasan } from "../lib/reading-preferences.ts";
+import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
@@ -822,7 +823,17 @@ const DocumentNode = (
             props.spaced === true && styles.spacedParagraph
           )}
         >
-          {props.node.text}
+          <For each={linkedParts(props.node.text ?? "", props.node.links)}>
+            {(part) =>
+              part.href === undefined ? (
+                part.text
+              ) : (
+                <a class={linkClass} href={part.href}>
+                  {part.text}
+                </a>
+              )
+            }
+          </For>
         </p>
       </Match>
       <Match when={props.node.tag === "article" && explanation()}>

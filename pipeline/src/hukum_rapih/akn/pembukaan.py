@@ -17,6 +17,7 @@ import re
 from lxml import etree
 
 from ..pdf.vocabulary import OPENING_LINES, PEMBUKAAN_HEADS, Wording
+from .cites import link
 
 # what each part becomes in Akoma Ntoso
 FORMULA = frozenset({"frasa", "jabatan", "persetujuan", "keputusan"})
@@ -155,6 +156,8 @@ def _container(part: str, blocks: list[etree._Element], n: int) -> etree._Elemen
             for c in content:
                 c.attrib.pop("name", None)
                 entry.append(c)
+                for p in c.iter("{*}p"):
+                    link(p)
     return box
 
 

@@ -15,7 +15,7 @@ from ..akn.build import to_akn_tree
 from .koleksi import Koleksi
 from .laws import Laws
 from .merge import Merged, merged_doc
-from .reader_text import Document, read_document, reader_text_of
+from .reader_text import Document, read_document, reader_text_of, resolve_text_links
 from .regulations import cite_id
 from .timeline import status_of, timeline_record
 from .version_comparison import write_comparisons
@@ -77,7 +77,7 @@ def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
              "by": _citation(laws, entry["by"])}
             for entry in point.get("not_applied") or [] if entry.get("affects_wording")],
         "notes": js_object(merged.notes.items()),
-        "text": reader_text_of(merged.document),
+        "text": resolve_text_links(reader_text_of(merged.document), laws.regulations.page_of_work),
     }
 
 

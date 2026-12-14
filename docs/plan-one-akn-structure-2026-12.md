@@ -164,8 +164,9 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    build step. Check: the OASIS schema and Mengingat counts against today's. The split is done
    (2026-12-14, `akn/pembukaan.py`): the stored texts carry the parts' names, the build makes
    `formula`, `recitals` and `citations`, and the reader shows them as before. `Mendengar` and
-   `Memperhatikan` are heads of their own. Left: the links from Mengingat and from `untuk
-   melaksanakan ketentuan Pasal …` (decision 0037), and the preface marks.
+   `Memperhatikan` are heads of their own. The links are done too (`akn/cites.py`): each law and
+   `Pasal N` a Menimbang or Mengingat entry names is a `ref` to the Work, and the site links it
+   when the law has a page (a UU; not yet the UUD, a Perppu or a PP). Left: the preface marks.
 5. **Quoted structure** in amending and omnibus laws (QUOTE, `mod`), and a Perppu inside a
    Lampiran. Check: `scripts/amendment_report.py` and the count of a host's own pasal.
 6. **Lampiran placeholders, pictures and tables** (decisions 0024 and the planned tables).
