@@ -6,7 +6,7 @@ Date: 2026-11-26 · Decided by: the operator; change by Claude
 
 `web-solid/` renders every public page once, at build, and ships the HTML as Worker static
 assets. Cloudflare serves a page from the assets without running the Worker. This reverses the
-goal in `docs/solid-migration-handover.md` that a data update must not need a frontend deploy:
+goal of the Solid migration handover (a document since retired) that a data update must not need a frontend deploy:
 a correction to a law now means export the corpus, rebuild and deploy, all in the preview
 workflow.
 
