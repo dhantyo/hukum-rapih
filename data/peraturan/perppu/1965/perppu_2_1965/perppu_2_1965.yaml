@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_2_1965_1965-12-31.txt
   pasal_count: 14
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6801fa59d49d573f070f507d39f95e6c8ae0c3527db26341b88ed39569ae6b3c
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9993
 tanggal_pengundangan: '1965-12-31'
@@ -53,4 +53,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

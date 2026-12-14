@@ -38,11 +38,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1964_1964-01-06.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f4c97bce09eca6a6edd55705ff8914ec8218090190d7039e003503a6dea9b6ea
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9969
 tanggal_pengundangan: '1964-01-06'
@@ -70,4 +70,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51485/uu-no-21-tahun-1959
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

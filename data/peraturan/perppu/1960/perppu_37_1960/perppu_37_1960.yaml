@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_37_1960_1960-10-14.txt
   pasal_count: 31
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8cc82197c35f69377c5658585511796fd04b71bcfbbd843be6513cd1be5c04c0
   checks:
-    version: 2
+    version: 3
     failed:
     - name: missed_heading
       detail: penjelasan 1
@@ -53,4 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

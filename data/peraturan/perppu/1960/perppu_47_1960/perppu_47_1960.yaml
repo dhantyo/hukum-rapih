@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_47_1960_1960-12-13.txt
   pasal_count: 10
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 3dbfcb9eebd8bead76c2b820efc9a79edf8c6a04b542edabcd33f9a8acdbb2a7
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.998
 tanggal_pengundangan: '1960-12-13'
@@ -73,4 +73,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/202500/uu-no-4-tahun-2022
       note: Ketentuan yang mengatur mengenai Provinsi Sulawesi Selatan
 uji_materi: null
-recheck: copy_notes 2 note(s)

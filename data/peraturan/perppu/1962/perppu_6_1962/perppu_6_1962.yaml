@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1962_1962-08-03.txt
   pasal_count: 5
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 563d381527f8ffd5386edd6702a5e2126a4479a36908eab3d114a81688530230
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.997
 tanggal_pengundangan: '1962-08-03'
@@ -90,4 +90,3 @@ relations:
   evidence:
   - body
   confidence: clean
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

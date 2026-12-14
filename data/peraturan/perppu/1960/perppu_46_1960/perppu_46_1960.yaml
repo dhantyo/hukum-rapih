@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_46_1960_1960-12-03.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 306142be28b6d115ac514237e0450c8d212ae2cd9b67640b0848cba6f7660173
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9965
 tanggal_pengundangan: '1960-12-03'
@@ -53,4 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

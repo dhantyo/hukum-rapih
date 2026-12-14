@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_8_1963_1963-10-22.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b82beb01c49470ab0da9e742d55c90b93d82f198b757ef7ce2dde28c7862760d
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9982
 tanggal_pengundangan: '1963-10-21'
@@ -59,4 +59,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50288/uu-no-7-tahun-1964
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

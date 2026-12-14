@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_6_1964_1964-05-02.txt
   pasal_count: 21
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 1c757c4cb3520429d41233aeada3839c1f4f409f6e46352b21c5140ca2c781d6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9987
 tanggal_pengundangan: '1964-05-02'
@@ -80,4 +80,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

@@ -35,11 +35,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_40_1960_1960-10-15.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 5da14489c3426f8713bb394017913dc527a2a476caf5a0bcaa9faf3d58ab69d9
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9977
 tanggal_pengundangan: '1960-10-15'
@@ -63,4 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52340/uu-no-66-tahun-1958
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

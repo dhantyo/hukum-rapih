@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_52_1960_1960-12-29.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 32b6724ea4df78146abb7e4f453247a643d8bd601bd3901411855c1f3efff597
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9938
 tanggal_pengundangan: '1960-12-29'
@@ -60,4 +60,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53973/perpu-no-23-tahun-1959
       note: null
 uji_materi: null
-recheck: copy_notes 2 note(s)

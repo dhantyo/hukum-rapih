@@ -31,11 +31,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_7_1963_1963-10-12.txt
   pasal_count: 33
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 11312ce513f091f4370a06cb422f6a4de5ab7cd0152deb6cd43d83f2e7e21662
   checks:
-    version: 2
+    version: 3
     failed:
     - name: pasal_gap
       detail: 31->31 31->33
@@ -69,4 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53786/perpu-no-6-tahun-1964
       note: null
 uji_materi: null
-recheck: 'pembukaan_heads: Mendengar or Memperhatikan run into the part before'

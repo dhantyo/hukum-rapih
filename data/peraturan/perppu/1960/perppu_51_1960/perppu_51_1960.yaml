@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_51_1960_1960-12-14.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 03a96e5063c568c2a0361d28cf65e99736c3bd1f799214effa2e6a8b7a2db4bd
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9988
 tanggal_pengundangan: '1960-12-14'
@@ -92,4 +92,3 @@ relations:
   - body
   confidence: reported
   note: no record of the target
-recheck: copy_notes 2 note(s)
