@@ -1,6 +1,6 @@
 import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { For, Show } from "solid-js";
+import { createMemo, createSignal, For, Show } from "solid-js";
 
 import type { LawComparison } from "../lib/compare.ts";
 import { tanggal } from "../lib/labels.ts";
@@ -13,6 +13,7 @@ import { lawHeading } from "../lib/titles.ts";
 import type { Family } from "../server/records/law.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { columnsHref, CompareBar } from "./compare-bar.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
@@ -175,7 +176,11 @@ const summaryOf = (comparison: LawComparison) => {
     : `${comparison.rows.length} pasal berbeda`;
 };
 
-const LawCompareBar = (props: { comparison: LawComparison }) => (
+const LawCompareBar = (props: {
+  comparison: LawComparison;
+  onlyChanged: boolean;
+  onOnlyChanged: (onlyChanged: boolean) => void;
+}) => (
   <CompareBar
     versions={props.comparison.versions}
     ids={
@@ -189,7 +194,8 @@ const LawCompareBar = (props: { comparison: LawComparison }) => (
     href={columnsHref}
     summary={summaryOf(props.comparison)}
     sticky
-    onlyChanged
+    onlyChanged={props.onlyChanged}
+    onOnlyChanged={props.onOnlyChanged}
     closable
   />
 );
@@ -207,7 +213,12 @@ const OwnText = (props: { path: string; compared?: ComparedLaw }) => {
   );
 };
 
-const Body = (props: { law: OutlinedLaw; compared?: ComparedLaw }) => (
+const Body = (props: {
+  law: OutlinedLaw;
+  compared?: ComparedLaw;
+  onlyChanged: boolean;
+  onOnlyChanged: (onlyChanged: boolean) => void;
+}) => (
   <>
     <Show
       when={props.law.text}
@@ -232,7 +243,11 @@ const Body = (props: { law: OutlinedLaw; compared?: ComparedLaw }) => (
       <Show when={props.compared?.comparison}>
         {(comparison) => (
           <>
-            <LawCompareBar comparison={comparison()} />
+            <LawCompareBar
+              comparison={comparison()}
+              onlyChanged={props.onlyChanged}
+              onOnlyChanged={props.onOnlyChanged}
+            />
             <ComparisonFailure comparison={comparison()} />
           </>
         )}
@@ -247,6 +262,13 @@ export const LawReader = (props: {
   compared?: ComparedLaw;
 }) => {
   const text = () => props.law.text;
+  const comparing = createMemo(() => props.compared !== undefined);
+
+  const [onlyChangedOn, setOnlyChangedOn] = createSignal(() => {
+    comparing();
+
+    return false;
+  });
 
   return (
     <DocLayout
@@ -257,9 +279,21 @@ export const LawReader = (props: {
       text={text() ?? undefined}
       panelLabel={text() ? "Daftar isi" : "Keterangan"}
       panel={<Panel law={props.law} comparison={props.compared?.comparison} />}
-      comparing={props.compared !== undefined}
+      comparing={comparing()}
     >
-      <Body law={props.law} compared={props.compared} />
+      <div
+        class={css(onlyChanged)}
+        data-cmp-only-on={comparing() && onlyChangedOn() ? "" : undefined}
+      >
+        <Body
+          law={props.law}
+          compared={props.compared}
+          onlyChanged={onlyChangedOn()}
+          onOnlyChanged={(next) => {
+            setOnlyChangedOn(next);
+          }}
+        />
+      </div>
     </DocLayout>
   );
 };

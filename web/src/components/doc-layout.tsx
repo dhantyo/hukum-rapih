@@ -37,11 +37,6 @@ const TABLET_QUERY = "(max-width: 960px)";
 const NARROW = "@media (min-width: 961px) and (max-width: 1499px)";
 const NARROW_QUERY = NARROW.replace("@media ", "");
 
-const COMPARING = ":has([data-cmp-bar])";
-
-const PANEL_ID = "doc-panel";
-
-const COLUMNS = `:has([data-slot="scroll-area"]:not(#${PANEL_ID} *))`;
 const DRAGGED = ":is([data-dragging])";
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset["--header-shown"]})`;
@@ -79,23 +74,32 @@ const styles = stylex.create({
     columnGap: space.s5,
     display: "grid",
     gridTemplateColumns: {
-      [NARROW]: { [COMPARING]: "minmax(0, 1fr)", default: null },
+      default: `${size.panel} minmax(0, 1fr)`,
+      [media.tablet]: "minmax(0, 1fr)",
+    },
+  },
+  groupComparing: {
+    gridTemplateColumns: {
+      [NARROW]: "minmax(0, 1fr)",
       default: `${size.panel} minmax(0, 1fr)`,
       [media.tablet]: "minmax(0, 1fr)",
     },
   },
   panel: {
     display: {
-      [NARROW]: {
-        default: null,
-        [stylex.when.ancestor(COMPARING)]: "none",
-      },
       default: null,
       [media.tablet]: "none",
     },
     fontSize: size.sm,
     position: "sticky",
     top: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
+  },
+  panelComparing: {
+    display: {
+      [NARROW]: "none",
+      default: null,
+      [media.tablet]: "none",
+    },
   },
   viewport: {
     blockSize: "100%",
@@ -118,15 +122,18 @@ const styles = stylex.create({
   },
   text: {
     paddingInlineStart: {
-      [NARROW]: {
-        default: null,
-        [stylex.when.ancestor(COMPARING)]: 0,
-      },
       default: space.s5,
-      [stylex.when.ancestor(COLUMNS)]: 0,
       [media.tablet]: 0,
     },
   },
+  textComparing: {
+    paddingInlineStart: {
+      [NARROW]: 0,
+      default: space.s5,
+      [media.tablet]: 0,
+    },
+  },
+  textWide: { paddingInlineStart: 0 },
   tab: {
     padding: 0,
     borderColor: color.line,
@@ -339,18 +346,34 @@ const PanelDrawer = (props: { label: string; children: JSX.Element }) => {
 const PanelGroup = (props: {
   label: string;
   drawer: boolean;
+  comparing: boolean;
+  wideColumns: boolean;
   panel: JSX.Element;
   children: JSX.Element;
 }) => (
-  <div class={css(styles.group)}>
-    <div id={PANEL_ID} class={css(underHeader.offset, styles.panel)}>
+  <div class={css(styles.group, props.comparing && styles.groupComparing)}>
+    <div
+      class={css(
+        underHeader.offset,
+        styles.panel,
+        props.comparing && styles.panelComparing
+      )}
+    >
       <Show when={!props.drawer}>
         <PanelScroll label={props.label} fixed>
           {props.panel}
         </PanelScroll>
       </Show>
     </div>
-    <div class={css(styles.text)}>{props.children}</div>
+    <div
+      class={css(
+        styles.text,
+        props.comparing && styles.textComparing,
+        props.wideColumns && styles.textWide
+      )}
+    >
+      {props.children}
+    </div>
   </div>
 );
 
@@ -378,8 +401,10 @@ export const DocLayout = (props: {
   text?: TextOutline;
   panelLabel: string;
   panel: JSX.Element;
-  /** The page holds a comparison: the text widens and the panel moves into the drawer below 1500px. */
+  /** The page holds a comparison: the panel moves into the drawer below 1500px and the text starts flush there. */
   comparing?: boolean;
+  /** The page holds wide comparison columns: the text starts flush at every width so columns align with the grid. */
+  wideColumns?: boolean;
   children: JSX.Element;
 }) => {
   const [, setReaderText] = useContext(ReaderViewContext);
@@ -414,6 +439,8 @@ export const DocLayout = (props: {
         <PanelGroup
           label={props.panelLabel}
           drawer={drawer()}
+          comparing={props.comparing === true}
+          wideColumns={props.wideColumns === true}
           panel={props.panel}
         >
           {props.children}

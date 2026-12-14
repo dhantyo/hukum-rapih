@@ -1,5 +1,5 @@
 import type { RouteProps } from "@solidjs/router";
-import { createMemo, For, Show } from "solid-js";
+import { createMemo, createSignal, For, Show } from "solid-js";
 
 import { Badge } from "../components/badge.tsx";
 import { Breadcrumbs } from "../components/doc-layout.tsx";
@@ -14,6 +14,7 @@ import { Router } from "../router.tsx";
 import type { DraftDocument } from "../server/records/draft.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
+import { showSame } from "../styles/markers.stylex.ts";
 import { synopsisStyles as styles } from "../styles/synopsis.ts";
 import { underHeader } from "../styles/under-header.ts";
 import NotFound from "./not-found.tsx";
@@ -42,6 +43,10 @@ const VersionCard = (props: {
 const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
   const comparison = createMemo(
     async () => await draftComparisonQuery(props.params.slug, props.params.pair)
+  );
+
+  const [showSameRows, setShowSameRows] = createSignal(
+    () => `${props.params.slug}/${props.params.pair}` === ""
   );
 
   return (
@@ -98,9 +103,18 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
                   Pencocokan dilakukan otomatis; periksa teks lengkapnya untuk
                   kepastian.
                 </div>
-                <SameRowsToggle label="Tampilkan juga pasal yang isi dan nomornya tidak berubah" />
+                <SameRowsToggle
+                  label="Tampilkan juga pasal yang isi dan nomornya tidak berubah"
+                  checked={showSameRows()}
+                  onChange={(next) => {
+                    setShowSameRows(next);
+                  }}
+                />
               </div>
-              <div class={css(styles.synopsis)}>
+              <section
+                class={css(styles.synopsis, showSame)}
+                data-show-same-on={showSameRows() ? "" : undefined}
+              >
                 <div class={css(styles.head, underHeader.offset)}>
                   <div>{draftVersionName(record.older)}</div>
                   <div>{draftVersionName(record.newer)}</div>
@@ -123,7 +137,7 @@ const DraftComparisonPage = (props: RouteProps<"/ruu/:slug/beda/:pair">) => {
                     </>
                   )}
                 </For>
-              </div>
+              </section>
             </main>
           </>
         );

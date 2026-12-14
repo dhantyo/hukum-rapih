@@ -1,10 +1,11 @@
 import * as stylex from "@stylexjs/stylex";
 
 import { headerOffset } from "./header-offset.stylex.ts";
+import { showSame } from "./markers.stylex.ts";
 import { color, media, size, space } from "./tokens.stylex.ts";
 
 const LARGE = ':is([data-size="large"])';
-const SHOW_SAME = ":has([data-show-same]:checked)";
+const SHOW_SAME = ":is([data-show-same-on])";
 const NUMBER_COLUMN = "2.3rem";
 const PHONE_NUMBER_COLUMN = "1.9rem";
 
@@ -75,7 +76,7 @@ export const synopsisStyles = stylex.create({
   sameRow: {
     display: {
       default: "none",
-      [stylex.when.ancestor(SHOW_SAME)]: "block",
+      [stylex.when.ancestor(SHOW_SAME, showSame)]: "block",
     },
   },
   meta: {
