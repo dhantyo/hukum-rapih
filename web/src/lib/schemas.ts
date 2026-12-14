@@ -27,6 +27,11 @@ const COMPARISON_FILE = `(?:index|${VERSION_ID}\\.\\.\\.${VERSION_ID})`;
 
 export const releaseId = matching(RELEASE_ID);
 
+/** A kept picture of a Lampiran (decision 0024), served from the corpus bucket's `pictures/`. */
+export const picturePath = matching(
+  String.raw`/gambar/(?:uu|perppu)/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
+);
+
 /** A published file of a collection's comparison, served to the browser from a release's own
  * address: `index` (the versions) or `<older>...<newer>` (the pasal that differ between two). */
 export const comparisonFilePath = matching(
