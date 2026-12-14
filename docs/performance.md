@@ -102,7 +102,7 @@ Worker CPU per request (`wrangler dev`, inspector profiler, median of 9, 2026-11
 |---|---|---|
 | /uu/11/2020/ | 1,074 ms | static asset, no Worker CPU |
 | /koleksi/bumn/ | 220 ms | static asset |
-| /cari/?q=… | 18–28 ms | static page, search in the browser |
+| /cari/?q=… (now /peraturan/?q=…) | 18–28 ms | static page, search in the browser |
 | /cari/hasil/?q=… (no JavaScript) | 5–14 ms median, up to 148 ms on a fresh isolate (Cloudflare) | removed, decision 0042 |
 
 2026-12-09, the server-component text on another machine, so compare the two columns with each other, not with the table above:

@@ -106,6 +106,7 @@ the links stay in `archive_url` fields.
 
 | Page | URL |
 |---|---|
+| Regulations: list, filters and search | `/peraturan/?q=minerba&jenis=uu&tahun=2009&status=berlaku&halaman=2` |
 | Regulation (latest version) | `/uu/11/2008` |
 | One version | `/uu/11/2008/2016-11-25` |
 | Compare versions | `/uu/11/2008/beda/2008-04-21...2024-01-02` |

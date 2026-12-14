@@ -1,7 +1,19 @@
 # Search
 
-The browser search on `/cari/`. Source paths (`routes/`, `components/`, `lib/`, `styles/`, `server/`, `app.tsx`, `document.tsx`) are under `web/src/`; other paths are relative to `web/`.
+Browsing, filtering and searching regulations on `/peraturan/`. Source paths (`routes/`, `components/`, `lib/`, `styles/`, `server/`, `app.tsx`, `document.tsx`) are under `web/src/`; other paths are relative to `web/`.
 
-## Search
+## One page
 
-`/cari/` is prerendered and searches in the browser (decision 0020): `routes/search.tsx` loads the catalog (`lib/search-data.ts`, schema in `lib/catalog-record.ts`), runs `searchMatches` on every keystroke and renders `FullTextSearch` below it, which pauses after the last key and streams Pagefind pages in. The query lives in a signal and in `?q=` (replaced after a pause), and is read from the address only after hydration (`useHydrated`), because the shell is the same HTML for every query. Every search form has `action=SEARCH_PATH` (`/cari/`, field `q`) and takes `useSearchSubmit` (or the page's own handler), so a submit goes to `/cari/?q=` with no request; a submit before the scripts load lands on `/cari/?q=` and searches after hydration. A link to a search is `searchUrl(...)`. JavaScript is required (decision 0042): there is no server-rendered search. A search field calls `prefetchSearch` on focus. The catalog and the index are written into `public/data/<release>/` and `public/search-index/<release>/` by `export-corpus --public` (git-ignored; `public/_headers` is committed), so Vite ships them in the build and serves them in dev; the matching code is `lib/search-matches.ts`.
+`/peraturan/` is prerendered as the list and searches in the browser (decisions 0020 and 0044): `routes/peraturan.tsx` loads the catalog (`lib/search-data.ts`, schema in `lib/catalog-record.ts`) and reads `?q=&jenis=&tahun=&status=&halaman=` (`regulationsSearch`) only after hydration (`useHydrated`), because the shell is the same HTML for every query. Without `q` it is the list. With `q` it shows, under the same filters: the shortcuts (`shortcutMatches` in `lib/search-matches.ts`: a pasal of a named law, the collections a name points to; the filters do not narrow them), *Peraturan* (the laws and bills ranked by `rankRegulations` in `lib/regulation-search.ts`, narrowed by `filterRegulations`, 50 per page) and *Teks lengkap* (`components/full-text-search.tsx`, which pauses after the last key and streams Pagefind pages in, narrowed by the same filters). The box shows the results of what is typed at once and writes `?q=` (`replace`, `halaman` back to 1) after a pause.
+
+## Matching
+
+`rankRegulations` matches uFuzzy over `${cite} ${short} ${title}` (one typo per word, any word order, "uu 4 2009" for UU 4/2009), best first; a query uFuzzy cannot use leaves the items as they are. The status filter equals the index's: `matchesStatus` reads the catalog status key alone (decision 0044).
+
+## Full text
+
+Every full-text record carries the Pagefind filters `jenis`, `tahun` and `status` (`corpus/search.py`); `pagefindFilters` in `lib/pagefind.ts` turns the page's filters into `search(query, { filters })` and leaves an unset one out. `lib/pagefind.ts` and `FullTextSearch` are the only code that knows Pagefind.
+
+## Forms and files
+
+Every search form has `action=PERATURAN_PATH` and field `q` and takes `useSearchSubmit` (`lib/search-form.ts`; the page's own `SearchBox` uses its handler), so a submit goes to `/peraturan/?q=` with no request and no filters; a submit before the scripts load lands there and searches after hydration. A link to a search is `regulationsUrl({ q })`. JavaScript is required (decision 0042): there is no server-rendered search. A search field calls `prefetchSearch` on focus. The catalog and the index are written into `public/data/<release>/` and `public/search-index/<release>/` by `export-corpus --public` (git-ignored; `public/_headers` is committed), so Vite ships them in the build and serves them in dev.

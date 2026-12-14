@@ -12,7 +12,7 @@ A law has one address (decision 0038). `routes/law.tsx` (`/uu/:nomor/:tahun`) an
 
 ## Search params
 
-Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `props.location.query` with `v.parse(schema, ...)` in the page and in its preload. A schema never throws: use `v.fallback` for a value the page can ignore.
+Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `props.location.query` with `v.parse(schema, ...)` in the page and in its preload. A schema never throws: use `v.fallback` for a value the page can ignore. Example: `regulationsSearch`, the text, filters and page of `/peraturan/`.
 
 ## Links
 

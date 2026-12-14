@@ -2,7 +2,7 @@
 
 Date: 2026-11-26 · Decided by: the operator; change by Claude
 
-The no-JavaScript part (`/cari/hasil/`) is superseded by [0042](0042-javascript-is-required.md).
+The no-JavaScript part (`/cari/hasil/`) is superseded by [0042](0042-javascript-is-required.md), and "`/cari/` is its own page" by [0044](0044-one-page-for-list-and-search.md): search is on `/peraturan/`.
 
 ## What
 

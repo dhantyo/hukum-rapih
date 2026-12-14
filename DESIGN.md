@@ -104,7 +104,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 
 ## Components
 
-- **Header**: site name, main nav (Peraturan · Tentang), search field on every page except home, and a gear button that opens the settings popover.
+- **Header**: site name, main nav (Peraturan · Tentang), search field on every page except home and Peraturan (which have their own), and a gear button that opens the settings popover.
 - **Breadcrumbs**: muted, `›` separated.
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
