@@ -29,6 +29,13 @@ const styles = stylex.create({
       [media.phone]: `${size.hangSm} minmax(0, 1fr)`,
     },
   },
+  numberedExplanation: {
+    columnGap: space.s2,
+    gridTemplateColumns: {
+      default: `minmax(${size.hang}, max-content) minmax(0, 1fr)`,
+      [media.phone]: `minmax(${size.hangSm}, max-content) minmax(0, 1fr)`,
+    },
+  },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
   spacedParagraph: {
     marginBlockEnd: {
@@ -173,7 +180,12 @@ const DocumentNode = (
       fallback={
         <div
           id={id()}
-          class={css(isPresent(props.node.num) && styles.numbered)}
+          class={css(
+            isPresent(props.node.num) && styles.numbered,
+            isPresent(props.node.num) &&
+              explanation() &&
+              styles.numberedExplanation
+          )}
         >
           {props.node.num}
           <div>{children()}</div>
