@@ -154,7 +154,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_14_2025_2025-09-04.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 97d50c8dadb97fc1e592fb959302d2836d53d1c04a64cf1f8c3e36afe88cac72
   ocr: true
@@ -162,10 +162,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 143
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9985
-    ocr_unknown_rate: 0.01
+    ocr_unknown_rate: 0.0097
 pdf_sha256: 97d50c8dadb97fc1e592fb959302d2836d53d1c04a64cf1f8c3e36afe88cac72
 tanggal_pengundangan: '2025-09-04'
 tanggal_berlaku: '2025-09-04'
@@ -204,5 +204,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/106346/uu-no-8-tahun-2019
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

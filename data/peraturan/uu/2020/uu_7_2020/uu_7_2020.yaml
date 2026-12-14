@@ -48,7 +48,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_7_2020_2020-09-28.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: aa37326a49bafa94ce3bbc430b7f3ee71a361c2f9c8843bccbcc9839170c954c
   ocr: true
@@ -56,7 +56,7 @@ versions:
   ocr_fixed: 1
   ocr_unknown: 4
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9941
     ocr_unknown_rate: 0.0014
@@ -117,5 +117,3 @@ uji_materi:
     (enam puluh lima) tahun sesuai dengan batas usia pensiun pada jenjang jabatan
     fungsional keahlian sebagaimana diatur dalam peraturan perundang-undangan di bidang
     aparatur sipil negara”
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

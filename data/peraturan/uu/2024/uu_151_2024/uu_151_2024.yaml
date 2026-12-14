@@ -37,7 +37,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_151_2024_2024-11-30.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2d8ef505ee0543359c5c43c631314db30ce4884fb1741814c6cea94401ab6156
   ocr: true
@@ -45,10 +45,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 8
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9788
-    ocr_unknown_rate: 0.0094
+    ocr_unknown_rate: 0.0092
 pdf_sha256: 2d8ef505ee0543359c5c43c631314db30ce4884fb1741814c6cea94401ab6156
 tanggal_pengundangan: '2024-11-30'
 tanggal_berlaku: '2024-11-30'
@@ -76,5 +76,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/283616/uu-no-2-tahun-2024
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

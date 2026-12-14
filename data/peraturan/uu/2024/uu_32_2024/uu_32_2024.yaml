@@ -30,7 +30,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_32_2024_2024-08-07.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 85cc00b74736eb231bafc0a47b10cf21795ac73ce81a79759f18b159e9635977
   ocr: true
@@ -38,10 +38,10 @@ versions:
   ocr_fixed: 2
   ocr_unknown: 28
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9979
-    ocr_unknown_rate: 0.0029
+    ocr_unknown_rate: 0.0028
 pdf_sha256: 85cc00b74736eb231bafc0a47b10cf21795ac73ce81a79759f18b159e9635977
 tanggal_pengundangan: '2024-08-07'
 tanggal_berlaku: '2024-08-07'
@@ -76,5 +76,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46710/uu-no-5-tahun-1990
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

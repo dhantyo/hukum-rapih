@@ -101,7 +101,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_66_2024_2024-10-28.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 269fe18899c3f35c791a7b2b4624328a59ededdb0650fc9cf31845640a00c207
   ocr: true
@@ -109,10 +109,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 34
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9983
-    ocr_unknown_rate: 0.0031
+    ocr_unknown_rate: 0.003
 pdf_sha256: 269fe18899c3f35c791a7b2b4624328a59ededdb0650fc9cf31845640a00c207
 tanggal_pengundangan: '2024-10-28'
 tanggal_berlaku: '2024-10-28'
@@ -151,5 +151,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39060/uu-no-17-tahun-2008
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

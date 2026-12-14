@@ -40,7 +40,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2025_2025-03-26.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 91bd8acb3bb8cbf071aefb5ecb336a4a24bd1743b02a31b8f2cb6fc4e3d9e25b
   ocr: true
@@ -48,7 +48,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 6
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9941
     ocr_unknown_rate: 0.0018
@@ -79,5 +79,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40774/uu-no-34-tahun-2004
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

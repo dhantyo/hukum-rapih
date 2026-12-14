@@ -58,7 +58,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2024_2024-04-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 2f3bd5079b792cb82af35f51874b37a951f6425895cc8f6dddb712e653f1e010
   ocr: true
@@ -66,10 +66,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 13
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9956
-    ocr_unknown_rate: 0.0026
+    ocr_unknown_rate: 0.0025
 pdf_sha256: 2f3bd5079b792cb82af35f51874b37a951f6425895cc8f6dddb712e653f1e010
 tanggal_pengundangan: '2024-04-25'
 tanggal_berlaku: '2024-04-25'
@@ -112,5 +112,3 @@ uji_materi:
     kekuatan hukum mengikat secara bersyarat sepanjang tidak dimaknai “tidak diberlakukan
     untuk desa yang telah melakukan pemilihan kepala desa berdasarkan Undang-Undang
     Nomor 6 Tahun 2014 tentang Desa”.
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'

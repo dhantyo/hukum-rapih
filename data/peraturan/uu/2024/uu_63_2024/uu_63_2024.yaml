@@ -44,7 +44,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_63_2024_2024-10-17.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 27
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 924daf24ae46894fb5e149bd8f3e97cc5b161a784234b741a9c6599d1648e324
   ocr: true
@@ -52,10 +52,10 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 8
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9889
-    ocr_unknown_rate: 0.004
+    ocr_unknown_rate: 0.0039
 pdf_sha256: 924daf24ae46894fb5e149bd8f3e97cc5b161a784234b741a9c6599d1648e324
 tanggal_pengundangan: '2024-10-17'
 tanggal_berlaku: '2024-10-17'
@@ -94,5 +94,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39140/uu-no-6-tahun-2011
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'
