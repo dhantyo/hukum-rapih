@@ -62,9 +62,9 @@ const styles = stylex.create({
     display: "inline-flex",
     fontSize: size.base,
     justifyContent: "space-between",
-    minBlockSize: { default: space.s6, [media.touch]: size.tap },
+    minBlockSize: { default: space.s6, [media.phone]: size.tap },
     minInlineSize: "9rem",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
@@ -95,7 +95,7 @@ const styles = stylex.create({
     fontSize: size.base,
     inlineSize: "100%",
     marginBlockEnd: space.s1,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: 2,
     outlineStyle: { default: "none", ":focus-visible": "solid" },
     outlineWidth: 3,
@@ -121,7 +121,7 @@ const styles = stylex.create({
     alignItems: "center",
     backgroundColor: {
       default: null,
-      ":is([data-highlighted])": color.linkBackground,
+      ":is([data-highlighted])": color.backgroundSubtle,
     },
     cursor: "pointer",
     display: "flex",
@@ -133,7 +133,7 @@ const styles = stylex.create({
     alignItems: "center",
     display: "inline-flex",
     fontSize: size.sm,
-    minBlockSize: { default: space.s6, [media.touch]: size.tap },
+    minBlockSize: { default: space.s6, [media.phone]: size.tap },
   },
 });
 

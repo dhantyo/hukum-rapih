@@ -27,7 +27,7 @@ const styles = stylex.create({
   step: {
     borderColor: {
       default: color.lineStrong,
-      ":is([data-current])": color.link,
+      ":is([data-current])": color.accent,
       ":is([data-disabled])": color.line,
     },
     borderRadius: size.radius,
@@ -38,7 +38,7 @@ const styles = stylex.create({
     textDecoration: "none",
     alignItems: "center",
     color: {
-      default: color.link,
+      default: color.accent,
       ":is([data-disabled])": color.textMuted,
     },
     cursor: { default: "pointer", ":is([data-disabled])": "default" },

@@ -57,7 +57,7 @@ const missingReason = {
 } as const;
 
 const crumbs = (law: OutlinedLaw) => [
-  { href: "/uu/", label: "Peraturan" },
+  { href: "/peraturan/", label: "Peraturan" },
   { href: `/uu/tahun/${law.year}/`, label: String(law.year) },
   { label: law.cite },
 ];

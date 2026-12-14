@@ -154,7 +154,7 @@ const LampiranPage = (
           <PageTitle>{pageTitle(lampiran)}</PageTitle>
           <DocLayout
             crumbs={[
-              { href: "/uu/", label: "Peraturan" },
+              { href: "/peraturan/", label: "Peraturan" },
               {
                 href: `/uu/tahun/${lampiran.year}/`,
                 label: String(lampiran.year),

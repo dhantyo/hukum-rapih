@@ -13,8 +13,13 @@ import {
   overviewQuery,
   yearQuery,
 } from "./lib/queries.ts";
-import { compareSearch, lawVersion, searchPage } from "./lib/schemas.ts";
-import { prefetchSearch } from "./lib/search-data.ts";
+import {
+  compareSearch,
+  lawVersion,
+  regulationsSearch,
+  searchPage,
+} from "./lib/schemas.ts";
+import { prefetchCatalog, prefetchSearch } from "./lib/search-data.ts";
 
 export const Router = createRouter({
   routes: [
@@ -24,6 +29,16 @@ export const Router = createRouter({
       preload: () => {
         void overviewQuery();
         void draftBillsQuery();
+      },
+    },
+    {
+      path: "/peraturan",
+      search: regulationsSearch,
+      component: lazy(async () => await import("./routes/peraturan.tsx")),
+      preload: () => {
+        void overviewQuery();
+        void draftBillsQuery();
+        prefetchCatalog();
       },
     },
     {

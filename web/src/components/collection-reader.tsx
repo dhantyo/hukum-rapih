@@ -21,7 +21,7 @@ const crumbs = (version: NonNullable<Collection["merged"]>) => {
   const year = version.base.href.split("/").at(-2) ?? "";
 
   return [
-    { href: "/uu/", label: "Peraturan" },
+    { href: "/peraturan/", label: "Peraturan" },
     { href: `/uu/tahun/${year}/`, label: year },
     { label: version.base.label },
   ];

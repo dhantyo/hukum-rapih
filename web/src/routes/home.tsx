@@ -100,7 +100,7 @@ const Home = () => {
           <h2>Terbaru</h2>
           <LawRows laws={overview().recent.slice(0, LATEST_LAWS)} />
           <p class={css(styles.small)}>
-            <a class={linkClass} href={slashed(Router.paths.uu)}>
+            <a class={linkClass} href={slashed(Router.paths.peraturan)}>
               Semua peraturan
             </a>
           </p>
