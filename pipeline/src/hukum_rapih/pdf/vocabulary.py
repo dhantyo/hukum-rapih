@@ -54,3 +54,26 @@ CLOSING_LINES = (
 def alternatives(rows: tuple[Wording, ...]) -> str:
     """The rows' patterns as one regex alternation, in row order."""
     return "|".join(w.pattern for w in rows)
+
+# Notes about the copy, not law text (plan section 4): BPK's database printed them under old
+# laws, after the law and its Penjelasan. Measured 2026-12-14 on the text store: in 130 UU and
+# Perppu files no Pasal or BAB heading follows a NOTE_OPENS line before a Penjelasan or Lampiran
+# heading.
+NOTE_OPENS = (
+    Wording("kutipan", r"Kutipan\s*:", "'Kutipan: LEMBARAN NEGARA … YANG TELAH DICETAK ULANG' (UU 14/1969)"),
+    Wording("sumber", r"Sumber\s*:\s*LN\b", "'Sumber: LN 1968/55' (UU 5/1968)"),
+    Wording("lampiran_gambar", r"Di (?:dalam dokumen ini|bawah ini) terdapat lampiran",
+            "the menu text of a picture Lampiran (UU 5/1968, Perppu 1/1964)"),
+    Wording("lampiran_gambar", r"CATATAN\s*:?\s*TERDAPAT LAMPIRAN", "'CATATAN: TERDAPAT LAMPIRAN FILE GAMBAR' (UU 23/1957)"),
+)
+# A note's head opens a note only next to another note line: "CATATAN:" also heads real text
+# under a Penjelasan's table (UU 27/1954)
+NOTE_HEADS = (
+    Wording("garis", r"-{20,}$", "the rule above 'CATATAN' (UU 5/1968, UU 35/1953)"),
+    Wording("catatan", r"CATATAN\s*:?$", "UU 5/1968, UU 49/1958"),
+)
+# lines that are notes only under a head: an erratum and the DPR's approval footnote
+NOTE_FOLLOWS = (
+    Wording("ralat", r"RALAT\b", "a printing error corrected (UU 9/1951, UU 10/1970)"),
+    Wording("persetujuan_dpr", r"(?:\*\)\s*)?Disetujui D\.\s?P\.\s?R\.", "1950s UU (UU 1/1955, UU 49/1958)"),
+)

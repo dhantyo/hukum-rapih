@@ -94,6 +94,7 @@ in the law named where there is one, in `test_line_classes::test_a_line_is_of_it
 | L24 | `Salinan sesuai dengan aslinya` starts the copy certification | | UU 14/2013, 2/2025 (v7) | `Kind.SALINAN` | `test_penjelasan::test_lampiran_after_the_penjelasan`, `test_penjelasan_after_the_copy_certification_is_kept` |
 | L25 | `Mengetahui:` (or `Mengetahui` alone) starts the State Secretary's attestation | | UU 30/1964, Perppu 8/1963 (v21) | `Kind.ATTESTATION` | `test_line_classes::test_a_line_is_of_its_class_with_its_fields` |
 | L26 | `Fatsal` + a number, in figures or words (`pertama`, `ke-tiga`), and a full stop, its explanation run in after it on the line (`Fatsal 2 dimaksudkan` is a reference) | | UU 1/1945 (v21) | `Kind.FATSAL` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
+| L27 | A note about the copy, by role: opens (`Kutipan:`, `Sumber: LN`, a picture Lampiran's menu text `Di dalam dokumen ini terdapat lampiran`), head (`CATATAN`, the rule of dashes above it) or follows (`RALAT`, `Disetujui D.P.R.`); the wordings are rows of `pdf/vocabulary.py` | | 2026-12-14: UU 5/1968, UU 14/1969 (v23) | `Kind.NOTE`; `NOTE_OPENS`, `NOTE_HEADS`, `NOTE_FOLLOWS` | `test_notes::test_copy_notes_leave_the_law_text` |
 
 ## Structure
 
@@ -154,6 +155,7 @@ column against the cells' ids.
 | S38 | `Mengetahui:` in the Penjelasan opens the closing: the attestation lines stay as printed, out of the last entry | | 2026-11-28: UU 30/1964 and 19 other laws of the 1960s (`Cukup jelas. Mengetahui: Sekretaris Negara, …`) | `attestation_opens` | `test_structure_table::test_a_state_reads_its_lines` |
 | S39 | After the Penjelasan heading, its title is the lines in capitals (`No.`, `tentang` aside); the first other line starts a paragraph | | 2026-11-28: UU 13/1952, UU 1/1945 (gap G8): a Penjelasan without part headings was read whole into its heading | `text_after_heading`; `after_heading`, `title_line`, `TITLE_SMALL_RE` | `test_structure_table::test_a_state_reads_its_lines`, `test_penjelasan::test_an_old_penjelasan_keeps_its_title_apart_from_its_paragraphs` |
 | S40 | `Fatsal pertama. …` in sequence is the Penjelasan's pasal (written `ART pertama`, the number as printed), its run-in explanation the first paragraph | | 2026-11-28: UU 1/1945 | `fatsal`; `fatsal_follows`, `pasal_number` | `test_headings::test_fatsal_run_into_its_text_is_a_pasal` |
+| S41 | After the first pasal, outside a Lampiran, a note about the copy opens the Catatan: on an opening line, or on a head next to another note line (the rule above `CATATAN`, `CATATAN` under the rule or above a note line, a Lampiran heading or the end). The rule is left out; every later line is a note, a note line starting a new one, until a Penjelasan or Lampiran heading or a joined file. Written as `ATTACHMENT Catatan`, out of the law text (plan section 4) | | 2026-12-14: UU 5/1968, UU 1/1950 (an erratum quoting Pasal 126), UU 27/1954 (`CATATAN:` above a list stays Penjelasan text) | `note_rule`, `note_opens`, `note_ends_at_file`, `note_ends`, `rule_in_note`, `note_in_note`, `note_line`; `note_starts`, `rule_starts` | `test_notes::test_copy_notes_leave_the_law_text`, `test_catatan_above_a_numbered_list_stays_penjelasan_text`, `test_a_note_gives_way_to_a_lampiran_heading` |
 
 ## How to add or change a rule
 
@@ -168,7 +170,7 @@ Run these from `pipeline/`.
 3. Make the change in the layer that owns it.
    - A line class (what one line is on its own): add or change a `Rule` in `pdf/lines.py`, with
      its inventory ids, cause and a test in `tests/test_line_classes.py` or the topic's file.
-   - Another wording of a Pembukaan head, an opening line or a closing line (L13, L14, L21): add a
+   - Another wording of a Pembukaan head, an opening line, a closing line or a note about the copy (L13, L14, L21, L27): add a
      row to `pdf/vocabulary.py`, with where it was found and a test.
    - Structure (what a line means after what came before): add or change a `Cell` (guard,
      action, next state) in the row of `TABLE` it belongs to, in `pdf/structure.py`. Never an

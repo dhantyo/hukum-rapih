@@ -155,7 +155,11 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    `pdf/vocabulary.py` holds L13, L14 and L21's wordings. Every distinct line of the stored texts
    (4,688,960) got the same classes as before.
 3. **Notes not law text** (section 4). Furniture is dropped and notes are kept apart, for UU and
-   Perppu. Check: word coverage stays, and `missed_heading` and `pasal_gap` do not rise.
+   Perppu. Check: word coverage stays, and `missed_heading` and `pasal_gap` do not rise. Done
+   2026-12-14 for the notes: rule L27 and S41 (`docs/parser-rules.md`) write BPK's `CATATAN`,
+   `Kutipan:`, `Sumber: LN`, a picture Lampiran's menu text and an erratum as `ATTACHMENT Catatan`,
+   and the `copy_notes` self-check finds stored texts that still hold them. Page furniture was
+   already dropped by `pdf/extract.py`; what older stored texts still hold goes at their reparse.
 4. **The Pembukaan split** (recitals, citations, formulas, jabatan) and the preface marks, through the
    build step. Check: the OASIS schema and Mengingat counts against today's.
 5. **Quoted structure** in amending and omnibus laws (QUOTE, `mod`), and a Perppu inside a

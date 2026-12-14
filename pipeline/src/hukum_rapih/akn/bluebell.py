@@ -75,10 +75,13 @@ def _strip(label: str, prefix: str) -> str:
 
 def to_bluebell(doc: Document) -> str:
     w = Writer()
-    # Lampiran (annexes) are written as attachments after everything else, wherever they stood
-    blocks, lampiran = [], []
+    # Lampiran (annexes) are written as attachments after everything else, wherever they stood;
+    # notes about the copy last, as a Catatan attachment (plan section 4)
+    blocks, lampiran, notes = [], [], []
     for b in doc.blocks:
-        if b.kind == "lampiran":
+        if b.kind == "catatan":
+            notes.append(b)
+        elif b.kind == "lampiran":
             lampiran.append([b])
         elif b.kind == "lampiran_text" and lampiran:
             lampiran[-1].append(b)
@@ -150,6 +153,10 @@ def to_bluebell(doc: Document) -> str:
         w.line(1, f"PART - {escape(group[0].label)}")
         for b in group[1:]:
             w.para(2, b.text)
+    if notes:
+        w.line(0, "ATTACHMENT Catatan")
+        for b in notes:
+            w.para(1, b.text)
     return "\n".join(w.out).rstrip() + "\n"
 
 
