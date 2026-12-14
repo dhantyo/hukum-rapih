@@ -19,6 +19,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 - The contents list in the side panel scrolls itself to the pasal being read, which can feel like a jump. Proposed: only scroll when the current entry is out of view, never while the reader is using the panel, and fold the timeline once the reader scrolls into the text.
 - On a law page of the original text (`/uu/4/2009/asli/?v=a,b`), the swap button navigates to `?v=b,a` and then the address returns to `?v=a,b`, so the columns do not stay swapped. The collection page swaps correctly. Found 2026-12-14; present before the two-version change.
+- The production build fails to render `/uu/12/2003/asli` and `/uu/12/2003/2004-04-02`, linked from `/uu/3/1999`. The UU 12/2003 collection has no record for its base law, so both 404 (also on the branch before the one-page work). Decide whether the pipeline should write the record or the link should not be made.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
 - One comparer for laws and bills, and one page template for every jenis: plan, build order and open questions in `docs/plan-comparer-and-document-template-2026-12.md`.
 - Perppu, then PP and Perda: the pipeline writes only `uu` (`corpus/laws.py`, `corpus/catalog.py`), and the web's routes, path schemas and crumbs are written for `/uu/`. Ask before adding a regulation type (`AGENTS.md`); ministry rules are not imported.
