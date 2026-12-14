@@ -96,6 +96,7 @@ def test_a_collection_with_a_text_has_the_merged_text_as_latest(merged):
         {"label": "Perubahan ke-1", "value": "UU 3/2020", "href": "/uu/3/2020/"}]
     assert [(v["label"], v["href"], v["inForce"]) for v in record["versions"]] == [
         ("Teks asli", "/uu/4/2009/", False), ("Setelah UU 3/2020", "/koleksi/uu-tambang/", True)]
+    assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], ["uu_3_2020"]]
     assert record["incomplete"] is False and record["unreadable"] == []
 
 
@@ -168,6 +169,7 @@ def test_a_missing_amendment_and_an_unapplied_instruction_leave_the_collection_i
     assert record["incomplete"] is True and record["missing"] == 1
     assert [(v["label"], v["sub"], v["missing"]) for v in record["versions"]][1] == (
         "Perubahan pertama", "belum tersedia di sini", True)
+    assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], [], ["uu_3_2020"]]
     assert record["unapplied"] == [{
         "header": "Ketentuan huruf d diubah.", "instruction": 4,
         "by": {"label": "UU 3/2020", "href": "/uu/3/2020/"}}]

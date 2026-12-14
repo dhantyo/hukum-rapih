@@ -4,7 +4,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .koleksi import Koleksi, ordinal
 from .regulations import cite_id
@@ -19,6 +19,7 @@ class VersionRow:
     in_force: bool                  # the latest point of a law in force
     point: dict | None = None       # the history point of a ``point`` row
     href: str | None = None
+    ids: list[str] = field(default_factory=list)   # the laws the row stands for; none when missing
 
 
 def point_href(koleksi: Koleksi, point: dict, latest: dict) -> str:
@@ -70,5 +71,6 @@ def version_rows(koleksi: Koleksi, base_has_text: bool) -> list[VersionRow]:
                 "belum lengkap" if point.get("complete") is False else ""]))
         rows.append(VersionRow(
             "point", label, sub, point["date"], is_latest and in_force, point,
-            point_href(koleksi, point, latest) if asli or base_has_text else None))
+            point_href(koleksi, point, latest) if asli or base_has_text else None,
+            [koleksi.base.id] if asli else list(point.get("after") or [])))
     return rows

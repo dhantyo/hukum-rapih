@@ -52,7 +52,7 @@ def _facts(laws: Laws, koleksi: Koleksi) -> list[dict[str, Any]]:
 def _version_row(row: VersionRow) -> dict[str, Any]:
     return {"label": row.label, "date": row.date,
             "href": UNDEFINED if row.href is None else row.href, "sub": row.sub,
-            "missing": row.kind == "missing", "inForce": row.in_force}
+            "missing": row.kind == "missing", "inForce": row.in_force, "ids": row.ids}
 
 
 def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
