@@ -191,7 +191,7 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    links the official PDF (`named_lampiran`; 219 UU and Perppu on 2026-12-14, most of them budgets
    of the 1950s); the AKN XML does not carry this placeholder yet. Pictures (decision 0024):
    `lampiran-pictures.yml` measured on 2026-12-14 which Lampiran pages of the 390 UU and Perppu
-   with a Lampiran hold one. Worth keeping: 23 laws, 31 pages, all with a text layer: one map
+   with a Lampiran hold one. Worth keeping: 22 laws, 27 pages, all with a text layer: one map
    each for the new regions of 2012–2014 and UU 9/2001, and UU 24/2009's emblem, flag and anthem.
    The rest are not pictures to keep: scanned budget reports, tables drawn in lines, and pages
    whose whole text is a picture. Some copies lost their pictures before us: UU 5/2003's BPK copy
