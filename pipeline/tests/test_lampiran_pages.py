@@ -1,0 +1,54 @@
+"""A law's Lampiran are read out of its Akoma Ntoso for pages of their own, apart from the law's
+reader text (a treaty or a budget runs to MBs)."""
+
+from hukum_rapih.akn.build import to_akn_tree
+from hukum_rapih.corpus.reader_text import read_lampiran
+
+TEXT = """PREFACE
+  UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 5 TAHUN 2003
+
+BODY
+  ART 1 -
+    Isi.
+
+ATTACHMENT Penjelasan
+  PART - PENJELASAN
+    Cukup jelas.
+
+ATTACHMENT Lampiran 1
+  PART - LAMPIRAN 1
+    PETA KABUPATEN BANGKA SELATAN
+
+ATTACHMENT Lampiran 2
+  PART - LAMPIRAN 2
+    PETA KABUPATEN BANGKA TENGAH
+"""
+
+
+def _words(nodes):
+    return [w for node in nodes for w in [node.get("heading"), node.get("text"), *_words(node["children"])] if w]
+
+
+def test_each_lampiran_is_read_with_its_name_and_text_and_the_penjelasan_is_not_one():
+    lampiran = read_lampiran(to_akn_tree(TEXT, "/akn/id/act/uu/2003/5"))
+
+    assert [part.name for part in lampiran] == ["Lampiran 1", "Lampiran 2"]
+    assert _words(lampiran[1].nodes) == ["LAMPIRAN 2", "PETA KABUPATEN BANGKA TENGAH"]
+
+
+def _p(text):
+    return {"tag": "p", "text": text, "children": []}
+
+
+def test_a_long_lampiran_goes_on_over_pages_with_its_heading_on_each(monkeypatch):
+    from hukum_rapih.corpus import lampiran
+
+    monkeypatch.setattr(lampiran, "PAGE_BYTES", 200)
+    rows = [_p(f"Baris anggaran nomor {n}.") for n in range(12)]
+    part = {"tag": "part", "heading": "LAMPIRAN", "children": rows}
+    pages = lampiran.split([part, _p("x" * 300)])                  # a row longer than a page
+
+    assert len(pages) > 2
+    assert all(page[0]["heading"] == "LAMPIRAN" for page in pages[:-1])
+    assert [p for page in pages for node in page for p in node["children"]] == rows
+    assert pages[-1] == [_p("x" * 300)]

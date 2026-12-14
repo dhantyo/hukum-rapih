@@ -71,6 +71,7 @@ const law = v.object({
   archive: v.optional(webLink),
   text: lawText,
   missingText: v.optional(v.picklist(["ocr", "unparsed", "pending"])),
+  lampiran: v.optional(v.array(v.string())),
   revokedBy: v.array(
     v.object({ ...link.entries, date: v.nullable(v.string()) })
   ),

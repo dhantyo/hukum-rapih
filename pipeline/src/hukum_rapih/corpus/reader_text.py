@@ -109,6 +109,17 @@ def _penjelasan(root: etree._Element) -> list[Node]:
     return []
 
 
+def _lampiran(root: etree._Element) -> list[Lampiran]:
+    """Each Lampiran attachment (heading "Lampiran", "Lampiran II" …), in printed order."""
+    found = []
+    for attachment in root.iter("{*}attachment"):
+        name = next((_text(child) for tag, child in _children(attachment) if tag == "heading"), "")
+        main_body = next(attachment.iter("{*}mainBody"), None)
+        if name.startswith("Lampiran") and main_body is not None:
+            found.append(Lampiran(name, _node(main_body)["children"]))
+    return found
+
+
 def pasal_key(num: str) -> str:
     """Key used in pasal anchors: "27" -> "27", "45A" -> "45a"."""
     return _NOT_KEY.sub("", num.lower())
@@ -133,6 +144,14 @@ def article_aliases(body: list[Node]) -> dict[str, str]:
     for node in body:
         visit(node)
     return aliases
+
+
+@dataclass(frozen=True)
+class Lampiran:
+    """One Lampiran of a law, shown on a page of its own (a treaty or a budget runs to MBs)."""
+
+    name: str
+    nodes: list[Node]
 
 
 @dataclass(frozen=True)
@@ -166,6 +185,11 @@ def reader_text_of(document: Document) -> dict[str, Any]:
         "penjelasan": document.penjelasan,
         "anchors": js_object(article_aliases(document.body).items()),
     }
+
+
+def read_lampiran(document: etree._Element) -> list[Lampiran]:
+    """The Lampiran of a law, from the ``akomaNtoso`` element."""
+    return _lampiran(next(child for _, child in _children(document)))
 
 
 def reader_text(document: etree._Element) -> dict[str, Any]:

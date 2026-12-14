@@ -16,7 +16,8 @@ from typing import Any
 from .. import amendments
 from ..akn.build import to_akn_tree
 from .koleksi import Collections, Koleksi, ordinal
-from .reader_text import reader_text, resolve_text_links
+from .lampiran import lampiran_pages
+from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
 from .regulations import (
     PAGE_TYPES,
     SITE_TYPES,
@@ -40,10 +41,11 @@ def _undefined_if_none(value: Any) -> Any:
     return UNDEFINED if value is None else value
 
 
-def _tree_text(job: tuple[Path, str]) -> dict[str, Any]:
-    """The reader text of one stored Bluebell text (runs in a worker process)."""
+def _tree_text(job: tuple[Path, str]) -> tuple[dict[str, Any], list[Lampiran]]:
+    """The reader text and the Lampiran of one stored Bluebell text (runs in a worker process)."""
     path, akn = job
-    return reader_text(to_akn_tree(path.read_text(encoding="utf-8"), akn))
+    tree = to_akn_tree(path.read_text(encoding="utf-8"), akn)
+    return reader_text(tree), read_lampiran(tree)
 
 
 @dataclass(frozen=True)
@@ -193,8 +195,10 @@ class Laws:
             "steps": self._steps(law, koleksi),
         }
 
-    def reader_law(self, law: Regulation, text: dict[str, Any] | None) -> dict[str, Any]:
-        """The record of one law; ``text`` is its reader text, None when it has none."""
+    def reader_law(self, law: Regulation, text: dict[str, Any] | None,
+                   lampiran: list[str]) -> dict[str, Any]:
+        """The record of one law; ``text`` is its reader text, None when it has none;
+        ``lampiran`` the names of its Lampiran, each on a page of its own."""
         regs = self.regulations
         has_text = text is not None
         koleksi = self.collections.of(law.id)
@@ -213,6 +217,7 @@ class Laws:
             "source": law.source_url, "sourceName": source_name(law.source_url),
             "pdf": law.source_pdf_url, "archive": _undefined_if_none(law.archive_url),
             "text": text, "missingText": UNDEFINED if has_text else _missing_text(law),
+            "lampiran": lampiran or UNDEFINED,
             "revokedBy": self._revokers(law), "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),
@@ -248,10 +253,14 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
             for law in laws:
                 if not LAW_PATH.fullmatch(f"/{law.path}"):
                     raise ValueError(f"Invalid law path: {law.path}")
-                text = next(texts) if law.text_version else None
+                text, lampiran = next(texts) if law.text_version else (None, [])
                 if text is not None:
                     resolve_text_links(text, laws_data.regulations.page_of_work)
-                write_json(scratch / law.path / "index.json", laws_data.reader_law(law, text))
+                write_json(scratch / law.path / "index.json",
+                           laws_data.reader_law(law, text, [part.name for part in lampiran]))
+                shown = {"cite": law.short_cite, "year": law.year, "subject": law.subject}
+                for file, page in lampiran_pages(f"/{law.path}", shown, lampiran).items():
+                    write_json(scratch / law.path / file, page)
                 if text is not None:
                     search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text)
         os.rename(scratch, stage / "laws")

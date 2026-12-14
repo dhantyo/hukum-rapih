@@ -1,0 +1,57 @@
+"""A law's Lampiran on pages of their own, apart from the law's reader text: a treaty or a budget
+runs to MBs, so a long Lampiran is cut into pages of about ``PAGE_BYTES``.
+
+    laws/uu/<n>/<year>/lampiran/<k>/index.json        the first page of the k-th Lampiran (from 1)
+    laws/uu/<n>/<year>/lampiran/<k>/<p>/index.json    its p-th page, from 2
+"""
+
+from __future__ import annotations
+
+import json
+from typing import Any
+
+from .reader_text import Lampiran, Node
+
+# 2026-12-14, dev server: UU 12/2011's Lampiran II (465 KB of HTML) renders in 0.7 s; UU 60/2024's
+# one Lampiran (9.8 MB of JSON) did not render at all
+PAGE_BYTES = 400_000
+
+
+def _size(node: Node) -> int:
+    return len(json.dumps(node, ensure_ascii=False))
+
+
+def _pieces(node: Node) -> list[Node]:
+    """``node`` whole, or when it is too long, copies of it that each hold a run of its children."""
+    if not node["children"] or _size(node) <= PAGE_BYTES:
+        return [node]
+    return [{**node, "children": run} for run in split(node["children"])]
+
+
+def split(nodes: list[Node]) -> list[list[Node]]:
+    """``nodes`` in pages of at most ``PAGE_BYTES`` each, but for a node with no children that is
+    longer on its own; a long node goes on over several pages, its heading on each."""
+    pages: list[list[Node]] = [[]]
+    size = 0
+    for piece in (p for node in nodes for p in _pieces(node)):
+        piece_size = _size(piece)
+        if pages[-1] and size + piece_size > PAGE_BYTES:
+            pages.append([])
+            size = 0
+        pages[-1].append(piece)
+        size += piece_size
+    return pages
+
+
+def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran]) -> dict[str, dict]:
+    """Every page of a law's Lampiran, by its file under the law's folder ``path``. ``record`` holds
+    the law's fields each page shows (cite, year, subject)."""
+    names = [part.name for part in lampiran]
+    files = {}
+    for number, part in enumerate(lampiran, start=1):
+        pages = split(part.nodes)
+        for page, nodes in enumerate(pages, start=1):
+            folder = f"lampiran/{number}/" + (f"{page}/" if page > 1 else "")
+            files[f"{folder}index.json"] = {**record, "path": path, "number": number, "page": page,
+                                            "pages": len(pages), "names": names, "nodes": nodes}
+    return files

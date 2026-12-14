@@ -975,6 +975,13 @@ const indexComparison = (comparison: LawComparison) => {
   } satisfies CompareIndex;
 };
 
+/** A Lampiran's text, on its own page: printed lines, and the structure of a regulation it holds. */
+export const LampiranText = (props: { nodes: readonly AknNode[] }) => (
+  <article class={css(reading.law, styles.measure)} data-law>
+    <DocumentNodes nodes={props.nodes} top />
+  </article>
+);
+
 /** The body of one pasal as the reader shows it, without the heading or the fold. */
 export const PasalText = (props: { node: AknNode }) => (
   <DocumentNodes nodes={props.node.children} />

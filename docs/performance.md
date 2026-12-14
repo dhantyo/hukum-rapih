@@ -27,6 +27,13 @@ On the free plan a Worker gets 10 ms of CPU per request. An uncached render of U
 
 The no-JavaScript search page (`/cari/hasil/`) cost 5 to 14 ms of CPU at the median and up to 148 ms on a fresh isolate on Cloudflare. A sharded rewrite got warm requests to about 1 ms, but fresh isolates still took 6 to 25 ms, and a Worker starts fresh often. We dropped the page in favour of `/cari/?q=` (decision 0031): a browser-side search answers the same query once the scripts load. When a render cannot be made cheap on a cold isolate, remove it or move it into the browser rather than tuning the warm path.
 
+### A Lampiran gets pages of its own (2026-12-14)
+
+A Lampiran is not part of the law page: a budget law's (UU 60/2024) is 9.8 MB of JSON, more than the
+whole of UU 11/2020's page, and in the dev server it did not render at all. Each Lampiran has its own
+page and a long one is cut into pages of `PAGE_BYTES` (`pipeline/src/hukum_rapih/corpus/lampiran.py`);
+UU 60/2024's became 27 pages of under 1 MB of HTML each, rendered in under 0.7 s in dev.
+
 ### Ship precomputed results, not engines (2026-11-26)
 
 We tried computing comparison diffs in the browser with a port of the pipeline's diff. It took a median 407 ms per change at 4× throttle, against 102 ms for building from published pair files. The pipeline already computes the diff once, so ship its output. Halving the pair files (writing only older→newer) cost nothing, because nothing read the reverse direction.
