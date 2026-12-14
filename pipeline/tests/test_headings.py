@@ -116,6 +116,14 @@ def test_enacting_formula_lines_are_preamble_not_title():
                                                             "PRESIDEN REPUBLIK INDONESIA,"]
 
 
+def test_a_jabatan_in_small_letters_is_no_part_of_the_title():                  # UU 7/1951
+    doc = parse_lines(["UNDANG-UNDANG REPUBLIK INDONESIA", "NOMOR 7 TAHUN 1951", "TENTANG", "LALU-LINTAS JALAN",
+                       "Presiden Republik Indonesia,", "Menimbang : bahwa x;", "Pasal 1", "x."])
+    assert [b.text for b in kinds(doc, "title")] == [
+        "UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 7 TAHUN 1951 TENTANG LALU-LINTAS JALAN"]
+    assert next(b.text for b in kinds(doc, "preamble")) == "Presiden Republik Indonesia,"
+
+
 def test_inserted_pasal_with_a_letter_follows_its_number():          # Lampiran II item 234: Pasal 128A
     doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Pasal 2", "Dua.", "Pasal 2A",
                        "Sisipan.", "Pasal 3", "Tiga."])

@@ -10,6 +10,7 @@ from ..records import load_record
 from ..yamlio import load_yaml
 from .meta import LawContext, add_context
 from .pembukaan import shape
+from .preface import mark_title
 
 LANGUAGE = "ind"
 
@@ -37,6 +38,7 @@ def to_akn_tree(text: str, frbr_uri: str, root: str = "act", expression_date: st
     xml = parser.parse_to_xml(text, root)
     _check_no_leaked_markup(xml, _lampiran_eids(text))
     shape(xml)
+    mark_title(xml)
     if work_date and len(work_date) == 10:
         for d in xml.iter("{*}FRBRWork"):
             for el in d.iter("{*}FRBRdate"):

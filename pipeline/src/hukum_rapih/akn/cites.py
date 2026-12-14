@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from lxml import etree
 
 from ..relations import UUDS
+from .inline import Span, wrap
 
 # The law part follows relations.CITE (which reads titles, UU and Perppu only) and adds the
 # kinds a Mengingat cites. A regex is enough here: an entry links the law and each "Pasal N",
@@ -79,13 +80,5 @@ def refs(text: str) -> list[Ref]:
 
 
 def link(p: etree._Element) -> None:
-    """Wrap each reference in a paragraph of plain text in a ``ref``; a paragraph that already
-    holds inline elements is left as it is."""
-    text = p.text or ""
-    if len(p) or not (found := refs(text)):
-        return
-    p.text = text[:found[0].start]
-    for ref, after in zip(found, [*found[1:], None], strict=True):
-        el = etree.SubElement(p, etree.QName(p, "ref").text, href=ref.href)
-        el.text = text[ref.start:ref.end]
-        el.tail = text[ref.end:after.start if after else len(text)]
+    """Wrap each reference in a paragraph of plain text in a ``ref``."""
+    wrap(p, [Span(r.start, r.end, "ref", {"href": r.href}) for r in refs(p.text or "")])

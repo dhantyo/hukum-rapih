@@ -38,6 +38,8 @@ PEMBUKAAN_HEADS = (
 OPENING_LINES = (
     Wording("frasa", "DENGAN RAHMAT TUHAN YANG MAHA ESA", "from 1969 (UU 5/1969); L12 15"),
     Wording("jabatan", "PRESIDEN REPUBLIK INDONESIA,?", "all central types; L12 16"),
+    Wording("jabatan", "Presiden Republik Indonesia,",
+            "old laws print it in small letters, with its comma (2026-12-14: UU 7/1951)"),
 )
 
 # the lines that open the closing (L21, L22), in old spelling and OCR too

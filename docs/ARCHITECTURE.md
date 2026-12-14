@@ -64,6 +64,7 @@ Names follow [NAMING.md](NAMING.md).
 | `akn/build.py` | Bluebell → Akoma Ntoso XML (Laws.Africa's `bluebell` parser) |
 | `akn/pembukaan.py` | The Pembukaan's parts named in the stored Bluebell (`P{name menimbang}`, `BLOCKLIST{name mengingat}`) and built into `formula`, `recitals` and `citations`; `strip_mark` for the readers of the stored text ([decision 0037](decisions/0037-one-akoma-ntoso-shape-for-every-regulation.md)) |
 | `akn/cites.py` | The laws and pasal a Menimbang or Mengingat entry cites, as Akoma Ntoso `ref` to the Work (`#pasal-N` for a pasal); the reader's `links`, pointed at site pages by `resolve_text_links` at export (decision 0037) |
+| `akn/preface.py` | The Judul's type, number and name marked in the preface as `docType`, `docNumber` and `docTitle` at build; `akn/inline.py` wraps spans of a paragraph in inline elements for it and for `akn/cites.py` (decision 0037) |
 | `akn/meta.py` | The law's context in the AKN meta block, from its record ([decision 0021](decisions/0021-akn-carries-where-a-law-sits.md)) |
 | `relations.py` | Amends / revokes / enacts links from titles, the pasal an amending law changes and the laws a UU or Perppu revokes (from its text) → `relationships` in each record ([decision 0008](decisions/0008-law-history.md)) |
 | `revocations.py` | What a UU's or Perppu's closing provisions and decision clause revoke, whole or in part, each checked against the records → `relations` in the revoking law's record ([decision 0031](decisions/0031-relation-kinds-from-akoma-ntoso.md)) |
