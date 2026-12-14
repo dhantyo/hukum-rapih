@@ -32,6 +32,7 @@ class Record(NamedTuple):
     content: str
     title: str
     label: str
+    filters: dict[str, list[str]]       # filter name -> the one value of this record
 
 
 class _Service(PagefindService):
@@ -70,7 +71,8 @@ class _Index(PagefindIndex):
 async def _add(index: PagefindIndex, records: Sequence[Record]) -> None:
     await asyncio.gather(*(
         index.add_custom_record(url=r.url, content=r.content, language="id",
-                                meta={"title": r.title, "label": r.label})
+                                meta={"title": r.title, "label": r.label},
+                                filters=r.filters)
         for r in records))
 
 

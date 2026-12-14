@@ -33,6 +33,18 @@ STATUS_LABEL = {
     "dicabut": "Dicabut",
     "tidak_berlaku": "Tidak berlaku",
 }
+# status key of a law -> the ``status`` search filter; a bill has "ruu" (see ``search_status``)
+_SEARCH_STATUS = {"berlaku": "berlaku", "diubah": "diubah", "dicabut": "tidak_berlaku",
+                  "tidak_berlaku": "tidak_berlaku"}
+
+def search_status(status: str | None, *, bill: bool = False) -> str | None:
+    """The ``status`` filter of the full-text search for a law's catalog status key: a repealed
+    law (``dicabut``) is ``tidak_berlaku`` like one that lapsed, a bill is ``ruu``, and a law
+    with no known status has none. The key alone decides: a law with amendments is ``diubah``
+    only when its key says so."""
+    return "ruu" if bill else _SEARCH_STATUS.get(status or "")
+
+
 SOURCE_NAMES = {"peraturan.bpk.go.id": "JDIH BPK", "peraturan.go.id": "peraturan.go.id"}
 _NO_RELATIONS: dict[str, list] = {
     "amends": [], "amended_by": [], "revokes": [], "revoked_by": [], "enacts": [], "enacted_by": [],

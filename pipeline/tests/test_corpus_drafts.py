@@ -126,3 +126,13 @@ def test_a_document_lists_the_other_versions_with_the_comparison_that_holds_each
     assert comparable("ruu_contoh_2026-11-19_draft-final") == [
         {"id": "ruu_contoh_2026-05_draft", "type": "draft", "date": "2026-05", "pair": pair}]
     assert (stage / "drafts" / "contoh" / "comparisons" / f"{pair}.json").exists()
+
+
+def test_a_bills_search_records_carry_the_year_of_its_latest_stage(tmp_path):
+    search = SearchRecords()
+    export_drafts(_data(tmp_path), tmp_path / "stage", search)
+
+    filters = [r.filters for r in search]
+
+    assert filters
+    assert all(f == {"jenis": ["ruu"], "tahun": ["2026"], "status": ["ruu"]} for f in filters)

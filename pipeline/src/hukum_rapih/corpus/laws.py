@@ -277,7 +277,8 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
                 for file, page in lampiran_pages(f"/{law.path}", shown, lampiran, pictures).items():
                     write_json(scratch / law.path / file, page)
                 if text is not None:
-                    search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text)
+                    search.add_law(f"/{law.path}", law_heading(law.subject, law.title), text,
+                                   law.year, law.status)
         os.rename(scratch, stage / "laws")
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
