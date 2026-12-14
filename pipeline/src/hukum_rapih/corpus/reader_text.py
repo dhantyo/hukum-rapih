@@ -152,6 +152,7 @@ class Lampiran:
 
     name: str
     nodes: list[Node]
+    missing: bool = False           # the law names it, but its text does not hold it
 
 
 @dataclass(frozen=True)

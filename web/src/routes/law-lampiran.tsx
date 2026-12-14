@@ -96,6 +96,20 @@ const Panel = (props: { lampiran: LampiranRecord }) => (
   </nav>
 );
 
+const Missing = (props: { pdf: string | undefined }) => (
+  <p>
+    Lampiran ini disebut dalam teks undang-undang, tetapi tidak termuat dalam
+    teks yang kami baca.{" "}
+    <Show when={props.pdf}>
+      {(pdf) => (
+        <a class={linkClass} href={pdf()}>
+          Baca lampirannya di PDF resmi.
+        </a>
+      )}
+    </Show>
+  </p>
+);
+
 const LampiranPage = (
   props: RouteProps<"/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?">
 ) => {
@@ -137,9 +151,14 @@ const LampiranPage = (
             panelLabel="Lampiran"
             panel={<Panel lampiran={lampiran} />}
           >
-            <PageLinks lampiran={lampiran} />
-            <LampiranText nodes={lampiran.nodes} />
-            <PageLinks lampiran={lampiran} />
+            <Show
+              when={!lampiran.missing}
+              fallback={<Missing pdf={lampiran.pdf} />}
+            >
+              <PageLinks lampiran={lampiran} />
+              <LampiranText nodes={lampiran.nodes} />
+              <PageLinks lampiran={lampiran} />
+            </Show>
           </DocLayout>
         </>
       )}

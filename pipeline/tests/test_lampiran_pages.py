@@ -1,6 +1,8 @@
 """A law's Lampiran are read out of its Akoma Ntoso for pages of their own, apart from the law's
 reader text (a treaty or a budget runs to MBs)."""
 
+import pytest
+
 from hukum_rapih.akn.build import to_akn_tree
 from hukum_rapih.corpus.reader_text import read_lampiran
 
@@ -52,3 +54,16 @@ def test_a_long_lampiran_goes_on_over_pages_with_its_heading_on_each(monkeypatch
     assert all(page[0]["heading"] == "LAMPIRAN" for page in pages[:-1])
     assert [p for page in pages for node in page for p in node["children"]] == rows
     assert pages[-1] == [_p("x" * 300)]
+
+
+@pytest.mark.parametrize(("body", "placeholder"), [
+    ("Anggaran ditetapkan seperti yang dinyatakan pada lampiran-lampiran\n    undang-undang ini.", True),
+    ("Peta tercantum dalam lampiran dan merupakan bagian tidak terpisahkan dari Undang-Undang ini.",
+     True),
+    ("Daftar itu dimuat dalam Lampiran Undang-Undang Nomor 5 Tahun 2003.", False),  # another law's
+    ("Isi.\n\nATTACHMENT Penjelasan\n  Lampiran Undang-Undang ini cukup jelas.", False),
+])
+def test_a_lampiran_the_body_names_but_the_text_lacks_gets_a_placeholder(body, placeholder):
+    from hukum_rapih.corpus.lampiran import UNREAD, named_lampiran
+
+    assert named_lampiran(f"BODY\n  ART 1 -\n    {body}\n") == ([UNREAD] if placeholder else [])
