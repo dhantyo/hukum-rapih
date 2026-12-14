@@ -427,6 +427,20 @@ describe(draftSpanEntries, () => {
     ]);
   });
 
+  it("finds a renumbered pasal by the number of either column", () => {
+    const rows = [
+      billRow("1", "same"),
+      billRow("2", "same", { renumbered: true, a: { label: "Pasal 7" } }),
+      billRow("7", "mod"),
+    ];
+
+    const text = billText("1", "2", "7");
+
+    expect(order(billEntries(rows, text, "7"))).toStrictEqual(["~2", "~7"]);
+    expect(order(billEntries(rows, text, "2"))).toStrictEqual(["~2"]);
+    expect(order(billEntries(rows, text, "3"))).toStrictEqual([]);
+  });
+
   it("names a pasal of a run by the address of its row", () => {
     const [run] = billEntries([billRow("1", "same")], billText("1"));
 

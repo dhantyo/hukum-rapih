@@ -44,6 +44,14 @@ const compare = (request: string) =>
     pair
   );
 
+const struck = (cell: {
+  renumbered?: boolean;
+  lines: { renumbered?: boolean }[];
+}) => ({
+  label: cell.renumbered === true,
+  lines: cell.lines.map((line) => line.renumbered === true),
+});
+
 const count = (rows: { status: string }[], status: string) =>
   rows.filter((row) => row.status === status).length;
 
@@ -114,6 +122,34 @@ describe(compareDrafts, () => {
     ]);
   });
 
+  it("strikes the older document's label and line number, whichever column it is in", () => {
+    const index = pair.rows.findIndex(
+      (row) =>
+        row.renumbered &&
+        row.a?.label !== row.b?.label &&
+        row.lines.some(
+          (line) =>
+            line.a?.num !== undefined &&
+            line.b?.num !== undefined &&
+            line.a.num !== line.b.num
+        )
+    );
+
+    const [left, right] = compare("older,newer").rows[index].cells;
+
+    const [swappedLeft, swappedRight] =
+      compare("newer,older").rows[index].cells;
+
+    expect([struck(left).label, struck(right).label]).toStrictEqual([
+      true,
+      false,
+    ]);
+    expect(struck(left).lines).toContain(true);
+    expect(struck(right).lines).not.toContain(true);
+    expect(struck(swappedRight)).toStrictEqual(struck(left));
+    expect(struck(swappedLeft)).toStrictEqual(struck(right));
+  });
+
   it("says in the column that lacks a pasal that it does, and keeps the other's text", () => {
     const { rows } = compare("older,newer");
     const removed = rows.find((row) => row.status === "del");
@@ -149,7 +185,7 @@ describe(compareDrafts, () => {
     ).toBeTruthy();
   });
 
-  it("shows a pasal renumbered without its words changed as a row of its own", () => {
+  it("gives a pasal renumbered without its words changed a different label in each column and only unchanged lines", () => {
     const row = compare("older,newer").rows.find(
       (candidate) =>
         candidate.status === "same" && candidate.renumbered === true

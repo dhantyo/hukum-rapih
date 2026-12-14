@@ -1,6 +1,7 @@
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { byNumber } from "./compare.ts";
 import type { Comparison } from "./compare.ts";
+import { numbersOf } from "./compared-pasal.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
 import { isPresent } from "./text.ts";
@@ -157,7 +158,10 @@ export const draftSpanEntries = (
   const entries: SpanEntry[] = [];
 
   for (const row of rows) {
-    if (pasal !== "" && row.num.toUpperCase() !== pasal) {
+    if (
+      pasal !== "" &&
+      !numbersOf(row).some((num) => num.toUpperCase() === pasal)
+    ) {
       continue;
     }
 
