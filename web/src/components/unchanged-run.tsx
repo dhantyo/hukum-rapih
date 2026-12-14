@@ -4,11 +4,12 @@ import { For, Show } from "solid-js";
 import { runName } from "../lib/compare-span.ts";
 import type { UnchangedPasal } from "../lib/compare-span.ts";
 import { css } from "../styles/css.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { PasalText } from "./law-text.tsx";
 
-const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
+const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
   run: {
@@ -19,7 +20,7 @@ const styles = stylex.create({
     marginBlock: space.s3,
     display: {
       default: "block",
-      [stylex.when.ancestor(ONLY_CHANGED)]: "none",
+      [stylex.when.ancestor(ONLY_CHANGED, onlyChanged)]: "none",
     },
   },
   summary: {

@@ -1,7 +1,7 @@
 import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
-import { createSignal, For, isPending, Show } from "solid-js";
+import { createMemo, createSignal, For, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
 import { spanEntries } from "../lib/compare-span.ts";
@@ -12,6 +12,7 @@ import type { ReaderText } from "../server/records/reader-text.ts";
 import { button } from "../styles/button.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { versionName } from "./collection-version-picker.tsx";
 import { columnsHref, CompareBar } from "./compare-bar.tsx";
@@ -321,11 +322,23 @@ export const CollectionCompare = (props: {
     entries().filter((entry) => pasal() !== "" || entry.kind === "changed")
       .length;
 
-  const shown = () => props.onDemand !== true || props.comparison.requested;
+  const shown = createMemo(
+    () => props.onDemand !== true || props.comparison.requested
+  );
+
+  const [onlyChangedOn, setOnlyChangedOn] = createSignal(() => {
+    shown();
+
+    return false;
+  });
 
   return (
     <Show when={shown()}>
-      <div aria-busy={pending() ? "true" : "false"}>
+      <div
+        class={css(onlyChanged)}
+        data-cmp-only-on={onlyChangedOn() ? "" : undefined}
+        aria-busy={pending() ? "true" : "false"}
+      >
         <CompareBar
           versions={versions()}
           ids={ids()}
@@ -336,7 +349,14 @@ export const CollectionCompare = (props: {
               : ""
           }
           closable={props.onDemand}
-          onlyChanged={props.text !== undefined}
+          onlyChanged={onlyChangedOn()}
+          onOnlyChanged={
+            props.text === undefined
+              ? undefined
+              : (next) => {
+                  setOnlyChangedOn(next);
+                }
+          }
         >
           <div class={css(styles.tools)}>
             <Presets versions={versions()} pasal={pasal()} />

@@ -112,6 +112,7 @@ export const CollectionReader = (props: {
       }
       text={outlineOf(props.version.text)}
       comparing={props.comparison?.requested === true}
+      wideColumns={comparing()}
       panelLabel="Daftar isi"
       panel={
         <>

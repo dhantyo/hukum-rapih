@@ -16,6 +16,7 @@ import { underHeader } from "../styles/under-header.ts";
 import { VersionPicker } from "./collection-version-picker.tsx";
 import { Column, Grip, Handle, Root } from "./column-parts.tsx";
 import { Legend } from "./compare-block.tsx";
+import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
 const GRABBED = ":is([data-grabbed])";
 const MIN_COLUMNS = 2;
@@ -53,12 +54,6 @@ const styles = stylex.create({
     flexWrap: "wrap",
     marginInlineStart: { default: "auto", [media.tablet]: 0 },
   },
-  only: {
-    gap: space.s1,
-    alignItems: "center",
-    display: "inline-flex",
-  },
-  check: { accentColor: color.accent },
   close: {
     font: "inherit",
     borderColor: color.lineStrong,
@@ -431,8 +426,10 @@ export const CompareBar = (props: {
   summary: string;
   /** Pinned under the site header while the text scrolls (the reading view). */
   sticky?: boolean;
-  /** Offers to hide the pasal that did not change (a comparison inside the text). */
+  /** Whether unchanged pasal are currently hidden. */
   onlyChanged?: boolean;
+  /** When set, offers to hide the pasal that did not change (a comparison inside the text). */
+  onOnlyChanged?: (onlyChanged: boolean) => void;
   /** Offers a way back to the page without the comparison. */
   closable?: boolean;
   children?: JSX.Element;
@@ -454,11 +451,15 @@ export const CompareBar = (props: {
         </h2>
         <output class={css(styles.summary)}>{props.summary}</output>
         <div class={css(styles.actions)}>
-          <Show when={props.onlyChanged}>
-            <label class={css(styles.only)}>
-              <input type="checkbox" data-cmp-only class={css(styles.check)} />
-              Yang berubah saja
-            </label>
+          <Show when={props.onOnlyChanged !== undefined}>
+            <LabelledCheckbox
+              flush
+              label="Yang berubah saja"
+              checked={props.onlyChanged === true}
+              onChange={(next) => {
+                props.onOnlyChanged?.(next);
+              }}
+            />
           </Show>
           <Show when={addition()}>
             {(next) => (

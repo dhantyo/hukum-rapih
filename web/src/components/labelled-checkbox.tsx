@@ -13,6 +13,7 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockStart: space.s3,
   },
+  flush: { marginBlockStart: 0 },
   disabled: { color: color.textMuted, cursor: "default" },
   box: {
     padding: 0,
@@ -40,9 +41,16 @@ export const LabelledCheckbox = (props: {
   label: string;
   checked: boolean;
   disabled?: boolean;
+  flush?: boolean;
   onChange: (checked: boolean) => void;
 }) => (
-  <label class={css(styles.label, props.disabled === true && styles.disabled)}>
+  <label
+    class={css(
+      styles.label,
+      props.flush === true && styles.flush,
+      props.disabled === true && styles.disabled
+    )}
+  >
     <Checkbox
       class={css(styles.box)}
       checked={props.checked}

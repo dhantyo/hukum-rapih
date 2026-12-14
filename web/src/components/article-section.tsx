@@ -8,7 +8,7 @@ import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
-import { fold } from "../styles/markers.stylex.ts";
+import { fold, onlyChanged } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
 import type { PasalNote } from "./article-notes.tsx";
@@ -18,7 +18,7 @@ import { PasalLink } from "./pasal-link.tsx";
 
 const CLOSED = ":not([open])";
 const ASLI = ':is([data-format="asli"])';
-const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
+const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
   alias: { display: "block", scrollMarginBlockStart: space.s4 },
@@ -61,7 +61,7 @@ const styles = stylex.create({
   unchanged: {
     display: {
       default: null,
-      [stylex.when.ancestor(ONLY_CHANGED)]: "none",
+      [stylex.when.ancestor(ONLY_CHANGED, onlyChanged)]: "none",
     },
   },
 });
