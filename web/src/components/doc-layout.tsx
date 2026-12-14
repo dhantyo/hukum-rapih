@@ -24,6 +24,7 @@ import {
   useContext,
 } from "solid-js";
 
+import type { Crumb } from "../lib/document-view.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
@@ -221,25 +222,20 @@ const styles = stylex.create({
   },
 });
 
-export interface Crumb {
-  href?: string;
-  label: string;
-}
-
 export const Breadcrumbs = (props: { crumbs: Crumb[]; flush?: boolean }) => (
   <nav
     class={css(styles.crumbs, props.flush === true && styles.crumbsFlush)}
     aria-label="Lokasi"
   >
-    <For each={props.crumbs}>
+    <For each={props.crumbs} keyed={false}>
       {(crumb, index) => (
         <>
-          {index() > 0 && <span aria-hidden="true">›</span>}
-          {crumb.href === undefined ? (
-            <span>{crumb.label}</span>
+          {index > 0 && <span aria-hidden="true">›</span>}
+          {crumb().href === undefined ? (
+            <span>{crumb().label}</span>
           ) : (
-            <a class={css(linkStyles.base, styles.crumb)} href={crumb.href}>
-              {crumb.label}
+            <a class={css(linkStyles.base, styles.crumb)} href={crumb().href}>
+              {crumb().label}
             </a>
           )}
         </>

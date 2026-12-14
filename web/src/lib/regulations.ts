@@ -4,8 +4,10 @@ import type {
   LawRow,
 } from "../server/records/listings.ts";
 import type { Catalog, LawCatalogEntry } from "./catalog-record.ts";
-import { stageLabel } from "./labels.ts";
-import type { RegulationsSearch } from "./schemas.ts";
+import { JENIS, stageLabel } from "./labels.ts";
+import { isLawHref, jenisOf } from "./paths.ts";
+import { SITE_JENIS } from "./schemas.ts";
+import type { RegulationsSearch, SiteJenis } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
 export const PAGE_SIZE = 50;
@@ -13,7 +15,7 @@ export const PERATURAN_PATH = "/peraturan/";
 export const BILLS_URL = "/peraturan/?jenis=ruu";
 
 export const REGULATION_JENIS = [
-  { value: "uu", label: "Undang-Undang" },
+  ...SITE_JENIS.map((value) => ({ value, label: JENIS[value].label })),
   { value: "ruu", label: "RUU (Sedang dibahas)" },
 ] as const;
 
@@ -25,7 +27,7 @@ export const REGULATION_STATUSES = [
 
 export interface RegulationItem {
   u: string;
-  jenis: "uu" | "ruu";
+  jenis: SiteJenis | "ruu";
   title: string;
   short: string | null;
   cite: string;
@@ -51,7 +53,6 @@ const STATUS_LABELS = new Map([
 
 const DRAFT_STATUS_KEY = "ruu";
 const DRAFT_STATUS_LABEL = "Sedang dibahas";
-const LAW_PREFIX = "/uu/";
 const YEAR = /(?<!\d)\d{4}(?!\d)/u;
 const CITE_NUMBER_YEAR = /(?<number>\S+)\/(?<year>\d{4})$/u;
 const LEADING_INTEGER = /^\d+/u;
@@ -72,7 +73,7 @@ const toLawItem = (row: LawRow) => {
 
   return {
     u: row.u,
-    jenis: "uu",
+    jenis: jenisOf(row.u),
     title: row.title,
     short: row.short,
     cite: row.cite,
@@ -118,7 +119,7 @@ const toCatalogItem = (
 
   return {
     u: law.u,
-    jenis: "uu",
+    jenis: jenisOf(law.u),
     title: isPresent(law.t) ? law.t : law.c,
     short: isPresent(law.s) ? law.s : null,
     cite: law.c,
@@ -177,7 +178,7 @@ export const buildCatalogItems = (
   const recentByPath = new Map(recent.map((row) => [row.u, row]));
 
   const laws = catalog.laws
-    .filter((law) => law.u.startsWith(LAW_PREFIX))
+    .filter((law) => isLawHref(law.u))
     .map((law) => toCatalogItem(law, byId, recentByPath));
 
   return [...laws, ...drafts.map(toDraftItem)].toSorted(compareItems);

@@ -2,6 +2,7 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { For } from "solid-js";
 
+import type { Fact } from "../lib/document-view.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
@@ -17,31 +18,35 @@ const styles = stylex.create({
   title: { marginBlockEnd: space.s3 },
 });
 
-export interface Fact {
-  label: string;
-  value?: string | null;
-  href?: string | null;
-}
+/** A titled block of the side panel. */
+export const PanelBlock = (props: { title: string; children: JSX.Element }) => (
+  <section class={css(styles.facts)}>
+    <h2 class={css(panel.title, styles.title)}>{props.title}</h2>
+    {props.children}
+  </section>
+);
 
 export const Facts = (props: {
   title: string;
   facts: Fact[];
   children?: JSX.Element;
 }) => (
-  <section class={css(styles.facts)}>
-    <h2 class={css(panel.title, styles.title)}>{props.title}</h2>
+  <PanelBlock title={props.title}>
     <dl class={css(styles.factList)}>
-      <For each={props.facts.filter((fact) => isPresent(fact.value))}>
+      <For
+        each={props.facts.filter((fact) => isPresent(fact.value))}
+        keyed={false}
+      >
         {(fact) => (
           <div class={css(styles.fact)}>
-            <dt class={css(styles.term)}>{fact.label}</dt>
+            <dt class={css(styles.term)}>{fact().label}</dt>
             <dd class={css(styles.definition)}>
-              {isPresent(fact.href) ? (
-                <a class={linkClass} href={fact.href}>
-                  {fact.value}
+              {isPresent(fact().href) ? (
+                <a class={linkClass} href={fact().href ?? undefined}>
+                  {fact().value}
                 </a>
               ) : (
-                fact.value
+                fact().value
               )}
             </dd>
           </div>
@@ -49,5 +54,5 @@ export const Facts = (props: {
       </For>
     </dl>
     {props.children}
-  </section>
+  </PanelBlock>
 );

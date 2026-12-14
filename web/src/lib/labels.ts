@@ -1,4 +1,6 @@
 import type { Change } from "./change.ts";
+import { SITE_JENIS } from "./schemas.ts";
+import type { SiteJenis } from "./schemas.ts";
 
 const MONTHS = [
   "Januari",
@@ -14,6 +16,16 @@ const MONTHS = [
   "November",
   "Desember",
 ];
+
+/** What each kind of law with pages on the site (`SITE_JENIS`) is called in full and in a citation. */
+export const JENIS = {
+  uu: { label: "Undang-Undang", cite: "UU" },
+} as const satisfies Record<SiteJenis, { label: string; cite: string }>;
+
+/** The citation of each kind of law in lower case ("uu"): the word that opens "UU 4/2009" and is on nearly every record of its kind. */
+export const CITE_WORDS = new Set(
+  SITE_JENIS.map((jenis) => JENIS[jenis].cite.toLowerCase())
+);
 
 /** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
 export const tanggal = (date: string) => {

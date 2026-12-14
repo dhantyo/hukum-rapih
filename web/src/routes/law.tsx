@@ -2,13 +2,14 @@ import type { RouteProps } from "@solidjs/router";
 import { createMemo, Match, Show, Switch } from "solid-js";
 import * as v from "valibot";
 
-import { CollectionReader } from "../components/collection-reader.tsx";
-import { LawReader } from "../components/law-reader.tsx";
+import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { useCollection } from "../lib/collection-page.ts";
 import { tanggal } from "../lib/labels.ts";
 import { mergedSlug, useLawComparison } from "../lib/law-page.ts";
+import { lawView } from "../lib/law-view.ts";
 import type { OutlinedLaw } from "../lib/laws.ts";
+import { mergedView } from "../lib/merged-view.ts";
 import { LATEST, lawUrl, ORIGINAL_TEXT } from "../lib/paths.ts";
 import { lawQuery } from "../lib/queries.ts";
 import { compareSearch } from "../lib/schemas.ts";
@@ -44,10 +45,12 @@ const OriginalText = (props: {
     () => props.search()
   );
 
+  const view = createMemo(() => lawView(props.law, comparison()));
+
   return (
     <>
       <PageTitle>{props.title}</PageTitle>
-      <LawReader law={props.law} compared={comparison()} />
+      <DocumentPage view={view()} />
     </>
   );
 };
@@ -67,17 +70,18 @@ const MergedText = (props: {
 
   return (
     <Show when={page.collection()} fallback={<NotFound />} keyed>
-      {(record) => (
-        <>
-          <PageTitle>{props.title}</PageTitle>
-          <CollectionReader
-            collection={record}
-            version={record.merged}
-            comparison={page.comparison() ?? null}
-            lampiran={props.lampiran}
-          />
-        </>
-      )}
+      {(record) => {
+        const view = createMemo(() =>
+          mergedView(record, page.comparison() ?? null, props.lampiran)
+        );
+
+        return (
+          <>
+            <PageTitle>{props.title}</PageTitle>
+            <DocumentPage view={view()} />
+          </>
+        );
+      }}
     </Show>
   );
 };
@@ -129,10 +133,10 @@ export const LawAddress = (props: {
   );
 };
 
-const LawPage = (props: RouteProps<"/uu/:nomor/:tahun">) => (
+const LawPage = (props: RouteProps<"/:jenis/:nomor/:tahun/:versi?">) => (
   <LawAddress
     path={lawUrl(props.params)}
-    version={LATEST}
+    version={props.params.versi ?? LATEST}
     search={() => v.parse(compareSearch, props.location.query)}
   />
 );

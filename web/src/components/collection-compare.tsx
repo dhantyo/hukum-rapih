@@ -2,16 +2,7 @@ import { spanEntries } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
-import { columnsHref } from "./compare-bar.tsx";
 import { ComparisonList } from "./comparison-list.tsx";
-
-/** Where the "Bandingkan versi" button of the side panel leads: the first version against the
- * latest. */
-export const firstToLatestHref = (comparison: Comparison) =>
-  columnsHref(
-    [comparison.versions[0]?.id ?? "", comparison.versions.at(-1)?.id ?? ""],
-    ""
-  );
 
 const presetsOf = (versions: Comparison["versions"]) => {
   const ids = versions.map((entry) => entry.id);

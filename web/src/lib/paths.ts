@@ -1,20 +1,41 @@
+import * as v from "valibot";
+
+import { SITE_JENIS, siteJenis } from "./schemas.ts";
+
 export const slashed = (path: { toString: () => string }) => {
   const href = path.toString();
 
   return href.endsWith("/") ? href : `${href}/`;
 };
 
-export const lawUrl = (params: { nomor: string; tahun: string }) =>
-  `/uu/${params.nomor}/${params.tahun}/`;
+export const lawUrl = (params: {
+  jenis: string;
+  nomor: string;
+  tahun: string;
+}) => `/${params.jenis}/${params.nomor}/${params.tahun}/`;
+
+/** Whether `href` is an address of one of the kinds of law the site has pages for. */
+export const isLawHref = (href: string) =>
+  SITE_JENIS.some((jenis) => href.startsWith(`/${jenis}/`));
+
+/** The kind of a law from its address (`/uu/11/2008/`), which `lawPath` has checked. */
+export const jenisOf = (path: string) => v.parse(siteJenis, path.split("/")[1]);
 
 /** The page of a law's Lampiran ``number`` (from 1), and of its ``page`` (from 1) when it is
  * long; ``law`` is the law's path. */
 export const lampiranUrl = (law: string, number: number, page = 1) =>
   `${law}lampiran/${number}/${page > 1 ? `${page}/` : ""}`;
 
+/** The path a bill's pages live under. */
+export const DRAFT_PREFIX = "/ruu";
+
+/** A bill's address, or the address of one of its documents. */
+export const draftUrl = (draft: string, document?: string) =>
+  `${DRAFT_PREFIX}/${draft}/${document === undefined ? "" : `${document}/`}`;
+
 /** A bill's comparison of two of its documents, left then right (decision 0043). */
 export const draftCompareUrl = (draft: string, ids: readonly string[]) =>
-  `/ruu/${draft}/?v=${ids.join(",")}`;
+  `${draftUrl(draft)}?v=${ids.join(",")}`;
 
 /** The version a law's address shows with no version segment: its newest text. */
 export const LATEST = "latest";

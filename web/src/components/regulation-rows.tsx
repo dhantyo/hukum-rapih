@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
+import type { SiteJenis } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -8,7 +9,7 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 
 export interface RegulationRowItem {
   u: string;
-  jenis: "uu" | "ruu";
+  jenis: SiteJenis | "ruu";
   title: string;
   short: string | null;
   cite: string;

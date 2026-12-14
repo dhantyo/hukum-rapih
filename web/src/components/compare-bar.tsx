@@ -184,18 +184,6 @@ const styles = stylex.create({
   },
 });
 
-/** The address for a choice of the two versions, as a person would type it: `?v=a,b`, then
- * `&pasal=5` when a filter is set. */
-export const columnsHref = (ids: string[], pasal = "") => {
-  const query = new URLSearchParams({ v: ids.join(SEPARATOR) });
-
-  if (pasal !== "") {
-    query.set("pasal", pasal);
-  }
-
-  return `?${query.toString().replaceAll("%2C", SEPARATOR)}`;
-};
-
 const SwapIcon = () => (
   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
     <path

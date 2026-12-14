@@ -14,6 +14,10 @@ One file per JSON object in `server/records/`: a valibot schema, an inferred typ
 
 Define each once in `lib/schemas.ts` and reuse it with `v.is` or inside a record. Never write the pattern again in a route or middleware.
 
+The kinds of law with pages are `SITE_JENIS` in `lib/schemas.ts`; its label and citation word are the `JENIS` table in `lib/labels.ts`. Build a law's link with `lawUrl`, read its kind with `jenisOf`, test an address with `isLawHref` (`lib/paths.ts`); never write `/uu/` in `web/src`.
+
+A document page is built in `lib/`, not in a route: `lawView` (`lib/law-view.ts`), `mergedView` (`lib/merged-view.ts`) and `billView` (`lib/bill-view.ts`) return one `DocumentView` (`lib/document-view.ts`), and `components/document-page.tsx` renders it (decision 0046).
+
 ## Server functions
 
 In `lib/`, `GET(async (...) => { "use server"; ... })`. Check every argument against a `lib/schemas.ts` schema, return `null` (or `[]` for a list) when it fails, then call one reader from `server/records/`. Example: `lib/collections.ts`. A function a crawled page reads is `prerendered(async (...) => { "use server"; ... })` from `@solidjs/prerender` instead of `GET` (decision 0019): the build bakes its calls into `_static/` so a client navigation reads a file; a call the browser makes after load stays `GET` (`getCollectionComparison`). A server function may return a component (a server component, `serverFunctions: { components: true }` in `vite.config.ts`, the `server-components` skill); example: `lib/law-text-view.tsx`, placed with `dynamic()` rather than a query.

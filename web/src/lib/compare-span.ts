@@ -4,6 +4,7 @@ import type { Comparison } from "./compare.ts";
 import { numbersOf } from "./compared-pasal.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
+import { isLawHref } from "./paths.ts";
 import { isPresent } from "./text.ts";
 
 /** A pasal of the compared span that reads the same in every column. */
@@ -204,7 +205,7 @@ const versionOfHref = (slug: string, href: string) => {
     } satisfies TextSource;
   }
 
-  return href.startsWith("/uu/")
+  return isLawHref(href)
     ? ({ from: "law", path: href } satisfies TextSource)
     : undefined;
 };

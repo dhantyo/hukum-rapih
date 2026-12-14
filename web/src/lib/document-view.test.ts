@@ -1,0 +1,458 @@
+import { describe, expect, it } from "vitest";
+
+import type { DraftBill } from "../server/records/draft.ts";
+import { billView } from "./bill-view.ts";
+import type { Collection, CollectionComparisonView } from "./collections.ts";
+import type { PublishedComparison } from "./compare.ts";
+import type { OutlinedDraftText } from "./drafts.ts";
+import { lawView } from "./law-view.ts";
+import type { OutlinedLaw } from "./laws.ts";
+import { mergedView } from "./merged-view.ts";
+import type { TextOutline } from "./text-outline.ts";
+
+const outline: TextOutline = {
+  body: [],
+  anchors: {},
+  opening: true,
+  closing: true,
+  explanation: false,
+};
+
+const law: OutlinedLaw = {
+  path: "/uu/11/2008/",
+  title:
+    "Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik",
+  subject: "Informasi dan Transaksi Elektronik",
+  shortName: "UU ITE",
+  cite: "UU 11/2008",
+  year: 2008,
+  status: "berlaku",
+  statusLabel: "Berlaku",
+  date: "2008-04-21",
+  place: "Jakarta",
+  official: "Presiden",
+  initiator: null,
+  amendmentCount: 2,
+  source: "https://peraturan.bpk.go.id/Details/37589",
+  sourceName: "BPK",
+  pdf: "https://example.org/uu-11-2008.pdf",
+  text: outline,
+  lampiran: ["Lampiran I"],
+  revokedBy: [],
+  relations: [
+    {
+      label: "UU 1/2024",
+      href: "/uu/1/2024/",
+      verb: "diubah oleh",
+      count: 1,
+      history: false,
+    },
+  ],
+  family: {
+    slug: "ite",
+    name: "ITE",
+    named: true,
+    isBase: true,
+    role: "pokok",
+    comparable: true,
+    latestHref: "/koleksi/ite/",
+    steps: [],
+    versions: [
+      {
+        kind: "point",
+        label: "UU 11/2008",
+        date: "2008-04-21",
+        href: "/uu/11/2008/asli/",
+        inForce: false,
+        here: true,
+        made: true,
+      },
+      {
+        kind: "missing",
+        label: "UU 19/2016",
+        date: "2016-11-25",
+        inForce: false,
+        here: false,
+        made: false,
+      },
+    ],
+  },
+};
+
+describe(lawView, () => {
+  it("shows a law as its own page: crumbs, heading, status and strip", () => {
+    const view = lawView(law);
+
+    expect(view.crumbs).toStrictEqual([
+      { href: "/peraturan/", label: "Peraturan" },
+      { href: "/peraturan/?tahun=2008", label: "2008" },
+      { label: "UU 11/2008" },
+    ]);
+    expect(view.jenis.prefix).toBe("/uu");
+    expect(view.eyebrow).toBe(law.title);
+    expect(view.title).toBe("Informasi dan Transaksi Elektronik");
+  });
+
+  it("says where a law stands and strips its versions", () => {
+    const view = lawView(law);
+
+    expect(view.status).toMatchObject({
+      kind: "status",
+      state: "berlaku",
+      changed: ["2016"],
+      notes: [
+        { text: "ditetapkan 21 April 2008" },
+        { text: "diubah oleh", names: [{ label: "UU 1/2024" }] },
+      ],
+    });
+    expect(view.versions).toMatchObject({
+      base: "/uu/11/2008/",
+      merged: false,
+      compareHref: "?v=",
+    });
+    expect(view.versions?.versions.map((entry) => entry.missing)).toStrictEqual(
+      [false, true]
+    );
+  });
+
+  it("puts the contents and the facts in the panel, and the text in the body", () => {
+    const view = lawView(law);
+
+    expect(view.panel.label).toBe("Daftar isi");
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "toc",
+      "facts",
+      "facts",
+    ]);
+    expect(view.body).toStrictEqual({
+      kind: "law-text",
+      path: "/uu/11/2008/",
+      compared: undefined,
+    });
+    expect(view.comparing).toBeFalsy();
+  });
+
+  it("says why a law without text has none, and leaves the contents out", () => {
+    const view = lawView({
+      ...law,
+      text: null,
+      missingText: "ocr",
+      family: undefined,
+    });
+
+    expect(view.body).toStrictEqual({
+      kind: "missing",
+      reason: "ocr",
+      pdf: "https://example.org/uu-11-2008.pdf",
+    });
+    expect(view.panel.label).toBe("Keterangan");
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "facts",
+      "facts",
+    ]);
+    expect(view.text).toBeUndefined();
+    expect(view.versions).toBeUndefined();
+  });
+});
+
+const collection: Collection = {
+  slug: "ite",
+  version: "latest",
+  name: "ITE",
+  named: true,
+  title: "Informasi dan Transaksi Elektronik",
+  path: "/uu/11/2008/",
+  merged: {
+    date: "2024-01-02",
+    title: "UU ITE",
+    baseTitle: "Undang-Undang Nomor 11 Tahun 2008",
+    status: { key: "berlaku", label: "Berlaku" },
+    amended: 2,
+    base: { label: "UU 11/2008", href: "/uu/11/2008/" },
+    amendments: [{ label: "UU 1/2024", href: "/uu/1/2024/" }],
+    facts: [{ label: "Undang-undang pokok", value: "UU 11/2008" }],
+    versions: [
+      {
+        label: "UU 11/2008",
+        date: "2008-04-21",
+        href: "/uu/11/2008/asli/",
+        missing: false,
+        inForce: false,
+        ids: ["uu_11_2008"],
+      },
+      {
+        label: "Setelah UU 1/2024",
+        date: "2024-01-02",
+        href: "/uu/11/2008/",
+        missing: false,
+        inForce: true,
+        ids: ["uu_11_2008", "uu_1_2024"],
+      },
+    ],
+    incomplete: false,
+    missing: 0,
+    unreadable: [],
+    unapplied: [],
+    text: outline,
+  },
+};
+
+const comparison: CollectionComparisonView = {
+  release: "r1",
+  versions: [
+    {
+      id: "uu_11_2008",
+      label: "UU 11/2008",
+      cite: "UU 11/2008",
+      date: "2008-04-21",
+    },
+    {
+      id: "uu_1_2024",
+      label: "UU 1/2024",
+      cite: "UU 1/2024",
+      date: "2024-01-02",
+    },
+  ],
+  requested: true,
+  unknown: false,
+  chosen: ["uu_11_2008", "uu_1_2024"],
+  rows: [],
+  gap: 0,
+} satisfies PublishedComparison;
+
+describe(mergedView, () => {
+  it("shows a merged text on its base law's address, generated and dated", () => {
+    const view = mergedView(collection, null, {
+      law: "/uu/11/2008/",
+      names: [],
+    });
+
+    expect(view.crumbs).toStrictEqual([
+      { href: "/peraturan/", label: "Peraturan" },
+      { href: "/peraturan/?tahun=2008", label: "2008" },
+      { label: "UU 11/2008" },
+    ]);
+    expect(view.title).toBe("UU ITE");
+    expect(view.subtitle).toBe("Informasi dan Transaksi Elektronik");
+  });
+
+  it("shows a merged text as generated and dated, on a strip that knows where it is", () => {
+    const view = mergedView(collection, null);
+
+    expect(view.status).toMatchObject({
+      kind: "status",
+      generated: true,
+      changed: ["2024"],
+      notes: [
+        { text: "teks per 2 Januari 2024" },
+        { text: "setelah", names: [{ label: "UU 1/2024" }] },
+      ],
+    });
+    expect(view.versions?.versions.map((entry) => entry.here)).toStrictEqual([
+      false,
+      true,
+    ]);
+    expect(view.versions).toMatchObject({ merged: true, base: "/uu/11/2008/" });
+    expect(view.body.kind).toBe("merged-text");
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "toc",
+      "facts",
+    ]);
+  });
+
+  it("marks a comparison: the strip's compare link, the layout flags", () => {
+    const view = mergedView(collection, comparison);
+
+    expect(view.versions?.compareHref).toBe("?v=uu_11_2008,uu_1_2024");
+    expect(view.comparing).toBeTruthy();
+    expect(view.wideColumns).toBeTruthy();
+  });
+});
+
+const document = (id: string, date: string, hasText: boolean) => ({
+  id,
+  type: "draft",
+  date,
+  provenance: "official" as const,
+  source_url: null,
+  hasText,
+});
+
+const bill: DraftBill = {
+  name: "RUU Perampasan Aset",
+  title: "RUU tentang Perampasan Aset",
+  initiator: "DPR",
+  enacted_as: null,
+  stages: [
+    { stage: "surat_presiden", date: "2023-05-04" },
+    { stage: "pembicaraan_tingkat_ii", date: "2026-11-19" },
+  ],
+  documents: [
+    document("newer", "2026-11-19", true),
+    document("older", "2023-05", true),
+    document("lost", "2024-01", false),
+  ],
+};
+
+const drafted = (id: string) =>
+  ({
+    name: bill.name,
+    title: bill.title,
+    document: document(id, "2026-11-19", true),
+    comparable: [{ id: "older", type: "draft", date: "2023-05" }],
+    text: outline,
+  }) satisfies OutlinedDraftText;
+
+describe(billView, () => {
+  it("shows the newest document's text at the bill's address, stages and documents in the panel", () => {
+    const view = billView("perampasan-aset", {
+      at: "bill",
+      bill,
+      newest: drafted("newer"),
+      loading: false,
+    });
+
+    expect(view.crumbs).toStrictEqual([
+      { href: "/peraturan/?jenis=ruu", label: "Sedang dibahas" },
+      { label: "RUU Perampasan Aset" },
+    ]);
+    expect(view.eyebrow).toBe("Rancangan Undang-Undang");
+    expect(view.jenis.prefix).toBe("/ruu");
+    expect(view.body).toStrictEqual({
+      kind: "draft-text",
+      slug: "perampasan-aset",
+      id: "newer",
+      loading: false,
+    });
+  });
+
+  it("keeps a bill's stages and documents in the panel beside its contents", () => {
+    const view = billView("perampasan-aset", {
+      at: "bill",
+      bill,
+      newest: drafted("newer"),
+      loading: false,
+    });
+
+    expect(view.panel.label).toBe("Daftar isi");
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "toc",
+      "facts",
+      "stages",
+      "documents",
+    ]);
+    expect(view.status).toMatchObject({
+      state: "ruu",
+      label: "Dibahas di DPR",
+      notes: [
+        { text: "Pembicaraan Tingkat II (Rapat Paripurna), 19 November 2026" },
+      ],
+    });
+  });
+
+  it("strips the documents oldest first: the newest is here, one with no text is not a link", () => {
+    const view = billView("perampasan-aset", {
+      at: "bill",
+      bill,
+      newest: drafted("newer"),
+      loading: false,
+    });
+
+    expect(
+      view.versions?.versions.map((entry) => [
+        entry.href,
+        entry.missing,
+        entry.here,
+      ])
+    ).toStrictEqual([
+      ["/ruu/perampasan-aset/older/", false, false],
+      [undefined, true, false],
+      ["/ruu/perampasan-aset/newer/", false, true],
+    ]);
+    expect(view.versions?.compareHref).toBe(
+      "/ruu/perampasan-aset/?v=older,newer"
+    );
+  });
+
+  it("lists stages and documents in the body when no document has text", () => {
+    const view = billView("perampasan-aset", {
+      at: "bill",
+      bill: {
+        ...bill,
+        documents: bill.documents.map((entry) => ({
+          ...entry,
+          hasText: false,
+        })),
+      },
+      loading: false,
+    });
+
+    expect(view.body.kind).toBe("draft-index");
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "facts",
+    ]);
+    expect(view.panel.label).toBe("Keterangan");
+    expect(view.text).toBeUndefined();
+    expect(view.versions?.compareHref).toBeUndefined();
+  });
+
+  it("shows the comparison the address asks for instead of the text", () => {
+    const view = billView("perampasan-aset", {
+      at: "bill",
+      bill,
+      newest: drafted("newer"),
+      comparison,
+      loading: true,
+    });
+
+    expect(view.body).toMatchObject({ kind: "draft-compare", loading: true });
+    expect(view.comparing).toBeTruthy();
+    expect(view.wideColumns).toBeTruthy();
+    expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
+  });
+
+  it("shows one document at its own address, with where it came from", () => {
+    const view = billView("perampasan-aset", {
+      at: "document",
+      shown: drafted("newer"),
+    });
+
+    expect(view.crumbs).toStrictEqual([
+      { href: "/peraturan/?jenis=ruu", label: "RUU" },
+      { href: "/ruu/perampasan-aset/", label: "RUU Perampasan Aset" },
+      { label: "Draf RUU (19 November 2026)" },
+    ]);
+    expect(view.eyebrow).toBe("RUU Perampasan Aset");
+    expect(view.title).toBe("Draf RUU, 19 November 2026");
+  });
+
+  it("shows one document with where it came from and what to compare it with", () => {
+    const view = billView("perampasan-aset", {
+      at: "document",
+      shown: drafted("newer"),
+    });
+
+    expect(view.status).toStrictEqual({
+      kind: "provenance",
+      provenance: "official",
+    });
+    expect(view.versions).toBeUndefined();
+    expect(view.body).toStrictEqual({
+      kind: "draft-text",
+      slug: "perampasan-aset",
+      id: "newer",
+      loading: false,
+    });
+
+    expect(view.panel.sections[0]).toMatchObject({
+      kind: "facts",
+      title: "Dokumen",
+      links: [
+        {
+          href: "/ruu/perampasan-aset/?v=older,newer",
+          label: "Bandingkan dengan Draf RUU (Mei 2023)",
+        },
+      ],
+    });
+  });
+});
