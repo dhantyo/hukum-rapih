@@ -112,7 +112,16 @@ const Panel = (props: { law: LawRecord; comparison?: LawComparison }) => (
       )}
     </Show>
     <Show when={props.law.text}>
-      {(text) => <Toc text={text()} comparison={props.comparison} />}
+      {(text) => (
+        <Toc
+          text={text()}
+          comparison={props.comparison}
+          lampiran={{
+            law: props.law.path,
+            names: props.law.lampiran ?? [],
+          }}
+        />
+      )}
     </Show>
     <Facts
       title="Keterangan"

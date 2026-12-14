@@ -10,6 +10,9 @@ const matching = (source: string, flags = "u") =>
   v.pipe(v.string(), v.regex(new RegExp(`^${source}$`, flags)));
 
 export const lawPath = matching(LAW_PATH);
+
+/** A law's Lampiran, numbered from 1 in printed order, or one of the pages of a long one. */
+export const lampiranNumber = matching(String.raw`[1-9]\d{0,2}`);
 export const year = matching(String.raw`\d{4}`);
 export const slug = matching(SLUG);
 export const draftDocumentId = matching(DRAFT_DOCUMENT_ID);
@@ -67,6 +70,7 @@ export const collectionComparisonPath = matching(
 
 export const publicDocumentPath = v.union([
   matching(LAW_PATH),
+  matching(String.raw`${LAW_PATH}lampiran/[1-9]\d{0,2}/(?:[1-9]\d{0,2}/)?`),
   matching(`/koleksi/${SLUG}/(?:${VERSION_DATE}/)?`),
   matching(`/ruu/${SLUG}/${DRAFT_DOCUMENT_ID}/`),
   matching(`/ruu/${SLUG}/beda/${DRAFT_PAIR}/`),

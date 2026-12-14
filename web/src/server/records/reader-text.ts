@@ -35,6 +35,12 @@ const node: v.GenericSchema<AknNode> = v.object({
 
 const nodes = v.array(node);
 
+/** A list of nodes checked without being rebuilt, as `readerText` (a Lampiran runs to MBs). */
+export const readerNodes = v.custom<AknNode[]>(
+  (input) => v.is(nodes, input),
+  "Invalid reader nodes"
+);
+
 const text = v.object({
   preface: nodes,
   preamble: nodes,

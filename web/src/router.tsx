@@ -11,6 +11,7 @@ import {
   draftBillsQuery,
   draftComparisonQuery,
   draftTextQuery,
+  lampiranQuery,
   overviewQuery,
   yearQuery,
 } from "./lib/queries.ts";
@@ -39,6 +40,17 @@ export const Router = createRouter({
       component: lazy(async () => await import("./routes/law-year.tsx")),
       preload: ({ params }) => {
         void yearQuery(params.tahun);
+      },
+    }),
+    defineRoute({
+      path: "/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?",
+      component: lazy(async () => await import("./routes/law-lampiran.tsx")),
+      preload: ({ params }) => {
+        void lampiranQuery(
+          lawUrl(params),
+          params.nomorLampiran,
+          params.halaman ?? "1"
+        );
       },
     }),
     defineRoute({

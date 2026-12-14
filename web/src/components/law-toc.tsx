@@ -3,6 +3,7 @@ import { For, onSettled, Show } from "solid-js";
 
 import type { LawComparison, Mark } from "../lib/compare.ts";
 import { modernHeading, pasalKey } from "../lib/display.ts";
+import { lampiranUrl } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
@@ -390,9 +391,33 @@ const followReading = (toc: HTMLElement) => {
   };
 };
 
+/** A link to each of a law's Lampiran pages, as items of a contents list; `here` is the
+ * number (from 1) of the Lampiran the page shows. */
+export const LampiranLinks = (props: {
+  law: string;
+  names: readonly string[];
+  here?: number;
+}) => (
+  <For each={props.names}>
+    {(name, index) => (
+      <li>
+        <a
+          href={lampiranUrl(props.law, index() + 1)}
+          aria-current={props.here === index() + 1 ? "page" : undefined}
+          class={css(linkStyles.base, styles.chapterLink)}
+        >
+          <span class={css(styles.label)}>{name}</span>
+        </a>
+      </li>
+    )}
+  </For>
+);
+
 export const Toc = (props: {
   text: ReaderText;
   comparison?: LawComparison;
+  /** a law's path and the names of its Lampiran, each on a page of its own */
+  lampiran?: { law: string; names: readonly string[] };
 }) => {
   let toc: HTMLElement | undefined;
 
@@ -476,6 +501,11 @@ export const Toc = (props: {
               <span class={css(styles.label)}>Penjelasan</span>
             </a>
           </li>
+        </Show>
+        <Show when={props.lampiran}>
+          {(lampiran) => (
+            <LampiranLinks law={lampiran().law} names={lampiran().names} />
+          )}
         </Show>
       </ol>
     </nav>
