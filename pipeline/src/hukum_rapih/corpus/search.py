@@ -27,6 +27,7 @@ from .anchors import CONCLUSIONS_ID, EXPLANATION_ID, alias_of, element_id
 from .jstext import WS, collapse, trim
 from .pagefind_index import Record, write_index
 from .reader_text import Node
+from .regulations import search_status
 
 _SEARCHABLE = regex.compile(r"[\p{L}\p{N}]")
 # JavaScript's /i without /u folds only ASCII letters; Python's would also fold "ſ" into "s"
@@ -91,14 +92,23 @@ def _block_label(node: Node) -> str:
     return "Penjelasan"
 
 
-def text_records(page: str, title: str, text: dict[str, Any]) -> list[Record]:
-    """The records of one page's reader text, in the order of the page; ``title`` is its heading."""
+def search_filters(jenis: str, year: int | str | None, status: str | None) -> dict[str, list[str]]:
+    """The Pagefind filters of a page's records: ``jenis`` (``uu`` or ``ruu``), ``tahun`` and
+    ``status`` (``search_status``), each left out when unknown."""
+    values = {"jenis": jenis, "tahun": year, "status": status}
+    return {name: [str(value)] for name, value in values.items() if value}
+
+
+def text_records(page: str, title: str, text: dict[str, Any],
+                 filters: dict[str, list[str]]) -> list[Record]:
+    """The records of one page's reader text, in the order of the page; ``title`` is its heading
+    and ``filters`` are the page's (``search_filters``)."""
     anchors = text["anchors"]
 
     def record(anchor: str | None, label: str, content: str) -> list[Record]:
         if not _SEARCHABLE.search(content):
             return []
-        return [Record(f"{page}#{anchor}" if anchor else page, content, title, label)]
+        return [Record(f"{page}#{anchor}" if anchor else page, content, title, label, filters)]
 
     articles = []
     for node in _articles(text["body"]):
@@ -131,12 +141,18 @@ class SearchRecords:
         self._drafts: dict[str, list[Record]] = {}        # by draft slug, in document order
         self.pages = 0
 
-    def add_law(self, page: str, title: str, text: dict[str, Any]) -> None:
-        self._laws[page] = text_records(page, title, text)
+    def add_law(self, page: str, title: str, text: dict[str, Any], year: int,
+                status: str | None) -> None:
+        """``status`` is the law's catalog status key."""
+        filters = search_filters("uu", year, search_status(status))
+        self._laws[page] = text_records(page, title, text, filters)
         self.pages += 1
 
-    def add_draft_document(self, slug: str, page: str, title: str, text: dict[str, Any]) -> None:
-        self._drafts.setdefault(slug, []).extend(text_records(page, title, text))
+    def add_draft_document(self, slug: str, page: str, title: str, text: dict[str, Any],
+                           year: str | None) -> None:
+        """``year`` is the bill's year, the one of its latest stage."""
+        filters = search_filters("ruu", year, search_status(None, bill=True))
+        self._drafts.setdefault(slug, []).extend(text_records(page, title, text, filters))
         self.pages += 1
 
     def __iter__(self) -> Iterator[Record]:

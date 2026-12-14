@@ -27,6 +27,7 @@ from .write import UNDEFINED, write_json
 WEAK_SIMILARITY = 0.34
 
 _SLUG = re.compile(r"[a-z0-9-]+")
+_YEAR = re.compile(r"[0-9]{4}")
 _DOCUMENT_ID = re.compile(r"[a-z0-9_-]+")
 _PAIR = re.compile(f"{_DOCUMENT_ID.pattern}\\.\\.\\.{_DOCUMENT_ID.pattern}")
 _METADATA_KEYS = ("id", "type", "label", "date", "provenance", "obtained_by", "source_url",
@@ -64,6 +65,12 @@ def load_ruus(data_dir: Path) -> list[dict[str, Any]]:
 def versions(bill: dict[str, Any]) -> list[dict[str, Any]]:
     """The documents that have a text, oldest first."""
     return sorted((d for d in bill["documents"] if d.get("text")), key=lambda d: d["date"])
+
+
+def _year(bill: dict[str, Any]) -> str | None:
+    """The year of the bill's latest stage, as the draft list shows it; None when it has none."""
+    year = bill["stages"][-1]["date"].split("-")[0] if bill["stages"] else ""
+    return year if _YEAR.fullmatch(year) else None
 
 
 def _load_text(data_dir: Path, bill: dict[str, Any], document: dict[str, Any]) -> Text:
@@ -135,7 +142,7 @@ def _export_draft(data_dir: Path, bill: dict[str, Any], root: Path, search: Sear
     for document in documents:
         page = f"/ruu/{bill['slug']}/{document['id']}/"
         search.add_draft_document(bill["slug"], page, draft_document_title(document),
-                                  texts[document["id"]].reader)
+                                  texts[document["id"]].reader, _year(bill))
 
 
 def _pair(older: dict[str, Any], newer: dict[str, Any]) -> str:
