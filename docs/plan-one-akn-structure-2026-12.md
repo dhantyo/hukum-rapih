@@ -186,8 +186,11 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    Roman number (`Lampiran II`, was `Lampiran Ii`). Measured on the stored page texts of every UU
    and Perppu: 18 laws gain 42 Lampiran that were closing text, no word is lost, no
    self-check gets worse. The site shows every Lampiran on a page of its own, a long one over
-   several (`corpus/lampiran.py`, `web/docs/document-pages.md`). Left: a placeholder and link for a
-   Lampiran the law names but the text lacks, pictures (decision 0024) and tables.
+   several (`corpus/lampiran.py`, `web/docs/document-pages.md`). A Lampiran the law's body names
+   ("tercantum dalam Lampiran Undang-Undang ini") but its text lacks gets a page that says so and
+   links the official PDF (`named_lampiran`; 219 UU and Perppu on 2026-12-14, most of them budgets
+   of the 1950s); the AKN XML does not carry this placeholder yet. Left: pictures (decision 0024)
+   and tables.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).

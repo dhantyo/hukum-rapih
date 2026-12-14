@@ -16,7 +16,7 @@ from typing import Any
 from .. import amendments
 from ..akn.build import to_akn_tree
 from .koleksi import Collections, Koleksi, ordinal
-from .lampiran import lampiran_pages
+from .lampiran import lampiran_pages, named_lampiran
 from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
 from .regulations import (
     PAGE_TYPES,
@@ -44,8 +44,9 @@ def _undefined_if_none(value: Any) -> Any:
 def _tree_text(job: tuple[Path, str]) -> tuple[dict[str, Any], list[Lampiran]]:
     """The reader text and the Lampiran of one stored Bluebell text (runs in a worker process)."""
     path, akn = job
-    tree = to_akn_tree(path.read_text(encoding="utf-8"), akn)
-    return reader_text(tree), read_lampiran(tree)
+    bluebell = path.read_text(encoding="utf-8")
+    tree = to_akn_tree(bluebell, akn)
+    return reader_text(tree), read_lampiran(tree) or named_lampiran(bluebell)
 
 
 @dataclass(frozen=True)
@@ -258,7 +259,8 @@ def export_laws(laws_data: Laws, stage: Path, search: SearchRecords) -> str:
                     resolve_text_links(text, laws_data.regulations.page_of_work)
                 write_json(scratch / law.path / "index.json",
                            laws_data.reader_law(law, text, [part.name for part in lampiran]))
-                shown = {"cite": law.short_cite, "year": law.year, "subject": law.subject}
+                shown = {"cite": law.short_cite, "year": law.year, "subject": law.subject,
+                         "pdf": _undefined_if_none(law.source_pdf_url)}
                 for file, page in lampiran_pages(f"/{law.path}", shown, lampiran).items():
                     write_json(scratch / law.path / file, page)
                 if text is not None:

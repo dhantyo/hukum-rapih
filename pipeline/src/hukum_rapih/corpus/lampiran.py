@@ -8,6 +8,7 @@ runs to MBs, so a long Lampiran is cut into pages of about ``PAGE_BYTES``.
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
 from .reader_text import Lampiran, Node
@@ -15,6 +16,14 @@ from .reader_text import Lampiran, Node
 # 2026-12-14, dev server: UU 12/2011's Lampiran II (465 KB of HTML) renders in 0.7 s; UU 60/2024's
 # one Lampiran (9.8 MB of JSON) did not render at all
 PAGE_BYTES = 400_000
+
+# "dimuat dalam Lampiran Undang-undang ini", "tercantum dalam lampiran dan merupakan bagian yang tidak
+# terpisahkan dari Undang-Undang ini"; 2026-12-14: 219 UU and Perppu say so and their text holds no
+# Lampiran, most of them budgets of the 1950s whose tables were not read
+NAMES_ITS_LAMPIRAN = re.compile(
+    r"(?i)\blampiran(?:-lampiran)?\b[^.;]{0,60}?"
+    r"\b(?:undang-undang|peraturan pemerintah pengganti undang-undang)\s+ini\b")
+UNREAD = Lampiran("Lampiran", [], missing=True)
 
 
 def _size(node: Node) -> int:
@@ -43,9 +52,16 @@ def split(nodes: list[Node]) -> list[list[Node]]:
     return pages
 
 
+def named_lampiran(bluebell: str) -> list[Lampiran]:
+    """``[UNREAD]`` when the body of the Bluebell text ``bluebell`` names a Lampiran of the law's own,
+    for a law whose text holds none: its page then says so and points to the PDF."""
+    body = bluebell.split("\nATTACHMENT", 1)[0]
+    return [UNREAD] if NAMES_ITS_LAMPIRAN.search(" ".join(body.split())) else []
+
+
 def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran]) -> dict[str, dict]:
     """Every page of a law's Lampiran, by its file under the law's folder ``path``. ``record`` holds
-    the law's fields each page shows (cite, year, subject)."""
+    the law's fields each page shows (cite, year, subject, pdf)."""
     names = [part.name for part in lampiran]
     files = {}
     for number, part in enumerate(lampiran, start=1):
@@ -53,5 +69,6 @@ def lampiran_pages(path: str, record: dict[str, Any], lampiran: list[Lampiran]) 
         for page, nodes in enumerate(pages, start=1):
             folder = f"lampiran/{number}/" + (f"{page}/" if page > 1 else "")
             files[f"{folder}index.json"] = {**record, "path": path, "number": number, "page": page,
-                                            "pages": len(pages), "names": names, "nodes": nodes}
+                                            "pages": len(pages), "names": names, "nodes": nodes,
+                                            "missing": part.missing}
     return files

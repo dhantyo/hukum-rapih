@@ -13,6 +13,8 @@ const lampiran = v.object({
   cite: v.string(),
   year: v.number(),
   subject: v.string(),
+  pdf: v.optional(v.string()),
+  missing: v.boolean(),
   names: v.array(v.string()),
   nodes: readerNodes,
 });
