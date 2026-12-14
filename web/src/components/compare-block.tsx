@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
+import { columnBasis } from "../lib/column-basis.ts";
 import { columnRef } from "../lib/column-shift.ts";
 import type {
   CompareCell,
@@ -99,6 +100,7 @@ const styles = stylex.create({
     fontWeight: 600,
     marginBlockEnd: space.s1,
   },
+  basis: { fontWeight: 400 },
   cell: {
     margin: 0,
     alignSelf: "start",
@@ -315,13 +317,19 @@ const Stack = (props: {
   cell: CompareCell;
   column: number;
   label?: string;
+  basis?: string;
 }) => (
   <div
     class={css(styles.stack, slidingColumn(props.column))}
     ref={columnRef(() => props.column)}
   >
     <Show when={isPresent(props.label)}>
-      <p class={css(styles.columnLabel)}>{props.label}</p>
+      <p class={css(styles.columnLabel)}>
+        {props.label}
+        <Show when={isPresent(props.basis)}>
+          <span class={css(styles.basis)}>{` · ${props.basis}`}</span>
+        </Show>
+      </p>
     </Show>
     <Show when={props.cell.state === "text"}>
       <For each={props.cell.lines}>
@@ -368,6 +376,9 @@ export const PasalBlock = (props: {
                 cell={cell}
                 column={index()}
                 label={props.fits ? props.labels[index()] : undefined}
+                basis={
+                  props.fits ? columnBasis(props.labels, index()) : undefined
+                }
               />
             )}
           </For>

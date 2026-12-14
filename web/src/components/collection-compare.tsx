@@ -4,6 +4,7 @@ import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
 import { createMemo, createSignal, For, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
+import { columnBasis } from "../lib/column-basis.ts";
 import { columnRef } from "../lib/column-shift.ts";
 import { spanEntries } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
@@ -94,6 +95,7 @@ const styles = stylex.create({
   },
   grid: { transition: "opacity 0.15s ease" },
   busy: { opacity: 0.6 },
+  basis: { color: color.textMuted, display: "block", fontWeight: 400 },
   head: {
     paddingBlock: space.s2,
     borderBlockEndColor: color.line,
@@ -273,6 +275,11 @@ const Grid = (props: {
                   ref={columnRef(() => index)}
                 >
                   {versionName(version())}
+                  <Show when={columns().length > 2}>
+                    <span class={css(styles.basis)}>
+                      {columnBasis(columns().map(versionName), index)}
+                    </span>
+                  </Show>
                 </strong>
               )}
             </For>

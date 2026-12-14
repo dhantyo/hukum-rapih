@@ -3,6 +3,7 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createEffect, createSignal, For, Show } from "solid-js";
 
+import { BASIS_RULE } from "../lib/column-basis.ts";
 import { GLIDE_MS } from "../lib/column-shift.ts";
 import type { VersionChoice } from "../lib/compare.ts";
 import { createTextSlide } from "../lib/text-slide.ts";
@@ -170,6 +171,7 @@ const styles = stylex.create({
     position: "absolute",
     zIndex: 0,
   },
+  rule: { margin: 0, color: color.textMuted, marginBlockStart: space.s2 },
   segment: {
     backgroundColor: color.lineStrong,
     blockSize: RAIL_THICKNESS,
@@ -320,98 +322,103 @@ const Columns = (props: {
     props.ids.filter((_id, position) => position !== index);
 
   return (
-    <div
-      class={css(styles.chooser)}
-      ref={(element) => {
-        chooser = element;
-        element.addEventListener("pointerdown", slide.pointerDown, true);
-      }}
-    >
-      <Root
-        class={css(styles.slots, crowded() && styles.stacked)}
-        aria-label="Versi yang dibandingkan"
-        orientation="horizontal"
-        value={order()}
-        labels={labels()}
-        onValueChange={reorder}
+    <>
+      <div
+        class={css(styles.chooser)}
+        ref={(element) => {
+          chooser = element;
+          element.addEventListener("pointerdown", slide.pointerDown, true);
+        }}
       >
-        {(state) => (
-          <>
-            <OrderWatch
-              order={state.order}
-              from={keys()}
-              onOrder={slide.follow}
-            />
-            <For each={state.order}>
-              {(key, index) => (
-                <Column
-                  ref={slide.pillRef()}
-                  value={key}
-                  data-version={key}
-                  class={css(styles.slot, crowded() && styles.stackedSlot)}
-                >
-                  <Handle
+        <Root
+          class={css(styles.slots, crowded() && styles.stacked)}
+          aria-label="Versi yang dibandingkan"
+          orientation="horizontal"
+          value={order()}
+          labels={labels()}
+          onValueChange={reorder}
+        >
+          {(state) => (
+            <>
+              <OrderWatch
+                order={state.order}
+                from={keys()}
+                onOrder={slide.follow}
+              />
+              <For each={state.order}>
+                {(key, index) => (
+                  <Column
+                    ref={slide.pillRef()}
                     value={key}
-                    class={css(styles.handle)}
-                    aria-label={`Pindahkan kolom ${citeOf(idOf(key))}`}
-                    title="Geser untuk mengubah urutan kolom"
+                    data-version={key}
+                    class={css(styles.slot, crowded() && styles.stackedSlot)}
                   >
-                    <Grip />
-                  </Handle>
-                  <VersionPicker
-                    label={`Versi kolom ${index() + 1}`}
-                    versions={props.versions}
-                    value={idOf(key)}
-                    onPick={(id) => {
-                      open(
-                        props.ids.map((current, position) =>
-                          position === keys().indexOf(key) ? id : current
-                        )
-                      );
-                    }}
-                  />
-                  <Show when={crowded()}>
-                    <a
-                      class={css(linkStyles.base, styles.remove)}
-                      href={props.href(without(keys().indexOf(key)))}
-                      aria-label={`Hapus kolom ${citeOf(idOf(key))}`}
-                      title="Hapus kolom"
-                      noscroll
+                    <Handle
+                      value={key}
+                      class={css(styles.handle)}
+                      aria-label={`Pindahkan kolom ${citeOf(idOf(key))}`}
+                      title="Geser untuk mengubah urutan kolom"
                     >
-                      ×
-                    </a>
-                  </Show>
-                </Column>
-              )}
-            </For>
-          </>
-        )}
-      </Root>
-      <div class={css(styles.rail, crowded() && styles.stackedRail)}>
-        <For each={props.ids}>
-          {(_id, index) => (
-            <div class={css(segmentStyle(index(), props.ids.length))}>
-              <Show when={index() < props.ids.length - 1}>
-                <a
-                  class={css(linkStyles.base, styles.swap)}
-                  href={props.href(swapped(props.ids, index()))}
-                  aria-label={`Tukar kolom ${citeOf(idOf(order()[index()] ?? ""))} dan ${citeOf(idOf(order()[index() + 1] ?? ""))}`}
-                  title="Tukar kolom"
-                  noscroll
-                  target="_self"
-                  onClick={(event) => {
-                    event.preventDefault();
-                    reorder(swapped(order(), index()));
-                  }}
-                >
-                  <SwapIcon />
-                </a>
-              </Show>
-            </div>
+                      <Grip />
+                    </Handle>
+                    <VersionPicker
+                      label={`Versi kolom ${index() + 1}`}
+                      versions={props.versions}
+                      value={idOf(key)}
+                      onPick={(id) => {
+                        open(
+                          props.ids.map((current, position) =>
+                            position === keys().indexOf(key) ? id : current
+                          )
+                        );
+                      }}
+                    />
+                    <Show when={crowded()}>
+                      <a
+                        class={css(linkStyles.base, styles.remove)}
+                        href={props.href(without(keys().indexOf(key)))}
+                        aria-label={`Hapus kolom ${citeOf(idOf(key))}`}
+                        title="Hapus kolom"
+                        noscroll
+                      >
+                        ×
+                      </a>
+                    </Show>
+                  </Column>
+                )}
+              </For>
+            </>
           )}
-        </For>
+        </Root>
+        <div class={css(styles.rail, crowded() && styles.stackedRail)}>
+          <For each={props.ids}>
+            {(_id, index) => (
+              <div class={css(segmentStyle(index(), props.ids.length))}>
+                <Show when={index() < props.ids.length - 1}>
+                  <a
+                    class={css(linkStyles.base, styles.swap)}
+                    href={props.href(swapped(props.ids, index()))}
+                    aria-label={`Tukar kolom ${citeOf(idOf(order()[index()] ?? ""))} dan ${citeOf(idOf(order()[index() + 1] ?? ""))}`}
+                    title="Tukar kolom"
+                    noscroll
+                    target="_self"
+                    onClick={(event) => {
+                      event.preventDefault();
+                      reorder(swapped(order(), index()));
+                    }}
+                  >
+                    <SwapIcon />
+                  </a>
+                </Show>
+              </div>
+            )}
+          </For>
+        </div>
       </div>
-    </div>
+      <Show when={crowded()}>
+        <p class={css(styles.rule)}>{BASIS_RULE}</p>
+      </Show>
+    </>
   );
 };
 

@@ -162,6 +162,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     the middle. A module is a hairline-edged tag with a grip and the
     version's citation ("UU 3/2020", never "Teks asli" / "Setelah"). Drag a module across, or
     press swap: the columns slide with it; where they cross, the column not held fades.
+  - Three or more versions: a muted line under the modules says the first column is the base and every other is marked against the column on its left (`lib/column-basis.ts`); each column heading repeats it ("UU 2/2025 · dibanding UU 4/2009"), so a reordered column reads correctly.
   - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
     italic, "tidak ada padanan" grey italic on `backgroundSubtle`.
