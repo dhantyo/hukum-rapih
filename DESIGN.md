@@ -154,15 +154,16 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Comparing versions in place** (`web/src/components/compare-bar.tsx`, decision 0010; replaces the
   Perubahan page). Always the whole law, and the reader stays put: "Diubah oleh UU 3/2020" under
   a pasal compares the version before that amendment with the one it made, keeping that pasal
-  where it was on screen; "Bandingkan versi" (Versi panel) or `?bandingkan=<id>[&dari=<id>]`.
+  where it was on screen; "Bandingkan versi" (Versi panel) or `?v=<id>[,<id>]`. Exactly two versions are
+  compared (decision 0043); three or more ids in `v` are an unknown selection.
   Every changed pasal opens in place (a pasal the text lacks is placed after its neighbour);
   rows pair by ayat / item number, so "8. Dihapus." sits beside the old item 8.
-  - Sticky bar: title, "n pasal berbeda", "Yang berubah saja", "Tutup"; under it one **module
-    per column**, centred over it, joined by a rail (`lineStrong`), a round swap button in
+  - Sticky bar: title, "n pasal berbeda", "Yang berubah saja", "Tutup"; under it **two
+    modules**, centred over it, joined by a rail (`lineStrong`), a round swap button in
     the middle. A module is a hairline-edged tag with a grip and the
-    version's citation ("UU 3/2020", never "Teks asli" / "Setelah"). Drag a module across, or
-    press swap: the columns slide with it; where they cross, the column not held fades.
-  - Three or more versions: a muted line under the modules says the first column is the base and every other is marked against the column on its left (`lib/column-basis.ts`); each column heading repeats it ("UU 2/2025 · dibanding UU 4/2009"), so a reordered column reads correctly.
+    version's citation ("UU 3/2020", never "Teks asli" / "Setelah"). Drag a module past the other,
+    or press swap: the two columns slide with it; where they cross, the column not held fades.
+    There is no add or remove column.
   - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
     italic, "tidak ada padanan" grey italic on `backgroundSubtle`.
@@ -172,9 +173,9 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Width: the page is the same width as everywhere (`--page`); unchanged text stays at `--measure`. From 1500px
     the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
-  - Motion (motion.dev): springs (`visualDuration` 0.38, `bounce` 0.18) for drag, swap and
-    changes growing out of the text they replace; quick ease-in (0.16s) for things leaving.
-    Nothing animates under reduced motion.
+  - Motion: the swap and the drop glide both pills and both columns together (0.32s,
+    `motion.glideEasing`, `lib/column-swap.ts`); the held pill lifts on a spring. Nothing
+    animates under reduced motion: the pair swaps at once.
 - **Buttons**: one style (`styles/button.ts`): hairline edge, accent text, a subtle paper fill on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
 - **Lists of laws**: rows, not cards: title, number/year, status badge, one line of meta.
 

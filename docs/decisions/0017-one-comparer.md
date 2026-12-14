@@ -2,6 +2,8 @@
 
 Date: 2026-11-26 · Decided by: the operator; change by Claude
 
+Superseded in part by [0043](0043-compare-two-versions.md): a comparison is exactly two versions.
+
 ## What
 
 `web-solid/` has one comparer for the versions of an amended law. The law page (decision 0010: the
