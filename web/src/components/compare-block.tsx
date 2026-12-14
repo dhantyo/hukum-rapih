@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
+import { columnRef } from "../lib/column-shift.ts";
 import type {
   CompareCell,
   CompareLine,
@@ -267,7 +268,9 @@ const Line = (props: {
       indentStyle(props.line.indent),
       props.column !== undefined && slidingColumn(props.column - 1)
     )}
-    data-cmp-column={props.column === undefined ? undefined : props.column - 1}
+    ref={columnRef(() =>
+      props.column === undefined ? undefined : props.column - 1
+    )}
     data-side={props.side}
     data-kind={props.line.kind}
   >
@@ -315,7 +318,7 @@ const Stack = (props: {
 }) => (
   <div
     class={css(styles.stack, slidingColumn(props.column))}
-    data-cmp-column={props.column}
+    ref={columnRef(() => props.column)}
   >
     <Show when={isPresent(props.label)}>
       <p class={css(styles.columnLabel)}>{props.label}</p>

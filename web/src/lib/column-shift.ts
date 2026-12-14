@@ -1,3 +1,5 @@
+import { createEffect } from "solid-js";
+
 import {
   columnDim,
   columnGlide,
@@ -6,7 +8,6 @@ import {
 } from "../styles/column-shift.stylex.ts";
 
 const SLIDING = "data-cmp-sliding";
-const COLUMN = "data-cmp-column";
 const VAR_NAME = /^var\((?<name>--[^),\s]+)/u;
 const GLIDE = "0.32s";
 const NO_GLIDE = "0s";
@@ -136,14 +137,43 @@ export const pillTravel = (centres: number[], index: number) => ({
 const prefersStill = () =>
   matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const columnsByPlace = new Map<number, Set<HTMLElement>>();
+
+/** Lists `element` as a text column of `place` until the returned function is called. */
+export const registerColumn = (place: number, element: HTMLElement) => {
+  const elements = columnsByPlace.get(place) ?? new Set<HTMLElement>();
+
+  elements.add(element);
+  columnsByPlace.set(place, elements);
+
+  return () => {
+    elements.delete(element);
+  };
+};
+
+/** A `ref` that lists the element as the text column of `place` for as long as the page keeps it. */
+export const columnRef = (place: () => number | undefined) => {
+  let element: HTMLElement | undefined;
+
+  createEffect(place, (index) =>
+    element === undefined || index === undefined
+      ? undefined
+      : registerColumn(index, element)
+  );
+
+  return (target: HTMLElement) => {
+    element = target;
+  };
+};
+
 /** The text column shown for each place, from the first one; none when the columns are not side by side. */
 export const shownColumns = () => {
   const shown: HTMLElement[] = [];
 
   for (let index = 0; index < SLIDING_COLUMNS; index += 1) {
-    const element = [
-      ...document.querySelectorAll<HTMLElement>(`[${COLUMN}="${index}"]`),
-    ].find((candidate) => candidate.offsetParent !== null);
+    const element = [...(columnsByPlace.get(index) ?? [])].find(
+      (candidate) => candidate.offsetParent !== null
+    );
 
     if (element === undefined) {
       break;

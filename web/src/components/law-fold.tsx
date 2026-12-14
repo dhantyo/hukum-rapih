@@ -118,6 +118,7 @@ export const setAllFolds = (open: boolean) => {
   });
 };
 
+// WARNING: Chromium (checked 2026-12-14) opens the closed chapter around a hash itself, but not the fold of the pasal whose id sits in its visible summary.
 const revealHash = () => {
   const id = decodeURIComponent(location.hash.slice(1));
 

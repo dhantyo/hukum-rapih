@@ -1,5 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { For, onSettled, Show } from "solid-js";
+import { For, onCleanup, onSettled, Show } from "solid-js";
 
 import type { LawComparison, Mark } from "../lib/compare.ts";
 import { pasalKey } from "../lib/display.ts";
@@ -224,7 +224,32 @@ const counts = (cells: Cell[]) => {
   );
 };
 
-const PasalGrid = (props: { cells: Cell[]; label: string }) => (
+type Links = Map<string, HTMLElement>;
+
+interface TocLinks {
+  chapters: Links;
+  pasal: Links;
+}
+
+const listLink = (links: Links, id: string | undefined) => {
+  let listed: HTMLElement | undefined;
+
+  onCleanup(() => {
+    if (id !== undefined && links.get(id) === listed) {
+      links.delete(id);
+    }
+  });
+
+  return (link: HTMLElement) => {
+    listed = link;
+
+    if (id !== undefined) {
+      links.set(id, link);
+    }
+  };
+};
+
+const PasalGrid = (props: { cells: Cell[]; label: string; links: Links }) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -233,7 +258,7 @@ const PasalGrid = (props: { cells: Cell[]; label: string }) => (
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
             target="_self"
-            data-pasal={cell.id}
+            ref={listLink(props.links, cell.id)}
             data-mk={cell.mark}
           >
             {cell.num}
@@ -245,6 +270,7 @@ const PasalGrid = (props: { cells: Cell[]; label: string }) => (
 );
 
 const Chapter = (props: {
+  links: TocLinks;
   chapter: AknNode;
   anchors: TextOutline["anchors"];
   comparison?: LawComparison;
@@ -265,7 +291,7 @@ const Chapter = (props: {
             href={`#${props.chapter.eId}`}
             target="_self"
             class={css(linkStyles.base, styles.chapterLink)}
-            data-ch-link={props.chapter.eId}
+            ref={listLink(props.links.chapters, props.chapter.eId)}
           >
             <span class={css(styles.label)}>BAB {props.chapter.num}</span>
             {isPresent(props.chapter.heading) && (
@@ -290,6 +316,7 @@ const Chapter = (props: {
         </summary>
         <Show when={cells().length > 0}>
           <PasalGrid
+            links={props.links.pasal}
             cells={cells()}
             label={`Pasal dalam Bab ${props.chapter.num}`}
           />
@@ -316,18 +343,7 @@ const keepVisible = (link: HTMLElement) => {
 
 type LinkKind = "chLink" | "pasal";
 
-const linksBy = (toc: HTMLElement, selector: string, kind: LinkKind) =>
-  new Map(
-    [...toc.querySelectorAll<HTMLElement>(selector)].flatMap((link) => {
-      const id = link.dataset[kind];
-
-      return id === undefined ? [] : [[id, link] as const];
-    })
-  );
-
-const followReading = (toc: HTMLElement) => {
-  const chapters = linksBy(toc, "[data-ch-link]", "chLink");
-  const pasal = linksBy(toc, "[data-pasal]", "pasal");
+const followReading = ({ chapters, pasal }: TocLinks) => {
   const marked = new Map<LinkKind, HTMLElement>();
   let opened: HTMLDetailsElement | null = null;
 
@@ -414,7 +430,7 @@ export const Toc = (props: {
   /** a law's path and the names of its Lampiran, each on a page of its own */
   lampiran?: { law: string; names: readonly string[] };
 }) => {
-  let toc: HTMLElement | undefined;
+  const links: TocLinks = { chapters: new Map(), pasal: new Map() };
 
   const chapters = () =>
     props.text.body.filter((node) => node.tag === "chapter");
@@ -428,7 +444,7 @@ export const Toc = (props: {
         )
       : [];
 
-  onSettled(() => toc && followReading(toc));
+  onSettled(() => followReading(links));
 
   const targets = () =>
     cellsOf(
@@ -438,13 +454,7 @@ export const Toc = (props: {
     );
 
   return (
-    <nav
-      id="daftar-isi"
-      aria-label="Daftar isi"
-      ref={(element: HTMLElement) => {
-        toc = element;
-      }}
-    >
+    <nav id="daftar-isi" aria-label="Daftar isi">
       <div class={css(styles.head)}>
         <h2 class={css(panel.title)}>Daftar isi</h2>
         <span class={css(styles.folds)}>
@@ -475,6 +485,7 @@ export const Toc = (props: {
         <For each={chapters()}>
           {(chapter) => (
             <Chapter
+              links={links}
               chapter={chapter}
               anchors={props.text.anchors}
               comparison={props.comparison}
@@ -483,7 +494,7 @@ export const Toc = (props: {
         </For>
         <Show when={loose().length > 0}>
           <li>
-            <PasalGrid cells={loose()} label="Pasal" />
+            <PasalGrid links={links.pasal} cells={loose()} label="Pasal" />
           </li>
         </Show>
         <Show when={props.text.explanation}>

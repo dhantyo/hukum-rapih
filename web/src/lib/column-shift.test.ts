@@ -1,9 +1,11 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 
 import {
   crossingDim,
   crossingPoses,
   pillTravel,
+  registerColumn,
+  shownColumns,
   slotShifts,
 } from "./column-shift.ts";
 
@@ -75,5 +77,79 @@ describe(crossingPoses, () => {
 
   it("puts both neighbours in their swapped places after a two slot drag", () => {
     expect(shiftsOf(2, 200)).toStrictEqual([300, 600, -900]);
+  });
+});
+
+interface Stub {
+  offsetParent: object | null;
+}
+
+const isColumn = (stub: Stub): stub is Stub & HTMLElement =>
+  "offsetParent" in stub;
+
+const column = (shown = true) => {
+  const fake: Stub = { offsetParent: shown ? {} : null };
+
+  if (!isColumn(fake)) {
+    throw new TypeError("not a column");
+  }
+
+  return fake;
+};
+
+describe(shownColumns, () => {
+  const forgets: (() => void)[] = [];
+
+  const register = (place: number, element: HTMLElement) => {
+    const forget = registerColumn(place, element);
+
+    forgets.push(forget);
+
+    return forget;
+  };
+
+  afterEach(() => {
+    for (const forget of forgets.splice(0)) {
+      forget();
+    }
+  });
+
+  it("lists the shown column of each place, from the first", () => {
+    const [first, second] = [column(), column()];
+
+    register(0, first);
+    register(1, second);
+
+    expect(shownColumns()).toStrictEqual([first, second]);
+  });
+
+  it("takes the one that is shown when rows hold several of a place", () => {
+    const [hidden, shown, other] = [column(false), column(), column()];
+
+    register(0, hidden);
+    register(0, shown);
+    register(1, other);
+
+    expect(shownColumns()).toStrictEqual([shown, other]);
+  });
+
+  it("stops at the first place with no shown column", () => {
+    register(0, column());
+    register(1, column(false));
+    register(2, column());
+
+    expect(shownColumns()).toBeUndefined();
+  });
+
+  it("forgets a column once it is gone", () => {
+    register(0, column());
+
+    const forgetSecond = register(1, column());
+
+    expect(shownColumns()).toHaveLength(2);
+
+    forgetSecond();
+
+    expect(shownColumns()).toBeUndefined();
   });
 });

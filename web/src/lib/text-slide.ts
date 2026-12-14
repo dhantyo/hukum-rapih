@@ -1,4 +1,4 @@
-import { onSettled } from "solid-js";
+import { onCleanup, onSettled } from "solid-js";
 
 import {
   crossingPoses,
@@ -17,6 +17,11 @@ const PILL = '[data-slot="column-order-column"]';
 const TRANSLATE = "translate";
 const DRAG = "--drag-x";
 const NEXT_TASK_MS = 0;
+
+const byPlaceOnPage = (first: HTMLElement, second: HTMLElement) =>
+  first.compareDocumentPosition(second) === Node.DOCUMENT_POSITION_FOLLOWING
+    ? -1
+    : 1;
 
 interface Session {
   columns: HTMLElement[] | undefined;
@@ -65,9 +70,24 @@ export const createTextSlide = (
   let pace = 0;
   let watcher: MutationObserver | undefined;
 
-  const pills = () => [
-    ...(chooser()?.querySelectorAll<HTMLElement>(PILL) ?? []),
-  ];
+  const listed = new Set<HTMLElement>();
+
+  const pills = () => [...listed].toSorted(byPlaceOnPage);
+
+  const pillRef = () => {
+    let listedPill: HTMLElement | undefined;
+
+    onCleanup(() => {
+      if (listedPill !== undefined) {
+        listed.delete(listedPill);
+      }
+    });
+
+    return (pill: HTMLElement) => {
+      listedPill = pill;
+      listed.add(pill);
+    };
+  };
 
   const heldPill = () =>
     pills().find((pill) => pill.dataset.grabbed !== undefined);
@@ -283,5 +303,5 @@ export const createTextSlide = (
     };
   });
 
-  return { follow, pointerDown, reset };
+  return { follow, pillRef, pointerDown, reset };
 };

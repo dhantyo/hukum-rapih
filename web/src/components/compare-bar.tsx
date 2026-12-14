@@ -345,6 +345,7 @@ const Columns = (props: {
             <For each={state.order}>
               {(key, index) => (
                 <Column
+                  ref={slide.pillRef()}
                   value={key}
                   data-version={key}
                   class={css(styles.slot, crowded() && styles.stackedSlot)}

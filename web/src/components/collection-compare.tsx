@@ -4,6 +4,7 @@ import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
 import { createMemo, createSignal, For, isPending, Show } from "solid-js";
 import * as v from "valibot";
 
+import { columnRef } from "../lib/column-shift.ts";
 import { spanEntries } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
@@ -269,7 +270,7 @@ const Grid = (props: {
               {(version, index) => (
                 <strong
                   class={css(slidingColumn(index))}
-                  data-cmp-column={index}
+                  ref={columnRef(() => index)}
                 >
                   {versionName(version())}
                 </strong>
