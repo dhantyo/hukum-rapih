@@ -1,7 +1,7 @@
 # Plan: one Akoma Ntoso structure for every regulation (2026-12-13)
 
-For review before any restructuring. Nothing here is built or decided. Once agreed, the choices
-go into a decision record and this plan is updated as work ships.
+Agreed on 2026-12-14: the answers to section 7 are [decision 0037](decisions/0037-one-akoma-ntoso-shape-for-every-regulation.md).
+This plan is updated as work ships.
 
 It rests on two research docs:
 
@@ -123,7 +123,10 @@ are found, beyond what `relations.py` and `revocations.py` read today:
 - **An approval or evaluation by a higher authority** (Mendagri, Gubernur), printed on the text or
   cited as a ground, is a relation of its own for phase 3.
 
-## 7. Open questions for you
+## 7. Questions answered
+
+Answered in decision 0037. Question 1 went the other way: the Pembukaan's parts are marked in
+the stored text and linked, not only split in the XML. The others as proposed.
 
 1. **How the Pembukaan is split.** Bluebell has no keyword for `recitals`, `citations` or
    `formula`. Either we mark them with Bluebell attributes and rename the elements in
@@ -147,7 +150,7 @@ are found, beyond what `relations.py` and `revocations.py` read today:
 Each step is one PR. A step is merged when CI's `regression` and `report` jobs and the self-checks
 (decision 0026) show no law worse than before.
 
-1. **Decision record** of this plan, with your answers to section 7.
+1. **Decision record** of this plan: decision 0037 (done).
 2. **Vocabulary tables** (section 3), read by the existing line rules. Change no output; checked
    with `scripts/parser_identity.py`.
 3. **Notes not law text** (section 4). Furniture is dropped and notes are kept apart, for UU and
