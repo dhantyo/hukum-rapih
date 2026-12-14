@@ -31,8 +31,9 @@ export const isUnchanged = (request: Request, etag: string) =>
 
 /**
  * The published comparison files of a release (a collection's and a bill's), straight from the
- * corpus to the browser, so the browser can build the rows of a comparison itself. The address names the release, so a file
- * never changes and is cached for good; the bytes are passed on as a stream and never parsed.
+ * corpus to the browser, so the browser can build the rows of a comparison itself. The address
+ * names the release, so a file never changes and is cached for good; the bytes are passed on as a
+ * stream and never parsed.
  */
 export const releaseData: StartMiddleware = async (event, proceed) => {
   const { request } = event;

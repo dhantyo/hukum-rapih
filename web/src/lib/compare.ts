@@ -29,7 +29,8 @@ export interface Comparison {
   unknown: boolean;
   /** Ids of the two columns, left to right; empty unless a comparison is shown. */
   chosen: string[];
-  /** The pasal that differ between the two columns, in number order. */
+  /** The pasal of the comparison: the ones that differ between the two columns, in number order,
+   * for a law; every pasal of both documents, in the pair file's order, for a bill. */
   rows: ComparedPasal[];
   /** Amendments between the first and last version shown that the collection does not record. */
   gap: number;

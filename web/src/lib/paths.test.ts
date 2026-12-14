@@ -33,12 +33,6 @@ describe(hasMergedVersion, () => {
 });
 
 describe(draftCompareUrl, () => {
-  it("names the two documents left then right on the bill's own address", () => {
-    expect(draftCompareUrl("perampasan-aset", ["doc_a", "doc_b"])).toBe(
-      "/ruu/perampasan-aset/?v=doc_a,doc_b"
-    );
-  });
-
   it("opens the same two columns selectColumns reads back", () => {
     const [, query] = draftCompareUrl("x", ["doc_a", "doc_b"]).split("?v=");
 

@@ -9,6 +9,7 @@ import { Facts } from "../components/law-panel.tsx";
 import { LawText } from "../components/law-text.tsx";
 import { Toc } from "../components/law-toc.tsx";
 import { PageTitle } from "../components/page-title.tsx";
+import { draftVersions } from "../lib/compare.ts";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
 import {
   docTypeLabel,
@@ -86,11 +87,14 @@ const documentFacts = (document: DraftDocumentRecord) => [
 
 interface Dated {
   id: string;
+  type: string;
   date: string;
 }
 
 const chronological = (self: Dated, other: Dated) =>
-  other.date < self.date ? [other.id, self.id] : [self.id, other.id];
+  draftVersions(
+    [self, other].map((document) => ({ ...document, hasText: true }))
+  ).map((version) => version.id);
 
 const CompareLinks = (props: {
   slug: string;

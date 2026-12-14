@@ -48,6 +48,9 @@ export interface CompareCell {
 /** What happened to a pasal: a `Change` other than `same`, since only a changed pasal is marked. */
 export type Mark = Exclude<Change, "same">;
 
+export const markOf = (status: Change) =>
+  status === "same" ? undefined : (status satisfies Mark);
+
 /**
  * One pasal of a comparison of two versions, as the two columns draw it: how it changed, its
  * cell in each column and a merged run of both for a place too narrow for two columns. A law's
@@ -56,6 +59,8 @@ export type Mark = Exclude<Change, "same">;
  */
 export interface ComparedPasal {
   num: string;
+  /** The pasal as the newer document that has it prints it ("Pasal 7"; a bill's rows only). */
+  label?: string;
   key: string;
   /** Where the pasal's text is in the document that has it (a bill's rows only). */
   eId?: string;
@@ -68,8 +73,8 @@ export interface ComparedPasal {
   weak?: boolean;
   /** The chapter the pasal opens, when the record names one. */
   chapter?: string;
-  /** The left and the right column. The lines of both sides are paired by number first, so line
-   * `i` of one cell sits beside line `i` of the other. */
+  /** The left and the right column. Line `i` of one cell sits beside line `i` of the other: a
+   * law's lines are paired by number, a bill's come paired by content from the pipeline. */
   cells: [CompareCell, CompareCell];
   /** Both sides merged into one run of lines, for a place too narrow for two columns. */
   merged: CompareLine[];
@@ -315,7 +320,7 @@ export const fromLawPair = (
   } satisfies ComparedPasal;
 };
 
-const ANCHOR_SIDE = "a-";
+const ANCHOR_SIDE = /^[ab]-/u;
 
 const LABEL = /^pasal\s+(?<num>.+)$/iu;
 
@@ -364,6 +369,7 @@ export const fromDraftPair = (
   years: PairYears
 ) => {
   const lines = draftLines(row, years);
+  const label = (row.b ?? row.a)?.label;
   const bothSides = row.a !== undefined && row.b !== undefined;
 
   const cellOf = (side: Side) => {
@@ -384,9 +390,10 @@ export const fromDraftPair = (
   };
 
   return {
-    num: numberOf((row.b ?? row.a)?.label ?? row.anchor),
+    num: numberOf(label ?? row.anchor),
+    label,
     key: row.anchor,
-    eId: row.anchor.slice(ANCHOR_SIDE.length),
+    eId: row.anchor.replace(ANCHOR_SIDE, ""),
     status: row.status,
     renumbered: row.renumbered,
     moved: row.moved,

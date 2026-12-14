@@ -2,6 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, For, onCleanup, Show } from "solid-js";
 
 import type { LawComparison } from "../lib/compare.ts";
+import { markOf } from "../lib/compared-pasal.ts";
 import type { Mark } from "../lib/compared-pasal.ts";
 import { pasalKey } from "../lib/display.ts";
 import { lampiranUrl } from "../lib/paths.ts";
@@ -181,9 +182,11 @@ const cellsOf = (
   comparison: LawComparison | undefined
 ) => {
   const marks = new Map(
-    comparison?.rows.flatMap((row) =>
-      row.status === "same" ? [] : [[row.num, row.status] as const]
-    )
+    comparison?.rows.flatMap((row) => {
+      const mark = markOf(row.status);
+
+      return mark === undefined ? [] : [[row.num, mark] as const];
+    })
   );
 
   return nodes

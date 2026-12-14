@@ -203,7 +203,7 @@ const GridEntry = (props: { entry: SpanEntry }) => (
         <section
           id={`pasal-${row().key}`}
           class={css(styles.row)}
-          aria-label={`Pasal ${row().num}`}
+          aria-label={row().label ?? `Pasal ${row().num}`}
         >
           <Show when={!isLabelled(row())}>
             <h3 class={css(styles.title)} aria-hidden="true">

@@ -221,7 +221,8 @@ const inBrowser = async (
  * release the page was rendered from (the same files and mapping as the server). Until a page
  * has shown a comparison there is no release to read from, so `readOnServer` answers, as it does
  * when the release has no comparison index (the collection has none, or the release is no longer
- * the active one). When a file cannot be loaded, the comparison already on screen is returned marked `failed`.
+ * the active one). When a file cannot be loaded, the comparison already on screen is returned
+ * marked `failed`.
  */
 export const compareInBrowser = async (
   slug: string,

@@ -1,3 +1,4 @@
+import type { Change } from "../lib/change.ts";
 import { draftSpanEntries, hasUnchanged } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
@@ -15,7 +16,7 @@ const presetsOf = (versions: Comparison["versions"]) => {
     : [];
 };
 
-const countOf = (rows: Comparison["rows"], status: string) =>
+const countOf = (rows: Comparison["rows"], status: Change) =>
   rows.filter((row) => row.status === status).length;
 
 const totalsOf = (rows: Comparison["rows"]) => {

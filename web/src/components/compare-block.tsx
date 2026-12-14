@@ -1,7 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
-import type { Change } from "../lib/change.ts";
+import { markOf } from "../lib/compared-pasal.ts";
 import type {
   CompareCell,
   CompareLine,
@@ -327,8 +327,6 @@ const Line = (props: {
     </span>
   </p>
 );
-
-const markOf = (status: Change) => (status === "same" ? undefined : status);
 
 export const isLabelled = (row: ComparedPasal) =>
   row.cells.some((cell) => cell.label !== undefined);
