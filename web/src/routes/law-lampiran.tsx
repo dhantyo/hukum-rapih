@@ -8,7 +8,7 @@ import { LampiranLinks } from "../components/law-toc.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { lampiranUrl, lawUrl } from "../lib/paths.ts";
 import { lampiranQuery } from "../lib/queries.ts";
-import { regulationsUrl } from "../lib/regulations.ts";
+import { PERATURAN_PATH, regulationsUrl } from "../lib/regulations.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { LampiranRecord } from "../server/records/lampiran.ts";
 import { css } from "../styles/css.ts";
@@ -155,7 +155,7 @@ const LampiranPage = (
           <PageTitle>{pageTitle(lampiran)}</PageTitle>
           <DocLayout
             crumbs={[
-              { href: "/peraturan/", label: "Peraturan" },
+              { href: PERATURAN_PATH, label: "Peraturan" },
               {
                 href: regulationsUrl({ tahun: String(lampiran.year) }),
                 label: String(lampiran.year),

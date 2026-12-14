@@ -7,7 +7,7 @@ import type {
   CollectionComparisonView,
 } from "../lib/collections.ts";
 import { tanggal } from "../lib/labels.ts";
-import { regulationsUrl } from "../lib/regulations.ts";
+import { PERATURAN_PATH, regulationsUrl } from "../lib/regulations.ts";
 import { useSpanText } from "../lib/span-text.ts";
 import { CollectionCompare, firstToLatestHref } from "./collection-compare.tsx";
 import { CollectionFacts } from "./collection-facts.tsx";
@@ -22,7 +22,7 @@ const crumbs = (version: NonNullable<Collection["merged"]>) => {
   const year = version.base.href.split("/").at(-2) ?? "";
 
   return [
-    { href: "/peraturan/", label: "Peraturan" },
+    { href: PERATURAN_PATH, label: "Peraturan" },
     { href: regulationsUrl({ tahun: year }), label: year },
     { label: version.base.label },
   ];

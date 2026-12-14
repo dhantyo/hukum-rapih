@@ -1,6 +1,5 @@
-"""``law-catalog.json`` and ``listings/``: what the search box and the listing pages read
-(``web/scripts/export-catalog.ts`` and ``law-listings.ts``, with ``search-catalog.ts`` and
-``labels.ts`` of ``web/src/lib``).
+"""``law-catalog.json`` and ``listings/``: what the search box, the home page and ``/peraturan/``
+read (``web/src/server/records/listings.ts`` and ``web/src/lib/catalog-record.ts``).
 
 Only what the release holds is listed: the catalog and the listings read the stage's ``laws/``
 and ``drafts/`` folders, so they never point at a page that was not written.
