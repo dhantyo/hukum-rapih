@@ -5,7 +5,6 @@ import { createMemo, For, Show } from "solid-js";
 
 import { Badge } from "../components/badge.tsx";
 import { DocLayout } from "../components/doc-layout.tsx";
-import { draftVersionName } from "../components/draft-provenance.tsx";
 import { Facts } from "../components/law-panel.tsx";
 import { LawText } from "../components/law-text.tsx";
 import { Toc } from "../components/law-toc.tsx";
@@ -13,6 +12,7 @@ import { PageTitle } from "../components/page-title.tsx";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
 import {
   docTypeLabel,
+  draftVersionName,
   PROVENANCE,
   provenanceKey,
   tanggal,

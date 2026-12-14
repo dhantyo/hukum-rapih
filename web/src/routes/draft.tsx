@@ -3,13 +3,12 @@ import { createMemo, Show } from "solid-js";
 
 import { DocLayout } from "../components/doc-layout.tsx";
 import { DraftDocuments } from "../components/draft-documents.tsx";
-import { draftVersionName } from "../components/draft-provenance.tsx";
 import { DraftStages } from "../components/draft-stages.tsx";
 import { Facts } from "../components/law-panel.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { StatusRow } from "../components/status-row.tsx";
 import { VersionStrip } from "../components/version-strip.tsx";
-import { stageLabel, tanggal } from "../lib/labels.ts";
+import { draftVersionName, stageLabel, tanggal } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftBillQuery } from "../lib/queries.ts";
 import { BILLS_URL } from "../lib/regulations.ts";

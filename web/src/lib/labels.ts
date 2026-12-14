@@ -88,6 +88,10 @@ const stages = new Map([
 /** "draft-final" -> "Draf RUU Final"; a type with no label is shown as it is. */
 export const docTypeLabel = (type: string) => docTypes.get(type) ?? type;
 
+/** "Draf RUU (Mei 2023)": a draft document as the comparison names it. */
+export const draftVersionName = (document: { type: string; date: string }) =>
+  `${docTypeLabel(document.type)} (${tanggal(document.date)})`;
+
 /** "pembicaraan_tingkat_i" -> "Pembicaraan Tingkat I"; a stage with no label is shown as it is. */
 export const stageLabel = (stage: string) => stages.get(stage) ?? stage;
 

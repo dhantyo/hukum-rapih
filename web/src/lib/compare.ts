@@ -1,13 +1,22 @@
 import * as v from "valibot";
 
 import type { ReaderText } from "../server/records/reader-text.ts";
-import { fromLawPair, sidesOfColumns } from "./compared-pasal.ts";
+import {
+  fromDraftPair,
+  fromLawPair,
+  sidesOfColumns,
+} from "./compared-pasal.ts";
 import type {
   ComparedPasal,
   Columns,
   VersionChoice,
 } from "./compared-pasal.ts";
-import type { CollectionVersions, VersionPair } from "./pair-records.ts";
+import { docTypeLabel, draftVersionName } from "./labels.ts";
+import type {
+  CollectionVersions,
+  DraftPair,
+  VersionPair,
+} from "./pair-records.ts";
 import { compareRequest } from "./schemas.ts";
 import { isPresent } from "./text.ts";
 
@@ -208,6 +217,70 @@ export const compareColumns = (
       : pair.pasal
           .toSorted((x, y) => byNumber(x.num, y.num))
           .map((row) => fromLawPair(row, sidesOfColumns(columns), citations))
+  );
+};
+
+/** A bill's documents with text as the versions it can be compared at, oldest first. A document
+ * is named as `draftVersionName` names it; no amendment goes unrecorded between two of them. */
+export const draftVersions = (
+  documents: readonly {
+    id: string;
+    type: string;
+    date: string;
+    hasText: boolean;
+  }[]
+) =>
+  documents
+    .filter((document) => document.hasText)
+    .toSorted((x, y) => x.date.localeCompare(y.date))
+    .map(
+      (document) =>
+        ({
+          id: document.id,
+          label: docTypeLabel(document.type),
+          cite: draftVersionName(document),
+          date: document.date,
+          gap: 0,
+        }) satisfies CollectionVersions[number]
+    );
+
+const YEAR = 4;
+
+/**
+ * Every pasal of a bill's two compared documents, in the pair file's order, each with both
+ * columns' text. `pair` is the published comparison of the two, stored older document first
+ * (null when both columns are the same document).
+ */
+export const compareDrafts = (
+  versions: CollectionVersions,
+  selection: ColumnSelection,
+  pair: DraftPair | null
+) => {
+  const { columns } = selection;
+
+  if (columns === null || pair === null) {
+    return comparisonOf(versions, selection, []);
+  }
+
+  const [older, newer] =
+    columns[0] < columns[1] ? columns : [columns[1], columns[0]];
+
+  const years = {
+    older: versions[older].date?.slice(0, YEAR) ?? versions[older].cite,
+    newer: versions[newer].date?.slice(0, YEAR) ?? versions[newer].cite,
+  };
+
+  const citations = [
+    versions[columns[0]].cite,
+    versions[columns[1]].cite,
+  ] as const;
+
+  return comparisonOf(
+    versions,
+    selection,
+    pair.rows.map((row) =>
+      fromDraftPair(row, sidesOfColumns(columns), citations, years)
+    )
   );
 };
 

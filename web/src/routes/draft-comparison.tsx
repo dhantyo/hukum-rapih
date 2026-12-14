@@ -3,11 +3,10 @@ import { createMemo, createSignal, For, Show } from "solid-js";
 
 import { Badge } from "../components/badge.tsx";
 import { Breadcrumbs } from "../components/doc-layout.tsx";
-import { draftVersionName } from "../components/draft-provenance.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { SameRowsToggle } from "../components/same-rows-toggle.tsx";
 import { SynopsisRow } from "../components/synopsis-row.tsx";
-import { PROVENANCE, provenanceKey } from "../lib/labels.ts";
+import { draftVersionName, PROVENANCE, provenanceKey } from "../lib/labels.ts";
 import { slashed } from "../lib/paths.ts";
 import { draftComparisonQuery } from "../lib/queries.ts";
 import { BILLS_URL } from "../lib/regulations.ts";

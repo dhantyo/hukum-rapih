@@ -1,7 +1,7 @@
 import type { Change } from "./change.ts";
 import type { DiffLine, DiffPart } from "./diff-line.ts";
 import { pasalKey } from "./display.ts";
-import type { PairPasal, PasalState } from "./pair-records.ts";
+import type { DraftPairRow, PairPasal, PasalState } from "./pair-records.ts";
 
 /**
  * How a piece of a changed ayat is shown. `same`, `ins`, `del` and `mod` are a `Change`; a
@@ -301,6 +301,80 @@ export const fromLawPair = (
     key: pasalKey(pasal.num),
     status: lawStatus(pasal.before, pasal.after),
     note: noteOf(cells, sides, citations),
+    cells,
+    merged: mergedLines(lines),
+  } satisfies ComparedPasal;
+};
+
+const LABEL = /^pasal\s+(?<num>.+)$/iu;
+
+const numberOf = (label: string) => LABEL.exec(label)?.groups?.num ?? label;
+
+/** The years of the older and the newer document of a bill's pair, which say which version a
+ * pointer to a counterpart elsewhere ("≈ Pasal 7 (2026)") is in. */
+export type PairYears = Record<Side, string>;
+
+const draftLines = (row: DraftPairRow, years: PairYears) =>
+  row.lines.map(({ ref, ...line }) =>
+    ref === undefined
+      ? line
+      : {
+          ...line,
+          ref: {
+            label: ref.label,
+            anchor: ref.anchor,
+            version: years[ref.side === "a" ? "older" : "newer"],
+          },
+        }
+  );
+
+const numberChanged = (line: PublishedLine) =>
+  line.a?.num !== undefined &&
+  line.b?.num !== undefined &&
+  line.a.num !== line.b.num;
+
+/**
+ * A pasal of a bill's pair, in the order of the two columns (`sides`, which one is older). A bill
+ * pair lists every pasal of both documents, already paired by content, so the pasal may be
+ * `same`; a pasal one document lacks has the other's text and a note on the column that lacks it.
+ */
+export const fromDraftPair = (
+  row: DraftPairRow,
+  sides: readonly [Side, Side],
+  citations: readonly [string, string],
+  years: PairYears
+) => {
+  const lines = draftLines(row, years);
+  const bothSides = row.a !== undefined && row.b !== undefined;
+
+  const cellOf = (side: Side) => {
+    const own = side === "older" ? row.a : row.b;
+
+    return {
+      state: own === undefined ? "absent" : "text",
+      label: own?.label,
+      lines: cellLines(lines, side, bothSides).map((line, index) =>
+        side === "older" && numberChanged(lines[index])
+          ? { ...line, renumbered: true }
+          : line
+      ),
+    } satisfies CompareCell;
+  };
+
+  const cells: [CompareCell, CompareCell] = [
+    cellOf(sides[0]),
+    cellOf(sides[1]),
+  ];
+
+  return {
+    num: numberOf((row.b ?? row.a)?.label ?? row.anchor),
+    key: row.anchor,
+    status: row.status,
+    note: noteOf(cells, sides, citations),
+    renumbered: row.renumbered,
+    moved: row.moved,
+    weak: row.weak,
+    chapter: row.chapter,
     cells,
     merged: mergedLines(lines),
   } satisfies ComparedPasal;
