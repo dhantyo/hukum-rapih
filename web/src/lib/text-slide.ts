@@ -18,10 +18,16 @@ const TRANSLATE = "translate";
 const DRAG = "--drag-x";
 const NEXT_TASK_MS = 0;
 
-const byPlaceOnPage = (first: HTMLElement, second: HTMLElement) =>
-  first.compareDocumentPosition(second) === Node.DOCUMENT_POSITION_FOLLOWING
+const byPlaceOnPage = (first: HTMLElement, second: HTMLElement) => {
+  if (first === second) {
+    return 0;
+  }
+
+  return first.compareDocumentPosition(second) ===
+    Node.DOCUMENT_POSITION_FOLLOWING
     ? -1
     : 1;
+};
 
 interface Session {
   columns: HTMLElement[] | undefined;
