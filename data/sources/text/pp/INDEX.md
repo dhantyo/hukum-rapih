@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,682 of 3,176 files read: ✅ 2,650 · 🟡 32 · 🔴 0 · 🗺️ 0 · ⛔ 0.
+2,707 of 3,176 files read: ✅ 2,674 · 🟡 33 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (32)
+## To read again (33)
 
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_3](2021/pp_22_2021_1_3.txt) · 4 pages · 80.2%: 80% of the words are known; page 3: under 70% of its words known
@@ -33,6 +33,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_29_2012_2](2012/pp_29_2012_2.txt) · 1 pages · 89.5%: 90% of the words are known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 92.6%: page 5: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
+- 🟡 [pp_32_1991](1991/pp_32_1991.txt) · 9 pages · 94.4%: page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 95.0%: page 10: under 70% of its words known
 - 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%: page 5: under 70% of its words known
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
@@ -2797,9 +2798,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_79_1992](1992/pp_79_1992.txt) · 7 pages · 99.9%
 - ✅ [pp_80_1992](1992/pp_80_1992.txt) · 4 pages · 99.6%
 
-## 1991 (19)
+## 1991 (44)
 
 - ✅ [pp_1_1991](1991/pp_1_1991.txt) · 4 pages · 98.2%
+- ✅ [pp_2_1991](1991/pp_2_1991.txt) · 4 pages · 99.6%
+- ✅ [pp_3_1991](1991/pp_3_1991.txt) · 4 pages · 99.5%
+- ✅ [pp_4_1991](1991/pp_4_1991.txt) · 5 pages · 98.4%
 - ✅ [pp_10_1991](1991/pp_10_1991.txt) · 3 pages · 97.5%
 - ✅ [pp_11_1991](1991/pp_11_1991.txt) · 6 pages · 98.3%
 - ✅ [pp_12_1991](1991/pp_12_1991.txt) · 6 pages · 99.6%
@@ -2818,3 +2822,25 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_25_1991](1991/pp_25_1991.txt) · 6 pages · 100.0%
 - ✅ [pp_26_1991](1991/pp_26_1991.txt) · 25 pages · 99.9%
 - ✅ [pp_27_1991](1991/pp_27_1991.txt) · 37 pages · 99.6%
+- ✅ [pp_28_1991](1991/pp_28_1991.txt) · 5 pages · 98.9%
+- ✅ [pp_29_1991](1991/pp_29_1991.txt) · 6 pages · 98.5%
+- ✅ [pp_30_1991](1991/pp_30_1991.txt) · 4 pages · 100.0%
+- ✅ [pp_31_1991](1991/pp_31_1991.txt) · 3 pages · 99.0%
+- 🟡 [pp_32_1991](1991/pp_32_1991.txt) · 9 pages · 94.4%
+- ✅ [pp_33_1991](1991/pp_33_1991.txt) · 8 pages · 100.0%
+- ✅ [pp_34_1991](1991/pp_34_1991.txt) · 80 pages · 99.9%
+- ✅ [pp_35_1991](1991/pp_35_1991.txt) · 38 pages · 99.7%
+- ✅ [pp_36_1991](1991/pp_36_1991.txt) · 3 pages · 99.7%
+- ✅ [pp_37_1991](1991/pp_37_1991.txt) · 17 pages · 99.7%
+- ✅ [pp_38_1991](1991/pp_38_1991.txt) · 5 pages · 100.0%
+- ✅ [pp_39_1991](1991/pp_39_1991.txt) · 5 pages · 100.0%
+- ✅ [pp_40_1991](1991/pp_40_1991.txt) · 26 pages · 99.9%
+- ✅ [pp_41_1991](1991/pp_41_1991.txt) · 5 pages · 99.7%
+- ✅ [pp_42_1991](1991/pp_42_1991.txt) · 3 pages · 100.0%
+- ✅ [pp_43_1991](1991/pp_43_1991.txt) · 14 pages · 99.9%
+- ✅ [pp_44_1991](1991/pp_44_1991.txt) · 4 pages · 96.4%
+- ✅ [pp_45_1991](1991/pp_45_1991.txt) · 5 pages · 100.0%
+- ✅ [pp_46_1991](1991/pp_46_1991.txt) · 30 pages · 99.7%
+- ✅ [pp_47_1991](1991/pp_47_1991.txt) · 6 pages · 97.8%
+- ✅ [pp_48_1991](1991/pp_48_1991.txt) · 6 pages · 98.2%
+- ✅ [pp_49_1991](1991/pp_49_1991.txt) · 5 pages · 93.3%
