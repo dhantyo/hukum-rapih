@@ -59,7 +59,7 @@ describe(outlineOfChanges, () => {
     ]);
 
     expect(chapters[0].cells).toStrictEqual([
-      { num: "17A", href: "#pasal-17a", id: "pasal-17a", mark: "del" },
+      { num: "17A", href: "#pasal-17a", mark: "del" },
     ]);
   });
 
@@ -109,8 +109,8 @@ describe(outlineOfText, () => {
         label: "BAB I",
         heading: "KETENTUAN UMUM",
         cells: [
-          { num: "1", href: "#pasal-1", id: "art_1", mark: undefined },
-          { num: "2", href: "#art_2", id: "art_2", mark: undefined },
+          { num: "1", href: "#pasal-1", mark: undefined },
+          { num: "2", href: "#art_2", mark: undefined },
         ],
       },
     ]);

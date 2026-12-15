@@ -227,7 +227,7 @@ const styles = stylex.create({
   },
 });
 
-const PasalGrid = (props: { cells: NavCell[]; label: string; here: Here }) => (
+const PasalGrid = (props: { cells: NavCell[]; label: string }) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -236,13 +236,7 @@ const PasalGrid = (props: { cells: NavCell[]; label: string; here: Here }) => (
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
             target="_self"
-            data-nav={cell.id}
             data-mk={cell.mark}
-            aria-current={
-              isPresent(cell.id) && props.here[cell.id] === true
-                ? "true"
-                : undefined
-            }
           >
             {cell.num}
           </a>
@@ -311,7 +305,6 @@ const Chapter = (props: {
           />
           <PasalGrid
             cells={props.chapter.cells}
-            here={props.here}
             label={`Pasal dalam ${props.chapter.label}`}
           />
         </details>
@@ -347,21 +340,6 @@ const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
   </ol>
 );
 
-const keepVisible = (link: Element) => {
-  const pane = link.closest("aside");
-
-  if (pane === null || pane.scrollHeight <= pane.clientHeight) {
-    return;
-  }
-
-  const inner = link.getBoundingClientRect();
-  const outer = pane.getBoundingClientRect();
-
-  if (inner.top < outer.top || inner.bottom > outer.bottom) {
-    pane.scrollTop += inner.top - outer.top - outer.height / 3;
-  }
-};
-
 /** A link to each of a law's Lampiran pages, as items of a contents list; `here` is the
  * number (from 1) of the Lampiran the page shows. */
 export const LampiranLinks = (props: {
@@ -388,8 +366,8 @@ export const LampiranLinks = (props: {
  * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
  * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
  * opens to the grid of its pasal. Comparing (`changes`) it lists only the BAB and pasal that
- * changed, with a count of each kind of change. Either way it follows the reader (`place`) and
- * every link leads to an element the page has.
+ * changed, with a count of each kind of change. Either way it follows the reader (`place`, the BAB
+ * being read) and every link leads to an element the page has.
  */
 export const Toc = (props: {
   outline: NavOutline;
@@ -415,16 +393,11 @@ export const Toc = (props: {
 
   createEffect(
     () => place(),
-    (at) => {
-      for (const id of [at.chapter, at.pasal]) {
-        const link =
-          id === undefined
-            ? null
-            : root?.querySelector(`[data-nav="${CSS.escape(id)}"]`);
-
-        if (link !== null && link !== undefined) {
-          keepVisible(link);
-        }
+    (id) => {
+      if (id !== undefined) {
+        root
+          ?.querySelector(`[data-nav="${CSS.escape(id)}"]`)
+          ?.scrollIntoView({ block: "nearest", container: "nearest" });
       }
     }
   );
@@ -493,7 +466,7 @@ export const Toc = (props: {
         </For>
         <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid cells={props.outline.loose} here={here} label="Pasal" />
+            <PasalGrid cells={props.outline.loose} label="Pasal" />
           </li>
         </Show>
         <Show when={props.explanation}>

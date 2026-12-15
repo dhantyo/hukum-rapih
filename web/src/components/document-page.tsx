@@ -83,7 +83,7 @@ const PanelSections = (props: {
 export const DocumentPage = (props: { view: DocumentView }) => {
   const filter = createPasalFilter();
   const nav = createPageNav(() => props.view, filter.pasal);
-  const reading = createReadingPlace(nav.targets);
+  const reading = createReadingPlace(nav.chapterIds);
 
   // WARNING: a law's own text compared in place has a bar of its own pinned at the same place.
   const where = () => {

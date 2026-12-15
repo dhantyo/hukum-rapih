@@ -5,109 +5,92 @@ import {
   createStore,
 } from "solid-js";
 
-/** Where the reader is: the BAB and the pasal under the top of the window, by element id. */
-export interface Place {
-  chapter?: string;
-  pasal?: string;
-}
+/** The BAB being read: the last of `chapters` (ids, in document order) whose heading is `above`
+ * the line, or none while the reader is still above the first. */
+export const chapterAt = (
+  chapters: readonly string[],
+  above: ReadonlySet<string>
+) => chapters.findLast((id) => above.has(id));
 
-/** The elements of a page that mark a place, in document order: its BAB, and its pasal with the
- * BAB each stands in. */
-export interface PlaceTargets {
-  chapters: readonly string[];
-  pasal: readonly { id: string; chapter?: string }[];
-}
+const ABOVE_LINE = "100000% 0px -70% 0px";
 
-/** The ids that are the place: `here[id]` is true for the BAB and the pasal being read and reads
- * nothing else, so a row that reads only its own id re-runs only when its own answer flips. */
+/** The BAB being read as a key: `here[id]` is true for it and reads nothing else, so a row that
+ * reads only its own id re-runs only when its own answer flips. */
 export type Here = Readonly<Record<string, true | undefined>>;
 
-/** The place once the targets `entered` (by id, in the order they entered the window) are in it:
- * a BAB is the chapter, a pasal is the pasal and names its BAB if it knows it. */
-export const placeAfter = (
-  now: Place,
-  entered: readonly string[],
-  targets: {
-    chapters: ReadonlySet<string>;
-    owner: ReadonlyMap<string, string | undefined>;
-  }
+const followChapters = (
+  ids: readonly string[],
+  report: (chapter: string | undefined) => void
 ) => {
-  const next: Place = { ...now };
+  const above = new Set<string>();
+  const bound = new Map<string, Element>();
+  let reported: string | undefined;
 
-  for (const id of entered) {
-    if (targets.chapters.has(id)) {
-      next.chapter = id;
-    }
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (target === bound.get(target.id)) {
+          if (isIntersecting) {
+            above.add(target.id);
+          } else {
+            above.delete(target.id);
+          }
+        }
+      }
 
-    if (targets.owner.has(id)) {
-      next.chapter = targets.owner.get(id) ?? next.chapter;
-      next.pasal = id;
-    }
-  }
+      const next = chapterAt(ids, above);
 
-  return next;
-};
-
-/** The place as the ids that are in it, for `here`. */
-export const hereOf = ({ chapter, pasal }: Place) =>
-  Object.fromEntries(
-    [chapter, pasal].flatMap((id) =>
-      id === undefined ? [] : [[id, true as const]]
-    )
+      if (next !== reported) {
+        reported = next;
+        report(next);
+      }
+    },
+    { rootMargin: ABOVE_LINE }
   );
 
-const BAND = "0px 0px -70% 0px";
+  const bind = () => {
+    for (const id of ids) {
+      const target = document.querySelector(`#${CSS.escape(id)}`);
 
-/**
- * Follows the reader down the page. The last target to enter the top of the window is the place;
- * a pasal also names its BAB, since a BAB's heading is too small to be sure to catch when the
- * reader jumps far. Targets are looked up by id each time `targets` changes, so rows that appear
- * later (a comparison read in the browser) are followed too. Nothing runs on the server.
- *
- * `place` is the whole place, for the few readers that want it all. A row of the contents asks
- * `here[its id]` instead: reading `place()` in every row would re-run all of them (hundreds) at
- * each change of the pasal under the top of the window.
- */
-export const createReadingPlace = (targets: () => PlaceTargets) => {
-  const [place, setPlace] = createSignal<Place>({});
-  const [here, setHere] = createStore<Record<string, true | undefined>>({});
-
-  createEffect(targets, ({ chapters, pasal }) => {
-    const chapterIds = new Set(chapters);
-    const owner = new Map(pasal.map((one) => [one.id, one.chapter]));
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const now = place();
-
-        const next = placeAfter(
-          now,
-          entries.flatMap((entry) =>
-            entry.isIntersecting ? [entry.target.id] : []
-          ),
-          { chapters: chapterIds, owner }
-        );
-
-        if (next.chapter !== now.chapter || next.pasal !== now.pasal) {
-          setPlace(next);
-          setHere(() => hereOf(next));
-        }
-      },
-      { rootMargin: BAND }
-    );
-
-    for (const id of [...chapters, ...owner.keys()]) {
-      const target = document.querySelector(`#${id}`);
-
-      if (target !== null) {
+      if (target !== null && target !== bound.get(id)) {
+        observer.unobserve(bound.get(id) ?? target);
+        above.delete(id);
+        bound.set(id, target);
         observer.observe(target);
       }
     }
+  };
 
-    return () => {
-      observer.disconnect();
-    };
-  });
+  const redrawn = new MutationObserver(bind);
+  bind();
+  redrawn.observe(document.body, { childList: true, subtree: true });
+
+  return () => {
+    redrawn.disconnect();
+    observer.disconnect();
+  };
+};
+
+/**
+ * The BAB the reader is in, by element id (`undefined` before the first), for the BAB headings
+ * `chapters` lists in document order. A heading is looked up again whenever the page's elements
+ * change, so a text that arrives or is drawn again later (a draft's text, a comparison read in the
+ * browser) is followed too. Nothing runs on the server.
+ *
+ * `place` is the whole place, for the few readers that want it. A row of the contents reads
+ * `here[its id]` instead: with `place` read by every row, each change would re-run them all
+ * (decision 0053 has the measurement).
+ */
+export const createReadingPlace = (chapters: () => readonly string[]) => {
+  const [place, setPlace] = createSignal<string | undefined>();
+  const [here, setHere] = createStore<Record<string, true | undefined>>({});
+
+  createEffect(chapters, (ids) =>
+    followChapters(ids, (chapter) => {
+      setPlace(chapter);
+      setHere(() => (chapter === undefined ? {} : { [chapter]: true }));
+    })
+  );
 
   return { place, here };
 };
