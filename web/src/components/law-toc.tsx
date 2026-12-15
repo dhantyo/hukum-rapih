@@ -8,12 +8,14 @@ import { ReadingPlaceContext } from "../lib/reading-place.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { fold } from "../styles/markers.stylex.ts";
 import { panel } from "../styles/panel.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { MarkIcon } from "./compare-block.tsx";
 import { setAllFolds } from "./law-fold.tsx";
 import { PasalJump } from "./pasal-jump.tsx";
 
+const CLOSED = ":not([open])";
 const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
 
 const current = ":is([aria-current])";
@@ -165,7 +167,41 @@ const styles = stylex.create({
       default: "2.25rem",
     },
   },
-  summary: { listStyle: "none", cursor: "pointer" },
+  chapter: { position: "relative" },
+  toggle: {
+    borderRadius: size.radius,
+    listStyle: "none",
+    blockSize: space.s4,
+    color: color.textMuted,
+    inlineSize: space.s3,
+    insetBlockStart: space.s1,
+    insetInlineStart: 0,
+    opacity: { default: 0, ":focus-visible": 1 },
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": -2 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 2 },
+    pointerEvents: "none",
+    position: "absolute",
+    "::before": {
+      blockSize: 6,
+      borderBlockEndColor: "currentColor",
+      borderBlockEndStyle: "solid",
+      borderBlockEndWidth: 1.6,
+      borderInlineEndColor: "currentColor",
+      borderInlineEndStyle: "solid",
+      borderInlineEndWidth: 1.6,
+      content: '""',
+      inlineSize: 6,
+      insetBlockStart: 5,
+      insetInlineStart: 3,
+      position: "absolute",
+      transform: {
+        default: "rotate(45deg)",
+        [stylex.when.ancestor(CLOSED, fold)]: "rotate(-45deg)",
+      },
+    },
+  },
   penjelasan: {
     display: {
       default: null,
@@ -223,47 +259,48 @@ const Chapter = (props: {
   const counted = () => countsOf(props.chapter.cells).length > 0;
 
   return (
-    <li data-ch={props.chapter.id}>
-      <details open={props.here}>
-        {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
-        <summary class={css(styles.summary)}>
-          {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
-          <a
-            href={`#${props.chapter.id}`}
-            target="_self"
-            class={css(linkStyles.base, styles.chapterLink)}
-            data-nav={props.chapter.id}
-            aria-current={props.here ? "true" : undefined}
-            title={
-              isPresent(props.chapter.heading)
-                ? `${props.chapter.label} ${props.chapter.heading}`
-                : props.chapter.label
-            }
+    <li data-ch={props.chapter.id} class={css(styles.chapter)}>
+      {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
+      <a
+        href={`#${props.chapter.id}`}
+        target="_self"
+        class={css(linkStyles.base, styles.chapterLink)}
+        data-nav={props.chapter.id}
+        aria-current={props.here ? "true" : undefined}
+        title={
+          isPresent(props.chapter.heading)
+            ? `${props.chapter.label} ${props.chapter.heading}`
+            : props.chapter.label
+        }
+      >
+        <span class={css(styles.meta)}>
+          <span>{props.chapter.label}</span>
+          <Show
+            when={counted()}
+            fallback={<span>{rangeOf(props.chapter.cells)}</span>}
           >
-            <span class={css(styles.meta)}>
-              <span>{props.chapter.label}</span>
-              <Show
-                when={counted()}
-                fallback={<span>{rangeOf(props.chapter.cells)}</span>}
-              >
-                <Counts cells={props.chapter.cells} />
-              </Show>
-            </span>
-            <Show when={isPresent(props.chapter.heading)}>
-              <span class={css(styles.block, !props.here && styles.clamped)}>
-                {props.chapter.heading}
-              </span>
-            </Show>
-          </a>
-        </summary>
-        <Show when={props.chapter.cells.length > 0}>
+            <Counts cells={props.chapter.cells} />
+          </Show>
+        </span>
+        <Show when={isPresent(props.chapter.heading)}>
+          <span class={css(styles.block, !props.here && styles.clamped)}>
+            {props.chapter.heading}
+          </span>
+        </Show>
+      </a>
+      <Show when={props.chapter.cells.length > 0}>
+        <details open={props.here} class={css(fold)}>
+          <summary
+            class={css(styles.toggle)}
+            aria-label={`Pasal dalam ${props.chapter.label}`}
+          />
           <PasalGrid
             cells={props.chapter.cells}
             here={props.pasal}
             label={`Pasal dalam ${props.chapter.label}`}
           />
-        </Show>
-      </details>
+        </details>
+      </Show>
     </li>
   );
 };
