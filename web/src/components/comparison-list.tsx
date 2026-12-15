@@ -12,6 +12,7 @@ import {
 import type { SpanEntry } from "../lib/compare-span.ts";
 import { columnsHref } from "../lib/compare.ts";
 import type { Comparison } from "../lib/compare.ts";
+import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
 import { versionName } from "../lib/labels.ts";
 import { PasalFilterContext } from "../lib/pasal-filter.ts";
 import { button } from "../styles/button.ts";
@@ -85,7 +86,7 @@ const styles = stylex.create({
     gridTemplateColumns: pairColumns.grid,
   },
   row: {
-    containIntrinsicSize: "auto 12rem",
+    containIntrinsicSize: "none auto 12rem",
     paddingBlock: space.s3,
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
@@ -176,6 +177,7 @@ const GridEntry = (props: { entry: SpanEntry }) => (
       {(row) => (
         <section
           id={`pasal-${row().key}`}
+          {...{ [SKIPPED_BOX]: "" }}
           class={css(styles.row)}
           aria-label={row().label ?? `Pasal ${row().num}`}
         >
@@ -199,6 +201,8 @@ const Grid = (props: {
   entries: SpanEntry[];
   busy: boolean;
 }) => {
+  useSkippedSizes({ scheduleOn: () => props.entries });
+
   const columns = () =>
     props.comparison.chosen.flatMap(
       (id) => props.comparison.versions.find((entry) => entry.id === id) ?? []

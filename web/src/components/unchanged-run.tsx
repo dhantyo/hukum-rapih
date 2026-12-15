@@ -3,6 +3,7 @@ import { For, Show } from "solid-js";
 
 import { runName } from "../lib/compare-span.ts";
 import type { UnchangedPasal } from "../lib/compare-span.ts";
+import { SKIPPED_BOX } from "../lib/fold-sizes.ts";
 import { css } from "../styles/css.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
@@ -57,7 +58,7 @@ const styles = stylex.create({
     maxInlineSize: size.measure,
   },
   pasal: {
-    containIntrinsicSize: "auto 8rem",
+    containIntrinsicSize: "none auto 8rem",
     contentVisibility: "auto",
   },
   title: { marginBlock: `${space.s3} ${space.s1}`, fontSize: size.base },
@@ -85,6 +86,7 @@ export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
         {(pasal) => (
           <section
             id={`pasal-${pasal.key}`}
+            {...{ [SKIPPED_BOX]: "" }}
             class={css(styles.pasal)}
             aria-label={`Pasal ${pasal.num}, tidak berubah`}
           >

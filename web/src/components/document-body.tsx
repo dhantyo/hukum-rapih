@@ -101,7 +101,11 @@ const LawCompareBar = (props: {
   />
 );
 
-const OwnText = (props: { path: string; compared?: ComparedLaw }) => {
+const OwnText = (props: {
+  path: string;
+  compared?: ComparedLaw;
+  onlyChanged?: boolean;
+}) => {
   const Served = dynamic(async () => await getLawTextView(props.path));
 
   return (
@@ -109,6 +113,7 @@ const OwnText = (props: { path: string; compared?: ComparedLaw }) => {
       text={props.compared?.text}
       notes={props.compared?.notes}
       comparison={props.compared?.comparison}
+      onlyChanged={props.onlyChanged}
       served={Served}
     />
   );
@@ -169,7 +174,11 @@ const LawBody = (props: {
                   </>
                 )}
               </Show>
-              <OwnText path={text().path} compared={text().compared} />
+              <OwnText
+                path={text().path}
+                compared={text().compared}
+                onlyChanged={onlyChangedOn()}
+              />
             </>
           )}
         </Match>
