@@ -54,6 +54,14 @@ const COLLECTION_PAGE =
   /^\/koleksi\/[a-z0-9-]+\/(?:(?<date>\d{4}-\d{2}-\d{2})\/)?$/u;
 
 /**
+ * Whether a version on a strip is the document's own: it has no address, or its address is under the
+ * document's `base` or is a page of its collection. A version at another law's address is a law it
+ * replaced (decision 0058), not a change of this one.
+ */
+export const isOwnVersion = (href: string | undefined, base: string) =>
+  href === undefined || href.startsWith(base) || COLLECTION_PAGE.test(href);
+
+/**
  * One address per law (decision 0038): a collection's page and its dated versions live under the
  * base law's path, and when that path shows the merged text the original moves to `asli/`. Any
  * other link is returned as it is.

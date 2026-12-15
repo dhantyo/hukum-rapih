@@ -100,7 +100,10 @@ export const lawView = (law: OutlinedLaw) => {
       state: law.status,
       label: law.statusLabel ?? law.status,
       revokedBy: law.revokedBy,
-      changed: changeYears(law.family?.versions ?? []),
+      changed: changeYears(
+        law.family?.versions ?? [],
+        law.family ? familyBase(law, law.family) : law.path
+      ),
       notes: [
         ...(isPresent(law.date)
           ? [{ text: `ditetapkan ${tanggal(law.date)}` }]

@@ -19,6 +19,36 @@ const outline: TextOutline = {
   explanation: false,
 };
 
+const family: NonNullable<OutlinedLaw["family"]> = {
+  slug: "ite",
+  name: "ITE",
+  named: true,
+  isBase: true,
+  role: "pokok",
+  comparable: true,
+  latestHref: "/koleksi/ite/",
+  steps: [],
+  versions: [
+    {
+      kind: "point",
+      label: "UU 11/2008",
+      date: "2008-04-21",
+      href: "/uu/11/2008/asli/",
+      inForce: false,
+      here: true,
+      made: true,
+    },
+    {
+      kind: "missing",
+      label: "UU 19/2016",
+      date: "2016-11-25",
+      inForce: false,
+      here: false,
+      made: false,
+    },
+  ],
+};
+
 const law: OutlinedLaw = {
   path: "/uu/11/2008/",
   title:
@@ -49,35 +79,7 @@ const law: OutlinedLaw = {
       history: false,
     },
   ],
-  family: {
-    slug: "ite",
-    name: "ITE",
-    named: true,
-    isBase: true,
-    role: "pokok",
-    comparable: true,
-    latestHref: "/koleksi/ite/",
-    steps: [],
-    versions: [
-      {
-        kind: "point",
-        label: "UU 11/2008",
-        date: "2008-04-21",
-        href: "/uu/11/2008/asli/",
-        inForce: false,
-        here: true,
-        made: true,
-      },
-      {
-        kind: "missing",
-        label: "UU 19/2016",
-        date: "2016-11-25",
-        inForce: false,
-        here: false,
-        made: false,
-      },
-    ],
-  },
+  family,
 };
 
 describe(lawView, () => {
@@ -111,6 +113,29 @@ describe(lawView, () => {
       label: "Peraturan",
     });
     expect(view.crumbs.at(-1)).toStrictEqual({ label: "Perppu 2/2022" });
+  });
+
+  it("lists a replaced law on the strip without counting it as a change", () => {
+    const view = lawView({
+      ...law,
+      family: {
+        ...family,
+        versions: [
+          {
+            kind: "point",
+            label: "UU 1/1999",
+            date: "1999-01-01",
+            href: "/uu/1/1999/",
+            inForce: false,
+            here: false,
+            made: false,
+          },
+          ...family.versions,
+        ],
+      },
+    });
+
+    expect(view.status).toMatchObject({ changed: ["2016"] });
   });
 
   it("says where a law stands and strips its versions", () => {

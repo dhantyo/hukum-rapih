@@ -134,7 +134,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       kind: "status",
       state: version.status?.key,
       label: version.status?.label,
-      changed: changeYears(version.versions),
+      changed: changeYears(version.versions, version.base.href),
       generated: true,
       notes: reading
         ? [
