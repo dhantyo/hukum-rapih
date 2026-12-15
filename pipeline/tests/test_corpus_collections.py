@@ -248,22 +248,60 @@ def _replaced_family(root: Path, base_amended: bool) -> None:
              relationships={"amends": [{"id": "uu_7_2021", "order": 1, "changes": CHANGES}]})
 
 
-def test_a_collection_holds_the_versions_of_the_law_its_base_replaced(tmp_path):
+def test_a_replaced_law_keeps_its_own_collection_and_versions(tmp_path):
     _replaced_family(tmp_path / "data", base_amended=True)
     collections = _export(tmp_path / "data", tmp_path / "out")
-    assert [p.name for p in collections.iterdir()] == ["mineral-dan-batubara"]
-    folder = collections / "mineral-dan-batubara"
-    latest = _read(folder, "latest")
-    assert [(v["label"], v["href"]) for v in latest["versions"]] == [
-        ("Teks asli", "/uu/4/2009/"),
-        ("Setelah UU 3/2020", "/koleksi/mineral-dan-batubara/2020-06-10/"),
-        ("Teks asli", "/uu/7/2021/"), ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/")]
-    replaced = _read(folder, "2020-06-10")
-    assert (replaced["base"]["label"], replaced["title"]) == ("UU 4/2009", "Mineral dan Batubara")
-    assert [(f["label"], f["value"]) for f in latest["facts"]] == [
-        ("Undang-undang pokok", "UU 7/2021"), ("Perubahan ke-1", "UU 8/2022"),
-        ("Menggantikan", "UU 1/1990"), ("Menggantikan", "UU 4/2009"),
-        ("Perubahan UU 4/2009", "UU 3/2020")]
+    assert sorted(p.name for p in collections.iterdir()) == [
+        "mineral-dan-batubara", "pertambangan-mineral-dan-batubara"]
+    earlier = _read(collections / "pertambangan-mineral-dan-batubara", "latest")
+    assert (earlier["base"]["href"], earlier["facts"][0]["value"]) == ("/uu/4/2009/", "UU 4/2009")
+    assert [(v["label"], v["href"]) for v in earlier["versions"]] == [
+        ("Teks asli", "/uu/4/2009/"), ("Setelah UU 3/2020", "/koleksi/pertambangan-mineral-dan-batubara/")]
+    later = collections / "mineral-dan-batubara"
+    latest = _read(later, "latest")
+    assert latest["base"]["href"] == "/uu/7/2021/"
+    assert sorted(p.name for p in later.iterdir()) == ["comparisons", "latest.json", "perubahan.json"]
+
+
+def test_a_later_law_lists_the_laws_it_replaced_as_links_to_their_own_pages(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    latest = _read(collections / "mineral-dan-batubara", "latest")
+    assert [(v["label"], v["href"], v["ids"]) for v in latest["versions"]] == [
+        ("UU 4/2009", "/uu/4/2009/", ["uu_4_2009"]),
+        ("Teks asli", "/uu/7/2021/", ["uu_7_2021"]),
+        ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/", ["uu_8_2022"])]
+    assert [(f["label"], f["value"], f["href"]) for f in latest["facts"]] == [
+        ("Undang-undang pokok", "UU 7/2021", "/uu/7/2021/"),
+        ("Perubahan ke-1", "UU 8/2022", "/uu/8/2022/"),
+        ("Menggantikan", "UU 1/1990", "/uu/1/1990/"), ("Menggantikan", "UU 4/2009", "/uu/4/2009/")]
+    laws = Laws(tmp_path / "data")
+    steps = laws.reader_law(laws.regulations.get("uu_7_2021"), None, [])["family"]["steps"]
+    assert [(s["kind"], s["label"], s["href"]) for s in steps if s["kind"] == "pendahulu"] == [
+        ("pendahulu", "UU 1/1990", "/uu/1/1990/"), ("pendahulu", "UU 4/2009", "/uu/4/2009/")]
+
+
+def test_a_record_names_a_base_whose_address_carries_it(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    laws = Laws(tmp_path / "data")
+    for koleksi in laws.collections.all:
+        for path in (collections / koleksi.slug).glob("*.json"):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            if "base" not in record:
+                continue
+            assert record["base"]["href"] == f"/{koleksi.base.path}"
+            own = f"/koleksi/{koleksi.slug}/"
+            assert [v["href"] for v in record["versions"] if v["href"].startswith("/koleksi/")] == [
+                h for h in (v["href"] for v in record["versions"]) if h.startswith(own)]
+
+
+def test_a_law_replaced_by_a_later_one_is_still_the_collection_of_its_own_page(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = Laws(tmp_path / "data").collections
+    assert collections.of("uu_4_2009").base.id == "uu_4_2009"
+    assert collections.of("uu_7_2021").base.id == "uu_7_2021"
+    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == ["uu_4_2009"]
 
 
 def test_a_base_never_amended_leaves_the_law_it_replaced_its_own_collection(tmp_path):

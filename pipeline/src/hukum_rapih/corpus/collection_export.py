@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import re
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -35,8 +34,6 @@ def _fact_label(member: Member) -> str:
     if member.role == "perubahan":
         label = "Perubahan" if not member.order else f"Perubahan ke-{member.order}"
         return f"{label} (penetapan {cite_id(member.enacts)})" if member.enacts else label
-    if member.role == "pendahulu" and member.of:
-        return f"Perubahan {cite_id(member.of)}"
     return "Menggantikan" if member.role == "pendahulu" else "Terkait"
 
 
@@ -61,10 +58,10 @@ def _version_row(row: VersionRow) -> dict[str, Any]:
 
 def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
                    rows: list[VersionRow]) -> dict[str, Any]:
-    base, point = merged.base, merged.point
+    base, point = koleksi.base, merged.point
     return {
         "date": point.get("date", UNDEFINED),
-        "title": koleksi.name if koleksi.named else koleksi.base.subject or koleksi.base.title,
+        "title": koleksi.name if koleksi.named else base.subject or base.title,
         "baseTitle": base.title,
         "status": status_of(base.status),
         "amended": laws.regulations.amendment_count(base),
@@ -105,24 +102,6 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     return records
 
 
-def _replaced_records(laws: Laws, koleksi: Koleksi) -> dict[str, dict]:
-    """The merged record of every version of the laws the base replaced that has a page of its
-    own (``versions._point_rows``), by date."""
-    rows = laws.rows_of(koleksi)
-    records: dict[str, dict] = {}
-    originals: dict[str, Document] = {}
-    for row in rows:
-        law = row.law
-        if law is None or law is koleksi.base or row.href is None or row.point["kind"] == "asli":
-            continue
-        if law.id not in originals:
-            originals[law.id] = _read_original((law.folder / law.text_version["text"], law.akn))
-        merged = merged_doc(laws, replace(koleksi, base=law), row.point["id"], originals[law.id])
-        if merged is not None:
-            records[row.point["date"]] = _merged_record(laws, koleksi, merged, rows)
-    return records
-
-
 def _read_original(job: tuple[Path, str]) -> Document:
     """The text of one base law (runs in a worker process)."""
     path, akn = job
@@ -138,7 +117,6 @@ def export_collection(laws: Laws, koleksi: Koleksi, original: Document | None,
         if laws.has_amendment_steps(koleksi.base):
             records["perubahan"] = compare_data(laws, koleksi.base, original)
             write_comparisons(directory / "comparisons", records["perubahan"])
-        records.update(_replaced_records(laws, koleksi))
         records.update(_version_records(laws, koleksi, original))
     if "latest" not in records:
         records["timeline"] = timeline_record(laws, koleksi, original)

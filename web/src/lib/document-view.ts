@@ -5,7 +5,7 @@ import type { LawChapter } from "./compare-span.ts";
 import type { Comparison } from "./compare.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { JENIS } from "./labels.ts";
-import { DRAFT_PREFIX, jenisOf } from "./paths.ts";
+import { DRAFT_PREFIX, isOwnVersion, jenisOf } from "./paths.ts";
 import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
 import type { TextOutline } from "./text-outline.ts";
 import type { ColumnOption } from "./version-pair.ts";
@@ -208,10 +208,14 @@ export interface DocumentView {
   comparing: boolean;
 }
 
-/** The years a document changed in: of every version after the first that has a date, oldest first, each once. */
-export const changeYears = (versions: { date: string | null }[]) => [
+/** The years a document changed in: of every own version (`isOwnVersion`) after the first that has a date, oldest first, each once. */
+export const changeYears = (
+  versions: { date: string | null; href?: string }[],
+  base: string
+) => [
   ...new Set(
     versions
+      .filter((version) => isOwnVersion(version.href, base))
       .slice(1)
       .flatMap((version) =>
         version.date === null ? [] : [version.date.slice(0, 4)]

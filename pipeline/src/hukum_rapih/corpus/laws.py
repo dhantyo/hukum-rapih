@@ -193,8 +193,9 @@ class Laws:
     def _family(self, law: Regulation, koleksi: Koleksi, has_text: bool) -> dict:
         is_base = koleksi.base.id == law.id
         rows = self.rows_of(koleksi)
-        # the row of this law's own text: its first point, or a replaced law's only row
-        current = law.history["points"][0]["id"] if law.history else law.id
+        # the row of this law's own text: its first point as the base, else the row of the law
+        # that a collection's base replaced
+        current = law.history["points"][0]["id"] if is_base and law.history else law.id
         latest = rows[-1] if rows else None
         return {
             "slug": koleksi.slug, "name": koleksi.name, "named": koleksi.named, "isBase": is_base,
