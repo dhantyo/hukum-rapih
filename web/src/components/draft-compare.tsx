@@ -1,20 +1,16 @@
+import { createMemo } from "solid-js";
+
 import type { Change } from "../lib/change.ts";
-import { draftSpanEntries, hasUnchanged } from "../lib/compare-span.ts";
+import {
+  draftSpanEntries,
+  hasUnchanged,
+  namedCount,
+} from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
+import type { ColumnOption } from "../lib/version-pair.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { ComparisonList } from "./comparison-list.tsx";
-
-const presetsOf = (versions: Comparison["versions"]) => {
-  const ids = versions.map((entry) => entry.id);
-
-  return ids.length > 2
-    ? [
-        { label: "Pertama dan terakhir", ids: [ids[0], ids.at(-1) ?? ""] },
-        { label: "Dua terakhir", ids: ids.slice(-2) },
-      ]
-    : [];
-};
 
 const countOf = (rows: Comparison["rows"], status: Change) =>
   rows.filter((row) => row.status === status).length;
@@ -33,7 +29,7 @@ const totalsOf = (rows: Comparison["rows"]) => {
 
 const summaryOf = (
   comparison: Comparison,
-  entries: SpanEntry[],
+  entries: readonly SpanEntry[],
   pasal: string
 ) => {
   const { rows } = comparison;
@@ -47,7 +43,7 @@ const summaryOf = (
     return totalsOf(rows);
   }
 
-  return entries.length > 0
+  return namedCount(entries, pasal) > 0
     ? `Pasal ${pasal} dalam 2 versi.`
     : `Pasal ${pasal} tidak ada dalam 2 versi ini.`;
 };
@@ -58,15 +54,20 @@ const summaryOf = (
  */
 export const DraftCompare = (props: {
   comparison: Comparison;
+  options: ColumnOption[];
   text?: ReaderText;
-}) => (
-  <ComparisonList
-    comparison={props.comparison}
-    entries={(pasal) =>
-      draftSpanEntries(props.comparison.rows, props.text, pasal)
-    }
-    summary={(entries, pasal) => summaryOf(props.comparison, entries, pasal)}
-    presets={presetsOf(props.comparison.versions)}
-    hideable={hasUnchanged(props.comparison.rows)}
-  />
-);
+}) => {
+  const entries = createMemo(() =>
+    draftSpanEntries(props.comparison.rows, props.text)
+  );
+
+  return (
+    <ComparisonList
+      comparison={props.comparison}
+      options={props.options}
+      entries={entries()}
+      summary={(listed, pasal) => summaryOf(props.comparison, listed, pasal)}
+      hideable={hasUnchanged(props.comparison.rows)}
+    />
+  );
+};

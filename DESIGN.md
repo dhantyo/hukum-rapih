@@ -118,7 +118,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dicabut oleh X", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. No banner boxes; "belum lengkap" is one short note naming what is missing.
-- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. In a comparison the strip is the one chooser (decision 0049): the two compared points are filled and tagged "kolom kiri" and "kolom kanan", and any other point with text is a link that puts that version in the nearer column (a tie goes to the right one). Data: each record's `history` (decision 0010).
+- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button compares the version being read with the original (none on the original; decision 0057). In a comparison the strip only marks the two compared versions and links nowhere; the pair is chosen in the column headers. Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
   from ("Dokumen dan versi") are in the right rail, under the strip, with the facts;
@@ -184,12 +184,13 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   bill's comparison list only the changed pasal at first (decision 0049).
   Every changed pasal opens in place (a pasal the text lacks is placed after its neighbour);
   rows pair by ayat / item number, so "8. Dihapus." sits beside the old item 8.
-  - Header: title and one status line (no eyebrow, subtitle or "teks per..." notes); the version strip
-    chooses the two versions. Bar: "Bandingkan versi", "n pasal berbeda", "Yang berubah saja" (on by default
-    for a merged text and a bill), "Tukar kolom", "Tutup"; then the legend, the quick choices ("Asli dan
-    terbaru", "Perubahan terakhir") and the "Pasal" field. Missing amendments are one "Belum lengkap" note
+  - Header: eyebrow, title and one status line (no subtitle or "teks per..." notes), laid out as on the
+    reading page; the two column headers are selects that choose the versions (decision 0057), listing
+    a version with no text disabled with its reason. Bar: "Bandingkan versi", "n pasal berbeda", "Yang
+    berubah saja" (on by default for a merged text and a bill), "Tukar kolom", "Tutup", the "Pasal" field
+    and the legend. Missing amendments are one "Belum lengkap" note
     (a merged text's own notice, the same words); a comparison shows no Penjelasan note. "Tukar kolom"
-    is a link to the swapped `?v=`. There is no add or remove column, no dropdown and no
+    is a link to the swapped `?v=`. There is no add or remove column, no quick choices and no
     second "Bandingkan" button.
   - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`

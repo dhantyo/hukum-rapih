@@ -7,6 +7,7 @@ import type {
   DocumentBody,
   DocumentView,
   RelatedSection,
+  StripVersion,
 } from "./document-view.ts";
 import type { OutlinedDraftText } from "./drafts.ts";
 import {
@@ -18,7 +19,7 @@ import {
 } from "./labels.ts";
 import { draftCompareUrl, draftUrl } from "./paths.ts";
 import { isPresent } from "./text.ts";
-import { choiceOf } from "./version-choice.ts";
+import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
 
 /** What a bill's own address reads. */
 interface BillAddress {
@@ -182,30 +183,30 @@ const stripPoints = (
 ) =>
   bill.documents
     .toSorted((a, b) => a.date.localeCompare(b.date))
-    .map((document) => ({
-      label: draftVersionName(document),
-      date: document.date,
-      href: document.hasText ? draftUrl(slug, document.id) : undefined,
-      missing: !document.hasText,
-      here: document.id === hereId,
-    }));
+    .map(
+      (document) =>
+        ({
+          label: draftVersionName(document),
+          date: document.date,
+          href: document.hasText ? draftUrl(slug, document.id) : undefined,
+          missing: !document.hasText,
+          here: document.id === hereId,
+          id: document.hasText ? document.id : undefined,
+        }) satisfies StripVersion
+    );
 
 const billAddressView = (slug: string, page: BillAddress) => {
   const { bill, newest } = page;
-  const versions = draftVersions(bill.documents);
-  const [oldest, latest] = [versions.at(0), versions.at(-1)];
+  const points = stripPoints(slug, bill, newest?.document.id);
 
   return {
     ...billHead(bill),
     crumbs: [BILL_JENIS.root, { label: bill.name }],
     versions: {
-      versions: stripPoints(slug, bill, newest?.document.id),
+      versions: points,
       base: "",
       merged: false,
-      compareHref:
-        oldest === undefined || latest === undefined || oldest === latest
-          ? undefined
-          : draftCompareUrl(slug),
+      compare: originalLink(points, (pair) => draftCompareUrl(slug, pair)),
     },
     text: newest?.text,
     panel: {
@@ -220,7 +221,7 @@ const billAddressView = (slug: string, page: BillAddress) => {
 
 const billComparisonView = (slug: string, page: BillComparison) => {
   const { bill, comparison } = page;
-  const choice = choiceOf(stripPoints(slug, bill, undefined), comparison);
+  const points = stripPoints(slug, bill, undefined);
 
   return {
     ...billHead(bill),
@@ -230,8 +231,8 @@ const billComparisonView = (slug: string, page: BillComparison) => {
       { label: "Bandingkan" },
     ],
     versions: {
-      versions: choice.versions,
-      chosen: choice.chosen,
+      versions: points,
+      chosen: chosenPair(comparison),
       base: "",
       merged: false,
     },
@@ -246,6 +247,7 @@ const billComparisonView = (slug: string, page: BillComparison) => {
       ? {
           kind: "draft-compare",
           comparison,
+          options: columnOptions(points, comparison.versions),
           text: page.unchanged,
           loading: page.loading,
         }

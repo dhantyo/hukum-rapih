@@ -121,6 +121,7 @@ const MergedCompareBody = (props: {
   return (
     <CollectionCompare
       comparison={props.body.comparison}
+      options={props.body.options}
       text={spanText()}
       chapters={chapters()}
     />
@@ -187,7 +188,11 @@ export const DocumentBody = (props: { body: Body }) => (
       {(body) => (
         <>
           <LoadingNote loading={body().loading} />
-          <DraftCompare comparison={body().comparison} text={body().text} />
+          <DraftCompare
+            comparison={body().comparison}
+            options={body().options}
+            text={body().text}
+          />
         </>
       )}
     </Match>

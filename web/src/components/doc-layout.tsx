@@ -373,9 +373,7 @@ export const DocLayout = (props: {
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>
       <header class={css(styles.head, !wide() && styles.headBeforeText)}>
-        <Show when={!wide()}>
-          <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
-        </Show>
+        <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}

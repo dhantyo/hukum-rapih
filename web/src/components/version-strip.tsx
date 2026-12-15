@@ -1,4 +1,3 @@
-import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import {
   ScrollArea,
@@ -8,15 +7,11 @@ import {
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
 import { For, Show } from "solid-js";
-import * as v from "valibot";
 
-import { columnsHref } from "../lib/compare.ts";
-import type { Name, StripVersion } from "../lib/document-view.ts";
+import type { CompareLink, Name, StripVersion } from "../lib/document-view.ts";
 import { lawAddress } from "../lib/paths.ts";
-import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
-import { chooseVersion } from "../lib/version-choice.ts";
-import type { Pair } from "../lib/version-choice.ts";
+import type { Pair } from "../lib/version-pair.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -178,7 +173,6 @@ const styles = stylex.create({
   covered: { position: "relative" },
   cover: { inset: 0, position: "absolute" },
   by: { position: "relative", zIndex: 1 },
-  side: { color: color.accent, fontWeight: 600 },
 });
 
 const addressOf = (version: StripVersion, base: string, merged: boolean) =>
@@ -187,25 +181,14 @@ const addressOf = (version: StripVersion, base: string, merged: boolean) =>
 const yearOf = (version: StripVersion) =>
   isPresent(version.date) ? version.date.slice(0, 4) : "?";
 
-const COLUMNS = [0, 1] as const;
-
-const SIDES = ["kiri", "kanan"] as const;
-
-interface Choice {
-  href: string;
-  column: 0 | 1;
-}
-
 const Point = (props: {
   version: StripVersion;
   last: boolean;
   href?: string;
-  side?: 0 | 1;
-  choice?: Choice;
+  chosen: boolean;
 }) => {
-  const here = () => props.version.here && props.side === undefined;
-  const chosen = () => here() || props.side !== undefined;
-  const current = () => (chosen() ? "true" : undefined);
+  const marked = () => props.version.here || props.chosen;
+  const current = () => (marked() ? "true" : undefined);
 
   const label = (by?: Required<Name>) => {
     const at = by === undefined ? -1 : props.version.label.indexOf(by.label);
@@ -229,35 +212,18 @@ const Point = (props: {
         class={css(
           styles.dot,
           props.version.missing && styles.dotMissing,
-          chosen() && styles.dotHere
+          marked() && styles.dotHere
         )}
       />
-      <span class={css(styles.year, chosen() && styles.here)}>
+      <span class={css(styles.year, marked() && styles.here)}>
         {yearOf(props.version)}
       </span>
-      <span class={css(styles.label)}>
-        {label(by)}
-        <Show when={props.side !== undefined}>
-          <span class={css(styles.side)}>
-            {` · kolom ${SIDES[props.side ?? 0]}`}
-          </span>
-        </Show>
-      </span>
+      <span class={css(styles.label)}>{label(by)}</span>
     </>
   );
 
-  const target = () => {
-    if (props.choice !== undefined) {
-      return {
-        href: props.choice.href,
-        title: `Ganti kolom ${SIDES[props.choice.column]}`,
-      };
-    }
-
-    return !here() && props.side === undefined && isPresent(props.href)
-      ? { href: props.href, title: undefined }
-      : undefined;
-  };
+  const target = () =>
+    !props.version.here && isPresent(props.href) ? props.href : undefined;
 
   // WARNING: a link may not hold a link, so a point that names a law is a div: its own link covers the row and the law's link lies above it.
   return (
@@ -274,12 +240,8 @@ const Point = (props: {
             }
             keyed
           >
-            {(to) => (
-              <a
-                class={css(linkStyles.base, styles.entry)}
-                href={to.href}
-                title={to.title}
-              >
+            {(href) => (
+              <a class={css(linkStyles.base, styles.entry)} href={href}>
                 {inner()}
               </a>
             )}
@@ -293,11 +255,10 @@ const Point = (props: {
             aria-current={current()}
           >
             <Show when={target()} keyed>
-              {(to) => (
+              {(href) => (
                 <a
                   class={css(linkStyles.base, styles.cover)}
-                  href={to.href}
-                  title={to.title}
+                  href={href}
                   aria-label={props.version.label}
                 />
               )}
@@ -310,79 +271,57 @@ const Point = (props: {
   );
 };
 
+const isChosen = (version: StripVersion, chosen: Pair | undefined) =>
+  version.id !== undefined && chosen?.includes(version.id) === true;
+
 /**
  * Every version of a law on one time axis, oldest first: a filled dot has text, a hollow one is
- * known but not here, the one in the accent ink is on screen. Links lead to the law's one address
- * (`lawAddress`); `compareHref` adds the one button that compares them.
+ * known but not here, the one in the accent ink is on screen. On a reading page the points link
+ * to the law's one address (`lawAddress`) and `compare` adds the one button that compares the version
+ * being read with the original. In a comparison (`chosen`) the strip is read-only: it marks the two
+ * versions shown and links nowhere (decision 0057).
  */
 export const VersionStrip = (props: {
   versions: StripVersion[];
   base: string;
   merged: boolean;
-  compareHref?: string;
-  /** The two versions a comparison shows: the strip then chooses them. */
+  compare?: CompareLink;
   chosen?: Pair;
-}) => {
-  const location = useLocation();
-  const pasal = () => v.parse(compareSearch, location.query).pasal ?? "";
-  const order = () => props.versions.flatMap((entry) => entry.id ?? []);
-
-  const sideOf = (version: StripVersion) =>
-    version.id === undefined
-      ? undefined
-      : COLUMNS.find((column) => props.chosen?.[column] === version.id);
-
-  const choiceOfPoint = (version: StripVersion) => {
-    const next =
-      props.chosen === undefined || version.id === undefined
-        ? undefined
-        : chooseVersion(order(), props.chosen, version.id);
-
-    return next === undefined || next === props.chosen
-      ? undefined
-      : ({
-          href: columnsHref([...next], pasal()),
-          column: next[0] === version.id ? 0 : 1,
-        } satisfies Choice);
-  };
-
-  return (
-    <nav class={css(styles.strip)} aria-label="Versi">
-      <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
-        <ScrollAreaViewport class={css(styles.viewport)}>
-          <ScrollAreaContent>
-            <ol class={css(styles.axis)}>
-              <For each={props.versions} keyed={false}>
-                {(version, index) => (
-                  <Point
-                    version={version()}
-                    last={index === props.versions.length - 1}
-                    href={
-                      props.chosen === undefined
-                        ? addressOf(version(), props.base, props.merged)
-                        : undefined
-                    }
-                    side={sideOf(version())}
-                    choice={choiceOfPoint(version())}
-                  />
-                )}
-              </For>
-            </ol>
-          </ScrollAreaContent>
-        </ScrollAreaViewport>
-        <div class={css(styles.rail)}>
-          <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
-            <ScrollAreaThumb class={css(styles.thumb)} />
-          </ScrollAreaScrollbar>
-        </div>
-      </ScrollArea>
-      <Show when={props.chosen === undefined && props.compareHref}>
-        {(href) => (
-          <a class={css(button.base, styles.compare)} href={href()}>
-            Bandingkan
-          </a>
-        )}
-      </Show>
-    </nav>
-  );
-};
+}) => (
+  <nav class={css(styles.strip)} aria-label="Versi">
+    <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
+      <ScrollAreaViewport class={css(styles.viewport)}>
+        <ScrollAreaContent>
+          <ol class={css(styles.axis)}>
+            <For each={props.versions} keyed={false}>
+              {(version, index) => (
+                <Point
+                  version={version()}
+                  last={index === props.versions.length - 1}
+                  href={
+                    props.chosen === undefined
+                      ? addressOf(version(), props.base, props.merged)
+                      : undefined
+                  }
+                  chosen={isChosen(version(), props.chosen)}
+                />
+              )}
+            </For>
+          </ol>
+        </ScrollAreaContent>
+      </ScrollAreaViewport>
+      <div class={css(styles.rail)}>
+        <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+          <ScrollAreaThumb class={css(styles.thumb)} />
+        </ScrollAreaScrollbar>
+      </div>
+    </ScrollArea>
+    <Show when={props.chosen === undefined && props.compare}>
+      {(link) => (
+        <a class={css(button.base, styles.compare)} href={link().href}>
+          {link().label}
+        </a>
+      )}
+    </Show>
+  </nav>
+);

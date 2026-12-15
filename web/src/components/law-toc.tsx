@@ -94,6 +94,7 @@ const styles = stylex.create({
     listStyle: "none",
     marginBlockEnd: space.s6,
   },
+  off: { display: "none" },
   chapterLink: {
     paddingBlock: {
       default: space.s1,
@@ -306,8 +307,12 @@ const Chapter = (props: {
   );
 };
 
-const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
-  <ol class={css(styles.ticks)} aria-hidden="true">
+const Minimap = (props: {
+  chapters: NavChapter[];
+  here: Here;
+  off: boolean;
+}) => (
+  <ol class={css(styles.ticks, props.off && styles.off)} aria-hidden="true">
     <For each={props.chapters}>
       {(chapter) => (
         <li
@@ -366,6 +371,9 @@ export const Toc = (props: {
   outline: NavOutline;
   /** The list holds what a comparison changed, not the whole text. */
   changes?: boolean;
+  /** The pasal a filter by pasal asks for, while it is set: only these are listed, under no BAB. The
+   * rest of the list stays built and hidden, so clearing the filter builds nothing. */
+  narrowed?: NavCell[];
   /** The text has a Penjelasan to link to. */
   explanation?: boolean;
   /** A law's path and the names of its Lampiran, each on a page of its own */
@@ -379,10 +387,11 @@ export const Toc = (props: {
 
   let root: HTMLElement | undefined;
 
-  const targets = () => [
-    ...props.outline.chapters.flatMap((chapter) => chapter.cells),
-    ...props.outline.loose,
-  ];
+  const targets = () =>
+    props.narrowed ?? [
+      ...props.outline.chapters.flatMap((chapter) => chapter.cells),
+      ...props.outline.loose,
+    ];
 
   createEffect(
     () => place(),
@@ -444,9 +453,22 @@ export const Toc = (props: {
         />
       </Show>
       <Show when={props.outline.chapters.length > 1}>
-        <Minimap chapters={props.outline.chapters} here={here} />
+        <Minimap
+          chapters={props.outline.chapters}
+          here={here}
+          off={props.narrowed !== undefined}
+        />
       </Show>
-      <ol class={css(styles.list)}>
+      <Show when={props.narrowed}>
+        {(cells) => (
+          <ol class={css(styles.list)}>
+            <li>
+              <PasalGrid cells={cells()} label="Pasal" />
+            </li>
+          </ol>
+        )}
+      </Show>
+      <ol class={css(styles.list, props.narrowed !== undefined && styles.off)}>
         <For each={props.outline.chapters}>
           {(chapter) => (
             <Chapter

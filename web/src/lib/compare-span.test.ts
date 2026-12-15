@@ -4,6 +4,9 @@ import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import {
   chaptersOfText,
   draftSpanEntries,
+  isNamed,
+  namedCount,
+  rowIsNamed,
   runName,
   spanEntries,
   textSource,
@@ -67,8 +70,7 @@ describe(spanEntries, () => {
   it("lists unchanged pasal between changed ones, joined into runs", () => {
     const entries = spanEntries(
       [row("74"), row("75"), row("75A", "ins")],
-      textOf("73", "74", "75", "75A", "76", "77", "78"),
-      ""
+      textOf("73", "74", "75", "75A", "76", "77", "78")
     );
 
     expect(order(entries)).toStrictEqual([
@@ -81,13 +83,13 @@ describe(spanEntries, () => {
   });
 
   it("puts a pasal the text lacks (added) among the rest by number", () => {
-    const entries = spanEntries([row("5A", "ins")], textOf("5", "6"), "");
+    const entries = spanEntries([row("5A", "ins")], textOf("5", "6"));
 
     expect(order(entries)).toStrictEqual(["=5", "~5A", "=6"]);
   });
 
   it("keeps a deleted pasal as a changed row in its place", () => {
-    const entries = spanEntries([row("6", "del")], textOf("5", "7"), "");
+    const entries = spanEntries([row("6", "del")], textOf("5", "7"));
 
     expect(order(entries)).toStrictEqual(["=5", "~6", "=7"]);
   });
@@ -95,36 +97,41 @@ describe(spanEntries, () => {
   it("orders 5, 5A, 5B, 6 and 17 as readers expect", () => {
     const entries = spanEntries(
       [row("17"), row("5B", "ins")],
-      textOf("6", "5", "5A", "17A"),
-      ""
+      textOf("6", "5", "5A", "17A")
     );
 
     expect(order(entries)).toStrictEqual(["=5,5A", "~5B", "=6", "~17", "=17A"]);
   });
 
   it("treats a number named by a row as changed even when the text has it", () => {
-    const entries = spanEntries([row("5")], textOf("5"), "");
+    const entries = spanEntries([row("5")], textOf("5"));
 
     expect(order(entries)).toStrictEqual(["~5"]);
   });
 
-  it("narrows both kinds to one number", () => {
-    expect(order(spanEntries([row("5")], textOf("5", "6"), "6"))).toStrictEqual(
-      ["=6"]
-    );
-    expect(order(spanEntries([row("5")], textOf("5", "6"), "5"))).toStrictEqual(
-      ["~5"]
-    );
+  it("names a pasal for a filter, a row by any number its columns give it and a run by its pasal", () => {
+    const entries = spanEntries([row("5")], textOf("5", "6", "7"));
+
+    expect(namedCount(entries, "")).toBe(3);
+    expect(namedCount(entries, "5")).toBe(1);
+    expect(namedCount(entries, "7")).toBe(1);
+    expect(namedCount(entries, "9")).toBe(0);
+  });
+
+  it("matches a pasal number by its letter suffix, ignoring case", () => {
+    expect(isNamed("17A", "17a")).toBeTruthy();
+    expect(isNamed("17", "17A")).toBeFalsy();
   });
 
   it("returns only the rows without a text", () => {
-    expect(
-      order(spanEntries([row("9"), row("2")], undefined, ""))
-    ).toStrictEqual(["~2", "~9"]);
+    expect(order(spanEntries([row("9"), row("2")], undefined))).toStrictEqual([
+      "~2",
+      "~9",
+    ]);
   });
 
   it("reads each pasal once when the text repeats a number", () => {
-    const entries = spanEntries([], textOf("4", "4"), "");
+    const entries = spanEntries([], textOf("4", "4"));
 
     expect(order(entries)).toStrictEqual(["=4"]);
   });
@@ -132,7 +139,7 @@ describe(spanEntries, () => {
 
 describe(runName, () => {
   it("names one pasal and a range", () => {
-    const [run] = spanEntries([], textOf("76", "77", "80"), "");
+    const [run] = spanEntries([], textOf("76", "77", "80"));
 
     expect(run.kind === "same" && runName(run.pasal)).toBe("Pasal 76–80");
     expect(runName(run.kind === "same" ? run.pasal.slice(0, 1) : [])).toBe(
@@ -307,7 +314,7 @@ describe("spanEntries over compareColumns", () => {
       pairOf("3")
     );
 
-    expect(order(spanEntries(rows, text, ""))).toStrictEqual([
+    expect(order(spanEntries(rows, text))).toStrictEqual([
       "=1,2",
       "~3",
       "=4,5",
@@ -341,11 +348,7 @@ const billText = (...nums: string[]) =>
     })),
   }) satisfies ReaderText;
 
-const billEntries = (
-  rows: DraftPairRow[],
-  text: ReaderText | undefined,
-  pasal = ""
-) => {
+const billEntries = (rows: DraftPairRow[], text: ReaderText | undefined) => {
   const versions = draftVersions([
     { id: "a", type: "draft", date: "2023-05", hasText: true },
     { id: "b", type: "draft-final", date: "2026-11", hasText: true },
@@ -359,7 +362,7 @@ const billEntries = (
     pair
   );
 
-  return draftSpanEntries(compared, text, pasal);
+  return draftSpanEntries(compared, text);
 };
 
 describe(draftSpanEntries, () => {
@@ -416,31 +419,32 @@ describe(draftSpanEntries, () => {
     expect(order(entries)).toStrictEqual(["~2"]);
   });
 
-  it("narrows to one number and leaves the BAB out", () => {
-    const rows = [
-      billRow("1", "same", { chapter: "BAB I" }),
-      billRow("2", "mod"),
-    ];
-
-    expect(order(billEntries(rows, billText("1", "2"), "1"))).toStrictEqual([
-      "=1",
-    ]);
-  });
-
   it.each([
+    ["the number it has", "1", ["=1"]],
     ["the older number", "7", ["~2", "~7"]],
     ["the newer number", "2", ["~2"]],
     ["a number no column gives it", "3", []],
-  ])("finds a renumbered pasal by %s", (_name, typed, found) => {
+  ])("names a pasal by %s for a filter", (_name, typed, found) => {
     const rows = [
-      billRow("1", "same"),
+      billRow("1", "same", { chapter: "BAB I" }),
       billRow("2", "same", { renumbered: true, a: { label: "Pasal 7" } }),
       billRow("7", "mod"),
     ];
 
-    expect(
-      order(billEntries(rows, billText("1", "2", "7"), typed))
-    ).toStrictEqual(found);
+    const entries = billEntries(rows, billText("1", "2", "7")).filter(
+      (entry) => {
+        if (entry.kind === "changed") {
+          return rowIsNamed(entry.row, typed);
+        }
+
+        return (
+          entry.kind === "same" &&
+          entry.pasal.some((one) => isNamed(typed, one.num))
+        );
+      }
+    );
+
+    expect(order(entries)).toStrictEqual(found);
   });
 
   it("names a pasal of a run by the address of its row", () => {
@@ -494,7 +498,6 @@ describe("the BAB of a law's comparison", () => {
     const entries = spanEntries(
       [row("2"), row("3A")],
       textOf("1", "2", "3", "3A", "4"),
-      "",
       chapters
     );
 
@@ -513,17 +516,10 @@ describe("the BAB of a law's comparison", () => {
     const entries = spanEntries(
       [row("3"), row("3B", "del")],
       undefined,
-      "",
       chapters
     );
 
     expect(order(entries)).toStrictEqual(["#BAB II", "~3", "~3B"]);
-  });
-
-  it("leaves the BAB out when one pasal is asked for", () => {
-    expect(
-      order(spanEntries([row("2")], undefined, "2", chapters))
-    ).toStrictEqual(["~2"]);
   });
 
   it("gives a bill's BAB an id of their own, by the order they open", () => {

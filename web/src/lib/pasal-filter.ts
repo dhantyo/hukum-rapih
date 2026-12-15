@@ -1,5 +1,5 @@
 import { useLocation } from "@solidjs/router";
-import { createContext, createSignal } from "solid-js";
+import { createContext, createMemo, createSignal } from "solid-js";
 import * as v from "valibot";
 
 import { compareSearch } from "./schemas.ts";
@@ -34,9 +34,11 @@ export const createPasalFilter = () => {
     () => v.parse(compareSearch, location.query).pasal ?? ""
   );
 
+  const pasal = createMemo(() => normalizedPasal(typed()));
+
   return {
     typed,
-    pasal: () => normalizedPasal(typed()),
+    pasal,
     type: (text: string) => {
       setTyped(text);
       remember(text);
