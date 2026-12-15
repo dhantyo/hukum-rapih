@@ -30,11 +30,9 @@ import { createFitsWindow } from "../lib/fits-window.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
-import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
 import { rail } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
-import { underHeader } from "../styles/under-header.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 const TABLET_QUERY = "(max-width: 960px)";
@@ -45,7 +43,7 @@ const BELOW_SHELL_QUERY = BELOW_SHELL.replace("@media ", "");
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
 const BAR_SHOWN = ":is([data-visible])";
-const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset["--header-shown"]})`;
+const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
 const styles = stylex.create({
   crumbs: {
@@ -121,7 +119,7 @@ const styles = stylex.create({
     position: { default: "static", [media.shell]: "sticky" },
     top: {
       default: "auto",
-      [media.shell]: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
+      [media.shell]: `calc(${space.s4} + ${size.header})`,
     },
   },
   panel: {
@@ -133,7 +131,7 @@ const styles = stylex.create({
     },
     fontSize: size.sm,
     position: "sticky",
-    top: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
+    top: `calc(${space.s4} + ${size.header})`,
   },
   panelComparing: {
     display: {
@@ -261,7 +259,7 @@ const styles = stylex.create({
     position: "sticky",
     textAlign: "start",
     zIndex: 5,
-    top: headerOffset["--header-shown"],
+    top: { default: size.header, [media.tablet]: 0 },
   },
   whereText: {
     overflow: "hidden",
@@ -485,12 +483,7 @@ export const DocLayout = (props: {
         class={css(
           wide()
             ? styles.meta
-            : [
-                underHeader.offset,
-                styles.rail,
-                railFits() && styles.railSticky,
-                rail,
-              ]
+            : [styles.rail, railFits() && styles.railSticky, rail]
         )}
         data-rail={wide() ? undefined : ""}
       >
@@ -507,13 +500,7 @@ export const DocLayout = (props: {
           {props.panel}
         </PanelDrawer>
       </Show>
-      <div
-        class={css(
-          underHeader.offset,
-          styles.panel,
-          wide() && styles.panelComparing
-        )}
-      >
+      <div class={css(styles.panel, wide() && styles.panelComparing)}>
         <Show when={!drawer() && hasPanel()}>
           <PanelScroll label={props.panelLabel} fixed>
             {props.panel}
@@ -524,7 +511,7 @@ export const DocLayout = (props: {
         <Show when={drawer() ? props.where : undefined}>
           {(where) => (
             <Button
-              class={css(underHeader.offset, styles.where)}
+              class={css(styles.where)}
               aria-label={`${props.panelLabel}: ${[where().chapter, where().pasal].filter(Boolean).join(", ")}`}
               onClick={() => {
                 setDrawerOpen(true);

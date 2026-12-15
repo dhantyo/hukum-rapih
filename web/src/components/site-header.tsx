@@ -18,15 +18,15 @@ import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
-import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
+import { motion } from "../styles/motion.stylex.ts";
 import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
-import { underHeader } from "../styles/under-header.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { ReadingSettings } from "./reading-settings.tsx";
 
 const AWAY = ':is([data-mode="pinned"], [data-mode="hidden"])';
+const SLIDE = ":is([data-slide])";
 
 const styles = stylex.create({
   skip: {
@@ -46,14 +46,20 @@ const styles = stylex.create({
   height: { blockSize: size.header },
   header: {
     insetInline: { [AWAY]: 0, default: null },
+    transition: {
+      [SLIDE]: `transform ${motion.collapseDuration} ${motion.collapseEasing}`,
+      default: null,
+      [motion.reduced]: "none",
+    },
     backgroundColor: color.background,
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
     position: { [AWAY]: "fixed", default: null },
     transform: {
-      [AWAY]: `translateY(calc(${headerOffset["--header-shown"]} - 100%))`,
       default: null,
+      ':is([data-mode="hidden"])': "translateY(-100%)",
+      ':is([data-mode="pinned"])': "translateY(0)",
     },
     zIndex: { [AWAY]: 15, default: null },
     top: { [AWAY]: 0, default: null },
@@ -165,10 +171,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
         Langsung ke isi
       </a>
       <div ref={slot} class={css(styles.height)}>
-        <header
-          ref={header}
-          class={css(styles.header, styles.height, underHeader.offset)}
-        >
+        <header ref={header} class={css(styles.header, styles.height)}>
           <div class={css(styles.bar, page.width)}>
             <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
               Hukum Rapih

@@ -6,10 +6,8 @@ import { createEffect, Show } from "solid-js";
 import { createColumnSwap } from "../lib/column-swap.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
-import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
-import { underHeader } from "../styles/under-header.ts";
 import { Legend } from "./compare-block.tsx";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
@@ -29,7 +27,7 @@ const styles = stylex.create({
   sticky: {
     position: { default: "sticky", [media.tablet]: "static" },
     zIndex: 4,
-    top: headerOffset["--header-shown"],
+    top: size.header,
   },
   top: {
     gap: `${space.s1} ${space.s4}`,
@@ -140,10 +138,7 @@ export const CompareBar = (props: {
   children?: JSX.Element;
 }) => (
   <section
-    class={css(
-      styles.root,
-      props.sticky === true && [styles.sticky, underHeader.offset]
-    )}
+    class={css(styles.root, props.sticky === true && styles.sticky)}
     aria-labelledby="cmp-title"
     data-cmp-bar
   >
