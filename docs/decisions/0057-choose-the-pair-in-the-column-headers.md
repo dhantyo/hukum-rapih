@@ -2,6 +2,8 @@
 
 Date: 2026-12-15 · Decided by: the operator; change by Claude
 
+Amended 2026-12-15: the "Pasal" box is gone, one pasal input remains ("Ke pasal" in the contents panel, which jumps). Nothing narrows the rows, `rowIsNamed`, `narrowedCells` and `?pasal=` are removed (an old `?pasal=` is ignored), and "The 'Pasal' box is cheap", the box in the toolbar and the measurements below describe what was.
+
 Supersedes in part [0049](0049-the-strip-chooses-and-the-contents-follow.md) (the strip as the
 chooser, "Cepat" quick choices and the header without an eyebrow), [0043](0043-compare-two-versions.md)
 (`?v=a` and no `v` as "a version against the one before" or "the first against the latest"; the

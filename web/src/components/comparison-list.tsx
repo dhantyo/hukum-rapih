@@ -1,20 +1,15 @@
 import { useLocation, useNavigate } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
-import { createSignal, For, isPending, Show, useContext } from "solid-js";
-import X from "~icons/ph/x";
+import { createSignal, For, isPending, Show } from "solid-js";
 
-import { rowIsNamed } from "../lib/compare-span.ts";
 import type { SpanEntry } from "../lib/compare-span.ts";
 import { columnsHref } from "../lib/compare.ts";
 import type { Comparison } from "../lib/compare.ts";
 import type { ComparedPasal } from "../lib/compared-pasal.ts";
 import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
-import { PasalFilterContext } from "../lib/pasal-filter.ts";
 import { chosenPair, pairAfterPick } from "../lib/version-pair.ts";
 import type { ColumnOption } from "../lib/version-pair.ts";
 import { css } from "../styles/css.ts";
-import { field } from "../styles/field.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -27,32 +22,6 @@ import { ScrollRow } from "./scroll-row.tsx";
 import { UnchangedRun } from "./unchanged-run.tsx";
 
 const styles = stylex.create({
-  find: {
-    gap: space.s2,
-    alignItems: "center",
-    display: "flex",
-  },
-  findGroup: { position: "relative" },
-  findInput: {
-    appearance: "none",
-    inlineSize: "11rem",
-    paddingInlineEnd: size.tap,
-    "::-webkit-search-cancel-button": { display: "none" },
-  },
-  findClear: {
-    padding: 0,
-    borderWidth: 0,
-    insetBlock: 0,
-    alignItems: "center",
-    backgroundColor: "transparent",
-    color: color.accent,
-    cursor: "pointer",
-    display: "flex",
-    inlineSize: size.tap,
-    insetInlineEnd: 0,
-    justifyContent: "center",
-    position: "absolute",
-  },
   grid: { transition: "opacity 0.15s ease" },
   busy: { opacity: 0.6 },
   head: {
@@ -73,33 +42,8 @@ const styles = stylex.create({
     borderBlockEndWidth: 1,
     contentVisibility: "auto",
   },
-  out: { display: "none" },
   title: { marginBlock: `0 ${space.s2}`, fontSize: size.base },
 });
-
-const PasalFilter = (props: {
-  value: string;
-  onValueChange: (text: string) => void;
-}) => (
-  <label class={css(styles.find)}>
-    Pasal
-    <InputGroup class={css(styles.findGroup)}>
-      <Input
-        type="search"
-        placeholder="mis. 5 atau 17A"
-        autocomplete="off"
-        class={css(field.base, styles.findInput)}
-        value={props.value}
-        onValueChange={(text) => {
-          props.onValueChange(text);
-        }}
-      />
-      <InputClear aria-label="Hapus filter pasal" class={css(styles.findClear)}>
-        <X width="14" height="14" aria-hidden="true" />
-      </InputClear>
-    </InputGroup>
-  </label>
-);
 
 const changedRow = (entry: SpanEntry) =>
   entry.kind === "changed" ? entry.row : undefined;
@@ -110,11 +54,11 @@ const sameRun = (entry: SpanEntry) =>
 const chapterOf = (entry: SpanEntry) =>
   entry.kind === "chapter" ? entry : undefined;
 
-const ChangedRow = (props: { row: ComparedPasal; pasal: string }) => (
+const ChangedRow = (props: { row: ComparedPasal }) => (
   <section
     id={`pasal-${props.row.key}`}
     {...{ [SKIPPED_BOX]: "" }}
-    class={css(styles.row, !rowIsNamed(props.row, props.pasal) && styles.out)}
+    class={css(styles.row)}
     aria-label={props.row.label ?? `Pasal ${props.row.num}`}
   >
     <Show when={!isLabelled(props.row)}>
@@ -126,7 +70,7 @@ const ChangedRow = (props: { row: ComparedPasal; pasal: string }) => (
   </section>
 );
 
-const GridEntry = (props: { entry: SpanEntry; pasal: string }) => (
+const GridEntry = (props: { entry: SpanEntry }) => (
   <>
     <Show when={chapterOf(props.entry)}>
       {(chapter) => (
@@ -139,10 +83,10 @@ const GridEntry = (props: { entry: SpanEntry; pasal: string }) => (
       )}
     </Show>
     <Show when={changedRow(props.entry)}>
-      {(row) => <ChangedRow row={row()} pasal={props.pasal} />}
+      {(row) => <ChangedRow row={row()} />}
     </Show>
     <Show when={sameRun(props.entry)}>
-      {(pasal) => <UnchangedRun pasal={pasal()} named={props.pasal} />}
+      {(pasal) => <UnchangedRun pasal={pasal()} />}
     </Show>
   </>
 );
@@ -151,12 +95,11 @@ const Grid = (props: {
   comparison: Comparison;
   options: readonly ColumnOption[];
   entries: SpanEntry[];
-  pasal: string;
   busy: boolean;
   onPick: (side: 0 | 1, id: string) => void;
 }) => {
   useSkippedSizes({
-    scheduleOn: () => [props.entries, { pasal: props.pasal }],
+    scheduleOn: () => [props.entries],
   });
 
   const chosen = () => props.comparison.chosen;
@@ -191,9 +134,7 @@ const Grid = (props: {
           </div>
         )}
       >
-        <For each={props.entries}>
-          {(entry) => <GridEntry entry={entry} pasal={props.pasal} />}
-        </For>
+        <For each={props.entries}>{(entry) => <GridEntry entry={entry} />}</For>
       </ScrollRow>
     </>
   );
@@ -201,24 +142,21 @@ const Grid = (props: {
 
 /**
  * Compare two versions, a pasal at a time, side by side. The reader picks each column's version in
- * its heading (decision 0057), narrows the rows to one pasal and hides what did not change. The
- * choice lives in the address (`?v=a,b&pasal=5`), so a view can be shared. The browser builds the
- * pasal from the published files, on a visit to the address and on every change made on the page.
- * What the list holds is the caller's: `entries` is the whole list, built once (a filter by pasal
- * hides rows of it, it never builds another), `summary` says in a line what the filter leaves, and
- * `hideable` offers to hide the runs of unchanged pasal.
+ * its heading (decision 0057) and hides what did not change. The choice lives in the address
+ * (`?v=a,b`), so a view can be shared. The browser builds the pasal from the published files, on a
+ * visit to the address and on every change made on the page. What the list holds is the caller's:
+ * `entries` is the whole list, built once, `summary` says in a line what it holds, and `hideable`
+ * offers to hide the runs of unchanged pasal.
  */
 export const ComparisonList = (props: {
   comparison: Comparison;
   options: readonly ColumnOption[];
   entries: SpanEntry[];
-  summary: (entries: readonly SpanEntry[], pasal: string) => string;
+  summary: (entries: readonly SpanEntry[]) => string;
   hideable: boolean;
 }) => {
-  const filter = useContext(PasalFilterContext);
   const location = useLocation();
   const navigate = useNavigate();
-  const pasal = () => filter.pasal();
   const pending = () => isPending(() => props.comparison);
   const pair = () => chosenPair(props.comparison);
 
@@ -229,7 +167,7 @@ export const ComparisonList = (props: {
       const order = props.comparison.versions.map((version) => version.id);
       const next = pairAfterPick(order, current, side, id);
 
-      navigate(`${location.pathname}${columnsHref([...next], pasal())}`, {
+      navigate(`${location.pathname}${columnsHref([...next])}`, {
         replace: true,
         scroll: false,
       });
@@ -241,18 +179,13 @@ export const ComparisonList = (props: {
   return (
     <div
       class={css(onlyChanged)}
-      data-cmp-only-on={
-        props.hideable && onlyChangedOn() && pasal() === "" ? "" : undefined
-      }
-      data-cmp-narrowed={pasal() === "" ? undefined : ""}
+      data-cmp-only-on={props.hideable && onlyChangedOn() ? "" : undefined}
       aria-busy={pending() ? "true" : "false"}
     >
       <CompareBar
         ids={[...(pair() ?? [])]}
-        href={(next) => columnsHref(next, pasal())}
-        summary={
-          pair() === undefined ? "" : props.summary(props.entries, pasal())
-        }
+        href={columnsHref}
+        summary={pair() === undefined ? "" : props.summary(props.entries)}
         onlyChanged={onlyChangedOn()}
         onOnlyChanged={
           props.hideable
@@ -261,14 +194,7 @@ export const ComparisonList = (props: {
               }
             : undefined
         }
-      >
-        <PasalFilter
-          value={filter.typed()}
-          onValueChange={(text) => {
-            filter.type(text);
-          }}
-        />
-      </CompareBar>
+      />
       <ComparisonFailure comparison={props.comparison} />
       <Show when={props.comparison.unknown}>
         <output>Versi yang diminta tidak dikenal.</output>
@@ -278,7 +204,6 @@ export const ComparisonList = (props: {
           comparison={props.comparison}
           options={props.options}
           entries={props.entries}
-          pasal={pasal()}
           busy={pending()}
           onPick={pick}
         />

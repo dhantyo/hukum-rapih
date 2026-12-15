@@ -62,6 +62,8 @@ A trace of UU 11/2020 (static build, phone viewport, CPU 4x) put the biggest scr
 
 ### Hide rows, do not rebuild the list (2026-12-15, decision 0057)
 
+The box is gone (2026-12-15, amended in decision 0057); the rule stands for any filter of the rows: build the list once and hide rows with a class.
+
 The comparison's "Pasal" box built a new list of entries for each filter, so `<For>` mounted every row again when the box was cleared. Dev server, Chromium, 1440 wide, no throttle, `/uu/4/2009/bandingkan/` (148 changed pasal, about 9,760 nodes): clearing the box was one long task of 4.7 to 5.3 s on the base (4 runs; nodes 353 to 9,768); typing one character 149 to 166 ms; the next character after a clear 333 to 359 ms. After: the full list is built once and each row takes a class, so clearing is a long task of 63 to 114 ms (8 runs), typing 61 to 73 ms, the next character 80 to 95 ms, and the node count stays at about 9,760. The contents panel keeps its whole outline mounted and shows a narrowed list over it for the same reason (an intermediate version that rebuilt the panel cost about 120 ms more). Cost: a narrowed page is as large as a whole one. Measure with a `PerformanceObserver` for `longtask` around the click.
 
 ### Native elements beat a component per node

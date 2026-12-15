@@ -110,7 +110,6 @@ export const searchText = v.fallback(
 
 export const compareSearch = v.object({
   v: v.fallback(v.optional(v.string()), undefined),
-  pasal: v.fallback(v.optional(v.string()), undefined),
 });
 
 export const regulationJenis = v.picklist(["", ...SITE_JENIS, "ruu"]);

@@ -1,12 +1,7 @@
 import { createMemo } from "solid-js";
 
 import type { Change } from "../lib/change.ts";
-import {
-  draftSpanEntries,
-  hasUnchanged,
-  namedCount,
-} from "../lib/compare-span.ts";
-import type { SpanEntry } from "../lib/compare-span.ts";
+import { draftSpanEntries, hasUnchanged } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
 import type { ColumnOption } from "../lib/version-pair.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
@@ -27,26 +22,10 @@ const totalsOf = (rows: Comparison["rows"]) => {
   ].join(" · ");
 };
 
-const summaryOf = (
-  comparison: Comparison,
-  entries: readonly SpanEntry[],
-  pasal: string
-) => {
-  const { rows } = comparison;
-  const same = new Set(comparison.chosen).size < 2;
-
-  if (same) {
-    return "Dua versi yang sama.";
-  }
-
-  if (pasal === "") {
-    return totalsOf(rows);
-  }
-
-  return namedCount(entries, pasal) > 0
-    ? `Pasal ${pasal} dalam 2 versi.`
-    : `Pasal ${pasal} tidak ada dalam 2 versi ini.`;
-};
+const summaryOf = (comparison: Comparison) =>
+  new Set(comparison.chosen).size < 2
+    ? "Dua versi yang sama."
+    : totalsOf(comparison.rows);
 
 /**
  * Two documents of a bill, every pasal of both paired by content: the rows that changed (or only
@@ -66,7 +45,7 @@ export const DraftCompare = (props: {
       comparison={props.comparison}
       options={props.options}
       entries={entries()}
-      summary={(listed, pasal) => summaryOf(props.comparison, listed, pasal)}
+      summary={() => summaryOf(props.comparison)}
       hideable={hasUnchanged(props.comparison.rows)}
     />
   );

@@ -1,22 +1,16 @@
 import { createMemo } from "solid-js";
 
-import { namedCount, spanEntries } from "../lib/compare-span.ts";
+import { spanEntries } from "../lib/compare-span.ts";
 import type { LawChapter, SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
 import type { ColumnOption } from "../lib/version-pair.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { ComparisonList } from "./comparison-list.tsx";
 
-const summaryOf = (entries: readonly SpanEntry[], pasal: string) => {
-  if (pasal === "") {
-    const changed = entries.filter((entry) => entry.kind === "changed").length;
+const summaryOf = (entries: readonly SpanEntry[]) => {
+  const changed = entries.filter((entry) => entry.kind === "changed").length;
 
-    return `${changed} pasal berbeda di antara 2 versi ini.`;
-  }
-
-  return namedCount(entries, pasal) > 0
-    ? `Pasal ${pasal} dalam 2 versi.`
-    : `Pasal ${pasal} tidak berubah di antara perubahan yang kami punya.`;
+  return `${changed} pasal berbeda di antara 2 versi ini.`;
 };
 
 /**

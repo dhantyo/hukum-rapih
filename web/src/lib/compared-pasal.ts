@@ -297,14 +297,6 @@ const LABEL = /^pasal\s+(?<num>.+)$/iu;
 
 const numberOf = (label: string) => LABEL.exec(label)?.groups?.num ?? label;
 
-/** The numbers the columns give a pasal: each column's label of a bill's row, and `num`. */
-export const numbersOf = (row: ComparedPasal) => [
-  row.num,
-  ...row.cells.flatMap(({ label }) =>
-    label === undefined ? [] : [numberOf(label)]
-  ),
-];
-
 /** The years of the older and the newer document of a bill's pair, which say which version a
  * pointer to a counterpart elsewhere ("≈ Pasal 7 (2026)") is in. */
 export type PairYears = Record<Side, string>;

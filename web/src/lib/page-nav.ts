@@ -2,21 +2,14 @@ import { createMemo } from "solid-js";
 
 import { draftSpanEntries, spanEntries } from "./compare-span.ts";
 import type { DocumentView } from "./document-view.ts";
-import {
-  narrowedCells,
-  outlineOfChanges,
-  outlineOfText,
-} from "./nav-outline.ts";
+import { outlineOfChanges, outlineOfText } from "./nav-outline.ts";
 
 /**
  * The contents of a document page: the outline of its text, or of what a comparison changed, and
  * where the reader is in it. A view is built again for any change on the page, so each part is
  * read through a memo that only moves when what the outline is made of does.
  */
-export const createPageNav = (
-  view: () => DocumentView,
-  pasal: () => string
-) => {
+export const createPageNav = (view: () => DocumentView) => {
   const sections = createMemo(() => view().panel.sections);
 
   const toc = createMemo(
@@ -64,20 +57,11 @@ export const createPageNav = (
     return own === undefined ? undefined : outlineOfText(own);
   });
 
-  const narrowed = createMemo(() => {
-    const listed = entries();
-
-    return listed !== undefined && pasal() !== ""
-      ? narrowedCells(listed, pasal())
-      : undefined;
-  });
-
   const chapterIds = () =>
     outline()?.chapters.map((chapter) => chapter.id) ?? [];
 
   return {
     outline,
-    narrowed,
     chapterIds,
     explanation,
     lampiran,
