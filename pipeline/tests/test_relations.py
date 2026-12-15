@@ -1,3 +1,5 @@
+import pytest
+
 from hukum_rapih.relations import changes_in_text, from_title
 
 
@@ -13,6 +15,20 @@ def test_amendment_titles():
     assert old["amends"] == [{"id": "uu-drt_7_1956"}]
     assert from_title("PERUBAHAN BATAS WILAYAH KOTAPRAJA SURABAYA DENGAN MENGUBAH UNDANG-UNDANG NO. "
                       "12 TAHUN 1950, TENTANG PEMBENTUKAN DAERAH")["amends"] == [{"id": "uu_12_1950"}]
+
+
+@pytest.mark.parametrize(("title", "expected"), [
+    # BPK's short form (2026-12-15: UU 12/2008 and 89 other titles named no law)
+    ("PERUBAHAN UU 19-1992 TENTANG MEREK", {"amends": [{"id": "uu_19_1992"}], "enacts": []}),
+    ("PENETAPAN PERPU 1-1969 TENTANG BENTUK-BENTUK USAHA NEGARA MENJADI UU",
+     {"amends": [], "enacts": ["perppu_1_1969"]}),
+    # without "Nomor" (2026-12-15: Perppu 3/2005 on UU 32/2004)
+    ("Perubahan Atas Undang-Undang 32 Tahun 2004 Tentang Pemerintahan Daerah",
+     {"amends": [{"id": "uu_32_2004"}], "enacts": []}),
+])
+def test_a_short_citation_in_a_title_names_its_law(title, expected):
+    found = from_title(title)
+    assert {"amends": found["amends"], "enacts": found["enacts"]} == expected
 
 
 def test_not_an_amendment():

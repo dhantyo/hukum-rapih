@@ -91,15 +91,17 @@ PENETAPAN = """BODY
 """
 
 
-def test_the_law_that_enacts_an_amending_perppu_adds_no_change(tmp_path):   # UU 17/2016
+def test_the_law_that_enacts_an_amending_perppu_joins_its_point(tmp_path):   # UU 17/2016
+    # 2026-12-15: UU 2/2015, enacting Perppu 2/2014, was a second "perubahan kedua" of UU 23/2014
     _law(tmp_path, "uu_4_2009", {"amended_by": ["perppu_1_2016", "uu_17_2016"]}, BASE_TEXT)
     _law(tmp_path, "perppu_1_2016", {"amends": [{"id": "uu_4_2009"}]}, AMENDING,
          tanggal_penetapan="2016-05-25")
     _law(tmp_path, "uu_17_2016", {"amends": [{"id": "uu_4_2009"}], "enacts": ["perppu_1_2016"]}, PENETAPAN,
          tanggal_penetapan="2016-11-09")
-    enacted = _history(tmp_path)["points"][2]
-    assert (enacted["after"], enacted["counts"]["diubah"], enacted["not_applied"]) == (["uu_17_2016"], 0, [])
-    assert enacted["complete"] is True
+    points = _history(tmp_path)["points"]
+    assert len(points) == 2
+    assert (points[1]["after"], points[1]["order"]) == (["perppu_1_2016", "uu_17_2016"], 1)
+    assert points[1]["complete"] is True
 
 
 def test_what_changes_or_adds_inserts_a_pasal_the_text_does_not_have(tmp_path):   # UU 4/1978, the UUD

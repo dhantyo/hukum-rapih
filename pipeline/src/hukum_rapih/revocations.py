@@ -32,9 +32,10 @@ AYAT = "\x1e"       # before a PARA: a new ayat, which also ends the sentence be
 _NUM = r"[0-9OIl][0-9OIl ]{0,4}?[A-Z]?"      # "1 1", "2O", "l3" as OCR reads them
 _YEAR = r"[12][0-9OIl]{3}"
 # A citation of a UU, UU Darurat or Perppu in running text, any letter case.
+# "No," is printed for "No." (2026-12-15: UU 18/1965 revokes "Undang-undang No, 1 tahun 1957")
 CITE = re.compile(
     r"(?P<kind>Peraturan\s+Pemerintah\s+Pengganti\s+Undang[\s-]*Undang|Perppu|Perpu"
-    r"|Undang[\s-]*Und?a?ng(?:\s+Darurat)?)(?:\s+Republik\s+Indonesia)?\s+(?:Nomor|No\.?|Nr\.?)\s*"
+    r"|Undang[\s-]*Und?a?ng(?:\s+Darurat)?)(?:\s+Republik\s+Indonesia)?\s+(?:Nomor|No[.,]?|Nr\.?)\s*"
     r"(?P<num>" + _NUM + r")(?P<drt>\s*Drt\.?)?(?P<pnps>\s*Pnps\.?)?(?P<prp>\s*Prp\.?)?"
     r"\s*,?\s*Tahun\s*(?P<year>" + _YEAR + r")", re.IGNORECASE)
 # Other regulations a law may revoke; kept as words, since no record could hold them yet.
