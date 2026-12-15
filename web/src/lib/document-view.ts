@@ -8,6 +8,7 @@ import { JENIS } from "./labels.ts";
 import { DRAFT_PREFIX, jenisOf } from "./paths.ts";
 import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
 import type { TextOutline } from "./text-outline.ts";
+import type { ColumnOption } from "./version-pair.ts";
 
 export interface Crumb {
   href?: string;
@@ -23,9 +24,15 @@ export interface StripVersion {
   here: boolean;
   /** The law that made this version, when the page has a link to it: its name in the label is that link. */
   by?: Required<Name>;
-  /** The id of the comparison's version this point stands for, when the page compares and the
-   * point has text. */
+  /** The id of the version this point stands for in a comparison, when the point has text and a
+   * comparison lists it. */
   id?: string;
+}
+
+/** A link to a comparison. */
+export interface CompareLink {
+  href: string;
+  label: string;
 }
 
 /** One line of a block of facts beside the text; a fact with no value is left out. */
@@ -96,9 +103,11 @@ export interface VersionStripView {
   /** The address of the document the versions belong to (`lawAddress`). */
   base: string;
   merged: boolean;
-  compareHref?: string;
-  /** The two versions a comparison shows, left then right: the strip then chooses them, and no
-   * point is "here". */
+  /** The one button that compares the version being read with the original (decision 0057); none
+   * on a page that compares, and none on the original. */
+  compare?: CompareLink;
+  /** The two versions a comparison shows, left then right: the strip marks them, and no point is
+   * "here". */
   chosen?: readonly [left: string, right: string];
 }
 
@@ -129,7 +138,7 @@ export type RelatedSection =
       title: string;
       facts: Fact[];
       /** Links under the facts, each to a comparison. */
-      links?: { href: string; label: string }[];
+      links?: CompareLink[];
     }
   | { kind: "stages"; stages: DraftBill["stages"] }
   | { kind: "documents"; slug: string; documents: DraftBill["documents"] };
@@ -162,10 +171,13 @@ export type DocumentBody =
       kind: "merged-compare";
       collection: Collection;
       comparison: CollectionComparisonView;
+      /** The versions of the strip, as the pickers of the two columns list them. */
+      options: ColumnOption[];
     }
   | {
       kind: "draft-compare";
       comparison: Comparison;
+      options: ColumnOption[];
       text?: ReaderText;
       loading: boolean;
     }

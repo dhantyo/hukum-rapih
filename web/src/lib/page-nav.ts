@@ -2,7 +2,11 @@ import { createMemo } from "solid-js";
 
 import { draftSpanEntries, spanEntries } from "./compare-span.ts";
 import type { DocumentView } from "./document-view.ts";
-import { outlineOfChanges, outlineOfText } from "./nav-outline.ts";
+import {
+  narrowedCells,
+  outlineOfChanges,
+  outlineOfText,
+} from "./nav-outline.ts";
 
 /**
  * The contents of a document page: the outline of its text, or of what a comparison changed, and
@@ -37,19 +41,35 @@ export const createPageNav = (
   const chapters = createMemo(() => changes()?.chapters);
   const draft = createMemo(() => changes()?.draft === true);
 
-  const outline = createMemo(() => {
+  const entries = createMemo(() => {
     const changed = rows();
+
+    if (changed === undefined) {
+      return changed;
+    }
+
+    return draft()
+      ? draftSpanEntries(changed, undefined)
+      : spanEntries(changed, undefined, chapters());
+  });
+
+  const outline = createMemo(() => {
+    const listed = entries();
     const own = text();
 
-    if (changed !== undefined) {
-      return outlineOfChanges(
-        draft()
-          ? draftSpanEntries(changed, undefined, pasal())
-          : spanEntries(changed, undefined, pasal(), chapters())
-      );
+    if (listed !== undefined) {
+      return outlineOfChanges(listed);
     }
 
     return own === undefined ? undefined : outlineOfText(own);
+  });
+
+  const narrowed = createMemo(() => {
+    const listed = entries();
+
+    return listed !== undefined && pasal() !== ""
+      ? narrowedCells(listed, pasal())
+      : undefined;
   });
 
   const chapterIds = () =>
@@ -57,6 +77,7 @@ export const createPageNav = (
 
   return {
     outline,
+    narrowed,
     chapterIds,
     explanation,
     lampiran,

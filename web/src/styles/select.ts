@@ -1,0 +1,65 @@
+import * as stylex from "@stylexjs/stylex";
+
+import { color, media, size, space } from "./tokens.stylex.ts";
+
+/** The parts of a ui-sdk `Select` as the site draws them: a hairline trigger, a plain list, a highlighted item. */
+export const select = stylex.create({
+  trigger: {
+    font: "inherit",
+    borderColor: color.lineStrong,
+    borderRadius: size.radius,
+    borderStyle: "solid",
+    borderWidth: 1,
+    gap: space.s2,
+    paddingBlock: space.s1,
+    paddingInline: space.s2,
+    alignItems: "center",
+    backgroundColor: color.background,
+    color: color.text,
+    cursor: "pointer",
+    display: "inline-flex",
+    fontSize: size.base,
+    justifyContent: "space-between",
+    minBlockSize: { default: space.s6, [media.phone]: size.tap },
+    minInlineSize: "9rem",
+    outlineColor: color.accent,
+    outlineOffset: 2,
+    outlineStyle: { default: "none", ":focus-visible": "solid" },
+    outlineWidth: 3,
+    textAlign: "start",
+  },
+  content: {
+    padding: space.s1,
+    borderColor: color.lineStrong,
+    borderRadius: size.radius,
+    borderStyle: "solid",
+    borderWidth: 1,
+    marginBlock: space.s1,
+    backgroundColor: color.background,
+    color: color.text,
+    minInlineSize: "12rem",
+  },
+  list: {
+    margin: 0,
+    padding: 0,
+    listStyle: "none",
+    maxBlockSize: "18rem",
+    overflowY: "auto",
+  },
+  item: {
+    borderRadius: size.radius,
+    gap: space.s2,
+    paddingBlock: space.s1,
+    paddingInline: space.s2,
+    alignItems: "center",
+    backgroundColor: {
+      default: null,
+      ":is([data-highlighted])": color.backgroundSubtle,
+    },
+    color: { default: color.text, ":is([data-disabled])": color.textMuted },
+    cursor: { default: "pointer", ":is([data-disabled])": "default" },
+    display: "flex",
+    fontWeight: { default: 400, ":is([data-selected])": 600 },
+    justifyContent: "space-between",
+  },
+});

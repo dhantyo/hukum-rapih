@@ -186,36 +186,27 @@ const joinRuns = (entries: readonly SpanEntry[]) => {
 /**
  * Every pasal of the compared span in order: the changed `rows` as they are, and the pasal of
  * `text` (the text of one of the compared versions) that no row names, gathered into runs of
- * neighbours. `pasal` narrows both to one number ("" keeps all) and drops the BAB. Without `text`
- * only the rows remain. `chapters` are the law's BAB, each opening before its first stop.
+ * neighbours. Without `text` only the rows remain. `chapters` are the law's BAB, each opening
+ * before its first stop. The list is built once for the comparison: a filter by pasal hides stops
+ * of it (`isNamed`), it never builds another.
  */
 export const spanEntries = (
   rows: readonly ComparedPasal[],
   text: ReaderText | undefined,
-  pasal: string,
   chapters: readonly LawChapter[] = []
 ) => {
-  const wanted = (num: string) => pasal === "" || num.toUpperCase() === pasal;
-
-  const changed = rows.flatMap((row) =>
-    wanted(row.num) ? [{ kind: "changed", row } satisfies SpanEntry] : []
+  const changed = rows.map(
+    (row) => ({ kind: "changed", row }) satisfies SpanEntry
   );
 
-  const same = (text === undefined ? [] : unchangedIn(text, rows)).flatMap(
-    (entry) =>
-      wanted(entry.num)
-        ? [{ kind: "same", pasal: [entry] } satisfies SpanEntry]
-        : []
+  const same = (text === undefined ? [] : unchangedIn(text, rows)).map(
+    (entry) => ({ kind: "same", pasal: [entry] }) satisfies SpanEntry
   );
 
   const ordered = inPasalOrder([...changed, ...same]);
 
   return markQuiet(
-    joinRuns(
-      pasal === "" && chapters.length > 0
-        ? withChapters(ordered, chapters)
-        : ordered
-    )
+    joinRuns(chapters.length > 0 ? withChapters(ordered, chapters) : ordered)
   );
 };
 
@@ -231,13 +222,11 @@ export const hasUnchanged = (rows: readonly ComparedPasal[]) =>
  * Every pasal of a bill's pair in the pair file's order: the rows that changed, or only their
  * number, as they are; the others (the same words under the same number) gathered into runs of
  * neighbours, their text taken from `text` (one of the two compared documents, found by the
- * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens. `pasal` narrows the
- * rows to one number ("" keeps all) and drops the BAB.
+ * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens.
  */
 export const draftSpanEntries = (
   rows: readonly ComparedPasal[],
-  text: ReaderText | undefined,
-  pasal: string
+  text: ReaderText | undefined
 ) => {
   const articles = new Map(
     articlesOf(text?.body ?? []).map((node) => [node.eId, node])
@@ -247,14 +236,7 @@ export const draftSpanEntries = (
   let opened = 0;
 
   for (const row of rows) {
-    if (
-      pasal !== "" &&
-      !numbersOf(row).some((num) => num.toUpperCase() === pasal)
-    ) {
-      continue;
-    }
-
-    if (pasal === "" && isPresent(row.chapter)) {
+    if (isPresent(row.chapter)) {
       opened += 1;
       entries.push({
         kind: "chapter",
@@ -277,6 +259,28 @@ export const draftSpanEntries = (
 
   return markQuiet(joinRuns(entries));
 };
+
+/** Whether the number `num` is the pasal a filter asks for; `pasal` is normalised ("" asks for every pasal). */
+export const isNamed = (pasal: string, num: string) =>
+  pasal === "" || num.toUpperCase() === pasal;
+
+/** Whether a changed row is the pasal a filter asks for, by any number its columns give it. */
+export const rowIsNamed = (row: ComparedPasal, pasal: string) =>
+  pasal === "" || numbersOf(row).some((num) => isNamed(pasal, num));
+
+const namedIn = (entry: SpanEntry, pasal: string) => {
+  if (entry.kind === "changed") {
+    return rowIsNamed(entry.row, pasal) ? 1 : 0;
+  }
+
+  return entry.kind === "same"
+    ? entry.pasal.filter((one) => isNamed(pasal, one.num)).length
+    : 0;
+};
+
+/** How many pasal of the entries the filter asks for: the changed rows and the unchanged pasal it names. */
+export const namedCount = (entries: readonly SpanEntry[], pasal: string) =>
+  entries.reduce((count, entry) => count + namedIn(entry, pasal), 0);
 
 /** "Pasal 76", or "Pasal 76–80" for a run. */
 export const runName = (pasal: readonly UnchangedPasal[]) => {

@@ -8,7 +8,7 @@ import type {
 } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
 import type { OutlinedLaw } from "./laws.ts";
-import { hasMergedVersion, lawCompareUrl } from "./paths.ts";
+import { hasMergedVersion } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
@@ -31,9 +31,6 @@ const stripOf = (law: OutlinedLaw, family: Family) =>
         })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
-        compareHref: family.comparable
-          ? lawCompareUrl(familyBase(law, family))
-          : undefined,
       } satisfies VersionStripView);
 
 const relatedOf = (law: OutlinedLaw) =>

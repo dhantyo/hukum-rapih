@@ -9,6 +9,7 @@ import { lawView } from "./law-view.ts";
 import type { OutlinedLaw } from "./laws.ts";
 import { mergedView } from "./merged-view.ts";
 import type { TextOutline } from "./text-outline.ts";
+import { COMPARE_LABEL } from "./version-pair.ts";
 
 const outline: TextOutline = {
   body: [],
@@ -127,7 +128,6 @@ describe(lawView, () => {
     expect(view.versions).toMatchObject({
       base: "/uu/11/2008/",
       merged: false,
-      compareHref: "/uu/11/2008/bandingkan/",
     });
     expect(view.versions?.versions.map((entry) => entry.missing)).toStrictEqual(
       [false, true]
@@ -182,6 +182,7 @@ const collection: Collection = {
   named: true,
   title: "Informasi dan Transaksi Elektronik",
   path: "/uu/11/2008/",
+  comparedIds: ["uu_11_2008", "uu_1_2024"],
   merged: {
     date: "2024-01-02",
     title: "UU ITE",
@@ -322,14 +323,30 @@ describe(mergedView, () => {
     });
   });
 
-  it("links the strip's compare button to the law's comparison address, only where it can compare", () => {
-    expect(mergedView(collection, reading).versions?.compareHref).toBe(
-      "/uu/11/2008/bandingkan/"
-    );
+  it("offers the reading page one button, against the original, only where it can compare", () => {
+    const view = mergedView(collection, reading);
+
+    expect(view.versions?.compare).toStrictEqual({
+      href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_1_2024",
+      label: COMPARE_LABEL,
+    });
     expect(
       mergedView(collection, { at: "text", comparable: false }).versions
-        ?.compareHref
+        ?.compare
     ).toBeUndefined();
+  });
+
+  it("gives every point with text the id its version has in the comparison, and none to one the comparison lacks", () => {
+    const view = mergedView(
+      { ...collection, comparedIds: ["uu_1_2024"] },
+      reading
+    );
+
+    expect(view.versions?.versions.map((entry) => entry.id)).toStrictEqual([
+      undefined,
+      "uu_1_2024",
+    ]);
+    expect(view.versions?.compare).toBeUndefined();
   });
 
   it("makes a comparison page: its crumb, the changes in the panel, both versions chosen on the strip", () => {
@@ -346,7 +363,13 @@ describe(mergedView, () => {
     });
     expect(view.versions).toMatchObject({
       chosen: ["uu_11_2008", "uu_1_2024"],
-      compareHref: undefined,
+      compare: undefined,
+    });
+    expect(view.body).toMatchObject({
+      options: [
+        { value: "uu_11_2008", name: "UU 11/2008 · 21 April 2008" },
+        { value: "uu_1_2024", name: "UU 1/2024 · 2 Januari 2024" },
+      ],
     });
     expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
   });
@@ -461,7 +484,10 @@ describe(billView, () => {
       [undefined, true, false],
       ["/ruu/perampasan-aset/newer/", false, true],
     ]);
-    expect(view.versions?.compareHref).toBe("/ruu/perampasan-aset/bandingkan/");
+    expect(view.versions?.compare).toStrictEqual({
+      href: "/ruu/perampasan-aset/bandingkan/?v=older,newer",
+      label: COMPARE_LABEL,
+    });
   });
 
   it("lists stages and documents in the body when no document has text", () => {
@@ -482,7 +508,7 @@ describe(billView, () => {
       "facts",
     ]);
     expect(view.text).toBeUndefined();
-    expect(view.versions?.compareHref).toBeUndefined();
+    expect(view.versions?.compare).toBeUndefined();
   });
 
   it("shows the comparison at its own address, with the two documents chosen on the strip", () => {

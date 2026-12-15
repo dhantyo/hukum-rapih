@@ -13,7 +13,7 @@ export const foldHead = stylex.defineMarker();
 /** On the wrapper of a fold that has a control over its head, outside the `<summary>`, so the control can react to the pointer on the head. */
 export const foldSlot = stylex.defineMarker();
 
-/** On a comparison wrapper whose "Yang berubah saja" toggle hides unchanged pasal. */
+/** On a comparison wrapper whose "Yang berubah saja" toggle (`data-cmp-only-on`) hides unchanged pasal, and whose filter by pasal (`data-cmp-narrowed`) hides the BAB. */
 export const onlyChanged = stylex.defineMarker();
 
 /** On a ui-sdk `ScrollArea` root, so its scrollbar can take room only while the content scrolls sideways. */

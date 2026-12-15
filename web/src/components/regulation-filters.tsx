@@ -18,6 +18,7 @@ import Check from "~icons/ph/check";
 
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { select } from "../styles/select.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 export interface FilterOption {
@@ -48,41 +49,6 @@ const styles = stylex.create({
     fontSize: size.xs,
     fontWeight: 600,
   },
-  trigger: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    gap: space.s2,
-    paddingBlock: space.s1,
-    paddingInline: space.s2,
-    alignItems: "center",
-    backgroundColor: color.background,
-    color: color.text,
-    cursor: "pointer",
-    display: "inline-flex",
-    fontSize: size.base,
-    justifyContent: "space-between",
-    minBlockSize: { default: space.s6, [media.phone]: size.tap },
-    minInlineSize: "9rem",
-    outlineColor: color.accent,
-    outlineOffset: 2,
-    outlineStyle: { default: "none", ":focus-visible": "solid" },
-    outlineWidth: 3,
-    textAlign: "start",
-  },
-  content: {
-    padding: space.s1,
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    marginBlock: space.s1,
-    backgroundColor: color.background,
-    color: color.text,
-    minInlineSize: "12rem",
-  },
   search: {
     font: "inherit",
     borderColor: color.lineStrong,
@@ -107,28 +73,6 @@ const styles = stylex.create({
     paddingInline: space.s2,
     color: color.textMuted,
     fontSize: size.sm,
-  },
-  list: {
-    margin: 0,
-    padding: 0,
-    listStyle: "none",
-    maxBlockSize: "18rem",
-    overflowY: "auto",
-  },
-  item: {
-    borderRadius: size.radius,
-    gap: space.s2,
-    paddingBlock: space.s1,
-    paddingInline: space.s2,
-    alignItems: "center",
-    backgroundColor: {
-      default: null,
-      ":is([data-highlighted])": color.backgroundSubtle,
-    },
-    cursor: "pointer",
-    display: "flex",
-    fontWeight: { default: 400, ":is([data-selected])": 600 },
-    justifyContent: "space-between",
   },
   reset: {
     paddingInline: space.s1,
@@ -164,16 +108,16 @@ const FilterSelect = (
         }}
       >
         <SelectLabel class={css(styles.label)}>{props.label}</SelectLabel>
-        <SelectTrigger class={css(styles.trigger)}>
+        <SelectTrigger class={css(select.trigger)}>
           <SelectValue />
           <CaretDown width="14" height="14" aria-hidden="true" />
         </SelectTrigger>
-        <SelectContent class={css(styles.content)}>
+        <SelectContent class={css(select.content)}>
           {props.children}
-          <SelectList class={css(styles.list)}>
+          <SelectList class={css(select.list)}>
             <For each={items()}>
               {(option) => (
-                <SelectItem value={option.value} class={css(styles.item)}>
+                <SelectItem value={option.value} class={css(select.item)}>
                   {option.label}
                   <SelectItemIndicator>
                     <Check width="14" height="14" aria-hidden="true" />

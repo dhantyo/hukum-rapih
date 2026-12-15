@@ -12,7 +12,7 @@ import { tanggal } from "./labels.ts";
 import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
-import { choiceOf } from "./version-choice.ts";
+import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
 
 const lawNamedBy = (facts: readonly Fact[], label: string) =>
   facts
@@ -43,6 +43,23 @@ export type MergedPage =
     }
   | { at: "comparison"; comparison?: CollectionComparisonView };
 
+const pointsOf = (collection: Collection, reading: boolean) => {
+  const { versions, facts } = collection.merged;
+
+  return versions.map(
+    (entry, index) =>
+      ({
+        label: entry.label,
+        date: entry.date,
+        href: entry.href,
+        missing: entry.missing,
+        here: reading && entry.href === collection.path,
+        by: index === 0 ? undefined : lawNamedBy(facts, entry.label),
+        id: entry.ids.findLast((id) => collection.comparedIds.includes(id)),
+      }) satisfies StripVersion
+  );
+};
+
 const panelOf = (collection: Collection, page: MergedPage) => {
   const { text } = collection.merged;
 
@@ -65,7 +82,11 @@ const panelOf = (collection: Collection, page: MergedPage) => {
       };
 };
 
-const bodyOf = (collection: Collection, page: MergedPage) => {
+const bodyOf = (
+  collection: Collection,
+  page: MergedPage,
+  points: StripVersion[]
+) => {
   if (page.at === "text") {
     return { kind: "merged-text", collection } satisfies DocumentBody;
   }
@@ -75,6 +96,7 @@ const bodyOf = (collection: Collection, page: MergedPage) => {
         kind: "merged-compare",
         collection,
         comparison: page.comparison,
+        options: columnOptions(points, page.comparison.versions),
       } satisfies DocumentBody)
     : ({ kind: "compare-pending" } satisfies DocumentBody);
 };
@@ -87,17 +109,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   const reading = page.at === "text";
   const here = version.versions.find((entry) => entry.href === collection.path);
 
-  const choice = choiceOf(
-    version.versions.map((entry, index) => ({
-      label: entry.label,
-      date: entry.date,
-      href: entry.href,
-      missing: entry.missing,
-      here: reading && entry.href === collection.path,
-      by: index === 0 ? undefined : lawNamedBy(version.facts, entry.label),
-    })),
-    page.at === "comparison" ? page.comparison : undefined
-  );
+  const points = pointsOf(collection, reading);
 
   const amending = here
     ? version.amendments.filter((amendment) =>
@@ -136,14 +148,18 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
         : [],
     },
     versions: {
-      versions: choice.versions,
+      versions: points,
       base: version.base.href,
       merged: true,
-      compareHref:
+      compare:
         reading && page.comparable
-          ? lawCompareUrl(version.base.href)
+          ? originalLink(points, (pair) =>
+              lawCompareUrl(version.base.href, pair)
+            )
           : undefined,
-      chosen: choice.chosen,
+      chosen: chosenPair(
+        page.at === "comparison" ? page.comparison : undefined
+      ),
     },
     text: version.text,
     panel: panelOf(collection, page),
@@ -151,12 +167,10 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       {
         kind: "facts",
         title: "Undang-undang",
-        facts: version.facts.filter(
-          (fact) => !isOnStrip(fact, choice.versions)
-        ),
+        facts: version.facts.filter((fact) => !isOnStrip(fact, points)),
       },
     ],
-    body: bodyOf(collection, page),
+    body: bodyOf(collection, page, points),
     comparing: !reading,
   } satisfies DocumentView;
 };

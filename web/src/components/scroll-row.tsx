@@ -74,7 +74,7 @@ export const ScrollRow = (props: {
   <ScrollArea type="auto" class={[css(styles.root), props.class]}>
     <Show when={props.head}>
       {(renderHead) => (
-        <div class={css(styles.head)} aria-hidden="true">
+        <div class={css(styles.head)}>
           <div
             class={css(styles.headTrack)}
             style={{ "min-inline-size": props.minWidth }}

@@ -4,6 +4,7 @@ import * as v from "valibot";
 
 import { readComparison } from "../server/comparison.ts";
 import { readCatalog } from "../server/records/catalog.ts";
+import { readCollectionVersions } from "../server/records/collection-comparison.ts";
 import type { CollectionVersion } from "../server/records/collection-version.ts";
 import { readCollectionVersion } from "../server/records/collection-version.ts";
 import type { CompareRequest } from "./compare.ts";
@@ -44,6 +45,7 @@ export const getCollection = prerendered(
     }
 
     const { notes: _notes, text, ...page } = merged;
+    const compared = await readCollectionVersions(collectionSlug);
 
     return {
       slug: collectionSlug,
@@ -52,6 +54,7 @@ export const getCollection = prerendered(
       named: collection.named,
       title: collection.t,
       path: version === "latest" ? collection.u : `${collection.u}${version}/`,
+      comparedIds: compared?.map((entry) => entry.id) ?? [],
       merged: {
         ...page,
         text: outlineOf(text),

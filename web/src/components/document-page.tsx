@@ -65,6 +65,7 @@ const PanelSections = (props: {
               <Toc
                 outline={outline()}
                 changes={props.nav.changes()}
+                narrowed={props.nav.narrowed()}
                 explanation={props.nav.explanation()}
                 lampiran={props.nav.lampiran()}
               />
@@ -102,7 +103,7 @@ export const DocumentPage = (props: { view: DocumentView }) => {
                     versions={strip().versions}
                     base={strip().base}
                     merged={strip().merged}
-                    compareHref={strip().compareHref}
+                    compare={strip().compare}
                     chosen={strip().chosen}
                   />
                 )}
