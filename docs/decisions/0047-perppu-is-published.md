@@ -2,7 +2,7 @@
 
 Date: 2026-12-15 · Decided by: the operator (Perppu only); change by Claude
 
-Step 10 of `docs/plan-comparer-and-document-template-2026-12.md`. The operator allowed one new
+Step 10 of the plan for one comparer and one page template (decisions 0045 and 0046). The operator allowed one new
 type, Perppu (Peraturan Pemerintah Pengganti Undang-Undang). UUD, Keppres, PP and Perda are not
 added. Builds on [0046](0046-one-document-page.md).
 
