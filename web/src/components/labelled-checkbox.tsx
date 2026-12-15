@@ -1,5 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 import { Checkbox, CheckboxIndicator } from "@ui-sdk/solid/checkbox";
+import CheckBold from "~icons/ph/check-bold";
 
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -34,6 +35,7 @@ const styles = stylex.create({
     height: "1.25rem",
     width: "1.25rem",
   },
+  icon: { display: "block" },
 });
 
 /** A ui-sdk Checkbox named by the text beside it; a press on the text toggles it. */
@@ -59,7 +61,9 @@ export const LabelledCheckbox = (props: {
         props.onChange(next === true);
       }}
     >
-      <CheckboxIndicator aria-hidden="true">✓</CheckboxIndicator>
+      <CheckboxIndicator aria-hidden="true">
+        <CheckBold class={css(styles.icon)} width="14" height="14" />
+      </CheckboxIndicator>
     </Checkbox>
     {props.label}
   </label>
