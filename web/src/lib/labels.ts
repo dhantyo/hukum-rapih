@@ -1,6 +1,8 @@
 import type { Change } from "./change.ts";
+import type { VersionChoice } from "./compared-pasal.ts";
 import { SITE_JENIS } from "./schemas.ts";
 import type { SiteJenis } from "./schemas.ts";
+import { isPresent } from "./text.ts";
 
 const MONTHS = [
   "Januari",
@@ -127,3 +129,9 @@ export const STATUS = {
   ins: "Baru",
   del: "Dihapus",
 } as const satisfies Record<Change, string>;
+
+/** A version as a column heading names it: its name and, when known, its date. */
+export const versionName = (version: VersionChoice) =>
+  isPresent(version.date)
+    ? `${version.label} · ${tanggal(version.date)}`
+    : version.label;

@@ -19,6 +19,7 @@ const styles = stylex.create({
     paddingInlineStart: space.s4,
   },
   head: { margin: 0, fontWeight: 600 },
+  line: { margin: 0, marginBlockStart: space.s1 },
   list: { margin: 0, paddingInlineStart: space.s5 },
   item: { marginBlockStart: space.s1 },
   note: {
@@ -82,6 +83,20 @@ const Completeness = (props: { version: OutlinedCollectionVersion }) => (
       )}
     </For>
   </ul>
+);
+
+/**
+ * The one warning of a comparison that spans amendments the collection lacks, in the words and
+ * the look of the "Belum lengkap" note of a merged text.
+ */
+export const MissingAmendments = (props: { count: number }) => (
+  <aside class={css(styles.incomplete)} aria-label="Belum lengkap">
+    <p class={css(styles.head)}>Belum lengkap</p>
+    <p class={css(styles.line)}>
+      {props.count} perubahan di antara versi-versi ini belum tersedia di sini;
+      pasal yang diubahnya mungkin belum sesuai.
+    </p>
+  </aside>
 );
 
 /** Under a merged text's head: "Belum lengkap" and what is missing when the merge is incomplete, and where its Penjelasan comes from. */

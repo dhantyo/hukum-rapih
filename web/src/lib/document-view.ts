@@ -1,7 +1,9 @@
 import type { DraftBill } from "../server/records/draft.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import type { CollectionComparisonView, Collection } from "./collections.ts";
+import type { LawChapter } from "./compare-span.ts";
 import type { Comparison, LawComparison } from "./compare.ts";
+import type { ComparedPasal } from "./compared-pasal.ts";
 import { JENIS } from "./labels.ts";
 import type { ComparedLaw } from "./law-page.ts";
 import { DRAFT_PREFIX, jenisOf } from "./paths.ts";
@@ -20,6 +22,9 @@ export interface StripVersion {
   href?: string;
   missing: boolean;
   here: boolean;
+  /** The id of the comparison's version this point stands for, when the page compares and the
+   * point has text. */
+  id?: string;
 }
 
 /** One line of the side panel's facts; a fact with no value is left out. */
@@ -91,6 +96,9 @@ export interface VersionStripView {
   base: string;
   merged: boolean;
   compareHref?: string;
+  /** The two versions a comparison shows, left then right: the strip then chooses them, and no
+   * point is "here". */
+  chosen?: readonly [left: string, right: string];
 }
 
 export type PanelSection =
@@ -100,6 +108,14 @@ export type PanelSection =
       comparison?: LawComparison;
       /** A law's path and the names of its Lampiran, each on a page of its own. */
       lampiran?: { law: string; names: readonly string[] };
+    }
+  | {
+      kind: "changes";
+      rows: ComparedPasal[];
+      /** A law's BAB, for the divider each opens; a bill's rows carry their own. */
+      chapters?: LawChapter[];
+      /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
+      draft?: boolean;
     }
   | {
       kind: "facts";

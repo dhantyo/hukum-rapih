@@ -4,22 +4,16 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, Show } from "solid-js";
 
 import { createColumnSwap } from "../lib/column-swap.ts";
-import type { VersionChoice } from "../lib/compared-pasal.ts";
-import { slide } from "../styles/column-shift.stylex.ts";
+import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
-import { motion } from "../styles/motion.stylex.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
-import { VersionPicker } from "./collection-version-picker.tsx";
 import { Legend } from "./compare-block.tsx";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
-const GRABBED = ":is([data-grabbed])";
-const SLIDING = ":is([data-cmp-sliding])";
 const SEPARATOR = ",";
-const RAIL_THICKNESS = "2px";
 
 const styles = stylex.create({
   root: {
@@ -65,122 +59,10 @@ const styles = stylex.create({
     display: "inline-flex",
     minBlockSize: space.s6,
   },
-  chooser: {
-    marginBlockStart: space.s3,
-    position: "relative",
-  },
-  slots: {
-    margin: 0,
-    padding: 0,
-    borderWidth: 0,
-    alignItems: "center",
-    display: "grid",
-    gridAutoColumns: "minmax(0, 1fr)",
-    gridAutoFlow: "column",
-    minInlineSize: 0,
-  },
-  slot: {
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    gap: space.s1,
-    marginInline: { default: space.s5, [media.tablet]: space.s1 },
-    paddingBlock: space.hairline,
-    paddingInline: `${space.s1} ${space.s2}`,
-    transition: {
-      default: motion.liftTransition,
-      [stylex.when.ancestor(SLIDING)]:
-        `${motion.liftTransition}, translate ${slide.glide} ${motion.glideEasing}`,
-      [motion.reduced]: "none",
-    },
-    alignItems: "center",
-    backgroundColor: color.background,
-    display: "flex",
-    justifySelf: "center",
-    maxInlineSize: "100%",
-    minInlineSize: 0,
-    outlineColor: color.lineStrong,
-    outlineStyle: { [GRABBED]: "solid", default: "none" },
-    outlineWidth: 1,
-    position: "relative",
-    scale: { [GRABBED]: 1.04, default: 1 },
-    userSelect: "none",
-    zIndex: { [GRABBED]: 3, default: 1 },
-  },
-  slot0: {
-    translate: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: `${slide.pill} 0`,
-    },
-  },
-  slot1: {
-    translate: {
-      default: null,
-      [stylex.when.ancestor(SLIDING)]: `calc(${slide.pill} * -1) 0`,
-    },
-  },
-  handle: {
-    padding: 0,
-    borderRadius: size.radius,
-    borderWidth: 0,
-    placeItems: "center",
-    backgroundColor: "transparent",
-    blockSize: space.s6,
-    color: color.textMuted,
-    cursor: { default: "grab", ":active": "grabbing" },
-    display: {
-      default: "grid",
-      [media.tablet]: "none",
-    },
-    flexShrink: 0,
-    inlineSize: space.s4,
-    outlineColor: color.accent,
-    outlineOffset: 2,
-    outlineStyle: { default: "none", ":focus-visible": "solid" },
-    outlineWidth: 3,
-    touchAction: "none",
-  },
-  rail: {
-    inset: 0,
-    alignItems: "center",
-    display: "grid",
-    pointerEvents: "none",
-    position: "absolute",
-    zIndex: 0,
-  },
-  line: {
-    marginInline: "25%",
-    backgroundColor: color.lineStrong,
-    blockSize: RAIL_THICKNESS,
-    position: "relative",
-  },
   swap: {
-    borderColor: {
-      default: color.lineStrong,
-      ":focus-visible": color.accent,
-      ":hover": color.accent,
-    },
-    borderRadius: "50%",
-    borderStyle: "solid",
-    borderWidth: 1,
-    placeItems: "center",
-    textDecoration: "none",
-    backgroundColor: color.background,
-    blockSize: space.s6,
-    color: { default: color.textMuted, ":hover": color.accent },
-    display: { default: "grid", [media.tablet]: "none" },
-    inlineSize: space.s6,
-    insetBlockStart: "50%",
-    insetInlineStart: "50%",
-    outlineColor: color.accent,
-    outlineOffset: 2,
-    outlineStyle: { default: "none", ":focus-visible": "solid" },
-    outlineWidth: 3,
-    pointerEvents: "auto",
-    position: "absolute",
-    transform: "translate(-50%, -50%)",
-    zIndex: 2,
+    gap: space.s2,
+    alignItems: "center",
+    display: "inline-flex",
   },
 });
 
@@ -197,62 +79,7 @@ const SwapIcon = () => (
   </svg>
 );
 
-const Grip = () => (
-  <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
-    <g fill="currentColor">
-      <circle cx="3" cy="4" r="1.2" />
-      <circle cx="7" cy="4" r="1.2" />
-      <circle cx="3" cy="8" r="1.2" />
-      <circle cx="7" cy="8" r="1.2" />
-      <circle cx="3" cy="12" r="1.2" />
-      <circle cx="7" cy="12" r="1.2" />
-    </g>
-  </svg>
-);
-
-const Pill = (props: {
-  place: 0 | 1;
-  versions: VersionChoice[];
-  id: string;
-  swap: ReturnType<typeof createColumnSwap>;
-  onPick: (id: string) => void;
-}) => (
-  <div
-    class={css(styles.slot, props.place === 0 ? styles.slot0 : styles.slot1)}
-    data-pill
-  >
-    <button
-      type="button"
-      class={css(styles.handle)}
-      title="Geser untuk mengubah urutan kolom"
-      tabindex="-1"
-      aria-hidden="true"
-      onPointerDown={(event) => {
-        props.swap.grab(event, props.place);
-      }}
-      onPointerMove={(event) => {
-        props.swap.move(event);
-      }}
-      onPointerUp={() => {
-        props.swap.drop();
-      }}
-      onPointerCancel={() => {
-        props.swap.drop();
-      }}
-    >
-      <Grip />
-    </button>
-    <VersionPicker
-      label={`Versi kolom ${props.place + 1}`}
-      versions={props.versions}
-      value={props.id}
-      onPick={props.onPick}
-    />
-  </div>
-);
-
-const Columns = (props: {
-  versions: VersionChoice[];
+const SwapLink = (props: {
   ids: string[];
   href: (ids: string[]) => string;
 }) => {
@@ -261,21 +88,11 @@ const Columns = (props: {
   const first = () => props.ids[0];
   const second = () => props.ids[1];
 
-  const citeOf = (id: string) =>
-    props.versions.find((entry) => entry.id === id)?.cite ?? id;
-
-  const open = (ids: string[]) => {
-    navigate(`${location.pathname}${props.href(ids)}`, { scroll: false });
-  };
-
-  let chooser: HTMLElement | undefined;
-
-  const columns = createColumnSwap(
-    () => chooser,
-    () => {
-      open([second(), first()]);
-    }
-  );
+  const columns = createColumnSwap(() => {
+    navigate(`${location.pathname}${props.href([second(), first()])}`, {
+      scroll: false,
+    });
+  });
 
   createEffect(
     () => props.ids.join(SEPARATOR),
@@ -285,61 +102,30 @@ const Columns = (props: {
   );
 
   return (
-    <div
-      class={css(styles.chooser)}
-      ref={(element) => {
-        chooser = element;
+    <a
+      class={css(button.base, styles.swap)}
+      href={props.href([second(), first()])}
+      title="Tukar kolom kiri dan kanan"
+      noscroll
+      target="_self"
+      onClick={(event) => {
+        event.preventDefault();
+        columns.swap();
       }}
     >
-      <fieldset class={css(styles.slots)} aria-label="Versi yang dibandingkan">
-        <Pill
-          place={0}
-          versions={props.versions}
-          id={first()}
-          swap={columns}
-          onPick={(id) => {
-            open([id, second()]);
-          }}
-        />
-        <Pill
-          place={1}
-          versions={props.versions}
-          id={second()}
-          swap={columns}
-          onPick={(id) => {
-            open([first(), id]);
-          }}
-        />
-      </fieldset>
-      <div class={css(styles.rail)}>
-        <div class={css(styles.line)}>
-          <a
-            class={css(linkStyles.base, styles.swap)}
-            href={props.href([second(), first()])}
-            aria-label={`Tukar kolom ${citeOf(first())} dan ${citeOf(second())}`}
-            title="Tukar kolom"
-            noscroll
-            target="_self"
-            onClick={(event) => {
-              event.preventDefault();
-              columns.swap();
-            }}
-          >
-            <SwapIcon />
-          </a>
-        </div>
-      </div>
-    </div>
+      <SwapIcon />
+      Tukar kolom
+    </a>
   );
 };
 
 /**
- * The bar of every comparison: its title and summary, the chooser of the two versions, what the
- * marks mean. `children` are more controls (a filter, quick choices); `href` is the address of a
- * choice of the two versions.
+ * The bar of every comparison: its title and summary, what to show (changed pasal only), the swap,
+ * the way out, and what the marks mean. The two versions are chosen on the version strip, not
+ * here. `children` are more controls (a filter, quick choices); `href` is the address of a choice
+ * of the two versions.
  */
 export const CompareBar = (props: {
-  versions: VersionChoice[];
   ids: string[];
   href: (ids: string[]) => string;
   summary: string;
@@ -377,6 +163,7 @@ export const CompareBar = (props: {
             }}
           />
         </Show>
+        <SwapLink ids={props.ids} href={props.href} />
         <Show when={props.closable}>
           <a
             class={css(linkStyles.base, styles.close)}
@@ -388,7 +175,6 @@ export const CompareBar = (props: {
         </Show>
       </div>
     </div>
-    <Columns versions={props.versions} ids={props.ids} href={props.href} />
     <Legend />
     {props.children}
   </section>

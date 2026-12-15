@@ -12,23 +12,30 @@ import { hasMergedVersion } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
+import { choiceOf } from "./version-choice.ts";
 
 const familyBase = (law: OutlinedLaw, family: Family) =>
   family.isBase
     ? law.path
     : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
 
-const stripOf = (law: OutlinedLaw, family: Family) =>
+const choiceOfFamily = (family: Family, compared?: ComparedLaw) =>
+  choiceOf(
+    family.versions.map((version) => ({
+      label: version.label,
+      date: version.date,
+      href: version.href,
+      missing: version.kind === "missing",
+      here: version.here,
+    })),
+    compared?.comparison
+  );
+
+const stripOf = (law: OutlinedLaw, family: Family, compared?: ComparedLaw) =>
   family.versions.length === 0
     ? undefined
     : ({
-        versions: family.versions.map((version) => ({
-          label: version.label,
-          date: version.date,
-          href: version.href,
-          missing: version.kind === "missing",
-          here: version.here,
-        })),
+        ...choiceOfFamily(family, compared),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
         compareHref: family.comparable && law.text !== null ? "?v=" : undefined,
@@ -113,7 +120,8 @@ export const lawView = (law: OutlinedLaw, compared?: ComparedLaw) => {
         })),
       ],
     },
-    versions: law.family === undefined ? undefined : stripOf(law, law.family),
+    versions:
+      law.family === undefined ? undefined : stripOf(law, law.family, compared),
     text: law.text ?? undefined,
     panel: {
       label: law.text ? "Daftar isi" : "Keterangan",
