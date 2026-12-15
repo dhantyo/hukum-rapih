@@ -14,7 +14,7 @@ from .koleksi import Koleksi
 from .laws import Laws
 from .pasal import PASAL_NUMBER, collect_pasal
 from .reader_text import Document, Node
-from .regulations import Regulation, cite_id
+from .regulations import cite_id
 from .write import UNDEFINED
 
 _LAST_ART_ID = re.compile(r"art_[^_]+\Z")
@@ -26,7 +26,6 @@ class Merged:
     point: dict
     notes: dict[str, list[dict]]    # per pasal number, oldest first: who changed it and how
     unreadable: dict[str, None]     # pasal whose latest change could not be read (an ordered set)
-    base: Regulation                # the law merged into: a collection's base, or one it replaced
 
 
 def _sort_key(num: str) -> tuple[float, str]:
@@ -141,4 +140,4 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
         notes.setdefault(pasal, []).append({
             "kind": kind, "label": cite_id(by), "href": UNDEFINED if href is None else href,
             "by": by})
-    return Merged(replace(original, body=body), points[up_to], notes, unreadable, koleksi.base)
+    return Merged(replace(original, body=body), points[up_to], notes, unreadable)
