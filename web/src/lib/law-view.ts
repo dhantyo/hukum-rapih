@@ -3,6 +3,7 @@ import { changeYears, lawJenis } from "./document-view.ts";
 import type {
   DocumentView,
   PanelSection,
+  RelatedSection,
   VersionStripView,
 } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
@@ -41,7 +42,7 @@ const stripOf = (law: OutlinedLaw, family: Family, compared?: ComparedLaw) =>
         compareHref: family.comparable && law.text !== null ? "?v=" : undefined,
       } satisfies VersionStripView);
 
-const factsOf = (law: OutlinedLaw) =>
+const relatedOf = (law: OutlinedLaw) =>
   [
     {
       kind: "facts",
@@ -74,7 +75,7 @@ const factsOf = (law: OutlinedLaw) =>
         },
       ],
     },
-  ] satisfies PanelSection[];
+  ] satisfies RelatedSection[];
 
 const tocOf = (law: OutlinedLaw, compared?: ComparedLaw) =>
   (law.text
@@ -124,9 +125,10 @@ export const lawView = (law: OutlinedLaw, compared?: ComparedLaw) => {
       law.family === undefined ? undefined : stripOf(law, law.family, compared),
     text: law.text ?? undefined,
     panel: {
-      label: law.text ? "Daftar isi" : "Keterangan",
-      sections: [...tocOf(law, compared), ...factsOf(law)],
+      label: "Daftar isi",
+      sections: tocOf(law, compared),
     },
+    related: relatedOf(law),
     body: law.text
       ? { kind: "law-text", path: law.path, compared }
       : {

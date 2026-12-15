@@ -7,6 +7,7 @@ import type {
   DocumentBody,
   DocumentView,
   PanelSection,
+  RelatedSection,
 } from "./document-view.ts";
 import type { OutlinedDraftText } from "./drafts.ts";
 import {
@@ -107,48 +108,48 @@ const documentView = (slug: string, shown: OutlinedDraftText) =>
     },
     text: shown.text,
     panel: {
-      label: "Keterangan",
-      sections: [
-        {
-          kind: "facts",
-          title: "Dokumen",
-          facts: documentFacts(shown.document),
-          links: compareLinks(slug, shown),
-        },
-        { kind: "toc", text: shown.text },
-      ],
+      label: "Daftar isi",
+      sections: [{ kind: "toc", text: shown.text }],
     },
+    related: [
+      {
+        kind: "facts",
+        title: "Dokumen",
+        facts: documentFacts(shown.document),
+        links: compareLinks(slug, shown),
+      },
+    ],
     body: { kind: "draft-text", slug, id: shown.document.id, loading: false },
     comparing: false,
     wideColumns: false,
   }) satisfies DocumentView;
 
-const panelLabel = (hasText: boolean, comparing: boolean) => {
-  if (!hasText) {
-    return "Keterangan";
-  }
-
-  return comparing ? "Yang berubah" : "Daftar isi";
-};
-
-const billSections = (
-  slug: string,
-  bill: DraftBill,
+const panelSections = (
   newest: OutlinedDraftText | undefined,
   comparison: Comparison | null | undefined
-) =>
-  (newest
-    ? [
-        comparison && comparison.chosen.length > 0
-          ? { kind: "changes", rows: comparison.rows, draft: true }
-          : { kind: "toc", text: newest.text },
-        { kind: "facts", title: "Keterangan", facts: billFacts(bill) },
-        { kind: "stages", stages: bill.stages },
-        { kind: "documents", slug, documents: bill.documents },
-      ]
-    : [
-        { kind: "facts", title: "Keterangan", facts: billFacts(bill) },
-      ]) satisfies PanelSection[];
+) => {
+  if (newest === undefined) {
+    return [];
+  }
+
+  return [
+    comparison && comparison.chosen.length > 0
+      ? { kind: "changes", rows: comparison.rows, draft: true }
+      : { kind: "toc", text: newest.text },
+  ] satisfies PanelSection[];
+};
+
+const journeyOf = (slug: string, bill: DraftBill) =>
+  [
+    { kind: "stages", stages: bill.stages },
+    { kind: "documents", slug, documents: bill.documents },
+  ] satisfies RelatedSection[];
+
+const relatedSections = (slug: string, bill: DraftBill, hasText: boolean) =>
+  [
+    { kind: "facts", title: "Keterangan", facts: billFacts(bill) },
+    ...(hasText ? journeyOf(slug, bill) : []),
+  ] satisfies RelatedSection[];
 
 const billBody = (slug: string, page: BillAddress) => {
   if (page.comparison) {
@@ -223,9 +224,10 @@ const billAddressView = (slug: string, page: BillAddress) => {
     },
     text: newest?.text,
     panel: {
-      label: panelLabel(newest !== undefined, comparing),
-      sections: billSections(slug, bill, newest, comparison),
+      label: comparing ? "Yang berubah" : "Daftar isi",
+      sections: panelSections(newest, comparison),
     },
+    related: relatedSections(slug, bill, newest !== undefined),
     body: billBody(slug, page),
     comparing: comparison?.requested === true,
     wideColumns: comparing,
