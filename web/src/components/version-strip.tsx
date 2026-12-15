@@ -14,7 +14,7 @@ import { isPresent } from "../lib/text.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { scrollsSideways } from "../styles/markers.stylex.ts";
+import { rail, scrollsSideways } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const DOT = "0.75rem";
@@ -23,16 +23,29 @@ const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
 const OVERFLOWS = ":is([data-overflow-x])";
 
+const IN_RAIL = stylex.when.ancestor(":is([data-rail])", rail);
+
 const styles = stylex.create({
   strip: {
     gap: space.s4,
-    alignItems: "center",
+    alignItems: {
+      default: "center",
+      [media.shell]: { [IN_RAIL]: "start", default: "center" },
+    },
     display: "flex",
+    flexDirection: {
+      default: "row",
+      [media.shell]: { [IN_RAIL]: "column", default: "row" },
+    },
     flexWrap: { default: "nowrap", [media.tablet]: "wrap" },
     marginBlockStart: space.s4,
   },
   compare: {
-    marginInlineStart: { default: "auto", [media.tablet]: 0 },
+    marginInlineStart: {
+      default: "auto",
+      [media.tablet]: 0,
+      [media.shell]: { [IN_RAIL]: 0, default: "auto" },
+    },
   },
   area: { maxInlineSize: "100%", minInlineSize: 0, position: "relative" },
   viewport: { scrollbarWidth: "none" },
@@ -41,6 +54,10 @@ const styles = stylex.create({
     padding: 0,
     listStyle: "none",
     display: "flex",
+    flexDirection: {
+      default: "row",
+      [media.shell]: { [IN_RAIL]: "column", default: "row" },
+    },
   },
   rail: {
     blockSize: {
@@ -63,24 +80,72 @@ const styles = stylex.create({
     blockSize: "100%",
   },
   point: {
-    paddingInlineEnd: space.s6,
+    paddingInlineEnd: {
+      default: space.s6,
+      [media.shell]: { [IN_RAIL]: 0, default: space.s6 },
+    },
     position: "relative",
     "::before": {
       backgroundColor: color.lineStrong,
-      blockSize: 1,
+      blockSize: {
+        default: 1,
+        [media.shell]: { [IN_RAIL]: "auto", default: 1 },
+      },
       content: '""',
-      insetBlockStart: `calc(${DOT} / 2)`,
-      insetInlineEnd: 0,
-      insetInlineStart: 0,
+      inlineSize: {
+        default: "auto",
+        [media.shell]: { [IN_RAIL]: 1, default: "auto" },
+      },
+      insetBlockEnd: {
+        default: "auto",
+        [media.shell]: { [IN_RAIL]: "-50%", default: "auto" },
+      },
+      insetBlockStart: {
+        default: `calc(${DOT} / 2)`,
+        [media.shell]: { [IN_RAIL]: "50%", default: `calc(${DOT} / 2)` },
+      },
+      insetInlineEnd: {
+        default: 0,
+        [media.shell]: { [IN_RAIL]: "auto", default: 0 },
+      },
+      insetInlineStart: {
+        default: 0,
+        [media.shell]: { [IN_RAIL]: `calc(${DOT} / 2)`, default: 0 },
+      },
       position: "absolute",
     },
   },
-  last: { "::before": { insetInlineEnd: "auto" } },
+  last: {
+    "::before": {
+      blockSize: { default: 1, [media.shell]: { [IN_RAIL]: 0, default: 1 } },
+      insetBlockEnd: "auto",
+      insetInlineEnd: "auto",
+    },
+  },
   entry: {
     textDecoration: "none",
+    alignItems: {
+      default: "normal",
+      [media.shell]: { [IN_RAIL]: "center", default: "normal" },
+    },
     color: color.text,
+    columnGap: {
+      default: 0,
+      [media.shell]: { [IN_RAIL]: space.s2, default: 0 },
+    },
     display: "grid",
-    rowGap: space.s1,
+    gridTemplateColumns: {
+      default: "none",
+      [media.shell]: { [IN_RAIL]: `${DOT} auto 1fr`, default: "none" },
+    },
+    minBlockSize: {
+      default: "auto",
+      [media.shell]: { [IN_RAIL]: size.tap, default: "auto" },
+    },
+    rowGap: {
+      default: space.s1,
+      [media.shell]: { [IN_RAIL]: 0, default: space.s1 },
+    },
   },
   dot: {
     borderColor: color.lineStrong,
@@ -95,7 +160,14 @@ const styles = stylex.create({
   dotHere: { borderColor: color.accent, backgroundColor: color.accent },
   dotMissing: { backgroundColor: color.background },
   year: { fontVariantNumeric: "tabular-nums", fontWeight: 600 },
-  label: { color: color.textMuted, fontSize: size.xs, whiteSpace: "nowrap" },
+  label: {
+    color: color.textMuted,
+    fontSize: size.xs,
+    whiteSpace: {
+      default: "nowrap",
+      [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
+    },
+  },
   here: { color: color.accent },
 });
 
