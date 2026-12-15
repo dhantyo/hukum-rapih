@@ -4,6 +4,7 @@ import { preloads } from "fontless/runtime";
 import { For } from "solid-js";
 import type { ParentProps } from "solid-js";
 
+import { HASH_RESTORE_SCRIPT } from "./lib/hash-landing.ts";
 import { css } from "./styles/css.ts";
 import { color, font, media, size } from "./styles/tokens.stylex.ts";
 
@@ -36,6 +37,8 @@ const Document = (props: ParentProps) => (
       <meta charset="utf-8" />
       <meta property="csp-nonce" />
       <For each={preloads}>{(link) => <link {...link} />}</For>
+      {/* oxlint-disable-next-line solid/no-innerhtml -- a constant of ours, no input */}
+      <script innerHTML={HASH_RESTORE_SCRIPT} />
       <HydrationScript />
     </head>
     <body class={css(styles.body)}>{props.children}</body>
