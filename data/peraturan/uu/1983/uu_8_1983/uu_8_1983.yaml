@@ -18,6 +18,7 @@ relationships:
   amends: []
   amended_by:
   - uu_11_1994
+  - uu_18_2000
   - uu_42_2009
   revokes:
   - uu_35_1953
@@ -146,6 +147,29 @@ history:
         dijadikan B
       affects_wording: false
     complete: true
+  - id: uu_8_1983_2001-01-01
+    kind: gabungan
+    date: '2001-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_18_2000
+    order: 2
+    counts:
+      diubah: 14
+      disisipkan: 1
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_18_2000
+      instruction: 3
+      header: 'Judul Bab IIA diubah, sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_18_2000
+      instruction: 5
+      header: 'Judul Bab III diubah, sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
   - id: uu_8_1983_2010-04-01
     kind: gabungan
     date: '2010-04-01'
@@ -157,10 +181,10 @@ history:
       diubah: 15
       disisipkan: 4
       dihapus: 0
-    missing_before: 1
+    missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
   - pasal: '1'
     type: diubah
@@ -305,6 +329,102 @@ history:
     by: uu_11_1994
     instruction: 23
     point: uu_8_1983_1995-01-01
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: uu_18_2000
+    instruction: 1
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '1'
+    type: disisipkan
+    by: uu_18_2000
+    instruction: 2
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: 3A
+    type: diubah
+    by: uu_18_2000
+    instruction: 4
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_18_2000
+    instruction: 6
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: 4A
+    type: diubah
+    by: uu_18_2000
+    instruction: 7
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_18_2000
+    instruction: 8
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '6'
+    type: dihapus
+    by: uu_18_2000
+    instruction: 9
+    point: uu_8_1983_2001-01-01
+    wording: none
+  - pasal: '8'
+    type: diubah
+    by: uu_18_2000
+    instruction: 10
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_18_2000
+    instruction: 11
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_18_2000
+    instruction: 12
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_18_2000
+    instruction: 13
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_18_2000
+    instruction: 14
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_18_2000
+    instruction: 15
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: 16A
+    type: diubah
+    by: uu_18_2000
+    instruction: 16
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: 16B
+    type: diubah
+    by: uu_18_2000
+    instruction: 17
+    point: uu_8_1983_2001-01-01
+    wording: read
+  - pasal: 16C
+    type: diubah
+    by: uu_18_2000
+    instruction: 18
+    point: uu_8_1983_2001-01-01
     wording: read
   - pasal: '1'
     type: diubah

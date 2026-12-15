@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/44899/uu-no-19-tahun-2001
 source_pdf_url: https://peraturan.bpk.go.id/Download/33262/UU%20Nomor%2019%20Tahun%202001.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_21_2002
   revokes: []
   revoked_by: []
   enacts: []
@@ -76,3 +77,80 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_19_2001_2001-11-14
+    kind: asli
+    date: '2002-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_19_2001_2001-11-14.txt
+  - id: uu_19_2001_2002-01-01
+    kind: gabungan
+    date: '2002-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_21_2002
+    order: 1
+    counts:
+      diubah: 9
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '3'
+    type: diubah
+    by: uu_21_2002
+    instruction: 1
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_21_2002
+    instruction: 2
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_21_2002
+    instruction: 3
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_21_2002
+    instruction: 4
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_21_2002
+    instruction: 5
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_21_2002
+    instruction: 6
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_21_2002
+    instruction: 7
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_21_2002
+    instruction: 8
+    point: uu_19_2001_2002-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_21_2002
+    instruction: 9
+    point: uu_19_2001_2002-01-01
+    wording: read

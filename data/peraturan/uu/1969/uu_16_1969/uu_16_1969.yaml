@@ -19,6 +19,8 @@ relationships:
   amends: []
   amended_by:
   - uu_5_1975
+  - uu_2_1985
+  - uu_5_1995
   revokes: []
   revoked_by:
   - uu_4_1999
@@ -120,6 +122,40 @@ history:
         lima" sert
       affects_wording: true
     complete: false
+  - id: uu_16_1969_1985-01-07
+    kind: gabungan
+    date: '1985-01-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_2_1985
+    order: 2
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_2_1985
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
+  - id: uu_16_1969_1995-07-03
+    kind: gabungan
+    date: '1995-07-03'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_5_1995
+    order: 3
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: false
   changes:
   - pasal: '44'
     type: dihapus
@@ -138,4 +174,10 @@ history:
     by: uu_5_1975
     instruction: 4
     point: uu_16_1969_1975-11-24
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_5_1995
+    instruction: 1
+    point: uu_16_1969_1995-07-03
     wording: read

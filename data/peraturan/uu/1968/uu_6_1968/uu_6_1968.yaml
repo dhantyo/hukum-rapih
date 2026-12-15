@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/49144/uu-no-6-tahun-1968
 source_pdf_url: https://peraturan.bpk.go.id/Download/49261/UU%20Nomor%206%20Tahun%201968.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_12_1970
   revokes:
   - uu_26_1964
   - uu_27_1964
@@ -107,3 +108,38 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_6_1968_1968-07-03
+    kind: asli
+    date: '1968-07-03'
+    date_basis: tanggal_berlaku
+    text: uu_6_1968_1968-07-03.txt
+  - id: uu_6_1968_1970-08-07
+    kind: gabungan
+    date: '1970-08-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_12_1970
+    order: 1
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 2
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: false
+  changes:
+  - pasal: '11'
+    type: dihapus
+    by: uu_12_1970
+    instruction: null
+    point: uu_6_1968_1970-08-07
+    wording: none
+  - pasal: '15'
+    type: dihapus
+    by: uu_12_1970
+    instruction: null
+    point: uu_6_1968_1970-08-07
+    wording: none

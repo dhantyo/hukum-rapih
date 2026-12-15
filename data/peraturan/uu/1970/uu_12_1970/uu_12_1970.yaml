@@ -15,7 +15,12 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/47914/uu-no-12-tahun-1970
 source_pdf_url: https://peraturan.bpk.go.id/Download/36967/UU%20Nomor%2012%20Tahun%201970.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_6_1968
+    changes:
+      dihapus:
+      - '11'
+      - '15'
   amended_by: []
   revokes: []
   revoked_by: []

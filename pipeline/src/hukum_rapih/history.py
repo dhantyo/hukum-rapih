@@ -85,14 +85,21 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         amending = recs.get(by)
         relationships = (amending or {}).get("relationships") or {}
         entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
-        order = (entry or {}).get("order") or seen + 1
-        missing += max(0, order - seen - 1)
-        seen = max(seen + 1, order)
         found = amendments.instructions(_text(amending, folders[by])) if amending else []
         # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
         # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
-        # of its own: the Perppu's are merged at the Perppu's point.
+        # of its own: the Perppu's are merged at the Perppu's point. It joins that point and
+        # takes no number of its own (2026-12-15: UU 2/2015 was "perubahan kedua" of UU
+        # 23/2014, as was UU 9/2015, the real second one).
         enacts = not found and any(e in by_ids for e in relationships.get("enacts") or [])
+        enacted = next((p for p in points if enacts
+                        and set(p.get("after") or []) & set(relationships["enacts"])), None)
+        if enacted:
+            enacted["after"].append(by)
+            continue
+        order = (entry or {}).get("order") or seen + 1
+        missing += max(0, order - seen - 1)
+        seen = max(seen + 1, order)
         when, when_basis = took_effect(amending) if amending else (None, None)
         point_id = f"{rec['id']}_{when}"
         if points[-1]["id"] == point_id and points[-1]["kind"] == "gabungan":

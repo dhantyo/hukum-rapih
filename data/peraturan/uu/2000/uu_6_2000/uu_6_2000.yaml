@@ -16,7 +16,11 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44945/uu-no-6-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/33311/UU%20Nomor%206%20Tahun%202000.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_46_1999
+    changes:
+      diubah:
+      - '15'
   amended_by: []
   revokes: []
   revoked_by: []

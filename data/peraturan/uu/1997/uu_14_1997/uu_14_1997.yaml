@@ -14,7 +14,33 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/45939/uu-no-14-tahun-1997
 source_pdf_url: https://peraturan.bpk.go.id/Download/34492/UU%20Nomor%2014%20Tahun%201997.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_19_1992
+    changes:
+      diubah:
+      - '6'
+      - '8'
+      - '10'
+      - '12'
+      - '21'
+      - '29'
+      - '31'
+      - '34'
+      - '43'
+      - '53'
+      - '56'
+      - '58'
+      - '73'
+      - '80'
+      - '81'
+      - '82'
+      - '83'
+      - '84'
+      disisipkan:
+      - 79A
+      - 79B
+      - 79C
+      - 79D
   amended_by: []
   revokes: []
   revoked_by: []

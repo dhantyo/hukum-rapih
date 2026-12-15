@@ -17,7 +17,10 @@ relationships:
   amends: []
   amended_by:
   - uu_9_1994
+  - uu_16_2000
+  - uu_28_2007
   - perppu_5_2008
+  - uu_16_2009
   revokes:
   - uu_8_1967
   - uu_10_1970
@@ -164,18 +167,59 @@ history:
       header: 'Judul Bab II diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+  - id: uu_6_1983_2001-01-01
+    kind: gabungan
+    date: '2001-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_16_2000
+    order: 2
+    counts:
+      diubah: 38
+      disisipkan: 3
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_16_2000
+      instruction: 2
+      header: 'Judul Bab II diubah, sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  - id: uu_6_1983_2008-01-01
+    kind: gabungan
+    date: '2008-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_28_2007
+    order: 3
+    counts:
+      diubah: 47
+      disisipkan: 13
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_28_2007
+      instruction: 57
+      header: '57. Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni
+        Pasal 43A yang berbunyi sebagai berikut: Pasal 43A (1) Direktur Jenderal Pajak
+        berdasarkan in'
+      affects_wording: true
+    complete: false
   - id: uu_6_1983_2009-01-01
     kind: gabungan
     date: '2009-01-01'
     date_basis: tanggal_berlaku
     after:
     - perppu_5_2008
+    - uu_16_2009
     order: 4
     counts:
       diubah: 1
       disisipkan: 0
       dihapus: 0
-    missing_before: 2
+    missing_before: 0
     unreadable: []
     not_applied: []
     complete: false
@@ -420,6 +464,624 @@ history:
     instruction: 38
     point: uu_6_1983_1995-01-01
     wording: none
+  - pasal: '1'
+    type: diubah
+    by: uu_16_2000
+    instruction: 1
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_16_2000
+    instruction: 3
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_16_2000
+    instruction: 4
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_16_2000
+    instruction: 5
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_16_2000
+    instruction: 6
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_16_2000
+    instruction: 7
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_16_2000
+    instruction: 8
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_16_2000
+    instruction: 9
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_16_2000
+    instruction: 10
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_16_2000
+    instruction: 11
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_16_2000
+    instruction: 12
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_16_2000
+    instruction: 13
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_16_2000
+    instruction: 14
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_16_2000
+    instruction: 15
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 17B
+    type: diubah
+    by: uu_16_2000
+    instruction: 16
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 17C
+    type: disisipkan
+    by: uu_16_2000
+    instruction: 17
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '18'
+    type: dihapus
+    by: uu_16_2000
+    instruction: 18
+    point: uu_6_1983_2001-01-01
+    wording: none
+  - pasal: '19'
+    type: diubah
+    by: uu_16_2000
+    instruction: 19
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_16_2000
+    instruction: 20
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_16_2000
+    instruction: 21
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_16_2000
+    instruction: 22
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_16_2000
+    instruction: 23
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_16_2000
+    instruction: 24
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_16_2000
+    instruction: 25
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_16_2000
+    instruction: 26
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 27A
+    type: diubah
+    by: uu_16_2000
+    instruction: 27
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_16_2000
+    instruction: 28
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_16_2000
+    instruction: 29
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_16_2000
+    instruction: 30
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_16_2000
+    instruction: 31
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_16_2000
+    instruction: 32
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_16_2000
+    instruction: 33
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_16_2000
+    instruction: 34
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 36A
+    type: disisipkan
+    by: uu_16_2000
+    instruction: 35
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_16_2000
+    instruction: 36
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_16_2000
+    instruction: 37
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_16_2000
+    instruction: 38
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_16_2000
+    instruction: 39
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 41A
+    type: diubah
+    by: uu_16_2000
+    instruction: 40
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 41B
+    type: diubah
+    by: uu_16_2000
+    instruction: 41
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_16_2000
+    instruction: 42
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: 47A
+    type: disisipkan
+    by: uu_16_2000
+    instruction: 43
+    point: uu_6_1983_2001-01-01
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: uu_28_2007
+    instruction: 1
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_28_2007
+    instruction: 2
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 2A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 3
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_28_2007
+    instruction: 4
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_28_2007
+    instruction: 5
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_28_2007
+    instruction: 6
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_28_2007
+    instruction: 7
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_28_2007
+    instruction: 8
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_28_2007
+    instruction: 9
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_28_2007
+    instruction: 10
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_28_2007
+    instruction: 11
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_28_2007
+    instruction: 12
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_28_2007
+    instruction: 13
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 13A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 14
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_28_2007
+    instruction: 15
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_28_2007
+    instruction: 16
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_28_2007
+    instruction: 17
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_28_2007
+    instruction: 18
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 17A
+    type: diubah
+    by: uu_28_2007
+    instruction: 19
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 17B
+    type: diubah
+    by: uu_28_2007
+    instruction: 20
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 17C
+    type: diubah
+    by: uu_28_2007
+    instruction: 21
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 17D
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 22
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 17E
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 22
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_28_2007
+    instruction: 23
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_28_2007
+    instruction: 24
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_28_2007
+    instruction: 25
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_28_2007
+    instruction: 26
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_28_2007
+    instruction: 27
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_28_2007
+    instruction: 28
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_28_2007
+    instruction: 29
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_28_2007
+    instruction: 30
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_28_2007
+    instruction: 31
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 26A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 32
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_28_2007
+    instruction: 33
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 27A
+    type: diubah
+    by: uu_28_2007
+    instruction: 34
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_28_2007
+    instruction: 35
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_28_2007
+    instruction: 36
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 29A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 37
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_28_2007
+    instruction: 38
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_28_2007
+    instruction: 39
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_28_2007
+    instruction: 40
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '33'
+    type: dihapus
+    by: uu_28_2007
+    instruction: 41
+    point: uu_6_1983_2008-01-01
+    wording: none
+  - pasal: '34'
+    type: diubah
+    by: uu_28_2007
+    instruction: 42
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_28_2007
+    instruction: 43
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 35A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 44
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_28_2007
+    instruction: 45
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 36A
+    type: diubah
+    by: uu_28_2007
+    instruction: 46
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 36B
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 47
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 36C
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 47
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 36D
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 47
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 37A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 48
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_28_2007
+    instruction: 49
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_28_2007
+    instruction: 50
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 39A
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 51
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_28_2007
+    instruction: 52
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 41A
+    type: diubah
+    by: uu_28_2007
+    instruction: 53
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 41B
+    type: diubah
+    by: uu_28_2007
+    instruction: 54
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 41C
+    type: disisipkan
+    by: uu_28_2007
+    instruction: 55
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_28_2007
+    instruction: 56
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_28_2007
+    instruction: 58
+    point: uu_6_1983_2008-01-01
+    wording: read
+  - pasal: 44B
+    type: diubah
+    by: uu_28_2007
+    instruction: 59
+    point: uu_6_1983_2008-01-01
+    wording: read
   - pasal: 37A
     type: diubah
     by: perppu_5_2008

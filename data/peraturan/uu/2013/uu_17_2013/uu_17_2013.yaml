@@ -78,6 +78,7 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_2_2017
+    - uu_16_2017
     order: 1
     counts:
       diubah: 5
@@ -91,21 +92,6 @@ history:
       header: 'Di antara BAB XVII dan BAB XVIII disisipkan 1 (satu) BAB, yakni BAB
         XVIIA yang berbunyi sebagai berikut:'
       affects_wording: false
-    complete: true
-  - id: uu_17_2013_2017-11-22
-    kind: gabungan
-    date: '2017-11-22'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_16_2017
-    order: 2
-    counts:
-      diubah: 0
-      disisipkan: 0
-      dihapus: 0
-    missing_before: 0
-    unreadable: []
-    not_applied: []
     complete: true
   changes:
   - pasal: '1'

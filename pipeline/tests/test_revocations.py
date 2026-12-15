@@ -133,9 +133,13 @@ def test_powers_inapplication_implementing_rules_and_quoted_text_are_no_revocati
     assert in_text(f"BODY\n  ART 1 -\n    {sentence}\n") == []
 
 
-def test_citation_numbers_are_read_through_ocr_misreads():
-    text = "BODY\n  ART 1 -\n    Undang-Undang Nomor 1 1 Tahun 2O2O dicabut.\n"
-    assert targets(text) == [("uu_11_2020", (), None, "Pasal 1")]
+@pytest.mark.parametrize(("cited", "expected"), [
+    ("Undang-Undang Nomor 1 1 Tahun 2O2O", "uu_11_2020"),
+    ("Undang-undang No, 1 tahun 1957", "uu_1_1957"),       # 2026-12-15: UU 18/1965's comma
+])
+def test_citation_numbers_are_read_through_ocr_misreads(cited, expected):
+    text = f"BODY\n  ART 1 -\n    {cited} dicabut.\n"
+    assert targets(text) == [(expected, (), None, "Pasal 1")]
 
 
 RECORDS = {

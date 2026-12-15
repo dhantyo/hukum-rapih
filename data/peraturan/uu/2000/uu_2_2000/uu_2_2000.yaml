@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/44939/uu-no-2-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/33304/UU%20Nomor%202%20Tahun%202000.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_33_2000
   revokes: []
   revoked_by: []
   enacts: []
@@ -75,3 +76,62 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_2_2000_2000-03-21
+    kind: asli
+    date: '2000-03-21'
+    date_basis: tanggal_pengundangan
+    text: uu_2_2000_2000-03-21.txt
+  - id: uu_2_2000_2000-04-01
+    kind: gabungan
+    date: '2000-04-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_33_2000
+    order: 1
+    counts:
+      diubah: 6
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_33_2000
+    instruction: 1
+    point: uu_2_2000_2000-04-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_33_2000
+    instruction: 2
+    point: uu_2_2000_2000-04-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_33_2000
+    instruction: 3
+    point: uu_2_2000_2000-04-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_33_2000
+    instruction: 4
+    point: uu_2_2000_2000-04-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_33_2000
+    instruction: 5
+    point: uu_2_2000_2000-04-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_33_2000
+    instruction: 6
+    point: uu_2_2000_2000-04-01
+    wording: read

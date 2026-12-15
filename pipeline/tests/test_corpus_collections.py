@@ -225,3 +225,46 @@ def test_every_dated_version_has_its_own_record(tmp_path):
         ("Setelah UU 5/2022", "/koleksi/pertambangan/")]
     assert [v["id"] for v in _read(folder, "perubahan")["versions"]] == [
         "uu_4_2009", "uu_3_2020", "uu_5_2022"]
+
+
+def _replaced_family(root: Path, base_amended: bool) -> None:
+    """UU 4/2009 (amended by UU 3/2020) replaced on the same matter by UU 7/2021, which also
+    revoked a law on another matter (2026-12-15: UU 23/2014 back to UU 22/1948)."""
+    _amended_family(root, AMENDING, order=1)
+    record = root / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    data = yaml.safe_load(record.read_text())
+    data["relationships"]["revoked_by"] = ["uu_7_2021"]
+    record.write_text(yaml.safe_dump(data, allow_unicode=True))
+    amended_by = ["uu_8_2022"] if base_amended else []
+    _law(root, "uu_7_2021", BASE_TEXT, tentang="MINERAL DAN BATUBARA", tanggal_penetapan="2021-02-01",
+         relationships={"revokes": ["uu_1_1990", "uu_4_2009"], "amended_by": amended_by})
+    _law(root, "uu_1_1990", None, tentang="PAJAK", tanggal_penetapan="1990-01-01",
+         relationships={"revoked_by": ["uu_7_2021"]})
+    if base_amended:
+        _law(root, "uu_8_2022", AMENDING, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 7 TAHUN 2021",
+             tanggal_penetapan="2022-03-01", tanggal_berlaku="2022-03-01",
+             relationships={"amends": [{"id": "uu_7_2021", "order": 1, "changes": CHANGES}]})
+
+
+def test_a_collection_holds_the_versions_of_the_law_its_base_replaced(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    assert [p.name for p in collections.iterdir()] == ["mineral-dan-batubara"]
+    folder = collections / "mineral-dan-batubara"
+    latest = _read(folder, "latest")
+    assert [(v["label"], v["href"]) for v in latest["versions"]] == [
+        ("Teks asli", "/uu/4/2009/"),
+        ("Setelah UU 3/2020", "/koleksi/mineral-dan-batubara/2020-06-10/"),
+        ("Teks asli", "/uu/7/2021/"), ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/")]
+    replaced = _read(folder, "2020-06-10")
+    assert (replaced["base"]["label"], replaced["title"]) == ("UU 4/2009", "Mineral dan Batubara")
+    assert [(f["label"], f["value"]) for f in latest["facts"]] == [
+        ("Undang-undang pokok", "UU 7/2021"), ("Perubahan ke-1", "UU 8/2022"),
+        ("Menggantikan", "UU 1/1990"), ("Menggantikan", "UU 4/2009"),
+        ("Perubahan UU 4/2009", "UU 3/2020")]
+
+
+def test_a_base_never_amended_leaves_the_law_it_replaced_its_own_collection(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=False)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]

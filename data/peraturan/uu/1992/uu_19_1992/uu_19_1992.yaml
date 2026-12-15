@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46616/uu-no-19-tahun-1992
 source_pdf_url: https://peraturan.bpk.go.id/Download/35345/UU%20Nomor%2019%20Tahun%201992.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_14_1997
   revokes: []
   revoked_by:
   - uu_15_2001
@@ -79,3 +80,182 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/51253/uu-no-21-tahun-1961
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_19_1992_1992-08-28
+    kind: asli
+    date: '1993-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_19_1992_1992-08-28.txt
+  - id: uu_19_1992_1997-05-07
+    kind: gabungan
+    date: '1997-05-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_14_1997
+    order: 1
+    counts:
+      diubah: 20
+      disisipkan: 4
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_14_1997
+      instruction: 10
+      header: '10. Ketentuan Pasal 51 dipecah menjadi 2 pasal, yaitu Pasal 51 baru
+        dan Pasal 51A, sehingga keseluruhan Pasal 51 dan Pasal 51A berbunyi sebagai
+        berikut: Pasal 5'
+      affects_wording: true
+    - by: uu_14_1997
+      instruction: 19
+      header: '19. Diantara Pasal 82 dan Pasal 83 disiplin Pasal 82A dan Paal 82B
+        sebagai berikut: Pasal 82A (1) Barangsiapa yang dengan sengaja dan tanpa hak
+        menggunakan tand'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '6'
+    type: diubah
+    by: uu_14_1997
+    instruction: 1
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_14_1997
+    instruction: 2
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_14_1997
+    instruction: 3
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_14_1997
+    instruction: 4
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_14_1997
+    instruction: 5
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_14_1997
+    instruction: 6
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_14_1997
+    instruction: 7
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_14_1997
+    instruction: 8
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_14_1997
+    instruction: 9
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '53'
+    type: diubah
+    by: uu_14_1997
+    instruction: 11
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '56'
+    type: diubah
+    by: uu_14_1997
+    instruction: 12
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_14_1997
+    instruction: 13
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: uu_14_1997
+    instruction: 14
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '73'
+    type: diubah
+    by: uu_14_1997
+    instruction: 14
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: 79A
+    type: disisipkan
+    by: uu_14_1997
+    instruction: 15
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: 79B
+    type: disisipkan
+    by: uu_14_1997
+    instruction: 15
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: 79C
+    type: disisipkan
+    by: uu_14_1997
+    instruction: 15
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: 79D
+    type: disisipkan
+    by: uu_14_1997
+    instruction: 15
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '80'
+    type: diubah
+    by: uu_14_1997
+    instruction: 16
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '81'
+    type: diubah
+    by: uu_14_1997
+    instruction: 17
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '82'
+    type: diubah
+    by: uu_14_1997
+    instruction: 18
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '83'
+    type: diubah
+    by: uu_14_1997
+    instruction: 20
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: '84'
+    type: diubah
+    by: uu_14_1997
+    instruction: 21
+    point: uu_19_1992_1997-05-07
+    wording: read
+  - pasal: 85A
+    type: diubah
+    by: uu_14_1997
+    instruction: 22
+    point: uu_19_1992_1997-05-07
+    wording: read

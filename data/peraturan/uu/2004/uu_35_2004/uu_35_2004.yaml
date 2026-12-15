@@ -16,7 +16,19 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40779/uu-no-35-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30514/UU%20Nomor%2035%20Tahun%202004.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_28_2003
+    changes:
+      diubah:
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
   amended_by: []
   revokes: []
   revoked_by: []

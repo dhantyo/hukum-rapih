@@ -16,7 +16,9 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/33832/UU%20Nomor%2023%20Tah
 relationships:
   amends: []
   amended_by:
+  - uu_3_2004
   - perppu_2_2008
+  - uu_6_2009
   revokes:
   - uu_13_1968
   revoked_by: []
@@ -98,22 +100,162 @@ history:
     date: '1999-05-17'
     date_basis: tanggal_berlaku
     text: uu_23_1999_1999-05-17.txt
+  - id: uu_23_1999_2004-01-15
+    kind: gabungan
+    date: '2004-01-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_3_2004
+    order: 1
+    counts:
+      diubah: 18
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_3_2004
+      instruction: 6
+      header: Penjelasan Pasal 34 ayat (1) diubah sebagaimana tercantum dalam penjelasan,
+        dan ketentuan Pasal 34 ayat (2) diubah, sehingga keseluruhan Pasal 34 berbunyi
+        sebag
+      affects_wording: false
+    - by: uu_3_2004
+      instruction: 7
+      header: Penjelasan Pasal 37 ayat (1) diubah sebagaimana tercantum dalam penjelasan.
+      affects_wording: false
+    complete: true
   - id: uu_23_1999_2008-10-13
     kind: gabungan
     date: '2008-10-13'
     date_basis: tanggal_berlaku
     after:
     - perppu_2_2008
+    - uu_6_2009
     order: 2
     counts:
       diubah: 1
       disisipkan: 0
       dihapus: 0
-    missing_before: 1
+    missing_before: 0
     unreadable: []
     not_applied: []
-    complete: false
+    complete: true
   changes:
+  - pasal: '4'
+    type: diubah
+    by: uu_3_2004
+    instruction: 1
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_3_2004
+    instruction: 2
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_3_2004
+    instruction: 3
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_3_2004
+    instruction: 4
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_3_2004
+    instruction: 5
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_3_2004
+    instruction: 8
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_3_2004
+    instruction: 9
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_3_2004
+    instruction: 10
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '47'
+    type: dihapus
+    by: uu_3_2004
+    instruction: 11
+    point: uu_23_1999_2004-01-15
+    wording: none
+  - pasal: '48'
+    type: diubah
+    by: uu_3_2004
+    instruction: 12
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_3_2004
+    instruction: 13
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_3_2004
+    instruction: 14
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '55'
+    type: diubah
+    by: uu_3_2004
+    instruction: 15
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_3_2004
+    instruction: 16
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: 58A
+    type: diubah
+    by: uu_3_2004
+    instruction: 17
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_3_2004
+    instruction: 18
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_3_2004
+    instruction: 19
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '77'
+    type: diubah
+    by: uu_3_2004
+    instruction: 20
+    point: uu_23_1999_2004-01-15
+    wording: read
+  - pasal: '77'
+    type: diubah
+    by: uu_3_2004
+    instruction: 21
+    point: uu_23_1999_2004-01-15
+    wording: read
   - pasal: '11'
     type: diubah
     by: perppu_2_2008

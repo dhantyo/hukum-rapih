@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/47402/uu-no-3-tahun-1975
 source_pdf_url: https://peraturan.bpk.go.id/Download/36378/UU%20Nomor%203%20Tahun%201975.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_3_1985
   revokes: []
   revoked_by:
   - uu_2_1999
@@ -80,3 +81,87 @@ relations:
   - body
   confidence: reported
   note: no record of the target
+history:
+  points:
+  - id: uu_3_1975_1975-08-27
+    kind: asli
+    date: '1975-08-27'
+    date_basis: tanggal_berlaku
+    text: uu_3_1975_1975-08-27.txt
+  - id: uu_3_1975_1985-02-19
+    kind: gabungan
+    date: '1985-02-19'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_3_1985
+    order: 1
+    counts:
+      diubah: 8
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable:
+    - '5'
+    - '7'
+    not_applied:
+    - by: uu_3_1985
+      instruction: 1
+      header: Judul BAB II diganti dengan judul yang berbunyi sebagai berikut "ASAS,
+        TUJUAN, DAN PROGRAM"
+      affects_wording: false
+    complete: false
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_3_1985
+    instruction: 2
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_3_1985
+    instruction: 3
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: 3a
+    type: disisipkan
+    by: uu_3_1985
+    instruction: 4
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_3_1985
+    instruction: 5
+    point: uu_3_1975_1985-02-19
+    wording: unreadable
+  - pasal: '7'
+    type: diubah
+    by: uu_3_1985
+    instruction: 6
+    point: uu_3_1975_1985-02-19
+    wording: unreadable
+  - pasal: '8'
+    type: diubah
+    by: uu_3_1985
+    instruction: 7
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_3_1985
+    instruction: 8
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_3_1985
+    instruction: 9
+    point: uu_3_1975_1985-02-19
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_3_1985
+    instruction: 10
+    point: uu_3_1975_1985-02-19
+    wording: read

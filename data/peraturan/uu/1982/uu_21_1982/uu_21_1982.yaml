@@ -16,7 +16,18 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/47032/uu-no-21-tahun-1982
 source_pdf_url: https://peraturan.bpk.go.id/Download/35863/UU%20Nomor%2021%20Tahun%201982.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_11_1966
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '3'
+      - '7'
+      - '10'
+      - '19'
+      dihapus:
+      - '8'
   amended_by: []
   revokes: []
   revoked_by: []

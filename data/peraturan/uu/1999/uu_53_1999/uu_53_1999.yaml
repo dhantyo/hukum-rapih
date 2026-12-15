@@ -18,7 +18,10 @@ source_url: https://peraturan.bpk.go.id/Details/45399/uu-no-53-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33899/UU%20Nomor%2053%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_13_2000
+  - uu_11_2003
+  - uu_34_2008
   revokes: []
   revoked_by: []
   enacts: []
@@ -82,3 +85,79 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44963/uu-no-13-tahun-2000
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_53_1999_1999-10-04
+    kind: asli
+    date: '1999-10-04'
+    date_basis: tanggal_berlaku
+    text: uu_53_1999_1999-10-04.txt
+  - id: uu_53_1999_2000-06-07
+    kind: gabungan
+    date: '2000-06-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_13_2000
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_53_1999_2003-02-25
+    kind: gabungan
+    date: '2003-02-25'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2003
+    order: 2
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_11_2003
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
+  - id: uu_53_1999_2008-07-21
+    kind: gabungan
+    date: '2008-07-21'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_34_2008
+    order: 3
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable:
+    - '27'
+    not_applied: []
+    complete: false
+  changes:
+  - pasal: '22'
+    type: diubah
+    by: uu_13_2000
+    instruction: 1
+    point: uu_53_1999_2000-06-07
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_34_2008
+    instruction: 1
+    point: uu_53_1999_2008-07-21
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_34_2008
+    instruction: 2
+    point: uu_53_1999_2008-07-21
+    wording: unreadable

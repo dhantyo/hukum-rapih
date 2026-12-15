@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/45942/uu-no-15-tahun-1997
 source_pdf_url: https://peraturan.bpk.go.id/Download/34495/UU%20Nomor%2015%20Tahun%201997.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_29_2009
   revokes:
   - uu_3_1972
   revoked_by: []
@@ -79,3 +80,124 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_15_1997_1997-05-09
+    kind: asli
+    date: '1997-05-09'
+    date_basis: tanggal_berlaku
+    text: uu_15_1997_1997-05-09.txt
+  - id: uu_15_1997_2009-09-15
+    kind: gabungan
+    date: '2009-09-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_29_2009
+    order: 1
+    counts:
+      diubah: 14
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_29_2009
+      instruction: 12
+      header: 'Judul BAB VIII diubah, sehingga berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_29_2009
+      instruction: 15
+      header: BAB IX dihapus.
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_29_2009
+    instruction: 1
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_29_2009
+    instruction: 2
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_29_2009
+    instruction: 3
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_29_2009
+    instruction: 4
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_29_2009
+    instruction: 5
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_29_2009
+    instruction: 6
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_29_2009
+    instruction: 7
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_29_2009
+    instruction: 8
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_29_2009
+    instruction: 9
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_29_2009
+    instruction: 10
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_29_2009
+    instruction: 11
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_29_2009
+    instruction: 13
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_29_2009
+    instruction: 14
+    point: uu_15_1997_2009-09-15
+    wording: read
+  - pasal: '34'
+    type: dihapus
+    by: uu_29_2009
+    instruction: 16
+    point: uu_15_1997_2009-09-15
+    wording: none
+  - pasal: '35'
+    type: diubah
+    by: uu_29_2009
+    instruction: 17
+    point: uu_15_1997_2009-09-15
+    wording: read

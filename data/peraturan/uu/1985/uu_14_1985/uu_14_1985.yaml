@@ -16,6 +16,7 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35770/UU%20Nomor%2014%20Tah
 relationships:
   amends: []
   amended_by:
+  - uu_5_2004
   - uu_3_2009
   revokes: []
   revoked_by: []
@@ -82,6 +83,26 @@ history:
     date: '1985-12-30'
     date_basis: tanggal_berlaku
     text: uu_14_1985_1985-12-30.txt
+  - id: uu_14_1985_2004-01-15
+    kind: gabungan
+    date: '2004-01-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_5_2004
+    order: 1
+    counts:
+      diubah: 18
+      disisipkan: 6
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_5_2004
+      instruction: 16
+      header: 16. Bab II Bagian Keempat tentang Sekretaris Jenderal Mahkamah Agung
+        diubah menjadi tentang Sekretaris Mahkamah Agung.
+      affects_wording: true
+    complete: false
   - id: uu_14_1985_2009-01-12
     kind: gabungan
     date: '2009-01-12'
@@ -93,12 +114,162 @@ history:
       diubah: 12
       disisipkan: 8
       dihapus: 1
-    missing_before: 1
+    missing_before: 0
     unreadable:
     - '31'
     not_applied: []
     complete: false
   changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_5_2004
+    instruction: 1
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_5_2004
+    instruction: 2
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_5_2004
+    instruction: 3
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_5_2004
+    instruction: 4
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_5_2004
+    instruction: 5
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_5_2004
+    instruction: 6
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_5_2004
+    instruction: 7
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_5_2004
+    instruction: 8
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_5_2004
+    instruction: 9
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_5_2004
+    instruction: 10
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_5_2004
+    instruction: 11
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_5_2004
+    instruction: 12
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_5_2004
+    instruction: 13
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_5_2004
+    instruction: 14
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 24A
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 15
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_5_2004
+    instruction: 17
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '27'
+    type: dihapus
+    by: uu_5_2004
+    instruction: 18
+    point: uu_14_1985_2004-01-15
+    wording: none
+  - pasal: '30'
+    type: diubah
+    by: uu_5_2004
+    instruction: 19
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_5_2004
+    instruction: 20
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 31A
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 21
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_5_2004
+    instruction: 22
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 45A
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 23
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 80A
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 24
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 80B
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 24
+    point: uu_14_1985_2004-01-15
+    wording: read
+  - pasal: 80C
+    type: disisipkan
+    by: uu_5_2004
+    instruction: 24
+    point: uu_14_1985_2004-01-15
+    wording: read
   - pasal: 6A
     type: disisipkan
     by: uu_3_2009

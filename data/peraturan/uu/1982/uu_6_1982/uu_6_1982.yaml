@@ -15,7 +15,9 @@ source_url: https://peraturan.bpk.go.id/Details/47001/uu-no-6-tahun-1982
 source_pdf_url: https://peraturan.bpk.go.id/Download/35825/UU%20Nomor%206%20Tahun%201982.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_7_1987
+  - uu_12_1997
   revokes: []
   revoked_by:
   - uu_19_2002
@@ -85,3 +87,298 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_6_1982_1982-04-12
+    kind: asli
+    date: '1982-04-12'
+    date_basis: tanggal_berlaku
+    text: uu_6_1982_1982-04-12.txt
+  - id: uu_6_1982_1987-09-19
+    kind: gabungan
+    date: '1987-09-19'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_7_1987
+    order: 1
+    counts:
+      diubah: 8
+      disisipkan: 2
+      dihapus: 5
+    missing_before: 0
+    unreadable:
+    - 1O
+    - '42'
+    not_applied:
+    - by: uu_7_1987
+      instruction: 1
+      header: '1. Pada Pasal 1 ditambahkan dua ketentuan baru yang dijadikan huruf
+        b dan huruf g, yang berbunyi sebagai berikut: "b. Pemegang Hak Cipta adalah
+        Pencipta sebagai'
+      affects_wording: true
+    - by: uu_7_1987
+      instruction: 4
+      header: 'Judul Bagian Keempat pada BAB I diubah sehingga menjadi sebagai berikut:'
+      affects_wording: false
+    - by: uu_7_1987
+      instruction: 8
+      header: 'Ketentuan Pasal I 1 ayat (1) diubah sehingga menjadi sebagai berikut:'
+      affects_wording: true
+    - by: uu_7_1987
+      instruction: 9
+      header: '9. Pada Pasal 14 ditambahkan ketentuan baru yang dijadikan huruf g
+        sebagai berikut: "g. Pembuatan salinan cadangan suatu Program Komputer atau
+        Komputer Program '
+      affects_wording: true
+    - by: uu_7_1987
+      instruction: 12
+      header: '12. Ketentuan PasaL 26 dan Pasal 27 diliapus dan diganti dengan Pasal
+        26 dan Pasal 27 baru yang berbunyi sebagai berikut: Pasal 26 (1) Hak Cipta
+        atas ciptaan: a'
+      affects_wording: true
+    - by: uu_7_1987
+      instruction: 18
+      header: 'Menambahkan BAB baru yang dijadikan BAB VI A tentang Penyidikan yang
+        berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: false
+  - id: uu_6_1982_1997-05-07
+    kind: gabungan
+    date: '1997-05-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_12_1997
+    order: 2
+    counts:
+      diubah: 14
+      disisipkan: 8
+      dihapus: 0
+    missing_before: 0
+    unreadable:
+    - 1O
+    - '42'
+    not_applied: []
+    complete: false
+  changes:
+  - pasal: '5'
+    type: diubah
+    by: uu_7_1987
+    instruction: 2
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_7_1987
+    instruction: 3
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_7_1987
+    instruction: 5
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_7_1987
+    instruction: 6
+    point: uu_6_1982_1987-09-19
+    wording: unreadable
+  - pasal: 1O
+    type: disisipkan
+    by: uu_7_1987
+    instruction: 6
+    point: uu_6_1982_1987-09-19
+    wording: unreadable
+  - pasal: '10'
+    type: diubah
+    by: uu_7_1987
+    instruction: 7
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '15'
+    type: dihapus
+    by: uu_7_1987
+    instruction: 10
+    point: uu_6_1982_1987-09-19
+    wording: none
+  - pasal: '16'
+    type: dihapus
+    by: uu_7_1987
+    instruction: 11
+    point: uu_6_1982_1987-09-19
+    wording: none
+  - pasal: '36'
+    type: diubah
+    by: uu_7_1987
+    instruction: 13
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '42'
+    type: disisipkan
+    by: uu_7_1987
+    instruction: 14
+    point: uu_6_1982_1987-09-19
+    wording: unreadable
+  - pasal: '44'
+    type: diubah
+    by: uu_7_1987
+    instruction: 15
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '45'
+    type: dihapus
+    by: uu_7_1987
+    instruction: 16
+    point: uu_6_1982_1987-09-19
+    wording: none
+  - pasal: '46'
+    type: dihapus
+    by: uu_7_1987
+    instruction: 17
+    point: uu_6_1982_1987-09-19
+    wording: none
+  - pasal: '47'
+    type: dihapus
+    by: uu_7_1987
+    instruction: 19
+    point: uu_6_1982_1987-09-19
+    wording: none
+  - pasal: '48'
+    type: diubah
+    by: uu_7_1987
+    instruction: 20
+    point: uu_6_1982_1987-09-19
+    wording: read
+  - pasal: '1'
+    type: diubah
+    by: uu_12_1997
+    instruction: 1
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_12_1997
+    instruction: 2
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_12_1997
+    instruction: 3
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 10A
+    type: diubah
+    by: uu_12_1997
+    instruction: 4
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_12_1997
+    instruction: 5
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_12_1997
+    instruction: 6
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_12_1997
+    instruction: 7
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_12_1997
+    instruction: 8
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 27A
+    type: diubah
+    by: uu_12_1997
+    instruction: 9
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 28A
+    type: diubah
+    by: uu_12_1997
+    instruction: 10
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 28B
+    type: diubah
+    by: uu_12_1997
+    instruction: 10
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 38A
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 11
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 38B
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 11
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 38C
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 11
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 43A
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 12
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 43B
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 12
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 43C
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 13
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 43D
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 13
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: 43E
+    type: disisipkan
+    by: uu_12_1997
+    instruction: 13
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_12_1997
+    instruction: 14
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: uu_12_1997
+    instruction: 15
+    point: uu_6_1982_1997-05-07
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_12_1997
+    instruction: 16
+    point: uu_6_1982_1997-05-07
+    wording: read

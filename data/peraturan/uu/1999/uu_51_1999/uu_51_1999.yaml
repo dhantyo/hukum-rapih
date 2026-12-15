@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/45394/uu-no-51-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33894/UU%20Nomor%2051%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_2000
   revokes: []
   revoked_by: []
   enacts: []
@@ -62,3 +63,32 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44961/uu-no-11-tahun-2000
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_51_1999_1999-10-04
+    kind: asli
+    date: '1999-10-04'
+    date_basis: tanggal_berlaku
+    text: uu_51_1999_1999-10-04.txt
+  - id: uu_51_1999_2000-06-07
+    kind: gabungan
+    date: '2000-06-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_2000
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '16'
+    type: diubah
+    by: uu_11_2000
+    instruction: 1
+    point: uu_51_1999_2000-06-07
+    wording: read

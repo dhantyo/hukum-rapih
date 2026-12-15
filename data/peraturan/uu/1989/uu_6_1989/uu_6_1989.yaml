@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/37565/uu-no-6-tahun-1989
 source_pdf_url: https://peraturan.bpk.go.id/Download/26658/UU%20Nomor%20%206%20Tahun%201989.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_13_1997
   revokes: []
   revoked_by:
   - uu_14_2001
@@ -71,3 +72,308 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/37560/uu-no-13-tahun-1997
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_6_1989_1989-11-01
+    kind: asli
+    date: '1991-08-01'
+    date_basis: tanggal_berlaku
+    text: uu_6_1989_1989-11-01.txt
+  - id: uu_6_1989_1997-05-07
+    kind: gabungan
+    date: '1997-05-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_13_1997
+    order: 1
+    counts:
+      diubah: 42
+      disisipkan: 0
+      dihapus: 5
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_13_1997
+    instruction: 1
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_13_1997
+    instruction: 2
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_13_1997
+    instruction: 3
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_13_1997
+    instruction: 4
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_13_1997
+    instruction: 5
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_13_1997
+    instruction: 6
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_13_1997
+    instruction: 7
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_13_1997
+    instruction: 8
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_13_1997
+    instruction: 9
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_13_1997
+    instruction: 10
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '22'
+    type: dihapus
+    by: uu_13_1997
+    instruction: 11
+    point: uu_6_1989_1997-05-07
+    wording: none
+  - pasal: '33'
+    type: diubah
+    by: uu_13_1997
+    instruction: 12
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_13_1997
+    instruction: 13
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_13_1997
+    instruction: 14
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '42'
+    type: dihapus
+    by: uu_13_1997
+    instruction: 15
+    point: uu_6_1989_1997-05-07
+    wording: none
+  - pasal: '43'
+    type: dihapus
+    by: uu_13_1997
+    instruction: 16
+    point: uu_6_1989_1997-05-07
+    wording: none
+  - pasal: '44'
+    type: dihapus
+    by: uu_13_1997
+    instruction: 17
+    point: uu_6_1989_1997-05-07
+    wording: none
+  - pasal: '47'
+    type: diubah
+    by: uu_13_1997
+    instruction: 18
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_13_1997
+    instruction: 19
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '56'
+    type: diubah
+    by: uu_13_1997
+    instruction: 20
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_13_1997
+    instruction: 21
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_13_1997
+    instruction: 22
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_13_1997
+    instruction: 23
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '61'
+    type: diubah
+    by: uu_13_1997
+    instruction: 24
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_13_1997
+    instruction: 25
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '63'
+    type: dihapus
+    by: uu_13_1997
+    instruction: 26
+    point: uu_6_1989_1997-05-07
+    wording: none
+  - pasal: '71'
+    type: diubah
+    by: uu_13_1997
+    instruction: 27
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '79'
+    type: diubah
+    by: uu_13_1997
+    instruction: 28
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '82'
+    type: diubah
+    by: uu_13_1997
+    instruction: 29
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '83'
+    type: diubah
+    by: uu_13_1997
+    instruction: 30
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '84'
+    type: diubah
+    by: uu_13_1997
+    instruction: 31
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '86'
+    type: diubah
+    by: uu_13_1997
+    instruction: 32
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '88'
+    type: diubah
+    by: uu_13_1997
+    instruction: 33
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '89'
+    type: diubah
+    by: uu_13_1997
+    instruction: 34
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '92'
+    type: diubah
+    by: uu_13_1997
+    instruction: 35
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '94'
+    type: diubah
+    by: uu_13_1997
+    instruction: 36
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '97'
+    type: diubah
+    by: uu_13_1997
+    instruction: 37
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '102'
+    type: diubah
+    by: uu_13_1997
+    instruction: 38
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '110'
+    type: diubah
+    by: uu_13_1997
+    instruction: 39
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '114'
+    type: diubah
+    by: uu_13_1997
+    instruction: 40
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '114'
+    type: diubah
+    by: uu_13_1997
+    instruction: 41
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '116'
+    type: diubah
+    by: uu_13_1997
+    instruction: 42
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '121'
+    type: diubah
+    by: uu_13_1997
+    instruction: 43
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '122'
+    type: diubah
+    by: uu_13_1997
+    instruction: 44
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: 123A
+    type: diubah
+    by: uu_13_1997
+    instruction: 45
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: 128A
+    type: diubah
+    by: uu_13_1997
+    instruction: 46
+    point: uu_6_1989_1997-05-07
+    wording: read
+  - pasal: '130'
+    type: diubah
+    by: uu_13_1997
+    instruction: 47
+    point: uu_6_1989_1997-05-07
+    wording: read

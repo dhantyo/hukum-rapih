@@ -149,7 +149,8 @@ class Laws:
 
     def rows_of(self, koleksi: Koleksi) -> list:
         if koleksi.slug not in self._rows:
-            self._rows[koleksi.slug] = version_rows(koleksi, koleksi.base.has_text)
+            self._rows[koleksi.slug] = version_rows(
+                koleksi, self.collections.lineage(koleksi.base))
         return self._rows[koleksi.slug]
 
     def _revokers(self, law: Regulation) -> list[dict]:
@@ -191,7 +192,8 @@ class Laws:
     def _family(self, law: Regulation, koleksi: Koleksi, has_text: bool) -> dict:
         is_base = koleksi.base.id == law.id
         rows = self.rows_of(koleksi)
-        current = law.history["points"][0]["id"] if is_base and law.history else None
+        # the row of this law's own text: its first point, or a replaced law's only row
+        current = law.history["points"][0]["id"] if law.history else law.id
         latest = rows[-1] if rows else None
         return {
             "slug": koleksi.slug, "name": koleksi.name, "named": koleksi.named, "isBase": is_base,

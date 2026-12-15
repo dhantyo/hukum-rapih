@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/39976/uu-no-45-tahun-2007
 source_pdf_url: https://peraturan.bpk.go.id/Download/29574/UU%20Nomor%2045%20Tahun%202007.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_16_2008
   revokes: []
   revoked_by: []
   enacts: []
@@ -62,3 +63,144 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39054/uu-no-16-tahun-2008
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_45_2007_2007-11-06
+    kind: asli
+    date: '2008-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_45_2007_2007-11-06.txt
+  - id: uu_45_2007_2008-05-07
+    kind: gabungan
+    date: '2008-05-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_16_2008
+    order: 1
+    counts:
+      diubah: 14
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_16_2008
+      instruction: 4
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    - by: uu_16_2008
+      instruction: 6
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    - by: uu_16_2008
+      instruction: 14
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    - by: uu_16_2008
+      instruction: 17
+      header: Penjelasan ayat ini. 14. Ketentuan dalam
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_16_2008
+    instruction: 1
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_16_2008
+    instruction: 2
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_16_2008
+    instruction: 3
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_16_2008
+    instruction: 5
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_16_2008
+    instruction: 7
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_16_2008
+    instruction: 8
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_16_2008
+    instruction: 9
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: 7A
+    type: disisipkan
+    by: uu_16_2008
+    instruction: 10
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: 7B
+    type: disisipkan
+    by: uu_16_2008
+    instruction: 10
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: 8A
+    type: disisipkan
+    by: uu_16_2008
+    instruction: 11
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_16_2008
+    instruction: 12
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_16_2008
+    instruction: 13
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_16_2008
+    instruction: 15
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_16_2008
+    instruction: 16
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_16_2008
+    instruction: 18
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_16_2008
+    instruction: 19
+    point: uu_45_2007_2008-05-07
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_16_2008
+    instruction: 20
+    point: uu_45_2007_2008-05-07
+    wording: read
