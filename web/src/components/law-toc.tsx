@@ -42,7 +42,6 @@ const styles = stylex.create({
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
-    marginBlock: `calc(-1 * ${space.s2})`,
     placeItems: "center",
     backgroundColor: {
       default: "transparent",
@@ -58,6 +57,7 @@ const styles = stylex.create({
     cursor: "pointer",
     display: "grid",
     inlineSize: size.tap,
+    marginBlockEnd: `calc(-1 * ${space.s2})`,
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
