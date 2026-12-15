@@ -1,0 +1,41 @@
+id: pp_8_2021_2_1
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_8_2021_2_1.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154508/PP%20Nomor%208%20Tahun%202021%20-%20Lampiran.zip
+sha256: fa3d7fa188453d886ccfe7eb865abc49f37b5b781883efb8206c9f63eff35eee
+bpk_sha256: 7ba335b1e00942564fc8ce64d8610620979d9fa806599efb03619f98b6090747
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14]
+  edge_rows:
+    1: [0, 1, 2, 33, 34]
+    2: [0, 1, 2, 33, 34]
+    3: [0, 1, 2, 31, 32]
+    4: [0, 1, 2, 33, 34]
+    5: [0, 1, 2, 40]
+    6: [0, 1, 2, 38, 39]
+    7: [0, 1, 2, 33, 34]
+    8: [0, 1, 2, 30, 31]
+    9: [0, 1, 2, 33, 34]
+    10: [0, 1, 2, 32, 33]
+    11: [0, 1, 2, 25]
+    12: [35, 36]
+    13: [0, 1, 2, 34, 35]
+    14: [0, 1, 2, 20]
+quality:
+  words: 1724
+  known: 0.996
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
