@@ -18,12 +18,15 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40171/uu-no-10-tahun-2006
 source_pdf_url: https://peraturan.bpk.go.id/Download/29806/UU%20Nomor%2010%20Tahun%202006.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_12_2003
+    order: 2
   amended_by: []
   revokes: []
   revoked_by:
   - uu_22_2007
-  enacts: []
+  enacts:
+  - perppu_1_2006
   enacted_by: []
 versions:
 - id: uu_10_2006_2006-07-20

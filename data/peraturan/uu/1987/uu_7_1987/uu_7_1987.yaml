@@ -14,7 +14,24 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/46826/uu-no-7-tahun-1987
 source_pdf_url: https://peraturan.bpk.go.id/Download/35600/UU%20Nomor%207%20Tahun%201987.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_6_1982
+    changes:
+      diubah:
+      - '5'
+      - '7'
+      - '10'
+      - '36'
+      - '44'
+      - '48'
+      disisipkan:
+      - 1O
+      dihapus:
+      - '15'
+      - '16'
+      - '45'
+      - '46'
+      - '47'
   amended_by: []
   revokes: []
   revoked_by: []

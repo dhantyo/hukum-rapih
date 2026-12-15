@@ -15,7 +15,35 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44984/uu-no-19-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/412464/UU%2019_2000.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_19_1997
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '5'
+      - '6'
+      - '7'
+      - '8'
+      - '9'
+      - '10'
+      - '12'
+      - '14'
+      - '15'
+      - '19'
+      - '20'
+      - '21'
+      - '22'
+      - '23'
+      - '25'
+      - '26'
+      - '27'
+      - '28'
+      - '37'
+      - '38'
+      - '39'
+      - '40'
+      disisipkan: []
   amended_by: []
   revokes: []
   revoked_by: []

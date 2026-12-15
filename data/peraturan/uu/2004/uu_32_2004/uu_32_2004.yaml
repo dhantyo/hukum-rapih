@@ -15,7 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/40768/uu-no-32-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30504/UU%20Nomor%2032%20Tahun%202004.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - perppu_3_2005
+  - uu_8_2005
+  - uu_12_2008
   revokes:
   - uu_22_1999
   revoked_by:
@@ -146,3 +149,180 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_32_2004_2004-10-15
+    kind: asli
+    date: '2004-10-15'
+    date_basis: tanggal_berlaku
+    text: uu_32_2004_2004-10-15.txt
+  - id: uu_32_2004_2005-04-27
+    kind: gabungan
+    date: '2005-04-27'
+    date_basis: tanggal_berlaku
+    after:
+    - perppu_3_2005
+    - uu_8_2005
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_32_2004_2008-04-28
+    kind: gabungan
+    date: '2008-04-28'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_12_2008
+    order: 2
+    counts:
+      diubah: 15
+      disisipkan: 5
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '90'
+    type: diubah
+    by: perppu_3_2005
+    instruction: 1
+    point: uu_32_2004_2005-04-27
+    wording: read
+  - pasal: 236A
+    type: disisipkan
+    by: perppu_3_2005
+    instruction: 2
+    point: uu_32_2004_2005-04-27
+    wording: read
+  - pasal: 236B
+    type: disisipkan
+    by: perppu_3_2005
+    instruction: 2
+    point: uu_32_2004_2005-04-27
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_12_2008
+    instruction: 1
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_12_2008
+    instruction: 2
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '56'
+    type: diubah
+    by: uu_12_2008
+    instruction: 3
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_12_2008
+    instruction: 4
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_12_2008
+    instruction: 5
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: 59A
+    type: disisipkan
+    by: uu_12_2008
+    instruction: 6
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_12_2008
+    instruction: 7
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_12_2008
+    instruction: 8
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '63'
+    type: diubah
+    by: uu_12_2008
+    instruction: 9
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '64'
+    type: diubah
+    by: uu_12_2008
+    instruction: 10
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '75'
+    type: diubah
+    by: uu_12_2008
+    instruction: 11
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '107'
+    type: diubah
+    by: uu_12_2008
+    instruction: 12
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '108'
+    type: diubah
+    by: uu_12_2008
+    instruction: 13
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '115'
+    type: diubah
+    by: uu_12_2008
+    instruction: 14
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '233'
+    type: diubah
+    by: uu_12_2008
+    instruction: 15
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: '235'
+    type: diubah
+    by: uu_12_2008
+    instruction: 16
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: 236A
+    type: disisipkan
+    by: uu_12_2008
+    instruction: 17
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: 236B
+    type: disisipkan
+    by: uu_12_2008
+    instruction: 17
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: 236C
+    type: disisipkan
+    by: uu_12_2008
+    instruction: 17
+    point: uu_32_2004_2008-04-28
+    wording: read
+  - pasal: 239A
+    type: disisipkan
+    by: uu_12_2008
+    instruction: 18
+    point: uu_32_2004_2008-04-28
+    wording: read

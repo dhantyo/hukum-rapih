@@ -15,10 +15,10 @@ source_url: https://peraturan.bpk.go.id/Details/45271/uu-no-3-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33763/UU%20Nomor%203%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_4_2000
   revokes:
   - uu_15_1969
-  - uu_1_1985
   revoked_by:
   - uu_12_2003
   enacts: []
@@ -109,12 +109,44 @@ relations:
   - body
   - menimbang
   confidence: clean
-- mod: textualMod
-  type: repeal
-  target: uu_1_1985
-  citation: Undang-undang Nomor 1 Tahun 1985
-  at: Pasal 85
-  evidence:
-  - body
-  - menimbang
-  confidence: clean
+history:
+  points:
+  - id: uu_3_1999_1999-02-01
+    kind: asli
+    date: '1999-02-01'
+    date_basis: tanggal_berlaku
+    text: uu_3_1999_1999-02-01.txt
+  - id: uu_3_1999_2000-06-07
+    kind: gabungan
+    date: '2000-06-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_4_2000
+    order: 1
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_4_2000
+      instruction: 2
+      header: '2. Pasal 9 ayat (1), (2), dan (3) diubah dan ditambah ayat (3a), (3b),
+        (3c) baru sehingga berbunyi sebagai berikut: Pasal 9 (1) Keanggotaan KPU terdiri
+        atas seb'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '8'
+    type: diubah
+    by: uu_4_2000
+    instruction: 1
+    point: uu_3_1999_2000-06-07
+    wording: read
+  - pasal: '83'
+    type: diubah
+    by: uu_4_2000
+    instruction: 3
+    point: uu_3_1999_2000-06-07
+    wording: read

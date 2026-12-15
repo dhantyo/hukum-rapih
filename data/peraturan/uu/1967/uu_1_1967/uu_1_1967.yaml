@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/49513/uu-no-1-tahun-1967
 source_pdf_url: https://peraturan.bpk.go.id/Download/38792/UU%20Nomor%201%20Tahun%201967.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_11_1970
   revokes: []
   revoked_by:
   - uu_25_2007
@@ -77,3 +78,30 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47864/uu-no-11-tahun-1970
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_1_1967_1967-01-10
+    kind: asli
+    date: '1967-01-10'
+    date_basis: tanggal_berlaku
+    text: uu_1_1967_1967-01-10.txt
+  - id: uu_1_1967_1970-08-07
+    kind: gabungan
+    date: '1970-08-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_11_1970
+    order: 1
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_11_1970
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
+  changes: []

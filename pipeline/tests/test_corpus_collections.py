@@ -229,25 +229,44 @@ def test_every_dated_version_has_its_own_record(tmp_path):
         "uu_4_2009", "uu_3_2020", "uu_5_2022"]
 
 
-def test_a_law_that_is_a_base_belongs_to_its_own_collection_not_to_the_one_that_replaced_it(tmp_path):
-    # 2026-12-15: UU 12/2003 is the base of its own chain (with two Perppu) and the replaced law
-    # of UU 10/2008's chain; its page must show the chain it is the base of
-    data = tmp_path / "data"
-    same = {"tentang": "PEMILIHAN UMUM"}
-    _law(data, "uu_3_1999", None, **same, status="tidak_berlaku",
-         relationships={"revoked_by": ["uu_12_2003"]})
-    _law(data, "uu_12_2003", None, **same, status="tidak_berlaku",
-         relationships={"revokes": ["uu_3_1999"], "revoked_by": ["uu_10_2008"],
-                        "amended_by": ["perppu_2_2004"]})
-    _law(data, "perppu_2_2004", None, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 12 TAHUN 2003",
-         relationships={"amends": [{"id": "uu_12_2003", "order": 1, "changes": CHANGES}]})
-    _law(data, "uu_10_2008", None, **same,
-         relationships={"revokes": ["uu_12_2003"], "amended_by": ["perppu_1_2009"]})
-    _law(data, "perppu_1_2009", None, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 10 TAHUN 2008",
-         relationships={"amends": [{"id": "uu_10_2008", "order": 1, "changes": CHANGES}]})
+def _replaced_family(root: Path, base_amended: bool) -> None:
+    """UU 4/2009 (amended by UU 3/2020) replaced on the same matter by UU 7/2021, which also
+    revoked a law on another matter (2026-12-15: UU 23/2014 back to UU 22/1948)."""
+    _amended_family(root, AMENDING, order=1)
+    record = root / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    data = yaml.safe_load(record.read_text())
+    data["relationships"]["revoked_by"] = ["uu_7_2021"]
+    record.write_text(yaml.safe_dump(data, allow_unicode=True))
+    amended_by = ["uu_8_2022"] if base_amended else []
+    _law(root, "uu_7_2021", BASE_TEXT, tentang="MINERAL DAN BATUBARA", tanggal_penetapan="2021-02-01",
+         relationships={"revokes": ["uu_1_1990", "uu_4_2009"], "amended_by": amended_by})
+    _law(root, "uu_1_1990", None, tentang="PAJAK", tanggal_penetapan="1990-01-01",
+         relationships={"revoked_by": ["uu_7_2021"]})
+    if base_amended:
+        _law(root, "uu_8_2022", AMENDING, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 7 TAHUN 2021",
+             tanggal_penetapan="2022-03-01", tanggal_berlaku="2022-03-01",
+             relationships={"amends": [{"id": "uu_7_2021", "order": 1, "changes": CHANGES}]})
 
-    chains = Laws(data).collections
 
-    assert chains.of("uu_12_2003").base.id == "uu_12_2003"
-    assert chains.of("uu_10_2008").base.id == "uu_10_2008"
-    assert chains.of("uu_3_1999").base.id == "uu_12_2003"
+def test_a_collection_holds_the_versions_of_the_law_its_base_replaced(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    assert [p.name for p in collections.iterdir()] == ["mineral-dan-batubara"]
+    folder = collections / "mineral-dan-batubara"
+    latest = _read(folder, "latest")
+    assert [(v["label"], v["href"]) for v in latest["versions"]] == [
+        ("Teks asli", "/uu/4/2009/"),
+        ("Setelah UU 3/2020", "/koleksi/mineral-dan-batubara/2020-06-10/"),
+        ("Teks asli", "/uu/7/2021/"), ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/")]
+    replaced = _read(folder, "2020-06-10")
+    assert (replaced["base"]["label"], replaced["title"]) == ("UU 4/2009", "Mineral dan Batubara")
+    assert [(f["label"], f["value"]) for f in latest["facts"]] == [
+        ("Undang-undang pokok", "UU 7/2021"), ("Perubahan ke-1", "UU 8/2022"),
+        ("Menggantikan", "UU 1/1990"), ("Menggantikan", "UU 4/2009"),
+        ("Perubahan UU 4/2009", "UU 3/2020")]
+
+
+def test_a_base_never_amended_leaves_the_law_it_replaced_its_own_collection(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=False)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]

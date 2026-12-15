@@ -16,7 +16,11 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44958/uu-no-8-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/33324/UU%20Nomor%208%20Tahun%202000.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_48_1999
+    changes:
+      diubah:
+      - '14'
   amended_by: []
   revokes: []
   revoked_by: []

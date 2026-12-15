@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46599/uu-no-7-tahun-1992
 source_pdf_url: https://peraturan.bpk.go.id/Download/35317/UU%20Nomor%207%20Tahun%201992.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_10_1998
   revokes:
   - uu_12_1962
   - uu_14_1967
@@ -164,3 +165,304 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_7_1992_1992-03-25
+    kind: asli
+    date: '1992-03-25'
+    date_basis: tanggal_berlaku
+    text: uu_7_1992_1992-03-25.txt
+  - id: uu_7_1992_1998-11-10
+    kind: gabungan
+    date: '1998-11-10'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_10_1998
+    order: 1
+    counts:
+      diubah: 33
+      disisipkan: 10
+      dihapus: 2
+    missing_before: 0
+    unreadable:
+    - '50'
+    - '51'
+    not_applied:
+    - by: uu_10_1998
+      instruction: 4
+      header: '4. Ketentuan Pasal 7 huruf c, sehingga Pasal 7 huruf c menjadi berbunyi
+        sebagai berikut: Pasal 7 c. melakukan kegiatan penyertaan modal sementara
+        untuk mengatas'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_10_1998
+    instruction: 1
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_10_1998
+    instruction: 2
+    point: uu_7_1992_1998-11-10
+    wording: unreadable
+  - pasal: '6'
+    type: diubah
+    by: uu_10_1998
+    instruction: 3
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_10_1998
+    instruction: 5
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_10_1998
+    instruction: 6
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_10_1998
+    instruction: 7
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 12A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 8
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_10_1998
+    instruction: 9
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_10_1998
+    instruction: 10
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '17'
+    type: dihapus
+    by: uu_10_1998
+    instruction: 11
+    point: uu_7_1992_1998-11-10
+    wording: none
+  - pasal: '18'
+    type: diubah
+    by: uu_10_1998
+    instruction: 12
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_10_1998
+    instruction: 13
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_10_1998
+    instruction: 14
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_10_1998
+    instruction: 15
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_10_1998
+    instruction: 16
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_10_1998
+    instruction: 17
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_10_1998
+    instruction: 18
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_10_1998
+    instruction: 19
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_10_1998
+    instruction: 20
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_10_1998
+    instruction: 21
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 31A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 22
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '32'
+    type: dihapus
+    by: uu_10_1998
+    instruction: 23
+    point: uu_7_1992_1998-11-10
+    wording: none
+  - pasal: '33'
+    type: diubah
+    by: uu_10_1998
+    instruction: 24
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_10_1998
+    instruction: 25
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 37A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 26
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 37B
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 26
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_10_1998
+    instruction: 27
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_10_1998
+    instruction: 28
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 41A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 29
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_10_1998
+    instruction: 30
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 42A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 31
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 44A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 32
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_10_1998
+    instruction: 33
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '47'
+    type: diubah
+    by: uu_10_1998
+    instruction: 34
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 47A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 35
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_10_1998
+    instruction: 36
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_10_1998
+    instruction: 37
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_10_1998
+    instruction: 38
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 50A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 39
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_10_1998
+    instruction: 39
+    point: uu_7_1992_1998-11-10
+    wording: unreadable
+  - pasal: '51'
+    type: diubah
+    by: uu_10_1998
+    instruction: 39
+    point: uu_7_1992_1998-11-10
+    wording: unreadable
+  - pasal: '51'
+    type: diubah
+    by: uu_10_1998
+    instruction: 40
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_10_1998
+    instruction: 41
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: '55'
+    type: diubah
+    by: uu_10_1998
+    instruction: 42
+    point: uu_7_1992_1998-11-10
+    wording: read
+  - pasal: 59A
+    type: disisipkan
+    by: uu_10_1998
+    instruction: 43
+    point: uu_7_1992_1998-11-10
+    wording: read

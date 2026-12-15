@@ -16,7 +16,14 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/45447/uu-no-7-tahun-1998
 source_pdf_url: https://peraturan.bpk.go.id/Download/33964/UU%20Nomor%207%20Tahun%201998.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_3_1998
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '4'
+      - '5'
   amended_by: []
   revokes: []
   revoked_by: []

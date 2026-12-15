@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46914/uu-no-5-tahun-1986
 source_pdf_url: https://peraturan.bpk.go.id/Download/47520/UU%20Nomor%205%20Tahun%201986.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_9_2004
   revokes: []
   revoked_by: []
   enacts: []
@@ -92,3 +93,282 @@ uji_materi:
     dengan Undang-Undang Nomor 9 Tahun 2004 dan terakhir dengan Undang-Undang Nomor
     51 Tahun 2009 tentang Peradilan Tata Usaha Negara bertentangan dengan Pasal 28D
     ayat (1) UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
+history:
+  points:
+  - id: uu_5_1986_1986-12-29
+    kind: asli
+    date: '1986-12-29'
+    date_basis: tanggal_berlaku
+    text: uu_5_1986_1986-12-29.txt
+  - id: uu_5_1986_2004-03-29
+    kind: gabungan
+    date: '2004-03-29'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_9_2004
+    order: 1
+    counts:
+      diubah: 33
+      disisipkan: 7
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_9_2004
+      instruction: 5
+      header: Ketentuan Pasal 9 substansi tetap, penjelasan pasal dihapus sebagaimana
+        tercantum dalam penjelasan Pasal demi Pasal angka 5.
+      affects_wording: false
+    - by: uu_9_2004
+      instruction: 39
+      header: Penjelasan Umum yang menyebut "Pemerintah" dan "Departemen Kehakiman"
+        diganti menjadi "Ketua Mahkamah Agung."
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_9_2004
+    instruction: 1
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_9_2004
+    instruction: 2
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_9_2004
+    instruction: 3
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_9_2004
+    instruction: 4
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 9A
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 6
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_9_2004
+    instruction: 7
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_9_2004
+    instruction: 8
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_9_2004
+    instruction: 9
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_9_2004
+    instruction: 10
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_9_2004
+    instruction: 11
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_9_2004
+    instruction: 12
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_9_2004
+    instruction: 13
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_9_2004
+    instruction: 14
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_9_2004
+    instruction: 15
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_9_2004
+    instruction: 16
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_9_2004
+    instruction: 17
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_9_2004
+    instruction: 18
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_9_2004
+    instruction: 19
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_9_2004
+    instruction: 20
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_9_2004
+    instruction: 21
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_9_2004
+    instruction: 22
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_9_2004
+    instruction: 23
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_9_2004
+    instruction: 24
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_9_2004
+    instruction: 25
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_9_2004
+    instruction: 26
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_9_2004
+    instruction: 27
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_9_2004
+    instruction: 28
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_9_2004
+    instruction: 29
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 39A
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 30
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 39B
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 30
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 39C
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 30
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 39D
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 30
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: 39E
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 30
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_9_2004
+    instruction: 31
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_9_2004
+    instruction: 32
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_9_2004
+    instruction: 33
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_9_2004
+    instruction: 34
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '53'
+    type: diubah
+    by: uu_9_2004
+    instruction: 35
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '116'
+    type: diubah
+    by: uu_9_2004
+    instruction: 36
+    point: uu_5_1986_2004-03-29
+    wording: read
+  - pasal: '118'
+    type: dihapus
+    by: uu_9_2004
+    instruction: 37
+    point: uu_5_1986_2004-03-29
+    wording: none
+  - pasal: 143A
+    type: disisipkan
+    by: uu_9_2004
+    instruction: 38
+    point: uu_5_1986_2004-03-29
+    wording: read

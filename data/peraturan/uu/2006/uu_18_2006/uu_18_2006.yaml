@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/40191/uu-no-18-tahun-2006
 source_pdf_url: https://peraturan.bpk.go.id/Download/29826/UU%20Nomor%2018%20Tahun%202006.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_41_2007
   revokes: []
   revoked_by: []
   enacts: []
@@ -63,3 +64,110 @@ uji_materi:
     dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
 reparse_error: 'v28: new text has 8928 words, stored text 33210'
 recheck: 'closing: no date of signing'
+history:
+  points:
+  - id: uu_18_2006_2006-11-15
+    kind: asli
+    date: '2007-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_18_2006_2006-11-15.txt
+  - id: uu_18_2006_2007-09-22
+    kind: gabungan
+    date: '2007-09-22'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_41_2007
+    order: 1
+    counts:
+      diubah: 11
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_41_2007
+      instruction: 4
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    - by: uu_41_2007
+      instruction: 6
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    - by: uu_41_2007
+      instruction: 13
+      header: Penjelasan ayat ini.
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_41_2007
+    instruction: 1
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_41_2007
+    instruction: 2
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_41_2007
+    instruction: 3
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_41_2007
+    instruction: 5
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_41_2007
+    instruction: 7
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_41_2007
+    instruction: 8
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_41_2007
+    instruction: 9
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: 7A
+    type: disisipkan
+    by: uu_41_2007
+    instruction: 10
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_41_2007
+    instruction: 11
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_41_2007
+    instruction: 12
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_41_2007
+    instruction: 14
+    point: uu_18_2006_2007-09-22
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_41_2007
+    instruction: 15
+    point: uu_18_2006_2007-09-22
+    wording: read

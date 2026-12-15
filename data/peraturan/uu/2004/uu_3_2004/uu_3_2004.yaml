@@ -15,7 +15,28 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40458/uu-no-3-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30137/UU%20Nomor%203%20Tahun%202004.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_23_1999
+    changes:
+      diubah:
+      - '4'
+      - '6'
+      - '7'
+      - '10'
+      - '11'
+      - '38'
+      - '40'
+      - '41'
+      - '48'
+      - '52'
+      - '54'
+      - '55'
+      - '58'
+      - '60'
+      - '62'
+      - '77'
+      dihapus:
+      - '47'
   amended_by: []
   revokes: []
   revoked_by: []

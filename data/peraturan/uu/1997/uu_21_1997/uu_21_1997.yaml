@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/46012/uu-no-21-tahun-1997
 source_pdf_url: https://peraturan.bpk.go.id/Download/224598/UU%20Nomor%2021%20Tahun%201997_.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_20_2000
   revokes: []
   revoked_by: []
   enacts: []
@@ -81,3 +82,116 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_21_1997_1997-05-29
+    kind: asli
+    date: '1998-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_21_1997_1997-05-29.txt
+  - id: uu_21_1997_2001-01-01
+    kind: gabungan
+    date: '2001-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_20_2000
+    order: 1
+    counts:
+      diubah: 13
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_20_2000
+    instruction: 1
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_20_2000
+    instruction: 2
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_20_2000
+    instruction: 3
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_20_2000
+    instruction: 4
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_20_2000
+    instruction: 5
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_20_2000
+    instruction: 6
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_20_2000
+    instruction: 7
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_20_2000
+    instruction: 8
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_20_2000
+    instruction: 9
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_20_2000
+    instruction: 10
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_20_2000
+    instruction: 11
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_20_2000
+    instruction: 12
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_20_2000
+    instruction: 13
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: 27A
+    type: disisipkan
+    by: uu_20_2000
+    instruction: 14
+    point: uu_21_1997_2001-01-01
+    wording: read
+  - pasal: 27B
+    type: disisipkan
+    by: uu_20_2000
+    instruction: 14
+    point: uu_21_1997_2001-01-01
+    wording: read

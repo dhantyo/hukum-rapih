@@ -16,7 +16,23 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/39966/uu-no-41-tahun-2007
 source_pdf_url: https://peraturan.bpk.go.id/Download/29564/UU%20Nomor%2041%20Tahun%202007.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_18_2006
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
+      disisipkan:
+      - 7A
   amended_by: []
   revokes: []
   revoked_by: []

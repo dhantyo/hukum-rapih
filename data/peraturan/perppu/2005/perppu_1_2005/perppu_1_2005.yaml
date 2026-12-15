@@ -22,7 +22,8 @@ relationships:
   revokes: []
   revoked_by: []
   enacts: []
-  enacted_by: []
+  enacted_by:
+  - uu_2_2005
 versions:
 - id: perppu_1_2005_2005-01-04
   kind: asli

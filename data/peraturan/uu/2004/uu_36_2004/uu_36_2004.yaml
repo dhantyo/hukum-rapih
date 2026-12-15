@@ -16,7 +16,9 @@ source_url: https://peraturan.bpk.go.id/Details/40782/uu-no-36-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30520/UU%20Nomor%2036%20Tahun%202004.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_1_2005
+  - uu_9_2005
   revokes: []
   revoked_by: []
   enacts: []
@@ -70,3 +72,153 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40229/uu-no-1-tahun-2005
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_36_2004_2004-10-18
+    kind: asli
+    date: '2005-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_36_2004_2004-10-18.txt
+  - id: uu_36_2004_2005-01-01
+    kind: gabungan
+    date: '2005-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_1_2005
+    - uu_9_2005
+    order: 1
+    counts:
+      diubah: 21
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_1_2005
+    instruction: 1
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_1_2005
+    instruction: 2
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_1_2005
+    instruction: 3
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_1_2005
+    instruction: 4
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_1_2005
+    instruction: 5
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_1_2005
+    instruction: 6
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_1_2005
+    instruction: 7
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_1_2005
+    instruction: 8
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: 17A
+    type: diubah
+    by: uu_1_2005
+    instruction: 9
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_9_2005
+    instruction: 1
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_9_2005
+    instruction: 2
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_9_2005
+    instruction: 3
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_9_2005
+    instruction: 4
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_9_2005
+    instruction: 5
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_9_2005
+    instruction: 6
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_9_2005
+    instruction: 7
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: 8A
+    type: diubah
+    by: uu_9_2005
+    instruction: 8
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_9_2005
+    instruction: 9
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_9_2005
+    instruction: 10
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_9_2005
+    instruction: 11
+    point: uu_36_2004_2005-01-01
+    wording: read
+  - pasal: 17A
+    type: diubah
+    by: uu_9_2005
+    instruction: 12
+    point: uu_36_2004_2005-01-01
+    wording: read

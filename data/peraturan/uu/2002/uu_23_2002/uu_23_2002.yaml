@@ -124,25 +124,11 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_1_2016
+    - uu_17_2016
     order: 2
     counts:
       diubah: 2
       disisipkan: 2
-      dihapus: 0
-    missing_before: 0
-    unreadable: []
-    not_applied: []
-    complete: true
-  - id: uu_23_2002_2016-11-09
-    kind: gabungan
-    date: '2016-11-09'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_17_2016
-    order: 2
-    counts:
-      diubah: 0
-      disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []

@@ -6,6 +6,7 @@ subject. Members are derived from the relationships in the law records.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
@@ -18,6 +19,10 @@ ORDINALS = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ke
              "kedelapan", "kesembilan", "kesepuluh"]
 
 Role = Literal["pokok", "perubahan", "pendahulu"]
+
+# Words of a subject that frame it, not what it is about: "Pokok-Pokok Pemerintahan di Daerah"
+# and "Pemerintahan Daerah" are about the same matter
+FRAMING = frozenset({"aturan", "dan", "di", "ketentuan", "mengenai", "pokok", "tentang", "yang"})
 
 
 def ordinal(n: int) -> str:
@@ -44,6 +49,15 @@ class Member:
     law: Regulation | None   # None: named in the relations but not in data/
     role: Role
     order: int | None = None  # for amendments: 1 = pertama ...
+    of: str | None = None     # a replaced law's amendment: the law it amended
+    enacts: str | None = None  # an amendment that makes this Perppu (also an amendment) a law
+
+
+def subject_words(subject: str) -> frozenset[str]:
+    """What a subject is about, as words: "Daerah-Daerah" is "daerah", framing words left out."""
+    words = {part for word in re.findall(r"[a-z]+(?:-[a-z]+)*", subject.lower())
+             for part in word.split("-")}
+    return frozenset(words - FRAMING)
 
 
 @dataclass(frozen=True)
@@ -70,11 +84,18 @@ class Collections:
         self._extra_members: dict[str, list[str]] = {}
         named = self._named(data_dir / "koleksi")
         taken = {k.base.id for k in named}
+        self._earlier = {law.id: earlier.id for law in regulations.all
+                         if not law.relationships["amends"]
+                         and (earlier := self._replaced(law)) and earlier.id not in taken}
+        # only a collection with merged versions takes in the laws its base replaced: one whose
+        # base was not amended has none to show them with, and the replaced law keeps its own
+        heads = [law for law in regulations.all if law.id in taken or (
+            law.relationships["amended_by"] and not law.relationships["amends"])]
+        replaced = {earlier.id for law in heads for earlier in self.lineage(law)}
         slugs = {k.slug for k in named}
         unnamed = []
-        for law in regulations.all:
-            relations = law.relationships
-            if law.id in taken or not relations["amended_by"] or relations["amends"]:
+        for law in heads:
+            if law.id in taken or law.id in replaced:
                 continue
             slug = slugify(law.subject or law.id) or law.id
             if slug in slugs:
@@ -82,8 +103,7 @@ class Collections:
             slugs.add(slug)
             unnamed.append(Koleksi(slug, law.subject or law.title, False, law, law.subject))
         self.all = [*named, *sorted(unnamed, key=lambda k: locale_key(k.name))]
-        # a law is first the base of its own collection; only otherwise the first one that names it
-        self._of: dict[str, Koleksi] = {koleksi.base.id: koleksi for koleksi in self.all}
+        self._of: dict[str, Koleksi] = {}
         for koleksi in self.all:
             for member in self.members(koleksi):
                 self._of.setdefault(member.id, koleksi)
@@ -101,8 +121,31 @@ class Collections:
             self._extra_members[data["slug"]] = data.get("members") or []
         return sorted(found, key=lambda k: locale_key(k.name))
 
+    def _replaced(self, law: Regulation) -> Regulation | None:
+        """The one law ``law`` replaced on the same matter: of the laws it revoked, the only one
+        whose subject holds all the words of its own, or of several, the only one with the same
+        words. An omnibus law that replaced several on its matter (UU 17/2023 on Kesehatan
+        Jiwa, Tenaga Kesehatan …) has none."""
+        own = subject_words(law.subject)
+        found = [earlier for i in law.relationships["revokes"]
+                 if (earlier := self.regulations.get(i)) and own and own <= subject_words(earlier.subject)]
+        if len(found) > 1:
+            found = [earlier for earlier in found if subject_words(earlier.subject) == own]
+        return found[0] if len(found) == 1 else None
+
+    def lineage(self, law: Regulation) -> list[Regulation]:
+        """The laws ``law`` replaced one after another on the same matter, oldest first
+        (2026-12-15: UU 23/2014 on Pemerintahan Daerah back to UU 22/1948)."""
+        out: list[Regulation] = []
+        at = self._earlier.get(law.id)
+        while at and at != law.id and all(earlier.id != at for earlier in out):
+            earlier = self.regulations.get(at)
+            out.append(earlier)
+            at = self._earlier.get(at)
+        return out[::-1]
+
     def of(self, law_id: str) -> Koleksi | None:
-        """The collection a law belongs to: the one it is the base of, else the first that has it as an amendment or a replaced law."""
+        """The collection a law belongs to (as base, amendment or replaced law)."""
         return self._of.get(law_id)
 
     def members(self, koleksi: Koleksi) -> list[Member]:
@@ -115,15 +158,27 @@ class Collections:
             law = regs.get(law_id)
             return (law.tanggal_penetapan or str(law.year)) if law else ""
 
-        predecessors = sorted(dict.fromkeys([*relations["revokes"],
+        lineage = self.lineage(koleksi.base)
+        predecessors = sorted(dict.fromkeys([*(law.id for law in lineage), *relations["revokes"],
                                              *self._extra_members.get(koleksi.slug, [])]), key=date)
-        amendments = []
+        earlier = [Member(i, regs.get(i), "pendahulu") for i in predecessors]
+        earlier += [Member(i, regs.get(i), "pendahulu", of=law.id)
+                    for law in lineage for i in law.relationships["amended_by"]]
+        amendments: list[Member] = []
         number = 0
         for law_id in relations["amended_by"]:
-            order = (amends_entry(regs.get(law_id), koleksi.base.id) or {}).get("order")
+            law = regs.get(law_id)
+            # the law enacting a Perppu that amended the base shares its number (history.py)
+            enacted = next((m for m in amendments if law and m.id in law.relationships["enacts"]),
+                           None)
+            if enacted:
+                amendments.append(Member(law_id, law, "perubahan", enacted.order,
+                                         enacts=enacted.id))
+                continue
+            order = (amends_entry(law, koleksi.base.id) or {}).get("order")
             number = order if order is not None else number + 1
-            amendments.append(Member(law_id, regs.get(law_id), "perubahan", number))
-        return [*(Member(i, regs.get(i), "pendahulu") for i in predecessors),
+            amendments.append(Member(law_id, law, "perubahan", number))
+        return [*sorted(earlier, key=lambda m: date(m.id)),
                 Member(koleksi.base.id, koleksi.base, "pokok"), *amendments]
 
     def timeline(self, koleksi: Koleksi) -> list[TimelineEvent]:
@@ -131,7 +186,7 @@ class Collections:
         regs, base = self.regulations, koleksi.base
         out: list[TimelineEvent] = []
         members = self.members(koleksi)
-        for m in (m for m in members if m.role == "pendahulu"):
+        for m in (m for m in members if m.role == "pendahulu" and m.of is None):
             out.append(TimelineEvent("pendahulu", m.law) if m.law else TimelineEvent(
                 "tidak-tersedia", what="Undang-undang yang digantikan", id=m.id,
                 why=_not_imported(m.id)))
@@ -143,6 +198,11 @@ class Collections:
         out.append(TimelineEvent("pokok", base))
         seen = 0
         for m in (m for m in members if m.role == "perubahan"):
+            if m.enacts:
+                out.append(TimelineEvent("perubahan", m.law, m.order) if m.law else TimelineEvent(
+                    "tidak-tersedia", what=f"Penetapan perubahan {ordinal(m.order)}", id=m.id,
+                    why=_not_imported(m.id)))
+                continue
             order = m.order if m.order is not None else seen + 1
             for n in range(seen + 1, order):
                 out.append(TimelineEvent(

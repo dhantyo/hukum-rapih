@@ -86,26 +86,12 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_3_2009
+    - uu_37_2009
     order: 1
     counts:
       diubah: 1
       disisipkan: 0
       dihapus: 1
-    missing_before: 0
-    unreadable: []
-    not_applied: []
-    complete: true
-  - id: uu_9_1992_2009-10-14
-    kind: gabungan
-    date: '2009-10-14'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_37_2009
-    order: 2
-    counts:
-      diubah: 0
-      disisipkan: 0
-      dihapus: 0
     missing_before: 0
     unreadable: []
     not_applied: []

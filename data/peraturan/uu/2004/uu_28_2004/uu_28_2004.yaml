@@ -14,7 +14,31 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40703/uu-no-28-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30439/UU%20Nomor%2028%20Tahun%202004.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_16_2001
+    changes:
+      diubah:
+      - '5'
+      - '11'
+      - '12'
+      - '24'
+      - '32'
+      - '33'
+      - '34'
+      - '38'
+      - '44'
+      - '45'
+      - '46'
+      - '52'
+      - '58'
+      - '60'
+      - '68'
+      - '71'
+      disisipkan:
+      - 13A
+      dihapus:
+      - '25'
+      - '41'
   amended_by: []
   revokes: []
   revoked_by: []

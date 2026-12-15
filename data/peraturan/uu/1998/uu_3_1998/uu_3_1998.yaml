@@ -16,7 +16,9 @@ source_url: https://peraturan.bpk.go.id/Details/45431/uu-no-3-tahun-1998
 source_pdf_url: https://peraturan.bpk.go.id/Download/33946/UU%20Nomor%203%20Tahun%201998.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_7_1998
+  - uu_32_1999
   revokes: []
   revoked_by: []
   enacts: []
@@ -91,3 +93,81 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_3_1998_1998-03-13
+    kind: asli
+    date: '1998-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_3_1998_1998-03-13.txt
+  - id: uu_3_1998_1998-04-01
+    kind: gabungan
+    date: '1998-04-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_7_1998
+    - uu_32_1999
+    order: 1
+    counts:
+      diubah: 9
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_7_1998
+    instruction: 1
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_7_1998
+    instruction: 2
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_7_1998
+    instruction: 3
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_7_1998
+    instruction: 4
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_32_1999
+    instruction: 1
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_32_1999
+    instruction: 2
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_32_1999
+    instruction: 3
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_32_1999
+    instruction: 4
+    point: uu_3_1998_1998-04-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_32_1999
+    instruction: 5
+    point: uu_3_1998_1998-04-01
+    wording: read

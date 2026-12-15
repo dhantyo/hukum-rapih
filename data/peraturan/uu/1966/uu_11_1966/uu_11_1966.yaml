@@ -17,6 +17,7 @@ relationships:
   amends: []
   amended_by:
   - uu_4_1967
+  - uu_21_1982
   revokes: []
   revoked_by:
   - uu_40_1999
@@ -103,4 +104,110 @@ history:
       header: teks perubahan belum dapat dibaca
       affects_wording: true
     complete: false
-  changes: []
+  - id: uu_11_1966_1982-09-20
+    kind: gabungan
+    date: '1982-09-20'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_21_1982
+    order: 2
+    counts:
+      diubah: 7
+      disisipkan: 0
+      dihapus: 1
+    missing_before: 0
+    unreadable:
+    - '1'
+    - '2'
+    - '7'
+    not_applied:
+    - by: uu_21_1982
+      instruction: 1
+      header: '- "alat revolusi" diubah menjadi "alat Perjuangan Nasional". - "alat
+        penggerak massa" diubah menjadi "alat penggerak pembangunan bangsa". - "pengawal
+        revolusi" '
+      affects_wording: true
+    - by: uu_21_1982
+      instruction: 3
+      header: Ketentuan Pasal I ayat (10) diubah sehingga berbunyi sebagai berikut
+        Pemerintah dalam undang-undang ini adalah Menteri Penerangan, kecuali dalam
+        Pasal I ayat (6
+      affects_wording: true
+    - by: uu_21_1982
+      instruction: 4
+      header: Bab 11 diubah sehingga berbunyi sebagai berikut TUGAS, FUNGSI, HAK DAN
+        KEWAJIBAN PERS.
+      affects_wording: false
+    - by: uu_21_1982
+      instruction: 6
+      header: '6. Pada Pasal 2 ditambah ayat (3) yang berbunyi sebagai berikut: Dalam
+        rangka meningkatkan, peranannya dalam pembangunan, pers berfungsi sebagai
+        penyebar inform'
+      affects_wording: true
+    - by: uu_21_1982
+      instruction: 8
+      header: 8. Pada Pasal 6 diadakan perubahan sebagai berikut a. Ayat (2) diubah
+        sehingga berbunyi sebagai berikut Anggota Dewan Pers terdiri dari wakil organisasi
+        pers, w
+      affects_wording: true
+    - by: uu_21_1982
+      instruction: 13
+      header: '13. Pada Pasal 13 ditambah ayat (5) dan ayat (6) yang berbunyi sebagai
+        berikut: (5) Setiap penerbitan pers yang diselenggarakan oleh perusahaan pers
+        memerlukan '
+      affects_wording: true
+    - by: uu_21_1982
+      instruction: 15
+      header: 'Ketentuan ayat (1) dihapus. b. Ayat (2) menjadi ayat (1) c. Ayat (3)
+        menjadi ayat (2) yang berbunyi sebagai berikut:'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_21_1982
+    instruction: 2
+    point: uu_11_1966_1982-09-20
+    wording: unreadable
+  - pasal: '2'
+    type: diubah
+    by: uu_21_1982
+    instruction: 5
+    point: uu_11_1966_1982-09-20
+    wording: unreadable
+  - pasal: '3'
+    type: diubah
+    by: uu_21_1982
+    instruction: 7
+    point: uu_11_1966_1982-09-20
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_21_1982
+    instruction: 9
+    point: uu_11_1966_1982-09-20
+    wording: unreadable
+  - pasal: '8'
+    type: diubah
+    by: uu_21_1982
+    instruction: 10
+    point: uu_11_1966_1982-09-20
+    wording: unreadable
+  - pasal: '8'
+    type: dihapus
+    by: uu_21_1982
+    instruction: 11
+    point: uu_11_1966_1982-09-20
+    wording: none
+  - pasal: '10'
+    type: diubah
+    by: uu_21_1982
+    instruction: 12
+    point: uu_11_1966_1982-09-20
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_21_1982
+    instruction: 14
+    point: uu_11_1966_1982-09-20
+    wording: read

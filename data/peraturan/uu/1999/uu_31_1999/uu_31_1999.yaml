@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33850/UU%20Nomor%2031%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_20_2001
   revokes:
   - uu_3_1971
   revoked_by: []
@@ -127,3 +128,116 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_31_1999_1999-08-16
+    kind: asli
+    date: '1999-08-16'
+    date_basis: tanggal_berlaku
+    text: uu_31_1999_1999-08-16.txt
+  - id: uu_31_1999_2001-11-21
+    kind: gabungan
+    date: '2001-11-21'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_20_2001
+    order: 1
+    counts:
+      diubah: 10
+      disisipkan: 3
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_20_2001
+      instruction: 1
+      header: 1. Pasal 2 ayat (2) substansi tetap, penjelasan pasal diubah sehingga
+        rumusannya sebagaimana tercantum dalam penjelasan Pasal Demi Pasal angka 1
+        Undang-undang i
+      affects_wording: true
+    - by: uu_20_2001
+      instruction: 5
+      header: '5. Pasal 37 dipecah menjadi 2 (dua) pasal yakni menjadi Pasal 37 dan
+        Pasal 37 A dengan ketentuan sebagai berikut: a. Pasal 37 dengan substansi
+        yang berasal dari'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '5'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_20_2001
+    instruction: 2
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '12'
+    type: disisipkan
+    by: uu_20_2001
+    instruction: 3
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_20_2001
+    instruction: 4
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: 3B
+    type: disisipkan
+    by: uu_20_2001
+    instruction: 6
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_20_2001
+    instruction: 6
+    point: uu_31_1999_2001-11-21
+    wording: read
+  - pasal: '43'
+    type: disisipkan
+    by: uu_20_2001
+    instruction: 7
+    point: uu_31_1999_2001-11-21
+    wording: read

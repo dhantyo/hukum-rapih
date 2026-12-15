@@ -32,9 +32,10 @@ ORDINAL = {"KEDUA": 2, "KETIGA": 3, "KEEMPAT": 4, "KELIMA": 5, "KEENAM": 6, "KET
 
 # A citation of a law: "UNDANG-UNDANG NOMOR 11 TAHUN 2008", "UNDANG-UNDANG NO. 12 TAHUN 1956",
 # "UNDANG-UNDANG NOMOR 7 DRT TAHUN 1956", "UNDANG-UNDANG DARURAT NO. 3 TAHUN 1953",
+# "UNDANG-UNDANG 32 TAHUN 2004" (Perppu 3/2005's title, without "Nomor"),
 # "PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 2 TAHUN 2022".
 CITE = (r"(?P<kind>PERATURAN\s+PEMERINTAH\s+PENGGANTI\s+UNDANG[\s-]*UNDANG|UNDANG[\s-]*UNDANG"
-        r"(?:\s+DARURAT)?)(?:\s+REPUBLIK\s+INDONESIA)?\s+(?:NOMOR|NO\.?)\s*(?P<num>\d+[A-Z]?)"
+        r"(?:\s+DARURAT)?)(?:\s+REPUBLIK\s+INDONESIA)?\s+(?:(?:NOMOR|NO\.?)\s*)?(?P<num>\d+[A-Z]?)"
         r"(?P<drt>\s*DRT\.?)?\s*,?\s*TAHUN\s*(?P<year>\d{4})")
 AMEND_RE = re.compile(
     r"(?:PERUBAHAN(?:\s+(?P<ord>KEDUA|KETIGA|KEEMPAT|KELIMA|KEENAM|KETUJUH|KEDELAPAN|KESEMBILAN"
@@ -42,6 +43,11 @@ AMEND_RE = re.compile(
     r"(?:\s+DAN\s+MENAMBAH)?|MERUBAH)\s+(?:BEBERAPA\s+(?:PASAL|KETENTUAN)\s+(?:DALAM|DARI)\s+)?"
     + CITE)
 REVOKE_RE = re.compile(r"(?:PENCABUTAN|MENCABUT)\s+" + CITE)
+# BPK's short form of a citation in a title: "PERUBAHAN KEDUA UU 32-2004", "PENETAPAN PERPU 3-2005
+# ... MENJADI UU" (2026-12-15: UU 12/2008 and 89 other titles named no law they amend or enact)
+SHORT_CITE_RE = re.compile(r"\b(UU|PERPP?U)\s+(\d+[A-Z]?)-(\d{4})\b")
+SHORT_KIND = {"UU": "UNDANG-UNDANG", "PERPU": "PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG",
+              "PERPPU": "PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG"}
 # "MENJADI UNDANG.UNDANG" as UU 7/2023's title prints it
 ENACT_RE = re.compile(r"^PENETAPAN\s+\"?" + CITE + r".*?(?:MENJADI|SEBAGAI)\s+UNDANG[\s.-]*UNDANG",
                       re.DOTALL)
@@ -103,6 +109,8 @@ def cite_id(m: re.Match) -> str:
 def from_title(tentang: str) -> dict:
     """Relations named in a title."""
     t = re.sub(r"\s+", " ", (tentang or "").upper())
+    t = SHORT_CITE_RE.sub(lambda m: f"{SHORT_KIND[m[1]]} NOMOR {m[2]} TAHUN {m[3]}", t)
+    t = re.sub(r"\bMENJADI UU\b", "MENJADI UNDANG-UNDANG", t)
     out: dict = {"amends": [], "revokes": [], "enacts": []}
     seen = set()
     if (m := ENACT_RE.search(t)):

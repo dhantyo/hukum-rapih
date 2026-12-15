@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/47929/uu-no-14-tahun-1970
 source_pdf_url: https://peraturan.bpk.go.id/Download/36982/UU%20Nomor%2014%20Tahun%201970.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_35_1999
   revokes:
   - uu_19_1964
   revoked_by:
@@ -91,3 +92,44 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_14_1970_1970-12-17
+    kind: asli
+    date: '1970-12-17'
+    date_basis: tanggal_berlaku
+    text: uu_14_1970_1970-12-17.txt
+  - id: uu_14_1970_1999-08-31
+    kind: gabungan
+    date: '1999-08-31'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_35_1999
+    order: 1
+    counts:
+      diubah: 2
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_35_1999
+      instruction: 2
+      header: '2. Diantara Pasal 11 dan Pasal 12 disisIpkan 1 (satu) pasal, yakni
+        Pasal 11 A yang berbunyi sebagai berikut: Pasal 11A (1) Pengalihan organisasi,
+        administrasi, '
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '11'
+    type: diubah
+    by: uu_35_1999
+    instruction: 1
+    point: uu_14_1970_1999-08-31
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_35_1999
+    instruction: 3
+    point: uu_14_1970_1999-08-31
+    wording: read
