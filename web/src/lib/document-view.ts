@@ -22,12 +22,14 @@ export interface StripVersion {
   href?: string;
   missing: boolean;
   here: boolean;
+  /** The law that made this version, when the page has a link to it: its name in the label is that link. */
+  by?: Required<Name>;
   /** The id of the comparison's version this point stands for, when the page compares and the
    * point has text. */
   id?: string;
 }
 
-/** One line of the side panel's facts; a fact with no value is left out. */
+/** One line of a block of facts beside the text; a fact with no value is left out. */
 export interface Fact {
   label: string;
   value?: string | null;
@@ -101,6 +103,7 @@ export interface VersionStripView {
   chosen?: readonly [left: string, right: string];
 }
 
+/** What the side panel holds: only ways to move through the text. */
 export type PanelSection =
   | {
       kind: "toc";
@@ -116,7 +119,13 @@ export type PanelSection =
       chapters?: LawChapter[];
       /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
       draft?: boolean;
-    }
+    };
+
+/**
+ * What surrounds the text (decision 0050): facts, a bill's stages and its documents. They sit in
+ * the right rail under the version strip, and under it in the head where there is no rail.
+ */
+export type RelatedSection =
   | {
       kind: "facts";
       title: string;
@@ -183,7 +192,10 @@ export interface DocumentView {
   versions?: VersionStripView;
   /** The text on the page: the settings in the header offer its parts. */
   text?: TextOutline;
+  /** The side panel: the text's contents, or what changed. No section: no panel. */
   panel: { label: string; sections: PanelSection[] };
+  /** What surrounds the text, in the right rail under the version strip. */
+  related: RelatedSection[];
   body: DocumentBody;
   /** The page holds a comparison: the panel moves into the drawer below 1344px. */
   comparing: boolean;

@@ -1,4 +1,3 @@
-import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
 import { isKind, ofKind } from "../lib/document-view.ts";
@@ -9,22 +8,13 @@ import {
   createReadingPlace,
   ReadingPlaceContext,
 } from "../lib/reading-place.ts";
-import { css } from "../styles/css.ts";
-import { linkClass } from "../styles/link.ts";
-import { size, space } from "../styles/tokens.stylex.ts";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
-import { DraftDocuments } from "./draft-documents.tsx";
-import { DraftStages } from "./draft-stages.tsx";
-import { Facts, PanelBlock } from "./law-panel.tsx";
 import { Toc } from "./law-toc.tsx";
 import { Provenance } from "./provenance.tsx";
+import { Related } from "./related.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
-
-const styles = stylex.create({
-  compare: { fontSize: size.sm, marginBlockStart: space.s3 },
-});
 
 const Status = (props: { status: StatusView }) => (
   <Switch>
@@ -81,38 +71,6 @@ const PanelSections = (props: {
             )}
           </Show>
         </Match>
-        <Match when={ofKind(section(), "facts")}>
-          {(block) => (
-            <Facts title={block().title} facts={block().facts}>
-              <For each={block().links} keyed={false}>
-                {(link) => (
-                  <p class={css(styles.compare)}>
-                    <a class={linkClass} href={link().href}>
-                      {link().label}
-                    </a>
-                  </p>
-                )}
-              </For>
-            </Facts>
-          )}
-        </Match>
-        <Match when={ofKind(section(), "stages")}>
-          {(block) => (
-            <PanelBlock title="Perjalanan">
-              <DraftStages stages={block().stages} />
-            </PanelBlock>
-          )}
-        </Match>
-        <Match when={ofKind(section(), "documents")}>
-          {(block) => (
-            <PanelBlock title="Dokumen dan versi">
-              <DraftDocuments
-                slug={block().slug}
-                documents={block().documents}
-              />
-            </PanelBlock>
-          )}
-        </Match>
       </Switch>
     )}
   </For>
@@ -159,10 +117,12 @@ export const DocumentPage = (props: { view: DocumentView }) => {
                   />
                 )}
               </Show>
+              <Related sections={props.view.related} />
             </>
           }
           text={props.view.text}
           panelLabel={props.view.panel.label}
+          hasPanel={props.view.panel.sections.length > 0}
           panel={
             <PanelSections sections={props.view.panel.sections} nav={nav} />
           }

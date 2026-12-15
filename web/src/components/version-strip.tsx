@@ -11,7 +11,7 @@ import { For, Show } from "solid-js";
 import * as v from "valibot";
 
 import { columnsHref } from "../lib/compare.ts";
-import type { StripVersion } from "../lib/document-view.ts";
+import type { Name, StripVersion } from "../lib/document-view.ts";
 import { lawAddress } from "../lib/paths.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
@@ -175,6 +175,9 @@ const styles = stylex.create({
     },
   },
   here: { color: color.accent },
+  covered: { position: "relative" },
+  cover: { inset: 0, position: "absolute" },
+  by: { position: "relative", zIndex: 1 },
   side: { color: color.accent, fontWeight: 600 },
 });
 
@@ -201,26 +204,39 @@ const Point = (props: {
   choice?: Choice;
 }) => {
   const here = () => props.version.here && props.side === undefined;
+  const chosen = () => here() || props.side !== undefined;
+  const current = () => (chosen() ? "true" : undefined);
 
-  const inner = () => (
+  const label = (by?: Required<Name>) => {
+    const at = by === undefined ? -1 : props.version.label.indexOf(by.label);
+
+    return by === undefined || at === -1 ? (
+      props.version.label
+    ) : (
+      <>
+        {props.version.label.slice(0, at)}
+        <a class={css(linkStyles.base, styles.by)} href={by.href}>
+          {by.label}
+        </a>
+        {props.version.label.slice(at + by.label.length)}
+      </>
+    );
+  };
+
+  const inner = (by?: Required<Name>) => (
     <>
       <span
         class={css(
           styles.dot,
           props.version.missing && styles.dotMissing,
-          (here() || props.side !== undefined) && styles.dotHere
+          chosen() && styles.dotHere
         )}
       />
-      <span
-        class={css(
-          styles.year,
-          (here() || props.side !== undefined) && styles.here
-        )}
-      >
+      <span class={css(styles.year, chosen() && styles.here)}>
         {yearOf(props.version)}
       </span>
       <span class={css(styles.label)}>
-        {props.version.label}
+        {label(by)}
         <Show when={props.side !== undefined}>
           <span class={css(styles.side)}>
             {` · kolom ${SIDES[props.side ?? 0]}`}
@@ -230,27 +246,40 @@ const Point = (props: {
     </>
   );
 
+  const target = () => {
+    if (props.choice !== undefined) {
+      return {
+        href: props.choice.href,
+        title: `Ganti kolom ${SIDES[props.choice.column]}`,
+      };
+    }
+
+    return !here() && props.side === undefined && isPresent(props.href)
+      ? { href: props.href, title: undefined }
+      : undefined;
+  };
+
+  // WARNING: a link may not hold a link, so a point that names a law is a div: its own link covers the row and the law's link lies above it.
   return (
     <li class={css(styles.point, props.last && styles.last)}>
       <Show
-        when={props.choice}
+        when={props.version.by}
         fallback={
           <Show
-            when={!here() && props.side === undefined && props.href}
+            when={target()}
             fallback={
-              <span
-                class={css(styles.entry)}
-                aria-current={
-                  here() || props.side !== undefined ? "true" : undefined
-                }
-              >
+              <span class={css(styles.entry)} aria-current={current()}>
                 {inner()}
               </span>
             }
             keyed
           >
-            {(href) => (
-              <a class={css(linkStyles.base, styles.entry)} href={href}>
+            {(to) => (
+              <a
+                class={css(linkStyles.base, styles.entry)}
+                href={to.href}
+                title={to.title}
+              >
                 {inner()}
               </a>
             )}
@@ -258,14 +287,23 @@ const Point = (props: {
         }
         keyed
       >
-        {(choice) => (
-          <a
-            class={css(linkStyles.base, styles.entry)}
-            href={choice.href}
-            title={`Ganti kolom ${SIDES[choice.column]}`}
+        {(by) => (
+          <div
+            class={css(styles.entry, styles.covered)}
+            aria-current={current()}
           >
-            {inner()}
-          </a>
+            <Show when={target()} keyed>
+              {(to) => (
+                <a
+                  class={css(linkStyles.base, styles.cover)}
+                  href={to.href}
+                  title={to.title}
+                  aria-label={props.version.label}
+                />
+              )}
+            </Show>
+            {inner(by)}
+          </div>
         )}
       </Show>
     </li>

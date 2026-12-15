@@ -21,3 +21,6 @@ export const scrollsSideways = stylex.defineMarker();
 
 /** On the right rail of a document page (`data-rail`), so what it holds, the version strip, can run down it instead of across. */
 export const rail = stylex.defineMarker();
+
+/** On the trigger of a disclosure, so its chevron can turn while the panel is open. */
+export const disclosure = stylex.defineMarker();

@@ -26,6 +26,7 @@ import {
 } from "solid-js";
 
 import type { Crumb } from "../lib/document-view.ts";
+import { createFitsWindow } from "../lib/fits-window.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
@@ -115,6 +116,8 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockEnd: { default: space.s6, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
+  },
+  railSticky: {
     position: { default: "static", [media.shell]: "sticky" },
     top: {
       default: "auto",
@@ -430,7 +433,10 @@ export const DocLayout = (props: {
   /** The text on this page: the settings (the gear) in the header then offer its parts. */
   text?: TextOutline;
   panelLabel: string;
-  panel: JSX.Element;
+  /** What the panel holds; absent when the page has nothing to move through, which then has no panel and no drawer. */
+  panel?: JSX.Element;
+  /** The panel is present: its column and its drawer. Set with `panel`. */
+  hasPanel?: boolean;
   /** Where the reader is in the text, for the line above it that opens the drawer (shown only where the panel is in the drawer). */
   where?: { chapter?: string; heading?: string; pasal?: string };
   /** The page holds a comparison: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
@@ -442,6 +448,9 @@ export const DocLayout = (props: {
   const [, setReaderText] = useContext(ReaderViewContext);
   const wide = () => props.comparing === true || props.wideColumns === true;
   const drawer = useDrawer(wide);
+  const hasPanel = () => props.hasPanel !== false;
+  const [railEl, setRailEl] = createSignal<HTMLDivElement>();
+  const railFits = createFitsWindow(railEl);
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   createEffect(
@@ -470,14 +479,24 @@ export const DocLayout = (props: {
         </Show>
       </header>
       <div
+        ref={(element) => {
+          setRailEl(element);
+        }}
         class={css(
-          wide() ? styles.meta : [underHeader.offset, styles.rail, rail]
+          wide()
+            ? styles.meta
+            : [
+                underHeader.offset,
+                styles.rail,
+                railFits() && styles.railSticky,
+                rail,
+              ]
         )}
         data-rail={wide() ? undefined : ""}
       >
         {props.headMeta}
       </div>
-      <Show when={drawer()}>
+      <Show when={drawer() && hasPanel()}>
         <PanelDrawer
           label={props.panelLabel}
           open={drawerOpen()}
@@ -495,7 +514,7 @@ export const DocLayout = (props: {
           wide() && styles.panelComparing
         )}
       >
-        <Show when={!drawer()}>
+        <Show when={!drawer() && hasPanel()}>
           <PanelScroll label={props.panelLabel} fixed>
             {props.panel}
           </PanelScroll>

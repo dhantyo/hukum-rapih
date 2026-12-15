@@ -134,12 +134,14 @@ describe(lawView, () => {
     );
   });
 
-  it("puts the contents and the facts in the panel, and the text in the body", () => {
+  it("puts the contents in the panel, the facts beside the text, and the text in the body", () => {
     const view = lawView(law);
 
     expect(view.panel.label).toBe("Daftar isi");
     expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
       "toc",
+    ]);
+    expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
       "facts",
     ]);
@@ -164,8 +166,8 @@ describe(lawView, () => {
       reason: "ocr",
       pdf: "https://example.org/uu-11-2008.pdf",
     });
-    expect(view.panel.label).toBe("Keterangan");
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+    expect(view.panel.sections).toStrictEqual([]);
+    expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
       "facts",
     ]);
@@ -189,7 +191,17 @@ const collection: Collection = {
     amended: 2,
     base: { label: "UU 11/2008", href: "/uu/11/2008/" },
     amendments: [{ label: "UU 1/2024", href: "/uu/1/2024/" }],
-    facts: [{ label: "Undang-undang pokok", value: "UU 11/2008" }],
+    facts: [
+      {
+        label: "Undang-undang pokok",
+        value: "UU 11/2008",
+        href: "/uu/11/2008/",
+      },
+      { label: "Perubahan ke-1", value: "UU 1/2024", href: "/uu/1/2024/" },
+      { label: "Perubahan ke-2", value: "UU 3/2030", href: "/uu/3/2030/" },
+      { label: "Perubahan ke-3", value: "UU 9/2031" },
+      { label: "Menggantikan", value: "UU 4/1999", href: "/uu/4/1999/" },
+    ],
     versions: [
       {
         label: "UU 11/2008",
@@ -273,10 +285,40 @@ describe(mergedView, () => {
     ]);
     expect(view.versions).toMatchObject({ merged: true, base: "/uu/11/2008/" });
     expect(view.body.kind).toBe("merged-text");
+  });
+
+  it("keeps the contents in the panel and the facts beside the text", () => {
+    const view = mergedView(collection, null);
+
     expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
       "toc",
+    ]);
+    expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
     ]);
+  });
+
+  it("links an amending law on the strip's point that names it", () => {
+    const view = mergedView(collection, null);
+
+    expect(view.versions?.versions.map((entry) => entry.by)).toStrictEqual([
+      undefined,
+      { href: "/uu/1/2024/", label: "UU 1/2024" },
+    ]);
+  });
+
+  it("leaves a law out of the facts once the strip links it, and keeps the rest", () => {
+    const view = mergedView(collection, null);
+
+    expect(view.related[0]).toMatchObject({
+      kind: "facts",
+      facts: [
+        { label: "Undang-undang pokok", value: "UU 11/2008" },
+        { label: "Perubahan ke-2", value: "UU 3/2030" },
+        { label: "Perubahan ke-3", value: "UU 9/2031" },
+        { label: "Menggantikan", value: "UU 4/1999" },
+      ],
+    });
   });
 
   it("marks a comparison: the strip's compare link, the layout flags", () => {
@@ -323,7 +365,7 @@ const drafted = (id: string) =>
   }) satisfies OutlinedDraftText;
 
 describe(billView, () => {
-  it("shows the newest document's text at the bill's address, stages and documents in the panel", () => {
+  it("shows the newest document's text at the bill's address, stages and documents beside it", () => {
     const view = billView("perampasan-aset", {
       at: "bill",
       bill,
@@ -345,7 +387,7 @@ describe(billView, () => {
     });
   });
 
-  it("keeps a bill's stages and documents in the panel beside its contents", () => {
+  it("keeps a bill's facts, stages and documents beside the text and the contents in the panel", () => {
     const view = billView("perampasan-aset", {
       at: "bill",
       bill,
@@ -356,6 +398,8 @@ describe(billView, () => {
     expect(view.panel.label).toBe("Daftar isi");
     expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
       "toc",
+    ]);
+    expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
       "stages",
       "documents",
@@ -407,10 +451,10 @@ describe(billView, () => {
     });
 
     expect(view.body.kind).toBe("draft-index");
-    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+    expect(view.panel.sections).toStrictEqual([]);
+    expect(view.related.map((section) => section.kind)).toStrictEqual([
       "facts",
     ]);
-    expect(view.panel.label).toBe("Keterangan");
     expect(view.text).toBeUndefined();
     expect(view.versions?.compareHref).toBeUndefined();
   });
@@ -463,7 +507,7 @@ describe(billView, () => {
       loading: false,
     });
 
-    expect(view.panel.sections[0]).toMatchObject({
+    expect(view.related[0]).toMatchObject({
       kind: "facts",
       title: "Dokumen",
       links: [

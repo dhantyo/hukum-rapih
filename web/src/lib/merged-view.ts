@@ -2,11 +2,28 @@ import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
 import { firstToLatestHref } from "./compare.ts";
 import { changeYears, lawJenis } from "./document-view.ts";
-import type { DocumentView } from "./document-view.ts";
+import type { DocumentView, Fact, StripVersion } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { choiceOf } from "./version-choice.ts";
+
+const lawNamedBy = (facts: readonly Fact[], label: string) =>
+  facts
+    .flatMap(({ href, value }) =>
+      isPresent(href) && isPresent(value) && label.includes(value)
+        ? [{ href, label: value }]
+        : []
+    )
+    .at(0);
+
+const isOnStrip = (fact: Fact, points: readonly StripVersion[]) =>
+  points.some(
+    (point) =>
+      point.by !== undefined &&
+      point.by.href === fact.href &&
+      point.by.label === fact.value
+  );
 
 /** A merged version of a collection on its base law's address (decision 0038). */
 export const mergedView = (
@@ -22,12 +39,13 @@ export const mergedView = (
   const comparing = (comparison?.chosen.length ?? 0) > 0;
 
   const choice = choiceOf(
-    version.versions.map((entry) => ({
+    version.versions.map((entry, index) => ({
       label: entry.label,
       date: entry.date,
       href: entry.href,
       missing: entry.missing,
       here: entry.href === collection.path,
+      by: index === 0 ? undefined : lawNamedBy(version.facts, entry.label),
     })),
     comparison
   );
@@ -84,9 +102,17 @@ export const mergedView = (
               chapters: chaptersOfText(version.text),
             }
           : { kind: "toc", text: version.text, lampiran },
-        { kind: "facts", title: "Undang-undang", facts: version.facts },
       ],
     },
+    related: [
+      {
+        kind: "facts",
+        title: "Undang-undang",
+        facts: version.facts.filter(
+          (fact) => !isOnStrip(fact, choice.versions)
+        ),
+      },
+    ],
     body: { kind: "merged-text", collection, comparison },
     comparing: comparison?.requested === true,
     wideColumns: comparing,
