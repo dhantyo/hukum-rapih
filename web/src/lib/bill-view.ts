@@ -18,6 +18,7 @@ import {
 } from "./labels.ts";
 import { draftCompareUrl, draftUrl } from "./paths.ts";
 import { isPresent } from "./text.ts";
+import { choiceOf } from "./version-choice.ts";
 
 /** What a bill's own address reads. */
 interface BillAddress {
@@ -122,14 +123,25 @@ const documentView = (slug: string, shown: OutlinedDraftText) =>
     wideColumns: false,
   }) satisfies DocumentView;
 
+const panelLabel = (hasText: boolean, comparing: boolean) => {
+  if (!hasText) {
+    return "Keterangan";
+  }
+
+  return comparing ? "Yang berubah" : "Daftar isi";
+};
+
 const billSections = (
   slug: string,
   bill: DraftBill,
-  newest: OutlinedDraftText | undefined
+  newest: OutlinedDraftText | undefined,
+  comparison: Comparison | null | undefined
 ) =>
   (newest
     ? [
-        { kind: "toc", text: newest.text },
+        comparison && comparison.chosen.length > 0
+          ? { kind: "changes", rows: comparison.rows, draft: true }
+          : { kind: "toc", text: newest.text },
         { kind: "facts", title: "Keterangan", facts: billFacts(bill) },
         { kind: "stages", stages: bill.stages },
         { kind: "documents", slug, documents: bill.documents },
@@ -169,6 +181,20 @@ const billAddressView = (slug: string, page: BillAddress) => {
   const versions = draftVersions(bill.documents);
   const [oldest, latest] = [versions.at(0), versions.at(-1)];
   const last = bill.stages.at(-1);
+  const comparing = (comparison?.chosen.length ?? 0) > 0;
+
+  const choice = choiceOf(
+    bill.documents
+      .toSorted((a, b) => a.date.localeCompare(b.date))
+      .map((document) => ({
+        label: draftVersionName(document),
+        date: document.date,
+        href: document.hasText ? draftUrl(slug, document.id) : undefined,
+        missing: !document.hasText,
+        here: !comparison && document.id === newest?.document.id,
+      })),
+    comparison
+  );
 
   return {
     jenis: BILL_JENIS,
@@ -186,15 +212,8 @@ const billAddressView = (slug: string, page: BillAddress) => {
         : [],
     },
     versions: {
-      versions: bill.documents
-        .toSorted((a, b) => a.date.localeCompare(b.date))
-        .map((document) => ({
-          label: draftVersionName(document),
-          date: document.date,
-          href: document.hasText ? draftUrl(slug, document.id) : undefined,
-          missing: !document.hasText,
-          here: !comparison && document.id === newest?.document.id,
-        })),
+      versions: choice.versions,
+      chosen: choice.chosen,
       base: "",
       merged: false,
       compareHref:
@@ -204,12 +223,12 @@ const billAddressView = (slug: string, page: BillAddress) => {
     },
     text: newest?.text,
     panel: {
-      label: newest ? "Daftar isi" : "Keterangan",
-      sections: billSections(slug, bill, newest),
+      label: panelLabel(newest !== undefined, comparing),
+      sections: billSections(slug, bill, newest, comparison),
     },
     body: billBody(slug, page),
     comparing: comparison?.requested === true,
-    wideColumns: (comparison?.chosen.length ?? 0) > 0,
+    wideColumns: comparing,
   } satisfies DocumentView;
 };
 

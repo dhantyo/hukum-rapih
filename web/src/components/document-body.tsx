@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createMemo, createSignal, Match, Show, Switch } from "solid-js";
 
 import { getCollectionTextView } from "../lib/collection-text-view.tsx";
+import { chaptersOfText } from "../lib/compare-span.ts";
 import { columnsHref } from "../lib/compare.ts";
 import type { LawComparison } from "../lib/compare.ts";
 import { isKind, ofKind } from "../lib/document-view.ts";
@@ -83,7 +84,6 @@ const LawCompareBar = (props: {
   onOnlyChanged: (onlyChanged: boolean) => void;
 }) => (
   <CompareBar
-    versions={props.comparison.versions}
     ids={
       props.comparison.chosen.length > 0
         ? props.comparison.chosen
@@ -199,14 +199,21 @@ const MergedBody = (props: {
 
   const comparing = () => (props.body.comparison?.chosen.length ?? 0) > 0;
 
+  const chapters = createMemo(() =>
+    chaptersOfText(props.body.collection.merged.text)
+  );
+
   return (
     <>
-      <MergedNotes version={props.body.collection.merged} />
+      <Show when={!comparing()}>
+        <MergedNotes version={props.body.collection.merged} />
+      </Show>
       {props.body.comparison !== null && (
         <CollectionCompare
           comparison={props.body.comparison}
           onDemand
           text={spanText()}
+          chapters={chapters()}
         />
       )}
       <Show when={!comparing()}>

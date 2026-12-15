@@ -5,6 +5,7 @@ import { numbersOf } from "./compared-pasal.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
 import { isLawHref } from "./paths.ts";
+import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 
 /** A pasal of the compared span that reads the same in every column. */
@@ -14,12 +15,27 @@ export interface UnchangedPasal {
   node: AknNode;
 }
 
+/** A BAB of the comparison: the element id its divider takes, its label as printed ("BAB I") and
+ * its heading. */
+export interface SpanChapter {
+  id: string;
+  title: string;
+  heading?: string;
+  /** None of its pasal changed: "Yang berubah saja" hides the BAB with them. */
+  quiet?: boolean;
+}
+
 /** One stop in the comparison, in pasal order: a pasal that differs, a run of neighbouring pasal
- * that do not, or (a bill's) the BAB the pasal after it opens. */
+ * that do not, or the BAB the pasal after it opens. */
 export type SpanEntry =
   | { kind: "changed"; row: ComparedPasal }
   | { kind: "same"; pasal: UnchangedPasal[] }
-  | { kind: "chapter"; title: string };
+  | ({ kind: "chapter" } & SpanChapter);
+
+/** A law's BAB, each with the numbers of the pasal it holds, as the law's text outline gives them. */
+export interface LawChapter extends SpanChapter {
+  nums: readonly string[];
+}
 
 /** Where the text of the unchanged pasal comes from: the text the page already shows, another
  * version of the collection, or the first version's own law. */
@@ -74,6 +90,23 @@ const unchangedIn = (text: ReaderText, rows: readonly ComparedPasal[]) => {
   });
 };
 
+/** The BAB of a law's text outline, in reading order. */
+export const chaptersOfText = (outline: TextOutline) =>
+  outline.body.flatMap((node) =>
+    node.tag === "chapter" && isPresent(node.eId)
+      ? [
+          {
+            id: node.eId,
+            title: `BAB ${node.num ?? ""}`.trim(),
+            heading: node.heading,
+            nums: articlesOf([node]).flatMap((article) =>
+              isPresent(article.num) ? [article.num] : []
+            ),
+          } satisfies LawChapter,
+        ]
+      : []
+  );
+
 const entryNum = (entry: SpanEntry) => {
   if (entry.kind === "chapter") {
     return "";
@@ -84,6 +117,51 @@ const entryNum = (entry: SpanEntry) => {
 
 const inPasalOrder = (entries: readonly SpanEntry[]) =>
   entries.toSorted((x, y) => byNumber(entryNum(x), entryNum(y)));
+
+const withChapters = (
+  entries: readonly SpanEntry[],
+  chapters: readonly LawChapter[]
+) => {
+  const byNum = new Map(
+    chapters.flatMap((chapter) => chapter.nums.map((num) => [num, chapter]))
+  );
+
+  const placed: SpanEntry[] = [];
+  let current: LawChapter | undefined;
+
+  for (const entry of entries) {
+    const here = byNum.get(entryNum(entry)) ?? current ?? chapters[0];
+
+    if (here !== current) {
+      current = here;
+      placed.push({
+        kind: "chapter",
+        id: here.id,
+        title: here.title,
+        heading: here.heading,
+      });
+    }
+
+    placed.push(entry);
+  }
+
+  return placed;
+};
+
+const markQuiet = (entries: SpanEntry[]) => {
+  let open: SpanEntry | undefined;
+
+  for (const entry of entries) {
+    if (entry.kind === "chapter") {
+      entry.quiet = true;
+      open = entry;
+    } else if (entry.kind === "changed" && open?.kind === "chapter") {
+      open.quiet = false;
+    }
+  }
+
+  return entries;
+};
 
 const joinRuns = (entries: readonly SpanEntry[]) => {
   const joined: SpanEntry[] = [];
@@ -108,13 +186,14 @@ const joinRuns = (entries: readonly SpanEntry[]) => {
 /**
  * Every pasal of the compared span in order: the changed `rows` as they are, and the pasal of
  * `text` (the text of one of the compared versions) that no row names, gathered into runs of
- * neighbours. `pasal` narrows both to one number ("" keeps all). Without `text` only the rows
- * remain.
+ * neighbours. `pasal` narrows both to one number ("" keeps all) and drops the BAB. Without `text`
+ * only the rows remain. `chapters` are the law's BAB, each opening before its first stop.
  */
 export const spanEntries = (
   rows: readonly ComparedPasal[],
   text: ReaderText | undefined,
-  pasal: string
+  pasal: string,
+  chapters: readonly LawChapter[] = []
 ) => {
   const wanted = (num: string) => pasal === "" || num.toUpperCase() === pasal;
 
@@ -129,7 +208,15 @@ export const spanEntries = (
         : []
   );
 
-  return joinRuns(inPasalOrder([...changed, ...same]));
+  const ordered = inPasalOrder([...changed, ...same]);
+
+  return markQuiet(
+    joinRuns(
+      pasal === "" && chapters.length > 0
+        ? withChapters(ordered, chapters)
+        : ordered
+    )
+  );
 };
 
 const isDrawn = (row: ComparedPasal) =>
@@ -157,6 +244,7 @@ export const draftSpanEntries = (
   );
 
   const entries: SpanEntry[] = [];
+  let opened = 0;
 
   for (const row of rows) {
     if (
@@ -167,7 +255,12 @@ export const draftSpanEntries = (
     }
 
     if (pasal === "" && isPresent(row.chapter)) {
-      entries.push({ kind: "chapter", title: row.chapter });
+      opened += 1;
+      entries.push({
+        kind: "chapter",
+        id: `bab-${opened}`,
+        title: row.chapter,
+      });
     }
 
     const node = row.eId === undefined ? undefined : articles.get(row.eId);
@@ -182,7 +275,7 @@ export const draftSpanEntries = (
     }
   }
 
-  return joinRuns(entries);
+  return markQuiet(joinRuns(entries));
 };
 
 /** "Pasal 76", or "Pasal 76–80" for a run. */

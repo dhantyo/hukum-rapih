@@ -1,14 +1,11 @@
 import * as stylex from "@stylexjs/stylex";
-import { createEffect, For, onCleanup, Show } from "solid-js";
+import { createEffect, For, Show, useContext } from "solid-js";
 
-import type { LawComparison } from "../lib/compare.ts";
-import { markOf } from "../lib/compared-pasal.ts";
-import type { Mark } from "../lib/compared-pasal.ts";
-import { pasalKey } from "../lib/display.ts";
+import { countsOf, rangeOf } from "../lib/nav-outline.ts";
+import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
 import { lampiranUrl } from "../lib/paths.ts";
-import type { TextOutline } from "../lib/text-outline.ts";
+import { ReadingPlaceContext } from "../lib/reading-place.ts";
 import { isPresent } from "../lib/text.ts";
-import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { panel } from "../styles/panel.ts";
@@ -51,10 +48,33 @@ const styles = stylex.create({
     textDecorationLine: { default: "none", ":hover": "underline" },
     textUnderlineOffset: "0.15em",
   },
+  ticks: {
+    margin: 0,
+    padding: 0,
+    gap: space.hairline,
+    listStyle: "none",
+    marginBlock: `${space.s1} ${space.s3}`,
+    display: "flex",
+  },
+  tick: {
+    flexBasis: 0,
+    flexShrink: 1,
+    minInlineSize: space.hairline,
+  },
+  tickMark: {
+    backgroundColor: {
+      [current]: color.accent,
+      default: color.lineStrong,
+      ":hover": color.textMuted,
+    },
+    blockSize: space.s3,
+    display: "block",
+  },
   list: {
     margin: 0,
     padding: 0,
     listStyle: "none",
+    marginBlockEnd: space.s6,
   },
   chapterLink: {
     paddingBlock: {
@@ -79,13 +99,23 @@ const styles = stylex.create({
     fontSize: size.xs,
   },
   block: { display: "block" },
-  range: { color: color.textMuted, display: "block", fontSize: size.xs },
+  meta: {
+    gap: space.s2,
+    color: color.textMuted,
+    display: "flex",
+    fontSize: size.xs,
+    justifyContent: "space-between",
+  },
+  clamped: {
+    overflow: "hidden",
+    WebkitBoxOrient: "vertical",
+    WebkitLineClamp: 2,
+    display: "-webkit-box",
+  },
   counts: {
     gap: space.s2,
     display: "flex",
-    fontSize: size.xs,
     fontWeight: 600,
-    marginBlockStart: space.hairline,
   },
   count: {
     gap: space.hairline,
@@ -144,123 +174,11 @@ const styles = stylex.create({
   },
 });
 
-interface Cell {
-  num: string;
-  href: string;
-  id?: string;
-  mark?: Mark;
-}
-
-const articles = (root: AknNode) => {
-  const found: AknNode[] = [];
-
-  const visit = (node: AknNode) => {
-    if (node.tag === "article") {
-      found.push(node);
-    } else {
-      for (const child of node.children) {
-        visit(child);
-      }
-    }
-  };
-
-  visit(root);
-
-  return found;
-};
-
-const range = (cells: Cell[]) => {
-  if (cells.length === 0) {
-    return "";
-  }
-
-  return cells.length === 1
-    ? `Pasal ${cells[0].num}`
-    : `Pasal ${cells[0].num}–${cells.at(-1)?.num}`;
-};
-
-const cellsOf = (
-  nodes: AknNode[],
-  anchors: TextOutline["anchors"],
-  comparison: LawComparison | undefined
-) => {
-  const marks = new Map(
-    comparison?.rows.flatMap((row) => {
-      const mark = markOf(row.status);
-
-      return mark === undefined ? [] : [[row.num, mark] as const];
-    })
-  );
-
-  return nodes
-    .filter((node) => isPresent(node.num))
-    .flatMap((node) => {
-      const eId = node.eId ?? "";
-      const alias = Object.hasOwn(anchors, eId) ? anchors[eId] : undefined;
-      const num = node.num ?? "";
-
-      const inserted = (comparison?.after[eId] ?? []).map(
-        (insertedNum) =>
-          ({
-            num: insertedNum,
-            href: `#cmp-pasal-${pasalKey(insertedNum)}`,
-            id: `cmp-pasal-${pasalKey(insertedNum)}`,
-            mark: marks.get(insertedNum) ?? "ins",
-          }) satisfies Cell
-      );
-
-      return [
-        {
-          num,
-          href: `#${alias ?? eId}`,
-          id: eId,
-          mark: alias === undefined ? undefined : marks.get(num),
-        } satisfies Cell,
-        ...inserted,
-      ];
-    });
-};
-
-const counts = (cells: Cell[]) => {
-  const total: Record<Mark, number> = { mod: 0, ins: 0, del: 0 };
-
-  for (const cell of cells) {
-    if (cell.mark !== undefined) {
-      total[cell.mark] += 1;
-    }
-  }
-
-  return (["mod", "ins", "del"] as const).flatMap((mark) =>
-    total[mark] > 0 ? [{ mark, count: total[mark] }] : []
-  );
-};
-
-type Links = Map<string, HTMLElement>;
-
-interface TocLinks {
-  chapters: Links;
-  pasal: Links;
-}
-
-const listLink = (links: Links, id: string | undefined) => {
-  let listed: HTMLElement | undefined;
-
-  onCleanup(() => {
-    if (isPresent(id) && links.get(id) === listed) {
-      links.delete(id);
-    }
-  });
-
-  return (link: HTMLElement) => {
-    listed = link;
-
-    if (isPresent(id)) {
-      links.set(id, link);
-    }
-  };
-};
-
-const PasalGrid = (props: { cells: Cell[]; label: string; links: Links }) => (
+const PasalGrid = (props: {
+  cells: NavCell[];
+  label: string;
+  here: string | undefined;
+}) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -269,8 +187,11 @@ const PasalGrid = (props: { cells: Cell[]; label: string; links: Links }) => (
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
             target="_self"
-            ref={listLink(props.links, cell.id)}
+            data-nav={cell.id}
             data-mk={cell.mark}
+            aria-current={
+              isPresent(cell.id) && cell.id === props.here ? "true" : undefined
+            }
           >
             {cell.num}
           </a>
@@ -280,56 +201,66 @@ const PasalGrid = (props: { cells: Cell[]; label: string; links: Links }) => (
   </ol>
 );
 
-const Chapter = (props: {
-  links: TocLinks;
-  chapter: AknNode;
-  anchors: TextOutline["anchors"];
-  comparison?: LawComparison;
-}) => {
-  const cells = () =>
-    cellsOf(articles(props.chapter), props.anchors, props.comparison);
+const Counts = (props: { cells: NavCell[] }) => (
+  <span class={css(styles.counts)}>
+    <For each={countsOf(props.cells)}>
+      {(change) => (
+        <span class={css(styles.count)}>
+          <MarkIcon kind={change.mark} />
+          {change.count}
+        </span>
+      )}
+    </For>
+  </span>
+);
 
-  const changes = () => counts(cells());
+const Chapter = (props: {
+  chapter: NavChapter;
+  here: boolean;
+  pasal: string | undefined;
+  changes: boolean;
+}) => {
+  const counted = () => countsOf(props.chapter.cells).length > 0;
 
   return (
-    <li data-ch={props.chapter.eId}>
-      <details
-        open={changes().length > 0}
-        data-keep={changes().length > 0 ? "" : undefined}
-      >
+    <li data-ch={props.chapter.id}>
+      <details open={props.here}>
+        {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
         <summary class={css(styles.summary)}>
+          {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
           <a
-            href={`#${props.chapter.eId}`}
+            href={`#${props.chapter.id}`}
             target="_self"
             class={css(linkStyles.base, styles.chapterLink)}
-            ref={listLink(props.links.chapters, props.chapter.eId)}
+            data-nav={props.chapter.id}
+            aria-current={props.here ? "true" : undefined}
+            title={
+              isPresent(props.chapter.heading)
+                ? `${props.chapter.label} ${props.chapter.heading}`
+                : props.chapter.label
+            }
           >
-            <span class={css(styles.label)}>BAB {props.chapter.num}</span>
-            {isPresent(props.chapter.heading) && (
-              <span class={css(styles.block)}>{props.chapter.heading}</span>
-            )}
-            {cells().length > 0 && (
-              <span class={css(styles.range)}>{range(cells())}</span>
-            )}
-            <Show when={changes().length > 0}>
-              <span class={css(styles.counts)}>
-                <For each={changes()}>
-                  {(change) => (
-                    <span class={css(styles.count)}>
-                      <MarkIcon kind={change.mark} />
-                      {change.count}
-                    </span>
-                  )}
-                </For>
+            <span class={css(styles.meta)}>
+              <span>{props.chapter.label}</span>
+              <Show
+                when={counted()}
+                fallback={<span>{rangeOf(props.chapter.cells)}</span>}
+              >
+                <Counts cells={props.chapter.cells} />
+              </Show>
+            </span>
+            <Show when={isPresent(props.chapter.heading)}>
+              <span class={css(styles.block, !props.here && styles.clamped)}>
+                {props.chapter.heading}
               </span>
             </Show>
           </a>
         </summary>
-        <Show when={cells().length > 0}>
+        <Show when={props.chapter.cells.length > 0}>
           <PasalGrid
-            links={props.links.pasal}
-            cells={cells()}
-            label={`Pasal dalam Bab ${props.chapter.num}`}
+            cells={props.chapter.cells}
+            here={props.pasal}
+            label={`Pasal dalam ${props.chapter.label}`}
           />
         </Show>
       </details>
@@ -337,7 +268,37 @@ const Chapter = (props: {
   );
 };
 
-const keepVisible = (link: HTMLElement) => {
+const Minimap = (props: {
+  chapters: NavChapter[];
+  here: string | undefined;
+}) => (
+  <ol class={css(styles.ticks)} aria-hidden="true">
+    <For each={props.chapters}>
+      {(chapter) => (
+        <li
+          class={css(styles.tick)}
+          style={{ "flex-grow": Math.max(1, chapter.cells.length) }}
+        >
+          {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
+          <a
+            class={css(styles.tickMark)}
+            href={`#${chapter.id}`}
+            target="_self"
+            tabindex="-1"
+            aria-current={chapter.id === props.here ? "true" : undefined}
+            title={
+              isPresent(chapter.heading)
+                ? `${chapter.label} ${chapter.heading}`
+                : chapter.label
+            }
+          />
+        </li>
+      )}
+    </For>
+  </ol>
+);
+
+const keepVisible = (link: Element) => {
   const pane = link.closest("aside");
 
   if (pane === null || pane.scrollHeight <= pane.clientHeight) {
@@ -350,67 +311,6 @@ const keepVisible = (link: HTMLElement) => {
   if (inner.top < outer.top || inner.bottom > outer.bottom) {
     pane.scrollTop += inner.top - outer.top - outer.height / 3;
   }
-};
-
-type LinkKind = "chLink" | "pasal";
-
-const followReading = ({ chapters, pasal }: TocLinks) => {
-  const marked = new Map<LinkKind, HTMLElement>();
-  let opened: HTMLDetailsElement | null = null;
-
-  const follow = (kind: LinkKind, link: HTMLElement) => {
-    marked.get(kind)?.removeAttribute("aria-current");
-    link.setAttribute("aria-current", "true");
-    marked.set(kind, link);
-
-    const details = link.closest("details");
-
-    if (details !== null && details !== opened) {
-      if (opened !== null && !Object.hasOwn(opened.dataset, "keep")) {
-        opened.open = false;
-      }
-
-      details.open = true;
-      opened = details;
-    }
-
-    keepVisible(link);
-  };
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) {
-          continue;
-        }
-
-        const { id } = entry.target;
-        const chapter = chapters.get(id);
-        const cell = pasal.get(id);
-
-        if (chapter !== undefined) {
-          follow("chLink", chapter);
-        }
-
-        if (cell !== undefined) {
-          follow("pasal", cell);
-        }
-      }
-    },
-    { rootMargin: "0px 0px -70% 0px" }
-  );
-
-  for (const id of [...chapters.keys(), ...pasal.keys()]) {
-    const target = document.querySelector(`#${CSS.escape(id)}`);
-
-    if (target !== null) {
-      observer.observe(target);
-    }
-  }
-
-  return () => {
-    observer.disconnect();
-  };
 };
 
 /** A link to each of a law's Lampiran pages, as items of a contents list; `here` is the
@@ -435,83 +335,110 @@ export const LampiranLinks = (props: {
   </For>
 );
 
+/**
+ * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
+ * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
+ * opens to the grid of its pasal. Comparing (`changes`) it lists only the BAB and pasal that
+ * changed, with a count of each kind of change. Either way it follows the reader (`place`) and
+ * every link leads to an element the page has.
+ */
 export const Toc = (props: {
-  text: TextOutline;
-  comparison?: LawComparison;
-  /** a law's path and the names of its Lampiran, each on a page of its own */
+  outline: NavOutline;
+  /** The list holds what a comparison changed, not the whole text. */
+  changes?: boolean;
+  /** The text has a Penjelasan to link to. */
+  explanation?: boolean;
+  /** A law's path and the names of its Lampiran, each on a page of its own */
   lampiran?: { law: string; names: readonly string[] };
 }) => {
-  const links: TocLinks = { chapters: new Map(), pasal: new Map() };
+  const place = useContext(ReadingPlaceContext);
+  let root: HTMLElement | undefined;
 
-  const chapters = () =>
-    props.text.body.filter((node) => node.tag === "chapter");
-
-  const loose = () =>
-    chapters().length === 0
-      ? cellsOf(
-          props.text.body.flatMap(articles),
-          props.text.anchors,
-          props.comparison
-        )
-      : [];
+  const targets = () => [
+    ...props.outline.chapters.flatMap((chapter) => chapter.cells),
+    ...props.outline.loose,
+  ];
 
   createEffect(
-    () => [props.text, props.comparison] as const,
-    () => followReading(links)
+    () => place(),
+    (here) => {
+      for (const id of [here.chapter, here.pasal]) {
+        const link =
+          id === undefined
+            ? null
+            : root?.querySelector(`[data-nav="${CSS.escape(id)}"]`);
+
+        if (link !== null && link !== undefined) {
+          keepVisible(link);
+        }
+      }
+    }
   );
 
-  const targets = () =>
-    cellsOf(
-      props.text.body.flatMap(articles),
-      props.text.anchors,
-      props.comparison
-    );
-
   return (
-    <nav id="daftar-isi" aria-label="Daftar isi">
+    <nav
+      id="daftar-isi"
+      aria-label={props.changes === true ? "Yang berubah" : "Daftar isi"}
+      ref={(element) => {
+        root = element;
+      }}
+    >
       <div class={css(styles.head)}>
-        <h2 class={css(panel.title)}>Daftar isi</h2>
-        <span class={css(styles.folds)}>
-          <button
-            type="button"
-            class={css(styles.foldButton)}
-            onClick={() => {
-              setAllFolds(false);
-            }}
-          >
-            Tutup semua
-          </button>
-          <button
-            type="button"
-            class={css(styles.foldButton)}
-            onClick={() => {
-              setAllFolds(true);
-            }}
-          >
-            Buka semua
-          </button>
-        </span>
+        <h2 class={css(panel.title)}>
+          {props.changes === true ? "Yang berubah" : "Daftar isi"}
+        </h2>
+        <Show when={props.changes !== true}>
+          <span class={css(styles.folds)}>
+            <button
+              type="button"
+              class={css(styles.foldButton)}
+              onClick={() => {
+                setAllFolds(false);
+              }}
+            >
+              Tutup semua
+            </button>
+            <button
+              type="button"
+              class={css(styles.foldButton)}
+              onClick={() => {
+                setAllFolds(true);
+              }}
+            >
+              Buka semua
+            </button>
+          </span>
+        </Show>
       </div>
-      <Show when={Object.keys(props.text.anchors).length > 0}>
-        <PasalJump targets={targets()} />
+      <Show when={targets().length > 0}>
+        <PasalJump
+          targets={targets().map(({ num, href }) => ({ num, href }))}
+        />
+      </Show>
+      <Show when={props.outline.chapters.length > 1}>
+        <Minimap chapters={props.outline.chapters} here={place().chapter} />
       </Show>
       <ol class={css(styles.list)}>
-        <For each={chapters()}>
+        <For each={props.outline.chapters}>
           {(chapter) => (
             <Chapter
-              links={links}
               chapter={chapter}
-              anchors={props.text.anchors}
-              comparison={props.comparison}
+              here={place().chapter === chapter.id}
+              pasal={place().pasal}
+              changes={props.changes === true}
             />
           )}
         </For>
-        <Show when={loose().length > 0}>
+        <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid links={links.pasal} cells={loose()} label="Pasal" />
+            <PasalGrid
+              cells={props.outline.loose}
+              here={place().pasal}
+              label="Pasal"
+            />
           </li>
         </Show>
-        <Show when={props.text.explanation}>
+        <Show when={props.explanation}>
           <li class={css(styles.penjelasan)}>
             <a
               href="#penjelasan"

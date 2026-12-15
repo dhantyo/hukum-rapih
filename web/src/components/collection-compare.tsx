@@ -1,5 +1,5 @@
 import { spanEntries } from "../lib/compare-span.ts";
-import type { SpanEntry } from "../lib/compare-span.ts";
+import type { LawChapter, SpanEntry } from "../lib/compare-span.ts";
 import type { Comparison } from "../lib/compare.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { ComparisonList } from "./comparison-list.tsx";
@@ -35,11 +35,15 @@ export const CollectionCompare = (props: {
   comparison: Comparison;
   onDemand?: boolean;
   text?: ReaderText;
+  /** The BAB of the law, each of which opens before its first pasal. */
+  chapters: LawChapter[];
 }) => (
   <ComparisonList
     comparison={props.comparison}
     onDemand={props.onDemand}
-    entries={(pasal) => spanEntries(props.comparison.rows, props.text, pasal)}
+    entries={(pasal) =>
+      spanEntries(props.comparison.rows, props.text, pasal, props.chapters)
+    }
     summary={summaryOf}
     presets={presetsOf(props.comparison.versions)}
     hideable={props.text !== undefined}

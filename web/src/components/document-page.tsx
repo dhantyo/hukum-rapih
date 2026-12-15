@@ -1,12 +1,14 @@
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, For, Match, Show, Switch } from "solid-js";
+import { For, Match, Show, Switch } from "solid-js";
 
-import { ofKind } from "../lib/document-view.ts";
-import type {
-  DocumentView,
-  PanelSection,
-  StatusView,
-} from "../lib/document-view.ts";
+import { isKind, ofKind } from "../lib/document-view.ts";
+import type { DocumentView, StatusView } from "../lib/document-view.ts";
+import { createPageNav, whereOf } from "../lib/page-nav.ts";
+import { createPasalFilter, PasalFilterContext } from "../lib/pasal-filter.ts";
+import {
+  createReadingPlace,
+  ReadingPlaceContext,
+} from "../lib/reading-place.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { size, space } from "../styles/tokens.stylex.ts";
@@ -19,8 +21,6 @@ import { Toc } from "./law-toc.tsx";
 import { Provenance } from "./provenance.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
-
-type TocPart = Extract<PanelSection, { kind: "toc" }>;
 
 const styles = stylex.create({
   compare: { fontSize: size.sm, marginBlockStart: space.s3 },
@@ -61,29 +61,25 @@ const Status = (props: { status: StatusView }) => (
   </Switch>
 );
 
-// WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop passes through a memo.
-const TocSection = (props: { section: TocPart }) => {
-  const text = createMemo(() => props.section.text);
-  const comparison = createMemo(() => props.section.comparison);
-
-  const lampiran = createMemo(() => props.section.lampiran, {
-    equals: (a, b) =>
-      a?.law === b?.law &&
-      a?.names.length === b?.names.length &&
-      (a?.names.every((name, index) => name === b?.names[index]) ?? true),
-  });
-
-  return <Toc text={text()} comparison={comparison()} lampiran={lampiran()} />;
-};
-
+// WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop it gets comes from a memo of `createPageNav`.
 const PanelSections = (props: {
   sections: DocumentView["panel"]["sections"];
+  nav: ReturnType<typeof createPageNav>;
 }) => (
   <For each={props.sections} keyed={false}>
     {(section) => (
       <Switch>
-        <Match when={ofKind(section(), "toc")}>
-          {(toc) => <TocSection section={toc()} />}
+        <Match when={ofKind(section(), "toc") ?? ofKind(section(), "changes")}>
+          <Show when={props.nav.outline()}>
+            {(outline) => (
+              <Toc
+                outline={outline()}
+                changes={props.nav.changes()}
+                explanation={props.nav.explanation()}
+                lampiran={props.nav.lampiran()}
+              />
+            )}
+          </Show>
         </Match>
         <Match when={ofKind(section(), "facts")}>
           {(block) => (
@@ -126,33 +122,57 @@ const PanelSections = (props: {
  * A document page, whatever its kind: a law's own text, a merged text or a bill's document. It
  * draws the `view` and branches on nothing of its jenis (decision 0046).
  */
-export const DocumentPage = (props: { view: DocumentView }) => (
-  <DocLayout
-    crumbs={props.view.crumbs}
-    eyebrow={props.view.eyebrow}
-    title={props.view.title}
-    subtitle={props.view.subtitle}
-    headMeta={
-      <>
-        <Status status={props.view.status} />
-        <Show when={props.view.versions}>
-          {(strip) => (
-            <VersionStrip
-              versions={strip().versions}
-              base={strip().base}
-              merged={strip().merged}
-              compareHref={strip().compareHref}
-            />
-          )}
-        </Show>
-      </>
-    }
-    text={props.view.text}
-    panelLabel={props.view.panel.label}
-    panel={<PanelSections sections={props.view.panel.sections} />}
-    comparing={props.view.comparing}
-    wideColumns={props.view.wideColumns}
-  >
-    <DocumentBody body={props.view.body} />
-  </DocLayout>
-);
+export const DocumentPage = (props: { view: DocumentView }) => {
+  const filter = createPasalFilter();
+  const nav = createPageNav(() => props.view, filter.pasal);
+  const place = createReadingPlace(nav.targets);
+
+  // WARNING: a law's own text compared in place has a bar of its own pinned at the same place.
+  const where = () => {
+    const outline = nav.outline();
+
+    return outline === undefined ||
+      (props.view.comparing && isKind(props.view.body, "law-text"))
+      ? undefined
+      : whereOf(outline, place());
+  };
+
+  return (
+    <PasalFilterContext value={filter}>
+      <ReadingPlaceContext value={place}>
+        <DocLayout
+          crumbs={props.view.crumbs}
+          eyebrow={props.view.eyebrow}
+          title={props.view.title}
+          subtitle={props.view.subtitle}
+          headMeta={
+            <>
+              <Status status={props.view.status} />
+              <Show when={props.view.versions}>
+                {(strip) => (
+                  <VersionStrip
+                    versions={strip().versions}
+                    base={strip().base}
+                    merged={strip().merged}
+                    compareHref={strip().compareHref}
+                    chosen={strip().chosen}
+                  />
+                )}
+              </Show>
+            </>
+          }
+          text={props.view.text}
+          panelLabel={props.view.panel.label}
+          panel={
+            <PanelSections sections={props.view.panel.sections} nav={nav} />
+          }
+          where={where()}
+          comparing={props.view.comparing}
+          wideColumns={props.view.wideColumns}
+        >
+          <DocumentBody body={props.view.body} />
+        </DocLayout>
+      </ReadingPlaceContext>
+    </PasalFilterContext>
+  );
+};

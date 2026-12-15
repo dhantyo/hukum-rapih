@@ -1,13 +1,19 @@
-import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
-import { createMemo, createSignal, For, isPending, Show } from "solid-js";
-import * as v from "valibot";
+import {
+  createMemo,
+  createSignal,
+  For,
+  isPending,
+  Show,
+  useContext,
+} from "solid-js";
 
 import type { SpanEntry } from "../lib/compare-span.ts";
 import { columnsHref } from "../lib/compare.ts";
 import type { Comparison } from "../lib/compare.ts";
-import { compareSearch } from "../lib/schemas.ts";
+import { versionName } from "../lib/labels.ts";
+import { PasalFilterContext } from "../lib/pasal-filter.ts";
 import { button } from "../styles/button.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
@@ -15,14 +21,12 @@ import { field } from "../styles/field.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
-import { versionName } from "./collection-version-picker.tsx";
 import { CompareBar } from "./compare-bar.tsx";
 import { ChapterDivider, isLabelled, PasalBlock } from "./compare-block.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
+import { MissingAmendments } from "./merged-notes.tsx";
 import { ScrollRow } from "./scroll-row.tsx";
 import { UnchangedRun } from "./unchanged-run.tsx";
-
-const LEADING_PASAL = /^PASAL\s*/u;
 
 const styles = stylex.create({
   muted: { color: color.textMuted },
@@ -68,15 +72,6 @@ const styles = stylex.create({
     justifyContent: "center",
     position: "absolute",
   },
-  note: {
-    padding: `${space.s2} ${space.s3}`,
-    borderColor: color.warn,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    fontSize: size.sm,
-    maxInlineSize: size.measure,
-  },
   grid: { transition: "opacity 0.15s ease" },
   busy: { opacity: 0.6 },
   head: {
@@ -99,21 +94,6 @@ const styles = stylex.create({
   },
   title: { marginBlock: `0 ${space.s2}`, fontSize: size.base },
 });
-
-const normalized = (text: string) =>
-  text.trim().toUpperCase().replace(LEADING_PASAL, "");
-
-const remember = (text: string) => {
-  const url = new URL(window.location.href);
-
-  if (normalized(text) === "") {
-    url.searchParams.delete("pasal");
-  } else {
-    url.searchParams.set("pasal", normalized(text));
-  }
-
-  window.history.replaceState(window.history.state, "", url);
-};
 
 /** A quick choice of the two versions: its words and the ids it opens. */
 interface Preset {
@@ -177,13 +157,20 @@ const changedRow = (entry: SpanEntry) =>
 const sameRun = (entry: SpanEntry) =>
   entry.kind === "same" ? entry.pasal : undefined;
 
-const chapterTitle = (entry: SpanEntry) =>
-  entry.kind === "chapter" ? entry.title : undefined;
+const chapterOf = (entry: SpanEntry) =>
+  entry.kind === "chapter" ? entry : undefined;
 
 const GridEntry = (props: { entry: SpanEntry }) => (
   <>
-    <Show when={chapterTitle(props.entry)}>
-      {(title) => <ChapterDivider title={title()} />}
+    <Show when={chapterOf(props.entry)}>
+      {(chapter) => (
+        <ChapterDivider
+          id={chapter().id}
+          title={chapter().title}
+          heading={chapter().heading}
+          quiet={chapter().quiet}
+        />
+      )}
     </Show>
     <Show when={changedRow(props.entry)}>
       {(row) => (
@@ -220,11 +207,7 @@ const Grid = (props: {
   return (
     <>
       <Show when={props.comparison.gap > 0}>
-        <p class={css(styles.note)}>
-          Ada {props.comparison.gap} perubahan di antara versi-versi ini yang
-          belum tercatat (biasanya melalui UU Cipta Kerja); pasal yang diubah
-          olehnya tidak tampak di sini.
-        </p>
+        <MissingAmendments count={props.comparison.gap} />
       </Show>
       <ScrollRow
         class={css(styles.grid, props.busy && styles.busy)}
@@ -264,13 +247,8 @@ export const ComparisonList = (props: {
   presets: Preset[];
   hideable: boolean;
 }) => {
-  const location = useLocation();
-
-  const [typed, setTyped] = createSignal(
-    () => v.parse(compareSearch, location.query).pasal ?? ""
-  );
-
-  const pasal = () => normalized(typed());
+  const filter = useContext(PasalFilterContext);
+  const pasal = () => filter.pasal();
   const pending = () => isPending(() => props.comparison);
   const versions = () => props.comparison.versions;
   const first = () => versions()[0]?.id ?? "";
@@ -290,18 +268,19 @@ export const ComparisonList = (props: {
   const [onlyChangedOn, setOnlyChangedOn] = createSignal(() => {
     shown();
 
-    return false;
+    return true;
   });
 
   return (
     <Show when={shown()}>
       <div
         class={css(onlyChanged)}
-        data-cmp-only-on={props.hideable && onlyChangedOn() ? "" : undefined}
+        data-cmp-only-on={
+          props.hideable && onlyChangedOn() && pasal() === "" ? "" : undefined
+        }
         aria-busy={pending() ? "true" : "false"}
       >
         <CompareBar
-          versions={versions()}
           ids={ids()}
           href={(next) => columnsHref(next, pasal())}
           summary={
@@ -322,10 +301,9 @@ export const ComparisonList = (props: {
           <div class={css(styles.tools)}>
             <Presets presets={props.presets} pasal={pasal()} />
             <PasalFilter
-              value={typed()}
+              value={filter.typed()}
               onValueChange={(text) => {
-                setTyped(text);
-                remember(text);
+                filter.type(text);
               }}
             />
           </div>

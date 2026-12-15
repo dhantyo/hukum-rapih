@@ -1,5 +1,6 @@
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
+import { Button } from "@ui-sdk/solid/button";
 import {
   Drawer,
   DrawerBackdrop,
@@ -234,6 +235,41 @@ const styles = stylex.create({
     fontSize: size.base,
     fontWeight: 600,
   },
+  where: {
+    font: "inherit",
+    borderColor: color.lineStrong,
+    borderRadius: size.radius,
+    borderStyle: "solid",
+    borderWidth: 1,
+    gap: space.s2,
+    paddingInline: space.s3,
+    alignItems: "center",
+    backgroundColor: color.background,
+    boxSizing: "border-box",
+    color: color.text,
+    cursor: "pointer",
+    display: "flex",
+    fontSize: size.sm,
+    inlineSize: "100%",
+    marginBlockEnd: space.s4,
+    minBlockSize: size.tap,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": 2 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 3 },
+    position: "sticky",
+    textAlign: "start",
+    zIndex: 5,
+    top: headerOffset["--header-shown"],
+  },
+  whereText: {
+    overflow: "hidden",
+    flexGrow: 1,
+    minInlineSize: 0,
+    textOverflow: "ellipsis",
+    whiteSpace: "nowrap",
+  },
+  wherePasal: { color: color.textMuted, flexShrink: 0 },
   closeButton: {
     padding: 0,
     borderRadius: size.radius,
@@ -320,59 +356,58 @@ const useMedia = (query: string) => {
   return matches;
 };
 
-const PanelDrawer = (props: { label: string; children: JSX.Element }) => {
-  const [open, setOpen] = createSignal(false);
-
-  return (
-    <Drawer
-      side="left"
-      open={open()}
-      onOpenChange={(next) => {
-        setOpen(next);
+const PanelDrawer = (props: {
+  label: string;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  children: JSX.Element;
+}) => (
+  <Drawer
+    side="left"
+    open={props.open}
+    onOpenChange={(next) => {
+      props.onOpenChange(next);
+    }}
+  >
+    <DrawerTrigger
+      class={css(styles.tab)}
+      aria-label={`Buka ${props.label.toLowerCase()}`}
+    >
+      <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
+        <path
+          d="M3 3.5 7.5 8 3 12.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </DrawerTrigger>
+    <DrawerBackdrop class={css(styles.backdrop)} />
+    <DrawerContent
+      class={css(styles.sheet)}
+      onClick={(event: MouseEvent) => {
+        if (
+          event.target instanceof Element &&
+          event.target.closest("a[href]") !== null
+        ) {
+          props.onOpenChange(false);
+        }
       }}
     >
-      <DrawerTrigger
-        class={css(styles.tab)}
-        aria-label={`Buka ${props.label.toLowerCase()}`}
-      >
-        <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
-          <path
-            d="M3 3.5 7.5 8 3 12.5"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          />
-        </svg>
-      </DrawerTrigger>
-      <DrawerBackdrop class={css(styles.backdrop)} />
-      <DrawerContent
-        class={css(styles.sheet)}
-        onClick={(event: MouseEvent) => {
-          if (
-            event.target instanceof Element &&
-            event.target.closest("a[href]") !== null
-          ) {
-            setOpen(false);
-          }
-        }}
-      >
-        <div class={css(styles.sheetBar)}>
-          <DrawerTitle class={css(styles.sheetTitle)}>
-            {props.label}
-          </DrawerTitle>
-          <DrawerClose class={css(styles.closeButton)} aria-label="Tutup">
-            <span aria-hidden="true">×</span>
-          </DrawerClose>
-        </div>
-        <PanelScroll label={props.label} class={css(styles.sheetScroll)}>
-          {props.children}
-        </PanelScroll>
-      </DrawerContent>
-    </Drawer>
-  );
-};
+      <div class={css(styles.sheetBar)}>
+        <DrawerTitle class={css(styles.sheetTitle)}>{props.label}</DrawerTitle>
+        <DrawerClose class={css(styles.closeButton)} aria-label="Tutup">
+          <span aria-hidden="true">×</span>
+        </DrawerClose>
+      </div>
+      <PanelScroll label={props.label} class={css(styles.sheetScroll)}>
+        {props.children}
+      </PanelScroll>
+    </DrawerContent>
+  </Drawer>
+);
 
 // WARNING: keep in step with the BELOW_SHELL and tablet rules of `shellComparing`, `panelComparing` and `textComparing`, which serve the HTML sent before the script runs.
 const useDrawer = (comparing: () => boolean) => {
@@ -398,6 +433,8 @@ export const DocLayout = (props: {
   text?: TextOutline;
   panelLabel: string;
   panel: JSX.Element;
+  /** Where the reader is in the text, for the line above it that opens the drawer (shown only where the panel is in the drawer). */
+  where?: { chapter?: string; heading?: string; pasal?: string };
   /** The page holds a comparison: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
   comparing?: boolean;
   /** The page holds wide comparison columns: laid out as a comparison. */
@@ -407,6 +444,7 @@ export const DocLayout = (props: {
   const [, setReaderText] = useContext(ReaderViewContext);
   const wide = () => props.comparing === true || props.wideColumns === true;
   const drawer = useDrawer(wide);
+  const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   createEffect(
     () => props.text,
@@ -425,9 +463,11 @@ export const DocLayout = (props: {
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>
       <header class={css(styles.head, !wide() && styles.headBeforeText)}>
-        <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        <Show when={!wide()}>
+          <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        </Show>
         <h1 class={css(styles.title)}>{props.title}</h1>
-        <Show when={props.subtitle}>
+        <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}
         </Show>
       </header>
@@ -440,7 +480,15 @@ export const DocLayout = (props: {
         {props.headMeta}
       </div>
       <Show when={drawer()}>
-        <PanelDrawer label={props.panelLabel}>{props.panel}</PanelDrawer>
+        <PanelDrawer
+          label={props.panelLabel}
+          open={drawerOpen()}
+          onOpenChange={(next) => {
+            setDrawerOpen(next);
+          }}
+        >
+          {props.panel}
+        </PanelDrawer>
       </Show>
       <div
         class={css(
@@ -456,6 +504,39 @@ export const DocLayout = (props: {
         </Show>
       </div>
       <div class={css(styles.text, wide() && styles.textComparing)}>
+        <Show when={drawer() ? props.where : undefined}>
+          {(where) => (
+            <Button
+              class={css(underHeader.offset, styles.where)}
+              aria-label={`${props.panelLabel}: ${[where().chapter, where().pasal].filter(Boolean).join(", ")}`}
+              onClick={() => {
+                setDrawerOpen(true);
+              }}
+            >
+              <span class={css(styles.whereText)}>
+                {where().chapter === undefined
+                  ? props.panelLabel
+                  : `${where().chapter}${where().heading === undefined ? "" : ` ${where().heading}`}`}
+              </span>
+              <span class={css(styles.wherePasal)}>{where().pasal}</span>
+              <svg
+                viewBox="0 0 16 16"
+                width="14"
+                height="14"
+                aria-hidden="true"
+              >
+                <path
+                  d="m4 6 4 4 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </Button>
+          )}
+        </Show>
         {props.children}
       </div>
     </main>

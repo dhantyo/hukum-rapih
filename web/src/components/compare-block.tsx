@@ -15,6 +15,7 @@ import { changes } from "../styles/changes.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
@@ -154,6 +155,12 @@ const styles = stylex.create({
     marginInlineStart: space.s2,
   },
   refLink: { color: "inherit" },
+  quiet: {
+    display: {
+      default: "block",
+      [stylex.when.ancestor(":is([data-cmp-only-on])", onlyChanged)]: "none",
+    },
+  },
   chapter: {
     marginBlock: `${space.s6} ${space.s1}`,
     paddingBlock: space.s2,
@@ -453,9 +460,21 @@ export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
   </div>
 );
 
-/** The BAB a bill's pasal opens, as a divider in the list of pasal. */
-export const ChapterDivider = (props: { title: string }) => (
-  <div class={css(styles.chapter)}>{props.title}</div>
+/** The BAB the pasal after it opens, as a divider in the list of pasal; the contents link to its `id`. */
+export const ChapterDivider = (props: {
+  id: string;
+  title: string;
+  heading?: string;
+  /** None of its pasal changed: hidden with them by "Yang berubah saja". */
+  quiet?: boolean;
+}) => (
+  <div
+    id={props.id}
+    class={css(styles.chapter, props.quiet === true && styles.quiet)}
+  >
+    {props.title}
+    {props.heading === undefined ? "" : ` ${props.heading}`}
+  </div>
 );
 
 /** A changed pasal the text does not have, placed after the pasal before it. */

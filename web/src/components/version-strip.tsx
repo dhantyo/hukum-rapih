@@ -1,3 +1,4 @@
+import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
 import {
   ScrollArea,
@@ -7,10 +8,15 @@ import {
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
 import { For, Show } from "solid-js";
+import * as v from "valibot";
 
+import { columnsHref } from "../lib/compare.ts";
 import type { StripVersion } from "../lib/document-view.ts";
 import { lawAddress } from "../lib/paths.ts";
+import { compareSearch } from "../lib/schemas.ts";
 import { isPresent } from "../lib/text.ts";
+import { chooseVersion } from "../lib/version-choice.ts";
+import type { Pair } from "../lib/version-choice.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -169,6 +175,7 @@ const styles = stylex.create({
     },
   },
   here: { color: color.accent },
+  side: { color: color.accent, fontWeight: 600 },
 });
 
 const addressOf = (version: StripVersion, base: string, merged: boolean) =>
@@ -177,43 +184,86 @@ const addressOf = (version: StripVersion, base: string, merged: boolean) =>
 const yearOf = (version: StripVersion) =>
   isPresent(version.date) ? version.date.slice(0, 4) : "?";
 
+const COLUMNS = [0, 1] as const;
+
+const SIDES = ["kiri", "kanan"] as const;
+
+interface Choice {
+  href: string;
+  column: 0 | 1;
+}
+
 const Point = (props: {
   version: StripVersion;
   last: boolean;
   href?: string;
+  side?: 0 | 1;
+  choice?: Choice;
 }) => {
+  const here = () => props.version.here && props.side === undefined;
+
   const inner = () => (
     <>
       <span
         class={css(
           styles.dot,
           props.version.missing && styles.dotMissing,
-          props.version.here && styles.dotHere
+          (here() || props.side !== undefined) && styles.dotHere
         )}
       />
-      <span class={css(styles.year, props.version.here && styles.here)}>
+      <span
+        class={css(
+          styles.year,
+          (here() || props.side !== undefined) && styles.here
+        )}
+      >
         {yearOf(props.version)}
       </span>
-      <span class={css(styles.label)}>{props.version.label}</span>
+      <span class={css(styles.label)}>
+        {props.version.label}
+        <Show when={props.side !== undefined}>
+          <span class={css(styles.side)}>
+            {` · kolom ${SIDES[props.side ?? 0]}`}
+          </span>
+        </Show>
+      </span>
     </>
   );
 
   return (
     <li class={css(styles.point, props.last && styles.last)}>
       <Show
-        when={!props.version.here && props.href}
+        when={props.choice}
         fallback={
-          <span
-            class={css(styles.entry)}
-            aria-current={props.version.here ? "page" : undefined}
+          <Show
+            when={!here() && props.side === undefined && props.href}
+            fallback={
+              <span
+                class={css(styles.entry)}
+                aria-current={
+                  here() || props.side !== undefined ? "true" : undefined
+                }
+              >
+                {inner()}
+              </span>
+            }
+            keyed
           >
-            {inner()}
-          </span>
+            {(href) => (
+              <a class={css(linkStyles.base, styles.entry)} href={href}>
+                {inner()}
+              </a>
+            )}
+          </Show>
         }
         keyed
       >
-        {(href) => (
-          <a class={css(linkStyles.base, styles.entry)} href={href}>
+        {(choice) => (
+          <a
+            class={css(linkStyles.base, styles.entry)}
+            href={choice.href}
+            title={`Ganti kolom ${SIDES[choice.column]}`}
+          >
             {inner()}
           </a>
         )}
@@ -232,36 +282,69 @@ export const VersionStrip = (props: {
   base: string;
   merged: boolean;
   compareHref?: string;
-}) => (
-  <nav class={css(styles.strip)} aria-label="Versi">
-    <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
-      <ScrollAreaViewport class={css(styles.viewport)}>
-        <ScrollAreaContent>
-          <ol class={css(styles.axis)}>
-            <For each={props.versions} keyed={false}>
-              {(version, index) => (
-                <Point
-                  version={version()}
-                  last={index === props.versions.length - 1}
-                  href={addressOf(version(), props.base, props.merged)}
-                />
-              )}
-            </For>
-          </ol>
-        </ScrollAreaContent>
-      </ScrollAreaViewport>
-      <div class={css(styles.rail)}>
-        <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
-          <ScrollAreaThumb class={css(styles.thumb)} />
-        </ScrollAreaScrollbar>
-      </div>
-    </ScrollArea>
-    <Show when={props.compareHref}>
-      {(href) => (
-        <a class={css(button.base, styles.compare)} href={href()}>
-          Bandingkan
-        </a>
-      )}
-    </Show>
-  </nav>
-);
+  /** The two versions a comparison shows: the strip then chooses them. */
+  chosen?: Pair;
+}) => {
+  const location = useLocation();
+  const pasal = () => v.parse(compareSearch, location.query).pasal ?? "";
+  const order = () => props.versions.flatMap((entry) => entry.id ?? []);
+
+  const sideOf = (version: StripVersion) =>
+    version.id === undefined
+      ? undefined
+      : COLUMNS.find((column) => props.chosen?.[column] === version.id);
+
+  const choiceOfPoint = (version: StripVersion) => {
+    const next =
+      props.chosen === undefined || version.id === undefined
+        ? undefined
+        : chooseVersion(order(), props.chosen, version.id);
+
+    return next === undefined || next === props.chosen
+      ? undefined
+      : ({
+          href: columnsHref([...next], pasal()),
+          column: next[0] === version.id ? 0 : 1,
+        } satisfies Choice);
+  };
+
+  return (
+    <nav class={css(styles.strip)} aria-label="Versi">
+      <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
+        <ScrollAreaViewport class={css(styles.viewport)}>
+          <ScrollAreaContent>
+            <ol class={css(styles.axis)}>
+              <For each={props.versions} keyed={false}>
+                {(version, index) => (
+                  <Point
+                    version={version()}
+                    last={index === props.versions.length - 1}
+                    href={
+                      props.chosen === undefined
+                        ? addressOf(version(), props.base, props.merged)
+                        : undefined
+                    }
+                    side={sideOf(version())}
+                    choice={choiceOfPoint(version())}
+                  />
+                )}
+              </For>
+            </ol>
+          </ScrollAreaContent>
+        </ScrollAreaViewport>
+        <div class={css(styles.rail)}>
+          <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+            <ScrollAreaThumb class={css(styles.thumb)} />
+          </ScrollAreaScrollbar>
+        </div>
+      </ScrollArea>
+      <Show when={props.chosen === undefined && props.compareHref}>
+        {(href) => (
+          <a class={css(button.base, styles.compare)} href={href()}>
+            Bandingkan
+          </a>
+        )}
+      </Show>
+    </nav>
+  );
+};

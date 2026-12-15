@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import {
+  chaptersOfText,
   draftSpanEntries,
   runName,
   spanEntries,
@@ -450,5 +451,93 @@ describe(draftSpanEntries, () => {
       kind: "same",
       pasal: [{ num: "1", key: "b-art_1" }],
     });
+  });
+});
+
+describe("the BAB of a law's comparison", () => {
+  const outline = {
+    body: [
+      {
+        tag: "chapter",
+        eId: "chp_I",
+        num: "I",
+        heading: "KETENTUAN UMUM",
+        children: [article("1"), article("2")],
+      },
+      {
+        tag: "chapter",
+        eId: "chp_II",
+        num: "II",
+        children: [
+          { tag: "part", children: [article("3"), article("3A")] },
+          article("4"),
+        ],
+      },
+    ],
+    anchors: {},
+    opening: false,
+    closing: false,
+    explanation: false,
+  };
+
+  const chapters = chaptersOfText(outline);
+
+  it("reads each BAB and the pasal it holds, whatever part they sit in", () => {
+    expect(
+      chapters.map(({ id, title, nums }) => [id, title, nums])
+    ).toStrictEqual([
+      ["chp_I", "BAB I", ["1", "2"]],
+      ["chp_II", "BAB II", ["3", "3A", "4"]],
+    ]);
+  });
+
+  it("opens each BAB before its first stop, and a BAB ends a run", () => {
+    const entries = spanEntries(
+      [row("2"), row("3A")],
+      textOf("1", "2", "3", "3A", "4"),
+      "",
+      chapters
+    );
+
+    expect(order(entries)).toStrictEqual([
+      "#BAB I",
+      "=1",
+      "~2",
+      "#BAB II",
+      "=3",
+      "~3A",
+      "=4",
+    ]);
+  });
+
+  it("puts a pasal that no BAB holds with the one before it", () => {
+    const entries = spanEntries(
+      [row("3"), row("3B", "del")],
+      undefined,
+      "",
+      chapters
+    );
+
+    expect(order(entries)).toStrictEqual(["#BAB II", "~3", "~3B"]);
+  });
+
+  it("leaves the BAB out when one pasal is asked for", () => {
+    expect(
+      order(spanEntries([row("2")], undefined, "2", chapters))
+    ).toStrictEqual(["~2"]);
+  });
+
+  it("gives a bill's BAB an id of their own, by the order they open", () => {
+    const entries = billEntries(
+      [
+        billRow("1", "mod", { chapter: "BAB I" }),
+        billRow("2", "mod", { chapter: "BAB II" }),
+      ],
+      undefined
+    );
+
+    expect(
+      entries.flatMap((entry) => (entry.kind === "chapter" ? [entry.id] : []))
+    ).toStrictEqual(["bab-1", "bab-2"]);
   });
 });
