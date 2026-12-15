@@ -1,6 +1,8 @@
 import { Link, Meta, Title } from "@solidjs/meta";
+import { useIsRouting } from "@solidjs/router";
+import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { isPending, Loading } from "solid-js";
+import { Loading } from "solid-js";
 
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
@@ -21,23 +23,27 @@ const styles = stylex.create({
   },
 });
 
+const Shell = (props: { children: JSX.Element }) => {
+  const routing = useIsRouting();
+
+  return (
+    <>
+      <SiteHeader pending={routing()} />
+      <div id="main" class={css(styles.page, page.width)}>
+        <Loading fallback={<main>Memuat…</main>}>{props.children}</Loading>
+      </div>
+      <SiteFooter />
+    </>
+  );
+};
+
 const App = () => (
   <ReaderViewContext value={createReaderView()}>
     <Title>Hukum Rapih</Title>
     <Meta name="viewport" content="width=device-width, initial-scale=1" />
     <Meta name="color-scheme" content="light dark" />
     <Link rel="icon" href="data:," />
-    <Router>
-      {(props) => (
-        <>
-          <SiteHeader pending={isPending(() => props.children)} />
-          <div id="main" class={css(styles.page, page.width)}>
-            <Loading fallback={<main>Memuat…</main>}>{props.children}</Loading>
-          </div>
-          <SiteFooter />
-        </>
-      )}
-    </Router>
+    <Router>{(props) => <Shell>{props.children}</Shell>}</Router>
   </ReaderViewContext>
 );
 

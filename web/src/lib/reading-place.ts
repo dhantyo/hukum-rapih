@@ -1,4 +1,9 @@
-import { createContext, createEffect, createSignal } from "solid-js";
+import {
+  createContext,
+  createEffect,
+  createSignal,
+  createStore,
+} from "solid-js";
 
 /** Where the reader is: the BAB and the pasal under the top of the window, by element id. */
 export interface Place {
@@ -13,6 +18,44 @@ export interface PlaceTargets {
   pasal: readonly { id: string; chapter?: string }[];
 }
 
+/** The ids that are the place: `here[id]` is true for the BAB and the pasal being read and reads
+ * nothing else, so a row that reads only its own id re-runs only when its own answer flips. */
+export type Here = Readonly<Record<string, true | undefined>>;
+
+/** The place once the targets `entered` (by id, in the order they entered the window) are in it:
+ * a BAB is the chapter, a pasal is the pasal and names its BAB if it knows it. */
+export const placeAfter = (
+  now: Place,
+  entered: readonly string[],
+  targets: {
+    chapters: ReadonlySet<string>;
+    owner: ReadonlyMap<string, string | undefined>;
+  }
+) => {
+  const next: Place = { ...now };
+
+  for (const id of entered) {
+    if (targets.chapters.has(id)) {
+      next.chapter = id;
+    }
+
+    if (targets.owner.has(id)) {
+      next.chapter = targets.owner.get(id) ?? next.chapter;
+      next.pasal = id;
+    }
+  }
+
+  return next;
+};
+
+/** The place as the ids that are in it, for `here`. */
+export const hereOf = ({ chapter, pasal }: Place) =>
+  Object.fromEntries(
+    [chapter, pasal].flatMap((id) =>
+      id === undefined ? [] : [[id, true as const]]
+    )
+  );
+
 const BAND = "0px 0px -70% 0px";
 
 /**
@@ -20,9 +63,14 @@ const BAND = "0px 0px -70% 0px";
  * a pasal also names its BAB, since a BAB's heading is too small to be sure to catch when the
  * reader jumps far. Targets are looked up by id each time `targets` changes, so rows that appear
  * later (a comparison read in the browser) are followed too. Nothing runs on the server.
+ *
+ * `place` is the whole place, for the few readers that want it all. A row of the contents asks
+ * `here[its id]` instead: reading `place()` in every row would re-run all of them (hundreds) at
+ * each change of the pasal under the top of the window.
  */
 export const createReadingPlace = (targets: () => PlaceTargets) => {
   const [place, setPlace] = createSignal<Place>({});
+  const [here, setHere] = createStore<Record<string, true | undefined>>({});
 
   createEffect(targets, ({ chapters, pasal }) => {
     const chapterIds = new Set(chapters);
@@ -30,21 +78,19 @@ export const createReadingPlace = (targets: () => PlaceTargets) => {
 
     const observer = new IntersectionObserver(
       (entries) => {
-        for (const entry of entries) {
-          const { id } = entry.target;
+        const now = place();
 
-          if (entry.isIntersecting) {
-            if (chapterIds.has(id)) {
-              setPlace((now) => ({ ...now, chapter: id }));
-            }
+        const next = placeAfter(
+          now,
+          entries.flatMap((entry) =>
+            entry.isIntersecting ? [entry.target.id] : []
+          ),
+          { chapters: chapterIds, owner }
+        );
 
-            if (owner.has(id)) {
-              setPlace((now) => ({
-                chapter: owner.get(id) ?? now.chapter,
-                pasal: id,
-              }));
-            }
-          }
+        if (next.chapter !== now.chapter || next.pasal !== now.pasal) {
+          setPlace(next);
+          setHere(() => hereOf(next));
         }
       },
       { rootMargin: BAND }
@@ -63,7 +109,7 @@ export const createReadingPlace = (targets: () => PlaceTargets) => {
     };
   });
 
-  return place;
+  return { place, here };
 };
 
 export const ReadingPlaceContext =

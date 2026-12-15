@@ -5,6 +5,7 @@ import { countsOf, rangeOf } from "../lib/nav-outline.ts";
 import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
 import { lampiranUrl } from "../lib/paths.ts";
 import { ReadingPlaceContext } from "../lib/reading-place.ts";
+import type { Here } from "../lib/reading-place.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -210,11 +211,7 @@ const styles = stylex.create({
   },
 });
 
-const PasalGrid = (props: {
-  cells: NavCell[];
-  label: string;
-  here: string | undefined;
-}) => (
+const PasalGrid = (props: { cells: NavCell[]; label: string; here: Here }) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -226,7 +223,9 @@ const PasalGrid = (props: {
             data-nav={cell.id}
             data-mk={cell.mark}
             aria-current={
-              isPresent(cell.id) && cell.id === props.here ? "true" : undefined
+              isPresent(cell.id) && props.here[cell.id] === true
+                ? "true"
+                : undefined
             }
           >
             {cell.num}
@@ -252,11 +251,11 @@ const Counts = (props: { cells: NavCell[] }) => (
 
 const Chapter = (props: {
   chapter: NavChapter;
-  here: boolean;
-  pasal: string | undefined;
+  here: Here;
   changes: boolean;
 }) => {
   const counted = () => countsOf(props.chapter.cells).length > 0;
+  const reading = () => props.here[props.chapter.id] === true;
 
   return (
     <li data-ch={props.chapter.id} class={css(styles.chapter)}>
@@ -266,7 +265,7 @@ const Chapter = (props: {
         target="_self"
         class={css(linkStyles.base, styles.chapterLink)}
         data-nav={props.chapter.id}
-        aria-current={props.here ? "true" : undefined}
+        aria-current={reading() ? "true" : undefined}
         title={
           isPresent(props.chapter.heading)
             ? `${props.chapter.label} ${props.chapter.heading}`
@@ -283,20 +282,20 @@ const Chapter = (props: {
           </Show>
         </span>
         <Show when={isPresent(props.chapter.heading)}>
-          <span class={css(styles.block, !props.here && styles.clamped)}>
+          <span class={css(styles.block, !reading() && styles.clamped)}>
             {props.chapter.heading}
           </span>
         </Show>
       </a>
       <Show when={props.chapter.cells.length > 0}>
-        <details open={props.here} class={css(fold)}>
+        <details open={reading()} class={css(fold)}>
           <summary
             class={css(styles.toggle)}
             aria-label={`Pasal dalam ${props.chapter.label}`}
           />
           <PasalGrid
             cells={props.chapter.cells}
-            here={props.pasal}
+            here={props.here}
             label={`Pasal dalam ${props.chapter.label}`}
           />
         </details>
@@ -305,10 +304,7 @@ const Chapter = (props: {
   );
 };
 
-const Minimap = (props: {
-  chapters: NavChapter[];
-  here: string | undefined;
-}) => (
+const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
   <ol class={css(styles.ticks)} aria-hidden="true">
     <For each={props.chapters}>
       {(chapter) => (
@@ -322,7 +318,7 @@ const Minimap = (props: {
             href={`#${chapter.id}`}
             target="_self"
             tabindex="-1"
-            aria-current={chapter.id === props.here ? "true" : undefined}
+            aria-current={props.here[chapter.id] === true ? "true" : undefined}
             title={
               isPresent(chapter.heading)
                 ? `${chapter.label} ${chapter.heading}`
@@ -388,7 +384,7 @@ export const Toc = (props: {
   /** A law's path and the names of its Lampiran, each on a page of its own */
   lampiran?: { law: string; names: readonly string[] };
 }) => {
-  const place = useContext(ReadingPlaceContext);
+  const { place, here } = useContext(ReadingPlaceContext);
   let root: HTMLElement | undefined;
 
   const targets = () => [
@@ -398,8 +394,8 @@ export const Toc = (props: {
 
   createEffect(
     () => place(),
-    (here) => {
-      for (const id of [here.chapter, here.pasal]) {
+    (at) => {
+      for (const id of [at.chapter, at.pasal]) {
         const link =
           id === undefined
             ? null
@@ -453,26 +449,21 @@ export const Toc = (props: {
         />
       </Show>
       <Show when={props.outline.chapters.length > 1}>
-        <Minimap chapters={props.outline.chapters} here={place().chapter} />
+        <Minimap chapters={props.outline.chapters} here={here} />
       </Show>
       <ol class={css(styles.list)}>
         <For each={props.outline.chapters}>
           {(chapter) => (
             <Chapter
               chapter={chapter}
-              here={place().chapter === chapter.id}
-              pasal={place().pasal}
+              here={here}
               changes={props.changes === true}
             />
           )}
         </For>
         <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid
-              cells={props.outline.loose}
-              here={place().pasal}
-              label="Pasal"
-            />
+            <PasalGrid cells={props.outline.loose} here={here} label="Pasal" />
           </li>
         </Show>
         <Show when={props.explanation}>
