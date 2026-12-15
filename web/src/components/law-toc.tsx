@@ -410,7 +410,6 @@ export const Toc = (props: {
 
   return (
     <nav
-      id="daftar-isi"
       aria-label={props.changes === true ? "Yang berubah" : "Daftar isi"}
       ref={(element) => {
         root = element;

@@ -16,14 +16,7 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import {
-  createEffect,
-  createSignal,
-  For,
-  onSettled,
-  Show,
-  useContext,
-} from "solid-js";
+import { createEffect, createSignal, For, Show, useContext } from "solid-js";
 
 import type { Crumb } from "../lib/document-view.ts";
 import { createFitsWindow } from "../lib/fits-window.ts";
@@ -35,10 +28,8 @@ import { rail } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
-const TABLET_QUERY = "(max-width: 960px)";
 
 const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
-const BELOW_SHELL_QUERY = BELOW_SHELL.replace("@media ", "");
 
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
@@ -187,7 +178,7 @@ const styles = stylex.create({
       ":hover": color.accent,
     },
     cursor: "pointer",
-    display: "grid",
+    display: { default: "none", [media.tablet]: "grid" },
     inlineSize: size.tab,
     insetBlockStart: "50%",
     insetInlineStart: 0,
@@ -200,6 +191,9 @@ const styles = stylex.create({
       content: '""',
       position: "absolute",
     },
+  },
+  tabComparing: {
+    display: { [BELOW_SHELL]: "grid", default: "none", [media.tablet]: "grid" },
   },
   backdrop: { inset: 0, backgroundColor: color.scrim, position: "fixed" },
   sheet: {
@@ -247,7 +241,7 @@ const styles = stylex.create({
     boxSizing: "border-box",
     color: color.text,
     cursor: "pointer",
-    display: "flex",
+    display: { default: "none", [media.tablet]: "flex" },
     fontSize: size.sm,
     inlineSize: "100%",
     marginBlockEnd: space.s4,
@@ -260,6 +254,9 @@ const styles = stylex.create({
     textAlign: "start",
     zIndex: 5,
     top: { default: size.header, [media.tablet]: 0 },
+  },
+  whereComparing: {
+    display: { [BELOW_SHELL]: "flex", default: "none", [media.tablet]: "flex" },
   },
   whereText: {
     overflow: "hidden",
@@ -334,29 +331,9 @@ const PanelScroll = (props: {
   </ScrollArea>
 );
 
-const useMedia = (query: string) => {
-  const [matches, setMatches] = createSignal(false);
-
-  onSettled(() => {
-    const list = matchMedia(query);
-
-    const update = () => {
-      setMatches(list.matches);
-    };
-
-    update();
-    list.addEventListener("change", update);
-
-    return () => {
-      list.removeEventListener("change", update);
-    };
-  });
-
-  return matches;
-};
-
 const PanelDrawer = (props: {
   label: string;
+  comparing: boolean;
   open: boolean;
   onOpenChange: (open: boolean) => void;
   children: JSX.Element;
@@ -369,7 +346,7 @@ const PanelDrawer = (props: {
     }}
   >
     <DrawerTrigger
-      class={css(styles.tab)}
+      class={css(styles.tab, props.comparing && styles.tabComparing)}
       aria-label={`Buka ${props.label.toLowerCase()}`}
     >
       <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
@@ -408,17 +385,10 @@ const PanelDrawer = (props: {
   </Drawer>
 );
 
-// WARNING: keep in step with the BELOW_SHELL and tablet rules of `shellComparing`, `panelComparing` and `textComparing`, which serve the HTML sent before the script runs.
-const useDrawer = (comparing: () => boolean) => {
-  const tablet = useMedia(TABLET_QUERY);
-  const narrow = useMedia(BELOW_SHELL_QUERY);
-
-  return () => tablet() || (comparing() && narrow());
-};
-
 /**
  * A document page: breadcrumbs, the title block, then a side panel beside the text
- * (DESIGN.md "Spacing and layout"). The panel is fixed; a drawer takes its place on a tablet.
+ * (DESIGN.md "Spacing and layout"). The panel is a fixed column; below the widths CSS names (`media.tablet`, and `BELOW_SHELL` when comparing) the column is hidden and
+ * the drawer's tab and sheet take its place. No script chooses between them.
  */
 export const DocLayout = (props: {
   crumbs: Crumb[];
@@ -445,7 +415,6 @@ export const DocLayout = (props: {
 }) => {
   const [, setReaderText] = useContext(ReaderViewContext);
   const wide = () => props.comparing === true || props.wideColumns === true;
-  const drawer = useDrawer(wide);
   const hasPanel = () => props.hasPanel !== false;
   const [railEl, setRailEl] = createSignal<HTMLDivElement>();
   const railFits = createFitsWindow(railEl);
@@ -489,9 +458,10 @@ export const DocLayout = (props: {
       >
         {props.headMeta}
       </div>
-      <Show when={drawer() && hasPanel()}>
+      <Show when={hasPanel()}>
         <PanelDrawer
           label={props.panelLabel}
+          comparing={wide()}
           open={drawerOpen()}
           onOpenChange={(next) => {
             setDrawerOpen(next);
@@ -501,17 +471,17 @@ export const DocLayout = (props: {
         </PanelDrawer>
       </Show>
       <div class={css(styles.panel, wide() && styles.panelComparing)}>
-        <Show when={!drawer() && hasPanel()}>
+        <Show when={hasPanel()}>
           <PanelScroll label={props.panelLabel} fixed>
             {props.panel}
           </PanelScroll>
         </Show>
       </div>
       <div class={css(styles.text, wide() && styles.textComparing)}>
-        <Show when={drawer() ? props.where : undefined}>
+        <Show when={props.where}>
           {(where) => (
             <Button
-              class={css(styles.where)}
+              class={css(styles.where, wide() && styles.whereComparing)}
               aria-label={`${props.panelLabel}: ${[where().chapter, where().pasal].filter(Boolean).join(", ")}`}
               onClick={() => {
                 setDrawerOpen(true);
