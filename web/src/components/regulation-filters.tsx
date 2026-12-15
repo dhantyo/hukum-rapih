@@ -13,6 +13,8 @@ import {
 } from "@ui-sdk/solid/select";
 import { For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
+import CaretDown from "~icons/ph/caret-down";
+import Check from "~icons/ph/check";
 
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -164,16 +166,7 @@ const FilterSelect = (
         <SelectLabel class={css(styles.label)}>{props.label}</SelectLabel>
         <SelectTrigger class={css(styles.trigger)}>
           <SelectValue />
-          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-            <path
-              d="m4 6 4 4 4-4"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-          </svg>
+          <CaretDown width="14" height="14" aria-hidden="true" />
         </SelectTrigger>
         <SelectContent class={css(styles.content)}>
           {props.children}
@@ -183,21 +176,7 @@ const FilterSelect = (
                 <SelectItem value={option.value} class={css(styles.item)}>
                   {option.label}
                   <SelectItemIndicator>
-                    <svg
-                      viewBox="0 0 16 16"
-                      width="14"
-                      height="14"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="m3.5 8.5 3 3 6-6.5"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.6"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      />
-                    </svg>
+                    <Check width="14" height="14" aria-hidden="true" />
                   </SelectItemIndicator>
                 </SelectItem>
               )}

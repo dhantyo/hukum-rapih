@@ -8,6 +8,7 @@ import {
   Show,
   useContext,
 } from "solid-js";
+import X from "~icons/ph/x";
 
 import type { SpanEntry } from "../lib/compare-span.ts";
 import { columnsHref } from "../lib/compare.ts";
@@ -138,15 +139,7 @@ const PasalFilter = (props: {
         }}
       />
       <InputClear aria-label="Hapus filter pasal" class={css(styles.findClear)}>
-        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-          <path
-            d="M4 4l8 8M12 4l-8 8"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-          />
-        </svg>
+        <X width="14" height="14" aria-hidden="true" />
       </InputClear>
     </InputGroup>
   </label>

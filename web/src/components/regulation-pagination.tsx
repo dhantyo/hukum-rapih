@@ -9,6 +9,8 @@ import {
   PaginationPrevious,
 } from "@ui-sdk/solid/pagination";
 import { For, Show } from "solid-js";
+import CaretLeft from "~icons/ph/caret-left";
+import CaretRight from "~icons/ph/caret-right";
 
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -55,19 +57,6 @@ const styles = stylex.create({
   },
 });
 
-const Chevron = (props: { d: string }) => (
-  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-    <path
-      d={props.d}
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    />
-  </svg>
-);
-
 /** Page links of the Peraturan list. They are real links, so they work before scripts load. */
 export const RegulationPagination = (props: {
   page: number;
@@ -86,7 +75,7 @@ export const RegulationPagination = (props: {
           <>
             <PaginationItem>
               <PaginationPrevious class={css(linkStyles.base, styles.step)}>
-                <Chevron d="m10 4-4 4 4 4" />
+                <CaretLeft width="14" height="14" aria-hidden="true" />
                 Sebelumnya
               </PaginationPrevious>
             </PaginationItem>
@@ -116,7 +105,7 @@ export const RegulationPagination = (props: {
             <PaginationItem>
               <PaginationNext class={css(linkStyles.base, styles.step)}>
                 Berikutnya
-                <Chevron d="m6 4 4 4-4 4" />
+                <CaretRight width="14" height="14" aria-hidden="true" />
               </PaginationNext>
             </PaginationItem>
           </>

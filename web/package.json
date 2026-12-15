@@ -25,6 +25,7 @@
     "valibot": "^1.6.0"
   },
   "devDependencies": {
+    "@iconify-json/ph": "^1.2.2",
     "@interfere/landmines": "^0.1.1",
     "@solidjs/diagnostics": "2.0.4",
     "@solidjs/prerender": "0.3.0",
@@ -42,6 +43,7 @@
     "tsrs": "^7.1.0-rc.4",
     "typescript": "^7.0.2",
     "ultracite": "^8.3.2",
+    "unplugin-icons": "^24.0.1",
     "vite": "^8.4.3",
     "vitest": "^5.1.2",
     "wrangler": "^4.173.1"

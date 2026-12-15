@@ -24,6 +24,8 @@ import {
   Show,
   useContext,
 } from "solid-js";
+import CaretDown from "~icons/ph/caret-down";
+import CaretRight from "~icons/ph/caret-right";
 
 import type { Crumb } from "../lib/document-view.ts";
 import { createFitsWindow } from "../lib/fits-window.ts";
@@ -372,16 +374,7 @@ const PanelDrawer = (props: {
       class={css(styles.tab)}
       aria-label={`Buka ${props.label.toLowerCase()}`}
     >
-      <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">
-        <path
-          d="M3 3.5 7.5 8 3 12.5"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-      </svg>
+      <CaretRight width="11" height="11" aria-hidden="true" />
     </DrawerTrigger>
     <DrawerBackdrop class={css(styles.backdrop)} />
     <DrawerContent
@@ -523,21 +516,7 @@ export const DocLayout = (props: {
                   : `${where().chapter}${where().heading === undefined ? "" : ` ${where().heading}`}`}
               </span>
               <span class={css(styles.wherePasal)}>{where().pasal}</span>
-              <svg
-                viewBox="0 0 16 16"
-                width="14"
-                height="14"
-                aria-hidden="true"
-              >
-                <path
-                  d="m4 6 4 4 4-4"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
+              <CaretDown width="14" height="14" aria-hidden="true" />
             </Button>
           )}
         </Show>

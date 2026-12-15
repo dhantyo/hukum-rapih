@@ -1,5 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
+import X from "~icons/ph/x";
 
 import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
@@ -103,18 +104,7 @@ export const SearchBox = (props: {
           }}
         />
         <InputClear class={css(styles.clear)} aria-label="Hapus pencarian">
-          <svg
-            class={css(styles.icon)}
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
-          </svg>
+          <X class={css(styles.icon)} aria-hidden="true" />
         </InputClear>
       </InputGroup>
     </form>
