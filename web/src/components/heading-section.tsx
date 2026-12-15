@@ -14,7 +14,7 @@ const styles = stylex.create({
   hitChapter: {
     paddingBlockEnd: space.s1,
     paddingBlockStart: {
-      default: `calc(${space.s4} + ${space.s1})`,
+      default: space.s4,
       [stylex.when.ancestor(ASLI)]: space.s1,
     },
   },

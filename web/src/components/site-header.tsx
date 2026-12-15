@@ -17,8 +17,10 @@ import { prefetchSearch } from "../lib/search-data.ts";
 import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
+import { field } from "../styles/field.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
+import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -66,7 +68,6 @@ const styles = stylex.create({
     display: "flex",
     flexWrap: "wrap",
     rowGap: space.s2,
-    maxWidth: size.page,
   },
   brand: {
     textDecoration: "none",
@@ -107,25 +108,7 @@ const styles = stylex.create({
     minWidth: 0,
   },
   settingsEnd: { marginInlineStart: "auto" },
-  field: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s2,
-    paddingInline: space.s3,
-    backgroundColor: color.background,
-    boxSizing: "border-box",
-    color: color.text,
-    fontSize: size.sm,
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-    width: "100%",
-    "::placeholder": { color: color.textMuted },
-  },
+  field: { inlineSize: "100%" },
   form: { margin: 0 },
 });
 
@@ -186,7 +169,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
           ref={header}
           class={css(styles.header, styles.height, underHeader.offset)}
         >
-          <div class={css(styles.bar)}>
+          <div class={css(styles.bar, page.width)}>
             <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
               Hukum Rapih
             </a>
@@ -209,7 +192,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
                     Cari peraturan
                   </label>
                   <input
-                    class={css(styles.field)}
+                    class={css(field.base, styles.field)}
                     id="q"
                     name="q"
                     type="search"

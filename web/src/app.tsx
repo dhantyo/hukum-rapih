@@ -7,7 +7,8 @@ import { SiteHeader } from "./components/site-header.tsx";
 import { createReaderView, ReaderViewContext } from "./lib/reader-view.ts";
 import { Router } from "./router.tsx";
 import { css } from "./styles/css.ts";
-import { size, space } from "./styles/tokens.stylex.ts";
+import { page } from "./styles/page.ts";
+import { space } from "./styles/tokens.stylex.ts";
 
 import "./styles/stylex.css";
 
@@ -17,7 +18,6 @@ const styles = stylex.create({
     paddingInline: space.s4,
     boxSizing: "border-box",
     paddingBlockStart: space.s5,
-    maxWidth: size.page,
   },
 });
 
@@ -31,7 +31,7 @@ const App = () => (
       {(props) => (
         <>
           <SiteHeader pending={isPending(() => props.children)} />
-          <div id="main" class={css(styles.page)}>
+          <div id="main" class={css(styles.page, page.width)}>
             <Loading fallback={<main>Memuat…</main>}>{props.children}</Loading>
           </div>
           <SiteFooter />

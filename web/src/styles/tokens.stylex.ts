@@ -57,18 +57,22 @@ export const size = stylex.defineVars({
   xxl: "2rem",
   tap: "2.75rem",
   page: "100rem",
+  reading: "64rem",
   measure: "42rem",
   panel: "17rem",
+  gutter: "3rem",
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
   header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
-  tab: "1rem",
+  tab: "0.75rem",
 });
 
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
   phone: "@media (max-width: 640px)",
+  wide: "@media (min-width: 1920px)",
+  ultrawide: "@media (min-width: 2560px)",
 });

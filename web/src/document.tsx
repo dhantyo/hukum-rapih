@@ -5,7 +5,7 @@ import { For } from "solid-js";
 import type { ParentProps } from "solid-js";
 
 import { css } from "./styles/css.ts";
-import { color, font, size } from "./styles/tokens.stylex.ts";
+import { color, font, media, size } from "./styles/tokens.stylex.ts";
 
 const styles = stylex.create({
   html: {
@@ -13,6 +13,11 @@ const styles = stylex.create({
       default: "light dark",
       ":is([data-color-scheme=dark])": "dark",
       ":is([data-color-scheme=light])": "light",
+    },
+    fontSize: {
+      default: null,
+      [media.wide]: "112.5%",
+      [media.ultrawide]: "125%",
     },
   },
   body: {

@@ -75,17 +75,21 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped (buttons, the gear). Page width 100rem (`--page`, the same in every mode so nothing shifts when comparing); reading column 42rem; side panel 17rem; hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text, the "#" links) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width (`page.width` in `web/src/styles/page.ts`): 100rem (`--page`) for the lists and for a page that compares versions, so the comparison has room for two columns and the panel, and 64rem (`--reading`: panel, gutter and text plus the 16px gutters) for a page that shows a document to read, centred, so the header's controls, the title block, the panel and the text end on the same two edges and the page does not lean left on a wide screen (2026-12-15: UU 19/2003 at 2560px left 576px empty beside the text under a header that was 1568px wide). Entering a comparison on a window wider than 64rem widens the whole page, header included. From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the reading column and the page grow together as one design. Reading column 42rem; side panel 17rem; the gutter between them 3rem (`--gutter`, the only space between panel and text, and where the fold arrows hang); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
 text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
 panel (table of contents, facts and, for a bill, its stages and documents; sticky) and the text
 (`web/src/components/doc-layout.tsx`). On wide screens the
 panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
-sits in the same place for everyone. Up to 960px (and, on a page that compares versions,
+sits in the same place for everyone. The title block is as wide as panel, gutter and text together, so
+its right edge is the text column's, and the "Bandingkan" button of the version strip sits on that edge
+(on a page that compares versions the text is the full width and so is the title block). Nothing in
+the panel ends before the panel does: its scrollbar sits in the gutter. The text of a contents row and
+the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
 up to 1499px) the panel is a
 drawer from the left over the text (`--scrim` behind it), opened from a slim chevron tab on the
-left edge (16px wide, 44px touch target): tap it, or pull it right and the drawer follows the
+left edge (12px wide, 44px touch target): tap it, or pull it right and the drawer follows the
 finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
 otherwise it goes back. Escape, the scrim or a link also close it; the page behind is inert.
 
