@@ -1,0 +1,97 @@
+import { pixels, SKIPPED_BOX } from "./fold-sizes.ts";
+
+const INPUTS = ["wheel", "touchmove", "keydown", "mousedown"] as const;
+const SUBPIXEL = 0.5;
+
+/** How far to scroll so a target `top` px below the window's top edge sits `place` px below it; less than half a pixel is no shift. */
+export const shiftToHold = (top: number, place: number) =>
+  Math.abs(top - place) > SUBPIXEL ? top - place : 0;
+
+/**
+ * Runs in the head, before the browser restores a scroll position. A reload (or a return from
+ * another site) restores the pixel offset the reader had in the measured layout, but the page
+ * then has the guessed heights of its skipped folds (`fold-sizes.ts`), so the offset is another
+ * part of the text. An address with a hash names its place, so restoration is off for it and
+ * `holdHash` brings the target into view once the page runs. Chromium (checked 2026-12-15) does
+ * not scroll to the hash of a reload whose restoration is off.
+ */
+export const HASH_RESTORE_SCRIPT =
+  'if (location.hash) { history.scrollRestoration = "manual"; }';
+
+let release: (() => void) | undefined;
+
+/**
+ * Calls `then` with the element of this id once it is in the page: at once when it is, else when
+ * the page that holds it is attached (a route change renders the new page before it shows it).
+ * Returns what ends the wait.
+ */
+export const whenInPage = (id: string, then: (target: Element) => void) => {
+  const watch = new MutationObserver(() => {
+    look();
+  });
+
+  const look = () => {
+    const target = document.querySelector(`#${CSS.escape(id)}`);
+
+    if (target !== null) {
+      watch.disconnect();
+      then(target);
+    }
+
+    return target !== null;
+  };
+
+  if (!look()) {
+    watch.observe(document.body, { childList: true, subtree: true });
+  }
+
+  return () => {
+    watch.disconnect();
+  };
+};
+
+/**
+ * WARNING: a skipped fold takes its real height when it is first drawn, and the browser's own
+ * scroll anchoring does not always undo what that does to the place of a target: UU 11/2020
+ * `#pasal-176` followed from another page ended 9,000 px past the pasal. This brings `target`
+ * to the top once and keeps it there: a skipped box that changes size (above the target, or the
+ * one that holds it) moves the target, and the observer scrolls back before the frame is drawn.
+ * The reader's first input ends it, as does the next call.
+ */
+export const holdHash = (target: Element) => {
+  release?.();
+
+  const place = pixels(getComputedStyle(target).scrollMarginTop) || 0;
+
+  const settle = () => {
+    const shift = shiftToHold(target.getBoundingClientRect().top, place);
+
+    if (target.isConnected && shift !== 0) {
+      window.scrollBy({ top: shift, behavior: "instant" });
+    }
+  };
+
+  const hold = new ResizeObserver(settle);
+
+  const stop = () => {
+    hold.disconnect();
+
+    for (const input of INPUTS) {
+      window.removeEventListener(input, stop);
+    }
+
+    release = undefined;
+  };
+
+  target.scrollIntoView();
+
+  for (const box of document.querySelectorAll(`[${SKIPPED_BOX}]`)) {
+    hold.observe(box);
+  }
+
+  for (const input of INPUTS) {
+    window.addEventListener(input, stop, { passive: true });
+  }
+
+  release = stop;
+};

@@ -16,8 +16,9 @@ export const contentBlockSize = (
   border: number
 ) => Math.max(0, borderBox - padding - border);
 
+/** A computed length ("16px") as a number. */
 // oxlint-disable-next-line unicorn/prefer-number-coercion -- a computed length reads "16px", which Number() turns into NaN
-const pixels = (length: string) => Number.parseFloat(length);
+export const pixels = (length: string) => Number.parseFloat(length);
 
 const insetBlock = (box: HTMLElement) => {
   const style = getComputedStyle(box);

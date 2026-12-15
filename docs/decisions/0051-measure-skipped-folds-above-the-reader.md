@@ -17,3 +17,5 @@ Date: 2026-12-15 · Decided by: the operator (a simple fix, no jiggle, acceptabl
 ## Cost
 
 A law opened at the top costs nothing (UU 11/2020, UU 19/2003, UU 1/2023: blocking time, layout and style unchanged). A deep link pays once, after first paint, for laying out the text above it: on UU 11/2020 blocking time rose from about 1.2 s to 2.7 s with the layout of the whole text above the link. First and largest paint did not move.
+
+Refined by [0052](0052-a-hash-address-holds-its-place.md): arriving at a hash (reload, client navigation) holds its place.

@@ -1,9 +1,11 @@
+import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { onSettled } from "solid-js";
+import { createEffect } from "solid-js";
 
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
 import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
+import { holdHash, whenInPage } from "../lib/hash-landing.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
@@ -121,18 +123,7 @@ export const setAllFolds = (open: boolean) => {
 };
 
 // WARNING: Chromium (checked 2026-12-14) opens the closed chapter around a hash itself, but not the fold of the pasal whose id sits in its visible summary.
-const revealHash = () => {
-  const id = decodeURIComponent(location.hash.slice(1));
-
-  const target =
-    id === "" ? null : document.querySelector(`#${CSS.escape(id)}`);
-
-  if (target === null) {
-    return;
-  }
-
-  let changed = false;
-
+const revealTarget = (target: Element) => {
   for (
     let node: Element | null =
       target.closest("summary")?.parentElement ?? target;
@@ -141,13 +132,10 @@ const revealHash = () => {
   ) {
     if (node instanceof HTMLDetailsElement && !node.open) {
       node.open = true;
-      changed = true;
     }
   }
 
-  if (changed) {
-    target.scrollIntoView();
-  }
+  holdHash(target);
 };
 
 /** One listener each for the whole text, whatever its length. */
@@ -157,14 +145,16 @@ export const useFolds = (
     resetOn?: () => boolean | undefined;
   } = {}
 ) => {
-  onSettled(() => {
-    revealHash();
-    window.addEventListener("hashchange", revealHash);
+  const router = useLocation();
 
-    return () => {
-      window.removeEventListener("hashchange", revealHash);
-    };
-  });
+  createEffect(
+    () => router.hash,
+    (hash) => {
+      const id = decodeURIComponent(hash.slice(1));
+
+      return id === "" ? undefined : whenInPage(id, revealTarget);
+    }
+  );
 
   useSkippedSizes(options);
 };
