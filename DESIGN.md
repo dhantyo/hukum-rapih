@@ -75,19 +75,21 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text, the "#" links) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width (`page.width` in `web/src/styles/page.ts`): 100rem (`--page`) for the lists and for a page that compares versions, so the comparison has room for two columns and the panel, and 64rem (`--reading`: panel, gutter and text plus the 16px gutters) for a page that shows a document to read, centred, so the header's controls, the title block, the panel and the text end on the same two edges and the page does not lean left on a wide screen (2026-12-15: UU 19/2003 at 2560px left 576px empty beside the text under a header that was 1568px wide). Entering a comparison on a window wider than 64rem widens the whole page, header included. From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the reading column and the page grow together as one design. Reading column 42rem; side panel 17rem; the gutter between them 3rem (`--gutter`, the only space between panel and text, and where the fold arrows hang); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text, the "#" links) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width on every page (`page.width` in `web/src/styles/page.ts`): `--page`, 84rem, from 1344px (`media.shell`), 64rem (`--reading`) below it. A document page is three columns on that width: side panel 17rem, gutter 3rem, text 42rem, gutter 3rem, right rail 17rem (`--rail`), so the header's controls, the title block, the panel, the text and the rail end on the same two edges and the text sits in the middle of the window (2026-12-15: the earlier 64rem document page next to a 100rem comparison moved the brand 360px at 2560px when a comparison opened; one 100rem page leaned left with a third of the window empty). The same width holds a comparison: the panel and the text's left edge stay, and the two columns spread over the text and the rail (about 29.5rem each, the minimum is `pairColumns`). From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the page and the columns grow together as one design. Reading column 42rem (about 70 characters of the 17.5px law text, the upper end of the readable 60 to 75; never widened, the extra width goes to the rail and the margins); the gutter between panel and text is 3rem (`--gutter`, the only space between them, and where the fold arrows hang); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
 text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
 panel (table of contents, facts and, for a bill, its stages and documents; sticky) and the text
 (`web/src/components/doc-layout.tsx`). On wide screens the
 panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
-sits in the same place for everyone. The title block is as wide as panel, gutter and text together, so
-its right edge is the text column's, and the "Bandingkan" button of the version strip sits on that edge
-(on a page that compares versions the text is the full width and so is the title block). Nothing in
+sits in the same place for everyone. The title block spans the whole page width. The status line and the
+version strip with its "Bandingkan" button live in the right rail (`--rail`, from 1344px, on a page that
+shows a document to read): sticky under the header like the panel, level with the panel's first line, the
+strip running down it one version to a line (each 44px high). On a comparison and below 1344px they sit
+above the text instead, the strip across. Nothing in
 the panel ends before the panel does: its scrollbar sits in the gutter. The text of a contents row and
 the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
-up to 1499px) the panel is a
+up to 1343px) the panel is a
 drawer from the left over the text (`--scrim` behind it), opened from a slim chevron tab on the
 left edge (12px wide, 44px touch target): tap it, or pull it right and the drawer follows the
 finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
@@ -189,8 +191,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Contents: BAB with changes open, with counts per kind; pasal cells tinted `ins*`,
     `del*` (struck) or `mod*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
     minus, dot), never font glyphs.
-  - Width: the page is the same width as everywhere (`--page`); unchanged text stays at `--measure`. From 1500px
-    the side panel stays; below it the panel is in the drawer (as up to 960px), so the
+  - Width: the page is the same width as everywhere (`--page`) and opening a comparison moves neither the header, the panel nor the text's left edge; the columns spread over the text and the rail's columns, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
   - Motion: the swap and the drop glide both pills and both columns together (0.32s,
     `motion.glideEasing`, `lib/column-swap.ts`); the held pill lifts on a spring. Nothing
