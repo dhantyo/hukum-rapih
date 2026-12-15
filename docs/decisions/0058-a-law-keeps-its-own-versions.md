@@ -20,3 +20,10 @@ The reader still sees the whole history, back to UU 22/1948, on one strip of ste
 ## What we gave up
 
 One timeline of every text of a chain on one page: a reader opens each law to read its own versions. No page compares a replaced law's text with its successor's.
+
+We gave it up on purpose, because amending and replacing are different acts:
+
+- An amendment (a Perppu or an amending law changes UU 12/2003) leaves the law the same work. Its pasal numbers keep their meaning, so a merged text and a comparison of versions answer "what did Perppu 2/2004 change in Pasal 5".
+- A replacement (UU 10/2008 replaces UU 12/2003) makes a new work with its own structure and numbering. Pasal 5 of the old law is usually not Pasal 5 of the new one, so a pasal-by-pasal comparison is mostly noise, and showing the old law as a version of the new one makes a replacement look like one more amendment. The folded timeline did that, and it confused readers.
+
+A reader who does want old against new, such as Perppu 2/2022 against UU 11/2020 (Cipta Kerja), where the successor keeps most of its predecessor's structure, is not shut out. The bill comparer already compares two different documents and matches pasal by content, with renumbered and moved ones marked (decision 0045). A "compare with the law that replaced it" link could use it, as a separate feature shown where the structures line up. This decision does not prevent that, and it is not built.
