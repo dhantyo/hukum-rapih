@@ -204,6 +204,8 @@ const Point = (props: {
   choice?: Choice;
 }) => {
   const here = () => props.version.here && props.side === undefined;
+  const chosen = () => here() || props.side !== undefined;
+  const current = () => (chosen() ? "true" : undefined);
 
   const label = (by?: Required<Name>) => {
     const at = by === undefined ? -1 : props.version.label.indexOf(by.label);
@@ -227,15 +229,10 @@ const Point = (props: {
         class={css(
           styles.dot,
           props.version.missing && styles.dotMissing,
-          (here() || props.side !== undefined) && styles.dotHere
+          chosen() && styles.dotHere
         )}
       />
-      <span
-        class={css(
-          styles.year,
-          (here() || props.side !== undefined) && styles.here
-        )}
-      >
+      <span class={css(styles.year, chosen() && styles.here)}>
         {yearOf(props.version)}
       </span>
       <span class={css(styles.label)}>
@@ -271,12 +268,7 @@ const Point = (props: {
           <Show
             when={target()}
             fallback={
-              <span
-                class={css(styles.entry)}
-                aria-current={
-                  here() || props.side !== undefined ? "true" : undefined
-                }
-              >
+              <span class={css(styles.entry)} aria-current={current()}>
                 {inner()}
               </span>
             }
@@ -298,9 +290,7 @@ const Point = (props: {
         {(by) => (
           <div
             class={css(styles.entry, styles.covered)}
-            aria-current={
-              here() || props.side !== undefined ? "true" : undefined
-            }
+            aria-current={current()}
           >
             <Show when={target()} keyed>
               {(to) => (
