@@ -1,17 +1,21 @@
 # PP: stored texts
 
-2,607 of 3,176 files read: ✅ 2,580 · 🟡 27 · 🔴 0 · 🗺️ 0 · ⛔ 0.
+2,632 of 3,176 files read: ✅ 2,601 · 🟡 31 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (27)
+## To read again (31)
 
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_3](2021/pp_22_2021_1_3.txt) · 4 pages · 80.2%: 80% of the words are known; page 3: under 70% of its words known
+- 🟡 [pp_50_1992](1992/pp_50_1992.txt) · 21 pages · 82.4%: 82% of the words are known; page 10: under 70% of its words known; page 11: under 70% of its words known; page 12: under 70% of its words known; page 13: under 
 - 🟡 [pp_26_1992](1992/pp_26_1992.txt) · 18 pages · 84.0%: 84% of the words are known
 - 🟡 [pp_22_2021_1_1](2021/pp_22_2021_1_1.txt) · 57 pages · 84.6%: 85% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
+- 🟡 [pp_3_1992](1992/pp_3_1992.txt) · 26 pages · 85.3%: 85% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 85.3%: 85% of the words are known
 - 🟡 [pp_22_2021_1_5](2021/pp_22_2021_1_5.txt) · 4 pages · 85.5%: 86% of the words are known; page 3: under 70% of its words known
 - 🟡 [pp_48_1999](1999/pp_48_1999.txt) · 15 pages · 85.5%: 86% of the words are known
+- 🟡 [pp_44_1992](1992/pp_44_1992.txt) · 27 pages · 85.6%: 86% of the words are known
+- 🟡 [pp_35_1992](1992/pp_35_1992.txt) · 22 pages · 85.7%: 86% of the words are known; page 13: under 70% of its words known; page 15: under 70% of its words known
 - 🟡 [pp_65_1996](1996/pp_65_1996.txt) · 50 pages · 85.7%: 86% of the words are known
 - 🟡 [pp_21_1999](1999/pp_21_1999.txt) · 12 pages · 86.0%: 86% of the words are known
 - 🟡 [pp_16_1992](1992/pp_16_1992.txt) · 13 pages · 86.9%: 87% of the words are known
@@ -2710,10 +2714,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_54_1993](1993/pp_54_1993.txt) · 5 pages · 99.6%
 - ✅ [pp_55_1993](1993/pp_55_1993.txt) · 5 pages · 99.8%
 
-## 1992 (23)
+## 1992 (48)
 
 - ✅ [pp_1_1992](1992/pp_1_1992.txt) · 3 pages · 96.8%
 - ✅ [pp_2_1992](1992/pp_2_1992.txt) · 3 pages · 99.6%
+- 🟡 [pp_3_1992](1992/pp_3_1992.txt) · 26 pages · 85.3%
+- ✅ [pp_4_1992](1992/pp_4_1992.txt) · 14 pages · 97.1%
 - ✅ [pp_10_1992](1992/pp_10_1992.txt) · 5 pages · 97.5%
 - ✅ [pp_11_1992](1992/pp_11_1992.txt) · 5 pages · 97.8%
 - ✅ [pp_12_1992](1992/pp_12_1992.txt) · 3 pages · 98.1%
@@ -2735,3 +2741,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_28_1992](1992/pp_28_1992.txt) · 9 pages · 90.7%
 - ✅ [pp_29_1992](1992/pp_29_1992.txt) · 10 pages · 92.3%
 - ✅ [pp_30_1992](1992/pp_30_1992.txt) · 5 pages · 98.0%
+- ✅ [pp_31_1992](1992/pp_31_1992.txt) · 3 pages · 99.5%
+- ✅ [pp_32_1992](1992/pp_32_1992.txt) · 3 pages · 99.5%
+- ✅ [pp_33_1992](1992/pp_33_1992.txt) · 5 pages · 97.9%
+- ✅ [pp_34_1992](1992/pp_34_1992.txt) · 6 pages · 99.9%
+- 🟡 [pp_35_1992](1992/pp_35_1992.txt) · 22 pages · 85.7%
+- ✅ [pp_36_1992](1992/pp_36_1992.txt) · 3 pages · 99.5%
+- ✅ [pp_37_1992](1992/pp_37_1992.txt) · 5 pages · 99.5%
+- ✅ [pp_38_1992](1992/pp_38_1992.txt) · 48 pages · 99.4%
+- ✅ [pp_39_1992](1992/pp_39_1992.txt) · 14 pages · 99.5%
+- ✅ [pp_40_1992](1992/pp_40_1992.txt) · 5 pages · 98.4%
+- ✅ [pp_41_1992](1992/pp_41_1992.txt) · 4 pages · 94.3%
+- ✅ [pp_42_1992](1992/pp_42_1992.txt) · 10 pages · 94.7%
+- ✅ [pp_43_1992](1992/pp_43_1992.txt) · 5 pages · 99.5%
+- 🟡 [pp_44_1992](1992/pp_44_1992.txt) · 27 pages · 85.6%
+- ✅ [pp_45_1992](1992/pp_45_1992.txt) · 36 pages · 99.5%
+- ✅ [pp_46_1992](1992/pp_46_1992.txt) · 5 pages · 98.7%
+- ✅ [pp_47_1992](1992/pp_47_1992.txt) · 4 pages · 100.0%
+- ✅ [pp_48_1992](1992/pp_48_1992.txt) · 5 pages · 98.7%
+- ✅ [pp_49_1992](1992/pp_49_1992.txt) · 5 pages · 99.7%
+- 🟡 [pp_50_1992](1992/pp_50_1992.txt) · 21 pages · 82.4%
+- ✅ [pp_51_1992](1992/pp_51_1992.txt) · 4 pages · 98.7%
+- ✅ [pp_52_1992](1992/pp_52_1992.txt) · 4 pages · 99.5%
+- ✅ [pp_53_1992](1992/pp_53_1992.txt) · 3 pages · 99.7%
