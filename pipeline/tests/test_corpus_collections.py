@@ -308,3 +308,56 @@ def test_a_base_never_amended_leaves_the_law_it_replaced_its_own_collection(tmp_
     _replaced_family(tmp_path / "data", base_amended=False)
     collections = _export(tmp_path / "data", tmp_path / "out")
     assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]
+
+
+# a law that only makes a Perppu a law: it changes no pasal itself
+PENETAPAN = """BODY
+  ART 1 -
+    Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2016 ditetapkan menjadi Undang-Undang.
+"""
+
+
+def _export_named(data: Path, out: Path) -> Path:
+    """Export with UU 4/2009 as the base of a named collection; its folder."""
+    (data / "koleksi").mkdir()
+    (data / "koleksi" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    return _export(data, out) / "uu-tambang"
+
+
+def _compared_ids(collection: Path) -> set[str]:
+    return {version["id"] for version in _read(collection / "comparisons", "index")["versions"]}
+
+
+def _version_ids(collection: Path) -> list[list[str]]:
+    return [version["ids"] for version in _read(collection, "latest")["versions"]]
+
+
+def test_the_law_that_enacts_a_perppu_shares_its_version_and_its_comparison(tmp_path):
+    # UU 17/2009 enacts Perppu 1/2009, which amended UU 10/2008
+    data = tmp_path / "data"
+    _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN MINERAL DAN BATUBARA",
+         tanggal_penetapan="2009-01-12", relationships={"amended_by": ["perppu_1_2016", "uu_17_2016"]})
+    _law(data, "perppu_1_2016", AMENDING, tanggal_penetapan="2016-05-25", tanggal_berlaku="2016-05-25",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 1, "changes": CHANGES}]})
+    _law(data, "uu_17_2016", PENETAPAN, tanggal_penetapan="2016-11-09",
+         relationships={"amends": [{"id": "uu_4_2009"}], "enacts": ["perppu_1_2016"]})
+    collection = _export_named(data, tmp_path / "out")
+    latest = _version_ids(collection)[-1]
+    assert latest == ["perppu_1_2016", "uu_17_2016"]
+    assert set(latest) & _compared_ids(collection) == {"perppu_1_2016"}
+
+
+def test_a_law_that_amends_without_readable_instructions_is_not_comparable(tmp_path):
+    # no `enacts` relation: its own version, and nothing to compare
+    data = tmp_path / "data"
+    _amended_family(data, AMENDING, order=1)
+    record = data / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    base = yaml.safe_load(record.read_text())
+    base["relationships"]["amended_by"].append("uu_5_2021")
+    record.write_text(yaml.safe_dump(base, allow_unicode=True))
+    _law(data, "uu_5_2021", PENETAPAN, tanggal_penetapan="2021-03-01",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 2}]})
+    collection = _export_named(data, tmp_path / "out")
+    assert _version_ids(collection)[-2:] == [["uu_3_2020"], ["uu_5_2021"]]
+    assert _compared_ids(collection) == {"uu_4_2009", "uu_3_2020"}
