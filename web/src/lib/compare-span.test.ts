@@ -4,9 +4,6 @@ import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import {
   chaptersOfText,
   draftSpanEntries,
-  isNamed,
-  namedCount,
-  rowIsNamed,
   runName,
   spanEntries,
   textSource,
@@ -107,20 +104,6 @@ describe(spanEntries, () => {
     const entries = spanEntries([row("5")], textOf("5"));
 
     expect(order(entries)).toStrictEqual(["~5"]);
-  });
-
-  it("names a pasal for a filter, a row by any number its columns give it and a run by its pasal", () => {
-    const entries = spanEntries([row("5")], textOf("5", "6", "7"));
-
-    expect(namedCount(entries, "")).toBe(3);
-    expect(namedCount(entries, "5")).toBe(1);
-    expect(namedCount(entries, "7")).toBe(1);
-    expect(namedCount(entries, "9")).toBe(0);
-  });
-
-  it("matches a pasal number by its letter suffix, ignoring case", () => {
-    expect(isNamed("17A", "17a")).toBeTruthy();
-    expect(isNamed("17", "17A")).toBeFalsy();
   });
 
   it("returns only the rows without a text", () => {
@@ -417,34 +400,6 @@ describe(draftSpanEntries, () => {
     );
 
     expect(order(entries)).toStrictEqual(["~2"]);
-  });
-
-  it.each([
-    ["the number it has", "1", ["=1"]],
-    ["the older number", "7", ["~2", "~7"]],
-    ["the newer number", "2", ["~2"]],
-    ["a number no column gives it", "3", []],
-  ])("names a pasal by %s for a filter", (_name, typed, found) => {
-    const rows = [
-      billRow("1", "same", { chapter: "BAB I" }),
-      billRow("2", "same", { renumbered: true, a: { label: "Pasal 7" } }),
-      billRow("7", "mod"),
-    ];
-
-    const entries = billEntries(rows, billText("1", "2", "7")).filter(
-      (entry) => {
-        if (entry.kind === "changed") {
-          return rowIsNamed(entry.row, typed);
-        }
-
-        return (
-          entry.kind === "same" &&
-          entry.pasal.some((one) => isNamed(typed, one.num))
-        );
-      }
-    );
-
-    expect(order(entries)).toStrictEqual(found);
   });
 
   it("names a pasal of a run by the address of its row", () => {

@@ -1,7 +1,6 @@
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { byNumber } from "./compare.ts";
 import type { Comparison } from "./compare.ts";
-import { numbersOf } from "./compared-pasal.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
 import { isLawHref } from "./paths.ts";
@@ -187,8 +186,7 @@ const joinRuns = (entries: readonly SpanEntry[]) => {
  * Every pasal of the compared span in order: the changed `rows` as they are, and the pasal of
  * `text` (the text of one of the compared versions) that no row names, gathered into runs of
  * neighbours. Without `text` only the rows remain. `chapters` are the law's BAB, each opening
- * before its first stop. The list is built once for the comparison: a filter by pasal hides stops
- * of it (`isNamed`), it never builds another.
+ * before its first stop.
  */
 export const spanEntries = (
   rows: readonly ComparedPasal[],
@@ -259,28 +257,6 @@ export const draftSpanEntries = (
 
   return markQuiet(joinRuns(entries));
 };
-
-/** Whether the number `num` is the pasal a filter asks for; `pasal` is normalised ("" asks for every pasal). */
-export const isNamed = (pasal: string, num: string) =>
-  pasal === "" || num.toUpperCase() === pasal;
-
-/** Whether a changed row is the pasal a filter asks for, by any number its columns give it. */
-export const rowIsNamed = (row: ComparedPasal, pasal: string) =>
-  pasal === "" || numbersOf(row).some((num) => isNamed(pasal, num));
-
-const namedIn = (entry: SpanEntry, pasal: string) => {
-  if (entry.kind === "changed") {
-    return rowIsNamed(entry.row, pasal) ? 1 : 0;
-  }
-
-  return entry.kind === "same"
-    ? entry.pasal.filter((one) => isNamed(pasal, one.num)).length
-    : 0;
-};
-
-/** How many pasal of the entries the filter asks for: the changed rows and the unchanged pasal it names. */
-export const namedCount = (entries: readonly SpanEntry[], pasal: string) =>
-  entries.reduce((count, entry) => count + namedIn(entry, pasal), 0);
 
 /** "Pasal 76", or "Pasal 76–80" for a run. */
 export const runName = (pasal: readonly UnchangedPasal[]) => {

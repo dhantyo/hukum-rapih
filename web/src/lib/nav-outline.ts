@@ -1,5 +1,4 @@
 import type { AknNode } from "../server/records/reader-text.ts";
-import { rowIsNamed } from "./compare-span.ts";
 import type { SpanEntry } from "./compare-span.ts";
 import { markOf } from "./compared-pasal.ts";
 import type { Mark } from "./compared-pasal.ts";
@@ -117,17 +116,6 @@ export const outlineOfChanges = (entries: readonly SpanEntry[]) => {
 
   return { chapters, loose } satisfies NavOutline;
 };
-
-/**
- * The cells of the changed pasal that a filter by `pasal` asks for, in the order of the list and
- * under no BAB, as the list shows them while the filter is set.
- */
-export const narrowedCells = (entries: readonly SpanEntry[], pasal: string) =>
-  entries.flatMap((entry) =>
-    entry.kind === "changed" && rowIsNamed(entry.row, pasal)
-      ? [cellOf(entry.row)]
-      : []
-  );
 
 /** The pasal numbers of a BAB as a range: "Pasal 5", "Pasal 5–9"; nothing for none. */
 export const rangeOf = (cells: readonly NavCell[]) => {

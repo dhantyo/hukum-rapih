@@ -3,7 +3,6 @@ import { For, Match, Show, Switch } from "solid-js";
 import { ofKind } from "../lib/document-view.ts";
 import type { DocumentView, StatusView } from "../lib/document-view.ts";
 import { createPageNav } from "../lib/page-nav.ts";
-import { createPasalFilter, PasalFilterContext } from "../lib/pasal-filter.ts";
 import {
   createReadingPlace,
   ReadingPlaceContext,
@@ -65,7 +64,6 @@ const PanelSections = (props: {
               <Toc
                 outline={outline()}
                 changes={props.nav.changes()}
-                narrowed={props.nav.narrowed()}
                 explanation={props.nav.explanation()}
                 lampiran={props.nav.lampiran()}
               />
@@ -82,45 +80,40 @@ const PanelSections = (props: {
  * draws the `view` and branches on nothing of its jenis (decision 0046).
  */
 export const DocumentPage = (props: { view: DocumentView }) => {
-  const filter = createPasalFilter();
-  const nav = createPageNav(() => props.view, filter.pasal);
+  const nav = createPageNav(() => props.view);
   const reading = createReadingPlace(nav.chapterIds);
 
   return (
-    <PasalFilterContext value={filter}>
-      <ReadingPlaceContext value={reading}>
-        <DocLayout
-          crumbs={props.view.crumbs}
-          eyebrow={props.view.eyebrow}
-          title={props.view.title}
-          subtitle={props.view.subtitle}
-          headMeta={
-            <>
-              <Status status={props.view.status} />
-              <Show when={props.view.versions}>
-                {(strip) => (
-                  <VersionStrip
-                    versions={strip().versions}
-                    base={strip().base}
-                    merged={strip().merged}
-                    compare={strip().compare}
-                    chosen={strip().chosen}
-                  />
-                )}
-              </Show>
-              <Related sections={props.view.related} />
-            </>
-          }
-          panelLabel={props.view.panel.label}
-          hasPanel={props.view.panel.sections.length > 0}
-          panel={
-            <PanelSections sections={props.view.panel.sections} nav={nav} />
-          }
-          comparing={props.view.comparing}
-        >
-          <DocumentBody body={props.view.body} />
-        </DocLayout>
-      </ReadingPlaceContext>
-    </PasalFilterContext>
+    <ReadingPlaceContext value={reading}>
+      <DocLayout
+        crumbs={props.view.crumbs}
+        eyebrow={props.view.eyebrow}
+        title={props.view.title}
+        subtitle={props.view.subtitle}
+        headMeta={
+          <>
+            <Status status={props.view.status} />
+            <Show when={props.view.versions}>
+              {(strip) => (
+                <VersionStrip
+                  versions={strip().versions}
+                  base={strip().base}
+                  merged={strip().merged}
+                  compare={strip().compare}
+                  chosen={strip().chosen}
+                />
+              )}
+            </Show>
+            <Related sections={props.view.related} />
+          </>
+        }
+        panelLabel={props.view.panel.label}
+        hasPanel={props.view.panel.sections.length > 0}
+        panel={<PanelSections sections={props.view.panel.sections} nav={nav} />}
+        comparing={props.view.comparing}
+      >
+        <DocumentBody body={props.view.body} />
+      </DocLayout>
+    </ReadingPlaceContext>
   );
 };

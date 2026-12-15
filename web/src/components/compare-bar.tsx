@@ -1,4 +1,3 @@
-import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 import ArrowsLeftRight from "~icons/ph/arrows-left-right";
@@ -78,7 +77,7 @@ const SwapLink = (props: {
 
 /**
  * The bar of every comparison: its title and summary, what to show (changed pasal only), the swap,
- * the way out, a filter (`children`) and what the marks mean. The two versions are chosen in the
+ * the way out and what the marks mean. The two versions are chosen in the
  * headings of the columns, not here; `href` is the address of a choice of the two versions.
  */
 export const CompareBar = (props: {
@@ -91,7 +90,6 @@ export const CompareBar = (props: {
   onlyChanged?: boolean;
   /** When set, offers to hide the pasal that did not change (a comparison inside the text). */
   onOnlyChanged?: (onlyChanged: boolean) => void;
-  children?: JSX.Element;
 }) => (
   <section
     class={css(styles.root, props.sticky === true && styles.sticky)}
@@ -118,7 +116,6 @@ export const CompareBar = (props: {
         <a class={css(linkStyles.base, styles.close)} href="../">
           Tutup
         </a>
-        {props.children}
       </div>
     </div>
     <Legend />

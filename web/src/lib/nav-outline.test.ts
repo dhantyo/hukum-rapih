@@ -4,7 +4,6 @@ import type { SpanEntry } from "./compare-span.ts";
 import type { CompareCell, ComparedPasal } from "./compared-pasal.ts";
 import {
   countsOf,
-  narrowedCells,
   outlineOfChanges,
   outlineOfText,
   rangeOf,
@@ -72,22 +71,6 @@ describe(outlineOfChanges, () => {
 
     expect(chapters).toStrictEqual([]);
     expect(loose.map((cell) => cell.num)).toStrictEqual(["1", "3"]);
-  });
-});
-
-describe(narrowedCells, () => {
-  it("lists the changed pasal a filter asks for, in list order and under no BAB", () => {
-    const entries = [
-      chapter("chp_I", "BAB I"),
-      changed("5"),
-      same("6"),
-      changed("7A", "ins"),
-    ];
-
-    expect(narrowedCells(entries, "7A")).toStrictEqual([
-      { num: "7A", href: "#pasal-7a", mark: "ins" },
-    ]);
-    expect(narrowedCells(entries, "6")).toStrictEqual([]);
   });
 });
 

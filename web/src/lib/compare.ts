@@ -56,17 +56,9 @@ const SEPARATOR = ",";
 const MOST_COLUMNS = 2;
 const NUMBER = /^(?<digits>\d+)(?<suffix>[A-Za-z]*)$/u;
 
-/** The address for a choice of the two versions, as a person would type it: `?v=a,b`, then
- * `&pasal=5` when a filter is set. */
-export const columnsHref = (ids: string[], pasal = "") => {
-  const query = new URLSearchParams({ v: ids.join(SEPARATOR) });
-
-  if (pasal !== "") {
-    query.set("pasal", pasal);
-  }
-
-  return `?${query.toString().replaceAll("%2C", SEPARATOR)}`;
-};
+/** The address for a choice of the two versions, as a person would type it: `?v=a,b`. */
+export const columnsHref = (ids: string[]) =>
+  `?${new URLSearchParams({ v: ids.join(SEPARATOR) }).toString().replaceAll("%2C", SEPARATOR)}`;
 
 /** The request a server function is asked for. Its arguments travel as JSON, which cannot carry
  * `undefined`, so a choice not made is left out. */

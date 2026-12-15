@@ -135,16 +135,9 @@ const styles = stylex.create({
     marginInlineStart: space.s2,
   },
   refLink: { color: "inherit" },
-  loud: {
-    display: {
-      default: "block",
-      [stylex.when.ancestor(":is([data-cmp-narrowed])", onlyChanged)]: "none",
-    },
-  },
   quiet: {
     display: {
       default: "block",
-      [stylex.when.ancestor(":is([data-cmp-narrowed])", onlyChanged)]: "none",
       [stylex.when.ancestor(":is([data-cmp-only-on])", onlyChanged)]: "none",
     },
   },
@@ -387,15 +380,12 @@ export const ChapterDivider = (props: {
   id: string;
   title: string;
   heading?: string;
-  /** None of its pasal changed: hidden with them by "Yang berubah saja". A filter by pasal hides every BAB. */
+  /** None of its pasal changed: hidden with them by "Yang berubah saja". */
   quiet?: boolean;
 }) => (
   <div
     id={props.id}
-    class={css(
-      styles.chapter,
-      props.quiet === true ? styles.quiet : styles.loud
-    )}
+    class={css(styles.chapter, props.quiet === true && styles.quiet)}
   >
     {props.title}
     {props.heading === undefined ? "" : ` ${props.heading}`}

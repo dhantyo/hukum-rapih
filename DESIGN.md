@@ -187,8 +187,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Header: eyebrow, title and one status line (no subtitle or "teks per..." notes), laid out as on the
     reading page; the two column headers are selects that choose the versions (decision 0057), listing
     a version with no text disabled with its reason. Bar: "Bandingkan versi", "n pasal berbeda", "Yang
-    berubah saja" (on by default for a merged text and a bill), "Tukar kolom", "Tutup", the "Pasal" field
-    and the legend. Missing amendments are one "Belum lengkap" note
+    berubah saja" (on by default for a merged text and a bill), "Tukar kolom", "Tutup" and the legend. Missing amendments are one "Belum lengkap" note
     (a merged text's own notice, the same words); a comparison shows no Penjelasan note. "Tukar kolom"
     is a link to the swapped `?v=`. There is no add or remove column, no quick choices and no
     second "Bandingkan" button.
