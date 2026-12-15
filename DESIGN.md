@@ -133,13 +133,12 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   list leaves it out.
 - **Table of contents** (decision 0049): one dense row per BAB: its label and pasal range on a line, its
   heading under it (two lines at most, whole when it is the BAB being read); the BAB being read is marked
-  with the `accent` left border and opens to a grid of its pasal numbers (the pasal in view on
-  `backgroundSubtle`); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
+  with the `accent` left border and opens to a grid of its pasal numbers (no pasal is marked: decision 0053); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
   BAB, as wide as its pasal are many, shows the law's shape and where the reader is (a link to each BAB,
   out of the tab order, hidden from screen readers; the rows are the accessible list). The list follows the
   reader down the page (`lib/reading-place.ts`). A "Ke pasal" box lists the pasal whose number starts with
   what is typed; picking one jumps to `#pasal-<n>`. Where the panel is in the drawer (below 960px, and
-  below 1344px when comparing) a line above the text names the BAB and pasal being read and opens the drawer.
+  below 1344px when comparing) a line above the text names the BAB being read and opens the drawer.
 - **Law text**: hanging numbers for ayat/huruf/angka; one look
   ([decision 0048](docs/decisions/0048-one-reading-look.md)): headings left-aligned in the
   interface font, one token step per level, anchored on the text (17.5px; phones one step smaller):

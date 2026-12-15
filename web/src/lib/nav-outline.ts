@@ -7,12 +7,11 @@ import { pasalKey } from "./display.ts";
 import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 
-/** A pasal in the contents: its number, where its link leads, the element that link leads to and,
- * in a comparison, how the pasal changed. */
+/** A pasal in the contents: its number, where its link leads and, in a comparison, how the pasal
+ * changed. */
 export interface NavCell {
   num: string;
   href: string;
-  id?: string;
   mark?: Mark;
 }
 
@@ -74,7 +73,6 @@ const cellsOf = (
           ({
             num: insertedNum,
             href: `#cmp-pasal-${pasalKey(insertedNum)}`,
-            id: `cmp-pasal-${pasalKey(insertedNum)}`,
             mark: marks.get(insertedNum) ?? "ins",
           }) satisfies NavCell
       );
@@ -83,7 +81,6 @@ const cellsOf = (
         {
           num,
           href: `#${alias ?? eId}`,
-          id: eId,
           mark: alias === undefined ? undefined : marks.get(num),
         } satisfies NavCell,
         ...inserted,
@@ -119,7 +116,6 @@ const cellOf = (row: Extract<SpanEntry, { kind: "changed" }>["row"]) =>
   ({
     num: row.num,
     href: `#pasal-${row.key}`,
-    id: `pasal-${row.key}`,
     mark: markOf(row.status),
   }) satisfies NavCell;
 

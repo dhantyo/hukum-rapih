@@ -4,7 +4,6 @@ import { draftSpanEntries, spanEntries } from "./compare-span.ts";
 import type { DocumentView } from "./document-view.ts";
 import { outlineOfChanges, outlineOfText } from "./nav-outline.ts";
 import type { NavOutline } from "./nav-outline.ts";
-import type { Place, PlaceTargets } from "./reading-place.ts";
 
 /**
  * The contents of a document page: the outline of its text, or of what a comparison changed, and
@@ -55,42 +54,21 @@ export const createPageNav = (
     return own === undefined ? undefined : outlineOfText(own, comparison());
   });
 
-  const targets = () =>
-    ({
-      chapters: outline()?.chapters.map((chapter) => chapter.id) ?? [],
-      pasal: [
-        ...(outline()?.chapters.flatMap((chapter) =>
-          chapter.cells.flatMap((cell) =>
-            cell.id === undefined ? [] : [{ id: cell.id, chapter: chapter.id }]
-          )
-        ) ?? []),
-        ...(outline()?.loose.flatMap((cell) =>
-          cell.id === undefined ? [] : [{ id: cell.id }]
-        ) ?? []),
-      ],
-    }) satisfies PlaceTargets;
+  const chapterIds = () =>
+    outline()?.chapters.map((chapter) => chapter.id) ?? [];
 
   return {
     outline,
-    targets,
+    chapterIds,
     explanation,
     lampiran,
     changes: () => rows() !== undefined,
   };
 };
 
-/** The BAB and the pasal of a place, as the line "you are here" names them. */
-export const whereOf = (outline: NavOutline, place: Place) => {
-  const chapter = outline.chapters.find((one) => one.id === place.chapter);
+/** The BAB of a place, as the line "you are here" names it: its label and heading. */
+export const whereOf = (outline: NavOutline, chapter: string | undefined) => {
+  const found = outline.chapters.find((one) => one.id === chapter);
 
-  const cell = [
-    ...outline.chapters.flatMap((one) => one.cells),
-    ...outline.loose,
-  ].find((one) => one.id === place.pasal);
-
-  return {
-    chapter: chapter === undefined ? undefined : chapter.label,
-    heading: chapter?.heading,
-    pasal: cell === undefined ? undefined : `Pasal ${cell.num}`,
-  };
+  return { chapter: found?.label, heading: found?.heading };
 };
