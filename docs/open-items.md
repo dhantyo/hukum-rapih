@@ -22,7 +22,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
 - Web complexity to cut (audit 2026-12-15; each needs a test by deleting it and looking at what breaks, none is decided):
   - The side panel and the drawer (`components/doc-layout.tsx`): `useMedia` repeats the CSS breakpoints in JavaScript (a `WARNING` says to keep them in step). Render one panel and let CSS make it the drawer. The navigation redesign kept the drawer, so this is still open.
-  - The reading settings (`components/reading-settings.tsx`, 12 preferences): the Modern/Asli format goes first; ask which of the Penjelasan placement, "Cukup jelas", the part toggles, size and font anyone changes.
+  - The reading settings (`components/reading-settings.tsx`, 11 preferences, the Modern/Asli format is gone): ask which of the Penjelasan placement, "Cukup jelas", the part toggles, size and font anyone changes.
   - The hide-on-scroll header (`lib/header-follow.ts`, `lib/bar-scroll.ts`): a `requestAnimationFrame` loop and `data-header` on `<html>`. A plain sticky header needs none of it.
   - Fold scroll anchoring (`lib/fold-motion.ts`, `components/law-fold.tsx`): check whether the browser's own scroll anchoring does it.
   - The three view builders (`lib/law-view.ts`, `lib/merged-view.ts`, `lib/bill-view.ts`) and `document-view.ts`: check that they need to differ.
