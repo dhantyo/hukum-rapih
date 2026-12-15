@@ -5,6 +5,7 @@ import { For, Show } from "solid-js";
 import { CONCLUSIONS_ID, EXPLANATION_ID } from "../lib/anchors.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
 import { openingSummary } from "../lib/display.ts";
+import { splitExplanations } from "../lib/explanations.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
@@ -14,7 +15,7 @@ import type { PasalNote } from "./article-notes.tsx";
 import { DocumentNodes } from "./document-nodes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 
-const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
+const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
 const NO_PEMBUKAAN = ':is([data-pembukaan="hide"])';
 const NO_BATANG = ':is([data-batang="hide"])';
 const NO_PENUTUP = ':is([data-penutup="hide"])';
@@ -103,63 +104,68 @@ export const LawBody = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
   comparison?: CompareIndex;
-}) => (
-  <>
-    <Show when={props.text.preface.length > 0}>
-      <div class={css(styles.prefaceBlock)}>
-        <For each={props.text.preface}>
-          {(node) => (
-            <p class={css(styles.prefaceParagraph)} id={node.eId}>
-              {node.text}
-            </p>
-          )}
-        </For>
-      </div>
-    </Show>
-    <Show when={props.text.preamble.length > 0}>
-      <PartFold
-        part="pembukaan"
-        title="Pembukaan"
-        meta={openingSummary(props.text.preamble).join(" · ")}
-        base={[styles.preamble, lawText.measure]}
-      >
-        <DocumentNodes nodes={props.text.preamble} />
-      </PartFold>
-    </Show>
-    <PartFold part="batang" title="Batang tubuh" base={styles.body}>
-      <DocumentNodes
-        nodes={props.text.body}
-        top
-        anchors={props.text.anchors}
-        notes={props.notes}
-        comparison={props.comparison}
-      />
-    </PartFold>
-    <Show when={props.text.conclusions.length > 0}>
-      <PartFold
-        part="penutup"
-        title="Pengesahan dan pengundangan"
-        base={[styles.conclusions, lawText.measure]}
-      >
-        <div id={CONCLUSIONS_ID}>
-          <DocumentNodes nodes={props.text.conclusions} spaced />
+}) => {
+  const explanations = () => splitExplanations(props.text);
+
+  return (
+    <>
+      <Show when={props.text.preface.length > 0}>
+        <div class={css(styles.prefaceBlock)}>
+          <For each={props.text.preface}>
+            {(node) => (
+              <p class={css(styles.prefaceParagraph)} id={node.eId}>
+                {node.text}
+              </p>
+            )}
+          </For>
         </div>
+      </Show>
+      <Show when={props.text.preamble.length > 0}>
+        <PartFold
+          part="pembukaan"
+          title="Pembukaan"
+          meta={openingSummary(props.text.preamble).join(" · ")}
+          base={[styles.preamble, lawText.measure]}
+        >
+          <DocumentNodes nodes={props.text.preamble} />
+        </PartFold>
+      </Show>
+      <PartFold part="batang" title="Batang tubuh" base={styles.body}>
+        <DocumentNodes
+          nodes={props.text.body}
+          top
+          anchors={props.text.anchors}
+          notes={props.notes}
+          comparison={props.comparison}
+          explanations={explanations().byPasal}
+        />
       </PartFold>
-    </Show>
-    <Show when={props.text.penjelasan.length > 0}>
-      <Fold
-        id={EXPLANATION_ID}
-        top
-        class={css(styles.penjelasan, lawText.measure)}
-        head={
-          <h2 class={css(lawText.chapter)}>
-            <FoldChevron />
-            Penjelasan
-          </h2>
-        }
-      >
-        <DocumentNodes nodes={props.text.penjelasan} explanation />
-      </Fold>
-    </Show>
-  </>
-);
+      <Show when={props.text.conclusions.length > 0}>
+        <PartFold
+          part="penutup"
+          title="Pengesahan dan pengundangan"
+          base={[styles.conclusions, lawText.measure]}
+        >
+          <div id={CONCLUSIONS_ID}>
+            <DocumentNodes nodes={props.text.conclusions} spaced />
+          </div>
+        </PartFold>
+      </Show>
+      <Show when={explanations().general.length > 0}>
+        <Fold
+          id={EXPLANATION_ID}
+          top
+          class={css(styles.penjelasan, lawText.measure)}
+          head={
+            <h2 class={css(lawText.chapter)}>
+              <FoldChevron />
+              Penjelasan
+            </h2>
+          }
+        >
+          <DocumentNodes nodes={explanations().general} explanation />
+        </Fold>
+      </Show>
+    </>
+  );
+};

@@ -20,7 +20,7 @@ import { setAllFolds } from "./law-fold.tsx";
 import { PasalJump } from "./pasal-jump.tsx";
 
 const CLOSED = ":not([open])";
-const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
+const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
 
 const current = ":is([aria-current])";
 

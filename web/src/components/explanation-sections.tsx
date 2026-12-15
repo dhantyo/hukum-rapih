@@ -2,7 +2,8 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
-import { cukupJelas, pasalKey } from "../lib/display.ts";
+import { pasalKey } from "../lib/display.ts";
+import { isPenjelasanTitle } from "../lib/explanations.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
@@ -10,69 +11,24 @@ import { lawText } from "../styles/law-text.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 
-const PER_PASAL = ':is([data-penjelasan="pasal"])';
-const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
-const NO_CUKUP_JELAS = ':is([data-cj="hide"])';
+const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
 
 const styles = stylex.create({
-  pdp: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "none",
-    },
-  },
-  pjLabel: {
-    display: {
-      default: "none",
-      [stylex.when.ancestor(PER_PASAL)]: "inline",
-    },
-  },
-  pjPasal: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "none",
-    },
-  },
-  pjEntry: {
-    borderInlineStartColor: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: color.line,
-    },
-    borderInlineStartStyle: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: "solid",
-    },
-    borderInlineStartWidth: {
-      default: 0,
-      [stylex.when.ancestor(PER_PASAL)]: 2,
-    },
+  entry: {
     display: {
       default: null,
       [stylex.when.ancestor(NO_PENJELASAN)]: "none",
     },
-    fontFamily: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: font.ui,
-    },
-    fontSize: {
-      default: null,
-      [stylex.when.ancestor(PER_PASAL)]: size.sm,
-    },
-    paddingInlineStart: {
-      default: 0,
-      [stylex.when.ancestor(PER_PASAL)]: space.s4,
-    },
   },
-  cukupJelas: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_CUKUP_JELAS)]: "none",
-    },
+  inline: {
+    borderInlineStartColor: color.line,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 2,
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    paddingInlineStart: space.s4,
   },
 });
-
-const PASAL_DEMI_PASAL = /pasal\s+demi\s+pasal/iu;
-const PENJELASAN_TITLE = /^penjelasan$/iu;
 
 /** A heading of the Penjelasan, which does not fold. */
 export const ExplanationHeading = (props: {
@@ -83,22 +39,14 @@ export const ExplanationHeading = (props: {
 }) => {
   const heading = () => props.node.heading ?? "";
 
-  const isTitle = () =>
-    props.node.tag === "part" &&
-    !isPresent(props.node.num) &&
-    PENJELASAN_TITLE.test(heading());
-
-  const isPdp = () =>
-    props.node.tag === "part" && PASAL_DEMI_PASAL.test(heading());
-
   const number = () =>
     props.node.tag === "part"
       ? props.node.num
       : `${props.label} ${props.node.num ?? ""}`.trim();
 
   return (
-    <section id={props.id} class={css(isPdp() && styles.pdp)}>
-      <Show when={!isTitle()}>
+    <section id={props.id}>
+      <Show when={!isPenjelasanTitle(props.node)}>
         <h2 class={css(lawText.chapter, lawText.part)}>
           {number()}
           {isPresent(heading()) && (
@@ -114,10 +62,11 @@ export const ExplanationHeading = (props: {
   );
 };
 
-/** The Penjelasan of one pasal, which the reader can move under that pasal. */
+/** The Penjelasan of one pasal, shown under that pasal or in the Penjelasan block when unmatched. */
 export const ExplanationEntry = (props: {
   node: AknNode;
   id?: string;
+  inline?: boolean;
   children: JSX.Element;
 }) => {
   const key = () =>
@@ -128,23 +77,26 @@ export const ExplanationEntry = (props: {
   return (
     <section
       id={props.id}
-      data-pj-for={key()}
-      class={css(styles.pjEntry, cukupJelas(props.node) && styles.cukupJelas)}
+      class={css(styles.entry, props.inline === true && styles.inline)}
     >
       <h3
         id={isPresent(props.id) ? `${props.id}-h` : undefined}
         class={css(lawText.articleHeading)}
       >
-        <span class={css(styles.pjPasal)}>
-          {isPresent(key()) ? (
-            <a class={linkClass} href={`#pasal-${key()}`} target="_self">
-              {label()}
-            </a>
-          ) : (
-            label()
-          )}
-        </span>
-        <span class={css(styles.pjLabel)}>Penjelasan</span>
+        <Show
+          when={props.inline === true}
+          fallback={
+            isPresent(key()) ? (
+              <a class={linkClass} href={`#pasal-${key()}`} target="_self">
+                {label()}
+              </a>
+            ) : (
+              label()
+            )
+          }
+        >
+          Penjelasan
+        </Show>
       </h3>
       {props.children}
     </section>

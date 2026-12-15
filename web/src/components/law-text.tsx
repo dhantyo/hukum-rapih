@@ -1,10 +1,9 @@
 import * as stylex from "@stylexjs/stylex";
 import type { Component } from "solid-js";
-import { createMemo, NoHydration, Show } from "solid-js";
+import { createEffect, createMemo, NoHydration, Show } from "solid-js";
 
 import { indexComparison } from "../lib/compare-index.ts";
 import type { LawComparison } from "../lib/compare.ts";
-import { useLawTextPreferences } from "../lib/law-text-preferences.ts";
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
@@ -56,10 +55,16 @@ export const LawText = (props: {
 
   let law: HTMLElement | undefined;
 
-  // WARNING: the plain text is server markup or under NoHydration, so only an effect out here can change its parts.
-  useLawTextPreferences(
-    () => law,
-    () => ({ text: props.text, comparison: compareIndex() })
+  // WARNING: the plain text is server markup or under NoHydration, so only an effect out here can reset part folds.
+  createEffect(
+    () => [compareIndex(), props.text, props.served],
+    () => {
+      for (const element of law?.querySelectorAll<HTMLDetailsElement>(
+        "details[data-part]"
+      ) ?? []) {
+        element.open = element.dataset.part !== "pembukaan";
+      }
+    }
   );
 
   return (

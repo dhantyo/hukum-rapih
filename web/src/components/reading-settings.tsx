@@ -20,10 +20,8 @@ import Sun from "~icons/ph/sun";
 
 import {
   colorScheme,
-  cukupJelas,
   font as fontPreference,
   parts,
-  penjelasan,
   readingPreferences,
   size as sizePreference,
 } from "../lib/reading-preferences.ts";
@@ -174,12 +172,6 @@ const fontOptions = [
   ["atkinson", "Atkinson Hyperlegible", "paling mudah dibaca, bawaan"],
 ] as const;
 
-const placementOptions = [
-  ["akhir", "Di akhir"],
-  ["pasal", "Per pasal"],
-  ["sembunyi", "Sembunyi"],
-] as const;
-
 const sizeOptions = [
   ["normal", "Normal"],
   ["large", "Besar"],
@@ -189,6 +181,7 @@ const partLabels = {
   pembukaan: "Pembukaan",
   batang: "Batang tubuh",
   penutup: "Penutup",
+  penjelasan: "Penjelasan",
 } as const;
 
 const Fieldset = (props: { legend: JSX.Element; children: JSX.Element }) => (
@@ -283,37 +276,12 @@ const ThemeChoice = () => {
   );
 };
 
-const PenjelasanChoice = () => {
-  const state = usePreference(penjelasan);
-  const cukupJelasState = usePreference(cukupJelas);
-
-  return (
-    <Fieldset legend="Penjelasan">
-      <ChoiceGroup
-        label="Penjelasan"
-        value={state().value}
-        options={placementOptions}
-        onPick={(next) => {
-          penjelasan.set(next);
-        }}
-      />
-      <LabelledCheckbox
-        label="Tampilkan “Cukup jelas”"
-        checked={cukupJelasState().value === "show"}
-        disabled={state().value === "sembunyi"}
-        onChange={(next) => {
-          cukupJelas.set(showOrHide(next));
-        }}
-      />
-    </Fieldset>
-  );
-};
-
 const PartChoice = (props: { present: readonly (keyof typeof parts)[] }) => {
   const states = {
     pembukaan: usePreference(parts.pembukaan),
     batang: usePreference(parts.batang),
     penutup: usePreference(parts.penutup),
+    penjelasan: usePreference(parts.penjelasan),
   };
 
   return (
@@ -372,6 +340,7 @@ const partsPresent = (text: TextOutline) => [
   ...(text.opening ? (["pembukaan"] as const) : []),
   "batang" as const,
   ...(text.closing ? (["penutup"] as const) : []),
+  ...(text.explanation ? (["penjelasan"] as const) : []),
 ];
 
 /** The settings popover behind the gear: theme, font and size, and with `text` how that law text is shown and which of its parts (DESIGN.md "Tampilan"). */
@@ -400,9 +369,6 @@ export const ReadingSettings = (props: {
               <p class={css(styles.sectionHead)}>Teks peraturan</p>
               <FontChoice />
               <SizeChoice />
-              <Show when={text().explanation}>
-                <PenjelasanChoice />
-              </Show>
               <PartChoice present={partsPresent(text())} />
             </div>
           )}

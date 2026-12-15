@@ -2,8 +2,7 @@
 
 Date: 2026-12-15 · Decided by: the operator; change by Claude
 
-Supersedes the "Format: Asli / Modern" setting of [0009](0009-law-view-asli-modern.md). The folds,
-the Penjelasan placement, "Cukup jelas" and the part toggles of 0009 stay.
+Supersedes the "Format: Asli / Modern" setting of [0009](0009-law-view-asli-modern.md). Penjelasan placement and `"Cukup jelas."` were later superseded by [0052](0052-penjelasan-per-pasal-only.md).
 
 ## What
 

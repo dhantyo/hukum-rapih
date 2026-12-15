@@ -3,6 +3,7 @@ import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
 import type { CompareIndex } from "../lib/compare-index.ts";
+import { pasalKey } from "../lib/display.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
@@ -86,6 +87,7 @@ interface DocumentNodesProps {
   spaced?: boolean;
   notes?: Record<string, PasalNote[]>;
   comparison?: CompareIndex;
+  explanations?: ReadonlyMap<string, AknNode>;
 }
 
 const noteOf = (
@@ -156,6 +158,11 @@ const DocumentNode = (
       ? props.comparison?.after[props.node.eId]
       : undefined) ?? [];
 
+  const pasalExplanation = () =>
+    !explanation() && alias() !== undefined && isPresent(props.node.num)
+      ? props.explanations?.get(pasalKey(props.node.num))
+      : undefined;
+
   const children = () => (
     <DocumentNodes
       nodes={props.node.children}
@@ -164,6 +171,7 @@ const DocumentNode = (
       spaced={props.spaced}
       notes={props.notes}
       comparison={props.comparison}
+      explanations={props.explanations}
     />
   );
 
@@ -226,6 +234,19 @@ const DocumentNode = (
           first={props.first}
           top={props.top === true}
           notes={noteOf(alias(), props.node, props.notes)}
+          explanation={
+            <Show when={pasalExplanation()}>
+              {(entry) => (
+                <ExplanationEntry
+                  node={entry()}
+                  id={elementId(entry(), true)}
+                  inline
+                >
+                  <DocumentNodes nodes={entry().children} explanation />
+                </ExplanationEntry>
+              )}
+            </Show>
+          }
         >
           {children()}
         </ArticleSection>
@@ -264,6 +285,7 @@ export const DocumentNodes = (props: DocumentNodesProps) => (
         spaced={props.spaced}
         notes={props.notes}
         comparison={props.comparison}
+        explanations={props.explanations}
       />
     )}
   </For>

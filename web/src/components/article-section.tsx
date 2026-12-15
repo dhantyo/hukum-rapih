@@ -69,6 +69,7 @@ export const ArticleSection = (props: {
   same: boolean;
   first: boolean;
   top: boolean;
+  explanation?: JSX.Element;
   children: JSX.Element;
 }) => {
   const heading = () => `Pasal ${props.node.num ?? ""}`.trim();
@@ -139,6 +140,7 @@ export const ArticleSection = (props: {
               class={css(lawText.measure)}
             >
               {props.children}
+              {props.explanation}
             </div>
           }
         >
