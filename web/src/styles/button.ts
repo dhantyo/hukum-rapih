@@ -3,7 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { motion } from "./motion.stylex.ts";
 import { color, size, space } from "./tokens.stylex.ts";
 
-/** The one button of the site, for a `<button>` or a link that acts as one: a hairline outline that takes the accent ink on hover, pressed down on click. */
+/** The one button of the site, for a `<button>` or a link that acts as one: a hairline outline that takes the accent ink on hover. */
 export const button = stylex.create({
   base: {
     font: "inherit",
@@ -36,6 +36,5 @@ export const button = stylex.create({
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
-    translate: { default: null, ":active": "0 1px" },
   },
 });
