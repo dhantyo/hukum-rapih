@@ -20,8 +20,9 @@ Refines [0046](0046-one-document-page.md) (the panel held the contents and the f
   find-in-page opens it). The rail shows each as a heading over its content, by CSS alone: no script
   chooses between the two, so nothing moves when the page loads. In the drawer widths and on a phone they
   are those closed lines between the strip and the text.
-- **A rail taller than the window is not cut off.** It sticks under the header only while it fits
-  (`createFitsWindow`, `lib/fits-window.ts`); taller, it scrolls with the page, with no scrollbar of its own.
+- **A rail taller than the window is not cut off.** It sticks under the header and sits in a
+  ui-sdk `ScrollArea` capped at the window's height, as the left panel does; taller, it scrolls inside itself
+  (2026-12-15: this replaced a script that made it sticky only while it fit).
 
 ## Each fact once
 

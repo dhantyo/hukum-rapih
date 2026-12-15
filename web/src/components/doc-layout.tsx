@@ -21,7 +21,6 @@ import CaretDown from "~icons/ph/caret-down";
 import CaretRight from "~icons/ph/caret-right";
 
 import type { Crumb } from "../lib/document-view.ts";
-import { createFitsWindow } from "../lib/fits-window.ts";
 import { ReaderViewContext } from "../lib/reader-view.ts";
 import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
@@ -107,8 +106,6 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockEnd: { default: space.s6, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
-  },
-  railSticky: {
     position: { default: "static", [media.shell]: "sticky" },
     top: {
       default: "auto",
@@ -138,6 +135,9 @@ const styles = stylex.create({
     paddingBlockEnd: space.s6,
   },
   viewportFixed: { maxBlockSize: PANEL_HEIGHT },
+  viewportRail: {
+    maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
+  },
   bar: {
     borderRadius: size.radius,
     transition: { [MOTION]: "opacity 0.15s ease", default: null },
@@ -317,13 +317,18 @@ const PanelScroll = (props: {
   label: string;
   class?: string;
   fixed?: boolean;
+  rail?: boolean;
   children: JSX.Element;
 }) => (
   <ScrollArea class={props.class}>
     <ScrollAreaViewport
       render={(viewport) => <aside {...viewport} />}
       aria-label={props.label}
-      class={css(styles.viewport, props.fixed === true && styles.viewportFixed)}
+      class={css(
+        styles.viewport,
+        props.fixed === true && styles.viewportFixed,
+        props.rail === true && styles.viewportRail
+      )}
     >
       <ScrollAreaContent>{props.children}</ScrollAreaContent>
     </ScrollAreaViewport>
@@ -409,8 +414,6 @@ export const DocLayout = (props: {
   const [, setReaderText] = useContext(ReaderViewContext);
   const wide = () => props.comparing === true || props.wideColumns === true;
   const hasPanel = () => props.hasPanel !== false;
-  const [railEl, setRailEl] = createSignal<HTMLDivElement>();
-  const railFits = createFitsWindow(railEl);
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   createEffect(
@@ -439,17 +442,14 @@ export const DocLayout = (props: {
         </Show>
       </header>
       <div
-        ref={(element) => {
-          setRailEl(element);
-        }}
-        class={css(
-          wide()
-            ? styles.meta
-            : [styles.rail, railFits() && styles.railSticky, rail]
-        )}
+        class={css(wide() ? styles.meta : [styles.rail, rail])}
         data-rail={wide() ? undefined : ""}
       >
-        {props.headMeta}
+        <Show when={!wide()} fallback={props.headMeta}>
+          <PanelScroll label="Keterangan dan versi" rail>
+            {props.headMeta}
+          </PanelScroll>
+        </Show>
       </div>
       <Show when={hasPanel()}>
         <PanelDrawer
