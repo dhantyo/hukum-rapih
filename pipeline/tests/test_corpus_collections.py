@@ -227,3 +227,27 @@ def test_every_dated_version_has_its_own_record(tmp_path):
         ("Setelah UU 5/2022", "/koleksi/pertambangan/")]
     assert [v["id"] for v in _read(folder, "perubahan")["versions"]] == [
         "uu_4_2009", "uu_3_2020", "uu_5_2022"]
+
+
+def test_a_law_that_is_a_base_belongs_to_its_own_collection_not_to_the_one_that_replaced_it(tmp_path):
+    # 2026-12-15: UU 12/2003 is the base of its own chain (with two Perppu) and the replaced law
+    # of UU 10/2008's chain; its page must show the chain it is the base of
+    data = tmp_path / "data"
+    same = {"tentang": "PEMILIHAN UMUM"}
+    _law(data, "uu_3_1999", None, **same, status="tidak_berlaku",
+         relationships={"revoked_by": ["uu_12_2003"]})
+    _law(data, "uu_12_2003", None, **same, status="tidak_berlaku",
+         relationships={"revokes": ["uu_3_1999"], "revoked_by": ["uu_10_2008"],
+                        "amended_by": ["perppu_2_2004"]})
+    _law(data, "perppu_2_2004", None, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 12 TAHUN 2003",
+         relationships={"amends": [{"id": "uu_12_2003", "order": 1, "changes": CHANGES}]})
+    _law(data, "uu_10_2008", None, **same,
+         relationships={"revokes": ["uu_12_2003"], "amended_by": ["perppu_1_2009"]})
+    _law(data, "perppu_1_2009", None, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 10 TAHUN 2008",
+         relationships={"amends": [{"id": "uu_10_2008", "order": 1, "changes": CHANGES}]})
+
+    chains = Laws(data).collections
+
+    assert chains.of("uu_12_2003").base.id == "uu_12_2003"
+    assert chains.of("uu_10_2008").base.id == "uu_10_2008"
+    assert chains.of("uu_3_1999").base.id == "uu_12_2003"

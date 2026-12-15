@@ -17,7 +17,6 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 ## Web
 
-- The production build fails to render `/uu/12/2003/asli` and `/uu/12/2003/2004-04-02`, linked from `/uu/3/1999`. The UU 12/2003 collection has no record for its base law, so both 404 (also on the branch before the one-page work). Decide whether the pipeline should write the record or the link should not be made.
 - Solid is pinned to 2.0.4 (`solid-js`, `@solidjs/web`, `@solidjs/diagnostics` in `web/package.json`, exact versions). With 2.0.5 the production build fails: `Pages that did not render: /, /peraturan`, each with a sanitized `Internal Server Error` (2.0.5 hides the message of a server error unless it is marked safe), while the dev server renders both. Find the error those two pages throw while prerendering (they are the pages with their own search field), fix it, then lift the pin. Found 2026-12-15.
 - Clicking the same pasal in the contents panel twice lands the anchor under the header again: the first click lands it around the middle of the window (decision 0056, `lib/hash-landing.ts`), the second does not. Found 2026-12-15. Not yet investigated; likely the address already has that hash, so the router does not run `holdHash` again and the browser's own scroll to the hash is used.
 - Web complexity to cut (audit 2026-12-15; each needs a test by deleting it and looking at what breaks, none is decided):

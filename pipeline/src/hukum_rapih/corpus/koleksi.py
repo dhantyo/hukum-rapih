@@ -82,7 +82,8 @@ class Collections:
             slugs.add(slug)
             unnamed.append(Koleksi(slug, law.subject or law.title, False, law, law.subject))
         self.all = [*named, *sorted(unnamed, key=lambda k: locale_key(k.name))]
-        self._of: dict[str, Koleksi] = {}
+        # a law is first the base of its own collection; only otherwise the first one that names it
+        self._of: dict[str, Koleksi] = {koleksi.base.id: koleksi for koleksi in self.all}
         for koleksi in self.all:
             for member in self.members(koleksi):
                 self._of.setdefault(member.id, koleksi)
@@ -101,7 +102,7 @@ class Collections:
         return sorted(found, key=lambda k: locale_key(k.name))
 
     def of(self, law_id: str) -> Koleksi | None:
-        """The collection a law belongs to (as base, amendment or replaced law)."""
+        """The collection a law belongs to: the one it is the base of, else the first that has it as an amendment or a replaced law."""
         return self._of.get(law_id)
 
     def members(self, koleksi: Koleksi) -> list[Member]:
