@@ -33,7 +33,7 @@ const styles = stylex.create({
     padding: space.s2,
     backgroundColor: color.background,
     position: "absolute",
-    zIndex: 10,
+    zIndex: 20,
     left: {
       default: -999,
       ":focus": space.s4,
@@ -43,26 +43,42 @@ const styles = stylex.create({
       ":focus": space.s2,
     },
   },
-  height: { blockSize: size.header },
+  slot: {
+    blockSize: { default: null, [media.tablet]: size.header },
+    display: { default: "contents", [media.tablet]: "block" },
+  },
   header: {
-    insetInline: { [AWAY]: 0, default: null },
+    insetInline: {
+      default: null,
+      [media.tablet]: { [AWAY]: 0, default: null },
+    },
     transition: {
       [SLIDE]: `transform ${motion.collapseDuration} ${motion.collapseEasing}`,
       default: null,
       [motion.reduced]: "none",
     },
     backgroundColor: color.background,
+    blockSize: size.header,
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
-    position: { [AWAY]: "fixed", default: null },
+    position: {
+      default: "sticky",
+      [media.tablet]: { [AWAY]: "fixed", default: "static" },
+    },
     transform: {
       default: null,
-      ':is([data-mode="hidden"])': "translateY(-100%)",
-      ':is([data-mode="pinned"])': "translateY(0)",
+      [media.tablet]: {
+        default: null,
+        ':is([data-mode="hidden"])': "translateY(-100%)",
+        ':is([data-mode="pinned"])': "translateY(0)",
+      },
     },
-    zIndex: { [AWAY]: 15, default: null },
-    top: { [AWAY]: 0, default: null },
+    zIndex: 15,
+    top: {
+      default: 0,
+      [media.tablet]: { [AWAY]: 0, default: "auto" },
+    },
   },
   bar: {
     marginInline: "auto",
@@ -170,8 +186,8 @@ export const SiteHeader = (props: { pending: boolean }) => {
       <a class={css(linkStyles.base, styles.skip)} href="#main">
         Langsung ke isi
       </a>
-      <div ref={slot} class={css(styles.height)}>
-        <header ref={header} class={css(styles.header, styles.height)}>
+      <div ref={slot} class={css(styles.slot)}>
+        <header ref={header} class={css(styles.header)}>
           <div class={css(styles.bar, page.width)}>
             <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
               Hukum Rapih
