@@ -60,6 +60,16 @@ Hydrating the plain law text created a reactive owner for each DOM node. On UU 1
 
 A ui-sdk `Collapsible` per fold measured slower on UU 11/2020 than native `<details>`. `<details>` costs no script, and opens on find-in-page and `#pasal-N`. Use a component for the one or two disclosures on a page, never for one per node of a long text. Virtualising the text was ruled out because it breaks Ctrl+F. `content-visibility: auto` keeps the text findable while skipping layout for what is off screen.
 
+### Skipped folds above the reader jump the page (2026-12-15)
+
+`content-visibility: auto` on a top-level fold takes its `contain-intrinsic-size` (60rem) until the fold has been drawn, then its real height. A law opened at a deep link has never drawn the folds above it, so scrolling up swaps each guess for the real height (UU 19/2003: jumps of 686 px and 17,803 px; a BAB of UU 11/2020 is over 300,000 px), and the page jumps. Scrolling top to bottom first hides it, because drawn folds are remembered. The check: open a deep hash, scroll up with 120 px wheel steps and count steps where the scroll position did not move by 120.
+
+- **Do not turn it off.** UU 11/2020 (static build, phone viewport, CPU 4x): blocking time 0.97 s with it, 4.4 s without; layout 56 ms against 2.3 s. UU 19/2003: 0.54 s against 1.12 s.
+- **Do not guess smaller boxes.** `content-visibility` on each pasal with one constant (16rem): 51 to 321 jumps over three deep links per law and width, against 5 to 9 on the base. A text-length estimate left jumps of 2,000 to 3,500 px.
+- **Measure once.** `watchFoldSizes` (`lib/fold-sizes.ts`, decision 0051) draws each fold above the window once in idle time and sets its real height. Result on deep links near the middle and bottom of UU 19/2003 and UU 11/2020 at 1440 and 390 px wide: 0 jumps (base: 9, 9, 7 and 5).
+- **Cost of the measuring** (static build, phone viewport, CPU 4x, median of 3, first paint unchanged everywhere): a law opened at the top is the same (UU 11/2020 blocking time 0.99 s against 0.96 s; UU 19/2003 0.53 s against 0.54 s; UU 1/2023 1.88 s against 1.88 s). A deep link pays for laying out the text above it: UU 19/2003 `#pasal-93` blocking time 0.67 s to 0.74 s, layout and style 0.42 s to 0.83 s; UU 1/2023 `#pasal-468` 1.90 s to 2.17 s, layout and style 0.20 s to 1.22 s; UU 11/2020 `#pasal-176` 1.16 s to 2.73 s, layout and style 0.19 s to 2.15 s. The work waits for idle slots and stops at the first input, but one fold is one task (the largest BAB of UU 11/2020 took about 0.2 s at 1x).
+- **Not covered.** The comparison rows (`comparison-list.tsx`, 12rem) and the unchanged runs (`unchanged-run.tsx`, 8rem) have the same guess and the same jump, and are not measured.
+
 ### Animate transforms from one trigger, never layout properties (2026-11-26)
 
 The sticky side panel jumped when the header slid back in. Two fixes failed before the third worked:

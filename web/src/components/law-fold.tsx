@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { onSettled } from "solid-js";
 
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
+import { SKIPPED_BOX, watchFoldSizes } from "../lib/fold-sizes.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
@@ -97,6 +98,7 @@ export const Fold = (props: {
     open
     id={props.id}
     data-fold
+    {...(props.top === true ? { [SKIPPED_BOX]: "" } : {})}
     data-num={props.num}
     data-compared={props.compared === true ? "" : undefined}
     class={[css(fold, props.top === true && styles.top), props.class]}
@@ -154,8 +156,11 @@ export const useFolds = () => {
     revealHash();
     window.addEventListener("hashchange", revealHash);
 
+    const stopWatching = watchFoldSizes();
+
     return () => {
       window.removeEventListener("hashchange", revealHash);
+      stopWatching();
     };
   });
 };
