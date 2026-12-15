@@ -169,7 +169,7 @@ export interface DocumentView {
   text?: TextOutline;
   panel: { label: string; sections: PanelSection[] };
   body: DocumentBody;
-  /** The page holds a comparison: the panel moves into the drawer below 1500px. */
+  /** The page holds a comparison: the panel moves into the drawer below 1344px. */
   comparing: boolean;
   /** The comparison's columns are wide: the text starts flush at every width. */
   wideColumns: boolean;

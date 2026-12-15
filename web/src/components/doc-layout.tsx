@@ -30,13 +30,15 @@ import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
+import { rail } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 const TABLET_QUERY = "(max-width: 960px)";
-const NARROW = "@media (min-width: 961px) and (max-width: 1499px)";
-const NARROW_QUERY = NARROW.replace("@media ", "");
+
+const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
+const BELOW_SHELL_QUERY = BELOW_SHELL.replace("@media ", "");
 
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
@@ -62,14 +64,17 @@ const styles = stylex.create({
       position: "absolute",
     },
   },
+  full: { gridRow: 1, gridColumnEnd: "-1", gridColumnStart: "1" },
   head: {
-    marginBlock: `${space.s4} ${space.s6}`,
-    maxInlineSize: {
-      default: `calc(${size.panel} + ${size.gutter} + ${size.measure})`,
-      [media.tablet]: "none",
-    },
+    gridRow: 2,
+    gridColumnEnd: "-1",
+    gridColumnStart: "1",
+    marginBlockEnd: 0,
+    marginBlockStart: space.s4,
   },
-  headWide: { maxInlineSize: "none" },
+  headBeforeText: {
+    marginBlockEnd: { default: 0, [media.shell]: space.s6 },
+  },
   eyebrow: { margin: 0, color: color.textMuted, fontSize: size.sm },
   title: {
     fontSize: { default: size.xxl, [media.phone]: size.xl },
@@ -80,24 +85,46 @@ const styles = stylex.create({
     color: color.textMuted,
     fontSize: { default: size.lg, [media.phone]: size.base },
   },
-  doc: { display: "block" },
-  group: {
+  shell: {
     alignItems: "start",
-    columnGap: size.gutter,
     display: "grid",
     gridTemplateColumns: {
-      default: `${size.panel} minmax(0, 1fr)`,
+      default: `${size.panel} ${size.gutter} minmax(0, 1fr)`,
       [media.tablet]: "minmax(0, 1fr)",
+      [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
     },
   },
-  groupComparing: {
+  shellComparing: {
     gridTemplateColumns: {
-      [NARROW]: "minmax(0, 1fr)",
-      default: `${size.panel} minmax(0, 1fr)`,
+      [BELOW_SHELL]: "minmax(0, 1fr)",
+      default: `${size.panel} ${size.gutter} minmax(0, 1fr)`,
       [media.tablet]: "minmax(0, 1fr)",
+      [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
+    },
+  },
+  meta: {
+    gridRow: 3,
+    gridColumnEnd: "-1",
+    gridColumnStart: "1",
+    marginBlockEnd: space.s6,
+  },
+  rail: {
+    gridColumn: { default: "1 / -1", [media.shell]: 5 },
+    gridRow: { default: 3, [media.shell]: 4 },
+    fontSize: size.sm,
+    marginBlockEnd: { default: space.s6, [media.shell]: 0 },
+    marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
+    maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
+    position: { default: "static", [media.shell]: "sticky" },
+    overflowY: { default: "visible", [media.shell]: "auto" },
+    top: {
+      default: "auto",
+      [media.shell]: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
     },
   },
   panel: {
+    gridColumn: 1,
+    gridRow: 4,
     display: {
       default: null,
       [media.tablet]: "none",
@@ -108,7 +135,7 @@ const styles = stylex.create({
   },
   panelComparing: {
     display: {
-      [NARROW]: "none",
+      [BELOW_SHELL]: "none",
       default: null,
       [media.tablet]: "none",
     },
@@ -130,11 +157,16 @@ const styles = stylex.create({
     backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
     inlineSize: "100%",
   },
-  textWide: {
-    marginInlineStart: {
-      [NARROW]: 0,
-      default: `calc(${space.s5} - ${size.gutter})`,
-      [media.tablet]: 0,
+  text: {
+    gridColumn: { default: 3, [media.tablet]: 1 },
+    gridRow: 4,
+    minInlineSize: 0,
+  },
+  textComparing: {
+    gridColumn: {
+      [BELOW_SHELL]: 1,
+      default: "3 / -1",
+      [media.tablet]: 1,
     },
   },
   tab: {
@@ -342,38 +374,10 @@ const PanelDrawer = (props: { label: string; children: JSX.Element }) => {
   );
 };
 
-const PanelGroup = (props: {
-  label: string;
-  drawer: boolean;
-  comparing: boolean;
-  wideColumns: boolean;
-  panel: JSX.Element;
-  children: JSX.Element;
-}) => (
-  <div class={css(styles.group, props.comparing && styles.groupComparing)}>
-    <div
-      class={css(
-        underHeader.offset,
-        styles.panel,
-        props.comparing && styles.panelComparing
-      )}
-    >
-      <Show when={!props.drawer}>
-        <PanelScroll label={props.label} fixed>
-          {props.panel}
-        </PanelScroll>
-      </Show>
-    </div>
-    <div class={css(props.wideColumns && styles.textWide)}>
-      {props.children}
-    </div>
-  </div>
-);
-
-// WARNING: keep in step with the NARROW and tablet rules of `group`, `panel` and `textWide`, which serve the HTML sent before the script runs.
+// WARNING: keep in step with the BELOW_SHELL and tablet rules of `shellComparing`, `panelComparing` and `textComparing`, which serve the HTML sent before the script runs.
 const useDrawer = (comparing: () => boolean) => {
   const tablet = useMedia(TABLET_QUERY);
-  const narrow = useMedia(NARROW_QUERY);
+  const narrow = useMedia(BELOW_SHELL_QUERY);
 
   return () => tablet() || (comparing() && narrow());
 };
@@ -394,15 +398,15 @@ export const DocLayout = (props: {
   text?: TextOutline;
   panelLabel: string;
   panel: JSX.Element;
-  /** The page holds a comparison: the panel moves into the drawer below 1500px and the text starts flush there. */
+  /** The page holds a comparison: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
   comparing?: boolean;
-  /** The page holds wide comparison columns: the text starts flush at every width so columns align with the grid. */
+  /** The page holds wide comparison columns: laid out as a comparison. */
   wideColumns?: boolean;
   children: JSX.Element;
 }) => {
   const [, setReaderText] = useContext(ReaderViewContext);
-  const drawer = useDrawer(() => props.comparing === true);
   const wide = () => props.comparing === true || props.wideColumns === true;
+  const drawer = useDrawer(wide);
 
   createEffect(
     () => props.text,
@@ -416,29 +420,43 @@ export const DocLayout = (props: {
   );
 
   return (
-    <main data-reading={wide() ? undefined : ""}>
-      <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
-      <header class={css(styles.head, wide() && styles.headWide)}>
+    <main class={css(styles.shell, wide() && styles.shellComparing)}>
+      <div class={css(styles.full)}>
+        <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
+      </div>
+      <header class={css(styles.head, !wide() && styles.headBeforeText)}>
         <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}
         </Show>
-        {props.headMeta}
       </header>
-      <div class={css(styles.doc)}>
-        <Show when={drawer()}>
-          <PanelDrawer label={props.panelLabel}>{props.panel}</PanelDrawer>
+      <div
+        class={css(
+          wide() ? styles.meta : [underHeader.offset, styles.rail, rail]
+        )}
+        data-rail={wide() ? undefined : ""}
+      >
+        {props.headMeta}
+      </div>
+      <Show when={drawer()}>
+        <PanelDrawer label={props.panelLabel}>{props.panel}</PanelDrawer>
+      </Show>
+      <div
+        class={css(
+          underHeader.offset,
+          styles.panel,
+          wide() && styles.panelComparing
+        )}
+      >
+        <Show when={!drawer()}>
+          <PanelScroll label={props.panelLabel} fixed>
+            {props.panel}
+          </PanelScroll>
         </Show>
-        <PanelGroup
-          label={props.panelLabel}
-          drawer={drawer()}
-          comparing={props.comparing === true}
-          wideColumns={props.wideColumns === true}
-          panel={props.panel}
-        >
-          {props.children}
-        </PanelGroup>
+      </div>
+      <div class={css(styles.text, wide() && styles.textComparing)}>
+        {props.children}
       </div>
     </main>
   );

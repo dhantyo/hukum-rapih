@@ -11,6 +11,7 @@ import { compareSearch } from "../lib/schemas.ts";
 import { button } from "../styles/button.ts";
 import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
+import { field } from "../styles/field.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
 import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
@@ -48,25 +49,10 @@ const styles = stylex.create({
   },
   findGroup: { position: "relative" },
   findInput: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s1,
     appearance: "none",
-    backgroundColor: color.background,
-    boxSizing: "border-box",
-    color: color.text,
     inlineSize: "11rem",
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 1 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 2 },
     paddingInlineEnd: size.tap,
-    paddingInlineStart: space.s2,
     "::-webkit-search-cancel-button": { display: "none" },
-    "::placeholder": { color: color.textMuted },
   },
   findClear: {
     padding: 0,
@@ -164,7 +150,7 @@ const PasalFilter = (props: {
         type="search"
         placeholder="mis. 5 atau 17A"
         autocomplete="off"
-        class={css(styles.findInput)}
+        class={css(field.base, styles.findInput)}
         value={props.value}
         onValueChange={(text) => {
           props.onValueChange(text);
