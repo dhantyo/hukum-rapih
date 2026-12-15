@@ -17,7 +17,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 
 ## Web
 
-- On a law page of the original text (`/uu/4/2009/asli/?v=a,b`), the swap button navigates to `?v=b,a` and then the address returns to `?v=a,b`, so the columns do not stay swapped. The collection page swaps correctly. Found 2026-12-14; present before the two-version change.
+- On a law page of the original text (`/uu/4/2009/asli/?v=a,b`), the swap button navigates to `?v=b,a` and then the address returns to `?v=a,b`, so the columns do not stay swapped. The collection page swaps correctly. Found 2026-12-14; present before the two-version change. Not reproduced on 2026-12-15 (dev server, `/uu/4/2009/asli/?v=uu_4_2009,uu_2_2025`, Enter on the swap link): the address stayed `?v=uu_2_2025,uu_4_2009` for 5 s, with the glide and without it. Keep the item until it is seen again.
 - The production build fails to render `/uu/12/2003/asli` and `/uu/12/2003/2004-04-02`, linked from `/uu/3/1999`. The UU 12/2003 collection has no record for its base law, so both 404 (also on the branch before the one-page work). Decide whether the pipeline should write the record or the link should not be made.
 - Solid is pinned to 2.0.4 (`solid-js`, `@solidjs/web`, `@solidjs/diagnostics` in `web/package.json`, exact versions). With 2.0.5 the production build fails: `Pages that did not render: /, /peraturan`, each with a sanitized `Internal Server Error` (2.0.5 hides the message of a server error unless it is marked safe), while the dev server renders both. Find the error those two pages throw while prerendering (they are the pages with their own search field), fix it, then lift the pin. Found 2026-12-15.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
