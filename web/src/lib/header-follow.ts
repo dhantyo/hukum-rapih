@@ -1,14 +1,12 @@
 import { step } from "./bar-scroll.ts";
-import type { HeaderMode } from "./bar-scroll.ts";
+import type { HeaderMode, HeaderScrollState } from "./bar-scroll.ts";
 
 /**
  * Makes `header` follow the scroll (see `bar-scroll.ts`) and returns the function that undoes it.
  *
  * `slot` is the header's place in the page and has the header's fixed height, so nothing below it
- * moves when the header leaves it. The header carries `data-mode` (`free`, `pinned` or `hidden`)
- * and `<html>` carries the same value as `data-header`, which the styles turn into position, slide
- * and the offset that sticky elements read. The header does not hide while focus is in it or `menuOpen` says a
- * menu of it is open, and tucks away after a jump within the page.
+ * moves when the header leaves it. The header carries `data-mode` (`free`, `pinned` or `hidden`),
+ * and `data-slide` enables the compositor `transform` glide once the header has left flow.
  */
 export const followHeader = (
   header: HTMLElement,
@@ -22,21 +20,35 @@ export const followHeader = (
   const currentTop = () =>
     Math.min(Math.max(0, scrollY), Math.max(0, maxTop()));
 
-  let mode: HeaderMode = "free";
-  let lastTop = 0;
+  let state: HeaderScrollState = { mode: "free", last: 0, anchor: 0 };
   let frame = 0;
+  let slideFrame = 0;
 
   const held = () => menuOpen() || header.contains(document.activeElement);
 
   const show = (next: HeaderMode) => {
-    mode = next;
-    header.dataset.mode = mode;
-    root.dataset.header = mode;
-    header.inert = mode === "hidden";
+    const previous = state.mode;
+
+    state = { ...state, mode: next };
+    cancelAnimationFrame(slideFrame);
+
+    if (next === "free") {
+      delete header.dataset.slide;
+    } else if (previous === "free") {
+      delete header.dataset.slide;
+      slideFrame = requestAnimationFrame(() => {
+        if (state.mode !== "free") {
+          header.dataset.slide = "";
+        }
+      });
+    }
+
+    header.dataset.mode = next;
+    header.inert = next === "hidden";
   };
 
   const pinIfAway = () => {
-    if (mode === "free" && lastTop >= height()) {
+    if (state.mode === "free" && state.last >= height()) {
       show("pinned");
     }
   };
@@ -45,15 +57,18 @@ export const followHeader = (
     frame = 0;
     const top = currentTop();
 
-    if (top === lastTop) {
+    if (top === state.last) {
       return;
     }
 
-    const next = step(mode, lastTop, top, height());
-    lastTop = top;
+    const next = step(state, top, height());
+    const mode = next.mode === "hidden" && held() ? "pinned" : next.mode;
 
-    if (next !== mode) {
-      show(next === "hidden" && held() ? "pinned" : next);
+    if (mode === state.mode) {
+      state = next;
+    } else {
+      state = { ...next, mode: state.mode };
+      show(mode);
     }
   };
 
@@ -65,9 +80,11 @@ export const followHeader = (
 
   const onHashChange = () => {
     requestAnimationFrame(() => {
-      lastTop = Math.max(0, scrollY);
+      const top = Math.max(0, scrollY);
 
-      if (lastTop > height()) {
+      state = { ...state, last: top, anchor: top };
+
+      if (top > height()) {
         show("hidden");
       }
     });
@@ -82,8 +99,9 @@ export const followHeader = (
     removeEventListener("hashchange", onHashChange);
     header.removeEventListener("focusin", pinIfAway);
     cancelAnimationFrame(frame);
+    cancelAnimationFrame(slideFrame);
     delete header.dataset.mode;
-    delete root.dataset.header;
+    delete header.dataset.slide;
     header.inert = false;
   };
 };
