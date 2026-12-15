@@ -34,5 +34,5 @@ follower) for a choice the strip already shows on one axis.
 ## Cost
 
 A reader can no longer drag to swap; BAB rows are denser and shorter titles are cut at two lines
-until the BAB is current; a comparison's contents no longer show unchanged pasal. A law's own text
-compared in place has no "you are here" line.
+until the BAB is current; a comparison's contents no longer show unchanged pasal. The "you are here"
+line above the text was removed on 2026-12-15; the drawer's tab opens the contents.
