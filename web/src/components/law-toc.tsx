@@ -1,5 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
-import { createEffect, For, Show, useContext } from "solid-js";
+import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
+import { createEffect, createSignal, For, Show, useContext } from "solid-js";
 
 import { countsOf, rangeOf } from "../lib/nav-outline.ts";
 import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
@@ -24,32 +25,45 @@ const current = ":is([aria-current])";
 const styles = stylex.create({
   head: {
     gap: space.s2,
-    alignItems: "baseline",
+    alignItems: "center",
     display: "flex",
     justifyContent: "space-between",
     marginBlockEnd: space.s3,
   },
-  folds: {
-    gap: space.s3,
-    display: "flex",
-  },
-  foldButton: {
-    font: "inherit",
+  foldToggle: {
+    padding: 0,
+    borderColor: {
+      default: "transparent",
+      ":is([data-pressed])": color.line,
+      ":hover": color.line,
+    },
     borderRadius: size.radius,
-    borderWidth: 0,
-    marginBlock: `calc(-1 * ${space.s3})`,
-    paddingBlock: space.s3,
-    paddingInline: 0,
-    backgroundColor: "transparent",
-    color: color.accent,
+    borderStyle: "solid",
+    borderWidth: 1,
+    marginBlock: `calc(-1 * ${space.s2})`,
+    placeItems: "center",
+    backgroundColor: {
+      default: "transparent",
+      ":is([data-pressed])": color.backgroundSubtle,
+      ":hover": color.backgroundSubtle,
+    },
+    blockSize: size.tap,
+    color: {
+      default: color.textMuted,
+      ":is([data-pressed])": color.accent,
+      ":hover": color.accent,
+    },
     cursor: "pointer",
-    fontSize: size.sm,
+    display: "grid",
+    inlineSize: size.tap,
     outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
+    outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-    textDecorationLine: { default: "none", ":hover": "underline" },
-    textUnderlineOffset: "0.15em",
+    outlineWidth: { default: null, ":focus-visible": 2 },
+  },
+  foldIcon: {
+    placeItems: "center",
+    display: "grid",
   },
   ticks: {
     margin: 0,
@@ -368,6 +382,22 @@ export const LampiranLinks = (props: {
   </For>
 );
 
+const FoldChevrons = (props: { paths: string }) => (
+  <svg
+    viewBox="0 0 16 16"
+    width="16"
+    height="16"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d={props.paths} />
+  </svg>
+);
+
 /**
  * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
  * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
@@ -385,6 +415,11 @@ export const Toc = (props: {
   lampiran?: { law: string; names: readonly string[] };
 }) => {
   const { place, here } = useContext(ReadingPlaceContext);
+
+  const [collapsed, setCollapsed] = createSignal(
+    () => props.outline.chapters.length < 0
+  );
+
   let root: HTMLElement | undefined;
 
   const targets = () => [
@@ -421,26 +456,27 @@ export const Toc = (props: {
           {props.changes === true ? "Yang berubah" : "Daftar isi"}
         </h2>
         <Show when={props.changes !== true}>
-          <span class={css(styles.folds)}>
-            <button
-              type="button"
-              class={css(styles.foldButton)}
-              onClick={() => {
-                setAllFolds(false);
-              }}
-            >
-              Tutup semua
-            </button>
-            <button
-              type="button"
-              class={css(styles.foldButton)}
-              onClick={() => {
-                setAllFolds(true);
-              }}
-            >
-              Buka semua
-            </button>
-          </span>
+          <Toggle
+            class={css(styles.foldToggle)}
+            pressed={collapsed()}
+            aria-label="Tutup semua"
+            title={collapsed() ? "Buka semua" : "Tutup semua"}
+            onPressedChange={(next) => {
+              setCollapsed(next);
+              setAllFolds(!next);
+            }}
+          >
+            <ToggleIcon class={css(styles.foldIcon)}>
+              <Show
+                when={collapsed()}
+                fallback={
+                  <FoldChevrons paths="m4 3.5 4 3.5 4-3.5M4 12.5 8 9l4 3.5" />
+                }
+              >
+                <FoldChevrons paths="m4 6.5 4-3.5 4 3.5M4 9.5 8 13l4-3.5" />
+              </Show>
+            </ToggleIcon>
+          </Toggle>
         </Show>
       </div>
       <Show when={targets().length > 0}>
