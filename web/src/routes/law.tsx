@@ -99,14 +99,17 @@ export const LawAddress = (props: {
       {(law) => (
         <Switch fallback={<NotFound />}>
           <Match when={mergedSlug(law)}>
-            {(slug) =>
-              props.version === ORIGINAL_TEXT ? (
-                <OriginalText
-                  law={law}
-                  title={versionTitle(law, props.version)}
-                  search={props.search}
-                />
-              ) : (
+            {(slug) => (
+              <Show
+                when={props.version !== ORIGINAL_TEXT}
+                fallback={
+                  <OriginalText
+                    law={law}
+                    title={versionTitle(law, props.version)}
+                    search={props.search}
+                  />
+                }
+              >
                 <MergedText
                   slug={slug()}
                   version={props.version}
@@ -117,8 +120,8 @@ export const LawAddress = (props: {
                     names: law.lampiran ?? [],
                   }}
                 />
-              )
-            }
+              </Show>
+            )}
           </Match>
           <Match when={props.version === LATEST}>
             <OriginalText

@@ -125,7 +125,7 @@ const PanelSections = (props: {
 export const DocumentPage = (props: { view: DocumentView }) => {
   const filter = createPasalFilter();
   const nav = createPageNav(() => props.view, filter.pasal);
-  const place = createReadingPlace(nav.targets);
+  const reading = createReadingPlace(nav.targets);
 
   // WARNING: a law's own text compared in place has a bar of its own pinned at the same place.
   const where = () => {
@@ -134,12 +134,12 @@ export const DocumentPage = (props: { view: DocumentView }) => {
     return outline === undefined ||
       (props.view.comparing && isKind(props.view.body, "law-text"))
       ? undefined
-      : whereOf(outline, place());
+      : whereOf(outline, reading.place());
   };
 
   return (
     <PasalFilterContext value={filter}>
-      <ReadingPlaceContext value={place}>
+      <ReadingPlaceContext value={reading}>
         <DocLayout
           crumbs={props.view.crumbs}
           eyebrow={props.view.eyebrow}
