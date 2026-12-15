@@ -78,14 +78,16 @@ anything tapped: buttons, text fields and the gear are all `--tap` high (`styles
 
 Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
 text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
-panel (table of contents, facts and, for a bill, its stages and documents; sticky) and the text
+panel (the table of contents, or what changed in a comparison; sticky) and the text
 (`web/src/components/doc-layout.tsx`). On wide screens the
 panel is a fixed 17rem column that is always shown (not resizable, not hideable), so the text
 sits in the same place for everyone. The title block spans the whole page width. The status line and the
 version strip with its "Bandingkan" button live in the right rail (`--rail`, from 1344px, on a page that
 shows a document to read): sticky under the header like the panel, level with the panel's first line, the
-strip running down it one version to a line (each 44px high). On a comparison and below 1344px they sit
-above the text instead, the strip across. Nothing in
+strip running down it one version to a line (each 44px high), then what surrounds the text
+(decision 0050): the facts, and for a bill its stages and documents. The rail sticks only while it fits the
+window, else it scrolls with the page. On a comparison and below 1344px they sit above the text instead,
+the strip across, and each block is one closed line that opens it. Nothing in
 the panel ends before the panel does: its scrollbar sits in the gutter. The text of a contents row and
 the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
 up to 1343px) the panel is a
@@ -119,13 +121,16 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. In a comparison the strip is the one chooser (decision 0049): the two compared points are filled and tagged "kolom kiri" and "kolom kanan", and any other point with text is a link that puts that version in the nearer column (a tie goes to the right one). Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
-  from ("Dokumen dan versi") are in the side panel, with the table of contents and the facts;
+  from ("Dokumen dan versi") are in the right rail, under the strip, with the facts;
   `/ruu/<slug>/<document>/` is the page of one document, its provenance under the title. A bill with no
   document text lists its stages and documents in the page.
 - **One address per law** (decision 0038): `/<jenis>/<nomor>/<tahun>/` (only `uu` has pages so far) opens the merged current text of a law that has amendments, `/asli/` the text as enacted, `/<date>/` a dated version. There is no Koleksi section. The merged text is the same reading view as any law page, built automatically and never an official consolidation; under each changed pasal "Diubah oleh / Disisipkan oleh / Dihapus oleh UU n/yyyy", and a change whose wording could not be read keeps the previous text and says so (`backgroundSubtle` tint).
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
-- **Fact list** (side panel): label above value, `--fs-sm`.
+- **Fact list** (right rail, under the version strip; decision 0050): label above value, `--fs-sm`; a
+  block is a muted heading over its content, and where there is no rail one quiet button with a chevron
+  that opens it. An amending law is named once: on the strip its name is a link to the law, and the
+  list leaves it out.
 - **Table of contents** (decision 0049): one dense row per BAB: its label and pasal range on a line, its
   heading under it (two lines at most, whole when it is the BAB being read); the BAB being read is marked
   with the `accent` left border and opens to a grid of its pasal numbers (the pasal in view on
