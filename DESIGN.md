@@ -117,7 +117,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dicabut oleh X", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. No banner boxes; "belum lengkap" is one short note naming what is missing.
-- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. Data: each record's `history` (decision 0010).
+- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button starts a comparison. In a comparison the strip is the one chooser (decision 0048): the two compared points are filled and tagged "kolom kiri" and "kolom kanan", and any other point with text is a link that puts that version in the nearer column (a tie goes to the right one). Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
   from ("Dokumen dan versi") are in the side panel, with the table of contents and the facts;
@@ -127,10 +127,15 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
 - **Fact list** (side panel): label above value, `--fs-sm`.
-- **Table of contents**: BAB headings with their pasal range; current item marked with
-  `accent` left border. The BAB being read opens to a grid of its pasal numbers (the pasal in
-  view on `backgroundSubtle`); laws without BAB show the grid of all pasal. A "Ke pasal" box lists the pasal
-  whose number starts with what is typed; picking one jumps to `#pasal-<n>`.
+- **Table of contents** (decision 0048): one dense row per BAB: its label and pasal range on a line, its
+  heading under it (two lines at most, whole when it is the BAB being read); the BAB being read is marked
+  with the `accent` left border and opens to a grid of its pasal numbers (the pasal in view on
+  `backgroundSubtle`); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
+  BAB, as wide as its pasal are many, shows the law's shape and where the reader is (a link to each BAB,
+  out of the tab order, hidden from screen readers; the rows are the accessible list). The list follows the
+  reader down the page (`lib/reading-place.ts`). A "Ke pasal" box lists the pasal whose number starts with
+  what is typed; picking one jumps to `#pasal-<n>`. Where the panel is in the drawer (below 960px, and
+  below 1344px when comparing) a line above the text names the BAB and pasal being read and opens the drawer.
 - **Law text**: serif, hanging numbers for ayat/huruf/angka. Two formats, chosen by the reader
   ([decision 0009](docs/decisions/0009-law-view-asli-modern.md)); the text is the same, only
   the layout changes:
@@ -173,29 +178,32 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   same number are one quiet row that opens to the text; "Yang berubah saja" hides them. Each BAB is
   a muted divider. Sideways scroll, like the merged text, on a phone.
 - **Comparing versions in place** (`web/src/components/compare-bar.tsx`, decision 0010; replaces the
-  Perubahan page). Always the whole law, and the reader stays put: "Diubah oleh UU 3/2020" under
+  Perubahan page). A law's own text is the whole law, and the reader stays put: "Diubah oleh UU 3/2020" under
   a pasal compares the version before that amendment with the one it made, keeping that pasal
   where it was on screen; "Bandingkan versi" (Versi panel) or `?v=<id>[,<id>]`. Exactly two versions are
-  compared (decision 0043); three or more ids in `v` are an unknown selection.
+  compared (decision 0043); three or more ids in `v` are an unknown selection. A merged text's and a
+  bill's comparison list only the changed pasal at first (decision 0048).
   Every changed pasal opens in place (a pasal the text lacks is placed after its neighbour);
   rows pair by ayat / item number, so "8. Dihapus." sits beside the old item 8.
-  - Sticky bar: title, "n pasal berbeda", "Yang berubah saja", "Tutup"; under it **two
-    modules**, centred over it, joined by a rail (`lineStrong`), a round swap button in
-    the middle. A module is a hairline-edged tag with a grip and the
-    version's citation ("UU 3/2020", never "Teks asli" / "Setelah"). Drag a module past the other,
-    or press swap: the two columns slide with it; where they cross, the column not held fades.
-    There is no add or remove column.
+  - Header: title and one status line (no eyebrow, subtitle or "teks per..." notes); the version strip
+    chooses the two versions. Bar: "Bandingkan versi", "n pasal berbeda", "Yang berubah saja" (on by default
+    for a merged text and a bill), "Tukar kolom", "Tutup"; then the legend, the quick choices ("Asli dan
+    terbaru", "Perubahan terakhir") and the "Pasal" field. Missing amendments are one "Belum lengkap" note
+    (a merged text's own notice, the same words); a comparison shows no Penjelasan note. "Tukar kolom"
+    glides the two columns to each other's place. There is no add or remove column, no dropdown and no
+    second "Bandingkan" button.
   - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
     italic, "tidak ada padanan" grey italic on `backgroundSubtle`.
-  - Contents: BAB with changes open, with counts per kind; pasal cells tinted `ins*`,
+  - Contents: "Yang berubah" lists only the BAB and pasal that changed, with the count of each kind
+    for the BAB, and follows the reader; a link lands on a row of the list, whether "Yang berubah saja" is
+    on or off. A law's own text in place keeps its whole contents, its pasal cells tinted `ins*`,
     `del*` (struck) or `mod*`. Marks are inline SVGs (`lib/marks.ts`: square with plus,
     minus, dot), never font glyphs.
   - Width: the page is the same width as everywhere (`--page`) and opening a comparison moves neither the header, the panel nor the text's left edge; the columns spread over the text and the rail's columns, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
-  - Motion: the swap and the drop glide both pills and both columns together (0.32s,
-    `motion.glideEasing`, `lib/column-swap.ts`); the held pill lifts on a spring. Nothing
-    animates under reduced motion: the pair swaps at once.
+  - Motion: "Tukar kolom" glides both columns to each other's place (0.32s,
+    `lib/column-swap.ts`). Nothing animates under reduced motion: the pair swaps at once.
 - **Buttons**: one style (`styles/button.ts`): hairline edge, accent text, a subtle paper fill on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
 - **Lists of laws**: rows, not cards: title, number/year, status badge, one line of meta.
 
