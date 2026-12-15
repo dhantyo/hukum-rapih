@@ -81,6 +81,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
   const [catalog, setCatalog] = createSignal<Catalog | undefined>(undefined);
   const [failed, setFailed] = createSignal(false);
   const [typed, setTyped] = createSignal<string | undefined>(undefined);
+  const [applied, setApplied] = createSignal<string | undefined>(undefined);
   let pause: ReturnType<typeof setTimeout> | undefined;
   let written: string | undefined;
 
@@ -90,7 +91,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
 
   const addressed = () => search().q;
   const text = () => typed() ?? addressed();
-  const query = () => v.parse(searchText, text());
+  const query = () => v.parse(searchText, applied() ?? addressed());
   const jenis = createMemo(() => search().jenis);
   const tahun = createMemo(() => search().tahun);
   const status = createMemo(() => search().status);
@@ -139,6 +140,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
   const writeAddress = (next: string) => {
     clearTimeout(pause);
     written = next;
+    setApplied(next);
 
     navigate(regulationsUrl({ ...search(), q: next, halaman: 1 }), {
       replace: true,
@@ -150,6 +152,7 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
     if (next !== written) {
       written = next;
       setTyped(undefined);
+      setApplied(undefined);
     }
   });
 
