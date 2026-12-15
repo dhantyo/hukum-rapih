@@ -6,8 +6,14 @@ import type { CompareIndex } from "./compare-index.ts";
 import { penjelasan } from "./reading-preferences.ts";
 
 const placeExplanations = (law: HTMLElement, under: boolean) => {
+  const homes = new Map<string, Element>();
+
+  for (const marker of law.querySelectorAll<HTMLElement>("[data-pj-home]")) {
+    homes.set(marker.dataset.pjHome ?? "", marker);
+  }
+
   for (const entry of law.querySelectorAll<HTMLElement>("[data-pj-for]")) {
-    const home = law.querySelector(`[data-pj-home="${entry.id}"]`);
+    const home = homes.get(entry.id) ?? null;
 
     if (under && home === null) {
       const anchor = document.querySelector(
