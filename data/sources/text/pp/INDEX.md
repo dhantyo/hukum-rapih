@@ -1,9 +1,9 @@
 # PP: stored texts
 
-2,532 of 3,088 files read: ✅ 2,508 · 🟡 24 · 🔴 0 · 🗺️ 0 · ⛔ 0.
+2,557 of 3,088 files read: ✅ 2,532 · 🟡 25 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (24)
+## To read again (25)
 
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_3](2021/pp_22_2021_1_3.txt) · 4 pages · 80.2%: 80% of the words are known; page 3: under 70% of its words known
@@ -27,6 +27,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 92.6%: page 5: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 95.0%: page 10: under 70% of its words known
+- 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%: page 5: under 70% of its words known
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
 - 🟡 [pp_80_2015](2015/pp_80_2015.txt) · 78 pages · 97.2%: page 78: under 70% of its words known
 
@@ -2650,7 +2651,32 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_50_1994](1994/pp_50_1994.txt) · 46 pages · 99.3%
 - ✅ [pp_51_1994](1994/pp_51_1994.txt) · 11 pages · 100.0%
 
-## 1993 (2)
+## 1993 (27)
 
+- ✅ [pp_1_1993](1993/pp_1_1993.txt) · 6 pages · 100.0%
+- ✅ [pp_2_1993](1993/pp_2_1993.txt) · 6 pages · 97.1%
 - ✅ [pp_10_1993](1993/pp_10_1993.txt) · 51 pages · 99.8%
 - ✅ [pp_11_1993](1993/pp_11_1993.txt) · 3 pages · 100.0%
+- 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%
+- ✅ [pp_13_1993](1993/pp_13_1993.txt) · 12 pages · 99.9%
+- ✅ [pp_14_1993](1993/pp_14_1993.txt) · 52 pages · 99.7%
+- ✅ [pp_15_1993](1993/pp_15_1993.txt) · 3 pages · 100.0%
+- ✅ [pp_16_1993](1993/pp_16_1993.txt) · 4 pages · 100.0%
+- ✅ [pp_17_1993](1993/pp_17_1993.txt) · 4 pages · 100.0%
+- ✅ [pp_18_1993](1993/pp_18_1993.txt) · 3 pages · 100.0%
+- ✅ [pp_19_1993](1993/pp_19_1993.txt) · 4 pages · 100.0%
+- ✅ [pp_20_1993](1993/pp_20_1993.txt) · 4 pages · 99.7%
+- ✅ [pp_21_1993](1993/pp_21_1993.txt) · 4 pages · 100.0%
+- ✅ [pp_22_1993](1993/pp_22_1993.txt) · 6 pages · 100.0%
+- ✅ [pp_23_1993](1993/pp_23_1993.txt) · 25 pages · 99.9%
+- ✅ [pp_24_1993](1993/pp_24_1993.txt) · 4 pages · 100.0%
+- ✅ [pp_25_1993](1993/pp_25_1993.txt) · 6 pages · 100.0%
+- ✅ [pp_26_1993](1993/pp_26_1993.txt) · 5 pages · 100.0%
+- ✅ [pp_27_1993](1993/pp_27_1993.txt) · 5 pages · 100.0%
+- ✅ [pp_28_1993](1993/pp_28_1993.txt) · 5 pages · 100.0%
+- ✅ [pp_29_1993](1993/pp_29_1993.txt) · 5 pages · 99.8%
+- ✅ [pp_30_1993](1993/pp_30_1993.txt) · 5 pages · 99.8%
+- ✅ [pp_31_1993](1993/pp_31_1993.txt) · 5 pages · 100.0%
+- ✅ [pp_32_1993](1993/pp_32_1993.txt) · 5 pages · 99.8%
+- ✅ [pp_33_1993](1993/pp_33_1993.txt) · 5 pages · 100.0%
+- ✅ [pp_34_1993](1993/pp_34_1993.txt) · 5 pages · 99.8%
