@@ -17,8 +17,7 @@ import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 import { ReadingSettings } from "./reading-settings.tsx";
 
-const AWAY = ':is([data-mode="pinned"], [data-mode="hidden"])';
-const SLIDE = ":is([data-slide])";
+const HIDDEN = ":is([data-hidden])";
 
 const styles = stylex.create({
   skip: {
@@ -35,18 +34,9 @@ const styles = stylex.create({
       ":focus": space.s2,
     },
   },
-  slot: {
-    blockSize: { default: null, [media.tablet]: size.header },
-    display: { default: "contents", [media.tablet]: "block" },
-  },
   header: {
-    insetInline: {
-      default: null,
-      [media.tablet]: { [AWAY]: 0, default: null },
-    },
     transition: {
-      [SLIDE]: `transform ${motion.collapseDuration} ${motion.collapseEasing}`,
-      default: null,
+      default: `transform ${motion.collapseDuration} ${motion.collapseEasing}`,
       [motion.reduced]: "none",
     },
     backgroundColor: color.background,
@@ -54,23 +44,13 @@ const styles = stylex.create({
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
-    position: {
-      default: "sticky",
-      [media.tablet]: { [AWAY]: "fixed", default: "static" },
-    },
+    position: "sticky",
     transform: {
       default: null,
-      [media.tablet]: {
-        default: null,
-        ':is([data-mode="hidden"])': "translateY(-100%)",
-        ':is([data-mode="pinned"])': "translateY(0)",
-      },
+      [media.tablet]: { [HIDDEN]: "translateY(-100%)", default: null },
     },
     zIndex: 15,
-    top: {
-      default: 0,
-      [media.tablet]: { [AWAY]: 0, default: "auto" },
-    },
+    top: 0,
   },
   bar: {
     marginInline: "auto",
@@ -167,62 +147,59 @@ export const SiteHeader = (props: { pending: boolean }) => {
       Router.paths.peraturan.toString();
 
   const [settingsOpen, setSettingsOpen] = createSignal(false);
-  let slot!: HTMLDivElement;
   let header!: HTMLElement;
 
-  onSettled(() => followHeader(header, slot, settingsOpen));
+  onSettled(() => followHeader(header, settingsOpen));
 
   return (
     <>
       <a class={css(linkStyles.base, styles.skip)} href="#main">
         Langsung ke isi
       </a>
-      <div ref={slot} class={css(styles.slot)}>
-        <header ref={header} class={css(styles.header)}>
-          <div class={css(styles.bar, page.width)}>
-            <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
-              Hukum Rapih
-            </a>
-            <nav class={css(styles.nav)} aria-label="Utama">
-              <For each={sections}>
-                {(section) => (
-                  <SectionLink href={section.href} label={section.label} />
-                )}
-              </For>
-            </nav>
-            <Show when={hasSearch()}>
-              <search class={css(styles.search)} aria-label="Cari cepat">
-                <form
-                  class={css(styles.form)}
-                  action={PERATURAN_PATH}
-                  method="get"
-                  onSubmit={submitSearch}
-                >
-                  <label class={css(accessibility.visuallyHidden)} for="q">
-                    Cari peraturan
-                  </label>
-                  <input
-                    class={css(field.base, styles.field)}
-                    id="q"
-                    name="q"
-                    type="search"
-                    placeholder="Cari undang-undang, pasal, kata…"
-                    autocomplete="off"
-                    onFocus={prefetchSearch}
-                  />
-                </form>
-              </search>
-            </Show>
-            <div class={css(!hasSearch() && styles.settingsEnd)}>
-              <ReadingSettings
-                onOpenChange={(open) => {
-                  setSettingsOpen(open);
-                }}
-              />
-            </div>
+      <header ref={header} class={css(styles.header)}>
+        <div class={css(styles.bar, page.width)}>
+          <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
+            Hukum Rapih
+          </a>
+          <nav class={css(styles.nav)} aria-label="Utama">
+            <For each={sections}>
+              {(section) => (
+                <SectionLink href={section.href} label={section.label} />
+              )}
+            </For>
+          </nav>
+          <Show when={hasSearch()}>
+            <search class={css(styles.search)} aria-label="Cari cepat">
+              <form
+                class={css(styles.form)}
+                action={PERATURAN_PATH}
+                method="get"
+                onSubmit={submitSearch}
+              >
+                <label class={css(accessibility.visuallyHidden)} for="q">
+                  Cari peraturan
+                </label>
+                <input
+                  class={css(field.base, styles.field)}
+                  id="q"
+                  name="q"
+                  type="search"
+                  placeholder="Cari undang-undang, pasal, kata…"
+                  autocomplete="off"
+                  onFocus={prefetchSearch}
+                />
+              </form>
+            </search>
+          </Show>
+          <div class={css(!hasSearch() && styles.settingsEnd)}>
+            <ReadingSettings
+              onOpenChange={(open) => {
+                setSettingsOpen(open);
+              }}
+            />
           </div>
-        </header>
-      </div>
+        </div>
+      </header>
       <Show when={props.pending}>
         <output>Memuat…</output>
       </Show>
