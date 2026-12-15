@@ -1,9 +1,9 @@
 # PP: stored texts
 
-3,132 of 3,176 files read: ✅ 3,079 · 🟡 52 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+3,157 of 3,176 files read: ✅ 3,102 · 🟡 54 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (53)
+## To read again (55)
 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
@@ -17,6 +17,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_32_1982](1982/pp_32_1982.txt) · 10 pages · 83.9%: 84% of the words are known; page 4: under 70% of its words known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% 
 - 🟡 [pp_26_1992](1992/pp_26_1992.txt) · 18 pages · 84.0%: 84% of the words are known
 - 🟡 [pp_35_1986](1986/pp_35_1986.txt) · 9 pages · 84.3%: 84% of the words are known
+- 🟡 [pp_53_1981](1981/pp_53_1981.txt) · 6 pages · 84.3%: 84% of the words are known
 - 🟡 [pp_22_2021_1_1](2021/pp_22_2021_1_1.txt) · 57 pages · 84.6%: 85% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
 - 🟡 [pp_5_1983](1983/pp_5_1983.txt) · 12 pages · 85.1%: 85% of the words are known; page 3: under 70% of its words known; page 8: under 70% of its words known
 - 🟡 [pp_3_1992](1992/pp_3_1992.txt) · 26 pages · 85.3%: 85% of the words are known
@@ -51,6 +52,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_40_1986](1986/pp_40_1986.txt) · 6 pages · 90.5%: page 3: under 70% of its words known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 92.6%: page 5: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
+- 🟡 [pp_41_1981](1981/pp_41_1981.txt) · 10 pages · 93.6%: page 6: under 70% of its words known
 - 🟡 [pp_32_1991](1991/pp_32_1991.txt) · 9 pages · 94.4%: page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% of its words known
 - 🟡 [pp_15_1987](1987/pp_15_1987.txt) · 9 pages · 94.5%: page 4: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 95.0%: page 10: under 70% of its words known
@@ -3288,10 +3290,16 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_48_1982](1982/pp_48_1982.txt) · 6 pages · 96.7%
 - 🟡 [pp_49_1982](1982/pp_49_1982.txt) · 7 pages · 96.5%
 
-## 1981 (29)
+## 1981 (54)
 
 - ✅ [pp_1_1981](1981/pp_1_1981.txt) · 5 pages · 99.1%
 - ✅ [pp_2_1981](1981/pp_2_1981.txt) · 14 pages · 99.5%
+- ✅ [pp_3_1981](1981/pp_3_1981.txt) · 4 pages · 99.9%
+- ✅ [pp_4_1981](1981/pp_4_1981.txt) · 7 pages · 98.8%
+- ✅ [pp_5_1981](1981/pp_5_1981.txt) · 6 pages · 99.6%
+- ✅ [pp_6_1981](1981/pp_6_1981.txt) · 6 pages · 99.8%
+- ✅ [pp_7_1981](1981/pp_7_1981.txt) · 5 pages · 99.9%
+- ✅ [pp_8_1981](1981/pp_8_1981.txt) · 26 pages · 99.7%
 - ✅ [pp_10_1981](1981/pp_10_1981.txt) · 6 pages · 99.7%
 - ✅ [pp_11_1981](1981/pp_11_1981.txt) · 5 pages · 99.4%
 - ✅ [pp_12_1981](1981/pp_12_1981.txt) · 18 pages · 99.8%
@@ -3319,3 +3327,22 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_34_1981](1981/pp_34_1981.txt) · 5 pages · 99.7%
 - ✅ [pp_35_1981](1981/pp_35_1981.txt) · 8 pages · 94.5%
 - ✅ [pp_36_1981](1981/pp_36_1981.txt) · 4 pages · 99.2%
+- ✅ [pp_37_1981](1981/pp_37_1981.txt) · 4 pages · 99.2%
+- ✅ [pp_38_1981](1981/pp_38_1981.txt) · 7 pages · 98.0%
+- ✅ [pp_39_1981](1981/pp_39_1981.txt) · 6 pages · 97.3%
+- ✅ [pp_40_1981](1981/pp_40_1981.txt) · 7 pages · 92.6%
+- 🟡 [pp_41_1981](1981/pp_41_1981.txt) · 10 pages · 93.6%
+- ✅ [pp_42_1981](1981/pp_42_1981.txt) · 16 pages · 99.7%
+- ✅ [pp_43_1981](1981/pp_43_1981.txt) · 9 pages · 95.7%
+- ✅ [pp_44_1981](1981/pp_44_1981.txt) · 5 pages · 95.9%
+- ✅ [pp_45_1981](1981/pp_45_1981.txt) · 10 pages · 93.1%
+- ✅ [pp_46_1981](1981/pp_46_1981.txt) · 18 pages · 99.4%
+- ✅ [pp_47_1981](1981/pp_47_1981.txt) · 9 pages · 97.2%
+- ✅ [pp_48_1981](1981/pp_48_1981.txt) · 10 pages · 96.9%
+- ✅ [pp_49_1981](1981/pp_49_1981.txt) · 9 pages · 98.2%
+- ✅ [pp_50_1981](1981/pp_50_1981.txt) · 12 pages · 91.9%
+- ✅ [pp_51_1981](1981/pp_51_1981.txt) · 20 pages · 99.8%
+- ✅ [pp_52_1981](1981/pp_52_1981.txt) · 4 pages · 98.1%
+- 🟡 [pp_53_1981](1981/pp_53_1981.txt) · 6 pages · 84.3%
+- ✅ [pp_54_1981](1981/pp_54_1981.txt) · 6 pages · 99.0%
+- ✅ [pp_55_1981](1981/pp_55_1981.txt) · 13 pages · 99.7%
