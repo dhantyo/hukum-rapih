@@ -14,20 +14,25 @@ import { isPresent } from "../lib/text.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { color, size, space } from "../styles/tokens.stylex.ts";
+import { scrollsSideways } from "../styles/markers.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const DOT = "0.75rem";
 const BAR = "0.4rem";
 const VISIBLE = ":is([data-visible])";
 const DRAGGING = ":is([data-dragging])";
+const OVERFLOWS = ":is([data-overflow-x])";
 
 const styles = stylex.create({
   strip: {
     gap: space.s4,
-    alignItems: "flex-end",
+    alignItems: "center",
     display: "flex",
     flexWrap: "wrap",
     marginBlockStart: space.s4,
+  },
+  compare: {
+    marginInlineStart: { default: "auto", [media.tablet]: 0 },
   },
   area: { maxInlineSize: "100%", minInlineSize: 0, position: "relative" },
   viewport: { scrollbarWidth: "none" },
@@ -37,7 +42,17 @@ const styles = stylex.create({
     listStyle: "none",
     display: "flex",
   },
-  rail: { blockSize: BAR, marginBlockStart: space.s3, position: "relative" },
+  rail: {
+    blockSize: {
+      default: 0,
+      [stylex.when.ancestor(OVERFLOWS, scrollsSideways)]: BAR,
+    },
+    marginBlockStart: {
+      default: 0,
+      [stylex.when.ancestor(OVERFLOWS, scrollsSideways)]: space.s3,
+    },
+    position: "relative",
+  },
   bar: {
     transition: "opacity 0.15s ease",
     blockSize: BAR,
@@ -147,7 +162,7 @@ export const VersionStrip = (props: {
   compareHref?: string;
 }) => (
   <nav class={css(styles.strip)} aria-label="Versi">
-    <ScrollArea type="auto" class={css(styles.area)}>
+    <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
       <ScrollAreaViewport class={css(styles.viewport)}>
         <ScrollAreaContent>
           <ol class={css(styles.axis)}>
@@ -171,7 +186,7 @@ export const VersionStrip = (props: {
     </ScrollArea>
     <Show when={props.compareHref}>
       {(href) => (
-        <a class={css(button.base)} href={href()}>
+        <a class={css(button.base, styles.compare)} href={href()}>
           Bandingkan
         </a>
       )}

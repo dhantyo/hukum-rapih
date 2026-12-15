@@ -35,13 +35,15 @@ const styles = stylex.create({
   },
   foldButton: {
     font: "inherit",
-    padding: 0,
     borderRadius: size.radius,
     borderWidth: 0,
+    marginBlock: `calc(-1 * ${space.s3})`,
+    paddingBlock: space.s3,
+    paddingInline: 0,
     backgroundColor: "transparent",
     color: color.accent,
     cursor: "pointer",
-    fontSize: size.xs,
+    fontSize: size.sm,
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
@@ -58,7 +60,6 @@ const styles = stylex.create({
     paddingBlock: {
       default: space.s1,
     },
-    paddingInline: space.s3,
     textDecoration: "none",
     borderInlineStartColor: {
       [current]: color.accent,
@@ -69,6 +70,8 @@ const styles = stylex.create({
     color: { [current]: color.accent, default: color.text },
     display: "block",
     lineHeight: 1.35,
+    paddingInlineEnd: space.s3,
+    paddingInlineStart: `calc(${space.s3} - ${space.hairline})`,
   },
   label: {
     color: color.textMuted,

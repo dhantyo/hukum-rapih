@@ -12,3 +12,6 @@ export const foldHead = stylex.defineMarker();
 
 /** On a comparison wrapper whose "Yang berubah saja" toggle hides unchanged pasal. */
 export const onlyChanged = stylex.defineMarker();
+
+/** On a ui-sdk `ScrollArea` root, so its scrollbar can take room only while the content scrolls sideways. */
+export const scrollsSideways = stylex.defineMarker();

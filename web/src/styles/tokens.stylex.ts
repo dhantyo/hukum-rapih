@@ -59,13 +59,14 @@ export const size = stylex.defineVars({
   page: "100rem",
   measure: "42rem",
   panel: "17rem",
+  gutter: "3rem",
   hang: "2.4rem",
   hangSm: "1.9rem",
   radius: "0",
   header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
-  tab: "1rem",
+  tab: "0.75rem",
 });
 
 export const media = stylex.defineConsts({

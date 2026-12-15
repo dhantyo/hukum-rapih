@@ -39,6 +39,7 @@ const NARROW = "@media (min-width: 961px) and (max-width: 1499px)";
 const NARROW_QUERY = NARROW.replace("@media ", "");
 
 const DRAGGED = ":is([data-dragging])";
+const TAB_BORDER = "1px";
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${headerOffset["--header-shown"]})`;
 
@@ -54,11 +55,21 @@ const styles = stylex.create({
   crumbsFlush: { marginBlockStart: 0 },
   crumb: {
     color: color.textMuted,
+    position: "relative",
+    "::after": {
+      inset: `calc((${size.tap} - 100%) / -2) calc(${space.s1} * -1)`,
+      content: '""',
+      position: "absolute",
+    },
   },
   head: {
     marginBlock: `${space.s4} ${space.s6}`,
-    maxInlineSize: "52rem",
+    maxInlineSize: {
+      default: `calc(${size.panel} + ${size.gutter} + ${size.measure})`,
+      [media.tablet]: "none",
+    },
   },
+  headWide: { maxInlineSize: "none" },
   eyebrow: { margin: 0, color: color.textMuted, fontSize: size.sm },
   title: {
     fontSize: { default: size.xxl, [media.phone]: size.xl },
@@ -72,7 +83,7 @@ const styles = stylex.create({
   doc: { display: "block" },
   group: {
     alignItems: "start",
-    columnGap: space.s5,
+    columnGap: size.gutter,
     display: "grid",
     gridTemplateColumns: {
       default: `${size.panel} minmax(0, 1fr)`,
@@ -106,40 +117,32 @@ const styles = stylex.create({
     blockSize: "100%",
     paddingBlockEnd: space.s6,
   },
-  viewportFixed: {
-    maxBlockSize: PANEL_HEIGHT,
-    paddingInlineEnd: space.s3,
-  },
+  viewportFixed: { maxBlockSize: PANEL_HEIGHT },
   bar: {
     borderRadius: size.radius,
     transition: { [MOTION]: "opacity 0.15s ease", default: null },
     inlineSize: space.s1,
     opacity: { [BAR_SHOWN]: 1, default: 0 },
+    translate: `${space.s2} 0`,
   },
   thumb: {
     borderRadius: size.radius,
     backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
     inlineSize: "100%",
   },
-  text: {
-    paddingInlineStart: {
-      default: space.s5,
-      [media.tablet]: 0,
-    },
-  },
-  textComparing: {
-    paddingInlineStart: {
+  textWide: {
+    marginInlineStart: {
       [NARROW]: 0,
-      default: space.s5,
+      default: `calc(${space.s5} - ${size.gutter})`,
       [media.tablet]: 0,
     },
   },
-  textWide: { paddingInlineStart: 0 },
   tab: {
+    font: "inherit",
     padding: 0,
     borderColor: color.line,
     borderStyle: "solid",
-    borderWidth: 1,
+    borderWidth: TAB_BORDER,
     placeItems: "center",
     backgroundColor: color.background,
     blockSize: space.s8,
@@ -161,7 +164,7 @@ const styles = stylex.create({
     visibility: { default: null, ":is([data-open])": "hidden" },
     zIndex: 20,
     "::before": {
-      inset: `0 calc(${size.tab} - ${size.tap}) 0 0`,
+      inset: `0 calc(${size.tab} - ${size.tap} - ${TAB_BORDER}) 0 0`,
       content: '""',
       position: "absolute",
     },
@@ -361,19 +364,13 @@ const PanelGroup = (props: {
         </PanelScroll>
       </Show>
     </div>
-    <div
-      class={css(
-        styles.text,
-        props.comparing && styles.textComparing,
-        props.wideColumns && styles.textWide
-      )}
-    >
+    <div class={css(props.wideColumns && styles.textWide)}>
       {props.children}
     </div>
   </div>
 );
 
-// WARNING: keep in step with the NARROW and tablet rules of `group`, `panel` and `text`, which serve the HTML sent before the script runs.
+// WARNING: keep in step with the NARROW and tablet rules of `group`, `panel` and `textWide`, which serve the HTML sent before the script runs.
 const useDrawer = (comparing: () => boolean) => {
   const tablet = useMedia(TABLET_QUERY);
   const narrow = useMedia(NARROW_QUERY);
@@ -420,7 +417,9 @@ export const DocLayout = (props: {
   return (
     <main>
       <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
-      <header class={css(styles.head)}>
+      <header
+        class={css(styles.head, props.wideColumns === true && styles.headWide)}
+      >
         <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={props.subtitle}>
