@@ -4,6 +4,7 @@ import { slashed } from "../lib/paths.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
+import { page } from "../styles/page.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
@@ -20,7 +21,6 @@ const styles = stylex.create({
     boxSizing: "border-box",
     paddingBlockEnd: space.s7,
     paddingBlockStart: space.s6,
-    maxWidth: size.page,
   },
   note: {
     color: color.textMuted,
@@ -31,7 +31,7 @@ const styles = stylex.create({
 
 export const SiteFooter = () => (
   <footer class={css(styles.footer)}>
-    <div class={css(styles.inner)}>
+    <div class={css(styles.inner, page.width)}>
       <p class={css(styles.note)}>
         <strong>Hukum Rapih</strong> menyajikan teks peraturan dan rancangan
         undang-undang Indonesia apa adanya dari sumber resminya, dengan tautan

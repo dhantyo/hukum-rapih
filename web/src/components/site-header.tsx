@@ -20,6 +20,7 @@ import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
 import { headerOffset } from "../styles/header-offset.stylex.ts";
 import { linkStyles } from "../styles/link.ts";
+import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { underHeader } from "../styles/under-header.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -67,7 +68,6 @@ const styles = stylex.create({
     display: "flex",
     flexWrap: "wrap",
     rowGap: space.s2,
-    maxWidth: size.page,
   },
   brand: {
     textDecoration: "none",
@@ -169,7 +169,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
           ref={header}
           class={css(styles.header, styles.height, underHeader.offset)}
         >
-          <div class={css(styles.bar)}>
+          <div class={css(styles.bar, page.width)}>
             <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
               Hukum Rapih
             </a>

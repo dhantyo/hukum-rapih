@@ -402,6 +402,7 @@ export const DocLayout = (props: {
 }) => {
   const [, setReaderText] = useContext(ReaderViewContext);
   const drawer = useDrawer(() => props.comparing === true);
+  const wide = () => props.comparing === true || props.wideColumns === true;
 
   createEffect(
     () => props.text,
@@ -415,11 +416,9 @@ export const DocLayout = (props: {
   );
 
   return (
-    <main>
+    <main data-reading={wide() ? undefined : ""}>
       <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
-      <header
-        class={css(styles.head, props.wideColumns === true && styles.headWide)}
-      >
+      <header class={css(styles.head, wide() && styles.headWide)}>
         <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={props.subtitle}>

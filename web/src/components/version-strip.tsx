@@ -28,7 +28,7 @@ const styles = stylex.create({
     gap: space.s4,
     alignItems: "center",
     display: "flex",
-    flexWrap: "wrap",
+    flexWrap: { default: "nowrap", [media.tablet]: "wrap" },
     marginBlockStart: space.s4,
   },
   compare: {

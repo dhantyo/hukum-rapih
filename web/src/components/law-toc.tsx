@@ -66,7 +66,7 @@ const styles = stylex.create({
       default: "transparent",
     },
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 2,
+    borderInlineStartWidth: space.hairline,
     color: { [current]: color.accent, default: color.text },
     display: "block",
     lineHeight: 1.35,
