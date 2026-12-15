@@ -115,9 +115,7 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockEnd: { default: space.s6, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
-    maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
     position: { default: "static", [media.shell]: "sticky" },
-    overflowY: { default: "visible", [media.shell]: "auto" },
     top: {
       default: "auto",
       [media.shell]: `calc(${space.s4} + ${headerOffset["--header-shown"]})`,
