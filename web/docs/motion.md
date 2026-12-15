@@ -8,4 +8,4 @@ The header that follows the scroll, and the comparer's two text columns that tra
 
 ## Text columns
 
-"Tukar kolom" in `CompareBar` is a plain link to the swapped `?v=` (`noscroll`, handled by the router); the two text columns change places at once, with no glide, no measuring and no delay (decision 0043, amended 2026-12-15). Focus stays on the link.
+"Tukar kolom" in `CompareBar` is a plain link to the swapped `?v=` of the same `bandingkan/` address (`noscroll`, handled by the router); the two text columns change places at once, with no glide, no measuring and no delay (decision 0043, amended 2026-12-15). Focus stays on the link.

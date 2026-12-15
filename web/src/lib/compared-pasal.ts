@@ -52,8 +52,8 @@ export const markOf = (status: Change) =>
   status === "same" ? undefined : (status satisfies Mark);
 
 /**
- * One pasal of a comparison of two versions, as the two columns draw it: how it changed, its
- * cell in each column and a merged run of both for a place too narrow for two columns. A law's
+ * One pasal of a comparison of two versions, as the two columns draw it: how it changed and its
+ * cell in each column. A law's
  * pair lists only the pasal that changed; a bill's lists every pasal, so its `status` can be
  * `same`, and it can say the pasal was renumbered, moved, or matched with low similarity.
  */
@@ -76,8 +76,6 @@ export interface ComparedPasal {
   /** The left and the right column. Line `i` of one cell sits beside line `i` of the other: a
    * law's lines are paired by number, a bill's come paired by content from the pipeline. */
   cells: [CompareCell, CompareCell];
-  /** Both sides merged into one run of lines, for a place too narrow for two columns. */
-  merged: CompareLine[];
 }
 
 /** The versions of the left and the right column, as indexes into the versions. */
@@ -152,7 +150,6 @@ const wordSides = (row: DiffLine) => {
       (piece) =>
         piece.kind !== "del" && !(piece.kind === "mod" && piece.side === "old")
     ),
-    merged: all,
   };
 };
 
@@ -160,11 +157,7 @@ const repealedSides = (row: DiffLine, gap: Piece[]) => {
   const before = row.a ? whole("del", textOf(row, "a")) : gap;
   const current = whole("repealed", textOf(row, "b"));
 
-  return {
-    old: before,
-    current,
-    merged: [...(row.a ? [...before, ...whole("same", " ")] : []), ...current],
-  };
+  return { old: before, current };
 };
 
 const sidesOf = (row: DiffLine, gap: Piece[]) => {
@@ -173,25 +166,18 @@ const sidesOf = (row: DiffLine, gap: Piece[]) => {
   }
 
   if (row.kind === "same") {
-    const same = whole("same", textOf(row, "b"));
-
     return {
       old: whole("same", textOf(row, "a")),
-      current: same,
-      merged: same,
+      current: whole("same", textOf(row, "b")),
     };
   }
 
   if (row.kind === "ins") {
-    const added = whole("ins", textOf(row, "b"));
-
-    return { old: gap, current: added, merged: added };
+    return { old: gap, current: whole("ins", textOf(row, "b")) };
   }
 
   if (row.kind === "del") {
-    const removed = whole("del", textOf(row, "a"));
-
-    return { old: removed, current: gap, merged: removed };
+    return { old: whole("del", textOf(row, "a")), current: gap };
   }
 
   return wordSides(row);
@@ -218,19 +204,6 @@ const cellLines = (
       num: own?.num,
       ...(alone && row.ref !== undefined && { ref: row.ref }),
       pieces: side === "older" ? sides.old : sides.current,
-    } satisfies CompareLine;
-  });
-
-const mergedLines = (lines: readonly PublishedLine[]) =>
-  lines.map((row) => {
-    const place = row.b ?? row.a;
-
-    return {
-      kind: row.kind,
-      indent: place?.indent ?? 0,
-      num: place?.num,
-      ...(row.ref !== undefined && { ref: row.ref }),
-      pieces: sidesOf(row, []).merged,
     } satisfies CompareLine;
   });
 
@@ -276,7 +249,6 @@ const lawStatus = (older: PasalState, newer: PasalState) => {
 const linesOf = (pasal: PairPasal) => pasal.numbered ?? pasal.lines;
 
 const columnsOf = (
-  lines: readonly PublishedLine[],
   sides: readonly [Side, Side],
   citations: readonly [string, string],
   cellOf: (side: Side) => CompareCell
@@ -289,7 +261,6 @@ const columnsOf = (
   return {
     cells,
     note: noteOf(cells, sides, citations),
-    merged: mergedLines(lines),
   };
 };
 
@@ -316,7 +287,7 @@ export const fromLawPair = (
     num: pasal.num,
     key: pasalKey(pasal.num),
     status: lawStatus(pasal.before, pasal.after),
-    ...columnsOf(lines, sides, citations, cellOf),
+    ...columnsOf(sides, citations, cellOf),
   } satisfies ComparedPasal;
 };
 
@@ -399,6 +370,6 @@ export const fromDraftPair = (
     moved: row.moved,
     weak: row.weak,
     chapter: row.chapter,
-    ...columnsOf(lines, sides, citations, cellOf),
+    ...columnsOf(sides, citations, cellOf),
   } satisfies ComparedPasal;
 };

@@ -1,5 +1,4 @@
 import { query } from "@solidjs/router";
-import { isServer } from "@solidjs/web";
 
 import {
   compareDraftInBrowser,
@@ -28,17 +27,12 @@ export const overviewQuery = query(getLawOverview, "overview");
 export const collectionQuery = query(getCollection, "collection");
 export const collectionTextQuery = query(getCollectionText, "collection-text");
 
-const fetchComparison = async (slug: string, request: CompareRequest) => {
-  if (isServer) {
-    return await getCollectionComparison(slug, request);
-  }
-
-  return await compareInBrowser(
+const fetchComparison = async (slug: string, request: CompareRequest) =>
+  await compareInBrowser(
     slug,
     request,
     async () => await getCollectionComparison(slug, request)
   );
-};
 
 export const collectionComparisonQuery = query(
   fetchComparison,
@@ -55,10 +49,6 @@ export const draftReaderTextQuery = query(
 );
 
 const fetchDraftComparison = async (slug: string, request: CompareRequest) => {
-  if (isServer) {
-    return await getDraftBillComparison(slug, request);
-  }
-
   const bill = await draftBillQuery(slug);
 
   return bill === null

@@ -1,9 +1,15 @@
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
-import { firstToLatestHref } from "./compare.ts";
 import { changeYears, lawJenis } from "./document-view.ts";
-import type { DocumentView, Fact, StripVersion } from "./document-view.ts";
+import type {
+  DocumentBody,
+  DocumentView,
+  Fact,
+  PanelSection,
+  StripVersion,
+} from "./document-view.ts";
 import { tanggal } from "./labels.ts";
+import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { choiceOf } from "./version-choice.ts";
@@ -25,18 +31,61 @@ const isOnStrip = (fact: Fact, points: readonly StripVersion[]) =>
       point.by.label === fact.value
   );
 
-/** A merged version of a collection on its base law's address (decision 0038). */
-export const mergedView = (
-  collection: Collection,
-  comparison: CollectionComparisonView | null,
-  lampiran?: { law: string; names: readonly string[] }
-) => {
+/**
+ * What a merged text's addresses read: the text itself (with whether it can be compared and the
+ * law's Lampiran), or its comparison, which is absent while the browser fetches it.
+ */
+export type MergedPage =
+  | {
+      at: "text";
+      comparable: boolean;
+      lampiran?: { law: string; names: readonly string[] };
+    }
+  | { at: "comparison"; comparison?: CollectionComparisonView };
+
+const panelOf = (collection: Collection, page: MergedPage) => {
+  const { text } = collection.merged;
+
+  return page.at === "comparison"
+    ? {
+        label: "Yang berubah",
+        sections: [
+          {
+            kind: "changes",
+            rows: page.comparison?.rows ?? [],
+            chapters: chaptersOfText(text),
+          } satisfies PanelSection,
+        ],
+      }
+    : {
+        label: "Daftar isi",
+        sections: [
+          { kind: "toc", text, lampiran: page.lampiran } satisfies PanelSection,
+        ],
+      };
+};
+
+const bodyOf = (collection: Collection, page: MergedPage) => {
+  if (page.at === "text") {
+    return { kind: "merged-text", collection } satisfies DocumentBody;
+  }
+
+  return page.comparison
+    ? ({
+        kind: "merged-compare",
+        collection,
+        comparison: page.comparison,
+      } satisfies DocumentBody)
+    : ({ kind: "compare-pending" } satisfies DocumentBody);
+};
+
+/** A merged version of a collection on its base law's address (decision 0038), or the comparison of its versions at that address's `bandingkan/` (decision 0055). */
+export const mergedView = (collection: Collection, page: MergedPage) => {
   const version = collection.merged;
   const jenis = lawJenis(version.base.href);
   const year = version.base.href.split("/").at(-2) ?? "";
+  const reading = page.at === "text";
   const here = version.versions.find((entry) => entry.href === collection.path);
-
-  const comparing = (comparison?.chosen.length ?? 0) > 0;
 
   const choice = choiceOf(
     version.versions.map((entry, index) => ({
@@ -44,10 +93,10 @@ export const mergedView = (
       date: entry.date,
       href: entry.href,
       missing: entry.missing,
-      here: entry.href === collection.path,
+      here: reading && entry.href === collection.path,
       by: index === 0 ? undefined : lawNamedBy(version.facts, entry.label),
     })),
-    comparison
+    page.at === "comparison" ? page.comparison : undefined
   );
 
   const amending = here
@@ -61,7 +110,10 @@ export const mergedView = (
     crumbs: [
       jenis.root,
       { href: regulationsUrl({ tahun: year }), label: year },
-      { label: version.base.label },
+      reading
+        ? { label: version.base.label }
+        : { href: version.base.href, label: version.base.label },
+      ...(reading ? [] : [{ label: "Bandingkan" }]),
     ],
     eyebrow: version.baseTitle,
     title: version.title,
@@ -72,38 +124,29 @@ export const mergedView = (
       label: version.status?.label,
       changed: changeYears(version.versions),
       generated: true,
-      notes: comparing
-        ? []
-        : [
+      notes: reading
+        ? [
             ...(isPresent(here?.date)
               ? [{ text: `teks per ${tanggal(here.date)}` }]
               : []),
             ...(amending.length > 0
               ? [{ text: "setelah", names: amending }]
               : []),
-          ],
+          ]
+        : [],
     },
     versions: {
       versions: choice.versions,
       base: version.base.href,
       merged: true,
       compareHref:
-        comparison === null ? undefined : firstToLatestHref(comparison),
+        reading && page.comparable
+          ? lawCompareUrl(version.base.href)
+          : undefined,
       chosen: choice.chosen,
     },
     text: version.text,
-    panel: {
-      label: comparing ? "Yang berubah" : "Daftar isi",
-      sections: [
-        comparison !== null && comparing
-          ? {
-              kind: "changes",
-              rows: comparison.rows,
-              chapters: chaptersOfText(version.text),
-            }
-          : { kind: "toc", text: version.text, lampiran },
-      ],
-    },
+    panel: panelOf(collection, page),
     related: [
       {
         kind: "facts",
@@ -113,8 +156,7 @@ export const mergedView = (
         ),
       },
     ],
-    body: { kind: "merged-text", collection, comparison },
-    comparing: comparison?.requested === true,
-    wideColumns: comparing,
+    body: bodyOf(collection, page),
+    comparing: !reading,
   } satisfies DocumentView;
 };

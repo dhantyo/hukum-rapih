@@ -7,39 +7,33 @@ import type {
   VersionStripView,
 } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
-import type { ComparedLaw } from "./law-page.ts";
 import type { OutlinedLaw } from "./laws.ts";
-import { hasMergedVersion } from "./paths.ts";
+import { hasMergedVersion, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
-import { choiceOf } from "./version-choice.ts";
 
 const familyBase = (law: OutlinedLaw, family: Family) =>
   family.isBase
     ? law.path
     : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
 
-const choiceOfFamily = (family: Family, compared?: ComparedLaw) =>
-  choiceOf(
-    family.versions.map((version) => ({
-      label: version.label,
-      date: version.date,
-      href: version.href,
-      missing: version.kind === "missing",
-      here: version.here,
-    })),
-    compared?.comparison
-  );
-
-const stripOf = (law: OutlinedLaw, family: Family, compared?: ComparedLaw) =>
+const stripOf = (law: OutlinedLaw, family: Family) =>
   family.versions.length === 0
     ? undefined
     : ({
-        ...choiceOfFamily(family, compared),
+        versions: family.versions.map((version) => ({
+          label: version.label,
+          date: version.date,
+          href: version.href,
+          missing: version.kind === "missing",
+          here: version.here,
+        })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
-        compareHref: family.comparable && law.text !== null ? "?v=" : undefined,
+        compareHref: family.comparable
+          ? lawCompareUrl(familyBase(law, family))
+          : undefined,
       } satisfies VersionStripView);
 
 const relatedOf = (law: OutlinedLaw) =>
@@ -77,20 +71,19 @@ const relatedOf = (law: OutlinedLaw) =>
     },
   ] satisfies RelatedSection[];
 
-const tocOf = (law: OutlinedLaw, compared?: ComparedLaw) =>
+const tocOf = (law: OutlinedLaw) =>
   (law.text
     ? [
         {
           kind: "toc",
           text: law.text,
-          comparison: compared?.comparison,
           lampiran: { law: law.path, names: law.lampiran ?? [] },
         },
       ]
     : []) satisfies PanelSection[];
 
-/** A law's own text at its address (decision 0038), with the comparison the address asks for. */
-export const lawView = (law: OutlinedLaw, compared?: ComparedLaw) => {
+/** A law's own text at its address (decision 0038). */
+export const lawView = (law: OutlinedLaw) => {
   const jenis = lawJenis(law.path);
 
   return {
@@ -121,22 +114,20 @@ export const lawView = (law: OutlinedLaw, compared?: ComparedLaw) => {
         })),
       ],
     },
-    versions:
-      law.family === undefined ? undefined : stripOf(law, law.family, compared),
+    versions: law.family === undefined ? undefined : stripOf(law, law.family),
     text: law.text ?? undefined,
     panel: {
       label: "Daftar isi",
-      sections: tocOf(law, compared),
+      sections: tocOf(law),
     },
     related: relatedOf(law),
     body: law.text
-      ? { kind: "law-text", path: law.path, compared }
+      ? { kind: "law-text", path: law.path }
       : {
           kind: "missing",
           reason: law.missingText ?? "pending",
           pdf: law.pdf,
         },
-    comparing: compared !== undefined,
-    wideColumns: false,
+    comparing: false,
   } satisfies DocumentView;
 };

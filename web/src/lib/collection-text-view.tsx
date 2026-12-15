@@ -12,6 +12,7 @@ export const getCollectionTextView = prerendered(
 
     const full = await getCollectionText(collectionSlug, version);
 
-    return () => full && <LawBody text={full.text} notes={full.notes} />;
+    return () =>
+      full && <LawBody law={full.law} text={full.text} notes={full.notes} />;
   }
 );

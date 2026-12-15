@@ -3,7 +3,6 @@ import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
 
 import { CONCLUSIONS_ID, EXPLANATION_ID } from "../lib/anchors.ts";
-import type { CompareIndex } from "../lib/compare-index.ts";
 import { openingSummary } from "../lib/display.ts";
 import { splitExplanations } from "../lib/explanations.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
@@ -80,7 +79,8 @@ const PartFold = (props: {
 export const LawBody = (props: {
   text: ReaderText;
   notes?: Record<string, PasalNote[]>;
-  comparison?: CompareIndex;
+  /** The path of the law the text belongs to, which the notes link a comparison under. */
+  law?: string;
 }) => {
   const explanations = () => splitExplanations(props.text);
 
@@ -113,7 +113,7 @@ export const LawBody = (props: {
           top
           anchors={props.text.anchors}
           notes={props.notes}
-          comparison={props.comparison}
+          law={props.law}
           explanations={explanations().byPasal}
         />
       </PartFold>

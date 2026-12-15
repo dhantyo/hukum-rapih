@@ -1,4 +1,4 @@
-import { createEffect, createMemo, onSettled } from "solid-js";
+import { createEffect, onSettled } from "solid-js";
 
 /** The attribute that marks a box that `content-visibility: auto` skips until it nears the window. */
 export const SKIPPED_BOX = "data-skip";
@@ -259,11 +259,10 @@ export const watchFoldSizes = () => {
   };
 };
 
-/** Keeps skipped boxes above the reader sized, scheduling again on `scheduleOn` and clearing first on `resetOn`. */
+/** Keeps skipped boxes above the reader sized, scheduling again on `scheduleOn`. */
 export const useSkippedSizes = (
   options: {
     scheduleOn?: () => readonly (object | undefined)[];
-    resetOn?: () => boolean | undefined;
   } = {}
 ) => {
   let watcher: ReturnType<typeof watchFoldSizes> | undefined;
@@ -281,15 +280,6 @@ export const useSkippedSizes = (
     const trigger = options.scheduleOn;
 
     createEffect(trigger, () => {
-      watcher?.schedule();
-    });
-  }
-
-  if (options.resetOn !== undefined) {
-    const resetTrigger = createMemo(options.resetOn);
-
-    createEffect(resetTrigger, () => {
-      resetSkippedSizes();
       watcher?.schedule();
     });
   }

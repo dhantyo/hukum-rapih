@@ -70,7 +70,9 @@ export const getCollectionText = prerendered(
         ? await readCollectionVersion(collectionSlug, version)
         : null;
 
-    return merged === null ? null : { text: merged.text, notes: merged.notes };
+    return merged === null
+      ? null
+      : { law: merged.base.href, text: merged.text, notes: merged.notes };
   }
 );
 

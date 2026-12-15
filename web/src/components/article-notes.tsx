@@ -2,6 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import { For } from "solid-js";
 
 import { pasalKey } from "../lib/display.ts";
+import { lawCompareUrl } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
@@ -60,11 +61,11 @@ const joiner = (index: number, count: number) => {
   return index === count - 1 ? " dan " : ", ";
 };
 
-/** The notes under a pasal heading, one line per kind, with links to the laws and to a comparison. */
+/** The notes under a pasal heading, one line per kind, with links to the laws and, under `law`'s comparison page, to what each changed. */
 export const ArticleNotes = (props: {
   notes: PasalNote[];
   num: string;
-  compared: boolean;
+  law?: string;
 }) => (
   <For each={noteGroups(props.notes)}>
     {([kind, list]) => (
@@ -84,12 +85,12 @@ export const ArticleNotes = (props: {
               ) : (
                 note.label
               )}
-              {isPresent(note.by) && !props.compared && (
+              {isPresent(note.by) && props.law !== undefined && (
                 <>
                   {" ("}
                   <a
                     class={linkClass}
-                    href={`?v=${note.by}#pasal-${pasalKey(props.num)}`}
+                    href={`${lawCompareUrl(props.law, [note.by])}#pasal-${pasalKey(props.num)}`}
                   >
                     bandingkan
                   </a>

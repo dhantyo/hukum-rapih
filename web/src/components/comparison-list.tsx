@@ -1,13 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
-import {
-  createMemo,
-  createSignal,
-  For,
-  isPending,
-  Show,
-  useContext,
-} from "solid-js";
+import { createSignal, For, isPending, Show, useContext } from "solid-js";
 import X from "~icons/ph/x";
 
 import type { SpanEntry } from "../lib/compare-span.ts";
@@ -178,7 +171,7 @@ const GridEntry = (props: { entry: SpanEntry }) => (
               Pasal {row().num}
             </h3>
           </Show>
-          <PasalBlock row={row()} fits={false} />
+          <PasalBlock row={row()} />
         </section>
       )}
     </Show>
@@ -233,7 +226,6 @@ const Grid = (props: {
  */
 export const ComparisonList = (props: {
   comparison: Comparison;
-  onDemand?: boolean;
   entries: (pasal: string) => SpanEntry[];
   summary: (entries: SpanEntry[], pasal: string) => string;
   presets: Preset[];
@@ -253,65 +245,54 @@ export const ComparisonList = (props: {
 
   const entries = () => props.entries(pasal());
 
-  const shown = createMemo(
-    () => props.onDemand !== true || props.comparison.requested
-  );
-
-  const [onlyChangedOn, setOnlyChangedOn] = createSignal(() => {
-    shown();
-
-    return true;
-  });
+  const [onlyChangedOn, setOnlyChangedOn] = createSignal(true);
 
   return (
-    <Show when={shown()}>
-      <div
-        class={css(onlyChanged)}
-        data-cmp-only-on={
-          props.hideable && onlyChangedOn() && pasal() === "" ? "" : undefined
+    <div
+      class={css(onlyChanged)}
+      data-cmp-only-on={
+        props.hideable && onlyChangedOn() && pasal() === "" ? "" : undefined
+      }
+      aria-busy={pending() ? "true" : "false"}
+    >
+      <CompareBar
+        ids={ids()}
+        href={(next) => columnsHref(next, pasal())}
+        summary={
+          props.comparison.chosen.length > 0
+            ? props.summary(entries(), pasal())
+            : ""
         }
-        aria-busy={pending() ? "true" : "false"}
+        onlyChanged={onlyChangedOn()}
+        onOnlyChanged={
+          props.hideable
+            ? (next) => {
+                setOnlyChangedOn(next);
+              }
+            : undefined
+        }
       >
-        <CompareBar
-          ids={ids()}
-          href={(next) => columnsHref(next, pasal())}
-          summary={
-            props.comparison.chosen.length > 0
-              ? props.summary(entries(), pasal())
-              : ""
-          }
-          closable={props.onDemand}
-          onlyChanged={onlyChangedOn()}
-          onOnlyChanged={
-            props.hideable
-              ? (next) => {
-                  setOnlyChangedOn(next);
-                }
-              : undefined
-          }
-        >
-          <div class={css(styles.tools)}>
-            <Presets presets={props.presets} pasal={pasal()} />
-            <PasalFilter
-              value={filter.typed()}
-              onValueChange={(text) => {
-                filter.type(text);
-              }}
-            />
-          </div>
-        </CompareBar>
-        <ComparisonFailure comparison={props.comparison} />
-        <Show when={props.comparison.unknown}>
-          <output>Versi yang diminta tidak dikenal.</output>
-        </Show>
-        <Show when={props.comparison.chosen.length > 0}>
-          <Grid
-            comparison={props.comparison}
-            entries={entries()}
-            busy={pending()}
+        <div class={css(styles.tools)}>
+          <Presets presets={props.presets} pasal={pasal()} />
+          <PasalFilter
+            value={filter.typed()}
+            onValueChange={(text) => {
+              filter.type(text);
+            }}
           />
-        </Show>
-      </div>
-    </Show>
+        </div>
+      </CompareBar>
+      <ComparisonFailure comparison={props.comparison} />
+      <Show when={props.comparison.unknown}>
+        <output>Versi yang diminta tidak dikenal.</output>
+      </Show>
+      <Show when={props.comparison.chosen.length > 0}>
+        <Grid
+          comparison={props.comparison}
+          entries={entries()}
+          busy={pending()}
+        />
+      </Show>
+    </div>
   );
 };

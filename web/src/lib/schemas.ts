@@ -18,6 +18,9 @@ const DRAFT_DOCUMENT_ID = "[a-z0-9_-]+";
 const DRAFT_PAIR = `${DRAFT_DOCUMENT_ID}\\.\\.\\.${DRAFT_DOCUMENT_ID}`;
 const VERSION_DATE = String.raw`\d{4}-\d{2}-\d{2}`;
 
+/** The segment after a document's address where its versions are compared (decision 0055). It is not a `versi` (`asli` or a date), a Lampiran or a bill's document id (which starts `ruu_`), so no other address takes it. */
+export const COMPARE_SEGMENT = "bandingkan";
+
 const matching = (source: string, flags = "u") =>
   v.pipe(v.string(), v.regex(new RegExp(`^${source}$`, flags)));
 
@@ -73,11 +76,6 @@ export const internalLink = matching(
   "iu"
 );
 
-export const lawAnchorLink = matching(
-  `${LAW_PATH}(?:\\?v=[a-z0-9_-]+)?(?:#[a-z0-9_.:%-]+)?`,
-  "iu"
-);
-
 export const webLink = v.pipe(v.string(), v.url(), v.regex(/^https?:\/\//u));
 
 export const searchHitLink = matching(
@@ -90,7 +88,7 @@ export const collectionComparisonPath = matching(
 );
 
 export const publicDocumentPath = v.union([
-  matching(`${LAW_PATH}(?:(?:asli|${VERSION_DATE})/)?`),
+  matching(`${LAW_PATH}(?:(?:asli|${VERSION_DATE}|${COMPARE_SEGMENT})/)?`),
   matching(String.raw`${LAW_PATH}lampiran/[1-9]\d{0,2}/(?:[1-9]\d{0,2}/)?`),
   matching(`/ruu/${SLUG}/${DRAFT_DOCUMENT_ID}/`),
 ]);

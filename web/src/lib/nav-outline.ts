@@ -1,9 +1,7 @@
 import type { AknNode } from "../server/records/reader-text.ts";
 import type { SpanEntry } from "./compare-span.ts";
-import type { LawComparison } from "./compare.ts";
 import { markOf } from "./compared-pasal.ts";
 import type { Mark } from "./compared-pasal.ts";
-import { pasalKey } from "./display.ts";
 import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 
@@ -48,54 +46,20 @@ const articlesIn = (root: AknNode) => {
   return found;
 };
 
-const cellsOf = (
-  nodes: AknNode[],
-  anchors: TextOutline["anchors"],
-  comparison: LawComparison | undefined
-) => {
-  const marks = new Map(
-    comparison?.rows.flatMap((row) => {
-      const mark = markOf(row.status);
+const cellsOf = (nodes: AknNode[], anchors: TextOutline["anchors"]) =>
+  nodes.flatMap((node) => {
+    if (!isPresent(node.num)) {
+      return [];
+    }
 
-      return mark === undefined ? [] : [[row.num, mark] as const];
-    })
-  );
+    const eId = node.eId ?? "";
+    const alias = Object.hasOwn(anchors, eId) ? anchors[eId] : undefined;
 
-  return nodes
-    .filter((node) => isPresent(node.num))
-    .flatMap((node) => {
-      const eId = node.eId ?? "";
-      const alias = Object.hasOwn(anchors, eId) ? anchors[eId] : undefined;
-      const num = node.num ?? "";
+    return [{ num: node.num, href: `#${alias ?? eId}` } satisfies NavCell];
+  });
 
-      const inserted = (comparison?.after[eId] ?? []).map(
-        (insertedNum) =>
-          ({
-            num: insertedNum,
-            href: `#cmp-pasal-${pasalKey(insertedNum)}`,
-            mark: marks.get(insertedNum) ?? "ins",
-          }) satisfies NavCell
-      );
-
-      return [
-        {
-          num,
-          href: `#${alias ?? eId}`,
-          mark: alias === undefined ? undefined : marks.get(num),
-        } satisfies NavCell,
-        ...inserted,
-      ];
-    });
-};
-
-/**
- * The contents of a law's or a draft's own text. `comparison` marks the pasal it changed and adds
- * the ones it inserts, which the text lacks.
- */
-export const outlineOfText = (
-  text: TextOutline,
-  comparison?: LawComparison
-) => {
+/** The contents of a law's or a draft's own text. */
+export const outlineOfText = (text: TextOutline) => {
   const chapters = text.body.filter((node) => node.tag === "chapter");
 
   return {
@@ -103,11 +67,11 @@ export const outlineOfText = (
       id: chapter.eId ?? "",
       label: `BAB ${chapter.num ?? ""}`.trim(),
       heading: chapter.heading,
-      cells: cellsOf(articlesIn(chapter), text.anchors, comparison),
+      cells: cellsOf(articlesIn(chapter), text.anchors),
     })),
     loose:
       chapters.length === 0
-        ? cellsOf(text.body.flatMap(articlesIn), text.anchors, comparison)
+        ? cellsOf(text.body.flatMap(articlesIn), text.anchors)
         : [],
   } satisfies NavOutline;
 };

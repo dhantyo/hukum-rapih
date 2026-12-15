@@ -127,7 +127,7 @@ describe(lawView, () => {
     expect(view.versions).toMatchObject({
       base: "/uu/11/2008/",
       merged: false,
-      compareHref: "?v=",
+      compareHref: "/uu/11/2008/bandingkan/",
     });
     expect(view.versions?.versions.map((entry) => entry.missing)).toStrictEqual(
       [false, true]
@@ -148,7 +148,6 @@ describe(lawView, () => {
     expect(view.body).toStrictEqual({
       kind: "law-text",
       path: "/uu/11/2008/",
-      compared: undefined,
     });
     expect(view.comparing).toBeFalsy();
   });
@@ -244,18 +243,20 @@ const comparison: CollectionComparisonView = {
       date: "2024-01-02",
     },
   ],
-  requested: true,
   unknown: false,
   chosen: ["uu_11_2008", "uu_1_2024"],
   rows: [],
   gap: 0,
 } satisfies PublishedComparison;
 
+const reading = { at: "text", comparable: true } as const;
+
 describe(mergedView, () => {
   it("shows a merged text on its base law's address, generated and dated", () => {
-    const view = mergedView(collection, null, {
-      law: "/uu/11/2008/",
-      names: [],
+    const view = mergedView(collection, {
+      at: "text",
+      comparable: true,
+      lampiran: { law: "/uu/11/2008/", names: [] },
     });
 
     expect(view.crumbs).toStrictEqual([
@@ -268,7 +269,7 @@ describe(mergedView, () => {
   });
 
   it("shows a merged text as generated and dated, on a strip that knows where it is", () => {
-    const view = mergedView(collection, null);
+    const view = mergedView(collection, reading);
 
     expect(view.status).toMatchObject({
       kind: "status",
@@ -288,7 +289,7 @@ describe(mergedView, () => {
   });
 
   it("keeps the contents in the panel and the facts beside the text", () => {
-    const view = mergedView(collection, null);
+    const view = mergedView(collection, reading);
 
     expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
       "toc",
@@ -299,7 +300,7 @@ describe(mergedView, () => {
   });
 
   it("links an amending law on the strip's point that names it", () => {
-    const view = mergedView(collection, null);
+    const view = mergedView(collection, reading);
 
     expect(view.versions?.versions.map((entry) => entry.by)).toStrictEqual([
       undefined,
@@ -308,7 +309,7 @@ describe(mergedView, () => {
   });
 
   it("leaves a law out of the facts once the strip links it, and keeps the rest", () => {
-    const view = mergedView(collection, null);
+    const view = mergedView(collection, reading);
 
     expect(view.related[0]).toMatchObject({
       kind: "facts",
@@ -321,12 +322,44 @@ describe(mergedView, () => {
     });
   });
 
-  it("marks a comparison: the strip's compare link, the layout flags", () => {
-    const view = mergedView(collection, comparison);
+  it("links the strip's compare button to the law's comparison address, only where it can compare", () => {
+    expect(mergedView(collection, reading).versions?.compareHref).toBe(
+      "/uu/11/2008/bandingkan/"
+    );
+    expect(
+      mergedView(collection, { at: "text", comparable: false }).versions
+        ?.compareHref
+    ).toBeUndefined();
+  });
 
-    expect(view.versions?.compareHref).toBe("?v=uu_11_2008,uu_1_2024");
+  it("makes a comparison page: its crumb, the changes in the panel, both versions chosen on the strip", () => {
+    const view = mergedView(collection, { at: "comparison", comparison });
+
+    expect(view.crumbs.slice(-2)).toStrictEqual([
+      { href: "/uu/11/2008/", label: "UU 11/2008" },
+      { label: "Bandingkan" },
+    ]);
+    expect(view).toMatchObject({
+      comparing: true,
+      panel: { label: "Yang berubah" },
+      body: { kind: "merged-compare" },
+    });
+    expect(view.versions).toMatchObject({
+      chosen: ["uu_11_2008", "uu_1_2024"],
+      compareHref: undefined,
+    });
+    expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
+  });
+
+  it("makes the same page while the comparison is fetched: the layout and the panel are there, the body waits", () => {
+    const view = mergedView(collection, { at: "comparison" });
+
     expect(view.comparing).toBeTruthy();
-    expect(view.wideColumns).toBeTruthy();
+    expect(view.panel.sections.map((section) => section.kind)).toStrictEqual([
+      "changes",
+    ]);
+    expect(view.body.kind).toBe("compare-pending");
+    expect(view.versions?.chosen).toBeUndefined();
   });
 });
 
@@ -370,7 +403,6 @@ describe(billView, () => {
       at: "bill",
       bill,
       newest: drafted("newer"),
-      loading: false,
     });
 
     expect(view.crumbs).toStrictEqual([
@@ -383,7 +415,6 @@ describe(billView, () => {
       kind: "draft-text",
       slug: "perampasan-aset",
       id: "newer",
-      loading: false,
     });
   });
 
@@ -392,7 +423,6 @@ describe(billView, () => {
       at: "bill",
       bill,
       newest: drafted("newer"),
-      loading: false,
     });
 
     expect(view.panel.label).toBe("Daftar isi");
@@ -418,7 +448,6 @@ describe(billView, () => {
       at: "bill",
       bill,
       newest: drafted("newer"),
-      loading: false,
     });
 
     expect(
@@ -432,9 +461,7 @@ describe(billView, () => {
       [undefined, true, false],
       ["/ruu/perampasan-aset/newer/", false, true],
     ]);
-    expect(view.versions?.compareHref).toBe(
-      "/ruu/perampasan-aset/?v=older,newer"
-    );
+    expect(view.versions?.compareHref).toBe("/ruu/perampasan-aset/bandingkan/");
   });
 
   it("lists stages and documents in the body when no document has text", () => {
@@ -447,7 +474,6 @@ describe(billView, () => {
           hasText: false,
         })),
       },
-      loading: false,
     });
 
     expect(view.body.kind).toBe("draft-index");
@@ -459,19 +485,31 @@ describe(billView, () => {
     expect(view.versions?.compareHref).toBeUndefined();
   });
 
-  it("shows the comparison the address asks for instead of the text", () => {
+  it("shows the comparison at its own address, with the two documents chosen on the strip", () => {
     const view = billView("perampasan-aset", {
-      at: "bill",
+      at: "comparison",
       bill,
-      newest: drafted("newer"),
       comparison,
       loading: true,
     });
 
     expect(view.body).toMatchObject({ kind: "draft-compare", loading: true });
     expect(view.comparing).toBeTruthy();
-    expect(view.wideColumns).toBeTruthy();
+    expect(view.crumbs.at(-1)).toStrictEqual({ label: "Bandingkan" });
+    expect(view.panel.label).toBe("Yang berubah");
     expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
+  });
+
+  it("shows the shell of a comparison while the browser fetches it", () => {
+    const view = billView("perampasan-aset", {
+      at: "comparison",
+      bill,
+      loading: false,
+    });
+
+    expect(view.body.kind).toBe("compare-pending");
+    expect(view.comparing).toBeTruthy();
+    expect(view.versions?.chosen).toBeUndefined();
   });
 
   it("shows one document at its own address, with where it came from", () => {
@@ -504,7 +542,6 @@ describe(billView, () => {
       kind: "draft-text",
       slug: "perampasan-aset",
       id: "newer",
-      loading: false,
     });
 
     expect(view.related[0]).toMatchObject({
@@ -512,7 +549,7 @@ describe(billView, () => {
       title: "Dokumen",
       links: [
         {
-          href: "/ruu/perampasan-aset/?v=older,newer",
+          href: "/ruu/perampasan-aset/bandingkan/?v=older,newer",
           label: "Bandingkan dengan Draf RUU (Mei 2023)",
         },
       ],

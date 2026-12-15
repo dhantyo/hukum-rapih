@@ -2,8 +2,8 @@ import { createRouter, defineRoute, intentPreload } from "@solidjs/router";
 import { lazy } from "solid-js";
 import * as v from "valibot";
 
-import { preloadDraft } from "./lib/draft-page.ts";
-import { preloadLawAddress } from "./lib/law-page.ts";
+import { preloadDraft, preloadDraftComparison } from "./lib/draft-page.ts";
+import { preloadLawAddress, preloadLawComparison } from "./lib/law-page.ts";
 import { LATEST, lawUrl } from "./lib/paths.ts";
 import {
   draftBillsQuery,
@@ -51,14 +51,32 @@ export const Router = createRouter({
       },
     }),
     defineRoute({
+      path: "/:jenis/:nomor/:tahun/bandingkan",
+      matchFilters: { jenis: lawRouteFilters.jenis },
+      search: compareSearch,
+      component: lazy(async () => await import("./routes/law-compare.tsx")),
+      preload: ({ params, location }) => {
+        preloadLawComparison(
+          lawUrl(params),
+          v.parse(compareSearch, location.query)
+        );
+      },
+    }),
+    defineRoute({
       path: "/:jenis/:nomor/:tahun/:versi?",
       matchFilters: lawRouteFilters,
-      search: compareSearch,
       component: lazy(async () => await import("./routes/law.tsx")),
+      preload: ({ params }) => {
+        preloadLawAddress(lawUrl(params), params.versi ?? LATEST);
+      },
+    }),
+    defineRoute({
+      path: "/ruu/:slug/bandingkan",
+      search: compareSearch,
+      component: lazy(async () => await import("./routes/draft-compare.tsx")),
       preload: ({ params, location }) => {
-        preloadLawAddress(
-          lawUrl(params),
-          params.versi ?? LATEST,
+        preloadDraftComparison(
+          params.slug,
           v.parse(compareSearch, location.query)
         );
       },
@@ -72,10 +90,9 @@ export const Router = createRouter({
     }),
     defineRoute({
       path: "/ruu/:slug",
-      search: compareSearch,
       component: lazy(async () => await import("./routes/draft.tsx")),
-      preload: ({ params, location }) => {
-        preloadDraft(params.slug, v.parse(compareSearch, location.query));
+      preload: ({ params }) => {
+        preloadDraft(params.slug);
       },
     }),
     {

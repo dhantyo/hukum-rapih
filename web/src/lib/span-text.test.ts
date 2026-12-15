@@ -57,7 +57,6 @@ const versions = [
 const comparisonFor = (chosen: string[]) =>
   ({
     versions,
-    requested: chosen.length > 0,
     unknown: false,
     chosen,
     rows: [],

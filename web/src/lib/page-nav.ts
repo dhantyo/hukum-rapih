@@ -33,7 +33,6 @@ export const createPageNav = (
       (a?.names.every((name, index) => name === b?.names[index]) ?? true),
   });
 
-  const comparison = createMemo(() => toc()?.comparison);
   const rows = createMemo(() => changes()?.rows);
   const chapters = createMemo(() => changes()?.chapters);
   const draft = createMemo(() => changes()?.draft === true);
@@ -50,7 +49,7 @@ export const createPageNav = (
       );
     }
 
-    return own === undefined ? undefined : outlineOfText(own, comparison());
+    return own === undefined ? undefined : outlineOfText(own);
   });
 
   const chapterIds = () =>

@@ -72,6 +72,9 @@ describe("the path of a page built ahead of time", () => {
       "/uu/60/2024/lampiran/1/",
       "/uu/60/2024/lampiran/1/2/",
       "/ruu/perampasan-aset/",
+      "/uu/11/2008/bandingkan/",
+      "/perppu/2/2022/bandingkan/",
+      "/ruu/perampasan-aset/bandingkan/",
     ]) {
       expect(v.is(staticPagePath, path)).toBeTruthy();
     }
@@ -85,6 +88,9 @@ describe("the path of a page built ahead of time", () => {
       "/koleksi/bumn/",
       "/uu/19/2003/terbaru/",
       "/uu/tahun/abc/",
+      "/uu/11/2008/bandingkan",
+      "/uu/11/2008/bandingkan/lampiran/1/",
+      "/uu/11/2008/bandingkan/2016-11-25/",
       "/data/c501581381b8c443/law-catalog.json",
     ]) {
       expect(v.is(staticPagePath, path)).toBeFalsy();

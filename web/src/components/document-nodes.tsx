@@ -2,7 +2,6 @@ import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
 
 import { aliasOf, elementId } from "../lib/anchors.ts";
-import type { CompareIndex } from "../lib/compare-index.ts";
 import { pasalKey } from "../lib/display.ts";
 import { linkedParts } from "../lib/text-links.ts";
 import { isPresent } from "../lib/text.ts";
@@ -12,7 +11,6 @@ import { linkClass } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import type { PasalNote } from "./article-notes.tsx";
 import { ArticleSection } from "./article-section.tsx";
-import { AddedPasal } from "./compare-block.tsx";
 import {
   ExplanationEntry,
   ExplanationHeading,
@@ -86,7 +84,8 @@ interface DocumentNodesProps {
   explanation?: boolean;
   spaced?: boolean;
   notes?: Record<string, PasalNote[]>;
-  comparison?: CompareIndex;
+  /** The path of the law the text belongs to, which the notes link a comparison under. */
+  law?: string;
   explanations?: ReadonlyMap<string, AknNode>;
 }
 
@@ -143,21 +142,6 @@ const DocumentNode = (
   const alias = () => aliasOf(id(), props.anchors);
   const label = () => headingLabels.get(props.node.tag);
 
-  const compare = () =>
-    alias() !== undefined && isPresent(props.node.num)
-      ? props.comparison?.blocks.get(props.node.num)
-      : undefined;
-
-  const same = () =>
-    props.comparison?.ownChosen === true &&
-    alias() !== undefined &&
-    compare() === undefined;
-
-  const added = () =>
-    (isPresent(props.node.eId)
-      ? props.comparison?.after[props.node.eId]
-      : undefined) ?? [];
-
   const pasalExplanation = () =>
     !explanation() && alias() !== undefined && isPresent(props.node.num)
       ? props.explanations?.get(pasalKey(props.node.num))
@@ -170,7 +154,7 @@ const DocumentNode = (
       explanation={props.explanation}
       spaced={props.spaced}
       notes={props.notes}
-      comparison={props.comparison}
+      law={props.law}
       explanations={props.explanations}
     />
   );
@@ -229,11 +213,10 @@ const DocumentNode = (
           node={props.node}
           id={id()}
           alias={alias()}
-          compare={compare()}
-          same={same()}
           first={props.first}
           top={props.top === true}
           notes={noteOf(alias(), props.node, props.notes)}
+          law={props.law}
           explanation={
             <Show when={pasalExplanation()}>
               {(entry) => (
@@ -250,7 +233,6 @@ const DocumentNode = (
         >
           {children()}
         </ArticleSection>
-        <For each={added()}>{(row) => <AddedPasal row={row} />}</For>
       </Match>
       <Match when={label() !== undefined && explanation()}>
         <ExplanationHeading node={props.node} label={label() ?? ""} id={id()}>
@@ -284,7 +266,7 @@ export const DocumentNodes = (props: DocumentNodesProps) => (
         explanation={props.explanation}
         spaced={props.spaced}
         notes={props.notes}
-        comparison={props.comparison}
+        law={props.law}
         explanations={props.explanations}
       />
     )}

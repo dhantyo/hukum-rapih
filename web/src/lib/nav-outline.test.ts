@@ -20,7 +20,6 @@ const changed = (num: string, status: ComparedPasal["status"] = "mod") =>
       status,
       note: "",
       cells: [blank, blank],
-      merged: [],
     },
   }) satisfies SpanEntry;
 
@@ -109,8 +108,8 @@ describe(outlineOfText, () => {
         label: "BAB I",
         heading: "KETENTUAN UMUM",
         cells: [
-          { num: "1", href: "#pasal-1", mark: undefined },
-          { num: "2", href: "#art_2", mark: undefined },
+          { num: "1", href: "#pasal-1" },
+          { num: "2", href: "#art_2" },
         ],
       },
     ]);

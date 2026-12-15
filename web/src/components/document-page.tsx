@@ -116,7 +116,6 @@ export const DocumentPage = (props: { view: DocumentView }) => {
             <PanelSections sections={props.view.panel.sections} nav={nav} />
           }
           comparing={props.view.comparing}
-          wideColumns={props.view.wideColumns}
         >
           <DocumentBody body={props.view.body} />
         </DocLayout>

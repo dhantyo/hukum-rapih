@@ -359,13 +359,11 @@ export const DocLayout = (props: {
   panel?: JSX.Element;
   /** The panel is present: its column and its drawer. Set with `panel`. */
   hasPanel?: boolean;
-  /** The page holds a comparison: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
+  /** The page is a comparison's: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
   comparing?: boolean;
-  /** The page holds wide comparison columns: laid out as a comparison. */
-  wideColumns?: boolean;
   children: JSX.Element;
 }) => {
-  const wide = () => props.comparing === true || props.wideColumns === true;
+  const wide = () => props.comparing === true;
   const hasPanel = () => props.hasPanel !== false;
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 

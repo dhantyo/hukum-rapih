@@ -2,36 +2,24 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
-import type { ComparedPasal } from "../lib/compared-pasal.ts";
 import { preview } from "../lib/display.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
-import { fold, foldSlot, onlyChanged } from "../styles/markers.stylex.ts";
+import { fold, foldSlot } from "../styles/markers.stylex.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { ArticleNotes } from "./article-notes.tsx";
 import type { PasalNote } from "./article-notes.tsx";
-import { PasalBlock } from "./compare-block.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 import { PasalLink } from "./pasal-link.tsx";
 
 const CLOSED = ":not([open])";
-const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
   slot: { position: "relative" },
   alias: { display: "block", scrollMarginBlockStart: space.s4 },
   article: { scrollMarginBlockStart: space.s4 },
-  sameTag: {
-    gap: space.s1,
-    alignItems: "center",
-    color: color.textMuted,
-    display: "inline-flex",
-    fontFamily: font.ui,
-    fontSize: size.xs,
-    marginInlineStart: space.s2,
-  },
   preview: {
     overflow: "hidden",
     color: color.textMuted,
@@ -51,22 +39,16 @@ const styles = stylex.create({
   firstArticle: {
     marginBlockStart: space.s2,
   },
-  unchanged: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ONLY_CHANGED, onlyChanged)]: "none",
-    },
-  },
 });
 
-/** A pasal of the body: a fold with its heading, its notes, and its text or its comparison row. */
+/** A pasal of the body: a fold with its heading, its notes and its text. */
 export const ArticleSection = (props: {
   node: AknNode;
   id?: string;
   alias?: string;
   notes?: PasalNote[];
-  compare?: ComparedPasal;
-  same: boolean;
+  /** The path of the law the text belongs to, which its notes link a comparison under. */
+  law?: string;
   first: boolean;
   top: boolean;
   explanation?: JSX.Element;
@@ -76,13 +58,7 @@ export const ArticleSection = (props: {
   const permalink = () => props.alias ?? props.id;
 
   return (
-    <div
-      class={css(
-        styles.slot,
-        foldSlot,
-        props.compare === undefined && styles.unchanged
-      )}
-    >
+    <div class={css(styles.slot, foldSlot)}>
       <PasalLink
         num={props.node.num ?? ""}
         target={permalink()}
@@ -93,7 +69,6 @@ export const ArticleSection = (props: {
         id={props.id}
         top={props.top}
         num={props.node.num}
-        compared={props.compare !== undefined}
         class={css(styles.article)}
         head={
           <>
@@ -111,12 +86,6 @@ export const ArticleSection = (props: {
               <FoldChevron />
               {heading()}
             </h3>
-            <Show when={props.same}>
-              <span class={css(styles.sameTag)}>
-                <span aria-hidden="true">=</span>
-                tidak berubah, sama di semua versi
-              </span>
-            </Show>
             <span class={css(styles.preview)} aria-hidden="true">
               {preview(props.node)}
             </span>
@@ -128,24 +97,17 @@ export const ArticleSection = (props: {
             <ArticleNotes
               notes={notes()}
               num={props.node.num ?? ""}
-              compared={props.compare !== undefined}
+              law={props.law}
             />
           )}
         </Show>
-        <Show
-          when={props.compare}
-          fallback={
-            <div
-              id={isPresent(props.id) ? `${props.id}-c` : undefined}
-              class={css(lawText.measure)}
-            >
-              {props.children}
-              {props.explanation}
-            </div>
-          }
+        <div
+          id={isPresent(props.id) ? `${props.id}-c` : undefined}
+          class={css(lawText.measure)}
         >
-          {(row) => <PasalBlock row={row()} fits />}
-        </Show>
+          {props.children}
+          {props.explanation}
+        </div>
       </Fold>
     </div>
   );

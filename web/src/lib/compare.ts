@@ -1,6 +1,5 @@
 import * as v from "valibot";
 
-import type { ReaderText } from "../server/records/reader-text.ts";
 import {
   fromDraftPair,
   fromLawPair,
@@ -19,12 +18,9 @@ import type {
   VersionPair,
 } from "./pair-records.ts";
 import { compareRequest } from "./schemas.ts";
-import { isPresent } from "./text.ts";
 
 export interface Comparison {
   versions: VersionChoice[];
-  /** The address asked for a comparison (`?v`), whether or not it could be shown. */
-  requested: boolean;
   /** The address named a version the collection does not have. */
   unknown: boolean;
   /** Ids of the two columns, left to right; empty unless a comparison is shown. */
@@ -45,14 +41,7 @@ export interface PublishedComparison extends Comparison {
   release: string;
 }
 
-/** What a law page makes of a comparison: only the pasal its text has, and where each pasal it
- * lacks goes (after the pasal before it, by that pasal's eId). */
-export interface LawComparison extends Comparison {
-  after: Record<string, string[]>;
-}
-
 export interface ColumnSelection {
-  requested: boolean;
   unknown: boolean;
   /** Null unless a comparison is shown. */
   columns: Columns | null;
@@ -79,34 +68,19 @@ export const columnsHref = (ids: string[], pasal = "") => {
   return `?${query.toString().replaceAll("%2C", SEPARATOR)}`;
 };
 
-/** Where the "Bandingkan versi" button of the side panel leads: the first version against the
- * latest. */
-export const firstToLatestHref = (comparison: Pick<Comparison, "versions">) =>
-  columnsHref(
-    [comparison.versions[0]?.id ?? "", comparison.versions.at(-1)?.id ?? ""],
-    ""
-  );
-
 /** The request a server function is asked for. Its arguments travel as JSON, which cannot carry
  * `undefined`, so a choice not made is left out. */
 export const comparisonRequest = (request: CompareRequest) =>
   request.v === undefined ? ({} satisfies CompareRequest) : { v: request.v };
 
-const notAsked = {
-  requested: false,
-  unknown: false,
-  columns: null,
-} satisfies ColumnSelection;
-
 /** The address named something that is not a version, or the request was not valid. */
 export const unknownSelection = {
-  requested: true,
   unknown: true,
   columns: null,
 } satisfies ColumnSelection;
 
 const shown = (columns: Columns) =>
-  ({ requested: true, unknown: false, columns }) satisfies ColumnSelection;
+  ({ unknown: false, columns }) satisfies ColumnSelection;
 
 const adjacent = (index: number, count: number) => {
   if (index < 0 || count < 2) {
@@ -118,15 +92,12 @@ const adjacent = (index: number, count: number) => {
 
 /**
  * Which versions the address asks for, left to right (`?v=a,b`). A single version stands for
- * that version against the one before it (the first against the next); `?v` with nothing in it
- * stands for the first version against the latest; more than two are an unknown selection.
+ * that version against the one before it (the first against the next); no `v`, or one with
+ * nothing in it, stands for the first version against the latest; more than two are an unknown
+ * selection.
  */
 export const pickColumns = (ids: string[], request: CompareRequest) => {
-  if (request.v === undefined) {
-    return notAsked;
-  }
-
-  const named = request.v.split(SEPARATOR).filter((id) => id !== "");
+  const named = (request.v ?? "").split(SEPARATOR).filter((id) => id !== "");
 
   const columns = named.map((id) => ids.indexOf(id));
 
@@ -201,7 +172,6 @@ const comparisonOf = (
 
   return {
     versions: versions.map(choiceOf),
-    requested: selection.requested,
     unknown: selection.unknown,
     chosen:
       columns === null ? [] : columns.map((column) => versions[column].id),
@@ -301,70 +271,4 @@ export const compareDrafts = (
     selection,
     pair.rows.map((row) => fromDraftPair(row, sides, citations, years))
   );
-};
-
-const articleNumbers = (text: ReaderText) => {
-  const found: { eId: string; num: string }[] = [];
-
-  const visit = (nodes: ReaderText["body"]) => {
-    for (const node of nodes) {
-      if (
-        node.tag === "article" &&
-        isPresent(node.num) &&
-        isPresent(node.eId)
-      ) {
-        found.push({ eId: node.eId, num: node.num });
-      }
-
-      visit(node.children);
-    }
-  };
-
-  visit(text.body);
-
-  return found;
-};
-
-const placements = (text: ReaderText, missing: string[]) => {
-  const placed = articleNumbers(text);
-  const after: Record<string, string[]> = {};
-
-  for (const num of missing) {
-    const previous = placed.findLast((entry) => byNumber(entry.num, num) < 0);
-
-    if (previous === undefined) {
-      continue;
-    }
-
-    after[previous.eId] = [...(after[previous.eId] ?? []), num].toSorted(
-      byNumber
-    );
-    placed.splice(placed.indexOf(previous) + 1, 0, {
-      eId: previous.eId,
-      num,
-    });
-  }
-
-  return after;
-};
-
-/** A comparison read against a law's own text: the pasal it has, and the pasal it lacks with
- * the pasal each goes after. A pasal that has no place at all is dropped. */
-export const placeInText = (comparison: Comparison, text: ReaderText) => {
-  const present = new Set(articleNumbers(text).map((entry) => entry.num));
-
-  const after = placements(
-    text,
-    comparison.rows.flatMap((row) => (present.has(row.num) ? [] : [row.num]))
-  );
-
-  const placed = new Set(Object.values(after).flat());
-
-  return {
-    ...comparison,
-    rows: comparison.rows.filter(
-      (row) => present.has(row.num) || placed.has(row.num)
-    ),
-    after,
-  } satisfies LawComparison;
 };

@@ -1,6 +1,6 @@
 import * as v from "valibot";
 
-import { SITE_JENIS, siteJenis } from "./schemas.ts";
+import { COMPARE_SEGMENT, SITE_JENIS, siteJenis } from "./schemas.ts";
 
 export const slashed = (path: { toString: () => string }) => {
   const href = path.toString();
@@ -33,9 +33,16 @@ export const DRAFT_PREFIX = "/ruu";
 export const draftUrl = (draft: string, document?: string) =>
   `${DRAFT_PREFIX}/${draft}/${document === undefined ? "" : `${document}/`}`;
 
-/** A bill's comparison of two of its documents, left then right (decision 0043). */
-export const draftCompareUrl = (draft: string, ids: readonly string[]) =>
-  `${draftUrl(draft)}?v=${ids.join(",")}`;
+const compareQuery = (ids?: readonly string[]) =>
+  ids === undefined ? "" : `?v=${ids.join(",")}`;
+
+/** A law's comparison of two of its versions, left then right (decisions 0043 and 0055); with no `ids`, the first against the latest. `law` is the law's own path (`lawUrl`). */
+export const lawCompareUrl = (law: string, ids?: readonly string[]) =>
+  `${law}${COMPARE_SEGMENT}/${compareQuery(ids)}`;
+
+/** A bill's comparison of two of its documents, left then right; with no `ids`, the first against the latest. */
+export const draftCompareUrl = (draft: string, ids?: readonly string[]) =>
+  `${draftUrl(draft)}${COMPARE_SEGMENT}/${compareQuery(ids)}`;
 
 /** The version a law's address shows with no version segment: its newest text. */
 export const LATEST = "latest";

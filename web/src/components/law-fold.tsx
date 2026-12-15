@@ -89,7 +89,6 @@ export const Fold = (props: {
   id?: string;
   top?: boolean;
   num?: string;
-  compared?: boolean;
   class?: string;
   head: JSX.Element;
   children: JSX.Element;
@@ -100,7 +99,6 @@ export const Fold = (props: {
     data-fold
     {...(props.top === true ? { [SKIPPED_BOX]: "" } : {})}
     data-num={props.num}
-    data-compared={props.compared === true ? "" : undefined}
     class={[css(fold, props.top === true && styles.top), props.class]}
   >
     <summary class={css(styles.summary, foldHead)}>{props.head}</summary>
@@ -154,7 +152,6 @@ const revealHash = () => {
 export const useFolds = (
   options: {
     scheduleOn?: () => readonly (object | undefined)[];
-    resetOn?: () => boolean | undefined;
   } = {}
 ) => {
   onSettled(() => {

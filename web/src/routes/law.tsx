@@ -1,29 +1,16 @@
 import type { RouteProps } from "@solidjs/router";
 import { createMemo, Match, Show, Switch } from "solid-js";
-import * as v from "valibot";
 
 import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
-import { useCollection } from "../lib/collection-page.ts";
 import { tanggal } from "../lib/labels.ts";
-import { mergedSlug, useLawComparison } from "../lib/law-page.ts";
+import { mergedSlug, pageTitle } from "../lib/law-page.ts";
 import { lawView } from "../lib/law-view.ts";
 import type { OutlinedLaw } from "../lib/laws.ts";
 import { mergedView } from "../lib/merged-view.ts";
 import { LATEST, lawUrl, ORIGINAL_TEXT } from "../lib/paths.ts";
-import { lawQuery } from "../lib/queries.ts";
-import { compareSearch } from "../lib/schemas.ts";
-import { isPresent } from "../lib/text.ts";
+import { collectionQuery, lawQuery } from "../lib/queries.ts";
 import NotFound from "./not-found.tsx";
-
-type CompareSearch = v.InferOutput<typeof compareSearch>;
-
-const pageTitle = (law: OutlinedLaw) => {
-  const name =
-    law.shortName === undefined ? law.cite : `${law.shortName} (${law.cite})`;
-
-  return isPresent(law.subject) ? `${name} tentang ${law.subject}` : name;
-};
 
 const versionTitle = (law: OutlinedLaw, version: string) => {
   if (version === LATEST) {
@@ -35,17 +22,8 @@ const versionTitle = (law: OutlinedLaw, version: string) => {
     : `${pageTitle(law)} (versi ${tanggal(version)})`;
 };
 
-const OriginalText = (props: {
-  law: OutlinedLaw;
-  title: string;
-  search: () => CompareSearch;
-}) => {
-  const comparison = useLawComparison(
-    () => props.law,
-    () => props.search()
-  );
-
-  const view = createMemo(() => lawView(props.law, comparison()));
+const OriginalText = (props: { law: OutlinedLaw; title: string }) => {
+  const view = createMemo(() => lawView(props.law));
 
   return (
     <>
@@ -59,20 +37,22 @@ const MergedText = (props: {
   slug: string;
   version: string;
   title: string;
-  search: () => CompareSearch;
-  lampiran?: { law: string; names: readonly string[] };
+  comparable: boolean;
+  lampiran: { law: string; names: readonly string[] };
 }) => {
-  const page = useCollection(
-    () => props.slug,
-    () => props.version,
-    () => props.search()
+  const collection = createMemo(
+    async () => await collectionQuery(props.slug, props.version)
   );
 
   return (
-    <Show when={page.collection()} fallback={<NotFound />} keyed>
+    <Show when={collection()} fallback={<NotFound />} keyed>
       {(record) => {
         const view = createMemo(() =>
-          mergedView(record, page.comparison() ?? null, props.lampiran)
+          mergedView(record, {
+            at: "text",
+            comparable: props.comparable,
+            lampiran: props.lampiran,
+          })
         );
 
         return (
@@ -87,11 +67,7 @@ const MergedText = (props: {
 };
 
 /** A law's one address (decision 0038): the merged text when the law has one, else its own text; `asli/` and a date pick another version. */
-export const LawAddress = (props: {
-  path: string;
-  version: string;
-  search: () => CompareSearch;
-}) => {
+export const LawAddress = (props: { path: string; version: string }) => {
   const record = createMemo(async () => await lawQuery(props.path));
 
   return (
@@ -106,7 +82,6 @@ export const LawAddress = (props: {
                   <OriginalText
                     law={law}
                     title={versionTitle(law, props.version)}
-                    search={props.search}
                   />
                 }
               >
@@ -114,7 +89,7 @@ export const LawAddress = (props: {
                   slug={slug()}
                   version={props.version}
                   title={versionTitle(law, props.version)}
-                  search={props.search}
+                  comparable={law.family?.comparable === true}
                   lampiran={{
                     law: law.path,
                     names: law.lampiran ?? [],
@@ -124,11 +99,7 @@ export const LawAddress = (props: {
             )}
           </Match>
           <Match when={props.version === LATEST}>
-            <OriginalText
-              law={law}
-              title={pageTitle(law)}
-              search={props.search}
-            />
+            <OriginalText law={law} title={pageTitle(law)} />
           </Match>
         </Switch>
       )}
@@ -140,7 +111,6 @@ const LawPage = (props: RouteProps<"/:jenis/:nomor/:tahun/:versi?">) => (
   <LawAddress
     path={lawUrl(props.params)}
     version={props.params.versi ?? LATEST}
-    search={() => v.parse(compareSearch, props.location.query)}
   />
 );
 

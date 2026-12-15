@@ -33,14 +33,12 @@ const summaryOf = (entries: SpanEntry[], pasal: string) => {
  */
 export const CollectionCompare = (props: {
   comparison: Comparison;
-  onDemand?: boolean;
   text?: ReaderText;
   /** The BAB of the law, each of which opens before its first pasal. */
   chapters: LawChapter[];
 }) => (
   <ComparisonList
     comparison={props.comparison}
-    onDemand={props.onDemand}
     entries={(pasal) =>
       spanEntries(props.comparison.rows, props.text, pasal, props.chapters)
     }

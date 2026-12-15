@@ -50,7 +50,6 @@ const row = (num: string, status: ComparedPasal["status"] = "mod") =>
     status,
     note: "",
     cells: [blank, blank],
-    merged: [],
   }) satisfies ComparedPasal;
 
 const order = (entries: ReturnType<typeof spanEntries>) =>
@@ -304,7 +303,7 @@ describe("spanEntries over compareColumns", () => {
   it("lists every other pasal as unchanged", () => {
     const { rows } = compareColumns(
       listedVersions,
-      { requested: true, unknown: false, columns: [0, 2] },
+      { unknown: false, columns: [0, 2] },
       pairOf("3")
     );
 

@@ -1,24 +1,18 @@
 import { dynamic } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, createSignal, Match, Show, Switch } from "solid-js";
+import { createMemo, Match, Show, Switch } from "solid-js";
 
 import { getCollectionTextView } from "../lib/collection-text-view.tsx";
 import { chaptersOfText } from "../lib/compare-span.ts";
-import { columnsHref } from "../lib/compare.ts";
-import type { LawComparison } from "../lib/compare.ts";
-import { isKind, ofKind } from "../lib/document-view.ts";
+import { ofKind } from "../lib/document-view.ts";
 import type { DocumentBody as Body } from "../lib/document-view.ts";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
-import type { ComparedLaw } from "../lib/law-page.ts";
 import { getLawTextView } from "../lib/law-text-view.tsx";
 import { useSpanText } from "../lib/span-text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { onlyChanged } from "../styles/markers.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { CollectionCompare } from "./collection-compare.tsx";
-import { CompareBar } from "./compare-bar.tsx";
-import { ComparisonFailure } from "./comparison-failure.tsx";
 import { DraftCompare } from "./draft-compare.tsx";
 import { DraftDocuments } from "./draft-documents.tsx";
 import { DraftStages } from "./draft-stages.tsx";
@@ -68,55 +62,10 @@ const missingReason = {
   pending: "PDF resminya belum diproses.",
 } as const;
 
-const summaryOf = (comparison: LawComparison) => {
-  if (comparison.unknown) {
-    return "Versi yang diminta tidak dikenal.";
-  }
-
-  return new Set(comparison.chosen).size < 2
-    ? "Dua versi yang sama."
-    : `${comparison.rows.length} pasal berbeda`;
-};
-
-const LawCompareBar = (props: {
-  comparison: LawComparison;
-  onlyChanged: boolean;
-  onOnlyChanged: (onlyChanged: boolean) => void;
-}) => (
-  <CompareBar
-    ids={
-      props.comparison.chosen.length > 0
-        ? props.comparison.chosen
-        : [
-            props.comparison.versions[0]?.id ?? "",
-            props.comparison.versions.at(-1)?.id ?? "",
-          ]
-    }
-    href={columnsHref}
-    summary={summaryOf(props.comparison)}
-    sticky
-    onlyChanged={props.onlyChanged}
-    onOnlyChanged={props.onOnlyChanged}
-    closable
-  />
-);
-
-const OwnText = (props: {
-  path: string;
-  compared?: ComparedLaw;
-  onlyChanged?: boolean;
-}) => {
+const OwnText = (props: { path: string }) => {
   const Served = dynamic(async () => await getLawTextView(props.path));
 
-  return (
-    <LawText
-      text={props.compared?.text}
-      notes={props.compared?.notes}
-      comparison={props.compared?.comparison}
-      onlyChanged={props.onlyChanged}
-      served={Served}
-    />
-  );
+  return <LawText served={Served} />;
 };
 
 const Missing = (props: { body: Extract<Body, { kind: "missing" }> }) => (
@@ -135,60 +84,27 @@ const Missing = (props: { body: Extract<Body, { kind: "missing" }> }) => (
   </div>
 );
 
-const LawBody = (props: {
-  body: Extract<Body, { kind: "missing" | "law-text" }>;
+const MergedBody = (props: {
+  body: Extract<Body, { kind: "merged-text" }>;
 }) => {
-  const comparing = createMemo(
-    () => isKind(props.body, "law-text") && props.body.compared !== undefined
+  const Served = dynamic(
+    async () =>
+      await getCollectionTextView(
+        props.body.collection.slug,
+        props.body.collection.version
+      )
   );
 
-  const [onlyChangedOn, setOnlyChangedOn] = createSignal(() => {
-    comparing();
-
-    return false;
-  });
-
   return (
-    <div
-      class={css(onlyChanged)}
-      data-cmp-only-on={comparing() && onlyChangedOn() ? "" : undefined}
-    >
-      <Switch>
-        <Match when={ofKind(props.body, "missing")}>
-          {(missing) => <Missing body={missing()} />}
-        </Match>
-        <Match when={ofKind(props.body, "law-text")}>
-          {(text) => (
-            <>
-              <Show when={text().compared?.comparison}>
-                {(comparison) => (
-                  <>
-                    <LawCompareBar
-                      comparison={comparison()}
-                      onlyChanged={onlyChangedOn()}
-                      onOnlyChanged={(next) => {
-                        setOnlyChangedOn(next);
-                      }}
-                    />
-                    <ComparisonFailure comparison={comparison()} />
-                  </>
-                )}
-              </Show>
-              <OwnText
-                path={text().path}
-                compared={text().compared}
-                onlyChanged={onlyChangedOn()}
-              />
-            </>
-          )}
-        </Match>
-      </Switch>
-    </div>
+    <>
+      <MergedNotes version={props.body.collection.merged} />
+      <LawText served={Served} />
+    </>
   );
 };
 
-const MergedBody = (props: {
-  body: Extract<Body, { kind: "merged-text" }>;
+const MergedCompareBody = (props: {
+  body: Extract<Body, { kind: "merged-compare" }>;
 }) => {
   const spanText = useSpanText(() => ({
     slug: props.body.collection.slug,
@@ -198,41 +114,20 @@ const MergedBody = (props: {
     listed: props.body.collection.merged.versions,
   }));
 
-  const Served = dynamic(
-    async () =>
-      await getCollectionTextView(
-        props.body.collection.slug,
-        props.body.collection.version
-      )
-  );
-
-  const comparing = () => (props.body.comparison?.chosen.length ?? 0) > 0;
-
   const chapters = createMemo(() =>
     chaptersOfText(props.body.collection.merged.text)
   );
 
   return (
-    <>
-      <Show when={!comparing()}>
-        <MergedNotes version={props.body.collection.merged} />
-      </Show>
-      {props.body.comparison !== null && (
-        <CollectionCompare
-          comparison={props.body.comparison}
-          onDemand
-          text={spanText()}
-          chapters={chapters()}
-        />
-      )}
-      <Show when={!comparing()}>
-        <LawText served={Served} />
-      </Show>
-    </>
+    <CollectionCompare
+      comparison={props.body.comparison}
+      text={spanText()}
+      chapters={chapters()}
+    />
   );
 };
 
-const Loading = (props: { loading: boolean }) => (
+const LoadingNote = (props: { loading: boolean }) => (
   <Show when={props.loading}>
     <output class={css(styles.loading)}>Memuat perbandingan…</output>
   </Show>
@@ -247,7 +142,6 @@ const DraftTextBody = (props: {
 
   return (
     <>
-      <Loading loading={props.body.loading} />
       <p class={css(styles.draftNotice)}>
         Teks diambil otomatis dari PDF dan bisa memuat kesalahan baca; PDF-nya
         yang berlaku.
@@ -261,7 +155,6 @@ const DraftIndexBody = (props: {
   body: Extract<Body, { kind: "draft-index" }>;
 }) => (
   <>
-    <Loading loading={props.body.loading} />
     <h2>Perjalanan</h2>
     <DraftStages stages={props.body.stages} />
     <h2>Dokumen dan versi</h2>
@@ -272,14 +165,11 @@ const DraftIndexBody = (props: {
 /** What a document page holds under its head: draws the kind of `body` the view names. */
 export const DocumentBody = (props: { body: Body }) => (
   <Switch>
-    <Match
-      when={
-        isKind(props.body, "missing") || isKind(props.body, "law-text")
-          ? props.body
-          : undefined
-      }
-    >
-      {(body) => <LawBody body={body()} />}
+    <Match when={ofKind(props.body, "missing")}>
+      {(body) => <Missing body={body()} />}
+    </Match>
+    <Match when={ofKind(props.body, "law-text")}>
+      {(body) => <OwnText path={body().path} />}
     </Match>
     <Match when={ofKind(props.body, "merged-text")}>
       {(body) => <MergedBody body={body()} />}
@@ -287,16 +177,22 @@ export const DocumentBody = (props: { body: Body }) => (
     <Match when={ofKind(props.body, "draft-text")}>
       {(body) => <DraftTextBody body={body()} />}
     </Match>
+    <Match when={ofKind(props.body, "draft-index")}>
+      {(body) => <DraftIndexBody body={body()} />}
+    </Match>
+    <Match when={ofKind(props.body, "merged-compare")}>
+      {(body) => <MergedCompareBody body={body()} />}
+    </Match>
     <Match when={ofKind(props.body, "draft-compare")}>
       {(body) => (
         <>
-          <Loading loading={body().loading} />
+          <LoadingNote loading={body().loading} />
           <DraftCompare comparison={body().comparison} text={body().text} />
         </>
       )}
     </Match>
-    <Match when={ofKind(props.body, "draft-index")}>
-      {(body) => <DraftIndexBody body={body()} />}
+    <Match when={ofKind(props.body, "compare-pending")}>
+      <LoadingNote loading />
     </Match>
   </Switch>
 );

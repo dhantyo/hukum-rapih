@@ -92,8 +92,6 @@ export const CompareBar = (props: {
   onlyChanged?: boolean;
   /** When set, offers to hide the pasal that did not change (a comparison inside the text). */
   onOnlyChanged?: (onlyChanged: boolean) => void;
-  /** Offers a way back to the page without the comparison. */
-  closable?: boolean;
   children?: JSX.Element;
 }) => (
   <section
@@ -118,15 +116,9 @@ export const CompareBar = (props: {
           />
         </Show>
         <SwapLink ids={props.ids} href={props.href} />
-        <Show when={props.closable}>
-          <a
-            class={css(linkStyles.base, styles.close)}
-            href="./"
-            target="_self"
-          >
-            Tutup
-          </a>
-        </Show>
+        <a class={css(linkStyles.base, styles.close)} href="../">
+          Tutup
+        </a>
       </div>
     </div>
     <Legend />

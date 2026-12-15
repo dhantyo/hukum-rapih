@@ -1,10 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import type { ReaderText } from "../server/records/reader-text.ts";
 import {
   compareColumns,
   pairOf,
-  placeInText,
   selectColumns,
   unknownSelection,
 } from "./compare.ts";
@@ -100,18 +98,14 @@ const pasalThree = {
 const kinds = (pieces: Piece[]) => pieces.map((piece) => piece.kind);
 
 const columns = (picked: [number, number] | null) => ({
-  requested: true,
   unknown: false,
   columns: picked,
 });
 
 describe(selectColumns, () => {
-  it("shows nothing when the address does not ask for a comparison", () => {
-    expect(selectColumns(ids, {})).toStrictEqual({
-      requested: false,
-      unknown: false,
-      columns: null,
-    });
+  it("compares the first version with the latest when the address names none", () => {
+    expect(selectColumns(ids, {}).columns).toStrictEqual([0, 3]);
+    expect(selectColumns(ids, { v: "" }).columns).toStrictEqual([0, 3]);
   });
 
   it("takes the two versions of a comma list, in order", () => {
@@ -168,7 +162,7 @@ describe(compareColumns, () => {
     expect(view.gap).toBe(1);
   });
 
-  it("shows each side of a reworded ayat, and both merged for a narrow place", () => {
+  it("shows each side of a reworded ayat", () => {
     const view = compareColumns(versions, columns([0, 1]), {
       pasal: [pasalOne],
     });
@@ -181,7 +175,6 @@ describe(compareColumns, () => {
       "ins",
       "same",
     ]);
-    expect(one.merged[0].num).toBe("(1)");
   });
 
   it("shows a reworded stretch as mod, struck on the old side and plain on the new", () => {
@@ -201,7 +194,6 @@ describe(compareColumns, () => {
 
     expect(row.cells[0].lines[0].pieces).toStrictEqual([oldPiece]);
     expect(row.cells[1].lines[0].pieces).toStrictEqual([newPiece]);
-    expect(row.merged[0].pieces).toStrictEqual([oldPiece, newPiece]);
   });
 
   it("sets a line that now reads Dihapus apart from struck text", () => {
@@ -221,11 +213,6 @@ describe(compareColumns, () => {
     ]);
     expect(row.cells[1].lines[0].pieces).toStrictEqual([
       { kind: "repealed", value: "Dihapus." },
-    ]);
-    expect(row.merged?.[0].pieces.map((piece) => piece.kind)).toStrictEqual([
-      "del",
-      "same",
-      "repealed",
     ]);
   });
 
@@ -295,42 +282,5 @@ describe(compareColumns, () => {
 
     expect(view.rows).toStrictEqual([]);
     expect(view.chosen).toStrictEqual(["c", "c"]);
-  });
-});
-
-const article = (num: string) => ({
-  tag: "article",
-  num,
-  eId: `art_${num}`,
-  children: [],
-});
-
-const text: ReaderText = {
-  preface: [],
-  preamble: [],
-  body: [
-    {
-      tag: "chapter",
-      eId: "chp_1",
-      num: "I",
-      children: [article("1"), article("3")],
-    },
-  ],
-  conclusions: [],
-  penjelasan: [],
-  anchors: {},
-};
-
-describe(placeInText, () => {
-  it("keeps the pasal the text has and places a missing one after the pasal before it", () => {
-    const pair: VersionPair = {
-      pasal: [pasalOne, pasalTwo, changed("3A", [reworded]), changed("0", [])],
-    };
-
-    const view = compareColumns(versions, columns([0, 1]), pair);
-    const placed = placeInText(view, text);
-
-    expect(placed.after).toStrictEqual({ art_1: ["2"], art_3: ["3A"] });
-    expect(placed.rows.map((row) => row.num)).toStrictEqual(["1", "2", "3A"]);
   });
 });

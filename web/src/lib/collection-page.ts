@@ -1,7 +1,6 @@
 import { createMemo } from "solid-js";
 import type * as v from "valibot";
 
-import { useHydratedSearch } from "./after-hydration.ts";
 import { noteShown } from "./browser-comparison.ts";
 import { comparisonRequest } from "./compare.ts";
 import { collectionComparisonQuery, collectionQuery } from "./queries.ts";
@@ -9,36 +8,21 @@ import type { compareSearch } from "./schemas.ts";
 
 type CompareSearch = v.InferOutput<typeof compareSearch>;
 
-export const preloadCollection = (
-  slug: string,
-  version: string,
-  search: CompareSearch
-) => {
+export const preloadCollection = (slug: string, version: string) => {
   void collectionQuery(slug, version);
-  void collectionComparisonQuery(slug, comparisonRequest(search));
 };
 
-/** What a collection page reads: the record, and the version comparison its search asks for. */
-export const useCollection = (
+/** The comparison of the collection's versions that `search` asks for. Only the browser asks (it reads the published pair files): the server never renders a comparison (decision 0055). */
+export const useCollectionComparison = (
   slug: () => string,
-  version: () => string,
   search: () => CompareSearch
-) => {
-  const collection = createMemo(
-    async () => await collectionQuery(slug(), version())
-  );
-
-  const hydratedSearch = useHydratedSearch(search);
-
-  const comparison = createMemo(async () => {
+) =>
+  createMemo(async () => {
     const name = slug();
 
     return noteShown(
       "collections",
       name,
-      await collectionComparisonQuery(name, comparisonRequest(hydratedSearch()))
+      await collectionComparisonQuery(name, comparisonRequest(search()))
     );
   });
-
-  return { collection, comparison };
-};

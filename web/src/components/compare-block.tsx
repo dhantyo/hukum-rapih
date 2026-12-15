@@ -22,9 +22,6 @@ import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 
-const WIDE = "@media (min-width: 961px)";
-const FITS = "@container (min-width: 42rem)";
-
 const styles = stylex.create({
   ins: { color: color.ok },
   del: { color: color.delText },
@@ -53,15 +50,14 @@ const styles = stylex.create({
   },
   repealed: { color: color.gone, fontStyle: "italic" },
   block: {
-    marginBlock: `${space.s2} ${space.s4}`,
+    marginBlock: 0,
     borderBlockStartColor: color.line,
     borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
+    borderBlockStartWidth: 0,
     containerType: "inline-size",
     fontSize: { default: "inherit", [media.tablet]: size.base },
-    paddingBlockStart: space.s3,
+    paddingBlockStart: 0,
   },
-  flush: { marginBlock: 0, borderBlockStartWidth: 0, paddingBlockStart: 0 },
   note: {
     margin: 0,
     color: color.textMuted,
@@ -70,26 +66,8 @@ const styles = stylex.create({
     marginBlockEnd: space.s2,
   },
   pair: {
-    columnGap: space.s6,
-    display: "none",
-    gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)",
-  },
-  pairFits: {
-    display: {
-      [WIDE]: { [FITS]: "grid", default: "none" },
-      default: "none",
-    },
-  },
-  pairAlways: { display: "grid" },
-  merged: {
-    display: {
-      [WIDE]: { [FITS]: "none", default: "block" },
-      default: "block",
-    },
-    marginBlockEnd: `calc(-1 * ${space.s2})`,
-  },
-  pairScrolling: {
     columnGap: pairColumns.gap,
+    display: "grid",
     gridTemplateColumns: pairColumns.grid,
   },
   cell: {
@@ -174,14 +152,6 @@ const styles = stylex.create({
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.04em",
-  },
-  added: { margin: 0 },
-  addedHeading: {
-    margin: 0,
-    fontFamily: font.ui,
-    fontSize: size.md,
-    marginBlockEnd: space.s1,
-    marginBlockStart: space.s5,
   },
 });
 
@@ -285,7 +255,7 @@ const indentStyle = (indent: number) => {
 const Line = (props: {
   line: CompareLine;
   column?: 0 | 1;
-  side: "left" | "right" | "one";
+  side: "left" | "right";
 }) => (
   <p
     class={css(
@@ -367,35 +337,8 @@ const CellHeading = (props: { cell: CompareCell; column: 0 | 1 }) => (
   </Show>
 );
 
-const MergedHeading = (props: { row: ComparedPasal }) => {
-  const struck = () => props.row.cells.find((cell) => cell.renumbered === true);
-
-  const current = () =>
-    props.row.cells.find(
-      (cell) => cell.renumbered !== true && isPresent(cell.label)
-    );
-
-  return (
-    <h4 class={css(styles.heading)}>
-      <Show when={struck()?.label} keyed>
-        {(label) => (
-          <>
-            <del class={css(changes.del)}>{label}</del>{" "}
-          </>
-        )}
-      </Show>
-      {current()?.label}
-    </h4>
-  );
-};
-
-const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
-  <div
-    class={css(
-      styles.pair,
-      props.fits ? styles.pairFits : [styles.pairAlways, styles.pairScrolling]
-    )}
-  >
+const Pair = (props: { row: ComparedPasal }) => (
+  <div class={css(styles.pair)}>
     <CellHeading cell={props.row.cells[0]} column={0} />
     <CellHeading cell={props.row.cells[1]} column={1} />
     <For each={props.row.cells[0].lines}>
@@ -413,18 +356,12 @@ const Pair = (props: { row: ComparedPasal; fits: boolean }) => (
 
 /**
  * One pasal across the two compared versions: side by side with their lines level (paired by
- * number), or as one merged run where the container is too narrow for two. `fits` is true
- * inside the reading view, where the container decides; false in a row of columns that scrolls
- * sideways, which always shows both columns. A pasal the record names (a bill's) also shows what
- * happened to it, its tags and what each version calls it.
+ * number), in a row of columns that scrolls sideways. A pasal the record names (a bill's) also
+ * shows what happened to it, its tags and what each version calls it.
  */
-export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
+export const PasalBlock = (props: { row: ComparedPasal }) => (
   <div
-    class={css(
-      styles.block,
-      !props.fits && styles.flush,
-      !props.fits && reading.law
-    )}
+    class={css(styles.block, reading.law)}
     data-cmp-block
     data-mark={props.row.status}
   >
@@ -434,17 +371,7 @@ export const PasalBlock = (props: { row: ComparedPasal; fits: boolean }) => (
     <Show when={isPresent(props.row.note)}>
       <p class={css(styles.note)}>{props.row.note}</p>
     </Show>
-    <Pair row={props.row} fits={props.fits} />
-    <Show when={props.fits}>
-      <div class={css(styles.merged)}>
-        <Show when={isLabelled(props.row)}>
-          <MergedHeading row={props.row} />
-        </Show>
-        <For each={props.row.merged}>
-          {(line) => <Line line={line} side="one" />}
-        </For>
-      </div>
-    </Show>
+    <Pair row={props.row} />
   </div>
 );
 
@@ -463,17 +390,4 @@ export const ChapterDivider = (props: {
     {props.title}
     {props.heading === undefined ? "" : ` ${props.heading}`}
   </div>
-);
-
-/** A changed pasal the text does not have, placed after the pasal before it. */
-export const AddedPasal = (props: { row: ComparedPasal }) => (
-  <section
-    id={`cmp-pasal-${props.row.key}`}
-    data-num={props.row.num}
-    data-compared
-    class={css(styles.added)}
-  >
-    <h3 class={css(styles.addedHeading)}>Pasal {props.row.num}</h3>
-    <PasalBlock row={props.row} fits />
-  </section>
 );

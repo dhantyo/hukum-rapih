@@ -62,7 +62,6 @@ export const DraftCompare = (props: {
 }) => (
   <ComparisonList
     comparison={props.comparison}
-    onDemand
     entries={(pasal) =>
       draftSpanEntries(props.comparison.rows, props.text, pasal)
     }

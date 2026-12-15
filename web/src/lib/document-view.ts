@@ -2,10 +2,9 @@ import type { DraftBill } from "../server/records/draft.ts";
 import type { ReaderText } from "../server/records/reader-text.ts";
 import type { CollectionComparisonView, Collection } from "./collections.ts";
 import type { LawChapter } from "./compare-span.ts";
-import type { Comparison, LawComparison } from "./compare.ts";
+import type { Comparison } from "./compare.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { JENIS } from "./labels.ts";
-import type { ComparedLaw } from "./law-page.ts";
 import { DRAFT_PREFIX, jenisOf } from "./paths.ts";
 import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
 import type { TextOutline } from "./text-outline.ts";
@@ -108,7 +107,6 @@ export type PanelSection =
   | {
       kind: "toc";
       text: TextOutline;
-      comparison?: LawComparison;
       /** A law's path and the names of its Lampiran, each on a page of its own. */
       lampiran?: { law: string; names: readonly string[] };
     }
@@ -138,11 +136,12 @@ export type RelatedSection =
 
 /**
  * What the page holds under the head, by kind: `missing` (a law whose text is not in the corpus:
- * why, and where its PDF is), `law-text` (a law's own text, with the comparison placed in it
- * when the address asks for one), `merged-text` (a merged text of a collection, or its
- * comparison), `draft-text` (one bill document's text), `draft-compare` (two documents of a bill,
- * compared; `text` is the newer one's, for the pasal left unchanged) and `draft-index` (a bill with
- * no document text: its stages and documents). `loading` is a comparison being read.
+ * why, and where its PDF is), `law-text` (a law's own text), `merged-text` (a merged text of a
+ * collection), `draft-text` (one bill document's text), `draft-index` (a bill with no document
+ * text: its stages and documents) and, on a comparison's address (decision 0055),
+ * `merged-compare` (two versions of a collection), `draft-compare` (two documents of a bill;
+ * `text` is the newer one's, for the pasal left unchanged) and `compare-pending` (the
+ * comparison is being fetched in the browser). `loading` is a comparison being read again.
  */
 export type DocumentBody =
   | {
@@ -150,17 +149,19 @@ export type DocumentBody =
       reason: "ocr" | "unparsed" | "pending";
       pdf: string | null;
     }
-  | { kind: "law-text"; path: string; compared?: ComparedLaw }
+  | { kind: "law-text"; path: string }
+  | { kind: "merged-text"; collection: Collection }
+  | { kind: "draft-text"; slug: string; id: string }
   | {
-      kind: "merged-text";
-      collection: Collection;
-      comparison: CollectionComparisonView | null;
+      kind: "draft-index";
+      slug: string;
+      stages: DraftBill["stages"];
+      documents: DraftBill["documents"];
     }
   | {
-      kind: "draft-text";
-      slug: string;
-      id: string;
-      loading: boolean;
+      kind: "merged-compare";
+      collection: Collection;
+      comparison: CollectionComparisonView;
     }
   | {
       kind: "draft-compare";
@@ -168,13 +169,7 @@ export type DocumentBody =
       text?: ReaderText;
       loading: boolean;
     }
-  | {
-      kind: "draft-index";
-      slug: string;
-      stages: DraftBill["stages"];
-      documents: DraftBill["documents"];
-      loading: boolean;
-    };
+  | { kind: "compare-pending" };
 
 /**
  * Everything a document page shows, as plain data: one record for a law's own text, a merged
@@ -197,10 +192,8 @@ export interface DocumentView {
   /** What surrounds the text, in the right rail under the version strip. */
   related: RelatedSection[];
   body: DocumentBody;
-  /** The page holds a comparison: the panel moves into the drawer below 1344px. */
+  /** The page is a comparison's: the text spans the rail's column, and the panel moves into the drawer below 1344px. */
   comparing: boolean;
-  /** The comparison's columns are wide: the text starts flush at every width. */
-  wideColumns: boolean;
 }
 
 /** The years a document changed in: of every version after the first that has a date, oldest first, each once. */

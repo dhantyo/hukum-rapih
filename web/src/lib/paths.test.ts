@@ -1,3 +1,4 @@
+import * as v from "valibot";
 import { describe, expect, it } from "vitest";
 
 import { selectColumns } from "./compare.ts";
@@ -7,8 +8,14 @@ import {
   isLawHref,
   jenisOf,
   lawAddress,
+  lawCompareUrl,
   lawUrl,
 } from "./paths.ts";
+import {
+  COMPARE_SEGMENT,
+  draftDocumentId,
+  lawRouteFilters,
+} from "./schemas.ts";
 
 const BASE = "/uu/11/2008/";
 
@@ -39,13 +46,29 @@ describe(hasMergedVersion, () => {
   });
 });
 
-describe(draftCompareUrl, () => {
+describe("a comparison's address", () => {
+  it("is the document's address, then bandingkan/, then the two versions in the query", () => {
+    expect(lawCompareUrl(BASE)).toBe("/uu/11/2008/bandingkan/");
+    expect(lawCompareUrl(BASE, ["uu_11_2008", "uu_1_2024"])).toBe(
+      "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_1_2024"
+    );
+    expect(draftCompareUrl("x")).toBe("/ruu/x/bandingkan/");
+  });
+
   it("opens the same two columns selectColumns reads back", () => {
     const [, query] = draftCompareUrl("x", ["doc_a", "doc_b"]).split("?v=");
 
     expect(
       selectColumns(["doc_a", "doc_b"], { v: query }).columns
     ).toStrictEqual([0, 1]);
+  });
+
+  it("takes no address that a version, a Lampiran or a bill's document has", () => {
+    expect(COMPARE_SEGMENT).toBe("bandingkan");
+    expect(lawRouteFilters.versi(COMPARE_SEGMENT)).toBeFalsy();
+    expect(COMPARE_SEGMENT).not.toBe("lampiran");
+    expect(COMPARE_SEGMENT.startsWith("ruu_")).toBeFalsy();
+    expect(v.is(draftDocumentId, COMPARE_SEGMENT)).toBeTruthy();
   });
 });
 
