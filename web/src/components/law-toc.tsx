@@ -1,6 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
 import { createEffect, createSignal, For, Show, useContext } from "solid-js";
+import ArrowsInLineVertical from "~icons/ph/arrows-in-line-vertical";
+import ArrowsOutLineVertical from "~icons/ph/arrows-out-line-vertical";
 
 import { countsOf, rangeOf } from "../lib/nav-outline.ts";
 import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
@@ -382,22 +384,6 @@ export const LampiranLinks = (props: {
   </For>
 );
 
-const FoldChevrons = (props: { paths: string }) => (
-  <svg
-    viewBox="0 0 16 16"
-    width="16"
-    height="16"
-    fill="none"
-    stroke="currentColor"
-    stroke-width="1.6"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    aria-hidden="true"
-  >
-    <path d={props.paths} />
-  </svg>
-);
-
 /**
  * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
  * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
@@ -470,10 +456,18 @@ export const Toc = (props: {
               <Show
                 when={collapsed()}
                 fallback={
-                  <FoldChevrons paths="m4 3.5 4 3.5 4-3.5M4 12.5 8 9l4 3.5" />
+                  <ArrowsInLineVertical
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                  />
                 }
               >
-                <FoldChevrons paths="m4 6.5 4-3.5 4 3.5M4 9.5 8 13l4-3.5" />
+                <ArrowsOutLineVertical
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                />
               </Show>
             </ToggleIcon>
           </Toggle>

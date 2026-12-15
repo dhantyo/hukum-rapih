@@ -13,6 +13,10 @@ import {
 } from "@ui-sdk/solid/segmented-control";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@ui-sdk/solid/tooltip";
 import { For, Show } from "solid-js";
+import Desktop from "~icons/ph/desktop";
+import GearSix from "~icons/ph/gear-six";
+import Moon from "~icons/ph/moon";
+import Sun from "~icons/ph/sun";
 
 import {
   colorScheme,
@@ -56,11 +60,6 @@ const styles = stylex.create({
     minWidth: size.tap,
   },
   icon: {
-    fill: "none",
-    stroke: "currentColor",
-    strokeLinecap: "round",
-    strokeLinejoin: "round",
-    strokeWidth: 1.5,
     blockSize: ICON,
     flexShrink: 0,
     inlineSize: ICON,
@@ -192,32 +191,6 @@ const partLabels = {
   penutup: "Penutup",
 } as const;
 
-const Icon = (props: { children: JSX.Element }) => (
-  <svg class={css(styles.icon)} viewBox="0 0 24 24" aria-hidden="true">
-    {props.children}
-  </svg>
-);
-
-const GearIcon = () => (
-  <Icon>
-    <path d="M19.1 9.8 L21.9 10.3 L21.9 13.7 L19.1 14.2 L18.5 15.5 L20.2 17.8 L17.8 20.2 L15.5 18.5 L14.2 19.1 L13.7 21.9 L10.3 21.9 L9.8 19.1 L8.5 18.5 L6.2 20.2 L3.8 17.8 L5.5 15.5 L4.9 14.2 L2.1 13.7 L2.1 10.3 L4.9 9.8 L5.5 8.5 L3.8 6.2 L6.2 3.8 L8.5 5.5 L9.8 4.9 L10.3 2.1 L13.7 2.1 L14.2 4.9 L15.5 5.5 L17.8 3.8 L20.2 6.2 L18.5 8.5 Z" />
-    <circle cx="12" cy="12" r="3" />
-  </Icon>
-);
-
-const SunIcon = () => (
-  <Icon>
-    <circle cx="12" cy="12" r="4" />
-    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
-  </Icon>
-);
-
-const MoonIcon = () => (
-  <Icon>
-    <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
-  </Icon>
-);
-
 const Fieldset = (props: { legend: JSX.Element; children: JSX.Element }) => (
   <fieldset class={css(styles.fieldset)}>
     <legend class={css(styles.legend)}>{props.legend}</legend>
@@ -265,17 +238,10 @@ const showOrHide = (shown: boolean) => (shown ? "show" : "hide");
 const isScheme = (value: string) =>
   value === "light" || value === "dark" || value === "system";
 
-const SystemIcon = () => (
-  <Icon>
-    <rect x="3" y="4" width="18" height="12" />
-    <path d="M8 20h8M12 16v4" />
-  </Icon>
-);
-
 const themeOptions = [
-  ["light", "Terang", SunIcon],
-  ["dark", "Gelap", MoonIcon],
-  ["system", "Ikuti sistem", SystemIcon],
+  ["light", "Terang", Sun],
+  ["dark", "Gelap", Moon],
+  ["system", "Ikuti sistem", Desktop],
 ] as const;
 
 const ThemeChoice = () => {
@@ -304,7 +270,7 @@ const ThemeChoice = () => {
                     aria-label={name}
                     class={css(styles.item)}
                   >
-                    <Glyph />
+                    <Glyph class={css(styles.icon)} aria-hidden="true" />
                   </SegmentedControlItem>
                 )}
               />
@@ -416,7 +382,7 @@ export const ReadingSettings = (props: {
   <Preferences preferences={readingPreferences}>
     <Popover onOpenChange={props.onOpenChange}>
       <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
-        <GearIcon />
+        <GearSix class={css(styles.icon)} aria-hidden="true" />
       </PopoverTrigger>
       <PopoverContent
         class={css(styles.pop)}

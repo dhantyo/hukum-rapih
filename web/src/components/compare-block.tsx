@@ -1,5 +1,8 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
+import MinusSquare from "~icons/ph/minus-square";
+import NotePencil from "~icons/ph/note-pencil";
+import PlusSquare from "~icons/ph/plus-square";
 
 import { markOf } from "../lib/compared-pasal.ts";
 import type {
@@ -183,46 +186,36 @@ const styles = stylex.create({
   },
 });
 
-const markPaths = {
-  ins: "M8 5.2v5.6M5.2 8h5.6",
-  del: "M5.2 8h5.6",
-} as const;
-
 const markLabels = { ins: "disisipkan", del: "dihapus", mod: "diubah" };
 
 export const MarkIcon = (props: { kind: Mark }) => (
-  <svg
-    class={css(styles[props.kind])}
-    viewBox="0 0 16 16"
-    width="14"
-    height="14"
-    role="img"
-    aria-label={markLabels[props.kind]}
-  >
-    <rect
-      x="2.5"
-      y="2.5"
-      width="11"
-      height="11"
-      rx="2"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.4"
-    />
-    <Show
-      when={props.kind !== "mod"}
-      fallback={
-        <rect x="6" y="6" width="4" height="4" rx="0.8" fill="currentColor" />
-      }
-    >
-      <path
-        d={markPaths[props.kind === "ins" ? "ins" : "del"]}
-        stroke="currentColor"
-        stroke-width="1.4"
-        stroke-linecap="round"
+  <Switch
+    fallback={
+      <NotePencil
+        class={css(styles.mod)}
+        width="14"
+        height="14"
+        aria-label={markLabels.mod}
       />
-    </Show>
-  </svg>
+    }
+  >
+    <Match when={props.kind === "ins"}>
+      <PlusSquare
+        class={css(styles.ins)}
+        width="14"
+        height="14"
+        aria-label={markLabels.ins}
+      />
+    </Match>
+    <Match when={props.kind === "del"}>
+      <MinusSquare
+        class={css(styles.del)}
+        width="14"
+        height="14"
+        aria-label={markLabels.del}
+      />
+    </Match>
+  </Switch>
 );
 
 /** What the marks in a comparison mean: the pasal marks of the contents and the text marks. */

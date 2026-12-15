@@ -2,6 +2,7 @@ import { useLocation, useNavigate } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { createEffect, Show } from "solid-js";
+import ArrowsLeftRight from "~icons/ph/arrows-left-right";
 
 import { createColumnSwap } from "../lib/column-swap.ts";
 import { button } from "../styles/button.ts";
@@ -64,19 +65,6 @@ const styles = stylex.create({
   },
 });
 
-const SwapIcon = () => (
-  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-    <path
-      d="M3 6h10m0 0-2.5-2.5M13 6l-2.5 2.5M13 10H3m0 0 2.5-2.5M3 10l2.5 2.5"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.4"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    />
-  </svg>
-);
-
 const SwapLink = (props: {
   ids: string[];
   href: (ids: string[]) => string;
@@ -111,7 +99,7 @@ const SwapLink = (props: {
         columns.swap();
       }}
     >
-      <SwapIcon />
+      <ArrowsLeftRight width="16" height="16" aria-hidden="true" />
       Tukar kolom
     </a>
   );

@@ -7,6 +7,7 @@ import stylex from "@stylexswc/unplugin/vite";
 import { fontless } from "fontless";
 import { report } from "prerender-crawler";
 import { prerender } from "prerender-crawler/vite";
+import Icons from "unplugin-icons/vite";
 import * as v from "valibot";
 import { defineConfig } from "vitest/config";
 
@@ -46,6 +47,7 @@ export default defineConfig({
       assets: { prefix: "/assets/_fonts" },
     }),
     stylex({ useCSSLayers: true, useCssPlaceholder: true }),
+    Icons({ compiler: "solid" }),
     solid({
       start: {
         middleware: "./src/middleware.ts",
