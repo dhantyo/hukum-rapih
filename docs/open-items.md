@@ -21,7 +21,17 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - On a law page of the original text (`/uu/4/2009/asli/?v=a,b`), the swap button navigates to `?v=b,a` and then the address returns to `?v=a,b`, so the columns do not stay swapped. The collection page swaps correctly. Found 2026-12-14; present before the two-version change.
 - The production build fails to render `/uu/12/2003/asli` and `/uu/12/2003/2004-04-02`, linked from `/uu/3/1999`. The UU 12/2003 collection has no record for its base law, so both 404 (also on the branch before the one-page work). Decide whether the pipeline should write the record or the link should not be made.
 - A search result for `/uu/1/1974/#pasal-17` lands on Pasal 11–14.
-- One comparer for laws and bills, and one page template for every jenis: plan, build order and open questions in `docs/plan-comparer-and-document-template-2026-12.md`.
+- Web complexity to cut (audit 2026-12-15; each needs a test by deleting it and looking at what breaks, none is decided):
+  - The side panel and the drawer (`components/doc-layout.tsx`): `useMedia` repeats the CSS breakpoints in JavaScript (a `WARNING` says to keep them in step). Render one panel and let CSS make it the drawer. Fold into the navigation redesign.
+  - The reading settings (`components/reading-settings.tsx`, 12 preferences): the Modern/Asli format goes first; ask which of the Penjelasan placement, "Cukup jelas", the part toggles, size and font anyone changes.
+  - The hide-on-scroll header (`lib/header-follow.ts`, `lib/bar-scroll.ts`): a `requestAnimationFrame` loop and `data-header` on `<html>`. A plain sticky header needs none of it.
+  - The contents list scrolling itself (`components/law-toc.tsx`, 533 lines, an `IntersectionObserver`): see the first item; the navigation redesign reworks it.
+  - Fold scroll anchoring (`lib/fold-motion.ts`, `components/law-fold.tsx`): check whether the browser's own scroll anchoring does it.
+  - The three view builders (`lib/law-view.ts`, `lib/merged-view.ts`, `lib/bill-view.ts`) and `document-view.ts`: check that they need to differ.
+  - Two searches (`lib/search-matches.ts` citation shortcuts with Pagefind and uFuzzy, `components/full-text-search.tsx`, `search-box.tsx`, `search-results.tsx`): check what the shortcuts add over one full-text search.
+  - The comparer's "unchanged runs" and span logic (`lib/compare-span.ts`, `compared-pasal.ts`, `compare.ts`, `compare-block.tsx`; about 2,300 lines in all).
+  - Comparison built in the browser after hydration (`lib/after-hydration.ts`, `lib/browser-comparison.ts`): it follows decision 0042, so changing it means a new decision.
+  - The `setTimeout` pauses and focus handling in `components/full-text-search.tsx` and `routes/peraturan.tsx`.
 - PP and Perda (Perppu is published, decision 0047): add the type to `SITE_TYPES` (`corpus/regulations.py`) and to `SITE_JENIS` and `JENIS` in `web/`; the comparison of a citation with a number and year of another jenis is in decision 0047. Ask before adding a regulation type (`AGENTS.md`); ministry rules are not imported.
 - Undecided: whether search keeps the old results or clears them while new ones load.
 - Undecided: whether a law page shows a computed status (in force, revoked, not binding by MK ruling) for each pasal as well as for the whole law; decide once relations are mapped (decision 0031).
