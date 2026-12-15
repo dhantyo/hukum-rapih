@@ -252,25 +252,11 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_1_2022
+    - uu_7_2023
     order: 1
     counts:
       diubah: 6
       disisipkan: 3
-      dihapus: 0
-    missing_before: 0
-    unreadable: []
-    not_applied: []
-    complete: true
-  - id: uu_7_2017_2023-05-04
-    kind: gabungan
-    date: '2023-05-04'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_7_2023
-    order: 2
-    counts:
-      diubah: 0
-      disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []

@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/45950/uu-no-18-tahun-1997
 source_pdf_url: https://peraturan.bpk.go.id/Download/34503/UU%20Nomor%2018%20Tahun%201997.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_34_2000
   revokes:
   - uu_12_1947
   - uu_14_1947
@@ -224,3 +225,116 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_18_1997_1997-05-23
+    kind: asli
+    date: '1997-05-23'
+    date_basis: tanggal_berlaku
+    text: uu_18_1997_1997-05-23.txt
+  - id: uu_18_1997_2000-12-20
+    kind: gabungan
+    date: '2000-12-20'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_34_2000
+    order: 1
+    counts:
+      diubah: 9
+      disisipkan: 4
+      dihapus: 2
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_34_2000
+    instruction: 1
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_34_2000
+    instruction: 2
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: 2A
+    type: disisipkan
+    by: uu_34_2000
+    instruction: 3
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: 2B
+    type: disisipkan
+    by: uu_34_2000
+    instruction: 3
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_34_2000
+    instruction: 4
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_34_2000
+    instruction: 5
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '5'
+    type: dihapus
+    by: uu_34_2000
+    instruction: 6
+    point: uu_18_1997_2000-12-20
+    wording: none
+  - pasal: 5A
+    type: disisipkan
+    by: uu_34_2000
+    instruction: 7
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_34_2000
+    instruction: 8
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_34_2000
+    instruction: 9
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_34_2000
+    instruction: 10
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '25'
+    type: dihapus
+    by: uu_34_2000
+    instruction: 11
+    point: uu_18_1997_2000-12-20
+    wording: none
+  - pasal: 25A
+    type: disisipkan
+    by: uu_34_2000
+    instruction: 12
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_34_2000
+    instruction: 13
+    point: uu_18_1997_2000-12-20
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_34_2000
+    instruction: 14
+    point: uu_18_1997_2000-12-20
+    wording: read

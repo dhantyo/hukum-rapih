@@ -16,7 +16,19 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40183/uu-no-14-tahun-2006
 source_pdf_url: https://peraturan.bpk.go.id/Download/29818/UU%20Nomor%2014%20Tahun%202006.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_13_2005
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
   amended_by: []
   revokes: []
   revoked_by: []

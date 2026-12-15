@@ -16,11 +16,14 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/38624/uu-no-16-tahun-2009
 source_pdf_url: https://peraturan.bpk.go.id/Download/27897/UU%20Nomor%2016%20Tahun%202009.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_6_1983
+    order: 4
   amended_by: []
   revokes: []
   revoked_by: []
-  enacts: []
+  enacts:
+  - perppu_5_2008
   enacted_by: []
 versions:
 - id: uu_16_2009_2009-03-25

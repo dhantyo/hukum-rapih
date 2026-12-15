@@ -18,11 +18,13 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/40519/uu-no-20-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30210/UU%20Nomor%2020%20Tahun%202004.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_12_2003
   amended_by: []
   revokes: []
   revoked_by: []
-  enacts: []
+  enacts:
+  - perppu_2_2004
   enacted_by: []
 versions:
 - id: uu_20_2004_2004-08-13

@@ -15,7 +15,21 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44900/uu-no-20-tahun-2001
 source_pdf_url: https://peraturan.bpk.go.id/Download/33263/UU%20Nomor%2020%20Tahun%202001.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_31_1999
+    changes:
+      diubah:
+      - '5'
+      - '6'
+      - '7'
+      - '8'
+      - '9'
+      - '10'
+      - '11'
+      - '26'
+      - '38'
+      disisipkan:
+      - 3B
   amended_by: []
   revokes: []
   revoked_by: []

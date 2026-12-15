@@ -15,7 +15,20 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/46921/uu-no-3-tahun-1985
 source_pdf_url: https://peraturan.bpk.go.id/Download/35719/UU%20Nomor%203%20Tahun%201985.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_3_1975
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '5'
+      - '7'
+      - '8'
+      - '13'
+      - '14'
+      - '15'
+      disisipkan:
+      - 3a
   amended_by: []
   revokes: []
   revoked_by: []

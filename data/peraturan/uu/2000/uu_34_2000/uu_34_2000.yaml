@@ -15,7 +15,27 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/45238/uu-no-34-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/33722/UU%20Nomor%2034%20Tahun%202000.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_18_1997
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '18'
+      - '21'
+      - '24'
+      - '36'
+      - '42'
+      disisipkan:
+      - 2A
+      - 2B
+      - 5A
+      - 25A
+      dihapus:
+      - '5'
+      - '25'
   amended_by: []
   revokes: []
   revoked_by: []

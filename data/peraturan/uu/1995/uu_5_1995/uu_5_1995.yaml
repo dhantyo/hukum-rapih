@@ -19,7 +19,11 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/46180/uu-no-5-tahun-1995
 source_pdf_url: https://peraturan.bpk.go.id/Download/34740/UU%20Nomor%205%20Tahun%201995.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_16_1969
+    changes:
+      diubah:
+      - '10'
   amended_by: []
   revokes: []
   revoked_by: []

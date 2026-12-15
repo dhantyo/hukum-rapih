@@ -19,10 +19,12 @@ relationships:
   amends: []
   amended_by:
   - perppu_1_2007
+  - uu_44_2007
   revokes: []
   revoked_by:
   - uu_39_2009
-  enacts: []
+  enacts:
+  - perppu_1_2000
   enacted_by: []
 versions:
 - id: uu_36_2000_2000-12-21
@@ -96,6 +98,7 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_1_2007
+    - uu_44_2007
     order: 1
     counts:
       diubah: 3

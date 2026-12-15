@@ -20,12 +20,15 @@ relationships:
   amends:
   - id: uu_6_1983
     order: 4
-    changes: {}
+    changes:
+      diubah:
+      - 37A
   amended_by: []
   revokes: []
   revoked_by: []
   enacts: []
-  enacted_by: []
+  enacted_by:
+  - uu_16_2009
 versions:
 - id: perppu_5_2008_2008-12-31
   kind: asli

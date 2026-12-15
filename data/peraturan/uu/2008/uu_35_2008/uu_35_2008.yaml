@@ -16,11 +16,13 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/39700/uu-no-35-tahun-2008
 source_pdf_url: https://peraturan.bpk.go.id/Download/29277/UU%20Nomor%2035%20Tahun%202008.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_21_2001
   amended_by: []
   revokes: []
   revoked_by: []
-  enacts: []
+  enacts:
+  - perppu_1_2008
   enacted_by: []
 versions:
 - id: uu_35_2008_2008-07-25

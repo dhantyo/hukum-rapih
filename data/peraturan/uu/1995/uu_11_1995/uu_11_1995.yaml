@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46203/uu-no-11-tahun-1995
 source_pdf_url: https://peraturan.bpk.go.id/Download/372960/UU%20Cukai%2011%20thn%201995.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_39_2007
   revokes: []
   revoked_by: []
   enacts: []
@@ -167,3 +168,446 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_11_1995_1995-12-30
+    kind: asli
+    date: '1996-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_11_1995_1995-12-30.txt
+  - id: uu_11_1995_2007-08-15
+    kind: gabungan
+    date: '2007-08-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_39_2007
+    order: 1
+    counts:
+      diubah: 39
+      disisipkan: 19
+      dihapus: 4
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_39_2007
+      instruction: 4
+      header: 4. Pasal 4 tetap dengan perubahan penjelasan Pasal 4 ayat (2) sehingga
+        penjelasan Pasal 4 menjadi sebagaimana ditetapkan dalam penjelasan pasal demi
+        pasal undan
+      affects_wording: true
+    - by: uu_39_2007
+      instruction: 7
+      header: 'Judul BAB III diubah sehingga BAB III berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 8
+      header: 'Ketentuan Bagian Pertama diubah sehingga Bagian Pertama berbunyi sebagai
+        berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 16
+      header: 'Judul BAB VI diubah sehingga BAB VI berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 17
+      header: 'Judul Bagian Pertama diubah sehingga Bagian Pertama berbunyi sebagai
+        berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 23
+      header: 23. Pasal 20 tetap dengan perubahan penjelasan Pasal 20 ayat (2) sehingga
+        penjelasan Pasal 20 menjadi sebagaimana ditetapkan dalam penjelasan pasal
+        demi pasal u
+      affects_wording: true
+    - by: uu_39_2007
+      instruction: 32
+      header: 'Judul Bagian Kedua pada Bab X diubah sehingga Bagian Kedua pada BAB
+        X berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 39
+      header: 'Judul BAB XI diubah sehingga BAB XI berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 40
+      header: 'Judul Bagian Pertama diubah sehingga Bagian Pertama berbunyi sebagai
+        berikut:'
+      affects_wording: false
+    - by: uu_39_2007
+      instruction: 46
+      header: Ketentuan Bagian Kedua dihapus.
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_39_2007
+    instruction: 1
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_39_2007
+    instruction: 2
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 3A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 3
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 3B
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 3
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_39_2007
+    instruction: 5
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_39_2007
+    instruction: 6
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_39_2007
+    instruction: 9
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 7A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 10
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_39_2007
+    instruction: 11
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_39_2007
+    instruction: 12
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_39_2007
+    instruction: 13
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_39_2007
+    instruction: 14
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_39_2007
+    instruction: 15
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_39_2007
+    instruction: 18
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 16A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 19
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 16B
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 19
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_39_2007
+    instruction: 20
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_39_2007
+    instruction: 21
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_39_2007
+    instruction: 22
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_39_2007
+    instruction: 24
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_39_2007
+    instruction: 25
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_39_2007
+    instruction: 26
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_39_2007
+    instruction: 27
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_39_2007
+    instruction: 28
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_39_2007
+    instruction: 29
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_39_2007
+    instruction: 30
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_39_2007
+    instruction: 31
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_39_2007
+    instruction: 33
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_39_2007
+    instruction: 34
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_39_2007
+    instruction: 35
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_39_2007
+    instruction: 36
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_39_2007
+    instruction: 37
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 40A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 38
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_39_2007
+    instruction: 41
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '42'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 42
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '43'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 43
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: 43A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 44
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 43B
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 44
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 43C
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 44
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '44'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 45
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '50'
+    type: diubah
+    by: uu_39_2007
+    instruction: 47
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '51'
+    type: dihapus
+    by: uu_39_2007
+    instruction: 48
+    point: uu_11_1995_2007-08-15
+    wording: none
+  - pasal: '52'
+    type: diubah
+    by: uu_39_2007
+    instruction: 49
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '53'
+    type: diubah
+    by: uu_39_2007
+    instruction: 50
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_39_2007
+    instruction: 51
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '55'
+    type: diubah
+    by: uu_39_2007
+    instruction: 52
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '56'
+    type: diubah
+    by: uu_39_2007
+    instruction: 53
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '57'
+    type: diubah
+    by: uu_39_2007
+    instruction: 54
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_39_2007
+    instruction: 55
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 58A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 56
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '62'
+    type: diubah
+    by: uu_39_2007
+    instruction: 57
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 64A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 58
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 64B
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 58
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 64C
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 58
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 64D
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 58
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 64E
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 58
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '65'
+    type: diubah
+    by: uu_39_2007
+    instruction: 59
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: '66'
+    type: diubah
+    by: uu_39_2007
+    instruction: 60
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 66A
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 61
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 66B
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 61
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 66C
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 61
+    point: uu_11_1995_2007-08-15
+    wording: read
+  - pasal: 66D
+    type: disisipkan
+    by: uu_39_2007
+    instruction: 61
+    point: uu_11_1995_2007-08-15
+    wording: read

@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46804/uu-no-7-tahun-1989
 source_pdf_url: https://peraturan.bpk.go.id/Download/35577/UU%20Nomor%207%20Tahun%201989.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_3_2006
   revokes: []
   revoked_by: []
   enacts: []
@@ -104,3 +105,278 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_7_1989_1989-12-29
+    kind: asli
+    date: '1989-12-29'
+    date_basis: tanggal_berlaku
+    text: uu_7_1989_1989-12-29.txt
+  - id: uu_7_1989_2006-03-20
+    kind: gabungan
+    date: '2006-03-20'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_3_2006
+    order: 1
+    counts:
+      diubah: 39
+      disisipkan: 2
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_3_2006
+    instruction: 1
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: 3A
+    type: diubah
+    by: uu_3_2006
+    instruction: 2
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_3_2006
+    instruction: 3
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_3_2006
+    instruction: 4
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_3_2006
+    instruction: 5
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_3_2006
+    instruction: 6
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_3_2006
+    instruction: 7
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_3_2006
+    instruction: 8
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_3_2006
+    instruction: 9
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_3_2006
+    instruction: 10
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_3_2006
+    instruction: 11
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_3_2006
+    instruction: 12
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_3_2006
+    instruction: 13
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_3_2006
+    instruction: 14
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_3_2006
+    instruction: 15
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_3_2006
+    instruction: 16
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_3_2006
+    instruction: 17
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_3_2006
+    instruction: 18
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_3_2006
+    instruction: 19
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_3_2006
+    instruction: 20
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_3_2006
+    instruction: 21
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_3_2006
+    instruction: 22
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_3_2006
+    instruction: 23
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_3_2006
+    instruction: 24
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_3_2006
+    instruction: 25
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_3_2006
+    instruction: 26
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_3_2006
+    instruction: 27
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_3_2006
+    instruction: 28
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_3_2006
+    instruction: 29
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_3_2006
+    instruction: 30
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_3_2006
+    instruction: 31
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_3_2006
+    instruction: 32
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_3_2006
+    instruction: 33
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '46'
+    type: dihapus
+    by: uu_3_2006
+    instruction: 34
+    point: uu_7_1989_2006-03-20
+    wording: none
+  - pasal: '47'
+    type: diubah
+    by: uu_3_2006
+    instruction: 35
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_3_2006
+    instruction: 36
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_3_2006
+    instruction: 37
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_3_2006
+    instruction: 38
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: 52A
+    type: disisipkan
+    by: uu_3_2006
+    instruction: 39
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '90'
+    type: diubah
+    by: uu_3_2006
+    instruction: 40
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: '105'
+    type: diubah
+    by: uu_3_2006
+    instruction: 41
+    point: uu_7_1989_2006-03-20
+    wording: read
+  - pasal: 106A
+    type: disisipkan
+    by: uu_3_2006
+    instruction: 42
+    point: uu_7_1989_2006-03-20
+    wording: read

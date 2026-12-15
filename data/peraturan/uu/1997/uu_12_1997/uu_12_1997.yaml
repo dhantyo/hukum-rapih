@@ -16,7 +16,29 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/45936/uu-no-12-tahun-1997
 source_pdf_url: https://peraturan.bpk.go.id/Download/34489/UU%20Nomor%2012%20Tahun%201997.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_6_1982
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '8'
+      - '11'
+      - '14'
+      - '26'
+      - '27'
+      - '45'
+      - '47'
+      - '48'
+      disisipkan:
+      - 38A
+      - 38B
+      - 38C
+      - 43A
+      - 43B
+      - 43C
+      - 43D
+      - 43E
   amended_by: []
   revokes: []
   revoked_by: []

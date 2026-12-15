@@ -192,25 +192,11 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_2_2020
+    - uu_6_2020
     order: 3
     counts:
       diubah: 1
       disisipkan: 2
-      dihapus: 0
-    missing_before: 0
-    unreadable: []
-    not_applied: []
-    complete: false
-  - id: uu_1_2015_2020-08-11
-    kind: gabungan
-    date: '2020-08-11'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_6_2020
-    order: 3
-    counts:
-      diubah: 0
-      disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []

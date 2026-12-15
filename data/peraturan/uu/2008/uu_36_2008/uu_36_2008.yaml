@@ -15,7 +15,39 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/39704/uu-no-36-tahun-2008
 source_pdf_url: https://peraturan.bpk.go.id/Download/29283/UU%20Nomor%2036%20Tahun%202008.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_7_1983
+    order: 4
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '4'
+      - '6'
+      - '7'
+      - '8'
+      - '9'
+      - '11'
+      - 11A
+      - '14'
+      - '16'
+      - '17'
+      - '18'
+      - '19'
+      - '21'
+      - '22'
+      - '23'
+      - '24'
+      - '25'
+      - '26'
+      - '29'
+      - 31A
+      - '32'
+      - '35'
+      disisipkan:
+      - 31D
+      - 31E
+      - 32B
   amended_by: []
   revokes: []
   revoked_by: []

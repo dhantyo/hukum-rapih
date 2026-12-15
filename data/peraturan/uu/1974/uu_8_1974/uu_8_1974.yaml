@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/47417/uu-no-8-tahun-1974
 source_pdf_url: https://peraturan.bpk.go.id/Download/36393/UU%20Nomor%208%20Tahun%201974.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_43_1999
   revokes:
   - uu_21_1952
   - uu_28_1957
@@ -137,3 +138,69 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_8_1974_1974-11-06
+    kind: asli
+    date: '1974-11-06'
+    date_basis: tanggal_berlaku
+    text: uu_8_1974_1974-11-06.txt
+  - id: uu_8_1974_1999-09-30
+    kind: gabungan
+    date: '1999-09-30'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_43_1999
+    order: 1
+    counts:
+      diubah: 1
+      disisipkan: 2
+      dihapus: 1
+    missing_before: 0
+    unreadable:
+    - 34A
+    not_applied:
+    - by: uu_43_1999
+      instruction: 1
+      header: 1. Pegawai Negeri adalah setiap warga negara Republik Indonesia yang
+        telah memenuhi syarat yang ditentukan, diangkat oleh pejabat yang berwenang
+        dan diserahi tu
+      affects_wording: true
+    - by: uu_43_1999
+      instruction: 3
+      header: '9. Ketentuan Pasal 17 menjadi berbunyi sebagai berikut: Pasal 17 (1)
+        Pegawai Negeri Sipil diangkat dalam jabatan dan pangkat tertentu. (2) Pengangkatan
+        Pegawai '
+      affects_wording: true
+    - by: uu_43_1999
+      instruction: 5
+      header: '11. Ketentuan Pasal 20 menjadi berbunyi sebagai berikut: Pasal 20 Untuk
+        lebih menjamin obyektifitas dalam mempertimbangkan pengangkatan dalam jabatan
+        dan kenaik'
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '16'
+    type: disisipkan
+    by: uu_43_1999
+    instruction: 2
+    point: uu_8_1974_1999-09-30
+    wording: read
+  - pasal: '19'
+    type: dihapus
+    by: uu_43_1999
+    instruction: 4
+    point: uu_8_1974_1999-09-30
+    wording: none
+  - pasal: '35'
+    type: diubah
+    by: uu_43_1999
+    instruction: 6
+    point: uu_8_1974_1999-09-30
+    wording: read
+  - pasal: 34A
+    type: disisipkan
+    by: uu_43_1999
+    instruction: 6
+    point: uu_8_1974_1999-09-30
+    wording: unreadable

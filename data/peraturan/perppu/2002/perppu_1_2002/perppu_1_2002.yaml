@@ -20,7 +20,8 @@ relationships:
   revokes: []
   revoked_by: []
   enacts: []
-  enacted_by: []
+  enacted_by:
+  - uu_15_2003
 versions:
 - id: perppu_1_2002_2002-10-18
   kind: asli

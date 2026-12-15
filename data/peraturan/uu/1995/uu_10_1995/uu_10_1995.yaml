@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46201/uu-no-10-tahun-1995
 source_pdf_url: https://peraturan.bpk.go.id/Download/34762/UU%20Nomor%2010%20Tahun%201995.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_17_2006
   revokes: []
   revoked_by: []
   enacts: []
@@ -95,3 +96,677 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_10_1995_1995-12-30
+    kind: asli
+    date: '1996-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_10_1995_1995-12-30.txt
+  - id: uu_10_1995_2006-11-15
+    kind: gabungan
+    date: '2006-11-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_17_2006
+    order: 1
+    counts:
+      diubah: 50
+      disisipkan: 28
+      dihapus: 14
+    missing_before: 0
+    unreadable:
+    - '8'
+    not_applied:
+    - by: uu_17_2006
+      instruction: 5
+      header: Penjelasan Pasal 4 menjadi sebagaimana ditetapkan dalam penjelasan pasal
+        demi pasal Undang-Undang ini.
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 11
+      header: 'Judul BAB II diubah sehingga BAB II berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 12
+      header: 'Judul BAB II Bagian Pertama diubah sehingga BAB II Bagian Pertama berbunyi
+        sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 13
+      header: 'Judul BAB II Bagian Pertama Paragraf 1 diubah sehingga BAB II Bagian
+        Pertama Paragraf 1 berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 16
+      header: 'Judul BAB II Bagian Pertama Paragraf 2 diubah sehingga BAB II Bagian
+        Pertama Paragraf 2 berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 19
+      header: 'Judul BAB II Bagian Pertama Paragraf 3 diubah sehingga BAB II Bagian
+        Pertama Paragraf 3 berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 22
+      header: 'Judul BAB II Bagian Kedua diubah sehingga BAB II Bagian Kedua berbunyi
+        sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 24
+      header: '24. BAB II Bagian Kedua ditambah 3 (tiga) paragraf, yaitu Paragraf
+        1, Paragraf 2, dan Paragraf 3 yang berbunyi sebagai berikut: Paragraf 1 Pembongkaran,
+        Penimbu'
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 25
+      header: 'Judul BAB II Bagian Ketiga diubah sehingga BAB II Bagian Ketiga berbunyi
+        sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 34
+      header: 'Judul BAB IV diubah sehingga BAB IV berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 37
+      header: '37. BAB IV ditambahkan 3 (tiga) bagian, yaitu Bagian Ketiga, Bagian
+        Keempat, dan Bagian Kelima yang berbunyi sebagai berikut: Bagian Ketiga Bea
+        Masuk Tindakan P'
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 43
+      header: 'Judul BAB VII diubah sehingga BAB VII berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 44
+      header: 'Judul BAB VII Bagian Pertama diubah sehingga BAB VII Bagian Pertama
+        berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 49
+      header: 49. Pasal 41 tetap dengan perubahan penjelasan Pasal 41 sehingga penjelasan
+        Pasal 41 menjadi sebagaimana ditetapkan dalam penjelasan pasal demi pasal
+        dalam Unda
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 56
+      header: 'Judul BAB X diubah sehingga BAB X berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 65
+      header: 'Di antara Pasal 64 dan BAB XI disisipkan 1 (satu) bagian, yaitu Bagian
+        Ketiga yang berbunyi sebagai berikut:'
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 77
+      header: 'Di antara Pasal 92 dan BAB XIII disisipkan 1 (satu) bagian, yaitu Bagian
+        Keempat yang berbunyi sebagai berikut:'
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 78
+      header: 'Judul BAB XIII diubah sehingga BAB XIII berbunyi sebagai berikut:'
+      affects_wording: false
+    - by: uu_17_2006
+      instruction: 89
+      header: Ketentuan BAB XIII Bagian Kedua dihapus.
+      affects_wording: true
+    - by: uu_17_2006
+      instruction: 97
+      header: 97. Pasal 107 tetap dengan perubahan penjelasan pasal 107 sehingga penjelasan
+        Pasal 107 menjadi sebagaimana ditetapkan dalam penjelasan pasal demi pasal
+        Undang-
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_17_2006
+    instruction: 1
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_17_2006
+    instruction: 2
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 2A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 3
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_17_2006
+    instruction: 4
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 4A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 6
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_17_2006
+    instruction: 7
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 5A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 8
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_17_2006
+    instruction: 9
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 6A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 10
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '7'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 14
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: 7A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 15
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '8'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 17
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: 8A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 18
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 8B
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 18
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 8C
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 18
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_17_2006
+    instruction: 18
+    point: uu_10_1995_2006-11-15
+    wording: unreadable
+  - pasal: '9'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 20
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: 9A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 21
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '10'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 23
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '11'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 26
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: 11A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 27
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_17_2006
+    instruction: 28
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_17_2006
+    instruction: 29
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_17_2006
+    instruction: 30
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_17_2006
+    instruction: 31
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_17_2006
+    instruction: 32
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 17A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 33
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '20'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 35
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '23'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 36
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '25'
+    type: diubah
+    by: uu_17_2006
+    instruction: 38
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_17_2006
+    instruction: 39
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_17_2006
+    instruction: 40
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_17_2006
+    instruction: 41
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_17_2006
+    instruction: 42
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_17_2006
+    instruction: 45
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_17_2006
+    instruction: 46
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 37A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 47
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_17_2006
+    instruction: 48
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_17_2006
+    instruction: 50
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_17_2006
+    instruction: 51
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_17_2006
+    instruction: 52
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_17_2006
+    instruction: 53
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '51'
+    type: diubah
+    by: uu_17_2006
+    instruction: 54
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_17_2006
+    instruction: 55
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '53'
+    type: diubah
+    by: uu_17_2006
+    instruction: 57
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_17_2006
+    instruction: 58
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '56'
+    type: diubah
+    by: uu_17_2006
+    instruction: 59
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '57'
+    type: diubah
+    by: uu_17_2006
+    instruction: 60
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_17_2006
+    instruction: 61
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '59'
+    type: diubah
+    by: uu_17_2006
+    instruction: 62
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_17_2006
+    instruction: 63
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '61'
+    type: diubah
+    by: uu_17_2006
+    instruction: 64
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '75'
+    type: diubah
+    by: uu_17_2006
+    instruction: 66
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '76'
+    type: diubah
+    by: uu_17_2006
+    instruction: 67
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '78'
+    type: diubah
+    by: uu_17_2006
+    instruction: 68
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '82'
+    type: diubah
+    by: uu_17_2006
+    instruction: 69
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 82A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 70
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: uu_17_2006
+    instruction: 71
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 85A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 72
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '86'
+    type: diubah
+    by: uu_17_2006
+    instruction: 73
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 86A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 74
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '88'
+    type: diubah
+    by: uu_17_2006
+    instruction: 75
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '90'
+    type: diubah
+    by: uu_17_2006
+    instruction: 76
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '93'
+    type: diubah
+    by: uu_17_2006
+    instruction: 79
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 93A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 80
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '94'
+    type: diubah
+    by: uu_17_2006
+    instruction: 81
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '95'
+    type: diubah
+    by: uu_17_2006
+    instruction: 82
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '96'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 83
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '97'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 84
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '98'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 85
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '99'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 86
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '100'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 87
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '101'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 88
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '102'
+    type: diubah
+    by: uu_17_2006
+    instruction: 90
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 102A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 91
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 102B
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 91
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 102C
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 91
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 102D
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 91
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '103'
+    type: diubah
+    by: uu_17_2006
+    instruction: 92
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 103A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 93
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '104'
+    type: diubah
+    by: uu_17_2006
+    instruction: 94
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '105'
+    type: diubah
+    by: uu_17_2006
+    instruction: 95
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '106'
+    type: dihapus
+    by: uu_17_2006
+    instruction: 96
+    point: uu_10_1995_2006-11-15
+    wording: none
+  - pasal: '108'
+    type: diubah
+    by: uu_17_2006
+    instruction: 98
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: '109'
+    type: diubah
+    by: uu_17_2006
+    instruction: 99
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 113A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 100
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 113B
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 100
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 113C
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 100
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 113D
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 100
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 115A
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 101
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 115B
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 101
+    point: uu_10_1995_2006-11-15
+    wording: read
+  - pasal: 115C
+    type: disisipkan
+    by: uu_17_2006
+    instruction: 101
+    point: uu_10_1995_2006-11-15
+    wording: read

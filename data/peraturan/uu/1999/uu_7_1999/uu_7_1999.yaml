@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/45285/uu-no-7-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33781/UU%20Nomor%207%20Tahun%201999.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_3_2000
   revokes: []
   revoked_by: []
   enacts: []
@@ -74,3 +75,62 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_7_1999_1999-03-29
+    kind: asli
+    date: '1999-04-01'
+    date_basis: tanggal_berlaku
+    text: uu_7_1999_1999-03-29.txt
+  - id: uu_7_1999_1999-04-01
+    kind: gabungan
+    date: '1999-04-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_3_2000
+    order: 1
+    counts:
+      diubah: 6
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_3_2000
+    instruction: 1
+    point: uu_7_1999_1999-04-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_3_2000
+    instruction: 2
+    point: uu_7_1999_1999-04-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_3_2000
+    instruction: 3
+    point: uu_7_1999_1999-04-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_3_2000
+    instruction: 4
+    point: uu_7_1999_1999-04-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_3_2000
+    instruction: 5
+    point: uu_7_1999_1999-04-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_3_2000
+    instruction: 6
+    point: uu_7_1999_1999-04-01
+    wording: read

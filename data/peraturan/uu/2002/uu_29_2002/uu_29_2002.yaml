@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/44490/uu-no-29-tahun-2002
 source_pdf_url: https://peraturan.bpk.go.id/Download/32762/UU%20Nomor%2029%20Tahun%202002.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_26_2003
   revokes: []
   revoked_by: []
   enacts: []
@@ -76,3 +77,74 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_29_2002_2002-12-24
+    kind: asli
+    date: '2003-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_29_2002_2002-12-24.txt
+  - id: uu_29_2002_2003-01-01
+    kind: gabungan
+    date: '2003-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_26_2003
+    order: 1
+    counts:
+      diubah: 8
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '3'
+    type: diubah
+    by: uu_26_2003
+    instruction: 1
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_26_2003
+    instruction: 2
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_26_2003
+    instruction: 3
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_26_2003
+    instruction: 4
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_26_2003
+    instruction: 5
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_26_2003
+    instruction: 6
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_26_2003
+    instruction: 7
+    point: uu_29_2002_2003-01-01
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_26_2003
+    instruction: 8
+    point: uu_29_2002_2003-01-01
+    wording: read

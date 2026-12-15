@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/47031/uu-no-20-tahun-1982
 source_pdf_url: https://peraturan.bpk.go.id/Download/35862/UU%20Nomor%2020%20Tahun%201982.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_1_1988
   revokes:
   - uu_29_1954
   revoked_by:
@@ -88,3 +89,30 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_20_1982_1982-09-19
+    kind: asli
+    date: '1982-09-19'
+    date_basis: tanggal_berlaku
+    text: uu_20_1982_1982-09-19.txt
+  - id: uu_20_1982_1988-03-01
+    kind: gabungan
+    date: '1988-03-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_1_1988
+    order: 1
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_1_1988
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
+  changes: []

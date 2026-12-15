@@ -152,25 +152,11 @@ history:
     date_basis: tanggal_berlaku
     after:
     - perppu_1_2015
+    - uu_10_2015
     order: 2
     counts:
       diubah: 0
       disisipkan: 2
-      dihapus: 0
-    missing_before: 0
-    unreadable: []
-    not_applied: []
-    complete: true
-  - id: uu_30_2002_2015-05-25
-    kind: gabungan
-    date: '2015-05-25'
-    date_basis: tanggal_berlaku
-    after:
-    - uu_10_2015
-    order: 3
-    counts:
-      diubah: 0
-      disisipkan: 0
       dihapus: 0
     missing_before: 0
     unreadable: []

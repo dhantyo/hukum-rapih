@@ -16,7 +16,28 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/39054/uu-no-16-tahun-2008
 source_pdf_url: https://peraturan.bpk.go.id/Download/28442/UU%20Nomor%2016%20Tahun%202008.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_45_2007
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '9'
+      - '10'
+      - '11'
+      - '12'
+      - '14'
+      - '15'
+      - '16'
+      disisipkan:
+      - 7A
+      - 7B
+      - 8A
   amended_by: []
   revokes: []
   revoked_by: []

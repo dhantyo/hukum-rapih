@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/46874/uu-no-2-tahun-1986
 source_pdf_url: https://peraturan.bpk.go.id/Download/35654/UU%20Nomor%202%20Tahun%201986.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_8_2004
   revokes:
   - uu_13_1965
   revoked_by: []
@@ -87,3 +88,257 @@ relations:
   - body
   - menimbang
   confidence: clean
+history:
+  points:
+  - id: uu_2_1986_1986-03-08
+    kind: asli
+    date: '1986-03-08'
+    date_basis: tanggal_berlaku
+    text: uu_2_1986_1986-03-08.txt
+  - id: uu_2_1986_2004-03-29
+    kind: gabungan
+    date: '2004-03-29'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_8_2004
+    order: 1
+    counts:
+      diubah: 36
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_8_2004
+      instruction: 4
+      header: '4.'
+      affects_wording: true
+    - by: uu_8_2004
+      instruction: 39
+      header: Penjelasan Umum yang menyebut “Pemerintah” dan “Departemen Kehakiman”
+        diganti menjadi “Ketua Mahkamah Agung.”
+      affects_wording: false
+    complete: false
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_8_2004
+    instruction: 1
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_8_2004
+    instruction: 2
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_8_2004
+    instruction: 3
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_8_2004
+    instruction: 5
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_8_2004
+    instruction: 6
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_8_2004
+    instruction: 7
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_8_2004
+    instruction: 8
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_8_2004
+    instruction: 9
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_8_2004
+    instruction: 10
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_8_2004
+    instruction: 11
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_8_2004
+    instruction: 12
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '20'
+    type: diubah
+    by: uu_8_2004
+    instruction: 13
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_8_2004
+    instruction: 14
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_8_2004
+    instruction: 15
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_8_2004
+    instruction: 16
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_8_2004
+    instruction: 17
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_8_2004
+    instruction: 18
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '30'
+    type: diubah
+    by: uu_8_2004
+    instruction: 19
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_8_2004
+    instruction: 20
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_8_2004
+    instruction: 21
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_8_2004
+    instruction: 22
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_8_2004
+    instruction: 23
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_8_2004
+    instruction: 24
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_8_2004
+    instruction: 25
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_8_2004
+    instruction: 26
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_8_2004
+    instruction: 27
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_8_2004
+    instruction: 28
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_8_2004
+    instruction: 29
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_8_2004
+    instruction: 30
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_8_2004
+    instruction: 31
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_8_2004
+    instruction: 32
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_8_2004
+    instruction: 33
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '49'
+    type: diubah
+    by: uu_8_2004
+    instruction: 34
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '54'
+    type: diubah
+    by: uu_8_2004
+    instruction: 35
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '57'
+    type: diubah
+    by: uu_8_2004
+    instruction: 36
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: '67'
+    type: diubah
+    by: uu_8_2004
+    instruction: 37
+    point: uu_2_1986_2004-03-29
+    wording: read
+  - pasal: 69A
+    type: disisipkan
+    by: uu_8_2004
+    instruction: 38
+    point: uu_2_1986_2004-03-29
+    wording: read

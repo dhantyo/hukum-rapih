@@ -16,7 +16,18 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44078/uu-no-26-tahun-2003
 source_pdf_url: https://peraturan.bpk.go.id/Download/32336/UU%20Nomor%2026%20Tahun%202003.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_29_2002
+    changes:
+      diubah:
+      - '3'
+      - '4'
+      - '5'
+      - '6'
+      - '7'
+      - '9'
+      - '10'
+      - '12'
   amended_by: []
   revokes: []
   revoked_by: []

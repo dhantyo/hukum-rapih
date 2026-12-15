@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/44893/uu-no-16-tahun-2001
 source_pdf_url: https://peraturan.bpk.go.id/Download/33256/UU%20Nomor%2016%20Tahun%202001.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_28_2004
   revokes: []
   revoked_by: []
   enacts: []
@@ -64,3 +65,176 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/40703/uu-no-28-tahun-2004
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_16_2001_2001-08-06
+    kind: asli
+    date: '2001-08-06'
+    date_basis: tanggal_berlaku
+    text: uu_16_2001_2001-08-06.txt
+  - id: uu_16_2001_2005-10-06
+    kind: gabungan
+    date: '2005-10-06'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_28_2004
+    order: 1
+    counts:
+      diubah: 17
+      disisipkan: 2
+      dihapus: 2
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_28_2004
+      instruction: 1
+      header: Ketentuan Pasal 3 substansi tetap dan penjelasannya diubah sehingga
+        rumusan penjelasan Pasal 3 adalah sebagaimana tercantum dalam Penjelasan Pasal
+        Demi Pasal An
+      affects_wording: false
+    - by: uu_28_2004
+      instruction: 23
+      header: Penjelasan Umum Alinea Ketiga, frase “atau pejabat yang ditunjuk”, di
+        antara frase “Menteri Kehakiman dan Hak Asasi Manusia” dan frase “Ketentuan
+        tersebut” diha
+      affects_wording: false
+    - by: uu_28_2004
+      instruction: 24
+      header: Penjelasan Umum Alinea Keempat, frase “dapat diajukan kepada Kepala
+        Kantor Wilayah Departemen Kehakiman dan Hak Asasi Manusia yang wilayah kerjanya
+        meliputi tem
+      affects_wording: false
+    - by: uu_28_2004
+      instruction: 25
+      header: Penjelasan Umum Alinea Ketujuh, frase “Yayasan yang kekayaannya berasal
+        dari Negara,” di antara frase”Selanjutnya, terhadap” dan frase “bantuan luar
+        negeri atau
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '5'
+    type: diubah
+    by: uu_28_2004
+    instruction: 2
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_28_2004
+    instruction: 3
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_28_2004
+    instruction: 4
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: 13A
+    type: disisipkan
+    by: uu_28_2004
+    instruction: 5
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_28_2004
+    instruction: 6
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '25'
+    type: dihapus
+    by: uu_28_2004
+    instruction: 7
+    point: uu_16_2001_2005-10-06
+    wording: none
+  - pasal: '32'
+    type: diubah
+    by: uu_28_2004
+    instruction: 8
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_28_2004
+    instruction: 9
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_28_2004
+    instruction: 10
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '38'
+    type: diubah
+    by: uu_28_2004
+    instruction: 11
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '41'
+    type: dihapus
+    by: uu_28_2004
+    instruction: 12
+    point: uu_16_2001_2005-10-06
+    wording: none
+  - pasal: '44'
+    type: diubah
+    by: uu_28_2004
+    instruction: 13
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '45'
+    type: diubah
+    by: uu_28_2004
+    instruction: 14
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_28_2004
+    instruction: 15
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '52'
+    type: diubah
+    by: uu_28_2004
+    instruction: 16
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '58'
+    type: diubah
+    by: uu_28_2004
+    instruction: 17
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '60'
+    type: diubah
+    by: uu_28_2004
+    instruction: 18
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '68'
+    type: diubah
+    by: uu_28_2004
+    instruction: 19
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '71'
+    type: diubah
+    by: uu_28_2004
+    instruction: 20
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '72'
+    type: diubah
+    by: uu_28_2004
+    instruction: 21
+    point: uu_16_2001_2005-10-06
+    wording: read
+  - pasal: '72'
+    type: disisipkan
+    by: uu_28_2004
+    instruction: 22
+    point: uu_16_2001_2005-10-06
+    wording: read

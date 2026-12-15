@@ -15,7 +15,29 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/44968/uu-no-17-tahun-2000
 source_pdf_url: https://peraturan.bpk.go.id/Download/33347/UU%20Nomor%2017%20Tahun%202000.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_7_1983
+    order: 3
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '4'
+      - '6'
+      - '7'
+      - '9'
+      - '11'
+      - 11A
+      - '14'
+      - '17'
+      - '18'
+      - '21'
+      - '23'
+      - '25'
+      - '26'
+      - '31'
+      disisipkan:
+      - 3I
   amended_by: []
   revokes: []
   revoked_by: []

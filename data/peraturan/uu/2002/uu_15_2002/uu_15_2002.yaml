@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/44452/uu-no-15-tahun-2002
 source_pdf_url: https://peraturan.bpk.go.id/Download/32724/UU%20Nomor%2015%20Tahun%202002.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_25_2003
   revokes: []
   revoked_by:
   - uu_8_2010
@@ -70,3 +71,138 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44074/uu-no-25-tahun-2003
       note: null
 uji_materi: null
+history:
+  points:
+  - id: uu_15_2002_2002-04-17
+    kind: asli
+    date: '2002-04-17'
+    date_basis: tanggal_berlaku
+    text: uu_15_2002_2002-04-17.txt
+  - id: uu_15_2002_2003-10-13
+    kind: gabungan
+    date: '2003-10-13'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_25_2003
+    order: 1
+    counts:
+      diubah: 17
+      disisipkan: 1
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_25_2003
+      instruction: 11
+      header: Penjelasan Pasal 25 ayat (3) diubah sebagaimana tercantum dalam penjelasan.
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_25_2003
+    instruction: 1
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_25_2003
+    instruction: 2
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_25_2003
+    instruction: 3
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_25_2003
+    instruction: 4
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_25_2003
+    instruction: 5
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 10A
+    type: diubah
+    by: uu_25_2003
+    instruction: 6
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_25_2003
+    instruction: 7
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '15'
+    type: diubah
+    by: uu_25_2003
+    instruction: 8
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_25_2003
+    instruction: 9
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 17A
+    type: diubah
+    by: uu_25_2003
+    instruction: 10
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_25_2003
+    instruction: 12
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_25_2003
+    instruction: 13
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 29A
+    type: diubah
+    by: uu_25_2003
+    instruction: 14
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 29B
+    type: diubah
+    by: uu_25_2003
+    instruction: 14
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_25_2003
+    instruction: 15
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_25_2003
+    instruction: 16
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 44A
+    type: diubah
+    by: uu_25_2003
+    instruction: 16
+    point: uu_15_2002_2003-10-13
+    wording: read
+  - pasal: 44B
+    type: disisipkan
+    by: uu_25_2003
+    instruction: 17
+    point: uu_15_2002_2003-10-13
+    wording: read

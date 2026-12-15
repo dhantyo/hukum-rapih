@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/40264/uu-no-13-tahun-2005
 source_pdf_url: https://peraturan.bpk.go.id/Download/29904/UU%20Nomor%2013%20Tahun%202005.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_14_2006
   revokes: []
   revoked_by: []
   enacts: []
@@ -72,3 +73,80 @@ uji_materi:
     dan Belanja Negara Tahun Anggaran 2006 sepanjang menyangkut anggaran pendidikan
     sebesar 9,1% (sembilan koma satu persen) sebagai batas tertinggi, bertentangan
     dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
+history:
+  points:
+  - id: uu_13_2005_2005-11-18
+    kind: asli
+    date: '2006-01-01'
+    date_basis: tanggal_berlaku
+    text: uu_13_2005_2005-11-18.txt
+  - id: uu_13_2005_2006-10-09
+    kind: gabungan
+    date: '2006-10-09'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_14_2006
+    order: 1
+    counts:
+      diubah: 9
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '2'
+    type: diubah
+    by: uu_14_2006
+    instruction: 1
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_14_2006
+    instruction: 2
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_14_2006
+    instruction: 3
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '5'
+    type: diubah
+    by: uu_14_2006
+    instruction: 4
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_14_2006
+    instruction: 5
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_14_2006
+    instruction: 6
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '10'
+    type: diubah
+    by: uu_14_2006
+    instruction: 7
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_14_2006
+    instruction: 8
+    point: uu_13_2005_2006-10-09
+    wording: read
+  - pasal: '12'
+    type: diubah
+    by: uu_14_2006
+    instruction: 9
+    point: uu_13_2005_2006-10-09
+    wording: read

@@ -16,7 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/35806/UU%20Nomor%207%20Tahu
 relationships:
   amends: []
   amended_by:
+  - uu_7_1991
   - uu_10_1994
+  - uu_17_2000
+  - uu_36_2008
   revokes: []
   revoked_by: []
   enacts: []
@@ -136,13 +139,33 @@ history:
     date: '1984-01-01'
     date_basis: tanggal_berlaku
     text: uu_7_1983_1983-12-31.txt
+  - id: uu_7_1983_1992-01-01
+    kind: gabungan
+    date: '1992-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_7_1991
+    order: 1
+    counts:
+      diubah: 9
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable:
+    - '4'
+    - '6'
+    - '9'
+    - '11'
+    - '13'
+    not_applied: []
+    complete: false
   - id: uu_7_1983_1995-01-01
     kind: gabungan
     date: '1995-01-01'
     date_basis: tanggal_berlaku
     after:
     - uu_10_1994
-    order: 1
+    order: 2
     counts:
       diubah: 29
       disisipkan: 5
@@ -155,7 +178,97 @@ history:
       header: 'Judul Bab VI diubah, sehingga menjadi sebagai berikut:'
       affects_wording: false
     complete: true
+  - id: uu_7_1983_2001-01-01
+    kind: gabungan
+    date: '2001-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_17_2000
+    order: 3
+    counts:
+      diubah: 19
+      disisipkan: 2
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  - id: uu_7_1983_2009-01-01
+    kind: gabungan
+    date: '2009-01-01'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_36_2008
+    order: 4
+    counts:
+      diubah: 25
+      disisipkan: 3
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_36_2008
+      instruction: 1
+      header: Ketentuan Pasal 1 substansi tetap dan Penjelasannya diubah sehingga
+        rumusan Penjelasan Pasal 1 adalah sebagaimana tercantum dalam Penjelasan Pasal
+        demi Pasal An
+      affects_wording: false
+    complete: true
   changes:
+  - pasal: '4'
+    type: diubah
+    by: uu_7_1991
+    instruction: 1
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '4'
+    type: diubah
+    by: uu_7_1991
+    instruction: 2
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '4'
+    type: diubah
+    by: uu_7_1991
+    instruction: 3
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '4'
+    type: diubah
+    by: uu_7_1991
+    instruction: 4
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '6'
+    type: diubah
+    by: uu_7_1991
+    instruction: 5
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '9'
+    type: diubah
+    by: uu_7_1991
+    instruction: 6
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '11'
+    type: diubah
+    by: uu_7_1991
+    instruction: 7
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '13'
+    type: diubah
+    by: uu_7_1991
+    instruction: 8
+    point: uu_7_1983_1992-01-01
+    wording: unreadable
+  - pasal: '23'
+    type: diubah
+    by: uu_7_1991
+    instruction: 9
+    point: uu_7_1983_1992-01-01
+    wording: read
   - pasal: '1'
     type: diubah
     by: uu_10_1994
@@ -389,6 +502,306 @@ history:
     by: uu_10_1994
     instruction: 40
     point: uu_7_1983_1995-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_17_2000
+    instruction: 1
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_17_2000
+    instruction: 2
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_17_2000
+    instruction: 3
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_17_2000
+    instruction: 4
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_17_2000
+    instruction: 5
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_17_2000
+    instruction: 6
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_17_2000
+    instruction: 7
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: 11A
+    type: diubah
+    by: uu_17_2000
+    instruction: 8
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_17_2000
+    instruction: 9
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_17_2000
+    instruction: 10
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_17_2000
+    instruction: 11
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_17_2000
+    instruction: 12
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_17_2000
+    instruction: 13
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_17_2000
+    instruction: 14
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_17_2000
+    instruction: 15
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_17_2000
+    instruction: 16
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: 3I
+    type: disisipkan
+    by: uu_17_2000
+    instruction: 17
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_17_2000
+    instruction: 17
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_17_2000
+    instruction: 17
+    point: uu_7_1983_2001-01-01
+    wording: unreadable
+  - pasal: '32'
+    type: diubah
+    by: uu_17_2000
+    instruction: 18
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '32'
+    type: disisipkan
+    by: uu_17_2000
+    instruction: 19
+    point: uu_7_1983_2001-01-01
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_36_2008
+    instruction: 2
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '3'
+    type: diubah
+    by: uu_36_2008
+    instruction: 3
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_36_2008
+    instruction: 4
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '6'
+    type: diubah
+    by: uu_36_2008
+    instruction: 5
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_36_2008
+    instruction: 6
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_36_2008
+    instruction: 7
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_36_2008
+    instruction: 8
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_36_2008
+    instruction: 9
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 11A
+    type: diubah
+    by: uu_36_2008
+    instruction: 10
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_36_2008
+    instruction: 11
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '16'
+    type: diubah
+    by: uu_36_2008
+    instruction: 12
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '17'
+    type: diubah
+    by: uu_36_2008
+    instruction: 13
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_36_2008
+    instruction: 14
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_36_2008
+    instruction: 15
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_36_2008
+    instruction: 16
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '22'
+    type: diubah
+    by: uu_36_2008
+    instruction: 17
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_36_2008
+    instruction: 18
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '24'
+    type: diubah
+    by: uu_36_2008
+    instruction: 19
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_36_2008
+    instruction: 20
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_36_2008
+    instruction: 21
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '29'
+    type: diubah
+    by: uu_36_2008
+    instruction: 22
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 31A
+    type: diubah
+    by: uu_36_2008
+    instruction: 23
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 31B
+    type: dihapus
+    by: uu_36_2008
+    instruction: 24
+    point: uu_7_1983_2009-01-01
+    wording: none
+  - pasal: 31C
+    type: diubah
+    by: uu_36_2008
+    instruction: 25
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 31D
+    type: disisipkan
+    by: uu_36_2008
+    instruction: 26
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 31E
+    type: disisipkan
+    by: uu_36_2008
+    instruction: 26
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_36_2008
+    instruction: 27
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: 32B
+    type: disisipkan
+    by: uu_36_2008
+    instruction: 28
+    point: uu_7_1983_2009-01-01
+    wording: read
+  - pasal: '35'
+    type: diubah
+    by: uu_36_2008
+    instruction: 29
+    point: uu_7_1983_2009-01-01
     wording: read
 relations:
 - mod: textualMod

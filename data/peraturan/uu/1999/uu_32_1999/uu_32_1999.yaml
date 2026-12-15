@@ -17,7 +17,15 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/45353/uu-no-32-tahun-1999
 source_pdf_url: https://peraturan.bpk.go.id/Download/33853/UU%20Nomor%2032%20Tahun%201999.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_3_1998
+    changes:
+      diubah:
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+      - '10'
   amended_by: []
   revokes: []
   revoked_by: []
