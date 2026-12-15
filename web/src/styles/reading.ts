@@ -3,18 +3,9 @@ import * as stylex from "@stylexjs/stylex";
 import { css } from "./css.ts";
 import { color, font, media, size, space } from "./tokens.stylex.ts";
 
-const ASLI = ':is([data-format="asli"])';
-
-const MODERN_SERIF =
-  ':is(:not([data-format="asli"])[data-font-modern="serif"])';
-
-const MODERN_LITERATA =
-  ':is(:not([data-format="asli"])[data-font-modern="literata"])';
-
-const MODERN_SANS = ':is(:not([data-format="asli"])[data-font-modern="sans"])';
-const ASLI_LITERATA = ':is([data-format="asli"][data-font-asli="literata"])';
-const ASLI_SANS = ':is([data-format="asli"][data-font-asli="sans"])';
-const ASLI_ATKINSON = ':is([data-format="asli"][data-font-asli="atkinson"])';
+const SERIF = ':is([data-font="serif"])';
+const LITERATA = ':is([data-font="literata"])';
+const SANS = ':is([data-font="sans"])';
 const LARGE = ':is([data-size="large"])';
 
 export const reading = stylex.create({
@@ -32,13 +23,9 @@ export const reading = stylex.create({
   law: {
     fontFamily: {
       default: font.atkinson,
-      [stylex.when.ancestor(ASLI)]: font.sourceSerif,
-      [stylex.when.ancestor(MODERN_SERIF)]: font.sourceSerif,
-      [stylex.when.ancestor(MODERN_LITERATA)]: font.literata,
-      [stylex.when.ancestor(MODERN_SANS)]: font.ui,
-      [stylex.when.ancestor(ASLI_LITERATA)]: font.literata,
-      [stylex.when.ancestor(ASLI_SANS)]: font.ui,
-      [stylex.when.ancestor(ASLI_ATKINSON)]: font.atkinson,
+      [stylex.when.ancestor(SERIF)]: font.sourceSerif,
+      [stylex.when.ancestor(LITERATA)]: font.literata,
+      [stylex.when.ancestor(SANS)]: font.ui,
     },
     fontSize: {
       default: size.law,

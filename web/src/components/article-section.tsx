@@ -17,7 +17,6 @@ import { Fold, FoldChevron } from "./law-fold.tsx";
 import { PasalLink } from "./pasal-link.tsx";
 
 const CLOSED = ":not([open])";
-const ASLI = ':is([data-format="asli"])';
 const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
@@ -43,20 +42,13 @@ const styles = stylex.create({
     fontSize: size.sm,
     fontWeight: 400,
     letterSpacing: 0,
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
     textOverflow: "ellipsis",
     textTransform: "none",
     whiteSpace: "nowrap",
   },
   hitArticle: { paddingBlock: space.s1 },
   firstArticle: {
-    marginBlockStart: {
-      default: space.s2,
-      [stylex.when.ancestor(ASLI)]: space.s6,
-    },
+    marginBlockStart: space.s2,
   },
   unchanged: {
     display: {
