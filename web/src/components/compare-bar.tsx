@@ -1,18 +1,14 @@
-import { useLocation, useNavigate } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { createEffect, Show } from "solid-js";
+import { Show } from "solid-js";
 import ArrowsLeftRight from "~icons/ph/arrows-left-right";
 
-import { createColumnSwap } from "../lib/column-swap.ts";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { Legend } from "./compare-block.tsx";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
-
-const SEPARATOR = ",";
 
 const styles = stylex.create({
   root: {
@@ -68,42 +64,17 @@ const styles = stylex.create({
 const SwapLink = (props: {
   ids: string[];
   href: (ids: string[]) => string;
-}) => {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const first = () => props.ids[0];
-  const second = () => props.ids[1];
-
-  const columns = createColumnSwap(() => {
-    navigate(`${location.pathname}${props.href([second(), first()])}`, {
-      scroll: false,
-    });
-  });
-
-  createEffect(
-    () => props.ids.join(SEPARATOR),
-    () => {
-      columns.reset();
-    }
-  );
-
-  return (
-    <a
-      class={css(button.base, styles.swap)}
-      href={props.href([second(), first()])}
-      title="Tukar kolom kiri dan kanan"
-      noscroll
-      target="_self"
-      onClick={(event) => {
-        event.preventDefault();
-        columns.swap();
-      }}
-    >
-      <ArrowsLeftRight width="16" height="16" aria-hidden="true" />
-      Tukar kolom
-    </a>
-  );
-};
+}) => (
+  <a
+    class={css(button.base, styles.swap)}
+    href={props.href(props.ids.toReversed())}
+    title="Tukar kolom kiri dan kanan"
+    noscroll
+  >
+    <ArrowsLeftRight width="16" height="16" aria-hidden="true" />
+    Tukar kolom
+  </a>
+);
 
 /**
  * The bar of every comparison: its title and summary, what to show (changed pasal only), the swap,

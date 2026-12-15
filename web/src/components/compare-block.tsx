@@ -15,7 +15,6 @@ import type {
 import { STATUS, TAGS } from "../lib/labels.ts";
 import { isPresent } from "../lib/text.ts";
 import { changes } from "../styles/changes.ts";
-import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
@@ -293,10 +292,8 @@ const Line = (props: {
       styles.cell,
       props.column === 0 && styles.firstColumn,
       props.column === 1 && styles.secondColumn,
-      indentStyle(props.line.indent),
-      props.column !== undefined && slidingColumn(props.column)
+      indentStyle(props.line.indent)
     )}
-    data-cmp-column={props.column}
     data-side={props.side}
     data-kind={props.line.kind}
   >
@@ -359,10 +356,8 @@ const CellHeading = (props: { cell: CompareCell; column: 0 | 1 }) => (
       <h4
         class={css(
           styles.heading,
-          props.column === 0 ? styles.firstColumn : styles.secondColumn,
-          slidingColumn(props.column)
+          props.column === 0 ? styles.firstColumn : styles.secondColumn
         )}
-        data-cmp-column={props.column}
       >
         <Show when={props.cell.renumbered === true} fallback={label}>
           <del class={css(changes.del)}>{label}</del>

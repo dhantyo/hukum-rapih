@@ -12,7 +12,7 @@ dropdown) and the contents list of a comparison in [0010](0010-versions-and-merg
   puts its version in the nearer column on the time axis (a tie goes to the right one; the same version
   twice is not offered). "Tukar kolom" and the quick choices ("Asli dan terbaru", "Perubahan terakhir")
   stay. The pills, their grip and drag, the line joining them, the two dropdowns, the fade and the extra
-  "Bandingkan" button are gone. The glide of the two text columns stays, from the swap link only.
+  "Bandingkan" button are gone. The glide of the two text columns stays, from the swap link only (removed 2026-12-15, see 0043).
 - **One short header.** A comparison's header is the title and one status line; the eyebrow, the
   subtitle and the "teks per..." notes are not shown. Missing amendments are one "Belum lengkap" note,
   in the same words wherever they come from, and a comparison shows no Penjelasan note.

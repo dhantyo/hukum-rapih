@@ -189,7 +189,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     for a merged text and a bill), "Tukar kolom", "Tutup"; then the legend, the quick choices ("Asli dan
     terbaru", "Perubahan terakhir") and the "Pasal" field. Missing amendments are one "Belum lengkap" note
     (a merged text's own notice, the same words); a comparison shows no Penjelasan note. "Tukar kolom"
-    glides the two columns to each other's place. There is no add or remove column, no dropdown and no
+    is a link to the swapped `?v=`. There is no add or remove column, no dropdown and no
     second "Bandingkan" button.
   - Colours are chronological whichever side a version is on: inserted `ins*`, deleted
     `del*` struck, reworded `mod*` (struck on the older side), "Dihapus." in `gone`
@@ -201,8 +201,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
     minus, dot), never font glyphs.
   - Width: the page is the same width as everywhere (`--page`) and opening a comparison moves neither the header, the panel nor the text's left edge; the columns spread over the text and the rail's columns, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
-  - Motion: "Tukar kolom" glides both columns to each other's place (0.32s,
-    `lib/column-swap.ts`). Nothing animates under reduced motion: the pair swaps at once.
+  - Motion: none. "Tukar kolom" swaps the two columns at once (the glide was removed 2026-12-15, decision 0043).
 - **Buttons**: one style (`styles/button.ts`): hairline edge, accent text, a subtle paper fill on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
 - **Lists of laws**: rows, not cards: title, number/year, status badge, one line of meta.
 

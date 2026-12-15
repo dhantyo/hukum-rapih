@@ -17,7 +17,6 @@ import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
 import { versionName } from "../lib/labels.ts";
 import { PasalFilterContext } from "../lib/pasal-filter.ts";
 import { button } from "../styles/button.ts";
-import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
 import { field } from "../styles/field.ts";
 import { onlyChanged } from "../styles/markers.stylex.ts";
@@ -212,12 +211,8 @@ const Grid = (props: {
         minWidth={pairColumns.width}
         head={() => (
           <div class={css(styles.head)}>
-            <strong class={css(slidingColumn(0))} data-cmp-column={0}>
-              {versionName(columns()[0])}
-            </strong>
-            <strong class={css(slidingColumn(1))} data-cmp-column={1}>
-              {versionName(columns()[1])}
-            </strong>
+            <strong>{versionName(columns()[0])}</strong>
+            <strong>{versionName(columns()[1])}</strong>
           </div>
         )}
       >

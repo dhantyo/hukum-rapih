@@ -50,3 +50,12 @@ With two columns every one of those pieces has a closed form: one pair, two cell
   from screen readers. It is hand-built, against the ui-sdk rule, because ui-sdk's `createReorder`
   orders a list of n and a drag between two pills is one boolean.
 - Taking hold of a pill again while a glide is playing: a drop or swap in flight finishes first.
+
+## Amended 2026-12-15: the swap does not glide
+
+Decided by: the operator; change by Claude. The glide of the two text columns when "Tukar kolom" is
+pressed (0.32 s, with the columns measured and the navigation delayed by the same time) is removed:
+`lib/column-swap.ts`, `styles/column-slide.ts`, `styles/column-shift.stylex.ts`, the `data-cmp-column`
+marks and the `glideEasing` token. "Tukar kolom" is a plain link to the swapped `?v=`, so the columns
+change places at once, a keyboard press is the same as a click, and there is no state in flight. The
+"Taking hold of a pill again while a glide is playing" line above no longer applies.
