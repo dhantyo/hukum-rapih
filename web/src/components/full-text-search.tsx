@@ -31,7 +31,6 @@ interface Found {
 
 const PAGE_LIMIT = 10;
 const BATCH_SIZE = 10;
-const TYPING_PAUSE_MS = 150;
 const HIT_LIMIT = 500;
 const HITS_PER_PAGE = 3;
 
@@ -296,13 +295,10 @@ export const FullTextSearch = (props: {
         }
       };
 
-      const pause = setTimeout(() => {
-        void search();
-      }, TYPING_PAUSE_MS);
+      void search();
 
       return () => {
         cancelled = true;
-        clearTimeout(pause);
       };
     }
   );
