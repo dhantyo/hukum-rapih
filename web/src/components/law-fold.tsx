@@ -3,7 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { onSettled } from "solid-js";
 
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
-import { SKIPPED_BOX, watchFoldSizes } from "../lib/fold-sizes.ts";
+import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
@@ -16,7 +16,7 @@ const WIDE = "@media (min-width: 961px)";
 
 const styles = stylex.create({
   top: {
-    containIntrinsicSize: "auto 60rem",
+    containIntrinsicSize: "none auto 60rem",
     contentVisibility: "auto",
     marginInlineStart: { [WIDE]: `calc(-1 * ${space.s6})`, default: null },
     paddingInlineStart: { [WIDE]: space.s6, default: null },
@@ -151,16 +151,20 @@ const revealHash = () => {
 };
 
 /** One listener each for the whole text, whatever its length. */
-export const useFolds = () => {
+export const useFolds = (
+  options: {
+    scheduleOn?: () => readonly (object | undefined)[];
+    resetOn?: () => boolean | undefined;
+  } = {}
+) => {
   onSettled(() => {
     revealHash();
     window.addEventListener("hashchange", revealHash);
 
-    const stopWatching = watchFoldSizes();
-
     return () => {
       window.removeEventListener("hashchange", revealHash);
-      stopWatching();
     };
   });
+
+  useSkippedSizes(options);
 };

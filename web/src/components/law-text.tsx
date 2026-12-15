@@ -42,15 +42,19 @@ export const LawText = (props: {
   text?: ReaderText;
   notes?: Record<string, PasalNote[]>;
   comparison?: LawComparison;
+  onlyChanged?: boolean;
   served?: Component;
 }) => {
-  useFolds();
-
-  let law: HTMLElement | undefined;
-
   const compareIndex = createMemo(
     () => props.comparison && indexComparison(props.comparison)
   );
+
+  useFolds({
+    scheduleOn: () => [compareIndex(), props.text, props.served],
+    resetOn: () => props.onlyChanged,
+  });
+
+  let law: HTMLElement | undefined;
 
   // WARNING: the plain text is server markup or under NoHydration, so only an effect out here can change its parts.
   useLawTextPreferences(

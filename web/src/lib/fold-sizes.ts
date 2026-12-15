@@ -1,8 +1,12 @@
+import { createEffect, createMemo, onSettled } from "solid-js";
+
 /** The attribute that marks a box that `content-visibility: auto` skips until it nears the window. */
 export const SKIPPED_BOX = "data-skip";
 
 const MEASURED = "data-sized";
 const QUIET_MS = 250;
+const IDLE_MIN_MS = 4;
+const ROW_BATCH = 16;
 const INPUTS = ["wheel", "touchmove", "keydown", "pointerdown"] as const;
 
 /** The height `contain-intrinsic-size` sets: the content box, so without padding and border. */
@@ -15,22 +19,44 @@ export const contentBlockSize = (
 // oxlint-disable-next-line unicorn/prefer-number-coercion -- a computed length reads "16px", which Number() turns into NaN
 const pixels = (length: string) => Number.parseFloat(length);
 
-const measure = (box: HTMLElement) => {
+const insetBlock = (box: HTMLElement) => {
   const style = getComputedStyle(box);
-  box.style.contentVisibility = "visible";
-  box.style.contain = "layout paint style";
 
-  const height = contentBlockSize(
-    box.getBoundingClientRect().height,
-    pixels(style.paddingBlockStart) + pixels(style.paddingBlockEnd),
-    pixels(style.borderBlockStartWidth) + pixels(style.borderBlockEndWidth)
-  );
-
-  box.style.contentVisibility = "";
-  box.style.contain = "";
-  box.style.containIntrinsicSize = `auto ${height}px`;
-  box.setAttribute(MEASURED, "");
+  return {
+    padding: pixels(style.paddingBlockStart) + pixels(style.paddingBlockEnd),
+    border:
+      pixels(style.borderBlockStartWidth) + pixels(style.borderBlockEndWidth),
+  };
 };
+
+const measureBatch = (boxes: HTMLElement[]) => {
+  const entries = boxes.map((box) => ({ box, ...insetBlock(box) }));
+
+  for (const { box } of entries) {
+    box.style.contentVisibility = "visible";
+    box.style.contain = "layout paint style";
+  }
+
+  const measured = entries.map(({ box, padding, border }) => ({
+    box,
+    height: contentBlockSize(
+      box.getBoundingClientRect().height,
+      padding,
+      border
+    ),
+  }));
+
+  for (const { box, height } of measured) {
+    box.style.contentVisibility = "";
+    box.style.contain = "";
+    box.style.containIntrinsicBlockSize = `auto ${height}px`;
+    box.setAttribute(MEASURED, "");
+  }
+};
+
+const isRendered = (box: HTMLElement) =>
+  !(box instanceof HTMLDetailsElement && !box.open) &&
+  box.getClientRects().length > 0;
 
 const boxesAbove = () =>
   [
@@ -38,19 +64,42 @@ const boxesAbove = () =>
       `[${SKIPPED_BOX}]:not([${MEASURED}])`
     ),
   ]
-    .filter(
-      (box) =>
-        box instanceof HTMLDetailsElement &&
-        box.open &&
-        box.getBoundingClientRect().bottom < 0
-    )
+    .filter((box) => isRendered(box) && box.getBoundingClientRect().bottom < 0)
     .toReversed();
 
-const whenIdle = (task: () => void) => {
+const takeBatch = (queue: HTMLElement[]) => {
+  if (queue[0] instanceof HTMLDetailsElement) {
+    return queue.splice(0, 1);
+  }
+
+  let count = 1;
+
+  while (
+    count < ROW_BATCH &&
+    count < queue.length &&
+    !(queue[count] instanceof HTMLDetailsElement)
+  ) {
+    count += 1;
+  }
+
+  return queue.splice(0, count);
+};
+
+const whenIdle = (task: (deadline: IdleDeadline | undefined) => void) => {
   if ("requestIdleCallback" in window) {
     requestIdleCallback(task, { timeout: 1000 });
   } else {
-    setTimeout(task, 1);
+    setTimeout(() => {
+      task(undefined);
+    }, 1);
+  }
+};
+
+/** Clears recorded heights so skipped boxes above the reader are measured again after layout changes. */
+export const resetSkippedSizes = () => {
+  for (const box of document.querySelectorAll<HTMLElement>(`[${MEASURED}]`)) {
+    box.removeAttribute(MEASURED);
+    box.style.containIntrinsicBlockSize = "";
   }
 };
 
@@ -64,42 +113,119 @@ const whenIdle = (task: () => void) => {
  */
 export const watchFoldSizes = () => {
   let lastInput = 0;
+  let lastWidth = window.innerWidth;
   let running = false;
+  let dirty = false;
+  let disposed = false;
+  let timer: ReturnType<typeof setTimeout> | undefined;
 
-  const quiet = () => performance.now() - lastInput > QUIET_MS;
+  const idleMs = () => performance.now() - lastInput;
+  const quiet = () => idleMs() >= QUIET_MS;
 
-  const measureNearest = (queue: HTMLElement[]) => {
-    const box = queue.shift();
+  const schedule = () => {
+    if (disposed) {
+      return;
+    }
 
-    if (box === undefined) {
-      running = false;
+    if (running) {
+      dirty = true;
 
       return;
     }
 
-    whenIdle(() => {
-      if (quiet()) {
-        measure(box);
+    if (timer !== undefined) {
+      return;
+    }
+
+    const wait = Math.max(QUIET_MS, QUIET_MS - idleMs() + 10);
+
+    timer = setTimeout(() => {
+      timer = undefined;
+      run();
+    }, wait);
+  };
+
+  const finishRun = () => {
+    running = false;
+
+    if (dirty) {
+      dirty = false;
+      schedule();
+    }
+  };
+
+  const measureNearest = (queue: HTMLElement[]) => {
+    if (disposed || queue.length === 0) {
+      finishRun();
+
+      return;
+    }
+
+    whenIdle((deadline) => {
+      if (disposed) {
+        running = false;
+
+        return;
+      }
+
+      if (!quiet()) {
+        finishRun();
+        schedule();
+
+        return;
+      }
+
+      let done = 0;
+
+      while (
+        queue.length > 0 &&
+        quiet() &&
+        (done === 0 || (deadline?.timeRemaining() ?? 0) > IDLE_MIN_MS)
+      ) {
+        const batch = takeBatch(queue);
+
+        measureBatch(batch);
+        done += batch.length;
+      }
+
+      if (queue.length > 0) {
         measureNearest(queue);
       } else {
-        running = false;
+        finishRun();
       }
     });
   };
 
   const run = () => {
-    if (!running) {
-      running = true;
-      measureNearest(boxesAbove());
+    if (disposed || running) {
+      return;
     }
-  };
 
-  const schedule = () => {
-    setTimeout(run, QUIET_MS);
+    if (!quiet()) {
+      schedule();
+
+      return;
+    }
+
+    const queue = boxesAbove();
+
+    if (queue.length > 0) {
+      running = true;
+      dirty = false;
+      measureNearest(queue);
+    }
   };
 
   const noteInput = () => {
     lastInput = performance.now();
+  };
+
+  const onResize = () => {
+    if (window.innerWidth !== lastWidth) {
+      lastWidth = window.innerWidth;
+      resetSkippedSizes();
+      schedule();
+    }
   };
 
   for (const input of INPUTS) {
@@ -107,13 +233,64 @@ export const watchFoldSizes = () => {
   }
 
   window.addEventListener("scrollend", schedule);
+  window.addEventListener("hashchange", schedule);
+  window.addEventListener("resize", onResize);
+  document.addEventListener("toggle", schedule, { capture: true });
   schedule();
 
-  return () => {
-    for (const input of INPUTS) {
-      window.removeEventListener(input, noteInput);
-    }
+  return {
+    schedule,
+    stop: () => {
+      disposed = true;
 
-    window.removeEventListener("scrollend", schedule);
+      if (timer !== undefined) {
+        clearTimeout(timer);
+      }
+
+      for (const input of INPUTS) {
+        window.removeEventListener(input, noteInput);
+      }
+
+      window.removeEventListener("scrollend", schedule);
+      window.removeEventListener("hashchange", schedule);
+      window.removeEventListener("resize", onResize);
+      document.removeEventListener("toggle", schedule, { capture: true });
+    },
   };
+};
+
+/** Keeps skipped boxes above the reader sized, scheduling again on `scheduleOn` and clearing first on `resetOn`. */
+export const useSkippedSizes = (
+  options: {
+    scheduleOn?: () => readonly (object | undefined)[];
+    resetOn?: () => boolean | undefined;
+  } = {}
+) => {
+  let watcher: ReturnType<typeof watchFoldSizes> | undefined;
+
+  onSettled(() => {
+    watcher = watchFoldSizes();
+
+    return () => {
+      watcher?.stop();
+      watcher = undefined;
+    };
+  });
+
+  if (options.scheduleOn !== undefined) {
+    const trigger = options.scheduleOn;
+
+    createEffect(trigger, () => {
+      watcher?.schedule();
+    });
+  }
+
+  if (options.resetOn !== undefined) {
+    const resetTrigger = createMemo(options.resetOn);
+
+    createEffect(resetTrigger, () => {
+      resetSkippedSizes();
+      watcher?.schedule();
+    });
+  }
 };

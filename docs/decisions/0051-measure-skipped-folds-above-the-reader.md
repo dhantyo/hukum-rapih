@@ -4,8 +4,8 @@ Date: 2026-12-15 · Decided by: the operator (a simple fix, no jiggle, acceptabl
 
 ## What
 
-- A top-level fold (a BAB, the Penjelasan) stays `content-visibility: auto` with `contain-intrinsic-size: auto 60rem`, because turning it off costs several times the blocking time (`docs/performance.md`).
-- When the reader lands low in a law (a deep link, a jump in the contents), `watchFoldSizes` (`lib/fold-sizes.ts`) draws each open fold above the window once, nearest first, in idle slots and only while no wheel, touch, key or pointer input came in the last moment. It keeps the real height as an inline `contain-intrinsic-size: auto <height>px`. Scrolling up then meets no fold whose height is a guess, so the page does not jump.
+- A top-level fold (a BAB, the Penjelasan) stays `content-visibility: auto` with `contain-intrinsic-size: none auto 60rem`, and comparison rows (`comparison-list.tsx`, `none auto 12rem`) and unchanged-run pasal (`unchanged-run.tsx`, `none auto 8rem`) stay `content-visibility: auto` too, because turning it off costs several times the layout and blocking time (`docs/performance.md`).
+- When the reader lands low in a law or a comparison (a deep link, a jump in the contents, an opened unchanged run), `useSkippedSizes` / `watchFoldSizes` (`lib/fold-sizes.ts`) draws each visible skipped box above the window once, nearest first, in idle slots and only while no wheel, touch, key or pointer input came in the last moment. It keeps the real height as an inline `contain-intrinsic-block-size: auto <height>px` (never `contain-intrinsic-size`, which would set the inline width too and stretch a horizontal scroll row). Scrolling up then meets no box whose height is a guess, so the page does not jump.
 - A page opened at the top does nothing: no fold is above the window.
 
 ## Why not the other ways
