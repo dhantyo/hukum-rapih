@@ -3,6 +3,17 @@ import { pixels, SKIPPED_BOX } from "./fold-sizes.ts";
 const INPUTS = ["wheel", "touchmove", "keydown", "mousedown"] as const;
 const SUBPIXEL = 0.5;
 
+/**
+ * Where a target's top edge sits below the window's top edge: the target is centred in the room
+ * under the header, and one taller than that room starts at `margin` below the header.
+ */
+export const placeFor = (
+  height: number,
+  room: number,
+  header: number,
+  margin: number
+) => header + Math.max(margin, (room - Math.min(height, room)) / 2);
+
 /** How far to scroll so a target `top` px below the window's top edge sits `place` px below it; less than half a pixel is no shift. */
 export const shiftToHold = (top: number, place: number) =>
   Math.abs(top - place) > SUBPIXEL ? top - place : 0;
@@ -54,17 +65,23 @@ export const whenInPage = (id: string, then: (target: Element) => void) => {
  * WARNING: a skipped fold takes its real height when it is first drawn, and the browser's own
  * scroll anchoring does not always undo what that does to the place of a target: UU 11/2020
  * `#pasal-176` followed from another page ended 9,000 px past the pasal. This brings `target`
- * to the top once and keeps it there: a skipped box that changes size (above the target, or the
+ * to the middle of the window once and keeps it there: a skipped box that changes size (above the target, or the
  * one that holds it) moves the target, and the observer scrolls back before the frame is drawn.
  * The reader's first input ends it, as does the next call.
  */
 export const holdHash = (target: Element) => {
   release?.();
 
-  const place = pixels(getComputedStyle(target).scrollMarginTop) || 0;
+  const margin = pixels(getComputedStyle(target).scrollMarginTop) || 0;
 
   const settle = () => {
-    const shift = shiftToHold(target.getBoundingClientRect().top, place);
+    const { top, height } = target.getBoundingClientRect();
+    const header = document.querySelector("header")?.offsetHeight ?? 0;
+
+    const shift = shiftToHold(
+      top,
+      placeFor(height, window.innerHeight - header, header, margin)
+    );
 
     if (target.isConnected && shift !== 0) {
       window.scrollBy({ top: shift, behavior: "instant" });
@@ -84,6 +101,7 @@ export const holdHash = (target: Element) => {
   };
 
   target.scrollIntoView();
+  settle();
 
   for (const box of document.querySelectorAll(`[${SKIPPED_BOX}]`)) {
     hold.observe(box);

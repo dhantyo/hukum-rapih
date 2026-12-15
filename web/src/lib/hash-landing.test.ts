@@ -1,6 +1,16 @@
 import { describe, expect, it } from "vitest";
 
-import { shiftToHold } from "./hash-landing.ts";
+import { placeFor, shiftToHold } from "./hash-landing.ts";
+
+describe(placeFor, () => {
+  it("centres a target that fits in the room under the header", () => {
+    expect(placeFor(200, 800, 56, 16)).toBe(356);
+  });
+
+  it("starts a target taller than the room just below the header", () => {
+    expect(placeFor(2000, 800, 56, 16)).toBe(72);
+  });
+});
 
 describe(shiftToHold, () => {
   it("scrolls by how far a skipped box moved the target from its place", () => {
