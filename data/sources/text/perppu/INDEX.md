@@ -1,11 +1,11 @@
 # PERPPU: stored texts
 
-167 of 167 files read: ✅ 167 · 🟡 0 · 🔴 0 · 🗺️ 0 · ⛔ 0.
+170 of 170 files read: ✅ 169 · 🟡 0 · 🔴 0 · 🗺️ 0 · ⛔ 1.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (0)
+## To read again (1)
 
-None.
+- ⛔ [perppu_1_1968](1968/perppu_1_1968.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmphs6nh2dl/perppu_1_1968.pdf' as type pdf.
 
 ## 2022 (2)
 
@@ -119,6 +119,10 @@ None.
 
 - ✅ [perppu_1_1969](1969/perppu_1_1969.txt) · 9 pages · 99.3%
 
+## 1968 (1)
+
+- ⛔ [perppu_1_1968](1968/perppu_1_1968.yaml) · not read
+
 ## 1965 (2)
 
 - ✅ [perppu_1_1965](1965/perppu_1_1965.txt) · 5 pages · 99.4%
@@ -145,7 +149,7 @@ None.
 - ✅ [perppu_8_1963](1963/perppu_8_1963.txt) · 10 pages · 99.0%
 - ✅ [perppu_9_1963](1963/perppu_9_1963.txt) · 3 pages · 100.0%
 
-## 1962 (17)
+## 1962 (19)
 
 - ✅ [perppu_1_1962](1962/perppu_1_1962.txt) · 10 pages · 99.6%
 - ✅ [perppu_2_1962](1962/perppu_2_1962.txt) · 4 pages · 98.4%
@@ -160,9 +164,11 @@ None.
 - ✅ [perppu_11_1962](1962/perppu_11_1962.txt) · 8 pages · 98.7%
 - ✅ [perppu_12_1962](1962/perppu_12_1962.txt) · 3 pages · 99.4%
 - ✅ [perppu_13_1962](1962/perppu_13_1962.txt) · 11 pages · 99.3%
+- ✅ [perppu_13_1962_2](1962/perppu_13_1962_2.txt) · 2 pages · 97.7%
 - ✅ [perppu_14_1962](1962/perppu_14_1962.txt) · 5 pages · 99.4%
 - ✅ [perppu_15_1962](1962/perppu_15_1962.txt) · 4 pages · 100.0%
 - ✅ [perppu_16_1962](1962/perppu_16_1962.txt) · 16 pages · 99.3%
+- ✅ [perppu_16_1962_2](1962/perppu_16_1962_2.txt) · 2 pages · 97.7%
 - ✅ [perppu_17_1962](1962/perppu_17_1962.txt) · 5 pages · 98.9%
 
 ## 1961 (1)
