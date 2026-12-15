@@ -6,7 +6,7 @@ Narrows the contents that follow the reader in [0049](0049-the-strip-chooses-and
 
 ## What
 
-- The contents mark only the BAB being read (`aria-current`, its pasal grid open, its tick). The pasal cell "in view" is no longer marked, and the "you are here" line above the text at drawer widths names the BAB label and heading only.
+- The contents mark only the BAB being read (`aria-current`, its pasal grid open, its tick). The pasal cell "in view" is no longer marked,. The "you are here" line above the text at drawer widths was removed on 2026-12-15: the drawer's tab on the left edge already opens the contents.
 - `createReadingPlace` (`web/src/lib/reading-place.ts`) watches the BAB dividers alone, with one observer, so a page binds about a dozen elements instead of hundreds.
 - The panel scrolls itself to the marked BAB with `scrollIntoView({ block: "nearest", container: "nearest" })`, not rectangle maths.
 - "Ke pasal" and the pasal links in the grids stay as the way to a pasal.

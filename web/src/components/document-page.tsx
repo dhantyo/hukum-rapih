@@ -1,8 +1,8 @@
 import { For, Match, Show, Switch } from "solid-js";
 
-import { isKind, ofKind } from "../lib/document-view.ts";
+import { ofKind } from "../lib/document-view.ts";
 import type { DocumentView, StatusView } from "../lib/document-view.ts";
-import { createPageNav, whereOf } from "../lib/page-nav.ts";
+import { createPageNav } from "../lib/page-nav.ts";
 import { createPasalFilter, PasalFilterContext } from "../lib/pasal-filter.ts";
 import {
   createReadingPlace,
@@ -85,16 +85,6 @@ export const DocumentPage = (props: { view: DocumentView }) => {
   const nav = createPageNav(() => props.view, filter.pasal);
   const reading = createReadingPlace(nav.chapterIds);
 
-  // WARNING: a law's own text compared in place has a bar of its own pinned at the same place.
-  const where = () => {
-    const outline = nav.outline();
-
-    return outline === undefined ||
-      (props.view.comparing && isKind(props.view.body, "law-text"))
-      ? undefined
-      : whereOf(outline, reading.place());
-  };
-
   return (
     <PasalFilterContext value={filter}>
       <ReadingPlaceContext value={reading}>
@@ -125,7 +115,6 @@ export const DocumentPage = (props: { view: DocumentView }) => {
           panel={
             <PanelSections sections={props.view.panel.sections} nav={nav} />
           }
-          where={where()}
           comparing={props.view.comparing}
           wideColumns={props.view.wideColumns}
         >

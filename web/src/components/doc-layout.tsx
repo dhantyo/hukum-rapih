@@ -1,6 +1,5 @@
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { Button } from "@ui-sdk/solid/button";
 import {
   Drawer,
   DrawerBackdrop,
@@ -17,7 +16,6 @@ import {
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
 import { createSignal, For, Show } from "solid-js";
-import CaretDown from "~icons/ph/caret-down";
 import CaretRight from "~icons/ph/caret-right";
 
 import type { Crumb } from "../lib/document-view.ts";
@@ -228,44 +226,6 @@ const styles = stylex.create({
     fontSize: size.base,
     fontWeight: 600,
   },
-  where: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    gap: space.s2,
-    paddingInline: space.s3,
-    alignItems: "center",
-    backgroundColor: color.background,
-    boxSizing: "border-box",
-    color: color.text,
-    cursor: "pointer",
-    display: { default: "none", [media.tablet]: "flex" },
-    fontSize: size.sm,
-    inlineSize: "100%",
-    marginBlockEnd: space.s4,
-    minBlockSize: size.tap,
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-    position: "sticky",
-    textAlign: "start",
-    zIndex: 5,
-    top: { default: size.header, [media.tablet]: 0 },
-  },
-  whereComparing: {
-    display: { [BELOW_SHELL]: "flex", default: "none", [media.tablet]: "flex" },
-  },
-  whereText: {
-    overflow: "hidden",
-    flexGrow: 1,
-    minInlineSize: 0,
-    textOverflow: "ellipsis",
-    whiteSpace: "nowrap",
-  },
-  wherePasal: { color: color.textMuted, flexShrink: 0 },
   closeButton: {
     padding: 0,
     borderRadius: size.radius,
@@ -399,8 +359,6 @@ export const DocLayout = (props: {
   panel?: JSX.Element;
   /** The panel is present: its column and its drawer. Set with `panel`. */
   hasPanel?: boolean;
-  /** Where the reader is in the text, for the line above it that opens the drawer (shown only where the panel is in the drawer). */
-  where?: { chapter?: string; heading?: string; pasal?: string };
   /** The page holds a comparison: the text spans the rail's column too, and below `media.shell` the panel is in the drawer. */
   comparing?: boolean;
   /** The page holds wide comparison columns: laid out as a comparison. */
@@ -455,25 +413,6 @@ export const DocLayout = (props: {
         </Show>
       </div>
       <div class={css(styles.text, wide() && styles.textComparing)}>
-        <Show when={props.where}>
-          {(where) => (
-            <Button
-              class={css(styles.where, wide() && styles.whereComparing)}
-              aria-label={`${props.panelLabel}: ${[where().chapter, where().pasal].filter(Boolean).join(", ")}`}
-              onClick={() => {
-                setDrawerOpen(true);
-              }}
-            >
-              <span class={css(styles.whereText)}>
-                {where().chapter === undefined
-                  ? props.panelLabel
-                  : `${where().chapter}${where().heading === undefined ? "" : ` ${where().heading}`}`}
-              </span>
-              <span class={css(styles.wherePasal)}>{where().pasal}</span>
-              <CaretDown width="14" height="14" aria-hidden="true" />
-            </Button>
-          )}
-        </Show>
         {props.children}
       </div>
     </main>

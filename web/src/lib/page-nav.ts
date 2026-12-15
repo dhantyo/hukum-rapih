@@ -3,7 +3,6 @@ import { createMemo } from "solid-js";
 import { draftSpanEntries, spanEntries } from "./compare-span.ts";
 import type { DocumentView } from "./document-view.ts";
 import { outlineOfChanges, outlineOfText } from "./nav-outline.ts";
-import type { NavOutline } from "./nav-outline.ts";
 
 /**
  * The contents of a document page: the outline of its text, or of what a comparison changed, and
@@ -64,11 +63,4 @@ export const createPageNav = (
     lampiran,
     changes: () => rows() !== undefined,
   };
-};
-
-/** The BAB of a place, as the line "you are here" names it: its label and heading. */
-export const whereOf = (outline: NavOutline, chapter: string | undefined) => {
-  const found = outline.chapters.find((one) => one.id === chapter);
-
-  return { chapter: found?.label, heading: found?.heading };
 };
