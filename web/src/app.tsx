@@ -6,7 +6,6 @@ import { Loading } from "solid-js";
 
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
-import { createReaderView, ReaderViewContext } from "./lib/reader-view.ts";
 import { Router } from "./router.tsx";
 import { css } from "./styles/css.ts";
 import { page } from "./styles/page.ts";
@@ -38,13 +37,13 @@ const Shell = (props: { children: JSX.Element }) => {
 };
 
 const App = () => (
-  <ReaderViewContext value={createReaderView()}>
+  <>
     <Title>Hukum Rapih</Title>
     <Meta name="viewport" content="width=device-width, initial-scale=1" />
     <Meta name="color-scheme" content="light dark" />
     <Link rel="icon" href="data:," />
     <Router>{(props) => <Shell>{props.children}</Shell>}</Router>
-  </ReaderViewContext>
+  </>
 );
 
 export default App;

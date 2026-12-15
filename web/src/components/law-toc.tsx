@@ -20,7 +20,6 @@ import { setAllFolds } from "./law-fold.tsx";
 import { PasalJump } from "./pasal-jump.tsx";
 
 const CLOSED = ":not([open])";
-const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
 
 const current = ":is([aria-current])";
 
@@ -217,12 +216,6 @@ const styles = stylex.create({
         default: "rotate(45deg)",
         [stylex.when.ancestor(CLOSED, fold)]: "rotate(-45deg)",
       },
-    },
-  },
-  penjelasan: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENJELASAN)]: "none",
     },
   },
 });
@@ -469,7 +462,7 @@ export const Toc = (props: {
           </li>
         </Show>
         <Show when={props.explanation}>
-          <li class={css(styles.penjelasan)}>
+          <li>
             <a
               href="#penjelasan"
               target="_self"

@@ -11,15 +11,7 @@ import { lawText } from "../styles/law-text.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 
-const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
-
 const styles = stylex.create({
-  entry: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENJELASAN)]: "none",
-    },
-  },
   inline: {
     borderInlineStartColor: color.line,
     borderInlineStartStyle: "solid",
@@ -75,10 +67,7 @@ export const ExplanationEntry = (props: {
   const label = () => `Pasal ${props.node.num ?? ""}`.trim();
 
   return (
-    <section
-      id={props.id}
-      class={css(styles.entry, props.inline === true && styles.inline)}
-    >
+    <section id={props.id} class={css(props.inline === true && styles.inline)}>
       <h3
         id={isPresent(props.id) ? `${props.id}-h` : undefined}
         class={css(lawText.articleHeading)}

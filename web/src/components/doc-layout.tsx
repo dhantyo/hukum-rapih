@@ -16,13 +16,11 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import { createEffect, createSignal, For, Show, useContext } from "solid-js";
+import { createSignal, For, Show } from "solid-js";
 import CaretDown from "~icons/ph/caret-down";
 import CaretRight from "~icons/ph/caret-right";
 
 import type { Crumb } from "../lib/document-view.ts";
-import { ReaderViewContext } from "../lib/reader-view.ts";
-import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { rail } from "../styles/markers.stylex.ts";
@@ -396,8 +394,6 @@ export const DocLayout = (props: {
   title: string;
   subtitle?: string;
   headMeta: JSX.Element;
-  /** The text on this page: the settings (the gear) in the header then offer its parts. */
-  text?: TextOutline;
   panelLabel: string;
   /** What the panel holds; absent when the page has nothing to move through, which then has no panel and no drawer. */
   panel?: JSX.Element;
@@ -411,21 +407,9 @@ export const DocLayout = (props: {
   wideColumns?: boolean;
   children: JSX.Element;
 }) => {
-  const [, setReaderText] = useContext(ReaderViewContext);
   const wide = () => props.comparing === true || props.wideColumns === true;
   const hasPanel = () => props.hasPanel !== false;
   const [drawerOpen, setDrawerOpen] = createSignal(false);
-
-  createEffect(
-    () => props.text,
-    (text) => {
-      setReaderText(text);
-
-      return () => {
-        setReaderText(undefined);
-      };
-    }
-  );
 
   return (
     <main class={css(styles.shell, wide() && styles.shellComparing)}>

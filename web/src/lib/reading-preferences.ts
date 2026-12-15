@@ -20,7 +20,6 @@ const choice = <const Values extends readonly [string, ...string[]]>(
 
 const sizes = ["normal", "large"] as const;
 const fonts = ["serif", "literata", "sans", "atkinson"] as const;
-const shown = ["show", "hide"] as const;
 
 export const size = choice("hb-size", "data-size", sizes, "normal");
 
@@ -32,16 +31,4 @@ export const colorScheme = createColorScheme({
   storage: createLocalStorage("hb-color-scheme"),
 });
 
-export const parts = {
-  pembukaan: choice("hb-part-pembukaan", "data-pembukaan", shown, "show"),
-  batang: choice("hb-part-batang", "data-batang", shown, "show"),
-  penutup: choice("hb-part-penutup", "data-penutup", shown, "show"),
-  penjelasan: choice("hb-penjelasan", "data-penjelasan", shown, "show"),
-} as const;
-
-export const readingPreferences = [
-  colorScheme,
-  size,
-  font,
-  ...Object.values(parts),
-];
+export const readingPreferences = [colorScheme, size, font];

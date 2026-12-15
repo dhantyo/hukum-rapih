@@ -21,15 +21,12 @@ import Sun from "~icons/ph/sun";
 import {
   colorScheme,
   font as fontPreference,
-  parts,
   readingPreferences,
   size as sizePreference,
 } from "../lib/reading-preferences.ts";
-import type { TextOutline } from "../lib/text-outline.ts";
 import { css } from "../styles/css.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
-import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
 const checked = ":is([data-checked])";
 const ICON = "1.25rem";
@@ -177,13 +174,6 @@ const sizeOptions = [
   ["large", "Besar"],
 ] as const;
 
-const partLabels = {
-  pembukaan: "Pembukaan",
-  batang: "Batang tubuh",
-  penutup: "Penutup",
-  penjelasan: "Penjelasan",
-} as const;
-
 const Fieldset = (props: { legend: JSX.Element; children: JSX.Element }) => (
   <fieldset class={css(styles.fieldset)}>
     <legend class={css(styles.legend)}>{props.legend}</legend>
@@ -225,8 +215,6 @@ const ChoiceGroup = (props: {
     </For>
   </SegmentedControl>
 );
-
-const showOrHide = (shown: boolean) => (shown ? "show" : "hide");
 
 const isScheme = (value: string) =>
   value === "light" || value === "dark" || value === "system";
@@ -276,31 +264,6 @@ const ThemeChoice = () => {
   );
 };
 
-const PartChoice = (props: { present: readonly (keyof typeof parts)[] }) => {
-  const states = {
-    pembukaan: usePreference(parts.pembukaan),
-    batang: usePreference(parts.batang),
-    penutup: usePreference(parts.penutup),
-    penjelasan: usePreference(parts.penjelasan),
-  };
-
-  return (
-    <Fieldset legend="Bagian">
-      <For each={props.present}>
-        {(name) => (
-          <LabelledCheckbox
-            label={partLabels[name]}
-            checked={states[name]().value === "show"}
-            onChange={(next) => {
-              parts[name].set(showOrHide(next));
-            }}
-          />
-        )}
-      </For>
-    </Fieldset>
-  );
-};
-
 const FontChoice = () => {
   const state = usePreference(fontPreference);
 
@@ -336,16 +299,8 @@ const SizeChoice = () => {
   );
 };
 
-const partsPresent = (text: TextOutline) => [
-  ...(text.opening ? (["pembukaan"] as const) : []),
-  "batang" as const,
-  ...(text.closing ? (["penutup"] as const) : []),
-  ...(text.explanation ? (["penjelasan"] as const) : []),
-];
-
-/** The settings popover behind the gear: theme, font and size, and with `text` how that law text is shown and which of its parts (DESIGN.md "Tampilan"). */
+/** The settings popover behind the gear: theme, font and size (DESIGN.md "Tampilan"). */
 export const ReadingSettings = (props: {
-  text?: TextOutline;
   onOpenChange: (open: boolean) => void;
 }) => (
   <Preferences preferences={readingPreferences}>
@@ -363,16 +318,11 @@ export const ReadingSettings = (props: {
           Pengaturan
         </PopoverTitle>
         <ThemeChoice />
-        <Show when={props.text}>
-          {(text) => (
-            <div class={css(styles.section)}>
-              <p class={css(styles.sectionHead)}>Teks peraturan</p>
-              <FontChoice />
-              <SizeChoice />
-              <PartChoice present={partsPresent(text())} />
-            </div>
-          )}
-        </Show>
+        <div class={css(styles.section)}>
+          <p class={css(styles.sectionHead)}>Teks peraturan</p>
+          <FontChoice />
+          <SizeChoice />
+        </div>
       </PopoverContent>
     </Popover>
   </Preferences>

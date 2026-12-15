@@ -120,7 +120,6 @@ export const DocumentPage = (props: { view: DocumentView }) => {
               <Related sections={props.view.related} />
             </>
           }
-          text={props.view.text}
           panelLabel={props.view.panel.label}
           hasPanel={props.view.panel.sections.length > 0}
           panel={

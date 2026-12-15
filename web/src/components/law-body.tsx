@@ -15,11 +15,6 @@ import type { PasalNote } from "./article-notes.tsx";
 import { DocumentNodes } from "./document-nodes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 
-const NO_PENJELASAN = ':is([data-penjelasan="hide"])';
-const NO_PEMBUKAAN = ':is([data-pembukaan="hide"])';
-const NO_BATANG = ':is([data-batang="hide"])';
-const NO_PENUTUP = ':is([data-penutup="hide"])';
-
 const styles = stylex.create({
   prefaceBlock: { display: "none" },
   prefaceParagraph: { marginBlockEnd: space.s2 },
@@ -27,10 +22,6 @@ const styles = stylex.create({
     borderBlockStyle: "solid",
     borderBlockColor: color.line,
     borderBlockWidth: 1,
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PEMBUKAAN)]: "none",
-    },
     fontSize: size.base,
     marginBlockEnd: 0,
   },
@@ -47,17 +38,7 @@ const styles = stylex.create({
   },
   summaryTitle: { fontWeight: 600 },
   summaryMeta: { color: color.textMuted, fontSize: size.sm },
-  body: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_BATANG)]: "none",
-    },
-  },
   conclusions: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENUTUP)]: "none",
-    },
     fontFamily: font.ui,
     fontSize: size.sm,
     lineHeight: 1.55,
@@ -67,10 +48,6 @@ const styles = stylex.create({
     borderBlockStartColor: color.line,
     borderBlockStartStyle: "none",
     borderBlockStartWidth: 2,
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENJELASAN)]: "none",
-    },
     marginBlockStart: 64,
     paddingBlockStart: 0,
   },
@@ -80,7 +57,7 @@ const PartFold = (props: {
   part: "pembukaan" | "batang" | "penutup";
   title: string;
   meta?: string;
-  base: Parameters<typeof css>[0];
+  base?: Parameters<typeof css>[0];
   children: JSX.Element;
 }) => (
   <details
@@ -130,7 +107,7 @@ export const LawBody = (props: {
           <DocumentNodes nodes={props.text.preamble} />
         </PartFold>
       </Show>
-      <PartFold part="batang" title="Batang tubuh" base={styles.body}>
+      <PartFold part="batang" title="Batang tubuh">
         <DocumentNodes
           nodes={props.text.body}
           top

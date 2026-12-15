@@ -1,17 +1,9 @@
 import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import {
-  createMemo,
-  createSignal,
-  For,
-  onSettled,
-  Show,
-  useContext,
-} from "solid-js";
+import { createMemo, createSignal, For, onSettled, Show } from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
-import { ReaderViewContext } from "../lib/reader-view.ts";
 import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
 import { useSearchSubmit } from "../lib/search-form.ts";
@@ -168,7 +160,6 @@ const SectionLink = (props: { href: string; label: string }) => {
 export const SiteHeader = (props: { pending: boolean }) => {
   const location = useLocation();
   const submitSearch = useSearchSubmit();
-  const [readerText] = useContext(ReaderViewContext);
 
   const hasSearch = () =>
     location.pathname !== Router.paths() &&
@@ -224,7 +215,6 @@ export const SiteHeader = (props: { pending: boolean }) => {
             </Show>
             <div class={css(!hasSearch() && styles.settingsEnd)}>
               <ReadingSettings
-                text={readerText()}
                 onOpenChange={(open) => {
                   setSettingsOpen(open);
                 }}
