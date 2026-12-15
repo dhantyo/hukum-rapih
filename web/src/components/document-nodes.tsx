@@ -18,8 +18,6 @@ import {
 } from "./explanation-sections.tsx";
 import { HeadingSection } from "./heading-section.tsx";
 
-const ASLI = ':is([data-format="asli"])';
-
 const styles = stylex.create({
   numbered: {
     columnGap: space.s1,
@@ -37,12 +35,7 @@ const styles = stylex.create({
     },
   },
   paragraph: { margin: 0, marginBlockEnd: space.s2 },
-  spacedParagraph: {
-    marginBlockEnd: {
-      default: space.s3,
-      [stylex.when.ancestor(ASLI)]: space.s2,
-    },
-  },
+  spacedParagraph: { marginBlockEnd: space.s3 },
   quote: {
     margin: 0,
     borderInlineStartColor: color.line,

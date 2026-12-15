@@ -18,13 +18,10 @@ const choice = <const Values extends readonly [string, ...string[]]>(
     storage: createLocalStorage(key),
   });
 
-const formats = ["modern", "asli"] as const;
 const placements = ["akhir", "pasal", "sembunyi"] as const;
 const sizes = ["normal", "large"] as const;
 const fonts = ["serif", "literata", "sans", "atkinson"] as const;
 const shown = ["show", "hide"] as const;
-
-export const format = choice("hb-format", "data-format", formats, "modern");
 
 export const penjelasan = choice(
   "hb-penjelasan",
@@ -36,19 +33,7 @@ export const penjelasan = choice(
 export const cukupJelas = choice("hb-cj", "data-cj", shown, "show");
 export const size = choice("hb-size", "data-size", sizes, "normal");
 
-export const fontAsli = choice(
-  "hb-font-asli",
-  "data-font-asli",
-  fonts,
-  "serif"
-);
-
-export const fontModern = choice(
-  "hb-font-modern",
-  "data-font-modern",
-  fonts,
-  "atkinson"
-);
+export const font = choice("hb-font", "data-font", fonts, "atkinson");
 
 /** Light, dark or the system's (`data-color-scheme` on `<html>`); `document.tsx` turns it into `color-scheme`. */
 export const colorScheme = createColorScheme({
@@ -64,11 +49,9 @@ export const parts = {
 
 export const readingPreferences = [
   colorScheme,
-  format,
   penjelasan,
   cukupJelas,
   size,
-  fontAsli,
-  fontModern,
+  font,
   ...Object.values(parts),
 ];

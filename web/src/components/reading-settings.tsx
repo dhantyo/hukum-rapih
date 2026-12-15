@@ -17,9 +17,7 @@ import { For, Show } from "solid-js";
 import {
   colorScheme,
   cukupJelas,
-  fontAsli,
-  fontModern,
-  format,
+  font as fontPreference,
   parts,
   penjelasan,
   readingPreferences,
@@ -170,20 +168,11 @@ const styles = stylex.create({
   note: { color: color.textMuted, fontSize: size.xs },
 });
 
-const formatOptions = [
-  ["modern", "Modern", "untuk layar: judul huruf biasa, Pembukaan dilipat"],
-  ["asli", "Asli", "seperti salinan resmi: judul rata tengah, kapital"],
-] as const;
-
 const fontOptions = [
-  ["serif", "Source Serif", "serif, bawaan format Asli"],
+  ["serif", "Source Serif", "serif"],
   ["literata", "Literata", "serif buku"],
   ["sans", "Public Sans", "tanpa kait"],
-  [
-    "atkinson",
-    "Atkinson Hyperlegible",
-    "paling mudah dibaca, bawaan format Modern",
-  ],
+  ["atkinson", "Atkinson Hyperlegible", "paling mudah dibaca, bawaan"],
 ] as const;
 
 const placementOptions = [
@@ -328,24 +317,6 @@ const ThemeChoice = () => {
   );
 };
 
-const FormatChoice = () => {
-  const state = usePreference(format);
-
-  return (
-    <Fieldset legend="Format">
-      <ChoiceGroup
-        label="Format"
-        rows
-        value={state().value}
-        options={formatOptions}
-        onPick={(next) => {
-          format.set(next);
-        }}
-      />
-    </Fieldset>
-  );
-};
-
 const PenjelasanChoice = () => {
   const state = usePreference(penjelasan);
   const cukupJelasState = usePreference(cukupJelas);
@@ -397,20 +368,17 @@ const PartChoice = (props: { present: readonly (keyof typeof parts)[] }) => {
 };
 
 const FontChoice = () => {
-  const current = usePreference(format);
-  const asli = usePreference(fontAsli);
-  const modern = usePreference(fontModern);
-  const isAsli = () => current().value === "asli";
+  const state = usePreference(fontPreference);
 
   return (
     <Fieldset legend="Huruf">
       <ChoiceGroup
-        label={`Huruf teks peraturan, format ${isAsli() ? "Asli" : "Modern"}`}
+        label="Huruf teks peraturan"
         rows
-        value={isAsli() ? asli().value : modern().value}
+        value={state().value}
         options={fontOptions}
         onPick={(next) => {
-          (isAsli() ? fontAsli : fontModern).set(next);
+          fontPreference.set(next);
         }}
       />
     </Fieldset>
@@ -466,7 +434,6 @@ export const ReadingSettings = (props: {
               <p class={css(styles.sectionHead)}>Teks peraturan</p>
               <FontChoice />
               <SizeChoice />
-              <FormatChoice />
               <Show when={text().explanation}>
                 <PenjelasanChoice />
               </Show>

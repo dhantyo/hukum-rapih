@@ -7,8 +7,6 @@ import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 
-const ASLI = ':is([data-format="asli"])';
-
 const styles = stylex.create({
   note: {
     margin: 0,
@@ -17,10 +15,6 @@ const styles = stylex.create({
     fontSize: size.sm,
     marginBlockEnd: space.s3,
     maxInlineSize: size.measure,
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
   },
   noteWarn: {
     borderInlineStartColor: color.warn,

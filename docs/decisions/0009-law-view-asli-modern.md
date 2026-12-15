@@ -3,6 +3,8 @@
 Date: 2026-11-21 · Asked by Dante; handover from the parser agent (docs/handoff-law-view.md,
 mockup "Tampilan UU 4/2009"); built by the UI agent
 
+Superseded in part by [0048](0048-one-reading-look.md): the Asli format is removed, only Modern is left.
+
 Law pages get a reader setting **Format: Asli / Modern**. Asli lays the text out as the
 official copy (centred capitals, Pembukaan open, signatures as printed); Modern is a screen
 layout (headings in normal capitals and left-aligned, Pembukaan folded, the closing under

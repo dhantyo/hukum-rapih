@@ -43,11 +43,10 @@ each a `light-dark()` pair; that file holds every value, this section holds the 
   government typeface.
 - **Source Serif 4** (variable): the legal text itself (pasal, ayat, penjelasan), so the law
   reads like a document and the interface like a tool.
-- The law-text face depends on the format (decision 0009): **Atkinson Hyperlegible Next** in
-  Modern (the default), **Source Serif 4** in Asli. Readers can change it in the settings
-  popover (`web/src/components/reading-settings.tsx`, stored in their browser), separately for
-  each format: Source Serif 4, Literata, Public Sans, Atkinson Hyperlegible Next; size normal
-  or large (shared). Components keep using `--font-law` / `--fs-law`, which the choice
+- The law-text face is **Atkinson Hyperlegible Next** by default. Readers can change it in the
+  settings popover (`web/src/components/reading-settings.tsx`, stored in their browser, one
+  `hb-font` choice): Source Serif 4, Literata, Public Sans, Atkinson Hyperlegible Next; size
+  normal or large. Components keep using `--font-law` / `--fs-law`, which the choice
   overrides.
 - The table of contents shows the number and heading as printed ("BAB I", "KETENTUAN UMUM");
   it is navigation, not the law text.
@@ -131,25 +130,21 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   `accent` left border. The BAB being read opens to a grid of its pasal numbers (the pasal in
   view on `backgroundSubtle`); laws without BAB show the grid of all pasal. A "Ke pasal" box lists the pasal
   whose number starts with what is typed; picking one jumps to `#pasal-<n>`.
-- **Law text**: serif, hanging numbers for ayat/huruf/angka. Two formats, chosen by the reader
-  ([decision 0009](docs/decisions/0009-law-view-asli-modern.md)); the text is the same, only
-  the layout changes:
-  - *Modern* (default): headings left-aligned in the interface font, one
-    token step per level, anchored on the text (17.5px; phones one step smaller):
+- **Law text**: hanging numbers for ayat/huruf/angka; one look
+  ([decision 0048](docs/decisions/0048-one-reading-look.md)): headings left-aligned in the
+  interface font, one token step per level, anchored on the text (17.5px; phones one step smaller):
 
-    | Level | Desktop | Phone | vs text |
-    |---|---|---|---|
-    | BAB (rule above, number muted) | `--fs-xl` 26 | `--fs-lg` 20 | 1.5× |
-    | Bagian (number muted) | `--fs-lg` 20 | `--fs-md` 17.5 | 1.1× |
-    | Pasal, Penjelasan entry | `--fs-md` 17.5 | `--fs-base` 16 | 1× bold sans |
-    | Paragraf (rare) | `--fs-md`, muted | `--fs-base`, muted | 1× |
+  | Level | Desktop | Phone | vs text |
+  |---|---|---|---|
+  | BAB (rule above, number muted) | `--fs-xl` 26 | `--fs-lg` 20 | 1.5× |
+  | Bagian (number muted) | `--fs-lg` 20 | `--fs-md` 17.5 | 1.1× |
+  | Pasal, Penjelasan entry | `--fs-md` 17.5 | `--fs-base` 16 | 1× bold sans |
+  | Paragraf (rare) | `--fs-md`, muted | `--fs-base`, muted | 1× |
 
-    Set as `--h-bab`, `--h-bagian`, `--h-pasal` on `.law`. A heading sits closer to its first
-    pasal than to the text before it,
-    a thin rule above each BAB, no boxes. Pembukaan folded to one line with what it contains
-    ("Menimbang (7) · Mengingat"); the closing under "Pengesahan dan pengundangan".
-  - *Asli*: as the official copy: headings in the law's own serif at text size, bold, centred,
-    capitals exactly as stored (never forced); Pembukaan open.
+  Set as `--h-bab`, `--h-bagian`, `--h-pasal` on `.law`. A heading sits closer to its first
+  pasal than to the text before it,
+  a thin rule above each BAB, no boxes. Pembukaan folded to one line with what it contains
+  ("Menimbang (7) · Mengingat"); the closing under "Pengesahan dan pengundangan".
   - BAB, Bagian, Paragraf and Pasal headings are buttons that fold their content; the arrow
     hangs in the left margin (before the heading on narrow screens). A folded pasal shows its
     first words. Folded content uses `hidden="until-found"` so find-in-page still finds it.
@@ -159,7 +154,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Each pasal has a short anchor `#pasal-27` (first pasal with that number) beside its Akoma
     Ntoso eId; "#" after the heading links to it (on hover; always on touch screens).
   - Long laws use `content-visibility: auto` per chapter.
-- **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Format (Modern/Asli), Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes the accent border.
+- **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes the accent border.
 - **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing
   everything turns the text into an outline of BAB and Pasal.
 - **A bill's comparison** (decision 0045; replaces the synopsis of decision 0006): the same

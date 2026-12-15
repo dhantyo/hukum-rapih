@@ -14,63 +14,31 @@ import type { PasalNote } from "./article-notes.tsx";
 import { DocumentNodes } from "./document-nodes.tsx";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 
-const ASLI = ':is([data-format="asli"])';
 const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
 const NO_PEMBUKAAN = ':is([data-pembukaan="hide"])';
 const NO_BATANG = ':is([data-batang="hide"])';
 const NO_PENUTUP = ':is([data-penutup="hide"])';
 
 const styles = stylex.create({
-  prefaceBlock: {
-    display: {
-      default: "none",
-      [stylex.when.ancestor(ASLI)]: "block",
-      [stylex.when.ancestor(NO_PEMBUKAAN)]: "none",
-    },
-  },
-  prefaceParagraph: {
-    fontWeight: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: 600,
-    },
-    marginBlockEnd: {
-      default: space.s2,
-      [stylex.when.ancestor(ASLI)]: space.s5,
-    },
-    textAlign: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "center",
-    },
-  },
+  prefaceBlock: { display: "none" },
+  prefaceParagraph: { marginBlockEnd: space.s2 },
   preamble: {
-    borderBlockStyle: {
-      default: "solid",
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
+    borderBlockStyle: "solid",
     borderBlockColor: color.line,
     borderBlockWidth: 1,
     display: {
       default: null,
       [stylex.when.ancestor(NO_PEMBUKAAN)]: "none",
     },
-    fontSize: {
-      default: size.base,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    marginBlockEnd: {
-      default: 0,
-      [stylex.when.ancestor(ASLI)]: space.s6,
-    },
+    fontSize: size.base,
+    marginBlockEnd: 0,
   },
   preambleSummary: {
     gap: `${space.s1} ${space.s3}`,
     paddingBlock: space.s3,
     alignItems: "baseline",
     cursor: "pointer",
-    display: {
-      default: "flex",
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
+    display: "flex",
     flexWrap: "wrap",
     fontFamily: font.ui,
     minBlockSize: size.tap,
@@ -89,36 +57,21 @@ const styles = stylex.create({
       default: null,
       [stylex.when.ancestor(NO_PENUTUP)]: "none",
     },
-    fontFamily: {
-      default: font.ui,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    fontSize: {
-      default: size.sm,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
-    lineHeight: {
-      default: 1.55,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    lineHeight: 1.55,
     marginBlockStart: space.s7,
   },
   penjelasan: {
     borderBlockStartColor: color.line,
-    borderBlockStartStyle: {
-      default: "none",
-      [stylex.when.ancestor(ASLI)]: "solid",
-    },
+    borderBlockStartStyle: "none",
     borderBlockStartWidth: 2,
     display: {
       default: null,
       [stylex.when.ancestor(NO_PENJELASAN)]: "none",
     },
     marginBlockStart: 64,
-    paddingBlockStart: {
-      default: 0,
-      [stylex.when.ancestor(ASLI)]: space.s6,
-    },
+    paddingBlockStart: 0,
   },
 });
 

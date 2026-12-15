@@ -8,48 +8,27 @@ import { lawText } from "../styles/law-text.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { Fold, FoldChevron } from "./law-fold.tsx";
 
-const ASLI = ':is([data-format="asli"])';
-
 const styles = stylex.create({
   hitChapter: {
     paddingBlockEnd: space.s1,
-    paddingBlockStart: {
-      default: space.s4,
-      [stylex.when.ancestor(ASLI)]: space.s1,
-    },
+    paddingBlockStart: space.s4,
   },
   hitPart: { paddingBlock: space.s1 },
   firstChapter: {
     borderBlockStartStyle: "none",
-    marginBlockStart: {
-      default: space.s5,
-      [stylex.when.ancestor(ASLI)]: space.s7,
-    },
+    marginBlockStart: space.s5,
   },
   subpart: {
-    color: {
-      default: color.textMuted,
-      [stylex.when.ancestor(ASLI)]: "inherit",
-    },
+    color: color.textMuted,
     fontSize: {
       default: size.md,
       [media.phone]: size.base,
-      [stylex.when.ancestor(ASLI)]: "1em",
     },
   },
   headingNumber: {
-    color: {
-      default: color.textMuted,
-      [stylex.when.ancestor(ASLI)]: null,
-    },
-    fontWeight: {
-      default: 400,
-      [stylex.when.ancestor(ASLI)]: 600,
-    },
-    marginInlineEnd: {
-      default: space.s2,
-      [stylex.when.ancestor(ASLI)]: 0,
-    },
+    color: color.textMuted,
+    fontWeight: 400,
+    marginInlineEnd: space.s2,
   },
 });
 

@@ -10,18 +10,11 @@ import { lawText } from "../styles/law-text.ts";
 import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 
-const ASLI = ':is([data-format="asli"])';
 const PER_PASAL = ':is([data-penjelasan="pasal"])';
 const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
 const NO_CUKUP_JELAS = ':is([data-cj="hide"])';
 
 const styles = stylex.create({
-  penjelasanTitle: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(ASLI)]: "none",
-    },
-  },
   pdp: {
     display: {
       default: null,
@@ -104,10 +97,7 @@ export const ExplanationHeading = (props: {
       : `${props.label} ${props.node.num ?? ""}`.trim();
 
   return (
-    <section
-      id={props.id}
-      class={css(isPdp() && styles.pdp, isTitle() && styles.penjelasanTitle)}
-    >
+    <section id={props.id} class={css(isPdp() && styles.pdp)}>
       <Show when={!isTitle()}>
         <h2 class={css(lawText.chapter, lawText.part)}>
           {number()}

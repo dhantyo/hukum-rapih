@@ -3,7 +3,7 @@ import { createEffect } from "solid-js";
 
 import type { ReaderText } from "../server/records/reader-text.ts";
 import type { CompareIndex } from "./compare-index.ts";
-import { format, penjelasan } from "./reading-preferences.ts";
+import { penjelasan } from "./reading-preferences.ts";
 
 const placeExplanations = (law: HTMLElement, under: boolean) => {
   for (const entry of law.querySelectorAll<HTMLElement>("[data-pj-for]")) {
@@ -33,7 +33,7 @@ const placeExplanations = (law: HTMLElement, under: boolean) => {
 };
 
 /**
- * Applies the reader's Penjelasan placement and format to the law text under `law`, again each
+ * Applies the reader's Penjelasan placement to the law text under `law`, again each
  * time the text or comparison it shows changes. Call it outside the text, which is server markup or under `NoHydration`, where effects run.
  */
 export const useLawTextPreferences = (
@@ -41,7 +41,6 @@ export const useLawTextPreferences = (
   shown: () => { text?: ReaderText; comparison?: CompareIndex }
 ) => {
   const placement = usePreference(penjelasan);
-  const current = usePreference(format);
 
   createEffect(
     () => ({ value: placement().value, shown: shown() }),
@@ -55,12 +54,12 @@ export const useLawTextPreferences = (
   );
 
   createEffect(
-    () => ({ value: current().value, shown: shown() }),
-    ({ value }) => {
+    () => shown(),
+    () => {
       for (const element of law()?.querySelectorAll<HTMLDetailsElement>(
         "details[data-part]"
       ) ?? []) {
-        element.open = value === "asli" || element.dataset.part !== "pembukaan";
+        element.open = element.dataset.part !== "pembukaan";
       }
     }
   );
