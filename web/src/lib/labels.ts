@@ -142,3 +142,12 @@ export const versionName = (version: VersionChoice) =>
   isPresent(version.date)
     ? `${version.label} · ${tanggal(version.date)}`
     : version.label;
+
+const AFTER = /^Setelah(?= )/u;
+
+/** A merged version's label inside a sentence: "Setelah UU 3/2020" -> "setelah UU 3/2020". Page chrome: the record's words stay. */
+export const afterLabel = (label: string) => label.replace(AFTER, "setelah");
+
+/** A strip row's first line: "Setelah UU 3/2020" -> "Teks setelah UU 3/2020"; any other label ("Teks asli") as the record gives it. */
+export const textLabel = (label: string) =>
+  AFTER.test(label) ? `Teks ${afterLabel(label)}` : label;

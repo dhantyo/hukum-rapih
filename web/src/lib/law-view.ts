@@ -1,19 +1,20 @@
 import type { Family } from "../server/records/law.ts";
 import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
-  CompareLink,
   DocumentView,
   Fact,
+  NoticeView,
   PanelSection,
   RelatedSection,
   VersionStripView,
 } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
 import type { OutlinedLaw } from "./laws.ts";
-import { hasMergedVersion, lawCompareUrl } from "./paths.ts";
+import { hasMergedVersion, lawAddress, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
+import { stripNotice } from "./version-notice.ts";
 import { COMPARE_LABEL } from "./version-pair.ts";
 
 const familyBase = (law: OutlinedLaw, family: Family) =>
@@ -24,16 +25,34 @@ const familyBase = (law: OutlinedLaw, family: Family) =>
 const amendingLaws = (family: Family) =>
   family.steps.filter((step) => step.kind === "perubahan");
 
-const compareOf = (family: Family, base: string) => {
+const amendingNotice = (family: Family, base: string) => {
+  const made = family.versions.find((version) => version.made);
+  const baseLabel = family.steps.find((step) => step.kind === "pokok")?.label;
   const before = family.versions[0]?.compareId;
-  const after = family.versions.find((version) => version.made)?.compareId;
 
-  return !family.isBase && isPresent(before) && isPresent(after)
-    ? ({
-        href: lawCompareUrl(base, [before, after]),
-        label: COMPARE_LABEL,
-      } satisfies CompareLink)
-    : undefined;
+  return family.isBase ||
+    !hasMergedVersion(family.versions) ||
+    !isPresent(made?.href) ||
+    !isPresent(baseLabel)
+    ? undefined
+    : ({
+        kind: "amending-law",
+        text: `Undang-undang pengubah ${baseLabel}`,
+        links: [
+          {
+            href: lawAddress(made.href, base, true),
+            label: `Teks ${baseLabel} setelah perubahan ini`,
+          },
+          ...(isPresent(before) && isPresent(made.compareId)
+            ? [
+                {
+                  href: lawCompareUrl(base, [before, made.compareId]),
+                  label: COMPARE_LABEL,
+                },
+              ]
+            : []),
+        ],
+      } satisfies NoticeView);
 };
 
 const stripOf = (law: OutlinedLaw, family: Family) =>
@@ -53,7 +72,6 @@ const stripOf = (law: OutlinedLaw, family: Family) =>
         })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
-        compare: compareOf(family, familyBase(law, family)),
       } satisfies VersionStripView);
 
 const baseFact = (law: OutlinedLaw, family: Family | undefined) => {
@@ -136,9 +154,15 @@ const tocOf = (law: OutlinedLaw) =>
       ]
     : []) satisfies PanelSection[];
 
+const noticeOf = (family: Family, strip: VersionStripView) =>
+  family.isBase
+    ? stripNotice(strip, false)
+    : amendingNotice(family, strip.base);
+
 /** A law's own text at its address (decision 0038). */
 export const lawView = (law: OutlinedLaw) => {
   const jenis = lawJenis(law.path);
+  const strip = law.family === undefined ? undefined : stripOf(law, law.family);
 
   return {
     jenis,
@@ -159,7 +183,7 @@ export const lawView = (law: OutlinedLaw) => {
       revokedBy: law.revokedBy.map(cited),
       notes: [],
     },
-    versions: law.family === undefined ? undefined : stripOf(law, law.family),
+    versions: strip,
     text: law.text ?? undefined,
     panel: {
       label: "Daftar isi",
@@ -173,6 +197,10 @@ export const lawView = (law: OutlinedLaw) => {
           reason: law.missingText ?? "pending",
           pdf: law.pdf,
         },
+    notice:
+      law.family === undefined || strip === undefined
+        ? undefined
+        : noticeOf(law.family, strip),
     comparing: false,
   } satisfies DocumentView;
 };
