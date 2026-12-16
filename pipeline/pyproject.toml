@@ -6,6 +6,7 @@ license = "AGPL-3.0-or-later"
 requires-python = ">=3.12"
 dependencies = [
     "bluebell-akn>=5.0.0",
+    "bluebell-akn-rs>=5.1.1",
     "confusable-homoglyphs>=3.3.1",
     "diff-match-patch>=20241021",
     "httpx>=0.28.1",
