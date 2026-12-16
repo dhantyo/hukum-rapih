@@ -4,6 +4,10 @@ export const LOADING_THROTTLE_MS = 200;
 export const LOADING_HIDE_DELAY_MS = 500;
 export const LOADING_RESET_DELAY_MS = 400;
 
+/** How long a bar that has shown waits after the last wait ended, in case the next one begins: a
+ * page that hydrates reports no wait for a moment before the comparison it draws reports its own. */
+export const LOADING_GRACE_MS = 100;
+
 /** Where the bar is: nothing, filling, jumped to the end, or fading out. */
 export type LoadingPhase = "idle" | "filling" | "finishing" | "fading";
 

@@ -2,6 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import { createEffect, createSignal, Show, untrack } from "solid-js";
 
 import {
+  LOADING_GRACE_MS,
   LOADING_HIDE_DELAY_MS,
   LOADING_RESET_DELAY_MS,
   scaleOf,
@@ -123,11 +124,17 @@ export const LoadingBar = (props: { active: boolean; initial?: boolean }) => {
         return;
       }
 
-      if (line !== undefined && wasShown(startedAt, performance.now())) {
-        settle(scaleOf(getComputedStyle(line).transform));
-      } else {
+      if (line === undefined || !wasShown(startedAt, performance.now())) {
         setPhase("idle");
+
+        return;
       }
+
+      timer = setTimeout(() => {
+        if (line !== undefined) {
+          settle(scaleOf(getComputedStyle(line).transform));
+        }
+      }, LOADING_GRACE_MS);
     }
   );
 
