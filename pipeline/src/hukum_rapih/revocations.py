@@ -209,9 +209,16 @@ def _subject(unit: str, verb: re.Match) -> str:
     rest = unit[verb.end():]
     if re.match(r"\s*:", rest) or CITE.match(rest.lstrip()):
         return _to_sentence_end(unit, verb.end())
-    start = max([0, *(s.end() for s in SENTENCE.finditer(unit, 0, verb.start())),
+    start = max([0, *(s.end() for s in _sentence_ends(unit, 0, verb.start())),
                  *(v.end() for v in PASSIVE.finditer(unit, 0, verb.start()))])
     return unit[start:verb.start()]
+
+
+def _sentence_ends(unit: str, start: int, stop: int) -> list[re.Match]:
+    """Where sentences end between ``start`` and ``stop``: not inside brackets (2026-12-16: UU
+    18/2009 revokes a list that cites "(Veeartsnijkundige. Dienst. Politie. Reglementen, …)")."""
+    return [m for m in SENTENCE.finditer(unit, start, stop)
+            if m[0] == AYAT or unit.count("(", 0, m.start()) <= unit.count(")", 0, m.start())]
 
 
 def _in_span(span: str, said: Sentence) -> list[Found]:
@@ -230,7 +237,7 @@ def _in_span(span: str, said: Sentence) -> list[Found]:
 
 
 def _to_sentence_end(unit: str, start: int) -> str:
-    end = SENTENCE.search(unit, start)
+    end = next(iter(_sentence_ends(unit, start, len(unit))), None)
     return unit[start:end.start() if end else len(unit)]
 
 

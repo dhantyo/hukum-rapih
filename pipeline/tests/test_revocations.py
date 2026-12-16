@@ -113,6 +113,22 @@ BODY
     assert targets(text) == [("uu_12_1953", (), None, "Memutuskan")]
 
 
+def test_a_full_stop_inside_brackets_does_not_end_the_revoking_sentence():   # UU 18/2009
+    text = """\
+BODY
+  ART 98 -
+    Pada saat mulai berlakunya Undang-Undang ini:
+
+    POINT 1.
+      Undang-Undang Nomor 6 Tahun 1967 tentang Peternakan (Lembaran Negara Tahun 1967 Nomor 7);
+
+    POINT 2.
+      tambahan mengenai rabies (Veeartsnijkundige. Dienst. Politie. Reglementen, Staatsblad Tahun 1928 Nomor 52);
+      dicabut dan dinyatakan tidak berlaku.
+"""
+    assert targets(text)[0] == ("uu_6_1967", (), None, "Pasal 98")
+
+
 def test_a_perppus_enacting_law_is_not_a_target():
     text = """\
 BODY

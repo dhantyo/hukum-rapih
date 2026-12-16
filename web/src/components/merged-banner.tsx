@@ -92,36 +92,56 @@ const Completeness = (props: { version: CollectionVersion }) => (
   </ul>
 );
 
+const NeverAmended = (props: { version: CollectionVersion }) => (
+  <>
+    <p class={css(styles.line, styles.head)}>
+      Teks asli{" "}
+      <a class={linkClass} href={props.version.base.href}>
+        {props.version.base.label}
+      </a>
+      , belum pernah diubah.
+    </p>
+    <p class={css(styles.line, styles.next)}>
+      Undang-undang yang digantikannya, dan perubahannya, ada di daftar Versi.
+    </p>
+  </>
+);
+
 export const MergedBanner = (props: { version: CollectionVersion }) => (
   <aside
     class={css(styles.box)}
     data-incomplete={props.version.incomplete ? "" : undefined}
     aria-label="Tentang teks gabungan"
   >
-    <p class={css(styles.line, styles.head)}>
-      Teks gabungan per{" "}
-      {isPresent(props.version.date)
-        ? tanggal(props.version.date)
-        : "tanggal tidak diketahui"}
-      , disusun otomatis.
-    </p>
-    <p class={css(styles.line, styles.next)}>
-      Gabungan{" "}
-      <a class={linkClass} href={props.version.base.href}>
-        {props.version.base.label}
-      </a>{" "}
-      dan perubahannya sampai{" "}
-      <For each={props.version.amendments}>
-        {(citation, index) => (
-          <>
-            {index() > 0 && " dan "}
-            <CitationLink citation={citation} />
-          </>
-        )}
-      </For>
-      . Bukan teks konsolidasi resmi; teks asli setiap undang-undang ada di
-      halamannya.
-    </p>
+    <Show
+      when={props.version.amendments.length > 0}
+      fallback={<NeverAmended version={props.version} />}
+    >
+      <p class={css(styles.line, styles.head)}>
+        Teks gabungan per{" "}
+        {isPresent(props.version.date)
+          ? tanggal(props.version.date)
+          : "tanggal tidak diketahui"}
+        , disusun otomatis.
+      </p>
+      <p class={css(styles.line, styles.next)}>
+        Gabungan{" "}
+        <a class={linkClass} href={props.version.base.href}>
+          {props.version.base.label}
+        </a>{" "}
+        dan perubahannya sampai{" "}
+        <For each={props.version.amendments}>
+          {(citation, index) => (
+            <>
+              {index() > 0 && " dan "}
+              <CitationLink citation={citation} />
+            </>
+          )}
+        </For>
+        . Bukan teks konsolidasi resmi; teks asli setiap undang-undang ada di
+        halamannya.
+      </p>
+    </Show>
     {props.version.incomplete && (
       <>
         <p class={css(styles.line, styles.next, styles.head, styles.headSmall)}>
@@ -130,11 +150,12 @@ export const MergedBanner = (props: { version: CollectionVersion }) => (
         <Completeness version={props.version} />
       </>
     )}
-    {props.version.text.penjelasan.length > 0 && (
-      <p class={css(styles.line, styles.next, styles.small)}>
-        Penjelasan di bawah menurut teks asli {props.version.base.label};
-        perubahan penjelasan belum digabung.
-      </p>
-    )}
+    {props.version.amendments.length > 0 &&
+      props.version.text.penjelasan.length > 0 && (
+        <p class={css(styles.line, styles.next, styles.small)}>
+          Penjelasan di bawah menurut teks asli {props.version.base.label};
+          perubahan penjelasan belum digabung.
+        </p>
+      )}
   </aside>
 );

@@ -21,7 +21,7 @@ from .regulations import cite_id
 from .timeline import status_of, timeline_record
 from .version_comparison import write_comparisons
 from .version_history import compare_data
-from .versions import VersionRow
+from .versions import VersionRow, original_point
 from .write import UNDEFINED, js_object, write_json
 
 _SLUG = re.compile(r"[a-z0-9-]+")
@@ -90,6 +90,9 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     same date replaces an earlier one."""
     points = koleksi.base.history["points"] if koleksi.base.history else []
     rows = laws.rows_of(koleksi)
+    if rows and not points:                         # never amended: its own text is the latest
+        unamended = Merged(original, original_point(koleksi.base), {}, {}, koleksi.base)
+        return {"latest": _merged_record(laws, koleksi, unamended, rows)}
     records: dict[str, dict] = {}
     for point in points:
         is_latest = point is points[-1]
@@ -133,12 +136,11 @@ def export_collection(laws: Laws, koleksi: Koleksi, original: Document | None,
                       directory: Path) -> None:
     """Write the records of one collection into ``directory``; ``original`` is the text of its
     base law, None when we have none."""
-    records: dict[str, Any] = {}
+    records: dict[str, Any] = _replaced_records(laws, koleksi)
     if original is not None:
         if laws.has_amendment_steps(koleksi.base):
             records["perubahan"] = compare_data(laws, koleksi.base, original)
             write_comparisons(directory / "comparisons", records["perubahan"])
-        records.update(_replaced_records(laws, koleksi))
         records.update(_version_records(laws, koleksi, original))
     if "latest" not in records:
         records["timeline"] = timeline_record(laws, koleksi, original)
