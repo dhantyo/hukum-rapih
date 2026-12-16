@@ -1,13 +1,12 @@
-"""Collections ("koleksi"): a law, the laws that amend it and the laws it replaced, under the
+"""Collections ("koleksi"): a law and the laws that amend it, under the
 name people use for them ("UU ITE") (``web/src/lib/koleksi.ts``). Named ones come from
 ``data/koleksi/*.yaml``; every other amended law gets an unnamed collection titled after its
 subject. Members are derived from the relationships in the law records. A collection holds the
-versions of its base law only; the laws the base replaced are a relation (decision 0058).
+versions of its base law only; a law the base revoked is a relation (decision 0058).
 """
 
 from __future__ import annotations
 
-import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
@@ -20,11 +19,6 @@ ORDINALS = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ke
              "kedelapan", "kesembilan", "kesepuluh"]
 
 Role = Literal["pokok", "perubahan", "pendahulu"]
-
-# Words of a subject that frame it, not what it is about: "Pokok-Pokok Pemerintahan di Daerah"
-# and "Pemerintahan Daerah" are about the same matter
-FRAMING = frozenset({"aturan", "dan", "di", "ketentuan", "mengenai", "pokok", "tentang", "yang"})
-LAW_ACTS = frozenset({"pencabutan", "penetapan", "penghapusan", "perubahan"})
 
 
 def ordinal(n: int) -> str:
@@ -54,13 +48,6 @@ class Member:
     enacts: str | None = None  # an amendment that makes this Perppu (also an amendment) a law
 
 
-def subject_words(subject: str) -> frozenset[str]:
-    """What a subject is about, as words: "Daerah-Daerah" is "daerah", framing words left out."""
-    words = {part for word in re.findall(r"[a-z]+(?:-[a-z]+)*", subject.lower())
-             for part in word.split("-")}
-    return frozenset(words - FRAMING)
-
-
 @dataclass(frozen=True)
 class TimelineEvent:
     kind: str                # pendahulu | pokok | perubahan | dicabut | ditetapkan-dari | tidak-tersedia
@@ -85,8 +72,6 @@ class Collections:
         self._extra_members: dict[str, list[str]] = {}
         named = self._named(data_dir / "koleksi")
         taken = {k.base.id for k in named}
-        self._earlier = {law.id: earlier.id for law in regulations.all
-                         if not law.relationships["amends"] and (earlier := self._replaced(law))}
         slugs = {k.slug for k in named}
         unnamed = []
         for law in regulations.all:
@@ -103,7 +88,8 @@ class Collections:
         self._of: dict[str, Koleksi] = {koleksi.base.id: koleksi for koleksi in self.all}
         for koleksi in self.all:
             for member in self.members(koleksi):
-                self._of.setdefault(member.id, koleksi)
+                if member.role != "pendahulu":
+                    self._of.setdefault(member.id, koleksi)
 
     def _named(self, folder: Path) -> list[Koleksi]:
         found = []
@@ -118,38 +104,9 @@ class Collections:
             self._extra_members[data["slug"]] = data.get("members") or []
         return sorted(found, key=lambda k: locale_key(k.name))
 
-    def _replaced(self, law: Regulation) -> Regulation | None:
-        """The one law ``law`` replaced on the same matter: of the laws it revoked, the only one
-        whose subject holds all the words of its own or whose words its own all hold (2026-12-16:
-        UU 8/2019 on Haji dan Umrah replaced UU 13/2008 on Haji), or of several, the only one
-        with the same words. An omnibus law that replaced several on its matter (UU 17/2023 on Kesehatan
-        Jiwa, Tenaga Kesehatan …) has none."""
-        own = subject_words(law.subject)
-        # a law about another law ("Pencabutan Undang-Undang …") is on no matter of its own
-        broader = own.isdisjoint(LAW_ACTS)
-        found = [earlier for i in law.relationships["revokes"]
-                 if (earlier := self.regulations.get(i)) and own
-                 and (own <= (theirs := subject_words(earlier.subject))
-                      or (broader and theirs and theirs <= own))]
-        if len(found) > 1:
-            found = [earlier for earlier in found if subject_words(earlier.subject) == own]
-        return found[0] if len(found) == 1 else None
-
-    def lineage(self, law: Regulation) -> list[Regulation]:
-        """The laws ``law`` replaced one after another on the same matter, oldest first
-        (2026-12-15: UU 23/2014 on Pemerintahan Daerah back to UU 22/1948). A relation only: each
-        of them keeps its own collection and versions (decision 0058)."""
-        out: list[Regulation] = []
-        at = self._earlier.get(law.id)
-        while at and at != law.id and all(earlier.id != at for earlier in out):
-            earlier = self.regulations.get(at)
-            out.append(earlier)
-            at = self._earlier.get(at)
-        return out[::-1]
-
     def of(self, law_id: str) -> Koleksi | None:
         """The collection a law belongs to: its own when it is the base of one, else the one it is
-        an amendment of or was replaced by."""
+        an amendment of. A law a base revoked belongs to its own collection or to none."""
         return self._of.get(law_id)
 
     def members(self, koleksi: Koleksi) -> list[Member]:
@@ -162,8 +119,7 @@ class Collections:
             law = regs.get(law_id)
             return (law.tanggal_penetapan or str(law.year)) if law else ""
 
-        lineage = self.lineage(koleksi.base)
-        predecessors = sorted(dict.fromkeys([*(law.id for law in lineage), *relations["revokes"],
+        predecessors = sorted(dict.fromkeys([*relations["revokes"],
                                              *self._extra_members.get(koleksi.slug, [])]), key=date)
         amendments: list[Member] = []
         number = 0
@@ -230,4 +186,4 @@ class Collections:
         member = next((m for m in self.members(koleksi) if m.id == law_id), None)
         if member and member.role == "perubahan":
             return f"Perubahan {ordinal(member.order if member.order is not None else 1)}"
-        return "Digantikan" if member and member.role == "pendahulu" else "Terkait"
+        return "Terkait"
