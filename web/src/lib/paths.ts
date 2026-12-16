@@ -1,7 +1,12 @@
 import * as v from "valibot";
 
 import { JENIS } from "./labels.ts";
-import { COMPARE_SEGMENT, SITE_JENIS, siteJenis } from "./schemas.ts";
+import {
+  COMPARE_SEGMENT,
+  publicDocumentPath,
+  SITE_JENIS,
+  siteJenis,
+} from "./schemas.ts";
 
 export const slashed = (path: { toString: () => string }) => {
   const href = path.toString();
@@ -89,3 +94,8 @@ export const hasMergedVersion = (versions: { href?: string }[]) =>
     (version) =>
       version.href !== undefined && COLLECTION_PAGE.test(version.href)
   );
+
+/** Whether a page shows the text of a law or a bill document, read or compared: the pages the font
+ * and size settings change. */
+export const showsText = (pathname: string) =>
+  v.is(publicDocumentPath, slashed(pathname));

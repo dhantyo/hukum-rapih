@@ -1,3 +1,4 @@
+import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import {
@@ -18,6 +19,7 @@ import GearSix from "~icons/ph/gear-six";
 import Moon from "~icons/ph/moon";
 import Sun from "~icons/ph/sun";
 
+import { showsText } from "../lib/paths.ts";
 import {
   colorScheme,
   font as fontPreference,
@@ -302,28 +304,34 @@ const SizeChoice = () => {
 /** The settings popover behind the gear: theme, font and size (DESIGN.md "Tampilan"). */
 export const ReadingSettings = (props: {
   onOpenChange: (open: boolean) => void;
-}) => (
-  <Preferences preferences={readingPreferences}>
-    <Popover onOpenChange={props.onOpenChange}>
-      <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
-        <GearSix class={css(styles.icon)} aria-hidden="true" />
-      </PopoverTrigger>
-      <PopoverContent
-        class={css(styles.pop)}
-        align="end"
-        sideOffset={8}
-        collisionPadding={16}
-      >
-        <PopoverTitle class={css(accessibility.visuallyHidden)}>
-          Pengaturan
-        </PopoverTitle>
-        <ThemeChoice />
-        <div class={css(styles.section)}>
-          <p class={css(styles.sectionHead)}>Teks peraturan</p>
-          <FontChoice />
-          <SizeChoice />
-        </div>
-      </PopoverContent>
-    </Popover>
-  </Preferences>
-);
+}) => {
+  const location = useLocation();
+
+  return (
+    <Preferences preferences={readingPreferences}>
+      <Popover onOpenChange={props.onOpenChange}>
+        <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
+          <GearSix class={css(styles.icon)} aria-hidden="true" />
+        </PopoverTrigger>
+        <PopoverContent
+          class={css(styles.pop)}
+          align="end"
+          sideOffset={8}
+          collisionPadding={16}
+        >
+          <PopoverTitle class={css(accessibility.visuallyHidden)}>
+            Pengaturan
+          </PopoverTitle>
+          <ThemeChoice />
+          <Show when={showsText(location.pathname)}>
+            <div class={css(styles.section)}>
+              <p class={css(styles.sectionHead)}>Teks peraturan</p>
+              <FontChoice />
+              <SizeChoice />
+            </div>
+          </Show>
+        </PopoverContent>
+      </Popover>
+    </Preferences>
+  );
+};
