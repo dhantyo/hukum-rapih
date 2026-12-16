@@ -1,9 +1,9 @@
 # PP: stored texts
 
-3,251 of 3,626 files read: ✅ 3,194 · 🟡 56 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+3,276 of 3,626 files read: ✅ 3,216 · 🟡 59 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (57)
+## To read again (60)
 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
@@ -53,10 +53,13 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_13_1982](1982/pp_13_1982.txt) · 7 pages · 90.5%: page 5: under 70% of its words known
 - 🟡 [pp_40_1986](1986/pp_40_1986.txt) · 6 pages · 90.5%: page 3: under 70% of its words known
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 92.6%: page 5: under 70% of its words known
+- 🟡 [pp_19_1978](1978/pp_19_1978.txt) · 11 pages · 92.8%: page 5: under 70% of its words known; page 7: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_41_1981](1981/pp_41_1981.txt) · 10 pages · 93.6%: page 6: under 70% of its words known
+- 🟡 [pp_18_1978](1978/pp_18_1978.txt) · 10 pages · 94.3%: page 7: under 70% of its words known
 - 🟡 [pp_32_1991](1991/pp_32_1991.txt) · 9 pages · 94.4%: page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% of its words known
 - 🟡 [pp_15_1987](1987/pp_15_1987.txt) · 9 pages · 94.5%: page 4: under 70% of its words known
+- 🟡 [pp_22_1978](1978/pp_22_1978.txt) · 9 pages · 94.5%: page 6: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 95.0%: page 10: under 70% of its words known
 - 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%: page 5: under 70% of its words known
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
@@ -3448,3 +3451,31 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_36_1979](1979/pp_36_1979.txt) · 11 pages · 99.4%
 - ✅ [pp_37_1979](1979/pp_37_1979.txt) · 3 pages · 100.0%
 - ✅ [pp_38_1979](1979/pp_38_1979.txt) · 3 pages · 100.0%
+
+## 1978 (25)
+
+- ✅ [pp_1_1978](1978/pp_1_1978.txt) · 3 pages · 100.0%
+- ✅ [pp_2_1978](1978/pp_2_1978.txt) · 7 pages · 98.2%
+- ✅ [pp_10_1978](1978/pp_10_1978.txt) · 6 pages · 99.3%
+- ✅ [pp_11_1978](1978/pp_11_1978.txt) · 4 pages · 99.6%
+- ✅ [pp_12_1978](1978/pp_12_1978.txt) · 4 pages · 100.0%
+- ✅ [pp_13_1978](1978/pp_13_1978.txt) · 7 pages · 100.0%
+- ✅ [pp_14_1978](1978/pp_14_1978.txt) · 20 pages · 99.9%
+- ✅ [pp_15_1978](1978/pp_15_1978.txt) · 7 pages · 99.1%
+- ✅ [pp_16_1978](1978/pp_16_1978.txt) · 4 pages · 97.8%
+- ✅ [pp_17_1978](1978/pp_17_1978.txt) · 6 pages · 99.7%
+- 🟡 [pp_18_1978](1978/pp_18_1978.txt) · 10 pages · 94.3%
+- 🟡 [pp_19_1978](1978/pp_19_1978.txt) · 11 pages · 92.8%
+- ✅ [pp_20_1978](1978/pp_20_1978.txt) · 9 pages · 96.3%
+- ✅ [pp_21_1978](1978/pp_21_1978.txt) · 11 pages · 93.2%
+- 🟡 [pp_22_1978](1978/pp_22_1978.txt) · 9 pages · 94.5%
+- ✅ [pp_23_1978](1978/pp_23_1978.txt) · 10 pages · 98.1%
+- ✅ [pp_24_1978](1978/pp_24_1978.txt) · 14 pages · 99.6%
+- ✅ [pp_25_1978](1978/pp_25_1978.txt) · 5 pages · 97.8%
+- ✅ [pp_26_1978](1978/pp_26_1978.txt) · 18 pages · 97.9%
+- ✅ [pp_27_1978](1978/pp_27_1978.txt) · 4 pages · 99.5%
+- ✅ [pp_28_1978](1978/pp_28_1978.txt) · 3 pages · 99.6%
+- ✅ [pp_29_1978](1978/pp_29_1978.txt) · 6 pages · 99.4%
+- ✅ [pp_30_1978](1978/pp_30_1978.txt) · 6 pages · 100.0%
+- ✅ [pp_31_1978](1978/pp_31_1978.txt) · 6 pages · 98.9%
+- ✅ [pp_32_1978](1978/pp_32_1978.txt) · 7 pages · 99.9%
