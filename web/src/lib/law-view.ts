@@ -1,6 +1,7 @@
 import type { Family } from "../server/records/law.ts";
 import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
+  CompareLink,
   DocumentView,
   Fact,
   PanelSection,
@@ -9,10 +10,11 @@ import type {
 } from "./document-view.ts";
 import { tanggal } from "./labels.ts";
 import type { OutlinedLaw } from "./laws.ts";
-import { hasMergedVersion } from "./paths.ts";
+import { hasMergedVersion, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
+import { COMPARE_LABEL } from "./version-pair.ts";
 
 const familyBase = (law: OutlinedLaw, family: Family) =>
   family.isBase
@@ -21,6 +23,18 @@ const familyBase = (law: OutlinedLaw, family: Family) =>
 
 const amendingLaws = (family: Family) =>
   family.steps.filter((step) => step.kind === "perubahan");
+
+const compareOf = (family: Family, base: string) => {
+  const before = family.versions[0]?.compareId;
+  const after = family.versions.find((version) => version.made)?.compareId;
+
+  return !family.isBase && isPresent(before) && isPresent(after)
+    ? ({
+        href: lawCompareUrl(base, [before, after]),
+        label: COMPARE_LABEL,
+      } satisfies CompareLink)
+    : undefined;
+};
 
 const stripOf = (law: OutlinedLaw, family: Family) =>
   family.versions.length === 0
@@ -39,6 +53,7 @@ const stripOf = (law: OutlinedLaw, family: Family) =>
         })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
+        compare: compareOf(family, familyBase(law, family)),
       } satisfies VersionStripView);
 
 const baseFact = (law: OutlinedLaw, family: Family | undefined) => {

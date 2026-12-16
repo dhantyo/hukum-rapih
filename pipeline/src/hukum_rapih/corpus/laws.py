@@ -29,7 +29,7 @@ from .regulations import (
 )
 from .search import SearchRecords
 from .titles import law_heading
-from .versions import version_rows
+from .versions import VersionRow, version_rows
 from .write import UNDEFINED, js_object, write_json
 
 LAW_PATH = re.compile(rf"/(?:{'|'.join(sorted(SITE_TYPES))})/[0-9]+/[0-9]{{4}}/")
@@ -121,6 +121,14 @@ class Laws:
                 found.append(Amendment(event.by, event.date, order, gap, data))
         return found
 
+    def made_version(self, base: Regulation, law: Regulation) -> str | None:
+        """The id of the version of ``base`` that ``law`` made, as ``version_history.compare_data``
+        names its versions: the law itself when it amends ``base``, else the amending law it
+        enacts (2026-12-16: UU 2/2015 made version ``perppu_2_2014`` of UU 23/2014). None when
+        no readable version is its."""
+        named = {amendment.by for amendment in self.readable_amendments(base)}
+        return next((i for i in (law.id, *law.relationships["enacts"]) if i in named), None)
+
     def compared_anchors(self, law: Regulation) -> set[str]:
         """The anchors ("uu_3_2020-pasal-4") of every pasal an amendment of ``law`` changes."""
         return {f"{amendment.by}-pasal-{p['num']}"
@@ -195,6 +203,19 @@ class Laws:
         # the row of this law's own text: its first point as the base, else its own id
         current = law.history["points"][0]["id"] if is_base and law.history else law.id
         latest = rows[-1] if rows else None
+        # the comparison of the base law that ends in the version this law made, when it has one
+        made_id = (None if is_base or not koleksi.base.has_text
+                   else self.made_version(koleksi.base, law))
+
+        def compare_id(row: VersionRow) -> Any:
+            """The comparison's id of the version a row stands for: the base's on the first row
+            (the original), the law's own version on the row it made."""
+            if made_id is None or row.point is None:
+                return UNDEFINED
+            if row.point["kind"] == "asli":
+                return koleksi.base.id
+            return made_id if law.id in (row.point.get("after") or []) else UNDEFINED
+
         return {
             "slug": koleksi.slug, "name": koleksi.name, "named": koleksi.named, "isBase": is_base,
             "role": self.collections.role_label(koleksi, law.id),
@@ -204,6 +225,7 @@ class Laws:
                 "here": row.point is not None and row.point["id"] == current,
                 "made": row.point is not None and not is_base
                 and law.id in (row.point.get("after") or []),
+                "compareId": compare_id(row),
             } for row in rows],
             "latestHref": latest.href if is_base and latest and latest.href else UNDEFINED,
             "comparable": has_text and is_base and self.has_amendment_steps(law),
