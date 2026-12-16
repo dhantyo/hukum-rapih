@@ -4,7 +4,7 @@ import { Show } from "solid-js";
 import { useAfterDelay } from "../lib/delayed.ts";
 import { css } from "../styles/css.ts";
 import { motion } from "../styles/motion.stylex.ts";
-import { color, size } from "../styles/tokens.stylex.ts";
+import { color } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 
 const sweep = stylex.keyframes({
@@ -17,10 +17,10 @@ const styles = stylex.create({
     insetInline: 0,
     overflow: "hidden",
     blockSize: 3,
-    insetBlockStart: size.header,
+    insetBlockStart: 0,
     pointerEvents: "none",
     position: "fixed",
-    zIndex: 16,
+    zIndex: 30,
   },
   line: {
     animationDuration: "1.1s",
@@ -33,7 +33,7 @@ const styles = stylex.create({
   },
 });
 
-/** A thin line under the header while something loads. It appears only after `LOADING_DELAY_MS`,
+/** A thin line at the top of the page while something loads. It appears only after `LOADING_DELAY_MS`,
  * so a fast navigation shows nothing; the `<output>` is always there so a screen reader hears
  * "Memuat" when it fills. Reduced motion gets a still line. */
 export const LoadingBar = (props: { active: boolean }) => {
