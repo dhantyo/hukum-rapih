@@ -1,9 +1,9 @@
 # PP: stored texts
 
-3,176 of 3,176 files read: ✅ 3,121 · 🟡 54 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+3,201 of 3,626 files read: ✅ 3,145 · 🟡 55 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (55)
+## To read again (56)
 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
@@ -31,6 +31,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_12_1983](1983/pp_12_1983.txt) · 5 pages · 86.1%: 86% of the words are known
 - 🟡 [pp_16_1992](1992/pp_16_1992.txt) · 13 pages · 86.9%: 87% of the words are known
 - 🟡 [pp_13_1981](1981/pp_13_1981.txt) · 6 pages · 87.2%: 87% of the words are known
+- 🟡 [pp_23_1980](1980/pp_23_1980.txt) · 4 pages · 87.4%: 87% of the words are known
 - 🟡 [pp_29_1983](1983/pp_29_1983.txt) · 4 pages · 87.5%: 88% of the words are known
 - 🟡 [pp_44_1999](1999/pp_44_1999.txt) · 11 pages · 87.7%: 88% of the words are known
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
@@ -3348,8 +3349,33 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_54_1981](1981/pp_54_1981.txt) · 6 pages · 99.0%
 - ✅ [pp_55_1981](1981/pp_55_1981.txt) · 13 pages · 99.7%
 
-## 1980 (18)
+## 1980 (43)
 
+- ✅ [pp_1_1980](1980/pp_1_1980.txt) · 5 pages · 98.0%
+- ✅ [pp_2_1980](1980/pp_2_1980.txt) · 3 pages · 97.3%
+- ✅ [pp_10_1980](1980/pp_10_1980.txt) · 2 pages · 100.0%
+- ✅ [pp_11_1980](1980/pp_11_1980.txt) · 5 pages · 99.7%
+- ✅ [pp_12_1980](1980/pp_12_1980.txt) · 2 pages · 100.0%
+- ✅ [pp_13_1980](1980/pp_13_1980.txt) · 4 pages · 100.0%
+- ✅ [pp_14_1980](1980/pp_14_1980.txt) · 3 pages · 99.9%
+- ✅ [pp_15_1980](1980/pp_15_1980.txt) · 3 pages · 100.0%
+- ✅ [pp_16_1980](1980/pp_16_1980.txt) · 2 pages · 99.7%
+- ✅ [pp_17_1980](1980/pp_17_1980.txt) · 7 pages · 97.9%
+- ✅ [pp_18_1980](1980/pp_18_1980.txt) · 7 pages · 98.8%
+- ✅ [pp_19_1980](1980/pp_19_1980.txt) · 5 pages · 98.6%
+- ✅ [pp_20_1980](1980/pp_20_1980.txt) · 3 pages · 99.4%
+- ✅ [pp_21_1980](1980/pp_21_1980.txt) · 2 pages · 100.0%
+- ✅ [pp_22_1980](1980/pp_22_1980.txt) · 3 pages · 100.0%
+- 🟡 [pp_23_1980](1980/pp_23_1980.txt) · 4 pages · 87.4%
+- ✅ [pp_24_1980](1980/pp_24_1980.txt) · 5 pages · 90.5%
+- ✅ [pp_25_1980](1980/pp_25_1980.txt) · 5 pages · 99.9%
+- ✅ [pp_26_1980](1980/pp_26_1980.txt) · 2 pages · 98.6%
+- ✅ [pp_27_1980](1980/pp_27_1980.txt) · 3 pages · 97.0%
+- ✅ [pp_28_1980](1980/pp_28_1980.txt) · 3 pages · 99.7%
+- ✅ [pp_29_1980](1980/pp_29_1980.txt) · 14 pages · 99.8%
+- ✅ [pp_30_1980](1980/pp_30_1980.txt) · 19 pages · 99.8%
+- ✅ [pp_31_1980](1980/pp_31_1980.txt) · 13 pages · 98.7%
+- ✅ [pp_32_1980](1980/pp_32_1980.txt) · 3 pages · 99.3%
 - ✅ [pp_38_1980](1980/pp_38_1980.txt) · 3 pages · 92.9%
 - ✅ [pp_39_1980](1980/pp_39_1980.txt) · 4 pages · 100.0%
 - ✅ [pp_40_1980](1980/pp_40_1980.txt) · 3 pages · 93.2%
