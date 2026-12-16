@@ -5,12 +5,9 @@ import { runName } from "../lib/compare-span.ts";
 import type { UnchangedPasal } from "../lib/compare-span.ts";
 import { SKIPPED_BOX } from "../lib/fold-sizes.ts";
 import { css } from "../styles/css.ts";
-import { onlyChanged } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { PasalText } from "./law-text.tsx";
-
-const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
   run: {
@@ -19,10 +16,6 @@ const styles = stylex.create({
     borderStyle: "solid",
     borderWidth: 1,
     marginBlock: space.s3,
-    display: {
-      default: "block",
-      [stylex.when.ancestor(ONLY_CHANGED, onlyChanged)]: "none",
-    },
   },
   summary: {
     padding: `${space.s2} ${space.s3}`,
@@ -67,7 +60,7 @@ const styles = stylex.create({
 /**
  * Neighbouring pasal that read the same in every column, as one quiet row that says so and opens
  * to the text, shown once. A native `<details>`, so it needs no script and find-in-page
- * opens it. The "Yang berubah saja" box of the bar hides it.
+ * opens it. The "Yang berubah saja" box of the bar keeps it from mounting.
  */
 export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
   <details class={css(styles.run)} data-cmp-same>
