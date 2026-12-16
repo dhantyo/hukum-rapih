@@ -33,20 +33,27 @@ export const CITE_WORDS = new Set(
   SITE_JENIS.map((jenis) => JENIS[jenis].cite.toLowerCase())
 );
 
-/** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
-export const tanggal = (date: string) => {
+const SHORT_MONTHS = MONTHS.map((name) => name.slice(0, 3));
+
+const dateIn = (date: string, months: readonly string[]) => {
   const [year, month, day] = date.split("-");
 
   if (month === undefined || month === "") {
     return year;
   }
 
-  const name = MONTHS[Number(month) - 1];
+  const name = months[Number(month) - 1];
 
   return day === undefined || day === ""
     ? `${name} ${year}`
     : `${Number(day)} ${name} ${year}`;
 };
+
+/** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
+export const tanggal = (date: string) => dateIn(date, MONTHS);
+
+/** The same date with the month cut to three letters ("Agustus" -> "Agu"): "2008-03-31" -> "31 Mar 2008". */
+export const tanggalSingkat = (date: string) => dateIn(date, SHORT_MONTHS);
 
 export const PROVENANCE = {
   official: {

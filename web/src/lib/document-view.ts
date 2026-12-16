@@ -5,9 +5,10 @@ import type { LawChapter } from "./compare-span.ts";
 import type { Comparison } from "./compare.ts";
 import type { ComparedPasal } from "./compared-pasal.ts";
 import { JENIS } from "./labels.ts";
-import { DRAFT_PREFIX, isOwnVersion, jenisOf } from "./paths.ts";
+import { DRAFT_PREFIX, jenisOf, lawCite } from "./paths.ts";
 import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
 import type { TextOutline } from "./text-outline.ts";
+import { isPresent } from "./text.ts";
 import type { ColumnOption } from "./version-pair.ts";
 
 export interface Crumb {
@@ -22,8 +23,8 @@ export interface StripVersion {
   href?: string;
   missing: boolean;
   here: boolean;
-  /** The law that made this version, when the page has a link to it: its name in the label is that link. */
-  by?: Required<Name>;
+  /** The laws that made this version, when the page has a link to each: the row names them in place of the label. */
+  by?: Required<Name>[];
   /** The id of the version this point stands for in a comparison, when the point has text and a
    * comparison lists it. */
   id?: string;
@@ -85,12 +86,9 @@ export type StatusView =
       /** The state's key ("berlaku", "dicabut", "ruu"); "dicabut" and "tidak_berlaku" read as gone. */
       state: string | null | undefined;
       label: string | null | undefined;
+      /** The laws that repealed it, for the reason after the state ("dicabut oleh UU 8/2012"). */
       revokedBy?: Name[];
-      /** The years it changed in. */
-      changed: string[];
-      /** A merged text: tagged "disusun otomatis". */
-      generated?: boolean;
-      /** The facts after the state, each a clause: "ditetapkan 5 April 2008", "mengubah UU 1/2024". */
+      /** A bill's last stage after its state: "Pembicaraan Tingkat I, 5 Mei 2026". A law has none. */
       notes: { text: string; names?: Name[] }[];
     }
   | {
@@ -208,20 +206,32 @@ export interface DocumentView {
   comparing: boolean;
 }
 
-/** The years a document changed in: of every own version (`isOwnVersion`) after the first that has a date, oldest first, each once. */
-export const changeYears = (
-  versions: { date: string | null; href?: string }[],
-  base: string
-) => [
-  ...new Set(
-    versions
-      .filter((version) => isOwnVersion(version.href, base))
-      .slice(1)
-      .flatMap((version) =>
-        version.date === null ? [] : [version.date.slice(0, 4)]
-      )
-  ),
-];
+/** A law named by its citation ("UU 8/2012") when its address gives one, else as the record names it. */
+export const cited = (law: { label: string; href?: string | null }) => ({
+  label: (isPresent(law.href) ? lawCite(law.href) : undefined) ?? law.label,
+  href: law.href ?? undefined,
+});
+
+/** The fact for each law that repealed a document: "Dicabut oleh UU 8/2012". */
+export const repealFacts = (
+  revokedBy: readonly { label: string; href?: string | null }[]
+) =>
+  revokedBy.map((law) => {
+    const { label, href } = cited(law);
+
+    return { label: "Dicabut oleh", value: label, href } satisfies Fact;
+  });
+
+/** The laws of `laws` that `label` names ("Setelah UU 1/2020 dan UU 2/2020"), in the order it names them; none when it names no law that has a link. */
+export const namedIn = (label: string, laws: readonly Name[]) => {
+  const named = laws
+    .flatMap(({ href, label: name }) =>
+      isPresent(href) && label.includes(name) ? [{ href, label: name }] : []
+    )
+    .toSorted((a, b) => label.indexOf(a.label) - label.indexOf(b.label));
+
+  return named.length === 0 ? undefined : named;
+};
 
 /** Whether a view part (a status, a panel section, a body) is of the `kind` asked for. */
 export const isKind = <T extends { kind: string }, K extends T["kind"]>(

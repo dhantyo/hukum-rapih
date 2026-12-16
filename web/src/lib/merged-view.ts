@@ -1,35 +1,40 @@
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
-import { changeYears, lawJenis } from "./document-view.ts";
+import { cited, lawJenis, namedIn, repealFacts } from "./document-view.ts";
 import type {
   DocumentBody,
   DocumentView,
   Fact,
   PanelSection,
+  RelatedSection,
   StripVersion,
 } from "./document-view.ts";
-import { tanggal } from "./labels.ts";
 import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
-import { isPresent } from "./text.ts";
 import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
 
-const lawNamedBy = (facts: readonly Fact[], label: string) =>
-  facts
-    .flatMap(({ href, value }) =>
-      isPresent(href) && isPresent(value) && label.includes(value)
-        ? [{ href, label: value }]
-        : []
-    )
-    .at(0);
-
 const isOnStrip = (fact: Fact, points: readonly StripVersion[]) =>
-  points.some(
-    (point) =>
-      point.by !== undefined &&
-      point.by.href === fact.href &&
-      point.by.label === fact.value
+  points.some((point) =>
+    (point.by ?? []).some(
+      (law) => law.href === fact.href && law.label === fact.value
+    )
   );
+
+const relatedOf = (
+  facts: readonly Fact[],
+  base: string,
+  points: readonly StripVersion[]
+) => {
+  const shown = facts.filter(
+    (fact) => fact.href !== base && !isOnStrip(fact, points)
+  );
+
+  return shown.length === 0
+    ? []
+    : ([
+        { kind: "facts", title: "Hubungan", facts: shown },
+      ] satisfies RelatedSection[]);
+};
 
 /**
  * What a merged text's addresses read: the text itself (with whether it can be compared and the
@@ -45,6 +50,7 @@ export type MergedPage =
 
 const pointsOf = (collection: Collection, reading: boolean) => {
   const { versions, facts } = collection.merged;
+  const named = facts.map(({ href, value }) => ({ href, label: value }));
 
   return versions.map(
     (entry, index) =>
@@ -54,7 +60,7 @@ const pointsOf = (collection: Collection, reading: boolean) => {
         href: entry.href,
         missing: entry.missing,
         here: reading && entry.href === collection.path,
-        by: index === 0 ? undefined : lawNamedBy(facts, entry.label),
+        by: index === 0 ? undefined : namedIn(entry.label, named),
         id: entry.ids.findLast((id) => collection.comparedIds.includes(id)),
       }) satisfies StripVersion
   );
@@ -107,15 +113,8 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
   const jenis = lawJenis(version.base.href);
   const year = version.base.href.split("/").at(-2) ?? "";
   const reading = page.at === "text";
-  const here = version.versions.find((entry) => entry.href === collection.path);
 
   const points = pointsOf(collection, reading);
-
-  const amending = here
-    ? version.amendments.filter((amendment) =>
-        here.label.includes(amendment.label)
-      )
-    : [];
 
   return {
     jenis,
@@ -134,18 +133,8 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       kind: "status",
       state: version.status?.key,
       label: version.status?.label,
-      changed: changeYears(version.versions, version.base.href),
-      generated: true,
-      notes: reading
-        ? [
-            ...(isPresent(here?.date)
-              ? [{ text: `teks per ${tanggal(here.date)}` }]
-              : []),
-            ...(amending.length > 0
-              ? [{ text: "setelah", names: amending }]
-              : []),
-          ]
-        : [],
+      revokedBy: collection.revokedBy.map(cited),
+      notes: [],
     },
     versions: {
       versions: points,
@@ -163,13 +152,11 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     },
     text: version.text,
     panel: panelOf(collection, page),
-    related: [
-      {
-        kind: "facts",
-        title: "Undang-undang",
-        facts: version.facts.filter((fact) => !isOnStrip(fact, points)),
-      },
-    ],
+    related: relatedOf(
+      [...version.facts, ...repealFacts(collection.revokedBy)],
+      version.base.href,
+      points
+    ),
     body: bodyOf(collection, page, points),
     comparing: !reading,
   } satisfies DocumentView;

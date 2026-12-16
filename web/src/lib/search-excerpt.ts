@@ -1,7 +1,5 @@
-import * as v from "valibot";
-
-import { CITE_WORDS, JENIS } from "./labels.ts";
-import { SITE_JENIS, siteJenis } from "./schemas.ts";
+import { CITE_WORDS } from "./labels.ts";
+import { lawCite } from "./paths.ts";
 import { norm } from "./search-query.ts";
 
 interface ExcerptPart {
@@ -78,16 +76,9 @@ export const searchWords = (query: string) =>
     .split(" ")
     .filter((word) => word !== "" && !CITE_WORDS.has(word) && word !== "pasal");
 
-const LAW_URL = new RegExp(
-  `^/(?<jenis>${SITE_JENIS.join("|")})/(?<number>\\d+)/(?<year>\\d{4})/`,
-  "u"
-);
-
 /** "/uu/3/2011/" with "Transfer Dana" -> "UU 3/2011 tentang Transfer Dana", as the catalog names a law. */
 export const hitTitle = (url: string, title: string) => {
-  const found = LAW_URL.exec(url)?.groups;
+  const cite = lawCite(url);
 
-  return found === undefined
-    ? title
-    : `${JENIS[v.parse(siteJenis, found.jenis)].cite} ${found.number}/${found.year} tentang ${title}`;
+  return cite === undefined ? title : `${cite} tentang ${title}`;
 };

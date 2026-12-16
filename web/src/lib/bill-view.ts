@@ -168,7 +168,6 @@ const billHead = (bill: DraftBill) => {
       kind: "status",
       state: "ruu",
       label: isPresent(bill.enacted_as) ? "Disahkan" : "Dibahas di DPR",
-      changed: [],
       notes: last
         ? [{ text: `${stageLabel(last.stage)}, ${tanggal(last.date)}` }]
         : [],
@@ -186,7 +185,7 @@ const stripPoints = (
     .map(
       (document) =>
         ({
-          label: draftVersionName(document),
+          label: docTypeLabel(document.type),
           date: document.date,
           href: document.hasText ? draftUrl(slug, document.id) : undefined,
           missing: !document.hasText,

@@ -7,6 +7,7 @@ import { readCatalog } from "../server/records/catalog.ts";
 import { readCollectionVersions } from "../server/records/collection-comparison.ts";
 import type { CollectionVersion } from "../server/records/collection-version.ts";
 import { readCollectionVersion } from "../server/records/collection-version.ts";
+import { readLaw } from "../server/records/law.ts";
 import type { CompareRequest } from "./compare.ts";
 import { collectionVersion, slug } from "./schemas.ts";
 import { outlineOf } from "./text-outline.ts";
@@ -46,6 +47,7 @@ export const getCollection = prerendered(
 
     const { notes: _notes, text, ...page } = merged;
     const compared = await readCollectionVersions(collectionSlug);
+    const base = await readLaw(merged.base.href);
 
     return {
       slug: collectionSlug,
@@ -55,6 +57,7 @@ export const getCollection = prerendered(
       title: collection.t,
       path: version === "latest" ? collection.u : `${collection.u}${version}/`,
       comparedIds: compared?.map((entry) => entry.id) ?? [],
+      revokedBy: base?.revokedBy ?? [],
       merged: {
         ...page,
         text: outlineOf(text),
