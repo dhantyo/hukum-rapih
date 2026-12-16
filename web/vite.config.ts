@@ -11,6 +11,7 @@ import Icons from "unplugin-icons/vite";
 import * as v from "valibot";
 import { defineConfig } from "vitest/config";
 
+import { draftUrl } from "./src/lib/paths.ts";
 import { staticPagePath } from "./src/lib/schemas.ts";
 
 const corpusRelease = () => {
@@ -20,6 +21,43 @@ const corpusRelease = () => {
     ? ""
     : readFileSync(nodePath.join(directory, "active-release"), "utf-8").trim();
 };
+
+const readListing = <Schema extends v.GenericSchema>(
+  schema: Schema,
+  key: string
+) => {
+  try {
+    const text = readFileSync(
+      nodePath.join(
+        process.env.HUKUM_CORPUS_DIR ?? "",
+        "releases",
+        corpusRelease(),
+        key
+      ),
+      "utf-8"
+    );
+
+    const parsed = v.safeParse(schema, JSON.parse(text));
+
+    return parsed.success ? parsed.output : null;
+  } catch {
+    return null;
+  }
+};
+
+const catalogLaws = v.object({
+  laws: v.array(v.object({ u: v.string() })),
+});
+
+const draftListing = v.array(v.object({ slug: v.string() }));
+
+const listedPages = () => [
+  ...(readListing(catalogLaws, "law-catalog.json")?.laws.map(({ u }) => u) ??
+    []),
+  ...(readListing(draftListing, "listings/drafts.json")?.map(({ slug }) =>
+    draftUrl(slug)
+  ) ?? []),
+];
 
 const everyLinkedPageRenders = {
   name: "every-linked-page-renders",
@@ -62,7 +100,7 @@ export default defineConfig({
     prerender({
       mode: "hybrid",
       emitPages: true,
-      pages: ["/", "/tentang/", "/peraturan/"],
+      pages: ["/", "/tentang/", "/peraturan/", ...listedPages()],
       concurrency: 4,
       filter: (path) => v.is(staticPagePath, slashed(path)),
       failOnError: false,
