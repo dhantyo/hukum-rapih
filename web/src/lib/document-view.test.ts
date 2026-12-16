@@ -157,6 +157,28 @@ describe(lawView, () => {
     );
   });
 
+  it("offers an amending law's page a comparison of its base law before and after it", () => {
+    const view = lawView({
+      ...law,
+      path: "/uu/19/2016/",
+      family: {
+        ...family,
+        isBase: false,
+        steps: [{ kind: "pokok", label: "UU 11/2008", href: "/uu/11/2008/" }],
+        versions: family.versions.map((version) => ({
+          ...version,
+          made: true,
+        })),
+      },
+    });
+
+    expect(view.versions?.compare).toStrictEqual({
+      href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_19_2016",
+      label: "Bandingkan",
+    });
+    expect(lawView(law).versions?.compare).toBeUndefined();
+  });
+
   it("lists the laws it revoked and the laws that revoked it under Hubungan, each a link, and drops the block when there are none", () => {
     const view = lawView({
       ...law,
