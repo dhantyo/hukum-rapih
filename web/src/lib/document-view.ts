@@ -212,15 +212,35 @@ export const cited = (law: { label: string; href?: string | null }) => ({
   href: law.href ?? undefined,
 });
 
-/** The fact for each law that repealed a document: "Dicabut oleh UU 8/2012". */
-export const repealFacts = (
-  revokedBy: readonly { label: string; href?: string | null }[]
-) =>
-  revokedBy.map((law) => {
-    const { label, href } = cited(law);
+const upperFirst = (text: string) =>
+  `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
 
-    return { label: "Dicabut oleh", value: label, href } satisfies Fact;
-  });
+/** A law as the record links it. */
+interface LinkedLaw {
+  label: string;
+  href?: string | null;
+}
+
+const factOf = (label: string, law: LinkedLaw) => {
+  const { label: value, href } = cited(law);
+
+  return { label, value, href } satisfies Fact;
+};
+
+/**
+ * What a law says under "Hubungan": what it did to other laws ("Mengubah", "Mencabut", with the
+ * verb as the record gives it), then the laws that revoked it ("Dicabut oleh"). That a law
+ * amended or revoked another is stated in the record.
+ */
+export const relationFacts = (law: {
+  relations: readonly (LinkedLaw & { verb: string })[];
+  revokedBy: readonly LinkedLaw[];
+}) => [
+  ...law.relations.map((relation) =>
+    factOf(upperFirst(relation.verb), relation)
+  ),
+  ...law.revokedBy.map((revoker) => factOf("Dicabut oleh", revoker)),
+];
 
 /** The laws of `laws` that `label` names ("Setelah UU 1/2020 dan UU 2/2020"), in the order it names them; none when it names no law that has a link. */
 export const namedIn = (label: string, laws: readonly Name[]) => {

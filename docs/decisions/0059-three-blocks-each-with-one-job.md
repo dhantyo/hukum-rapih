@@ -8,7 +8,7 @@ Narrows the right rail of [0050](0050-related-laws-in-the-right-rail.md) and the
 
 - **Status** says the state and, when the law was repealed, the reason, each law a link to its own page: "Tidak berlaku · dicabut oleh UU 8/2012". It does not list the years a law changed in, the date of the text being read, the laws that made it, or a "disusun otomatis" label.
 - **Versions** (the strip) is the only place versions appear. A row is the act that made the version and its date, as the record gives them: "Teks asli · 31 Mar 2008", "Perppu 1/2009 · 26 Feb 2009", "UU 17/2009 · 29 Mei 2009". The row being read is marked. A version with no date shows none. One note under a merged strip says the texts are assembled automatically from the amending laws. The one "Bandingkan" button stays under the strip.
-- **Hubungan** (was "Undang-undang") holds only links to other laws: "Menggantikan UU 12/2003", "Dicabut oleh UU 8/2012". A fact that links to the page being read is left out; "Undang-undang pokok" stays when it names a different law than the one read. A law already linked from a row of the strip is not repeated.
+- **Hubungan** (was "Undang-undang") holds only links to other laws: "Mencabut UU 12/2003", "Dicabut oleh UU 8/2012" (2026-12-16: "Menggantikan" became "Mencabut", decision 0058). A fact that links to the page being read is left out; "Undang-undang pokok" stays when it names a different law than the one read. A law already linked from a row of the strip is not repeated.
 
 ## Why
 

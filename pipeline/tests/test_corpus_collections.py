@@ -11,6 +11,7 @@ from test_amendments import AMENDING
 
 from hukum_rapih.corpus.collection_export import export_collections
 from hukum_rapih.corpus.laws import Laws
+from hukum_rapih.corpus.write import UNDEFINED
 from hukum_rapih.history import build as build_history
 
 BASE_TEXT = """PREFACE
@@ -91,9 +92,7 @@ def test_a_collection_with_a_text_has_the_merged_text_as_latest(merged):
     assert record["status"] == {"key": "diubah", "label": "Diubah"}
     assert record["amended"] == 1
     assert record["amendments"] == [{"label": "UU 3/2020", "href": "/uu/3/2020/"}]
-    assert record["facts"] == [
-        {"label": "Undang-undang pokok", "value": "UU 4/2009", "href": "/uu/4/2009/"},
-        {"label": "Perubahan ke-1", "value": "UU 3/2020", "href": "/uu/3/2020/"}]
+    assert record["amendedBy"] == [{"label": "UU 3/2020", "href": "/uu/3/2020/"}]
     assert [(v["label"], v["href"], v["inForce"]) for v in record["versions"]] == [
         ("Teks asli", "/uu/4/2009/", False), ("Setelah UU 3/2020", "/koleksi/uu-tambang/", True)]
     assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], ["uu_3_2020"]]
@@ -229,16 +228,15 @@ def test_every_dated_version_has_its_own_record(tmp_path):
         "uu_4_2009", "uu_3_2020", "uu_5_2022"]
 
 
-def _replaced_family(root: Path, base_amended: bool, subject: str = "MINERAL DAN BATUBARA") -> None:
-    """UU 4/2009 (amended by UU 3/2020) replaced on the same matter by UU 7/2021, which also
-    revoked a law on another matter (2026-12-15: UU 23/2014 back to UU 22/1948)."""
+def _revoked_family(root: Path, base_amended: bool) -> None:
+    """UU 4/2009 (amended by UU 3/2020) revoked by UU 7/2021, which also revoked UU 1/1990."""
     _amended_family(root, AMENDING, order=1)
     record = root / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
     data = yaml.safe_load(record.read_text())
     data["relationships"]["revoked_by"] = ["uu_7_2021"]
     record.write_text(yaml.safe_dump(data, allow_unicode=True))
     amended_by = ["uu_8_2022"] if base_amended else []
-    _law(root, "uu_7_2021", BASE_TEXT, tentang=subject, tanggal_penetapan="2021-02-01",
+    _law(root, "uu_7_2021", BASE_TEXT, tentang="MINERAL DAN BATUBARA", tanggal_penetapan="2021-02-01",
          relationships={"revokes": ["uu_1_1990", "uu_4_2009"], "amended_by": amended_by})
     _law(root, "uu_1_1990", None, tentang="PAJAK", tanggal_penetapan="1990-01-01",
          relationships={"revoked_by": ["uu_7_2021"]})
@@ -248,13 +246,13 @@ def _replaced_family(root: Path, base_amended: bool, subject: str = "MINERAL DAN
              relationships={"amends": [{"id": "uu_7_2021", "order": 1, "changes": CHANGES}]})
 
 
-def test_a_replaced_law_keeps_its_own_collection_and_versions(tmp_path):
-    _replaced_family(tmp_path / "data", base_amended=True)
+def test_a_revoked_law_keeps_its_own_collection_and_versions(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
     collections = _export(tmp_path / "data", tmp_path / "out")
     assert sorted(p.name for p in collections.iterdir()) == [
         "mineral-dan-batubara", "pertambangan-mineral-dan-batubara"]
     earlier = _read(collections / "pertambangan-mineral-dan-batubara", "latest")
-    assert (earlier["base"]["href"], earlier["facts"][0]["value"]) == ("/uu/4/2009/", "UU 4/2009")
+    assert earlier["base"]["href"] == "/uu/4/2009/"
     assert [(v["label"], v["href"]) for v in earlier["versions"]] == [
         ("Teks asli", "/uu/4/2009/"), ("Setelah UU 3/2020", "/koleksi/pertambangan-mineral-dan-batubara/")]
     later = collections / "mineral-dan-batubara"
@@ -263,26 +261,47 @@ def test_a_replaced_law_keeps_its_own_collection_and_versions(tmp_path):
     assert sorted(p.name for p in later.iterdir()) == ["comparisons", "latest.json", "perubahan.json"]
 
 
-def test_a_later_law_lists_the_laws_it_replaced_as_links_to_their_own_pages(tmp_path):
-    _replaced_family(tmp_path / "data", base_amended=True)
+def test_the_strip_of_a_law_that_revoked_another_holds_only_its_own_versions(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
     collections = _export(tmp_path / "data", tmp_path / "out")
     latest = _read(collections / "mineral-dan-batubara", "latest")
     assert [(v["label"], v["href"], v["ids"]) for v in latest["versions"]] == [
-        ("UU 4/2009", "/uu/4/2009/", ["uu_4_2009"]),
         ("Teks asli", "/uu/7/2021/", ["uu_7_2021"]),
         ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/", ["uu_8_2022"])]
-    assert [(f["label"], f["value"], f["href"]) for f in latest["facts"]] == [
-        ("Undang-undang pokok", "UU 7/2021", "/uu/7/2021/"),
-        ("Perubahan ke-1", "UU 8/2022", "/uu/8/2022/"),
-        ("Menggantikan", "UU 1/1990", "/uu/1/1990/"), ("Menggantikan", "UU 4/2009", "/uu/4/2009/")]
+    assert latest["amendedBy"] == [{"label": "UU 8/2022", "href": "/uu/8/2022/"}]
+
+
+def test_a_law_with_amendments_only_keeps_its_strip(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    earlier = _read(collections / "pertambangan-mineral-dan-batubara", "latest")
+    assert [(v["label"], v["ids"]) for v in earlier["versions"]] == [
+        ("Teks asli", ["uu_4_2009"]), ("Setelah UU 3/2020", ["uu_3_2020"])]
+
+
+def test_a_law_lists_what_it_revoked_and_what_revoked_it(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
     laws = Laws(tmp_path / "data")
-    steps = laws.reader_law(laws.regulations.get("uu_7_2021"), None, [])["family"]["steps"]
-    assert [(s["kind"], s["label"], s["href"]) for s in steps if s["kind"] == "pendahulu"] == [
-        ("pendahulu", "UU 1/1990", "/uu/1/1990/"), ("pendahulu", "UU 4/2009", "/uu/4/2009/")]
+
+    def read(law_id: str) -> dict:
+        return laws.reader_law(laws.regulations.get(law_id), None, [])
+
+    later = read("uu_7_2021")
+    assert [(r["verb"], r["href"]) for r in later["relations"]] == [
+        ("mencabut", "/uu/1/1990/"), ("mencabut", "/uu/4/2009/")]
+    assert [link["href"] for link in read("uu_4_2009")["revokedBy"]] == ["/uu/7/2021/"]
+
+
+def test_a_revoked_law_without_amendments_has_no_strip(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
+    laws = Laws(tmp_path / "data")
+    revoked = laws.reader_law(laws.regulations.get("uu_1_1990"), None, [])
+    assert revoked["family"] is UNDEFINED               # the law that revoked it is not its version
+    assert [link["href"] for link in revoked["revokedBy"]] == ["/uu/7/2021/"]
 
 
 def test_a_record_names_a_base_whose_address_carries_it(tmp_path):
-    _replaced_family(tmp_path / "data", base_amended=True)
+    _revoked_family(tmp_path / "data", base_amended=True)
     collections = _export(tmp_path / "data", tmp_path / "out")
     laws = Laws(tmp_path / "data")
     for koleksi in laws.collections.all:
@@ -296,33 +315,18 @@ def test_a_record_names_a_base_whose_address_carries_it(tmp_path):
                 h for h in (v["href"] for v in record["versions"]) if h.startswith(own)]
 
 
-def test_a_law_replaced_by_a_later_one_is_still_the_collection_of_its_own_page(tmp_path):
-    _replaced_family(tmp_path / "data", base_amended=True)
+def test_a_law_revoked_by_a_later_one_is_still_the_collection_of_its_own_page(tmp_path):
+    _revoked_family(tmp_path / "data", base_amended=True)
     collections = Laws(tmp_path / "data").collections
     assert collections.of("uu_4_2009").base.id == "uu_4_2009"
     assert collections.of("uu_7_2021").base.id == "uu_7_2021"
-    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == ["uu_4_2009"]
 
 
 def test_a_base_never_amended_heads_the_collection_with_its_own_text(tmp_path):
     # 2026-12-16: UU 28/2014 on Hak Cipta, never amended, was left out after UU 6/1982
-    _replaced_family(tmp_path / "data", base_amended=False)
+    _revoked_family(tmp_path / "data", base_amended=False)
     collections = _export(tmp_path / "data", tmp_path / "out")
     assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]
-
-
-@pytest.mark.parametrize(("subject", "replaces"), [
-    ("MINERAL DAN BATUBARA", True),                                    # narrower: the same matter
-    # broader: the same matter too (2026-12-16: UU 8/2019 on Haji dan Umrah after UU 13/2008)
-    ("PERTAMBANGAN MINERAL, BATUBARA DAN PANAS BUMI", True),
-    # a law about another law is on no matter of its own
-    ("PENCABUTAN UNDANG-UNDANG PERTAMBANGAN MINERAL DAN BATUBARA", False),
-])
-def test_a_law_replaces_another_on_the_same_matter(tmp_path, subject, replaces):
-    _replaced_family(tmp_path / "data", base_amended=True, subject=subject)
-    collections = Laws(tmp_path / "data").collections
-    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == (
-        ["uu_4_2009"] if replaces else [])
 
 
 # a law that only makes a Perppu a law: it changes no pasal itself

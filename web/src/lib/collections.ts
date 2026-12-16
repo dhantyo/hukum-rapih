@@ -57,6 +57,7 @@ export const getCollection = prerendered(
       title: collection.t,
       path: version === "latest" ? collection.u : `${collection.u}${version}/`,
       comparedIds: compared?.map((entry) => entry.id) ?? [],
+      relations: base?.relations ?? [],
       revokedBy: base?.revokedBy ?? [],
       merged: {
         ...page,
