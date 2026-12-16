@@ -58,6 +58,23 @@ def test_a_long_lampiran_goes_on_over_pages_with_its_heading_on_each(monkeypatch
     assert pages[-1] == [_p("x" * 300)]
 
 
+def test_a_long_table_goes_on_over_pages_with_its_heading_rows_on_each(monkeypatch):
+    from hukum_rapih.corpus import lampiran
+
+    monkeypatch.setattr(lampiran, "PAGE_BYTES", 300)
+
+    def row(tag: str, text: str) -> dict:
+        return {"tag": "tr", "children": [{"tag": tag, "children": [_p(text)]}]}
+
+    head = row("th", "Pos tarif")
+    body = [row("td", f"8423.30.{n:02}.00") for n in range(10)]
+    pages = lampiran.split([{"tag": "table", "children": [head, *body]}])
+
+    assert len(pages) > 1
+    assert all(page[0]["children"][0] == head for page in pages)
+    assert [r for page in pages for r in page[0]["children"][1:]] == body
+
+
 @pytest.mark.parametrize(("body", "placeholder"), [
     ("Anggaran ditetapkan seperti yang dinyatakan pada lampiran-lampiran\n    undang-undang ini.", True),
     ("Peta tercantum dalam lampiran dan merupakan bagian tidak terpisahkan dari Undang-Undang ini.",

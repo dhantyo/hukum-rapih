@@ -2,14 +2,18 @@ name: Lampiran tables
 
 # Reads the Lampiran tables of the stored files named (pipeline/scripts/lampiran_tables.py,
 # hukum_rapih/pdf/tables.py; plan step 6, rule S44) and commits them to
-# data/sources/tables on main. The PDFs are fetched and dropped. A law takes its tables at its
-# next reparse.
+# data/sources/tables on main, or with keep off uploads them to look at first. The PDFs are
+# fetched and dropped. A law takes its tables at its next reparse.
 on:
   workflow_dispatch:
     inputs:
       only:
         description: "Stored file ids, space-separated (e.g. uu_23_2014)"
         required: true
+      keep:
+        description: "Commit the tables; off: upload them as an artifact to look at first"
+        type: boolean
+        default: true
 
 permissions:
   contents: write # pushes data/sources/tables
@@ -34,7 +38,14 @@ jobs:
         run: |
           read -ra ids <<< "$ONLY"
           uv run python scripts/lampiran_tables.py "${ids[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Upload them to look at
+        if: ${{ !inputs.keep }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lampiran-tables
+          path: data/sources/tables
       - name: Commit them
+        if: ${{ inputs.keep }}
         run: |
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

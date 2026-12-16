@@ -212,7 +212,13 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    columns, each cell's lines a paragraph at each list marker, the heading printed over two lines
    one row) into `data/sources/tables/`, the parser reads them as one table per section, over its
    pages, and writes a Bluebell `TABLE`; the Lampiran page shows them as tables. Left: the other
-   34 laws, each checked by eye before its tables are kept.
+   34 laws, each checked by eye before its tables are kept: `lampiran-tables.yml` with `keep`
+   off uploads a law's tables to look at instead of committing them. UU 1/2021 (2026-12-16):
+   the Indonesian file (`uu_1_2021_4`) reads 830 page tables whose words keep their spaces; the
+   English file (`uu_1_2021_5`, where "WhollyObtained" was seen) shows no Lampiran heading
+   `lampiran_start` reads, so it gives none. Its services schedules print four columns without
+   rules between them, which `find_tables` reads as one, so a table of one column is left as
+   lines; a long table goes on over Lampiran pages with its heading rows on each.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
