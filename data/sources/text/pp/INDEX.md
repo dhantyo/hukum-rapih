@@ -1,9 +1,9 @@
 # PP: stored texts
 
-3,376 of 3,626 files read: ✅ 3,308 · 🟡 66 · 🔴 1 · 🗺️ 0 · ⛔ 1.
+3,401 of 3,626 files read: ✅ 3,332 · 🟡 67 · 🔴 1 · 🗺️ 0 · ⛔ 1.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (68)
+## To read again (69)
 
 - ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
@@ -58,6 +58,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_15_2019](2019/pp_15_2019.txt) · 5 pages · 92.6%: page 5: under 70% of its words known
 - 🟡 [pp_19_1978](1978/pp_19_1978.txt) · 11 pages · 92.8%: page 5: under 70% of its words known; page 7: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
+- 🟡 [pp_4_1975](1975/pp_4_1975.txt) · 9 pages · 93.5%: page 5: under 70% of its words known
 - 🟡 [pp_41_1981](1981/pp_41_1981.txt) · 10 pages · 93.6%: page 6: under 70% of its words known
 - 🟡 [pp_6_1977_2](1977/pp_6_1977_2.txt) · 90 pages · 93.7%: page 52: a picture and no text
 - 🟡 [pp_18_1978](1978/pp_18_1978.txt) · 10 pages · 94.3%: page 7: under 70% of its words known
@@ -3571,11 +3572,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_25_1976](1976/pp_25_1976.txt) · 4 pages · 100.0%
 - ✅ [pp_26_1976](1976/pp_26_1976.txt) · 6 pages · 99.9%
 
-## 1975 (23)
+## 1975 (29)
 
 - ✅ [pp_1_1975](1975/pp_1_1975.txt) · 7 pages · 98.7%
 - ✅ [pp_2_1975](1975/pp_2_1975.txt) · 3 pages · 99.7%
 - ✅ [pp_3_1975](1975/pp_3_1975.txt) · 3 pages · 100.0%
+- 🟡 [pp_4_1975](1975/pp_4_1975.txt) · 9 pages · 93.5%
+- ✅ [pp_5_1975](1975/pp_5_1975.txt) · 29 pages · 99.5%
+- ✅ [pp_6_1975](1975/pp_6_1975.txt) · 23 pages · 99.5%
+- ✅ [pp_7_1975](1975/pp_7_1975.txt) · 8 pages · 99.9%
+- ✅ [pp_8_1975](1975/pp_8_1975.txt) · 6 pages · 99.8%
+- ✅ [pp_9_1975](1975/pp_9_1975.txt) · 35 pages · 99.8%
 - ✅ [pp_10_1975](1975/pp_10_1975.txt) · 7 pages · 98.7%
 - ✅ [pp_11_1975](1975/pp_11_1975.txt) · 15 pages · 98.9%
 - ✅ [pp_12_1975](1975/pp_12_1975.txt) · 11 pages · 97.6%
@@ -3596,3 +3603,25 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_27_1975](1975/pp_27_1975.txt) · 6 pages · 98.2%
 - ✅ [pp_28_1975](1975/pp_28_1975.txt) · 7 pages · 98.7%
 - ✅ [pp_29_1975](1975/pp_29_1975.txt) · 8 pages · 96.1%
+
+## 1974 (19)
+
+- ✅ [pp_1_1974](1974/pp_1_1974.txt) · 6 pages · 100.0%
+- ✅ [pp_10_1974](1974/pp_10_1974.txt) · 6 pages · 99.9%
+- ✅ [pp_11_1974](1974/pp_11_1974.txt) · 7 pages · 99.7%
+- ✅ [pp_12_1974](1974/pp_12_1974.txt) · 10 pages · 99.9%
+- ✅ [pp_13_1974](1974/pp_13_1974.txt) · 5 pages · 99.6%
+- ✅ [pp_14_1974](1974/pp_14_1974.txt) · 3 pages · 100.0%
+- ✅ [pp_15_1974](1974/pp_15_1974.txt) · 5 pages · 99.6%
+- ✅ [pp_16_1974](1974/pp_16_1974.txt) · 15 pages · 99.4%
+- ✅ [pp_17_1974](1974/pp_17_1974.txt) · 50 pages · 99.1%
+- ✅ [pp_18_1974](1974/pp_18_1974.txt) · 6 pages · 99.7%
+- ✅ [pp_19_1974](1974/pp_19_1974.txt) · 3 pages · 100.0%
+- ✅ [pp_20_1974](1974/pp_20_1974.txt) · 6 pages · 99.8%
+- ✅ [pp_21_1974](1974/pp_21_1974.txt) · 5 pages · 96.7%
+- ✅ [pp_22_1974](1974/pp_22_1974.txt) · 13 pages · 99.0%
+- ✅ [pp_23_1974](1974/pp_23_1974.txt) · 6 pages · 99.1%
+- ✅ [pp_24_1974](1974/pp_24_1974.txt) · 4 pages · 99.3%
+- ✅ [pp_25_1974](1974/pp_25_1974.txt) · 4 pages · 98.2%
+- ✅ [pp_26_1974](1974/pp_26_1974.txt) · 6 pages · 99.8%
+- ✅ [pp_27_1974](1974/pp_27_1974.txt) · 8 pages · 98.0%
