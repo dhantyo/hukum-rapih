@@ -10,6 +10,7 @@ import {
   lawAddress,
   lawCite,
   lawCompareUrl,
+  showsText,
   lawUrl,
 } from "./paths.ts";
 import {
@@ -105,4 +106,25 @@ describe("a law's address by kind", () => {
     expect(isLawHref("/ruu/perampasan-aset/")).toBeFalsy();
     expect(isLawHref("/koleksi/ite/")).toBeFalsy();
   });
+});
+
+describe(showsText, () => {
+  it.each([
+    "/uu/10/2008/",
+    "/uu/10/2008/asli",
+    "/uu/10/2008/2009-05-29/",
+    "/uu/10/2008/bandingkan/",
+    "/uu/10/2008/lampiran/1/",
+    "/ruu/perampasan-aset/2026/",
+    "/ruu/perampasan-aset/bandingkan/",
+  ])("%s shows text", (path) => {
+    expect(showsText(path)).toBeTruthy();
+  });
+
+  it.each(["/", "/peraturan/", "/tentang/", "/ruu/perampasan-aset/"])(
+    "%s shows none",
+    (path) => {
+      expect(showsText(path)).toBeFalsy();
+    }
+  );
 });
