@@ -1,6 +1,6 @@
 # PERPRES: stored texts
 
-3,839 of 4,178 files read: ✅ 3,535 · 🟡 142 · 🔴 7 · 🗺️ 154 · ⛔ 1.
+3,864 of 4,178 files read: ✅ 3,560 · 🟡 142 · 🔴 7 · 🗺️ 154 · ⛔ 1.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (150)
@@ -3307,7 +3307,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_96_2011](2011/perpres_96_2011.txt) · 6 pages · 99.6%
 - ✅ [perpres_96_2011_2](2011/perpres_96_2011_2.txt) · 20 pages · 96.0%
 
-## 2010 (117)
+## 2010 (142)
 
 - ✅ [perpres_1_2010](2010/perpres_1_2010.txt) · 4 pages · 98.9%
 - ✅ [perpres_2_2010](2010/perpres_2_2010.txt) · 76 pages · 98.9%
@@ -3357,6 +3357,31 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_29_2010_2_4](2010/perpres_29_2010_2_4.txt) · 1 pages · 100.0%
 - ✅ [perpres_29_2010_2_5](2010/perpres_29_2010_2_5.txt) · 14 pages · 96.2%
 - ✅ [perpres_29_2010_2_6](2010/perpres_29_2010_2_6.txt) · 6 pages · 97.1%
+- ✅ [perpres_29_2010_2_7](2010/perpres_29_2010_2_7.txt) · 6 pages · 97.8%
+- ✅ [perpres_29_2010_2_8](2010/perpres_29_2010_2_8.txt) · 12 pages · 97.2%
+- ✅ [perpres_29_2010_2_9](2010/perpres_29_2010_2_9.txt) · 27 pages · 95.1%
+- ✅ [perpres_29_2010_4_1](2010/perpres_29_2010_4_1.txt) · 1 pages · 100.0%
+- ✅ [perpres_29_2010_4_10](2010/perpres_29_2010_4_10.txt) · 3 pages · 97.4%
+- ✅ [perpres_29_2010_4_11](2010/perpres_29_2010_4_11.txt) · 1 pages · 99.2%
+- ✅ [perpres_29_2010_4_12](2010/perpres_29_2010_4_12.txt) · 5 pages · 100.0%
+- ✅ [perpres_29_2010_4_13](2010/perpres_29_2010_4_13.txt) · 1 pages · 99.2%
+- ✅ [perpres_29_2010_4_14](2010/perpres_29_2010_4_14.txt) · 1 pages · 99.0%
+- ✅ [perpres_29_2010_4_15](2010/perpres_29_2010_4_15.txt) · 1 pages · 98.2%
+- ✅ [perpres_29_2010_4_16](2010/perpres_29_2010_4_16.txt) · 2 pages · 98.8%
+- ✅ [perpres_29_2010_4_17](2010/perpres_29_2010_4_17.txt) · 28 pages · 98.7%
+- ✅ [perpres_29_2010_4_18](2010/perpres_29_2010_4_18.txt) · 3 pages · 99.8%
+- ✅ [perpres_29_2010_4_19](2010/perpres_29_2010_4_19.txt) · 1 pages · 97.7%
+- ✅ [perpres_29_2010_4_2](2010/perpres_29_2010_4_2.txt) · 73 pages · 99.3%
+- ✅ [perpres_29_2010_4_20](2010/perpres_29_2010_4_20.txt) · 1 pages · 100.0%
+- ✅ [perpres_29_2010_4_21](2010/perpres_29_2010_4_21.txt) · 3 pages · 97.9%
+- ✅ [perpres_29_2010_4_22](2010/perpres_29_2010_4_22.txt) · 2 pages · 99.3%
+- ✅ [perpres_29_2010_4_23](2010/perpres_29_2010_4_23.txt) · 3 pages · 95.3%
+- ✅ [perpres_29_2010_4_24](2010/perpres_29_2010_4_24.txt) · 2 pages · 97.8%
+- ✅ [perpres_29_2010_4_25](2010/perpres_29_2010_4_25.txt) · 1 pages · 98.3%
+- ✅ [perpres_29_2010_4_26](2010/perpres_29_2010_4_26.txt) · 5 pages · 99.0%
+- ✅ [perpres_29_2010_4_27](2010/perpres_29_2010_4_27.txt) · 1 pages · 98.2%
+- ✅ [perpres_29_2010_4_28](2010/perpres_29_2010_4_28.txt) · 2 pages · 97.5%
+- ✅ [perpres_29_2010_4_29](2010/perpres_29_2010_4_29.txt) · 1 pages · 98.1%
 - ✅ [perpres_30_2010](2010/perpres_30_2010.txt) · 4 pages · 100.0%
 - ✅ [perpres_30_2010_2](2010/perpres_30_2010_2.txt) · 7 pages · 90.9%
 - ✅ [perpres_31_2010](2010/perpres_31_2010.txt) · 5 pages · 90.2%
