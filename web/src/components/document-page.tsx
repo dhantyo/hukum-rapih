@@ -10,6 +10,7 @@ import {
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
 import { Toc } from "./law-toc.tsx";
+import { NoticeBar } from "./notice-bar.tsx";
 import { Provenance } from "./provenance.tsx";
 import { Related } from "./related.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
@@ -110,6 +111,9 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         panel={<PanelSections sections={props.view.panel.sections} nav={nav} />}
         comparing={props.view.comparing}
       >
+        <Show when={props.view.notice}>
+          {(notice) => <NoticeBar notice={notice()} />}
+        </Show>
         <DocumentBody body={props.view.body} />
       </DocLayout>
     </ReadingPlaceContext>

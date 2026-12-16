@@ -7,9 +7,11 @@ import type {
   PanelSection,
   RelatedSection,
   StripVersion,
+  VersionStripView,
 } from "./document-view.ts";
 import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
+import { stripNotice } from "./version-notice.ts";
 import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
 
 const relatedOf = (collection: Collection) => {
@@ -101,6 +103,17 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
 
   const points = pointsOf(collection, reading);
 
+  const strip = {
+    versions: points,
+    base: version.base.href,
+    merged: true,
+    compare:
+      reading && page.comparable
+        ? originalLink(points, (pair) => lawCompareUrl(version.base.href, pair))
+        : undefined,
+    chosen: chosenPair(page.at === "comparison" ? page.comparison : undefined),
+  } satisfies VersionStripView;
+
   return {
     jenis,
     crumbs: [
@@ -121,24 +134,12 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       revokedBy: collection.revokedBy.map(cited),
       notes: [],
     },
-    versions: {
-      versions: points,
-      base: version.base.href,
-      merged: true,
-      compare:
-        reading && page.comparable
-          ? originalLink(points, (pair) =>
-              lawCompareUrl(version.base.href, pair)
-            )
-          : undefined,
-      chosen: chosenPair(
-        page.at === "comparison" ? page.comparison : undefined
-      ),
-    },
+    versions: strip,
     text: version.text,
     panel: panelOf(collection, page),
     related: relatedOf(collection),
     body: bodyOf(collection, page, points),
+    notice: reading ? stripNotice(strip, page.comparable) : undefined,
     comparing: !reading,
   } satisfies DocumentView;
 };
