@@ -12,6 +12,8 @@ Solid 2 on a Cloudflare Worker. `pnpm run check` enforces the style rules; this 
   2. `createEffect` takes two functions, compute then apply: `createEffect(() => count(), v => { el.title = v; })`.
   3. Write stores through the draft: `setStore(s => { s.user.name = "B"; })`.
 - A dev warning `[CODE]` names its section in the `reactivity-diagnostics` skill. Fix the cause; never suppress a code.
+- `pnpm run build` needs `HUKUM_CORPUS_DIR`; CI points it at `fixtures/corpus/`, the smallest corpus the build accepts (`docs/code-layout.md`).
+- Show the text exactly as the record gives it: never re-case, relabel, trim or reword it in `web/`. Ask for the clean-up in `pipeline/` instead (decision 0040).
 
 ## Read when you need it
 
@@ -23,5 +25,5 @@ Solid 2 on a Cloudflare Worker. `pnpm run check` enforces the style rules; this 
 | Change the law, draft or collection page layout, the side panel, folds or collapsibles | `docs/document-pages.md` |
 | Touch the header that follows the scroll, anything sticky under it, or the comparer's pill and column motion | `docs/motion.md` |
 | Read the corpus, add a published field, or change the comparer | `docs/comparer.md` |
-| Change search (`/cari/`, Pagefind) | `docs/search.md` |
+| Change search or the Peraturan list (`/peraturan/`, Pagefind) | `docs/search.md` |
 | Change something that could make a page slower, or measure speed | `../docs/performance.md` |

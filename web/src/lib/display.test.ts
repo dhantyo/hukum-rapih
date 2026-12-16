@@ -1,41 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import {
-  cukupJelas,
-  modernHeading,
-  modernLabel,
-  pasalKey,
-  preview,
-} from "./display.ts";
-import { tanggal } from "./labels.ts";
-import { citeOf, norm, pasalOf } from "./search-query.ts";
-
-describe(modernHeading, () => {
-  it("writes a heading in capitals as a title, keeping acronyms and small words", () => {
-    expect(modernHeading("PELINDUNGAN SAKSI DAN KORBAN")).toBe(
-      "Pelindungan Saksi dan Korban"
-    );
-    expect(modernHeading("KETENTUAN UMUM UU ITE")).toBe(
-      "Ketentuan Umum UU ITE"
-    );
-  });
-
-  it("leaves a heading that is not in capitals as printed", () => {
-    expect(modernHeading("Ketentuan umum")).toBe("Ketentuan umum");
-  });
-});
-
-describe(modernLabel, () => {
-  it.each([
-    ["Ayat (1)", "(1)"],
-    ["Ayat ( 2a )", "(2a)"],
-    ["Huruf d", "d."],
-    ["Angka 3", "3."],
-    ["Pasal 5", "Pasal 5"],
-  ])("shows %s as %s", (label, shown) => {
-    expect(modernLabel(label)).toBe(shown);
-  });
-});
+import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
+import { tanggal, tanggalSingkat } from "./labels.ts";
+import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
 
 describe(pasalKey, () => {
   it("lowers the case and drops everything but letters and digits", () => {
@@ -59,6 +26,26 @@ describe(preview, () => {
 
     expect(preview(article)).toBe("Setiap orang berhak atas sandang.");
     expect(preview(article, 20)).toBe("Setiap orang berhak…");
+  });
+});
+
+describe(openingSummary, () => {
+  it("names each opening clause with the number of points in the list after it", () => {
+    const list = (count: number) => ({
+      tag: "blockList",
+      children: Array.from({ length: count }, () => paragraph("item")),
+    });
+
+    expect(
+      openingSummary([
+        paragraph("Menimbang:"),
+        list(3),
+        paragraph("Mengingat bahwa"),
+        paragraph("Dengan Persetujuan Bersama"),
+        paragraph("Memperhatikan:"),
+        list(0),
+      ])
+    ).toStrictEqual(["Menimbang (3)", "Mengingat", "Memperhatikan"]);
   });
 });
 
@@ -92,6 +79,19 @@ describe(tanggal, () => {
   });
 });
 
+describe(tanggalSingkat, () => {
+  it.each([
+    ["2008-03-31", "31 Mar 2008"],
+    ["2009-02-26", "26 Feb 2009"],
+    ["2009-05-29", "29 Mei 2009"],
+    ["2012-08-07", "7 Agu 2012"],
+    ["2023-05", "Mei 2023"],
+    ["2008", "2008"],
+  ])("writes %s as %s", (date, written) => {
+    expect(tanggalSingkat(date)).toBe(written);
+  });
+});
+
 describe("search query", () => {
   it("drops case, accents and punctuation but keeps the slash", () => {
     expect(norm("  UU  No. 4/2009 ")).toBe("uu no 4/2009");
@@ -101,9 +101,20 @@ describe("search query", () => {
     ["uu 4/2009", "4/2009"],
     ["uu no 4 tahun 2009", "4/2009"],
     ["4 2009", "4/2009"],
+    ["perppu 2/2022", "2/2022"],
     ["ite", undefined],
   ])("reads the citation of %s", (query, citation) => {
     expect(citeOf(query)).toBe(citation);
+  });
+
+  it.each([
+    ["uu 4/2009", "uu"],
+    ["undang undang 4/2009", "uu"],
+    ["perppu no 2 tahun 2022", "perppu"],
+    ["Peraturan Pemerintah Pengganti Undang-Undang 2/2022", "perppu"],
+    ["4/2009", undefined],
+  ])("reads the jenis a citation names in %s", (query, jenis) => {
+    expect(parseCite(query)?.jenis).toBe(jenis);
   });
 
   it.each([

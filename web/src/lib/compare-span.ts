@@ -1,7 +1,10 @@
 import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { byNumber } from "./compare.ts";
-import type { CompareRow, Comparison } from "./compare.ts";
+import type { Comparison } from "./compare.ts";
+import type { ComparedPasal } from "./compared-pasal.ts";
 import { pasalKey } from "./display.ts";
+import { isLawHref } from "./paths.ts";
+import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 
 /** A pasal of the compared span that reads the same in every column. */
@@ -11,11 +14,27 @@ export interface UnchangedPasal {
   node: AknNode;
 }
 
-/** One stop in the comparison, in pasal order: a pasal that differs, or a run of neighbouring
- * pasal that do not. */
+/** A BAB of the comparison: the element id its divider takes, its label as printed ("BAB I") and
+ * its heading. */
+export interface SpanChapter {
+  id: string;
+  title: string;
+  heading?: string;
+  /** None of its pasal changed: "Yang berubah saja" hides the BAB with them. */
+  quiet?: boolean;
+}
+
+/** One stop in the comparison, in pasal order: a pasal that differs, a run of neighbouring pasal
+ * that do not, or the BAB the pasal after it opens. */
 export type SpanEntry =
-  | { kind: "changed"; row: CompareRow }
-  | { kind: "same"; pasal: UnchangedPasal[] };
+  | { kind: "changed"; row: ComparedPasal }
+  | { kind: "same"; pasal: UnchangedPasal[] }
+  | ({ kind: "chapter" } & SpanChapter);
+
+/** A law's BAB, each with the numbers of the pasal it holds, as the law's text outline gives them. */
+export interface LawChapter extends SpanChapter {
+  nums: readonly string[];
+}
 
 /** Where the text of the unchanged pasal comes from: the text the page already shows, another
  * version of the collection, or the first version's own law. */
@@ -24,10 +43,12 @@ export type TextSource =
   | { from: "collection"; version: string }
   | { from: "law"; path: string };
 
-/** A version the page lists, as the collection record gives it. */
+/** A version the page lists, as the collection record gives it. `ids` are the laws the row stands
+ * for: the base law, or the amending laws a merged version applies. */
 export interface ListedVersion {
   date: string | null;
   href?: string;
+  ids: readonly string[];
 }
 
 const LATEST = "latest";
@@ -51,7 +72,7 @@ const articlesOf = (nodes: readonly AknNode[]) => {
   return found;
 };
 
-const unchangedIn = (text: ReaderText, rows: readonly CompareRow[]) => {
+const unchangedIn = (text: ReaderText, rows: readonly ComparedPasal[]) => {
   const changed = new Set(rows.map((row) => row.num));
   const seen = new Set<string>();
 
@@ -68,11 +89,78 @@ const unchangedIn = (text: ReaderText, rows: readonly CompareRow[]) => {
   });
 };
 
-const entryNum = (entry: SpanEntry) =>
-  entry.kind === "changed" ? entry.row.num : (entry.pasal[0]?.num ?? "");
+/** The BAB of a law's text outline, in reading order. */
+export const chaptersOfText = (outline: TextOutline) =>
+  outline.body.flatMap((node) =>
+    node.tag === "chapter" && isPresent(node.eId)
+      ? [
+          {
+            id: node.eId,
+            title: `BAB ${node.num ?? ""}`.trim(),
+            heading: node.heading,
+            nums: articlesOf([node]).flatMap((article) =>
+              isPresent(article.num) ? [article.num] : []
+            ),
+          } satisfies LawChapter,
+        ]
+      : []
+  );
+
+const entryNum = (entry: SpanEntry) => {
+  if (entry.kind === "chapter") {
+    return "";
+  }
+
+  return entry.kind === "changed" ? entry.row.num : (entry.pasal[0]?.num ?? "");
+};
 
 const inPasalOrder = (entries: readonly SpanEntry[]) =>
   entries.toSorted((x, y) => byNumber(entryNum(x), entryNum(y)));
+
+const withChapters = (
+  entries: readonly SpanEntry[],
+  chapters: readonly LawChapter[]
+) => {
+  const byNum = new Map(
+    chapters.flatMap((chapter) => chapter.nums.map((num) => [num, chapter]))
+  );
+
+  const placed: SpanEntry[] = [];
+  let current: LawChapter | undefined;
+
+  for (const entry of entries) {
+    const here = byNum.get(entryNum(entry)) ?? current ?? chapters[0];
+
+    if (here !== current) {
+      current = here;
+      placed.push({
+        kind: "chapter",
+        id: here.id,
+        title: here.title,
+        heading: here.heading,
+      });
+    }
+
+    placed.push(entry);
+  }
+
+  return placed;
+};
+
+const markQuiet = (entries: SpanEntry[]) => {
+  let open: SpanEntry | undefined;
+
+  for (const entry of entries) {
+    if (entry.kind === "chapter") {
+      entry.quiet = true;
+      open = entry;
+    } else if (entry.kind === "changed" && open?.kind === "chapter") {
+      open.quiet = false;
+    }
+  }
+
+  return entries;
+};
 
 const joinRuns = (entries: readonly SpanEntry[]) => {
   const joined: SpanEntry[] = [];
@@ -97,28 +185,77 @@ const joinRuns = (entries: readonly SpanEntry[]) => {
 /**
  * Every pasal of the compared span in order: the changed `rows` as they are, and the pasal of
  * `text` (the text of one of the compared versions) that no row names, gathered into runs of
- * neighbours. `pasal` narrows both to one number ("" keeps all). Without `text` only the rows
- * remain.
+ * neighbours. Without `text` only the rows remain. `chapters` are the law's BAB, each opening
+ * before its first stop.
  */
 export const spanEntries = (
-  rows: readonly CompareRow[],
+  rows: readonly ComparedPasal[],
   text: ReaderText | undefined,
-  pasal: string
+  chapters: readonly LawChapter[] = []
 ) => {
-  const wanted = (num: string) => pasal === "" || num.toUpperCase() === pasal;
-
-  const changed = rows.flatMap((row) =>
-    wanted(row.num) ? [{ kind: "changed", row } satisfies SpanEntry] : []
+  const changed = rows.map(
+    (row) => ({ kind: "changed", row }) satisfies SpanEntry
   );
 
-  const same = (text === undefined ? [] : unchangedIn(text, rows)).flatMap(
-    (entry) =>
-      wanted(entry.num)
-        ? [{ kind: "same", pasal: [entry] } satisfies SpanEntry]
-        : []
+  const same = (text === undefined ? [] : unchangedIn(text, rows)).map(
+    (entry) => ({ kind: "same", pasal: [entry] }) satisfies SpanEntry
   );
 
-  return joinRuns(inPasalOrder([...changed, ...same]));
+  const ordered = inPasalOrder([...changed, ...same]);
+
+  return markQuiet(
+    joinRuns(chapters.length > 0 ? withChapters(ordered, chapters) : ordered)
+  );
+};
+
+const isDrawn = (row: ComparedPasal) =>
+  row.status !== "same" || row.renumbered === true;
+
+/** Whether a bill's pair has pasal that read the same under the same number, which are not
+ * drawn as rows but as runs. */
+export const hasUnchanged = (rows: readonly ComparedPasal[]) =>
+  rows.some((row) => !isDrawn(row));
+
+/**
+ * Every pasal of a bill's pair in the pair file's order: the rows that changed, or only their
+ * number, as they are; the others (the same words under the same number) gathered into runs of
+ * neighbours, their text taken from `text` (one of the two compared documents, found by the
+ * pasal's eId; a pasal it lacks is left out); and the BAB each pasal opens.
+ */
+export const draftSpanEntries = (
+  rows: readonly ComparedPasal[],
+  text: ReaderText | undefined
+) => {
+  const articles = new Map(
+    articlesOf(text?.body ?? []).map((node) => [node.eId, node])
+  );
+
+  const entries: SpanEntry[] = [];
+  let opened = 0;
+
+  for (const row of rows) {
+    if (isPresent(row.chapter)) {
+      opened += 1;
+      entries.push({
+        kind: "chapter",
+        id: `bab-${opened}`,
+        title: row.chapter,
+      });
+    }
+
+    const node = row.eId === undefined ? undefined : articles.get(row.eId);
+
+    if (isDrawn(row)) {
+      entries.push({ kind: "changed", row });
+    } else if (node !== undefined) {
+      entries.push({
+        kind: "same",
+        pasal: [{ num: node.num ?? row.num, key: row.key, node }],
+      });
+    }
+  }
+
+  return markQuiet(joinRuns(entries));
 };
 
 /** "Pasal 76", or "Pasal 76–80" for a run. */
@@ -141,16 +278,18 @@ const versionOfHref = (slug: string, href: string) => {
     } satisfies TextSource;
   }
 
-  return href.startsWith("/uu/")
+  return isLawHref(href)
     ? ({ from: "law", path: href } satisfies TextSource)
     : undefined;
 };
 
 /**
  * Which text holds the unchanged pasal. Any chosen version will do, because a pasal no row names
- * reads the same in all of them: the page's own text when its version is a column (nothing to
- * load), else the newest column's version, found in the versions the page lists by date.
- * Undefined when the columns' versions have no text to read.
+ * reads the same in all of them: the page's own version (read on demand through
+ * `collectionTextQuery`) when its row lists a column's id, else the newest column whose listed
+ * row has an address to read. A column is matched to its row by id, not date: a column carries
+ * its law's own date and a row its merged version's. A merged version without text has no
+ * address, so an older column then stands in. Undefined when no column has text to read.
  */
 export const textSource = (
   slug: string,
@@ -162,18 +301,74 @@ export const textSource = (
     comparison.chosen.includes(version.id)
   );
 
-  if (
-    isPresent(pageDate) &&
-    columns.some((version) => version.date === pageDate)
-  ) {
+  const rowOf = (id: string) => listed.find((row) => row.ids.includes(id));
+
+  const pageRow = isPresent(pageDate)
+    ? listed.find((row) => row.date === pageDate)
+    : undefined;
+
+  if (columns.some((column) => pageRow?.ids.includes(column.id) === true)) {
     return { from: "page" } satisfies TextSource;
   }
 
-  const newest = columns.at(-1);
+  return columns
+    .toReversed()
+    .map((column) => {
+      const href = rowOf(column.id)?.href;
 
-  const entry = listed.find(
-    (version) => isPresent(newest?.date) && version.date === newest.date
-  );
+      return isPresent(href) ? versionOfHref(slug, href) : undefined;
+    })
+    .find((source) => source !== undefined);
+};
 
-  return isPresent(entry?.href) ? versionOfHref(slug, entry.href) : undefined;
+export interface SpanTextInput {
+  slug: string;
+  comparison: Comparison | null;
+  pageDate: string | null;
+  pageVersion: string;
+  listed: readonly ListedVersion[];
+}
+
+export interface SpanTextReaders {
+  collectionText: (
+    slug: string,
+    version: string
+  ) => Promise<{ text: ReaderText } | null>;
+  lawText: (path: string) => Promise<{ text: ReaderText } | null>;
+}
+
+const readSource = async (
+  input: SpanTextInput,
+  source: NonNullable<ReturnType<typeof textSource>>,
+  readers: SpanTextReaders
+) => {
+  if (source.from === "law") {
+    const law = await readers.lawText(source.path);
+
+    return law?.text ?? undefined;
+  }
+
+  const version = source.from === "page" ? input.pageVersion : source.version;
+  const collection = await readers.collectionText(input.slug, version);
+
+  return collection?.text;
+};
+
+/**
+ * Reads the text that holds the pasal a comparison leaves unchanged: the page's own or another
+ * collection version's text, or the first version's own law. Undefined when there is no
+ * comparison or its columns have no text to read.
+ */
+export const readSpanText = async (
+  input: SpanTextInput,
+  readers: SpanTextReaders
+) => {
+  const source =
+    input.comparison === null
+      ? undefined
+      : textSource(input.slug, input.comparison, input.pageDate, input.listed);
+
+  return source === undefined
+    ? undefined
+    : await readSource(input, source, readers);
 };

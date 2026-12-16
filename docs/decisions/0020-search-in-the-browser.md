@@ -2,7 +2,7 @@
 
 Date: 2026-11-26 · Decided by: the operator; change by Claude
 
-The no-JavaScript part (`/cari/hasil/`) is superseded by [0031](0031-search-needs-javascript.md).
+The no-JavaScript part (`/cari/hasil/`) is superseded by [0042](0042-javascript-is-required.md), and "`/cari/` is its own page" by [0044](0044-one-page-for-list-and-search.md): search is on `/peraturan/`.
 
 ## What
 
@@ -32,12 +32,8 @@ the browser as you type and the Worker sees no search request.
 - **Prefetch.** Focus on a search field (header, home, `/cari/`) and a hover or focus of a link to
   `/cari/` (the route preload) load the catalog and start Pagefind (`prefetchSearch`,
   `lib/search-data.ts`), once.
-- **Without JavaScript.** Every search form posts to `/cari/hasil/` (a GET form). That route is
-  not prerendered (`staticPagePath` refuses it) and no asset shadows it, so the Worker renders
-  the grouped catalog results there with the same `searchMatches`, as before; full text needs
-  JavaScript. With JavaScript the header and home forms and the example links go to `/cari/?q=`
-  without a request; a direct visit to `/cari/hasil/?q=` hydrates and replaces its address by
-  `/cari/?q=`.
+- **Without JavaScript.** Decision 0042 drops the Worker-rendered `/cari/hasil/` that stood here:
+  search needs JavaScript. Every search form still submits to `/cari/?q=`.
 
 ## Why
 
@@ -51,7 +47,5 @@ cannot fail with error 1102, and typing no longer waits for a round trip.
 - About 2,500 more files in the deploy (the Pagefind index), so a version holds about 6,900 of
   the 20,000 the free plan allows, and the corpus can grow about three times before that binds
   (it was four).
-- The no-JavaScript results page still costs about 10 ms of CPU on the Worker. It is only for
-  readers without JavaScript and for a direct visit to `/cari/hasil/`.
 - A search of a release newer than the build needs a deploy, as every page does (decision 0019).
 - `/cari/laws.json` is gone. The catalog is the file of its release.

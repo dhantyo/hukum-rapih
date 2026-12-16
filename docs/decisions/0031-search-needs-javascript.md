@@ -2,6 +2,8 @@
 
 Date: 2026-12-09 · Decided by: the operator; change by Claude
 
+Superseded by [0042](0042-javascript-is-required.md).
+
 Supersedes the "Without JavaScript" part of [0020](0020-search-in-the-browser.md).
 
 ## What

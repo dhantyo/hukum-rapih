@@ -17,24 +17,8 @@ const lawRow = v.object({
 });
 
 const overview = v.object({
-  total: v.number(),
-  withText: v.number(),
-  sources: v.array(
-    v.object({
-      host: v.pipe(v.string(), v.regex(/^[a-z0-9.-]+$/u)),
-      name: v.string(),
-    })
-  ),
-  decades: v.array(
-    v.object({
-      decade: v.number(),
-      years: v.array(v.object({ year: v.number(), count: v.number() })),
-    })
-  ),
   recent: v.array(lawRow),
 });
-
-const yearListing = v.object({ year: v.number(), rows: v.array(lawRow) });
 
 const draftListing = v.object({
   slug,
@@ -65,12 +49,6 @@ export const readLawOverview = async () => {
   }
 
   return parseRecord(overview, text, "law overview");
-};
-
-export const readYearListing = async (year: string) => {
-  const text = await readActiveReleaseText(`listings/years/${year}.json`);
-
-  return text === null ? null : parseRecord(yearListing, text, `year ${year}`);
 };
 
 export const readDraftListings = async () => {

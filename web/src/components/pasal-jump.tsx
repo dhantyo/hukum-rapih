@@ -13,6 +13,7 @@ import { createSignal, For } from "solid-js";
 
 import { pasalStartsWith } from "../lib/pasal-match.ts";
 import { css } from "../styles/css.ts";
+import { field } from "../styles/field.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
@@ -25,19 +26,7 @@ const styles = stylex.create({
     fontSize: size.xs,
     marginBlockEnd: space.s3,
   },
-  input: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s1,
-    paddingInline: space.s2,
-    backgroundColor: color.background,
-    color: color.text,
-    fontSize: size.sm,
-    inlineSize: "5rem",
-  },
+  input: { inlineSize: "5rem" },
   content: {
     padding: space.s1,
     borderColor: color.lineStrong,
@@ -57,7 +46,7 @@ const styles = stylex.create({
     paddingInline: space.s2,
     backgroundColor: {
       default: null,
-      ":is([data-highlighted])": color.linkBackground,
+      ":is([data-highlighted])": color.backgroundSubtle,
     },
     cursor: "pointer",
   },
@@ -100,7 +89,7 @@ export const PasalJump = (props: {
       <div class={css(styles.field)}>
         <ComboboxLabel>Ke pasal</ComboboxLabel>
         <ComboboxInput
-          class={css(styles.input)}
+          class={css(field.base, styles.input)}
           autocomplete="off"
           placeholder="mis. 27"
         />

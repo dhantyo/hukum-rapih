@@ -1,33 +1,31 @@
 import { useLocation } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { createMemo, For, onSettled, Show, useContext } from "solid-js";
+import { createMemo, createSignal, For, onSettled, Show } from "solid-js";
 
 import { followHeader } from "../lib/header-follow.ts";
 import { slashed } from "../lib/paths.ts";
-import { ReaderViewContext } from "../lib/reader-view.ts";
+import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { SEARCH_PATH, useSearchSubmit } from "../lib/search-form.ts";
+import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { css } from "../styles/css.ts";
-import { headerOffset } from "../styles/header-offset.stylex.ts";
+import { field } from "../styles/field.ts";
 import { linkStyles } from "../styles/link.ts";
+import { motion } from "../styles/motion.stylex.ts";
+import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
+import { LoadingBar } from "./loading-bar.tsx";
 import { ReadingSettings } from "./reading-settings.tsx";
 
-const COMPARING = ":has([data-cmp-bar])";
-const FOLLOWING = ":is([data-mode])";
-const FREE = ':is([data-mode="free"])';
-const HIDDEN = ':is([data-mode="hidden"])';
-const PINNED = ':is([data-mode="pinned"])';
-const MOTION = "@media (prefers-reduced-motion: no-preference)";
+const HIDDEN = ":is([data-hidden])";
 
 const styles = stylex.create({
   skip: {
     padding: space.s2,
     backgroundColor: color.background,
     position: "absolute",
-    zIndex: 10,
+    zIndex: 20,
     left: {
       default: -999,
       ":focus": space.s4,
@@ -38,58 +36,48 @@ const styles = stylex.create({
     },
   },
   header: {
-    insetInline: { [FOLLOWING]: 0, default: null },
     transition: {
-      [MOTION]: {
-        [HIDDEN]: "transform 0.24s ease-out",
-        [PINNED]: "transform 0.24s ease-out",
-        default: null,
-      },
-      default: null,
+      default: `transform ${motion.collapseDuration} ${motion.collapseEasing}`,
+      [motion.reduced]: "none",
     },
     backgroundColor: color.background,
-    blockSize: "calc-size(auto, round(up, size, 1px))",
+    blockSize: size.header,
     borderBlockEndColor: color.line,
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
-    position: {
-      [FREE]: "absolute",
-      [HIDDEN]: "fixed",
-      [PINNED]: "fixed",
+    position: "sticky",
+    transform: {
       default: null,
+      [media.tablet]: { [HIDDEN]: "translateY(-100%)", default: null },
     },
-    zIndex: { [FOLLOWING]: 15, default: null },
-    top: { [FOLLOWING]: 0, default: null },
+    zIndex: 15,
+    top: 0,
   },
   bar: {
     marginInline: "auto",
-    paddingBlock: { default: 0, [media.tablet]: space.s3 },
     paddingInline: space.s4,
+    alignContent: "center",
     alignItems: "center",
-    boxSizing: "border-box",
+    blockSize: "100%",
     columnGap: space.s3,
     display: "flex",
     flexWrap: "wrap",
-    rowGap: {
-      default: space.s5,
-      [media.tablet]: space.s3,
-      [media.phone]: space.s2,
-    },
-    maxWidth: {
-      default: size.page,
-      [stylex.when.ancestor(COMPARING)]: size.pageWide,
-    },
-    minHeight: size.headerMin,
+    rowGap: space.s2,
   },
   brand: {
     textDecoration: "none",
     color: color.text,
-    flexBasis: { default: "auto", [media.phone]: "100%" },
     fontSize: size.lg,
     fontWeight: 700,
     letterSpacing: "-0.01em",
   },
-  nav: { columnGap: space.s4, display: "flex", marginInlineEnd: space.s3 },
+  nav: {
+    columnGap: { default: space.s4, [media.phone]: space.s2 },
+    display: "flex",
+    flexBasis: { default: "auto", [media.tablet]: "100%" },
+    marginInlineEnd: { default: space.s3, [media.tablet]: 0 },
+    order: { default: 0, [media.tablet]: 1 },
+  },
   link: {
     paddingBlock: space.s1,
     textDecoration: "none",
@@ -101,56 +89,28 @@ const styles = stylex.create({
     borderBlockEndWidth: 2,
     color: color.text,
     fontWeight: 500,
+    whiteSpace: "nowrap",
   },
   linkActive: {
-    borderBlockEndColor: color.link,
-    color: color.link,
+    borderBlockEndColor: color.accent,
+    color: color.accent,
   },
   search: {
-    flexBasis: {
-      default: size.search,
-      [media.tablet]: "calc(100% - 4rem)",
-    },
-    flexGrow: { default: 0, [media.tablet]: 1 },
+    flexBasis: { default: size.search, [media.phone]: 0 },
+    flexGrow: { default: 0, [media.phone]: 1 },
     flexShrink: 1,
-    marginInlineStart: { default: "auto", [media.tablet]: 0 },
-    order: { default: 0, [media.tablet]: 3 },
-  },
-  settings: {
-    order: { default: 0, [media.tablet]: 4 },
+    marginInlineStart: "auto",
+    minWidth: 0,
   },
   settingsEnd: { marginInlineStart: "auto" },
-  field: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s2,
-    paddingInline: space.s3,
-    backgroundColor: {
-      default: color.backgroundSubtle,
-      ":focus": color.background,
-    },
-    boxSizing: "border-box",
-    color: color.text,
-    fontSize: size.sm,
-    outlineColor: color.link,
-    outlineOffset: { default: null, ":focus-visible": 2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-    width: "100%",
-    "::placeholder": { color: color.textMuted },
-  },
+  field: { inlineSize: "100%" },
   form: { margin: 0 },
 });
 
 const TRAILING_SLASH = /\/$/u;
 
 const sections = [
-  { href: slashed(Router.paths.uu), label: "Peraturan" },
-  { href: slashed(Router.paths.koleksi), label: "Koleksi" },
-  { href: slashed(Router.paths.ruu), label: "RUU" },
+  { href: slashed(Router.paths.peraturan), label: "Peraturan" },
   { href: slashed(Router.paths.tentang), label: "Tentang" },
 ];
 
@@ -177,69 +137,71 @@ const SectionLink = (props: { href: string; label: string }) => {
   );
 };
 
-/** The home page has its own search field, so the header drops its own. */
+/** The home page and the Peraturan page have their own search field, so the header drops its own. */
 export const SiteHeader = (props: { pending: boolean }) => {
   const location = useLocation();
   const submitSearch = useSearchSubmit();
-  const [readerText] = useContext(ReaderViewContext);
-  const hasSearch = () => location.pathname !== Router.paths();
-  let slot!: HTMLDivElement;
+
+  const hasSearch = () =>
+    location.pathname !== Router.paths() &&
+    location.pathname.replace(TRAILING_SLASH, "") !==
+      Router.paths.peraturan.toString();
+
+  const [settingsOpen, setSettingsOpen] = createSignal(false);
   let header!: HTMLElement;
 
-  onSettled(() => followHeader(header, slot, headerOffset.shown));
+  onSettled(() => followHeader(header, settingsOpen));
 
   return (
     <>
       <a class={css(linkStyles.base, styles.skip)} href="#main">
         Langsung ke isi
       </a>
-      <div ref={slot}>
-        <header ref={header} class={css(styles.header)}>
-          <div class={css(styles.bar)}>
-            <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
-              Hukum Rapih
-            </a>
-            <nav class={css(styles.nav)} aria-label="Utama">
-              <For each={sections}>
-                {(section) => (
-                  <SectionLink href={section.href} label={section.label} />
-                )}
-              </For>
-            </nav>
-            <Show when={hasSearch()}>
-              <search class={css(styles.search)} aria-label="Cari cepat">
-                <form
-                  class={css(styles.form)}
-                  action={SEARCH_PATH}
-                  method="get"
-                  onSubmit={submitSearch}
-                >
-                  <label class={css(accessibility.visuallyHidden)} for="q">
-                    Cari peraturan
-                  </label>
-                  <input
-                    class={css(styles.field)}
-                    id="q"
-                    name="q"
-                    type="search"
-                    placeholder="Cari undang-undang, pasal, kata…"
-                    autocomplete="off"
-                    onFocus={prefetchSearch}
-                  />
-                </form>
-              </search>
-            </Show>
-            <div
-              class={css(styles.settings, !hasSearch() && styles.settingsEnd)}
-            >
-              <ReadingSettings text={readerText()} />
-            </div>
+      <header ref={header} class={css(styles.header)}>
+        <div class={css(styles.bar, page.width)}>
+          <a class={css(linkStyles.base, styles.brand)} href={Router.paths()}>
+            Hukum Rapih
+          </a>
+          <nav class={css(styles.nav)} aria-label="Utama">
+            <For each={sections}>
+              {(section) => (
+                <SectionLink href={section.href} label={section.label} />
+              )}
+            </For>
+          </nav>
+          <Show when={hasSearch()}>
+            <search class={css(styles.search)} aria-label="Cari cepat">
+              <form
+                class={css(styles.form)}
+                action={PERATURAN_PATH}
+                method="get"
+                onSubmit={submitSearch}
+              >
+                <label class={css(accessibility.visuallyHidden)} for="q">
+                  Cari peraturan
+                </label>
+                <input
+                  class={css(field.base, styles.field)}
+                  id="q"
+                  name="q"
+                  type="search"
+                  placeholder="Cari undang-undang, pasal, kata…"
+                  autocomplete="off"
+                  onFocus={prefetchSearch}
+                />
+              </form>
+            </search>
+          </Show>
+          <div class={css(!hasSearch() && styles.settingsEnd)}>
+            <ReadingSettings
+              onOpenChange={(open) => {
+                setSettingsOpen(open);
+              }}
+            />
           </div>
-        </header>
-      </div>
-      <Show when={props.pending}>
-        <output>Memuat…</output>
-      </Show>
+        </div>
+      </header>
+      <LoadingBar active={props.pending} />
     </>
   );
 };

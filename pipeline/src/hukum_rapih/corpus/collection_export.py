@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import re
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -21,7 +20,7 @@ from .regulations import cite_id
 from .timeline import status_of, timeline_record
 from .version_comparison import write_comparisons
 from .version_history import compare_data
-from .versions import VersionRow, original_point
+from .versions import VersionRow
 from .write import UNDEFINED, js_object, write_json
 
 _SLUG = re.compile(r"[a-z0-9-]+")
@@ -35,8 +34,6 @@ def _fact_label(member: Member) -> str:
     if member.role == "perubahan":
         label = "Perubahan" if not member.order else f"Perubahan ke-{member.order}"
         return f"{label} (penetapan {cite_id(member.enacts)})" if member.enacts else label
-    if member.role == "pendahulu" and member.of:
-        return f"Perubahan {cite_id(member.of)}"
     return "Menggantikan" if member.role == "pendahulu" else "Terkait"
 
 
@@ -56,15 +53,15 @@ def _facts(laws: Laws, koleksi: Koleksi) -> list[dict[str, Any]]:
 def _version_row(row: VersionRow) -> dict[str, Any]:
     return {"label": row.label, "date": row.date,
             "href": UNDEFINED if row.href is None else row.href, "sub": row.sub,
-            "missing": row.kind == "missing", "inForce": row.in_force}
+            "missing": row.kind == "missing", "inForce": row.in_force, "ids": row.ids}
 
 
 def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
                    rows: list[VersionRow]) -> dict[str, Any]:
-    base, point = merged.base, merged.point
+    base, point = koleksi.base, merged.point
     return {
         "date": point.get("date", UNDEFINED),
-        "title": koleksi.name if koleksi.named else koleksi.base.subject or koleksi.base.title,
+        "title": koleksi.name if koleksi.named else base.subject or base.title,
         "baseTitle": base.title,
         "status": status_of(base.status),
         "amended": laws.regulations.amendment_count(base),
@@ -90,9 +87,6 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     same date replaces an earlier one."""
     points = koleksi.base.history["points"] if koleksi.base.history else []
     rows = laws.rows_of(koleksi)
-    if rows and not points:                         # never amended: its own text is the latest
-        unamended = Merged(original, original_point(koleksi.base), {}, {}, koleksi.base)
-        return {"latest": _merged_record(laws, koleksi, unamended, rows)}
     records: dict[str, dict] = {}
     for point in points:
         is_latest = point is points[-1]
@@ -108,24 +102,6 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     return records
 
 
-def _replaced_records(laws: Laws, koleksi: Koleksi) -> dict[str, dict]:
-    """The merged record of every version of the laws the base replaced that has a page of its
-    own (``versions._point_rows``), by date."""
-    rows = laws.rows_of(koleksi)
-    records: dict[str, dict] = {}
-    originals: dict[str, Document] = {}
-    for row in rows:
-        law = row.law
-        if law is None or law is koleksi.base or row.href is None or row.point["kind"] == "asli":
-            continue
-        if law.id not in originals:
-            originals[law.id] = _read_original((law.folder / law.text_version["text"], law.akn))
-        merged = merged_doc(laws, replace(koleksi, base=law), row.point["id"], originals[law.id])
-        if merged is not None:
-            records[row.point["date"]] = _merged_record(laws, koleksi, merged, rows)
-    return records
-
-
 def _read_original(job: tuple[Path, str]) -> Document:
     """The text of one base law (runs in a worker process)."""
     path, akn = job
@@ -136,7 +112,7 @@ def export_collection(laws: Laws, koleksi: Koleksi, original: Document | None,
                       directory: Path) -> None:
     """Write the records of one collection into ``directory``; ``original`` is the text of its
     base law, None when we have none."""
-    records: dict[str, Any] = _replaced_records(laws, koleksi)
+    records: dict[str, Any] = {}
     if original is not None:
         if laws.has_amendment_steps(koleksi.base):
             records["perubahan"] = compare_data(laws, koleksi.base, original)

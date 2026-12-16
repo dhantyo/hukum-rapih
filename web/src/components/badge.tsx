@@ -9,7 +9,7 @@ import { color, size, space } from "../styles/tokens.stylex.ts";
 const styles = stylex.create({
   badge: {
     borderColor: "currentColor",
-    borderRadius: 999,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingInline: space.s2,

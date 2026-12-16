@@ -6,8 +6,10 @@ import { DocLayout } from "../components/doc-layout.tsx";
 import { LampiranText } from "../components/law-text.tsx";
 import { LampiranLinks } from "../components/law-toc.tsx";
 import { PageTitle } from "../components/page-title.tsx";
+import { lawJenis } from "../lib/document-view.ts";
 import { lampiranUrl, lawUrl } from "../lib/paths.ts";
 import { lampiranQuery } from "../lib/queries.ts";
+import { regulationsUrl } from "../lib/regulations.ts";
 import { lawHeading } from "../lib/titles.ts";
 import type { LampiranRecord } from "../server/records/lampiran.ts";
 import { css } from "../styles/css.ts";
@@ -136,7 +138,7 @@ const hasPictures = (lampiran: LampiranRecord) =>
   (lampiran.pictures?.length ?? 0) > 0;
 
 const LampiranPage = (
-  props: RouteProps<"/uu/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?">
+  props: RouteProps<"/:jenis/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?">
 ) => {
   const record = createMemo(
     async () =>
@@ -154,9 +156,9 @@ const LampiranPage = (
           <PageTitle>{pageTitle(lampiran)}</PageTitle>
           <DocLayout
             crumbs={[
-              { href: "/uu/", label: "Undang-Undang" },
+              lawJenis(lampiran.path).root,
               {
-                href: `/uu/tahun/${lampiran.year}/`,
+                href: regulationsUrl({ tahun: String(lampiran.year) }),
                 label: String(lampiran.year),
               },
               { href: lampiran.path, label: lampiran.cite },

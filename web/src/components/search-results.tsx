@@ -1,9 +1,7 @@
-import { useNavigate } from "@solidjs/router";
 import * as stylex from "@stylexjs/stylex";
-import { createSignal, For, Show } from "solid-js";
+import { For, Show } from "solid-js";
 import type { ParentProps } from "solid-js";
 
-import { searchUrl } from "../lib/search-form.ts";
 import type {
   SearchArticle,
   SearchCollection,
@@ -13,18 +11,6 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { Badge } from "./badge.tsx";
-
-const FIRST_LAWS = 8;
-const MORE_LAWS = 20;
-
-const EXAMPLES = [
-  "minerba",
-  "4/2009",
-  "perseroan terbatas",
-  "pencemaran nama baik",
-];
-
-const NO_SCRIPT = "@media (scripting: none)";
 
 export const searchStyles = stylex.create({
   results: { maxInlineSize: "52rem" },
@@ -60,7 +46,7 @@ export const searchStyles = stylex.create({
     marginBlockStart: space.s1,
   },
   tag: {
-    color: color.link,
+    color: color.accent,
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.06em",
@@ -97,21 +83,15 @@ export const searchStyles = stylex.create({
     paddingBlock: space.s1,
     paddingInline: space.s3,
     backgroundColor: "transparent",
-    color: color.link,
+    color: color.accent,
     cursor: "pointer",
-    display: { [NO_SCRIPT]: "none", default: null },
     fontSize: size.sm,
     marginBlockStart: space.s3,
     minBlockSize: size.tap,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
-  },
-  hint: {
-    color: color.textMuted,
-    fontSize: size.sm,
-    marginBlockStart: space.s2,
   },
 });
 
@@ -184,13 +164,8 @@ const CollectionItem = (props: { collection: SearchCollection }) => (
       {props.collection.name}
     </a>
     <div class={css(searchStyles.meta)}>
-      <span class={css(searchStyles.tag)}>Koleksi</span>
       <Show when={props.collection.subject} keyed>
         {(subject) => <span>{subject}</span>}
-      </Show>
-      <span>{props.collection.count} undang-undang</span>
-      <Show when={props.collection.changed > 0}>
-        <Badge tone="diubah">diubah {props.collection.changed}×</Badge>
       </Show>
     </div>
     <ul class={css(searchStyles.children)}>
@@ -218,7 +193,7 @@ const CollectionItem = (props: { collection: SearchCollection }) => (
 export const CollectionResults = (props: {
   collections: SearchCollection[];
 }) => (
-  <SearchGroup title="Koleksi">
+  <SearchGroup title="Dikenal sebagai">
     <ul class={css(searchStyles.list)}>
       <For each={props.collections}>
         {(collection) => <CollectionItem collection={collection} />}
@@ -226,51 +201,3 @@ export const CollectionResults = (props: {
     </ul>
   </SearchGroup>
 );
-
-export const LawResults = (props: { laws: SearchLaw[] }) => {
-  const [shown, setShown] = createSignal(FIRST_LAWS);
-
-  return (
-    <SearchGroup title="Nomor dan judul">
-      <ul class={css(searchStyles.list)}>
-        <For each={props.laws.slice(0, shown())}>
-          {(law) => <LawItem law={law} />}
-        </For>
-      </ul>
-      <Show when={props.laws.length > shown()}>
-        <SearchMore
-          onClick={() => {
-            setShown((count) => count + MORE_LAWS);
-          }}
-        />
-      </Show>
-    </SearchGroup>
-  );
-};
-
-export const SearchExamples = () => {
-  const navigate = useNavigate();
-
-  return (
-    <p class={css(searchStyles.hint)}>
-      Contoh:{" "}
-      <For each={EXAMPLES}>
-        {(example, index) => (
-          <>
-            <Show when={index() > 0}>{", "}</Show>
-            <a
-              class={css(linkStyles.base)}
-              href={searchUrl(example)}
-              onClick={(event) => {
-                event.preventDefault();
-                navigate(searchUrl(example));
-              }}
-            >
-              {example}
-            </a>
-          </>
-        )}
-      </For>
-    </p>
-  );
-};

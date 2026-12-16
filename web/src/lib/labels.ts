@@ -1,3 +1,9 @@
+import type { Change } from "./change.ts";
+import type { VersionChoice } from "./compared-pasal.ts";
+import { SITE_JENIS } from "./schemas.ts";
+import type { SiteJenis } from "./schemas.ts";
+import { isPresent } from "./text.ts";
+
 const MONTHS = [
   "Januari",
   "Februari",
@@ -13,20 +19,41 @@ const MONTHS = [
   "Desember",
 ];
 
-/** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
-export const tanggal = (date: string) => {
+/** What each kind of law with pages on the site (`SITE_JENIS`) is called in full and in a citation. */
+export const JENIS = {
+  uu: { label: "Undang-Undang", cite: "UU" },
+  perppu: {
+    label: "Peraturan Pemerintah Pengganti Undang-Undang",
+    cite: "Perppu",
+  },
+} as const satisfies Record<SiteJenis, { label: string; cite: string }>;
+
+/** The citation of each kind of law in lower case ("uu"): the word that opens "UU 4/2009" and is on nearly every record of its kind. */
+export const CITE_WORDS = new Set(
+  SITE_JENIS.map((jenis) => JENIS[jenis].cite.toLowerCase())
+);
+
+const SHORT_MONTHS = MONTHS.map((name) => name.slice(0, 3));
+
+const dateIn = (date: string, months: readonly string[]) => {
   const [year, month, day] = date.split("-");
 
   if (month === undefined || month === "") {
     return year;
   }
 
-  const name = MONTHS[Number(month) - 1];
+  const name = months[Number(month) - 1];
 
   return day === undefined || day === ""
     ? `${name} ${year}`
     : `${Number(day)} ${name} ${year}`;
 };
+
+/** "2026-11-19" -> "19 November 2026", "2023-05" -> "Mei 2023", "2008" -> "2008". */
+export const tanggal = (date: string) => dateIn(date, MONTHS);
+
+/** The same date with the month cut to three letters ("Agustus" -> "Agu"): "2008-03-31" -> "31 Mar 2008". */
+export const tanggalSingkat = (date: string) => dateIn(date, SHORT_MONTHS);
 
 export const PROVENANCE = {
   official: {
@@ -86,12 +113,32 @@ const stages = new Map([
 /** "draft-final" -> "Draf RUU Final"; a type with no label is shown as it is. */
 export const docTypeLabel = (type: string) => docTypes.get(type) ?? type;
 
+/** "Draf RUU (Mei 2023)": a draft document as the comparison names it. */
+export const draftVersionName = (document: { type: string; date: string }) =>
+  `${docTypeLabel(document.type)} (${tanggal(document.date)})`;
+
 /** "pembicaraan_tingkat_i" -> "Pembicaraan Tingkat I"; a stage with no label is shown as it is. */
 export const stageLabel = (stage: string) => stages.get(stage) ?? stage;
 
-export const STATUS = {
-  sama: "Tidak berubah",
-  berubah: "Berubah",
-  baru: "Baru",
-  dihapus: "Dihapus",
+/** What a bill's pair file says of a pasal beyond how its words changed, as a short tag. */
+export const TAGS = {
+  renumbered: { label: "nomor berubah" },
+  moved: { label: "dipindah" },
+  weak: {
+    label: "kemiripan rendah",
+    hint: "Dicocokkan otomatis berdasarkan isi; kemiripannya rendah, periksa kedua teks.",
+  },
 } as const;
+
+export const STATUS = {
+  same: "Tidak berubah",
+  mod: "Berubah",
+  ins: "Baru",
+  del: "Dihapus",
+} as const satisfies Record<Change, string>;
+
+/** A version as a column heading names it: its name and, when known, its date. */
+export const versionName = (version: VersionChoice) =>
+  isPresent(version.date)
+    ? `${version.label} · ${tanggal(version.date)}`
+    : version.label;

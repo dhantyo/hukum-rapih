@@ -1,199 +1,78 @@
-import { shownPx, step } from "./bar-scroll.ts";
-import type { HeaderMode } from "./bar-scroll.ts";
+// WARNING: keep in step with `media.tablet` in `src/styles/tokens.stylex.ts`.
+const TABLET_QUERY = "(max-width: 960px)";
+const MOVE = 8;
 
-const VAR_NAME = /^var\((?<name>--[^),\s]+)/u;
-const FOLLOWER = "[data-under-header]";
+/** Whether the header is out of the way after a scroll from `last` to `top` (px): moving down, and past the header's own height. */
+export const scrollsAway = (top: number, last: number, height: number) =>
+  top > height && top > last;
 
 /**
- * Makes `header` follow the scroll (see `bar-scroll.ts`) and returns the function that undoes it.
- *
- * `slot` is the header's place in the page: the header leaves it (absolute, then fixed), so the
- * slot keeps the header's height and nothing below it moves. The header carries `data-mode`
- * (`free`, `pinned` or `hidden`), which its styles turn into position and slide. It stays put
- * while focus is in it or its "Aa" popover is open, and tucks away after a jump within the page.
- * `offsetVar` is the `var(--name)` of the variable that tells sticky elements how much of the
- * header covers the window. When it changes, every sticky element marked `data-under-header` slides
- * by `translate` from where it was to its new place, with the header's own transition.
+ * Hides `header` while the page scrolls down and shows it when it scrolls up, on tablet and phone
+ * widths, and returns the function that undoes it. `data-hidden` on `<header>` slides it away by CSS
+ * (`site-header.tsx`); a hidden header is `inert`. It stays while the menu is open or holds focus.
+ * On wider screens the header stays sticky with CSS alone.
  */
-export const followHeader = (
-  header: HTMLElement,
-  slot: HTMLElement,
-  offsetVar: string
-) => {
+export const followHeader = (header: HTMLElement, menuOpen: () => boolean) => {
   const root = document.documentElement;
-  const offsetName = VAR_NAME.exec(offsetVar)?.groups?.name;
-  const maxTop = () => root.scrollHeight - innerHeight;
+  const media = matchMedia(TABLET_QUERY);
+  let last = 0;
 
-  const currentTop = () =>
-    Math.min(Math.max(0, scrollY), Math.max(0, maxTop()));
-
-  let mode: HeaderMode = "free";
-  let lastTop = 0;
-  let frame = 0;
-  let height = 0;
-  let following = false;
-  let covered = 0;
-  let slides: Animation[] = [];
-
-  const held = () =>
-    header.querySelector('[aria-expanded="true"]') !== null ||
-    header.contains(document.activeElement);
-
-  const coveredPx = () => (mode === "pinned" ? height : 0);
-
-  const publishCovered = () => {
-    const px = coveredPx();
-
-    if (px === covered || offsetName === undefined) {
-      return;
-    }
-
-    covered = px;
-    root.style.setProperty(offsetName, `${px}px`);
-  };
-
-  const stopSlides = () => {
-    for (const slide of slides) {
-      slide.cancel();
-    }
-
-    slides = [];
-  };
-
-  const slideFollowers = (move: () => void) => {
-    stopSlides();
-
-    const followers = [...document.querySelectorAll<HTMLElement>(FOLLOWER)].map(
-      (el) => ({ el, top: el.getBoundingClientRect().top })
-    );
-
-    move();
-
-    const glide = header
-      .getAnimations()
-      .find((animation) => animation instanceof CSSTransition)
-      ?.effect?.getTiming();
-
-    if (glide === undefined) {
-      return;
-    }
-
-    const { duration, easing } = glide;
-
-    slides = followers.flatMap(({ el, top }) => {
-      const shift = top - el.getBoundingClientRect().top;
-
-      if (shift === 0) {
-        return [];
-      }
-
-      return [
-        el.animate(
-          { translate: [`0 ${shift}px`, "0 0"] },
-          { duration, easing }
-        ),
-      ];
-    });
-  };
-
-  const draw = (from?: number) => {
-    header.dataset.mode = mode;
-    header.inert = mode === "hidden";
-
-    if (from !== undefined && mode !== "free") {
-      header.style.transition = "none";
-      header.style.transform = `translateY(${-from}px)`;
-      header.getBoundingClientRect();
-      header.style.removeProperty("transition");
-    }
-
-    header.style.transform = `translateY(${mode === "hidden" ? -height : 0}px)`;
-
-    if (coveredPx() !== covered) {
-      slideFollowers(publishCovered);
-    }
-  };
-
-  const enter = (next: HeaderMode) => {
-    const from = height - shownPx(mode, lastTop, height);
-    mode = next;
-    draw(from);
-  };
-
-  const pinIfAway = () => {
-    if (mode !== "pinned" && lastTop > 0) {
-      enter("pinned");
-    }
-  };
-
-  const follow = () => {
-    frame = 0;
-    const top = currentTop();
-
-    if (top === lastTop) {
-      return;
-    }
-
-    const next = held() ? "pinned" : step(mode, lastTop, top, height);
-    lastTop = top;
-
-    if (next !== mode) {
-      enter(next);
-    }
+  const setHidden = (hidden: boolean) => {
+    header.toggleAttribute("data-hidden", hidden);
+    header.inert = hidden;
   };
 
   const onScroll = () => {
-    if (following && frame === 0) {
-      frame = requestAnimationFrame(follow);
-    }
-  };
+    const top = Math.min(
+      Math.max(0, scrollY),
+      Math.max(0, root.scrollHeight - innerHeight)
+    );
 
-  const onHashChange = () => {
-    requestAnimationFrame(() => {
-      lastTop = Math.max(0, scrollY);
+    const height = header.offsetHeight;
 
-      if (lastTop > height) {
-        enter("hidden");
-      }
-    });
-  };
-
-  const sizeSlot = () => {
-    height = header.offsetHeight;
-    slot.style.height = `${height}px`;
-
-    if (following) {
-      publishCovered();
-
+    if (top > height && Math.abs(top - last) < MOVE) {
       return;
     }
 
-    following = true;
-    lastTop = Math.max(0, scrollY);
-    draw();
+    const away = scrollsAway(top, last, height);
+
+    last = top;
+
+    if (!away || !(menuOpen() || header.contains(document.activeElement))) {
+      setHidden(away);
+    }
   };
 
-  const observer = new ResizeObserver(sizeSlot);
+  const onFocusIn = () => {
+    setHidden(false);
+  };
 
-  addEventListener("scroll", onScroll, { passive: true });
-  addEventListener("hashchange", onHashChange);
-  header.addEventListener("focusin", pinIfAway);
-  observer.observe(header);
+  const start = () => {
+    last = Math.max(0, scrollY);
+    addEventListener("scroll", onScroll, { passive: true });
+    header.addEventListener("focusin", onFocusIn);
+    onScroll();
+  };
+
+  const stop = () => {
+    removeEventListener("scroll", onScroll);
+    header.removeEventListener("focusin", onFocusIn);
+    setHidden(false);
+  };
+
+  const sync = () => {
+    if (media.matches) {
+      start();
+    } else {
+      stop();
+    }
+  };
+
+  sync();
+  media.addEventListener("change", sync);
 
   return () => {
-    removeEventListener("scroll", onScroll);
-    removeEventListener("hashchange", onHashChange);
-    header.removeEventListener("focusin", pinIfAway);
-    observer.disconnect();
-    cancelAnimationFrame(frame);
-    stopSlides();
-    slot.style.removeProperty("height");
-    delete header.dataset.mode;
-    header.inert = false;
-    header.style.removeProperty("transform");
-
-    if (offsetName !== undefined) {
-      root.style.removeProperty(offsetName);
-    }
+    media.removeEventListener("change", sync);
+    stop();
   };
 };

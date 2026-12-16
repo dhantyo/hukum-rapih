@@ -1,8 +1,9 @@
 import * as stylex from "@stylexjs/stylex";
 import { Input, InputClear, InputGroup } from "@ui-sdk/solid/input";
+import X from "~icons/ph/x";
 
+import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
-import { SEARCH_PATH } from "../lib/search-form.ts";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -17,7 +18,7 @@ const styles = stylex.create({
   input: {
     font: "inherit",
     borderColor: color.lineStrong,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     paddingBlock: space.s3,
@@ -27,7 +28,7 @@ const styles = stylex.create({
     color: color.text,
     fontSize: size.lg,
     inlineSize: "100%",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 1 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 2 },
@@ -45,13 +46,13 @@ const styles = stylex.create({
     insetBlock: 0,
     alignItems: "center",
     backgroundColor: "transparent",
-    color: color.link,
+    color: color.accent,
     cursor: "pointer",
     display: "flex",
     inlineSize: size.tap,
     insetInlineEnd: 0,
     justifyContent: "center",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -65,7 +66,7 @@ const styles = stylex.create({
 
 /**
  * The big search field. The page that holds it searches as you type and handles the submit. A
- * submit before the scripts load goes to `/cari/?q=`, which searches once it hydrates.
+ * submit before the scripts load goes to `/peraturan/?q=`, which searches once it hydrates.
  */
 export const SearchBox = (props: {
   query: string;
@@ -75,7 +76,7 @@ export const SearchBox = (props: {
   <search aria-label="Cari teks hukum">
     <form
       method="get"
-      action={SEARCH_PATH}
+      action={PERATURAN_PATH}
       onSubmit={(event) => {
         if (props.onSubmit !== undefined) {
           event.preventDefault();
@@ -103,18 +104,7 @@ export const SearchBox = (props: {
           }}
         />
         <InputClear class={css(styles.clear)} aria-label="Hapus pencarian">
-          <svg
-            class={css(styles.icon)}
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18" />
-            <path d="m6 6 12 12" />
-          </svg>
+          <X class={css(styles.icon)} aria-hidden="true" />
         </InputClear>
       </InputGroup>
     </form>

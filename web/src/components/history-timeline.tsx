@@ -28,7 +28,7 @@ const styles = stylex.create({
     columnGap: `calc(${space.s6} - ${DOT})`,
     display: "grid",
     gridTemplateColumns: `${DOT} minmax(0, 1fr)`,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -40,7 +40,7 @@ const styles = stylex.create({
     paddingBlockEnd: space.s4,
   },
   marker: {
-    borderColor: color.link,
+    borderColor: color.accent,
     borderRadius: "50%",
     borderStyle: "solid",
     borderWidth: 2,
@@ -52,7 +52,7 @@ const styles = stylex.create({
     marginBlockStart: "0.3rem",
     zIndex: 1,
   },
-  filled: { backgroundColor: color.link },
+  filled: { backgroundColor: color.accent },
   warn: { borderColor: color.warn },
   gone: { borderColor: color.gone },
   goneFilled: { borderColor: color.gone, backgroundColor: color.gone },
@@ -71,7 +71,10 @@ const styles = stylex.create({
   },
   dotted: {
     backgroundColor: "transparent",
-    backgroundImage: `repeating-linear-gradient(to bottom, ${color.gone} 0 3px, transparent 3px 8px)`,
+    borderInlineStartColor: color.gone,
+    borderInlineStartStyle: "dashed",
+    borderInlineStartWidth: 2,
+    boxSizing: "border-box",
   },
   content: { margin: 0, gridColumn: 2, minInlineSize: 0 },
   time: {

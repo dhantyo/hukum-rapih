@@ -1,38 +1,29 @@
 import * as stylex from "@stylexjs/stylex";
 
-const DARK = "@media screen and (prefers-color-scheme: dark)";
-
+/**
+ * Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
+ * sets it from the reader's theme on `<html>` (`colorScheme` in `lib/reading-preferences.ts`),
+ * and with no choice it is `light dark`, which follows the system.
+ */
 export const color = stylex.defineVars({
-  background: { default: "#ffffff", [DARK]: "#111418" },
-  backgroundSubtle: { default: "#f5f6f7", [DARK]: "#181c21" },
-  surface: { default: "#ffffff", [DARK]: "#1c2127" },
-  text: { default: "#1b1f24", [DARK]: "#e6e8eb" },
-  textMuted: { default: "#59616b", [DARK]: "#a3abb5" },
-  line: { default: "#dde1e5", [DARK]: "#2d343c" },
-  lineStrong: { default: "#808993", [DARK]: "#69727d" },
-  link: { default: "#1d4f91", [DARK]: "#8cb4f0" },
-  linkBackground: { default: "#e8f0fa", [DARK]: "#1a2a40" },
-  ok: { default: "#17683a", [DARK]: "#6fcf97" },
-  warn: { default: "#8a5a00", [DARK]: "#e7b75f" },
-  gone: { default: "#6b7280", [DARK]: "#9aa3ad" },
-  insBackground: { default: "#e3f4e8", [DARK]: "#163a24" },
-  insText: { default: "#14532d", [DARK]: "#b9ecc8" },
-  delBackground: { default: "#fbe4e4", [DARK]: "#43201f" },
-  delText: { default: "#7f1d1d", [DARK]: "#f6c3c0" },
-  modBackground: { default: "#fbefd5", [DARK]: "#3d2f12" },
-  modText: { default: "#6b4400", [DARK]: "#f3d9a4" },
-  scrim: { default: "rgb(17 20 24 / 0.4)", [DARK]: "rgb(0 0 0 / 0.6)" },
-});
-
-export const shadow = stylex.defineVars({
-  pop: {
-    default: "0 6px 24px rgb(0 0 0 / 0.12)",
-    [DARK]: "0 6px 24px rgb(0 0 0 / 0.5)",
-  },
-  sm: {
-    default: "0 1px 2px rgb(0 0 0 / 0.08)",
-    [DARK]: "0 1px 2px rgb(0 0 0 / 0.4)",
-  },
+  background: "light-dark(#f8f5ee, #1f1d1a)",
+  backgroundSubtle: "light-dark(#efeadf, #27241f)",
+  surface: "light-dark(#fbf9f4, #2a2722)",
+  text: "light-dark(#2b2824, #e6dfd0)",
+  textMuted: "light-dark(#605a50, #ada493)",
+  line: "light-dark(#ddd5c6, #3a362f)",
+  lineStrong: "light-dark(#8a8274, #7d7568)",
+  accent: "light-dark(#2c4a78, #9fb8de)",
+  ok: "light-dark(#3b5a34, #a9c79b)",
+  warn: "light-dark(#7a5216, #d6b06a)",
+  gone: "light-dark(#6e675c, #9a9284)",
+  insBackground: "light-dark(#e4eadb, #29331f)",
+  insText: "light-dark(#2f4a29, #cfe0c2)",
+  delBackground: "light-dark(#f2e2da, #3c2622)",
+  delText: "light-dark(#6b2e24, #efc6bb)",
+  modBackground: "light-dark(#f1e8d2, #3a3020)",
+  modText: "light-dark(#5a4314, #ecd9a8)",
+  scrim: "light-dark(rgb(43 40 36 / 0.4), rgb(0 0 0 / 0.6))",
 });
 
 export const space = stylex.defineVars({
@@ -65,23 +56,26 @@ export const size = stylex.defineVars({
   xl: "1.625rem",
   xxl: "2rem",
   tap: "2.75rem",
-  page: "72rem",
-  pageWide: "100rem",
+  page: "84rem",
+  reading: "64rem",
   measure: "42rem",
+  panel: "17rem",
+  rail: "17rem",
+  gutter: "3rem",
   hang: "2.4rem",
   hangSm: "1.9rem",
-  radius: "4px",
-  radiusMd: "8px",
-  headerMin: "4rem",
+  radius: "0",
+  header: { default: "4rem", "@media (max-width: 960px)": "7rem" },
   search: "20rem",
   drawer: "22rem",
-  tab: "1rem",
+  tab: "0.75rem",
+  tableReserve: "60vh",
 });
 
-/** The breakpoints of DESIGN.md: up to 960px the panel is a drawer, up to 640px the type steps down. */
 export const media = stylex.defineConsts({
   tablet: "@media (max-width: 960px)",
-  tabletScripted: "@media (max-width: 960px) and (scripting: enabled)",
   phone: "@media (max-width: 640px)",
-  touch: "@media (pointer: coarse), (max-width: 640px)",
+  shell: "@media (min-width: 1344px)",
+  wide: "@media (min-width: 1920px)",
+  ultrawide: "@media (min-width: 2560px)",
 });

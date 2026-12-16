@@ -1,18 +1,11 @@
-import { isServer } from "@solidjs/web";
 import { createSignal, onSettled } from "solid-js";
-import type * as v from "valibot";
 
-import type { compareSearch } from "./schemas.ts";
+// WARNING: prerendered pages have no query string, so `?q=` stays hidden until the page has hydrated, or hydration would not match the HTML.
+let hydrated = false;
 
-type CompareSearch = v.InferOutput<typeof compareSearch>;
-
-let hydrated = isServer;
-
-const renderedWithComparison = () =>
-  !isServer && document.querySelector("[data-cmp-bar]") !== null;
-
-export const useHydrated = (renderedWith: () => boolean = () => false) => {
-  const [ready, setReady] = createSignal(hydrated || renderedWith());
+/** False on the server and until the page has hydrated, so the first render matches the prerendered HTML; true after. */
+export const useHydrated = () => {
+  const [ready, setReady] = createSignal(hydrated);
 
   onSettled(() => {
     hydrated = true;
@@ -20,10 +13,4 @@ export const useHydrated = (renderedWith: () => boolean = () => false) => {
   });
 
   return ready;
-};
-
-export const useHydratedSearch = (search: () => CompareSearch) => {
-  const ready = useHydrated(renderedWithComparison);
-
-  return () => (ready() ? search() : { ...search(), v: undefined });
 };

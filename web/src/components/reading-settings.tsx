@@ -11,26 +11,25 @@ import {
   SegmentedControl,
   SegmentedControlItem,
 } from "@ui-sdk/solid/segmented-control";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@ui-sdk/solid/tooltip";
 import { For, Show } from "solid-js";
+import Desktop from "~icons/ph/desktop";
+import GearSix from "~icons/ph/gear-six";
+import Moon from "~icons/ph/moon";
+import Sun from "~icons/ph/sun";
 
 import {
-  cukupJelas,
-  fontAsli,
-  fontModern,
-  format,
-  parts,
-  penjelasan,
+  colorScheme,
+  font as fontPreference,
   readingPreferences,
   size as sizePreference,
 } from "../lib/reading-preferences.ts";
-import type { ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
-import { reading } from "../styles/reading.ts";
-import { color, size, space, shadow } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
-import { LabelledCheckbox } from "./labelled-checkbox.tsx";
 
 const checked = ":is([data-checked])";
+const ICON = "1.25rem";
 
 const styles = stylex.create({
   trigger: {
@@ -48,109 +47,126 @@ const styles = stylex.create({
     color: color.text,
     cursor: "pointer",
     display: "grid",
-    fontSize: size.base,
-    fontWeight: 600,
-    lineHeight: 1.6,
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
     minHeight: size.tap,
     minWidth: size.tap,
   },
+  icon: {
+    blockSize: ICON,
+    flexShrink: 0,
+    inlineSize: ICON,
+  },
   pop: {
-    padding: space.s4,
     borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
+    paddingBlock: space.s2,
+    paddingInline: space.s4,
     backgroundColor: color.surface,
-    boxShadow: shadow.pop,
     boxSizing: "border-box",
     color: color.text,
-    inlineSize: "min(23rem, calc(100vw - 2rem))",
+    inlineSize: "min(29rem, calc(100vw - 2rem))",
     maxBlockSize: "var(--available-height)",
     overflowY: "auto",
   },
+  section: {
+    borderBlockStartColor: color.lineStrong,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 1,
+    marginBlockStart: space.s2,
+    paddingBlockStart: space.s2,
+  },
+  sectionHead: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.xs,
+    paddingBlockStart: space.s1,
+  },
   fieldset: {
     margin: 0,
-    padding: 0,
-    borderWidth: 0,
-    marginBlockEnd: space.s4,
+    borderInlineWidth: 0,
+    paddingBlock: space.s3,
+    paddingInline: 0,
+    alignItems: "start",
+    borderBlockEndWidth: 0,
+    borderBlockStartColor: color.line,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: { default: 1, ":first-of-type": 0 },
+    columnGap: space.s3,
+    display: "grid",
+    gridTemplateColumns: {
+      default: "6.5rem minmax(0, 1fr)",
+      [media.phone]: "minmax(0, 1fr)",
+    },
     minInlineSize: 0,
+    rowGap: space.s2,
   },
   legend: {
     padding: 0,
     color: color.textMuted,
+    float: "inline-start",
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.06em",
-    marginBlockEnd: space.s2,
+    lineHeight: { default: size.tap, [media.phone]: 1.6 },
     textTransform: "uppercase",
   },
+  control: { gap: space.s2, display: "grid", minInlineSize: 0 },
   group: { gap: space.s2, display: "flex", flexWrap: "wrap" },
-  stack: { gap: space.s1, display: "grid" },
+  stack: { gap: space.s2, display: "grid" },
   item: {
     padding: `${space.s1} ${space.s3}`,
-    borderColor: { [checked]: color.link, default: color.lineStrong },
-    borderRadius: 999,
+    borderColor: { [checked]: color.accent, default: color.line },
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
+    gap: space.s2,
+    alignItems: "center",
     backgroundColor: {
-      [checked]: color.linkBackground,
+      [checked]: color.backgroundSubtle,
       default: "transparent",
     },
-    color: color.text,
+    boxSizing: "border-box",
+    color: { [checked]: color.accent, default: color.text },
     cursor: "pointer",
+    display: "inline-flex",
     fontFamily: "inherit",
     fontSize: size.sm,
     minBlockSize: size.tap,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": 2 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 2 },
   },
-  option: {
-    padding: space.s2,
-    borderRadius: size.radius,
-    borderWidth: 0,
-    backgroundColor: {
-      [checked]: color.linkBackground,
-      default: "transparent",
-    },
-    color: color.text,
-    cursor: "pointer",
+  itemRow: {
+    paddingBlock: space.s2,
+    alignItems: "start",
     display: "grid",
-    fontFamily: "inherit",
-    fontSize: "inherit",
     textAlign: "start",
   },
-  note: { color: color.textMuted, fontSize: size.xs },
-  preview: {
-    margin: 0,
-    borderBlockStartColor: color.line,
-    borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
-    paddingBlockStart: space.s3,
+  tip: {
+    padding: `${space.s1} ${space.s2}`,
+    borderColor: color.lineStrong,
+    borderStyle: "solid",
+    borderWidth: 1,
+    backgroundColor: color.background,
+    color: color.text,
+    fontSize: size.xs,
+    zIndex: 30,
   },
+  label: { gap: space.s2, alignItems: "center", display: "inline-flex" },
+  note: { color: color.textMuted, fontSize: size.xs },
 });
 
-const formatOptions = [
-  ["modern", "Modern", "untuk layar: judul huruf biasa, Pembukaan dilipat"],
-  ["asli", "Asli", "seperti salinan resmi: judul rata tengah, kapital"],
-] as const;
-
 const fontOptions = [
-  ["serif", "Source Serif", "serif, bawaan format Asli"],
+  ["serif", "Source Serif", "serif"],
   ["literata", "Literata", "serif buku"],
   ["sans", "Public Sans", "tanpa kait"],
-  [
-    "atkinson",
-    "Atkinson Hyperlegible",
-    "paling mudah dibaca, bawaan format Modern",
-  ],
-] as const;
-
-const placementOptions = [
-  ["akhir", "Di akhir"],
-  ["pasal", "Per pasal"],
-  ["sembunyi", "Sembunyi"],
+  ["atkinson", "Atkinson Hyperlegible", "paling mudah dibaca, bawaan"],
 ] as const;
 
 const sizeOptions = [
@@ -158,20 +174,14 @@ const sizeOptions = [
   ["large", "Besar"],
 ] as const;
 
-const partLabels = {
-  pembukaan: "Pembukaan",
-  batang: "Batang tubuh",
-  penutup: "Penutup",
-} as const;
-
 const Fieldset = (props: { legend: JSX.Element; children: JSX.Element }) => (
   <fieldset class={css(styles.fieldset)}>
     <legend class={css(styles.legend)}>{props.legend}</legend>
-    {props.children}
+    <div class={css(styles.control)}>{props.children}</div>
   </fieldset>
 );
 
-type Option = readonly [value: string, label: string, note?: string];
+type Option = readonly [value: string, label: JSX.Element, note?: string];
 
 const ChoiceGroup = (props: {
   label: string;
@@ -194,9 +204,9 @@ const ChoiceGroup = (props: {
       {([value, label, note]) => (
         <SegmentedControlItem
           value={value}
-          class={css(props.rows === true ? styles.option : styles.item)}
+          class={css(styles.item, props.rows === true && styles.itemRow)}
         >
-          <span>{label}</span>
+          <span class={css(styles.label)}>{label}</span>
           <Show when={note}>
             <span class={css(styles.note)}>{note}</span>
           </Show>
@@ -206,93 +216,66 @@ const ChoiceGroup = (props: {
   </SegmentedControl>
 );
 
-const showOrHide = (shown: boolean) => (shown ? "show" : "hide");
+const isScheme = (value: string) =>
+  value === "light" || value === "dark" || value === "system";
 
-const FormatChoice = () => {
-  const state = usePreference(format);
+const themeOptions = [
+  ["light", "Terang", Sun],
+  ["dark", "Gelap", Moon],
+  ["system", "Ikuti sistem", Desktop],
+] as const;
+
+const ThemeChoice = () => {
+  const state = usePreference(colorScheme);
 
   return (
-    <Fieldset legend="Format">
-      <ChoiceGroup
-        label="Format"
-        rows
+    <Fieldset legend="Tema">
+      <SegmentedControl
+        class={css(styles.group)}
+        aria-label="Tema"
         value={state().value}
-        options={formatOptions}
-        onPick={(next) => {
-          format.set(next);
+        onValueChange={(next) => {
+          if (next !== null && isScheme(next)) {
+            colorScheme.set(next);
+          }
         }}
-      />
-    </Fieldset>
-  );
-};
-
-const PenjelasanChoice = () => {
-  const state = usePreference(penjelasan);
-  const cukupJelasState = usePreference(cukupJelas);
-
-  return (
-    <Fieldset legend="Penjelasan">
-      <ChoiceGroup
-        label="Penjelasan"
-        value={state().value}
-        options={placementOptions}
-        onPick={(next) => {
-          penjelasan.set(next);
-        }}
-      />
-      <LabelledCheckbox
-        label="Tampilkan “Cukup jelas”"
-        checked={cukupJelasState().value === "show"}
-        disabled={state().value === "sembunyi"}
-        onChange={(next) => {
-          cukupJelas.set(showOrHide(next));
-        }}
-      />
-    </Fieldset>
-  );
-};
-
-const PartChoice = (props: { present: readonly (keyof typeof parts)[] }) => {
-  const states = {
-    pembukaan: usePreference(parts.pembukaan),
-    batang: usePreference(parts.batang),
-    penutup: usePreference(parts.penutup),
-  };
-
-  return (
-    <Fieldset legend="Bagian yang ditampilkan">
-      <For each={props.present}>
-        {(name) => (
-          <LabelledCheckbox
-            label={partLabels[name]}
-            checked={states[name]().value === "show"}
-            onChange={(next) => {
-              parts[name].set(showOrHide(next));
-            }}
-          />
-        )}
-      </For>
+      >
+        <For each={themeOptions}>
+          {([value, name, Glyph]) => (
+            <Tooltip>
+              <TooltipTrigger
+                render={(props) => (
+                  <SegmentedControlItem
+                    {...props}
+                    value={value}
+                    aria-label={name}
+                    class={css(styles.item)}
+                  >
+                    <Glyph class={css(styles.icon)} aria-hidden="true" />
+                  </SegmentedControlItem>
+                )}
+              />
+              <TooltipContent class={css(styles.tip)}>{name}</TooltipContent>
+            </Tooltip>
+          )}
+        </For>
+      </SegmentedControl>
     </Fieldset>
   );
 };
 
 const FontChoice = () => {
-  const current = usePreference(format);
-  const asli = usePreference(fontAsli);
-  const modern = usePreference(fontModern);
-  const isAsli = () => current().value === "asli";
+  const state = usePreference(fontPreference);
 
   return (
-    <Fieldset
-      legend={<>Huruf teks peraturan · format {isAsli() ? "Asli" : "Modern"}</>}
-    >
+    <Fieldset legend="Huruf">
       <ChoiceGroup
         label="Huruf teks peraturan"
         rows
-        value={isAsli() ? asli().value : modern().value}
+        value={state().value}
         options={fontOptions}
         onPick={(next) => {
-          (isAsli() ? fontAsli : fontModern).set(next);
+          fontPreference.set(next);
         }}
       />
     </Fieldset>
@@ -316,23 +299,14 @@ const SizeChoice = () => {
   );
 };
 
-const partsPresent = (text: ReaderText) => [
-  ...(text.preface.length + text.preamble.length > 0
-    ? (["pembukaan"] as const)
-    : []),
-  "batang" as const,
-  ...(text.conclusions.length > 0 ? (["penutup"] as const) : []),
-];
-
-/** The "Aa" popover: how law text is shown (DESIGN.md "Tampilan"). With `text`, it also offers the parts that text has. */
-export const ReadingSettings = (props: { text?: ReaderText }) => (
+/** The settings popover behind the gear: theme, font and size (DESIGN.md "Tampilan"). */
+export const ReadingSettings = (props: {
+  onOpenChange: (open: boolean) => void;
+}) => (
   <Preferences preferences={readingPreferences}>
-    <Popover>
-      <PopoverTrigger
-        class={css(reading.law, styles.trigger)}
-        aria-label="Tampilan teks"
-      >
-        <span aria-hidden="true">Aa</span>
+    <Popover onOpenChange={props.onOpenChange}>
+      <PopoverTrigger class={css(styles.trigger)} aria-label="Pengaturan">
+        <GearSix class={css(styles.icon)} aria-hidden="true" />
       </PopoverTrigger>
       <PopoverContent
         class={css(styles.pop)}
@@ -341,25 +315,14 @@ export const ReadingSettings = (props: { text?: ReaderText }) => (
         collisionPadding={16}
       >
         <PopoverTitle class={css(accessibility.visuallyHidden)}>
-          Tampilan teks
+          Pengaturan
         </PopoverTitle>
-        <Show when={props.text}>
-          {(text) => (
-            <>
-              <FormatChoice />
-              <Show when={text().penjelasan.length > 0}>
-                <PenjelasanChoice />
-              </Show>
-              <PartChoice present={partsPresent(text())} />
-            </>
-          )}
-        </Show>
-        <FontChoice />
-        <SizeChoice />
-        <p class={css(reading.law, styles.preview)}>
-          Setiap Orang berhak atas pengakuan, jaminan, perlindungan, dan
-          kepastian hukum yang adil.
-        </p>
+        <ThemeChoice />
+        <div class={css(styles.section)}>
+          <p class={css(styles.sectionHead)}>Teks peraturan</p>
+          <FontChoice />
+          <SizeChoice />
+        </div>
       </PopoverContent>
     </Popover>
   </Preferences>

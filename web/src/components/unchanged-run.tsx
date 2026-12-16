@@ -3,24 +3,25 @@ import { For, Show } from "solid-js";
 
 import { runName } from "../lib/compare-span.ts";
 import type { UnchangedPasal } from "../lib/compare-span.ts";
+import { SKIPPED_BOX } from "../lib/fold-sizes.ts";
 import { css } from "../styles/css.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
 import { PasalText } from "./law-text.tsx";
 
-const ONLY_CHANGED = ":has([data-cmp-only]:checked)";
+const ONLY_CHANGED = ":is([data-cmp-only-on])";
 
 const styles = stylex.create({
   run: {
     borderColor: color.line,
-    borderRadius: size.radiusMd,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     marginBlock: space.s3,
-    backgroundColor: color.backgroundSubtle,
     display: {
       default: "block",
-      [stylex.when.ancestor(ONLY_CHANGED)]: "none",
+      [stylex.when.ancestor(ONLY_CHANGED, onlyChanged)]: "none",
     },
   },
   summary: {
@@ -36,7 +37,7 @@ const styles = stylex.create({
   },
   sign: {
     borderColor: color.lineStrong,
-    borderRadius: 999,
+    borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
     alignItems: "center",
@@ -57,7 +58,7 @@ const styles = stylex.create({
     maxInlineSize: size.measure,
   },
   pasal: {
-    containIntrinsicSize: "auto 8rem",
+    containIntrinsicSize: "none auto 8rem",
     contentVisibility: "auto",
   },
   title: { marginBlock: `${space.s3} ${space.s1}`, fontSize: size.base },
@@ -65,7 +66,7 @@ const styles = stylex.create({
 
 /**
  * Neighbouring pasal that read the same in every column, as one quiet row that says so and opens
- * to the text, shown once. A native `<details>`, so it works without a script and find-in-page
+ * to the text, shown once. A native `<details>`, so it needs no script and find-in-page
  * opens it. The "Yang berubah saja" box of the bar hides it.
  */
 export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
@@ -85,6 +86,7 @@ export const UnchangedRun = (props: { pasal: UnchangedPasal[] }) => (
         {(pasal) => (
           <section
             id={`pasal-${pasal.key}`}
+            {...{ [SKIPPED_BOX]: "" }}
             class={css(styles.pasal)}
             aria-label={`Pasal ${pasal.num}, tidak berubah`}
           >

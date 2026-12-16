@@ -59,3 +59,18 @@ export const prefetchSearch = () => {
     void warm();
   }
 };
+
+const warmCatalog = async () => {
+  try {
+    await loadCatalog();
+  } catch (error) {
+    console.error("Catalog prefetch failed", error);
+  }
+};
+
+/** Loads only the law catalog, without Pagefind. */
+export const prefetchCatalog = () => {
+  if (!isServer) {
+    void warmCatalog();
+  }
+};

@@ -1,6 +1,5 @@
-"""``law-catalog.json`` and ``listings/``: what the search box and the listing pages read
-(``web/scripts/export-catalog.ts`` and ``law-listings.ts``, with ``search-catalog.ts`` and
-``labels.ts`` of ``web/src/lib``).
+"""``law-catalog.json`` and ``listings/``: what the search box, the home page and ``/peraturan/``
+read (``web/src/server/records/listings.ts`` and ``web/src/lib/catalog-record.ts``).
 
 Only what the release holds is listed: the catalog and the listings read the stage's ``laws/``
 and ``drafts/`` folders, so they never point at a page that was not written.
@@ -8,14 +7,13 @@ and ``drafts/`` folders, so they never point at a page that was not written.
 
 from __future__ import annotations
 
-from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 from .drafts import load_ruus, versions
 from .koleksi import ORDINALS, Koleksi
 from .laws import Laws
-from .regulations import SOURCE_NAMES, STATUS_LABEL, Regulation, cite_id, source_host
+from .regulations import SITE_TYPES, STATUS_LABEL, Regulation, cite_id
 from .titles import tanggal
 from .write import write_json
 
@@ -77,40 +75,8 @@ def _law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
     }
 
 
-def _sources(listed: list[Regulation]) -> list[dict[str, Any]]:
-    """The hosts the laws come from, the one with most laws first."""
-    counts: dict[str, int] = {}
-    for law in listed:
-        host = source_host(law.source_url)
-        if host is not None:
-            counts[host] = counts.get(host, 0) + 1
-    return [{"host": host, "name": SOURCE_NAMES.get(host, host)}
-            for host in sorted(counts, key=lambda h: -counts[h])]
-
-
-def _decades(listed: list[Regulation]) -> list[dict[str, Any]]:
-    per_year: dict[int, int] = defaultdict(int)
-    for law in listed:
-        per_year[law.year] += 1
-    decades: dict[int, list[dict[str, int]]] = {}
-    for year in sorted(per_year, reverse=True):
-        decades.setdefault(year // 10 * 10, []).append({"year": year, "count": per_year[year]})
-    return [{"decade": decade, "years": years} for decade, years in decades.items()]
-
-
 def _overview(laws: Laws, listed: list[Regulation]) -> dict[str, Any]:
-    return {
-        "total": len(listed), "withText": sum(_has_text(law) for law in listed),
-        "sources": _sources(listed), "decades": _decades(listed),
-        "recent": [_law_row(laws, law) for law in listed[:RECENT_LAWS]],
-    }
-
-
-def _year_pages(laws: Laws, listed: list[Regulation]) -> dict[int, dict[str, Any]]:
-    rows: dict[int, list[dict[str, Any]]] = {}
-    for law in listed:
-        rows.setdefault(law.year, []).append(_law_row(laws, law))
-    return {year: {"year": year, "rows": year_rows} for year, year_rows in rows.items()}
+    return {"recent": [_law_row(laws, law) for law in listed[:RECENT_LAWS]]}
 
 
 def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:
@@ -131,8 +97,8 @@ def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:
 
 def _written_paths(stage: Path) -> set[str]:
     """The site paths of the laws and drafts that ``stage`` holds."""
-    laws = {f"/uu/{index.parent.parent.name}/{index.parent.name}/"
-            for index in (stage / "laws" / "uu").glob("*/*/index.json")}
+    laws = {"/" + index.parent.relative_to(stage / "laws").as_posix() + "/"
+            for index in (stage / "laws").glob("*/*/*/index.json")}
     if not laws:
         raise ValueError("The release contains no exported law documents")
     return laws | {f"/ruu/{index.parent.name}/" for index in (stage / "drafts").glob("*/index.json")}
@@ -143,7 +109,7 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
     ``drafts/``. A release that lacks some law lists only the pages it has."""
     regulations = laws.regulations
     paths = _written_paths(stage)
-    complete = all(f"/{law.path}" in paths for law in regulations.all if law.type == "uu")
+    complete = all(f"/{law.path}" in paths for law in regulations.all if law.type in SITE_TYPES)
     bills = load_ruus(data_dir)
 
     catalog = [*(_law_entry(laws, law) for law in regulations.all), *map(_draft_entry, bills)]
@@ -155,11 +121,9 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
     write_json(stage / "law-catalog.json", published)
 
     listed = [law for law in regulations.all
-              if law.type == "uu" and (complete or f"/{law.path}" in paths)]
+              if law.type in SITE_TYPES and (complete or f"/{law.path}" in paths)]
     listings = stage / "listings"
     write_json(listings / "overview.json", _overview(laws, listed))
-    for year, page in _year_pages(laws, listed).items():
-        write_json(listings / "years" / f"{year}.json", page)
     write_json(listings / "drafts.json",
                [_draft_row(bill) for bill in bills if f"/ruu/{bill['slug']}/" in paths])
     return f"Listed {len(published['laws'])} laws, {len(published['koleksi'])} collections"

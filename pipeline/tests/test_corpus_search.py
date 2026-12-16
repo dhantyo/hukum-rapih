@@ -9,6 +9,7 @@ import pytest
 
 from hukum_rapih.corpus.laws import Laws, export_laws
 from hukum_rapih.corpus.pagefind_index import Record, write_index
+from hukum_rapih.corpus.regulations import search_status
 from hukum_rapih.corpus.search import SearchRecords, text_records
 from hukum_rapih.corpus.titles import draft_document_title, law_heading, tanggal
 
@@ -29,7 +30,7 @@ def _text(**parts) -> dict:
 
 
 def _records(text: dict) -> list[tuple[str, str, str]]:
-    return [(r.url, r.label, r.content) for r in text_records("/uu/4/2009/", "Judul", text)]
+    return [(r.url, r.label, r.content) for r in text_records("/uu/4/2009/", "Judul", text, {})]
 
 
 # --- what a page is cut into -------------------------------------------------------------
@@ -117,14 +118,60 @@ def test_the_laws_come_last_path_first_then_the_drafts_by_slug_with_documents_in
     body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
     search = SearchRecords()
     for page in ("/uu/9/2024/", "/uu/90/2024/", "/uu/9/2025/"):
-        search.add_law(page, "Judul", body)
-    search.add_draft_document("a", "/ruu/a/2023/", "Draf", body)
-    search.add_draft_document("b", "/ruu/b/2023/", "Draf", body)
-    search.add_draft_document("a", "/ruu/a/2026/", "Draf", body)
+        search.add_law(page, "Judul", body, "uu", 2024, "berlaku")
+    search.add_draft_document("a", "/ruu/a/2023/", "Draf", body, "2023")
+    search.add_draft_document("b", "/ruu/b/2023/", "Draf", body, "2023")
+    search.add_draft_document("a", "/ruu/a/2026/", "Draf", body, "2023")
 
     assert [r.url.split("#")[0] for r in search] == [
         "/uu/90/2024/", "/uu/9/2025/", "/uu/9/2024/", "/ruu/b/2023/", "/ruu/a/2023/",
         "/ruu/a/2026/"]
+
+
+# --- the filters of a record -------------------------------------------------------------
+
+def test_the_status_filter_follows_the_catalog_status_key_alone():
+    assert [search_status("berlaku"), search_status("diubah"), search_status("dicabut"),
+            search_status("tidak_berlaku"), search_status(None, bill=True)] == [
+        "berlaku", "diubah", "tidak_berlaku", "tidak_berlaku", "ruu"]
+    assert search_status(None) is None
+
+
+def test_a_law_record_carries_its_jenis_year_and_status():
+    body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
+    search = SearchRecords()
+    search.add_law("/uu/4/2009/", "Judul", body, "uu", 2009, "dicabut")
+
+    assert [r.filters for r in search] == [
+        {"jenis": ["uu"], "tahun": ["2009"], "status": ["tidak_berlaku"]}]
+
+
+def test_a_perppu_record_carries_the_jenis_perppu():
+    body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
+    search = SearchRecords()
+    search.add_law("/perppu/2/2022/", "Judul", body, "perppu", 2022, "berlaku")
+
+    assert [r.filters for r in search] == [
+        {"jenis": ["perppu"], "tahun": ["2022"], "status": ["berlaku"]}]
+
+
+def test_a_law_with_no_status_has_no_status_filter():
+    body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
+    search = SearchRecords()
+    search.add_law("/uu/4/2009/", "Judul", body, "uu", 2009, None)
+
+    assert [r.filters for r in search] == [{"jenis": ["uu"], "tahun": ["2009"]}]
+
+
+def test_a_bill_record_carries_ruu_its_year_and_the_ruu_status():
+    body = _text(body=[_node("article", [_p("Isi.")], eid="art_1", num="1")])
+    search = SearchRecords()
+    search.add_draft_document("a", "/ruu/a/2023/", "Draf", body, "2026")
+    search.add_draft_document("b", "/ruu/b/2023/", "Draf", body, None)
+
+    assert [r.filters for r in search] == [                     # the drafts come last slug first
+        {"jenis": ["ruu"], "status": ["ruu"]},
+        {"jenis": ["ruu"], "tahun": ["2026"], "status": ["ruu"]}]
 
 
 def test_an_index_without_laws_is_refused(tmp_path):
@@ -136,7 +183,8 @@ def test_an_index_without_laws_is_refused(tmp_path):
 
 def test_the_index_holds_every_record_and_is_written_where_asked(tmp_path):
     out = tmp_path / "pagefind"
-    records = [Record(f"/uu/{n}/2020/#pasal-1", f"Pasal 1. Informasi elektronik {n}", "Judul", "Pasal 1")
+    records = [Record(f"/uu/{n}/2020/#pasal-1", f"Pasal 1. Informasi elektronik {n}", "Judul", "Pasal 1",
+                      {"jenis": ["uu"], "tahun": ["2020"], "status": ["berlaku"]})
                for n in range(1200)]
 
     start = time.monotonic()

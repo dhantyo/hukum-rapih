@@ -7,6 +7,7 @@ import stylex from "@stylexswc/unplugin/vite";
 import { fontless } from "fontless";
 import { report } from "prerender-crawler";
 import { prerender } from "prerender-crawler/vite";
+import Icons from "unplugin-icons/vite";
 import * as v from "valibot";
 import { defineConfig } from "vitest/config";
 
@@ -23,11 +24,9 @@ const corpusRelease = () => {
 const everyLinkedPageRenders = {
   name: "every-linked-page-renders",
   teardown: ({ skipped }: { skipped: readonly { path: string }[] }) => {
-    const failed = skipped.filter(({ path }) => !path.startsWith("/perppu/"));
-
-    if (failed.length > 0) {
+    if (skipped.length > 0) {
       throw new Error(
-        `Pages that did not render: ${failed.map(({ path }) => path).join(", ")}`
+        `Pages that did not render: ${skipped.map(({ path }) => path).join(", ")}`
       );
     }
   },
@@ -48,6 +47,7 @@ export default defineConfig({
       assets: { prefix: "/assets/_fonts" },
     }),
     stylex({ useCSSLayers: true, useCssPlaceholder: true }),
+    Icons({ compiler: "solid" }),
     solid({
       start: {
         middleware: "./src/middleware.ts",
@@ -56,13 +56,13 @@ export default defineConfig({
         nodeServer: true,
       },
       ssr: true,
-      serverFunctions: true,
+      serverFunctions: { components: true },
       diagnostics: true,
     }),
     prerender({
       mode: "hybrid",
       emitPages: true,
-      pages: ["/", "/tentang/", "/cari/", "/uu/", "/koleksi/", "/ruu/"],
+      pages: ["/", "/tentang/", "/peraturan/"],
       concurrency: 4,
       filter: (path) => v.is(staticPagePath, slashed(path)),
       failOnError: false,

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { Catalog } from "./catalog-record.ts";
-import { searchMatches, tokenise } from "./search-matches.ts";
+import { shortcutMatches, tokenise } from "./search-matches.ts";
 
 const catalog: Catalog = {
   laws: [
@@ -41,6 +41,18 @@ const catalog: Catalog = {
       k: 0,
       u: "/uu/4/2009/",
     },
+    {
+      id: "perppu_4_2009",
+      s: null,
+      c: "Perppu 4/2009",
+      t: "Perubahan Pertama",
+      n: "4",
+      y: 2009,
+      st: "tidak_berlaku",
+      m: [],
+      k: 0,
+      u: "/perppu/4/2009/",
+    },
   ],
   koleksi: [
     {
@@ -60,9 +72,9 @@ const catalog: Catalog = {
   ],
 };
 
-describe(searchMatches, () => {
+describe(shortcutMatches, () => {
   it("lists a collection with the laws inside it, resolved from the catalog", () => {
-    const [collection] = searchMatches("ite", catalog).collections;
+    const [collection] = shortcutMatches("ite", catalog).collections;
 
     expect(collection).toMatchObject({
       name: "UU ITE",
@@ -88,29 +100,27 @@ describe(searchMatches, () => {
     ]);
   });
 
-  it("does not list a law again that its collection already shows", () => {
-    expect(searchMatches("ite", catalog).laws).toStrictEqual([]);
+  it("shows no collection for a query that is a citation", () => {
+    expect(shortcutMatches("uu 11/2008", catalog).collections).toStrictEqual(
+      []
+    );
   });
 
-  it("finds a law by its citation", () => {
-    const { laws, collections } = searchMatches("uu 4/2009", catalog);
-
-    expect(collections).toStrictEqual([]);
-
-    expect(laws).toStrictEqual([
-      {
-        url: "/uu/4/2009/",
-        name: "Pertambangan Mineral dan Batubara",
-        cite: "UU 4/2009",
-        title: null,
-        status: null,
-        changed: 0,
-      },
-    ]);
-  });
+  it.each([
+    ["pasal 5 4/2009", ["/uu/4/2009/#pasal-5", "/perppu/4/2009/#pasal-5"]],
+    ["pasal 5 uu 4/2009", ["/uu/4/2009/#pasal-5"]],
+    ["pasal 5 perppu 4/2009", ["/perppu/4/2009/#pasal-5"]],
+  ])(
+    "goes to a pasal of the law %s names, of either jenis when none is named",
+    (query, urls) => {
+      expect(
+        shortcutMatches(query, catalog).articles.map(({ url }) => url)
+      ).toStrictEqual(urls);
+    }
+  );
 
   it("goes straight to a pasal of a named law", () => {
-    const [article] = searchMatches("pasal 27 ite", catalog).articles;
+    const [article] = shortcutMatches("pasal 27 ite", catalog).articles;
 
     expect(article).toMatchObject({
       label: "Pasal 27 UU ITE",
@@ -127,14 +137,14 @@ describe(searchMatches, () => {
 describe("tokenising the catalog ahead of a search", () => {
   it("leaves every answer as it was", () => {
     const before = ["ite", "uu 4/2009", "pasal 27 ite", "tambang"].map(
-      (query) => searchMatches(query, catalog)
+      (query) => shortcutMatches(query, catalog)
     );
 
     tokenise(catalog);
 
     expect(
       ["ite", "uu 4/2009", "pasal 27 ite", "tambang"].map((query) =>
-        searchMatches(query, catalog)
+        shortcutMatches(query, catalog)
       )
     ).toStrictEqual(before);
   });

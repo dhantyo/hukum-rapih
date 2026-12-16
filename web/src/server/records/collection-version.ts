@@ -33,6 +33,7 @@ const collectionVersion = v.object({
       sub: v.optional(v.string()),
       missing: v.boolean(),
       inForce: v.boolean(),
+      ids: v.array(v.string()),
     })
   ),
   incomplete: v.boolean(),

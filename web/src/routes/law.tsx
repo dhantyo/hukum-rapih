@@ -1,43 +1,117 @@
 import type { RouteProps } from "@solidjs/router";
-import { createMemo, Show } from "solid-js";
-import * as v from "valibot";
+import { createMemo, Match, Show, Switch } from "solid-js";
 
-import { LawReader } from "../components/law-reader.tsx";
+import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
-import { useLawComparison } from "../lib/law-page.ts";
-import { lawUrl } from "../lib/paths.ts";
-import { lawQuery } from "../lib/queries.ts";
-import { compareSearch } from "../lib/schemas.ts";
-import { isPresent } from "../lib/text.ts";
-import type { LawRecord } from "../server/records/law.ts";
+import { tanggal } from "../lib/labels.ts";
+import { mergedSlug, pageTitle } from "../lib/law-page.ts";
+import { lawView } from "../lib/law-view.ts";
+import type { OutlinedLaw } from "../lib/laws.ts";
+import { mergedView } from "../lib/merged-view.ts";
+import { LATEST, lawUrl, ORIGINAL_TEXT } from "../lib/paths.ts";
+import { collectionQuery, lawQuery } from "../lib/queries.ts";
 import NotFound from "./not-found.tsx";
 
-const pageTitle = (law: LawRecord) => {
-  const name =
-    law.shortName === undefined ? law.cite : `${law.shortName} (${law.cite})`;
+const versionTitle = (law: OutlinedLaw, version: string) => {
+  if (version === LATEST) {
+    return pageTitle(law);
+  }
 
-  return isPresent(law.subject) ? `${name} tentang ${law.subject}` : name;
+  return version === ORIGINAL_TEXT
+    ? `${pageTitle(law)} (teks asli)`
+    : `${pageTitle(law)} (versi ${tanggal(version)})`;
 };
 
-const LawPage = (props: RouteProps<"/uu/:nomor/:tahun">) => {
-  const record = createMemo(async () => await lawQuery(lawUrl(props.params)));
+const OriginalText = (props: { law: OutlinedLaw; title: string }) => {
+  const view = createMemo(() => lawView(props.law));
 
   return (
-    <Show when={record()} fallback={<NotFound />} keyed>
-      {(law) => {
-        const comparison = useLawComparison(law, () =>
-          v.parse(compareSearch, props.location.query)
+    <>
+      <PageTitle>{props.title}</PageTitle>
+      <DocumentPage view={view()} />
+    </>
+  );
+};
+
+const MergedText = (props: {
+  slug: string;
+  version: string;
+  title: string;
+  comparable: boolean;
+  lampiran: { law: string; names: readonly string[] };
+}) => {
+  const collection = createMemo(
+    async () => await collectionQuery(props.slug, props.version)
+  );
+
+  return (
+    <Show when={collection()} fallback={<NotFound />} keyed>
+      {(record) => {
+        const view = createMemo(() =>
+          mergedView(record, {
+            at: "text",
+            comparable: props.comparable,
+            lampiran: props.lampiran,
+          })
         );
 
         return (
           <>
-            <PageTitle>{pageTitle(law)}</PageTitle>
-            <LawReader law={law} comparison={comparison()} />
+            <PageTitle>{props.title}</PageTitle>
+            <DocumentPage view={view()} />
           </>
         );
       }}
     </Show>
   );
 };
+
+/** A law's one address (decision 0038): the merged text when the law has one, else its own text; `asli/` and a date pick another version. */
+export const LawAddress = (props: { path: string; version: string }) => {
+  const record = createMemo(async () => await lawQuery(props.path));
+
+  return (
+    <Show when={record()} fallback={<NotFound />} keyed>
+      {(law) => (
+        <Switch fallback={<NotFound />}>
+          <Match when={mergedSlug(law)}>
+            {(slug) => (
+              <Show
+                when={props.version !== ORIGINAL_TEXT}
+                fallback={
+                  <OriginalText
+                    law={law}
+                    title={versionTitle(law, props.version)}
+                  />
+                }
+              >
+                <MergedText
+                  slug={slug()}
+                  version={props.version}
+                  title={versionTitle(law, props.version)}
+                  comparable={law.family?.comparable === true}
+                  lampiran={{
+                    law: law.path,
+                    names: law.lampiran ?? [],
+                  }}
+                />
+              </Show>
+            )}
+          </Match>
+          <Match when={props.version === LATEST}>
+            <OriginalText law={law} title={pageTitle(law)} />
+          </Match>
+        </Switch>
+      )}
+    </Show>
+  );
+};
+
+const LawPage = (props: RouteProps<"/:jenis/:nomor/:tahun/:versi?">) => (
+  <LawAddress
+    path={lawUrl(props.params)}
+    version={props.params.versi ?? LATEST}
+  />
+);
 
 export default LawPage;

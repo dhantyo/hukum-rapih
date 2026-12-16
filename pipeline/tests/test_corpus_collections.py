@@ -96,6 +96,7 @@ def test_a_collection_with_a_text_has_the_merged_text_as_latest(merged):
         {"label": "Perubahan ke-1", "value": "UU 3/2020", "href": "/uu/3/2020/"}]
     assert [(v["label"], v["href"], v["inForce"]) for v in record["versions"]] == [
         ("Teks asli", "/uu/4/2009/", False), ("Setelah UU 3/2020", "/koleksi/uu-tambang/", True)]
+    assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], ["uu_3_2020"]]
     assert record["incomplete"] is False and record["unreadable"] == []
 
 
@@ -168,6 +169,7 @@ def test_a_missing_amendment_and_an_unapplied_instruction_leave_the_collection_i
     assert record["incomplete"] is True and record["missing"] == 1
     assert [(v["label"], v["sub"], v["missing"]) for v in record["versions"]][1] == (
         "Perubahan pertama", "belum tersedia di sini", True)
+    assert [v["ids"] for v in record["versions"]] == [["uu_4_2009"], [], ["uu_3_2020"]]
     assert record["unapplied"] == [{
         "header": "Ketentuan huruf d diubah.", "instruction": 4,
         "by": {"label": "UU 3/2020", "href": "/uu/3/2020/"}}]
@@ -246,46 +248,131 @@ def _replaced_family(root: Path, base_amended: bool, subject: str = "MINERAL DAN
              relationships={"amends": [{"id": "uu_7_2021", "order": 1, "changes": CHANGES}]})
 
 
-def test_a_collection_holds_the_versions_of_the_law_its_base_replaced(tmp_path):
+def test_a_replaced_law_keeps_its_own_collection_and_versions(tmp_path):
     _replaced_family(tmp_path / "data", base_amended=True)
     collections = _export(tmp_path / "data", tmp_path / "out")
-    assert [p.name for p in collections.iterdir()] == ["mineral-dan-batubara"]
-    folder = collections / "mineral-dan-batubara"
-    latest = _read(folder, "latest")
-    assert [(v["label"], v["href"]) for v in latest["versions"]] == [
-        ("Teks asli", "/uu/4/2009/"),
-        ("Setelah UU 3/2020", "/koleksi/mineral-dan-batubara/2020-06-10/"),
-        ("Teks asli", "/uu/7/2021/"), ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/")]
-    replaced = _read(folder, "2020-06-10")
-    assert (replaced["base"]["label"], replaced["title"]) == ("UU 4/2009", "Mineral dan Batubara")
-    assert [(f["label"], f["value"]) for f in latest["facts"]] == [
-        ("Undang-undang pokok", "UU 7/2021"), ("Perubahan ke-1", "UU 8/2022"),
-        ("Menggantikan", "UU 1/1990"), ("Menggantikan", "UU 4/2009"),
-        ("Perubahan UU 4/2009", "UU 3/2020")]
+    assert sorted(p.name for p in collections.iterdir()) == [
+        "mineral-dan-batubara", "pertambangan-mineral-dan-batubara"]
+    earlier = _read(collections / "pertambangan-mineral-dan-batubara", "latest")
+    assert (earlier["base"]["href"], earlier["facts"][0]["value"]) == ("/uu/4/2009/", "UU 4/2009")
+    assert [(v["label"], v["href"]) for v in earlier["versions"]] == [
+        ("Teks asli", "/uu/4/2009/"), ("Setelah UU 3/2020", "/koleksi/pertambangan-mineral-dan-batubara/")]
+    later = collections / "mineral-dan-batubara"
+    latest = _read(later, "latest")
+    assert latest["base"]["href"] == "/uu/7/2021/"
+    assert sorted(p.name for p in later.iterdir()) == ["comparisons", "latest.json", "perubahan.json"]
+
+
+def test_a_later_law_lists_the_laws_it_replaced_as_links_to_their_own_pages(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    latest = _read(collections / "mineral-dan-batubara", "latest")
+    assert [(v["label"], v["href"], v["ids"]) for v in latest["versions"]] == [
+        ("UU 4/2009", "/uu/4/2009/", ["uu_4_2009"]),
+        ("Teks asli", "/uu/7/2021/", ["uu_7_2021"]),
+        ("Setelah UU 8/2022", "/koleksi/mineral-dan-batubara/", ["uu_8_2022"])]
+    assert [(f["label"], f["value"], f["href"]) for f in latest["facts"]] == [
+        ("Undang-undang pokok", "UU 7/2021", "/uu/7/2021/"),
+        ("Perubahan ke-1", "UU 8/2022", "/uu/8/2022/"),
+        ("Menggantikan", "UU 1/1990", "/uu/1/1990/"), ("Menggantikan", "UU 4/2009", "/uu/4/2009/")]
+    laws = Laws(tmp_path / "data")
+    steps = laws.reader_law(laws.regulations.get("uu_7_2021"), None, [])["family"]["steps"]
+    assert [(s["kind"], s["label"], s["href"]) for s in steps if s["kind"] == "pendahulu"] == [
+        ("pendahulu", "UU 1/1990", "/uu/1/1990/"), ("pendahulu", "UU 4/2009", "/uu/4/2009/")]
+
+
+def test_a_record_names_a_base_whose_address_carries_it(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = _export(tmp_path / "data", tmp_path / "out")
+    laws = Laws(tmp_path / "data")
+    for koleksi in laws.collections.all:
+        for path in (collections / koleksi.slug).glob("*.json"):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            if "base" not in record:
+                continue
+            assert record["base"]["href"] == f"/{koleksi.base.path}"
+            own = f"/koleksi/{koleksi.slug}/"
+            assert [v["href"] for v in record["versions"] if v["href"].startswith("/koleksi/")] == [
+                h for h in (v["href"] for v in record["versions"]) if h.startswith(own)]
+
+
+def test_a_law_replaced_by_a_later_one_is_still_the_collection_of_its_own_page(tmp_path):
+    _replaced_family(tmp_path / "data", base_amended=True)
+    collections = Laws(tmp_path / "data").collections
+    assert collections.of("uu_4_2009").base.id == "uu_4_2009"
+    assert collections.of("uu_7_2021").base.id == "uu_7_2021"
+    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == ["uu_4_2009"]
 
 
 def test_a_base_never_amended_heads_the_collection_with_its_own_text(tmp_path):
     # 2026-12-16: UU 28/2014 on Hak Cipta, never amended, was left out after UU 6/1982
     _replaced_family(tmp_path / "data", base_amended=False)
     collections = _export(tmp_path / "data", tmp_path / "out")
-    assert [p.name for p in collections.iterdir()] == ["mineral-dan-batubara"]
-    folder = collections / "mineral-dan-batubara"
-    assert sorted(p.name for p in folder.iterdir()) == ["2020-06-10.json", "latest.json"]
-    latest = _read(folder, "latest")
-    assert (latest["base"]["label"], latest["amendments"], latest["incomplete"]) == (
-        "UU 7/2021", [], False)
-    assert [(v["label"], v["sub"], v["href"]) for v in latest["versions"]][-1] == (
-        "Teks asli", "UU 7/2021 · belum pernah diubah", "/koleksi/mineral-dan-batubara/")
+    assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]
 
 
-@pytest.mark.parametrize(("subject", "folders"), [
-    ("MINERAL DAN BATUBARA", ["mineral-dan-batubara"]),               # narrower: the same matter
+@pytest.mark.parametrize(("subject", "replaces"), [
+    ("MINERAL DAN BATUBARA", True),                                    # narrower: the same matter
     # broader: the same matter too (2026-12-16: UU 8/2019 on Haji dan Umrah after UU 13/2008)
-    ("PERTAMBANGAN MINERAL, BATUBARA DAN PANAS BUMI", ["pertambangan-mineral-batubara-dan-panas-bumi"]),
+    ("PERTAMBANGAN MINERAL, BATUBARA DAN PANAS BUMI", True),
     # a law about another law is on no matter of its own
-    ("PENCABUTAN UNDANG-UNDANG PERTAMBANGAN MINERAL DAN BATUBARA", ["pertambangan-mineral-dan-batubara"]),
+    ("PENCABUTAN UNDANG-UNDANG PERTAMBANGAN MINERAL DAN BATUBARA", False),
 ])
-def test_a_law_replaced_on_the_same_matter_joins_the_newer_collection(tmp_path, subject, folders):
-    _replaced_family(tmp_path / "data", base_amended=False, subject=subject)
-    collections = _export(tmp_path / "data", tmp_path / "out")
-    assert [p.name for p in collections.iterdir()] == folders
+def test_a_law_replaces_another_on_the_same_matter(tmp_path, subject, replaces):
+    _replaced_family(tmp_path / "data", base_amended=True, subject=subject)
+    collections = Laws(tmp_path / "data").collections
+    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == (
+        ["uu_4_2009"] if replaces else [])
+
+
+# a law that only makes a Perppu a law: it changes no pasal itself
+PENETAPAN = """BODY
+  ART 1 -
+    Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2016 ditetapkan menjadi Undang-Undang.
+"""
+
+
+def _export_named(data: Path, out: Path) -> Path:
+    """Export with UU 4/2009 as the base of a named collection; its folder."""
+    (data / "koleksi").mkdir()
+    (data / "koleksi" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    return _export(data, out) / "uu-tambang"
+
+
+def _compared_ids(collection: Path) -> set[str]:
+    return {version["id"] for version in _read(collection / "comparisons", "index")["versions"]}
+
+
+def _version_ids(collection: Path) -> list[list[str]]:
+    return [version["ids"] for version in _read(collection, "latest")["versions"]]
+
+
+def test_the_law_that_enacts_a_perppu_shares_its_version_and_its_comparison(tmp_path):
+    # UU 17/2009 enacts Perppu 1/2009, which amended UU 10/2008
+    data = tmp_path / "data"
+    _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN MINERAL DAN BATUBARA",
+         tanggal_penetapan="2009-01-12", relationships={"amended_by": ["perppu_1_2016", "uu_17_2016"]})
+    _law(data, "perppu_1_2016", AMENDING, tanggal_penetapan="2016-05-25", tanggal_berlaku="2016-05-25",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 1, "changes": CHANGES}]})
+    _law(data, "uu_17_2016", PENETAPAN, tanggal_penetapan="2016-11-09",
+         relationships={"amends": [{"id": "uu_4_2009"}], "enacts": ["perppu_1_2016"]})
+    collection = _export_named(data, tmp_path / "out")
+    latest = _version_ids(collection)[-1]
+    assert latest == ["perppu_1_2016", "uu_17_2016"]
+    assert set(latest) & _compared_ids(collection) == {"perppu_1_2016"}
+
+
+def test_a_law_that_amends_without_readable_instructions_is_not_comparable(tmp_path):
+    # no `enacts` relation: its own version, and nothing to compare
+    data = tmp_path / "data"
+    _amended_family(data, AMENDING, order=1)
+    record = data / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    base = yaml.safe_load(record.read_text())
+    base["relationships"]["amended_by"].append("uu_5_2021")
+    record.write_text(yaml.safe_dump(base, allow_unicode=True))
+    _law(data, "uu_5_2021", PENETAPAN, tanggal_penetapan="2021-03-01",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 2}]})
+    collection = _export_named(data, tmp_path / "out")
+    assert _version_ids(collection)[-2:] == [["uu_3_2020"], ["uu_5_2021"]]
+    assert _compared_ids(collection) == {"uu_4_2009", "uu_3_2020"}

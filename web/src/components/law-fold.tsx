@@ -1,25 +1,24 @@
+import { useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { onSettled } from "solid-js";
+import { createEffect } from "solid-js";
 
 import { foldAtTop, keepInView } from "../lib/fold-motion.ts";
+import { SKIPPED_BOX, useSkippedSizes } from "../lib/fold-sizes.ts";
+import { holdHash, whenInPage } from "../lib/hash-landing.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
-import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
+import { color, media, size, space } from "../styles/tokens.stylex.ts";
 
 const CLOSED = ":not([open])";
-const SEEDED = ":is([data-seed])";
 const HEAD_HOVER = ":hover";
-const NO_HOVER = "@media (hover: none)";
 const VIEW_TOP = 100;
-const PRINT = "@media print";
 const WIDE = "@media (min-width: 961px)";
 
 const styles = stylex.create({
   top: {
-    containIntrinsicSize: "auto 60rem",
+    containIntrinsicSize: "none auto 60rem",
     contentVisibility: "auto",
     marginInlineStart: { [WIDE]: `calc(-1 * ${space.s6})`, default: null },
     paddingInlineStart: { [WIDE]: space.s6, default: null },
@@ -29,7 +28,7 @@ const styles = stylex.create({
     listStyle: "none",
     cursor: "pointer",
     display: "block",
-    outlineColor: color.link,
+    outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
@@ -40,12 +39,9 @@ const styles = stylex.create({
     blockSize: 16,
     color: {
       default: color.textMuted,
-      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.link,
+      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.accent,
     },
-    display: {
-      [PRINT]: "none",
-      default: "inline-block",
-    },
+    display: "inline-block",
     inlineSize: 16,
     insetInlineStart: {
       default: `calc(-1 * ${space.s6})`,
@@ -57,7 +53,6 @@ const styles = stylex.create({
     transform: {
       default: "rotate(90deg)",
       [stylex.when.ancestor(CLOSED, fold)]: "none",
-      [stylex.when.ancestor(SEEDED, fold)]: "none",
     },
     verticalAlign: { default: null, [media.tablet]: "top" },
     "::before": {
@@ -77,24 +72,6 @@ const styles = stylex.create({
     },
   },
   flexItem: { marginInlineEnd: 0 },
-  permalink: {
-    paddingInline: space.s1,
-    textDecoration: "none",
-    color: color.textMuted,
-    display: { [PRINT]: "none", default: null },
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    fontWeight: 400,
-    insetBlockStart: 0,
-    insetInlineEnd: 0,
-    opacity: {
-      [NO_HOVER]: 1,
-      default: 0,
-      ":focus-visible": 1,
-      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: 1,
-    },
-    position: "absolute",
-  },
 });
 
 /** The arrow hanging in the left margin of a fold's heading (before the text on narrow screens). */
@@ -109,25 +86,11 @@ export const FoldChevron = (props: { flexItem?: boolean }) => (
   />
 );
 
-/** The "#" that links to a pasal, shown on hover and on keyboard focus (always on touch). */
-export const Permalink = (props: { target: string; label: string }) => (
-  <a
-    class={css(linkStyles.base, styles.permalink)}
-    href={`#${props.target}`}
-    target="_self"
-    aria-label={`Tautan ke ${props.label}`}
-  >
-    #
-  </a>
-);
-
-/** A native `<details>` that is open in the HTML, so the text reads without JavaScript, and
- * folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */
+/** A native `<details>` that is open in the HTML and folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */
 export const Fold = (props: {
   id?: string;
   top?: boolean;
   num?: string;
-  compared?: boolean;
   class?: string;
   head: JSX.Element;
   children: JSX.Element;
@@ -136,8 +99,8 @@ export const Fold = (props: {
     open
     id={props.id}
     data-fold
+    {...(props.top === true ? { [SKIPPED_BOX]: "" } : {})}
     data-num={props.num}
-    data-compared={props.compared === true ? "" : undefined}
     class={[css(fold, props.top === true && styles.top), props.class]}
   >
     <summary class={css(styles.summary, foldHead)}>{props.head}</summary>
@@ -157,18 +120,8 @@ export const setAllFolds = (open: boolean) => {
   });
 };
 
-const revealHash = () => {
-  const id = decodeURIComponent(location.hash.slice(1));
-
-  const target =
-    id === "" ? null : document.querySelector(`#${CSS.escape(id)}`);
-
-  if (target === null) {
-    return;
-  }
-
-  let changed = false;
-
+// WARNING: Chromium (checked 2026-12-14) opens the closed chapter around a hash itself, but not the fold of the pasal whose id sits in its visible summary.
+const revealTarget = (target: Element) => {
   for (
     let node: Element | null =
       target.closest("summary")?.parentElement ?? target;
@@ -177,54 +130,28 @@ const revealHash = () => {
   ) {
     if (node instanceof HTMLDetailsElement && !node.open) {
       node.open = true;
-      changed = true;
     }
   }
 
-  if (changed) {
-    target.scrollIntoView();
-  }
-};
-
-const openForPrint = () => {
-  let reopened: HTMLDetailsElement[] = [];
-
-  const open = () => {
-    reopened = [...folds()].filter((details) => !details.open);
-
-    for (const details of reopened) {
-      details.open = true;
-    }
-  };
-
-  const restore = () => {
-    for (const details of reopened) {
-      details.open = false;
-    }
-
-    reopened = [];
-  };
-
-  window.addEventListener("beforeprint", open);
-  window.addEventListener("afterprint", restore);
-
-  return () => {
-    window.removeEventListener("beforeprint", open);
-    window.removeEventListener("afterprint", restore);
-  };
+  holdHash(target);
 };
 
 /** One listener each for the whole text, whatever its length. */
-export const useFolds = () => {
-  onSettled(() => {
-    revealHash();
-    window.addEventListener("hashchange", revealHash);
+export const useFolds = (
+  options: {
+    scheduleOn?: () => readonly (object | undefined)[];
+  } = {}
+) => {
+  const router = useLocation();
 
-    const stopPrint = openForPrint();
+  createEffect(
+    () => router.hash,
+    (hash) => {
+      const id = decodeURIComponent(hash.slice(1));
 
-    return () => {
-      window.removeEventListener("hashchange", revealHash);
-      stopPrint();
-    };
-  });
+      return id === "" ? undefined : whenInPage(id, revealTarget);
+    }
+  );
+
+  useSkippedSizes(options);
 };

@@ -1,5 +1,7 @@
 # 0006 Comparisons are shown as a synopsis
 
+The layout (the synopsis page, its rows and its status pills) was replaced by the one comparer in [0045](0045-one-comparer-for-bills.md); the matching below stands.
+
 Date: 2026-11-20 · Decided by: Dante, after looking at how others do it
 
 Comparing two versions is a solved presentation problem: parliaments use a side-by-side table

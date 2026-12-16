@@ -4,3 +4,8 @@
 interface ImportMetaEnv {
   readonly CORPUS_RELEASE: string;
 }
+
+interface ScrollIntoViewOptions {
+  /** Chromium 140: with "nearest", only the closest scroll container scrolls, not the page. */
+  container?: "all" | "nearest";
+}

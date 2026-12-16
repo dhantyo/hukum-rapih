@@ -1,5 +1,5 @@
 """The reader record of a law, as ``hukum-rapih export-corpus`` writes it to
-``laws/uu/<number>/<year>/index.json`` (hukum_rapih.corpus.laws)."""
+``laws/<jenis>/<number>/<year>/index.json`` (hukum_rapih.corpus.laws)."""
 
 import json
 from pathlib import Path
@@ -43,8 +43,8 @@ ATTACHMENT Penjelasan
 
 
 def _law(root: Path, law_id: str, text: str | None, **over) -> None:
-    year = law_id.split("_")[2]
-    folder = root / "peraturan" / "uu" / year / law_id
+    jenis, _, year = law_id.split("_")
+    folder = root / "peraturan" / jenis / year / law_id
     folder.mkdir(parents=True)
     versions = []
     if text is not None:
@@ -55,12 +55,14 @@ def _law(root: Path, law_id: str, text: str | None, **over) -> None:
 
 
 def _relations(**over) -> dict:
-    return {"amends": [], "amended_by": [], "revokes": [], "revoked_by": [], **over}
+    return {"amends": [], "amended_by": [], "revokes": [], "revoked_by": [], "enacts": [],
+            "enacted_by": [], **over}
 
 
 @pytest.fixture
-def stage(tmp_path):
-    """An amended law, the law that amends it, and a law whose text we do not have."""
+def exported(tmp_path):
+    """The stage and the search records of an amended law, the law that amends it, a law whose
+    text we do not have, and a Perppu that a UU enacted."""
     data, out = tmp_path / "data", tmp_path / "stage"
     changes = {"diubah": ["10", "4"], "disisipkan": ["27A", "27B"], "dihapus": ["7"]}
     _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN MINERAL DAN BATUBARA",
@@ -72,13 +74,25 @@ def stage(tmp_path):
          tanggal_penetapan="2020-06-10", tanggal_berlaku="2020-06-10",
          relationships=_relations(amends=[{"id": "uu_4_2009", "order": 1, "changes": changes}]))
     _law(data, "uu_9_2010", None, tentang="PERTANIAN", pdf_quality="scan")
+    _law(data, "perppu_2_2022", BASE_TEXT, tentang="CIPTA KERJA", status="tidak_berlaku",
+         tanggal_penetapan="2022-12-30", relationships=_relations(enacted_by=["uu_6_2023"]))
+    _law(data, "uu_6_2023", None, tentang="PENETAPAN PERATURAN PEMERINTAH PENGGANTI "
+         "UNDANG-UNDANG NOMOR 2 TAHUN 2022 TENTANG CIPTA KERJA MENJADI UNDANG-UNDANG",
+         tanggal_penetapan="2023-03-31", relationships=_relations(enacts=["perppu_2_2022"]))
     build_history(data)
-    export_laws(Laws(data), out, SearchRecords())
-    return out
+    search = SearchRecords()
+    export_laws(Laws(data), out, search)
+    return out, search
 
 
-def _read(stage: Path, number: int, year: int) -> dict:
-    return json.loads((stage / "laws" / "uu" / str(number) / str(year) / "index.json").read_text())
+@pytest.fixture
+def stage(exported):
+    return exported[0]
+
+
+def _read(stage: Path, number: int, year: int, jenis: str = "uu") -> dict:
+    return json.loads(
+        (stage / "laws" / jenis / str(number) / str(year) / "index.json").read_text())
 
 
 def _texts(nodes: list[dict]) -> list[str]:
@@ -88,7 +102,7 @@ def _texts(nodes: list[dict]) -> list[str]:
 def test_one_file_per_law_and_no_scratch_folder_left(stage):
     assert sorted(p.parent.relative_to(stage / "laws").as_posix()
                   for p in (stage / "laws").rglob("index.json")) == [
-        "uu/3/2020", "uu/4/2009", "uu/9/2010"]
+        "perppu/2/2022", "uu/3/2020", "uu/4/2009", "uu/6/2023", "uu/9/2010"]
     assert [p.name for p in stage.iterdir()] == ["laws"]
 
 
@@ -150,3 +164,27 @@ def test_a_law_without_text_says_why_and_has_no_text(stage):
     assert law["missingText"] == "ocr"
     assert "pasalCount" not in law and "family" not in law
     assert law["notes"] == {} and law["relations"] == []
+
+
+def test_a_perppu_has_a_page_under_its_own_jenis(stage):
+    law = _read(stage, 2, 2022, "perppu")
+
+    assert (law["path"], law["cite"], law["title"], law["statusLabel"]) == (
+        "/perppu/2/2022/", "Perppu 2/2022",
+        "Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022", "Tidak berlaku")
+    assert law["text"] is not None and law["pasalCount"] == 4
+
+
+def test_a_perppu_and_the_law_that_enacted_it_link_each_other(stage):
+    perppu, uu = _read(stage, 2, 2022, "perppu"), _read(stage, 6, 2023)
+
+    assert [(r["verb"], r["href"]) for r in perppu["relations"]] == [
+        ("ditetapkan menjadi undang-undang dengan", "/uu/6/2023/")]
+    assert [(r["verb"], r["href"]) for r in uu["relations"]] == [
+        ("menetapkan menjadi undang-undang", "/perppu/2/2022/")]
+
+
+def test_the_search_records_of_a_perppu_are_filtered_by_its_jenis(exported):
+    jenis = {record.url.split("/")[1]: record.filters["jenis"] for record in exported[1]}
+
+    assert jenis == {"uu": ["uu"], "perppu": ["perppu"]}

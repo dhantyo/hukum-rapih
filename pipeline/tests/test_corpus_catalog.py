@@ -29,8 +29,8 @@ documents:
 
 
 def _law(root: Path, law_id: str, with_text: bool = True, **over) -> None:
-    year = law_id.split("_")[2]
-    folder = root / "peraturan" / "uu" / year / law_id
+    jenis, _, year = law_id.split("_")
+    folder = root / "peraturan" / jenis / year / law_id
     folder.mkdir(parents=True)
     versions = [make_version(law_id, f"{year}-01-01")] if with_text else []
     relationships = {"amends": [], "amended_by": [], "revokes": [], "revoked_by": [],
@@ -39,9 +39,10 @@ def _law(root: Path, law_id: str, with_text: bool = True, **over) -> None:
     (folder / f"{law_id}.yaml").write_text(yaml.safe_dump(record, allow_unicode=True))
 
 
-def _release(tmp_path: Path, listed: tuple[str, ...] = ("uu/1/1950", "uu/3/2020", "uu/4/2009")
-             ) -> tuple[Path, Path]:
-    """A corpus of a repealed law, a named law with one amendment, and a draft."""
+def _release(tmp_path: Path, listed: tuple[str, ...] = ("uu/1/1950", "uu/3/2020", "uu/4/2009"),
+             perppu: bool = False) -> tuple[Path, Path]:
+    """A corpus of a repealed law, a named law with one amendment, and a draft; ``perppu`` adds
+    a Perppu to the data."""
     data = tmp_path / "data"
     _law(data, "uu_1_1950", with_text=False, tentang="PERATURAN LAMA", status="Tidak Berlaku "
          "Dicabut Oleh : Undang-Undang Nomor 4 Tahun 2009", tanggal_penetapan="1950-05-17",
@@ -52,6 +53,9 @@ def _release(tmp_path: Path, listed: tuple[str, ...] = ("uu/1/1950", "uu/3/2020"
     _law(data, "uu_3_2020", tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 4 TAHUN 2009",
          status="berlaku", tanggal_penetapan="2020-06-10", source_url=GO_ID,
          relationships={"amends": [{"id": "uu_4_2009", "order": 2}]})
+    if perppu:
+        _law(data, "perppu_2_2022", tentang="CIPTA KERJA", status="tidak_berlaku",
+             tanggal_penetapan="2022-12-30", source_url=BPK)
     (data / "koleksi").mkdir()
     (data / "koleksi" / "minerba.yaml").write_text(yaml.safe_dump(
         {"slug": "uu-minerba", "name": "UU Minerba", "base": "uu_4_2009",
@@ -105,36 +109,17 @@ def test_a_draft_is_in_the_catalog_after_the_laws_newest_first(stage):
                            "k": 0, "u": "/ruu/contoh/"}
 
 
-def test_a_repealed_law_shows_its_status_label_and_a_partial_date(stage):
-    (row,) = _read(stage, "listings/years/1950.json")["rows"]
+def test_the_overview_lists_the_newest_laws_with_status_label_and_partial_date(stage):
+    rows = _read(stage, "listings/overview.json")["recent"]
 
-    assert row == {
-        "u": "/uu/1/1950/", "title": "Peraturan Lama", "short": None, "cite": "UU 1/1950",
-        "status": {"key": "dicabut", "label": "Dicabut"}, "date": "17 Mei 1950", "changed": 0,
-        "amends": [], "hasText": False}
-
-
-def test_a_year_page_lists_the_laws_of_that_year(tmp_path):
-    _, stage = _release(tmp_path)
-
-    assert _read(stage, "listings/years/2020.json") == {"year": 2020, "rows": [{
+    assert [row["cite"] for row in rows] == ["UU 3/2020", "UU 4/2009", "UU 1/1950"]
+    assert rows[0] == {
         "u": "/uu/3/2020/", "title": "Perubahan atas Undang-Undang Nomor 4 Tahun 2009",
         "short": "Perubahan Kedua UU Minerba", "cite": "UU 3/2020",
         "status": {"key": "berlaku", "label": "Berlaku"}, "date": "10 Juni 2020", "changed": 0,
-        "amends": ["UU 4/2009"], "hasText": True}]}
-
-
-def test_the_overview_counts_laws_by_source_and_decade(stage):
-    overview = _read(stage, "listings/overview.json")
-
-    assert (overview["total"], overview["withText"]) == (3, 2)
-    assert overview["sources"] == [{"host": "peraturan.bpk.go.id", "name": "JDIH BPK"},
-                                   {"host": "peraturan.go.id", "name": "peraturan.go.id"}]
-    assert overview["decades"] == [
-        {"decade": 2020, "years": [{"year": 2020, "count": 1}]},
-        {"decade": 2000, "years": [{"year": 2009, "count": 1}]},
-        {"decade": 1950, "years": [{"year": 1950, "count": 1}]}]
-    assert [row["cite"] for row in overview["recent"]] == ["UU 3/2020", "UU 4/2009", "UU 1/1950"]
+        "amends": ["UU 4/2009"], "hasText": True}
+    assert rows[2]["status"] == {"key": "dicabut", "label": "Dicabut"}
+    assert rows[2]["date"] == "17 Mei 1950"
 
 
 def test_the_drafts_listing_gives_the_last_stage_and_the_versions_to_compare(stage):
@@ -150,8 +135,7 @@ def test_a_release_missing_a_law_lists_only_the_pages_it_has(tmp_path):
     catalog = _read(stage, "law-catalog.json")
     assert [e["id"] for e in catalog["laws"]] == ["uu_4_2009", "ruu_contoh"]
     assert catalog["koleksi"] == []
-    assert _read(stage, "listings/overview.json")["total"] == 1
-    assert sorted(p.name for p in (stage / "listings" / "years").iterdir()) == ["2009.json"]
+    assert [row["cite"] for row in _read(stage, "listings/overview.json")["recent"]] == ["UU 4/2009"]
 
 
 def test_a_release_with_no_laws_is_refused(tmp_path):
@@ -169,3 +153,21 @@ def test_a_release_with_no_laws_is_refused(tmp_path):
 ])
 def test_dates_read_as_the_site_prints_them(date, label):
     assert tanggal(date) == label
+
+
+def test_a_perppu_is_listed_under_its_own_path(tmp_path):
+    _, stage = _release(tmp_path, listed=("uu/1/1950", "uu/3/2020", "uu/4/2009", "perppu/2/2022"),
+                        perppu=True)
+
+    entry = next(e for e in _read(stage, "law-catalog.json")["laws"] if e["id"] == "perppu_2_2022")
+    assert (entry["c"], entry["u"]) == ("Perppu 2/2022", "/perppu/2/2022/")
+    first = _read(stage, "listings/overview.json")["recent"][0]
+    assert (first["u"], first["status"]) == (
+        "/perppu/2/2022/", {"key": "tidak_berlaku", "label": "Tidak berlaku"})
+
+
+def test_a_perppu_without_a_written_page_is_not_listed(tmp_path):
+    _, stage = _release(tmp_path, perppu=True)
+
+    assert "perppu_2_2022" not in [e["id"] for e in _read(stage, "law-catalog.json")["laws"]]
+    assert "perppu_2_2022" not in [row["u"] for row in _read(stage, "listings/overview.json")["recent"]]

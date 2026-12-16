@@ -10,13 +10,21 @@ Where code goes and the shape each kind of file takes. Copy the named example wh
 
 One file per JSON object in `server/records/`: a valibot schema, an inferred type, and a read function that fetches the active-release text and parses it with `parseRecord`. Nothing else parses published JSON. Example: `server/records/law.ts`. Reader text is checked without being rebuilt (`records/reader-text.ts`), so large laws are not copied.
 
+## The CI corpus
+
+`pnpm run build` prerenders `/` and `/peraturan/` from a corpus (`HUKUM_CORPUS_DIR`); with none, each read throws, `Errored` answers 500 and the crawler reports `Pages that did not render`. The `web` job in `.github/workflows/ci.yml` points it at `fixtures/corpus/`, written by hand: `active-release` (the id `fixture`) and `releases/fixture/listings/overview.json` (`{ "recent": [] }`) and `drafts.json` (`[]`), the only records those pages read while prerendering. It has no laws, so no law page is crawled. When a prerendered page reads another record, add that file here in the shape of its schema in `server/records/`; the build fails until you do.
+
 ## Ids, paths and links
 
 Define each once in `lib/schemas.ts` and reuse it with `v.is` or inside a record. Never write the pattern again in a route or middleware.
 
+The kinds of law with pages are `SITE_JENIS` in `lib/schemas.ts`; its label and citation word are the `JENIS` table in `lib/labels.ts`. Build a law's link with `lawUrl`, read its kind with `jenisOf`, test an address with `isLawHref` (`lib/paths.ts`); never write `/uu/` in `web/src`. A new kind needs its pipeline pages first (`SITE_TYPES` in `pipeline/src/hukum_rapih/corpus/regulations.py`), then one line in `SITE_JENIS` and one in `JENIS` (decision 0047).
+
+A document page is built in `lib/`, not in a route: `lawView` (`lib/law-view.ts`), `mergedView` (`lib/merged-view.ts`) and `billView` (`lib/bill-view.ts`) return one `DocumentView` (`lib/document-view.ts`), and `components/document-page.tsx` renders it (decision 0046).
+
 ## Server functions
 
-In `lib/`, `GET(async (...) => { "use server"; ... })`. Check every argument against a `lib/schemas.ts` schema, return `null` (or `[]` for a list) when it fails, then call one reader from `server/records/`. Example: `lib/collections.ts`. A function a crawled page reads is `prerendered(async (...) => { "use server"; ... })` from `@solidjs/prerender` instead of `GET` (decision 0019): the build bakes its calls into `_static/` so a client navigation reads a file.
+In `lib/`, `GET(async (...) => { "use server"; ... })`. Check every argument against a `lib/schemas.ts` schema, return `null` (or `[]` for a list) when it fails, then call one reader from `server/records/`. Example: `lib/collections.ts`. A function a crawled page reads is `prerendered(async (...) => { "use server"; ... })` from `@solidjs/prerender` instead of `GET` (decision 0019): the build bakes its calls into `_static/` so a client navigation reads a file; a call the browser makes after load stays `GET` (`getCollectionComparison`). A server function may return a component (a server component, `serverFunctions: { components: true }` in `vite.config.ts`, the `server-components` skill); example: `lib/law-text-view.tsx`, placed with `dynamic()` rather than a query.
 
 ## Queries
 

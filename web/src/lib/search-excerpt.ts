@@ -1,3 +1,5 @@
+import { CITE_WORDS } from "./labels.ts";
+import { lawCite } from "./paths.ts";
 import { norm } from "./search-query.ts";
 
 interface ExcerptPart {
@@ -68,19 +70,15 @@ export const isRelated = (excerpt: string, queryWords: string[]) =>
     queryWords.some((word) => sameWord(marked, word))
   );
 
-/** The words of a query that say what to find: "uu" and "pasal" are on nearly every record. */
+/** The words of a query that say what to find: a kind of law's citation ("uu") and "pasal" are on nearly every record. */
 export const searchWords = (query: string) =>
   norm(query)
     .split(" ")
-    .filter((word) => word !== "" && word !== "uu" && word !== "pasal");
-
-const LAW_URL = /^\/uu\/(?<number>\d+)\/(?<year>\d{4})\//u;
+    .filter((word) => word !== "" && !CITE_WORDS.has(word) && word !== "pasal");
 
 /** "/uu/3/2011/" with "Transfer Dana" -> "UU 3/2011 tentang Transfer Dana", as the catalog names a law. */
 export const hitTitle = (url: string, title: string) => {
-  const found = LAW_URL.exec(url)?.groups;
+  const cite = lawCite(url);
 
-  return found === undefined
-    ? title
-    : `UU ${found.number}/${found.year} tentang ${title}`;
+  return cite === undefined ? title : `${cite} tentang ${title}`;
 };

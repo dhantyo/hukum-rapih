@@ -1,0 +1,246 @@
+import type { DraftBill } from "../server/records/draft.ts";
+import type { ReaderText } from "../server/records/reader-text.ts";
+import type { CollectionComparisonView, Collection } from "./collections.ts";
+import type { LawChapter } from "./compare-span.ts";
+import type { Comparison } from "./compare.ts";
+import type { ComparedPasal } from "./compared-pasal.ts";
+import { JENIS } from "./labels.ts";
+import { DRAFT_PREFIX, jenisOf, lawCite } from "./paths.ts";
+import { BILLS_URL, PERATURAN_PATH } from "./regulations.ts";
+import type { TextOutline } from "./text-outline.ts";
+import { isPresent } from "./text.ts";
+import type { ColumnOption } from "./version-pair.ts";
+
+export interface Crumb {
+  href?: string;
+  label: string;
+}
+
+/** A version on the strip under a title (`VersionStrip`). */
+export interface StripVersion {
+  label: string;
+  date: string | null;
+  href?: string;
+  missing: boolean;
+  here: boolean;
+  /** The laws that made this version, when the page has a link to each: the row names them in place of the label. */
+  by?: Required<Name>[];
+  /** The id of the version this point stands for in a comparison, when the point has text and a
+   * comparison lists it. */
+  id?: string;
+}
+
+/** A link to a comparison. */
+export interface CompareLink {
+  href: string;
+  label: string;
+}
+
+/** One line of a block of facts beside the text; a fact with no value is left out. */
+export interface Fact {
+  label: string;
+  value?: string | null;
+  href?: string | null;
+}
+
+/** A named law or document, a link when it has an address. */
+export interface Name {
+  label: string;
+  href?: string;
+}
+
+/**
+ * The kind of document a page shows, as data (decision 0046): what a page says of its kind is
+ * read from here, so a page never branches on it.
+ */
+export interface Jenis {
+  /** The kind's name in full: "Rancangan Undang-Undang". */
+  label: string;
+  /** The first crumb: where the kind is listed. */
+  root: Crumb;
+  /** The path its documents live under: "/uu", "/ruu". */
+  prefix: string;
+}
+
+/** The kind of a law from its path (`/uu/11/2008/`), which `lawPath` has checked. */
+export const lawJenis = (path: string) => {
+  const jenis = jenisOf(path);
+
+  return {
+    label: JENIS[jenis].label,
+    root: { href: PERATURAN_PATH, label: "Peraturan" },
+    prefix: `/${jenis}`,
+  } satisfies Jenis;
+};
+
+export const BILL_JENIS: Jenis = {
+  label: "Rancangan Undang-Undang",
+  root: { href: BILLS_URL, label: "Sedang dibahas" },
+  prefix: DRAFT_PREFIX,
+};
+
+/** What the line under the title says: where the document stands, or where its text came from. */
+export type StatusView =
+  | {
+      kind: "status";
+      /** The state's key ("berlaku", "dicabut", "ruu"); "dicabut" and "tidak_berlaku" read as gone. */
+      state: string | null | undefined;
+      label: string | null | undefined;
+      /** The laws that repealed it, for the reason after the state ("dicabut oleh UU 8/2012"). */
+      revokedBy?: Name[];
+      /** A bill's last stage after its state: "Pembicaraan Tingkat I, 5 Mei 2026". A law has none. */
+      notes: { text: string; names?: Name[] }[];
+    }
+  | {
+      kind: "provenance";
+      provenance: "official" | "archive" | "media" | "leak" | "none";
+    };
+
+export interface VersionStripView {
+  versions: StripVersion[];
+  /** The address of the document the versions belong to (`lawAddress`). */
+  base: string;
+  merged: boolean;
+  /** The one button that compares the version being read with the original (decision 0057); none
+   * on a page that compares, and none on the original. */
+  compare?: CompareLink;
+  /** The two versions a comparison shows, left then right: the strip marks them, and no point is
+   * "here". */
+  chosen?: readonly [left: string, right: string];
+}
+
+/** What the side panel holds: only ways to move through the text. */
+export type PanelSection =
+  | {
+      kind: "toc";
+      text: TextOutline;
+      /** A law's path and the names of its Lampiran, each on a page of its own. */
+      lampiran?: { law: string; names: readonly string[] };
+    }
+  | {
+      kind: "changes";
+      rows: ComparedPasal[];
+      /** A law's BAB, for the divider each opens; a bill's rows carry their own. */
+      chapters?: LawChapter[];
+      /** The rows are a bill's pair, which lists every pasal and keeps the file's order. */
+      draft?: boolean;
+    };
+
+/**
+ * What surrounds the text (decision 0050): facts, a bill's stages and its documents. They sit in
+ * the right rail under the version strip, and under it in the head where there is no rail.
+ */
+export type RelatedSection =
+  | {
+      kind: "facts";
+      title: string;
+      facts: Fact[];
+      /** Links under the facts, each to a comparison. */
+      links?: CompareLink[];
+    }
+  | { kind: "stages"; stages: DraftBill["stages"] }
+  | { kind: "documents"; slug: string; documents: DraftBill["documents"] };
+
+/**
+ * What the page holds under the head, by kind: `missing` (a law whose text is not in the corpus:
+ * why, and where its PDF is), `law-text` (a law's own text), `merged-text` (a merged text of a
+ * collection), `draft-text` (one bill document's text), `draft-index` (a bill with no document
+ * text: its stages and documents) and, on a comparison's address (decision 0055),
+ * `merged-compare` (two versions of a collection), `draft-compare` (two documents of a bill;
+ * `text` is the newer one's, for the pasal left unchanged) and `compare-pending` (the
+ * comparison is being fetched in the browser). `loading` is a comparison being read again.
+ */
+export type DocumentBody =
+  | {
+      kind: "missing";
+      reason: "ocr" | "unparsed" | "pending";
+      pdf: string | null;
+    }
+  | { kind: "law-text"; path: string }
+  | { kind: "merged-text"; collection: Collection }
+  | { kind: "draft-text"; slug: string; id: string }
+  | {
+      kind: "draft-index";
+      slug: string;
+      stages: DraftBill["stages"];
+      documents: DraftBill["documents"];
+    }
+  | {
+      kind: "merged-compare";
+      collection: Collection;
+      comparison: CollectionComparisonView;
+      /** The versions of the strip, as the pickers of the two columns list them. */
+      options: ColumnOption[];
+    }
+  | {
+      kind: "draft-compare";
+      comparison: Comparison;
+      options: ColumnOption[];
+      text?: ReaderText;
+      loading: boolean;
+    }
+  | { kind: "compare-pending" };
+
+/**
+ * Everything a document page shows, as plain data: one record for a law's own text, a merged
+ * text and a bill's document (decision 0046). `DocumentPage` draws it; `lawView`, `mergedView`
+ * and `billView` build it from the records the page already reads.
+ */
+export interface DocumentView {
+  jenis: Jenis;
+  crumbs: Crumb[];
+  eyebrow: string;
+  title: string;
+  subtitle?: string;
+  status: StatusView;
+  /** Absent when the document has no other version to show. */
+  versions?: VersionStripView;
+  /** The text on the page: the settings in the header offer its parts. */
+  text?: TextOutline;
+  /** The side panel: the text's contents, or what changed. No section: no panel. */
+  panel: { label: string; sections: PanelSection[] };
+  /** What surrounds the text, in the right rail under the version strip. */
+  related: RelatedSection[];
+  body: DocumentBody;
+  /** The page is a comparison's: the text spans the rail's column, and the panel moves into the drawer below 1344px. */
+  comparing: boolean;
+}
+
+/** A law named by its citation ("UU 8/2012") when its address gives one, else as the record names it. */
+export const cited = (law: { label: string; href?: string | null }) => ({
+  label: (isPresent(law.href) ? lawCite(law.href) : undefined) ?? law.label,
+  href: law.href ?? undefined,
+});
+
+/** The fact for each law that repealed a document: "Dicabut oleh UU 8/2012". */
+export const repealFacts = (
+  revokedBy: readonly { label: string; href?: string | null }[]
+) =>
+  revokedBy.map((law) => {
+    const { label, href } = cited(law);
+
+    return { label: "Dicabut oleh", value: label, href } satisfies Fact;
+  });
+
+/** The laws of `laws` that `label` names ("Setelah UU 1/2020 dan UU 2/2020"), in the order it names them; none when it names no law that has a link. */
+export const namedIn = (label: string, laws: readonly Name[]) => {
+  const named = laws
+    .flatMap(({ href, label: name }) =>
+      isPresent(href) && label.includes(name) ? [{ href, label: name }] : []
+    )
+    .toSorted((a, b) => label.indexOf(a.label) - label.indexOf(b.label));
+
+  return named.length === 0 ? undefined : named;
+};
+
+/** Whether a view part (a status, a panel section, a body) is of the `kind` asked for. */
+export const isKind = <T extends { kind: string }, K extends T["kind"]>(
+  value: T,
+  kind: K
+): value is Extract<T, { kind: K }> => value.kind === kind;
+
+/** The view part when it is of the `kind` asked for, else undefined: for a `<Match when>`. */
+export const ofKind = <T extends { kind: string }, K extends T["kind"]>(
+  value: T,
+  kind: K
+) => (isKind(value, kind) ? value : undefined);

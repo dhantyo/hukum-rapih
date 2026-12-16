@@ -67,7 +67,6 @@ const stored = () => ({
   title: "RUU tentang X",
   older: document(OLDER, "2023-05"),
   newer: document(NEWER, "2026-11-19"),
-  counts: { sama: 1, berubah: 1, baru: 1, dihapus: 1, renumbered: 0, moved: 0 },
   rows: [
     {
       ...pasalRow("b-art_1", "berubah", "Pasal 1", "ab"),
@@ -100,12 +99,11 @@ describe("a published draft comparison", () => {
     await rm(corpus.directory, { recursive: true, force: true });
   });
 
-  it("reads back with its counts and linkable rows", async () => {
+  it("reads back with its linkable rows", async () => {
     await publish(stored());
 
     const record = await readDraftComparison("x", PAIR);
 
-    expect(record?.counts).toMatchObject({ sama: 1, berubah: 1 });
     expect(record?.rows.map((row) => row.anchor)).toStrictEqual([
       "b-art_1",
       "a-art_2",
@@ -113,11 +111,14 @@ describe("a published draft comparison", () => {
       "b-art_3",
     ]);
     expect(record?.rows.map((row) => row.status)).toStrictEqual([
-      "berubah",
-      "dihapus",
-      "baru",
-      "sama",
+      "mod",
+      "del",
+      "ins",
+      "same",
     ]);
+    expect(
+      record?.rows.map((row) => row.lines.map((line) => line.kind))
+    ).toStrictEqual([["mod"], ["del"], ["ins"], ["same"]]);
   });
 
   it("is found only in its published order", async () => {

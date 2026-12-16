@@ -1,24 +1,26 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Match, Show, Switch } from "solid-js";
+import MinusSquare from "~icons/ph/minus-square";
+import NotePencil from "~icons/ph/note-pencil";
+import PlusSquare from "~icons/ph/plus-square";
 
+import { markOf } from "../lib/compared-pasal.ts";
 import type {
   CompareCell,
   CompareLine,
-  CompareRow,
+  ComparedPasal,
   Mark,
   Piece,
-} from "../lib/compare.ts";
+} from "../lib/compared-pasal.ts";
+import { STATUS, TAGS } from "../lib/labels.ts";
 import { isPresent } from "../lib/text.ts";
 import { changes } from "../styles/changes.ts";
-import { slidingColumn } from "../styles/column-slide.ts";
 import { css } from "../styles/css.ts";
+import { linkStyles } from "../styles/link.ts";
+import { onlyChanged } from "../styles/markers.stylex.ts";
+import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { reading } from "../styles/reading.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
-
-const WIDE = "@media (min-width: 961px)";
-const FITS = "@container (min-width: 42rem)";
-const COLUMN_WIDTH = "17rem";
-const COLUMN_GAP = "1rem";
 
 const styles = stylex.create({
   ins: { color: color.ok },
@@ -36,29 +38,26 @@ const styles = stylex.create({
   },
   legendItem: { gap: space.s1, alignItems: "center", display: "inline-flex" },
   modText: {
-    borderRadius: 2,
     backgroundColor: color.modBackground,
     color: color.modText,
   },
-  modOld: { textDecoration: "line-through" },
-  none: {
-    borderRadius: 2,
+  oldSide: { textDecoration: "line-through" },
+  gap: {
     paddingInline: space.s1,
     backgroundColor: color.backgroundSubtle,
     color: color.textMuted,
     fontStyle: "italic",
   },
-  gone: { color: color.gone, fontStyle: "italic" },
+  repealed: { color: color.gone, fontStyle: "italic" },
   block: {
-    marginBlock: `${space.s2} ${space.s4}`,
+    marginBlock: 0,
     borderBlockStartColor: color.line,
     borderBlockStartStyle: "solid",
-    borderBlockStartWidth: 1,
+    borderBlockStartWidth: 0,
     containerType: "inline-size",
-    fontSize: { default: "inherit", "@media (max-width: 960px)": size.base },
-    paddingBlockStart: space.s3,
+    fontSize: { default: "inherit", [media.tablet]: size.base },
+    paddingBlockStart: 0,
   },
-  flush: { marginBlock: 0, borderBlockStartWidth: 0, paddingBlockStart: 0 },
   note: {
     margin: 0,
     color: color.textMuted,
@@ -67,38 +66,9 @@ const styles = stylex.create({
     marginBlockEnd: space.s2,
   },
   pair: {
-    columnGap: space.s6,
-    display: "none",
-    gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)",
-  },
-  pairFits: {
-    display: {
-      [WIDE]: { [FITS]: "grid", default: "none" },
-      default: "none",
-    },
-  },
-  pairAlways: { display: "grid" },
-  merged: {
-    display: {
-      [WIDE]: { [FITS]: "none", default: "block" },
-      default: "block",
-    },
-    marginBlockEnd: `calc(-1 * ${space.s2})`,
-  },
-  many: {
-    columnGap: space.s6,
+    columnGap: pairColumns.gap,
     display: "grid",
-    gridTemplateColumns: `repeat(auto-fit, minmax(${COLUMN_WIDTH}, 1fr))`,
-    rowGap: space.s3,
-  },
-  stack: { minInlineSize: 0 },
-  columnLabel: {
-    margin: 0,
-    color: color.textMuted,
-    fontFamily: font.ui,
-    fontSize: size.sm,
-    fontWeight: 600,
-    marginBlockEnd: space.s1,
+    gridTemplateColumns: pairColumns.grid,
   },
   cell: {
     margin: 0,
@@ -139,56 +109,82 @@ const styles = stylex.create({
       [media.phone]: `calc(4 * ${size.hangSm})`,
     },
   },
-  added: { margin: 0 },
-  addedHeading: {
+  head: {
+    margin: 0,
+    alignItems: "center",
+    columnGap: space.s3,
+    display: "flex",
+    flexWrap: "wrap",
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    fontWeight: 600,
+    marginBlockEnd: space.s2,
+  },
+  statusPlain: { color: color.textMuted },
+  tag: { color: color.textMuted, fontWeight: 400 },
+  heading: {
     margin: 0,
     fontFamily: font.ui,
-    fontSize: size.md,
-    marginBlockEnd: space.s1,
-    marginBlockStart: space.s5,
+    fontSize: size.base,
+    marginBlockEnd: space.s2,
+  },
+  ref: {
+    color: color.textMuted,
+    fontFamily: font.ui,
+    fontSize: size.sm,
+    marginInlineStart: space.s2,
+  },
+  refLink: { color: "inherit" },
+  quiet: {
+    display: {
+      default: "block",
+      [stylex.when.ancestor(":is([data-cmp-only-on])", onlyChanged)]: "none",
+    },
+  },
+  chapter: {
+    marginBlock: `${space.s6} ${space.s1}`,
+    paddingBlock: space.s2,
+    borderBlockEndColor: color.line,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    color: color.textMuted,
+    fontFamily: font.ui,
+    fontSize: size.xs,
+    fontWeight: 600,
+    letterSpacing: "0.04em",
   },
 });
-
-const markPaths = {
-  ins: "M8 5.2v5.6M5.2 8h5.6",
-  del: "M5.2 8h5.6",
-} as const;
 
 const markLabels = { ins: "disisipkan", del: "dihapus", mod: "diubah" };
 
 export const MarkIcon = (props: { kind: Mark }) => (
-  <svg
-    class={css(styles[props.kind])}
-    viewBox="0 0 16 16"
-    width="14"
-    height="14"
-    role="img"
-    aria-label={markLabels[props.kind]}
-  >
-    <rect
-      x="2.5"
-      y="2.5"
-      width="11"
-      height="11"
-      rx="2"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.4"
-    />
-    <Show
-      when={props.kind !== "mod"}
-      fallback={
-        <rect x="6" y="6" width="4" height="4" rx="0.8" fill="currentColor" />
-      }
-    >
-      <path
-        d={markPaths[props.kind === "ins" ? "ins" : "del"]}
-        stroke="currentColor"
-        stroke-width="1.4"
-        stroke-linecap="round"
+  <Switch
+    fallback={
+      <NotePencil
+        class={css(styles.mod)}
+        width="14"
+        height="14"
+        aria-label={markLabels.mod}
       />
-    </Show>
-  </svg>
+    }
+  >
+    <Match when={props.kind === "ins"}>
+      <PlusSquare
+        class={css(styles.ins)}
+        width="14"
+        height="14"
+        aria-label={markLabels.ins}
+      />
+    </Match>
+    <Match when={props.kind === "del"}>
+      <MinusSquare
+        class={css(styles.del)}
+        width="14"
+        height="14"
+        aria-label={markLabels.del}
+      />
+    </Match>
+  </Switch>
 );
 
 /** What the marks in a comparison mean: the pasal marks of the contents and the text marks. */
@@ -210,7 +206,7 @@ export const Legend = () => (
       <ins class={css(changes.ins)}>disisipkan</ins>{" "}
       <del class={css(changes.del)}>dihapus</del>{" "}
       <mark class={css(styles.modText)}>diubah</mark>{" "}
-      <span class={css(styles.none)}>tidak ada padanan</span>
+      <span class={css(styles.gap)}>tidak ada padanan</span>
     </span>
   </p>
 );
@@ -221,7 +217,9 @@ const PieceText = (props: { piece: Piece }) => (
       <mark
         class={css(
           styles.modText,
-          props.piece.kind === "modOld" && styles.modOld
+          props.piece.kind === "mod" &&
+            props.piece.side === "old" &&
+            styles.oldSide
         )}
       >
         {props.piece.value}
@@ -235,11 +233,11 @@ const PieceText = (props: { piece: Piece }) => (
     <Match when={props.piece.kind === "del"}>
       <del class={css(changes.del)}>{props.piece.value}</del>
     </Match>
-    <Match when={props.piece.kind === "gone"}>
-      <span class={css(styles.gone)}>{props.piece.value}</span>
+    <Match when={props.piece.kind === "repealed"}>
+      <span class={css(styles.repealed)}>{props.piece.value}</span>
     </Match>
-    <Match when={props.piece.kind === "none"}>
-      <span class={css(styles.none)}>tidak ada padanan</span>
+    <Match when={props.piece.kind === "gap"}>
+      <span class={css(styles.gap)}>tidak ada padanan</span>
     </Match>
   </Switch>
 );
@@ -256,51 +254,99 @@ const indentStyle = (indent: number) => {
 
 const Line = (props: {
   line: CompareLine;
-  column?: 1 | 2;
-  side: "left" | "right" | "one" | "stack";
+  column?: 0 | 1;
+  side: "left" | "right";
 }) => (
   <p
     class={css(
       styles.cell,
-      props.column === 1 && styles.firstColumn,
-      props.column === 2 && styles.secondColumn,
-      indentStyle(props.line.indent),
-      props.column !== undefined && slidingColumn(props.column - 1)
+      props.column === 0 && styles.firstColumn,
+      props.column === 1 && styles.secondColumn,
+      indentStyle(props.line.indent)
     )}
-    data-cmp-column={props.column === undefined ? undefined : props.column - 1}
     data-side={props.side}
     data-kind={props.line.kind}
   >
-    <span class={css(styles.number)}>{props.line.num ?? ""}</span>
+    <span class={css(styles.number)}>
+      <Show when={props.line.renumbered === true} fallback={props.line.num}>
+        <del class={css(changes.del)}>{props.line.num}</del>
+      </Show>
+    </span>
     <span>
       <For each={props.line.pieces}>
         {(piece) => <PieceText piece={piece} />}
       </For>
+      <Show when={props.line.ref} keyed>
+        {(ref) => (
+          <span class={css(styles.ref)}>
+            ≈{" "}
+            <a
+              class={css(linkStyles.base, styles.refLink)}
+              href={`#pasal-${ref.anchor}`}
+              target="_self"
+            >
+              {ref.label}
+            </a>{" "}
+            ({ref.version})
+          </span>
+        )}
+      </Show>
     </span>
   </p>
 );
 
-/** The grid columns of a row of versions that scrolls sideways instead of giving way. */
-export const columnsStyle = (count: number) => ({
-  "column-gap": COLUMN_GAP,
-  "grid-template-columns": `repeat(${count}, minmax(${COLUMN_WIDTH}, 1fr))`,
-});
+export const isLabelled = (row: ComparedPasal) =>
+  row.cells.some((cell) => cell.label !== undefined);
 
-/** The width `count` columns need side by side. */
-export const columnsWidth = (count: number) =>
-  `calc(${count} * ${COLUMN_WIDTH} + ${count - 1} * ${COLUMN_GAP})`;
+const RowHead = (props: { row: ComparedPasal }) => (
+  <p class={css(styles.head)}>
+    <Show when={markOf(props.row.status)}>
+      {(kind) => <MarkIcon kind={kind()} />}
+    </Show>
+    <span class={css(props.row.status === "same" && styles.statusPlain)}>
+      {STATUS[props.row.status]}
+    </span>
+    <Show when={props.row.renumbered === true}>
+      <span class={css(styles.tag)}>{TAGS.renumbered.label}</span>
+    </Show>
+    <Show when={props.row.moved === true}>
+      <span class={css(styles.tag)}>{TAGS.moved.label}</span>
+    </Show>
+    <Show when={props.row.weak === true}>
+      <span class={css(styles.tag)} title={TAGS.weak.hint}>
+        {TAGS.weak.label}
+      </span>
+    </Show>
+  </p>
+);
 
-const Pair = (props: { row: CompareRow; fits: boolean }) => (
-  <div
-    class={css(styles.pair, props.fits ? styles.pairFits : styles.pairAlways)}
-    style={props.fits ? undefined : columnsStyle(2)}
-  >
+const CellHeading = (props: { cell: CompareCell; column: 0 | 1 }) => (
+  <Show when={props.cell.label} keyed>
+    {(label) => (
+      <h4
+        class={css(
+          styles.heading,
+          props.column === 0 ? styles.firstColumn : styles.secondColumn
+        )}
+      >
+        <Show when={props.cell.renumbered === true} fallback={label}>
+          <del class={css(changes.del)}>{label}</del>
+        </Show>
+      </h4>
+    )}
+  </Show>
+);
+
+const Pair = (props: { row: ComparedPasal }) => (
+  <div class={css(styles.pair)}>
+    <CellHeading cell={props.row.cells[0]} column={0} />
+    <CellHeading cell={props.row.cells[1]} column={1} />
     <For each={props.row.cells[0].lines}>
       {(line, index) => (
         <>
-          <Line line={line} column={1} side="left" />
+          <Line line={line} column={0} side="left" />
           <Show when={props.row.cells[1].lines[index()]}>
-            {(other) => <Line line={other()} column={2} side="right" />}
+            {(other) => <Line line={other()} column={1} side="right" />}
           </Show>
         </>
       )}
@@ -308,90 +354,40 @@ const Pair = (props: { row: CompareRow; fits: boolean }) => (
   </div>
 );
 
-const Stack = (props: {
-  cell: CompareCell;
-  column: number;
-  label?: string;
-}) => (
-  <div
-    class={css(styles.stack, slidingColumn(props.column))}
-    data-cmp-column={props.column}
-  >
-    <Show when={isPresent(props.label)}>
-      <p class={css(styles.columnLabel)}>{props.label}</p>
-    </Show>
-    <Show when={props.cell.state === "text"}>
-      <For each={props.cell.lines}>
-        {(line) => <Line line={line} side="stack" />}
-      </For>
-    </Show>
-  </div>
-);
-
 /**
- * One pasal across the compared versions. Two versions sit side by side with their lines level
- * (paired by number), or as one merged run where the container is too narrow for two; more
- * versions are a column each. `fits` is true inside the reading view, where the container
- * decides; false in a row of columns that scrolls sideways, which always shows every column.
+ * One pasal across the two compared versions: side by side with their lines level (paired by
+ * number), in a row of columns that scrolls sideways. A pasal the record names (a bill's) also
+ * shows what happened to it, its tags and what each version calls it.
  */
-export const PasalBlock = (props: {
-  row: CompareRow;
-  /** One name per column, shown over the columns when there are more than two. */
-  labels: string[];
-  fits: boolean;
-}) => (
+export const PasalBlock = (props: { row: ComparedPasal }) => (
   <div
-    class={css(
-      styles.block,
-      !props.fits && styles.flush,
-      !props.fits && reading.law
-    )}
+    class={css(styles.block, reading.law)}
     data-cmp-block
-    data-mark={props.row.mark}
+    data-mark={props.row.status}
   >
+    <Show when={isLabelled(props.row)}>
+      <RowHead row={props.row} />
+    </Show>
     <Show when={isPresent(props.row.note)}>
       <p class={css(styles.note)}>{props.row.note}</p>
     </Show>
-    <Show
-      when={props.row.cells.length === 2}
-      fallback={
-        <div
-          class={css(styles.many)}
-          style={props.fits ? undefined : columnsStyle(props.row.cells.length)}
-        >
-          <For each={props.row.cells}>
-            {(cell, index) => (
-              <Stack
-                cell={cell}
-                column={index()}
-                label={props.fits ? props.labels[index()] : undefined}
-              />
-            )}
-          </For>
-        </div>
-      }
-    >
-      <Pair row={props.row} fits={props.fits} />
-      <Show when={props.fits}>
-        <div class={css(styles.merged)}>
-          <For each={props.row.merged}>
-            {(line) => <Line line={line} side="one" />}
-          </For>
-        </div>
-      </Show>
-    </Show>
+    <Pair row={props.row} />
   </div>
 );
 
-/** A changed pasal the text does not have, placed after the pasal before it. */
-export const AddedPasal = (props: { row: CompareRow; labels: string[] }) => (
-  <section
-    id={`cmp-pasal-${props.row.key}`}
-    data-num={props.row.num}
-    data-compared
-    class={css(styles.added)}
+/** The BAB the pasal after it opens, as a divider in the list of pasal; the contents link to its `id`. */
+export const ChapterDivider = (props: {
+  id: string;
+  title: string;
+  heading?: string;
+  /** None of its pasal changed: hidden with them by "Yang berubah saja". */
+  quiet?: boolean;
+}) => (
+  <div
+    id={props.id}
+    class={css(styles.chapter, props.quiet === true && styles.quiet)}
   >
-    <h3 class={css(styles.addedHeading)}>Pasal {props.row.num}</h3>
-    <PasalBlock row={props.row} labels={props.labels} fits />
-  </section>
+    {props.title}
+    {props.heading === undefined ? "" : ` ${props.heading}`}
+  </div>
 );

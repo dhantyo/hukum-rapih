@@ -6,6 +6,7 @@ import { readReleaseObject } from "../corpus.ts";
 
 const IMMUTABLE = "public, max-age=31536000, immutable";
 const PATH_RELEASE = 2;
+const PATH_FOLDER = 3;
 const PATH_SLUG = 4;
 const PATH_FILE = 6;
 
@@ -18,7 +19,7 @@ const releaseObjectOf = (pathname: string) => {
 
   return {
     release: parts[PATH_RELEASE],
-    key: `collections/${parts[PATH_SLUG]}/comparisons/${parts[PATH_FILE]}`,
+    key: `${parts[PATH_FOLDER]}/${parts[PATH_SLUG]}/comparisons/${parts[PATH_FILE]}`,
   };
 };
 
@@ -29,9 +30,10 @@ export const isUnchanged = (request: Request, etag: string) =>
     .some((candidate) => candidate.trim() === etag) === true;
 
 /**
- * The published comparison files of a release, straight from the corpus to the browser, so the
- * browser can build the rows of a comparison itself. The address names the release, so a file
- * never changes and is cached for good; the bytes are passed on as a stream and never parsed.
+ * The published comparison files of a release (a collection's and a bill's), straight from the
+ * corpus to the browser, so the browser can build the rows of a comparison itself. The address
+ * names the release, so a file never changes and is cached for good; the bytes are passed on as a
+ * stream and never parsed.
  */
 export const releaseData: StartMiddleware = async (event, proceed) => {
   const { request } = event;

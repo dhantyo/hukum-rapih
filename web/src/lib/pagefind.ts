@@ -9,10 +9,25 @@ export interface PagefindResult {
   data: () => Promise<SearchHit>;
 }
 
+export interface PagefindOptions {
+  filters: Record<string, string[]>;
+}
+
 export interface Pagefind {
   init: () => Promise<void>;
-  search: (query: string) => Promise<{ results: PagefindResult[] }>;
+  search: (
+    query: string,
+    options?: PagefindOptions
+  ) => Promise<{ results: PagefindResult[] }>;
 }
+
+/** The index's filter options for the values the page has selected; an empty value is no filter. */
+export const pagefindFilters = (selected: Record<string, string>) =>
+  Object.fromEntries(
+    Object.entries(selected)
+      .filter(([, value]) => value !== "")
+      .map(([name, value]) => [name, [value]])
+  );
 
 const isPagefind = (value: unknown): value is Pagefind =>
   typeof value === "object" &&
@@ -23,7 +38,11 @@ const isPagefind = (value: unknown): value is Pagefind =>
   typeof value.search === "function";
 
 const importPagefind = async (release: string) => {
-  const modulePath = `/search-index/${release}/pagefind.js`;
+  // WARNING: keep the full URL, since dev Vite adds ?import to a root-relative import() and refuses /public files.
+  const modulePath = new URL(
+    `/search-index/${release}/pagefind.js`,
+    location.origin
+  ).href;
 
   const pagefind: unknown = await import(
     /* @vite-ignore */

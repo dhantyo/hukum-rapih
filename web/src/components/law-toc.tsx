@@ -1,73 +1,115 @@
 import * as stylex from "@stylexjs/stylex";
-import { For, onSettled, Show } from "solid-js";
+import { Toggle, ToggleIcon } from "@ui-sdk/solid/toggle";
+import { createEffect, createSignal, For, Show, useContext } from "solid-js";
+import ArrowsInLineVertical from "~icons/ph/arrows-in-line-vertical";
+import ArrowsOutLineVertical from "~icons/ph/arrows-out-line-vertical";
 
-import type { LawComparison, Mark } from "../lib/compare.ts";
-import { modernHeading, pasalKey } from "../lib/display.ts";
+import { countsOf, rangeOf } from "../lib/nav-outline.ts";
+import type { NavCell, NavChapter, NavOutline } from "../lib/nav-outline.ts";
 import { lampiranUrl } from "../lib/paths.ts";
+import { ReadingPlaceContext } from "../lib/reading-place.ts";
+import type { Here } from "../lib/reading-place.ts";
 import { isPresent } from "../lib/text.ts";
-import type { AknNode, ReaderText } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
+import { fold } from "../styles/markers.stylex.ts";
 import { panel } from "../styles/panel.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { MarkIcon } from "./compare-block.tsx";
 import { setAllFolds } from "./law-fold.tsx";
 import { PasalJump } from "./pasal-jump.tsx";
 
-const NO_PENJELASAN = ':is([data-penjelasan="sembunyi"])';
+const CLOSED = ":not([open])";
 
 const current = ":is([aria-current])";
 
 const styles = stylex.create({
   head: {
     gap: space.s2,
-    alignItems: "baseline",
+    alignItems: "center",
     display: "flex",
     justifyContent: "space-between",
     marginBlockEnd: space.s3,
   },
-  folds: {
-    gap: space.s3,
-    display: { default: "flex", "@media (scripting: none)": "none" },
-  },
-  foldButton: {
-    font: "inherit",
+  foldToggle: {
     padding: 0,
+    borderColor: {
+      default: "transparent",
+      ":is([data-pressed])": color.line,
+      ":hover": color.line,
+    },
     borderRadius: size.radius,
-    borderWidth: 0,
-    backgroundColor: "transparent",
-    color: color.link,
+    borderStyle: "solid",
+    borderWidth: 1,
+    placeItems: "center",
+    backgroundColor: {
+      default: "transparent",
+      ":is([data-pressed])": color.backgroundSubtle,
+      ":hover": color.backgroundSubtle,
+    },
+    blockSize: size.tap,
+    color: {
+      default: color.textMuted,
+      ":is([data-pressed])": color.accent,
+      ":hover": color.accent,
+    },
     cursor: "pointer",
-    fontSize: size.xs,
-    minBlockSize: { default: null, "@media (pointer: coarse)": size.tap },
-    outlineColor: color.link,
-    outlineOffset: { default: null, ":focus-visible": 2 },
+    display: "grid",
+    inlineSize: size.tap,
+    marginBlockEnd: `calc(-1 * ${space.s2})`,
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-    textDecorationLine: { default: "none", ":hover": "underline" },
-    textUnderlineOffset: "0.15em",
+    outlineWidth: { default: null, ":focus-visible": 2 },
+  },
+  foldIcon: {
+    placeItems: "center",
+    display: "grid",
+  },
+  ticks: {
+    margin: 0,
+    padding: 0,
+    gap: space.hairline,
+    listStyle: "none",
+    marginBlock: `${space.s1} ${space.s3}`,
+    display: "flex",
+  },
+  tick: {
+    flexBasis: 0,
+    flexShrink: 1,
+    minInlineSize: space.hairline,
+  },
+  tickMark: {
+    backgroundColor: {
+      [current]: color.accent,
+      default: color.lineStrong,
+      ":hover": color.textMuted,
+    },
+    blockSize: space.s3,
+    display: "block",
   },
   list: {
     margin: 0,
     padding: 0,
     listStyle: "none",
+    marginBlockEnd: space.s6,
   },
   chapterLink: {
     paddingBlock: {
       default: space.s1,
-      "@media (pointer: coarse)": space.s3,
     },
-    paddingInline: space.s3,
     textDecoration: "none",
     borderInlineStartColor: {
-      [current]: color.link,
+      [current]: color.accent,
       default: "transparent",
     },
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: 2,
-    color: { [current]: color.link, default: color.text },
+    borderInlineStartWidth: space.hairline,
+    color: { [current]: color.accent, default: color.text },
     display: "block",
     lineHeight: 1.35,
+    paddingInlineEnd: space.s3,
+    paddingInlineStart: `calc(${space.s3} - ${space.hairline})`,
   },
   label: {
     color: color.textMuted,
@@ -75,13 +117,23 @@ const styles = stylex.create({
     fontSize: size.xs,
   },
   block: { display: "block" },
-  range: { color: color.textMuted, display: "block", fontSize: size.xs },
+  meta: {
+    gap: space.s2,
+    color: color.textMuted,
+    display: "flex",
+    fontSize: size.xs,
+    justifyContent: "space-between",
+  },
+  clamped: {
+    overflow: "hidden",
+    WebkitBoxOrient: "vertical",
+    WebkitLineClamp: 2,
+    display: "-webkit-box",
+  },
   counts: {
     gap: space.s2,
     display: "flex",
-    fontSize: size.xs,
     fontWeight: 600,
-    marginBlockStart: space.hairline,
   },
   count: {
     gap: space.hairline,
@@ -107,14 +159,14 @@ const styles = stylex.create({
       ":is([data-mk=del])": "line-through",
     },
     backgroundColor: {
-      [current]: color.linkBackground,
+      [current]: color.backgroundSubtle,
       default: null,
       ":is([data-mk=del])": color.delBackground,
       ":is([data-mk=ins])": color.insBackground,
       ":is([data-mk=mod])": color.modBackground,
     },
     color: {
-      [current]: color.link,
+      [current]: color.accent,
       default: color.text,
       ":is([data-mk=del])": color.delText,
       ":is([data-mk=ins])": color.insText,
@@ -126,108 +178,49 @@ const styles = stylex.create({
     fontWeight: { [current]: 600, default: null, ":is([data-mk])": 600 },
     minBlockSize: {
       default: space.s6,
-      "@media (pointer: coarse)": size.tap,
     },
     minInlineSize: {
       default: "2.25rem",
-      "@media (pointer: coarse)": size.tap,
     },
   },
-  summary: { listStyle: "none", cursor: "pointer" },
-  penjelasan: {
-    display: {
-      default: null,
-      [stylex.when.ancestor(NO_PENJELASAN)]: "none",
+  chapter: { position: "relative" },
+  toggle: {
+    borderRadius: size.radius,
+    listStyle: "none",
+    blockSize: space.s4,
+    color: color.textMuted,
+    inlineSize: space.s3,
+    insetBlockStart: space.s1,
+    insetInlineStart: 0,
+    opacity: { default: 0, ":focus-visible": 1 },
+    outlineColor: color.accent,
+    outlineOffset: { default: null, ":focus-visible": -2 },
+    outlineStyle: { default: null, ":focus-visible": "solid" },
+    outlineWidth: { default: null, ":focus-visible": 2 },
+    pointerEvents: "none",
+    position: "absolute",
+    "::before": {
+      blockSize: 6,
+      borderBlockEndColor: "currentColor",
+      borderBlockEndStyle: "solid",
+      borderBlockEndWidth: 1.6,
+      borderInlineEndColor: "currentColor",
+      borderInlineEndStyle: "solid",
+      borderInlineEndWidth: 1.6,
+      content: '""',
+      inlineSize: 6,
+      insetBlockStart: 5,
+      insetInlineStart: 3,
+      position: "absolute",
+      transform: {
+        default: "rotate(45deg)",
+        [stylex.when.ancestor(CLOSED, fold)]: "rotate(-45deg)",
+      },
     },
   },
 });
 
-interface Cell {
-  num: string;
-  href: string;
-  id?: string;
-  mark?: Mark;
-}
-
-const articles = (root: AknNode) => {
-  const found: AknNode[] = [];
-
-  const visit = (node: AknNode) => {
-    if (node.tag === "article") {
-      found.push(node);
-    } else {
-      for (const child of node.children) {
-        visit(child);
-      }
-    }
-  };
-
-  visit(root);
-
-  return found;
-};
-
-const range = (cells: Cell[]) => {
-  if (cells.length === 0) {
-    return "";
-  }
-
-  return cells.length === 1
-    ? `Pasal ${cells[0].num}`
-    : `Pasal ${cells[0].num}–${cells.at(-1)?.num}`;
-};
-
-const cellsOf = (
-  nodes: AknNode[],
-  anchors: ReaderText["anchors"],
-  comparison: LawComparison | undefined
-) => {
-  const marks = new Map(comparison?.rows.map((row) => [row.num, row.mark]));
-
-  return nodes
-    .filter((node) => isPresent(node.num))
-    .flatMap((node) => {
-      const eId = node.eId ?? "";
-      const alias = Object.hasOwn(anchors, eId) ? anchors[eId] : undefined;
-      const num = node.num ?? "";
-
-      const inserted = (comparison?.after[eId] ?? []).map(
-        (insertedNum) =>
-          ({
-            num: insertedNum,
-            href: `#cmp-pasal-${pasalKey(insertedNum)}`,
-            id: `cmp-pasal-${pasalKey(insertedNum)}`,
-            mark: marks.get(insertedNum) ?? "ins",
-          }) satisfies Cell
-      );
-
-      return [
-        {
-          num,
-          href: `#${alias ?? eId}`,
-          id: eId,
-          mark: alias === undefined ? undefined : marks.get(num),
-        } satisfies Cell,
-        ...inserted,
-      ];
-    });
-};
-
-const counts = (cells: Cell[]) => {
-  const total: Record<Mark, number> = { mod: 0, ins: 0, del: 0 };
-
-  for (const cell of cells) {
-    if (cell.mark !== undefined) {
-      total[cell.mark] += 1;
-    }
-  }
-
-  return (["mod", "ins", "del"] as const).flatMap((mark) =>
-    total[mark] > 0 ? [{ mark, count: total[mark] }] : []
-  );
-};
-
-const PasalGrid = (props: { cells: Cell[]; label: string }) => (
+const PasalGrid = (props: { cells: NavCell[]; label: string }) => (
   <ol class={css(styles.grid)} aria-label={props.label}>
     <For each={props.cells}>
       {(cell) => (
@@ -236,7 +229,6 @@ const PasalGrid = (props: { cells: Cell[]; label: string }) => (
             class={css(linkStyles.base, styles.cell)}
             href={cell.href}
             target="_self"
-            data-pasal={cell.id}
             data-mk={cell.mark}
           >
             {cell.num}
@@ -247,149 +239,99 @@ const PasalGrid = (props: { cells: Cell[]; label: string }) => (
   </ol>
 );
 
-const Chapter = (props: {
-  chapter: AknNode;
-  anchors: ReaderText["anchors"];
-  comparison?: LawComparison;
-}) => {
-  const cells = () =>
-    cellsOf(articles(props.chapter), props.anchors, props.comparison);
+const Counts = (props: { cells: NavCell[] }) => (
+  <span class={css(styles.counts)}>
+    <For each={countsOf(props.cells)}>
+      {(change) => (
+        <span class={css(styles.count)}>
+          <MarkIcon kind={change.mark} />
+          {change.count}
+        </span>
+      )}
+    </For>
+  </span>
+);
 
-  const changes = () => counts(cells());
+const Chapter = (props: {
+  chapter: NavChapter;
+  here: Here;
+  changes: boolean;
+}) => {
+  const counted = () => countsOf(props.chapter.cells).length > 0;
+  const reading = () => props.here[props.chapter.id] === true;
 
   return (
-    <li data-ch={props.chapter.eId}>
-      <details
-        open={changes().length > 0}
-        data-keep={changes().length > 0 ? "" : undefined}
+    <li data-ch={props.chapter.id} class={css(styles.chapter)}>
+      {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
+      <a
+        href={`#${props.chapter.id}`}
+        target="_self"
+        class={css(linkStyles.base, styles.chapterLink)}
+        data-nav={props.chapter.id}
+        aria-current={reading() ? "true" : undefined}
+        title={
+          isPresent(props.chapter.heading)
+            ? `${props.chapter.label} ${props.chapter.heading}`
+            : props.chapter.label
+        }
       >
-        <summary class={css(styles.summary)}>
-          <a
-            href={`#${props.chapter.eId}`}
-            target="_self"
-            class={css(linkStyles.base, styles.chapterLink)}
-            data-ch-link={props.chapter.eId}
+        <span class={css(styles.meta)}>
+          <span>{props.chapter.label}</span>
+          <Show
+            when={counted()}
+            fallback={<span>{rangeOf(props.chapter.cells)}</span>}
           >
-            <span class={css(styles.label)}>Bab {props.chapter.num}</span>
-            {isPresent(props.chapter.heading) && (
-              <span class={css(styles.block)}>
-                {modernHeading(props.chapter.heading)}
-              </span>
-            )}
-            {cells().length > 0 && (
-              <span class={css(styles.range)}>{range(cells())}</span>
-            )}
-            <Show when={changes().length > 0}>
-              <span class={css(styles.counts)}>
-                <For each={changes()}>
-                  {(change) => (
-                    <span class={css(styles.count)}>
-                      <MarkIcon kind={change.mark} />
-                      {change.count}
-                    </span>
-                  )}
-                </For>
-              </span>
-            </Show>
-          </a>
-        </summary>
-        <Show when={cells().length > 0}>
-          <PasalGrid
-            cells={cells()}
-            label={`Pasal dalam Bab ${props.chapter.num}`}
-          />
+            <Counts cells={props.chapter.cells} />
+          </Show>
+        </span>
+        <Show when={isPresent(props.chapter.heading)}>
+          <span class={css(styles.block, !reading() && styles.clamped)}>
+            {props.chapter.heading}
+          </span>
         </Show>
-      </details>
+      </a>
+      <Show when={props.chapter.cells.length > 0}>
+        <details open={reading()} class={css(fold)}>
+          <summary
+            class={css(styles.toggle)}
+            aria-label={`Pasal dalam ${props.chapter.label}`}
+          />
+          <PasalGrid
+            cells={props.chapter.cells}
+            label={`Pasal dalam ${props.chapter.label}`}
+          />
+        </details>
+      </Show>
     </li>
   );
 };
 
-const keepVisible = (link: HTMLElement) => {
-  const pane = link.closest("aside");
-
-  if (pane === null || pane.scrollHeight <= pane.clientHeight) {
-    return;
-  }
-
-  const inner = link.getBoundingClientRect();
-  const outer = pane.getBoundingClientRect();
-
-  if (inner.top < outer.top || inner.bottom > outer.bottom) {
-    pane.scrollTop += inner.top - outer.top - outer.height / 3;
-  }
-};
-
-type LinkKind = "chLink" | "pasal";
-
-const linksBy = (toc: HTMLElement, selector: string, kind: LinkKind) =>
-  new Map(
-    [...toc.querySelectorAll<HTMLElement>(selector)].flatMap((link) => {
-      const id = link.dataset[kind];
-
-      return id === undefined ? [] : [[id, link] as const];
-    })
-  );
-
-const followReading = (toc: HTMLElement) => {
-  const chapters = linksBy(toc, "[data-ch-link]", "chLink");
-  const pasal = linksBy(toc, "[data-pasal]", "pasal");
-  const marked = new Map<LinkKind, HTMLElement>();
-  let opened: HTMLDetailsElement | null = null;
-
-  const follow = (kind: LinkKind, link: HTMLElement) => {
-    marked.get(kind)?.removeAttribute("aria-current");
-    link.setAttribute("aria-current", "true");
-    marked.set(kind, link);
-
-    const details = link.closest("details");
-
-    if (details !== null && details !== opened) {
-      if (opened !== null && !Object.hasOwn(opened.dataset, "keep")) {
-        opened.open = false;
-      }
-
-      details.open = true;
-      opened = details;
-    }
-
-    keepVisible(link);
-  };
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) {
-          continue;
-        }
-
-        const { id } = entry.target;
-        const chapter = chapters.get(id);
-        const cell = pasal.get(id);
-
-        if (chapter !== undefined) {
-          follow("chLink", chapter);
-        }
-
-        if (cell !== undefined) {
-          follow("pasal", cell);
-        }
-      }
-    },
-    { rootMargin: "0px 0px -70% 0px" }
-  );
-
-  for (const id of [...chapters.keys(), ...pasal.keys()]) {
-    const target = document.querySelector(`#${CSS.escape(id)}`);
-
-    if (target !== null) {
-      observer.observe(target);
-    }
-  }
-
-  return () => {
-    observer.disconnect();
-  };
-};
+const Minimap = (props: { chapters: NavChapter[]; here: Here }) => (
+  <ol class={css(styles.ticks)} aria-hidden="true">
+    <For each={props.chapters}>
+      {(chapter) => (
+        <li
+          class={css(styles.tick)}
+          style={{ "flex-grow": Math.max(1, chapter.cells.length) }}
+        >
+          {/* oxlint-disable-next-line jsx-a11y/control-has-associated-label */}
+          <a
+            class={css(styles.tickMark)}
+            href={`#${chapter.id}`}
+            target="_self"
+            tabindex="-1"
+            aria-current={props.here[chapter.id] === true ? "true" : undefined}
+            title={
+              isPresent(chapter.heading)
+                ? `${chapter.label} ${chapter.heading}`
+                : chapter.label
+            }
+          />
+        </li>
+      )}
+    </For>
+  </ol>
+);
 
 /** A link to each of a law's Lampiran pages, as items of a contents list; `here` is the
  * number (from 1) of the Lampiran the page shows. */
@@ -413,86 +355,114 @@ export const LampiranLinks = (props: {
   </For>
 );
 
+/**
+ * The contents beside the text. Reading a law or a draft it lists every BAB, one to a short row
+ * with its pasal range, over a strip of ticks that shows the law's shape; the BAB being read
+ * opens to the grid of its pasal. Comparing (`changes`) it lists only the BAB and pasal that
+ * changed, with a count of each kind of change. Either way it follows the reader (`place`, the BAB
+ * being read) and every link leads to an element the page has.
+ */
 export const Toc = (props: {
-  text: ReaderText;
-  comparison?: LawComparison;
-  /** a law's path and the names of its Lampiran, each on a page of its own */
+  outline: NavOutline;
+  /** The list holds what a comparison changed, not the whole text. */
+  changes?: boolean;
+  /** The text has a Penjelasan to link to. */
+  explanation?: boolean;
+  /** A law's path and the names of its Lampiran, each on a page of its own */
   lampiran?: { law: string; names: readonly string[] };
 }) => {
-  let toc: HTMLElement | undefined;
+  const { place, here } = useContext(ReadingPlaceContext);
 
-  const chapters = () =>
-    props.text.body.filter((node) => node.tag === "chapter");
+  const [collapsed, setCollapsed] = createSignal(
+    () => props.outline.chapters.length < 0
+  );
 
-  const loose = () =>
-    chapters().length === 0
-      ? cellsOf(
-          props.text.body.flatMap(articles),
-          props.text.anchors,
-          props.comparison
-        )
-      : [];
+  let root: HTMLElement | undefined;
 
-  onSettled(() => toc && followReading(toc));
+  const targets = () => [
+    ...props.outline.chapters.flatMap((chapter) => chapter.cells),
+    ...props.outline.loose,
+  ];
 
-  const targets = () =>
-    cellsOf(
-      props.text.body.flatMap(articles),
-      props.text.anchors,
-      props.comparison
-    );
+  createEffect(
+    () => place(),
+    (id) => {
+      if (id !== undefined) {
+        root
+          ?.querySelector(`[data-nav="${CSS.escape(id)}"]`)
+          ?.scrollIntoView({ block: "nearest", container: "nearest" });
+      }
+    }
+  );
 
   return (
     <nav
-      id="daftar-isi"
-      aria-label="Daftar isi"
-      ref={(element: HTMLElement) => {
-        toc = element;
+      aria-label={props.changes === true ? "Yang berubah" : "Daftar isi"}
+      ref={(element) => {
+        root = element;
       }}
     >
       <div class={css(styles.head)}>
-        <h2 class={css(panel.title)}>Daftar isi</h2>
-        <span class={css(styles.folds)}>
-          <button
-            type="button"
-            class={css(styles.foldButton)}
-            onClick={() => {
-              setAllFolds(false);
+        <h2 class={css(panel.title)}>
+          {props.changes === true ? "Yang berubah" : "Daftar isi"}
+        </h2>
+        <Show when={props.changes !== true}>
+          <Toggle
+            class={css(styles.foldToggle)}
+            pressed={collapsed()}
+            aria-label="Tutup semua"
+            title={collapsed() ? "Buka semua" : "Tutup semua"}
+            onPressedChange={(next) => {
+              setCollapsed(next);
+              setAllFolds(!next);
             }}
           >
-            Tutup semua
-          </button>
-          <button
-            type="button"
-            class={css(styles.foldButton)}
-            onClick={() => {
-              setAllFolds(true);
-            }}
-          >
-            Buka semua
-          </button>
-        </span>
+            <ToggleIcon class={css(styles.foldIcon)}>
+              <Show
+                when={collapsed()}
+                fallback={
+                  <ArrowsInLineVertical
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                  />
+                }
+              >
+                <ArrowsOutLineVertical
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                />
+              </Show>
+            </ToggleIcon>
+          </Toggle>
+        </Show>
       </div>
-      <Show when={Object.keys(props.text.anchors).length > 0}>
-        <PasalJump targets={targets()} />
+      <Show when={targets().length > 0}>
+        <PasalJump
+          targets={targets().map(({ num, href }) => ({ num, href }))}
+        />
+      </Show>
+      <Show when={props.outline.chapters.length > 1}>
+        <Minimap chapters={props.outline.chapters} here={here} />
       </Show>
       <ol class={css(styles.list)}>
-        <For each={chapters()}>
+        <For each={props.outline.chapters}>
           {(chapter) => (
             <Chapter
               chapter={chapter}
-              anchors={props.text.anchors}
-              comparison={props.comparison}
+              here={here}
+              changes={props.changes === true}
             />
           )}
         </For>
-        <Show when={loose().length > 0}>
+        <Show when={props.outline.loose.length > 0}>
           <li>
-            <PasalGrid cells={loose()} label="Pasal" />
+            <PasalGrid cells={props.outline.loose} label="Pasal" />
           </li>
         </Show>
-        <Show when={props.text.penjelasan.length > 0}>
-          <li class={css(styles.penjelasan)}>
+        <Show when={props.explanation}>
+          <li>
             <a
               href="#penjelasan"
               target="_self"

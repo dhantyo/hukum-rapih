@@ -6,7 +6,7 @@ Date: 2026-11-26 · Decided by: the operator; change by Claude
 
 `web-solid/` renders every public page once, at build, and ships the HTML as Worker static
 assets. Cloudflare serves a page from the assets without running the Worker. This reverses the
-goal in `docs/solid-migration-handover.md` that a data update must not need a frontend deploy:
+goal of the Solid migration handover (a document since retired) that a data update must not need a frontend deploy:
 a correction to a law now means export the corpus, rebuild and deploy, all in the preview
 workflow.
 
@@ -14,7 +14,8 @@ workflow.
   in `vite.config.ts`) runs after the client and server builds, in `hybrid` mode with
   `emitPages: true`, in-process against the built server, reading the corpus in
   `HUKUM_CORPUS_DIR`. Seeds are the five index pages; every other page is found by its links.
-  `filter` keeps only paths `staticPagePath` (`lib/schemas.ts`) accepts, so the JSON endpoints are never written. The build fails when a linked page does not render, except
+  `filter` keeps only paths `staticPagePath` (`lib/schemas.ts`) accepts, so the JSON endpoints are
+  never written. The build fails when a linked page does not render, except
   the `/perppu/<n>/<year>/` links, which have no route today (404, a gap the base already has).
 - **Server function results.** The data functions of the law, collection and draft pages are
   `prerendered()` (`@solidjs/prerender`). The crawl bakes each call a page made into
@@ -28,11 +29,11 @@ workflow.
   page and its pair files are of one release. The preview workflow keeps only the new release and
   the previous one in the bucket (`.github/scripts/prune-releases.sh`), enough to roll back by
   redeploying the previous Worker. Hydration renders the plain page first, so it
-  matches the HTML.
+  matches the HTML; the Node server does the same (decision 0042).
 - **Worker.** `wrangler.jsonc` keeps `run_worker_first: false`: a request that matches an asset
   never runs the Worker, with or without a query string. What has no asset reaches the Worker:
   `/data/<release>/...` of a comparison file, `/_server` for a call that was not baked and every
-  404 (decision 0020 moved `/cari/`, the catalog and the search index to assets; decision 0031
+  404 (decision 0020 moved `/cari/`, the catalog and the search index to assets; decision 0042
   removed the no-JavaScript search page).
   `@solidjs/prerender` is aliased to its server build in the Worker bundle, because wrangler
   resolves the package's `browser` entry and fails at start.
@@ -55,5 +56,5 @@ largest 7.87 MB.
   version at 20,000 files: the corpus can grow about four times before that binds.
 - Build time grows with the corpus (about one minute for 2,135 pages on a laptop).
 - Search results were still rendered by the Worker, which can cross the CPU limit; decision 0020
-  moves them to the browser.
+  moves them to the browser and decision 0042 drops the Worker page.
 - `server/middleware/public-law-cache.ts` rarely runs now (an asset answers first).

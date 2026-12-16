@@ -1,54 +1,61 @@
-import { createMemo } from "solid-js";
+import { isServer } from "@solidjs/web";
 import type * as v from "valibot";
 
-import type { LawRecord } from "../server/records/law.ts";
-import { useHydratedSearch } from "./after-hydration.ts";
-import { noteShown } from "./browser-comparison.ts";
-import { comparisonRequest, placeInText } from "./compare.ts";
+import { preloadCollection } from "./collection-page.ts";
+import { comparisonRequest } from "./compare.ts";
+import type { OutlinedLaw } from "./laws.ts";
+import { LATEST, ORIGINAL_TEXT } from "./paths.ts";
 import { collectionComparisonQuery, lawQuery } from "./queries.ts";
 import type { compareSearch } from "./schemas.ts";
+import { isPresent } from "./text.ts";
 
 type CompareSearch = v.InferOutput<typeof compareSearch>;
 
-const comparisonAsked = (law: LawRecord, search: CompareSearch) =>
-  search.v !== undefined && law.family?.comparable === true && law.text !== null
-    ? { slug: law.family.slug, request: comparisonRequest(search) }
+/** The title of a law's page: its name and citation, and its subject. */
+export const pageTitle = (law: OutlinedLaw) => {
+  const name =
+    law.shortName === undefined ? law.cite : `${law.shortName} (${law.cite})`;
+
+  return isPresent(law.subject) ? `${name} tentang ${law.subject}` : name;
+};
+
+/** The collection whose merged text a law's address shows: its own, when the law is the base of a collection with a merged text (decision 0038). */
+export const mergedSlug = (law: OutlinedLaw) =>
+  law.family?.isBase === true && isPresent(law.family.latestHref)
+    ? law.family.slug
     : undefined;
 
-const preloadComparison = async (path: string, search: CompareSearch) => {
-  const law = await lawQuery(path);
-  const asked = law === null ? undefined : comparisonAsked(law, search);
+/** What a law's address reads for `version` (`latest`, `asli` or a date): the collection's merged text, or the law's own. */
+export const preloadLawAddress = (path: string, version: string) => {
+  const preload = async () => {
+    const law = await lawQuery(path);
+    const slug = law === null ? undefined : mergedSlug(law);
 
-  if (asked !== undefined) {
-    await collectionComparisonQuery(asked.slug, asked.request);
-  }
+    if (slug !== undefined && version !== ORIGINAL_TEXT) {
+      preloadCollection(slug, version);
+    }
+  };
+
+  void preload();
 };
 
-export const preloadLaw = (path: string, search: CompareSearch) => {
-  void Promise.allSettled([preloadComparison(path, search)]);
-};
+/** What a law's comparison address reads: the law, its collection and, in the browser only, the comparison `search` asks for. */
+export const preloadLawComparison = (path: string, search: CompareSearch) => {
+  const preload = async () => {
+    const law = await lawQuery(path);
+    const slug = law === null ? undefined : mergedSlug(law);
 
-/** The comparison of the law's collection that the address asks for, placed in the law's own
- * text; undefined when it asks for none. */
-export const useLawComparison = (
-  law: LawRecord,
-  search: () => CompareSearch
-) => {
-  const hydratedSearch = useHydratedSearch(search);
+    if (slug === undefined) {
+      return;
+    }
 
-  return createMemo(async () => {
-    const asked = comparisonAsked(law, hydratedSearch());
+    preloadCollection(slug, LATEST);
 
-    const comparison =
-      asked === undefined
-        ? null
-        : noteShown(
-            asked.slug,
-            await collectionComparisonQuery(asked.slug, asked.request)
-          );
+    // WARNING: a comparison is built in the browser from the published pair files, never on the server (decision 0055).
+    if (!isServer) {
+      void collectionComparisonQuery(slug, comparisonRequest(search));
+    }
+  };
 
-    return comparison === null || law.text === null
-      ? undefined
-      : placeInText(comparison, law.text);
-  });
+  void preload();
 };
