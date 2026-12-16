@@ -17,7 +17,8 @@ relationships:
   amends: []
   amended_by:
   - uu_41_2014
-  revokes: []
+  revokes:
+  - uu_6_1967
   revoked_by: []
   enacts: []
   enacted_by: []
@@ -328,8 +329,103 @@ history:
 relations:
 - mod: textualMod
   type: repeal
+  target: uu_6_1967
+  citation: Undang-Undang Nomor 6 Tahun 1967
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
   target: null
-  citation: Buitengewesten, Staatsblad Tahun 1937 Nomor 512)
+  citation: peninjauan kembali ketentuan mengenai pengawasan praktik dokter hewan
+    dan kebijakan kehewanan (Herziening van de bepalingen omtrent het Veeartsnijkundige
+    staatstoezicht en de Veeartsnijkundige politie
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: desentralisasi dari wewenang pusat sesuai dengan ketentuan dalam Staatsblad
+    Tahun 1914 Nomor 486, membuka kemungkinan pelimpahan pelaksanaan kepada tiap-tiap
+    kepala daerah untuk penanggulangan penyaki
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: perubahan dan tambahan atas tambahan pada Staatsblad Tahun 1912 nomor
+    432 yang mengatur
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 'ketentuan baru mengenai pengenalan dan pemberantasan mewabahnya rabies
+    (Nieuwe bepalingen tervoorkeming en bestrijding van hondolsheids (rabies) in Nederlandsch
+    Indie (Hondolsheids Ordonnantie 1926), '
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: pelimpahan sebagian kegiatan pemerintah pusat kepada provinsi mengenai
+    dinas kehewanan sipil dan polisi khusus kehewanan (Overdracht van een deel der
+    overheidsbemoeienis met den burgelijke veeartsnijk
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: 'tambahan atas Lembaran Negara Republik Indonesia Tahun 1926 Nomor 452
+    mengenai pemberantasan atau pembasmian penyakit anjing gila (rabies) (Veeartsnijkundige.
+    Dienst. Politie. Reglementen, Staatsblad '
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: untuk polisi khusus kehewanan, petunjuk mengenai pemotongan hewan, pemotongan
+    hewan besar betina bertanduk yang tercantum dalam peraturan pemerintah tahun 1936
+    mengenai hewan besar betina bertanduk (W
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: perubahan terhadap peraturan mengenai campur tangan pemerintah dalam dinas
+    kehewanan, polisi kehewanan, dan ordonansi
+  at: Pasal 98
+  evidence:
+  - body
+  confidence: reported
+  note: names no UU, UU Darurat or Perppu
+- mod: textualMod
+  type: repeal
+  target: null
+  citation: desentralisasi untuk dinas kehewanan di daerah seberang (Decentralisatie.
+    Veeartsnijkundige dientst. Buitengewesten, Staatsblad Tahun 1937 Nomor 512)
   at: Pasal 98
   evidence:
   - body
