@@ -18,13 +18,7 @@ const collectionVersion = v.object({
   amended: v.number(),
   base: v.object({ label: v.string(), href: internalLink }),
   amendments: v.array(citation),
-  facts: v.array(
-    v.object({
-      label: v.string(),
-      value: v.string(),
-      href: v.optional(internalLink),
-    })
-  ),
+  amendedBy: v.array(citation),
   versions: v.array(
     v.object({
       label: v.string(),

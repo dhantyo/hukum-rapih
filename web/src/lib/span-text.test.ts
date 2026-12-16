@@ -71,7 +71,7 @@ const collectionRecord = (date: string, text: ReaderText) => ({
   amended: 2,
   base: { label: "UU 4/2009", href: "/uu/4/2009/" },
   amendments: [],
-  facts: [],
+  amendedBy: [],
   versions: listed.map((entry, index) => ({
     ...entry,
     label: `V${index + 1}`,

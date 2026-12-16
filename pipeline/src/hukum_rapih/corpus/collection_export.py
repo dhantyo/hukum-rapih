@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from ..akn.build import to_akn_tree
-from .koleksi import Koleksi, Member
+from .koleksi import Koleksi
 from .laws import Laws
 from .merge import Merged, merged_doc
 from .reader_text import Document, read_document, reader_text_of, resolve_text_links
@@ -25,16 +25,6 @@ from .write import UNDEFINED, js_object, write_json
 
 _SLUG = re.compile(r"[a-z0-9-]+")
 _VERSION_NAME = re.compile(r"latest|[0-9]{4}-[0-9]{2}-[0-9]{2}")
-_FACT_ROLES = ("pokok", "perubahan", "pendahulu", "lain")
-
-
-def _fact_label(member: Member) -> str:
-    if member.role == "pokok":
-        return "Undang-undang pokok"
-    if member.role == "perubahan":
-        label = "Perubahan" if not member.order else f"Perubahan ke-{member.order}"
-        return f"{label} (penetapan {cite_id(member.enacts)})" if member.enacts else label
-    return "Menggantikan" if member.role == "pendahulu" else "Terkait"
 
 
 def _citation(laws: Laws, law_id: str) -> dict[str, Any]:
@@ -42,12 +32,10 @@ def _citation(laws: Laws, law_id: str) -> dict[str, Any]:
     return {"label": cite_id(law_id), "href": UNDEFINED if href is None else href}
 
 
-def _facts(laws: Laws, koleksi: Koleksi) -> list[dict[str, Any]]:
-    members = laws.collections.members(koleksi)
-    cited = {member.id: _citation(laws, member.id) for member in members}
-    return [{"label": _fact_label(member), "value": cited[member.id]["label"],
-             "href": cited[member.id]["href"]}
-            for role in _FACT_ROLES for member in members if member.role == role]
+def _amending(laws: Laws, koleksi: Koleksi) -> list[dict[str, Any]]:
+    """The amending laws of the base, oldest first, each as the strip names it."""
+    return [_citation(laws, member.id) for member in laws.collections.members(koleksi)
+            if member.role == "perubahan"]
 
 
 def _version_row(row: VersionRow) -> dict[str, Any]:
@@ -67,7 +55,7 @@ def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
         "amended": laws.regulations.amendment_count(base),
         "base": {"label": cite_id(base.id), "href": f"/{base.path}"},
         "amendments": [_citation(laws, i) for i in point.get("after") or []],
-        "facts": _facts(laws, koleksi),
+        "amendedBy": _amending(laws, koleksi),
         "versions": [_version_row(row) for row in rows],
         "incomplete": point.get("complete") is False or bool(merged.unreadable),
         "missing": point.get("missing_before") or 0,

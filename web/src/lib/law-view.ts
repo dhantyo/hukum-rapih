@@ -1,7 +1,8 @@
 import type { Family } from "../server/records/law.ts";
-import { cited, lawJenis, namedIn, repealFacts } from "./document-view.ts";
+import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
   DocumentView,
+  Fact,
   PanelSection,
   RelatedSection,
   VersionStripView,
@@ -40,17 +41,30 @@ const stripOf = (law: OutlinedLaw, family: Family) =>
         merged: hasMergedVersion(family.versions),
       } satisfies VersionStripView);
 
-const upperFirst = (text: string) =>
-  `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
+const baseFact = (law: OutlinedLaw, family: Family | undefined) => {
+  const step = family?.steps.find((entry) => entry.kind === "pokok");
+
+  return isPresent(step?.href) && step.href !== law.path
+    ? ({
+        label: "Undang-undang pokok",
+        value: step.label,
+        href: step.href,
+      } satisfies Fact)
+    : undefined;
+};
 
 const relationsOf = (law: OutlinedLaw) => {
-  const facts = [
-    ...law.relations.map((relation) => {
-      const { label, href } = cited(relation);
+  const base = baseFact(law, law.family);
 
-      return { label: upperFirst(relation.verb), value: label, href };
+  const facts = [
+    ...(base ? [base] : []),
+    ...relationFacts({
+      ...law,
+      relations: law.relations.filter(
+        (relation) =>
+          relation.verb !== "mengubah" || relation.href !== base?.href
+      ),
     }),
-    ...repealFacts(law.revokedBy),
   ];
 
   return facts.length === 0

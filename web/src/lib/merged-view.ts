@@ -1,10 +1,9 @@
 import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
-import { cited, lawJenis, namedIn, repealFacts } from "./document-view.ts";
+import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
   DocumentBody,
   DocumentView,
-  Fact,
   PanelSection,
   RelatedSection,
   StripVersion,
@@ -13,26 +12,13 @@ import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
 
-const isOnStrip = (fact: Fact, points: readonly StripVersion[]) =>
-  points.some((point) =>
-    (point.by ?? []).some(
-      (law) => law.href === fact.href && law.label === fact.value
-    )
-  );
+const relatedOf = (collection: Collection) => {
+  const facts = relationFacts(collection);
 
-const relatedOf = (
-  facts: readonly Fact[],
-  base: string,
-  points: readonly StripVersion[]
-) => {
-  const shown = facts.filter(
-    (fact) => fact.href !== base && !isOnStrip(fact, points)
-  );
-
-  return shown.length === 0
+  return facts.length === 0
     ? []
     : ([
-        { kind: "facts", title: "Hubungan", facts: shown },
+        { kind: "facts", title: "Hubungan", facts },
       ] satisfies RelatedSection[]);
 };
 
@@ -49,8 +35,7 @@ export type MergedPage =
   | { at: "comparison"; comparison?: CollectionComparisonView };
 
 const pointsOf = (collection: Collection, reading: boolean) => {
-  const { versions, facts } = collection.merged;
-  const named = facts.map(({ href, value }) => ({ href, label: value }));
+  const { versions, amendedBy } = collection.merged;
 
   return versions.map(
     (entry, index) =>
@@ -60,7 +45,7 @@ const pointsOf = (collection: Collection, reading: boolean) => {
         href: entry.href,
         missing: entry.missing,
         here: reading && entry.href === collection.path,
-        by: index === 0 ? undefined : namedIn(entry.label, named),
+        by: index === 0 ? undefined : namedIn(entry.label, amendedBy),
         id: entry.ids.findLast((id) => collection.comparedIds.includes(id)),
       }) satisfies StripVersion
   );
@@ -152,11 +137,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     },
     text: version.text,
     panel: panelOf(collection, page),
-    related: relatedOf(
-      [...version.facts, ...repealFacts(collection.revokedBy)],
-      version.base.href,
-      points
-    ),
+    related: relatedOf(collection),
     body: bodyOf(collection, page, points),
     comparing: !reading,
   } satisfies DocumentView;
