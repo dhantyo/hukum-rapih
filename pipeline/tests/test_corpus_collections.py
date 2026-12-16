@@ -229,7 +229,7 @@ def test_every_dated_version_has_its_own_record(tmp_path):
         "uu_4_2009", "uu_3_2020", "uu_5_2022"]
 
 
-def _replaced_family(root: Path, base_amended: bool) -> None:
+def _replaced_family(root: Path, base_amended: bool, subject: str = "MINERAL DAN BATUBARA") -> None:
     """UU 4/2009 (amended by UU 3/2020) replaced on the same matter by UU 7/2021, which also
     revoked a law on another matter (2026-12-15: UU 23/2014 back to UU 22/1948)."""
     _amended_family(root, AMENDING, order=1)
@@ -238,7 +238,7 @@ def _replaced_family(root: Path, base_amended: bool) -> None:
     data["relationships"]["revoked_by"] = ["uu_7_2021"]
     record.write_text(yaml.safe_dump(data, allow_unicode=True))
     amended_by = ["uu_8_2022"] if base_amended else []
-    _law(root, "uu_7_2021", BASE_TEXT, tentang="MINERAL DAN BATUBARA", tanggal_penetapan="2021-02-01",
+    _law(root, "uu_7_2021", BASE_TEXT, tentang=subject, tanggal_penetapan="2021-02-01",
          relationships={"revokes": ["uu_1_1990", "uu_4_2009"], "amended_by": amended_by})
     _law(root, "uu_1_1990", None, tentang="PAJAK", tanggal_penetapan="1990-01-01",
          relationships={"revoked_by": ["uu_7_2021"]})
@@ -304,10 +304,25 @@ def test_a_law_replaced_by_a_later_one_is_still_the_collection_of_its_own_page(t
     assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == ["uu_4_2009"]
 
 
-def test_a_base_never_amended_leaves_the_law_it_replaced_its_own_collection(tmp_path):
+def test_a_base_never_amended_heads_the_collection_with_its_own_text(tmp_path):
+    # 2026-12-16: UU 28/2014 on Hak Cipta, never amended, was left out after UU 6/1982
     _replaced_family(tmp_path / "data", base_amended=False)
     collections = _export(tmp_path / "data", tmp_path / "out")
     assert [p.name for p in collections.iterdir()] == ["pertambangan-mineral-dan-batubara"]
+
+
+@pytest.mark.parametrize(("subject", "replaces"), [
+    ("MINERAL DAN BATUBARA", True),                                    # narrower: the same matter
+    # broader: the same matter too (2026-12-16: UU 8/2019 on Haji dan Umrah after UU 13/2008)
+    ("PERTAMBANGAN MINERAL, BATUBARA DAN PANAS BUMI", True),
+    # a law about another law is on no matter of its own
+    ("PENCABUTAN UNDANG-UNDANG PERTAMBANGAN MINERAL DAN BATUBARA", False),
+])
+def test_a_law_replaces_another_on_the_same_matter(tmp_path, subject, replaces):
+    _replaced_family(tmp_path / "data", base_amended=True, subject=subject)
+    collections = Laws(tmp_path / "data").collections
+    assert [law.id for law in collections.lineage(collections.of("uu_7_2021").base)] == (
+        ["uu_4_2009"] if replaces else [])
 
 
 # a law that only makes a Perppu a law: it changes no pasal itself

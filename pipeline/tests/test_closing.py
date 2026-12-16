@@ -115,6 +115,15 @@ def test_closing_kept_line_by_line():                             # UU 4/2009
                             "PRESIDEN REPUBLIK INDONESIA,", "ttd."]
 
 
+def test_a_pasal_on_promulgation_is_not_the_closing():          # UU 12/2011 Pasal 81
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1",
+                       "Agar setiap orang mengetahuinya, Peraturan Perundang-undangan harus diundangkan.",
+                       "Pasal 2", "Isi.", "Agar setiap orang mengetahuinya, memerintahkan pengundangan.",
+                       "Disahkan di Jakarta"])
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1", "Pasal 2"]
+    assert kinds(doc, "closing")[0].text.endswith("memerintahkan pengundangan.")
+
+
 def test_old_closing_formula():                                   # UU 25/1956
     doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "isi.",
                        "Agar supaya setiap orang dapat mengetahuinya, memerintahkan", "pengundangan.",

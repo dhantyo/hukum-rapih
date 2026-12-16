@@ -21,6 +21,8 @@ A law keeps a collection of its own when it has amendments, even when a later la
 matter, one before the other (`lineage` and `_replaced` in
 `pipeline/src/hukum_rapih/corpus/koleksi.py`): UU 23/2014 on Pemerintahan Daerah goes back to
 UU 22/1948, each linking to that law's own page. A replaced law is one the base revoked whose
-subject holds every word of the base's own, framing words left out. A collection holds only the
+subject holds every word of the base's own, or whose words the base's subject all holds (Haji,
+then Haji dan Umrah), framing words left out. A law about another law ("Pencabutan …") replaces
+none. A collection holds only the
 versions of its base law. A law that only revokes another without saying so in its text
 (UU 22/1948 replaces UU 1/1945 in its Penjelasan alone) is not linked.

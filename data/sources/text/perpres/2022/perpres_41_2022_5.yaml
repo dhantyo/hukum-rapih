@@ -1,0 +1,28 @@
+id: perpres_41_2022_5
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_41_2022_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200071/5.%20Lampiran%20IV%20Salinan%20Perpres%20Nomor%2041%20Tahun%202022.pdf
+sha256: ade1c90720937519c96109bb85bf87e402fff8e1dd488c56cea228dff9985943
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 2, 31, 32]
+    2: [0, 1, 2, 56, 57]
+    3: [0, 1, 2, 39]
+quality:
+  words: 434
+  known: 0.977
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

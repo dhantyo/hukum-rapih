@@ -1,0 +1,37 @@
+id: perpres_63_2022_9_3
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_63_2022_9_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201675/PERPRES%2063%20TAHUN%202022.zip
+sha256: bf9c306c0fc57c3804379f61c078de452cd335f721582b03ce56bb313962a3c2
+bpk_sha256: be0e3bfba1867ce9bccade4ebb7f749b1c9b239ed5a3acfeb42444416553b6ad
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: [1, 2, 3, 4, 5, 6, 8, 9, 10]
+  edge_rows:
+    1: [0, 1, 2, 31]
+    2: [0, 1, 2, 39]
+    3: [0, 1, 2, 38]
+    4: [0, 1, 2, 34]
+    5: [0, 1, 2, 43]
+    6: [0, 1, 2, 25]
+    7: [42]
+    8: [0, 1, 2, 38]
+    9: [0, 1, 2, 41]
+    10: [0, 1, 2, 31]
+quality:
+  words: 2087
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

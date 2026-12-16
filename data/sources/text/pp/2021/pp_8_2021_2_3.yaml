@@ -1,0 +1,30 @@
+id: pp_8_2021_2_3
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_8_2021_2_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154508/PP%20Nomor%208%20Tahun%202021%20-%20Lampiran.zip
+sha256: 64a4f686b0e317febb8c532d685fff5a8f87d7ea19547d1e4fbfc901734bda7e
+bpk_sha256: 7ba335b1e00942564fc8ce64d8610620979d9fa806599efb03619f98b6090747
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: [1, 2, 3]
+  edge_rows:
+    1: [0, 1, 29, 30]
+    2: [0, 1, 2, 28, 29]
+    3: [0, 1, 2, 26]
+quality:
+  words: 229
+  known: 0.983
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

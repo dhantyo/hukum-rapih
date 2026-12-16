@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -44,6 +44,18 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/07/4b/d8a3a4938e6f829072ec7c1e72bfa81113a985917244392158c570073651/bluebell_akn-5.0.0.tar.gz", hash = "sha256:8066e08bc4b8bb137788f03b11faf684937d11bb995a91b2db048e3e90e2e38a", size = 1026933, upload-time = "2026-07-13T07:33:53.775Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/84/50/aecb6947dcffd645b28439f77ac5839b2724d7ef57154e25f7d44fbc4830/bluebell_akn-5.0.0-py3-none-any.whl", hash = "sha256:cc98ff975410f3b2fcbc2165ec7451424280b67e27447233c8ae5fe0173c30dd", size = 72049, upload-time = "2026-07-13T07:33:52.226Z" },
+]
+
+[[package]]
+name = "bluebell-akn-rs"
+version = "5.1.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/8b/2e/a1f83f4b9d266ddb251a7052fd83c4c7d6dc98e4e26404e9bc09254d26f6/bluebell_akn_rs-5.1.1.tar.gz", hash = "sha256:eb0b764c13e81a9294253d0f20720b13a279267deb4ac369675182f057dd815c", size = 843571, upload-time = "2026-12-10T10:46:28.688Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d4/fa/692bbdfaff6a0076e880f51fbc87b65532a062d3c5c39330abfd6b0d8850/bluebell_akn_rs-5.1.1-cp312-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl", hash = "sha256:418eedb470ed4d2dacb27f183b4173c60e4068829dbaf6eafaf3a10da069ed98", size = 1998016, upload-time = "2026-12-10T10:46:22.801Z" },
+    { url = "https://files.pythonhosted.org/packages/68/5e/446bbb21a11e07e0f4469113aba176d1d2e70e6ac51ad1b077f46585590b/bluebell_akn_rs-5.1.1-cp312-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:216353e8817382169b0b15ca5a748adabc8beb89ebd58e4ba87c0e25d302550f", size = 1103767, upload-time = "2026-12-10T10:46:24.159Z" },
+    { url = "https://files.pythonhosted.org/packages/a6/55/be3c543d8a5b28cb4347b951a28f77e1cc51abae1ac631399892c8899d00/bluebell_akn_rs-5.1.1-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:722ec4c6ff62a07a16b3dfd4a6d08d2a0cdab7df604844442d96b0c6c63ae340", size = 1133958, upload-time = "2026-12-10T10:46:25.822Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/5f/b55871c55fbfecf0e2cd60195997e79114f0b054707f68244140393a37e2/bluebell_akn_rs-5.1.1-cp312-abi3-win_amd64.whl", hash = "sha256:5fa9860d18b06b1c779abc88c204ae239bb41553f267d548fe89293d3cb0075d", size = 945346, upload-time = "2026-12-10T10:46:27.049Z" },
 ]
 
 [[package]]
@@ -630,6 +642,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "bluebell-akn" },
+    { name = "bluebell-akn-rs" },
     { name = "confusable-homoglyphs" },
     { name = "diff-match-patch" },
     { name = "httpx" },
@@ -663,6 +676,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "bluebell-akn", specifier = ">=5.0.0" },
+    { name = "bluebell-akn-rs", specifier = ">=5.1.1" },
     { name = "confusable-homoglyphs", specifier = ">=3.3.1" },
     { name = "curl-cffi", marker = "extra == 'bpk'", specifier = ">=0.17.0" },
     { name = "diff-match-patch", specifier = ">=20241021" },

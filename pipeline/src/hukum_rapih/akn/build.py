@@ -27,15 +27,15 @@ def to_akn_tree(text: str, frbr_uri: str, root: str = "act", expression_date: st
     ``work_date``: the full date of the Work (a law's tanggal penetapan). cobalt fills the
     Work's FRBRdate with the URI's bare year ("2009"), which the AKN 3.0 schema rejects
     (scripts/validate_akn.py); without a full date the year stays."""
-    from bluebell.parser import AkomaNtosoParser
+    from bluebell.parser import parse_to_xml_bytes
     from cobalt import FrbrUri
+    from lxml import etree
 
     uri = FrbrUri.parse(frbr_uri)
     uri.language = LANGUAGE
     if expression_date:
         uri.expression_date = f"@{expression_date}"
-    parser = AkomaNtosoParser(uri)
-    xml = parser.parse_to_xml(text, root)
+    xml = etree.fromstring(parse_to_xml_bytes(text, root, uri.expression_uri()))
     _check_no_leaked_markup(xml, _lampiran_eids(text))
     shape(xml)
     mark_title(xml)

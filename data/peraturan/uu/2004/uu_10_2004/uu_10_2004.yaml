@@ -16,8 +16,10 @@ source_pdf_url: https://peraturan.bpk.go.id/Download/30185/UU%20Nomor%2010%20Tah
 relationships:
   amends: []
   amended_by: []
-  revokes: []
-  revoked_by: []
+  revokes:
+  - uu_1_1950
+  revoked_by:
+  - uu_12_2011
   enacts: []
   enacted_by: []
 versions:
@@ -27,15 +29,13 @@ versions:
   date: '2004-06-22'
   date_basis: tanggal_penetapan
   text: uu_10_2004_2004-06-22.txt
-  pasal_count: 45
-  parser_version: 21
+  pasal_count: 58
+  parser_version: 29
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b56a4b50da888400e6a429424a9d41f905ed1234055519cdfbc8b6d383b8ab08
   checks:
-    version: 2
-    failed:
-    - name: missed_heading
-      detail: body 7
+    version: 3
+    failed: []
     word_coverage: 0.9998
 pdf_sha256: b56a4b50da888400e6a429424a9d41f905ed1234055519cdfbc8b6d383b8ab08
 tanggal_pengundangan: '2004-06-22'
@@ -62,3 +62,21 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/39188/uu-no-12-tahun-2011
       note: null
 uji_materi: null
+relations:
+- mod: textualMod
+  type: repeal
+  target: uu_1_1950
+  citation: Undang-Undang Nomor 1 Tahun 1950
+  at: Pasal 57
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: repeal
+  subtype: sebagian
+  target: uu_2_1950
+  citation: Ketentuan-ketentuan dalam Undang-Undang Nomor 2 Tahun 1950
+  at: Pasal 57
+  evidence:
+  - body
+  confidence: clean

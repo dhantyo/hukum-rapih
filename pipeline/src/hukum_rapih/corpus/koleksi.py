@@ -24,6 +24,7 @@ Role = Literal["pokok", "perubahan", "pendahulu"]
 # Words of a subject that frame it, not what it is about: "Pokok-Pokok Pemerintahan di Daerah"
 # and "Pemerintahan Daerah" are about the same matter
 FRAMING = frozenset({"aturan", "dan", "di", "ketentuan", "mengenai", "pokok", "tentang", "yang"})
+LAW_ACTS = frozenset({"pencabutan", "penetapan", "penghapusan", "perubahan"})
 
 
 def ordinal(n: int) -> str:
@@ -119,12 +120,17 @@ class Collections:
 
     def _replaced(self, law: Regulation) -> Regulation | None:
         """The one law ``law`` replaced on the same matter: of the laws it revoked, the only one
-        whose subject holds all the words of its own, or of several, the only one with the same
-        words. An omnibus law that replaced several on its matter (UU 17/2023 on Kesehatan
+        whose subject holds all the words of its own or whose words its own all hold (2026-12-16:
+        UU 8/2019 on Haji dan Umrah replaced UU 13/2008 on Haji), or of several, the only one
+        with the same words. An omnibus law that replaced several on its matter (UU 17/2023 on Kesehatan
         Jiwa, Tenaga Kesehatan …) has none."""
         own = subject_words(law.subject)
+        # a law about another law ("Pencabutan Undang-Undang …") is on no matter of its own
+        broader = own.isdisjoint(LAW_ACTS)
         found = [earlier for i in law.relationships["revokes"]
-                 if (earlier := self.regulations.get(i)) and own and own <= subject_words(earlier.subject)]
+                 if (earlier := self.regulations.get(i)) and own
+                 and (own <= (theirs := subject_words(earlier.subject))
+                      or (broader and theirs and theirs <= own))]
         if len(found) > 1:
             found = [earlier for earlier in found if subject_words(earlier.subject) == own]
         return found[0] if len(found) == 1 else None

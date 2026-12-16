@@ -44,7 +44,9 @@ OPENING_LINES = (
 
 # the lines that open the closing (L21, L22), in old spelling and OCR too
 CLOSING_LINES = (
-    Wording("perintah", "Agar (?:supaya )?setiap orang (?:dapat )?mengetahui(?:nja|nya)",
+    # not when a subject follows: a pasal on promulgation starts so (2026-12-16: UU 12/2011
+    # Pasal 81 "Agar setiap orang mengetahuinya, Peraturan Perundang-undangan harus diundangkan")
+    Wording("perintah", "Agar (?:supaya )?setiap orang (?:dapat )?mengetahui(?:nja|nya)(?!\\s*,?\\s*[A-Z])",
             "'Agar supaya … dapat mengetahuinya' in old laws (UU 29/1956); L12 161"),
     Wording("pengesahan", "Disahka[nh] di|Disjahkan di", "UU from 1956; 'Disjahkan' old spelling, 'Disahkah' OCR"),
     Wording("pengesahan", "Ditetapkan di|Dikeluarkan di", "'Ditetapkan di Yogyakarta' (UU 21/1947, 9/1949); Perppu, PP, Perpres"),

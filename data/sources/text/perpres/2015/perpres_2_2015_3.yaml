@@ -1,0 +1,21 @@
+id: perpres_2_2015_3
+jenis: perpres
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_2_2015_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35151/Perpres%20Nomor%202%20Tahun%202015%20-%20Buku%20II.rar
+sha256: 874513949b09be100cfb7b32516a6ce4bab0db31291c00d45c7466c7a89b9f06
+bpk_sha256: d310c20f2000fdc0b836a7a8c1482efa7a37a72cf5a0a2b7304af383a41c1f94
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 884
+quality:
+  words: 202801
+  known: 0.986
+  low_pages: [619]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 619: under 70% of its words known']

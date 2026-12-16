@@ -1,0 +1,13 @@
+id: perpres_7_2013_3
+jenis: perpres
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_7_2013_3.doc
+bpk_url: https://peraturan.bpk.go.id/Download/250562/PERPRES%2007%202013%20-%20APSA%20ANNEX.doc
+sha256: 76da8a70d97a1e21959b7c2004ea139a6b508744f66fe4e821b95db4ddbb3a9d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpes1l6iuv/perpres_7_2013_3.pdf''
+    as type pdf.']

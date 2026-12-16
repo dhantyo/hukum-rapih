@@ -61,7 +61,7 @@ Names follow [NAMING.md](NAMING.md).
 | `pdf/vocabulary.py` | The fixed wording of a regulation's parts (Pembukaan heads, opening lines, closing lines, notes about the copy), one row per wording with where it was found; the line rules of `pdf/lines.py` are built from it ([decision 0037](decisions/0037-one-akoma-ntoso-shape-for-every-regulation.md)) |
 | `pdf/structure.py` | Lines → structural blocks (BAB … Pasal, ayat, huruf/angka, Penjelasan) |
 | `akn/bluebell.py` | Blocks → Bluebell text (stored in `data/`) |
-| `akn/build.py` | Bluebell → Akoma Ntoso XML (Laws.Africa's `bluebell` parser) |
+| `akn/build.py` | Bluebell → Akoma Ntoso XML (Laws.Africa's `bluebell` parser, native through `bluebell-akn-rs`) |
 | `akn/pembukaan.py` | The Pembukaan's parts named in the stored Bluebell (`P{name menimbang}`, `BLOCKLIST{name mengingat}`) and built into `formula`, `recitals` and `citations`; `strip_mark` for the readers of the stored text ([decision 0037](decisions/0037-one-akoma-ntoso-shape-for-every-regulation.md)) |
 | `akn/cites.py` | The laws and pasal a Menimbang or Mengingat entry cites, as Akoma Ntoso `ref` to the Work (`#pasal-N` for a pasal); the reader's `links`, pointed at site pages by `resolve_text_links` at export (decision 0037) |
 | `akn/preface.py` | The Judul's type, number and name marked in the preface as `docType`, `docNumber` and `docTitle` at build; `akn/inline.py` wraps spans of a paragraph in inline elements for it and for `akn/cites.py` (decision 0037) |
@@ -103,7 +103,7 @@ Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.m
 | Need | Used | Notes |
 |---|---|---|
 | Legal document model | Akoma Ntoso (OASIS LegalDocML) | [decision 0004](decisions/0004-akoma-ntoso-bluebell.md) |
-| Text format ↔ Akoma Ntoso | `bluebell-akn` (Laws.Africa) | |
+| Text format ↔ Akoma Ntoso | `bluebell-akn` (Laws.Africa) | `akn/build.py` calls the module-level `parse_to_xml_bytes`, which uses the native `bluebell-akn-rs` (Laws.Africa) when it is installed; the `AkomaNtosoParser.parse_to_xml` method never does. The pure-Python parser copies the rest of the text on every inline read, so its time grows with the square of the size (2026-12-16: UU 1/2021, 6 MB, 198 s in Python, 1.2 s native) |
 | Lifecycle, amendments and repeal in the AKN meta block | `cobalt`'s conventions (`eventRef type="amendment"`/`"repeal"` with a `passiveRef` source), written by `akn/meta.py` | cobalt's `Act.amendments`, `Act.repeal` and publication setters were checked and not called: the amendment setter marks the file as a consolidated version (`contains="singleVersion"`) while ours hold the text as enacted, and the repeal setter takes one law. `Act.amendments` and `Act.repeal` read our files |
 | Check that generated XML is valid Akoma Ntoso | OASIS Akoma Ntoso 3.0 XSD (downloaded in CI, sha256 pinned in `pipeline/scripts/validate_akn.py`) + `lxml` | blocks CI; laws with no known date keep the year and are listed |
 | Check workflow files | `actionlint` (rhysd, pinned v1.7.7), job `actionlint` in `ci.yml` | shellcheck integration off (style notes only) |

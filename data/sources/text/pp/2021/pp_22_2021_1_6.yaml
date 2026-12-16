@@ -1,0 +1,29 @@
+id: pp_22_2021_1_6
+jenis: pp
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-2021/pp_22_2021_1_6.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154527/PP%20Nomor%2022%20Tahun%202021%20-%20Lampiran.7z
+sha256: 4cd0be75bf45507399f7cdbac52fcf2f2b9429b37e7d9818659690ccb5f97c9d
+bpk_sha256: d6de2f0f816ff7d75878af5dc88f884f94d861adfc888166f987290da8dd9ee6
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: [1, 2]
+  edge_rows:
+    1: [0, 1, 36, 37]
+    2: [0, 1, 2, 25]
+quality:
+  words: 232
+  known: 0.97
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
