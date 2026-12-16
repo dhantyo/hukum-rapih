@@ -1,5 +1,5 @@
 import { Link, Meta, Title } from "@solidjs/meta";
-import { useIsRouting } from "@solidjs/router";
+import { useIsRouting, useLocation } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
 import { httpStatus } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
@@ -14,6 +14,7 @@ import {
   LoadingWorkContext,
   useLoadingWork,
 } from "./lib/loading-work.ts";
+import { isComparePath } from "./lib/paths.ts";
 import { Router } from "./router.tsx";
 import { css } from "./styles/css.ts";
 import { page } from "./styles/page.ts";
@@ -39,10 +40,10 @@ const Waiting = () => {
 const Shell = (props: { children: JSX.Element }) => {
   const routing = useIsRouting();
   const work = createLoadingWork();
+  const location = useLocation();
 
   return (
     <LoadingWorkContext value={work.change}>
-      <LoadingBar active={routing() || work.waiting()} />
       <SiteHeader />
       <div id="main" class={css(styles.page, page.width)}>
         <Errored
@@ -57,6 +58,10 @@ const Shell = (props: { children: JSX.Element }) => {
         </Errored>
       </div>
       <SiteFooter />
+      <LoadingBar
+        active={routing() || work.waiting()}
+        initial={isComparePath(location.pathname)}
+      />
     </LoadingWorkContext>
   );
 };

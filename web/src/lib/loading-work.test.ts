@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { createLoadingWork } from "./loading-work.ts";
 
 describe(createLoadingWork, () => {
-  it("is waiting while any wait is in progress", () => {
+  it("is waiting while any wait is in progress", async () => {
     const { work, dispose } = createRoot((release) => ({
       work: createLoadingWork(),
       dispose: release,
@@ -14,16 +14,19 @@ describe(createLoadingWork, () => {
 
     work.change(1);
     work.change(1);
+    await Promise.resolve();
     flush();
 
     expect(work.waiting()).toBeTruthy();
 
     work.change(-1);
+    await Promise.resolve();
     flush();
 
     expect(work.waiting()).toBeTruthy();
 
     work.change(-1);
+    await Promise.resolve();
     flush();
 
     expect(work.waiting()).toBeFalsy();

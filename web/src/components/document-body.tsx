@@ -130,7 +130,7 @@ const MergedCompareBody = (props: {
 };
 
 const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => {
-  useLoadingWork(() => props.loading);
+  useLoadingWork(() => props.loading, true);
 
   return (
     <Show when={props.loading && props.reserve === true}>

@@ -89,3 +89,8 @@ export const hasMergedVersion = (versions: { href?: string }[]) =>
     (version) =>
       version.href !== undefined && COLLECTION_PAGE.test(version.href)
   );
+
+/** Whether a page is a comparison's shell, which always waits for the comparison the browser builds
+ * (decision 0055). */
+export const isComparePath = (pathname: string) =>
+  slashed(pathname).endsWith(`/${COMPARE_SEGMENT}/`);
