@@ -1,11 +1,12 @@
 # PP: stored texts
 
-3,526 of 3,626 files read: ✅ 3,457 · 🟡 67 · 🔴 1 · 🗺️ 0 · ⛔ 1.
+3,551 of 3,626 files read: ✅ 3,481 · 🟡 67 · 🔴 1 · 🗺️ 0 · ⛔ 2.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (69)
+## To read again (70)
 
 - ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
+- ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpjfvkrxp7/pp_34_1971.pdf' as type pdf.
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
@@ -3744,9 +3745,11 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_36_1972](1972/pp_36_1972.txt) · 36 pages · 99.7%
 - ✅ [pp_37_1972](1972/pp_37_1972.txt) · 15 pages · 99.4%
 
-## 1971 (13)
+## 1971 (38)
 
 - ✅ [pp_1_1971](1971/pp_1_1971.txt) · 3 pages · 99.7%
+- ✅ [pp_2_1971](1971/pp_2_1971.txt) · 4 pages · 98.2%
+- ✅ [pp_3_1971](1971/pp_3_1971.txt) · 4 pages · 98.3%
 - ✅ [pp_10_1971](1971/pp_10_1971.txt) · 3 pages · 100.0%
 - ✅ [pp_11_1971](1971/pp_11_1971.txt) · 4 pages · 98.4%
 - ✅ [pp_12_1971](1971/pp_12_1971.txt) · 3 pages · 98.8%
@@ -3759,3 +3762,26 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_19_1971](1971/pp_19_1971.txt) · 2 pages · 97.7%
 - ✅ [pp_20_1971](1971/pp_20_1971.txt) · 3 pages · 99.1%
 - ✅ [pp_21_1971](1971/pp_21_1971.txt) · 2 pages · 100.0%
+- ✅ [pp_22_1971](1971/pp_22_1971.txt) · 8 pages · 99.6%
+- ✅ [pp_23_1971](1971/pp_23_1971.txt) · 4 pages · 98.8%
+- ✅ [pp_24_1971](1971/pp_24_1971.txt) · 3 pages · 99.6%
+- ✅ [pp_25_1971](1971/pp_25_1971.txt) · 3 pages · 99.6%
+- ✅ [pp_26_1971](1971/pp_26_1971.txt) · 4 pages · 100.0%
+- ✅ [pp_27_1971](1971/pp_27_1971.txt) · 3 pages · 99.7%
+- ✅ [pp_28_1971](1971/pp_28_1971.txt) · 4 pages · 99.9%
+- ✅ [pp_29_1971](1971/pp_29_1971.txt) · 3 pages · 100.0%
+- ✅ [pp_30_1971](1971/pp_30_1971.txt) · 6 pages · 100.0%
+- ✅ [pp_31_1971](1971/pp_31_1971.txt) · 6 pages · 99.2%
+- ✅ [pp_32_1971](1971/pp_32_1971.txt) · 2 pages · 99.7%
+- ✅ [pp_33_1971](1971/pp_33_1971.txt) · 3 pages · 99.7%
+- ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read
+- ✅ [pp_35_1971](1971/pp_35_1971.txt) · 3 pages · 98.3%
+- ✅ [pp_36_1971](1971/pp_36_1971.txt) · 3 pages · 98.7%
+- ✅ [pp_37_1971](1971/pp_37_1971.txt) · 3 pages · 99.0%
+- ✅ [pp_38_1971](1971/pp_38_1971.txt) · 3 pages · 100.0%
+- ✅ [pp_39_1971](1971/pp_39_1971.txt) · 5 pages · 99.9%
+- ✅ [pp_40_1971](1971/pp_40_1971.txt) · 5 pages · 99.9%
+- ✅ [pp_41_1971](1971/pp_41_1971.txt) · 5 pages · 99.9%
+- ✅ [pp_42_1971](1971/pp_42_1971.txt) · 3 pages · 98.5%
+- ✅ [pp_43_1971](1971/pp_43_1971.txt) · 5 pages · 99.9%
+- ✅ [pp_44_1971](1971/pp_44_1971.txt) · 11 pages · 99.8%

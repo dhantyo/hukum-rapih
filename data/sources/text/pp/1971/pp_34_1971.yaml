@@ -1,0 +1,13 @@
+id: pp_34_1971
+jenis: pp
+tahun: '1971'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-1971/pp_34_1971.doc
+bpk_url: https://peraturan.bpk.go.id/Download/59929/PP%20NO%2034%20TH%201971.doc
+sha256: c6ecb6e5d528f7903e0730b80a62bb36c35c728df4bc86592c1f4a597755e7a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpjfvkrxp7/pp_34_1971.pdf''
+    as type pdf.']
