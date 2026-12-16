@@ -1,10 +1,11 @@
 # PP: stored texts
 
-3,326 of 3,626 files read: ✅ 3,261 · 🟡 64 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+3,351 of 3,626 files read: ✅ 3,283 · 🟡 66 · 🔴 1 · 🗺️ 0 · ⛔ 1.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (65)
+## To read again (68)
 
+- ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
@@ -64,6 +65,8 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_15_1987](1987/pp_15_1987.txt) · 9 pages · 94.5%: page 4: under 70% of its words known
 - 🟡 [pp_22_1978](1978/pp_22_1978.txt) · 9 pages · 94.5%: page 6: under 70% of its words known
 - 🟡 [pp_38_2024](2024/pp_38_2024.txt) · 10 pages · 95.0%: page 10: under 70% of its words known
+- 🟡 [pp_19_1976](1976/pp_19_1976.txt) · 14 pages · 95.3%: page 3: under 70% of its words known; page 4: under 70% of its words known
+- 🟡 [pp_22_1976](1976/pp_22_1976.txt) · 7 pages · 95.5%: page 4: under 70% of its words known
 - 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%: page 5: under 70% of its words known
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
 - 🟡 [pp_49_1982](1982/pp_49_1982.txt) · 7 pages · 96.5%: page 3: under 70% of its words known
@@ -3494,7 +3497,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_33_1978](1978/pp_33_1978.txt) · 7 pages · 98.7%
 - ✅ [pp_34_1978](1978/pp_34_1978.txt) · 4 pages · 100.0%
 
-## 1977 (41)
+## 1977 (42)
 
 - ✅ [pp_1_1977](1977/pp_1_1977.txt) · 7 pages · 99.9%
 - ✅ [pp_2_1977](1977/pp_2_1977.txt) · 7 pages · 99.4%
@@ -3508,6 +3511,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_7_1977_2](1977/pp_7_1977_2.txt) · 3 pages · 97.7%
 - ✅ [pp_8_1977](1977/pp_8_1977.txt) · 6 pages · 99.9%
 - 🟡 [pp_8_1977_2](1977/pp_8_1977_2.txt) · 36 pages · 84.6%
+- ✅ [pp_9_1977](1977/pp_9_1977.txt) · 3 pages · 100.0%
 - ✅ [pp_10_1977](1977/pp_10_1977.txt) · 3 pages · 100.0%
 - ✅ [pp_11_1977](1977/pp_11_1977.txt) · 4 pages · 99.8%
 - ✅ [pp_12_1977](1977/pp_12_1977.txt) · 5 pages · 99.5%
@@ -3537,3 +3541,30 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_34_1977](1977/pp_34_1977.txt) · 19 pages · 99.8%
 - ✅ [pp_35_1977](1977/pp_35_1977.txt) · 2 pages · 100.0%
 - ✅ [pp_36_1977](1977/pp_36_1977.txt) · 19 pages · 99.8%
+
+## 1976 (24)
+
+- ✅ [pp_1_1976](1976/pp_1_1976.txt) · 85 pages · 99.7%
+- ✅ [pp_2_1976](1976/pp_2_1976.txt) · 41 pages · 99.8%
+- ✅ [pp_3_1976](1976/pp_3_1976.txt) · 6 pages · 99.8%
+- ✅ [pp_4_1976](1976/pp_4_1976.txt) · 7 pages · 99.9%
+- ✅ [pp_5_1976](1976/pp_5_1976.txt) · 6 pages · 99.9%
+- ✅ [pp_6_1976](1976/pp_6_1976.txt) · 14 pages · 99.8%
+- ✅ [pp_7_1976](1976/pp_7_1976.txt) · 4 pages · 100.0%
+- ✅ [pp_10_1976](1976/pp_10_1976.txt) · 5 pages · 99.8%
+- ✅ [pp_11_1976](1976/pp_11_1976.txt) · 7 pages · 99.5%
+- ✅ [pp_12_1976](1976/pp_12_1976.txt) · 5 pages · 99.7%
+- ✅ [pp_13_1976](1976/pp_13_1976.txt) · 9 pages · 99.8%
+- ✅ [pp_14_1976](1976/pp_14_1976.txt) · 12 pages · 93.0%
+- ✅ [pp_15_1976](1976/pp_15_1976.txt) · 4 pages · 99.6%
+- ✅ [pp_16_1976](1976/pp_16_1976.txt) · 11 pages · 94.1%
+- ✅ [pp_17_1976](1976/pp_17_1976.txt) · 5 pages · 99.8%
+- ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read
+- 🟡 [pp_19_1976](1976/pp_19_1976.txt) · 14 pages · 95.3%
+- ✅ [pp_20_1976](1976/pp_20_1976.txt) · 14 pages · 99.9%
+- ✅ [pp_21_1976](1976/pp_21_1976.txt) · 17 pages · 99.8%
+- 🟡 [pp_22_1976](1976/pp_22_1976.txt) · 7 pages · 95.5%
+- ✅ [pp_23_1976](1976/pp_23_1976.txt) · 5 pages · 99.3%
+- ✅ [pp_24_1976](1976/pp_24_1976.txt) · 22 pages · 99.9%
+- ✅ [pp_25_1976](1976/pp_25_1976.txt) · 4 pages · 100.0%
+- ✅ [pp_26_1976](1976/pp_26_1976.txt) · 6 pages · 99.9%
