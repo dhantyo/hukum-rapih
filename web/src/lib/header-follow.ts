@@ -1,5 +1,5 @@
 // WARNING: keep in step with `media.tablet` in `src/styles/tokens.stylex.ts`.
-const TABLET_QUERY = "(max-width: 960px)";
+export const TABLET_QUERY = "(max-width: 960px)";
 const MOVE = 8;
 
 /** Whether the header is out of the way after a scroll from `last` to `top` (px): moving down, and past the header's own height. */
