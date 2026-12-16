@@ -3,6 +3,7 @@ put back into the stored page as one line and written as a Bluebell TABLE (2026-
 printed its 144 table pages as lines of its five columns run together)."""
 
 import json
+from types import SimpleNamespace
 
 import pymupdf
 import pytest
@@ -137,3 +138,18 @@ def test_a_ruled_table_is_read_with_its_columns_heading_and_cells():
 def test_a_table_lines_printed_words_are_its_cells_for_the_word_coverage_check():
     assert words(printed(_line([["1.", "a. Satu.\nb. Dua."]]))) == words("1. a. Satu. b. Dua.")
     assert printed("Pasal 1") == "Pasal 1"
+
+
+
+def test_a_table_of_one_column_is_left_as_lines(monkeypatch):     # UU 1/2021's services schedules
+    # find_tables read UU 1/2021's four columns printed without rules between them as one;
+    # a drawn page does not make it do so, so its answer is given here
+    box = (40, 40, 360, 130)
+    found = SimpleNamespace(bbox=box, rows=[SimpleNamespace(cells=[(40, 40, 360, 70)]),
+                                            SimpleNamespace(cells=[(40, 70, 360, 130)])])
+    with _ruled_page() as doc:
+        page = doc[0]
+        monkeypatch.setattr(type(page), "find_tables",
+                            lambda self, **_: SimpleNamespace(tables=[found]))
+        rows = ["- 2 -", "NO SUB URUSAN DAERAH", "PROVINSI", "1 2 3", "1. Kurikulum a. Penetapan"]
+        assert read_tables(page, rows) == []

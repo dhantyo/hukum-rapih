@@ -125,7 +125,9 @@ def read_tables(page: pymupdf.Page, rows: list[str]) -> list[PageTable]:
         first = _best(printed[0], stored, 0, 0)
         last = _best(printed[-1], stored, first, first + len(printed) - 1)
         cells = [row for row in _cells(table, words) if any(row)]     # a heading's wrapped line
-        if not cells:
+        # one column: a box, or columns printed without rules between them, whose lines run
+        # together in its cells (2026-12-16: UU 1/2021's services schedules); the lines stay
+        if not cells or len(cells[0]) < 2:
             continue
         header = _header(cells)
         found.append(PageTable(page=page.number + 1, first=first, last=last, header=min(header, 2),

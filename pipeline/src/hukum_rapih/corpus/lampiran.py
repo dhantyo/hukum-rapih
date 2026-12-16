@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+from itertools import takewhile
 from typing import Any
 
 from .reader_text import Lampiran, Node
@@ -33,10 +34,18 @@ def _size(node: Node) -> int:
 
 
 def _pieces(node: Node) -> list[Node]:
-    """``node`` whole, or when it is too long, copies of it that each hold a run of its children."""
+    """``node`` whole, or when it is too long, copies of it that each hold a run of its children;
+    a table's heading rows head each copy (2026-12-16: UU 1/2021's tariff schedule runs to 371
+    printed pages of 18 columns)."""
     if not node["children"] or _size(node) <= PAGE_BYTES:
         return [node]
-    return [{**node, "children": run} for run in split(node["children"])]
+    head = list(takewhile(_is_head_row, node["children"])) if node["tag"] == "table" else []
+    runs = split(node["children"][len(head):])
+    return [{**node, "children": [*head, *run]} for run in runs]
+
+
+def _is_head_row(row: Node) -> bool:
+    return all(cell["tag"] == "th" for cell in row["children"])
 
 
 def split(nodes: list[Node]) -> list[list[Node]]:
