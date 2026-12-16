@@ -8,7 +8,8 @@ import {
 } from "@ui-sdk/solid/scroll-area";
 import { For, Show } from "solid-js";
 
-import type { CompareLink, Name, StripVersion } from "../lib/document-view.ts";
+import type { CompareLink, StripVersion } from "../lib/document-view.ts";
+import { tanggalSingkat } from "../lib/labels.ts";
 import { lawAddress } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import type { Pair } from "../lib/version-pair.ts";
@@ -17,6 +18,7 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { rail, scrollsSideways } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { Names } from "./status-row.tsx";
 
 const DOT = "0.75rem";
 const BAR = "0.4rem";
@@ -137,7 +139,7 @@ const styles = stylex.create({
     display: "grid",
     gridTemplateColumns: {
       default: "none",
-      [media.shell]: { [IN_RAIL]: `${DOT} auto 1fr`, default: "none" },
+      [media.shell]: { [IN_RAIL]: `${DOT} 1fr`, default: "none" },
     },
     minBlockSize: {
       default: "auto",
@@ -160,10 +162,10 @@ const styles = stylex.create({
   },
   dotHere: { borderColor: color.accent, backgroundColor: color.accent },
   dotMissing: { backgroundColor: color.background },
-  year: { fontVariantNumeric: "tabular-nums", fontWeight: 600 },
   label: {
-    color: color.textMuted,
-    fontSize: size.xs,
+    color: color.text,
+    fontSize: size.sm,
+    fontVariantNumeric: "tabular-nums",
     whiteSpace: {
       default: "nowrap",
       [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
@@ -173,13 +175,19 @@ const styles = stylex.create({
   covered: { position: "relative" },
   cover: { inset: 0, position: "absolute" },
   by: { position: "relative", zIndex: 1 },
+  note: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.xs,
+    marginBlockStart: space.s2,
+  },
 });
+
+const MERGED_NOTE =
+  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
 
 const addressOf = (version: StripVersion, base: string, merged: boolean) =>
   isPresent(version.href) ? lawAddress(version.href, base, merged) : undefined;
-
-const yearOf = (version: StripVersion) =>
-  isPresent(version.date) ? version.date.slice(0, 4) : "?";
 
 const Point = (props: {
   version: StripVersion;
@@ -190,23 +198,14 @@ const Point = (props: {
   const marked = () => props.version.here || props.chosen;
   const current = () => (marked() ? "true" : undefined);
 
-  const label = (by?: Required<Name>) => {
-    const at = by === undefined ? -1 : props.version.label.indexOf(by.label);
-
-    return by === undefined || at === -1 ? (
+  const label = (by?: StripVersion["by"]) =>
+    by === undefined ? (
       props.version.label
     ) : (
-      <>
-        {props.version.label.slice(0, at)}
-        <a class={css(linkStyles.base, styles.by)} href={by.href}>
-          {by.label}
-        </a>
-        {props.version.label.slice(at + by.label.length)}
-      </>
+      <Names items={by} class={css(linkStyles.base, styles.by)} />
     );
-  };
 
-  const inner = (by?: Required<Name>) => (
+  const inner = (by?: StripVersion["by"]) => (
     <>
       <span
         class={css(
@@ -215,10 +214,12 @@ const Point = (props: {
           marked() && styles.dotHere
         )}
       />
-      <span class={css(styles.year, marked() && styles.here)}>
-        {yearOf(props.version)}
+      <span class={css(styles.label, marked() && styles.here)}>
+        {label(by)}
+        <Show when={props.version.date}>
+          {(date) => ` · ${tanggalSingkat(date())}`}
+        </Show>
       </span>
-      <span class={css(styles.label)}>{label(by)}</span>
     </>
   );
 
@@ -288,40 +289,45 @@ export const VersionStrip = (props: {
   compare?: CompareLink;
   chosen?: Pair;
 }) => (
-  <nav class={css(styles.strip)} aria-label="Versi">
-    <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
-      <ScrollAreaViewport class={css(styles.viewport)}>
-        <ScrollAreaContent>
-          <ol class={css(styles.axis)}>
-            <For each={props.versions} keyed={false}>
-              {(version, index) => (
-                <Point
-                  version={version()}
-                  last={index === props.versions.length - 1}
-                  href={
-                    props.chosen === undefined
-                      ? addressOf(version(), props.base, props.merged)
-                      : undefined
-                  }
-                  chosen={isChosen(version(), props.chosen)}
-                />
-              )}
-            </For>
-          </ol>
-        </ScrollAreaContent>
-      </ScrollAreaViewport>
-      <div class={css(styles.rail)}>
-        <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
-          <ScrollAreaThumb class={css(styles.thumb)} />
-        </ScrollAreaScrollbar>
-      </div>
-    </ScrollArea>
-    <Show when={props.chosen === undefined && props.compare}>
-      {(link) => (
-        <a class={css(button.base, styles.compare)} href={link().href}>
-          {link().label}
-        </a>
-      )}
+  <>
+    <nav class={css(styles.strip)} aria-label="Versi">
+      <ScrollArea type="auto" class={css(styles.area, scrollsSideways)}>
+        <ScrollAreaViewport class={css(styles.viewport)}>
+          <ScrollAreaContent>
+            <ol class={css(styles.axis)}>
+              <For each={props.versions} keyed={false}>
+                {(version, index) => (
+                  <Point
+                    version={version()}
+                    last={index === props.versions.length - 1}
+                    href={
+                      props.chosen === undefined
+                        ? addressOf(version(), props.base, props.merged)
+                        : undefined
+                    }
+                    chosen={isChosen(version(), props.chosen)}
+                  />
+                )}
+              </For>
+            </ol>
+          </ScrollAreaContent>
+        </ScrollAreaViewport>
+        <div class={css(styles.rail)}>
+          <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+            <ScrollAreaThumb class={css(styles.thumb)} />
+          </ScrollAreaScrollbar>
+        </div>
+      </ScrollArea>
+      <Show when={props.chosen === undefined && props.compare}>
+        {(link) => (
+          <a class={css(button.base, styles.compare)} href={link().href}>
+            {link().label}
+          </a>
+        )}
+      </Show>
+    </nav>
+    <Show when={props.merged}>
+      <p class={css(styles.note)}>{MERGED_NOTE}</p>
     </Show>
-  </nav>
+  </>
 );

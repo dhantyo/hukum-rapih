@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
-import { tanggal } from "./labels.ts";
+import { tanggal, tanggalSingkat } from "./labels.ts";
 import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
 
 describe(pasalKey, () => {
@@ -76,6 +76,19 @@ describe(tanggal, () => {
     ["2008", "2008"],
   ])("writes %s as %s", (date, written) => {
     expect(tanggal(date)).toBe(written);
+  });
+});
+
+describe(tanggalSingkat, () => {
+  it.each([
+    ["2008-03-31", "31 Mar 2008"],
+    ["2009-02-26", "26 Feb 2009"],
+    ["2009-05-29", "29 Mei 2009"],
+    ["2012-08-07", "7 Agu 2012"],
+    ["2023-05", "Mei 2023"],
+    ["2008", "2008"],
+  ])("writes %s as %s", (date, written) => {
+    expect(tanggalSingkat(date)).toBe(written);
   });
 });
 

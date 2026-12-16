@@ -8,6 +8,7 @@ import {
   isLawHref,
   jenisOf,
   lawAddress,
+  lawCite,
   lawCompareUrl,
   lawUrl,
 } from "./paths.ts";
@@ -18,6 +19,17 @@ import {
 } from "./schemas.ts";
 
 const BASE = "/uu/11/2008/";
+
+describe(lawCite, () => {
+  it.each([
+    ["/uu/8/2012/", "UU 8/2012"],
+    ["/perppu/1/2009/", "Perppu 1/2009"],
+    ["/uu/8/2012/asli/", "UU 8/2012"],
+    ["/koleksi/ite/", undefined],
+  ])("reads %s as %s", (href, cite) => {
+    expect(lawCite(href)).toBe(cite);
+  });
+});
 
 describe(lawAddress, () => {
   it.each([

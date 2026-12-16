@@ -1,5 +1,5 @@
 import type { Family } from "../server/records/law.ts";
-import { changeYears, lawJenis } from "./document-view.ts";
+import { cited, lawJenis, namedIn, repealFacts } from "./document-view.ts";
 import type {
   DocumentView,
   PanelSection,
@@ -18,20 +18,47 @@ const familyBase = (law: OutlinedLaw, family: Family) =>
     ? law.path
     : (family.steps.find((step) => step.kind === "pokok")?.href ?? law.path);
 
+const amendingLaws = (family: Family) =>
+  family.steps.filter((step) => step.kind === "perubahan");
+
 const stripOf = (law: OutlinedLaw, family: Family) =>
   family.versions.length === 0
     ? undefined
     : ({
-        versions: family.versions.map((version) => ({
+        versions: family.versions.map((version, index) => ({
           label: version.label,
           date: version.date,
           href: version.href,
           missing: version.kind === "missing",
           here: version.here,
+          by:
+            index === 0
+              ? undefined
+              : namedIn(version.label, amendingLaws(family)),
         })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
       } satisfies VersionStripView);
+
+const upperFirst = (text: string) =>
+  `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
+
+const relationsOf = (law: OutlinedLaw) => {
+  const facts = [
+    ...law.relations.map((relation) => {
+      const { label, href } = cited(relation);
+
+      return { label: upperFirst(relation.verb), value: label, href };
+    }),
+    ...repealFacts(law.revokedBy),
+  ];
+
+  return facts.length === 0
+    ? []
+    : ([
+        { kind: "facts", title: "Hubungan", facts },
+      ] satisfies RelatedSection[]);
+};
 
 const relatedOf = (law: OutlinedLaw) =>
   [
@@ -49,6 +76,7 @@ const relatedOf = (law: OutlinedLaw) =>
         { label: "Pemrakarsa", value: law.initiator },
       ],
     },
+    ...relationsOf(law),
     {
       kind: "facts",
       title: "Sumber",
@@ -99,20 +127,8 @@ export const lawView = (law: OutlinedLaw) => {
       kind: "status",
       state: law.status,
       label: law.statusLabel ?? law.status,
-      revokedBy: law.revokedBy,
-      changed: changeYears(
-        law.family?.versions ?? [],
-        law.family ? familyBase(law, law.family) : law.path
-      ),
-      notes: [
-        ...(isPresent(law.date)
-          ? [{ text: `ditetapkan ${tanggal(law.date)}` }]
-          : []),
-        ...law.relations.map((relation) => ({
-          text: relation.verb,
-          names: [relation],
-        })),
-      ],
+      revokedBy: law.revokedBy.map(cited),
+      notes: [],
     },
     versions: law.family === undefined ? undefined : stripOf(law, law.family),
     text: law.text ?? undefined,

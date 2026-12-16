@@ -23,8 +23,6 @@ const Status = (props: { status: StatusView }) => (
           status={status().state}
           label={status().label}
           revokedBy={status().revokedBy}
-          changed={status().changed}
-          generated={status().generated}
         >
           <For each={status().notes} keyed={false}>
             {(note) => (

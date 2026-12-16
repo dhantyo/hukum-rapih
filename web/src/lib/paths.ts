@@ -1,5 +1,6 @@
 import * as v from "valibot";
 
+import { JENIS } from "./labels.ts";
 import { COMPARE_SEGMENT, SITE_JENIS, siteJenis } from "./schemas.ts";
 
 export const slashed = (path: { toString: () => string }) => {
@@ -17,6 +18,20 @@ export const lawUrl = (params: {
 /** Whether `href` is an address of one of the kinds of law the site has pages for. */
 export const isLawHref = (href: string) =>
   SITE_JENIS.some((jenis) => href.startsWith(`/${jenis}/`));
+
+const LAW_URL = new RegExp(
+  `^/(?<jenis>${SITE_JENIS.join("|")})/(?<number>\\d+)/(?<year>\\d{4})/`,
+  "u"
+);
+
+/** A law's citation from its address: "/uu/3/2011/" -> "UU 3/2011"; none for any other address. */
+export const lawCite = (href: string) => {
+  const found = LAW_URL.exec(href)?.groups;
+
+  return found === undefined
+    ? undefined
+    : `${JENIS[v.parse(siteJenis, found.jenis)].cite} ${found.number}/${found.year}`;
+};
 
 /** The kind of a law from its address (`/uu/11/2008/`), which `lawPath` has checked. */
 export const jenisOf = (path: string) => v.parse(siteJenis, path.split("/")[1]);
@@ -52,14 +67,6 @@ export const ORIGINAL_TEXT = "asli";
 
 const COLLECTION_PAGE =
   /^\/koleksi\/[a-z0-9-]+\/(?:(?<date>\d{4}-\d{2}-\d{2})\/)?$/u;
-
-/**
- * Whether a version on a strip is the document's own: it has no address, or its address is under the
- * document's `base` or is a page of its collection. A version at another law's address is a law it
- * replaced (decision 0058), not a change of this one.
- */
-export const isOwnVersion = (href: string | undefined, base: string) =>
-  href === undefined || href.startsWith(base) || COLLECTION_PAGE.test(href);
 
 /**
  * One address per law (decision 0038): a collection's page and its dated versions live under the
