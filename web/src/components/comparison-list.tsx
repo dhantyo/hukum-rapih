@@ -70,7 +70,7 @@ const ChangedRow = (props: { row: ComparedPasal }) => (
   </section>
 );
 
-const GridEntry = (props: { entry: SpanEntry }) => (
+const GridEntry = (props: { entry: SpanEntry; skipSame: boolean }) => (
   <>
     <Show when={chapterOf(props.entry)}>
       {(chapter) => (
@@ -85,7 +85,7 @@ const GridEntry = (props: { entry: SpanEntry }) => (
     <Show when={changedRow(props.entry)}>
       {(row) => <ChangedRow row={row()} />}
     </Show>
-    <Show when={sameRun(props.entry)}>
+    <Show when={!props.skipSame && sameRun(props.entry)}>
       {(pasal) => <UnchangedRun pasal={pasal()} />}
     </Show>
   </>
@@ -96,6 +96,7 @@ const Grid = (props: {
   options: readonly ColumnOption[];
   entries: SpanEntry[];
   busy: boolean;
+  skipSame: boolean;
   onPick: (side: 0 | 1, id: string) => void;
 }) => {
   useSkippedSizes({
@@ -134,7 +135,9 @@ const Grid = (props: {
           </div>
         )}
       >
-        <For each={props.entries}>{(entry) => <GridEntry entry={entry} />}</For>
+        <For each={props.entries}>
+          {(entry) => <GridEntry entry={entry} skipSame={props.skipSame} />}
+        </For>
       </ScrollRow>
     </>
   );
@@ -205,6 +208,7 @@ export const ComparisonList = (props: {
           options={props.options}
           entries={props.entries}
           busy={pending()}
+          skipSame={props.hideable && onlyChangedOn()}
           onPick={pick}
         />
       </Show>
