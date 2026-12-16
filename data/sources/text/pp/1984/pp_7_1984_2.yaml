@@ -1,0 +1,26 @@
+id: pp_7_1984_2
+jenis: pp
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-1984/pp_7_1984_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315480/PP%20Nomor%207%20Tahun%201984%20-%20Lamp..pdf
+sha256: a340380152df942f95e808021c1f64365f63b4dc3c9026ba2cb621986eb55bbe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 43
+  known: 0.674
+  low_pages: [1]
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: bad
+problems: [67% of the words are known, 'page 1: under 70% of its words known', 'page 2: a picture and
+    no text']
