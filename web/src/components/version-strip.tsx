@@ -82,6 +82,7 @@ const styles = stylex.create({
     blockSize: "100%",
   },
   point: {
+    flexShrink: 0,
     paddingInlineEnd: {
       default: space.s6,
       [media.shell]: { [IN_RAIL]: 0, default: space.s6 },
