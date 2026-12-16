@@ -67,7 +67,11 @@ jobs:
       - run: pnpm run check
       - run: pnpm exec tsc --noEmit
       - run: pnpm run test --run
+      # The build prerenders `/` and `/peraturan/` from the corpus, so it needs one: the small
+      # fixture kept in the repo (web/docs/code-layout.md), not a real release.
       - run: pnpm run build
+        env:
+          HUKUM_CORPUS_DIR: ${{ github.workspace }}/web/fixtures/corpus
 
   actionlint:
     runs-on: ubuntu-latest
