@@ -78,21 +78,37 @@ def _point_rows(koleksi: Koleksi, law: Regulation, latest: dict | None,
     return rows
 
 
+def original_point(law: Regulation) -> dict:
+    """The one point of a law never amended: its text as enacted."""
+    return {"id": law.id, "kind": "asli", "date": law.tanggal_penetapan}
+
+
 def _replaced_rows(koleksi: Koleksi, law: Regulation, taken: set[str]) -> list[VersionRow]:
     if law.history:
         return _point_rows(koleksi, law, None, taken)
-    point = {"id": law.id, "kind": "asli", "date": law.tanggal_penetapan}
+    point = original_point(law)
     return [VersionRow("point", "Teks asli", cite_id(law.id), law.tanggal_penetapan, False,
                        point, point_href(koleksi, law, point, None), law)]
+
+
+def _unamended_base_row(koleksi: Koleksi) -> VersionRow:
+    """A base never amended: its text as enacted is the latest version, the Koleksi page."""
+    base = koleksi.base
+    return VersionRow("point", "Teks asli", f"{cite_id(base.id)} · belum pernah diubah",
+                      base.tanggal_penetapan, (base.status or "") not in ("dicabut", "tidak_berlaku"),
+                      original_point(base), f"/{koleksi.path}", base)
 
 
 def version_rows(koleksi: Koleksi, lineage: list[Regulation]) -> list[VersionRow]:
     """The rows of the "Versi" list, oldest first: the laws the base replaced (``lineage``,
     oldest first), then the base's own versions. Merged versions can only be built from the
-    text of the law they merge into."""
+    text of the law they merge into. None when there is only one version."""
     history = koleksi.base.history
-    if not history or len(history["points"]) < 2:
+    if history and len(history["points"]) > 1:
+        taken = {point["date"] for point in history["points"][1:-1]}
+        own = _point_rows(koleksi, koleksi.base, history["points"][-1], set())
+    elif lineage:
+        taken, own = set(), [_unamended_base_row(koleksi)]
+    else:
         return []
-    taken = {point["date"] for point in history["points"][1:-1]}
-    own = _point_rows(koleksi, koleksi.base, history["points"][-1], set())
     return [*(row for law in lineage for row in _replaced_rows(koleksi, law, taken)), *own]

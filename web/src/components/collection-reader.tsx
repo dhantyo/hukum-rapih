@@ -54,8 +54,10 @@ const MergedHeadMeta = (props: {
     </Show>
     <span class={css(styles.muted)}>
       Versi {isPresent(props.version.date) ? tanggal(props.version.date) : "?"}{" "}
-      · setelah{" "}
-      {props.version.amendments.map((entry) => entry.label).join(" dan ")}
+      ·{" "}
+      {props.version.amendments.length > 0
+        ? `setelah ${props.version.amendments.map((entry) => entry.label).join(" dan ")}`
+        : "teks asli"}
     </span>
     <Show when={props.version.amended > 0}>
       <Badge tone="diubah">diubah {props.version.amended}×</Badge>
@@ -83,7 +85,11 @@ const MergedCollection = (props: {
     <DocLayout
       crumbs={crumbs(props.collection, props.dated)}
       flushCrumbs
-      eyebrow={`${props.version.baseTitle}, versi gabungan`}
+      eyebrow={
+        props.version.amendments.length > 0
+          ? `${props.version.baseTitle}, versi gabungan`
+          : props.version.baseTitle
+      }
       title={props.version.title}
       subtitle={props.collection.named ? props.collection.title : undefined}
       headMeta={<MergedHeadMeta version={props.version} />}
