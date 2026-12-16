@@ -13,7 +13,7 @@ workflow.
 - **Crawl.** `prerender-crawler` (Solid's official build-time crawler, `prerender-crawler/vite`
   in `vite.config.ts`) runs after the client and server builds, in `hybrid` mode with
   `emitPages: true`, in-process against the built server, reading the corpus in
-  `HUKUM_CORPUS_DIR`. Seeds are the five index pages; every other page is found by its links.
+  `HUKUM_CORPUS_DIR`. Seeds are the index pages and every law and bill the corpus lists (`law-catalog.json`, `listings/drafts.json`, read in `vite.config.ts`; a corpus without them seeds nothing); the pages each of those links to are found by their links. 2026-12-16: with only the index pages as seeds, the single `/peraturan/` list linked about 520 of 1930 UU pages and the deploy check failed at 583 pages against 2831 before the list replaced the year pages.
   `filter` keeps only paths `staticPagePath` (`lib/schemas.ts`) accepts, so the JSON endpoints are
   never written. The build fails when a linked page does not render, except
   the `/perppu/<n>/<year>/` links, which have no route today (404, a gap the base already has).
