@@ -202,7 +202,10 @@ const Point = (props: {
     by === undefined ? (
       props.version.label
     ) : (
-      <Names items={by} class={css(linkStyles.base, styles.by)} />
+      <>
+        {props.version.label.slice(0, props.version.label.indexOf(by[0].label))}
+        <Names items={by} class={css(linkStyles.base, styles.by)} />
+      </>
     );
 
   const inner = (by?: StripVersion["by"]) => (

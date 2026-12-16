@@ -43,7 +43,7 @@ def _member_role(role: str, order: int | None) -> str:
         number = order or 0
         word = ORDINALS[number] if 0 <= number < len(ORDINALS) else number
         return f"perubahan {word}"
-    return "pokok" if role == "pokok" else "digantikan"
+    return "pokok" if role == "pokok" else "dicabut"
 
 
 def _koleksi_entry(laws: Laws, koleksi: Koleksi) -> dict[str, Any]:

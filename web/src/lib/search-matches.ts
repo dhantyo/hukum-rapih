@@ -12,7 +12,7 @@ import { isPresent } from "./text.ts";
 const ARTICLE_LIMIT = 3;
 const COLLECTION_LIMIT = 6;
 
-const REPLACED_ROLE = "digantikan";
+const REPLACED_ROLE = "dicabut";
 
 const STATUS_LABEL = new Map([
   ["berlaku", "Berlaku"],

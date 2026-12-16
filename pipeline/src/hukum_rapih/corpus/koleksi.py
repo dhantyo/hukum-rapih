@@ -145,7 +145,7 @@ class Collections:
         members = self.members(koleksi)
         for m in (m for m in members if m.role == "pendahulu"):
             out.append(TimelineEvent("pendahulu", m.law) if m.law else TimelineEvent(
-                "tidak-tersedia", what="Undang-undang yang digantikan", id=m.id,
+                "tidak-tersedia", what="Undang-undang yang dicabut", id=m.id,
                 why=_not_imported(m.id)))
         for law_id in base.relationships["enacts"]:
             law = regs.get(law_id)
