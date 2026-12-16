@@ -1,11 +1,22 @@
 # PERPRES: stored texts
 
-3,989 of 4,178 files read: ✅ 3,680 · 🟡 146 · 🔴 7 · 🗺️ 154 · ⛔ 2.
+4,014 of 4,178 files read: ✅ 3,693 · 🟡 147 · 🔴 7 · 🗺️ 154 · ⛔ 13.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (155)
+## To read again (167)
 
 - ⛔ [perpres_56_2010_1_1](2010/perpres_56_2010_1_1.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp4iny69e3/perpres_56_2010_1_1.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_10](2010/perpres_56_2010_1_10.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_10.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_11](2010/perpres_56_2010_1_11.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_11.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_12](2010/perpres_56_2010_1_12.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_12.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_2](2010/perpres_56_2010_1_2.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_2.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_3](2010/perpres_56_2010_1_3.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_3.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_4](2010/perpres_56_2010_1_4.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_4.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_5](2010/perpres_56_2010_1_5.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_5.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_6](2010/perpres_56_2010_1_6.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_6.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_7](2010/perpres_56_2010_1_7.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_7.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_8](2010/perpres_56_2010_1_8.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_8.pdf' as type pdf.
+- ⛔ [perpres_56_2010_1_9](2010/perpres_56_2010_1_9.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpesg6ygw6/perpres_56_2010_1_9.pdf' as type pdf.
 - ⛔ [perpres_7_2013_3](2013/perpres_7_2013_3.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpes1l6iuv/perpres_7_2013_3.pdf' as type pdf.
 - 🔴 [perpres_129_2018_4](2018/perpres_129_2018_4.txt) · 1 pages · 0.0%: no text read
 - 🔴 [perpres_28_2012_3](2012/perpres_28_2012_3.txt) · 16 pages · 57.7%: 58% of the words are known; page 1: under 70% of its words known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 6: under 70% 
@@ -158,6 +169,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [perpres_44_2022_2](2022/perpres_44_2022_2.txt) · 109 pages · 98.5%: page 77: a picture and no text
 - 🟡 [perpres_2_2015_3](2015/perpres_2_2015_3.txt) · 884 pages · 98.6%: page 619: under 70% of its words known
 - 🟡 [perpres_47_2013](2013/perpres_47_2013.txt) · 406 pages · 98.6%: page 155: under 70% of its words known
+- 🟡 [perpres_56_2010_1_14](2010/perpres_56_2010_1_14.txt) · 406 pages · 98.9%: page 233: a picture and no text; page 249: a picture and no text; page 326: a picture and no text
 - 🟡 [perpres_109_2022_2](2022/perpres_109_2022_2.txt) · 14 pages · 99.0%: page 7: a picture and no text; page 13: a picture and no text
 - 🟡 [perpres_95_2016_2](2016/perpres_95_2016_2.txt) · 116 pages · 99.0%: page 2: under 70% of its words known
 
@@ -3312,12 +3324,23 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_96_2011](2011/perpres_96_2011.txt) · 6 pages · 99.6%
 - ✅ [perpres_96_2011_2](2011/perpres_96_2011_2.txt) · 20 pages · 96.0%
 
-## 2010 (267)
+## 2010 (292)
 
 - ✅ [perpres_1_2010](2010/perpres_1_2010.txt) · 4 pages · 98.9%
 - ✅ [perpres_2_2010](2010/perpres_2_2010.txt) · 76 pages · 98.9%
 - ✅ [perpres_3_2010](2010/perpres_3_2010.txt) · 3 pages · 98.7%
 - ✅ [perpres_4_2010](2010/perpres_4_2010.txt) · 7 pages · 99.9%
+- ✅ [perpres_5_2010_1_1](2010/perpres_5_2010_1_1.txt) · 7 pages · 91.1%
+- ✅ [perpres_5_2010_1_10](2010/perpres_5_2010_1_10.txt) · 31 pages · 98.0%
+- ✅ [perpres_5_2010_1_100](2010/perpres_5_2010_1_100.txt) · 2 pages · 98.7%
+- ✅ [perpres_5_2010_1_101](2010/perpres_5_2010_1_101.txt) · 6 pages · 99.4%
+- ✅ [perpres_5_2010_1_102](2010/perpres_5_2010_1_102.txt) · 2 pages · 95.6%
+- ✅ [perpres_5_2010_1_103](2010/perpres_5_2010_1_103.txt) · 8 pages · 98.7%
+- ✅ [perpres_5_2010_1_104](2010/perpres_5_2010_1_104.txt) · 3 pages · 99.0%
+- ✅ [perpres_5_2010_1_105](2010/perpres_5_2010_1_105.txt) · 2 pages · 95.6%
+- ✅ [perpres_5_2010_1_106](2010/perpres_5_2010_1_106.txt) · 2 pages · 95.9%
+- ✅ [perpres_5_2010_1_107](2010/perpres_5_2010_1_107.txt) · 6 pages · 99.5%
+- ✅ [perpres_5_2010_1_108](2010/perpres_5_2010_1_108.txt) · 3 pages · 99.0%
 - ✅ [perpres_6_2010](2010/perpres_6_2010.txt) · 3 pages · 99.2%
 - ✅ [perpres_7_2010](2010/perpres_7_2010.txt) · 3 pages · 99.0%
 - ✅ [perpres_8_2010](2010/perpres_8_2010.txt) · 3 pages · 99.2%
@@ -3545,6 +3568,20 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [perpres_54_2010_1_9](2010/perpres_54_2010_1_9.txt) · 4 pages · 99.1%
 - ✅ [perpres_55_2010](2010/perpres_55_2010.txt) · 5 pages · 100.0%
 - ⛔ [perpres_56_2010_1_1](2010/perpres_56_2010_1_1.yaml) · not read
+- ⛔ [perpres_56_2010_1_10](2010/perpres_56_2010_1_10.yaml) · not read
+- ⛔ [perpres_56_2010_1_11](2010/perpres_56_2010_1_11.yaml) · not read
+- ⛔ [perpres_56_2010_1_12](2010/perpres_56_2010_1_12.yaml) · not read
+- ✅ [perpres_56_2010_1_13](2010/perpres_56_2010_1_13.txt) · 30 pages · 98.7%
+- 🟡 [perpres_56_2010_1_14](2010/perpres_56_2010_1_14.txt) · 406 pages · 98.9%
+- ✅ [perpres_56_2010_1_15](2010/perpres_56_2010_1_15.txt) · 4 pages · 100.0%
+- ⛔ [perpres_56_2010_1_2](2010/perpres_56_2010_1_2.yaml) · not read
+- ⛔ [perpres_56_2010_1_3](2010/perpres_56_2010_1_3.yaml) · not read
+- ⛔ [perpres_56_2010_1_4](2010/perpres_56_2010_1_4.yaml) · not read
+- ⛔ [perpres_56_2010_1_5](2010/perpres_56_2010_1_5.yaml) · not read
+- ⛔ [perpres_56_2010_1_6](2010/perpres_56_2010_1_6.yaml) · not read
+- ⛔ [perpres_56_2010_1_7](2010/perpres_56_2010_1_7.yaml) · not read
+- ⛔ [perpres_56_2010_1_8](2010/perpres_56_2010_1_8.yaml) · not read
+- ⛔ [perpres_56_2010_1_9](2010/perpres_56_2010_1_9.yaml) · not read
 - ✅ [perpres_57_2010](2010/perpres_57_2010.txt) · 82 pages · 95.0%
 - ✅ [perpres_58_2010](2010/perpres_58_2010.txt) · 45 pages · 99.7%
 - ✅ [perpres_59_2010](2010/perpres_59_2010.txt) · 3 pages · 100.0%

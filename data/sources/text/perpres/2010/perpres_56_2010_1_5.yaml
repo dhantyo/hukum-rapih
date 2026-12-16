@@ -1,0 +1,15 @@
+id: perpres_56_2010_1_5
+jenis: perpres
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_56_2010_1_5.doc
+bpk_url: https://peraturan.bpk.go.id/Download/69857/Perpres%20No.56%20Tahun%202010.zip
+sha256: fc72fc67024a6a1b071160a8bb6d93885624dbd176427db2c943e477a493521b
+bpk_sha256: 64d36697f3d55c2d6c00cc385c850f299313bad86ca7f472bc635faaa3904df1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpesg6ygw6/perpres_56_2010_1_5.pdf''
+    as type pdf.']
