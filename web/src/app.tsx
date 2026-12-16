@@ -1,9 +1,12 @@
 import { Link, Meta, Title } from "@solidjs/meta";
 import { useIsRouting } from "@solidjs/router";
 import type { JSX } from "@solidjs/web";
+import { httpStatus } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import { Loading } from "solid-js";
+import { Errored, Loading } from "solid-js";
 
+import { ErrorPage } from "./components/error-page.tsx";
+import { LoadingBar } from "./components/loading-bar.tsx";
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
 import { Router } from "./router.tsx";
@@ -29,7 +32,25 @@ const Shell = (props: { children: JSX.Element }) => {
     <>
       <SiteHeader pending={routing()} />
       <div id="main" class={css(styles.page, page.width)}>
-        <Loading fallback={<main>Memuat…</main>}>{props.children}</Loading>
+        <Errored
+          fallback={(error) => {
+            console.error(error());
+            httpStatus(500);
+
+            return <ErrorPage kind="error" />;
+          }}
+        >
+          <Loading
+            fallback={
+              <>
+                <LoadingBar active />
+                <main />
+              </>
+            }
+          >
+            {props.children}
+          </Loading>
+        </Errored>
       </div>
       <SiteFooter />
     </>

@@ -69,6 +69,7 @@ export const size = stylex.defineVars({
   search: "20rem",
   drawer: "22rem",
   tab: "0.75rem",
+  tableReserve: "60vh",
 });
 
 export const media = stylex.defineConsts({
