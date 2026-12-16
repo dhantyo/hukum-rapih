@@ -1,0 +1,44 @@
+id: perpres_63_2022_9_8
+jenis: perpres
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_63_2022_9_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201675/PERPRES%2063%20TAHUN%202022.zip
+sha256: 6c5824f800d121069d5e8f419c2a44b84795aaa66a2bb5e92b334d0b58644bf3
+bpk_sha256: be0e3bfba1867ce9bccade4ebb7f749b1c9b239ed5a3acfeb42444416553b6ad
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-15'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  edge_rows:
+    1: [0, 1, 2, 33]
+    2: [0, 1, 2, 35]
+    3: [0, 1, 2, 40]
+    4: [0, 1, 2, 38]
+    5: [0, 1, 2, 36]
+    6: [0, 1, 2, 41]
+    7: [0, 1, 2, 35]
+    8: [0, 1, 2, 39]
+    9: [0, 1, 2, 40]
+    10: [0, 1, 2, 37]
+    11: [0, 1, 2, 37]
+    12: [0, 1, 2, 36]
+    13: [0, 1, 2, 37]
+    14: [0, 1, 2, 39]
+    15: [0, 1, 2, 36]
+    16: [0, 1, 2, 41]
+    17: [0, 1, 2, 26]
+quality:
+  words: 4659
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
