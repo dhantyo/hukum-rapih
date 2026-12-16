@@ -3,8 +3,7 @@ name: Lampiran tables
 # Reads the Lampiran tables of the stored files named (pipeline/scripts/lampiran_tables.py,
 # hukum_rapih/pdf/tables.py; plan step 6, rule S44) and commits them to
 # data/sources/tables on main, or with keep off uploads them to look at first. The PDFs are
-# fetched and dropped. A law takes its tables at its
-# next reparse.
+# fetched and dropped. A law takes its tables at its next reparse.
 on:
   workflow_dispatch:
     inputs:
