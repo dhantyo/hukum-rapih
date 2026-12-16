@@ -24,15 +24,17 @@ const familyBase = (law: OutlinedLaw, family: Family) =>
 const amendingLaws = (family: Family) =>
   family.steps.filter((step) => step.kind === "perubahan");
 
-const idOfPath = (path: string) => path.split("/").filter(isPresent).join("_");
+const compareOf = (family: Family, base: string) => {
+  const before = family.versions[0]?.compareId;
+  const after = family.versions.find((version) => version.made)?.compareId;
 
-const compareOf = (law: OutlinedLaw, family: Family, base: string) =>
-  !family.isBase && family.versions.some((version) => version.made)
+  return !family.isBase && isPresent(before) && isPresent(after)
     ? ({
-        href: lawCompareUrl(base, [idOfPath(base), idOfPath(law.path)]),
+        href: lawCompareUrl(base, [before, after]),
         label: COMPARE_LABEL,
       } satisfies CompareLink)
     : undefined;
+};
 
 const stripOf = (law: OutlinedLaw, family: Family) =>
   family.versions.length === 0
@@ -51,7 +53,7 @@ const stripOf = (law: OutlinedLaw, family: Family) =>
         })),
         base: familyBase(law, family),
         merged: hasMergedVersion(family.versions),
-        compare: compareOf(law, family, familyBase(law, family)),
+        compare: compareOf(family, familyBase(law, family)),
       } satisfies VersionStripView);
 
 const baseFact = (law: OutlinedLaw, family: Family | undefined) => {

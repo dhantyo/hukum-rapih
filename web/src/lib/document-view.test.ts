@@ -157,25 +157,32 @@ describe(lawView, () => {
     );
   });
 
-  it("offers an amending law's page a comparison of its base law before and after it", () => {
-    const view = lawView({
-      ...law,
-      path: "/uu/19/2016/",
-      family: {
-        ...family,
-        isBase: false,
-        steps: [{ kind: "pokok", label: "UU 11/2008", href: "/uu/11/2008/" }],
-        versions: family.versions.map((version) => ({
-          ...version,
-          made: true,
-        })),
-      },
-    });
+  it("offers an amending law's page a comparison of its base law before and after the version it made, by the ids the record names", () => {
+    const amending = (ids: [string | undefined, string | undefined]) =>
+      ({
+        ...law,
+        path: "/uu/2/2015/",
+        family: {
+          ...family,
+          isBase: false,
+          steps: [{ kind: "pokok", label: "UU 11/2008", href: "/uu/11/2008/" }],
+          versions: family.versions.map((version, index) => ({
+            ...version,
+            made: index === 1,
+            compareId: ids[index],
+          })),
+        },
+      }) satisfies OutlinedLaw;
 
-    expect(view.versions?.compare).toStrictEqual({
-      href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_19_2016",
+    expect(
+      lawView(amending(["uu_11_2008", "perppu_2_2014"])).versions?.compare
+    ).toStrictEqual({
+      href: "/uu/11/2008/bandingkan/?v=uu_11_2008,perppu_2_2014",
       label: "Bandingkan",
     });
+    expect(
+      lawView(amending(["uu_11_2008", undefined])).versions?.compare
+    ).toBeUndefined();
     expect(lawView(law).versions?.compare).toBeUndefined();
   });
 

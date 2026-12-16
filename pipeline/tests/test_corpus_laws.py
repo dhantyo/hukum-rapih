@@ -137,6 +137,30 @@ def test_the_amending_law_knows_its_place_and_its_target(stage):
         "verb": "mengubah", "count": 5, "history": True,
         "label": "UU 4/2009 tentang Pertambangan Mineral dan Batubara", "href": "/uu/4/2009/"}]
     assert [v["made"] for v in law["family"]["versions"]] == [False, True]
+    assert [v.get("compareId") for v in law["family"]["versions"]] == ["uu_4_2009", "uu_3_2020"]
+    assert all("compareId" not in v for v in _read(stage, 4, 2009)["family"]["versions"])
+
+
+def test_a_law_that_enacts_a_perppu_made_the_version_the_perppu_made(tmp_path):
+    """2026-12-16: UU 2/2015 made version ``perppu_2_2014`` of UU 23/2014; no comparison is
+    named after the enacting law."""
+    data, out = tmp_path / "data", tmp_path / "stage"
+    _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN MINERAL DAN BATUBARA",
+         tanggal_penetapan="2009-01-12", relationships=_relations(amended_by=["perppu_3_2020", "uu_7_2020"]))
+    _law(data, "perppu_3_2020", AMENDING, tentang="PERUBAHAN ATAS UNDANG-UNDANG NOMOR 4 TAHUN 2009",
+         tanggal_penetapan="2020-06-10", tanggal_berlaku="2020-06-10",
+         relationships=_relations(amends=[{"id": "uu_4_2009", "order": 1}],
+                                  enacted_by=["uu_7_2020"]))
+    _law(data, "uu_7_2020", BASE_TEXT, tentang="PENETAPAN PERATURAN PEMERINTAH PENGGANTI "
+         "UNDANG-UNDANG NOMOR 3 TAHUN 2020 MENJADI UNDANG-UNDANG",
+         tanggal_penetapan="2020-09-10", relationships=_relations(enacts=["perppu_3_2020"]))
+    build_history(data)
+    export_laws(Laws(data), out, SearchRecords())
+
+    versions = _read(out, 7, 2020)["family"]["versions"]
+
+    assert [(v["made"], v.get("compareId")) for v in versions] == [
+        (False, "uu_4_2009"), (True, "perppu_3_2020")]
 
 
 def test_old_spelling_is_kept_as_printed(stage):

@@ -21,6 +21,7 @@ const version = v.object({
   inForce: v.boolean(),
   here: v.boolean(),
   made: v.boolean(),
+  compareId: maybeText,
 });
 
 const step = v.object({
