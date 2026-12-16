@@ -4,7 +4,6 @@ import { createMemo, Match, Show, Switch } from "solid-js";
 
 import { getCollectionTextView } from "../lib/collection-text-view.tsx";
 import { chaptersOfText } from "../lib/compare-span.ts";
-import { useAfterDelay } from "../lib/delayed.ts";
 import { ofKind } from "../lib/document-view.ts";
 import type { DocumentBody as Body } from "../lib/document-view.ts";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
@@ -18,6 +17,7 @@ import { DraftCompare } from "./draft-compare.tsx";
 import { DraftDocuments } from "./draft-documents.tsx";
 import { DraftStages } from "./draft-stages.tsx";
 import { LawText } from "./law-text.tsx";
+import { LoadingBar } from "./loading-bar.tsx";
 import { MergedNotes } from "./merged-notes.tsx";
 
 const styles = stylex.create({
@@ -52,12 +52,6 @@ const styles = stylex.create({
     textDecoration: "none",
     display: "inline-block",
     marginBlockStart: space.s2,
-  },
-  loading: {
-    color: color.textMuted,
-    display: "block",
-    fontSize: size.sm,
-    minBlockSize: "1lh",
   },
   tableReserve: { minBlockSize: size.tableReserve },
 });
@@ -135,22 +129,13 @@ const MergedCompareBody = (props: {
   );
 };
 
-const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => {
-  const shown = useAfterDelay(() => props.loading);
-
-  return (
-    <Show when={props.loading}>
-      <output
-        class={css(
-          styles.loading,
-          props.reserve === true && styles.tableReserve
-        )}
-      >
-        <Show when={shown()}>Memuat perbandingan…</Show>
-      </output>
-    </Show>
-  );
-};
+const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => (
+  <Show when={props.loading}>
+    <div class={css(props.reserve === true && styles.tableReserve)}>
+      <LoadingBar active />
+    </div>
+  </Show>
+);
 
 const DraftTextBody = (props: {
   body: Extract<Body, { kind: "draft-text" }>;
