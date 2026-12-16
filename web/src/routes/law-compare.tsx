@@ -1,6 +1,7 @@
 import type { RouteProps } from "@solidjs/router";
 import { clientOnly } from "@solidjs/web";
-import { createMemo, Loading, Show } from "solid-js";
+import { createMemo, Loading, onCleanup, Show } from "solid-js";
+import { useProgress } from "solid-route-progress";
 import * as v from "valibot";
 
 import { DocumentPage } from "../components/document-page.tsx";
@@ -19,6 +20,10 @@ const ComparedCollection = clientOnly(
 
 /** The comparison of the versions of a law with a merged text (decision 0055), at `<the law's address>/bandingkan/?v=a,b`. */
 const LawCompare = (props: RouteProps<"/:jenis/:nomor/:tahun/bandingkan">) => {
+  const release = useProgress().start();
+
+  onCleanup(release);
+
   const law = createMemo(async () => await lawQuery(lawUrl(props.params)));
 
   return (
@@ -46,6 +51,9 @@ const LawCompare = (props: RouteProps<"/:jenis/:nomor/:tahun/bandingkan">) => {
                         <ComparedCollection
                           fallback={shell()}
                           collection={merged}
+                          onReady={() => {
+                            release();
+                          }}
                           search={() =>
                             v.parse(compareSearch, props.location.query)
                           }

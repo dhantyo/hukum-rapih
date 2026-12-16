@@ -17,7 +17,6 @@ import { DraftCompare } from "./draft-compare.tsx";
 import { DraftDocuments } from "./draft-documents.tsx";
 import { DraftStages } from "./draft-stages.tsx";
 import { LawText } from "./law-text.tsx";
-import { LoadingBar } from "./loading-bar.tsx";
 import { MergedNotes } from "./merged-notes.tsx";
 
 const styles = stylex.create({
@@ -130,10 +129,8 @@ const MergedCompareBody = (props: {
 };
 
 const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => (
-  <Show when={props.loading}>
-    <div class={css(props.reserve === true && styles.tableReserve)}>
-      <LoadingBar active />
-    </div>
+  <Show when={props.loading && props.reserve === true}>
+    <div class={css(styles.tableReserve)} />
   </Show>
 );
 
