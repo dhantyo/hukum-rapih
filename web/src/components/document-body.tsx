@@ -4,6 +4,7 @@ import { createMemo, Match, Show, Switch } from "solid-js";
 
 import { getCollectionTextView } from "../lib/collection-text-view.tsx";
 import { chaptersOfText } from "../lib/compare-span.ts";
+import { useAfterDelay } from "../lib/delayed.ts";
 import { ofKind } from "../lib/document-view.ts";
 import type { DocumentBody as Body } from "../lib/document-view.ts";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
@@ -52,7 +53,13 @@ const styles = stylex.create({
     display: "inline-block",
     marginBlockStart: space.s2,
   },
-  loading: { color: color.textMuted, fontSize: size.sm },
+  loading: {
+    color: color.textMuted,
+    display: "block",
+    fontSize: size.sm,
+    minBlockSize: "1lh",
+  },
+  tableReserve: { minBlockSize: size.tableReserve },
 });
 
 const missingReason = {
@@ -128,11 +135,22 @@ const MergedCompareBody = (props: {
   );
 };
 
-const LoadingNote = (props: { loading: boolean }) => (
-  <Show when={props.loading}>
-    <output class={css(styles.loading)}>Memuat perbandingan…</output>
-  </Show>
-);
+const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => {
+  const shown = useAfterDelay(() => props.loading);
+
+  return (
+    <Show when={props.loading}>
+      <output
+        class={css(
+          styles.loading,
+          props.reserve === true && styles.tableReserve
+        )}
+      >
+        <Show when={shown()}>Memuat perbandingan…</Show>
+      </output>
+    </Show>
+  );
+};
 
 const DraftTextBody = (props: {
   body: Extract<Body, { kind: "draft-text" }>;
@@ -197,7 +215,7 @@ export const DocumentBody = (props: { body: Body }) => (
       )}
     </Match>
     <Match when={ofKind(props.body, "compare-pending")}>
-      <LoadingNote loading />
+      <LoadingNote loading reserve />
     </Match>
   </Switch>
 );

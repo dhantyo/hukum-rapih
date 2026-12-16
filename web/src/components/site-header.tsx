@@ -15,6 +15,7 @@ import { motion } from "../styles/motion.stylex.ts";
 import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
+import { LoadingBar } from "./loading-bar.tsx";
 import { ReadingSettings } from "./reading-settings.tsx";
 
 const HIDDEN = ":is([data-hidden])";
@@ -200,9 +201,7 @@ export const SiteHeader = (props: { pending: boolean }) => {
           </div>
         </div>
       </header>
-      <Show when={props.pending}>
-        <output>Memuat…</output>
-      </Show>
+      <LoadingBar active={props.pending} />
     </>
   );
 };
