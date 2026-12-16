@@ -9,10 +9,9 @@ import type {
   StripVersion,
   VersionStripView,
 } from "./document-view.ts";
-import { lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { stripNotice } from "./version-notice.ts";
-import { chosenPair, columnOptions, originalLink } from "./version-pair.ts";
+import { chosenPair, columnOptions } from "./version-pair.ts";
 
 const relatedOf = (collection: Collection) => {
   const facts = relationFacts(collection);
@@ -107,10 +106,6 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     versions: points,
     base: version.base.href,
     merged: true,
-    compare:
-      reading && page.comparable
-        ? originalLink(points, (pair) => lawCompareUrl(version.base.href, pair))
-        : undefined,
     chosen: chosenPair(page.at === "comparison" ? page.comparison : undefined),
   } satisfies VersionStripView;
 
