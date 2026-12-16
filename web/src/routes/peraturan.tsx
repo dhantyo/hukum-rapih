@@ -59,11 +59,9 @@ const RegulationList = (props: {
   getHref: (page: number) => string;
 }) => (
   <>
-    <p aria-live="polite">
-      {props.shown.total === 0 && props.noMatch !== undefined
-        ? props.noMatch
-        : `${props.shown.total.toLocaleString("id-ID")} peraturan`}
-    </p>
+    <Show when={props.shown.total === 0 && props.noMatch}>
+      {(message) => <p aria-live="polite">{message()}</p>}
+    </Show>
     <RegulationRows items={props.shown.items} />
     <RegulationPagination
       page={props.shown.page}
