@@ -15,7 +15,7 @@ from .write import UNDEFINED
 
 _GROUPS = (("diubah", "Diubah"), ("disisipkan", "Pasal baru"), ("dihapus", "Dihapus"))
 _KIND_ROLES = {
-    "pendahulu": "Digantikan",
+    "pendahulu": "Dicabut",
     "pokok": "Undang-undang pokok",
     "dicabut": "Dicabut",
     "ditetapkan-dari": "Ditetapkan menjadi undang-undang",

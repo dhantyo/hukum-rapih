@@ -66,7 +66,7 @@ const catalog: Catalog = {
       mem: [
         ["uu_11_2008", "pokok"],
         ["uu_19_2016", "perubahan pertama"],
-        ["uu_gone", "digantikan"],
+        ["uu_gone", "dicabut"],
       ],
     },
   ],
@@ -96,7 +96,7 @@ describe(shortcutMatches, () => {
         title: "Perubahan atas UU 11/2008",
         url: "/uu/19/2016/",
       },
-      { role: "digantikan", cite: "uu_gone", title: null, url: null },
+      { role: "dicabut", cite: "uu_gone", title: null, url: null },
     ]);
   });
 

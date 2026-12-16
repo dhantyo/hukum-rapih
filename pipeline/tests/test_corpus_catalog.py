@@ -96,7 +96,7 @@ def test_a_law_with_a_short_name_is_listed_with_what_it_amends_and_its_collectio
         "slug": "uu-minerba", "name": "UU Minerba", "named": True,
         "t": "Pertambangan Mineral dan Batubara", "a": ["Minerba"], "k": 2,
         "u": "/koleksi/uu-minerba/",
-        "mem": [["uu_1_1950", "digantikan"], ["uu_4_2009", "pokok"],
+        "mem": [["uu_1_1950", "dicabut"], ["uu_4_2009", "pokok"],
                 ["uu_3_2020", "perubahan kedua"]]}]
 
 
