@@ -1,0 +1,25 @@
+id: pp_7_1977_2
+jenis: pp
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-1977/pp_7_1977_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315524/PP%20Nomor%207%20Tahun%201977%20-%20Lamp..pdf
+sha256: 6b26e74af91b62e6897e39b6cbe3a178de6fca549cfe769da92cd8072a637916
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 129
+  known: 0.977
+  low_pages: []
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text']

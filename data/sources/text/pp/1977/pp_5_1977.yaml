@@ -1,0 +1,26 @@
+id: pp_5_1977
+jenis: pp
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-pp-1977/pp_5_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315520/PP%20Nomor%205%20Tahun%201977.pdf
+sha256: 5e2d1b85fca0b055e73628e760db657ce31f917767e42dac93d38e7f3872fff9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-16'
+pages: 51
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3357
+  known: 0.976
+  low_pages: []
+  blank_pages: [13, 35]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: a picture and no text', 'page 35: a picture and no text']

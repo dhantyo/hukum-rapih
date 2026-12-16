@@ -1,9 +1,9 @@
 # PP: stored texts
 
-3,301 of 3,626 files read: ✅ 3,241 · 🟡 59 · 🔴 1 · 🗺️ 0 · ⛔ 0.
+3,326 of 3,626 files read: ✅ 3,261 · 🟡 64 · 🔴 1 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (60)
+## To read again (65)
 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
@@ -19,6 +19,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_35_1986](1986/pp_35_1986.txt) · 9 pages · 84.3%: 84% of the words are known
 - 🟡 [pp_53_1981](1981/pp_53_1981.txt) · 6 pages · 84.3%: 84% of the words are known
 - 🟡 [pp_22_2021_1_1](2021/pp_22_2021_1_1.txt) · 57 pages · 84.6%: 85% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
+- 🟡 [pp_8_1977_2](1977/pp_8_1977_2.txt) · 36 pages · 84.6%: 85% of the words are known; page 12: under 70% of its words known; page 32: under 70% of its words known
 - 🟡 [pp_5_1983](1983/pp_5_1983.txt) · 12 pages · 85.1%: 85% of the words are known; page 3: under 70% of its words known; page 8: under 70% of its words known
 - 🟡 [pp_3_1992](1992/pp_3_1992.txt) · 26 pages · 85.3%: 85% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 85.3%: 85% of the words are known
@@ -36,6 +37,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_44_1999](1999/pp_44_1999.txt) · 11 pages · 87.7%: 88% of the words are known
 - 🟡 [pp_79_2019](2019/pp_79_2019.txt) · 66 pages · 88.1%: 88% of the words are known
 - 🟡 [pp_14_1983_2](1983/pp_14_1983_2.txt) · 1 pages · 88.2%: 88% of the words are known
+- 🟡 [pp_3_1977_2](1977/pp_3_1977_2.txt) · 1 pages · 88.2%: 88% of the words are known
 - 🟡 [pp_43_1999](1999/pp_43_1999.txt) · 8 pages · 88.2%: 88% of the words are known
 - 🟡 [pp_22_2021_1_15](2021/pp_22_2021_1_15.txt) · 4 pages · 88.3%: 88% of the words are known
 - 🟡 [pp_30_1996](1996/pp_30_1996.txt) · 12 pages · 88.3%: 88% of the words are known
@@ -56,6 +58,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_19_1978](1978/pp_19_1978.txt) · 11 pages · 92.8%: page 5: under 70% of its words known; page 7: under 70% of its words known
 - 🟡 [pp_39_2024](2024/pp_39_2024.txt) · 12 pages · 93.2%: page 12: under 70% of its words known
 - 🟡 [pp_41_1981](1981/pp_41_1981.txt) · 10 pages · 93.6%: page 6: under 70% of its words known
+- 🟡 [pp_6_1977_2](1977/pp_6_1977_2.txt) · 90 pages · 93.7%: page 52: a picture and no text
 - 🟡 [pp_18_1978](1978/pp_18_1978.txt) · 10 pages · 94.3%: page 7: under 70% of its words known
 - 🟡 [pp_32_1991](1991/pp_32_1991.txt) · 9 pages · 94.4%: page 7: under 70% of its words known; page 8: under 70% of its words known; page 9: under 70% of its words known
 - 🟡 [pp_15_1987](1987/pp_15_1987.txt) · 9 pages · 94.5%: page 4: under 70% of its words known
@@ -65,6 +68,8 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
 - 🟡 [pp_49_1982](1982/pp_49_1982.txt) · 7 pages · 96.5%: page 3: under 70% of its words known
 - 🟡 [pp_80_2015](2015/pp_80_2015.txt) · 78 pages · 97.2%: page 78: under 70% of its words known
+- 🟡 [pp_5_1977](1977/pp_5_1977.txt) · 51 pages · 97.6%: page 13: a picture and no text; page 35: a picture and no text
+- 🟡 [pp_7_1977_2](1977/pp_7_1977_2.txt) · 3 pages · 97.7%: page 2: a picture and no text
 
 ## 2026 (27)
 
@@ -3489,9 +3494,20 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_33_1978](1978/pp_33_1978.txt) · 7 pages · 98.7%
 - ✅ [pp_34_1978](1978/pp_34_1978.txt) · 4 pages · 100.0%
 
-## 1977 (16)
+## 1977 (41)
 
 - ✅ [pp_1_1977](1977/pp_1_1977.txt) · 7 pages · 99.9%
+- ✅ [pp_2_1977](1977/pp_2_1977.txt) · 7 pages · 99.4%
+- ✅ [pp_3_1977](1977/pp_3_1977.txt) · 4 pages · 99.2%
+- 🟡 [pp_3_1977_2](1977/pp_3_1977_2.txt) · 1 pages · 88.2%
+- ✅ [pp_4_1977](1977/pp_4_1977.txt) · 10 pages · 99.7%
+- 🟡 [pp_5_1977](1977/pp_5_1977.txt) · 51 pages · 97.6%
+- ✅ [pp_6_1977](1977/pp_6_1977.txt) · 8 pages · 99.5%
+- 🟡 [pp_6_1977_2](1977/pp_6_1977_2.txt) · 90 pages · 93.7%
+- ✅ [pp_7_1977](1977/pp_7_1977.txt) · 18 pages · 99.8%
+- 🟡 [pp_7_1977_2](1977/pp_7_1977_2.txt) · 3 pages · 97.7%
+- ✅ [pp_8_1977](1977/pp_8_1977.txt) · 6 pages · 99.9%
+- 🟡 [pp_8_1977_2](1977/pp_8_1977_2.txt) · 36 pages · 84.6%
 - ✅ [pp_10_1977](1977/pp_10_1977.txt) · 3 pages · 100.0%
 - ✅ [pp_11_1977](1977/pp_11_1977.txt) · 4 pages · 99.8%
 - ✅ [pp_12_1977](1977/pp_12_1977.txt) · 5 pages · 99.5%
@@ -3507,3 +3523,17 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_22_1977](1977/pp_22_1977.txt) · 6 pages · 100.0%
 - ✅ [pp_23_1977](1977/pp_23_1977.txt) · 4 pages · 99.7%
 - ✅ [pp_24_1977](1977/pp_24_1977.txt) · 8 pages · 99.6%
+- ✅ [pp_25_1977](1977/pp_25_1977.txt) · 14 pages · 99.8%
+- ✅ [pp_26_1977](1977/pp_26_1977.txt) · 12 pages · 99.4%
+- ✅ [pp_27_1977](1977/pp_27_1977.txt) · 7 pages · 100.0%
+- ✅ [pp_28_1977](1977/pp_28_1977.txt) · 19 pages · 98.7%
+- ✅ [pp_29_1977](1977/pp_29_1977.txt) · 6 pages · 100.0%
+- ✅ [pp_30_1977](1977/pp_30_1977.txt) · 6 pages · 100.0%
+- ✅ [pp_31_1977](1977/pp_31_1977.txt) · 18 pages · 99.7%
+- ✅ [pp_32_1977](1977/pp_32_1977.txt) · 11 pages · 99.8%
+- ✅ [pp_32_1977_2](1977/pp_32_1977_2.txt) · 125 pages · 96.2%
+- ✅ [pp_33_1977](1977/pp_33_1977.txt) · 23 pages · 100.0%
+- ✅ [pp_33_1977_2](1977/pp_33_1977_2.txt) · 13 pages · 97.0%
+- ✅ [pp_34_1977](1977/pp_34_1977.txt) · 19 pages · 99.8%
+- ✅ [pp_35_1977](1977/pp_35_1977.txt) · 2 pages · 100.0%
+- ✅ [pp_36_1977](1977/pp_36_1977.txt) · 19 pages · 99.8%
