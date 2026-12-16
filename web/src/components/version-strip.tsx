@@ -192,16 +192,7 @@ const styles = stylex.create({
   covered: { position: "relative" },
   cover: { inset: 0, position: "absolute" },
   by: { position: "relative", zIndex: 1 },
-  note: {
-    margin: 0,
-    color: color.textMuted,
-    fontSize: size.xs,
-    marginBlockStart: space.s2,
-  },
 });
-
-const MERGED_NOTE =
-  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
 
 const addressOf = (version: StripVersion, base: string, merged: boolean) =>
   isPresent(version.href) ? lawAddress(version.href, base, merged) : undefined;
@@ -362,8 +353,5 @@ export const VersionStrip = (props: {
         )}
       </Show>
     </nav>
-    <Show when={props.merged}>
-      <p class={css(styles.note)}>{MERGED_NOTE}</p>
-    </Show>
   </>
 );

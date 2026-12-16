@@ -466,17 +466,24 @@ describe(mergedView, () => {
     ]);
   });
 
-  it("offers the reading page one button, against the original, only where it can compare", () => {
-    const view = mergedView(collection, reading);
+  it("puts the comparison against the original in the notice bar, not on the strip", () => {
+    const { notice } = mergedView(collection, reading);
 
-    expect(view.versions?.compare).toStrictEqual({
-      href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_1_2024",
-      label: COMPARE_LABEL,
+    expect(notice).toMatchObject({
+      kind: "latest-version",
+      links: [
+        {
+          href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_1_2024",
+          label: "Bandingkan dengan teks asli",
+        },
+      ],
     });
     expect(
-      mergedView(collection, { at: "text", comparable: false }).versions
-        ?.compare
-    ).toBeUndefined();
+      mergedView(collection, { at: "text", comparable: false }).notice?.links
+    ).toStrictEqual([]);
+    expect(mergedView(collection, reading).versions).not.toHaveProperty(
+      "compare"
+    );
   });
 
   it("gives every point with text the id its version has in the comparison, and none to one the comparison lacks", () => {
@@ -489,7 +496,7 @@ describe(mergedView, () => {
       undefined,
       "uu_1_2024",
     ]);
-    expect(view.versions?.compare).toBeUndefined();
+    expect(view.notice?.links).toStrictEqual([]);
   });
 
   it("makes a comparison page: its crumb, the changes in the panel, both versions chosen on the strip", () => {
@@ -506,7 +513,6 @@ describe(mergedView, () => {
     });
     expect(view.versions).toMatchObject({
       chosen: ["uu_11_2008", "uu_1_2024"],
-      compare: undefined,
     });
     expect(view.body).toMatchObject({
       options: [
@@ -616,6 +622,9 @@ const amending = (ids: [string | undefined, string | undefined]) =>
     },
   }) satisfies OutlinedLaw;
 
+const MERGED_NOTE =
+  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
+
 describe("the notice bar", () => {
   it("tells an older merged text from the newest, and offers the newest and a comparison against it", () => {
     const view = mergedView(merged("/koleksi/ite/2024-01-02/"), reading);
@@ -630,6 +639,7 @@ describe("the notice bar", () => {
           label: "Bandingkan dengan versi terbaru",
         },
       ],
+      note: MERGED_NOTE,
     });
   });
 
@@ -644,8 +654,21 @@ describe("the notice bar", () => {
     ]);
   });
 
-  it("says nothing on the newest merged text and on a comparison", () => {
-    expect(mergedView(merged("/koleksi/ite/"), reading).notice).toBeUndefined();
+  it("says which is the newest merged text, with the comparison against the original", () => {
+    expect(mergedView(merged("/koleksi/ite/"), reading).notice).toStrictEqual({
+      kind: "latest-version",
+      text: "Teks terbaru, setelah UU 3/2030 · 6 Mei 2030",
+      links: [
+        {
+          href: "/uu/11/2008/bandingkan/?v=uu_11_2008,uu_3_2030",
+          label: "Bandingkan dengan teks asli",
+        },
+      ],
+      note: MERGED_NOTE,
+    });
+  });
+
+  it("says nothing on a comparison", () => {
     expect(
       mergedView(merged("/koleksi/ite/2024-01-02/"), { at: "comparison" })
         .notice

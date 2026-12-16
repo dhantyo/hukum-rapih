@@ -1,5 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { For } from "solid-js";
+import { For, Show } from "solid-js";
 import Info from "~icons/ph/info";
 import Warning from "~icons/ph/warning";
 
@@ -40,6 +40,13 @@ const styles = stylex.create({
     fontWeight: 600,
   },
   icon: { flexShrink: 0 },
+  note: {
+    margin: 0,
+    color: color.textMuted,
+    flexBasis: "100%",
+    fontSize: size.xs,
+    fontWeight: 400,
+  },
   links: {
     columnGap: space.s2,
     display: "flex",
@@ -47,6 +54,9 @@ const styles = stylex.create({
     rowGap: space.s2,
   },
 });
+
+const noteOf = (notice: NoticeView) =>
+  "note" in notice ? notice.note : undefined;
 
 /**
  * Above a law's text: which text this is and the buttons to move to another (decision 0060). A
@@ -69,14 +79,19 @@ export const NoticeBar = (props: { notice: NoticeView }) => (
       )}
       {props.notice.text}
     </p>
-    <div class={css(styles.links)}>
-      <For each={props.notice.links} keyed={false}>
-        {(link) => (
-          <a class={css(button.base)} href={link().href}>
-            {link().label}
-          </a>
-        )}
-      </For>
-    </div>
+    <Show when={props.notice.links.length > 0}>
+      <div class={css(styles.links)}>
+        <For each={props.notice.links} keyed={false}>
+          {(link) => (
+            <a class={css(button.base)} href={link().href}>
+              {link().label}
+            </a>
+          )}
+        </For>
+      </div>
+    </Show>
+    <Show when={noteOf(props.notice)}>
+      {(note) => <p class={css(styles.note)}>{note()}</p>}
+    </Show>
   </div>
 );
