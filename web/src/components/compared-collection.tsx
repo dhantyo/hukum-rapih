@@ -1,4 +1,4 @@
-import { createMemo } from "solid-js";
+import { createEffect, createMemo } from "solid-js";
 import type * as v from "valibot";
 
 import { useCollectionComparison } from "../lib/collection-page.ts";
@@ -18,6 +18,7 @@ type CompareSearch = v.InferOutput<typeof compareSearch>;
 const ComparedCollection = (props: {
   collection: Collection;
   search: () => CompareSearch;
+  onReady: () => void;
 }) => {
   useLandOnHash();
 
@@ -25,6 +26,10 @@ const ComparedCollection = (props: {
     () => props.collection.slug,
     () => props.search()
   );
+
+  createEffect(comparison, () => {
+    props.onReady();
+  });
 
   const view = createMemo(() =>
     mergedView(props.collection, {

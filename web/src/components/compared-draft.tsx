@@ -1,4 +1,4 @@
-import { createMemo, isPending } from "solid-js";
+import { createEffect, createMemo, isPending } from "solid-js";
 import type * as v from "valibot";
 
 import { billView } from "../lib/bill-view.ts";
@@ -22,6 +22,7 @@ const ComparedDraft = (props: {
   slug: string;
   bill: DraftBill;
   search: () => CompareSearch;
+  onReady: () => void;
 }) => {
   useLandOnHash();
 
@@ -29,6 +30,10 @@ const ComparedDraft = (props: {
     () => props.slug,
     () => props.search()
   );
+
+  createEffect(comparison, () => {
+    props.onReady();
+  });
 
   const unchanged = useDraftUnchangedText(() => props.slug, comparison);
   const loading = () => isPending(() => comparison());

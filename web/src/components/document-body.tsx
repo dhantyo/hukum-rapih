@@ -8,7 +8,6 @@ import { ofKind } from "../lib/document-view.ts";
 import type { DocumentBody as Body } from "../lib/document-view.ts";
 import { getDraftTextView } from "../lib/draft-text-view.tsx";
 import { getLawTextView } from "../lib/law-text-view.tsx";
-import { useLoadingWork } from "../lib/loading-work.ts";
 import { useSpanText } from "../lib/span-text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
@@ -129,15 +128,11 @@ const MergedCompareBody = (props: {
   );
 };
 
-const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => {
-  useLoadingWork(() => props.loading, true);
-
-  return (
-    <Show when={props.loading && props.reserve === true}>
-      <div class={css(styles.tableReserve)} />
-    </Show>
-  );
-};
+const LoadingNote = (props: { loading: boolean; reserve?: boolean }) => (
+  <Show when={props.loading && props.reserve === true}>
+    <div class={css(styles.tableReserve)} />
+  </Show>
+);
 
 const DraftTextBody = (props: {
   body: Extract<Body, { kind: "draft-text" }>;

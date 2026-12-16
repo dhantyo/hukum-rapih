@@ -9,7 +9,6 @@ import {
   jenisOf,
   lawAddress,
   lawCite,
-  isComparePath,
   lawCompareUrl,
   lawUrl,
 } from "./paths.ts";
@@ -105,14 +104,5 @@ describe("a law's address by kind", () => {
     expect(isLawHref("/uu/4/2009/asli/")).toBeTruthy();
     expect(isLawHref("/ruu/perampasan-aset/")).toBeFalsy();
     expect(isLawHref("/koleksi/ite/")).toBeFalsy();
-  });
-});
-
-describe(isComparePath, () => {
-  it("is true for a law's and a bill's comparison and false for their pages", () => {
-    expect(isComparePath("/uu/10/2008/bandingkan/")).toBeTruthy();
-    expect(isComparePath("/ruu/perampasan-aset/bandingkan")).toBeTruthy();
-    expect(isComparePath("/uu/10/2008/")).toBeFalsy();
-    expect(isComparePath("/peraturan/")).toBeFalsy();
   });
 });
