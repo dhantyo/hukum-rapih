@@ -15,7 +15,6 @@ import { motion } from "../styles/motion.stylex.ts";
 import { page } from "../styles/page.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
-import { LoadingBar } from "./loading-bar.tsx";
 import { ReadingSettings } from "./reading-settings.tsx";
 
 const HIDDEN = ":is([data-hidden])";
@@ -138,7 +137,7 @@ const SectionLink = (props: { href: string; label: string }) => {
 };
 
 /** The home page and the Peraturan page have their own search field, so the header drops its own. */
-export const SiteHeader = (props: { pending: boolean }) => {
+export const SiteHeader = () => {
   const location = useLocation();
   const submitSearch = useSearchSubmit();
 
@@ -201,7 +200,6 @@ export const SiteHeader = (props: { pending: boolean }) => {
           </div>
         </div>
       </header>
-      <LoadingBar active={props.pending} />
     </>
   );
 };

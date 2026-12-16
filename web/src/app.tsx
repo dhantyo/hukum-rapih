@@ -9,6 +9,11 @@ import { ErrorPage } from "./components/error-page.tsx";
 import { LoadingBar } from "./components/loading-bar.tsx";
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
+import {
+  createLoadingWork,
+  LoadingWorkContext,
+  useLoadingWork,
+} from "./lib/loading-work.ts";
 import { Router } from "./router.tsx";
 import { css } from "./styles/css.ts";
 import { page } from "./styles/page.ts";
@@ -25,12 +30,20 @@ const styles = stylex.create({
   },
 });
 
+const Waiting = () => {
+  useLoadingWork(() => true);
+
+  return <main />;
+};
+
 const Shell = (props: { children: JSX.Element }) => {
   const routing = useIsRouting();
+  const work = createLoadingWork();
 
   return (
-    <>
-      <SiteHeader pending={routing()} />
+    <LoadingWorkContext value={work.change}>
+      <LoadingBar active={routing() || work.waiting()} />
+      <SiteHeader />
       <div id="main" class={css(styles.page, page.width)}>
         <Errored
           fallback={(error) => {
@@ -40,20 +53,11 @@ const Shell = (props: { children: JSX.Element }) => {
             return <ErrorPage kind="error" />;
           }}
         >
-          <Loading
-            fallback={
-              <>
-                <LoadingBar active />
-                <main />
-              </>
-            }
-          >
-            {props.children}
-          </Loading>
+          <Loading fallback={<Waiting />}>{props.children}</Loading>
         </Errored>
       </div>
       <SiteFooter />
-    </>
+    </LoadingWorkContext>
   );
 };
 
