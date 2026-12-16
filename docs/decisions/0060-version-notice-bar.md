@@ -12,7 +12,7 @@ Builds on [0038](0038-one-page-per-law.md) and [0059](0059-three-blocks-each-wit
   - The **original text** (`asli/`) where a merged text exists: neutral, "Teks asli", button "Lihat versi terbaru".
   - None on the newest merged text, on a law without merged versions, on a bill and on a comparison.
 - The buttons are links in the site's `button` style. The words are page chrome; a law's text is never changed (decision 0040).
-- The strip's two targets read differently. A point has two lines: the text it opens ("Teks asli", "Teks setelah UU 1/2025") and, muted under it, its date and a link to each amending law written with a leading arrow ("24 Feb 2025 · ↗ UU 1/2025"). The row is one link to the version's text; the arrow link is the only other link on it and always means the law that made the change. A short legend under the strip says so in words. The point being read has a ring around its dot as well as its colour.
+- The strip's two targets read differently. A point has two lines: the text it opens ("Teks asli", "Teks setelah UU 1/2025") and, muted under it, its date and a link to each amending law written with a leading arrow ("24 Feb 2025 · ↗ UU 1/2025"). The row is one link to the version's text; the arrow link is the only other link on it and always means the law that made the change. The arrow and the two-line shape carry the meaning; a legend line was tried and dropped as noise. The point being read has a ring around its dot as well as its colour.
 
 ## Why
 
@@ -22,4 +22,4 @@ A merged text of an older version looked the same as the newest. The reader had 
 
 - A sentence under the title ("Anda membaca versi ...") was rejected: easy to skip and not actionable, since the way out is a button, not a sentence.
 - An outlined chip with hover text for the law link was rejected: hover does not exist on a phone and does not say which link opens what. Titles stay as a bonus only.
-- Height: a strip row has two lines and the strip has a legend, so the rail is taller.
+- Height: a strip row has two lines and more padding, so the rail is taller.

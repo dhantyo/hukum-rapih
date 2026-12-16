@@ -125,6 +125,10 @@ const styles = stylex.create({
     },
   },
   entry: {
+    paddingBlock: {
+      default: 0,
+      [media.shell]: { [IN_RAIL]: space.s3, default: 0 },
+    },
     textDecoration: "none",
     alignItems: {
       default: "normal",
@@ -195,9 +199,6 @@ const styles = stylex.create({
     marginBlockStart: space.s2,
   },
 });
-
-const LEGEND =
-  "Titik: teks versi itu. Panah ↗: undang-undang yang mengubahnya.";
 
 const MERGED_NOTE =
   "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
@@ -361,9 +362,6 @@ export const VersionStrip = (props: {
         )}
       </Show>
     </nav>
-    <Show when={props.versions.some((version) => version.by !== undefined)}>
-      <p class={css(styles.note)}>{LEGEND}</p>
-    </Show>
     <Show when={props.merged}>
       <p class={css(styles.note)}>{MERGED_NOTE}</p>
     </Show>
