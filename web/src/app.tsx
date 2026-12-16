@@ -7,6 +7,7 @@ import { ProgressProvider } from "solid-route-progress";
 import { RouteProgress } from "solid-route-progress/router";
 
 import { ErrorPage } from "./components/error-page.tsx";
+import { ScrollTopButton } from "./components/scroll-top-button.tsx";
 import { SiteFooter } from "./components/site-footer.tsx";
 import { SiteHeader } from "./components/site-header.tsx";
 import { Router } from "./router.tsx";
@@ -44,6 +45,7 @@ const Shell = (props: { children: JSX.Element }) => (
       </Errored>
     </div>
     <SiteFooter />
+    <ScrollTopButton />
   </ProgressProvider>
 );
 

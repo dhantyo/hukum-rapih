@@ -9,7 +9,7 @@ import {
 import { For, Show } from "solid-js";
 
 import type { CompareLink, StripVersion } from "../lib/document-view.ts";
-import { tanggalSingkat } from "../lib/labels.ts";
+import { tanggalSingkat, textLabel } from "../lib/labels.ts";
 import { lawAddress } from "../lib/paths.ts";
 import { isPresent } from "../lib/text.ts";
 import type { Pair } from "../lib/version-pair.ts";
@@ -18,7 +18,6 @@ import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { rail, scrollsSideways } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
-import { Names } from "./status-row.tsx";
 
 const DOT = "0.75rem";
 const BAR = "0.4rem";
@@ -83,6 +82,7 @@ const styles = stylex.create({
     blockSize: "100%",
   },
   point: {
+    flexShrink: 0,
     paddingInlineEnd: {
       default: space.s6,
       [media.shell]: { [IN_RAIL]: 0, default: space.s6 },
@@ -126,6 +126,10 @@ const styles = stylex.create({
     },
   },
   entry: {
+    paddingBlock: {
+      default: 0,
+      [media.shell]: { [IN_RAIL]: space.s3, default: 0 },
+    },
     textDecoration: "none",
     alignItems: {
       default: "normal",
@@ -160,7 +164,11 @@ const styles = stylex.create({
     inlineSize: DOT,
     position: "relative",
   },
-  dotHere: { borderColor: color.accent, backgroundColor: color.accent },
+  dotHere: {
+    borderColor: color.accent,
+    backgroundColor: color.accent,
+    boxShadow: `inset 0 0 0 ${space.hairline} ${color.background}`,
+  },
   dotMissing: { backgroundColor: color.background },
   label: {
     color: color.text,
@@ -171,20 +179,21 @@ const styles = stylex.create({
       [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
     },
   },
+  text: { display: "flex", flexDirection: "column", minInlineSize: 0 },
+  detail: {
+    color: color.textMuted,
+    fontSize: size.xs,
+    fontVariantNumeric: "tabular-nums",
+    whiteSpace: {
+      default: "nowrap",
+      [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
+    },
+  },
   here: { color: color.accent },
   covered: { position: "relative" },
   cover: { inset: 0, position: "absolute" },
   by: { position: "relative", zIndex: 1 },
-  note: {
-    margin: 0,
-    color: color.textMuted,
-    fontSize: size.xs,
-    marginBlockStart: space.s2,
-  },
 });
-
-const MERGED_NOTE =
-  "Teks tiap versi disusun otomatis dari undang-undang yang mengubahnya.";
 
 const addressOf = (version: StripVersion, base: string, merged: boolean) =>
   isPresent(version.href) ? lawAddress(version.href, base, merged) : undefined;
@@ -198,15 +207,23 @@ const Point = (props: {
   const marked = () => props.version.here || props.chosen;
   const current = () => (marked() ? "true" : undefined);
 
-  const label = (by?: StripVersion["by"]) =>
-    by === undefined ? (
-      props.version.label
-    ) : (
-      <>
-        {props.version.label.slice(0, props.version.label.indexOf(by[0].label))}
-        <Names items={by} class={css(linkStyles.base, styles.by)} />
-      </>
-    );
+  const laws = (by: StripVersion["by"], dated: boolean) => (
+    <For each={by} keyed={false}>
+      {(law, index) => (
+        <>
+          {dated || index > 0 ? " · " : ""}
+          <a
+            class={css(linkStyles.base, styles.by)}
+            href={law().href}
+            title={`Buka ${law().label} (undang-undang pengubah)`}
+          >
+            <span aria-hidden="true">↗ </span>
+            {law().label}
+          </a>
+        </>
+      )}
+    </For>
+  );
 
   const inner = (by?: StripVersion["by"]) => (
     <>
@@ -217,11 +234,18 @@ const Point = (props: {
           marked() && styles.dotHere
         )}
       />
-      <span class={css(styles.label, marked() && styles.here)}>
-        {label(by)}
-        <Show when={props.version.date}>
-          {(date) => ` · ${tanggalSingkat(date())}`}
-        </Show>
+      <span class={css(styles.text)}>
+        <span class={css(styles.label, marked() && styles.here)}>
+          {props.version.missing
+            ? props.version.label
+            : textLabel(props.version.label)}
+        </span>
+        <span class={css(styles.detail)}>
+          <Show when={props.version.date}>
+            {(date) => tanggalSingkat(date())}
+          </Show>
+          {laws(by, isPresent(props.version.date))}
+        </span>
       </span>
     </>
   );
@@ -263,7 +287,8 @@ const Point = (props: {
                 <a
                   class={css(linkStyles.base, styles.cover)}
                   href={href}
-                  aria-label={props.version.label}
+                  aria-label={textLabel(props.version.label)}
+                  title={`Buka ${textLabel(props.version.label)}`}
                 />
               )}
             </Show>
@@ -329,8 +354,5 @@ export const VersionStrip = (props: {
         )}
       </Show>
     </nav>
-    <Show when={props.merged}>
-      <p class={css(styles.note)}>{MERGED_NOTE}</p>
-    </Show>
   </>
 );
