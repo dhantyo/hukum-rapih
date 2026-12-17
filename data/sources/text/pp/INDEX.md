@@ -1,6 +1,6 @@
 # PP: stored texts
 
-4,201 of 4,202 files read: ✅ 4,128 · 🟡 69 · 🔴 2 · 🗺️ 0 · ⛔ 2.
+4,202 of 4,202 files read: ✅ 4,129 · 🟡 69 · 🔴 2 · 🗺️ 0 · ⛔ 2.
 Written by `text-store.yml` (decision 0033).
 
 ## To read again (73)
@@ -4444,7 +4444,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_244_1961](1961/pp_244_1961.txt) · 6 pages · 99.4%
 - ✅ [pp_245_1961](1961/pp_245_1961.txt) · 4 pages · 99.9%
 
-## 1960 (25)
+## 1960 (26)
 
 - 🟡 [pp_29_1960](1960/pp_29_1960.txt) · 4 pages · 88.3%
 - ✅ [pp_30_1960](1960/pp_30_1960.txt) · 3 pages · 100.0%
@@ -4471,3 +4471,4 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_51_1960](1960/pp_51_1960.txt) · 5 pages · 99.3%
 - ✅ [pp_52_1960](1960/pp_52_1960.txt) · 3 pages · 98.5%
 - ✅ [pp_53_1960](1960/pp_53_1960.txt) · 5 pages · 99.8%
+- ✅ [pp_54_1960](1960/pp_54_1960.txt) · 3 pages · 99.8%
