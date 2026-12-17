@@ -1,12 +1,13 @@
 # PP: stored texts
 
-4,101 of 4,202 files read: ✅ 4,031 · 🟡 67 · 🔴 1 · 🗺️ 0 · ⛔ 2.
+4,126 of 4,202 files read: ✅ 4,055 · 🟡 67 · 🔴 2 · 🗺️ 0 · ⛔ 2.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (70)
+## To read again (71)
 
 - ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
 - ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpjfvkrxp7/pp_34_1971.pdf' as type pdf.
+- 🔴 [pp_41_1961](1961/pp_41_1961.txt) · 7 pages · 55.6%: 56% of the words are known; page 1: under 70% of its words known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
@@ -4194,10 +4195,12 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_37_1962](1962/pp_37_1962.txt) · 2 pages · 99.7%
 - ✅ [pp_38_1962](1962/pp_38_1962.txt) · 8 pages · 98.5%
 
-## 1961 (169)
+## 1961 (194)
 
 - ✅ [pp_1_1961](1961/pp_1_1961.txt) · 3 pages · 99.4%
 - ✅ [pp_2_1961](1961/pp_2_1961.txt) · 3 pages · 96.2%
+- ✅ [pp_3_1961](1961/pp_3_1961.txt) · 9 pages · 99.6%
+- ✅ [pp_4_1961](1961/pp_4_1961.txt) · 2 pages · 100.0%
 - ✅ [pp_10_1961](1961/pp_10_1961.txt) · 15 pages · 99.6%
 - ✅ [pp_11_1961](1961/pp_11_1961.txt) · 2 pages · 94.7%
 - ✅ [pp_12_1961](1961/pp_12_1961.txt) · 7 pages · 99.7%
@@ -4220,6 +4223,29 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_29_1961](1961/pp_29_1961.txt) · 12 pages · 99.5%
 - ✅ [pp_30_1961](1961/pp_30_1961.txt) · 8 pages · 99.6%
 - ✅ [pp_31_1961](1961/pp_31_1961.txt) · 8 pages · 98.7%
+- ✅ [pp_32_1961](1961/pp_32_1961.txt) · 8 pages · 99.6%
+- ✅ [pp_33_1961](1961/pp_33_1961.txt) · 8 pages · 99.7%
+- ✅ [pp_34_1961](1961/pp_34_1961.txt) · 8 pages · 99.5%
+- ✅ [pp_35_1961](1961/pp_35_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_36_1961](1961/pp_36_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_37_1961](1961/pp_37_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_38_1961](1961/pp_38_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_39_1961](1961/pp_39_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_40_1961](1961/pp_40_1961.txt) · 8 pages · 99.8%
+- 🔴 [pp_41_1961](1961/pp_41_1961.txt) · 7 pages · 55.6%
+- ✅ [pp_42_1961](1961/pp_42_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_43_1961](1961/pp_43_1961.txt) · 8 pages · 99.8%
+- ✅ [pp_44_1961](1961/pp_44_1961.txt) · 8 pages · 99.6%
+- ✅ [pp_45_1961](1961/pp_45_1961.txt) · 8 pages · 99.3%
+- ✅ [pp_46_1961](1961/pp_46_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_47_1961](1961/pp_47_1961.txt) · 8 pages · 99.0%
+- ✅ [pp_48_1961](1961/pp_48_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_49_1961](1961/pp_49_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_50_1961](1961/pp_50_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_51_1961](1961/pp_51_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_52_1961](1961/pp_52_1961.txt) · 8 pages · 99.4%
+- ✅ [pp_53_1961](1961/pp_53_1961.txt) · 8 pages · 99.5%
+- ✅ [pp_54_1961](1961/pp_54_1961.txt) · 8 pages · 99.3%
 - ✅ [pp_100_1961](1961/pp_100_1961.txt) · 9 pages · 99.6%
 - ✅ [pp_101_1961](1961/pp_101_1961.txt) · 4 pages · 100.0%
 - ✅ [pp_102_1961](1961/pp_102_1961.txt) · 8 pages · 99.5%
