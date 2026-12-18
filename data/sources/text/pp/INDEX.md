@@ -1,14 +1,15 @@
 # PP: stored texts
 
-4,727 of 4,902 files read: ✅ 4,651 · 🟡 72 · 🔴 2 · 🗺️ 0 · ⛔ 2.
+4,752 of 4,902 files read: ✅ 4,675 · 🟡 73 · 🔴 2 · 🗺️ 0 · ⛔ 2.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (76)
+## To read again (77)
 
 - ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
 - ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpjfvkrxp7/pp_34_1971.pdf' as type pdf.
 - 🔴 [pp_41_1961](1961/pp_41_1961.txt) · 7 pages · 55.6%: 56% of the words are known; page 1: under 70% of its words known; page 2: under 70% of its words known; page 3: under 70% of its words known; page 4: under 70% 
 - 🔴 [pp_7_1984_2](1984/pp_7_1984_2.txt) · 2 pages · 67.4%: 67% of the words are known; page 1: under 70% of its words known; page 2: a picture and no text
+- 🟡 [pp_17_1950](1950/pp_17_1950.txt) · 14 pages · 78.9%: 79% of the words are known
 - 🟡 [pp_49_1986](1986/pp_49_1986.txt) · 8 pages · 79.0%: 79% of the words are known; page 3: under 70% of its words known
 - 🟡 [pp_22_2021_1_4](2021/pp_22_2021_1_4.txt) · 4 pages · 79.9%: 80% of the words are known; page 2: under 70% of its words known; page 3: under 70% of its words known
 - 🟡 [pp_5_1984_2](1984/pp_5_1984_2.txt) · 4 pages · 80.1%: 80% of the words are known; page 3: under 70% of its words known
@@ -4957,7 +4958,7 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_50_1952](1952/pp_50_1952.txt) · 11 pages · 99.3%
 - ✅ [pp_51_1952](1952/pp_51_1952.txt) · 12 pages · 99.4%
 
-## 1951 (68)
+## 1951 (73)
 
 - ✅ [pp_1_1951](1951/pp_1_1951.txt) · 3 pages · 99.6%
 - ✅ [pp_2_1951](1951/pp_2_1951.txt) · 11 pages · 99.6%
@@ -4965,6 +4966,9 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_4_1951](1951/pp_4_1951.txt) · 6 pages · 99.7%
 - ✅ [pp_5_1951](1951/pp_5_1951.txt) · 2 pages · 99.7%
 - ✅ [pp_6_1951](1951/pp_6_1951.txt) · 4 pages · 96.5%
+- ✅ [pp_7_1951](1951/pp_7_1951.txt) · 2 pages · 99.7%
+- ✅ [pp_8_1951](1951/pp_8_1951.txt) · 2 pages · 97.7%
+- ✅ [pp_9_1951](1951/pp_9_1951.txt) · 7 pages · 98.9%
 - ✅ [pp_10_1951](1951/pp_10_1951.txt) · 5 pages · 98.7%
 - ✅ [pp_11_1951](1951/pp_11_1951.txt) · 2 pages · 99.6%
 - ✅ [pp_12_1951](1951/pp_12_1951.txt) · 7 pages · 98.5%
@@ -5027,3 +5031,28 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_69_1951](1951/pp_69_1951.txt) · 3 pages · 98.6%
 - ✅ [pp_70_1951](1951/pp_70_1951.txt) · 3 pages · 99.0%
 - ✅ [pp_71_1951](1951/pp_71_1951.txt) · 11 pages · 98.1%
+- ✅ [pp_72_1951](1951/pp_72_1951.txt) · 2 pages · 98.8%
+- ✅ [pp_73_1951](1951/pp_73_1951.txt) · 2 pages · 94.4%
+
+## 1950 (20)
+
+- ✅ [pp_1_1950](1950/pp_1_1950.txt) · 7 pages · 97.2%
+- ✅ [pp_10_1950](1950/pp_10_1950.txt) · 2 pages · 99.6%
+- ✅ [pp_11_1950](1950/pp_11_1950.txt) · 2 pages · 100.0%
+- ✅ [pp_12_1950](1950/pp_12_1950.txt) · 4 pages · 99.5%
+- ✅ [pp_13_1950](1950/pp_13_1950.txt) · 3 pages · 98.8%
+- ✅ [pp_14_1950](1950/pp_14_1950.txt) · 9 pages · 99.2%
+- ✅ [pp_15_1950](1950/pp_15_1950.txt) · 5 pages · 98.5%
+- ✅ [pp_16_1950](1950/pp_16_1950.txt) · 6 pages · 99.5%
+- 🟡 [pp_17_1950](1950/pp_17_1950.txt) · 14 pages · 78.9%
+- ✅ [pp_18_1950](1950/pp_18_1950.txt) · 2 pages · 93.7%
+- ✅ [pp_19_1950](1950/pp_19_1950.txt) · 3 pages · 99.7%
+- ✅ [pp_20_1950](1950/pp_20_1950.txt) · 3 pages · 99.2%
+- ✅ [pp_21_1950](1950/pp_21_1950.txt) · 3 pages · 100.0%
+- ✅ [pp_22_1950](1950/pp_22_1950.txt) · 2 pages · 99.6%
+- ✅ [pp_23_1950](1950/pp_23_1950.txt) · 6 pages · 99.2%
+- ✅ [pp_24_1950](1950/pp_24_1950.txt) · 2 pages · 99.0%
+- ✅ [pp_25_1950](1950/pp_25_1950.txt) · 2 pages · 100.0%
+- ✅ [pp_26_1950](1950/pp_26_1950.txt) · 2 pages · 99.5%
+- ✅ [pp_27_1950](1950/pp_27_1950.txt) · 3 pages · 99.3%
+- ✅ [pp_28_1950](1950/pp_28_1950.txt) · 18 pages · 99.4%
