@@ -16,7 +16,7 @@ const styles = stylex.create({
     fontSize: size.sm,
     fontWeight: 400,
     insetBlockStart: 0,
-    insetInlineEnd: 0,
+    insetInlineEnd: space.s6,
     lineHeight: 1.25,
     opacity: {
       default: 0,
@@ -32,7 +32,7 @@ const styles = stylex.create({
 });
 
 /**
- * "#" over the right end of a pasal heading, shown when the pointer is on the heading or the link,
+ * "#" over the right end of a pasal heading, just before its fold arrow, shown when the pointer is on the heading or the link,
  * and on focus: a link to the pasal. It comes just before the fold, never inside its `<summary>`.
  * A top-level fold contains its layout, which keeps the heading's top margin inside it, so the
  * link starts that far down (the margins of `lawText.articleHeading` and `firstArticle`).

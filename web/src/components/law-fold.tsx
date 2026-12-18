@@ -9,19 +9,16 @@ import { holdHash, whenInPage } from "../lib/hash-landing.ts";
 import { collapse } from "../styles/collapse.ts";
 import { css } from "../styles/css.ts";
 import { fold, foldHead } from "../styles/markers.stylex.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const CLOSED = ":not([open])";
 const HEAD_HOVER = ":hover";
 const VIEW_TOP = 100;
-const WIDE = "@media (min-width: 961px)";
 
 const styles = stylex.create({
   top: {
     containIntrinsicSize: "none auto 60rem",
     contentVisibility: "auto",
-    marginInlineStart: { [WIDE]: `calc(-1 * ${space.s6})`, default: null },
-    paddingInlineStart: { [WIDE]: space.s6, default: null },
   },
   summary: {
     borderRadius: size.radius,
@@ -32,29 +29,24 @@ const styles = stylex.create({
     outlineOffset: { default: null, ":focus-visible": 2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
     outlineWidth: { default: null, ":focus-visible": 3 },
+    paddingInlineEnd: space.s6,
     position: "relative",
   },
   chevron: {
-    alignSelf: "flex-start",
     blockSize: 16,
     color: {
       default: color.textMuted,
-      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.accent,
+      [stylex.when.ancestor(HEAD_HOVER, foldHead)]: color.text,
     },
     display: "inline-block",
     inlineSize: 16,
-    insetInlineStart: {
-      default: `calc(-1 * ${space.s6})`,
-      [media.tablet]: "auto",
-    },
+    insetInlineEnd: 0,
     marginBlockStart: "calc((1lh - 16px) / 2)",
-    marginInlineEnd: { default: null, [media.tablet]: space.s1 },
-    position: { default: "absolute", [media.tablet]: "relative" },
+    position: "absolute",
     transform: {
-      default: "rotate(90deg)",
-      [stylex.when.ancestor(CLOSED, fold)]: "none",
+      default: "rotate(-90deg)",
+      [stylex.when.ancestor(CLOSED, fold)]: "rotate(90deg)",
     },
-    verticalAlign: { default: null, [media.tablet]: "top" },
     "::before": {
       blockSize: 7,
       borderBlockEndColor: "currentColor",
@@ -71,19 +63,14 @@ const styles = stylex.create({
       transform: "rotate(-45deg)",
     },
   },
-  flexItem: { marginInlineEnd: 0 },
 });
 
-/** The arrow hanging in the left margin of a fold's heading (before the text on narrow screens). */
-export const FoldChevron = (props: { flexItem?: boolean }) => (
-  <span
-    class={css(
-      styles.chevron,
-      collapse.turn,
-      props.flexItem === true && styles.flexItem
-    )}
-    aria-hidden="true"
-  />
+/**
+ * The arrow at the right end of a fold's heading, so every heading starts on the text's left edge:
+ * down while the fold is closed, up while it is open. Its `<summary>` keeps the room for it.
+ */
+export const FoldChevron = () => (
+  <span class={css(styles.chevron, collapse.turn)} aria-hidden="true" />
 );
 
 /** A native `<details>` that is open in the HTML and folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */

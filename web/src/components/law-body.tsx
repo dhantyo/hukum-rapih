@@ -33,6 +33,7 @@ const styles = stylex.create({
     flexWrap: "wrap",
     fontFamily: font.ui,
     minBlockSize: size.tap,
+    paddingInlineEnd: space.s6,
     position: "relative",
   },
   summaryTitle: { fontWeight: 600 },
@@ -65,7 +66,7 @@ const PartFold = (props: {
     class={css(props.base, fold)}
   >
     <summary class={css(styles.preambleSummary, foldHead)}>
-      <FoldChevron flexItem />
+      <FoldChevron />
       <span class={css(styles.summaryTitle)}>{props.title}</span>
       <Show when={props.meta}>
         <span class={css(styles.summaryMeta)}>{props.meta}</span>
