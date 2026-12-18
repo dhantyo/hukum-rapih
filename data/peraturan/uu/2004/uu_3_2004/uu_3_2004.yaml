@@ -50,11 +50,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_2004_2004-01-15.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 29
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 1e3baa95e35bb78e4d7c9b50755c1d0562ef25a505f4ef9ada15b92f1d800235
+  pdf_sha256: b8a763b62099300197dc176c1581a5027e9ec14fff6c06deefb833ef507a1333
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9995
 pdf_sha256: 1e3baa95e35bb78e4d7c9b50755c1d0562ef25a505f4ef9ada15b92f1d800235
@@ -88,5 +88,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/45332/uu-no-23-tahun-1999
       note: null
 uji_materi: null
-recheck: 'quoted_wording: the wording it quotes is read as its own structure (parser
-  v26, rule S42)'
