@@ -122,7 +122,7 @@ const styles = stylex.create({
   stack: { gap: space.s2, display: "grid" },
   item: {
     padding: `${space.s1} ${space.s3}`,
-    borderColor: { [checked]: color.accent, default: color.line },
+    borderColor: { [checked]: color.text, default: color.line },
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
@@ -133,7 +133,7 @@ const styles = stylex.create({
       default: "transparent",
     },
     boxSizing: "border-box",
-    color: { [checked]: color.accent, default: color.text },
+    color: { [checked]: color.text, default: color.text },
     cursor: "pointer",
     display: "inline-flex",
     fontFamily: "inherit",

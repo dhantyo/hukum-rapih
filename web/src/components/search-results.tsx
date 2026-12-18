@@ -46,7 +46,7 @@ export const searchStyles = stylex.create({
     marginBlockStart: space.s1,
   },
   tag: {
-    color: color.accent,
+    color: color.text,
     fontSize: size.xs,
     fontWeight: 600,
     letterSpacing: "0.06em",
@@ -83,7 +83,7 @@ export const searchStyles = stylex.create({
     paddingBlock: space.s1,
     paddingInline: space.s3,
     backgroundColor: "transparent",
-    color: color.accent,
+    color: color.text,
     cursor: "pointer",
     fontSize: size.sm,
     marginBlockStart: space.s3,

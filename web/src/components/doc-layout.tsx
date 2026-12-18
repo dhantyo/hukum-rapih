@@ -143,7 +143,7 @@ const styles = stylex.create({
   },
   thumb: {
     borderRadius: size.radius,
-    backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
+    backgroundColor: { [DRAGGED]: color.text, default: color.lineStrong },
     inlineSize: "100%",
   },
   text: {
@@ -172,8 +172,8 @@ const styles = stylex.create({
     borderStartEndRadius: size.radius,
     color: {
       default: color.textMuted,
-      ":focus-visible": color.accent,
-      ":hover": color.accent,
+      ":focus-visible": color.text,
+      ":hover": color.text,
     },
     cursor: "pointer",
     display: { default: "none", [media.tablet]: "grid" },
@@ -235,7 +235,7 @@ const styles = stylex.create({
     blockSize: size.tap,
     color: {
       default: color.textMuted,
-      ":hover": color.accent,
+      ":hover": color.text,
     },
     cursor: "pointer",
     display: "grid",

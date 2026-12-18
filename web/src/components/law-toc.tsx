@@ -50,8 +50,8 @@ const styles = stylex.create({
     blockSize: size.tap,
     color: {
       default: color.textMuted,
-      ":is([data-pressed])": color.accent,
-      ":hover": color.accent,
+      ":is([data-pressed])": color.text,
+      ":hover": color.text,
     },
     cursor: "pointer",
     display: "grid",
@@ -81,7 +81,7 @@ const styles = stylex.create({
   },
   tickMark: {
     backgroundColor: {
-      [current]: color.accent,
+      [current]: color.text,
       default: color.lineStrong,
       ":hover": color.textMuted,
     },
@@ -100,13 +100,14 @@ const styles = stylex.create({
     },
     textDecoration: "none",
     borderInlineStartColor: {
-      [current]: color.accent,
+      [current]: color.text,
       default: "transparent",
     },
     borderInlineStartStyle: "solid",
     borderInlineStartWidth: space.hairline,
-    color: { [current]: color.accent, default: color.text },
+    color: color.text,
     display: "block",
+    fontWeight: { [current]: 600, default: null },
     lineHeight: 1.35,
     paddingInlineEnd: space.s3,
     paddingInlineStart: `calc(${space.s3} - ${space.hairline})`,
@@ -166,7 +167,7 @@ const styles = stylex.create({
       ":is([data-mk=mod])": color.modBackground,
     },
     color: {
-      [current]: color.accent,
+      [current]: color.text,
       default: color.text,
       ":is([data-mk=del])": color.delText,
       ":is([data-mk=ins])": color.insText,

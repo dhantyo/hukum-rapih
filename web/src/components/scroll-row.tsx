@@ -50,7 +50,7 @@ const styles = stylex.create({
   thumb: {
     borderRadius: size.radius,
     backgroundColor: {
-      [DRAGGING]: color.accent,
+      [DRAGGING]: color.text,
       default: color.lineStrong,
     },
     blockSize: "100%",

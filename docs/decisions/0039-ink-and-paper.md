@@ -2,6 +2,8 @@
 
 Date: 2026-12-09 · Decided by the owner
 
+Superseded by [0061](0061-monochrome-with-blue-links.md) (monochrome, blue only for links).
+
 The redesign first tried a Swiss black-and-red look (pure black on white, one hard red). It
 was dropped the same day: reading long legal text on it strained the eyes. The look is now ink
 on paper: a warm off-white ground, softened ink, one deep ink-blue accent, hairline rules, square
