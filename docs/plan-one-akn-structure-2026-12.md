@@ -219,6 +219,14 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    `lampiran_start` reads, so it gives none. Its services schedules print four columns without
    rules between them, which `find_tables` reads as one, so a table of one column is left as
    lines; a long table goes on over Lampiran pages with its heading rows on each.
+   2026-12-18: the other 36 files read with `keep` off. Kept: UU 11/1951, UU 8/1955, UU 2/1994,
+   UU 10/2008, UU 9/2008, UU 35/2009, UU 1/2012, UU 8/2012, UU 12/2014, UU 11/2017, UU 29/2022 and
+   UU 7/2023, whose cells read as printed; a heading row repeated on each page is the heading, and a
+   page number inside a table's frame is not a row. Left as lines: the typewriter and 1957-58
+   budget tables (mostly empty cells, numbers of several rows in one cell), the budget reports
+   whose text layer is garbled (UU 7/2017, UU 12/2019, UU 18/2023, UU 60/2024, UU 15/2025), the
+   budget laws of 2013-15 whose columns run together (UU 23/2013, UU 14/2015, UU 3/2015), and
+   the 2003 files, where no table is read now.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
    imported as records with relations first (decision 0032).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
