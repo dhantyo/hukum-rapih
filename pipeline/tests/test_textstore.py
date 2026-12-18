@@ -120,6 +120,32 @@ def test_a_law_whose_files_the_store_holds_is_reparsed_without_a_download(tmp_pa
     assert (path.parent / version["text"]).read_text() == (tmp_path / "from_pdf" / version["text"]).read_text()
 
 
+def test_a_file_whose_repaired_copy_the_store_holds_is_reparsed_from_that_copy(tmp_path, monkeypatch):
+    """2026-12-18: UU 1/2021 was left out of the reparse without a word, as the store holds the
+    archive's repaired copy of its English annex and the mirror lacks BPK's own file."""
+    from recfactory import make_record
+
+    from hukum_rapih.records import load_record, save_record
+    from hukum_rapih.sources import peraturan_bpk as bpk
+
+    copy = pdf_of(tmp_path / "copy.pdf", LAW, ["Pasal 1", "Satu ayat.", "Pasal 2", "Dua ayat."])
+    own = pdf_of(tmp_path / "own.pdf", LAW, ["Pasal 1", "Satu ayat.", "Pasal 2", "Dua ayat.", ""])
+    archive(monkeypatch, {"pp_5_2020": copy}, originals={"pp_5_2020": own})
+    monkeypatch.setattr(bpk, "from_mirror", lambda name, data: None)
+    data = tmp_path / "data"
+    list(textstore.run(data / "sources/text", ("pp",)))
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(data / "sources/text"))
+    rec = make_record("pp_5_2020", tanggal_penetapan="2020-05-01", bpk={"id": 1, "files": [
+        {"url": "u", "bpk_file_id": 1, "filename": "f.pdf",
+         "sha256": hashlib.sha256(own.read_bytes()).hexdigest()}]})
+    path = bpk.record_path(data, rec["id"])
+    path.parent.mkdir(parents=True)
+    save_record(path, rec)
+
+    assert list(bpk.reparse(data)) == ["ok   pp_5_2020: reparsed, from the text store, 2 pasal"]
+    assert load_record(path)["versions"][0]["pdf_sha256"] == hashlib.sha256(copy.read_bytes()).hexdigest()
+
+
 def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):
     pdf = pdf_of(tmp_path / "pp_5_2020.pdf", LAW)
     archive(monkeypatch, {"pp_5_2020": pdf})

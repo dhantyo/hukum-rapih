@@ -675,6 +675,7 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
                     continue
                 note = retext(pdfs[0], rec, path.parent, pdfs[1:])
         else:
+            yield f"skip {rec['id']}: a file is neither in the text store nor on archive.org"
             continue
         save_record(path, rec)
         yield f"ok   {rec['id']}: reparsed, {note}"
