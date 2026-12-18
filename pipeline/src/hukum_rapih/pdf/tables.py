@@ -26,6 +26,7 @@ SNAP = 6
 LINE_GAP = 3            # words whose baselines are this close (in points) stand on one line
 MARK = "␞TABLE "   # opens the line a table stands on; never printed in a law
 LIST_START = re.compile(r"^(?:[a-z]\.|\d+\.|\d+\)|[a-z]\))\s")
+PAGE_NUMBER = re.compile(r"-\s*\d{1,4}\s*-")     # "- 3 -" printed inside a table's frame
 Word = tuple[float, float, float, float, str]
 
 
@@ -113,6 +114,12 @@ def _cells(table, words: list[Word]) -> list[list[str]]:
     return [["\n".join(t for k in span if (t := row[k])) for span in spans] for row in rows]
 
 
+def _page_number(row: list[str]) -> bool:
+    """A row holding only the page number, printed inside the table's frame (2026-12-18: "- 3 -"
+    on UU 9/2008's chemical schedule) is not a row of the table."""
+    return [PAGE_NUMBER.fullmatch(cell.strip()) is not None for cell in row if cell.strip()] == [True]
+
+
 def read_tables(page: pymupdf.Page, rows: list[str]) -> list[PageTable]:
     """The tables of ``page``, each with the range of the stored ``rows`` of the page it covers."""
     words = [w[:5] for w in page.get_text("words")]
@@ -124,7 +131,8 @@ def read_tables(page: pymupdf.Page, rows: list[str]) -> list[PageTable]:
             continue
         first = _best(printed[0], stored, 0, 0)
         last = _best(printed[-1], stored, first, first + len(printed) - 1)
-        cells = [row for row in _cells(table, words) if any(row)]     # a heading's wrapped line
+        # an empty row is a heading's wrapped line
+        cells = [row for row in _cells(table, words) if any(row) and not _page_number(row)]
         # one column: a box, or columns printed without rules between them, whose lines run
         # together in its cells (2026-12-16: UU 1/2021's services schedules); the lines stay
         if not cells or len(cells[0]) < 2:
@@ -191,10 +199,19 @@ def join(tables: list[dict]) -> dict:
     """The tables of consecutive pages as one: each later page's repeated header is dropped and a
     row that runs on from the page before is joined to that row, cell by cell."""
     first, rows = tables[0], [list(r) for r in tables[0]["rows"]]
+    header = first["header"] or _repeated_heading(tables)
     for table in tables[1:]:
-        body = table["rows"][table["header"]:]
+        body = table["rows"][table["header"] or header:]
         if body and rows and _runs_on(body[0]) and len(body[0]) == len(rows[-1]):
             rows[-1] = [_join_cell(a, b) for a, b in zip(rows[-1], body[0], strict=True)]
             body = body[1:]
         rows += body
-    return {"header": first["header"], "rows": rows}
+    return {"header": header, "rows": rows}
+
+
+def _repeated_heading(tables: list[dict]) -> int:
+    """1 when every later page opens with the first page's first row: a heading printed again on
+    each page with no row numbering the columns under it (2026-12-18: UU 10/2008's electoral
+    districts, "NO. PROVINSI JUMLAH KURSI ..." over each page); else 0."""
+    heading = tables[0]["rows"][:1]
+    return int(len(tables) > 1 and all(table["rows"][:1] == heading for table in tables[1:]))
