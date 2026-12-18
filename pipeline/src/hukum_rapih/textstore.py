@@ -198,14 +198,24 @@ def current(s: StoredText) -> bool:
 
 
 @functools.cache
+def _current_texts(root: Path) -> tuple[tuple[StoredText, Path], ...]:
+    """Every current stored text, with its ``.yaml``."""
+    texts = ((StoredText.model_validate(load_yaml(meta.read_text())), meta)
+             for meta in sorted(root.glob("*/*/*.yaml")))
+    return tuple((s, meta) for s, meta in texts if current(s))
+
+
+@functools.cache
 def _by_sha256(root: Path) -> dict[str, Path]:
     """sha256 of the file read -> its ``.yaml``, for every current stored text."""
-    out = {}
-    for meta in sorted(root.glob("*/*/*.yaml")):
-        s = StoredText.model_validate(load_yaml(meta.read_text()))
-        if current(s):
-            out[s.sha256] = meta
-    return out
+    return {s.sha256: meta for s, meta in _current_texts(root)}
+
+
+@functools.cache
+def _repaired(root: Path) -> dict[str, str]:
+    """BPK's sha256 -> the sha256 of the archive's repaired copy read in its place, when the
+    mirror lacks BPK's own file (``original: missing``)."""
+    return {s.bpk_sha256: s.sha256 for s, _ in _current_texts(root) if s.original == "missing"}
 
 
 class StoredPdf(NamedTuple):
@@ -221,8 +231,16 @@ def _stored_meta(sha256: str) -> Path | None:
 
 
 def stored_pdf(sha256: str | None) -> StoredPdf | None:
-    """The PDF of these bytes as a ``StoredPdf``, when the store holds its current text."""
-    return StoredPdf(sha256) if sha256 and _stored_meta(sha256) else None
+    """The PDF of these bytes as a ``StoredPdf``, when the store holds its current text, else
+    the archive's repaired copy of them that the store read because the mirror lacks BPK's own
+    file: the same document in other bytes (2026-12-18: UU 1/2021's English annex)."""
+    root = store_dir()
+    if not sha256 or not root or not root.is_dir():
+        return None
+    if sha256 in _by_sha256(root):
+        return StoredPdf(sha256)
+    copy = _repaired(root).get(sha256)
+    return StoredPdf(copy) if copy else None
 
 
 def sha256_of(pdf: Path | StoredPdf) -> str:
