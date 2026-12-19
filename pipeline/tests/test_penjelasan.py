@@ -248,14 +248,33 @@ def test_lampiran_is_named_by_its_printed_number(label, name):
     assert attachment_name(label) == name
 
 
-@pytest.mark.xfail(strict=True, reason="known gap: a quoted LAMPIRAN heading starts a new Lampiran")
 def test_lampiran_heading_quoted_as_an_example_does_not_start_a_lampiran():
-    # UU 12/2011 Lampiran II item 194 ("Contoh: LAMPIRAN I" / "LAMPIRAN II"): 4 Lampiran instead of 2
+    # UU 12/2011 Lampiran II items 194-195 ("Contoh: LAMPIRAN I" / "LAMPIRAN II", "Contoh:" / "LAMPIRAN I"):
+    # 4 Lampiran instead of 2 (rule S46)
     items = [f"{n}. Ketentuan teknik penyusunan." for n in range(187, 194)]   # far into Lampiran II
     doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN I", "Naskah akademik.", "LAMPIRAN II", *items,
                              "194. Tiap lampiran diberi nomor urut.", "Contoh: LAMPIRAN I", "LAMPIRAN II",
-                             "195. Judul lampiran."])
+                             "195. Judul lampiran.", "Contoh:", "LAMPIRAN I", "UNDANG-UNDANG REPUBLIK INDONESIA",
+                             "196. Nama lampiran."])
     assert [b.label for b in kinds(doc, "lampiran")] == ["LAMPIRAN I", "LAMPIRAN II"]
+    assert [b.text for b in kinds(doc, "lampiran_text")][-6:] == [
+        "LAMPIRAN II", "195. Judul lampiran.", "Contoh:", "LAMPIRAN I", "UNDANG-UNDANG REPUBLIK INDONESIA",
+        "196. Nama lampiran."]
+
+
+@pytest.mark.parametrize(("sentence", "labels"), [
+    (["Contoh 2 rumusan norma perubahan Lampiran dalam Lampiran suatu", "Peraturan Perundang-undangan:"],
+     ["LAMPIRAN II"]),                                                      # UU 13/2022: the example
+    (["Contoh 2 rumusan norma perubahan Lampiran.", "Peraturan Perundang-undangan."],
+     ["LAMPIRAN II", "LAMPIRAN I"]),                                        # no colon: not shown as one
+    (["Contoh 2 rumusan norma", "perubahan Lampiran dalam Lampiran", "suatu", "Peraturan Perundang-undangan:"],
+     ["LAMPIRAN II", "LAMPIRAN I"]),                                        # longer than a sentence shows
+])
+def test_a_lampiran_heading_after_an_example_over_lines_is_the_example(sentence, labels):
+    # 2026-12-19: UU 13/2022 Lampiran II, "Contoh 2 rumusan norma perubahan Lampiran …" (rule S46)
+    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN II", "24. Perubahan Lampiran.", *sentence,
+                             "LAMPIRAN I", "PERATURAN PRESIDEN REPUBLIK INDONESIA"])
+    assert [b.label for b in kinds(doc, "lampiran")] == labels
 
 
 def test_penjelasan_after_the_copy_certification_is_kept():          # UU 2/2025 lost it before
