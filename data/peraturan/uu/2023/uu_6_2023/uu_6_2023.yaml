@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_2023_2023-03-31.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: de73c84f11d4e721a4c0e66cadadac7f698941ec8adff5934e70f32dc885fdae
   ocr: true
@@ -39,7 +39,7 @@ versions:
   ocr_fixed: 10
   ocr_unknown: 393
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9999
     ocr_unknown_rate: 0.0022

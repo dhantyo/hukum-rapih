@@ -32,15 +32,15 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2012_2012-05-11.txt
   pasal_count: 328
-  parser_version: 21
+  parser_version: 30
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 6b89fe631cf47254dfa446118e3a3b4fd3bdc55bd3c3467dee57814ef4026d80
   extra_pdf_sha256:
   - d6f2dd96069e9ebd3b8f214c030c992e0968d4762505d4123b52196a4c5318b2
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9991
+    word_coverage: 0.9921
 pdf_sha256: 2a74ead73044d4fb44048b8f46634992a2b474d9f9cf4a15e4e9151878715c76
 tanggal_pengundangan: '2012-05-11'
 tanggal_berlaku: '2012-05-11'

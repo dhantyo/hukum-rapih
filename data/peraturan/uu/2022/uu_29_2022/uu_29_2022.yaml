@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_29_2022_2022-12-08.txt
   pasal_count: 23
-  parser_version: 27
+  parser_version: 30
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 11be614cb68c26ed93438b68d535a852a51d820688fcfdccf30ba2a5a4b799db
   extra_pdf_sha256:
@@ -41,8 +41,8 @@ versions:
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9987
-    ocr_unknown_rate: 0.0395
+    word_coverage: 0.9983
+    ocr_unknown_rate: 0.0345
 pdf_sha256: 11be614cb68c26ed93438b68d535a852a51d820688fcfdccf30ba2a5a4b799db
 tanggal_pengundangan: '2022-12-08'
 tanggal_berlaku: '2022-12-08'

@@ -34,13 +34,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2008_2008-03-31.txt
   pasal_count: 320
-  parser_version: 21
+  parser_version: 30
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd8db3406e0fea57ec32058df2e5275319615d68eb187c8446678d51d8e88573
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.999
+    word_coverage: 0.9913
 pdf_sha256: eff6f9cf80c0da0f113b57f7723a5f7f7f9691ae4aa968fb64224f10f9206c7f
 tanggal_pengundangan: '2008-03-31'
 tanggal_berlaku: '2008-03-31'

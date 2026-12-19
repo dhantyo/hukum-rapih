@@ -3,6 +3,7 @@ put back into the stored page as one line and written as a Bluebell TABLE (2026-
 printed its 144 table pages as lines of its five columns run together)."""
 
 import json
+from itertools import pairwise
 from types import SimpleNamespace
 
 import pymupdf
@@ -57,6 +58,17 @@ def test_the_tables_of_consecutive_pages_are_one_table():
          "a. Penetapan standar nasional pendidikan.\nb. Pengelolaan pendidikan tinggi."],
         ["2.", "Kurikulum", "---"],
     ]}
+
+
+def test_a_heading_printed_on_each_page_without_column_numbers_is_the_heading_once():
+    # 2026-12-18: UU 10/2008's electoral districts repeat their heading row over each page
+    heading = ["NO.", "PROVINSI", "JUMLAH KURSI"]
+    page_1 = [heading, ["1.", "Nanggroe Aceh Darussalam", "13"]]
+    page_2 = [heading, ["2.", "Sumatera Utara", "30"]]
+
+    blocks, _ = _lampiran(_line(page_1, header=0), _line(page_2, header=0))
+
+    assert json.loads(blocks[0].text) == {"header": 1, "rows": [heading, *page_1[1:], *page_2[1:]]}
 
 
 def test_a_table_is_written_as_an_akoma_ntoso_table_the_lampiran_page_reads():
@@ -153,3 +165,19 @@ def test_a_table_of_one_column_is_left_as_lines(monkeypatch):     # UU 1/2021's 
                             lambda self, **_: SimpleNamespace(tables=[found]))
         rows = ["- 2 -", "NO SUB URUSAN DAERAH", "PROVINSI", "1 2 3", "1. Kurikulum a. Penetapan"]
         assert read_tables(page, rows) == []
+
+
+def test_a_page_number_inside_a_tables_frame_is_not_a_row(monkeypatch):
+    # 2026-12-18: UU 9/2008's chemical schedule had "- 3 -" as a row; find_tables' frame is given
+    xs = [40, 80, 220, 360]
+
+    def row(top, bottom):
+        return SimpleNamespace(cells=[(a, top, b, bottom) for a, b in pairwise(xs)])
+
+    found = SimpleNamespace(bbox=(40, 10, 360, 130), rows=[row(10, 30), row(90, 130)])
+    with _ruled_page() as doc:
+        page = doc[0]
+        monkeypatch.setattr(type(page), "find_tables", lambda self, **_: SimpleNamespace(tables=[found]))
+        [table] = read_tables(page, ["- 2 -", "1. Kurikulum a. Penetapan", "b. Pengelolaan"])
+
+    assert table.rows == [["1.", "Kurikulum", "a. Penetapan\nb. Pengelolaan"]]
