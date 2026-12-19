@@ -223,6 +223,20 @@ def test_numbered_lampiran_after_the_signatures_are_read_one_by_one():   # UU 5/
     assert heads == ["ATTACHMENT Lampiran 1", "ATTACHMENT Lampiran 2"]
 
 
+@pytest.mark.parametrize(("cover", "labels", "heading_as_text"), [
+    (6, ["LAMPIRAN I", "LAMPIRAN II"], 1),                 # a cover page, then the same Lampiran
+    (7, ["LAMPIRAN I", "LAMPIRAN I", "LAMPIRAN II"], 0),   # more than a cover: read as printed
+])
+def test_a_lampiran_heading_printed_again_after_its_cover_page_is_the_same_lampiran(cover, labels, heading_as_text):
+    # 2026-12-19: UU 1/2021 printed each annex's heading on its cover page and again over the
+    # annex, and listed each annex twice (rule S45)
+    title = ["SEBAGAIMANA DIRUJUK DALAM PASAL 2.4", *["KETENTUAN ASAL BARANG"] * (cover - 1)]
+    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN I", *title, "LAMPIRAN I",
+                             "MENGACU PADA PASAL 2.4", "LAMPIRAN II", "PENJADWALAN KOMITMEN TARIF"])
+    assert [b.label for b in kinds(doc, "lampiran")] == labels
+    assert [b.text for b in kinds(doc, "lampiran_text")].count("LAMPIRAN I") == heading_as_text
+
+
 @pytest.mark.parametrize(("label", "name"), [
     ("LAMPIRAN II", "Lampiran II"),                         # was "Lampiran Ii" (UU 12/2011)
     ("LAMPIRAN. 1", "Lampiran 1"),                          # UU 12/1953
@@ -237,7 +251,8 @@ def test_lampiran_is_named_by_its_printed_number(label, name):
 @pytest.mark.xfail(strict=True, reason="known gap: a quoted LAMPIRAN heading starts a new Lampiran")
 def test_lampiran_heading_quoted_as_an_example_does_not_start_a_lampiran():
     # UU 12/2011 Lampiran II item 194 ("Contoh: LAMPIRAN I" / "LAMPIRAN II"): 4 Lampiran instead of 2
-    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN I", "Naskah akademik.", "LAMPIRAN II",
+    items = [f"{n}. Ketentuan teknik penyusunan." for n in range(187, 194)]   # far into Lampiran II
+    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN I", "Naskah akademik.", "LAMPIRAN II", *items,
                              "194. Tiap lampiran diberi nomor urut.", "Contoh: LAMPIRAN I", "LAMPIRAN II",
                              "195. Judul lampiran."])
     assert [b.label for b in kinds(doc, "lampiran")] == ["LAMPIRAN I", "LAMPIRAN II"]
