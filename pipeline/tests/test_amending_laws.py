@@ -1,5 +1,7 @@
 """Amending laws (Pasal I/II): the law's own pasal vs the amended law's quoted pasal."""
 
+import pytest
+
 from hukum_rapih.pdf.structure import parse_lines
 
 
@@ -114,3 +116,25 @@ def test_quoted_wording_is_written_as_a_quote_under_its_change():               
     assert [n["tag"] for n in point["children"]] == ["p", "quote"]
     assert point["children"][1]["children"][0]["num"] == "7"
     assert read["anchors"] == {"art_I": "pasal-i", "art_II": "pasal-ii"}     # Pasal 7 is the amended law's
+
+
+
+LATE_VERB = ["2. Ketentuan huruf D Bab II sebagaimana tercantum", "dalam Lampiran I Undang-Undang Nomor 12 Tahun",
+             "2011 tentang Pembentukan Peraturan Perundang-", "undangan sebagaimana telah diubah dengan Undang-",
+             "Undang Nomor 15 Tahun 2019 tentang Perubahan atas", "Undang-Undang Nomor 12 Tahun 2011 tentang",
+             "Pembentukan Peraturan Perundang-undangan diubah,", "sehingga menjadi sebagaimana tercantum dalam",
+             "Lampiran I yang merupakan bagian tidak terpisahkan", "dari Undang-Undang ini."]
+MISPRINTED_VERB = ["2. Pasal 31 ayat (5) di hapus.", "3. Ketentuan Pasal 31A diubah sehingga berbunyi sebagai berikut:",
+                   "Pasal 31A", "Hakim wajib memeriksa."]
+
+
+@pytest.mark.parametrize(("changes", "items"), [
+    (LATE_VERB, ["a.", "1.", "2."]),            # 2026-12-19: UU 13/2022's point 18, "diubah" on its 7th line
+    (MISPRINTED_VERB, ["a.", "1.", "2.", "3."]),   # UU 3/2009's point 10, "di hapus": the next line's verb
+])
+def test_a_change_whose_verb_comes_late_in_its_sentence_is_the_next_change(changes, items):
+    # 2026-12-19: UU 13/2022's points 18 and 19 were read into the quoted Pasal 99 (rule S42)
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal I", "1. Ketentuan Pasal 99 diubah sehingga berbunyi sebagai berikut:",
+                       "Pasal 99", "Ketentuan lebih lanjut diatur dengan Peraturan Presiden.", *changes,
+                       "Pasal II", "Undang-Undang ini mulai berlaku pada tanggal diundangkan."])
+    assert [b.label for b in kinds(doc, "item")] == items
