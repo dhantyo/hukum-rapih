@@ -33,6 +33,7 @@ const lineageEntry = v.object({
   title: v.string(),
   lane: v.pipe(v.number(), v.integer(), v.minValue(0)),
   inForce: v.boolean(),
+  inTopic: v.optional(v.boolean(), true),
   replaces: v.array(lawPath),
   enactedAs: v.nullable(point),
   end: v.nullable(point),

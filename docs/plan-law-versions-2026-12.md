@@ -208,8 +208,10 @@ of written" table of `docs/ARCHITECTURE.md` with the checks above.
 ### The rules (mockup of 2026-12-19, real data)
 
 Built on 2026-12-19 in decision 0065, with these differences: a dashed stem is a partial repeal;
-more than three changes of one kind in a year are one label instead of a fan; the trunk, levels,
-dasar hukum, the constitution's lane, the badge and the list view are not built yet.
+more than three changes of one kind in a year are one label instead of a fan; levels, dasar
+hukum, the constitution's lane, the badge and the list view are not built yet. The trunk was
+built the same day in decision 0066, as the topic's own lines, with laws one replacement outside
+the topic drawn paler.
 
 - **Lane:** a law with one predecessor in the family continues that predecessor's lane. A law
   that replaced several takes the middle lane, and the others bend into it at its date.

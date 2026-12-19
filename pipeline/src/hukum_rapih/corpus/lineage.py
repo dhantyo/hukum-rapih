@@ -30,12 +30,15 @@ class Lines:
     def __init__(self, regulations: Regulations) -> None:
         self._regulations = regulations
         self._replaced: dict[str, list[str]] = {}
+        self._replaced_by: dict[str, list[str]] = defaultdict(list)
         self._partly_by: dict[str, list[str]] = defaultdict(list)
         self._wholly_by: dict[str, list[str]] = defaultdict(list)
         for law in regulations.all:
             for repeal in law.repeals:
                 (self._wholly_by if repeal.whole else self._partly_by)[repeal.target].append(law.id)
             self._replaced[law.id] = self._replacements(law)
+            for earlier in self._replaced[law.id]:
+                self._replaced_by[earlier].append(law.id)
 
     def _replacements(self, law: Regulation) -> list[str]:
         if law.subject.casefold().startswith("pencabutan") or law.relationships["enacts"]:
@@ -47,6 +50,15 @@ class Lines:
         """The laws ``law_id`` replaced."""
         return self._replaced.get(law_id, [])
 
+    def neighbours(self, law_ids: set[str]) -> set[str]:
+        """``law_ids`` and the laws that replaced one of them or that one of them replaced, of
+        those that are drawn (dated and not themselves a change). One step only: an omnibus
+        such as UU 17/2023, which replaced ten health laws, would otherwise pull every line it
+        touches into a topic it shares one law with."""
+        drawn = {i for i in law_ids if _drawn(self._regulations.get(i))}
+        near = {n for i in drawn for n in self._replaced.get(i, []) + self._replaced_by[i]}
+        return drawn | {n for n in near if _drawn(self._regulations.get(n))}
+
     def partly_repealed_by(self, law_id: str) -> list[str]:
         return self._partly_by.get(law_id, [])
 
@@ -54,9 +66,15 @@ class Lines:
         return self._wholly_by.get(law_id, [])
 
 
+def _drawn(law: Regulation | None) -> bool:
+    return law is not None and not is_change(law) and bool(law.tanggal_penetapan)
+
+
 def topic_timeline(regulations: Regulations, lines: Lines, members: list[Regulation]
                    ) -> list[dict[str, Any]]:
-    """The laws of a topic that are drawn, oldest first, each with its lane (0 the top one)."""
+    """The laws of a topic that are drawn, oldest first, each with its lane (0 the top one),
+    and the laws outside the topic that replaced them or that they replaced (``inTopic``
+    false). The topic's own lines are its trunk: they come first and keep straight."""
     return _Timeline(regulations, lines, members).entries()
 
 
@@ -64,9 +82,9 @@ class _Timeline:
     def __init__(self, regulations: Regulations, lines: Lines, members: list[Regulation]) -> None:
         self._regulations = regulations
         self._lines = lines
-        heads = [m for m in members if not is_change(m) and m.tanggal_penetapan]
-        self._laws = sorted(heads, key=lambda m: (m.tanggal_penetapan, m.id))
-        ids = {law.id for law in self._laws}
+        self._in_topic = {m.id for m in members}
+        ids = lines.neighbours(self._in_topic)
+        self._laws = sorted(map(regulations.get, ids), key=lambda m: (m.tanggal_penetapan, m.id))
         self._before = {law.id: [p for p in lines.replaced(law.id) if p in ids]
                         for law in self._laws}
         self._after: dict[str, list[str]] = defaultdict(list)
@@ -99,18 +117,26 @@ class _Timeline:
 
     def _lanes(self) -> dict[str, int]:
         """A law continues the lane of the law it replaced; one that replaced several takes the
-        middle one of theirs; a lane another law already continues is not taken twice."""
+        middle one of theirs; a lane another law already continues is not taken twice. The
+        topic's own line runs straight: a law of the topic takes the lane of a law of the topic
+        it replaced, and a law outside it never takes a lane that a law of the topic continues
+        (UU 20/2002 and UU 30/2009 both replaced UU 15/1985)."""
         lane: dict[str, int] = {}
         holder: dict[int, str] = {}
         for law in self._laws:
-            own = sorted(lane[p] for p in self._before[law.id] if holder[lane[p]] == p)
+            free = [p for p in self._before[law.id] if holder[lane[p]] == p]
+            if law.id in self._in_topic:
+                free = [p for p in free if p in self._in_topic] or free
+            else:
+                free = [p for p in free if not self._in_topic.intersection(self._after[p])]
+            own = sorted(lane[p] for p in free)
             lane[law.id] = own[len(own) // 2] if own else len(holder)
             holder[lane[law.id]] = law.id
         return lane
 
     def entries(self) -> list[dict[str, Any]]:
         lanes = self._lanes()
-        return _live_lanes_first([self._entry(law, lanes[law.id]) for law in self._laws])
+        return _trunk_first([self._entry(law, lanes[law.id]) for law in self._laws])
 
     def _entry(self, law: Regulation, lane: int) -> dict[str, Any]:
         """A replaced law is not drawn in force, whatever its status says: BPK still lists
@@ -122,6 +148,7 @@ class _Timeline:
         in_force = law.status == IN_FORCE and not replaced
         return {
             **_point(law), "title": law.subject or law.title, "lane": lane, "inForce": in_force,
+            "inTopic": law.id in self._in_topic,
             "replaces": [f"/{self._regulations.get(p).path}" for p in self._before[law.id]],
             "enactedAs": None if enacted is None else _point(enacted),
             "end": None if replaced or in_force else self._end(law),
@@ -134,14 +161,17 @@ class _Timeline:
         return None if by is None else _point(by)
 
 
-def _live_lanes_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Lanes renumbered from the top: those with a law in force first, then by their latest
-    law or change, newest first."""
-    rank: dict[int, tuple[bool, str]] = {}
+def _trunk_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Lanes renumbered from the top: those whose law in force is the topic's first, then those
+    with a law of the topic, then those with a law in force, then by their latest law or
+    change, newest first."""
+    rank: dict[int, tuple[bool, ...]] = {}
     for entry in entries:
         latest = max([entry["date"], *(r["date"] for r in entry["revisions"])])
-        live, newest = rank.get(entry["lane"], (False, ""))
-        rank[entry["lane"]] = (live or entry["inForce"], max(newest, latest))
+        topic_live, topic, live, newest = rank.get(entry["lane"], (False, False, False, ""))
+        rank[entry["lane"]] = (topic_live or (entry["inTopic"] and entry["inForce"]),
+                               topic or entry["inTopic"], live or entry["inForce"],
+                               max(newest, latest))
     order = sorted(rank, key=lambda k: rank[k], reverse=True)
     return [{**entry, "lane": order.index(entry["lane"])} for entry in entries]
 

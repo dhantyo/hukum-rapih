@@ -37,7 +37,7 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - Production domain: attach it to the `web` Worker (whether a plain CNAME works for a Worker is not yet known).
 - A law's family as versions and revisions (`docs/plan-law-versions-2026-12.md`): a collection page again, with laws that replaced one another as versions and amendments as their revisions. Proposal only; five questions for the owner at its end.
 - Tags (decision 0064), not done yet: topics in search; a topic page lists every law at once (the largest, OTONOMI DAERAH DAN PEMERINTAH DAERAH, 442 rows, was 368 KB of HTML, 42 KB gzip, in dev on 2026-12-19).
-- Topic timeline (decision 0065), not done yet: the trunk, level bands, dasar hukum lines, the constitution's lane, the split fan, the confirmed badge and a list view for phones (plan section 6). Laws with no `tanggal_penetapan` are not drawn.
+- Topic timeline (decisions 0065, 0066), not done yet: level bands, dasar hukum lines, the constitution's lane, the split fan, the confirmed badge and a list view for phones (plan section 6). Laws with no `tanggal_penetapan` are not drawn.
 - Dev warns `STRICT_READ_UNTRACKED` ("condition" read directly in `<Show>`) from `components/version-strip.tsx` on every law page with a strip (seen 2026-12-19 on `/uu/12/2003/` and `/uu/11/2008/`).
 - Design review of 2026-12-18 (rendered from the full corpus at 1440px and 390px; not done yet):
   - On a phone the law text starts below the first screen: the two-row header, title block, the open version strip, the notice bar and the loose "Penjelasan menurut teks asli …" line come first on UU 11/2008. `DESIGN.md` says each block above the text is one closed line below 1344px; the strip renders open.

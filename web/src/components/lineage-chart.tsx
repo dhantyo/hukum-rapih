@@ -32,11 +32,12 @@ const styles = stylex.create({
   tick: { stroke: color.line },
   line: { fill: "none", stroke: color.lineStrong, strokeWidth: 2 },
   inForce: { stroke: color.text, strokeWidth: 3 },
+  outside: { opacity: 0.45 },
   stem: { stroke: color.lineStrong, strokeWidth: 1 },
   partial: { strokeDasharray: "3 3" },
   dot: { fill: color.lineStrong },
   dotInForce: { fill: color.text },
-  label: { overflow: "hidden", position: "absolute", whiteSpace: "nowrap" },
+  label: { position: "absolute", whiteSpace: "nowrap" },
   cite: { fontWeight: 600 },
   title: {
     overflow: "hidden",
@@ -71,7 +72,7 @@ const bendPath = (fromY: number, toX: number, toY: number) => {
 };
 
 const LawStrokes = (props: { law: PlacedLaw }) => (
-  <g>
+  <g class={css(!props.law.entry.inTopic && styles.outside)}>
     <line
       class={css(styles.line, props.law.entry.inForce && styles.inForce)}
       x1={props.law.x}
@@ -125,12 +126,12 @@ const LawStrokes = (props: { law: PlacedLaw }) => (
   </g>
 );
 
-const Lines = (props: { layout: LineageLayout }) => (
+const Lines = (props: { layout: LineageLayout; width: number }) => (
   <svg
     aria-hidden="true"
     class={css(styles.svg)}
     height={props.layout.height + AXIS}
-    width={props.layout.width + RIGHT_ROOM_FOR_LABELS}
+    width={props.width}
   >
     <For each={props.layout.cuts}>
       {(cut) => (
@@ -157,7 +158,7 @@ const Lines = (props: { layout: LineageLayout }) => (
     <For each={props.layout.connectors}>
       {(connector) => (
         <path
-          class={css(styles.line)}
+          class={css(styles.line, connector.outside && styles.outside)}
           d={bendPath(connector.fromY, connector.toX, connector.toY)}
         />
       )}
@@ -233,7 +234,7 @@ const Note = (props: { note: PlacedNote }) => (
 );
 
 const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
-  <div>
+  <div class={css(!props.law.entry.inTopic && styles.outside)}>
     <div
       class={css(styles.label)}
       style={{
@@ -257,6 +258,7 @@ const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
       </Show>
       <span class={css(accessibility.visuallyHidden)}>
         {`, ${props.law.entry.dateLabel}`}
+        <Show when={!props.law.entry.inTopic}>{", di luar topik ini"}</Show>
         <Show when={props.law.entry.replaces.length > 0}>
           {`, menggantikan ${props.law.entry.replaces.map(props.citeOf).join(", ")}`}
         </Show>
@@ -284,13 +286,21 @@ const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
  * A topic's laws on lanes over time (decision 0065): a law's line runs from its date until the law
  * that replaced it, bending into that law's lane, or to the right edge while it is in force. Its
  * changes hang under the line; a Perppu forks under it and rejoins at the UU that enacted it.
- * Lines are drawn in an SVG; every label is a link in the page, lane by lane.
+ * The topic's own lines are on top and run straight; laws one replacement outside the topic are
+ * paler (decision 0066). Lines are drawn in an SVG; every label is a link in the page, lane by lane.
  */
 export const LineageChart = (props: { entries: LineageEntry[] }) => {
   const layout = createMemo(() => layoutLineage(props.entries));
 
   const laws = createMemo(() =>
     layout().laws.toSorted((a, b) => a.entry.lane - b.entry.lane || a.x - b.x)
+  );
+
+  const width = createMemo(() =>
+    Math.max(
+      layout().width + RIGHT_ROOM_FOR_LABELS,
+      ...layout().laws.map((law) => law.x + law.titleWidth + DOT)
+    )
   );
 
   const cites = createMemo(
@@ -303,14 +313,14 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
     <>
       <ScrollRow
         label="Riwayat pengaturan"
-        minWidth={`${layout().width + RIGHT_ROOM_FOR_LABELS}px`}
+        minWidth={`${width()}px`}
         startAtEnd
       >
         <div
           class={css(styles.chart)}
           style={{ height: `${layout().height + AXIS}px` }}
         >
-          <Lines layout={layout()} />
+          <Lines layout={layout()} width={width()} />
           <For each={laws()}>{(law) => <Law citeOf={citeOf} law={law} />}</For>
           <For each={layout().ticks}>
             {(tick) => (
@@ -333,6 +343,11 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
         di lajur lain. Garis putus-putus: pencabutan sebagian. Lengkung di bawah
         garis: Perppu, sampai ditetapkan dengan UU. Bidang abu-abu: rentang
         tahun tanpa peraturan, dipersingkat.
+        <Show when={props.entries.some((entry) => !entry.inTopic)}>
+          {
+            " Pucat: peraturan di luar topik ini yang menggantikan atau digantikan peraturan topik ini."
+          }
+        </Show>
       </p>
     </>
   );
