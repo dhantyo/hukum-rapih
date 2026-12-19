@@ -260,7 +260,8 @@ The mockup was drawn from the records on 2026-12-19 and is not in this repositor
 
 ## 7. Tags, with a law and its amendments as the lowest level
 
-One concept: a **tag** (`topik`). `data/koleksi/` goes (owner, 2026-12-19).
+One concept: a **tag** (`topik`). `data/koleksi/` goes (owner, 2026-12-19). Built without the
+timeline (decision 0064): the files, BPK's subjects, `/topik/` pages and the row on a law's page.
 
 - **Levels:** a tag can have one parent. The lowest level is a single law and its amendments,
   with the strip of revisions under it, as a law's page shows it today (decision 0058):

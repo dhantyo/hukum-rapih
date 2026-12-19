@@ -36,7 +36,7 @@ RELEASE_ID = re.compile(r"[a-f0-9]{64}")
 
 # The parts of a stage that make a release. A stage may hold other files; they are left out.
 REQUIRED_PARTS = ("laws", "pagefind", "law-catalog.json", "listings")
-OPTIONAL_PARTS = ("collections", "drafts")
+OPTIONAL_PARTS = ("collections", "drafts", "topik")
 
 
 class ReleaseError(Exception):

@@ -31,7 +31,7 @@ data/
   peraturan/<jenis>/<tahun>/<id>/          one folder per regulation
     <id>.yaml                              title, status, relationships, versions, history
     <id>_<YYYY-MM-DD>.txt                  each text version, dated (Bluebell)
-  koleksi/<slug>.yaml                      a named law family: short name, base law, aliases
+  topik/<slug>.yaml                        a tag: a topic, or a law's own tag (short name, law, aliases) (decision 0064)
   ruu/<slug>/
     ruu.yaml                               stages, every known document with provenance
     versions/<doc id>.txt                  draft texts (Bluebell)
@@ -109,6 +109,7 @@ Indonesian proxies (decision 0030) or while it lets other IPs in. See [sources.m
 | Check workflow files | `actionlint` (rhysd, pinned v1.7.7), job `actionlint` in `ci.yml` | shellcheck integration off (style notes only) |
 | Word diff in the corpus export (`pipeline/`) | `rapidiff` 0.3.0 (Rust `similar`, Myers, a prebuilt wheel) followed by the semantic cleanup of the Python `diff-match-patch`, in `corpus/compare.py` | measured 2026-11-25 on 400 paragraph pairs: 61 ms against 383 ms for pure Python `diff-match-patch`; 379 of 400 groupings equal the JavaScript engine's. In the full export (13,311 calls) the word diff takes 2.6 s of 126 s |
 | Matching reworded ayat, finding where text went | TF-IDF cosine similarity (standard information-retrieval weighting) | common legal words weigh little; a pointer is shown only for a clear best match |
+| Topics for laws | BPK's `subjek` on each record, as printed, as the top level (decision 0064) | no taxonomy of our own was written; BPK gives a subject to 2,089 of the 2,105 published laws (2026-12-19). Topic pages reuse the `/peraturan/` rows (`law_row`, `LawRows`) and the law page's `Breadcrumbs` |
 | Comparison layout | Synopsis / DIM-style side-by-side table | [decision 0006](decisions/0006-comparison-as-synopsis.md), layout now [0045](decisions/0045-one-comparer-for-bills.md); `xmldiff` tried and rejected |
 | Keeping what was read from a PDF | One text file per PDF, a page closed by a form feed as pdftotext closes pages, plus a YAML file; laid out as `frenicohansen/idn-dharmasastra-archive` lays out its mappings | [decision 0033](decisions/0033-text-store.md). Considered 2026-12-10: git LFS (the store is text, which git packs well, and LFS has a bandwidth quota), a Hugging Face dataset (a second place to keep in step with `data/`), the Actions cache as now (drops what is not used for 7 days) |
 | A Lampiran picture as WebP in R2 (decision 0024) | PyMuPDF renders the page clipped to its images; `cwebp` (Ubuntu's `webp`) encodes; `rclone` copies, as `deploy.yml` does | `lampiran-pictures.yml`. Checked 2026-12-14: PyMuPDF 1.26 writes no WebP and Pillow is not a pipeline dependency; the agent routine named in decision 0024 is not needed to choose the area, which is the union of the page's images |

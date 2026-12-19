@@ -29,6 +29,7 @@ from .regulations import (
 )
 from .search import SearchRecords
 from .titles import law_heading
+from .topik import Topics, topic_href
 from .versions import VersionRow, version_rows
 from .write import UNDEFINED, js_object, write_json
 
@@ -67,6 +68,7 @@ class Laws:
     def __init__(self, data_dir: Path, types: frozenset[str] | None = SITE_TYPES) -> None:
         self.regulations = Regulations(data_dir, types)
         self.collections = Collections(data_dir, self.regulations)
+        self.topics = Topics(data_dir, self.regulations, self.collections)
         self._pictures_root = data_dir / "sources" / "pictures"
         self._amending: dict[str, dict | None] = {}
         self._rows: dict[str, list] = {}
@@ -259,6 +261,7 @@ class Laws:
             "revokedBy": self._revokers(law), "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),
+            "topik": [{"name": t.name, "href": topic_href(t)} for t in self.topics.of(law.id)],
         }
 
 

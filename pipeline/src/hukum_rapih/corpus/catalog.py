@@ -61,7 +61,9 @@ def _has_text(law: Regulation) -> bool:
     return any(v.get("text") for v in law.versions)
 
 
-def _law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
+def law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
+    """One row of a list of laws (``/peraturan/``, a topic): ``LawRow`` in
+    ``web/src/server/records/listings.ts``."""
     relations = law.relationships
     return {
         "u": f"/{law.path}", "title": law.subject or law.title, "short": laws.short_name(law),
@@ -76,7 +78,7 @@ def _law_row(laws: Laws, law: Regulation) -> dict[str, Any]:
 
 
 def _overview(laws: Laws, listed: list[Regulation]) -> dict[str, Any]:
-    return {"recent": [_law_row(laws, law) for law in listed[:RECENT_LAWS]]}
+    return {"recent": [law_row(laws, law) for law in listed[:RECENT_LAWS]]}
 
 
 def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:

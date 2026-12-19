@@ -2,6 +2,7 @@ import type { Collection, CollectionComparisonView } from "./collections.ts";
 import { chaptersOfText } from "./compare-span.ts";
 import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
+  TopicLink,
   DocumentBody,
   DocumentView,
   PanelSection,
@@ -32,6 +33,7 @@ export type MergedPage =
       at: "text";
       comparable: boolean;
       lampiran?: { law: string; names: readonly string[] };
+      topics?: TopicLink[];
     }
   | { at: "comparison"; comparison?: CollectionComparisonView };
 
@@ -122,6 +124,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     eyebrow: version.baseTitle,
     title: version.title,
     subtitle: collection.named ? collection.title : undefined,
+    topics: page.at === "text" ? page.topics : undefined,
     status: {
       kind: "status",
       state: version.status?.key,

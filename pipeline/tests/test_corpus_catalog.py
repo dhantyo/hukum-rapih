@@ -56,9 +56,9 @@ def _release(tmp_path: Path, listed: tuple[str, ...] = ("uu/1/1950", "uu/3/2020"
     if perppu:
         _law(data, "perppu_2_2022", tentang="CIPTA KERJA", status="tidak_berlaku",
              tanggal_penetapan="2022-12-30", source_url=BPK)
-    (data / "koleksi").mkdir()
-    (data / "koleksi" / "minerba.yaml").write_text(yaml.safe_dump(
-        {"slug": "uu-minerba", "name": "UU Minerba", "base": "uu_4_2009",
+    (data / "topik").mkdir()
+    (data / "topik" / "minerba.yaml").write_text(yaml.safe_dump(
+        {"slug": "uu-minerba", "name": "UU Minerba", "law": "uu_4_2009",
          "aliases": ["Minerba"]}))
     (data / "ruu" / "contoh").mkdir(parents=True)
     (data / "ruu" / "contoh" / "ruu.yaml").write_text(DRAFT, encoding="utf-8")

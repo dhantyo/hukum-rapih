@@ -80,7 +80,7 @@ Ids never contain the project name.
 ```
 data/peraturan/uu/2008/uu_11_2008/
   uu_11_2008.yaml                 details: title, status, relationships, versions, history (its versions and
-                                  changes, decision 0010); short names: data/koleksi/
+                                  changes, decision 0010); short names: data/topik/
   uu_11_2008_2008-04-21.txt       text as enacted (Bluebell / Akoma Ntoso)
 ```
 
@@ -113,6 +113,8 @@ the links stay in `archive_url` fields.
 | Compare two documents of a RUU | `/ruu/perampasan-aset/bandingkan/?v=ruu_perampasan-aset_2023-05_draft_pemerintah,ruu_perampasan-aset_2026-11-19_draft-final` |
 | RUU (its newest text, with stages and documents beside it) | `/ruu/perampasan-aset` |
 | RUU document | `/ruu/perampasan-aset/ruu_perampasan-aset_2026-11-19_draft-final` |
+| Topics (the top ones) | `/topik/` |
+| One topic: the tags under it and its laws (decision 0064) | `/topik/pertambangan-migas-mineral-dan-energi/`; the slug of a BPK subject is `slugify` of its name, a file's is its `slug` |
 
 ## Worked examples
 

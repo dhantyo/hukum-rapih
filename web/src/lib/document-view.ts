@@ -11,6 +11,12 @@ import type { TextOutline } from "./text-outline.ts";
 import { isPresent } from "./text.ts";
 import type { ColumnOption } from "./version-pair.ts";
 
+/** A topic a law is in, as its record names it. */
+export interface TopicLink {
+  name: string;
+  href: string;
+}
+
 export interface Crumb {
   href?: string;
   label: string;
@@ -210,6 +216,8 @@ export interface DocumentView {
   eyebrow: string;
   title: string;
   subtitle?: string;
+  /** The narrowest topics the law is in (decision 0064), under the title; none on a comparison. */
+  topics?: TopicLink[];
   status: StatusView;
   /** Absent when the document has no other version to show. */
   versions?: VersionStripView;

@@ -1,7 +1,7 @@
 """Collections ("koleksi"): a law and the laws that amend it, under the
-name people use for them ("UU ITE") (``web/src/lib/koleksi.ts``). Named ones come from
-``data/koleksi/*.yaml``; every other amended law gets an unnamed collection titled after its
-subject. Members are derived from the relationships in the law records. A collection holds the
+name people use for them ("UU ITE"): a law's own tag (decision 0064). Named ones come from the
+files of ``data/topik/`` that name a ``law``; every other amended law gets an unnamed collection
+titled after its subject. Members are derived from the relationships in the law records. A collection holds the
 versions of its base law only; a law the base revoked is a relation (decision 0058).
 """
 
@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
 
-from ..yamlio import load_yaml
+from ..tag_files import read_tag_files
 from .jstext import locale_key, slugify
 from .regulations import Regulation, Regulations, amends_entry, cite_id, ordinal
 
@@ -22,10 +22,11 @@ Role = Literal["pokok", "perubahan", "pendahulu"]
 class Koleksi:
     slug: str
     name: str                # "UU ITE"; for unnamed ones the subject
-    named: bool              # has a common short name (a file in data/koleksi)
+    named: bool              # has a common short name (a file in data/topik)
     base: Regulation
     title: str = ""          # "Informasi dan Transaksi Elektronik"
     aliases: tuple[str, ...] = ()
+    parent: str | None = None  # the topic it sits under (``corpus/topik.py``)
 
     @property
     def path(self) -> str:
@@ -63,7 +64,7 @@ class Collections:
     def __init__(self, data_dir: Path, regulations: Regulations) -> None:
         self.regulations = regulations
         self._extra_members: dict[str, list[str]] = {}
-        named = self._named(data_dir / "koleksi")
+        named = self._named(data_dir)
         taken = {k.base.id for k in named}
         slugs = {k.slug for k in named}
         unnamed = []
@@ -84,17 +85,16 @@ class Collections:
                 if member.role != "pendahulu":
                     self._of.setdefault(member.id, koleksi)
 
-    def _named(self, folder: Path) -> list[Koleksi]:
+    def _named(self, data_dir: Path) -> list[Koleksi]:
         found = []
-        for path in sorted(folder.glob("*.yaml")) if folder.exists() else []:
-            data = load_yaml(path.read_text(encoding="utf-8"))
-            base = self.regulations.get(data["base"])
+        for tag in read_tag_files(data_dir):
+            base = None if tag.law is None else self.regulations.get(tag.law)
             if base is None:
                 continue
-            found.append(Koleksi(data["slug"], data["name"], True, base,
-                                 base.subject if data.get("title") is None else data["title"],
-                                 tuple(data.get("aliases") or ())))
-            self._extra_members[data["slug"]] = data.get("members") or []
+            found.append(Koleksi(tag.slug, tag.name, True, base,
+                                 base.subject if tag.title is None else tag.title,
+                                 tag.aliases, tag.parent))
+            self._extra_members[tag.slug] = list(tag.members)
         return sorted(found, key=lambda k: locale_key(k.name))
 
     def of(self, law_id: str) -> Koleksi | None:

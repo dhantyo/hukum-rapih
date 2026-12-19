@@ -12,7 +12,7 @@ One file per JSON object in `server/records/`: a valibot schema, an inferred typ
 
 ## The CI corpus
 
-`pnpm run build` prerenders `/` and `/peraturan/` from a corpus (`HUKUM_CORPUS_DIR`); with none, each read throws, `Errored` answers 500 and the crawler reports `Pages that did not render`. The `web` job in `.github/workflows/ci.yml` points it at `fixtures/corpus/`, written by hand: `active-release` (the id `fixture`) and `releases/fixture/listings/overview.json` (`{ "recent": [] }`) and `drafts.json` (`[]`), the only records those pages read while prerendering. It has no laws, so no law page is crawled. When a prerendered page reads another record, add that file here in the shape of its schema in `server/records/`; the build fails until you do.
+`pnpm run build` prerenders `/`, `/peraturan/` and `/topik/` from a corpus (`HUKUM_CORPUS_DIR`); with none, each read throws, `Errored` answers 500 and the crawler reports `Pages that did not render`. The `web` job in `.github/workflows/ci.yml` points it at `fixtures/corpus/`, written by hand: `active-release` (the id `fixture`) and `releases/fixture/listings/overview.json` (`{ "recent": [] }`) and `drafts.json` (`[]`), and `releases/fixture/topik/index.json` (`{ "topics": [] }`), the only records those pages read while prerendering. It has no laws, so no law page is crawled. When a prerendered page reads another record, add that file here in the shape of its schema in `server/records/`; the build fails until you do.
 
 ## Ids, paths and links
 

@@ -19,11 +19,14 @@ import {
   listDraftBills,
 } from "./drafts";
 import { getLampiran, getLaw, getLawOverview, getLawText } from "./laws";
+import { getTopic, listTopics } from "./topics.ts";
 
 export const lawQuery = query(getLaw, "law");
 export const lawTextQuery = query(getLawText, "law-text");
 export const lampiranQuery = query(getLampiran, "lampiran");
 export const overviewQuery = query(getLawOverview, "overview");
+export const topicsQuery = query(listTopics, "topics");
+export const topicQuery = query(getTopic, "topic");
 export const collectionQuery = query(getCollection, "collection");
 export const collectionTextQuery = query(getCollectionText, "collection-text");
 

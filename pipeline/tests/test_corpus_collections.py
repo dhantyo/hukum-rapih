@@ -75,9 +75,9 @@ def merged(tmp_path):
     """A named collection: a law and the one law that amends it, whose text we can read."""
     data = tmp_path / "data"
     _amended_family(data, AMENDING, order=1)
-    (data / "koleksi").mkdir()
-    (data / "koleksi" / "tambang.yaml").write_text(
-        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    (data / "topik").mkdir()
+    (data / "topik" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "law": "uu_4_2009"}))
     return _export(data, tmp_path / "out") / "uu-tambang"
 
 
@@ -147,9 +147,9 @@ ONE_AYAT = """BODY
 def test_a_change_of_one_ayat_keeps_the_others(tmp_path):          # Perppu 5/2008: Pasal 37A ayat (1)
     data = tmp_path / "data"
     _amended_family(data, ONE_AYAT, order=1)
-    (data / "koleksi").mkdir()
-    (data / "koleksi" / "tambang.yaml").write_text(
-        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    (data / "topik").mkdir()
+    (data / "topik" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "law": "uu_4_2009"}))
     merged = _export(data, tmp_path / "out") / "uu-tambang"
     pasal_4 = _read(merged, "latest")["text"]["body"][0]["children"][0]
     assert [(a["num"], a["children"][0]["text"]) for a in pasal_4["children"]] == [
@@ -338,9 +338,9 @@ PENETAPAN = """BODY
 
 def _export_named(data: Path, out: Path) -> Path:
     """Export with UU 4/2009 as the base of a named collection; its folder."""
-    (data / "koleksi").mkdir()
-    (data / "koleksi" / "tambang.yaml").write_text(
-        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "base": "uu_4_2009"}))
+    (data / "topik").mkdir()
+    (data / "topik" / "tambang.yaml").write_text(
+        yaml.safe_dump({"slug": "uu-tambang", "name": "UU Tambang", "law": "uu_4_2009"}))
     return _export(data, out) / "uu-tambang"
 
 

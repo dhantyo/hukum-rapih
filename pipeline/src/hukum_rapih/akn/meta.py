@@ -53,7 +53,7 @@ class LawContext:
     """One text version of a law and what its AKN file takes from other files in data/."""
     rec: dict
     version: dict
-    short_name: str | None        # the law's name in data/koleksi/
+    short_name: str | None        # the law's name in data/topik/
     # for each law in ``revoked_by`` whose record gives it, the full date that law took effect,
     # which is when the revocation takes effect (research-mk-relations-2026-11, Revocations)
     revoked_on: dict[str, str]

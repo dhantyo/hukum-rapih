@@ -269,7 +269,7 @@ class Record(_Model):
     year: int
     title: str
     tentang: str | None
-    short_name: str | None     # always None: short names live in data/koleksi/
+    short_name: str | None     # always None: short names live in data/topik/
     status: str | None
     tanggal_penetapan: Date | None
     tempat_penetapan: str | None

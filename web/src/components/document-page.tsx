@@ -89,6 +89,7 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         eyebrow={props.view.eyebrow}
         title={props.view.title}
         subtitle={props.view.subtitle}
+        topics={props.view.topics}
         headMeta={
           <>
             <Status status={props.view.status} />

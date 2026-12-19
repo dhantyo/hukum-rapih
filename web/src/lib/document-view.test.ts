@@ -119,6 +119,17 @@ describe(lawView, () => {
     expect(view.title).toBe("Informasi dan Transaksi Elektronik");
   });
 
+  it("lists the topics the law is in, as its record names them", () => {
+    const topik = [
+      {
+        name: "PERS, POS, DAN PERIKLANAN",
+        href: "/topik/pers-pos-dan-periklanan/",
+      },
+    ];
+
+    expect(lawView({ ...law, topik }).topics).toStrictEqual(topik);
+  });
+
   it("names the kind of a Perppu from its path, as the table does", () => {
     const view = lawView({
       ...law,
@@ -521,6 +532,15 @@ describe(mergedView, () => {
       ],
     });
     expect(view.versions?.versions.some((entry) => entry.here)).toBeFalsy();
+  });
+
+  it("keeps its law's topics on the text and drops them from a comparison", () => {
+    const topics = [{ name: "BUMN", href: "/topik/bumn/" }];
+
+    expect(mergedView(collection, { ...reading, topics }).topics).toStrictEqual(
+      topics
+    );
+    expect(mergedView(collection, { at: "comparison" }).topics).toBeUndefined();
   });
 
   it("makes the same page while the comparison is fetched: the layout and the panel are there, the body waits", () => {

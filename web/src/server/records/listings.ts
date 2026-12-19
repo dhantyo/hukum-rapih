@@ -4,7 +4,7 @@ import { parseRecord } from "../../lib/parse-record.ts";
 import { draftDocumentId, lawPath, slug } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 
-const lawRow = v.object({
+export const lawRow = v.object({
   u: lawPath,
   title: v.string(),
   short: v.nullable(v.string()),
