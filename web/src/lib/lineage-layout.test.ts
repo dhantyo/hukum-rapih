@@ -20,6 +20,7 @@ const law = (cite: string, date: string, more: Partial<LineageEntry> = {}) =>
   ({
     ...point(cite, date),
     title: cite,
+    level: "c",
     lane: 0,
     inForce: false,
     inTopic: true,
@@ -205,5 +206,49 @@ describe("labels", () => {
       "UU 14/2024",
     ]);
     expect(notes[0].changed).toBe(changed.u);
+  });
+});
+
+describe("bands", () => {
+  it("are left out while every law is of one level", () => {
+    const entries = [
+      law("UU 1/1990", "1990-01-01"),
+      law("UU 2/2000", "2000-01-01", { lane: 1 }),
+    ];
+
+    expect(layoutLineage(entries).bands).toStrictEqual([]);
+  });
+
+  it("hold each level's lanes under a heading, the height of those lanes", () => {
+    const entries = [
+      law("UU 1/1990", "1990-01-01"),
+      law("PP 1/1995", "1995-01-01", { level: "d", lane: 1 }),
+      law("PP 2/2005", "2005-01-01", { level: "d", lane: 2 }),
+    ];
+
+    const layout = layoutLineage(entries);
+    const [uu, pp] = layout.bands;
+
+    expect(
+      layout.bands.map(({ level, fromLane, toLane }) => [
+        level,
+        fromLane,
+        toLane,
+      ])
+    ).toStrictEqual([
+      ["c", 0, 1],
+      ["d", 1, 3],
+    ]);
+    const [first, second] = layout.lanes;
+
+    expect([first.top > uu.top, second.top > pp.top]).toStrictEqual([
+      true,
+      true,
+    ]);
+    expect([uu.top + uu.height, first.top + first.height]).toStrictEqual([
+      pp.top,
+      pp.top,
+    ]);
+    expect(pp.top + pp.height).toBe(layout.height);
   });
 });

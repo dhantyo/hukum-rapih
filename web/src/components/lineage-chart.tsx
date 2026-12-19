@@ -8,6 +8,7 @@ import {
   noteWords,
 } from "../lib/lineage-layout.ts";
 import type {
+  Band,
   LineageLayout,
   PlacedLaw,
   PlacedNote,
@@ -46,6 +47,26 @@ const styles = stylex.create({
     textOverflow: "ellipsis",
   },
   muted: { color: color.textMuted },
+  band: {
+    position: "absolute",
+    borderTopColor: color.line,
+    borderTopStyle: "solid",
+    borderTopWidth: 1,
+    left: 0,
+    width: "100%",
+  },
+  bandName: {
+    margin: 0,
+    backgroundColor: color.background,
+    color: color.textMuted,
+    display: "inline-block",
+    fontSize: size.xs,
+    fontWeight: 600,
+    paddingBlockStart: space.s1,
+    paddingInlineEnd: space.s2,
+    position: "sticky",
+    left: 0,
+  },
   year: {
     color: color.textMuted,
     position: "absolute",
@@ -282,12 +303,30 @@ const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
   </div>
 );
 
+const levelNames: Record<Band["level"], string> = {
+  a: "Undang-Undang Dasar 1945",
+  b: "Ketetapan MPR",
+  c: "Undang-Undang/Perppu",
+  d: "Peraturan Pemerintah",
+  e: "Peraturan Presiden",
+  f: "Peraturan Daerah Provinsi",
+  g: "Peraturan Daerah Kabupaten/Kota",
+};
+
+const BandHeading = (props: { band: Band }) => (
+  <div class={css(styles.band)} style={{ top: `${props.band.top}px` }}>
+    <h3 class={css(styles.bandName)}>{levelNames[props.band.level]}</h3>
+  </div>
+);
+
 /**
  * A topic's laws on lanes over time (decision 0065): a law's line runs from its date until the law
  * that replaced it, bending into that law's lane, or to the right edge while it is in force. Its
  * changes hang under the line; a Perppu forks under it and rejoins at the UU that enacted it.
  * The topic's own lines are on top and run straight; laws one replacement outside the topic are
- * paler (decision 0066). Lines are drawn in an SVG; every label is a link in the page, lane by lane.
+ * paler (decision 0066). Laws of more than one level sit in bands, one per level of UU 12/2011
+ * Pasal 7 ayat (1), the highest on top (decision 0067). Lines are drawn in an SVG; every label is
+ * a link in the page, lane by lane.
  */
 export const LineageChart = (props: { entries: LineageEntry[] }) => {
   const layout = createMemo(() => layoutLineage(props.entries));
@@ -309,6 +348,11 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
 
   const citeOf = (href: string) => cites().get(href) ?? href;
 
+  const lawsIn = (band: Band) =>
+    laws().filter(
+      (law) => law.entry.lane >= band.fromLane && law.entry.lane < band.toLane
+    );
+
   return (
     <>
       <ScrollRow
@@ -321,7 +365,25 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
           style={{ height: `${layout().height + AXIS}px` }}
         >
           <Lines layout={layout()} width={width()} />
-          <For each={laws()}>{(law) => <Law citeOf={citeOf} law={law} />}</For>
+          <Show
+            fallback={
+              <For each={laws()}>
+                {(law) => <Law citeOf={citeOf} law={law} />}
+              </For>
+            }
+            when={layout().bands.length > 0}
+          >
+            <For each={layout().bands}>
+              {(band) => (
+                <>
+                  <BandHeading band={band} />
+                  <For each={lawsIn(band)}>
+                    {(law) => <Law citeOf={citeOf} law={law} />}
+                  </For>
+                </>
+              )}
+            </For>
+          </Show>
           <For each={layout().ticks}>
             {(tick) => (
               <span

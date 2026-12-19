@@ -251,6 +251,7 @@ the topic drawn paler.
 - **Levels (added 2026-12-19):** the timeline is cut into bands, one per level of UU 12/2011
   Pasal 7 ayat (1): UUD, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota. The tag's
   own laws sit in their band in full ink; the other bands are paler.
+  Built in decision 0067; no band shows until a lower level is published.
 - **Dasar hukum:** a dotted line runs up from a law to the text of the law it rests on, as its
   Mengingat names it, landing on the version in force that day, with the pasal cited: "Pasal 5,
   33 · naskah asli" for UU 11/1967, "Pasal 5, 20, 33 · naskah setelah Perubahan 4" for UU 4/2009.
