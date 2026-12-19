@@ -203,13 +203,20 @@ def test_penjelasan_of_an_enacted_perppu_stays_in_the_lampiran_and_the_laws_own_
     assert "Presiden telah menetapkan" in penjelasan and "Dalam rangka" not in penjelasan
 
 
-@pytest.mark.xfail(strict=True, reason="known gap: closing lines are taken out of a Lampiran")
-def test_closing_formula_quoted_in_a_lampiran_stays_in_the_lampiran():
-    # UU 12/2011 Lampiran II items 161-173 (52 lines lost), UU 17/2016's attached Perppu (5 lines)
-    doc = parse_lines(LAW + ["Disahkan di Jakarta", "LAMPIRAN II", "161. Rumusan perintah pengundangan:", "Contoh:",
-                             "Agar setiap orang mengetahuinya, memerintahkan pengundangan …", "Disahkan di Jakarta",
-                             "pada tanggal …"])
-    assert [b.text for b in kinds(doc, "closing")] == ["Disahkan di Jakarta"]
+ORDER = "Agar setiap orang mengetahuinya, memerintahkan pengundangan …"
+
+
+@pytest.mark.parametrize(("after", "closing"), [
+    (["Agar setiap orang mengetahuinya, memerintahkan", "Disahkan di Jakarta", "pada tanggal …"], [ORDER, "Disahkan di Jakarta"]),
+    (["Diundangkan di Jakarta"], [ORDER, "Disahkan di Jakarta", "Diundangkan di Jakarta"]),   # not read yet: the law's
+    (["LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN ... NOMOR ..."], [ORDER, "Disahkan di Jakarta"]),   # blanks: a sample
+])
+def test_closing_formula_quoted_in_a_lampiran_stays_in_the_lampiran(after, closing):
+    # 2026-12-19, rule S47: UU 12/2011 Lampiran II items 161-173 (52 lines), UU 13/2022's Lampiran II
+    # examples, UU 17/2016's attached Perppu
+    doc = parse_lines(LAW + [ORDER, "Disahkan di Jakarta", "LAMPIRAN II", "161. Rumusan perintah pengundangan:",
+                             "Contoh:", *after])
+    assert [b.text for b in kinds(doc, "closing")] == closing
 
 
 def test_numbered_lampiran_after_the_signatures_are_read_one_by_one():   # UU 5/2003's maps, rule S43
