@@ -27,6 +27,8 @@ const law = (cite: string, date: string, more: Partial<LineageEntry> = {}) =>
     replaces: [],
     enactedAs: null,
     end: null,
+    struck: null,
+    revived: null,
     revisions: [],
     ...more,
   }) satisfies LineageEntry;
@@ -250,5 +252,47 @@ describe("bands", () => {
       pp.top,
     ]);
     expect(pp.top + pp.height).toBe(layout.height);
+  });
+});
+
+describe("MK rulings", () => {
+  const ruling = {
+    putusan: "1/PUU-I/2003",
+    url: "https://example.org/putusan.pdf",
+    date: "2013-05-28",
+    dateLabel: "28 Mei 2013",
+  };
+
+  const old = law("UU 1/1990", "1990-01-01", {
+    inForce: true,
+    revived: { by: point("UU 2/2010", "2010-01-01"), ruling },
+  });
+
+  const struck = law("UU 2/2010", "2010-01-01", {
+    lane: 1,
+    replaces: [old.u],
+    struck: ruling,
+  });
+
+  it("end a struck-down law on the day the ruling was read out", () => {
+    const entries = [old, struck];
+    const scale = new TimeScale(["1990-01-01", "2010-01-01", ruling.date]);
+    const drawn = placed(entries, "UU 2/2010");
+
+    expect([drawn.endX, noteWords(drawn.notes[0])]).toStrictEqual([
+      scale.x(ruling.date),
+      "dibatalkan oleh Putusan MK 1/PUU-I/2003",
+    ]);
+  });
+
+  it("keep the law it revived running, paused while the struck law stood", () => {
+    const entries = [old, struck];
+    const scale = new TimeScale(["1990-01-01", "2010-01-01", ruling.date]);
+    const drawn = placed(entries, "UU 1/1990");
+
+    expect([drawn.endX, drawn.pause]).toStrictEqual([
+      scale.width,
+      { fromX: scale.x("2010-01-01"), toX: scale.x(ruling.date) },
+    ]);
   });
 });

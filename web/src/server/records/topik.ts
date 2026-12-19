@@ -28,6 +28,13 @@ const revision = v.object({
   enacted: v.nullable(point),
 });
 
+const ruling = v.object({
+  putusan: v.string(),
+  url: v.pipe(v.string(), v.url()),
+  date: isoDate,
+  dateLabel: v.string(),
+});
+
 const lineageEntry = v.object({
   ...point.entries,
   title: v.string(),
@@ -38,6 +45,8 @@ const lineageEntry = v.object({
   replaces: v.array(lawPath),
   enactedAs: v.nullable(point),
   end: v.nullable(point),
+  struck: v.optional(v.nullable(ruling), null),
+  revived: v.optional(v.nullable(v.object({ by: point, ruling })), null),
   revisions: v.array(revision),
 });
 
@@ -62,6 +71,9 @@ export type LineageEntry = v.InferOutput<typeof lineageEntry>;
 export type LineagePoint = v.InferOutput<typeof point>;
 
 export type LineageRevision = v.InferOutput<typeof revision>;
+
+/** An MK ruling that the whole of a law does not bind (decision 0068). */
+export type LineageRuling = v.InferOutput<typeof ruling>;
 
 /** The top topics (decision 0064); a release made before topics has none. */
 export const readTopicIndex = async () => {

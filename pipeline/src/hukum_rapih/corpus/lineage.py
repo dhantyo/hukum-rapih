@@ -7,6 +7,10 @@ Perppu (the Perppu did the revoking). Revoking a law that only changed another i
 replacement either. A law with no date cannot be placed, so it is left out of the timeline (it
 is still in the topic's list).
 
+An MK ruling that the whole of a law does not bind ends its line on the day it was read out; a
+law the ruling says applies again was never replaced by the struck law, and runs on (decision
+0068).
+
 Each law sits in the band of its level (decision 0067): the huruf of UU 12/2011 Pasal 7 ayat (1)
 that names its kind, from "a" (the UUD 1945) down to "g" (Perda Kabupaten/Kota).
 """
@@ -16,7 +20,7 @@ from __future__ import annotations
 from collections import defaultdict
 from typing import Any
 
-from .regulations import Regulation, Regulations
+from .regulations import Regulation, Regulations, Ruling
 from .titles import tanggal
 
 IN_FORCE = "berlaku"
@@ -99,6 +103,8 @@ class _Timeline:
             for p in earlier:
                 self._after[p].append(law_id)
         self._revisions = {law.id: _revisions(regulations, lines, law) for law in self._laws}
+        self._revived_from = {earlier: law.id for law in self._laws if law.struck
+                              for earlier in law.struck.revives if earlier in self._before[law.id]}
         kept = self._with_history()
         self._laws = [law for law in self._laws if law.id in kept]
 
@@ -127,12 +133,15 @@ class _Timeline:
         middle one of theirs; a lane another law already continues is not taken twice. The
         topic's own line runs straight: a law of the topic takes the lane of a law of the topic
         it replaced, and a law outside it never takes a lane that a law of the topic continues
-        (UU 20/2002 and UU 30/2009 both replaced UU 15/1985). A lane holds laws of one level."""
+        (UU 20/2002 and UU 30/2009 both replaced UU 15/1985). A lane holds laws of one level. A
+        law struck down by a ruling that revived the law it replaced does not take that law's
+        lane (UU 17/2012 and UU 25/1992)."""
         lane: dict[str, int] = {}
         holder: dict[int, str] = {}
         for law in self._laws:
             free = [p for p in self._before[law.id] if holder[lane[p]] == p
-                    and _level(self._regulations.get(p)) == _level(law)]
+                    and _level(self._regulations.get(p)) == _level(law)
+                    and self._revived_from.get(p) != law.id]
             if law.id in self._in_topic:
                 free = [p for p in free if p in self._in_topic] or free
             else:
@@ -147,21 +156,30 @@ class _Timeline:
         return _trunk_first([self._entry(law, lanes[law.id]) for law in self._laws])
 
     def _entry(self, law: Regulation, lane: int) -> dict[str, Any]:
-        """A replaced law is not drawn in force, whatever its status says: BPK still lists
-        Perppu 37/1960 as "berlaku", which UU 11/1967 revokes in full (2026-12-19)."""
+        """A replaced law, or one an MK ruling struck down, is not drawn in force, whatever its
+        status says: BPK still lists Perppu 37/1960 as "berlaku", which UU 11/1967 revokes in
+        full, and UU 20/2002, which ruling 001-021-022/PUU-I/2003 struck down (2026-12-19)."""
         enacted = _dated(self._regulations, law.relationships["enacted_by"])
         revisions = self._revisions[law.id] + (
             [] if enacted is None else _revisions(self._regulations, self._lines, enacted))
-        replaced = bool(self._after[law.id])
-        in_force = law.status == IN_FORCE and not replaced
+        revived_from = self._revived_from.get(law.id)
+        replaced = any(later != revived_from for later in self._after[law.id])
+        in_force = law.status == IN_FORCE and not replaced and law.struck is None
         return {
             **_point(law), "title": law.subject or law.title, "level": _level(law), "lane": lane,
             "inForce": in_force, "inTopic": law.id in self._in_topic,
             "replaces": [f"/{self._regulations.get(p).path}" for p in self._before[law.id]],
             "enactedAs": None if enacted is None else _point(enacted),
-            "end": None if replaced or in_force else self._end(law),
+            "end": None if replaced or in_force or law.struck else self._end(law),
+            "struck": None if law.struck is None else _ruling(law.struck),
+            "revived": None if revived_from is None else self._revival(revived_from),
             "revisions": sorted(revisions, key=lambda r: r["date"]),
         }
+
+    def _revival(self, struck_id: str) -> dict[str, Any]:
+        """The law that replaced this one until a ruling struck it down and revived this one."""
+        struck = self._regulations.get(struck_id)
+        return {"by": _point(struck), "ruling": _ruling(struck.struck)}
 
     def _end(self, law: Regulation) -> dict[str, Any] | None:
         """The law that revoked all of ``law``, when its text says so and it has a date."""
@@ -196,6 +214,11 @@ def _dated(regulations: Regulations, ids: list[str]) -> Regulation | None:
         if law is not None and law.tanggal_penetapan:
             return law
     return None
+
+
+def _ruling(ruling: Ruling) -> dict[str, Any]:
+    return {"putusan": ruling.putusan, "url": ruling.url, "date": ruling.date,
+            "dateLabel": tanggal(ruling.date)}
 
 
 def _point(law: Regulation) -> dict[str, Any]:

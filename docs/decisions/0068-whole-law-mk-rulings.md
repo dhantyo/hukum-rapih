@@ -36,4 +36,4 @@ is read out, and BPK gives no date.
 - A whole-law ruling whose BPK amar leaves out "kekuatan hukum mengikat" (UU 16/2003) or whose
   revival is only in the PDF is not read; the PDF is the authority (0028) and is read for its
   date only.
-- The site does not use the parts yet; that is the next change.
+- The site uses them from decision 0069, on the topic timeline only.

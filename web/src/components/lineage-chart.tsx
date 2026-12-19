@@ -6,6 +6,7 @@ import {
   LABEL_HEIGHT,
   layoutLineage,
   noteWords,
+  rulingLead,
 } from "../lib/lineage-layout.ts";
 import type {
   Band,
@@ -36,6 +37,7 @@ const styles = stylex.create({
   outside: { opacity: 0.45 },
   stem: { stroke: color.lineStrong, strokeWidth: 1 },
   partial: { strokeDasharray: "3 3" },
+  paused: { strokeDasharray: "1 4", strokeWidth: 2 },
   dot: { fill: color.lineStrong },
   dotInForce: { fill: color.text },
   label: { position: "absolute", whiteSpace: "nowrap" },
@@ -92,16 +94,44 @@ const bendPath = (fromY: number, toX: number, toY: number) => {
   return `M ${start} ${fromY} C ${toX - BEND / 2} ${fromY} ${toX - BEND / 2} ${toY} ${toX} ${toY}`;
 };
 
+const ENDING_KINDS = new Set<PlacedNote["kind"]>(["ended", "struck"]);
+
+const LawLine = (props: { law: PlacedLaw }) => {
+  const pieces = () => {
+    const { x, lineEndX, pause } = props.law;
+
+    return pause
+      ? [
+          { from: x, to: pause.fromX, paused: false },
+          { from: pause.fromX, to: pause.toX, paused: true },
+          { from: pause.toX, to: lineEndX, paused: false },
+        ]
+      : [{ from: x, to: lineEndX, paused: false }];
+  };
+
+  return (
+    <For each={pieces()}>
+      {(piece) => (
+        <line
+          class={css(
+            styles.line,
+            props.law.entry.inForce && styles.inForce,
+            piece.paused && styles.paused
+          )}
+          x1={piece.from}
+          x2={piece.to}
+          y1={props.law.lineY}
+          y2={props.law.lineY}
+        />
+      )}
+    </For>
+  );
+};
+
 const LawStrokes = (props: { law: PlacedLaw }) => (
   <g class={css(!props.law.entry.inTopic && styles.outside)}>
-    <line
-      class={css(styles.line, props.law.entry.inForce && styles.inForce)}
-      x1={props.law.x}
-      x2={props.law.lineEndX}
-      y1={props.law.lineY}
-      y2={props.law.lineY}
-    />
-    <Show when={props.law.notes.some((note) => note.kind === "ended")}>
+    <LawLine law={props.law} />
+    <Show when={props.law.notes.some((note) => ENDING_KINDS.has(note.kind))}>
       <line
         class={css(styles.line)}
         x1={props.law.endX}
@@ -194,6 +224,8 @@ const kindWords: Record<PlacedNote["kind"], string> = {
   sebagian: "Pencabutan sebagian: ",
   ended: "",
   "end-unknown": "",
+  struck: "",
+  revived: "",
 };
 
 const Note = (props: { note: PlacedNote }) => (
@@ -238,6 +270,19 @@ const Note = (props: { note: PlacedNote }) => (
           >
             {noteWords(props.note)}
           </a>
+        )}
+      </Match>
+      <Match keyed when={props.note.ruling}>
+        {(ruling) => (
+          <>
+            {rulingLead(props.note.kind)}
+            <a class={css(linkStyles.base)} href={ruling.url}>
+              {`Putusan MK ${ruling.putusan}`}
+            </a>
+            <span class={css(accessibility.visuallyHidden)}>
+              {`, ${ruling.dateLabel}`}
+            </span>
+          </>
         )}
       </Match>
       <Match keyed when={props.note.by}>
@@ -325,7 +370,8 @@ const BandHeading = (props: { band: Band }) => (
  * changes hang under the line; a Perppu forks under it and rejoins at the UU that enacted it.
  * The topic's own lines are on top and run straight; laws one replacement outside the topic are
  * paler (decision 0066). Laws of more than one level sit in bands, one per level of UU 12/2011
- * Pasal 7 ayat (1), the highest on top (decision 0067). Lines are drawn in an SVG; every label is
+ * Pasal 7 ayat (1), the highest on top (decision 0067). An MK ruling on a whole law ends its line;
+ * a law it revived runs on, dotted while it was not in force (decision 0069). Lines are drawn in an SVG; every label is
  * a link in the page, lane by lane.
  */
 export const LineageChart = (props: { entries: LineageEntry[] }) => {
@@ -405,6 +451,11 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
         di lajur lain. Garis putus-putus: pencabutan sebagian. Lengkung di bawah
         garis: Perppu, sampai ditetapkan dengan UU. Bidang abu-abu: rentang
         tahun tanpa peraturan, dipersingkat.
+        <Show when={props.entries.some((entry) => entry.revived !== null)}>
+          {
+            " Garis titik-titik: tidak berlaku, sampai putusan MK memberlakukannya kembali."
+          }
+        </Show>
         <Show when={props.entries.some((entry) => !entry.inTopic)}>
           {
             " Pucat: peraturan di luar topik ini yang menggantikan atau digantikan peraturan topik ini."

@@ -104,6 +104,7 @@ class Regulation:
     folder: Path                    # where the record and its texts are
     archive_url: str | None
     repeals: tuple[Repeal, ...] = ()  # what its own text says it revokes (``relations``)
+    struck: Ruling | None = None    # the dated MK ruling that the whole of it does not bind
 
     @property
     def path(self) -> str:
@@ -126,6 +127,16 @@ class Regulation:
         """Whether the text file of ``text_version`` exists."""
         version = self.text_version
         return version is not None and (self.folder / version["text"]).exists()
+
+
+@dataclass(frozen=True)
+class Ruling:
+    """An MK ruling, read out on ``date``, that the whole law is no longer binding, and the laws
+    it says apply again (``parts`` and ``date`` in ``uji_materi``, decision 0068)."""
+    putusan: str
+    url: str
+    date: str
+    revives: tuple[str, ...]
 
 
 @dataclass(frozen=True)
@@ -200,7 +211,18 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
         repeals=_repeals(rec.get("relations")),
+        struck=_struck(rec.get("uji_materi")),
     )
+
+
+def _struck(rulings: list[dict] | None) -> Ruling | None:
+    """The first dated ruling with a ``whole_law`` part: an undated one binds from no known day."""
+    for ruling in rulings or ():
+        kinds = [part["kind"] for part in ruling.get("parts") or ()]
+        if "whole_law" in kinds and ruling.get("date"):
+            return Ruling(ruling["putusan"], ruling["url"], ruling["date"], tuple(
+                part["target"] for part in ruling["parts"] if part["kind"] == "revives"))
+    return None
 
 
 def _repeals(relations: list[dict] | None) -> tuple[Repeal, ...]:
