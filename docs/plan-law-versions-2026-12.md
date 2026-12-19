@@ -307,5 +307,5 @@ One concept: a **tag** (`topik`). `data/koleksi/` goes (owner, 2026-12-19).
    under both "Dicabut dengan" and "Dicabut sebagian dengan", and UU 124/2024 says only
    "Mencabut sebagian". A split is then: one law partly revoked by many laws, region by region,
    until nothing is left.
-4. **The UUD's page** (`docs/research-dasar-hukum-2026-12.md`, section 3): its address, and
-   whether its four amendments get pages of their own.
+4. **The UUD's page**: decided in decision 0063. The UUD is at `/uud/1945/` and each amendment
+   has a page of its own (`/uud-perubahan/3/2001/`).

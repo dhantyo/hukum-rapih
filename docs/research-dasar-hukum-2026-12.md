@@ -44,7 +44,8 @@ texts. The Mengingat runs from "Mengingat" to "MEMUTUSKAN" or "Menetapkan:", and
 1. **Give the UUD 1945 a page.** Add `uud` (and `uud-perubahan`) to the types that get one. The
    id breaks the `<jenis>_<nomor>_<tahun>` pattern (decision 0027), so the path rule in
    `corpus/laws.py` (`LAW_PATH`) and the web's paths need a case for it, such as `/uud/1945/`.
-   This alone links 1,291 laws.
+   This alone links 1,291 laws. Done in decision 0063 (2026-12-19): 1,255 UU and 53 Perppu pages
+   now link to `/uud/1945/`. Fixes 2 to 5 are not built.
 2. **Read a constitution named without a year by the citing law's date.** Before UU 7/1950
    took effect (17 Aug 1950, its `tanggal_berlaku`) and from the decree of 5 Jul 1959
    (`keppres_150_1959`), the constitution was the UUD 1945; in between it was the UUDS. Both

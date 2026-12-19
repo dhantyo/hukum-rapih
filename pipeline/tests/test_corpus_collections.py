@@ -380,3 +380,23 @@ def test_a_law_that_amends_without_readable_instructions_is_not_comparable(tmp_p
     collection = _export_named(data, tmp_path / "out")
     assert _version_ids(collection)[-2:] == [["uu_3_2020"], ["uu_5_2021"]]
     assert _compared_ids(collection) == {"uu_4_2009", "uu_3_2020"}
+
+
+def test_a_version_dated_only_by_its_year_has_no_page_of_its_own(tmp_path):
+    """The UUD 1945's first two amendments are dated by year only (decision 0027)."""
+    data = tmp_path / "data"
+    second = AMENDING.replace("NOMOR 3 TAHUN 2020", "NOMOR 5 TAHUN 2022")
+    _law(data, "uu_4_2009", BASE_TEXT, tentang="PERTAMBANGAN", tanggal_penetapan="2009-01-12",
+         relationships={"amended_by": ["uu_3_2020", "uu_5_2022"]})
+    _law(data, "uu_3_2020", AMENDING, tentang="PERUBAHAN",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 1, "changes": CHANGES}]})
+    _law(data, "uu_5_2022", second, tentang="PERUBAHAN KEDUA", tanggal_penetapan="2022-03-01",
+         tanggal_berlaku="2022-03-01",
+         relationships={"amends": [{"id": "uu_4_2009", "order": 2, "changes": CHANGES}]})
+    folder = _export(data, tmp_path / "out") / "pertambangan"
+
+    versions = _read(folder, "latest")["versions"]
+    assert [(v["label"], v["date"], v.get("href")) for v in versions] == [
+        ("Teks asli", "2009-01-12", "/uu/4/2009/"), ("Setelah UU 3/2020", "2020", None),
+        ("Setelah UU 5/2022", "2022-03-01", "/koleksi/pertambangan/")]
+    assert "2020.json" not in {p.name for p in folder.iterdir()}

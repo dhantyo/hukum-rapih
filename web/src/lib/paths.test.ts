@@ -26,6 +26,8 @@ describe(lawCite, () => {
     ["/uu/8/2012/", "UU 8/2012"],
     ["/perppu/1/2009/", "Perppu 1/2009"],
     ["/uu/8/2012/asli/", "UU 8/2012"],
+    ["/uud/1945/", "UUD 1945"],
+    ["/uud-perubahan/2/2000/", "Perubahan Kedua UUD 1945"],
     ["/koleksi/ite/", undefined],
   ])("reads %s as %s", (href, cite) => {
     expect(lawCite(href)).toBe(cite);
@@ -99,6 +101,13 @@ describe("a law's address by kind", () => {
     expect(path).toBe("/perppu/2/2022/");
     expect(jenisOf(path)).toBe("perppu");
     expect(isLawHref(path)).toBeTruthy();
+  });
+
+  it("leaves the number out of the address of a law that has none", () => {
+    const path = lawUrl({ jenis: "uud", tahun: "1945" });
+
+    expect(path).toBe("/uud/1945/");
+    expect(jenisOf(path)).toBe("uud");
   });
 
   it("takes an address of a kind of law for a law's, and nothing else", () => {

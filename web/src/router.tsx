@@ -18,6 +18,8 @@ import {
 } from "./lib/schemas.ts";
 import { prefetchCatalog } from "./lib/search-data.ts";
 
+const { versi: _versi, ...lawAddressFilters } = lawRouteFilters;
+
 export const Router = createRouter({
   routes: [
     {
@@ -39,8 +41,8 @@ export const Router = createRouter({
       },
     },
     defineRoute({
-      path: "/:jenis/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?",
-      matchFilters: { jenis: lawRouteFilters.jenis },
+      path: "/:jenis/:nomor?/:tahun/lampiran/:nomorLampiran/:halaman?",
+      matchFilters: lawAddressFilters,
       component: lazy(async () => await import("./routes/law-lampiran.tsx")),
       preload: ({ params }) => {
         void lampiranQuery(
@@ -51,8 +53,8 @@ export const Router = createRouter({
       },
     }),
     defineRoute({
-      path: "/:jenis/:nomor/:tahun/bandingkan",
-      matchFilters: { jenis: lawRouteFilters.jenis },
+      path: "/:jenis/:nomor?/:tahun/bandingkan",
+      matchFilters: lawAddressFilters,
       search: compareSearch,
       component: lazy(async () => await import("./routes/law-compare.tsx")),
       preload: ({ params, location }) => {
@@ -63,7 +65,7 @@ export const Router = createRouter({
       },
     }),
     defineRoute({
-      path: "/:jenis/:nomor/:tahun/:versi?",
+      path: "/:jenis/:nomor?/:tahun/:versi?",
       matchFilters: lawRouteFilters,
       component: lazy(async () => await import("./routes/law.tsx")),
       preload: ({ params }) => {

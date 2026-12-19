@@ -9,6 +9,7 @@ import yaml
 from recfactory import make_record, make_version
 from test_amendments import AMENDING
 
+from hukum_rapih.corpus.catalog import export_catalog
 from hukum_rapih.corpus.laws import Laws, export_laws
 from hukum_rapih.corpus.search import SearchRecords
 from hukum_rapih.history import build as build_history
@@ -212,3 +213,43 @@ def test_the_search_records_of_a_perppu_are_filtered_by_its_jenis(exported):
     jenis = {record.url.split("/")[1]: record.filters["jenis"] for record in exported[1]}
 
     assert jenis == {"uu": ["uu"], "perppu": ["perppu"]}
+
+
+UUD_TEXT = """PREFACE
+  UNDANG-UNDANG DASAR NEGARA REPUBLIK INDONESIA TAHUN 1945
+
+BODY
+  ART 1 -
+    Negara Indonesia ialah Negara Kesatuan, jang berbentuk Republik.
+"""
+
+
+def test_the_uud_and_its_amendments_have_pages_under_their_printed_names(tmp_path):
+    data, out = tmp_path / "data", tmp_path / "stage"
+    folder = data / "peraturan" / "uud" / "1945" / "uud_1945"
+    folder.mkdir(parents=True)
+    (folder / "uud_1945_1945.txt").write_text(UUD_TEXT, encoding="utf-8")
+    record = make_record("uud_0_1945", id="uud_1945", akn="/akn/id/act/1945/uud", number=None,
+                         title="Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+                         versions=[{**make_version("uud_1945", "1945"), "date": None}],
+                         relationships=_relations(amended_by=["uud-perubahan_3_2001"]))
+    (folder / "uud_1945.yaml").write_text(yaml.safe_dump(record, allow_unicode=True))
+    _law(data, "uud-perubahan_3_2001", None, tanggal_penetapan="2001-11-09",
+         title="Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+         relationships=_relations(amends=[{"id": "uud_1945", "order": 3}]))
+    build_history(data)
+    export_laws(Laws(data), out, SearchRecords())
+    export_catalog(Laws(data), data, out)
+
+    uud = json.loads((out / "laws" / "uud" / "1945" / "index.json").read_text())
+    catalog = json.loads((out / "law-catalog.json").read_text())
+    amendment = _read(out, 3, 2001, "uud-perubahan")
+    assert (uud["path"], uud["cite"], uud["title"]) == (
+        "/uud/1945/", "UUD 1945", "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945")
+    assert (amendment["path"], amendment["cite"], amendment["title"]) == (
+        "/uud-perubahan/3/2001/", "Perubahan Ketiga UUD 1945",
+        "Perubahan Ketiga Undang-Undang Dasar Negara Republik Indonesia Tahun 1945")
+    # 2026-12-19: the catalog looked for pages three folders deep, missed uud/1945/, took the
+    # release for incomplete and listed no collection at all.
+    assert {(entry["u"], entry["n"], entry["t"]) for entry in catalog["laws"]} == {
+        ("/uud/1945/", "", uud["title"]), ("/uud-perubahan/3/2001/", "3", amendment["title"])}

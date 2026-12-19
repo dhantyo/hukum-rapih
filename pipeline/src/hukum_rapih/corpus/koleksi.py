@@ -13,16 +13,9 @@ from typing import Literal
 
 from ..yamlio import load_yaml
 from .jstext import locale_key, slugify
-from .regulations import Regulation, Regulations, amends_entry, cite_id
-
-ORDINALS = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh",
-             "kedelapan", "kesembilan", "kesepuluh"]
+from .regulations import Regulation, Regulations, amends_entry, cite_id, ordinal
 
 Role = Literal["pokok", "perubahan", "pendahulu"]
-
-
-def ordinal(n: int) -> str:
-    return ORDINALS[n] if 0 <= n < len(ORDINALS) else f"ke-{n}"
 
 
 @dataclass(frozen=True)

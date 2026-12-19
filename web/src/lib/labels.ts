@@ -21,12 +21,37 @@ const MONTHS = [
 
 /** What each kind of law with pages on the site (`SITE_JENIS`) is called in full and in a citation. */
 export const JENIS = {
+  uud: { label: "Undang-Undang Dasar", cite: "UUD" },
+  "uud-perubahan": {
+    label: "Perubahan Undang-Undang Dasar",
+    cite: "Perubahan UUD",
+  },
   uu: { label: "Undang-Undang", cite: "UU" },
   perppu: {
     label: "Peraturan Pemerintah Pengganti Undang-Undang",
     cite: "Perppu",
   },
 } as const satisfies Record<SiteJenis, { label: string; cite: string }>;
+
+const ORDINALS = ["", "Pertama", "Kedua", "Ketiga", "Keempat"];
+
+/** A law's citation, as the pipeline's `short_cite` writes it: "UU 4/2009"; the UUD has no number
+ * ("UUD 1945") and its amendments are cited by their order ("Perubahan Kedua UUD 1945"). */
+export const citeLaw = (
+  jenis: SiteJenis,
+  number: string | undefined,
+  year: string
+) => {
+  if (jenis === "uud") {
+    return `${JENIS.uud.cite} ${year}`;
+  }
+
+  const ordinal = ORDINALS[Number(number)];
+
+  return jenis === "uud-perubahan" && isPresent(ordinal)
+    ? `Perubahan ${ordinal} ${JENIS.uud.cite} 1945`
+    : `${JENIS[jenis].cite} ${number ?? ""}/${year}`;
+};
 
 /** The citation of each kind of law in lower case ("uu"): the word that opens "UU 4/2009" and is on nearly every record of its kind. */
 export const CITE_WORDS = new Set(

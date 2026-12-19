@@ -350,6 +350,7 @@ export const DocLayout = (props: {
   crumbs: Crumb[];
   /** No space above the breadcrumbs. */
   flushCrumbs?: boolean;
+  /** The line above the title; not shown when it says the same (the UUD's printed title is both). */
   eyebrow: string;
   title: string;
   subtitle?: string;
@@ -373,7 +374,9 @@ export const DocLayout = (props: {
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>
       <header class={css(styles.head, !wide() && styles.headBeforeText)}>
-        <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        <Show when={props.eyebrow !== props.title}>
+          <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        </Show>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}

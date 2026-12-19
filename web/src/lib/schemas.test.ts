@@ -5,6 +5,7 @@ import {
   comparisonFilePath,
   lawPath,
   lawRouteFilters,
+  NUMBERLESS_JENIS,
   picturePath,
   regulationJenis,
   SITE_JENIS,
@@ -102,17 +103,31 @@ describe("the kinds of law with pages", () => {
   it.each(SITE_JENIS)(
     "%s is a law's address, its version and its Lampiran",
     (jenis) => {
-      expect(v.is(lawPath, `/${jenis}/11/2008/`)).toBeTruthy();
-      expect(v.is(staticPagePath, `/${jenis}/11/2008/asli/`)).toBeTruthy();
-      expect(
-        v.is(staticPagePath, `/${jenis}/11/2008/lampiran/1/`)
-      ).toBeTruthy();
+      const address = v.is(v.picklist(NUMBERLESS_JENIS), jenis)
+        ? `/${jenis}/2008/`
+        : `/${jenis}/11/2008/`;
+
+      expect(v.is(lawPath, address)).toBeTruthy();
+      expect(v.is(staticPagePath, `${address}asli/`)).toBeTruthy();
+      expect(v.is(staticPagePath, `${address}lampiran/1/`)).toBeTruthy();
       expect(lawRouteFilters.jenis(jenis)).toBeTruthy();
       expect(
         v.is(picturePath, `/gambar/${jenis}/2013/${jenis}_12_2013-29.webp`)
       ).toBeTruthy();
     }
   );
+
+  it("leaves the number out of the UUD's address alone", () => {
+    expect(v.is(lawPath, "/uud/1/1945/")).toBeFalsy();
+    expect(v.is(lawPath, "/uu/2009/")).toBeFalsy();
+  });
+
+  it("never reads a law's number as its year, so /uu/4/2009/ is not year 4", () => {
+    expect(lawRouteFilters.tahun("4")).toBeFalsy();
+    expect(lawRouteFilters.tahun("2009")).toBeTruthy();
+    expect(lawRouteFilters.nomor("4")).toBeTruthy();
+    expect(lawRouteFilters.nomor("asli")).toBeFalsy();
+  });
 
   it.each(["xx", "ruu", "peraturan", "tentang", "koleksi"])(
     "/%s/ is no kind of law",

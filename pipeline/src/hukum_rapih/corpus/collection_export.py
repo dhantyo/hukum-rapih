@@ -20,7 +20,7 @@ from .regulations import cite_id
 from .timeline import status_of, timeline_record
 from .version_comparison import write_comparisons
 from .version_history import compare_data
-from .versions import VersionRow
+from .versions import VersionRow, has_page
 from .write import UNDEFINED, js_object, write_json
 
 _SLUG = re.compile(r"[a-z0-9-]+")
@@ -78,7 +78,7 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     records: dict[str, dict] = {}
     for point in points:
         is_latest = point is points[-1]
-        if point["kind"] != "gabungan" or (not is_latest and not point.get("date")):
+        if point["kind"] != "gabungan" or not has_page(point, points[-1]):
             continue
         merged = merged_doc(laws, koleksi, point["id"], original)
         if merged is None:

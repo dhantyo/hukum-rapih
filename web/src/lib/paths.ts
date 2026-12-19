@@ -1,6 +1,6 @@
 import * as v from "valibot";
 
-import { JENIS } from "./labels.ts";
+import { citeLaw } from "./labels.ts";
 import {
   COMPARE_SEGMENT,
   publicDocumentPath,
@@ -14,28 +14,30 @@ export const slashed = (path: { toString: () => string }) => {
   return href.endsWith("/") ? href : `${href}/`;
 };
 
+/** A law's address from its route's segments; a law with no number (the UUD) has none. */
 export const lawUrl = (params: {
   jenis: string;
-  nomor: string;
+  nomor?: string;
   tahun: string;
-}) => `/${params.jenis}/${params.nomor}/${params.tahun}/`;
+}) =>
+  `/${params.jenis}/${params.nomor === undefined ? "" : `${params.nomor}/`}${params.tahun}/`;
 
 /** Whether `href` is an address of one of the kinds of law the site has pages for. */
 export const isLawHref = (href: string) =>
   SITE_JENIS.some((jenis) => href.startsWith(`/${jenis}/`));
 
 const LAW_URL = new RegExp(
-  `^/(?<jenis>${SITE_JENIS.join("|")})/(?<number>\\d+)/(?<year>\\d{4})/`,
+  `^/(?<jenis>${SITE_JENIS.join("|")})/(?:(?<number>\\d+)/)?(?<year>\\d{4})/`,
   "u"
 );
 
-/** A law's citation from its address: "/uu/3/2011/" -> "UU 3/2011"; none for any other address. */
+/** A law's citation from its address: "/uu/3/2011/" -> "UU 3/2011", "/uud/1945/" -> "UUD 1945"; none for any other address. */
 export const lawCite = (href: string) => {
   const found = LAW_URL.exec(href)?.groups;
 
   return found === undefined
     ? undefined
-    : `${JENIS[v.parse(siteJenis, found.jenis)].cite} ${found.number}/${found.year}`;
+    : citeLaw(v.parse(siteJenis, found.jenis), found.number, found.year);
 };
 
 /** The kind of a law from its address (`/uu/11/2008/`), which `lawPath` has checked. */

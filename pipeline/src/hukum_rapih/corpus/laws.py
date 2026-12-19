@@ -32,7 +32,8 @@ from .titles import law_heading
 from .versions import VersionRow, version_rows
 from .write import UNDEFINED, js_object, write_json
 
-LAW_PATH = re.compile(rf"/(?:{'|'.join(sorted(SITE_TYPES))})/[0-9]+/[0-9]{{4}}/")
+# ``/uu/4/2009/``, or ``/uud/1945/`` for a regulation with no number (decision 0063)
+LAW_PATH = re.compile(rf"/(?:{'|'.join(sorted(SITE_TYPES))})/(?:[0-9]+/)?[0-9]{{4}}/")
 _ORDINALS = ["", "", "Kedua", "Ketiga", "Keempat", "Kelima", "Keenam", "Ketujuh", "Kedelapan",
              "Kesembilan", "Kesepuluh"]
 
