@@ -73,6 +73,22 @@ def test_a_matter_after_the_law_or_the_verb_limits_it(sentence, expected):
     assert targets(f"BODY\n  ART 1 -\n    {sentence}\n") == [expected]
 
 
+@pytest.mark.parametrize(("sentence", "expected"), [
+    # 2026-12-19: UU 22/2014 Pasal 70 revokes only what UU 15/2011 says about regional elections.
+    (("Pada saat Undang-Undang ini mulai berlaku semua ketentuan mengenai tugas, wewenang dan "
+      "kewajiban penyelenggara pemilihan gubernur, bupati, dan walikota dalam Undang-Undang Nomor "
+      "15 Tahun 2011 tentang Penyelenggara Pemilihan Umum dicabut dan dinyatakan tidak berlaku."),
+     ("uu_15_2011", (), ("tugas, wewenang dan kewajiban penyelenggara pemilihan gubernur, bupati, "
+                         "dan walikota"), "Pasal 1")),
+    (("Pada saat Undang-Undang ini mulai berlaku, semua ketentuan dalam Undang-Undang Nomor 15 "
+      "Tahun 2011 tentang Penyelenggara Pemilihan Umum dicabut dan dinyatakan tidak berlaku."),
+     ("uu_15_2011", (), None, "Pasal 1")),
+])
+def test_all_provisions_on_a_matter_are_that_matter_but_all_provisions_are_the_law(sentence,
+                                                                                  expected):
+    assert targets(f"BODY\n  ART 1 -\n    {sentence}\n") == [expected]
+
+
 def test_the_verb_may_come_first_and_other_regulations_are_kept_as_words():
     text = """\
 BODY

@@ -75,11 +75,13 @@ CHAIN = re.compile(r"sebagaimana\s+(?:telah\s+)?(?:beberapa\s+kali\W*)?"
                    r"|yang\s+telah\s+ditetapkan\s+menjadi\b|\bjuncto\b|\bjo\.", re.IGNORECASE)
 # The part of a law a revocation names before citing it ("Pasal 157 … dan Pasal 159", "ketentuan
 # yang mengatur mengenai Kota Bogor dalam", "Lampiran mengenai jenis Psikotropika … dalam
-# Lampiran"); not "semua ketentuan dalam", which is all of it.
-PART = re.compile(r"(?<!semua\s)(?<!segala\s)(?<!seluruh\s)\b(?:Pasal|ketentuan(?:-ketentuan)?"
-                  r"|Lampiran|Bab|bagian)\b.*$", re.IGNORECASE | re.DOTALL)
+# Lampiran"); not "semua ketentuan dalam", which is all of it, but "semua ketentuan mengenai X dalam"
+# is X alone (2026-12-19: UU 22/2014 Pasal 70 on UU 15/2011).
+PART = re.compile(r"(?:(?<!semua\s)(?<!segala\s)(?<!seluruh\s)\b(?:Pasal|ketentuan(?:-ketentuan)?"
+                  r"|Lampiran|Bab|bagian)|\b(?:semua|segala|seluruh)\s+ketentuan(?:-ketentuan)?"
+                  r"(?=\s+(?:yang\s+)?(?:mengatur\s+)?mengenai\b))\b.*$", re.IGNORECASE | re.DOTALL)
 # What a part is about, without its framing words.
-PART_FRAME = re.compile(r"^(?:ketentuan(?:-ketentuan)?\s+)?(?:yang\s+)?(?:mengatur\s+)?"
+PART_FRAME = re.compile(r"^(?:(?:semua|segala|seluruh)\s+)?(?:ketentuan(?:-ketentuan)?\s+)?(?:yang\s+)?(?:mengatur\s+)?"
                         r"(?:mengenai\s+)?|\s*(?:(?:sebagaimana|yang)\s+(?:tercantum|diatur|"
                         r"termuat)\s+)?(?:dalam|pada|dari)?\s*(?:Lampiran)?\s*:?\s*$",
                         re.IGNORECASE)
