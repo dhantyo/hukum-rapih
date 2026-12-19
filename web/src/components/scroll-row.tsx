@@ -7,7 +7,7 @@ import {
   ScrollAreaThumb,
   ScrollAreaViewport,
 } from "@ui-sdk/solid/scroll-area";
-import { Show } from "solid-js";
+import { onSettled, Show } from "solid-js";
 
 import { css } from "../styles/css.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
@@ -62,43 +62,58 @@ const styles = stylex.create({
  * ui-sdk scroll area: the browser still scrolls (wheel, Shift and wheel, touch, keys and
  * find-in-page), the area adds a styled bar held at the bottom of the window. `minWidth` is the width the columns need side by side, so a row
  * that fits never scrolls. `head` is a header row, kept under the site header while the rows scroll
- * down and carried sideways with them.
+ * down and carried sideways with them. `startAtEnd` opens it scrolled to its right end, where the
+ * newest columns are.
  */
 export const ScrollRow = (props: {
   label: string;
   minWidth: string;
   head?: () => JSX.Element;
   class?: string;
+  startAtEnd?: boolean;
   children: JSX.Element;
-}) => (
-  <ScrollArea type="auto" class={[css(styles.root), props.class]}>
-    <Show when={props.head}>
-      {(renderHead) => (
-        <div class={css(styles.head)}>
-          <div
-            class={css(styles.headTrack)}
-            style={{ "min-inline-size": props.minWidth }}
-          >
-            {renderHead()()}
+}) => {
+  let viewport!: HTMLElement;
+
+  onSettled(() => {
+    if (props.startAtEnd === true) {
+      viewport.scrollLeft = viewport.scrollWidth;
+    }
+  });
+
+  return (
+    <ScrollArea type="auto" class={[css(styles.root), props.class]}>
+      <Show when={props.head}>
+        {(renderHead) => (
+          <div class={css(styles.head)}>
+            <div
+              class={css(styles.headTrack)}
+              style={{ "min-inline-size": props.minWidth }}
+            >
+              {renderHead()()}
+            </div>
           </div>
-        </div>
-      )}
-    </Show>
-    <ScrollAreaViewport
-      render={(viewport) => <section {...viewport} />}
-      aria-label={props.label}
-      class={css(styles.viewport)}
-    >
-      <ScrollAreaContent>
-        <div style={{ "min-inline-size": props.minWidth }}>
-          {props.children}
-        </div>
-      </ScrollAreaContent>
-    </ScrollAreaViewport>
-    <div class={css(styles.rail)}>
-      <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
-        <ScrollAreaThumb class={css(styles.thumb)} />
-      </ScrollAreaScrollbar>
-    </div>
-  </ScrollArea>
-);
+        )}
+      </Show>
+      <ScrollAreaViewport
+        ref={(element: HTMLElement) => {
+          viewport = element;
+        }}
+        render={(attributes) => <section {...attributes} />}
+        aria-label={props.label}
+        class={css(styles.viewport)}
+      >
+        <ScrollAreaContent>
+          <div style={{ "min-inline-size": props.minWidth }}>
+            {props.children}
+          </div>
+        </ScrollAreaContent>
+      </ScrollAreaViewport>
+      <div class={css(styles.rail)}>
+        <ScrollAreaScrollbar orientation="horizontal" class={css(styles.bar)}>
+          <ScrollAreaThumb class={css(styles.thumb)} />
+        </ScrollAreaScrollbar>
+      </div>
+    </ScrollArea>
+  );
+};

@@ -201,11 +201,15 @@ running left to right.
 | Amendment networks | Graphie for UK legislation (arXiv 2210.02165), VisuaLaws, Legislative Explorer | the reader asks "which law is in force, and what did it replace", not "how are all laws linked" | a force-directed graph: no time, and it moves |
 
 None of the libraries draws a timeline with a fixed time axis on the server (Solid SSR, no
-script needed to read it). The layout is about 60 lines (`layout_lanes`, `Scale` and
-`place_levels` in the mockup); when it is built, it goes into the "Reused instead of written"
-table of `docs/ARCHITECTURE.md` with the checks above.
+script needed to read it). The layout is written (`pipeline/src/hukum_rapih/corpus/lineage.py`
+for the lanes, `web/src/lib/lineage-layout.ts` for the drawing) and is in the "Reused instead
+of written" table of `docs/ARCHITECTURE.md` with the checks above.
 
 ### The rules (mockup of 2026-12-19, real data)
+
+Built on 2026-12-19 in decision 0065, with these differences: a dashed stem is a partial repeal;
+more than three changes of one kind in a year are one label instead of a fan; the trunk, levels,
+dasar hukum, the constitution's lane, the badge and the list view are not built yet.
 
 - **Lane:** a law with one predecessor in the family continues that predecessor's lane. A law
   that replaced several takes the middle lane, and the others bend into it at its date.

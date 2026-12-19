@@ -19,7 +19,8 @@ def _law(data: Path, law_id: str, subjek: str | None = None, **relationships) ->
     jenis, _, year = law_id.split("_")
     folder = data / "peraturan" / jenis / year / law_id
     folder.mkdir(parents=True)
-    record = make_record(law_id, subjek=subjek, versions=[make_version(law_id, f"{year}-01-01")],
+    record = make_record(law_id, subjek=subjek, tanggal_penetapan=f"{year}-01-01",
+                         versions=[make_version(law_id, f"{year}-01-01")],
                          relationships={"amends": [], "amended_by": [], "revokes": [],
                                         "revoked_by": [], **relationships})
     (folder / f"{law_id}.yaml").write_text(yaml.safe_dump(record, allow_unicode=True))
@@ -114,6 +115,8 @@ def test_a_topic_page_lists_the_path_the_tags_under_it_and_its_laws(data, tmp_pa
                                "href": "/topik/pertambangan-migas-mineral-dan-energi/"}]
     assert record["children"] == [{"name": "UU Minerba", "href": "/uu/4/2009/", "count": 2}]
     assert [row["u"] for row in record["laws"]] == ["/uu/3/2020/", "/uu/4/2009/", "/uu/30/2007/"]
+    assert [(e["cite"], [r["cite"] for r in e["revisions"]]) for e in record["timeline"]] == [
+        ("UU 4/2009", ["UU 3/2020"])]
     index = json.loads((stage / "topik" / "index.json").read_text(encoding="utf-8"))
     assert [entry["href"] for entry in index["topics"]] == [
         "/topik/bumn/", "/topik/pertambangan-migas-mineral-dan-energi/"]

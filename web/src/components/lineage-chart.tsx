@@ -1,0 +1,339 @@
+import * as stylex from "@stylexjs/stylex";
+import { createMemo, For, Match, Show, Switch } from "solid-js";
+
+import {
+  BEND,
+  LABEL_HEIGHT,
+  layoutLineage,
+  noteWords,
+} from "../lib/lineage-layout.ts";
+import type {
+  LineageLayout,
+  PlacedLaw,
+  PlacedNote,
+} from "../lib/lineage-layout.ts";
+import type { LineageEntry } from "../server/records/topik.ts";
+import { css } from "../styles/css.ts";
+import { linkStyles } from "../styles/link.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
+import { accessibility } from "../styles/visually-hidden.ts";
+import { ScrollRow } from "./scroll-row.tsx";
+
+const RIGHT_ROOM_FOR_LABELS = 88;
+const AXIS = 28;
+
+const PERPPU_FORK_DEPTH = 8;
+const DOT = 4;
+
+const styles = stylex.create({
+  chart: { fontSize: size.xs, lineHeight: 1.35, position: "relative" },
+  svg: { overflow: "visible", position: "absolute", left: 0, top: 0 },
+  cut: { fill: color.backgroundSubtle },
+  tick: { stroke: color.line },
+  line: { fill: "none", stroke: color.lineStrong, strokeWidth: 2 },
+  inForce: { stroke: color.text, strokeWidth: 3 },
+  stem: { stroke: color.lineStrong, strokeWidth: 1 },
+  partial: { strokeDasharray: "3 3" },
+  dot: { fill: color.lineStrong },
+  dotInForce: { fill: color.text },
+  label: { overflow: "hidden", position: "absolute", whiteSpace: "nowrap" },
+  cite: { fontWeight: 600 },
+  title: {
+    overflow: "hidden",
+    color: color.textMuted,
+    display: "block",
+    textOverflow: "ellipsis",
+  },
+  muted: { color: color.textMuted },
+  year: {
+    color: color.textMuted,
+    position: "absolute",
+    translate: "-50% 0",
+  },
+  legend: {
+    margin: 0,
+    color: color.textMuted,
+    fontSize: size.xs,
+    marginBlockStart: space.s2,
+  },
+});
+
+const forkPath = (note: PlacedNote, lineY: number) => {
+  const below = lineY + PERPPU_FORK_DEPTH;
+
+  return `M ${note.x} ${lineY} Q ${note.x} ${below} ${note.x + PERPPU_FORK_DEPTH} ${below} L ${note.rejoinX - PERPPU_FORK_DEPTH} ${below} Q ${note.rejoinX} ${below} ${note.rejoinX} ${lineY}`;
+};
+
+const bendPath = (fromY: number, toX: number, toY: number) => {
+  const start = toX - BEND;
+
+  return `M ${start} ${fromY} C ${toX - BEND / 2} ${fromY} ${toX - BEND / 2} ${toY} ${toX} ${toY}`;
+};
+
+const LawStrokes = (props: { law: PlacedLaw }) => (
+  <g>
+    <line
+      class={css(styles.line, props.law.entry.inForce && styles.inForce)}
+      x1={props.law.x}
+      x2={props.law.lineEndX}
+      y1={props.law.lineY}
+      y2={props.law.lineY}
+    />
+    <Show when={props.law.notes.some((note) => note.kind === "ended")}>
+      <line
+        class={css(styles.line)}
+        x1={props.law.endX}
+        x2={props.law.endX}
+        y1={props.law.lineY - 6}
+        y2={props.law.lineY + 6}
+      />
+    </Show>
+    <For each={props.law.notes}>
+      {(note) => (
+        <>
+          <Show when={note.rejoinX - note.x > PERPPU_FORK_DEPTH * 2}>
+            <path
+              class={css(styles.line)}
+              d={forkPath(note, props.law.lineY)}
+            />
+          </Show>
+          <line
+            class={css(styles.stem, note.kind === "sebagian" && styles.partial)}
+            x1={note.x}
+            x2={note.x}
+            y1={props.law.lineY}
+            y2={note.y + 4}
+          />
+        </>
+      )}
+    </For>
+    <Show when={props.law.lineY - props.law.labelY > LABEL_HEIGHT}>
+      <line
+        class={css(styles.stem)}
+        x1={props.law.x}
+        x2={props.law.x}
+        y1={props.law.labelY + LABEL_HEIGHT - 6}
+        y2={props.law.lineY}
+      />
+    </Show>
+    <circle
+      class={css(styles.dot, props.law.entry.inForce && styles.dotInForce)}
+      cx={props.law.x}
+      cy={props.law.lineY}
+      r={DOT}
+    />
+  </g>
+);
+
+const Lines = (props: { layout: LineageLayout }) => (
+  <svg
+    aria-hidden="true"
+    class={css(styles.svg)}
+    height={props.layout.height + AXIS}
+    width={props.layout.width + RIGHT_ROOM_FOR_LABELS}
+  >
+    <For each={props.layout.cuts}>
+      {(cut) => (
+        <rect
+          class={css(styles.cut)}
+          height={props.layout.height}
+          width={cut.width}
+          x={cut.x}
+          y={0}
+        />
+      )}
+    </For>
+    <For each={props.layout.ticks}>
+      {(tick) => (
+        <line
+          class={css(styles.tick)}
+          x1={tick.x}
+          x2={tick.x}
+          y1={props.layout.height}
+          y2={props.layout.height + 4}
+        />
+      )}
+    </For>
+    <For each={props.layout.connectors}>
+      {(connector) => (
+        <path
+          class={css(styles.line)}
+          d={bendPath(connector.fromY, connector.toX, connector.toY)}
+        />
+      )}
+    </For>
+    <For each={props.layout.laws}>{(law) => <LawStrokes law={law} />}</For>
+  </svg>
+);
+
+const kindWords: Record<PlacedNote["kind"], string> = {
+  perubahan: "Perubahan: ",
+  perppu: "Perppu: ",
+  sebagian: "Pencabutan sebagian: ",
+  ended: "",
+  "end-unknown": "",
+};
+
+const Note = (props: { note: PlacedNote }) => (
+  <div
+    class={css(styles.label)}
+    style={{
+      left: `${props.note.x + DOT}px`,
+      top: `${props.note.y}px`,
+    }}
+  >
+    <span class={css(accessibility.visuallyHidden)}>
+      {kindWords[props.note.kind]}
+    </span>
+    <Switch
+      fallback={<span class={css(styles.muted)}>{noteWords(props.note)}</span>}
+    >
+      <Match keyed when={props.note.revision}>
+        {(revision) => (
+          <>
+            <a class={css(linkStyles.base)} href={revision.u}>
+              {revision.cite}
+            </a>
+            <Show keyed when={revision.enacted}>
+              {(enacted) => (
+                <>
+                  {" → "}
+                  <a class={css(linkStyles.base)} href={enacted.u}>
+                    {enacted.cite}
+                  </a>
+                </>
+              )}
+            </Show>
+          </>
+        )}
+      </Match>
+      <Match keyed when={props.note.group}>
+        {(group) => (
+          <a
+            class={css(linkStyles.base)}
+            href={props.note.changed}
+            title={group.map((revision) => revision.cite).join(", ")}
+          >
+            {noteWords(props.note)}
+          </a>
+        )}
+      </Match>
+      <Match keyed when={props.note.by}>
+        {(by) => (
+          <>
+            {"dicabut oleh "}
+            <a class={css(linkStyles.base)} href={by.u}>
+              {by.cite}
+            </a>
+          </>
+        )}
+      </Match>
+    </Switch>
+  </div>
+);
+
+const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
+  <div>
+    <div
+      class={css(styles.label)}
+      style={{
+        left: `${props.law.x - DOT}px`,
+        top: `${props.law.labelY + 2}px`,
+        width: `${props.law.titleWidth}px`,
+      }}
+    >
+      <a class={css(linkStyles.base, styles.cite)} href={props.law.entry.u}>
+        {props.law.entry.cite}
+      </a>
+      <Show keyed when={props.law.entry.enactedAs}>
+        {(enacted) => (
+          <>
+            {" → "}
+            <a class={css(linkStyles.base, styles.cite)} href={enacted.u}>
+              {enacted.cite}
+            </a>
+          </>
+        )}
+      </Show>
+      <span class={css(accessibility.visuallyHidden)}>
+        {`, ${props.law.entry.dateLabel}`}
+        <Show when={props.law.entry.replaces.length > 0}>
+          {`, menggantikan ${props.law.entry.replaces.map(props.citeOf).join(", ")}`}
+        </Show>
+      </span>
+      <span class={css(styles.title)} title={props.law.entry.title}>
+        {props.law.entry.title}
+      </span>
+    </div>
+    <Show when={props.law.entry.inForce}>
+      <div
+        class={css(styles.label)}
+        style={{
+          left: `${props.law.endX + DOT * 2}px`,
+          top: `${props.law.lineY - 9}px`,
+        }}
+      >
+        Berlaku
+      </div>
+    </Show>
+    <For each={props.law.notes}>{(note) => <Note note={note} />}</For>
+  </div>
+);
+
+/**
+ * A topic's laws on lanes over time (decision 0065): a law's line runs from its date until the law
+ * that replaced it, bending into that law's lane, or to the right edge while it is in force. Its
+ * changes hang under the line; a Perppu forks under it and rejoins at the UU that enacted it.
+ * Lines are drawn in an SVG; every label is a link in the page, lane by lane.
+ */
+export const LineageChart = (props: { entries: LineageEntry[] }) => {
+  const layout = createMemo(() => layoutLineage(props.entries));
+
+  const laws = createMemo(() =>
+    layout().laws.toSorted((a, b) => a.entry.lane - b.entry.lane || a.x - b.x)
+  );
+
+  const cites = createMemo(
+    () => new Map(props.entries.map((entry) => [entry.u, entry.cite]))
+  );
+
+  const citeOf = (href: string) => cites().get(href) ?? href;
+
+  return (
+    <>
+      <ScrollRow
+        label="Riwayat pengaturan"
+        minWidth={`${layout().width + RIGHT_ROOM_FOR_LABELS}px`}
+        startAtEnd
+      >
+        <div
+          class={css(styles.chart)}
+          style={{ height: `${layout().height + AXIS}px` }}
+        >
+          <Lines layout={layout()} />
+          <For each={laws()}>{(law) => <Law citeOf={citeOf} law={law} />}</For>
+          <For each={layout().ticks}>
+            {(tick) => (
+              <span
+                aria-hidden="true"
+                class={css(styles.year)}
+                style={{
+                  left: `${tick.x}px`,
+                  top: `${layout().height + 6}px`,
+                }}
+              >
+                {tick.year}
+              </span>
+            )}
+          </For>
+        </div>
+      </ScrollRow>
+      <p class={css(styles.legend)}>
+        Garis tebal: masih berlaku. Garis yang berbelok: diganti oleh peraturan
+        di lajur lain. Garis putus-putus: pencabutan sebagian. Lengkung di bawah
+        garis: Perppu, sampai ditetapkan dengan UU. Bidang abu-abu: rentang
+        tahun tanpa peraturan, dipersingkat.
+      </p>
+    </>
+  );
+};

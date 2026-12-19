@@ -4,6 +4,7 @@ import { createMemo, Show } from "solid-js";
 
 import { Breadcrumbs } from "../components/doc-layout.tsx";
 import { LawRows } from "../components/law-rows.tsx";
+import { LineageChart } from "../components/lineage-chart.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { TopicList } from "../components/topic-list.tsx";
 import { slashed } from "../lib/paths.ts";
@@ -19,7 +20,10 @@ const styles = stylex.create({
   section: { marginBlockStart: space.s6 },
 });
 
-/** A topic's page (decision 0064): the topics above it, the tags under it, then every law in it, newest first. */
+/**
+ * A topic's page (decision 0064): the topics above it, the tags under it, how its laws replaced and
+ * changed each other over time (decision 0065), then every law in it, newest first.
+ */
 const TopicPage = (props: RouteProps<"/topik/:slug">) => {
   const topic = createMemo(async () => await topicQuery(props.params.slug));
 
@@ -45,6 +49,12 @@ const TopicPage = (props: RouteProps<"/topik/:slug">) => {
             <section class={css(styles.section)}>
               <h2>Di dalam topik ini</h2>
               <TopicList topics={record.children} />
+            </section>
+          </Show>
+          <Show when={record.timeline.length > 0}>
+            <section class={css(styles.section)}>
+              <h2>Riwayat pengaturan</h2>
+              <LineageChart entries={record.timeline} />
             </section>
           </Show>
           <section class={css(styles.section)}>

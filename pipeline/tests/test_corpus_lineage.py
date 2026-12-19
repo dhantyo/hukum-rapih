@@ -1,0 +1,100 @@
+"""A topic's timeline (hukum_rapih.corpus.lineage, decision 0065): who replaced whom, the
+changes to each law's text, and which laws are drawn at all."""
+
+from pathlib import Path
+
+import pytest
+import yaml
+from recfactory import make_record, make_version
+
+from hukum_rapih.corpus.lineage import Lines, topic_timeline
+from hukum_rapih.corpus.regulations import Regulations
+
+
+def _repeal(target: str, **part) -> dict:
+    return {"mod": "textualMod", "type": "repeal", "target": target, "citation": target,
+            "at": "Pasal 1", "evidence": ["body"], "confidence": "clean", **part}
+
+
+def _law(data: Path, law_id: str, date: str, tentang: str = "CONTOH", status: str = "berlaku",
+         relations: tuple[dict, ...] = (), **relationships) -> None:
+    jenis, _, year = law_id.split("_")
+    folder = data / "peraturan" / jenis / year / law_id
+    folder.mkdir(parents=True)
+    record = make_record(
+        law_id, tentang=tentang, status=status, tanggal_penetapan=date,
+        versions=[make_version(law_id, date)], relations=list(relations),
+        relationships={"amends": [], "amended_by": [], "revokes": [], "revoked_by": [],
+                       "enacts": [], "enacted_by": [], **relationships})
+    (folder / f"{law_id}.yaml").write_text(yaml.safe_dump(record, allow_unicode=True))
+
+
+@pytest.fixture
+def timeline(tmp_path):
+    """UU 2/2000 replaces UU 1/1990 (still "berlaku" at BPK), and is amended, changed by a
+    Perppu that a UU enacts, and repealed in part; a Pencabutan law ends the amended UU 7/1980;
+    UU 9/1995 has no history."""
+    data = tmp_path / "data"
+    _law(data, "uu_1_1990", "1990-01-01", revoked_by=["uu_2_2000"])
+    _law(data, "uu_2_2000", "2000-01-01", relations=(_repeal("uu_1_1990"),),
+         revokes=["uu_1_1990"], amended_by=["uu_3_2010", "perppu_1_2015", "uu_4_2016"],
+         revoked_by=["uu_5_2018"])
+    _law(data, "uu_3_2010", "2010-01-01", amends=[{"id": "uu_2_2000"}])
+    _law(data, "perppu_1_2015", "2015-01-01", amends=[{"id": "uu_2_2000"}],
+         enacted_by=["uu_4_2016"])
+    _law(data, "uu_4_2016", "2016-01-01", enacts=["perppu_1_2015"])
+    _law(data, "uu_5_2018", "2018-01-01", relations=(_repeal("uu_2_2000", pasal=["5"]),),
+         revokes=["uu_2_2000"])
+    _law(data, "uu_7_1980", "1980-01-01", status="tidak_berlaku", amended_by=["uu_8_1985"],
+         revoked_by=["uu_6_1999"])
+    _law(data, "uu_8_1985", "1985-01-01", amends=[{"id": "uu_7_1980"}])
+    _law(data, "uu_6_1999", "1999-01-01", tentang="PENCABUTAN UNDANG-UNDANG NOMOR 7 TAHUN 1980",
+         relations=(_repeal("uu_7_1980"),), revokes=["uu_7_1980"])
+    _law(data, "uu_9_1995", "1995-01-01")
+    regulations = Regulations(data)
+    entries = topic_timeline(regulations, Lines(regulations), regulations.all)
+    return {entry["cite"]: entry for entry in entries}
+
+
+def test_a_law_continues_the_lane_of_the_law_it_replaced_which_is_then_not_in_force(timeline):
+    old, new = timeline["UU 1/1990"], timeline["UU 2/2000"]
+
+    assert new["replaces"] == ["/uu/1/1990/"]
+    assert old["lane"] == new["lane"] == 0
+    assert (old["inForce"], new["inForce"]) == (False, True)
+    assert old["end"] is None
+
+
+def test_each_change_to_a_text_is_one_row_and_a_perppu_with_its_uu_is_one(timeline):
+    assert [(r["kind"], r["cite"], r["enacted"] and r["enacted"]["cite"])
+            for r in timeline["UU 2/2000"]["revisions"]] == [
+        ("perubahan", "UU 3/2010", None),
+        ("perppu", "Perppu 1/2015", "UU 4/2016"),
+        ("sebagian", "UU 5/2018", None)]
+
+
+def test_a_law_made_only_to_revoke_ends_a_line_without_continuing_it(timeline):
+    ended = timeline["UU 7/1980"]
+
+    assert "UU 6/1999" not in timeline
+    assert ended["end"]["cite"] == "UU 6/1999"
+
+
+def test_a_law_with_no_history_and_the_changes_themselves_are_not_drawn(timeline):
+    assert sorted(timeline) == ["UU 1/1990", "UU 2/2000", "UU 7/1980"]
+
+
+def test_a_law_that_replaced_several_takes_the_middle_lane_of_theirs(tmp_path):
+    data = tmp_path / "data"
+    for law_id, date in (("uu_1_1990", "1990-01-01"), ("uu_2_1991", "1991-01-01"),
+                         ("uu_3_1992", "1992-01-01")):
+        _law(data, law_id, date, status="tidak_berlaku")
+    _law(data, "uu_4_2000", "2000-01-01",
+         relations=tuple(_repeal(i) for i in ("uu_1_1990", "uu_2_1991", "uu_3_1992")))
+    regulations = Regulations(data)
+
+    lanes = {e["cite"]: e["lane"]
+             for e in topic_timeline(regulations, Lines(regulations), regulations.all)}
+
+    assert lanes["UU 4/2000"] == lanes["UU 2/1991"]
+    assert len(set(lanes.values())) == 3
