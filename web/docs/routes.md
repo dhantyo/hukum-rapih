@@ -16,7 +16,7 @@ A bill (`/ruu/:slug/`) shows the text of its newest document with text, as a law
 
 ## A topic's address
 
-`/topik/` lists the top topics and `/topik/:slug/` shows one (decision 0064; `routes/topics.tsx`, `routes/topic.tsx`). A topic's slug is checked against `slug` (`lib/schemas.ts`) in `getTopic` before its record is read. A law's own tag has no topic address: its entry under a topic carries the law's address, as the record gives it. `staticPagePath` lets both prerender; the crawler starts at `/topik/` and finds every topic from its links.
+`/topik/` lists the top topics and `/topik/:slug/` shows one (decision 0064; `routes/topics.tsx`, `routes/topic.tsx`), with the timeline of its laws (decision 0065; `components/lineage-chart.tsx`). A topic's slug is checked against `slug` (`lib/schemas.ts`) in `getTopic` before its record is read. A law's own tag has no topic address: its entry under a topic carries the law's address, as the record gives it. `staticPagePath` lets both prerender; the crawler starts at `/topik/` and finds every topic from its links.
 
 ## Search params
 

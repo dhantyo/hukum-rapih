@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { slug } from "../../lib/schemas.ts";
+import { lawPath, slug } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { lawRow } from "./listings.ts";
 
@@ -13,12 +13,39 @@ const topicEntry = v.object({ ...link.entries, count: v.number() });
 
 const topicIndex = v.object({ topics: v.array(topicEntry) });
 
+const isoDate = v.pipe(v.string(), v.isoDate());
+
+const point = v.object({
+  u: lawPath,
+  cite: v.string(),
+  date: isoDate,
+  dateLabel: v.string(),
+});
+
+const revision = v.object({
+  ...point.entries,
+  kind: v.picklist(["perubahan", "perppu", "sebagian"]),
+  enacted: v.nullable(point),
+});
+
+const lineageEntry = v.object({
+  ...point.entries,
+  title: v.string(),
+  lane: v.pipe(v.number(), v.integer(), v.minValue(0)),
+  inForce: v.boolean(),
+  replaces: v.array(lawPath),
+  enactedAs: v.nullable(point),
+  end: v.nullable(point),
+  revisions: v.array(revision),
+});
+
 const topic = v.object({
   slug,
   name: v.string(),
   fromBpk: v.boolean(),
   path: v.array(link),
   children: v.array(topicEntry),
+  timeline: v.optional(v.array(lineageEntry), []),
   laws: v.array(lawRow),
 });
 
@@ -26,6 +53,13 @@ const topic = v.object({
 export type TopicEntry = v.InferOutput<typeof topicEntry>;
 
 export type TopicRecord = v.InferOutput<typeof topic>;
+
+/** A law on a topic's timeline (decision 0065), with its lane and the changes to its text. */
+export type LineageEntry = v.InferOutput<typeof lineageEntry>;
+
+export type LineagePoint = v.InferOutput<typeof point>;
+
+export type LineageRevision = v.InferOutput<typeof revision>;
 
 /** The top topics (decision 0064); a release made before topics has none. */
 export const readTopicIndex = async () => {
