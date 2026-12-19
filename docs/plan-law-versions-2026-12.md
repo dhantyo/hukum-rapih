@@ -195,7 +195,12 @@ table of `docs/ARCHITECTURE.md` with the checks above.
 ### The rules (mockup of 2026-12-19, real data)
 
 - **Lane:** a law with one predecessor in the family continues that predecessor's lane. A law
-  that replaced several takes the middle lane, and the others bend into it at its date. Pemilu:
+  that replaced several takes the middle lane, and the others bend into it at its date.
+- **Trunk (added 2026-12-19):** opened from a collection, the line through that collection's laws
+  is the top lane and stays straight. A merge continues it, and the family's other lines are
+  drawn paler and bend up into it. Opened from "Pemilu Presiden", UU 23/2003 → 42/2008 → 7/2017
+  is the trunk. A collection that holds every line, such as "Pemilu", has no trunk and keeps the
+  middle lane. Pemilu:
   UU 15/1969 → 3/1999 → 12/2003 → 10/2008 → 8/2012, UU 23/2003 → 42/2008, and UU 22/2007 →
   15/2011 are three lanes, and all three meet in UU 7/2017.
 - **Law:** an open circle at its date, with its citation (a link) and its `tentang` as printed,
@@ -203,8 +208,10 @@ table of `docs/ARCHITECTURE.md` with the checks above.
   today, with "Berlaku". Laws no longer in force are grey.
 - **Revision (amendment):** a dot on the lane where the text changed, and a short branch below
   it to the amending law. A Perppu forks down at its own date, runs under the lane, and rejoins
-  at the date of the UU that enacted it, so the time it was a Perppu shows. Labels that would
-  overlap drop to a second or third level.
+  at the date of the UU that enacted it, so the time it was a Perppu shows. Every branch has the
+  same depth. When labels would overlap, only the label drops a row, on a thin leader line: the
+  first mockup dropped the branches themselves, which looked like a difference in kind
+  (UU 12/2003's two Perppu sat at two depths).
 - **Partial repeal:** a revision, so it hangs below as well. A dashed branch means the record
   links a revoking law that BPK does not list (UU 22/2014 and UU 15/2011), so whole or partial
   is not known.
@@ -263,5 +270,8 @@ The owner asked on 2026-12-19 for collections to work as tags: one law can be in
    under both "Dicabut dengan" and "Dicabut sebagian dengan", and UU 124/2024 says only
    "Mencabut sebagian". A split is then: one law partly revoked by many laws, region by region,
    until nothing is left.
-5. **Lane order:** the mockup orders lanes by when each line started. Is that the order wanted,
-   or should the law in force sit in the top lane?
+5. **Lane order:** without a trunk, lanes are ordered by when each line started. On a law's own
+   page, should the trunk be that law's line?
+6. **Tag levels:** main and sub tags per law, or tags in a hierarchy ("Pemilu" holding "Pemilu
+   Presiden", "Pemilu DPR, DPD dan DPRD", "Penyelenggara Pemilu")? UU 7/2017 belongs to all
+   three sub-topics equally, so a single main tag per law would have to pick one.
