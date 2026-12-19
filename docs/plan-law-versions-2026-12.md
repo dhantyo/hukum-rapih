@@ -1,7 +1,8 @@
 # Plan: a law's family as versions and revisions (2026-12-18)
 
-Status: **proposal; the owner answered four of the five questions on 2026-12-18** (section 4).
-The display (section 6) and the questions still open (section 7) are next. Once those settle, the
+Status: **proposal; the owner answered four of the five questions on 2026-12-18** (section 4),
+and on 2026-12-19 asked for a timeline instead of the tree and for collections as tags (sections 6
+and 7). The questions still open are in section 8. Once those settle, the
 choices go into a decision record, and this file stays as the reasoning.
 
 The owner asked for the full collection of a law back (the `/koleksi/` pages were removed in
@@ -95,8 +96,8 @@ Collection   "UU Pemilu"                                  a matter, named as peo
 
 ### What the reader sees
 
-- **The collection page** (`/koleksi/<slug>/` again, or a new address; see section 7) is the tree
-  above: versions as rows with their status, each opening to its revisions. A revision row links
+- **The collection page** (its address is still open; see section 8) is the timeline in section
+  6, built from the tree above: versions as rows with their status, each opening to its revisions. A revision row links
   to that dated text, and a version row links to the work's page. A comparison is offered inside a
   version, as now (pasal by pasal). Across versions it is offered only where the structures line
   up, through the bill comparer (decision 0058, "not built").
@@ -110,7 +111,7 @@ Collection   "UU Pemilu"                                  a matter, named as peo
 2. **Who decides "replaced":** automatic, with a badge on a replacement a person has confirmed.
    Nothing waits for a person, and a confirmed link says so.
 3. **Partial repeals are revisions,** ordered by the date they take effect.
-4. and 5. were not answered: they stay in section 7.
+4. and 5. were not answered: they stay in section 8.
 
 ## 5. Names, from the drafting law
 
@@ -170,42 +171,97 @@ Laws "revoked in full by more than one law" (12 found) are not splits:
 
 The rule keeps the latest revoker as the successor and lists the earlier one as a relation.
 
-## 6. How each shape is displayed
+## 6. How each shape is displayed: a branching timeline
 
-Mockup rendered 2026-12-18 with real data. Each rule below is one of its parts.
+The indented tree of 2026-12-18 was dropped on 2026-12-19: it put UU 8/2012 above UU 42/2008 and
+UU 15/2011, though UU 7/2017 revoked all three at once and none of them comes first. A family is
+drawn instead as a timeline in which **a lane is a line of laws that replaced one another**,
+running left to right.
 
-- **Line (shape 6):** the law in force is the top row, marked with an ink rule and "Berlaku".
-  The law it replaced is indented under it, and so on back in time. Each row's revisions are listed
-  under it as "Naskah asli" and then each Perubahan.
-- **Merge (shape 8):** "Menggantikan 3 undang-undang" over three indented rows, each continuing its
-  own line back. Pemilu: UU 7/2017 replaced UU 8/2012 (back to UU 15/1969), UU 42/2008 (back to UU
-  23/2003) and UU 15/2011 (back to UU 22/2007): 9 earlier laws. The tree only ever branches into
-  the past, so one law is always the one in force.
-- **Older rows are closed:** an older law shows "UU 12/2003 · 2 perubahan ▾" and opens on demand.
-  Two of UU 12/2003's four amending acts are the UUs that enacted its two Perppu, so it has 2
-  revisions, not 4.
-- **Partial repeal (shapes 10 and 3):** a row in the revisions, dated by its effect:
-  "Pencabutan sebagian: 13 ketentuan oleh UU 1/2023 (KUHP) · berlaku 2 Jan 2026".
-- **Split (shape 9):** the old law is the only row, closed. A one-line note says it was not
-  replaced by one law, and a closed group lists the successors by what they cover: "Dipecah ke 38
-  undang-undang · 2024–2025", then "Kabupaten Donggala · UU 124/2024", "Kabupaten Muna · UU
-  9/2025", and so on. UU 29/1959 is the example: BPK lists it "Dicabut dengan" UU 124/2024 and
-  "Dicabut sebagian dengan" 37 more. The successors are not versions, because none of them
-  regulates the old law's whole matter. Each has its own page, linking back with "Mencabut sebagian
-  UU 29/1959 (Kabupaten Muna)". The group's label comes from the successor's `tentang`.
-- **On a law's own page,** one line above the strip places it in the collection: "Riwayat
-  pengaturan UU Pemilu · diganti oleh UU 7/2017", or "· berlaku" for the newest.
+### What was looked at
 
-## 7. Still open
+| Look | Where it comes from | Taken | Not taken |
+|---|---|---|---|
+| Lanes over real time, merges and forks | Lévénez's UNIX history chart (levenez.com/unix) and the GNU/Linux distribution timeline drawn by gnuclad | time on the x axis, one lane per line, curves where lines meet | a lane per product name: here a lane belongs to a line of laws, not to a title |
+| Branches that rejoin | Mermaid `gitGraph`, `git log --graph` | a Perppu forks below its law and rejoins at the UU that enacts it; the phone list | commit-by-commit rows on desktop |
+| Layered DAG layout | d3-dag (Sugiyama, Zherebko, Grid) | nothing | it places nodes by rank, not by date, so equal gaps in time would not look equal |
+| Amendment networks | Graphie for UK legislation (arXiv 2210.02165), VisuaLaws, Legislative Explorer | the reader asks "which law is in force, and what did it replace", not "how are all laws linked" | a force-directed graph: no time, and it moves |
 
-1. **Address:** bring back `/koleksi/<slug>/`, which decision 0038 removed (old links 404 today),
-   or use a new path such as `/riwayat/<slug>/`?
+None of the libraries draws a timeline with a fixed time axis on the server (Solid SSR, no
+script needed to read it). The layout is about 60 lines (`layout_lanes`, `Scale` and
+`place_levels` in the mockup); when it is built, it goes into the "Reused instead of written"
+table of `docs/ARCHITECTURE.md` with the checks above.
+
+### The rules (mockup of 2026-12-19, real data)
+
+- **Lane:** a law with one predecessor in the family continues that predecessor's lane. A law
+  that replaced several takes the middle lane, and the others bend into it at its date. Pemilu:
+  UU 15/1969 → 3/1999 → 12/2003 → 10/2008 → 8/2012, UU 23/2003 → 42/2008, and UU 22/2007 →
+  15/2011 are three lanes, and all three meet in UU 7/2017.
+- **Law:** an open circle at its date, with its citation (a link) and its `tentang` as printed,
+  cut off with an ellipsis where the next law starts. The law in force is a thicker ink line to
+  today, with "Berlaku". Laws no longer in force are grey.
+- **Revision (amendment):** a dot on the lane where the text changed, and a short branch below
+  it to the amending law. A Perppu forks down at its own date, runs under the lane, and rejoins
+  at the date of the UU that enacted it, so the time it was a Perppu shows. Labels that would
+  overlap drop to a second or third level.
+- **Partial repeal:** a revision, so it hangs below as well. A dashed branch means the record
+  links a revoking law that BPK does not list (UU 22/2014 and UU 15/2011), so whole or partial
+  is not known.
+- **Split (UU 29/1959):** each date on which laws took a part away is one branch below the
+  lane, fanning into one hairline per law: "27 undang-undang · 28 Okt 2024" and "10
+  undang-undang · 20 Agu 2025", 37 laws in all. A fan opens into its list on demand. The lane
+  ends after the last one with "tidak berlaku · tanggal tidak tercatat": the record says it is no
+  longer in force, but no date for that is stored, and none is made up.
+- **Time:** one scale per family. A stretch of more than 10 years with nothing in it is cut out
+  and shaded, so 1969 to 2026 takes about 1,700 px at 34 px a year. The chart scrolls sideways and opens at
+  the right end, today.
+- **Confirmed replacement:** a small ✓ by the law's circle (section 5). In the mockup it sits on
+  UU 3/1999 as an example only.
+- **Phone and screen readers:** the same family as a list, newest first, with one thin column
+  per lane drawn beside it, as `git log --graph` does. A merge is a row of its own, "menggantikan
+  3 undang-undang", and a law's revisions are listed under it, oldest first. This list is the
+  page's text; the wide chart is `aria-hidden` and has a "Tampilkan sebagai daftar" switch.
+- **Not shown:** UU 22/2007 also revokes UU 10/2006, which is the law that enacted Perppu 1/2006
+  into UU 12/2003. Revoking an amending law is not a replacement, so it gets no lane.
+
+The mockup was drawn from the records on 2026-12-19 and is not in this repository.
+
+## 7. Collections as tags
+
+The owner asked on 2026-12-19 for collections to work as tags: one law can be in several.
+
+- **The family is not a tag.** It is computed from `relationships` (sections 3 and 6) and every
+  law has exactly one. A tag is chosen, and a law can have none or many.
+- **Two sources of tags:**
+  - **Curated:** `data/koleksi/*.yaml`, one file per tag, as now (`slug`, `name`, `aliases`,
+    `members`). The `base` field stops meaning "the law the others amend" and becomes optional.
+    A tag holds whole families: naming UU 7/2017 brings in its family. The files overlap freely.
+  - **BPK's `subjek`:** 2,090 of 2,106 records have one, with 86 values; 395 records have more
+    than one (up to 20), joined with " - ". Shown as BPK prints it ("PARTAI POLITIK DAN PEMILU"). A shorter name
+    would be a mapping in `pipeline/`, never a re-casing in `web/` (decision 0040).
+- **On a law's page:** a row of tags under the title. The family line, "Riwayat pengaturan ·
+  menggantikan 3 undang-undang · garis waktu", stays separate from the tags.
+- **On a tag's page:** one row per family. Each row shows the newest law, how many laws its
+  family holds and since when, and a link to the timeline. Laws with no family are listed after
+  the families.
+
+## 8. Still open
+
+1. **Address:** families and tags each need a path. Bring back `/koleksi/<slug>/` for tags,
+   which decision 0038 removed (old links 404 today)? And use a law's own page with a section,
+   or `/riwayat/<id>/`, for its timeline?
 2. **Order of work:** shape 11 (omnibus) and shape 15 (MK) need pipeline work first (decision
-   0025; `docs/research-mk-relations-2026-11.md`). Build the tree for shapes 2 to 10 first?
+   0025; `docs/research-mk-relations-2026-11.md`). Build the timeline for shapes 2 to 10 first?
 3. **Partial repeals in the merged text:** the record has `tanggal_berlaku` (UU 1/2023: 2 Jan 2026),
    but which provisions a partial repeal names is in BPK's note, not yet in `relationships`
    (every stored `revokes` entry is a bare id). The pipeline has to read the pasal list before a
    merged text can apply it.
-4. **When a split is a split:** UU 29/1959's successors only *partly* revoke it (BPK "Dicabut
-   sebagian dengan"), and the parser does not read those yet (`relationships` is empty for it). A
-   split is then: one law partly revoked by many laws over its regions, until nothing is left.
+4. **When a split is a split:** UU 29/1959's 37 successors only *partly* revoke it (BPK "Dicabut
+   sebagian dengan"), and the parser does not read those yet (`relationships` is empty for UU
+   29/1959 and for UU 124/2024). BPK also disagrees with itself: UU 29/1959 lists UU 124/2024
+   under both "Dicabut dengan" and "Dicabut sebagian dengan", and UU 124/2024 says only
+   "Mencabut sebagian". A split is then: one law partly revoked by many laws, region by region,
+   until nothing is left.
+5. **Lane order:** the mockup orders lanes by when each line started. Is that the order wanted,
+   or should the law in force sit in the top lane?
