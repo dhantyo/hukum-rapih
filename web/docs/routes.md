@@ -14,6 +14,10 @@ A law has one address (decision 0038). One route, `routes/law.tsx` at `/:jenis/:
 
 A bill (`/ruu/:slug/`) shows the text of its newest document with text, as a law's address shows its latest text (decision 0046): its stages and its documents are in the right rail, under the version strip (decision 0050). `/ruu/:slug/:doc/` is the page of one document (the analogue of a law's dated version). A bill with no document text shows its stages and documents in the page instead. A bill's address reads its record, and the newest document's text record (`useNewestDraftText` in `lib/draft-page.ts`, preloaded by `preloadDraft`). It reads no `?v`. A bill's comparison is `/ruu/:slug/bandingkan/` (`routes/draft-compare.tsx`, before `/ruu/:slug/:doc`), which takes `?v=a,b` (`compareSearch`, decisions 0045 and 0055): two document ids, one for it against the document before, or an empty or absent `v`. A link to it is `draftCompareUrl(slug, [older, newer])` in `lib/paths.ts`. There is no redirect from the old `/ruu/:slug/beda/:pair/`, which is a 404, nor from `/ruu/:slug/?v=`, which shows the reading page.
 
+## A topic's address
+
+`/topik/` lists the top topics and `/topik/:slug/` shows one (decision 0064; `routes/topics.tsx`, `routes/topic.tsx`). A topic's slug is checked against `slug` (`lib/schemas.ts`) in `getTopic` before its record is read. A law's own tag has no topic address: its entry under a topic carries the law's address, as the record gives it. `staticPagePath` lets both prerender; the crawler starts at `/topik/` and finds every topic from its links.
+
 ## Search params
 
 Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `props.location.query` with `v.parse(schema, ...)` in the page and in its preload. A schema never throws: use `v.fallback` for a value the page can ignore. Example: `regulationsSearch`, the text, filters and page of `/peraturan/`.

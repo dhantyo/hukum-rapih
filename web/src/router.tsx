@@ -10,6 +10,8 @@ import {
   draftTextQuery,
   lampiranQuery,
   overviewQuery,
+  topicQuery,
+  topicsQuery,
 } from "./lib/queries.ts";
 import {
   compareSearch,
@@ -40,6 +42,20 @@ export const Router = createRouter({
         prefetchCatalog();
       },
     },
+    {
+      path: "/topik",
+      component: lazy(async () => await import("./routes/topics.tsx")),
+      preload: () => {
+        void topicsQuery();
+      },
+    },
+    defineRoute({
+      path: "/topik/:slug",
+      component: lazy(async () => await import("./routes/topic.tsx")),
+      preload: ({ params }) => {
+        void topicQuery(params.slug);
+      },
+    }),
     defineRoute({
       path: "/:jenis/:nomor?/:tahun/lampiran/:nomorLampiran/:halaman?",
       matchFilters: lawAddressFilters,

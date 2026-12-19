@@ -1,0 +1,60 @@
+import type { RouteProps } from "@solidjs/router";
+import * as stylex from "@stylexjs/stylex";
+import { createMemo, Show } from "solid-js";
+
+import { Breadcrumbs } from "../components/doc-layout.tsx";
+import { LawRows } from "../components/law-rows.tsx";
+import { PageTitle } from "../components/page-title.tsx";
+import { TopicList } from "../components/topic-list.tsx";
+import { slashed } from "../lib/paths.ts";
+import { topicQuery } from "../lib/queries.ts";
+import { Router } from "../router.tsx";
+import { css } from "../styles/css.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
+import NotFound from "./not-found.tsx";
+
+const styles = stylex.create({
+  title: { marginBlockEnd: space.s2, marginBlockStart: space.s4 },
+  source: { margin: 0, color: color.textMuted, fontSize: size.sm },
+  section: { marginBlockStart: space.s6 },
+});
+
+/** A topic's page (decision 0064): the topics above it, the tags under it, then every law in it, newest first. */
+const TopicPage = (props: RouteProps<"/topik/:slug">) => {
+  const topic = createMemo(async () => await topicQuery(props.params.slug));
+
+  return (
+    <Show when={topic()} fallback={<NotFound />} keyed>
+      {(record) => (
+        <main>
+          <PageTitle>{record.name}</PageTitle>
+          <Breadcrumbs
+            crumbs={[
+              { href: slashed(Router.paths.topik), label: "Topik" },
+              ...record.path.map((above) => ({
+                href: above.href,
+                label: above.name,
+              })),
+            ]}
+          />
+          <h1 class={css(styles.title)}>{record.name}</h1>
+          <Show when={record.fromBpk}>
+            <p class={css(styles.source)}>Subjek menurut peraturan.bpk.go.id</p>
+          </Show>
+          <Show when={record.children.length > 0}>
+            <section class={css(styles.section)}>
+              <h2>Di dalam topik ini</h2>
+              <TopicList topics={record.children} />
+            </section>
+          </Show>
+          <section class={css(styles.section)}>
+            <h2>{record.laws.length} peraturan</h2>
+            <LawRows laws={record.laws} />
+          </section>
+        </main>
+      )}
+    </Show>
+  );
+};
+
+export default TopicPage;

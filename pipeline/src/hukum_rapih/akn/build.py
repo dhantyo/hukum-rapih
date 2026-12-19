@@ -7,6 +7,7 @@ from pathlib import Path
 
 from ..history import took_effect
 from ..records import load_record
+from ..tag_files import read_tag_files
 from ..yamlio import load_yaml
 from .meta import LawContext, add_context
 from .pembukaan import shape
@@ -151,10 +152,9 @@ def _build_version(job: _Job) -> Path | None:
 
 
 def _short_names(data_dir: Path) -> dict[str, str]:
-    """The common short name ("UU ITE") of each law that has one: the base of a named
-    collection in data/koleksi/."""
-    names = (load_yaml(f.read_text()) for f in sorted((data_dir / "koleksi").glob("*.yaml")))
-    return {k["base"]: k["name"] for k in names}
+    """The common short name ("UU ITE") of each law that has one: the law of a tag file in
+    data/topik/ (decision 0064)."""
+    return {tag.law: tag.name for tag in read_tag_files(data_dir) if tag.law is not None}
 
 
 def build_peraturan(data_dir: Path, out_dir: Path) -> list[Path]:

@@ -110,6 +110,7 @@ const TRAILING_SLASH = /\/$/u;
 
 const sections = [
   { href: slashed(Router.paths.peraturan), label: "Peraturan" },
+  { href: slashed(Router.paths.topik), label: "Topik" },
   { href: slashed(Router.paths.tentang), label: "Tentang" },
 ];
 

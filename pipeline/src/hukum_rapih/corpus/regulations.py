@@ -88,6 +88,7 @@ class Regulation:
     year: int
     title: str                      # "Undang-Undang Nomor 11 Tahun 2008"
     subject: str                    # "" when the record has no ``tentang``
+    subjek: tuple[str, ...]         # BPK's subjects, as printed: ("APBN",); the top topics
     status: str | None
     tanggal_penetapan: str | None
     tempat_penetapan: str | None
@@ -179,6 +180,7 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         id=rec["id"], akn=rec["akn"], type=rec["type"], number=number, year=rec["year"],
         title=title,
         subject=judul(_CITATION.sub("", rec["tentang"])) if rec["tentang"] else "",
+        subjek=_subjects(rec.get("subjek")),
         status=_status(rec["status"]),
         tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
         pejabat_penetapan=judul(rec["pejabat_penetapan"]) if rec["pejabat_penetapan"] else None,
@@ -189,6 +191,12 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
     )
+
+
+def _subjects(subjek: str | None) -> tuple[str, ...]:
+    """BPK joins a law's subjects with " - " ("PERS, POS, DAN PERIKLANAN - TELEKOMUNIKASI, …");
+    a subject itself may hold a bare hyphen ("EKSPOR-IMPOR")."""
+    return tuple(part.strip() for part in subjek.split(" - ")) if subjek else ()
 
 
 def _leading_int(number: str) -> int:

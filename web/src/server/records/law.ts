@@ -86,6 +86,14 @@ const law = v.object({
   ),
   notes: v.record(v.string(), v.array(note)),
   family: v.optional(family),
+  topik: v.optional(
+    v.array(
+      v.object({
+        name: v.string(),
+        href: v.pipe(v.string(), v.startsWith("/topik/")),
+      })
+    )
+  ),
 });
 
 export type LawRecord = v.InferOutput<typeof law>;

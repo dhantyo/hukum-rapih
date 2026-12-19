@@ -1,5 +1,5 @@
 """The order of the export steps (hukum_rapih.corpus.export): the search index is written while
-the collections and the catalog are, and a failure in either fails the export."""
+the collections, the topics and the catalog are, and a failure in any of them fails the export."""
 
 import threading
 
@@ -24,6 +24,7 @@ def _steps(monkeypatch, search, collections=lambda laws, stage: "collections lin
     monkeypatch.setattr(export, "export_laws", lambda laws, stage, records: "laws line")
     monkeypatch.setattr(export, "export_drafts", lambda data_dir, stage, records: "drafts line")
     monkeypatch.setattr(export, "export_collections", collections)
+    monkeypatch.setattr(export, "export_topics", lambda laws, stage: "topics line")
     monkeypatch.setattr(export, "export_catalog", lambda laws, data_dir, stage: "catalog line")
 
 
@@ -45,7 +46,7 @@ def test_the_index_is_written_while_the_collections_are_exported(monkeypatch, tm
 
     lines = export._export(tmp_path, tmp_path / "stage")
 
-    assert lines == ["laws line", "collections line", "drafts line", "catalog line", "search line"]
+    assert lines == ["laws line", "collections line", "topics line", "drafts line", "catalog line", "search line"]
 
 
 def test_a_failing_index_fails_the_export(monkeypatch, tmp_path):

@@ -24,7 +24,7 @@ def akn(tmp_path_factory):
     data = tmp_path_factory.mktemp("data")
     for law in LAWS:
         shutil.copytree(DATA / "peraturan" / law, data / "peraturan" / law)
-    shutil.copytree(DATA / "koleksi", data / "koleksi")
+    shutil.copytree(DATA / "topik", data / "topik")
     out = tmp_path_factory.mktemp("akn")
     by_law = {path.parent.name: path for path in build_peraturan(data, out)}
     assert sorted(by_law) == sorted(law.rsplit("/", 1)[1] for law in LAWS)

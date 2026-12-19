@@ -176,6 +176,7 @@ export const lawView = (law: OutlinedLaw) => {
     ],
     eyebrow: law.title,
     title: lawHeading(law),
+    topics: law.topik,
     status: {
       kind: "status",
       state: law.status,

@@ -18,7 +18,7 @@ import {
 import { createSignal, For, Show } from "solid-js";
 import CaretRight from "~icons/ph/caret-right";
 
-import type { Crumb } from "../lib/document-view.ts";
+import type { Crumb, TopicLink } from "../lib/document-view.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
 import { rail } from "../styles/markers.stylex.ts";
@@ -67,6 +67,12 @@ const styles = stylex.create({
   title: {
     fontSize: { default: size.xxl, [media.phone]: size.xl },
     marginBlockEnd: space.s2,
+  },
+  topics: {
+    color: color.textMuted,
+    fontSize: size.sm,
+    marginBlockEnd: 0,
+    marginBlockStart: space.s2,
   },
   subtitle: {
     margin: 0,
@@ -354,6 +360,8 @@ export const DocLayout = (props: {
   eyebrow: string;
   title: string;
   subtitle?: string;
+  /** The topics the document is in, as links under the title. */
+  topics?: TopicLink[];
   headMeta: JSX.Element;
   panelLabel: string;
   /** What the panel holds; absent when the page has nothing to move through, which then has no panel and no drawer. */
@@ -380,6 +388,28 @@ export const DocLayout = (props: {
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}
+        </Show>
+        <Show
+          when={
+            !wide() && props.topics !== undefined && props.topics.length > 0
+          }
+        >
+          <p class={css(styles.topics)}>
+            {"Topik: "}
+            <For each={props.topics}>
+              {(topic, index) => (
+                <>
+                  {index() > 0 && " · "}
+                  <a
+                    class={css(linkStyles.base, styles.crumb)}
+                    href={topic.href}
+                  >
+                    {topic.name}
+                  </a>
+                </>
+              )}
+            </For>
+          </p>
         </Show>
       </header>
       <div

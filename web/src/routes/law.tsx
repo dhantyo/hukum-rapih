@@ -3,6 +3,7 @@ import { createMemo, Match, Show, Switch } from "solid-js";
 
 import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
+import type { TopicLink } from "../lib/document-view.ts";
 import { tanggal } from "../lib/labels.ts";
 import { mergedSlug, pageTitle } from "../lib/law-page.ts";
 import { lawView } from "../lib/law-view.ts";
@@ -39,6 +40,7 @@ const MergedText = (props: {
   title: string;
   comparable: boolean;
   lampiran: { law: string; names: readonly string[] };
+  topics?: TopicLink[];
 }) => {
   const collection = createMemo(
     async () => await collectionQuery(props.slug, props.version)
@@ -52,6 +54,7 @@ const MergedText = (props: {
             at: "text",
             comparable: props.comparable,
             lampiran: props.lampiran,
+            topics: props.topics,
           })
         );
 
@@ -94,6 +97,7 @@ export const LawAddress = (props: { path: string; version: string }) => {
                     law: law.path,
                     names: law.lampiran ?? [],
                   }}
+                  topics={law.topik}
                 />
               </Show>
             )}
