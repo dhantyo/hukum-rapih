@@ -98,3 +98,32 @@ def test_a_law_that_replaced_several_takes_the_middle_lane_of_theirs(tmp_path):
 
     assert lanes["UU 4/2000"] == lanes["UU 2/1991"]
     assert len(set(lanes.values())) == 3
+
+
+@pytest.fixture
+def family(tmp_path):
+    """UU 2/2000 (in the topic) replaced UU 1/1990 (outside it), which had replaced UU 9/1980
+    (outside it); UU 3/2005 (outside) and UU 4/2009 (in the topic) both replaced UU 2/2000, as
+    UU 20/2002 and UU 30/2009 both replaced UU 15/1985."""
+    data = tmp_path / "data"
+    _law(data, "uu_9_1980", "1980-01-01", status="tidak_berlaku")
+    _law(data, "uu_1_1990", "1990-01-01", status="tidak_berlaku",
+         relations=(_repeal("uu_9_1980"),))
+    _law(data, "uu_2_2000", "2000-01-01", status="tidak_berlaku",
+         relations=(_repeal("uu_1_1990"),))
+    _law(data, "uu_3_2005", "2005-01-01", relations=(_repeal("uu_2_2000"),))
+    _law(data, "uu_4_2009", "2009-01-01", relations=(_repeal("uu_2_2000"),))
+    regulations = Regulations(data)
+    members = [regulations.get("uu_2_2000"), regulations.get("uu_4_2009")]
+    entries = topic_timeline(regulations, Lines(regulations), members)
+    return {entry["cite"]: entry for entry in entries}
+
+
+def test_laws_one_replacement_away_from_the_topic_are_drawn_as_outside_it(family):
+    assert {cite: entry["inTopic"] for cite, entry in family.items()} == {
+        "UU 1/1990": False, "UU 2/2000": True, "UU 3/2005": False, "UU 4/2009": True}
+
+
+def test_the_topic_keeps_its_own_lane_on_top_when_an_outside_law_replaced_the_same_law(family):
+    assert family["UU 2/2000"]["lane"] == family["UU 4/2009"]["lane"] == 0
+    assert family["UU 3/2005"]["lane"] != 0

@@ -22,6 +22,7 @@ const law = (cite: string, date: string, more: Partial<LineageEntry> = {}) =>
     title: cite,
     lane: 0,
     inForce: false,
+    inTopic: true,
     replaces: [],
     enactedAs: null,
     end: null,
@@ -82,8 +83,35 @@ describe("a law's line", () => {
     expect(replaced.endX).toBe(replacer.x);
     expect(replaced.lineEndX).toBe(replacer.x - BEND);
     expect(layoutLineage(entries).connectors).toStrictEqual([
-      { fromY: replaced.lineY, toX: replacer.x, toY: replacer.lineY },
+      {
+        outside: false,
+        fromY: replaced.lineY,
+        toX: replacer.x,
+        toY: replacer.lineY,
+      },
     ]);
+  });
+
+  it("bends in paler from a law outside the topic", () => {
+    const entries = [{ ...older, inTopic: false }, newer];
+
+    expect(
+      layoutLineage(entries).connectors.map((connector) => connector.outside)
+    ).toStrictEqual([true]);
+  });
+
+  it("runs on to a later law of the topic rather than an earlier one outside it", () => {
+    const outside = law("UU 20/2002", "2002-01-01", {
+      lane: 1,
+      inTopic: false,
+      replaces: [older.u],
+    });
+
+    const entries = [{ ...older, lane: 0 }, outside, { ...newer, lane: 0 }];
+    const replaced = placed(entries, "UU 1/2000");
+
+    expect(replaced.endX).toBe(placed(entries, "UU 2/2010").x);
+    expect(replaced.lineEndX).toBe(replaced.endX);
   });
 
   it("runs on to the right edge while the law is in force", () => {

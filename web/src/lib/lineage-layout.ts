@@ -74,6 +74,8 @@ export interface PlacedLane {
 }
 
 export interface Connector {
+  /** One of the two laws is outside the topic: drawn paler, as its lane is. */
+  outside: boolean;
   fromY: number;
   toX: number;
   toY: number;
@@ -288,13 +290,26 @@ const notesOf = (
 };
 
 const replacers = (entries: LineageEntry[]) => {
+  const inTopic = new Set(
+    entries.flatMap((entry) => (entry.inTopic ? [entry.u] : []))
+  );
+
+  const leavesTopic = (earlier: string, entry: LineageEntry) =>
+    inTopic.has(earlier) && !entry.inTopic ? 1 : 0;
+
   const by = new Map<string, LineageEntry>();
 
   for (const entry of entries) {
     for (const earlier of entry.replaces) {
       const known = by.get(earlier);
 
-      if (!known || entry.date < known.date) {
+      const better =
+        known === undefined ||
+        leavesTopic(earlier, entry) < leavesTopic(earlier, known) ||
+        (leavesTopic(earlier, entry) === leavesTopic(earlier, known) &&
+          entry.date < known.date);
+
+      if (better) {
         by.set(earlier, entry);
       }
     }
@@ -348,7 +363,11 @@ const placeLaw = (
     labelY: lineY - (label.tier + 1) * LABEL_HEIGHT,
     endX,
     lineEndX: draft.bends ? endX - BEND : endX,
-    titleWidth: Math.max(MIN_TITLE_WIDTH, label.next - draft.x - LABEL_SPACE),
+    titleWidth: Math.max(
+      MIN_TITLE_WIDTH,
+      estimatedWidth(citeWords(draft.entry)),
+      label.next - draft.x - LABEL_SPACE
+    ),
     notes,
   } satisfies PlacedLaw;
 };
@@ -407,7 +426,14 @@ const connectorsOf = (laws: PlacedLaw[]) => {
 
       return earlier === undefined || earlier.lineY === law.lineY
         ? []
-        : [{ fromY: earlier.lineY, toX: law.x, toY: law.lineY }];
+        : [
+            {
+              outside: !(earlier.entry.inTopic && law.entry.inTopic),
+              fromY: earlier.lineY,
+              toX: law.x,
+              toY: law.lineY,
+            },
+          ];
     })
   );
 };

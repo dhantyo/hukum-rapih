@@ -46,7 +46,7 @@ and its own address.
 
 ## Not done
 
-From section 6 of the plan: the trunk (the selected tag's line straight on top, others paler),
+From section 6 of the plan: the trunk (built in [0066](0066-a-topic-timeline-trunk.md)),
 bands for the levels of UU 12/2011, dasar hukum lines, the constitution's own lane, the split
 fan that opens into its list, the confirmed badge, and a list view with a "Tampilkan sebagai
 daftar" switch for a phone. On a phone the chart scrolls sideways.
