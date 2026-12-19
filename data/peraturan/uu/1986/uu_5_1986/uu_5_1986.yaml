@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1986_1986-12-29.txt
   pasal_count: 145
-  parser_version: 21
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: e7e98ac83cfe7fc3a4a7c2f7ad4b93c9d1729433c54ce1c62c86e8716dc96bdc
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: 0248ee5d64e7c9b54406b7c5bc18fe21fe2530b5e3615e29dc74ca961affeb16
@@ -372,4 +372,3 @@ history:
     instruction: 38
     point: uu_5_1986_2004-03-29
     wording: read
-recheck: 'parser v33: rules S42, S47 change this text'

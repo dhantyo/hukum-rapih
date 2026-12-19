@@ -34,11 +34,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_2015_2015-05-20.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: eec535f436fb9392de895a48b209807b658a6ffbc1e87353a123efdeab90421a
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: ff5f660748c36402e88da3089af90d5c71177cfa16c7e059e950a61256f4cb6e
@@ -77,4 +77,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/44493/uu-no-30-tahun-2002
       note: null
 uji_materi: null
-recheck: 'parser v33: rules S42, S47 change this text'

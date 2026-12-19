@@ -44,7 +44,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_8_2015_2015-03-18.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 19b8aff4924d0aea1de28d01acc437d7ec5e03d1c379c410415de363dda0318d
   checks:
@@ -144,4 +144,3 @@ uji_materi:
     kekuatan hukum mengikat sepanjang tidak dimaknai "Mengundurkan diri sejak calon
     ditetapkan memenuhi persyaratan oleh KPU/KIP sebagai calon Gubernur, calon Wakil
     Gubernur, calon Bupati, calon Wakil Bupati, calon Walikota, dan calon Wakil Walikota.
-recheck: 'parser v33: rules S42, S47 change this text'

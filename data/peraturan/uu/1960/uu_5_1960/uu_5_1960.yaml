@@ -28,7 +28,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1960_1960-09-24.txt
   pasal_count: 58
-  parser_version: 27
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ef6fd332f5ed6dda494645d3d1ae247f371fc280d73cf9421abf0405a21c7f36
   checks:
@@ -146,4 +146,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'parser v33: rules S42, S47 change this text'

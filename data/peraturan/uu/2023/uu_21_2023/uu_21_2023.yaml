@@ -49,7 +49,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_21_2023_2023-10-31.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: ef0bd0b8fa4ac645d73ec39e658fc46ad6761c0de9727928b660bc3e6748172e
   ocr: true
@@ -132,4 +132,3 @@ uji_materi:
     Republik Indonesia Tahun 2023 Nomor 142, Tambahan Lembaran Negara Republik Indonesia
     Nomor 6898) bertentangan dengan Undang-Undang Dasar Negara Republik Indonesia
     Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.
-recheck: 'parser v33: rules S42, S47 change this text'

@@ -68,7 +68,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_41_2014_2014-10-17.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 14f044027e35cc982c12ddb78d79ce6b7d03988badd6f8d02039e0861e59e4a6
   ocr: true
@@ -134,4 +134,3 @@ typed_pdf:
   outcome: scan
   note: 'https://peraturan.go.id/files/uunomor41tahun2014.pdf: no text layer'
   parser_version: 20
-recheck: 'parser v33: rules S42, S47 change this text'

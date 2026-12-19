@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_12_2011_2011-08-12.txt
   pasal_count: 104
-  parser_version: 32
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 539b705040f263ebf933b0ab739868a227e94932691407852e95aa0eaa05c8db
   checks:
@@ -367,4 +367,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: 'parser v33: rules S42, S47 change this text'

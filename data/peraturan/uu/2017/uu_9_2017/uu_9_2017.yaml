@@ -32,13 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2017_2017-08-23.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 33
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b5eb56815d98bbd425ff1b91f90e03f7bdecfacf7c2c5e67df9874fba475c407
   extra_pdf_sha256:
-  - 46978a1001b541286a63cb109b88f5da09a3d5e62c68377a5f3c2f416b48eae4
+  - 53e4be681a6fc1f7421cd0a81322dcb10272017f14ec2ce8a796067c887ce340
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 1.0
 pdf_sha256: b5eb56815d98bbd425ff1b91f90e03f7bdecfacf7c2c5e67df9874fba475c407
@@ -78,4 +78,3 @@ bpk:
     skip: []
     reason: the law first, then its Penjelasan
 uji_materi: null
-recheck: 'parser v33: rules S42, S47 change this text'
