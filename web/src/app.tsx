@@ -19,7 +19,7 @@ import "solid-route-progress/style.css";
 import "./styles/stylex.css";
 
 const styles = stylex.create({
-  progress: { "--sp-color": color.accent },
+  progress: { "--sp-color": color.text },
   page: {
     marginInline: "auto",
     paddingInline: space.s4,

@@ -46,7 +46,7 @@ const styles = stylex.create({
     insetBlock: 0,
     alignItems: "center",
     backgroundColor: "transparent",
-    color: color.accent,
+    color: color.text,
     cursor: "pointer",
     display: "flex",
     inlineSize: size.tap,

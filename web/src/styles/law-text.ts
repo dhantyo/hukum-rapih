@@ -18,7 +18,6 @@ export const lawText = stylex.create({
     fontWeight: 600,
     lineHeight: 1.3,
     paddingBlockStart: space.s4,
-    position: "relative",
   },
   part: {
     marginBlock: `${space.s6} ${space.s2}`,
@@ -40,6 +39,5 @@ export const lawText = stylex.create({
       [media.phone]: size.base,
     },
     fontWeight: 600,
-    position: "relative",
   },
 });

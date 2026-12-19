@@ -143,7 +143,7 @@ const styles = stylex.create({
   },
   thumb: {
     borderRadius: size.radius,
-    backgroundColor: { [DRAGGED]: color.accent, default: color.lineStrong },
+    backgroundColor: { [DRAGGED]: color.text, default: color.lineStrong },
     inlineSize: "100%",
   },
   text: {
@@ -172,8 +172,8 @@ const styles = stylex.create({
     borderStartEndRadius: size.radius,
     color: {
       default: color.textMuted,
-      ":focus-visible": color.accent,
-      ":hover": color.accent,
+      ":focus-visible": color.text,
+      ":hover": color.text,
     },
     cursor: "pointer",
     display: { default: "none", [media.tablet]: "grid" },
@@ -235,7 +235,7 @@ const styles = stylex.create({
     blockSize: size.tap,
     color: {
       default: color.textMuted,
-      ":hover": color.accent,
+      ":hover": color.text,
     },
     cursor: "pointer",
     display: "grid",
@@ -350,6 +350,7 @@ export const DocLayout = (props: {
   crumbs: Crumb[];
   /** No space above the breadcrumbs. */
   flushCrumbs?: boolean;
+  /** The line above the title; not shown when it says the same (the UUD's printed title is both). */
   eyebrow: string;
   title: string;
   subtitle?: string;
@@ -373,7 +374,9 @@ export const DocLayout = (props: {
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>
       <header class={css(styles.head, !wide() && styles.headBeforeText)}>
-        <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        <Show when={props.eyebrow !== props.title}>
+          <p class={css(styles.eyebrow)}>{props.eyebrow}</p>
+        </Show>
         <h1 class={css(styles.title)}>{props.title}</h1>
         <Show when={!wide() && props.subtitle}>
           {(subtitle) => <p class={css(styles.subtitle)}>{subtitle()}</p>}

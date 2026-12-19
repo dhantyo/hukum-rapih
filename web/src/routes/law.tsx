@@ -107,7 +107,7 @@ export const LawAddress = (props: { path: string; version: string }) => {
   );
 };
 
-const LawPage = (props: RouteProps<"/:jenis/:nomor/:tahun/:versi?">) => (
+const LawPage = (props: RouteProps<"/:jenis/:nomor?/:tahun/:versi?">) => (
   <LawAddress
     path={lawUrl(props.params)}
     version={props.params.versi ?? LATEST}

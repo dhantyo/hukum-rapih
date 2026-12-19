@@ -59,7 +59,7 @@ const styles = stylex.create({
     fontSize: size.sm,
   },
   mark: {
-    backgroundColor: color.modBackground,
+    backgroundColor: color.line,
     color: color.text,
   },
   rest: { margin: 0, color: color.textMuted, fontSize: size.sm },

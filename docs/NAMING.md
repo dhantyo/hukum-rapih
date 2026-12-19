@@ -107,7 +107,7 @@ the links stay in `archive_url` fields.
 | Page | URL |
 |---|---|
 | Regulations: list, filters and search | `/peraturan/?q=minerba&jenis=uu&tahun=2009&status=berlaku&halaman=2` |
-| Regulation (latest version) | `/<jenis>/11/2008` (`/uu/11/2008`; `jenis` is one of `SITE_JENIS`) |
+| Regulation (latest version) | `/<jenis>/11/2008` (`/uu/11/2008`; `jenis` is one of `SITE_JENIS`); a law with no number has none: `/uud/1945` (`NUMBERLESS_JENIS`, decision 0063) |
 | One version | `/uu/11/2008/2016-11-25` |
 | Compare versions of a law | `/uu/11/2008/bandingkan/?v=uu_11_2008,uu_19_2016` |
 | Compare two documents of a RUU | `/ruu/perampasan-aset/bandingkan/?v=ruu_perampasan-aset_2023-05_draft_pemerintah,ruu_perampasan-aset_2026-11-19_draft-final` |

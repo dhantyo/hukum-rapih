@@ -21,11 +21,16 @@ JENIS = {
     "perppu": ("Peraturan Pemerintah Pengganti Undang-Undang", "Perppu"),
     "pp": ("Peraturan Pemerintah", "PP"),
     "perpres": ("Peraturan Presiden", "Perpres"),
+    "uud": ("Undang-Undang Dasar", "UUD"),
+    "uud-perubahan": ("Perubahan Undang-Undang Dasar", "Perubahan UUD"),
 }
-# The types the site has pages for, as ``SITE_JENIS`` in ``web/src/lib/schemas.ts`` (decision
-# 0047); the UUD 1945, its amendments and Keppres 150/1959 are in data/ (decision 0027) but not
-# shown yet.
-SITE_TYPES = frozenset({"uu", "perppu"})
+# The types the site has pages for, as ``SITE_JENIS`` in ``web/src/lib/schemas.ts`` (decisions
+# 0047 and 0063); Keppres 150/1959 is in data/ (decision 0027) but not shown.
+SITE_TYPES = frozenset({"uu", "perppu", "uud", "uud-perubahan"})
+# The constitution its amendments amend: they are cited after it, "Perubahan Kedua UUD 1945".
+UUD_CITE = "UUD 1945"
+ORDINALS = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh",
+            "kedelapan", "kesembilan", "kesepuluh"]
 STATUS_LABEL = {
     "berlaku": "Berlaku",
     "diubah": "Diubah",
@@ -35,6 +40,21 @@ STATUS_LABEL = {
 # status key of a law -> the ``status`` search filter; a bill has "ruu" (see ``search_status``)
 _SEARCH_STATUS = {"berlaku": "berlaku", "diubah": "diubah", "dicabut": "tidak_berlaku",
                   "tidak_berlaku": "tidak_berlaku"}
+
+def ordinal(n: int) -> str:
+    return ORDINALS[n] if 0 <= n < len(ORDINALS) else f"ke-{n}"
+
+
+def _cite(kind: str, number: str | None, year: int | str) -> str:
+    """"UU 11/2008"; the constitution has no number ("UUD 1945") and its amendments are cited by
+    their order ("Perubahan Kedua UUD 1945"), as decision 0027 names them."""
+    if kind == "uud":
+        return f"UUD {year}"
+    if kind == "uud-perubahan" and number and number.isdigit():
+        return f"Perubahan {ordinal(int(number)).capitalize()} {UUD_CITE}"
+    short = "UU Darurat" if kind == "uu-drt" else JENIS[kind][1] if kind in JENIS else kind.upper()
+    return f"{short} {(number or '').upper()}/{year}"
+
 
 def search_status(status: str | None, *, bill: bool = False) -> str | None:
     """The ``status`` filter of the full-text search for a law's catalog status key: a repealed
@@ -51,8 +71,11 @@ _NO_RELATIONS: dict[str, list] = {
 _CITATION = re.compile(
     r"^\s*(?:UNDANG-UNDANG|PERATURAN\s+\S+)(?:\s+REPUBLIK\s+INDONESIA)?\s+NOMOR\s+\S+\s+TAHUN\s+"
     r"[0-9]{4}\s+TENTANG\s+", re.IGNORECASE)
+# The constitution and its amendments are named, not numbered: their record's title is the
+# printed one ("Perubahan Pertama Undang-Undang Dasar Negara Republik Indonesia Tahun 1945").
+_TITLED = frozenset({"uud", "uud-perubahan"})
 _DOC_DATE = re.compile(r"_[0-9]{4}-[0-9]{2}-[0-9]{2}$")
-_CITE_ID = re.compile(r"([a-z-]+)_([0-9a-z]+)_([0-9]{4})")
+_CITE_ID = re.compile(r"([a-z-]+)_(?:([0-9a-z]+)_)?([0-9]{4})")
 _LEADING_INT = re.compile(r"\s*[+-]?[0-9]+")
 
 
@@ -61,7 +84,7 @@ class Regulation:
     id: str
     akn: str                        # the FRBR URI the Akoma Ntoso text is generated under
     type: str
-    number: str
+    number: str | None             # None for the UUD 1945, which has no number
     year: int
     title: str                      # "Undang-Undang Nomor 11 Tahun 2008"
     subject: str                    # "" when the record has no ``tentang``
@@ -82,13 +105,14 @@ class Regulation:
 
     @property
     def path(self) -> str:
-        """The law's site path without the leading slash: ``uu/4/2009/``."""
-        return f"{self.type}/{self.number}/{self.year}/"
+        """The law's site path without the leading slash: ``uu/4/2009/``, or ``uud/1945/`` for
+        a regulation with no number."""
+        number = "" if self.number is None else f"{self.number}/"
+        return f"{self.type}/{number}{self.year}/"
 
     @property
     def short_cite(self) -> str:
-        short = JENIS[self.type][1] if self.type in JENIS else self.type.upper()
-        return f"{short} {self.number.upper()}/{self.year}"
+        return _cite(self.type, self.number, self.year)
 
     @property
     def text_version(self) -> dict | None:
@@ -112,12 +136,9 @@ class HistoryEvent:
 
 
 def cite_id(law_id: str) -> str:
-    """"uu_11_2008" -> "UU 11/2008", "perppu_2_2022" -> "Perppu 2/2022"."""
+    """"uu_11_2008" -> "UU 11/2008", "perppu_2_2022" -> "Perppu 2/2022", "uud_1945" -> "UUD 1945"."""
     m = _CITE_ID.fullmatch(law_id)
-    if not m:
-        return law_id
-    kind = "UU Darurat" if m[1] == "uu-drt" else JENIS[m[1]][1] if m[1] in JENIS else m[1].upper()
-    return f"{kind} {m[2].upper()}/{m[3]}"
+    return _cite(m[1], m[2], m[3]) if m else law_id
 
 
 def source_host(url: str | None) -> str | None:
@@ -151,9 +172,12 @@ def _status(raw: str | None) -> str | None:
 
 def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulation:
     name = JENIS[rec["type"]][0] if rec["type"] in JENIS else rec["type"].upper()
+    number = None if rec["number"] is None else str(rec["number"])
+    title = rec["title"] if rec["type"] in _TITLED else \
+        f"{name} Nomor {str(number).upper()} Tahun {rec['year']}"
     return Regulation(
-        id=rec["id"], akn=rec["akn"], type=rec["type"], number=str(rec["number"]), year=rec["year"],
-        title=f"{name} Nomor {str(rec['number']).upper()} Tahun {rec['year']}",
+        id=rec["id"], akn=rec["akn"], type=rec["type"], number=number, year=rec["year"],
+        title=title,
         subject=judul(_CITATION.sub("", rec["tentang"])) if rec["tentang"] else "",
         status=_status(rec["status"]),
         tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
@@ -194,7 +218,7 @@ class Regulations:
                 rec = load_record(path)
                 if types is None or rec["type"] in types:
                     found.append(_from_record(rec, path.parent, archived))
-        self.all = sorted(found, key=lambda r: (-r.year, -_leading_int(r.number)))
+        self.all = sorted(found, key=lambda r: (-r.year, -_leading_int(r.number or "")))
         self._by_id = {r.id: r for r in self.all}
         self._by_work = {r.akn: r for r in self.all}
 

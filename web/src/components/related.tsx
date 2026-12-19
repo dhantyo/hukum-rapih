@@ -44,7 +44,7 @@ const styles = stylex.create({
     gap: space.s2,
     alignItems: "center",
     backgroundColor: "transparent",
-    color: { default: color.textMuted, ":hover": color.accent },
+    color: { default: color.textMuted, ":hover": color.text },
     cursor: "pointer",
     display: {
       default: "flex",
@@ -52,6 +52,8 @@ const styles = stylex.create({
     },
     fontSize: size.sm,
     fontWeight: 600,
+    inlineSize: "100%",
+    justifyContent: "space-between",
     minBlockSize: size.tap,
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": 2 },

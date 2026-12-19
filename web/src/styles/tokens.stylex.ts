@@ -1,29 +1,30 @@
 import * as stylex from "@stylexjs/stylex";
 
 /**
- * Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
+ * Monochrome greys; the one colour is `accent`, for links and focus, and the comparison marks keep
+ * their tints (decision 0061). Each colour is `light-dark(light, dark)`: the page's `color-scheme` picks one. `document.tsx`
  * sets it from the reader's theme on `<html>` (`colorScheme` in `lib/reading-preferences.ts`),
  * and with no choice it is `light dark`, which follows the system.
  */
 export const color = stylex.defineVars({
-  background: "light-dark(#f8f5ee, #1f1d1a)",
-  backgroundSubtle: "light-dark(#efeadf, #27241f)",
-  surface: "light-dark(#fbf9f4, #2a2722)",
-  text: "light-dark(#2b2824, #e6dfd0)",
-  textMuted: "light-dark(#605a50, #ada493)",
-  line: "light-dark(#ddd5c6, #3a362f)",
-  lineStrong: "light-dark(#8a8274, #7d7568)",
-  accent: "light-dark(#2c4a78, #9fb8de)",
-  ok: "light-dark(#3b5a34, #a9c79b)",
-  warn: "light-dark(#7a5216, #d6b06a)",
-  gone: "light-dark(#6e675c, #9a9284)",
+  background: "light-dark(#ffffff, #161616)",
+  backgroundSubtle: "light-dark(#f2f2f2, #202020)",
+  surface: "light-dark(#ffffff, #1c1c1c)",
+  text: "light-dark(#262626, #e8e8e8)",
+  textMuted: "light-dark(#5c5c5c, #a6a6a6)",
+  line: "light-dark(#e0e0e0, #2f2f2f)",
+  lineStrong: "light-dark(#858585, #7a7a7a)",
+  accent: "light-dark(#1d70b8, #7fb2ea)",
+  ok: "light-dark(#262626, #e8e8e8)",
+  warn: "light-dark(#262626, #e8e8e8)",
+  gone: "light-dark(#5c5c5c, #a6a6a6)",
   insBackground: "light-dark(#e4eadb, #29331f)",
   insText: "light-dark(#2f4a29, #cfe0c2)",
   delBackground: "light-dark(#f2e2da, #3c2622)",
   delText: "light-dark(#6b2e24, #efc6bb)",
   modBackground: "light-dark(#f1e8d2, #3a3020)",
   modText: "light-dark(#5a4314, #ecd9a8)",
-  scrim: "light-dark(rgb(43 40 36 / 0.4), rgb(0 0 0 / 0.6))",
+  scrim: "light-dark(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.6))",
 });
 
 export const space = stylex.defineVars({

@@ -11,9 +11,9 @@ from pathlib import Path
 from typing import Any
 
 from .drafts import load_ruus, versions
-from .koleksi import ORDINALS, Koleksi
+from .koleksi import Koleksi
 from .laws import Laws
-from .regulations import SITE_TYPES, STATUS_LABEL, Regulation, cite_id
+from .regulations import ORDINALS, SITE_TYPES, STATUS_LABEL, Regulation, Regulations, cite_id
 from .titles import tanggal
 from .write import write_json
 
@@ -24,8 +24,8 @@ RECENT_LAWS = 20
 
 def _law_entry(laws: Laws, law: Regulation) -> dict[str, Any]:
     return {
-        "id": law.id, "s": laws.short_name(law), "c": law.short_cite, "t": law.subject,
-        "n": law.number, "y": law.year, "st": law.status,
+        "id": law.id, "s": laws.short_name(law), "c": law.short_cite, "t": law.subject or law.title,
+        "n": law.number or "", "y": law.year, "st": law.status,
         "m": [a["id"] for a in law.relationships["amends"]],
         "k": laws.regulations.amendment_count(law), "u": f"/{law.path}",
     }
@@ -95,10 +95,10 @@ def _draft_row(bill: dict[str, Any]) -> dict[str, Any]:
 
 # --- the files ---------------------------------------------------------------------------
 
-def _written_paths(stage: Path) -> set[str]:
+def _written_paths(regulations: Regulations, stage: Path) -> set[str]:
     """The site paths of the laws and drafts that ``stage`` holds."""
-    laws = {"/" + index.parent.relative_to(stage / "laws").as_posix() + "/"
-            for index in (stage / "laws").glob("*/*/*/index.json")}
+    laws = {f"/{law.path}" for law in regulations.all
+            if (stage / "laws" / law.path / "index.json").is_file()}
     if not laws:
         raise ValueError("The release contains no exported law documents")
     return laws | {f"/ruu/{index.parent.name}/" for index in (stage / "drafts").glob("*/index.json")}
@@ -108,7 +108,7 @@ def export_catalog(laws: Laws, data_dir: Path, stage: Path) -> str:
     """Write ``law-catalog.json`` and ``listings/`` into ``stage``, after ``laws/`` and
     ``drafts/``. A release that lacks some law lists only the pages it has."""
     regulations = laws.regulations
-    paths = _written_paths(stage)
+    paths = _written_paths(regulations, stage)
     complete = all(f"/{law.path}" in paths for law in regulations.all if law.type in SITE_TYPES)
     bills = load_ruus(data_dir)
 

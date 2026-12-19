@@ -6,35 +6,35 @@ closer to a well-made official gazette than to a startup. Indonesian first.
 
 Direction taken from legislation.gov.uk, Fedlex (Switzerland), the GOV.UK design system and
 La Fabrique de la Loi (looked at 2026-11-21): metadata panel beside the text, breadcrumbs,
-version timeline, table of contents, prominent search, one link color, status
-colors. The look is ink on paper (see Color). Not copied: no logos, crests or brand assets of those sites.
+version timeline, table of contents, prominent search, one link color. The look is monochrome with blue links (see Color). Not copied: no logos, crests or brand assets of those sites.
 
 Tokens live in `web/src/styles/tokens.stylex.ts` as literal StyleX tokens; components use the names, never raw values.
 
 ## Color
 
-Ink on paper. The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`,
-each a `light-dark()` pair; that file holds every value, this section holds the rules.
+Monochrome, with one colour for links ([decision 0061](docs/decisions/0061-monochrome-with-blue-links.md)).
+The palette is one set of tokens, `color` in `web/src/styles/tokens.stylex.ts`, each a
+`light-dark()` pair; that file holds every value, this section holds the rules.
 
-- **Paper, not white.** The page is a warm off-white (`background`), with a slightly deeper
-  tone for panels and table heads (`backgroundSubtle`). Dark mode is warm charcoal paper with
-  cream ink, never blue-black and never pure black.
-- **Soft ink, not black.** Body text is a softened near-black (`text`), about 12:1 to 14:1 on
-  the paper, never #000 on #fff (21:1 strains the eyes over long reading). Meta and captions use
-  `textMuted`, at least 4.5:1.
-- **One accent, deep ink-blue** (`accent`): links, focus, the current place in navigation, the
-  version on screen. Nothing else is coloured to attract the eye. No brand red, no black-and-red
-  Swiss scheme (tried 2026-12-09 and dropped: too harsh to read), no bright blue.
+- **Neutral greys, no tint.** The page is white (`background`), with a light grey for panels and
+  table heads (`backgroundSubtle`). Dark mode is a near-black grey with light grey text, never pure
+  black.
+- **Soft black, not black.** Body text is a near-black grey (`text`), about 15:1 on white, never
+  #000. Meta and captions use `textMuted`, at least 4.5:1 on both grounds.
+- **Blue only for links** (`accent`): link text, and the focus ring of anything that takes focus.
+  The current place (navigation, the BAB being read, the version on screen, a chosen setting) is
+  marked in the ink with a rule, a filled dot or weight, never in blue: blue always means "you can
+  follow this".
 - **Rules are hairlines.** `line` for separators, `lineStrong` for the edge of a control (3:1
-  against the paper, WCAG 1.4.11). Nothing is boxed, filled or shadowed to separate it.
-- **Status uses muted tones:** `ok` (berlaku, Resmi), `warn` (diubah, incomplete, low confidence),
-  `gone` (dicabut, tidak berlaku, not found). Status is a short word, never only a colour.
-- **Comparison marks are soft tints** (`insBackground`/`insText`, `delBackground`/`delText`,
-  `modBackground`/`modText`) whose text stays above 7:1 on its tint. The tints stay close to the
-  paper; red and green are earthy, never neon. Deleted also means struck through, so the meaning
-  never rests on colour alone.
-- **Never go back:** no pure white or pure black grounds, no saturated primary colours, no
-  gradients. A new colour is a token with a role here first; a component never writes a colour.
+  against the ground, WCAG 1.4.11). Nothing is boxed, filled or shadowed to separate it.
+- **Status is a word, in grey.** `ok`, `warn` and `gone` are greys (`gone` the muted one); the
+  word (berlaku, diubah, dicabut) carries the meaning.
+- **The one exception: comparison marks** keep their soft tints (`insBackground`/`insText`,
+  `delBackground`/`delText`, `modBackground`/`modText`), because inserted, deleted and reworded
+  text must be told apart at a glance; their text stays above 7:1 on its tint. Deleted also means
+  struck through, so the meaning never rests on colour alone. Nothing else uses these tints.
+- **Never:** saturated fills, gradients, a second accent. A new colour is a token with a role here
+  first; a component never writes a colour.
 - `scrim` dims the page behind the phone drawer and dialogs.
 
 ## Typography
@@ -74,7 +74,7 @@ anchored on the text (see "Law text").
 
 4px base: `--s-1` 4, `--s-2` 8, `--s-3` 12, `--s-4` 16, `--s-5` 24, `--s-6` 32, `--s-7` 48,
 `--s-8` 64; `--s-0` 2 only for the vertical padding of pills. `--tap` 44px: minimum size of
-anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text, the "#" links) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width on every page (`page.width` in `web/src/styles/page.ts`): `--page`, 84rem, from 1344px (`media.shell`), 64rem (`--reading`) below it. A document page is three columns on that width: side panel 17rem, gutter 3rem, text 42rem, gutter 3rem, right rail 17rem (`--rail`), so the header's controls, the title block, the panel, the text and the rail end on the same two edges and the text sits in the middle of the window (2026-12-15: the earlier 64rem document page next to a 100rem comparison moved the brand 360px at 2560px when a comparison opened; one 100rem page leaned left with a third of the window empty). The same width holds a comparison: the panel and the text's left edge stay, and the two columns spread over the text and the rail (about 29.5rem each, the minimum is `pairColumns`). From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the page and the columns grow together as one design. Reading column 42rem (about 70 characters of the 17.5px law text, the upper end of the readable 60 to 75; never widened, the extra width goes to the rail and the margins); the gutter between panel and text is 3rem (`--gutter`, the only space between them, and where the fold arrows hang); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
+anything tapped: buttons, text fields and the gear are all `--tap` high (`styles/button.ts`, `styles/field.ts`), and a quiet link beside them gets its 44px hit area from padding that a negative margin takes back, so nothing moves. Rows of a dense reader (the pasal cells and rows of the contents, the fold headings of the text) are exempt (decided 2026-12-15), because a taller row would change the text's spacing; the breadcrumbs, which sit alone in their row, get their 44px from a pseudo-element. The header, the page and the footer share one width on every page (`page.width` in `web/src/styles/page.ts`): `--page`, 84rem, from 1344px (`media.shell`), 64rem (`--reading`) below it. A document page is three columns on that width: side panel 17rem, gutter 3rem, text 42rem, gutter 3rem, right rail 17rem (`--rail`), so the header's controls, the title block, the panel, the text and the rail end on the same two edges and the text sits in the middle of the window (2026-12-15: the earlier 64rem document page next to a 100rem comparison moved the brand 360px at 2560px when a comparison opened; one 100rem page leaned left with a third of the window empty). The same width holds a comparison: the panel and the text's left edge stay, and the two columns spread over the text and the rail (about 29.5rem each, the minimum is `pairColumns`). From 1920px the root font size is 112.5% and from 2560px 125% (`media.wide`, `media.ultrawide`), so every rem size, the page and the columns grow together as one design. Reading column 42rem (about 70 characters of the 17.5px law text, the upper end of the readable 60 to 75; never widened, the extra width goes to the rail and the margins); the gutter between panel and text is 3rem (`--gutter`, the only space between them); hanging numbers 2.4rem (`--hang`, 1.9rem `--hang-sm` on phones). Phone gutter 16px.
 
 Document pages (decision 0046): one page (`web/src/components/document-page.tsx`) for a law's own
 text, a merged text, a bill and a bill's document: breadcrumbs, title block, then two columns: side
@@ -118,7 +118,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Status badge**: small square tag, colored text and border, no fill (berlaku/diubah/dicabut;
   Resmi/Arsip/Media/Belum ditemukan).
 - **Status row** (`web/src/components/status-row.tsx`, every document page, under the title): one line in plain words: "Berlaku", "Berlaku · diubah 2016, 2024", "Dicabut oleh X", "Dibahas di DPR", "Disahkan". A merged text adds a small "disusun otomatis" tag. No banner boxes; "belum lengkap" is one short note naming what is missing.
-- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen takes the accent; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button compares the version being read with the original (none on the original; decision 0057). In a comparison the strip only marks the two compared versions and links nowhere; the pair is chosen in the column headers. Data: each record's `history` (decision 0010).
+- **Version strip** (`web/src/components/version-strip.tsx`, decision 0038): the only place "versi" appears. Dated dots on one time axis: a law's asli text and each amendment, a bill's drafts. The dot on screen is filled in the ink with a ring; a hollow dot has no text here (a known amendment or draft we lack); one "Bandingkan" button compares the version being read with the original (none on the original; decision 0057). In a comparison the strip only marks the two compared versions and links nowhere; the pair is chosen in the column headers. Data: each record's `history` (decision 0010).
 - **A bill's page** (decision 0046): `/ruu/<slug>/` shows the text of the bill's newest document, as a
   law's address shows its latest text. The stages ("Perjalanan") and the documents with where each came
   from ("Dokumen dan versi") are in the right rail, under the strip, with the facts;
@@ -128,12 +128,12 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
 - **Jump target**: the pasal a link jumped to gets `backgroundSubtle`, which fades out after about two
   seconds (it marks where you landed; it is not a selection).
 - **Fact list** (right rail, under the version strip; decision 0050): label above value, `--fs-sm`; a
-  block is a muted heading over its content, and where there is no rail one quiet button with a chevron
+  block is a muted heading over its content, and where there is no rail one quiet full-width button with its chevron at the right end
   that opens it. An amending law is named once: on the strip its name is a link to the law, and the
   list leaves it out.
 - **Table of contents** (decision 0049): one dense row per BAB: its label and pasal range on a line, its
   heading under it (two lines at most, whole when it is the BAB being read); the BAB being read is marked
-  with the `accent` left border and opens to a grid of its pasal numbers (no pasal is marked: decision 0053); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
+  with an ink left border and semibold text and opens to a grid of its pasal numbers (no pasal is marked: decision 0053); laws without BAB show the grid of all pasal. Above the rows a strip of one tick per
   BAB, as wide as its pasal are many, shows the law's shape and where the reader is (a link to each BAB,
   out of the tab order, hidden from screen readers; the rows are the accessible list). The list follows the
   reader down the page (`lib/reading-place.ts`). A "Ke pasal" box lists the pasal whose number starts with
@@ -154,16 +154,19 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   pasal than to the text before it,
   a thin rule above each BAB, no boxes. Pembukaan folded to one line with what it contains
   ("Menimbang (7) · Mengingat"); the closing under "Pengesahan dan pengundangan".
-  - BAB, Bagian, Paragraf and Pasal headings are buttons that fold their content; the arrow
-    hangs in the left margin (before the heading on narrow screens). A folded pasal shows its
+  - BAB, Bagian, Paragraf and Pasal headings, and the Pembukaan, Batang tubuh and Penutup rows, are
+    buttons that fold their content. Every heading starts on the text's left edge; its arrow sits at
+    the right end of the row, all arrows on one edge, pointing down while closed and up while open
+    (decision 0062). A folded pasal shows its
     first words. Folded content uses `hidden="until-found"` so find-in-page still finds it.
   - Penjelasan at the end, under each pasal (thin left rule, interface type, label
     "Penjelasan"), or hidden; "Cukup jelas" can be hidden; labels such as "Ayat (1)", "Huruf d"
     and "Angka 3" are shown as printed (decision 0040), with a `max-content` grid track so they stay on one line.
   - Each pasal has a short anchor `#pasal-27` (first pasal with that number) beside its Akoma
-    Ntoso eId; "#" after the heading links to it (on hover; always on touch screens).
+    Ntoso eId; the pasal cells of the contents link to it. There is no "#" link on the heading
+    (removed 2026-12-18: readers did not know what it was for).
   - Long laws use `content-visibility: auto` per chapter.
-- **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes the accent border.
+- **Settings (gear in the header)**: one popover, each option its own labelled group divided by a hairline. Every page: Tema, a sun, a moon and a system icon with tooltips, stored in the browser and applied before first paint. Pages with a law or draft text add, under "Teks peraturan": Huruf, Ukuran, Penjelasan (Di akhir / Per pasal / Sembunyi, and "Tampilkan Cukup jelas") and Bagian yang ditampilkan. The font and size are reader-only. Built from ui-sdk controls; the chosen one takes an ink border.
 - **Table of contents**: "Tutup semua · Buka semua" as quiet links beside its title; closing
   everything turns the text into an outline of BAB and Pasal.
 - **A bill's comparison** (decision 0045; replaces the synopsis of decision 0006): the same
@@ -202,7 +205,7 @@ a paper surface with a `lineStrong` edge. A notice is one line with a thin rule 
   - Width: the page is the same width as everywhere (`--page`) and opening a comparison moves neither the header, the panel nor the text's left edge; the columns spread over the text and the rail's columns, and unchanged text stays at `--measure`. From 1344px the side panel stays; below it the panel is in the drawer (as up to 960px), so the
     columns have the room.
   - Motion: none. "Tukar kolom" swaps the two columns at once (the glide was removed 2026-12-15, decision 0043).
-- **Buttons**: one style (`styles/button.ts`): hairline edge, accent text, a subtle paper fill on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
+- **Buttons**: one style (`styles/button.ts`): hairline edge, ink text, the edge darkens to the ink on hover. Focus: 3px accent outline with 2px offset, always visible on keyboard focus.
 - **Lists of laws**: rows, not cards: title, number/year, status badge, one line of meta.
 
 ## Imagery and icons

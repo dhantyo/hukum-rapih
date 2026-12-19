@@ -1,18 +1,30 @@
 import * as v from "valibot";
 
 /**
- * The kinds of law the site has pages for, in their order on `/peraturan/` (decision 0046). A law's
- * address is `/<jenis>/<nomor>/<tahun>/`, so adding a kind here (and its label and citation word in `JENIS`)
- * is the web's side of publishing it; the pipeline must write its pages first.
+ * The kinds of law the site has pages for, in their order on `/peraturan/` (decision 0046), highest
+ * first (UU 12/2011 Pasal 7). A law's address is `/<jenis>/<nomor>/<tahun>/`, or `/<jenis>/<tahun>/` for one with no number (`NUMBERLESS_JENIS`), so adding a kind here (and
+ * its label and citation word in `JENIS`) is the web's side of publishing it; the pipeline must write
+ * its pages first.
  */
-export const SITE_JENIS = ["uu", "perppu"] as const;
+export const SITE_JENIS = ["uud", "uud-perubahan", "uu", "perppu"] as const;
 
 export type SiteJenis = (typeof SITE_JENIS)[number];
 
 export const siteJenis = v.picklist(SITE_JENIS);
 
+/** The kinds with no number: the UUD 1945's address is `/uud/1945/` (decision 0063). */
+export const NUMBERLESS_JENIS = ["uud"] as const satisfies readonly SiteJenis[];
+
+const numberless = v.picklist(NUMBERLESS_JENIS);
+
+const numbered = v.picklist(
+  SITE_JENIS.filter((jenis) => !v.is(numberless, jenis))
+);
+
 const JENIS_PATTERN = SITE_JENIS.join("|");
-const LAW_PATH = String.raw`/(?:${JENIS_PATTERN})/\d+/\d{4}/`;
+const NUMBERED_PATTERN = numbered.options.join("|");
+const NUMBERLESS_PATTERN = NUMBERLESS_JENIS.join("|");
+const LAW_PATH = String.raw`/(?:(?:${NUMBERED_PATTERN})/\d+|${NUMBERLESS_PATTERN})/\d{4}/`;
 const SLUG = "[a-z0-9-]+";
 const DRAFT_DOCUMENT_ID = "[a-z0-9_-]+";
 const DRAFT_PAIR = `${DRAFT_DOCUMENT_ID}\\.\\.\\.${DRAFT_DOCUMENT_ID}`;
@@ -36,9 +48,16 @@ export const collectionVersion = matching(`(?:latest|${VERSION_DATE})`);
 /** The version segment of a law's address: its original text or a merged version's date. */
 export const lawVersion = matching(`(?:asli|${VERSION_DATE})`);
 
-/** What the router asks of the first and the last segment of a law's address, `/<jenis>/<nomor>/<tahun>/<versi>?`, so no other page of the site is taken for a law. */
+const lawNumber = matching(String.raw`\d+`);
+
+/** What the router asks of each segment of a law's address, `/<jenis>/<nomor>?/<tahun>/<versi>?`, so no
+ * other page of the site is taken for a law. The number is left out only by a law that has none
+ * (`/uud/1945/`, decision 0063): a year is four digits and no law's number is, so `/uu/4/2009/` cannot
+ * be read as a year and a version. */
 export const lawRouteFilters = {
   jenis: (jenis: string) => v.is(siteJenis, jenis),
+  nomor: (nomor: string) => v.is(lawNumber, nomor),
+  tahun: (tahun: string) => v.is(year, tahun),
   versi: (versi: string) => v.is(lawVersion, versi),
 };
 
@@ -50,7 +69,7 @@ export const releaseId = matching(RELEASE_ID);
 
 /** A kept picture of a Lampiran (decision 0024), served from the corpus bucket's `pictures/`. */
 export const picturePath = matching(
-  String.raw`/gambar/(?:${JENIS_PATTERN})/\d{4}/[a-z0-9_]+-[1-9]\d{0,3}\.webp`
+  String.raw`/gambar/(?:${JENIS_PATTERN})/\d{4}/[a-z0-9_-]+-[1-9]\d{0,3}\.webp`
 );
 
 /** A published file of a comparison, served to the browser from a release's own address: a

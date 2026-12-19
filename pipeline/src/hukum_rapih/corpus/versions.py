@@ -5,10 +5,21 @@ different work, shown as a relation and not as a row (decision 0058)."""
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 
 from .koleksi import Koleksi, ordinal
 from .regulations import cite_id
+
+_DAY = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
+
+
+def has_page(point: dict, latest: dict) -> bool:
+    """Whether a point gets a page of its own: the original, the latest, or an older merged
+    version dated to the day. The UUD 1945's first two amendments are dated by year only
+    (decision 0027), and a year is no address."""
+    return point["kind"] == "asli" or point["id"] == latest["id"] or bool(
+        point.get("date") and _DAY.fullmatch(point["date"]))
 
 
 @dataclass(frozen=True)
@@ -25,13 +36,13 @@ class VersionRow:
 
 def point_href(koleksi: Koleksi, point: dict, latest: dict) -> str:
     """URL of one point: the original text is the law page; the latest merged version is the
-    Koleksi page; older merged versions have a dated page under it."""
+    Koleksi page; older merged versions have a dated page under it. Only for a point that
+    ``has_page``."""
     if point["kind"] == "asli":
         return f"/{koleksi.base.path}"
     if point["id"] == latest["id"]:
         return f"/{koleksi.path}"
-    date = "null" if point["date"] is None else point["date"]        # as JavaScript prints null
-    return f"/{koleksi.path}{date}/"
+    return f"/{koleksi.path}{point['date']}/"
 
 
 def _counts(counts: dict | None) -> str:
@@ -73,6 +84,7 @@ def version_rows(koleksi: Koleksi) -> list[VersionRow]:
                 "belum lengkap" if point.get("complete") is False else ""]))
         rows.append(VersionRow(
             "point", label, sub, point["date"], is_latest and in_force, point,
-            point_href(koleksi, point, latest) if asli or base.has_text else None,
+            point_href(koleksi, point, latest)
+            if (asli or base.has_text) and has_page(point, latest) else None,
             [base.id] if asli else list(point.get("after") or [])))
     return rows

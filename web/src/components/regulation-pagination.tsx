@@ -29,7 +29,7 @@ const styles = stylex.create({
   step: {
     borderColor: {
       default: color.lineStrong,
-      ":is([data-current])": color.accent,
+      ":is([data-current])": color.text,
       ":is([data-disabled])": color.line,
     },
     borderRadius: size.radius,

@@ -91,8 +91,8 @@ const styles = stylex.create({
     whiteSpace: "nowrap",
   },
   linkActive: {
-    borderBlockEndColor: color.accent,
-    color: color.accent,
+    borderBlockEndColor: color.text,
+    color: color.text,
   },
   search: {
     flexBasis: { default: size.search, [media.phone]: 0 },

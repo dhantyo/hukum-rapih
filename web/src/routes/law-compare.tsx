@@ -19,7 +19,7 @@ const ComparedCollection = clientOnly(
 );
 
 /** The comparison of the versions of a law with a merged text (decision 0055), at `<the law's address>/bandingkan/?v=a,b`. */
-const LawCompare = (props: RouteProps<"/:jenis/:nomor/:tahun/bandingkan">) => {
+const LawCompare = (props: RouteProps<"/:jenis/:nomor?/:tahun/bandingkan">) => {
   const release = useProgress().start();
 
   onCleanup(release);

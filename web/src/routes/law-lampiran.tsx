@@ -138,7 +138,7 @@ const hasPictures = (lampiran: LampiranRecord) =>
   (lampiran.pictures?.length ?? 0) > 0;
 
 const LampiranPage = (
-  props: RouteProps<"/:jenis/:nomor/:tahun/lampiran/:nomorLampiran/:halaman?">
+  props: RouteProps<"/:jenis/:nomor?/:tahun/lampiran/:nomorLampiran/:halaman?">
 ) => {
   const record = createMemo(
     async () =>

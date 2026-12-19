@@ -40,7 +40,7 @@ const styles = stylex.create({
     paddingBlockEnd: space.s4,
   },
   marker: {
-    borderColor: color.accent,
+    borderColor: color.text,
     borderRadius: "50%",
     borderStyle: "solid",
     borderWidth: 2,
@@ -52,7 +52,7 @@ const styles = stylex.create({
     marginBlockStart: "0.3rem",
     zIndex: 1,
   },
-  filled: { backgroundColor: color.accent },
+  filled: { backgroundColor: color.text },
   warn: { borderColor: color.warn },
   gone: { borderColor: color.gone },
   goneFilled: { borderColor: color.gone, backgroundColor: color.gone },

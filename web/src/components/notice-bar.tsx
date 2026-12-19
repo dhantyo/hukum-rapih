@@ -25,11 +25,7 @@ const styles = stylex.create({
     marginBlockEnd: space.s4,
     rowGap: space.s3,
   },
-  older: {
-    backgroundColor: color.modBackground,
-    borderInlineStartColor: color.warn,
-    color: color.modText,
-  },
+  older: { borderInlineStartColor: color.text },
   message: {
     margin: 0,
     alignItems: "center",
@@ -60,7 +56,7 @@ const noteOf = (notice: NoticeView) =>
 
 /**
  * Above a law's text: which text this is and the buttons to move to another (decision 0060). A
- * merged text that is not the newest is amber; the original and an amending law's page are
+ * merged text that is not the newest has a darker rule and a warning icon; the original and an amending law's page are
  * neutral. The words are page chrome; the law's text is never changed.
  */
 export const NoticeBar = (props: { notice: NoticeView }) => (

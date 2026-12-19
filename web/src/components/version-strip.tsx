@@ -78,7 +78,7 @@ const styles = stylex.create({
     opacity: { [VISIBLE]: 1, default: 0 },
   },
   thumb: {
-    backgroundColor: { [DRAGGING]: color.accent, default: color.lineStrong },
+    backgroundColor: { [DRAGGING]: color.text, default: color.lineStrong },
     blockSize: "100%",
   },
   point: {
@@ -165,8 +165,8 @@ const styles = stylex.create({
     position: "relative",
   },
   dotHere: {
-    borderColor: color.accent,
-    backgroundColor: color.accent,
+    borderColor: color.text,
+    backgroundColor: color.text,
     boxShadow: `inset 0 0 0 ${space.hairline} ${color.background}`,
   },
   dotMissing: { backgroundColor: color.background },
@@ -189,7 +189,7 @@ const styles = stylex.create({
       [media.shell]: { [IN_RAIL]: "normal", default: "nowrap" },
     },
   },
-  here: { color: color.accent },
+  here: { fontWeight: 600 },
   covered: { position: "relative" },
   cover: { inset: 0, position: "absolute" },
   by: { position: "relative", zIndex: 1 },
@@ -305,7 +305,7 @@ const isChosen = (version: StripVersion, chosen: Pair | undefined) =>
 
 /**
  * Every version of a law on one time axis, oldest first: a filled dot has text, a hollow one is
- * known but not here, the one in the accent ink is on screen. On a reading page the points link
+ * known but not here, the one with a ring and a semibold label is on screen. On a reading page the points link
  * to the law's one address (`lawAddress`) and `compare` adds the one button that compares the version
  * being read with the original. In a comparison (`chosen`) the strip is read-only: it marks the two
  * versions shown and links nowhere (decision 0057).

@@ -3,11 +3,11 @@ import * as stylex from "@stylexjs/stylex";
 import { motion } from "./motion.stylex.ts";
 import { color, size, space } from "./tokens.stylex.ts";
 
-/** The one button of the site, for a `<button>` or a link that acts as one: a hairline outline that takes the accent ink on hover. */
+/** The one button of the site, for a `<button>` or a link that acts as one: a hairline outline that darkens to the ink on hover. */
 export const button = stylex.create({
   base: {
     font: "inherit",
-    borderColor: { default: color.lineStrong, ":hover": color.accent },
+    borderColor: { default: color.lineStrong, ":hover": color.text },
     borderRadius: size.radius,
     borderStyle: "solid",
     borderWidth: 1,
@@ -24,7 +24,7 @@ export const button = stylex.create({
       ":hover": color.backgroundSubtle,
     },
     boxSizing: "border-box",
-    color: { default: color.text, ":hover": color.accent },
+    color: color.text,
     cursor: "pointer",
     display: "inline-flex",
     fontSize: size.sm,
