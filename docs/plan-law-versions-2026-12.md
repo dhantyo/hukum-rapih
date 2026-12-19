@@ -118,7 +118,13 @@ On 2026-12-19:
 7. **Collections become tags, and tags nest** (section 7). The owner's case: a reader opens
    "minerba in one region" and sees that tag's laws in full, with what belongs to other levels
    paler.
-8. **No timeline on a law's own page.** It keeps today's strip of its own amendments.
+8. **No timeline on a law's own page.** It keeps today's strip of its own amendments, and shows
+   its tags.
+9. **One concept, not two:** `data/koleksi/` goes; a law and its amendments become the lowest
+   level of the tags (section 7). A tag's page is `/topik/<slug>/`, with its timeline on it.
+10. **Dasar hukum:** the Mengingat links, and the levels of law, belong in the timeline
+    (section 6, `docs/research-dasar-hukum-2026-12.md`). Nothing is built until the owner has
+    seen it.
 
 ## 5. Names, from the drafting law
 
@@ -236,55 +242,70 @@ table of `docs/ARCHITECTURE.md` with the checks above.
   per lane drawn beside it, as `git log --graph` does. A merge is a row of its own, "menggantikan
   3 undang-undang", and a law's revisions are listed under it, oldest first. This list is the
   page's text; the wide chart is `aria-hidden` and has a "Tampilkan sebagai daftar" switch.
+- **Levels (added 2026-12-19):** the timeline is cut into bands, one per level of UU 12/2011
+  Pasal 7 ayat (1): UUD, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota. The tag's
+  own laws sit in their band in full ink; the other bands are paler.
+- **Dasar hukum:** a dotted line runs up from a law to the text of the law it rests on, as its
+  Mengingat names it, landing on the version in force that day, with the pasal cited: "Pasal 5,
+  33 · naskah asli" for UU 11/1967, "Pasal 5, 20, 33 · naskah setelah Perubahan 4" for UU 4/2009.
+  Only the tag's lane laws draw one; an amendment's dasar hukum shows when it is selected, so
+  the lines stay few.
+- **The constitution's own lane:** UUD 1945 (only the year 1945 is recorded, drawn as the whole
+  year), its end not recorded, then the UUDS 1950 (UU 7/1950, from 17 Aug 1950), then the UUD 1945
+  again from the decree of 5 Jul 1959 (Keppres 150/1959), with its four amendments.
 - **Not shown:** UU 22/2007 also revokes UU 10/2006, which is the law that enacted Perppu 1/2006
   into UU 12/2003. Revoking an amending law is not a replacement, so it gets no lane.
 
 The mockup was drawn from the records on 2026-12-19 and is not in this repository.
 
-## 7. Collections as nested tags
+## 7. Tags, with a law and its amendments as the lowest level
 
-- **The family is not a tag.** It is computed from `relationships` (sections 3 and 6) and every
-  law has exactly one. A tag is chosen, and a law can have none or many. Naming one law in a tag
-  brings in its family.
-- **Tags nest.** A tag can have one parent: "Pemilu" holds "Pemilu Presiden", "Pemilu DPR, DPD
-  dan DPRD" and "Penyelenggara Pemilu". A law is tagged with the narrowest tags that fit, and it
-  counts as in every tag above them. No law gets a "main" tag: UU 7/2017 belongs to all three
-  sub-topics equally, and Cipta Kerja to dozens.
-- **The view of a tag** is that family's timeline (section 6), with:
-  - the tag's own laws, sub-tags included, drawn in full, and its line as the trunk;
-  - everything else in the same families drawn paler: laws only in a parent or sibling tag, and
-    predecessors that merged in from outside the tag;
-  - the path above the title ("Pemilu › Pemilu Presiden") and the sub-tags below it, each a
-    link.
-- **Where tags are stored:** a new folder, `data/topik/<slug>.yaml`, one file per tag:
-  `slug`, `name`, `parent` (a slug, optional), `aliases`, `laws` (ids). `data/koleksi/*.yaml`
-  keeps its job: the short name and search words of one law and its amendments (the strip,
-  decision 0058). Putting tags there too would give one file two meanings.
+One concept: a **tag** (`topik`). `data/koleksi/` goes (owner, 2026-12-19).
+
+- **Levels:** a tag can have one parent. The lowest level is a single law and its amendments,
+  with the strip of revisions under it, as a law's page shows it today (decision 0058):
+  "PERTAMBANGAN MIGAS, MINERAL DAN ENERGI › UU Minerba › naskah 2009, 2020, …". A law is tagged
+  with the narrowest tags that fit and counts as in every tag above them. No law gets a "main"
+  tag: UU 7/2017 belongs to three sub-topics equally, and Cipta Kerja to dozens.
+- **Files:** `data/topik/<slug>.yaml`, two shapes:
+  - a topic: `slug`, `name`, `parent` (optional), `aliases`, `laws` (ids; naming one law brings
+    in its family);
+  - a law: `slug`, `name`, `law` (the id), `parent`, `aliases`. This is today's
+    `data/koleksi/*.yaml` with `base` renamed `law`: its six files ("UU ITE", "UU Minerba", …)
+    move over as they are.
+  An amended law with no file gets its lowest-level tag automatically, as an unnamed collection
+  does now, titled after its subject.
+- **The view of a tag** is that family's timeline (section 6): the tag's own laws, sub-tags
+  included, in full and as the trunk; everything else paler (laws only in a parent or sibling
+  tag, predecessors that merged in, other levels). The path is above the title ("Topik ›
+  PERTAMBANGAN MIGAS, MINERAL DAN ENERGI ›") and the sub-tags below it.
 - **BPK's `subjek`** can seed the top level: 2,090 of 2,106 records have one, with 86 values;
-  395 records have more than one (up to 20), joined with " - ". Shown as BPK prints it
-  ("PARTAI POLITIK DAN PEMILU"). A shorter name would be a mapping in `pipeline/`, never a
-  re-casing in `web/` (decision 0040).
-- **Region is not a tag (for Perda later).** "Minerba in Kutai Kartanegara" is the tag "Minerba"
-  narrowed to one region. A Perda's region comes from who made it, so it can be a second,
-  automatic hierarchy (provinsi › kabupaten/kota), not a hand-made tag for every region and
-  topic pair. Perda are not in the corpus: `docs/BRIEF.md` puts about 265,000 of them in a
-  separate data repository, after the national core.
+  395 records have more than one (up to 20), joined with " - ". Shown as BPK prints it. A
+  shorter name would be a mapping in `pipeline/`, never a re-casing in `web/` (decision 0040).
+- **On a law's page:** a row of its tags under the title (owner, 2026-12-19). No timeline.
+- **Region is not a tag (for Perda later).** "Minerba in one kabupaten" is the tag narrowed to
+  that region. A Perda's region comes from who made it, so it is a second, automatic hierarchy
+  (provinsi › kabupaten/kota). Perda are not in the corpus (`docs/BRIEF.md`).
+- **What moving off `koleksi` touches:** `pipeline/src/hukum_rapih/corpus/koleksi.py` (reads the
+  files, gives every law its collection and the strip's `perubahan.json`),
+  `web/src/lib/collections.ts`, and the `koleksi/<slug>/` paths in the built data. Decisions
+  0038 and 0058 get a successor.
 
 ## 8. Still open
 
-1. **Address:** `/topik/<slug>/` for a tag's page, with its timeline on it? (`/koleksi/` was
-   removed by decision 0038 and meant one law and its amendments.)
-2. **Order of work:** shape 11 (omnibus) and shape 15 (MK) need pipeline work first (decision
-   0025; `docs/research-mk-relations-2026-11.md`). Build the timeline for shapes 2 to 10 first?
-3. **Partial repeals in the merged text:** the record has `tanggal_berlaku` (UU 1/2023: 2 Jan 2026),
+1. **Order of work:** shape 11 (omnibus) and shape 15 (MK) need pipeline work first (decision
+   0025; `docs/research-mk-relations-2026-11.md`). Build the timeline for shapes 2 to 10 first? Until then an omnibus
+   amendment that only BPK lists is drawn dashed: UU 4/2009's record names 2 amending laws, BPK
+   5 (UU 11/2020, Perppu 2/2022 and UU 6/2023 too).
+2. **Partial repeals in the merged text:** the record has `tanggal_berlaku` (UU 1/2023: 2 Jan 2026),
    but which provisions a partial repeal names is in BPK's note, not yet in `relationships`
    (every stored `revokes` entry is a bare id). The pipeline has to read the pasal list before a
    merged text can apply it.
-4. **When a split is a split:** UU 29/1959's 37 successors only *partly* revoke it (BPK "Dicabut
+3. **When a split is a split:** UU 29/1959's 37 successors only *partly* revoke it (BPK "Dicabut
    sebagian dengan"), and the parser does not read those yet (`relationships` is empty for UU
    29/1959 and for UU 124/2024). BPK also disagrees with itself: UU 29/1959 lists UU 124/2024
    under both "Dicabut dengan" and "Dicabut sebagian dengan", and UU 124/2024 says only
    "Mencabut sebagian". A split is then: one law partly revoked by many laws, region by region,
    until nothing is left.
-5. **Tags on a law's page:** a row of tag links under the title, or nothing on the law's page
-   at all?
+4. **The UUD's page** (`docs/research-dasar-hukum-2026-12.md`, section 3): its address, and
+   whether its four amendments get pages of their own.
