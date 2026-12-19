@@ -103,6 +103,7 @@ class Regulation:
     history: dict | None
     folder: Path                    # where the record and its texts are
     archive_url: str | None
+    repeals: tuple[Repeal, ...] = ()  # what its own text says it revokes (``relations``)
 
     @property
     def path(self) -> str:
@@ -125,6 +126,14 @@ class Regulation:
         """Whether the text file of ``text_version`` exists."""
         version = self.text_version
         return version is not None and (self.folder / version["text"]).exists()
+
+
+@dataclass(frozen=True)
+class Repeal:
+    """One law this law's text revokes; ``whole`` is False when it names only some pasal or
+    some matter ("ketentuan yang mengatur mengenai …"), or says "sebagian"."""
+    target: str
+    whole: bool
 
 
 @dataclass(frozen=True)
@@ -190,7 +199,15 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         versions=rec["versions"],
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
+        repeals=_repeals(rec.get("relations")),
     )
+
+
+def _repeals(relations: list[dict] | None) -> tuple[Repeal, ...]:
+    return tuple(
+        Repeal(rel["target"], not (rel.get("pasal") or rel.get("scope")
+                                   or rel.get("subtype") == "sebagian"))
+        for rel in relations or () if rel["type"] == "repeal" and rel.get("target"))
 
 
 def _subjects(subjek: str | None) -> tuple[str, ...]:

@@ -30,6 +30,8 @@ A reader who does want old against new, such as Perppu 2/2022 against UU 11/2020
 
 ## Note 2026-12-16: the strip lists no replaced law, and replacement is not modelled
 
+Changed 2026-12-19 by [0065](0065-a-topic-timeline.md): a replacement is read from the stored relations (a whole repeal), not from subject words, and drawn on a topic's timeline. The strip still lists no replaced law.
+
 Decided by: the operator; change by Claude
 
 The "What" line above first let the newer law's strip carry a row for each replaced law, and "Why" and "What we gave up" said the reader sees the chain on one strip. That row is not a version: the strip is the time axis of one law's own text, and UU 12/2003 is a different work from UU 10/2008. A row for it before "Teks asli" made a replacement look like one more version, which this decision set out to stop. The strip holds a law's own versions only.
