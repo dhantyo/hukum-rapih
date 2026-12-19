@@ -11,6 +11,7 @@
     manifest         print a manifest entry for a local file
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
+    ruling-dates     the date each MK ruling was read out, from its PDF on BPK (ruling_dates.py)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
     text-queue       write the text-page queue for the agent routine (text_queue.py)
@@ -127,6 +128,11 @@ def main(argv: list[str] | None = None) -> int:
                        "several BPK files and no order yet (downloads them from BPK)")
     p.add_argument("queue", type=Path, help="a checkout of the queue branch")
     p.add_argument("--only", default="", help="comma-separated ids: just these")
+    p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
+
+    p = sub.add_parser("ruling-dates", help="read the date each MK ruling was read out from its "
+                       "PDF on BPK, for rulings with none (ruling_dates.py)")
+    p.add_argument("--only", default="", help="comma-separated law ids: just their rulings")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
     p = sub.add_parser("text-queue", help="write queue/text-pages/<id>.yaml and page pictures for "
@@ -344,6 +350,22 @@ def main(argv: list[str] | None = None) -> int:
         print(f"done: {done} looked at, {failed} not reached")
         return 0
 
+    if args.command == "ruling-dates":
+        from .pdf.extract import page_lines
+        from .ruling_dates import fill
+        from .sources.bpk_session import Challenged, Session
+
+        session = Session(args.delay)
+        only = {i.strip() for i in args.only.split(",") if i.strip()} or None
+        try:
+            for line in fill(args.data_dir, lambda url: session.get(url).content,
+                             lambda pdf: "\n".join(map("\n".join, page_lines(pdf))), only):
+                print(line, flush=True)
+        except Challenged as e:
+            print(f"STOP Cloudflare: {e}")
+            return 1
+        return 0
+
     if args.command == "collect-queue":
         from . import file_order
         from .sources.bpk_session import Challenged, Session
@@ -390,9 +412,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "relations":
         from .history import build as build_history
         from .relations import build
+        from .rulings import build as build_rulings
 
         print(build(args.data_dir))
         print(build_history(args.data_dir))     # versions and changes of amended laws (0010)
+        print(build_rulings(args.data_dir))     # MK rulings read into parts (0028)
         return 0
 
     if args.command == "text-store":

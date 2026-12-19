@@ -68,6 +68,11 @@ uji_materi:
     Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang Nomor
     7 Tahun 2004 tentang Sumber Daya tidak memiliki kekuatan hukum mengikat; 3. Undang-Undang
     Nomor 11 Tahun 1974 tentang Pengairan berlaku kembali
+  parts:
+  - kind: whole_law
+    target: uu_7_2004
+  - kind: revives
+    target: uu_11_1974
 relations:
 - mod: textualMod
   type: repeal

@@ -37,11 +37,21 @@ class StatusRef(_Model):
     note: str | None
 
 
+class RulingPart(_Model):
+    """A point of a ruling's amar that ``rulings.py`` read cleanly (decision 0028): the whole
+    law is no longer binding, or a law it had revoked applies again."""
+    kind: Literal["whole_law", "revives"]
+    target: str
+
+
 class UjiMateri(_Model):
     """A Constitutional Court / Supreme Court ruling on the law, from BPK's page."""
     putusan: str
     url: str
     amar: str | None
+    # the day the ruling was read out, as its PDF prints it (``ruling_dates.py``); kept on import
+    date: Date | None = None
+    parts: list[RulingPart] | None = None       # written by ``rulings.py`` from ``amar``
 
 
 class OtherSource(_Model):
