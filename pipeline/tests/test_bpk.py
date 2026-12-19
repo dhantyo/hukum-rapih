@@ -76,6 +76,15 @@ def test_update_existing_record_keeps_ours():
     assert len(rec["other_sources"]) == 1
 
 
+def test_a_ruling_keeps_the_date_read_from_its_pdf_when_bpk_is_read_again():
+    d = bpk.parse_detail(page("details_uu_4_2009.html"))
+    url = "https://peraturan.bpk.go.id/Details/38578/uu-no-4-tahun-2009"
+    rec, _ = bpk.update_record({"id": "uu_4_2009", "versions": []}, d, "uu", url)
+    rec["uji_materi"][0]["date"] = "2001-02-03"
+    rec, _ = bpk.update_record(rec, d, "uu", url)
+    assert [u["date"] for u in rec["uji_materi"]] == ["2001-02-03"]
+
+
 def test_differing_date_is_recorded_not_swapped():
     d = bpk.parse_detail(page("details_uu_4_2009.html"))
     rec = {"id": "uu_4_2009", "tanggal_penetapan": "2009-01-13", "year": 2009, "versions": []}

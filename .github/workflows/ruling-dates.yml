@@ -1,0 +1,58 @@
+name: MK ruling dates
+
+# For each MK ruling on a law (`uji_materi` in its record) with no date, the day it was read out,
+# as its PDF on BPK prints it after "diucapkan dalam Sidang Pleno" (decision 0028,
+# `hukum-rapih ruling-dates`, pipeline/src/hukum_rapih/ruling_dates.py). A ruling whose PDF
+# gives none keeps none and is tried again on the next run. The PDFs stay on the runner.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Just the rulings on these laws, comma-separated (e.g. uu_20_2002,uu_7_2004)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-peraturan # never together with other jobs that write data/
+  cancel-in-progress: false
+
+jobs:
+  dates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - name: "Install (stealth browser, OCR for scanned rulings: Indra, Tesseract as fallback)"
+        run: |
+          sudo apt-get install -y -qq xvfb tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us >/dev/null
+          cd pipeline && uv sync --extra bpk --extra ocr && uv run scrapling install
+          uv run python -c 'import indra_ocr; indra_ocr.load()'
+      - name: Read the dates
+        timeout-minutes: 160 # leaves time to push what was read
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          set -o pipefail
+          cd pipeline
+          xvfb-run -a uv run hukum-rapih ruling-dates --only="$ONLY" | tee "$RUNNER_TEMP/dates.log"
+      - name: Push the dates
+        if: always()
+        run: |
+          grep -E '^(ok|none|FAIL|STOP)' "$RUNNER_TEMP/dates.log" >> "$GITHUB_STEP_SUMMARY" || true
+          git config user.name "hukum-rapih bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "no date read" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          n=$(grep -c '^ok' "$RUNNER_TEMP/dates.log" || true)
+          git commit -qm "chore(data): the date of $n MK ruling(s), from their PDFs"
+          for i in 1 2 3 4 5; do
+            git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
+            sleep $((i * 20))
+          done

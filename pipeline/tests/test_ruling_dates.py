@@ -1,0 +1,78 @@
+"""The day an MK ruling was read out, from its PDF's text (hukum_rapih.ruling_dates, decision
+0028). The closings below follow the form of the court's rulings; their dates are made up."""
+
+from pathlib import Path
+
+import pytest
+import yaml
+from recfactory import make_record
+
+from hukum_rapih.ruling_dates import fill, spoken_on
+
+DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
+               "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
+
+
+@pytest.mark.parametrize(("text", "date"), [
+    (DELIBERATED + "diucapkan dalam Sidang Pleno Mahkamah Konstitusi yang terbuka untuk umum pada "
+     "hari ini Rabu, 15 Desember 2004, oleh kami", "2004-12-15"),
+    (("diucapkan dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Kamis, tanggal "
+     "tiga belas, bulan Juli, tahun dua ribu dua puluh tiga, selesai diucapkan pukul 11.12 WIB"),
+     "2023-07-13"),
+    (("diucap-\nkan dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Selasa,\n"
+     "tanggal dua puluh satu, bulan Nopember, tahun dua ribu sepuluh, oleh"), "2010-11-21"),
+    (("diucapkan dalam Sidang Pleno pada hari Jumat, tanggal sebelas, bulan Mei, tahun dua ribu "
+     "empat belas."), "2014-05-11"),
+])
+def test_the_date_after_diucapkan_is_read_in_digits_or_words(text, date):
+    assert spoken_on(text) == date
+
+
+@pytest.mark.parametrize("text", [
+    DELIBERATED,                                       # only the day it was decided
+    "diucapkan dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, tanggal",
+    "putusan ini berlaku sejak selesai diucapkan",     # not the closing
+])
+def test_no_date_is_read_where_the_closing_gives_none(text):
+    assert spoken_on(text) is None
+
+
+def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
+    folder = tmp_path / "data" / "peraturan" / "uu" / "2002" / "uu_20_2002"
+    folder.mkdir(parents=True)
+    rulings = [{"putusan": "1/PUU-I/2003", "url": "https://example.org/a.pdf", "amar": None},
+               {"putusan": "2/PUU-I/2003", "url": "https://example.org/b.pdf", "amar": None},
+               {"putusan": "3/PUU-I/2003", "url": "https://example.org/c.pdf", "amar": None,
+                "date": "2003-01-02"}]
+    (folder / "uu_20_2002.yaml").write_text(yaml.safe_dump(make_record(
+        "uu_20_2002", uji_materi=rulings)))
+    texts = {"https://example.org/a.pdf": "diucapkan dalam Sidang Pleno pada hari Rabu, "
+                                         "15 Desember 2004.", "https://example.org/b.pdf": ""}
+    fetched = []
+
+    def fetch(url: str) -> bytes:
+        fetched.append(url)
+        return texts[url].encode()
+
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    stored = yaml.safe_load((folder / "uu_20_2002.yaml").read_text())["uji_materi"]
+    assert [r.get("date") for r in stored] == ["2004-12-15", None, "2003-01-02"]
+    assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
+    assert [line.split()[0] for line in lines] == ["ok", "none"]
+
+
+def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path: Path):
+    folder = tmp_path / "data" / "peraturan" / "uu" / "2002" / "uu_20_2002"
+    folder.mkdir(parents=True)
+    rulings = [{"putusan": "1/PUU-I/2003", "url": "https://example.org/gone.pdf", "amar": None},
+               {"putusan": "2/PUU-I/2003", "url": "https://example.org/b.pdf", "amar": None}]
+    (folder / "uu_20_2002.yaml").write_text(yaml.safe_dump(make_record(
+        "uu_20_2002", uji_materi=rulings)))
+
+    def fetch(url: str) -> bytes:
+        if url.endswith("gone.pdf"):
+            raise FileNotFoundError(url)
+        return b"diucapkan dalam Sidang Pleno pada hari Rabu, 15 Desember 2004."
+
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    assert [line.split()[0] for line in lines] == ["FAIL", "ok"]

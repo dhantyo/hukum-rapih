@@ -1,0 +1,66 @@
+"""MK rulings read into parts (hukum_rapih.rulings, decision 0028): a part only where the whole
+point matches; each amar below is BPK's, shortened where marked."""
+
+import pytest
+
+from hukum_rapih.rulings import parts
+
+KNOWN = {"uu_20_2002", "uu_7_2004", "uu_11_1974", "uu_17_2012", "uu_25_1992"}
+
+
+@pytest.mark.parametrize(("law_id", "amar"), [
+    ("uu_20_2002", ("UU No. 20 Tahun 2002 tentang Ketenagalistrikan bertentangan dengan UUD NRI "
+                   "Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.")),
+    ("uu_17_2012", ("UU Nomor 17 Tahun 2012 tentang Perkoperasian bertentangan dengan Undang-Undang "
+                   "Dasar Negera Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum "
+                   "mengikat. Dari putusan MK ini, …")),
+    ("uu_7_2004", ("1. Undang-Undang Nomor 7 Tahun 2004 tentang Sumber Daya bertentangan dengan "
+                  "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang Nomor "
+                  "7 Tahun 2004 tentang Sumber Daya tidak memiliki kekuatan hukum mengikat")),
+])
+def test_a_ruling_that_the_whole_law_is_not_binding_is_read(law_id, amar):
+    assert parts(law_id, amar, KNOWN)[0] == {"kind": "whole_law", "target": law_id}
+
+
+@pytest.mark.parametrize(("law_id", "amar"), [
+    # conditional (UU 18/2003, shortened)
+    ("uu_18_2003", ("Menyatakan Undang-Undang Nomor 18 Tahun 2003 tentang Advokat (Lembaran Negara "
+                   "Tahun 2003, Nomor 49) bertentangan dengan Undang-Undang Dasar Negara Republik "
+                   "Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat secara "
+                   "bersyarat sepanjang tidak dimaknai …")),
+    # a part of the law only (UU 13/2005, shortened)
+    ("uu_13_2005", ("Undang-undang Republik Indonesia Nomor 13 Tahun 2005 tentang Anggaran "
+                   "Pendapatan dan Belanja Negara Tahun Anggaran 2006 sepanjang menyangkut anggaran "
+                   "pendidikan … bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan "
+                   "hukum mengikat.")),
+    # pasal listed before the law is named (UU 25/2007, shortened)
+    ("uu_25_2007", ("1. Pasal 22 Ayat (1) sepanjang menyangkut kata-kata “di muka sekaligus”; "
+                   "2. Pasal 22 Ayat (2) …; Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman "
+                   "Modal bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum "
+                   "mengikat.")),
+    # a phrase in the law (UU 42/2008, shortened)
+    ("uu_42_2008", ("Frasa \"tahun 2009\" dalam Undang-Undang Nomor 42 Tahun 2008 Pemilihan Umum … "
+                   "bertentangan dengan UUD NRI Tahun 1945 dan tidak mempunyai kekuatan hukum "
+                   "mengikat.")),
+    # "kekuatan hukum mengikat" left out (UU 16/2003, shortened)
+    ("uu_16_2003", ("Undang-Undang No. 16 Tahun 2003 Tentang Penetapan … bertentangan dengan "
+                   "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945")),
+])
+def test_a_narrower_or_incomplete_ruling_gives_no_part(law_id, amar):
+    assert parts(law_id, amar, KNOWN) == []
+
+
+@pytest.mark.parametrize(("law_id", "amar", "revived"), [
+    ("uu_7_2004", ("1. Undang-Undang Nomor 7 Tahun 2004 tentang Sumber Daya bertentangan dengan "
+                  "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang Nomor "
+                  "7 Tahun 2004 tentang Sumber Daya tidak memiliki kekuatan hukum mengikat; 3. "
+                  "Undang-Undang Nomor 11 Tahun 1974 tentang Pengairan berlaku kembali"), "uu_11_1974"),
+    ("uu_17_2012", ("UU Nomor 17 Tahun 2012 tentang Perkoperasian bertentangan dengan Undang-Undang "
+                   "Dasar Negera Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum "
+                   "mengikat. Dari putusan MK ini, maka dinyatakan bahwa UU Nomor 25 Tahun 1992 "
+                   "tentang Perkoperasian berlaku untuk sementara waktu sampai dengan terbentuknya "
+                   "Undang-Undang yang baru."), "uu_25_1992"),
+])
+def test_a_law_the_ruling_says_applies_again_is_revived(law_id, amar, revived):
+    assert parts(law_id, amar, KNOWN)[1:] == [{"kind": "revives", "target": revived}]
+    assert parts(law_id, amar, KNOWN - {revived})[1:] == []

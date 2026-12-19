@@ -206,7 +206,9 @@ def update_record(rec: dict | None, d: dict, jenis: str, detail_url: str) -> tup
     old_files = {f["url"]: f for f in bpk.get("files", [])}
     bpk["files"] = [{**old_files.get(f["url"], {}), **f} for f in d["files"]]
     bpk["status_peraturan"] = d["status_peraturan"] or None
-    rec["uji_materi"] = d["uji_materi"] or None
+    dated = {u["url"]: u["date"] for u in rec.get("uji_materi") or [] if u.get("date")}
+    rec["uji_materi"] = [{**u, **({"date": dated[u["url"]]} if u["url"] in dated else {})}
+                         for u in d["uji_materi"]] or None
     return rec, notes
 
 
