@@ -18,6 +18,7 @@ const LANE_GAP = 20;
 const ESTIMATED_CHARACTER_WIDTH = 7;
 const MOST_CHANGES_OF_A_KIND_SHOWN_IN_A_YEAR = 3;
 const LABEL_SPACE = 12;
+const BAND_HEAD = 28;
 const MIN_TITLE_WIDTH = 72;
 
 /** How far from a law's mark the line of the law it replaced bends into its lane. */
@@ -73,6 +74,15 @@ export interface PlacedLane {
   lineY: number;
 }
 
+/** The lanes of one level (decision 0067), from `fromLane` up to, not including, `toLane`. */
+export interface Band {
+  level: LineageEntry["level"];
+  top: number;
+  height: number;
+  fromLane: number;
+  toLane: number;
+}
+
 export interface Connector {
   /** One of the two laws is outside the topic: drawn paler, as its lane is. */
   outside: boolean;
@@ -85,6 +95,8 @@ export interface LineageLayout {
   width: number;
   height: number;
   lanes: PlacedLane[];
+  /** None when every law is of one level. */
+  bands: Band[];
   laws: PlacedLaw[];
   connectors: Connector[];
   cuts: Cut[];
@@ -438,16 +450,51 @@ const connectorsOf = (laws: PlacedLaw[]) => {
   );
 };
 
-/** Laws on lanes over time (decision 0065): each lane as tall as the rows of labels under it needs. */
+const levelsOf = (entries: LineageEntry[]) => {
+  const levels: LineageEntry["level"][] = [];
+
+  for (const entry of entries) {
+    levels[entry.lane] = entry.level;
+  }
+
+  return levels;
+};
+
+const closeBands = (
+  opened: Omit<Band, "height" | "toLane">[],
+  laneCount: number,
+  bottom: number
+) =>
+  opened.map((band, index) => {
+    const next = opened.at(index + 1);
+
+    return {
+      ...band,
+      height: (next?.top ?? bottom) - band.top,
+      toLane: next?.fromLane ?? laneCount,
+    } satisfies Band;
+  });
+
+/**
+ * Laws on lanes over time (decision 0065): each lane as tall as the rows of labels under it needs.
+ * When the laws are of more than one level, each level's lanes are a band under a heading.
+ */
 export const layoutLineage = (entries: LineageEntry[]) => {
   const scale = new TimeScale(allDates(entries));
   const drafts = draftsOf(entries, scale);
-  const laneCount = Math.max(0, ...entries.map((entry) => entry.lane + 1));
+  const levels = levelsOf(entries);
+  const banded = new Set(levels).size > 1;
   const lanes: PlacedLane[] = [];
+  const bands: Omit<Band, "height" | "toLane">[] = [];
   const laws: PlacedLaw[] = [];
   let top = 0;
 
-  for (let index = 0; index < laneCount; index += 1) {
+  for (const [index, level] of levels.entries()) {
+    if (banded && levels[index - 1] !== level) {
+      bands.push({ level, top, fromLane: index });
+      top += BAND_HEAD;
+    }
+
     const placed = placeLane(
       drafts.filter((draft) => draft.entry.lane === index),
       top,
@@ -463,6 +510,7 @@ export const layoutLineage = (entries: LineageEntry[]) => {
     width: scale.width,
     height: top,
     lanes,
+    bands: closeBands(bands, levels.length, top),
     laws,
     connectors: connectorsOf(laws),
     cuts: scale.cuts(),

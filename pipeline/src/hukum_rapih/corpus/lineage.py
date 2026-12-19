@@ -6,6 +6,9 @@ law made only to revoke (its subject starts "Pencabutan") or a law that enacts a
 Perppu (the Perppu did the revoking). Revoking a law that only changed another is no
 replacement either. A law with no date cannot be placed, so it is left out of the timeline (it
 is still in the topic's list).
+
+Each law sits in the band of its level (decision 0067): the huruf of UU 12/2011 Pasal 7 ayat (1)
+that names its kind, from "a" (the UUD 1945) down to "g" (Perda Kabupaten/Kota).
 """
 
 from __future__ import annotations
@@ -17,6 +20,10 @@ from .regulations import Regulation, Regulations
 from .titles import tanggal
 
 IN_FORCE = "berlaku"
+
+# type -> its huruf in UU 12/2011 Pasal 7 ayat (1); Tap MPR is "b", Perda Provinsi "f" and Perda
+# Kabupaten/Kota "g" once those types are published. Keppres is in no huruf.
+LEVELS = {"uud": "a", "uud-perubahan": "a", "uu": "c", "perppu": "c", "pp": "d", "perpres": "e"}
 
 
 def is_change(law: Regulation) -> bool:
@@ -120,11 +127,12 @@ class _Timeline:
         middle one of theirs; a lane another law already continues is not taken twice. The
         topic's own line runs straight: a law of the topic takes the lane of a law of the topic
         it replaced, and a law outside it never takes a lane that a law of the topic continues
-        (UU 20/2002 and UU 30/2009 both replaced UU 15/1985)."""
+        (UU 20/2002 and UU 30/2009 both replaced UU 15/1985). A lane holds laws of one level."""
         lane: dict[str, int] = {}
         holder: dict[int, str] = {}
         for law in self._laws:
-            free = [p for p in self._before[law.id] if holder[lane[p]] == p]
+            free = [p for p in self._before[law.id] if holder[lane[p]] == p
+                    and _level(self._regulations.get(p)) == _level(law)]
             if law.id in self._in_topic:
                 free = [p for p in free if p in self._in_topic] or free
             else:
@@ -147,8 +155,8 @@ class _Timeline:
         replaced = bool(self._after[law.id])
         in_force = law.status == IN_FORCE and not replaced
         return {
-            **_point(law), "title": law.subject or law.title, "lane": lane, "inForce": in_force,
-            "inTopic": law.id in self._in_topic,
+            **_point(law), "title": law.subject or law.title, "level": _level(law), "lane": lane,
+            "inForce": in_force, "inTopic": law.id in self._in_topic,
             "replaces": [f"/{self._regulations.get(p).path}" for p in self._before[law.id]],
             "enactedAs": None if enacted is None else _point(enacted),
             "end": None if replaced or in_force else self._end(law),
@@ -161,10 +169,15 @@ class _Timeline:
         return None if by is None else _point(by)
 
 
+def _level(law: Regulation) -> str:
+    return LEVELS[law.type]
+
+
 def _trunk_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Lanes renumbered from the top: those whose law in force is the topic's first, then those
-    with a law of the topic, then those with a law in force, then by their latest law or
-    change, newest first."""
+    """Lanes renumbered from the top, band by band from the highest level: in a band, those
+    whose law in force is the topic's first, then those with a law of the topic, then those with
+    a law in force, then by their latest law or change, newest first."""
+    level = {entry["lane"]: entry["level"] for entry in entries}
     rank: dict[int, tuple[bool, ...]] = {}
     for entry in entries:
         latest = max([entry["date"], *(r["date"] for r in entry["revisions"])])
@@ -172,7 +185,7 @@ def _trunk_first(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
         rank[entry["lane"]] = (topic_live or (entry["inTopic"] and entry["inForce"]),
                                topic or entry["inTopic"], live or entry["inForce"],
                                max(newest, latest))
-    order = sorted(rank, key=lambda k: rank[k], reverse=True)
+    order = sorted(sorted(rank, key=lambda k: rank[k], reverse=True), key=level.__getitem__)
     return [{**entry, "lane": order.index(entry["lane"])} for entry in entries]
 
 

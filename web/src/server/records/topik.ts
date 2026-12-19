@@ -31,6 +31,7 @@ const revision = v.object({
 const lineageEntry = v.object({
   ...point.entries,
   title: v.string(),
+  level: v.optional(v.picklist(["a", "b", "c", "d", "e", "f", "g"]), "c"),
   lane: v.pipe(v.number(), v.integer(), v.minValue(0)),
   inForce: v.boolean(),
   inTopic: v.optional(v.boolean(), true),

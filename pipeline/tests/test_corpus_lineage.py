@@ -127,3 +127,26 @@ def test_laws_one_replacement_away_from_the_topic_are_drawn_as_outside_it(family
 def test_the_topic_keeps_its_own_lane_on_top_when_an_outside_law_replaced_the_same_law(family):
     assert family["UU 2/2000"]["lane"] == family["UU 4/2009"]["lane"] == 0
     assert family["UU 3/2005"]["lane"] != 0
+
+
+def test_each_law_sits_in_its_level_and_the_lanes_go_band_by_band_from_the_highest(tmp_path):
+    """PP 2/2005 replaced PP 1/1995 and UU 2/2000 replaced UU 1/1990: the UU lane comes first
+    (Pasal 7 ayat (1) huruf c before d), though the PP line is newer and in the topic too."""
+    data = tmp_path / "data"
+    _law(data, "pp_1_1995", "1995-01-01", status="tidak_berlaku")
+    _law(data, "pp_2_2005", "2005-01-01", relations=(_repeal("pp_1_1995"),))
+    _law(data, "uu_1_1990", "1990-01-01", status="tidak_berlaku")
+    _law(data, "uu_2_2000", "2000-01-01", relations=(_repeal("uu_1_1990"),))
+    regulations = Regulations(data, types=None)
+    entries = topic_timeline(regulations, Lines(regulations), regulations.all)
+    assert {(e["cite"], e["level"], e["lane"]) for e in entries} == {
+        ("UU 1/1990", "c", 0), ("UU 2/2000", "c", 0), ("PP 1/1995", "d", 1), ("PP 2/2005", "d", 1)}
+
+
+def test_a_law_that_replaced_one_of_another_level_starts_a_lane_in_its_own_band(tmp_path):
+    data = tmp_path / "data"
+    _law(data, "pp_1_1995", "1995-01-01", status="tidak_berlaku")
+    _law(data, "uu_2_2000", "2000-01-01", relations=(_repeal("pp_1_1995"),))
+    regulations = Regulations(data, types=None)
+    entries = topic_timeline(regulations, Lines(regulations), regulations.all)
+    assert [(e["cite"], e["lane"]) for e in entries] == [("PP 1/1995", 1), ("UU 2/2000", 0)]
