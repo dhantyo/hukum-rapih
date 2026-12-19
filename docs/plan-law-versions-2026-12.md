@@ -101,9 +101,8 @@ Collection   "UU Pemilu"                                  a matter, named as peo
   to that dated text, and a version row links to the work's page. A comparison is offered inside a
   version, as now (pasal by pasal). Across versions it is offered only where the structures line
   up, through the bill comparer (decision 0058, "not built").
-- **A law's page** stays as it is. The rail's strip shows its own revisions only. One line above
-  the strip places it in the family (section 6). On a replaced
-  law, the notice bar adds "Diganti oleh UU 8/2012" with a link.
+- **A law's page** stays as it is (owner, 2026-12-19): no timeline, and the rail's strip shows
+  its own revisions only, as now.
 
 ## 4. The owner's answers (2026-12-18)
 
@@ -112,6 +111,14 @@ Collection   "UU Pemilu"                                  a matter, named as peo
    Nothing waits for a person, and a confirmed link says so.
 3. **Partial repeals are revisions,** ordered by the date they take effect.
 4. and 5. were not answered: they stay in section 8.
+
+On 2026-12-19:
+
+6. **A timeline instead of the tree** (section 6), with the selected tag's line as the trunk.
+7. **Collections become tags, and tags nest** (section 7). The owner's case: a reader opens
+   "minerba in one region" and sees that tag's laws in full, with what belongs to other levels
+   paler.
+8. **No timeline on a law's own page.** It keeps today's strip of its own amendments.
 
 ## 5. Names, from the drafting law
 
@@ -234,30 +241,39 @@ table of `docs/ARCHITECTURE.md` with the checks above.
 
 The mockup was drawn from the records on 2026-12-19 and is not in this repository.
 
-## 7. Collections as tags
-
-The owner asked on 2026-12-19 for collections to work as tags: one law can be in several.
+## 7. Collections as nested tags
 
 - **The family is not a tag.** It is computed from `relationships` (sections 3 and 6) and every
-  law has exactly one. A tag is chosen, and a law can have none or many.
-- **Two sources of tags:**
-  - **Curated:** `data/koleksi/*.yaml`, one file per tag, as now (`slug`, `name`, `aliases`,
-    `members`). The `base` field stops meaning "the law the others amend" and becomes optional.
-    A tag holds whole families: naming UU 7/2017 brings in its family. The files overlap freely.
-  - **BPK's `subjek`:** 2,090 of 2,106 records have one, with 86 values; 395 records have more
-    than one (up to 20), joined with " - ". Shown as BPK prints it ("PARTAI POLITIK DAN PEMILU"). A shorter name
-    would be a mapping in `pipeline/`, never a re-casing in `web/` (decision 0040).
-- **On a law's page:** a row of tags under the title. The family line, "Riwayat pengaturan ·
-  menggantikan 3 undang-undang · garis waktu", stays separate from the tags.
-- **On a tag's page:** one row per family. Each row shows the newest law, how many laws its
-  family holds and since when, and a link to the timeline. Laws with no family are listed after
-  the families.
+  law has exactly one. A tag is chosen, and a law can have none or many. Naming one law in a tag
+  brings in its family.
+- **Tags nest.** A tag can have one parent: "Pemilu" holds "Pemilu Presiden", "Pemilu DPR, DPD
+  dan DPRD" and "Penyelenggara Pemilu". A law is tagged with the narrowest tags that fit, and it
+  counts as in every tag above them. No law gets a "main" tag: UU 7/2017 belongs to all three
+  sub-topics equally, and Cipta Kerja to dozens.
+- **The view of a tag** is that family's timeline (section 6), with:
+  - the tag's own laws, sub-tags included, drawn in full, and its line as the trunk;
+  - everything else in the same families drawn paler: laws only in a parent or sibling tag, and
+    predecessors that merged in from outside the tag;
+  - the path above the title ("Pemilu › Pemilu Presiden") and the sub-tags below it, each a
+    link.
+- **Where tags are stored:** a new folder, `data/topik/<slug>.yaml`, one file per tag:
+  `slug`, `name`, `parent` (a slug, optional), `aliases`, `laws` (ids). `data/koleksi/*.yaml`
+  keeps its job: the short name and search words of one law and its amendments (the strip,
+  decision 0058). Putting tags there too would give one file two meanings.
+- **BPK's `subjek`** can seed the top level: 2,090 of 2,106 records have one, with 86 values;
+  395 records have more than one (up to 20), joined with " - ". Shown as BPK prints it
+  ("PARTAI POLITIK DAN PEMILU"). A shorter name would be a mapping in `pipeline/`, never a
+  re-casing in `web/` (decision 0040).
+- **Region is not a tag (for Perda later).** "Minerba in Kutai Kartanegara" is the tag "Minerba"
+  narrowed to one region. A Perda's region comes from who made it, so it can be a second,
+  automatic hierarchy (provinsi › kabupaten/kota), not a hand-made tag for every region and
+  topic pair. Perda are not in the corpus: `docs/BRIEF.md` puts about 265,000 of them in a
+  separate data repository, after the national core.
 
 ## 8. Still open
 
-1. **Address:** families and tags each need a path. Bring back `/koleksi/<slug>/` for tags,
-   which decision 0038 removed (old links 404 today)? And use a law's own page with a section,
-   or `/riwayat/<id>/`, for its timeline?
+1. **Address:** `/topik/<slug>/` for a tag's page, with its timeline on it? (`/koleksi/` was
+   removed by decision 0038 and meant one law and its amendments.)
 2. **Order of work:** shape 11 (omnibus) and shape 15 (MK) need pipeline work first (decision
    0025; `docs/research-mk-relations-2026-11.md`). Build the timeline for shapes 2 to 10 first?
 3. **Partial repeals in the merged text:** the record has `tanggal_berlaku` (UU 1/2023: 2 Jan 2026),
@@ -270,8 +286,5 @@ The owner asked on 2026-12-19 for collections to work as tags: one law can be in
    under both "Dicabut dengan" and "Dicabut sebagian dengan", and UU 124/2024 says only
    "Mencabut sebagian". A split is then: one law partly revoked by many laws, region by region,
    until nothing is left.
-5. **Lane order:** without a trunk, lanes are ordered by when each line started. On a law's own
-   page, should the trunk be that law's line?
-6. **Tag levels:** main and sub tags per law, or tags in a hierarchy ("Pemilu" holding "Pemilu
-   Presiden", "Pemilu DPR, DPD dan DPRD", "Penyelenggara Pemilu")? UU 7/2017 belongs to all
-   three sub-topics equally, so a single main tag per law would have to pick one.
+5. **Tags on a law's page:** a row of tag links under the title, or nothing on the law's page
+   at all?
