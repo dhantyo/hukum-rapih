@@ -32,7 +32,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_2021_2021-05-07.txt
   pasal_count: 2
-  parser_version: 30
+  parser_version: 31
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7d86744d77174ee508a2632795cf8a1bda0bea64241d31906a7a0a5e453faf45
   extra_pdf_sha256:
@@ -111,4 +111,3 @@ bpk:
     reason: the law, then the agreement text (Indonesian translation, then official
       English), then the annexes (Indonesian, then English)
 uji_materi: null
-recheck: 'v31: Lampiran printed again after its cover (S45)'
