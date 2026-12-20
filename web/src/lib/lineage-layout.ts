@@ -2,6 +2,7 @@ import type {
   LineageEntry,
   LineagePoint,
   LineageRevision,
+  LineageRuling,
 } from "../server/records/topik.ts";
 
 const YEAR_WIDTH = 32;
@@ -42,7 +43,7 @@ export interface PlacedNote {
   row: number;
   /** The top of its label; its stem runs up from here to the lane. */
   y: number;
-  kind: LineageRevision["kind"] | "ended" | "end-unknown";
+  kind: LineageRevision["kind"] | "ended" | "end-unknown" | "struck";
   revision?: LineageRevision;
   /** Changes of one kind in one year, more than are shown one by one; `changed` is the page of the law they change, which lists them. */
   group?: LineageRevision[];
@@ -50,6 +51,8 @@ export interface PlacedNote {
   changed?: string;
   /** `ended`: the law that revoked it all. */
   by?: LineagePoint;
+  /** `struck`: the MK ruling that ended it. */
+  ruling?: LineageRuling;
 }
 
 type UnplacedNote = Omit<PlacedNote, "row" | "y">;
@@ -64,6 +67,10 @@ export interface PlacedLaw {
   endX: number;
   /** Where its straight line stops: `BEND` short of `endX` when it bends into another lane. */
   lineEndX: number;
+  /** Its line from the day an MK ruling brought it back, after the law the ruling struck down stood in its lane. */
+  resumed?: LineageRuling;
+  /** The piece of its line that runs to its end: a revived law's line is in two pieces. */
+  last: boolean;
   titleWidth: number;
   notes: PlacedNote[];
 }
@@ -183,15 +190,22 @@ const allDates = (entries: LineageEntry[]) =>
   entries.flatMap((entry) => [
     entry.date,
     ...(entry.end ? [entry.end.date] : []),
+    ...(entry.struck ? [entry.struck.date] : []),
     ...entry.revisions.flatMap((revision) => [
       revision.date,
       ...(revision.enacted ? [revision.enacted.date] : []),
     ]),
   ]);
 
+/** The words before the name of the ruling that struck a law down. */
+export const STRUCK_LEAD = "dibatalkan oleh ";
+
 /** The words of a note, as `LineageChart` writes them. */
 export const noteWords = (
-  note: Pick<PlacedNote, "kind" | "revision" | "by" | "group" | "year">
+  note: Pick<
+    PlacedNote,
+    "kind" | "revision" | "by" | "group" | "year" | "ruling"
+  >
 ) => {
   if (note.group) {
     const kind = note.kind === "sebagian" ? "pencabutan sebagian" : "perubahan";
@@ -203,6 +217,10 @@ export const noteWords = (
     return note.revision.enacted
       ? `${note.revision.cite} → ${note.revision.enacted.cite}`
       : note.revision.cite;
+  }
+
+  if (note.ruling) {
+    return `${STRUCK_LEAD}Putusan MK ${note.ruling.putusan}`;
   }
 
   return note.by
@@ -240,6 +258,10 @@ const endOf = (entry: LineageEntry, scale: TimeScale, replacedAt?: number) => {
     return replacedAt;
   }
 
+  if (entry.struck) {
+    return scale.x(entry.struck.date);
+  }
+
   if (entry.inForce) {
     return scale.width;
   }
@@ -247,18 +269,13 @@ const endOf = (entry: LineageEntry, scale: TimeScale, replacedAt?: number) => {
   return entry.end ? scale.x(entry.end.date) : undefined;
 };
 
-const notesOf = (
-  entry: LineageEntry,
-  scale: TimeScale,
-  endX: number | undefined,
-  replaced: boolean
-) => {
+const changeNotes = (entry: LineageEntry, scale: TimeScale) => {
   const byKindAndYear = Map.groupBy(
     entry.revisions,
     (revision) => `${revision.kind} ${revision.date.slice(0, 4)}`
   );
 
-  const changes = [...byKindAndYear.values()].flatMap<UnplacedNote>((group) => {
+  return [...byKindAndYear.values()].flatMap<UnplacedNote>((group) => {
     const [first] = group;
 
     if (
@@ -286,19 +303,33 @@ const notesOf = (
       },
     ];
   });
+};
 
-  const last = Math.max(scale.x(entry.date), ...changes.map((c) => c.rejoinX));
-
+const endNotes = (
+  entry: LineageEntry,
+  endX: number | undefined,
+  replaced: boolean,
+  last: number
+) => {
   if (replaced || entry.inForce) {
-    return changes;
+    return [];
+  }
+
+  if (entry.struck && endX !== undefined) {
+    return [
+      { x: endX, rejoinX: endX, kind: "struck", ruling: entry.struck },
+    ] satisfies UnplacedNote[];
+  }
+
+  if (entry.end && endX !== undefined) {
+    return [
+      { x: endX, rejoinX: endX, kind: "ended", by: entry.end },
+    ] satisfies UnplacedNote[];
   }
 
   return [
-    ...changes,
-    entry.end && endX !== undefined
-      ? { x: endX, rejoinX: endX, kind: "ended" as const, by: entry.end }
-      : { x: last, rejoinX: last, kind: "end-unknown" as const },
-  ];
+    { x: last, rejoinX: last, kind: "end-unknown" },
+  ] satisfies UnplacedNote[];
 };
 
 const replacers = (entries: LineageEntry[]) => {
@@ -309,11 +340,19 @@ const replacers = (entries: LineageEntry[]) => {
   const leavesTopic = (earlier: string, entry: LineageEntry) =>
     inTopic.has(earlier) && !entry.inTopic ? 1 : 0;
 
+  const revivedFrom = new Map(
+    entries.map((entry) => [entry.u, entry.revived?.by.u])
+  );
+
   const by = new Map<string, LineageEntry>();
 
   for (const entry of entries) {
     for (const earlier of entry.replaces) {
       const known = by.get(earlier);
+
+      if (revivedFrom.get(earlier) === entry.u) {
+        continue;
+      }
 
       const better =
         known === undefined ||
@@ -335,28 +374,61 @@ interface LawDraft {
   x: number;
   endX: number | undefined;
   bends: boolean;
+  resumed?: LineageRuling;
+  last: boolean;
   notes: UnplacedNote[];
 }
 
 const draftsOf = (entries: LineageEntry[], scale: TimeScale) => {
   const replacedBy = replacers(entries);
 
-  return entries.map((entry) => {
+  return entries.flatMap((entry) => {
     const successor = replacedBy.get(entry.u);
 
     const replacedAt =
       successor === undefined ? undefined : scale.x(successor.date);
 
     const endX = endOf(entry, scale, replacedAt);
+    const changes = changeNotes(entry, scale);
+    const x = scale.x(entry.date);
 
-    return {
+    const whole: LawDraft = {
       entry,
-      x: scale.x(entry.date),
+      x,
       endX,
       bends: successor !== undefined && successor.lane !== entry.lane,
-      notes: notesOf(entry, scale, endX, successor !== undefined),
-    } satisfies LawDraft;
+      last: true,
+      notes: [
+        ...changes,
+        ...endNotes(
+          entry,
+          endX,
+          successor !== undefined,
+          Math.max(x, ...changes.map((c) => c.rejoinX))
+        ),
+      ],
+    };
+
+    return entry.revived
+      ? splitAtRevival(whole, entry.revived, scale)
+      : [whole];
   });
+};
+
+const splitAtRevival = (
+  whole: LawDraft,
+  revived: NonNullable<LineageEntry["revived"]>,
+  scale: TimeScale
+) => {
+  const stoodInAt = scale.x(revived.by.date);
+  const backAt = scale.x(revived.ruling.date);
+  const before = whole.notes.filter((note) => note.x < backAt);
+  const after = whole.notes.filter((note) => note.x >= backAt);
+
+  return [
+    { ...whole, endX: stoodInAt, bends: false, last: false, notes: before },
+    { ...whole, x: backAt, resumed: revived.ruling, notes: after },
+  ] satisfies LawDraft[];
 };
 
 const placeLaw = (
@@ -375,6 +447,8 @@ const placeLaw = (
     labelY: lineY - (label.tier + 1) * LABEL_HEIGHT,
     endX,
     lineEndX: draft.bends ? endX - BEND : endX,
+    resumed: draft.resumed,
+    last: draft.last,
     titleWidth: Math.max(
       MIN_TITLE_WIDTH,
       estimatedWidth(citeWords(draft.entry)),

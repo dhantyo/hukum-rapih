@@ -7,7 +7,7 @@ import pytest
 import yaml
 from recfactory import make_record
 
-from hukum_rapih.ruling_dates import fill, spoken_on
+from hukum_rapih.ruling_dates import body, closing, fill, spoken_on
 
 DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
                "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
@@ -37,6 +37,48 @@ def test_no_date_is_read_where_the_closing_gives_none(text):
     assert spoken_on(text) is None
 
 
+@pytest.mark.parametrize(("text", "shown"), [
+    ("Diucapkan dalam Sidang Pleno pada hari Rabu, tanggal",
+     "after closing: ' pleno pada hari rabu, tanggal'"),
+    ("telah diucapkan oleh Ketua", "around 'ucapkan': 'telah diucapkan oleh ketua'"),
+    ("Demikian diputuskan.\nPANITERA", "no closing in 29 chars, ends: 'demikian diputuskan. panitera'"),
+])
+def test_a_ruling_with_no_date_shows_its_closing_or_its_end(text, shown):
+    assert closing(text) == shown
+
+
+NOTICE = "Untuk mendapatkan salinan resmi, hubungi Kepaniteraan"
+
+
+ADDRESS = ("Merdeka Barat No.6, Jakarta 10110, Telp. (021) 23529000, Fax (021) 3520177, Email: "
+           "sekretariat@mahkamahkonstitusi.go")
+
+
+@pytest.mark.parametrize("notice", [
+    f"Ji. {ADDRESS} id",                                     # OCR'd, after a dropped first line
+    f"J. {ADDRESS}.id",
+    ("Salinan putusan ini tidak untuk dan tidak dapat dipergunakan sebagai rujukan resmi atau alat "
+     f"bukti. Untuk informasi lebih lanjut, hubungi Kepaniteraan, Jj. {ADDRESS}.id Diunduh dari "
+     "laman : www.mahkamahkonstitusi.go.id"),
+])
+def test_the_courts_notice_inside_a_date_is_passed_over(notice):
+    text = ("diucapkan dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, "
+            f"tanggal sebelas, bulan Januari, tahun {notice} dua ribu tujuh belas, selesai diucapkan")
+    assert spoken_on(text) == "2017-01-11"
+
+
+def test_the_notice_and_number_on_each_page_are_dropped_from_a_date_that_runs_over_a_page():
+    pages = [["PUTUSAN", "Nomor 1/PUU-I/2003", NOTICE, "1"], ["2", "Duduk Perkara", NOTICE],
+             ["3", "diucapkan dalam Sidang Pleno pada hari Rabu, tanggal sebelas,", NOTICE],
+             ["4", "bulan Januari, tahun dua", "ribu tujuh belas, oleh kami", NOTICE]]
+    assert spoken_on(body(pages)) == "2017-01-11"
+
+
+def test_a_short_ruling_keeps_every_line():
+    pages = [["diucapkan dalam Sidang Pleno pada hari Rabu,"], ["15 Desember 2004"]]
+    assert body(pages) == "diucapkan dalam Sidang Pleno pada hari Rabu,\n15 Desember 2004"
+
+
 def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
     folder = tmp_path / "data" / "peraturan" / "uu" / "2002" / "uu_20_2002"
     folder.mkdir(parents=True)
@@ -54,7 +96,7 @@ def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
         fetched.append(url)
         return texts[url].encode()
 
-    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     stored = yaml.safe_load((folder / "uu_20_2002.yaml").read_text())["uji_materi"]
     assert [r.get("date") for r in stored] == ["2004-12-15", None, "2003-01-02"]
     assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
@@ -74,5 +116,5 @@ def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path
             raise FileNotFoundError(url)
         return b"diucapkan dalam Sidang Pleno pada hari Rabu, 15 Desember 2004."
 
-    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     assert [line.split()[0] for line in lines] == ["FAIL", "ok"]

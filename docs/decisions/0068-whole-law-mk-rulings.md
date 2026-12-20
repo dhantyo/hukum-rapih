@@ -18,7 +18,8 @@ topic timeline still drew as in force. This is the first slice of 0028.
   UU 11/1974 (by the ruling on UU 7/2004) and UU 25/1992 (on UU 17/2012). For UU 17/2012 that
   sentence is BPK's own note after the amar ("Dari putusan MK ini, maka dinyatakan bahwa …").
 - **The date** is the day the ruling was read out, from its PDF after "diucapkan dalam Sidang
-  Pleno …", in digits or in words (`ruling_dates.py`). BPK's Cloudflare check is passed from GitHub
+  …" (the first years' rulings: "diucapkan pada hari ini …"), in digits or in words, with the
+  court's notice on each page and the page numbers left out (`ruling_dates.py`). BPK's Cloudflare check is passed from GitHub
   runners (`docs/sources.md`), so `ruling-dates.yml` reads them there and commits the dates; the PDFs are not kept. A ruling
   whose PDF gives no date keeps none. The BPK importer keeps a ruling's date when it reads the
   page again.
@@ -36,4 +37,4 @@ is read out, and BPK gives no date.
 - A whole-law ruling whose BPK amar leaves out "kekuatan hukum mengikat" (UU 16/2003) or whose
   revival is only in the PDF is not read; the PDF is the authority (0028) and is read for its
   date only.
-- The site does not use the parts yet; that is the next change.
+- The site uses them from decision 0069, on the topic timeline only.
