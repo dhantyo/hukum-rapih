@@ -1,4 +1,5 @@
-"""What an MK ruling's PDF on BPK says that BPK's page leaves out (decisions 0028, 0068).
+"""What an MK ruling's PDF says that BPK's page leaves out (decisions 0028, 0068): the PDF on BPK,
+or on s.mkri.id for a ruling from MK's own list (decision 0071), which has no amar of BPK's.
 
 The day it was read out: the closing "… diucapkan
 dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, tanggal 15 Desember
@@ -17,7 +18,7 @@ HUKUM" before the amar, says so ("Menimbang bahwa guna menghindari kekosongan hu
 ``berlaku_kembali`` (decision 0070). A party's words stand before that heading and are not kept.
 
 Run on GitHub Actions (``ruling-dates.yml``), where BPK's Cloudflare check is passed
-(``docs/sources.md``); the PDFs are not kept.
+(``docs/sources.md``; s.mkri.id has none); the PDFs are not kept.
 """
 
 from __future__ import annotations

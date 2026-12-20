@@ -1,8 +1,11 @@
 name: MK ruling PDFs
 
-# For each MK ruling on a law (`uji_materi` in its record) with no date or no `mengadili`, what
-# its PDF on BPK prints: the day it was read out, and what the court decided under "MENGADILI"
-# (decisions 0028 and 0068, `hukum-rapih ruling-pdfs`, pipeline/src/hukum_rapih/ruling_pdfs.py).
+# With `mk_list`, first the granted rulings on MK's own list that BPK lacks are added to the laws
+# they test (decision 0071, `hukum-rapih mk-rulings`, pipeline/src/hukum_rapih/sources/mk_list.py).
+# Then for each MK ruling on a law (`uji_materi` in its record) with no date or no `mengadili`,
+# what its PDF on BPK or on s.mkri.id prints: the day it was read out, and what the court decided
+# under "MENGADILI" (decisions 0028, 0068 and 0070, `hukum-rapih ruling-pdfs`,
+# pipeline/src/hukum_rapih/ruling_pdfs.py), and the ruling's parts recomputed (`relations`).
 # A ruling whose PDF gives neither is tried again on the next run. The log lists each law a
 # ruling says applies again, in its amar or its reasoning. The PDFs stay on the runner. The file
 # keeps its first name, which its runs on GitHub and their dispatch go by.
@@ -13,6 +16,10 @@ on:
         description: "Just the rulings on these laws, comma-separated (e.g. uu_20_2002,uu_7_2004)"
         type: string
         default: ""
+      mk_list:
+        description: "First add the granted rulings on MK's own list that BPK lacks"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,18 +40,29 @@ jobs:
           sudo apt-get install -y -qq xvfb tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us >/dev/null
           cd pipeline && uv sync --extra bpk --extra ocr && uv run scrapling install
           uv run python -c 'import indra_ocr; indra_ocr.load()'
+      - name: Add the granted rulings on MK's list
+        if: inputs.mk_list
+        timeout-minutes: 30
+        run: |
+          set -o pipefail
+          cd pipeline
+          xvfb-run -a uv run hukum-rapih mk-rulings | tee "$RUNNER_TEMP/mk.log"
       - name: Read the PDFs
-        timeout-minutes: 160 # leaves time to push what was read
+        timeout-minutes: 140 # leaves time to recompute and push what was read
         env:
           ONLY: ${{ inputs.only }}
         run: |
           set -o pipefail
           cd pipeline
           xvfb-run -a uv run hukum-rapih ruling-pdfs --only="$ONLY" | tee "$RUNNER_TEMP/rulings.log"
+      - name: Recompute the rulings' parts
+        if: always()
+        run: cd pipeline && uv run hukum-rapih relations | tail -1
       - name: Push what was read
         if: always()
         run: |
-          grep -E '^(ok|none|amar|revives|kept|FAIL|STOP)' "$RUNNER_TEMP/rulings.log" >> "$GITHUB_STEP_SUMMARY" || true
+          cat "$RUNNER_TEMP/mk.log" "$RUNNER_TEMP/rulings.log" 2>/dev/null \
+            | grep -E '^(add|skip|ok|none|amar|revives|kept|FAIL|STOP)' >> "$GITHUB_STEP_SUMMARY" || true
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
@@ -55,7 +73,8 @@ jobs:
           n=$(grep -c '^ok' "$RUNNER_TEMP/rulings.log" || true)
           a=$(grep -c '^amar ok' "$RUNNER_TEMP/rulings.log" || true)
           k=$(grep -c '^kept' "$RUNNER_TEMP/rulings.log" || true)
-          git commit -qm "chore(data): $n date(s), $a amar and $k reasoning of MK rulings, from their PDFs"
+          m=$(grep -c '^add' "$RUNNER_TEMP/mk.log" 2>/dev/null || true)
+          git commit -qm "chore(data): ${m:-0} MK ruling(s) from MK's list; $n date(s), $a amar and $k reasoning from their PDFs"
           for i in 1 2 3 4 5; do
             git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
             sleep $((i * 20))

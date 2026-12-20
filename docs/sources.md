@@ -74,6 +74,30 @@ What we know about each site we read, and from where it answers. Dated, newest f
 - Refuses automated fetches (403); opens in a browser.
 - Its MK ruling text per pasal is word for word BPK's. Its "Riwayat" lists, per amending law, the pasal changed, added and revoked, but skips some amendments (UU 4/2009: no UU 11/2020 or Perppu 2/2022) and files a partial revocation under "Mengubah" (UU 23/2014 on UU 28/2009). Under "Mencabut" it lists only the base law of a chain.
 
+## www.mkri.id (Constitutional Court; list of rulings since 2026-12-20)
+
+- The owner asked for it on 2026-12-20, to find the granted MK rulings BPK's `uji_materi` lacks.
+- Sits behind a Cloudflare managed challenge, as BPK does. Scrapling's `StealthySession` (real
+  Chrome under xvfb, `solve_cloudflare=True`) passes it from GitHub runners. Unlike BPK, the
+  `cf_clearance` cookie was challenged again in `curl_cffi`, and a `page.goto` in the same browser
+  got a 403 (2026-12-20); a session that fetches each page, solving again when needed, read all of
+  them (probe run 50628320009; now `sources/mk_list.py`).
+- `/perkara/persidangan/putusan?jenis=PUU&perPage=100&page=N` lists 100 rulings a page, 2,633 in
+  27 pages (2026-12-20). Each comes in the page's Next.js data (`self.__next_f.push` strings) as an
+  object that opens `{"jenisnya":"PUU"`: `no_perkara`, `pokok_perkara` (the law tested),
+  `amar_putusan` (a short form: "Dikabulkan Sebagian", sometimes a placeholder such as "$2c"),
+  `status` (the kind of amar: "Mengabulkan Seluruhnya", "Mengabulkan Sebagian (Ditolak)", …;
+  "-" for 30 of the first years' rulings, whose `amar_putusan` then says "Dikabulkan"),
+  `date` (read out, with time and +07:00), `supporting_file` (the PDF on `s.mkri.id`) and the
+  applicants' names (not kept).
+- `s.mkri.id` serves PDFs without the challenge, from the Claude container too. The yearly
+  statistics there ("Mahkamah Konstitusi Dalam Angka") count 275 granted PUU cases for 2003 to
+  2025; the list has 360 rulings of a granted kind dated in those years (counted differently:
+  not checked further).
+- 401 granted rulings in all; 224 match no ruling in BPK's lists (by case number and year), 215 of
+  them on laws in `data/`. The other 9 test the KUHP, KUHPerdata, KUHD, UU 49 Prp/1960 and UU
+  39/1999.
+
 ## Other hosts (2026-11-20 and 21)
 
 | Host | From a GitHub runner (US) | From the Claude container |

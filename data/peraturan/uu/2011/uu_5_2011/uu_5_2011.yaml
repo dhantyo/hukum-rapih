@@ -55,7 +55,30 @@ bpk:
     fetched_from: bytes from https://archive.org/download/peraturan-indonesia-uu-2011/uu_5_2011.pdf
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
-uji_materi: null
+uji_materi:
+- putusan: 84/PUU-IX/2011
+  url: https://s.mkri.id/public/content/persidangan/putusan/putusan_sidang_84 PUU
+    akuntan publik - telah baca 3 Jan 2013.pdf
+  amar: null
+  sumber: mk
+  date: '2013-01-03'
+  mengadili: ', Menyatakan: 1. Mengabulkan permohonan para Pemohon untuk sebagian;
+    1.1. Pasal 55 Undang-Undang Nomor 5 Tahun 2011 tentang Akuntan Publik (Lembaran
+    Negara Republik Indonesia Tahun 2011 Nomor 51, Tambahan Lembaran Negara Republik
+    Indonesia Nomor 5215) bertentangan secara bersyarat dengan Undang-Undang Dasar
+    Negara Republik Indonesia Tahun 1945 (conditionally unconstitutional) yakni inkonstitusional
+    sepanjang kata “manipulasi” dalam Pasal 55 Undang- Undang Nomor 5 Tahun 2011 tidak
+    dimaknai “sebagai perbuatan yang didasari oleh niat jahat untuk mencari keuntungan
+    bagi dirinya ataupun pihak lain secara melawan hukum berdasarkan alat bukti permulaan
+    yang cukup”; 1.2. Pasal 55 Undang-Undang Nomor 5 Tahun 2011 tentang Akuntan Publik
+    (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 51, Tambahan Lembaran Negara
+    Republik Indonesia Nomor 5215) tidak mempunyai kekuatan hukum mengikat secara
+    bersyarat yakni tidak mempunyai kekuatan hukum mengikat sepanjang kata “manipulasi”
+    dalam Pasal 55 Undang-Undang Nomor 5 Tahun 2011 tidak dimaknai “sebagai perbuatan
+    yang didasari oleh niat jahat untuk mencari keuntungan bagi dirinya ataupun pihak
+    lain secara melawan hukum berdasarkan alat bukti permulaan yang cukup”; 2. Menolak
+    permohonan para Pemohon untuk selain dan selebihnya; 3. Memerintahkan pemuatan
+    putusan ini dalam Berita Negara Republik Indonesia sebagaimana mestinya.'
 relations:
 - mod: textualMod
   type: repeal

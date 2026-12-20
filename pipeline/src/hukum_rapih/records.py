@@ -45,10 +45,12 @@ class RulingPart(_Model):
 
 
 class UjiMateri(_Model):
-    """A Constitutional Court / Supreme Court ruling on the law, from BPK's page."""
+    """A Constitutional Court / Supreme Court ruling on the law, from BPK's page, or from MK's own
+    list where BPK lacks it (``sumber: mk``, ``sources/mk_list.py``, decision 0071)."""
     putusan: str
     url: str
-    amar: str | None
+    amar: str | None                        # BPK's; none for a ruling from MK's list
+    sumber: Literal["mk"] | None = None
     # read from its PDF (``ruling_pdfs.py``) and kept on import: the day it was read out, what
     # the court decided in its own words, under "MENGADILI", and the sentences of its reasoning
     # that say a law applies again
