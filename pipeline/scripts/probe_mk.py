@@ -27,7 +27,7 @@ DELAY_S = 3                                 # between pages, as BPK's session wa
 PAGE_MS = 180_000                           # a page, with the check solved again when it comes
 FLIGHT_RE = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
 TOTAL_RE = re.compile(r'"totalPages":(\d+)')
-NUMBER_RE = re.compile(r"^([\d\s,-]+)/PUU-[IVXL]+/(\d{4})")
+NUMBER_RE = re.compile(r"(\d[\d\s,-]*(?:\s*dan\s*\d+)?)\s*/\s*PUU-[IVXL]+\s*/\s*(\d{4})")
 KEPT = ("no_perkara", "pokok_perkara", "amar_putusan", "status", "date", "supporting_file")
 
 
@@ -75,8 +75,9 @@ def listed(data: str) -> list[dict]:
 
 
 def _key(number: str) -> tuple[frozenset[int], str] | None:
-    """A ruling's case numbers and year: "001-021-022/PUU-I/2003" as ({1, 21, 22}, "2003")."""
-    m = NUMBER_RE.match(number.strip())
+    """A ruling's case numbers and year: "001-021-022/PUU-I/2003" as ({1, 21, 22}, "2003"), also
+    after "PUTUSAN Nomor" and with "dan" ("11-14-21-126 dan 136/PUU-VII/2009")."""
+    m = NUMBER_RE.search(number)
     return (frozenset(int(n) for n in re.findall(r"\d+", m[1])), m[2]) if m else None
 
 
@@ -86,11 +87,18 @@ def bpk_rulings(data_dir: Path) -> list[tuple[frozenset[int], str]]:
             for r in load_record(path).get("uji_materi") or [] if (k := _key(r["putusan"]))]
 
 
+def _granted(ruling: dict) -> bool:
+    """Whether the court granted the petition, in whole or in part: "Mengabulkan …" as the kind of
+    amar, or, where the first years' rulings give no kind ("-"), "Dikabulkan …" as the amar."""
+    kind, amar = ruling["status"] or "", ruling["amar_putusan"] or ""
+    return kind.startswith("Mengabulkan") or (kind == "-" and amar.startswith("Dikabulkan"))
+
+
 def compare(rulings: list[dict], data_dir: Path) -> tuple[dict, list[dict]]:
     """The granted rulings by year, and those BPK's list lacks, with the law each tests."""
     known = bpk_rulings(data_dir)
     laws = {p.stem for p in (data_dir / "peraturan").glob("*/*/*/*.yaml") if p.stem == p.parent.name}
-    granted = [r for r in rulings if (r["status"] or "").startswith("Mengabulkan")]
+    granted = [r for r in rulings if _granted(r)]
     missing = []
     for r in granted:
         key = _key(r["no_perkara"] or "")
