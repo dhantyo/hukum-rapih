@@ -7,7 +7,7 @@ import pytest
 import yaml
 from recfactory import make_record
 
-from hukum_rapih.ruling_dates import fill, spoken_on
+from hukum_rapih.ruling_dates import closing, fill, spoken_on
 
 DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
                "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
@@ -35,6 +35,15 @@ def test_the_date_after_diucapkan_is_read_in_digits_or_words(text, date):
 ])
 def test_no_date_is_read_where_the_closing_gives_none(text):
     assert spoken_on(text) is None
+
+
+@pytest.mark.parametrize(("text", "shown"), [
+    ("Diucapkan dalam Sidang Pleno pada hari Rabu, tanggal",
+     "after closing: ' pada hari rabu, tanggal'"),
+    ("Demikian diputuskan.\nPANITERA", "no closing in 29 chars, ends: 'demikian diputuskan. panitera'"),
+])
+def test_a_ruling_with_no_date_shows_its_closing_or_its_end(text, shown):
+    assert closing(text) == shown
 
 
 def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):

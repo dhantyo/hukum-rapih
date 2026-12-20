@@ -27,6 +27,7 @@ DIGITS_RE = re.compile(rf"(?:tanggal\s+)?(\d{{1,2}})\s+{MONTH}\s+(\d{{4}})\b")
 WORDS_RE = re.compile(rf"tanggal\s+([a-z ]+?)\s*,?\s+bulan\s+{MONTH}\s*,?\s+tahun\s+([a-z ]+?)"
                       r"\s*(?:[,.;]|\bselesai\b|\boleh\b|$)")
 NEAR = 400                                  # how far after "diucapkan" the date stands
+SHOWN = 160                                 # how much of the closing a "none" line shows
 
 
 def spoken_on(text: str) -> str | None:
@@ -45,6 +46,16 @@ def spoken_on(text: str) -> str | None:
     if not (1 <= day <= 31 and 2003 <= year <= 2100):   # the court sat first in 2003
         return None
     return f"{year:04d}-{MONTHS[month]:02d}-{day:02d}"
+
+
+def closing(text: str) -> str:
+    """What a "none" line shows of ``text``, to tell why no date was read: the words after the
+    last "diucapkan dalam Sidang Pleno", or the text's end when it has none."""
+    flat = " ".join(text.lower().split())
+    spoken = list(SPOKEN_RE.finditer(flat))
+    if spoken:
+        return f"after closing: {flat[spoken[-1].end():spoken[-1].end() + SHOWN]!r}"
+    return f"no closing in {len(flat)} chars, ends: {flat[-SHOWN:]!r}"
 
 
 def _number(words: str) -> int:
@@ -87,9 +98,10 @@ def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], s
                 except OSError as e:            # HTTP 404 and the like: the others go on
                     yield f"FAIL {path.stem} {ruling['putusan']} {e}"
                     continue
-                date = spoken_on(read(pdf))
+                text = read(pdf)
+            date = spoken_on(text)
             if date:
                 ruling["date"] = date
-            yield f"{'ok' if date else 'none'} {path.stem} {ruling['putusan']} {date or ''}"
+            yield f"{'ok' if date else 'none'} {path.stem} {ruling['putusan']} {date or closing(text)}"
         if any(r.get("date") for r in pending):
             save_record(path, rec)
