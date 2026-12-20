@@ -7,7 +7,7 @@ import pytest
 import yaml
 from recfactory import make_record
 
-from hukum_rapih.ruling_dates import closing, fill, spoken_on
+from hukum_rapih.ruling_dates import body, closing, fill, spoken_on
 
 DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
                "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
@@ -40,10 +40,26 @@ def test_no_date_is_read_where_the_closing_gives_none(text):
 @pytest.mark.parametrize(("text", "shown"), [
     ("Diucapkan dalam Sidang Pleno pada hari Rabu, tanggal",
      "after closing: ' pada hari rabu, tanggal'"),
+    ("diucapkan dalam Sidang terbuka", "around 'ucapkan': 'diucapkan dalam sidang terbuka'"),
     ("Demikian diputuskan.\nPANITERA", "no closing in 29 chars, ends: 'demikian diputuskan. panitera'"),
 ])
 def test_a_ruling_with_no_date_shows_its_closing_or_its_end(text, shown):
     assert closing(text) == shown
+
+
+NOTICE = "Untuk mendapatkan salinan resmi, hubungi Kepaniteraan"
+
+
+def test_the_notice_and_number_on_each_page_are_dropped_from_a_date_that_runs_over_a_page():
+    pages = [["PUTUSAN", "Nomor 1/PUU-I/2003", NOTICE, "1"], ["2", "Duduk Perkara", NOTICE],
+             ["3", "diucapkan dalam Sidang Pleno pada hari Rabu, tanggal sebelas,", NOTICE],
+             ["4", "bulan Januari, tahun dua", "ribu tujuh belas, oleh kami", NOTICE]]
+    assert spoken_on(body(pages)) == "2017-01-11"
+
+
+def test_a_short_ruling_keeps_every_line():
+    pages = [["diucapkan dalam Sidang Pleno pada hari Rabu,"], ["15 Desember 2004"]]
+    assert body(pages) == "diucapkan dalam Sidang Pleno pada hari Rabu,\n15 Desember 2004"
 
 
 def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
@@ -63,7 +79,7 @@ def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
         fetched.append(url)
         return texts[url].encode()
 
-    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     stored = yaml.safe_load((folder / "uu_20_2002.yaml").read_text())["uji_materi"]
     assert [r.get("date") for r in stored] == ["2004-12-15", None, "2003-01-02"]
     assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
@@ -83,5 +99,5 @@ def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path
             raise FileNotFoundError(url)
         return b"diucapkan dalam Sidang Pleno pada hari Rabu, 15 Desember 2004."
 
-    lines = list(fill(tmp_path / "data", fetch, lambda pdf: pdf.read_text()))
+    lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     assert [line.split()[0] for line in lines] == ["FAIL", "ok"]

@@ -359,7 +359,7 @@ def main(argv: list[str] | None = None) -> int:
         only = {i.strip() for i in args.only.split(",") if i.strip()} or None
         try:
             for line in fill(args.data_dir, lambda url: session.get(url).content,
-                             lambda pdf: "\n".join(map("\n".join, page_lines(pdf))), only):
+                             page_lines, only):
                 print(line, flush=True)
         except Challenged as e:
             print(f"STOP Cloudflare: {e}")

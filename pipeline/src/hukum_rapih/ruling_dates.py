@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import re
 import tempfile
+from collections import Counter
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
@@ -25,20 +26,25 @@ ONES = {"satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "tujuh
 SPOKEN_RE = re.compile(r"diucap\s*-?\s*kan\s+dalam\s+sidang\s+pleno\b")
 DIGITS_RE = re.compile(rf"(?:tanggal\s+)?(\d{{1,2}})\s+{MONTH}\s+(\d{{4}})\b")
 WORDS_RE = re.compile(rf"tanggal\s+([a-z ]+?)\s*,?\s+bulan\s+{MONTH}\s*,?\s+tahun\s+([a-z ]+?)"
-                      r"\s*(?:[,.;]|\bselesai\b|\boleh\b|$)")
+                      r"\s*(?:[,.;]|\bselesai\b|\boleh\b|\bdan\b|$)")
+SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
 SHOWN = 160                                 # how much of the closing a "none" line shows
+MANY_PAGES = 4                              # fewer pages tell no notice from the text
 
 
 def spoken_on(text: str) -> str | None:
-    """The date after the last "diucapkan dalam Sidang Pleno" of ``text``, as YYYY-MM-DD."""
-    flat = " ".join(text.lower().split())
+    """The date after the last "diucapkan dalam Sidang Pleno" of ``text``, as YYYY-MM-DD; for
+    "… pada hari itu juga", the day it was decided, given just before."""
+    flat = _flat(text)
     spoken = list(SPOKEN_RE.finditer(flat))
     if not spoken:
         return None
-    after = flat[spoken[-1].end():spoken[-1].end() + NEAR]
-    found = sorted((m for m in (DIGITS_RE.search(after), WORDS_RE.search(after)) if m),
-                   key=lambda m: m.start())
+    start, end = spoken[-1].span()
+    if SAME_DAY_RE.match(flat, end):
+        found = _dates(flat[max(0, start - NEAR):start])[-1:]
+    else:
+        found = _dates(flat[end:end + NEAR])[:1]
     if not found:
         return None
     day, month, year = found[0].groups()
@@ -48,13 +54,39 @@ def spoken_on(text: str) -> str | None:
     return f"{year:04d}-{MONTHS[month]:02d}-{day:02d}"
 
 
+def _dates(flat: str) -> list[re.Match[str]]:
+    """The dates of ``flat``, in digits or in words, in the order they stand."""
+    return sorted([*DIGITS_RE.finditer(flat), *WORDS_RE.finditer(flat)], key=lambda m: m.start())
+
+
+def body(pages: list[list[str]]) -> str:
+    """A ruling's text without what its pages repeat: the court's notice printed on each page
+    ("Untuk mendapatkan salinan resmi, hubungi Kepaniteraan …"), and a page's number, both of
+    which can stand inside the closing's date where it runs over a page."""
+    if len(pages) < MANY_PAGES:
+        repeated: set[str] = set()
+    else:
+        seen = Counter(key for page in pages for key in {_flat(line) for line in page})
+        repeated = {key for key, n in seen.items() if n >= len(pages) / 2}
+    kept = [line for page in pages for i, line in enumerate(page)
+            if _flat(line) not in repeated
+            and not (i in (0, len(page) - 1) and line.strip().isdigit())]
+    return "\n".join(kept)
+
+
+def _flat(text: str) -> str:
+    return " ".join(text.lower().split())
+
+
 def closing(text: str) -> str:
     """What a "none" line shows of ``text``, to tell why no date was read: the words after the
-    last "diucapkan dalam Sidang Pleno", or the text's end when it has none."""
-    flat = " ".join(text.lower().split())
-    spoken = list(SPOKEN_RE.finditer(flat))
-    if spoken:
+    last "diucapkan dalam Sidang Pleno"; with none, the words around the last "ucapkan"; with
+    neither, the text's end."""
+    flat = _flat(text)
+    if spoken := list(SPOKEN_RE.finditer(flat)):
         return f"after closing: {flat[spoken[-1].end():spoken[-1].end() + SHOWN]!r}"
+    if (said := flat.rfind("ucapkan")) >= 0:
+        return f"around 'ucapkan': {flat[max(0, said - SHOWN // 2):said + SHOWN]!r}"
     return f"no closing in {len(flat)} chars, ends: {flat[-SHOWN:]!r}"
 
 
@@ -80,11 +112,11 @@ def _number(words: str) -> int:
     return total + current
 
 
-def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], str],
+def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], list[list[str]]],
          only: set[str] | None = None) -> Iterator[str]:
     """Give each ruling with no date the one its PDF prints; one line per ruling tried.
     ``fetch`` downloads a URL (raising ``OSError`` for that file alone), ``read`` gives a PDF's
-    text."""
+    lines, page by page."""
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         if path.stem != path.parent.name or (only and path.stem not in only):
             continue
@@ -98,7 +130,7 @@ def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], s
                 except OSError as e:            # HTTP 404 and the like: the others go on
                     yield f"FAIL {path.stem} {ruling['putusan']} {e}"
                     continue
-                text = read(pdf)
+                text = body(read(pdf))
             date = spoken_on(text)
             if date:
                 ruling["date"] = date
