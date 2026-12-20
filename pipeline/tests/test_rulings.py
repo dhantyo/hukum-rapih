@@ -88,3 +88,16 @@ def test_a_law_the_courts_reasoning_says_applies_again_is_revived():
             "Tahun 1985 tentang Ketenagalistrikan berlaku kembali")
     found = parts("uu_20_2002", UU_20_2002, KNOWN | {"uu_15_1985"}, None, said)
     assert found[1:] == [{"kind": "revives", "target": "uu_15_1985"}]
+
+
+@pytest.mark.parametrize(("amar", "whole"), [
+    (None, True),                                # from MK's list: the court's own amar is read
+    (("Menyatakan Pasal 1 Undang-Undang Nomor 27 Tahun 2004 tidak mempunyai kekuatan hukum "
+     "mengikat."), False),                        # BPK's amar, where there is one, decides
+])
+def test_a_ruling_bpk_gives_no_amar_for_is_read_from_the_courts_own(amar, whole):
+    own = ("1. Mengabulkan permohonan; 2. Menyatakan Undang-Undang Nomor 27 Tahun 2004 tentang "
+           "Komisi Kebenaran dan Rekonsiliasi bertentangan dengan Undang-Undang Dasar Negara "
+           "Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.")
+    found = parts("uu_27_2004", amar, KNOWN | {"uu_27_2004"}, own)
+    assert (found[:1] == [{"kind": "whole_law", "target": "uu_27_2004"}]) is whole

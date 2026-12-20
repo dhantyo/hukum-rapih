@@ -31,6 +31,7 @@ from urllib.parse import unquote
 
 from ..naming import work_uri
 from ..records import load_record, save_record
+from ..rulings import same_ruling
 
 if TYPE_CHECKING:
     from ..textstore import StoredPdf
@@ -210,7 +211,10 @@ def update_record(rec: dict | None, d: dict, jenis: str, detail_url: str) -> tup
     bpk["status_peraturan"] = d["status_peraturan"] or None
     from_pdf = {u["url"]: {k: u[k] for k in RULING_FROM_PDF if u.get(k)}
                 for u in rec.get("uji_materi") or []}
-    rec["uji_materi"] = [{**u, **from_pdf.get(u["url"], {})} for u in d["uji_materi"]] or None
+    listed = [{**u, **from_pdf.get(u["url"], {})} for u in d["uji_materi"]]
+    from_mk = [u for u in rec.get("uji_materi") or [] if u.get("sumber") == "mk"
+               and not any(same_ruling(u["putusan"], b["putusan"]) for b in listed)]
+    rec["uji_materi"] = [*listed, *from_mk] or None
     return rec, notes
 
 

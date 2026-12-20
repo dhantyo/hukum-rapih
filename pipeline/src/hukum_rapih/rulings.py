@@ -41,13 +41,29 @@ REVIVED_RE = re.compile(CITE + r"(?:\s+TENTANG\s+[^;.]*?)?\s+BERLAKU\s+"
                         r"(?:KEMBALI|UNTUK\s+SEMENTARA\s+WAKTU)\b")
 
 
+NUMBER_RE = re.compile(r"(\d[\d\s,-]*(?:\s*dan\s*\d+)?)\s*/\s*PUU-[IVXL]+\s*/\s*(\d{4})")
+
+
+def same_ruling(a: str, b: str) -> bool:
+    """Whether two ruling numbers name the same ruling: a case number in common, the same year.
+    BPK writes "PUTUSAN Nomor 87/PUU-XVI/2018" and "11-14-21-126 dan 136/PUU-VII/2009", MK
+    "001-021-022/PUU-I/2003" where BPK may name one of its cases."""
+    keys = [NUMBER_RE.search(n) for n in (a, b)]
+    if not all(keys):
+        return False
+    (cases_a, year_a), (cases_b, year_b) = (
+        ({int(n) for n in re.findall(r"\d+", k[1])}, k[2]) for k in keys)
+    return year_a == year_b and bool(cases_a & cases_b)
+
+
 def parts(law_id: str, amar: str | None, known: set[str], *own: str | None) -> list[dict]:
-    """The parts of one ruling on ``law_id``: whole_law from BPK's ``amar``; a law that applies
-    again, from it or from the court's own words (its amar, ``mengadili``, and the sentences of
-    its reasoning, ``berlaku_kembali``), and in ``known``."""
+    """The parts of one ruling on ``law_id``: whole_law from BPK's ``amar``, or from the court's
+    own amar where BPK gives none (a ruling from MK's list, decision 0071); a law that applies
+    again, from either or from the court's other words (``mengadili``, and the sentences of its
+    reasoning, ``berlaku_kembali``), and in ``known``."""
     text, *court = (SHORT_UU_RE.sub("UNDANG-UNDANG", " ".join((t or "").upper().split()))
                     for t in (amar, *own))
-    if not _whole_law(law_id, text):
+    if not _whole_law(law_id, text if amar else court[0] if court else ""):
         return []
     revived = (cite_id(m) for t in (text, *court) for m in REVIVED_RE.finditer(t))
     return [{"kind": "whole_law", "target": law_id},

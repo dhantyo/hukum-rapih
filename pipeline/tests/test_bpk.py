@@ -425,3 +425,18 @@ def test_penjelasan_files_are_recognised_by_name():
     assert bpk.is_penjelasan({"filename": "PENJELASAN UU 5 2010.pdf"})
     assert not bpk.is_penjelasan({"filename": "undang-undang nomor 19 tahun 2003.pdf"})
     assert not bpk.is_penjelasan({})
+
+
+@pytest.mark.parametrize(("number", "kept"), [
+    ("1/PUU-XXIV/2026", True),                  # a ruling BPK does not list stays
+    ("25/PUU-VII/2010", False),                 # BPK lists it now: BPK's entry is kept alone
+])
+def test_a_ruling_from_mks_list_stays_until_bpk_lists_it(number, kept):
+    d = bpk.parse_detail(page("details_uu_4_2009.html"))
+    url = "https://peraturan.bpk.go.id/Details/38578/uu-no-4-tahun-2009"
+    rec, _ = bpk.update_record({"id": "uu_4_2009", "versions": []}, d, "uu", url)
+    from_mk = {"putusan": number, "url": "https://s.mkri.id/a.pdf", "amar": None, "sumber": "mk"}
+    rec["uji_materi"].append(from_mk)
+    rec, _ = bpk.update_record(rec, d, "uu", url)
+    assert (from_mk in rec["uji_materi"]) is kept
+    assert len(rec["uji_materi"]) == len(d["uji_materi"]) + kept

@@ -11,7 +11,8 @@
     manifest         print a manifest entry for a local file
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
-    ruling-pdfs      the date and the court's own amar of each MK ruling, from its PDF on BPK (ruling_pdfs.py)
+    ruling-pdfs      the date and the court's own amar of each MK ruling, from its PDF (ruling_pdfs.py)
+    mk-rulings       add the granted MK rulings BPK lacks, from MK's own list (sources/mk_list.py)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
     text-queue       write the text-page queue for the agent routine (text_queue.py)
@@ -131,9 +132,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
     p = sub.add_parser("ruling-pdfs", help="read the date each MK ruling was read out and what "
-                       "the court decided from its PDF on BPK, for rulings without (ruling_pdfs.py)")
+                       "the court decided from its PDF, for rulings without (ruling_pdfs.py)")
     p.add_argument("--only", default="", help="comma-separated law ids: all their rulings, read again")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
+
+    sub.add_parser("mk-rulings", help="add the granted rulings on MK's own list that BPK's pages "
+                   "lack to the laws they test (sources/mk_list.py)")
 
     p = sub.add_parser("text-queue", help="write queue/text-pages/<id>.yaml and page pictures for "
                        "the worst-read pages of the text store (downloads their PDFs)")
@@ -351,19 +355,37 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "ruling-pdfs":
+        import httpx
+
         from .pdf.extract import page_lines
         from .ruling_pdfs import fill
-        from .sources.bpk_session import Challenged, Session
+        from .sources.bpk_session import BASE, Challenged, Session
 
         session = Session(args.delay)
         only = {i.strip() for i in args.only.split(",") if i.strip()} or None
+
+        def fetch(url: str) -> bytes:
+            """BPK's PDFs through its Cloudflare session; MK's on s.mkri.id, which has no check."""
+            if url.startswith(BASE):
+                return session.get(url).content
+            try:
+                return httpx.get(url, timeout=300, follow_redirects=True).raise_for_status().content
+            except httpx.HTTPError as e:
+                raise OSError(f"{url}: {e}") from e
+
         try:
-            for line in fill(args.data_dir, lambda url: session.get(url).content,
-                             page_lines, only):
+            for line in fill(args.data_dir, fetch, page_lines, only):
                 print(line, flush=True)
         except Challenged as e:
             print(f"STOP Cloudflare: {e}")
             return 1
+        return 0
+
+    if args.command == "mk-rulings":
+        from .sources.mk_list import add, read_list
+
+        for line in add(args.data_dir, list(read_list())):
+            print(line, flush=True)
         return 0
 
     if args.command == "collect-queue":

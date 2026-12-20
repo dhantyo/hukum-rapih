@@ -81,7 +81,7 @@ What we know about each site we read, and from where it answers. Dated, newest f
   Chrome under xvfb, `solve_cloudflare=True`) passes it from GitHub runners. Unlike BPK, the
   `cf_clearance` cookie was challenged again in `curl_cffi`, and a `page.goto` in the same browser
   got a 403 (2026-12-20); a session that fetches each page, solving again when needed, read all of
-  them (`pipeline/scripts/probe_mk.py`, run 50628320009).
+  them (probe run 50628320009; now `sources/mk_list.py`).
 - `/perkara/persidangan/putusan?jenis=PUU&perPage=100&page=N` lists 100 rulings a page, 2,633 in
   27 pages (2026-12-20). Each comes in the page's Next.js data (`self.__next_f.push` strings) as an
   object that opens `{"jenisnya":"PUU"`: `no_perkara`, `pokok_perkara` (the law tested),
