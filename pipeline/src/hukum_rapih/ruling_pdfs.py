@@ -11,7 +11,10 @@ What the court decided, in its own words: the text under "MENGADILI", up to "Dem
 diputuskan", kept as ``mengadili`` beside BPK's ``amar``, which can leave a point out (UU 15/1985
 applying again is not in BPK's amar of ruling 001-021-022/PUU-I/2003). ``rulings.py`` reads
 both. A law the text says applies again is listed on the run's log, marked "amar" or
-"reasoning" (outside the amar), to be looked at.
+"reasoning" (outside the amar). Where the court's own reasoning, under its last "PERTIMBANGAN
+HUKUM" before the amar, says so ("Menimbang bahwa guna menghindari kekosongan hukum
+(rechtsvacuum), maka … berlaku kembali", 001-021-022/PUU-I/2003), that sentence is kept as
+``berlaku_kembali`` (decision 0070). A party's words stand before that heading and are not kept.
 
 Run on GitHub Actions (``ruling-dates.yml``), where BPK's Cloudflare check is passed
 (``docs/sources.md``); the PDFs are not kept.
@@ -46,9 +49,13 @@ NOTICE_RE = re.compile(          # the court's notice at a page's foot, OCR'd as
     re.IGNORECASE)
 AMAR_HEAD_RE = re.compile(r"m\s?e\s?n\s?g\s?a\s?d\s?i\s?l\s?i\b\s*:?", re.IGNORECASE)
 DECIDED_RE = re.compile(r"demikian(?:lah)?\s+diputus", re.IGNORECASE)
+REASONING_RE = re.compile(r"P\s?E\s?R\s?T\s?I\s?M\s?B\s?A\s?N\s?G\s?A\s?N\s+H\s?U\s?K\s?U\s?M\b")
+AGAIN_RE = re.compile(r"berlaku\s+(?:kembali|untuk\s+sementara\s+waktu)\b", re.IGNORECASE)
+SENTENCE_RE = re.compile(r"menimbang\b|\[\d+(?:\.\d+)*\]", re.IGNORECASE)
 SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
 SHOWN = 160                                 # how much a "none" line shows with no closing
+REACH = 1200                                # how far before "berlaku kembali" its sentence starts
 MANY_PAGES = 4                              # fewer pages tell no notice from the text
 
 
@@ -112,11 +119,43 @@ def mengadili(text: str) -> str | None:
     """What the court decided: the words after the last "MENGADILI" (printed "M E N G A D I L I"
     too) before "Demikian(lah) diputuskan"; none when the ruling prints no such closing."""
     squashed = _squashed(text)
+    span = _amar(squashed)
+    if not span:
+        return None
+    return squashed[span[0]:span[1]].strip() or None
+
+
+def _amar(squashed: str) -> tuple[int, int] | None:
+    """Where the amar of ``squashed`` stands: after its last "MENGADILI" before "Demikian(lah)
+    diputuskan"."""
     decided = list(DECIDED_RE.finditer(squashed))
     heads = decided and list(AMAR_HEAD_RE.finditer(squashed, 0, decided[-1].start()))
+    return (heads[-1].end(), decided[-1].start()) if heads else None
+
+
+def reasoned(text: str) -> list[str]:
+    """Each sentence of the court's reasoning that says a law applies again, as printed: from its
+    "Menimbang" or paragraph number ("[3.12]") to "berlaku kembali" ("berlaku untuk sementara
+    waktu"); only under the last "PERTIMBANGAN HUKUM" before the amar, where the court speaks."""
+    squashed = _squashed(text)
+    span = _amar(squashed)
+    heads = span and list(REASONING_RE.finditer(squashed, 0, span[0]))
     if not heads:
-        return None
-    return squashed[heads[-1].end():decided[-1].start()].strip() or None
+        return []
+    found = []
+    for again in AGAIN_RE.finditer(squashed, heads[-1].end(), span[0]):
+        starts = list(SENTENCE_RE.finditer(squashed, max(heads[-1].end(), again.start() - REACH),
+                                           again.start()))
+        sentence = starts and squashed[starts[-1].start():again.end()]
+        if sentence and _names_the_law(sentence):
+            found.append(sentence)
+    return found
+
+
+def _names_the_law(sentence: str) -> bool:
+    """Whether ``sentence`` ends with a law's citation and "berlaku kembali"."""
+    upper = _upper(sentence)
+    return any(m.end() == len(upper) for m in REVIVED_RE.finditer(upper))
 
 
 def revivals(text: str, amar: str | None) -> list[str]:
@@ -184,15 +223,16 @@ def _number(words: str) -> int:
 
 def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], list[list[str]]],
          only: set[str] | None = None) -> Iterator[str]:
-    """Give each ruling with no date or no ``mengadili`` what its PDF prints; lines per ruling
-    tried. ``fetch`` downloads a URL (raising ``OSError`` for that file alone), ``read`` gives a
-    PDF's lines, page by page."""
+    """Give each ruling with no date or no ``mengadili`` what its PDF prints, and each ruling of
+    the laws ``only`` names, read again for ``berlaku_kembali``; lines per ruling tried.
+    ``fetch`` downloads a URL (raising ``OSError`` for that file alone), ``read`` gives a PDF's
+    lines, page by page."""
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         if path.stem != path.parent.name or (only and path.stem not in only):
             continue
         rec = load_record(path)
         pending = [r for r in rec.get("uji_materi") or []
-                   if not (r.get("date") and r.get("mengadili"))]
+                   if only or not (r.get("date") and r.get("mengadili"))]
         before = repr(pending)
         for ruling in pending:
             with tempfile.TemporaryDirectory() as folder:
@@ -223,3 +263,7 @@ def _take(law_id: str, ruling: dict, text: str) -> Iterator[str]:
         yield f"amar ok {named}" if amar else f"amar none {named} {no_amar(text)}"
     for revived in revivals(text, ruling.get("mengadili")):
         yield f"revives {named} {revived}"
+    ruling.pop("berlaku_kembali", None)
+    if sentences := reasoned(text):
+        ruling["berlaku_kembali"] = sentences
+        yield f"kept {named} {len(sentences)} sentence(s) of reasoning"

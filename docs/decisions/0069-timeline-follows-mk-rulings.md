@@ -26,4 +26,4 @@ change what the timeline of [0065](0065-a-topic-timeline.md) draws.
   of decision 0031.
 - A struck law that a later law replaced before the ruling keeps ending at that law.
 - A revival the amar BPK quotes does not give stays unseen: none is recorded for UU 15/1985
-  after UU 20/2002. Reading one from the ruling's own text is a later step.
+  after UU 20/2002. Reading one from the ruling's own text is a later step ([0070](0070-the-courts-own-amar.md)).

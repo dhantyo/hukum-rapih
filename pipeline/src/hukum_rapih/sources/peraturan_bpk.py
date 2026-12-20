@@ -46,7 +46,8 @@ JENIS_TITLE = {"uu": "Undang-Undang", "perppu": "Peraturan Pemerintah Pengganti 
 # Entries imported one by one instead of from a listing (decision 0027: Keppres are otherwise
 # not imported). BPK detail page paths.
 ONE_OFF = {"keppres": ["/Details/96516"]}
-RULING_FROM_PDF = ("date", "mengadili")                # read by ruling_pdfs.py, not on BPK's page
+# read by ruling_pdfs.py, not on BPK's page
+RULING_FROM_PDF = ("date", "mengadili", "berlaku_kembali")
 STATUS = {"berlaku": "berlaku", "tidak berlaku": "tidak_berlaku", "dicabut": "dicabut",
           "diubah": "diubah"}
 

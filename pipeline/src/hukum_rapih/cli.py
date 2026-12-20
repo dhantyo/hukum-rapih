@@ -132,7 +132,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("ruling-pdfs", help="read the date each MK ruling was read out and what "
                        "the court decided from its PDF on BPK, for rulings without (ruling_pdfs.py)")
-    p.add_argument("--only", default="", help="comma-separated law ids: just their rulings")
+    p.add_argument("--only", default="", help="comma-separated law ids: all their rulings, read again")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
     p = sub.add_parser("text-queue", help="write queue/text-pages/<id>.yaml and page pictures for "

@@ -8,7 +8,7 @@ import pytest
 import yaml
 from recfactory import make_record
 
-from hukum_rapih.ruling_pdfs import body, closing, fill, mengadili, revivals, spoken_on
+from hukum_rapih.ruling_pdfs import body, closing, fill, mengadili, reasoned, revivals, spoken_on
 
 DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
                "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
@@ -148,3 +148,41 @@ def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path
 
     lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     assert [line.split()[0] for line in lines] == ["FAIL", "ok", "amar"]
+
+
+REASONING = ("2. DUDUK PERKARA Menimbang bahwa Pemohon mendalilkan UU No. 1 Tahun 1985 berlaku "
+             "kembali. 3. PERTIMBANGAN HUKUM [3.1] Menimbang bahwa Mahkamah berwenang. Menimbang "
+             "bahwa guna menghindari kekosongan hukum, maka Undang-Undang Nomor 1 Tahun 1985 "
+             "tentang Ketenagalistrikan berlaku kembali. MENGADILI: Mengabulkan permohonan. "
+             f"{CLOSING}")
+
+
+def test_the_courts_reasoning_that_a_law_applies_again_is_kept_and_a_partys_is_not():
+    assert reasoned(REASONING) == [
+        ("Menimbang bahwa guna menghindari kekosongan hukum, maka Undang-Undang Nomor 1 Tahun 1985 "
+        "tentang Ketenagalistrikan berlaku kembali")]
+
+
+@pytest.mark.parametrize("text", [
+    REASONING.replace("3. PERTIMBANGAN HUKUM", ""),         # no heading: no word is the court's
+    REASONING.replace("MENGADILI:", ""),                     # no amar to stand before
+    REASONING.replace("Undang-Undang Nomor 1 Tahun 1985 tentang Ketenagalistrikan", "ketentuan "
+                      "lama"),                               # no law named
+])
+def test_no_sentence_is_kept_without_the_courts_heading_an_amar_or_a_law(text):
+    assert reasoned(text) == []
+
+
+def test_naming_a_law_reads_its_rulings_again_for_the_courts_reasoning(tmp_path: Path):
+    folder = tmp_path / "data" / "peraturan" / "uu" / "2002" / "uu_20_2002"
+    folder.mkdir(parents=True)
+    rulings = [{"putusan": "1/PUU-I/2003", "url": "https://example.org/a.pdf", "amar": None,
+                "date": "2004-12-15", "mengadili": "Mengabulkan permohonan."}]
+    (folder / "uu_20_2002.yaml").write_text(yaml.safe_dump(make_record(
+        "uu_20_2002", uji_materi=rulings)))
+
+    lines = list(fill(tmp_path / "data", lambda url: REASONING.encode(),
+                      lambda pdf: [pdf.read_text().splitlines()], only={"uu_20_2002"}))
+    stored = yaml.safe_load((folder / "uu_20_2002.yaml").read_text())["uji_materi"][0]
+    assert len(stored["berlaku_kembali"]) == 1
+    assert lines[-1].startswith("kept uu_20_2002 1/PUU-I/2003")

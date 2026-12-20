@@ -49,11 +49,13 @@ class UjiMateri(_Model):
     putusan: str
     url: str
     amar: str | None
-    # read from its PDF (``ruling_pdfs.py``) and kept on import: the day it was read out, and
-    # what the court decided in its own words, under "MENGADILI"
+    # read from its PDF (``ruling_pdfs.py``) and kept on import: the day it was read out, what
+    # the court decided in its own words, under "MENGADILI", and the sentences of its reasoning
+    # that say a law applies again
     date: Date | None = None
     mengadili: str | None = None
-    parts: list[RulingPart] | None = None   # written by ``rulings.py`` from ``amar`` and ``mengadili``
+    berlaku_kembali: list[str] | None = None
+    parts: list[RulingPart] | None = None   # written by ``rulings.py`` from the texts above
 
 
 class OtherSource(_Model):

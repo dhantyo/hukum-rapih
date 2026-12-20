@@ -80,3 +80,11 @@ def test_a_law_the_courts_own_amar_says_applies_again_is_revived(own, revived):
     the court's own words, read from its PDF, may (here made up)."""
     found = parts("uu_20_2002", UU_20_2002, KNOWN | {"uu_15_1985"}, own)
     assert [p["target"] for p in found if p["kind"] == "revives"] == revived
+
+
+def test_a_law_the_courts_reasoning_says_applies_again_is_revived():
+    """001-021-022/PUU-I/2003 says UU 15/1985 applies again in its reasoning, not its amar."""
+    said = ("Menimbang bahwa guna menghindari kekosongan hukum (rechtsvacuum), maka UU No. 15 "
+            "Tahun 1985 tentang Ketenagalistrikan berlaku kembali")
+    found = parts("uu_20_2002", UU_20_2002, KNOWN | {"uu_15_1985"}, None, said)
+    assert found[1:] == [{"kind": "revives", "target": "uu_15_1985"}]
