@@ -43,12 +43,7 @@ export interface PlacedNote {
   row: number;
   /** The top of its label; its stem runs up from here to the lane. */
   y: number;
-  kind:
-    | LineageRevision["kind"]
-    | "ended"
-    | "end-unknown"
-    | "struck"
-    | "revived";
+  kind: LineageRevision["kind"] | "ended" | "end-unknown" | "struck";
   revision?: LineageRevision;
   /** Changes of one kind in one year, more than are shown one by one; `changed` is the page of the law they change, which lists them. */
   group?: LineageRevision[];
@@ -56,7 +51,7 @@ export interface PlacedNote {
   changed?: string;
   /** `ended`: the law that revoked it all. */
   by?: LineagePoint;
-  /** `struck`: the MK ruling that ended it; `revived`: the one that brought it back. */
+  /** `struck`: the MK ruling that ended it. */
   ruling?: LineageRuling;
 }
 
@@ -72,8 +67,10 @@ export interface PlacedLaw {
   endX: number;
   /** Where its straight line stops: `BEND` short of `endX` when it bends into another lane. */
   lineEndX: number;
-  /** Not in force between these: replaced by a law an MK ruling struck down, which revived it. */
-  pause?: { fromX: number; toX: number };
+  /** Its line from the day an MK ruling brought it back, after the law the ruling struck down stood in its lane. */
+  resumed?: LineageRuling;
+  /** The piece of its line that runs to its end: a revived law's line is in two pieces. */
+  last: boolean;
   titleWidth: number;
   notes: PlacedNote[];
 }
@@ -200,9 +197,8 @@ const allDates = (entries: LineageEntry[]) =>
     ]),
   ]);
 
-/** The words before a ruling's name in its note. */
-export const rulingLead = (kind: PlacedNote["kind"]) =>
-  kind === "revived" ? "berlaku kembali: " : "dibatalkan oleh ";
+/** The words before the name of the ruling that struck a law down. */
+export const STRUCK_LEAD = "dibatalkan oleh ";
 
 /** The words of a note, as `LineageChart` writes them. */
 export const noteWords = (
@@ -224,7 +220,7 @@ export const noteWords = (
   }
 
   if (note.ruling) {
-    return `${rulingLead(note.kind)}Putusan MK ${note.ruling.putusan}`;
+    return `${STRUCK_LEAD}Putusan MK ${note.ruling.putusan}`;
   }
 
   return note.by
@@ -273,18 +269,13 @@ const endOf = (entry: LineageEntry, scale: TimeScale, replacedAt?: number) => {
   return entry.end ? scale.x(entry.end.date) : undefined;
 };
 
-const notesOf = (
-  entry: LineageEntry,
-  scale: TimeScale,
-  endX: number | undefined,
-  replaced: boolean
-) => {
+const changeNotes = (entry: LineageEntry, scale: TimeScale) => {
   const byKindAndYear = Map.groupBy(
     entry.revisions,
     (revision) => `${revision.kind} ${revision.date.slice(0, 4)}`
   );
 
-  const changes = [...byKindAndYear.values()].flatMap<UnplacedNote>((group) => {
+  return [...byKindAndYear.values()].flatMap<UnplacedNote>((group) => {
     const [first] = group;
 
     if (
@@ -312,20 +303,6 @@ const notesOf = (
       },
     ];
   });
-
-  const last = Math.max(scale.x(entry.date), ...changes.map((c) => c.rejoinX));
-
-  const revival = entry.revived
-    ? [revivalNote(entry.revived.ruling, scale)]
-    : [];
-
-  return [...changes, ...revival, ...endNotes(entry, endX, replaced, last)];
-};
-
-const revivalNote = (ruling: LineageRuling, scale: TimeScale) => {
-  const x = scale.x(ruling.date);
-
-  return { x, rejoinX: x, kind: "revived", ruling } satisfies UnplacedNote;
 };
 
 const endNotes = (
@@ -397,35 +374,61 @@ interface LawDraft {
   x: number;
   endX: number | undefined;
   bends: boolean;
-  pause: PlacedLaw["pause"];
+  resumed?: LineageRuling;
+  last: boolean;
   notes: UnplacedNote[];
 }
 
 const draftsOf = (entries: LineageEntry[], scale: TimeScale) => {
   const replacedBy = replacers(entries);
 
-  return entries.map((entry) => {
+  return entries.flatMap((entry) => {
     const successor = replacedBy.get(entry.u);
 
     const replacedAt =
       successor === undefined ? undefined : scale.x(successor.date);
 
     const endX = endOf(entry, scale, replacedAt);
+    const changes = changeNotes(entry, scale);
+    const x = scale.x(entry.date);
 
-    return {
+    const whole: LawDraft = {
       entry,
-      x: scale.x(entry.date),
+      x,
       endX,
       bends: successor !== undefined && successor.lane !== entry.lane,
-      pause: entry.revived
-        ? {
-            fromX: scale.x(entry.revived.by.date),
-            toX: scale.x(entry.revived.ruling.date),
-          }
-        : undefined,
-      notes: notesOf(entry, scale, endX, successor !== undefined),
-    } satisfies LawDraft;
+      last: true,
+      notes: [
+        ...changes,
+        ...endNotes(
+          entry,
+          endX,
+          successor !== undefined,
+          Math.max(x, ...changes.map((c) => c.rejoinX))
+        ),
+      ],
+    };
+
+    return entry.revived
+      ? splitAtRevival(whole, entry.revived, scale)
+      : [whole];
   });
+};
+
+const splitAtRevival = (
+  whole: LawDraft,
+  revived: NonNullable<LineageEntry["revived"]>,
+  scale: TimeScale
+) => {
+  const stoodInAt = scale.x(revived.by.date);
+  const backAt = scale.x(revived.ruling.date);
+  const before = whole.notes.filter((note) => note.x < backAt);
+  const after = whole.notes.filter((note) => note.x >= backAt);
+
+  return [
+    { ...whole, endX: stoodInAt, bends: false, last: false, notes: before },
+    { ...whole, x: backAt, resumed: revived.ruling, notes: after },
+  ] satisfies LawDraft[];
 };
 
 const placeLaw = (
@@ -444,7 +447,8 @@ const placeLaw = (
     labelY: lineY - (label.tier + 1) * LABEL_HEIGHT,
     endX,
     lineEndX: draft.bends ? endX - BEND : endX,
-    pause: draft.pause,
+    resumed: draft.resumed,
+    last: draft.last,
     titleWidth: Math.max(
       MIN_TITLE_WIDTH,
       estimatedWidth(citeWords(draft.entry)),

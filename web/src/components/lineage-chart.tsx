@@ -6,7 +6,7 @@ import {
   LABEL_HEIGHT,
   layoutLineage,
   noteWords,
-  rulingLead,
+  STRUCK_LEAD,
 } from "../lib/lineage-layout.ts";
 import type {
   Band,
@@ -37,7 +37,6 @@ const styles = stylex.create({
   outside: { opacity: 0.45 },
   stem: { stroke: color.lineStrong, strokeWidth: 1 },
   partial: { strokeDasharray: "3 3" },
-  paused: { strokeDasharray: "1 4", strokeWidth: 2 },
   dot: { fill: color.lineStrong },
   dotInForce: { fill: color.text },
   label: { position: "absolute", whiteSpace: "nowrap" },
@@ -96,37 +95,15 @@ const bendPath = (fromY: number, toX: number, toY: number) => {
 
 const ENDING_KINDS = new Set<PlacedNote["kind"]>(["ended", "struck"]);
 
-const LawLine = (props: { law: PlacedLaw }) => {
-  const pieces = () => {
-    const { x, lineEndX, pause } = props.law;
-
-    return pause
-      ? [
-          { from: x, to: pause.fromX, paused: false },
-          { from: pause.fromX, to: pause.toX, paused: true },
-          { from: pause.toX, to: lineEndX, paused: false },
-        ]
-      : [{ from: x, to: lineEndX, paused: false }];
-  };
-
-  return (
-    <For each={pieces()}>
-      {(piece) => (
-        <line
-          class={css(
-            styles.line,
-            props.law.entry.inForce && styles.inForce,
-            piece.paused && styles.paused
-          )}
-          x1={piece.from}
-          x2={piece.to}
-          y1={props.law.lineY}
-          y2={props.law.lineY}
-        />
-      )}
-    </For>
-  );
-};
+const LawLine = (props: { law: PlacedLaw }) => (
+  <line
+    class={css(styles.line, props.law.entry.inForce && styles.inForce)}
+    x1={props.law.x}
+    x2={props.law.lineEndX}
+    y1={props.law.lineY}
+    y2={props.law.lineY}
+  />
+);
 
 const LawStrokes = (props: { law: PlacedLaw }) => (
   <g class={css(!props.law.entry.inTopic && styles.outside)}>
@@ -225,7 +202,6 @@ const kindWords: Record<PlacedNote["kind"], string> = {
   ended: "",
   "end-unknown": "",
   struck: "",
-  revived: "",
 };
 
 const Note = (props: { note: PlacedNote }) => (
@@ -275,7 +251,7 @@ const Note = (props: { note: PlacedNote }) => (
       <Match keyed when={props.note.ruling}>
         {(ruling) => (
           <>
-            {rulingLead(props.note.kind)}
+            {STRUCK_LEAD}
             <a class={css(linkStyles.base)} href={ruling.url}>
               {`Putusan MK ${ruling.putusan}`}
             </a>
@@ -322,18 +298,37 @@ const Law = (props: { law: PlacedLaw; citeOf: (href: string) => string }) => (
           </>
         )}
       </Show>
-      <span class={css(accessibility.visuallyHidden)}>
-        {`, ${props.law.entry.dateLabel}`}
-        <Show when={!props.law.entry.inTopic}>{", di luar topik ini"}</Show>
-        <Show when={props.law.entry.replaces.length > 0}>
-          {`, menggantikan ${props.law.entry.replaces.map(props.citeOf).join(", ")}`}
-        </Show>
-      </span>
-      <span class={css(styles.title)} title={props.law.entry.title}>
-        {props.law.entry.title}
-      </span>
+      <Show
+        fallback={
+          <>
+            <span class={css(accessibility.visuallyHidden)}>
+              {`, ${props.law.entry.dateLabel}`}
+              <Show when={!props.law.entry.inTopic}>
+                {", di luar topik ini"}
+              </Show>
+              <Show when={props.law.entry.replaces.length > 0}>
+                {`, menggantikan ${props.law.entry.replaces.map(props.citeOf).join(", ")}`}
+              </Show>
+            </span>
+            <span class={css(styles.title)} title={props.law.entry.title}>
+              {props.law.entry.title}
+            </span>
+          </>
+        }
+        keyed
+        when={props.law.resumed}
+      >
+        {(ruling) => (
+          <>
+            <span class={css(accessibility.visuallyHidden)}>
+              {`, ${ruling.dateLabel}, oleh Putusan MK ${ruling.putusan}`}
+            </span>
+            <span class={css(styles.title, styles.muted)}>berlaku kembali</span>
+          </>
+        )}
+      </Show>
     </div>
-    <Show when={props.law.entry.inForce}>
+    <Show when={props.law.entry.inForce && props.law.last}>
       <div
         class={css(styles.label)}
         style={{
@@ -371,8 +366,8 @@ const BandHeading = (props: { band: Band }) => (
  * The topic's own lines are on top and run straight; laws one replacement outside the topic are
  * paler (decision 0066). Laws of more than one level sit in bands, one per level of UU 12/2011
  * Pasal 7 ayat (1), the highest on top (decision 0067). An MK ruling on a whole law ends its line;
- * a law it revived runs on, dotted while it was not in force (decision 0069). Lines are drawn in an SVG; every label is
- * a link in the page, lane by lane.
+ * a law it revived had that law in its lane, and goes on from the ruling as "berlaku kembali"
+ * (decision 0069). Lines are drawn in an SVG; every label is a link in the page, lane by lane.
  */
 export const LineageChart = (props: { entries: LineageEntry[] }) => {
   const layout = createMemo(() => layoutLineage(props.entries));
@@ -451,11 +446,6 @@ export const LineageChart = (props: { entries: LineageEntry[] }) => {
         di lajur lain. Garis putus-putus: pencabutan sebagian. Lengkung di bawah
         garis: Perppu, sampai ditetapkan dengan UU. Bidang abu-abu: rentang
         tahun tanpa peraturan, dipersingkat.
-        <Show when={props.entries.some((entry) => entry.revived !== null)}>
-          {
-            " Garis titik-titik: tidak berlaku, sampai putusan MK memberlakukannya kembali."
-          }
-        </Show>
         <Show when={props.entries.some((entry) => !entry.inTopic)}>
           {
             " Pucat: peraturan di luar topik ini yang menggantikan atau digantikan peraturan topik ini."

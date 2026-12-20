@@ -134,14 +134,18 @@ class _Timeline:
         topic's own line runs straight: a law of the topic takes the lane of a law of the topic
         it replaced, and a law outside it never takes a lane that a law of the topic continues
         (UU 20/2002 and UU 30/2009 both replaced UU 15/1985). A lane holds laws of one level. A
-        law struck down by a ruling that revived the law it replaced does not take that law's
-        lane (UU 17/2012 and UU 25/1992)."""
+        law struck down by a ruling that revived the law it replaced stands in that law's lane
+        until the ruling, which goes on holding it (UU 17/2012 between UU 25/1992 and its
+        return)."""
         lane: dict[str, int] = {}
         holder: dict[int, str] = {}
         for law in self._laws:
+            if stood_in := [p for p in self._before[law.id] if self._revived_from.get(p) == law.id
+                            and holder[lane[p]] == p]:
+                lane[law.id] = lane[stood_in[0]]
+                continue
             free = [p for p in self._before[law.id] if holder[lane[p]] == p
-                    and _level(self._regulations.get(p)) == _level(law)
-                    and self._revived_from.get(p) != law.id]
+                    and _level(self._regulations.get(p)) == _level(law)]
             if law.id in self._in_topic:
                 free = [p for p in free if p in self._in_topic] or free
             else:

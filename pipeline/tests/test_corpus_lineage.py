@@ -182,11 +182,26 @@ def test_a_law_struck_down_ends_on_the_day_the_ruling_was_read_out(struck):
     assert (entry["inForce"], entry["end"], entry["struck"]["date"]) == (False, None, "2013-05-28")
 
 
-def test_a_law_the_ruling_revived_runs_on_in_its_own_lane(struck):
+def test_a_law_the_ruling_revived_shares_its_lane_with_the_law_that_stood_in_for_it(struck):
     old, new = struck["UU 1/1990"], struck["UU 2/2010"]
     assert old["inForce"] is True
     assert old["revived"]["by"]["cite"] == "UU 2/2010"
-    assert old["lane"] != new["lane"]
+    assert old["lane"] == new["lane"]
+
+
+def test_a_struck_law_outside_the_topic_stands_in_its_lane_and_the_revived_law_goes_on(tmp_path):
+    """As UU 20/2002 (BPK: another subject) stood in for UU 15/1985 until 2004, which UU 30/2009
+    then replaced; the dates here are made up."""
+    data = tmp_path / "data"
+    _law(data, "uu_1_1985", "1985-01-01", status="tidak_berlaku")
+    _law(data, "uu_2_2002", "2002-01-01", relations=(_repeal("uu_1_1985"),),
+         rulings=(_struck_down("uu_2_2002", "2004-12-15", "uu_1_1985"),))
+    _law(data, "uu_3_2009", "2009-01-01", relations=(_repeal("uu_1_1985"),))
+    regulations = Regulations(data)
+    members = [regulations.get("uu_1_1985"), regulations.get("uu_3_2009")]
+    entries = topic_timeline(regulations, Lines(regulations), members)
+    assert {(e["cite"], e["lane"]) for e in entries} == {
+        ("UU 1/1985", 0), ("UU 2/2002", 0), ("UU 3/2009", 0)}
 
 
 def test_a_ruling_with_no_date_ends_nothing(struck):

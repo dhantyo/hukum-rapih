@@ -269,7 +269,6 @@ describe("MK rulings", () => {
   });
 
   const struck = law("UU 2/2010", "2010-01-01", {
-    lane: 1,
     replaces: [old.u],
     struck: ruling,
   });
@@ -285,14 +284,19 @@ describe("MK rulings", () => {
     ]);
   });
 
-  it("keep the law it revived running, paused while the struck law stood", () => {
+  it("draw the law it revived in two pieces, around the struck law in its lane", () => {
     const entries = [old, struck];
     const scale = new TimeScale(["1990-01-01", "2010-01-01", ruling.date]);
-    const drawn = placed(entries, "UU 1/1990");
 
-    expect([drawn.endX, drawn.pause]).toStrictEqual([
-      scale.width,
-      { fromX: scale.x("2010-01-01"), toX: scale.x(ruling.date) },
+    const pieces = layoutLineage(entries).laws.flatMap((each) =>
+      each.entry.cite === "UU 1/1990"
+        ? [[each.x, each.endX, each.resumed?.putusan, each.last]]
+        : []
+    );
+
+    expect(pieces).toStrictEqual([
+      [scale.x("1990-01-01"), scale.x("2010-01-01"), undefined, false],
+      [scale.x(ruling.date), scale.width, ruling.putusan, true],
     ]);
   });
 });
