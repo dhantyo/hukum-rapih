@@ -109,13 +109,15 @@ def test_each_ruling_gets_the_date_and_the_amar_its_pdf_prints(tmp_path: Path):
     assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
     assert [line.split()[:2] for line in lines] == [
         ["ok", "uu_20_2002"], ["amar", "ok"], ["none", "uu_20_2002"], ["amar", "none"]]
-    assert lines[-1].endswith("no 'demikian diputus' in 0 chars")
+    assert lines[-1].endswith("no 'demikian diputus', before closing: ''")
 
 
 @pytest.mark.parametrize(("text", "amar"), [
     ((f"Mahkamah berwenang mengadili permohonan a quo. M E N G A D I L I : Menyatakan "
      f"Undang-Undang Nomor 1 Tahun 2002 tidak mempunyai kekuatan hukum mengikat. {CLOSING}"),
      "Menyatakan Undang-Undang Nomor 1 Tahun 2002 tidak mempunyai kekuatan hukum mengikat."),
+    ("MENGADILI: Menolak permohonan Pemohon. Demikianlah diputuskan dalam Rapat",
+     "Menolak permohonan Pemohon."),                                 # the first years' closing
     ("Mahkamah berwenang mengadili permohonan a quo.", None),        # no closing
     (CLOSING, None),                                                 # no MENGADILI
 ])

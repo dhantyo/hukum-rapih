@@ -45,7 +45,7 @@ NOTICE_RE = re.compile(          # the court's notice at a page's foot, OCR'd as
     rf"merdeka barat).{{0,500}}?{SITE}(?:\s*diunduh dari laman\s*:\s*www\s*\.\s*{SITE})?",
     re.IGNORECASE)
 AMAR_HEAD_RE = re.compile(r"m\s?e\s?n\s?g\s?a\s?d\s?i\s?l\s?i\b\s*:?", re.IGNORECASE)
-DECIDED_RE = re.compile(r"demikian\s+diputus", re.IGNORECASE)
+DECIDED_RE = re.compile(r"demikian(?:lah)?\s+diputus", re.IGNORECASE)
 SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
 SHOWN = 160                                 # how much a "none" line shows with no closing
@@ -110,7 +110,7 @@ def _squashed(text: str) -> str:
 
 def mengadili(text: str) -> str | None:
     """What the court decided: the words after the last "MENGADILI" (printed "M E N G A D I L I"
-    too) before "Demikian diputuskan"; none when the ruling prints no such closing."""
+    too) before "Demikian(lah) diputuskan"; none when the ruling prints no such closing."""
     squashed = _squashed(text)
     decided = list(DECIDED_RE.finditer(squashed))
     heads = decided and list(AMAR_HEAD_RE.finditer(squashed, 0, decided[-1].start()))
@@ -137,7 +137,9 @@ def no_amar(text: str) -> str:
     squashed = _squashed(text)
     decided = list(DECIDED_RE.finditer(squashed))
     if not decided:
-        return f"no 'demikian diputus' in {len(squashed)} chars"
+        spoken = list(SPOKEN_RE.finditer(squashed.lower()))
+        end = spoken[-1].start() if spoken else len(squashed)
+        return f"no 'demikian diputus', before closing: {squashed[max(0, end - NEAR):end]!r}"
     end = decided[-1].start()
     return f"before closing: {squashed[max(0, end - NEAR):end]!r}"
 
