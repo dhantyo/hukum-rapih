@@ -1,7 +1,7 @@
 name: Probe mkri.id
 
-# Read-only: whether the stealth browser that passes BPK's Cloudflare check passes the
-# Constitutional Court's too, and what its list of PUU rulings is made of
+# Read-only: the Constitutional Court's list of PUU rulings, read in the stealth browser that
+# passes BPK's Cloudflare check, and the granted rulings BPK lacks
 # (pipeline/scripts/probe_mk.py). Runs on a push that changes the probe, so it can be tried
 # from a branch. Nothing is committed; the pages go into an artifact.
 on:
@@ -17,7 +17,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: pipeline
@@ -29,7 +29,7 @@ jobs:
           sudo apt-get install -y -qq xvfb >/dev/null
           uv sync --extra bpk && uv run scrapling install
       - name: Probe
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: xvfb-run -a uv run python scripts/probe_mk.py --out "$RUNNER_TEMP/probe"
       - name: Report
         if: always()
