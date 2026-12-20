@@ -29,6 +29,10 @@ SPOKEN_RE = re.compile(r"diucap\s*-?\s*kan\s+(?:dalam\s+sidang\b|pada\s+hari\s+i
 DIGITS_RE = re.compile(rf"(?:tanggal\s+)?(\d{{1,2}})\s+{MONTH}\s+(\d{{4}})\b")
 WORDS_RE = re.compile(rf"tanggal\s+([a-z ]+?)\s*,?\s+bulan\s+{MONTH}\s*,?\s+tahun\s+([a-z ]+?)"
                       r"\s*(?:[,.;]|\bselesai\b|\boleh\b|\bdan\b|$)")
+SITE = r"mahkamahkonstitusi\s*\.?\s*go\s*\.?\s*id"
+NOTICE_RE = re.compile(          # the court's notice at a page's foot, OCR'd as "ji."/"jj." too
+    r"(?:salinan putusan ini tidak untuk|untuk mendapatkan salinan resmi|\bj\w?\.\s*(?:medan\s+)?"
+    rf"merdeka barat).{{0,500}}?{SITE}(?:\s*diunduh dari laman\s*:\s*www\s*\.\s*{SITE})?")
 SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
 SHOWN = 160                                 # how much a "none" line shows with no closing
@@ -39,7 +43,7 @@ def spoken_on(text: str) -> str | None:
     """The date after the last closing of ``text`` ("diucapkan dalam Sidang …", "diucapkan pada
     hari ini …"), as YYYY-MM-DD; for
     "… pada hari itu juga", the day it was decided, given just before."""
-    flat = _flat(text)
+    flat = _flat_ruling(text)
     spoken = list(SPOKEN_RE.finditer(flat))
     if not spoken:
         return None
@@ -81,11 +85,16 @@ def _flat(text: str) -> str:
     return " ".join(text.lower().split())
 
 
+def _flat_ruling(text: str) -> str:
+    """``text`` flat, without the court's notice, which can stand inside the closing's date."""
+    return " ".join(NOTICE_RE.sub(" ", _flat(text)).split())
+
+
 def closing(text: str) -> str:
     """What a "none" line shows of ``text``, to tell why no date was read: the words after the
     last closing, as far as the date is looked for; with none, the words around the last "ucapkan"; with
     neither, the text's end."""
-    flat = _flat(text)
+    flat = _flat_ruling(text)
     if spoken := list(SPOKEN_RE.finditer(flat)):
         return f"after closing: {flat[spoken[-1].end():spoken[-1].end() + NEAR]!r}"
     if (said := flat.rfind("ucapkan")) >= 0:

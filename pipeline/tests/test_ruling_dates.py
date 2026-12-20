@@ -50,6 +50,23 @@ def test_a_ruling_with_no_date_shows_its_closing_or_its_end(text, shown):
 NOTICE = "Untuk mendapatkan salinan resmi, hubungi Kepaniteraan"
 
 
+ADDRESS = ("Merdeka Barat No.6, Jakarta 10110, Telp. (021) 23529000, Fax (021) 3520177, Email: "
+           "sekretariat@mahkamahkonstitusi.go")
+
+
+@pytest.mark.parametrize("notice", [
+    f"Ji. {ADDRESS} id",                                     # OCR'd, after a dropped first line
+    f"J. {ADDRESS}.id",
+    ("Salinan putusan ini tidak untuk dan tidak dapat dipergunakan sebagai rujukan resmi atau alat "
+     f"bukti. Untuk informasi lebih lanjut, hubungi Kepaniteraan, Jj. {ADDRESS}.id Diunduh dari "
+     "laman : www.mahkamahkonstitusi.go.id"),
+])
+def test_the_courts_notice_inside_a_date_is_passed_over(notice):
+    text = ("diucapkan dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, "
+            f"tanggal sebelas, bulan Januari, tahun {notice} dua ribu tujuh belas, selesai diucapkan")
+    assert spoken_on(text) == "2017-01-11"
+
+
 def test_the_notice_and_number_on_each_page_are_dropped_from_a_date_that_runs_over_a_page():
     pages = [["PUTUSAN", "Nomor 1/PUU-I/2003", NOTICE, "1"], ["2", "Duduk Perkara", NOTICE],
              ["3", "diucapkan dalam Sidang Pleno pada hari Rabu, tanggal sebelas,", NOTICE],
