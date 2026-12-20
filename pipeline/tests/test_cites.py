@@ -46,5 +46,5 @@ def test_cited_laws_and_their_pasal_are_found(text, expected):
 ])
 def test_the_reader_links_a_citation_to_the_cited_page(pages, links):
     text = resolve_text_links(reader_text_of(read_document(to_akn_tree(mark(TEXT), URI))), pages.get)
-    mengingat = next(node for node in text["preamble"] if node.get("text", "").startswith("Mengingat"))
-    assert mengingat.get("links") == links
+    mengingat = next(node for node in text["preamble"] if node.get("heading") == "Mengingat")
+    assert mengingat["children"][0].get("links") == links

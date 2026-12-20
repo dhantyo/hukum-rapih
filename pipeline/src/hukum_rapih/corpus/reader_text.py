@@ -17,6 +17,7 @@ from typing import Any
 from lxml import etree
 
 from .jstext import collapse
+from .preamble_parts import part as preamble_part
 from .write import js_object
 
 # the elements the reader keeps; any other child (FRBR metadata, lists of notes) is dropped
@@ -84,11 +85,12 @@ def _part(root: etree._Element, name: str) -> list[Node]:
 
 
 def _flat(tag: str, element: etree._Element) -> list[Node]:
-    """A preamble block as the reader shows it (akn/pembukaan.py): a formula as its paragraphs,
-    recitals and citations as their introduction and a list of their numbered entries, or the
-    paragraphs of entries without a number, as they were before the Pembukaan was marked."""
+    """A preamble block as the reader shows it (akn/pembukaan.py): a part headed by its head with
+    its text under it (``preamble_part``); its text is a formula's paragraphs, or recitals'
+    and citations' list of numbered entries, or the paragraphs of entries without a number."""
     if tag == "formula":
-        return [_node(block) for name, block in _children(element) if name in _CONTAINERS]
+        out = [_node(block) for name, block in _children(element) if name in _CONTAINERS]
+        return preamble_part(tag, element.get("name"), element.get("eId"), out)
     if tag not in ("recitals", "citations"):
         return [_node(element)] if tag in _CONTAINERS else []
     out = [_node(p) for name, intro in _children(element) if name == "intro"
@@ -99,7 +101,7 @@ def _flat(tag: str, element: etree._Element) -> list[Node]:
             out.append({"tag": "blockList", "children": [{**_node(e), "tag": "item"} for e in run]})
         else:
             out += [_node(p) for e in run for name, p in _children(e) if name == "p"]
-    return out
+    return preamble_part(tag, element.get("class"), element.get("eId"), out)
 
 
 def _penjelasan(root: etree._Element) -> list[Node]:

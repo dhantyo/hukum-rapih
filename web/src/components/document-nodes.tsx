@@ -16,6 +16,11 @@ import {
   ExplanationHeading,
 } from "./explanation-sections.tsx";
 import { HeadingSection } from "./heading-section.tsx";
+import {
+  DecisionPoint,
+  PREAMBLE_PARTS,
+  PreamblePart,
+} from "./preamble-part.tsx";
 
 const styles = stylex.create({
   numbered: {
@@ -196,6 +201,18 @@ const DocumentNode = (
             }
           </For>
         </p>
+      </Match>
+      <Match
+        when={
+          PREAMBLE_PARTS.has(props.node.tag) && isPresent(props.node.heading)
+        }
+      >
+        <PreamblePart node={props.node} id={id()}>
+          {children()}
+        </PreamblePart>
+      </Match>
+      <Match when={props.node.tag === "block" && isPresent(props.node.heading)}>
+        <DecisionPoint node={props.node}>{children()}</DecisionPoint>
       </Match>
       <Match when={props.node.tag === "table"}>
         <LawTable node={props.node} />
