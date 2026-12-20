@@ -1,5 +1,7 @@
 """Title, preamble, BAB and Pasal headings as printed, including old numbering and OCR misreads."""
 
+import pytest
+
 from hukum_rapih.pdf.structure import parse_lines
 
 
@@ -24,6 +26,17 @@ def test_preamble_lists_on_the_label_line_and_after_a_colon():    # UU 14/2013, 
                      ("1.", "Pasal-pasal 5, 20 da"), ("2.", "Undang-undang No. 10")]
     labels = [b.label for b in kinds(doc, "preamble")]
     assert "Dengan persetujuan" in labels
+
+
+@pytest.mark.parametrize("head", [
+    "Menimbang 1 a. bahwa satu;",       # 2026-12-20: UU 62/2024, the colon read as "1"
+    "Menimbang. a. bahwa satu;",        # 2026-12-20: UU 9/2023, read as a full stop
+])
+def test_a_misread_colon_after_the_head_does_not_hide_the_first_point(head):
+    doc = parse_lines(["UNDANG-UNDANG", head, "b. bahwa dua;", "Mengingat: 1. Pasal 5;",
+                       "MEMUTUSKAN:", "Menetapkan: UNDANG-UNDANG TENTANG X.", "Pasal 1", "isi"])
+    assert [(b.label, b.text) for b in kinds(doc, "item")] == [
+        ("a.", "bahwa satu;"), ("b.", "bahwa dua;"), ("1.", "Pasal 5;")]
 
 
 def test_headings_with_a_full_stop_and_old_numbering():          # UU 25/1956, UU 6/1964

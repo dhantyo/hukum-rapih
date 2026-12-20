@@ -90,3 +90,5 @@ relations:
   - body
   - menimbang
   confidence: clean
+recheck: 'preamble: a colon misread before "a." hid the Menimbang list (parser v34,
+  rule L13)'
