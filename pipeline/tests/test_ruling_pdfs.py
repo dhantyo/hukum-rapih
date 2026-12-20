@@ -109,6 +109,7 @@ def test_each_ruling_gets_the_date_and_the_amar_its_pdf_prints(tmp_path: Path):
     assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
     assert [line.split()[:2] for line in lines] == [
         ["ok", "uu_20_2002"], ["amar", "ok"], ["none", "uu_20_2002"], ["amar", "none"]]
+    assert lines[-1].endswith("no 'demikian diputus' in 0 chars")
 
 
 @pytest.mark.parametrize(("text", "amar"), [
@@ -122,11 +123,12 @@ def test_the_amar_is_the_text_under_the_last_mengadili_before_the_closing(text, 
     assert mengadili(text) == amar
 
 
-def test_a_law_said_to_apply_again_is_marked_amar_or_reasoning():
-    text = ("Menimbang bahwa Pemohon mendalilkan UU No. 2 Tahun 1980 berlaku kembali. MENGADILI: "
+def test_a_law_said_to_apply_again_is_marked_by_where_it_stands():
+    """The same law in the reasoning and in the amar (as 28/PUU-XI/2013 says UU 25/1992 twice)."""
+    text = ("Menimbang bahwa demi kepastian hukum UU No. 1 Tahun 1985 berlaku kembali. MENGADILI: "
             f"Undang-Undang Nomor 1 Tahun 1985 berlaku kembali. {CLOSING}")
     found = revivals(text, mengadili(text))
-    assert [line.split(":")[0] for line in found] == ["uu_2_1980 in reasoning", "uu_1_1985 in amar"]
+    assert [line.split(":")[0] for line in found] == ["uu_1_1985 in reasoning", "uu_1_1985 in amar"]
 
 
 def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path: Path):

@@ -120,12 +120,26 @@ def mengadili(text: str) -> str | None:
 
 
 def revivals(text: str, amar: str | None) -> list[str]:
-    """Each law ``text`` says applies again, with where ("amar" when ``amar`` says it too) and
-    the words before it, which tell the court's own words from a party's."""
-    own = {cite_id(m) for m in REVIVED_RE.finditer(_upper(amar or ""))}
+    """Each law ``text`` says applies again, with where it stands ("amar" inside ``amar``,
+    "reasoning" outside) and the words before it, which tell the court's own words from a
+    party's."""
     upper = _upper(text)
-    return [f"{cite_id(m)} in {'amar' if cite_id(m) in own else 'reasoning'}: "
+    own = _upper(amar) if amar else None
+    start = upper.rfind(own) if own else -1
+    inside = range(start, start + len(own)) if own and start >= 0 else range(0)
+    return [f"{cite_id(m)} in {'amar' if m.start() in inside else 'reasoning'}: "
             f"{upper[max(0, m.start() - SHOWN):m.end()]!r}" for m in REVIVED_RE.finditer(upper)]
+
+
+def no_amar(text: str) -> str:
+    """What an "amar none" line shows, to tell why: the words before the last "Demikian
+    diputuskan", where "MENGADILI" was looked for."""
+    squashed = _squashed(text)
+    decided = list(DECIDED_RE.finditer(squashed))
+    if not decided:
+        return f"no 'demikian diputus' in {len(squashed)} chars"
+    end = decided[-1].start()
+    return f"before closing: {squashed[max(0, end - NEAR):end]!r}"
 
 
 def _upper(text: str) -> str:
@@ -204,6 +218,6 @@ def _take(law_id: str, ruling: dict, text: str) -> Iterator[str]:
         amar = mengadili(text)
         if amar:
             ruling["mengadili"] = amar
-        yield f"amar {'ok' if amar else 'none'} {named}"
+        yield f"amar ok {named}" if amar else f"amar none {named} {no_amar(text)}"
     for revived in revivals(text, ruling.get("mengadili")):
         yield f"revives {named} {revived}"
