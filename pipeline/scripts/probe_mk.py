@@ -23,6 +23,8 @@ from hukum_rapih.rulings import CITE_RE
 BASE = "https://www.mkri.id"
 LIST = BASE + "/perkara/persidangan/putusan?jenis=PUU"
 DELAY_MS = 3000                             # between pages, as BPK's session waits
+PAGE_MS = 120_000
+ALL_MS = 1_200_000                          # the browser's whole visit: 120 s read 3 of 27 pages
 RULING_RE = re.compile(r'\{"jenisnya":.*?"link_hit":"[^"]*"\}')
 TOTAL_RE = re.compile(r'"totalPages":(\d+)')
 NUMBER_RE = re.compile(r"^([\d\s,-]+)/PUU-[IVXL]+/(\d{4})")
@@ -41,13 +43,13 @@ def every_ruling(out: Path) -> tuple[list[dict], dict]:
     def read_all(page):
         total, number = 1, 1
         while number <= total:
-            answer = page.goto(f"{LIST}&perPage=100&page={number}", wait_until="networkidle",
-                               timeout=120_000)
+            answer = page.goto(f"{LIST}&perPage=100&page={number}", timeout=PAGE_MS)
             text = page.content().replace('\\"', '"')
             total = int(m[1]) if (m := TOTAL_RE.search(text)) else total
             found = [json.loads(f[0]) for f in RULING_RE.finditer(text)]
             rulings.update({r["putusancode"]: {k: r.get(k) for k in KEPT} for r in found})
-            pages.append({"page": number, "status": answer and answer.status, "rulings": len(found)})
+            pages.append({"page": number, "of": total, "status": answer and answer.status,
+                          "rulings": len(found)})
             if number == 1:
                 (out / "page-1.html").write_text(page.content())
             number += 1
@@ -55,7 +57,7 @@ def every_ruling(out: Path) -> tuple[list[dict], dict]:
         return page
 
     StealthyFetcher.fetch(LIST, headless=False, real_chrome=True, solve_cloudflare=True,
-                          timeout=120_000, page_action=read_all)
+                          timeout=ALL_MS, page_action=read_all)
     return sorted(rulings.values(), key=lambda r: r["date"] or ""), {"pages": pages}
 
 
