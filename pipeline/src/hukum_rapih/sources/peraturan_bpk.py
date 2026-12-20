@@ -46,6 +46,8 @@ JENIS_TITLE = {"uu": "Undang-Undang", "perppu": "Peraturan Pemerintah Pengganti 
 # Entries imported one by one instead of from a listing (decision 0027: Keppres are otherwise
 # not imported). BPK detail page paths.
 ONE_OFF = {"keppres": ["/Details/96516"]}
+# read by ruling_pdfs.py, not on BPK's page
+RULING_FROM_PDF = ("date", "mengadili", "berlaku_kembali")
 STATUS = {"berlaku": "berlaku", "tidak berlaku": "tidak_berlaku", "dicabut": "dicabut",
           "diubah": "diubah"}
 
@@ -206,9 +208,9 @@ def update_record(rec: dict | None, d: dict, jenis: str, detail_url: str) -> tup
     old_files = {f["url"]: f for f in bpk.get("files", [])}
     bpk["files"] = [{**old_files.get(f["url"], {}), **f} for f in d["files"]]
     bpk["status_peraturan"] = d["status_peraturan"] or None
-    dated = {u["url"]: u["date"] for u in rec.get("uji_materi") or [] if u.get("date")}
-    rec["uji_materi"] = [{**u, **({"date": dated[u["url"]]} if u["url"] in dated else {})}
-                         for u in d["uji_materi"]] or None
+    from_pdf = {u["url"]: {k: u[k] for k in RULING_FROM_PDF if u.get(k)}
+                for u in rec.get("uji_materi") or []}
+    rec["uji_materi"] = [{**u, **from_pdf.get(u["url"], {})} for u in d["uji_materi"]] or None
     return rec, notes
 
 

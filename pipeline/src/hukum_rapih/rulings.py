@@ -1,5 +1,7 @@
 """MK rulings read into parts (decision 0028): the points of a ruling's amar, as BPK prints it,
-that say the whole law is no longer binding, or that a law it had revoked applies again.
+that say the whole law is no longer binding, or that a law it had revoked applies again; the
+latter also from the court's own words under "MENGADILI" and from the sentences of its reasoning
+that say so (decision 0070), both read from its PDF (``ruling_pdfs.py``).
 
 A part is written only when its point matches whole: the law's own citation, "bertentangan
 dengan Undang-Undang Dasar … Tahun 1945", "tidak mempunyai (memiliki) kekuatan hukum mengikat"
@@ -39,12 +41,15 @@ REVIVED_RE = re.compile(CITE + r"(?:\s+TENTANG\s+[^;.]*?)?\s+BERLAKU\s+"
                         r"(?:KEMBALI|UNTUK\s+SEMENTARA\s+WAKTU)\b")
 
 
-def parts(law_id: str, amar: str | None, known: set[str]) -> list[dict]:
-    """The parts of one ruling on ``law_id``; a law that applies again must be in ``known``."""
-    text = SHORT_UU_RE.sub("UNDANG-UNDANG", " ".join((amar or "").upper().split()))
+def parts(law_id: str, amar: str | None, known: set[str], *own: str | None) -> list[dict]:
+    """The parts of one ruling on ``law_id``: whole_law from BPK's ``amar``; a law that applies
+    again, from it or from the court's own words (its amar, ``mengadili``, and the sentences of
+    its reasoning, ``berlaku_kembali``), and in ``known``."""
+    text, *court = (SHORT_UU_RE.sub("UNDANG-UNDANG", " ".join((t or "").upper().split()))
+                    for t in (amar, *own))
     if not _whole_law(law_id, text):
         return []
-    revived = (cite_id(m) for m in REVIVED_RE.finditer(text))
+    revived = (cite_id(m) for t in (text, *court) for m in REVIVED_RE.finditer(t))
     return [{"kind": "whole_law", "target": law_id},
             *({"kind": "revives", "target": t} for t in dict.fromkeys(revived)
               if t != law_id and t in known)]
@@ -72,7 +77,8 @@ def build(data_dir: Path) -> dict[str, int]:
         before = repr(rec.get("uji_materi"))
         for ruling in rec.get("uji_materi") or []:
             stats["rulings"] += 1
-            found = parts(law_id, ruling.get("amar"), set(paths))
+            found = parts(law_id, ruling.get("amar"), set(paths), ruling.get("mengadili"),
+                          *ruling.get("berlaku_kembali") or ())
             ruling.pop("parts", None)
             if found:
                 ruling["parts"] = found

@@ -1,9 +1,11 @@
-name: MK ruling dates
+name: MK ruling PDFs
 
-# For each MK ruling on a law (`uji_materi` in its record) with no date, the day it was read out,
-# as its PDF on BPK prints it after "diucapkan dalam Sidang Pleno" (decision 0028,
-# `hukum-rapih ruling-dates`, pipeline/src/hukum_rapih/ruling_dates.py). A ruling whose PDF
-# gives none keeps none and is tried again on the next run. The PDFs stay on the runner.
+# For each MK ruling on a law (`uji_materi` in its record) with no date or no `mengadili`, what
+# its PDF on BPK prints: the day it was read out, and what the court decided under "MENGADILI"
+# (decisions 0028 and 0068, `hukum-rapih ruling-pdfs`, pipeline/src/hukum_rapih/ruling_pdfs.py).
+# A ruling whose PDF gives neither is tried again on the next run. The log lists each law a
+# ruling says applies again, in its amar or its reasoning. The PDFs stay on the runner. The file
+# keeps its first name, which its runs on GitHub and their dispatch go by.
 on:
   workflow_dispatch:
     inputs:
@@ -20,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  dates:
+  rulings:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
@@ -31,27 +33,29 @@ jobs:
           sudo apt-get install -y -qq xvfb tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us >/dev/null
           cd pipeline && uv sync --extra bpk --extra ocr && uv run scrapling install
           uv run python -c 'import indra_ocr; indra_ocr.load()'
-      - name: Read the dates
+      - name: Read the PDFs
         timeout-minutes: 160 # leaves time to push what was read
         env:
           ONLY: ${{ inputs.only }}
         run: |
           set -o pipefail
           cd pipeline
-          xvfb-run -a uv run hukum-rapih ruling-dates --only="$ONLY" | tee "$RUNNER_TEMP/dates.log"
-      - name: Push the dates
+          xvfb-run -a uv run hukum-rapih ruling-pdfs --only="$ONLY" | tee "$RUNNER_TEMP/rulings.log"
+      - name: Push what was read
         if: always()
         run: |
-          grep -E '^(ok|none|FAIL|STOP)' "$RUNNER_TEMP/dates.log" >> "$GITHUB_STEP_SUMMARY" || true
+          grep -E '^(ok|none|amar|revives|kept|FAIL|STOP)' "$RUNNER_TEMP/rulings.log" >> "$GITHUB_STEP_SUMMARY" || true
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if git diff --cached --quiet; then
-            echo "no date read" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "nothing read" | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          n=$(grep -c '^ok' "$RUNNER_TEMP/dates.log" || true)
-          git commit -qm "chore(data): the date of $n MK ruling(s), from their PDFs"
+          n=$(grep -c '^ok' "$RUNNER_TEMP/rulings.log" || true)
+          a=$(grep -c '^amar ok' "$RUNNER_TEMP/rulings.log" || true)
+          k=$(grep -c '^kept' "$RUNNER_TEMP/rulings.log" || true)
+          git commit -qm "chore(data): $n date(s), $a amar and $k reasoning of MK rulings, from their PDFs"
           for i in 1 2 3 4 5; do
             git pull -q --no-rebase --no-edit origin "${GITHUB_REF_NAME}" && git push -q && break
             sleep $((i * 20))
