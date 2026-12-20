@@ -63,6 +63,7 @@ const styles = stylex.create({
       transform: "rotate(-45deg)",
     },
   },
+  ahead: { transform: "none" },
 });
 
 /**
@@ -71,6 +72,11 @@ const styles = stylex.create({
  */
 export const FoldChevron = () => (
   <span class={css(styles.chevron, collapse.turn)} aria-hidden="true" />
+);
+
+/** The same arrow pointing right, at the end of a heading that leads to a page of its own. */
+export const LeadChevron = () => (
+  <span class={css(styles.chevron, styles.ahead)} aria-hidden="true" />
 );
 
 /** A native `<details>` that is open in the HTML and folds with no script of its own. The browser opens it when find-in-page or a link lands inside. */

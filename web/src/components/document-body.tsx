@@ -16,6 +16,7 @@ import { CollectionCompare } from "./collection-compare.tsx";
 import { DraftCompare } from "./draft-compare.tsx";
 import { DraftDocuments } from "./draft-documents.tsx";
 import { DraftStages } from "./draft-stages.tsx";
+import { LampiranHeads } from "./lampiran-heads.tsx";
 import { LawText } from "./law-text.tsx";
 import { MergedNotes } from "./merged-notes.tsx";
 
@@ -62,10 +63,15 @@ const missingReason = {
   pending: "PDF resminya belum diproses.",
 } as const;
 
-const OwnText = (props: { path: string }) => {
-  const Served = dynamic(async () => await getLawTextView(props.path));
+const OwnText = (props: { body: Extract<Body, { kind: "law-text" }> }) => {
+  const Served = dynamic(async () => await getLawTextView(props.body.path));
 
-  return <LawText served={Served} />;
+  return (
+    <>
+      <LawText served={Served} />
+      <LampiranHeads lampiran={props.body.lampiran} />
+    </>
+  );
 };
 
 const Missing = (props: { body: Extract<Body, { kind: "missing" }> }) => (
@@ -99,6 +105,9 @@ const MergedBody = (props: {
     <>
       <MergedNotes version={props.body.collection.merged} />
       <LawText served={Served} />
+      <Show when={props.body.lampiran}>
+        {(lampiran) => <LampiranHeads lampiran={lampiran()} />}
+      </Show>
     </>
   );
 };
@@ -170,7 +179,7 @@ export const DocumentBody = (props: { body: Body }) => (
       {(body) => <Missing body={body()} />}
     </Match>
     <Match when={ofKind(props.body, "law-text")}>
-      {(body) => <OwnText path={body().path} />}
+      {(body) => <OwnText body={body()} />}
     </Match>
     <Match when={ofKind(props.body, "merged-text")}>
       {(body) => <MergedBody body={body()} />}

@@ -5,6 +5,7 @@ import type {
   TopicLink,
   DocumentBody,
   DocumentView,
+  LawLampiran,
   PanelSection,
   RelatedSection,
   StripVersion,
@@ -32,7 +33,7 @@ export type MergedPage =
   | {
       at: "text";
       comparable: boolean;
-      lampiran?: { law: string; names: readonly string[] };
+      lampiran?: LawLampiran;
       topics?: TopicLink[];
     }
   | { at: "comparison"; comparison?: CollectionComparisonView };
@@ -82,7 +83,11 @@ const bodyOf = (
   points: StripVersion[]
 ) => {
   if (page.at === "text") {
-    return { kind: "merged-text", collection } satisfies DocumentBody;
+    return {
+      kind: "merged-text",
+      collection,
+      lampiran: page.lampiran,
+    } satisfies DocumentBody;
   }
 
   return page.comparison
