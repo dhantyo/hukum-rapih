@@ -70,11 +70,6 @@ uji_materi:
     mengikat. Dari putusan MK ini, maka dinyatakan bahwa UU Nomor 25 Tahun 1992 tentang
     Perkoperasian berlaku untuk sementara waktu sampai dengan terbentuknya Undang-Undang
     yang baru.
-  parts:
-  - kind: whole_law
-    target: uu_17_2012
-  - kind: revives
-    target: uu_25_1992
   date: '2014-05-28'
   mengadili: ', Menyatakan: 1. Permohonan Pemohon I, Pemohon II, dan Pemohon IV tidak
     dapat diterima; 2. Mengabulkan permohonan Pemohon III, Pemohon V, Pemohon VI,
@@ -97,6 +92,11 @@ uji_materi:
     Nomor 25 Tahun 1992 tentang Perkoperasian (Lembaran Negara Republik Indonesia
     Tahun 1992 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 3502)
     berlaku untuk sementara waktu
+  parts:
+  - kind: whole_law
+    target: uu_17_2012
+  - kind: revives
+    target: uu_25_1992
 relations:
 - mod: textualMod
   type: repeal

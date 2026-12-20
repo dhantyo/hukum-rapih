@@ -68,11 +68,6 @@ uji_materi:
     Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang Nomor
     7 Tahun 2004 tentang Sumber Daya tidak memiliki kekuatan hukum mengikat; 3. Undang-Undang
     Nomor 11 Tahun 1974 tentang Pengairan berlaku kembali
-  parts:
-  - kind: whole_law
-    target: uu_7_2004
-  - kind: revives
-    target: uu_11_1974
   date: '2015-02-18'
   mengadili: ', Menyatakan: 1. Permohonan Pemohon III tidak dapat diterima; 2. Mengabulkan
     permohonan Pemohon I, Pemohon II, Pemohon IV, Pemohon V, Pemohon VI, Pemohon VII,
@@ -87,6 +82,11 @@ uji_materi:
     Negara Republik Indonesia Nomor 3046) berlaku kembali; 6. Memerintahkan pemuatan
     putusan ini dengan menempatkannya dalam Berita Negara Republik Indonesia sebagaimana
     mestinya.'
+  parts:
+  - kind: whole_law
+    target: uu_7_2004
+  - kind: revives
+    target: uu_11_1974
 relations:
 - mod: textualMod
   type: repeal
