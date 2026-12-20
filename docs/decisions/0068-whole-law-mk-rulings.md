@@ -19,7 +19,7 @@ topic timeline still drew as in force. This is the first slice of 0028.
   sentence is BPK's own note after the amar ("Dari putusan MK ini, maka dinyatakan bahwa …").
 - **The date** is the day the ruling was read out, from its PDF after "diucapkan dalam Sidang
   …" (the first years' rulings: "diucapkan pada hari ini …"), in digits or in words, with the
-  court's notice on each page and the page numbers left out (`ruling_dates.py`). BPK's Cloudflare check is passed from GitHub
+  court's notice on each page and the page numbers left out (`ruling_pdfs.py`). BPK's Cloudflare check is passed from GitHub
   runners (`docs/sources.md`), so `ruling-dates.yml` reads them there and commits the dates; the PDFs are not kept. A ruling
   whose PDF gives no date keeps none. The BPK importer keeps a ruling's date when it reads the
   page again.
