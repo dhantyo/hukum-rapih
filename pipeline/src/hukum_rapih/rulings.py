@@ -26,14 +26,15 @@ SHORT_UU_RE = re.compile(r"\bUU(?=\s+(?:NOMOR|NO\b))")
 CITE_RE = re.compile(CITE)
 UUD = r"(?:UNDANG-UNDANG\s+DASAR|UUD)\b[^;]*?\bTAHUN\s+1945"
 NOT_BINDING = r"TIDAK\s+(?:MEMPUNYAI|MEMILIKI)\s+KEKUATAN\s+HUKUM\s+MENGIKAT"
-POINT = r"(?:^|[;:.]\s*|(?<!\()\b\d+\s*[.)]\s*)(?:MENYATAKAN\s+)?"
+POINT = r"(?:^|[;:.]\s*|(?<!\()\b\d+(?:\.\d+)*\s*[.)]\s*)(?:MENYATAKAN\s+)?"   # "2.", "1.2."
 # what may stand between a citation and the next words: its title, which names no part of the
 # law and no condition, and its Lembaran Negara
 NARROWER = r"\b(?:PASAL|AYAT|HURUF|ANGKA|FRASA|KATA|PENJELASAN|LAMPIRAN|SEPANJANG|MENYANGKUT)\b"
 TITLE = (rf"(?:\s+TENTANG\s+(?:(?!{NARROWER}|\bBERTENTANGAN\b)[^;])*?)?"
          r"(?:\s*\(LEMBARAN[^)]*\))?\s+")
 # after the citation: "bertentangan dengan UUD 1945 dan tidak mempunyai kekuatan hukum mengikat",
-# the two halves also as two points that cite the law again (UU 7/2004), and nothing after
+# the two halves also as two points that cite the law again (UU 7/2004), and nothing after; a
+# law named in the title (UU 4/2014 "tentang Penetapan Perppu Nomor 1 Tahun 2013 …") is no point
 WHOLE_LAW_RE = re.compile(
     rf"{TITLE}BERTENTANGAN\s+DENGAN\s+{UUD}\s*(?:DAN\s+|;\s*{POINT}{CITE}{TITLE}){NOT_BINDING}"
     r"\s*(?:[.;]|\d+\s*[.)]|$)")
@@ -78,7 +79,8 @@ def _whole_law(law_id: str, text: str) -> bool:
                 or re.search(NARROWER, before):
             continue
         found = WHOLE_LAW_RE.match(text, cite.end())
-        if found and all(cite_id(m) == law_id for m in CITE_RE.finditer(found[0])):
+        if found and all(cite_id(m) == law_id for m in CITE_RE.finditer(text, *found.span())
+                         if re.search(POINT + r"$", text[found.start():m.start()])):
             return True
     return False
 

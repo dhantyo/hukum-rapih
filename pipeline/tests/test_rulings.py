@@ -101,3 +101,18 @@ def test_a_ruling_bpk_gives_no_amar_for_is_read_from_the_courts_own(amar, whole)
            "Republik Indonesia Tahun 1945 dan tidak mempunyai kekuatan hukum mengikat.")
     found = parts("uu_27_2004", amar, KNOWN | {"uu_27_2004"}, own)
     assert (found[:1] == [{"kind": "whole_law", "target": "uu_27_2004"}]) is whole
+
+
+def test_a_whole_law_struck_in_numbered_subpoints_with_other_laws_in_its_title():
+    """1-2/PUU-XII/2014 on UU 4/2014, from MK's list: points 1.1 to 1.3, the title naming a
+    Perppu and the law it amends."""
+    title = ("Undang-Undang Nomor 4 Tahun 2014 tentang Penetapan Peraturan Pemerintah Pengganti "
+             "Undang-Undang Nomor 1 Tahun 2013 tentang Perubahan Kedua Atas Undang-Undang Nomor 24 "
+             "Tahun 2003 tentang Mahkamah Konstitusi Menjadi Undang-Undang beserta lampirannya "
+             "(Lembaran Negara Republik Indonesia Tahun 2014 Nomor 5)")
+    own = (f"1. Mengabulkan permohonan para Pemohon untuk seluruhnya; 1.1. {title} bertentangan "
+           "dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 1.2. "
+           f"{title} tidak mempunyai kekuatan hukum mengikat; 1.3. Undang-Undang Nomor 24 Tahun "
+           "2003 tentang Mahkamah Konstitusi berlaku kembali")
+    assert parts("uu_4_2014", None, KNOWN | {"uu_4_2014", "uu_24_2003"}, own) == [
+        {"kind": "whole_law", "target": "uu_4_2014"}, {"kind": "revives", "target": "uu_24_2003"}]

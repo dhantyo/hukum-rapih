@@ -119,6 +119,11 @@ uji_materi:
     2003 tentang Mahkamah Konstitusi sebagaimana telah diubah dengan Undang-Undang
     Nomor 8 Tahun 2011 tentang Perubahan Atas Undang-Undang Nomor 24 Tahun 2003 tentang
     Mahkamah Konstitusi dinyatakan berlaku kembali
+  parts:
+  - kind: whole_law
+    target: uu_4_2014
+  - kind: revives
+    target: uu_24_2003
 - putusan: 1/PUU-XII/2014
   url: https://s.mkri.id/public/content/persidangan/putusan/1_PUU-XII_2014.pdf
   amar: null
@@ -156,3 +161,8 @@ uji_materi:
     2003 tentang Mahkamah Konstitusi sebagaimana telah diubah dengan Undang-Undang
     Nomor 8 Tahun 2011 tentang Perubahan Atas Undang-Undang Nomor 24 Tahun 2003 tentang
     Mahkamah Konstitusi dinyatakan berlaku kembali
+  parts:
+  - kind: whole_law
+    target: uu_4_2014
+  - kind: revives
+    target: uu_24_2003
