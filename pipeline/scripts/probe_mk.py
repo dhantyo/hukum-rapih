@@ -25,7 +25,7 @@ BASE = "https://www.mkri.id"
 LIST = BASE + "/perkara/persidangan/putusan?jenis=PUU"
 DELAY_S = 3                                 # between pages, as BPK's session waits
 PAGE_MS = 180_000                           # a page, with the check solved again when it comes
-RULING_RE = re.compile(r'\{"jenisnya":.*?"link_hit":"[^"]*"\}')
+FLIGHT_RE = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
 TOTAL_RE = re.compile(r'"totalPages":(\d+)')
 NUMBER_RE = re.compile(r"^([\d\s,-]+)/PUU-[IVXL]+/(\d{4})")
 KEPT = ("no_perkara", "pokok_perkara", "amar_putusan", "status", "date", "supporting_file")
@@ -45,9 +45,9 @@ def every_ruling(out: Path) -> tuple[list[dict], dict]:
                          timeout=PAGE_MS) as browser:
         while number <= total:
             answer = browser.fetch(f"{LIST}&perPage=100&page={number}")
-            text = answer.html_content.replace('\\"', '"')
+            text = flight(answer.html_content)
             total = int(m[1]) if (m := TOTAL_RE.search(text)) else total
-            found = [json.loads(f[0]) for f in RULING_RE.finditer(text)]
+            found = listed(text)
             rulings.update({r["putusancode"]: {k: r.get(k) for k in KEPT} for r in found})
             pages.append({"page": number, "of": total, "status": getattr(answer, "status", None),
                           "rulings": len(found)})
@@ -56,6 +56,22 @@ def every_ruling(out: Path) -> tuple[list[dict], dict]:
             number += 1
             time.sleep(DELAY_S)
     return sorted(rulings.values(), key=lambda r: r["date"] or ""), {"pages": pages}
+
+
+def flight(page: str) -> str:
+    """The data a Next.js page carries for the browser: its ``self.__next_f.push`` strings,
+    decoded and joined."""
+    return "".join(json.loads(m[1]) for m in FLIGHT_RE.finditer(page))
+
+
+def listed(data: str) -> list[dict]:
+    """The rulings in a page's data: each object that opens with ``{"jenisnya":``."""
+    decoder, found, at = json.JSONDecoder(), [], data.find('{"jenisnya":')
+    while at >= 0:
+        ruling, end = decoder.raw_decode(data, at)
+        found.append(ruling)
+        at = data.find('{"jenisnya":', end)
+    return found
 
 
 def _key(number: str) -> tuple[frozenset[int], str] | None:
