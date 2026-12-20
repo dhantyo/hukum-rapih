@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -22,9 +23,8 @@ from hukum_rapih.rulings import CITE_RE
 
 BASE = "https://www.mkri.id"
 LIST = BASE + "/perkara/persidangan/putusan?jenis=PUU"
-DELAY_MS = 3000                             # between pages, as BPK's session waits
-PAGE_MS = 120_000
-ALL_MS = 1_200_000                          # the browser's whole visit: 120 s read 3 of 27 pages
+DELAY_S = 3                                 # between pages, as BPK's session waits
+PAGE_MS = 180_000                           # a page, with the check solved again when it comes
 RULING_RE = re.compile(r'\{"jenisnya":.*?"link_hit":"[^"]*"\}')
 TOTAL_RE = re.compile(r'"totalPages":(\d+)')
 NUMBER_RE = re.compile(r"^([\d\s,-]+)/PUU-[IVXL]+/(\d{4})")
@@ -32,32 +32,29 @@ KEPT = ("no_perkara", "pokok_perkara", "amar_putusan", "status", "date", "suppor
 
 
 def every_ruling(out: Path) -> tuple[list[dict], dict]:
-    """Every PUU ruling MK lists, page by page, read in the stealth browser that passed the check
-    (its clearance in curl_cffi was challenged again on 2026-12-20, unlike BPK's), without the
-    applicants' names; and what each page answered."""
-    from scrapling.fetchers import StealthyFetcher
+    """Every PUU ruling MK lists, page by page, without the applicants' names; and what each page
+    answered. Each page is fetched in one stealth browser session that solves the check again
+    when it comes back: on 2026-12-20 the clearance was challenged in curl_cffi, unlike BPK's,
+    and on a later page of the same browser."""
+    from scrapling.fetchers import StealthySession
 
     rulings: dict[int, dict] = {}
     pages: list[dict] = []
-
-    def read_all(page):
-        total, number = 1, 1
+    total, number = 1, 1
+    with StealthySession(headless=False, real_chrome=True, solve_cloudflare=True,
+                         timeout=PAGE_MS) as browser:
         while number <= total:
-            answer = page.goto(f"{LIST}&perPage=100&page={number}", timeout=PAGE_MS)
-            text = page.content().replace('\\"', '"')
+            answer = browser.fetch(f"{LIST}&perPage=100&page={number}")
+            text = answer.html_content.replace('\\"', '"')
             total = int(m[1]) if (m := TOTAL_RE.search(text)) else total
             found = [json.loads(f[0]) for f in RULING_RE.finditer(text)]
             rulings.update({r["putusancode"]: {k: r.get(k) for k in KEPT} for r in found})
-            pages.append({"page": number, "of": total, "status": answer and answer.status,
+            pages.append({"page": number, "of": total, "status": getattr(answer, "status", None),
                           "rulings": len(found)})
             if number == 1:
-                (out / "page-1.html").write_text(page.content())
+                (out / "page-1.html").write_text(answer.html_content)
             number += 1
-            page.wait_for_timeout(DELAY_MS)
-        return page
-
-    StealthyFetcher.fetch(LIST, headless=False, real_chrome=True, solve_cloudflare=True,
-                          timeout=ALL_MS, page_action=read_all)
+            time.sleep(DELAY_S)
     return sorted(rulings.values(), key=lambda r: r["date"] or ""), {"pages": pages}
 
 
