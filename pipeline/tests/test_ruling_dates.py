@@ -39,8 +39,8 @@ def test_no_date_is_read_where_the_closing_gives_none(text):
 
 @pytest.mark.parametrize(("text", "shown"), [
     ("Diucapkan dalam Sidang Pleno pada hari Rabu, tanggal",
-     "after closing: ' pada hari rabu, tanggal'"),
-    ("diucapkan dalam Sidang terbuka", "around 'ucapkan': 'diucapkan dalam sidang terbuka'"),
+     "after closing: ' pleno pada hari rabu, tanggal'"),
+    ("telah diucapkan oleh Ketua", "around 'ucapkan': 'telah diucapkan oleh ketua'"),
     ("Demikian diputuskan.\nPANITERA", "no closing in 29 chars, ends: 'demikian diputuskan. panitera'"),
 ])
 def test_a_ruling_with_no_date_shows_its_closing_or_its_end(text, shown):

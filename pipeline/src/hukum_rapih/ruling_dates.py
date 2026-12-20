@@ -1,6 +1,8 @@
 """The day an MK ruling was read out, from its PDF (decision 0028): the closing "… diucapkan
 dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, tanggal 15 Desember
-2004", or in words, "tanggal tiga belas, bulan Desember, tahun dua ribu dua puluh tiga".
+2004", or in words, "tanggal tiga belas, bulan Desember, tahun dua ribu dua puluh tiga". The
+first years' rulings close "… dan diucapkan pada hari ini Rabu, tanggal 15 Desember 2004" or
+"diucapkan dalam Sidang terbuka untuk umum".
 
 A ruling whose PDF gives no such date keeps none: no date is guessed. Run on GitHub Actions
 (``ruling-dates.yml``), where BPK's Cloudflare check is passed (``docs/sources.md``); the PDFs
@@ -23,18 +25,19 @@ MONTHS = {"januari": 1, "februari": 2, "pebruari": 2, "maret": 3, "april": 4, "m
 MONTH = "(" + "|".join(MONTHS) + ")"
 ONES = {"satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "tujuh": 7,
         "delapan": 8, "sembilan": 9}
-SPOKEN_RE = re.compile(r"diucap\s*-?\s*kan\s+dalam\s+sidang\s+pleno\b")
+SPOKEN_RE = re.compile(r"diucap\s*-?\s*kan\s+(?:dalam\s+sidang\b|pada\s+hari\s+ini\b)")
 DIGITS_RE = re.compile(rf"(?:tanggal\s+)?(\d{{1,2}})\s+{MONTH}\s+(\d{{4}})\b")
 WORDS_RE = re.compile(rf"tanggal\s+([a-z ]+?)\s*,?\s+bulan\s+{MONTH}\s*,?\s+tahun\s+([a-z ]+?)"
                       r"\s*(?:[,.;]|\bselesai\b|\boleh\b|\bdan\b|$)")
 SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
-SHOWN = 160                                 # how much of the closing a "none" line shows
+SHOWN = 160                                 # how much a "none" line shows with no closing
 MANY_PAGES = 4                              # fewer pages tell no notice from the text
 
 
 def spoken_on(text: str) -> str | None:
-    """The date after the last "diucapkan dalam Sidang Pleno" of ``text``, as YYYY-MM-DD; for
+    """The date after the last closing of ``text`` ("diucapkan dalam Sidang …", "diucapkan pada
+    hari ini …"), as YYYY-MM-DD; for
     "… pada hari itu juga", the day it was decided, given just before."""
     flat = _flat(text)
     spoken = list(SPOKEN_RE.finditer(flat))
@@ -80,11 +83,11 @@ def _flat(text: str) -> str:
 
 def closing(text: str) -> str:
     """What a "none" line shows of ``text``, to tell why no date was read: the words after the
-    last "diucapkan dalam Sidang Pleno"; with none, the words around the last "ucapkan"; with
+    last closing, as far as the date is looked for; with none, the words around the last "ucapkan"; with
     neither, the text's end."""
     flat = _flat(text)
     if spoken := list(SPOKEN_RE.finditer(flat)):
-        return f"after closing: {flat[spoken[-1].end():spoken[-1].end() + SHOWN]!r}"
+        return f"after closing: {flat[spoken[-1].end():spoken[-1].end() + NEAR]!r}"
     if (said := flat.rfind("ucapkan")) >= 0:
         return f"around 'ucapkan': {flat[max(0, said - SHOWN // 2):said + SHOWN]!r}"
     return f"no closing in {len(flat)} chars, ends: {flat[-SHOWN:]!r}"
