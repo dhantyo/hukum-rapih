@@ -1,4 +1,5 @@
-"""HTTP session for peraturan.bpk.go.id, which sits behind a Cloudflare managed challenge.
+"""HTTP session for peraturan.bpk.go.id, which sits behind a Cloudflare managed challenge, and
+for another site behind one (``base``: www.mkri.id, docs/sources.md).
 
 A real browser clears the challenge once (Scrapling's StealthyFetcher, chosen in
 docs/ARCHITECTURE.md "Reused instead of written" after a comparison of four tools); its
@@ -15,6 +16,7 @@ from __future__ import annotations
 import json
 import time
 from pathlib import Path
+from urllib.parse import urlsplit
 
 BASE = "https://peraturan.bpk.go.id"
 
@@ -51,9 +53,10 @@ class Session:
     """Polite: one request at a time, ``delay`` seconds apart, retries with backoff,
     re-clears Cloudflare when needed (at most ``max_clearances`` times per run)."""
 
-    def __init__(self, delay: float = 3.0, max_clearances: int = 5, clearance=browser_clearance,
-                 state: Path | None = None):
-        self.delay, self.max_clearances, self._clearance = delay, max_clearances, clearance
+    def __init__(self, delay: float = 3.0, max_clearances: int = 5, clearance=None,
+                 state: Path | None = None, base: str = BASE):
+        self.delay, self.max_clearances, self.base = delay, max_clearances, base
+        self._clearance = clearance or (lambda: browser_clearance(base + "/"))
         self.state = state                  # saved clearance from an earlier process, if any
         self.clearances = 0
         self._last = 0.0
@@ -75,7 +78,7 @@ class Session:
         self.http = cr.Session(impersonate="chrome")
         self.http.headers["User-Agent"] = ua
         for k, v in cookies.items():
-            self.http.cookies.set(k, v, domain=".bpk.go.id")
+            self.http.cookies.set(k, v, domain="." + urlsplit(self.base).hostname.split(".", 1)[1])
 
     def _load(self) -> tuple[dict[str, str], str] | None:
         """The saved clearance (deleted by ``get`` when Cloudflare challenges it)."""
@@ -85,9 +88,9 @@ class Session:
         return saved["cookies"], saved["ua"]
 
     def get(self, url: str, retries: int = 5, timeout: int = 300):
-        """GET ``url`` (absolute, or a path on BASE). Raises on persistent failure."""
+        """GET ``url`` (absolute, or a path on ``base``). Raises on persistent failure."""
         if url.startswith("/"):
-            url = BASE + url
+            url = self.base + url
         last = None
         for attempt in range(retries):
             if self.http is None:
