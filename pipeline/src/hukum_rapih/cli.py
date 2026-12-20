@@ -11,7 +11,7 @@
     manifest         print a manifest entry for a local file
     reparse-bpk      re-convert texts from the PDFs on archive.org (read only)
     typed-pdfs       peraturan.go.id's typed PDF for laws whose text was read with OCR (proxies)
-    ruling-dates     the date each MK ruling was read out, from its PDF on BPK (ruling_dates.py)
+    ruling-pdfs      the date and the court's own amar of each MK ruling, from its PDF on BPK (ruling_pdfs.py)
     collect-queue    write the file-order queue for the agent routine (file_order.py)
     text-store       read the archive's PDFs once into data/sources/text, judged (textstore.py)
     text-queue       write the text-page queue for the agent routine (text_queue.py)
@@ -130,8 +130,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--only", default="", help="comma-separated ids: just these")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
-    p = sub.add_parser("ruling-dates", help="read the date each MK ruling was read out from its "
-                       "PDF on BPK, for rulings with none (ruling_dates.py)")
+    p = sub.add_parser("ruling-pdfs", help="read the date each MK ruling was read out and what "
+                       "the court decided from its PDF on BPK, for rulings without (ruling_pdfs.py)")
     p.add_argument("--only", default="", help="comma-separated law ids: just their rulings")
     p.add_argument("--delay", type=float, default=3.0, help="seconds between requests")
 
@@ -350,9 +350,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"done: {done} looked at, {failed} not reached")
         return 0
 
-    if args.command == "ruling-dates":
+    if args.command == "ruling-pdfs":
         from .pdf.extract import page_lines
-        from .ruling_dates import fill
+        from .ruling_pdfs import fill
         from .sources.bpk_session import Challenged, Session
 
         session = Session(args.delay)

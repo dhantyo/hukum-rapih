@@ -1,12 +1,20 @@
-"""The day an MK ruling was read out, from its PDF (decision 0028): the closing "… diucapkan
+"""What an MK ruling's PDF on BPK says that BPK's page leaves out (decisions 0028, 0068).
+
+The day it was read out: the closing "… diucapkan
 dalam Sidang Pleno Mahkamah Konstitusi terbuka untuk umum pada hari Rabu, tanggal 15 Desember
 2004", or in words, "tanggal tiga belas, bulan Desember, tahun dua ribu dua puluh tiga". The
 first years' rulings close "… dan diucapkan pada hari ini Rabu, tanggal 15 Desember 2004" or
-"diucapkan dalam Sidang terbuka untuk umum".
+"diucapkan dalam Sidang terbuka untuk umum". A ruling whose PDF gives no such date keeps none:
+no date is guessed.
 
-A ruling whose PDF gives no such date keeps none: no date is guessed. Run on GitHub Actions
-(``ruling-dates.yml``), where BPK's Cloudflare check is passed (``docs/sources.md``); the PDFs
-are not kept.
+What the court decided, in its own words: the text under "MENGADILI", up to "Demikian
+diputuskan", kept as ``mengadili`` beside BPK's ``amar``, which can leave a point out (UU 15/1985
+applying again is not in BPK's amar of ruling 001-021-022/PUU-I/2003). ``rulings.py`` reads
+both. A law the text says applies again is listed on the run's log, marked "amar" or
+"reasoning" (outside the amar), to be looked at.
+
+Run on GitHub Actions (``ruling-dates.yml``), where BPK's Cloudflare check is passed
+(``docs/sources.md``); the PDFs are not kept.
 """
 
 from __future__ import annotations
@@ -18,6 +26,8 @@ from collections.abc import Callable, Iterator
 from pathlib import Path
 
 from .records import load_record, save_record
+from .relations import cite_id
+from .rulings import REVIVED_RE, SHORT_UU_RE
 
 MONTHS = {"januari": 1, "februari": 2, "pebruari": 2, "maret": 3, "april": 4, "mei": 5,
           "juni": 6, "juli": 7, "agustus": 8, "september": 9, "oktober": 10, "november": 11,
@@ -32,7 +42,10 @@ WORDS_RE = re.compile(rf"tanggal\s+([a-z ]+?)\s*,?\s+bulan\s+{MONTH}\s*,?\s+tahu
 SITE = r"mahkamahkonstitusi\s*\.?\s*go\s*\.?\s*id"
 NOTICE_RE = re.compile(          # the court's notice at a page's foot, OCR'd as "ji."/"jj." too
     r"(?:salinan putusan ini tidak untuk|untuk mendapatkan salinan resmi|\bj\w?\.\s*(?:medan\s+)?"
-    rf"merdeka barat).{{0,500}}?{SITE}(?:\s*diunduh dari laman\s*:\s*www\s*\.\s*{SITE})?")
+    rf"merdeka barat).{{0,500}}?{SITE}(?:\s*diunduh dari laman\s*:\s*www\s*\.\s*{SITE})?",
+    re.IGNORECASE)
+AMAR_HEAD_RE = re.compile(r"m\s?e\s?n\s?g\s?a\s?d\s?i\s?l\s?i\b\s*:?", re.IGNORECASE)
+DECIDED_RE = re.compile(r"demikian\s+diputus", re.IGNORECASE)
 SAME_DAY_RE = re.compile(r"[^,.;]{0,60}?pada hari itu juga\b")
 NEAR = 400                                  # how far after "diucapkan" the date stands
 SHOWN = 160                                 # how much a "none" line shows with no closing
@@ -87,7 +100,36 @@ def _flat(text: str) -> str:
 
 def _flat_ruling(text: str) -> str:
     """``text`` flat, without the court's notice, which can stand inside the closing's date."""
-    return " ".join(NOTICE_RE.sub(" ", _flat(text)).split())
+    return _squashed(text).lower()
+
+
+def _squashed(text: str) -> str:
+    """``text`` on one line, as printed but for the court's notice."""
+    return " ".join(NOTICE_RE.sub(" ", text).split())
+
+
+def mengadili(text: str) -> str | None:
+    """What the court decided: the words after the last "MENGADILI" (printed "M E N G A D I L I"
+    too) before "Demikian diputuskan"; none when the ruling prints no such closing."""
+    squashed = _squashed(text)
+    decided = list(DECIDED_RE.finditer(squashed))
+    heads = decided and list(AMAR_HEAD_RE.finditer(squashed, 0, decided[-1].start()))
+    if not heads:
+        return None
+    return squashed[heads[-1].end():decided[-1].start()].strip() or None
+
+
+def revivals(text: str, amar: str | None) -> list[str]:
+    """Each law ``text`` says applies again, with where ("amar" when ``amar`` says it too) and
+    the words before it, which tell the court's own words from a party's."""
+    own = {cite_id(m) for m in REVIVED_RE.finditer(_upper(amar or ""))}
+    upper = _upper(text)
+    return [f"{cite_id(m)} in {'amar' if cite_id(m) in own else 'reasoning'}: "
+            f"{upper[max(0, m.start() - SHOWN):m.end()]!r}" for m in REVIVED_RE.finditer(upper)]
+
+
+def _upper(text: str) -> str:
+    return SHORT_UU_RE.sub("UNDANG-UNDANG", _squashed(text).upper())
 
 
 def closing(text: str) -> str:
@@ -126,14 +168,16 @@ def _number(words: str) -> int:
 
 def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], list[list[str]]],
          only: set[str] | None = None) -> Iterator[str]:
-    """Give each ruling with no date the one its PDF prints; one line per ruling tried.
-    ``fetch`` downloads a URL (raising ``OSError`` for that file alone), ``read`` gives a PDF's
-    lines, page by page."""
+    """Give each ruling with no date or no ``mengadili`` what its PDF prints; lines per ruling
+    tried. ``fetch`` downloads a URL (raising ``OSError`` for that file alone), ``read`` gives a
+    PDF's lines, page by page."""
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         if path.stem != path.parent.name or (only and path.stem not in only):
             continue
         rec = load_record(path)
-        pending = [r for r in rec.get("uji_materi") or [] if not r.get("date")]
+        pending = [r for r in rec.get("uji_materi") or []
+                   if not (r.get("date") and r.get("mengadili"))]
+        before = repr(pending)
         for ruling in pending:
             with tempfile.TemporaryDirectory() as folder:
                 pdf = Path(folder) / "putusan.pdf"
@@ -143,9 +187,23 @@ def fill(data_dir: Path, fetch: Callable[[str], bytes], read: Callable[[Path], l
                     yield f"FAIL {path.stem} {ruling['putusan']} {e}"
                     continue
                 text = body(read(pdf))
-            date = spoken_on(text)
-            if date:
-                ruling["date"] = date
-            yield f"{'ok' if date else 'none'} {path.stem} {ruling['putusan']} {date or closing(text)}"
-        if any(r.get("date") for r in pending):
+            yield from _take(path.stem, ruling, text)
+        if repr(pending) != before:
             save_record(path, rec)
+
+
+def _take(law_id: str, ruling: dict, text: str) -> Iterator[str]:
+    """Set what ``ruling`` lacks from its PDF's ``text``, and say what was read."""
+    named = f"{law_id} {ruling['putusan']}"
+    if not ruling.get("date"):
+        date = spoken_on(text)
+        if date:
+            ruling["date"] = date
+        yield f"{'ok' if date else 'none'} {named} {date or closing(text)}"
+    if not ruling.get("mengadili"):
+        amar = mengadili(text)
+        if amar:
+            ruling["mengadili"] = amar
+        yield f"amar {'ok' if amar else 'none'} {named}"
+    for revived in revivals(text, ruling.get("mengadili")):
+        yield f"revives {named} {revived}"

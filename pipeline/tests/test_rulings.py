@@ -64,3 +64,19 @@ def test_a_narrower_or_incomplete_ruling_gives_no_part(law_id, amar):
 def test_a_law_the_ruling_says_applies_again_is_revived(law_id, amar, revived):
     assert parts(law_id, amar, KNOWN)[1:] == [{"kind": "revives", "target": revived}]
     assert parts(law_id, amar, KNOWN - {revived})[1:] == []
+
+
+UU_20_2002 = ("UU No. 20 Tahun 2002 tentang Ketenagalistrikan bertentangan dengan UUD NRI Tahun 1945 "
+              "dan tidak mempunyai kekuatan hukum mengikat.")
+
+
+@pytest.mark.parametrize(("own", "revived"), [
+    ("Menyatakan Undang-Undang Nomor 15 Tahun 1985 tentang Ketenagalistrikan berlaku kembali.",
+     ["uu_15_1985"]),
+    ("Menyatakan permohonan para Pemohon dikabulkan.", []),
+])
+def test_a_law_the_courts_own_amar_says_applies_again_is_revived(own, revived):
+    """BPK's amar of ruling 001-021-022/PUU-I/2003 (UU 20/2002) names no law that applies again;
+    the court's own words, read from its PDF, may (here made up)."""
+    found = parts("uu_20_2002", UU_20_2002, KNOWN | {"uu_15_1985"}, own)
+    assert [p["target"] for p in found if p["kind"] == "revives"] == revived

@@ -49,9 +49,11 @@ class UjiMateri(_Model):
     putusan: str
     url: str
     amar: str | None
-    # the day the ruling was read out, as its PDF prints it (``ruling_dates.py``); kept on import
+    # read from its PDF (``ruling_pdfs.py``) and kept on import: the day it was read out, and
+    # what the court decided in its own words, under "MENGADILI"
     date: Date | None = None
-    parts: list[RulingPart] | None = None       # written by ``rulings.py`` from ``amar``
+    mengadili: str | None = None
+    parts: list[RulingPart] | None = None   # written by ``rulings.py`` from ``amar`` and ``mengadili``
 
 
 class OtherSource(_Model):

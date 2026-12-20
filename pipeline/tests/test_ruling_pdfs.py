@@ -1,5 +1,6 @@
-"""The day an MK ruling was read out, from its PDF's text (hukum_rapih.ruling_dates, decision
-0028). The closings below follow the form of the court's rulings; their dates are made up."""
+"""What an MK ruling's PDF says that BPK's page leaves out: the day it was read out and the
+court's own amar (hukum_rapih.ruling_pdfs, decisions 0028, 0068). The closings below follow the
+form of the court's rulings; their dates and decisions are made up."""
 
 from pathlib import Path
 
@@ -7,7 +8,7 @@ import pytest
 import yaml
 from recfactory import make_record
 
-from hukum_rapih.ruling_dates import body, closing, fill, spoken_on
+from hukum_rapih.ruling_pdfs import body, closing, fill, mengadili, revivals, spoken_on
 
 DELIBERATED = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim oleh sembilan Hakim "
                "Konstitusi pada hari Senin, tanggal 6 Desember 2004, dan ")
@@ -79,17 +80,21 @@ def test_a_short_ruling_keeps_every_line():
     assert body(pages) == "diucapkan dalam Sidang Pleno pada hari Rabu,\n15 Desember 2004"
 
 
-def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
+CLOSING = ("Demikian diputuskan dalam Rapat Permusyawaratan Hakim, dan diucapkan dalam Sidang "
+           "Pleno pada hari Rabu, 15 Desember 2004.")
+
+
+def test_each_ruling_gets_the_date_and_the_amar_its_pdf_prints(tmp_path: Path):
     folder = tmp_path / "data" / "peraturan" / "uu" / "2002" / "uu_20_2002"
     folder.mkdir(parents=True)
     rulings = [{"putusan": "1/PUU-I/2003", "url": "https://example.org/a.pdf", "amar": None},
                {"putusan": "2/PUU-I/2003", "url": "https://example.org/b.pdf", "amar": None},
                {"putusan": "3/PUU-I/2003", "url": "https://example.org/c.pdf", "amar": None,
-                "date": "2003-01-02"}]
+                "date": "2003-01-02", "mengadili": "Menolak permohonan Pemohon."}]
     (folder / "uu_20_2002.yaml").write_text(yaml.safe_dump(make_record(
         "uu_20_2002", uji_materi=rulings)))
-    texts = {"https://example.org/a.pdf": "diucapkan dalam Sidang Pleno pada hari Rabu, "
-                                         "15 Desember 2004.", "https://example.org/b.pdf": ""}
+    texts = {"https://example.org/a.pdf": f"MENGADILI: Mengabulkan permohonan Pemohon. {CLOSING}",
+             "https://example.org/b.pdf": ""}
     fetched = []
 
     def fetch(url: str) -> bytes:
@@ -98,9 +103,30 @@ def test_each_ruling_with_no_date_gets_the_one_its_pdf_prints(tmp_path: Path):
 
     lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
     stored = yaml.safe_load((folder / "uu_20_2002.yaml").read_text())["uji_materi"]
-    assert [r.get("date") for r in stored] == ["2004-12-15", None, "2003-01-02"]
+    assert [(r.get("date"), r.get("mengadili")) for r in stored] == [
+        ("2004-12-15", "Mengabulkan permohonan Pemohon."), (None, None),
+        ("2003-01-02", "Menolak permohonan Pemohon.")]
     assert fetched == ["https://example.org/a.pdf", "https://example.org/b.pdf"]
-    assert [line.split()[0] for line in lines] == ["ok", "none"]
+    assert [line.split()[:2] for line in lines] == [
+        ["ok", "uu_20_2002"], ["amar", "ok"], ["none", "uu_20_2002"], ["amar", "none"]]
+
+
+@pytest.mark.parametrize(("text", "amar"), [
+    ((f"Mahkamah berwenang mengadili permohonan a quo. M E N G A D I L I : Menyatakan "
+     f"Undang-Undang Nomor 1 Tahun 2002 tidak mempunyai kekuatan hukum mengikat. {CLOSING}"),
+     "Menyatakan Undang-Undang Nomor 1 Tahun 2002 tidak mempunyai kekuatan hukum mengikat."),
+    ("Mahkamah berwenang mengadili permohonan a quo.", None),        # no closing
+    (CLOSING, None),                                                 # no MENGADILI
+])
+def test_the_amar_is_the_text_under_the_last_mengadili_before_the_closing(text, amar):
+    assert mengadili(text) == amar
+
+
+def test_a_law_said_to_apply_again_is_marked_amar_or_reasoning():
+    text = ("Menimbang bahwa Pemohon mendalilkan UU No. 2 Tahun 1980 berlaku kembali. MENGADILI: "
+            f"Undang-Undang Nomor 1 Tahun 1985 berlaku kembali. {CLOSING}")
+    found = revivals(text, mengadili(text))
+    assert [line.split(":")[0] for line in found] == ["uu_2_1980 in reasoning", "uu_1_1985 in amar"]
 
 
 def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path: Path):
@@ -117,4 +143,4 @@ def test_a_file_that_cannot_be_fetched_is_reported_and_the_others_go_on(tmp_path
         return b"diucapkan dalam Sidang Pleno pada hari Rabu, 15 Desember 2004."
 
     lines = list(fill(tmp_path / "data", fetch, lambda pdf: [pdf.read_text().splitlines()]))
-    assert [line.split()[0] for line in lines] == ["FAIL", "ok"]
+    assert [line.split()[0] for line in lines] == ["FAIL", "ok", "amar"]
