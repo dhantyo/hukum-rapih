@@ -172,7 +172,7 @@ const styles = stylex.create({
     borderWidth: TAB_BORDER,
     placeItems: "center",
     backgroundColor: color.background,
-    blockSize: space.s8,
+    blockSize: "5.5rem",
     borderEndEndRadius: size.radius,
     borderInlineStartWidth: 0,
     borderStartEndRadius: size.radius,
@@ -184,10 +184,11 @@ const styles = stylex.create({
     cursor: "pointer",
     display: { default: "none", [media.tablet]: "grid" },
     inlineSize: size.tab,
-    insetBlockStart: "50%",
+    // WARNING: anchored at the bottom; from the top, a phone's address bar sliding away moves the tab.
+    insetBlockEnd: "50lvh",
     insetInlineStart: 0,
     position: "fixed",
-    transform: "translateY(-50%)",
+    transform: "translateY(50%)",
     visibility: { default: null, ":is([data-open])": "hidden" },
     zIndex: 20,
     "::before": {
@@ -320,7 +321,7 @@ const PanelDrawer = (props: {
       class={css(styles.tab, props.comparing && styles.tabComparing)}
       aria-label={`Buka ${props.label.toLowerCase()}`}
     >
-      <CaretRight width="11" height="11" aria-hidden="true" />
+      <CaretRight width="15" height="15" aria-hidden="true" />
     </DrawerTrigger>
     <DrawerBackdrop class={css(styles.backdrop)} />
     <DrawerContent
