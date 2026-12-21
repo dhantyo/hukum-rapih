@@ -17,6 +17,7 @@ from typing import Any
 from lxml import etree
 
 from .jstext import collapse
+from .numbered_paragraphs import numbered_lists
 from .preamble_parts import part as preamble_part
 from .write import js_object
 
@@ -108,7 +109,7 @@ def _penjelasan(root: etree._Element) -> list[Node]:
     for attachment in root.iter("{*}attachment"):
         if any(tag == "heading" and _text(child) == "Penjelasan" for tag, child in _children(attachment)):
             main_body = next(attachment.iter("{*}mainBody"), None)
-            return _node(main_body)["children"] if main_body is not None else []
+            return numbered_lists(_node(main_body)["children"]) if main_body is not None else []
     return []
 
 

@@ -40,17 +40,20 @@ const headingStyle = (tag: string) => {
   return tag === "subpart" ? styles.subpart : undefined;
 };
 
-/** A BAB, Bagian or Paragraf of the body: a fold under its numbered heading. */
+/** A BAB, Bagian or Paragraf of the body, or a part of the Penjelasan: a fold under its numbered heading. */
 export const HeadingSection = (props: {
   node: AknNode;
-  label: string;
+  /** The word before the number ("BAB"); none for a Penjelasan part, numbered "I" alone. */
+  label?: string;
   id?: string;
   first: boolean;
   top: boolean;
   children: JSX.Element;
 }) => {
   const number = () =>
-    isPresent(props.node.num) ? `${props.label} ${props.node.num}` : undefined;
+    isPresent(props.node.num)
+      ? `${props.label ?? ""} ${props.node.num}`.trim()
+      : undefined;
 
   const heading = () => props.node.heading;
 
