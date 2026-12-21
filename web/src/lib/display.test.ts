@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 
+import type { AknNode } from "../server/records/reader-text.ts";
 import { cukupJelas, openingSummary, pasalKey, preview } from "./display.ts";
 import { tanggal, tanggalSingkat } from "./labels.ts";
 import { citeOf, norm, parseCite, pasalOf } from "./search-query.ts";
@@ -29,8 +30,14 @@ describe(preview, () => {
   });
 });
 
+const part = (heading: string, children: AknNode[]) => ({
+  tag: "recitals",
+  heading,
+  children,
+});
+
 describe(openingSummary, () => {
-  it("names each opening clause with the number of points in the list after it", () => {
+  it("names each opening clause by its head, with the number of points in its list", () => {
     const list = (count: number) => ({
       tag: "blockList",
       children: Array.from({ length: count }, () => paragraph("item")),
@@ -38,14 +45,13 @@ describe(openingSummary, () => {
 
     expect(
       openingSummary([
-        paragraph("Menimbang:"),
-        list(3),
-        paragraph("Mengingat bahwa"),
-        paragraph("Dengan Persetujuan Bersama"),
-        paragraph("Memperhatikan:"),
-        list(0),
+        paragraph("PRESIDEN REPUBLIK INDONESIA,"),
+        part("Menimbang", [list(3)]),
+        part("Mengingat", [paragraph("Pasal 5")]),
+        part("Dengan Persetujuan Bersama", [paragraph("DPR")]),
+        part("MEMUTUSKAN", []),
       ])
-    ).toStrictEqual(["Menimbang (3)", "Mengingat", "Memperhatikan"]);
+    ).toStrictEqual(["Menimbang (3)", "Mengingat"]);
   });
 });
 

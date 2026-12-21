@@ -49,26 +49,19 @@ export const preview = (node: AknNode, max = PREVIEW_LENGTH) => {
     : text;
 };
 
-/** The opening clauses of a preamble (Menimbang, Mengingat, Memperhatikan), each with its number of points. */
-export const openingSummary = (preamble: readonly AknNode[]) =>
-  preamble.flatMap((node, index) => {
-    const heading =
-      node.tag === "p"
-        ? /^(?<name>Menimbang|Mengingat|Memperhatikan)\b/iu.exec(
-            node.text ?? ""
-          )
-        : null;
+const OPENING_HEADS = /^(?:Menimbang|Mengingat|Memperhatikan)$/iu;
 
-    if (heading === null) {
+/** The opening clauses of a preamble (Menimbang, Mengingat, Memperhatikan), each headed by its
+ * head as printed with the number of points in its list. */
+export const openingSummary = (preamble: readonly AknNode[]) =>
+  preamble.flatMap((node) => {
+    if (node.heading === undefined || !OPENING_HEADS.test(node.heading)) {
       return [];
     }
 
     const count =
-      preamble[index + 1]?.tag === "blockList"
-        ? preamble[index + 1].children.length
-        : 0;
+      node.children.find((child) => child.tag === "blockList")?.children
+        .length ?? 0;
 
-    return [
-      count > 0 ? `${heading.groups?.name} (${count})` : heading.groups?.name,
-    ];
+    return [count > 0 ? `${node.heading} (${count})` : node.heading];
   });

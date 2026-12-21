@@ -289,6 +289,7 @@ describe(lawView, () => {
     expect(view.body).toStrictEqual({
       kind: "law-text",
       path: "/uu/11/2008/",
+      lampiran: { law: "/uu/11/2008/", names: ["Lampiran I"] },
     });
     expect(view.comparing).toBeFalsy();
   });

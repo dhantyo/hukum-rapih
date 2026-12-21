@@ -133,13 +133,18 @@ export type NoticeView =
   | { kind: "amending-law"; text: string; links: NoticeLink[] }
   | { kind: "original-text"; text: string; links: NoticeLink[] };
 
+/** A law's path and the names of its Lampiran, each on a page of its own. */
+export interface LawLampiran {
+  law: string;
+  names: readonly string[];
+}
+
 /** What the side panel holds: only ways to move through the text. */
 export type PanelSection =
   | {
       kind: "toc";
       text: TextOutline;
-      /** A law's path and the names of its Lampiran, each on a page of its own. */
-      lampiran?: { law: string; names: readonly string[] };
+      lampiran?: LawLampiran;
     }
   | {
       kind: "changes";
@@ -180,8 +185,8 @@ export type DocumentBody =
       reason: "ocr" | "unparsed" | "pending";
       pdf: string | null;
     }
-  | { kind: "law-text"; path: string }
-  | { kind: "merged-text"; collection: Collection }
+  | { kind: "law-text"; path: string; lampiran: LawLampiran }
+  | { kind: "merged-text"; collection: Collection; lampiran?: LawLampiran }
   | { kind: "draft-text"; slug: string; id: string }
   | {
       kind: "draft-index";

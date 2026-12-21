@@ -4,6 +4,7 @@ import X from "~icons/ph/x";
 
 import { PERATURAN_PATH } from "../lib/regulations.ts";
 import { prefetchSearch } from "../lib/search-data.ts";
+import { searchFormText } from "../lib/search-form.ts";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
@@ -65,13 +66,16 @@ const styles = stylex.create({
 });
 
 /**
- * The big search field. The page that holds it searches as you type and handles the submit. A
- * submit before the scripts load goes to `/peraturan/?q=`, which searches once it hydrates.
+ * The big search field. The page that holds it searches as you type and handles the submit,
+ * which gets the text the form sends: Enter can come before the page has taken the last
+ * keystroke, as it often does on a phone. A submit closes a phone's keyboard, which would cover
+ * the results. A submit before the scripts load goes to `/peraturan/?q=`, which searches once
+ * it hydrates.
  */
 export const SearchBox = (props: {
   query: string;
   onQuery?: (text: string) => void;
-  onSubmit?: () => void;
+  onSubmit?: (text: string) => void;
 }) => (
   <search aria-label="Cari teks hukum">
     <form
@@ -80,7 +84,12 @@ export const SearchBox = (props: {
       onSubmit={(event) => {
         if (props.onSubmit !== undefined) {
           event.preventDefault();
-          props.onSubmit();
+          props.onSubmit(searchFormText(new FormData(event.currentTarget)));
+          const field = event.currentTarget.elements.namedItem("q");
+
+          if (field instanceof HTMLInputElement) {
+            field.blur();
+          }
         }
       }}
     >

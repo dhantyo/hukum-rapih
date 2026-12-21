@@ -187,8 +187,9 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
             writeAddress(v.parse(searchText, value));
           }, URL_PAUSE_MS);
         }}
-        onSubmit={() => {
-          writeAddress(query());
+        onSubmit={(value) => {
+          setTyped(value);
+          writeAddress(value);
         }}
       />
       <RegulationFilters

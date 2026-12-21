@@ -3,6 +3,7 @@ import { cited, lawJenis, namedIn, relationFacts } from "./document-view.ts";
 import type {
   DocumentView,
   Fact,
+  LawLampiran,
   NoticeView,
   PanelSection,
   RelatedSection,
@@ -143,15 +144,12 @@ const relatedOf = (law: OutlinedLaw) =>
     },
   ] satisfies RelatedSection[];
 
+const lampiranOf = (law: OutlinedLaw) =>
+  ({ law: law.path, names: law.lampiran ?? [] }) satisfies LawLampiran;
+
 const tocOf = (law: OutlinedLaw) =>
   (law.text
-    ? [
-        {
-          kind: "toc",
-          text: law.text,
-          lampiran: { law: law.path, names: law.lampiran ?? [] },
-        },
-      ]
+    ? [{ kind: "toc", text: law.text, lampiran: lampiranOf(law) }]
     : []) satisfies PanelSection[];
 
 const noticeOf = (family: Family, strip: VersionStripView) =>
@@ -192,7 +190,7 @@ export const lawView = (law: OutlinedLaw) => {
     },
     related: relatedOf(law),
     body: law.text
-      ? { kind: "law-text", path: law.path }
+      ? { kind: "law-text", path: law.path, lampiran: lampiranOf(law) }
       : {
           kind: "missing",
           reason: law.missingText ?? "pending",

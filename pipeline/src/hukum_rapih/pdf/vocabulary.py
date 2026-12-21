@@ -34,6 +34,19 @@ PEMBUKAAN_HEADS = (
             "'Dengan persetujuan Dewan Perwakilan Rakyat' (UU 29/1956); 'Bersama' from 2004 (L10 37, L12 55)"),
 )
 
+# the decisions under MEMUTUSKAN, each shown as a point of its own with its text under it: the
+# law enacted ("Menetapkan") and, in older laws, what is revoked or ended first; a number before
+# the verb ("I.", "Pertama:") and "Dengan" are part of the point's head (corpus/reader_text.py)
+DECISION_HEADS = (
+    Wording("menetapkan", "[Mm]enetapkan|MENETAPKAN", "all; 'I. Menetapkan:' (UU 24/1956)"),
+    Wording("mencabut", "[Mm]encabut|[Mm]entjabut|MENCABUT",
+            "'MEMUTUSKAN: Mencabut: 1. …' (UU 2/1964), 'Dengan mencabut' (UU 4/1984), 'I. Mentjabut' (UU 12/1950)"),
+    Wording("membatalkan", "[Mm]embatalkan", "'Dengan membatalkan segala peraturan …' (UU 1/1951), 'I. Membatalkan' (UU 21/1946)"),
+    Wording("menghapuskan", "[Mm]enghapuskan", "'I. Menghapuskan Pemerintahan Daerah …' (UU 10/1950)"),
+    Wording("membubarkan", "[Mm]embubarkan", "'I. Membubarkan: 1. \"Daerah Bali\" …' (UU 69/1958)"),
+    Wording("mengubah", "[Mm]engubah", "'Dengan mengubah Undang-undang No. 25 tahun 1959 …' (UU 9/1967)"),
+)
+
 # lines of the Pembukaan that stand alone, before Menimbang (L14)
 OPENING_LINES = (
     Wording("frasa", "DENGAN RAHMAT TUHAN YANG MAHA ESA", "from 1969 (UU 5/1969); L12 15"),

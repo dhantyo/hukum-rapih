@@ -186,8 +186,12 @@ RULES = (
     Rule(Kind.LIST_ITEM, ("L12",), "all", "test_structure::test_hyphen_join_and_nesting",
          _first(_regex(r"^([a-z])\.\s*(.*)$", lambda m: ("letter", m[1], m[2])),
                 _regex(r"^(\d{1,3})\.\s*(.*)$", lambda m: ("number", m[1], m[2])))),
-    Rule(Kind.PREAMBLE, ("L13",), "all", "test_headings::test_preamble_lists_on_the_label_line_and_after_a_colon",
-         _regex(rf"^({alternatives(PEMBUKAAN_HEADS)})\s*:?\s*(.*)$")),
+    # the head's colon read as a full stop or a "1" ("Menimbang. a. bahwa", "Menimbang 1 a. bahwa",
+    # "Menimbang: . a. bahwa") goes with the colon, so the first point opens the list
+    Rule(Kind.PREAMBLE, ("L13",), "all; a misread colon 2026-12-20: UU 62/2024, UU 9/2023",
+         "test_headings::test_preamble_lists_on_the_label_line_and_after_a_colon, "
+         "test_a_misread_colon_after_the_head_does_not_hide_the_first_point",
+         _regex(rf"^({alternatives(PEMBUKAAN_HEADS)})\s*:?(?:\s*(?:\.|1(?=\s))(?=\s*a\.\s))?\s*(.*)$")),
     Rule(Kind.OPENING, ("L14",), "all", "test_headings::test_enacting_formula_lines_are_preamble_not_title",
          _regex(rf"^(?:{alternatives(OPENING_LINES)})$")),
     Rule(Kind.CREST_CAPTION, ("L15",), "UU 6/1964 (v5)", "test_headings::test_crest_caption_is_not_the_title",

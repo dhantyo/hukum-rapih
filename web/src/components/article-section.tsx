@@ -39,6 +39,13 @@ const styles = stylex.create({
   },
 });
 
+/** The first words of a fold's text, shown beside its heading while it is closed. */
+export const FoldPreview = (props: { node: AknNode }) => (
+  <span class={css(styles.preview)} aria-hidden="true">
+    {preview(props.node)}
+  </span>
+);
+
 /** A pasal of the body: a fold with its heading, its notes and its text. */
 export const ArticleSection = (props: {
   node: AknNode;
@@ -76,9 +83,7 @@ export const ArticleSection = (props: {
             <FoldChevron />
             {heading()}
           </h3>
-          <span class={css(styles.preview)} aria-hidden="true">
-            {preview(props.node)}
-          </span>
+          <FoldPreview node={props.node} />
         </>
       }
     >

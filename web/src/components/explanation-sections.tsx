@@ -2,14 +2,15 @@ import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
 import { Show } from "solid-js";
 
-import { pasalKey } from "../lib/display.ts";
 import { isPenjelasanTitle } from "../lib/explanations.ts";
 import { isPresent } from "../lib/text.ts";
 import type { AknNode } from "../server/records/reader-text.ts";
 import { css } from "../styles/css.ts";
 import { lawText } from "../styles/law-text.ts";
-import { linkClass } from "../styles/link.ts";
 import { color, font, size, space } from "../styles/tokens.stylex.ts";
+import { FoldPreview } from "./article-section.tsx";
+import { HeadingSection } from "./heading-section.tsx";
+import { Fold, FoldChevron } from "./law-fold.tsx";
 
 const styles = stylex.create({
   inline: {
@@ -22,72 +23,66 @@ const styles = stylex.create({
   },
 });
 
-/** A heading of the Penjelasan, which does not fold. */
+/** A part of the Penjelasan (Umum, Pasal demi Pasal): a fold under its heading, as a BAB of the body. The printed title has no heading of its own. */
 export const ExplanationHeading = (props: {
   node: AknNode;
   label: string;
   id?: string;
   children: JSX.Element;
-}) => {
-  const heading = () => props.node.heading ?? "";
-
-  const number = () =>
-    props.node.tag === "part"
-      ? props.node.num
-      : `${props.label} ${props.node.num ?? ""}`.trim();
-
-  return (
-    <section id={props.id}>
-      <Show when={!isPenjelasanTitle(props.node)}>
-        <h2 class={css(lawText.chapter, lawText.part)}>
-          {number()}
-          {isPresent(heading()) && (
-            <>
-              {" "}
-              <span class={css(lawText.headingSub)}>{heading()}</span>
-            </>
-          )}
-        </h2>
-      </Show>
+}) => (
+  <Show
+    when={!isPenjelasanTitle(props.node)}
+    fallback={<section id={props.id}>{props.children}</section>}
+  >
+    <HeadingSection
+      node={props.node}
+      label={props.node.tag === "part" ? undefined : props.label}
+      id={props.id}
+      first={false}
+      top={false}
+    >
       {props.children}
-    </section>
-  );
-};
+    </HeadingSection>
+  </Show>
+);
 
-/** The Penjelasan of one pasal, shown under that pasal or in the Penjelasan block when unmatched. */
+/** The Penjelasan of one pasal: under that pasal, or a fold in the Penjelasan block when no pasal of the body has its number (so its heading links nowhere). */
 export const ExplanationEntry = (props: {
   node: AknNode;
   id?: string;
   inline?: boolean;
   children: JSX.Element;
 }) => {
-  const key = () =>
-    isPresent(props.node.num) ? pasalKey(props.node.num) : undefined;
-
   const label = () => `Pasal ${props.node.num ?? ""}`.trim();
 
+  const headingId = () => (isPresent(props.id) ? `${props.id}-h` : undefined);
+
   return (
-    <section id={props.id} class={css(props.inline === true && styles.inline)}>
-      <h3
-        id={isPresent(props.id) ? `${props.id}-h` : undefined}
-        class={css(lawText.articleHeading)}
+    <Show
+      when={props.inline !== true}
+      fallback={
+        <section id={props.id} class={css(styles.inline)}>
+          <h3 id={headingId()} class={css(lawText.articleHeading)}>
+            Penjelasan
+          </h3>
+          {props.children}
+        </section>
+      }
+    >
+      <Fold
+        id={props.id}
+        head={
+          <>
+            <h3 id={headingId()} class={css(lawText.articleHeading)}>
+              <FoldChevron />
+              {label()}
+            </h3>
+            <FoldPreview node={props.node} />
+          </>
+        }
       >
-        <Show
-          when={props.inline === true}
-          fallback={
-            isPresent(key()) ? (
-              <a class={linkClass} href={`#pasal-${key()}`} target="_self">
-                {label()}
-              </a>
-            ) : (
-              label()
-            )
-          }
-        >
-          Penjelasan
-        </Show>
-      </h3>
-      {props.children}
-    </section>
+        {props.children}
+      </Fold>
+    </Show>
   );
 };

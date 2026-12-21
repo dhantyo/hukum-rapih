@@ -93,9 +93,20 @@ def shown(text: str) -> list:
     return without_ids(read_document(to_akn_tree(text, URI)).preamble)
 
 
-def test_the_reader_and_the_parser_read_a_marked_text_as_before():
-    assert shown(mark(TEXT)) == shown(TEXT)
+def heads(nodes: list) -> list:
+    """Each node's heading, or its tag, with those of the parts under it."""
+    return [(n.get("heading", n["tag"]), heads(n["children"])) if n.get("heading") else n["tag"] for n in nodes]
+
+
+def test_the_parser_reads_a_marked_text_as_before():
     assert printed_lines(mark(TEXT)) == printed_lines(TEXT)
+
+
+def test_the_reader_shows_each_named_part_under_its_head():                     # decision 0072
+    assert heads(shown(mark(TEXT))) == [
+        "p", "p", ("Menimbang", ["blockList"]), ("Mengingat", ["p"]),
+        ("Dengan Persetujuan Bersama", ["p", "p"]), ("MEMUTUSKAN", [("Menetapkan", ["p"])])]
+    assert heads(shown(TEXT)) == ["p"] * 3 + ["blockList"] + ["p"] * 5     # a text not marked: as before
 
 
 def test_mendengar_opens_its_own_part_after_mengingat():                        # Perppu 44/1960
@@ -104,7 +115,7 @@ def test_mendengar_opens_its_own_part_after_mengingat():                        
     assert [b.label for b in doc.blocks if b.kind == "preamble"] == ["Mengingat", "Mendengar", "MEMUTUSKAN"]
 
 
-def test_a_list_under_memutuskan_and_a_repeated_head_read_as_before():
+def test_a_list_under_memutuskan_and_a_repeated_head_keep_their_parts():
     """A numbered decision stays a list in its formula (UU 20/1952); a second "Menimbang:" opens
     recitals of its own, keeping its head (UU 26/2009 prints it over its Mengingat list)."""
     text = TEXT.replace("  Mengingat: Pasal 20, Pasal 21, dan Pasal 22A Undang-Undang Dasar Negara Republik "
@@ -113,4 +124,5 @@ def test_a_list_under_memutuskan_and_a_repeated_head_read_as_before():
         "  MEMUTUSKAN:\n", "  MEMUTUSKAN:\n\n  BLOCKLIST\n    ITEM a.\n      Membatalkan peraturan lama.\n\n")
     tree = to_akn_tree(mark(text), URI)
     assert [el.get("class") for el in tree.iter("{*}recitals")] == ["menimbang", "menimbang"]
-    assert shown(mark(text)) == shown(text)
+    assert heads(shown(mark(text)))[2:4] == [("Menimbang", ["blockList"]), ("Menimbang", ["blockList"])]
+    assert heads(shown(mark(text)))[-1] == ("MEMUTUSKAN", ["blockList", ("Menetapkan", ["p"])])
