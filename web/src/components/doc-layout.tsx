@@ -21,8 +21,9 @@ import CaretRight from "~icons/ph/caret-right";
 import type { Crumb, TopicLink } from "../lib/document-view.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { rail } from "../styles/markers.stylex.ts";
+import { drawerSheet, rail } from "../styles/markers.stylex.ts";
 import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { accessibility } from "../styles/visually-hidden.ts";
 
 const MOTION = "@media (prefers-reduced-motion: no-preference)";
 
@@ -218,20 +219,12 @@ const styles = stylex.create({
     inlineSize: `min(${size.drawer}, calc(100vw - ${space.s7}))`,
   },
   sheetScroll: { flexGrow: 1, minBlockSize: 0, position: "relative" },
-  sheetBar: {
-    gap: space.s2,
-    paddingBlock: space.s2,
-    alignItems: "center",
+  sheetClose: {
     backgroundColor: color.background,
-    display: "flex",
-    flexShrink: 0,
-    justifyContent: "space-between",
-    marginBlockEnd: space.s3,
-  },
-  sheetTitle: {
-    margin: 0,
-    fontSize: size.base,
-    fontWeight: 600,
+    insetBlockStart: space.s4,
+    insetInlineEnd: space.s5,
+    position: "absolute",
+    zIndex: 1,
   },
   closeButton: {
     padding: 0,
@@ -325,7 +318,7 @@ const PanelDrawer = (props: {
     </DrawerTrigger>
     <DrawerBackdrop class={css(styles.backdrop)} />
     <DrawerContent
-      class={css(styles.sheet)}
+      class={css(styles.sheet, drawerSheet)}
       onClick={(event: MouseEvent) => {
         if (
           event.target instanceof Element &&
@@ -335,12 +328,15 @@ const PanelDrawer = (props: {
         }
       }}
     >
-      <div class={css(styles.sheetBar)}>
-        <DrawerTitle class={css(styles.sheetTitle)}>{props.label}</DrawerTitle>
-        <DrawerClose class={css(styles.closeButton)} aria-label="Tutup">
-          <span aria-hidden="true">×</span>
-        </DrawerClose>
-      </div>
+      <DrawerTitle class={css(accessibility.visuallyHidden)}>
+        {props.label}
+      </DrawerTitle>
+      <DrawerClose
+        class={css(styles.closeButton, styles.sheetClose)}
+        aria-label="Tutup"
+      >
+        <span aria-hidden="true">×</span>
+      </DrawerClose>
       <PanelScroll label={props.label} class={css(styles.sheetScroll)}>
         {props.children}
       </PanelScroll>
