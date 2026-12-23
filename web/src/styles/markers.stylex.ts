@@ -21,3 +21,6 @@ export const rail = stylex.defineMarker();
 
 /** On the trigger of a disclosure, so its chevron can turn while the panel is open. */
 export const disclosure = stylex.defineMarker();
+
+/** On the phone drawer's sheet (`data-slot="drawer-content"`), whose close button stands at the right end of the panel's first heading row. */
+export const drawerSheet = stylex.defineMarker();

@@ -12,7 +12,7 @@ import type { Here } from "../lib/reading-place.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkStyles } from "../styles/link.ts";
-import { fold } from "../styles/markers.stylex.ts";
+import { drawerSheet, fold } from "../styles/markers.stylex.ts";
 import { panel } from "../styles/panel.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { MarkIcon } from "./compare-block.tsx";
@@ -23,6 +23,11 @@ const CLOSED = ":not([open])";
 
 const current = ":is([aria-current])";
 
+const IN_DRAWER = stylex.when.ancestor(
+  ':is([data-slot="drawer-content"])',
+  drawerSheet
+);
+
 const styles = stylex.create({
   head: {
     gap: space.s2,
@@ -30,6 +35,7 @@ const styles = stylex.create({
     display: "flex",
     justifyContent: "space-between",
     marginBlockEnd: space.s3,
+    paddingInlineEnd: { [IN_DRAWER]: size.tap, default: null },
   },
   foldToggle: {
     padding: 0,
@@ -56,7 +62,7 @@ const styles = stylex.create({
     cursor: "pointer",
     display: "grid",
     inlineSize: size.tap,
-    marginBlockEnd: `calc(-1 * ${space.s2})`,
+    marginBlockEnd: { [IN_DRAWER]: 0, default: `calc(-1 * ${space.s2})` },
     outlineColor: color.accent,
     outlineOffset: { default: null, ":focus-visible": -2 },
     outlineStyle: { default: null, ":focus-visible": "solid" },
