@@ -103,7 +103,9 @@ const MergedBody = (props: {
 
   return (
     <>
-      <MergedNotes version={props.body.collection.merged} />
+      <Show when={props.body.note}>
+        {(note) => <MergedNotes note={note()} />}
+      </Show>
       <LawText served={Served} />
       <Show when={props.body.lampiran}>
         {(lampiran) => <LampiranHeads lampiran={lampiran()} />}

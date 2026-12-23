@@ -187,25 +187,22 @@ export const MarkIcon = (props: { kind: Mark }) => (
   </Switch>
 );
 
-/** What the marks in a comparison mean: the pasal marks of the contents and the text marks. */
+/** What the marks in a comparison mean: each kind once, with its mark in the contents and its tint in the text. */
 export const Legend = () => (
   <p class={css(styles.legend)}>
     <span class={css(styles.legendItem)}>
       <MarkIcon kind="ins" />
-      pasal disisipkan
+      <ins class={css(changes.ins)}>disisipkan</ins>
     </span>
     <span class={css(styles.legendItem)}>
       <MarkIcon kind="del" />
-      dihapus
+      <del class={css(changes.del)}>dihapus</del>
     </span>
     <span class={css(styles.legendItem)}>
       <MarkIcon kind="mod" />
-      diubah
+      <mark class={css(styles.modText)}>diubah</mark>
     </span>
     <span class={css(styles.legendItem)}>
-      <ins class={css(changes.ins)}>disisipkan</ins>{" "}
-      <del class={css(changes.del)}>dihapus</del>{" "}
-      <mark class={css(styles.modText)}>diubah</mark>{" "}
       <span class={css(styles.gap)}>tidak ada padanan</span>
     </span>
   </p>

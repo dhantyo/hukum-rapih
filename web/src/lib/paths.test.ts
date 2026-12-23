@@ -12,6 +12,7 @@ import {
   lawCompareUrl,
   showsText,
   lawUrl,
+  queryOf,
 } from "./paths.ts";
 import {
   COMPARE_SEGMENT,
@@ -20,6 +21,21 @@ import {
 } from "./schemas.ts";
 
 const BASE = "/uu/11/2008/";
+
+describe(queryOf, () => {
+  it("reads each field of a query string, decoded, the last of a repeated one", () => {
+    expect(
+      queryOf("?q=uu+ite&tahun=2008&q=perkawinan%20campuran")
+    ).toStrictEqual({
+      q: "perkawinan campuran",
+      tahun: "2008",
+    });
+  });
+
+  it("reads none from an empty query string", () => {
+    expect(queryOf("")).toStrictEqual({});
+  });
+});
 
 describe(lawCite, () => {
   it.each([

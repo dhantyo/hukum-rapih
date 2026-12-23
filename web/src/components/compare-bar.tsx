@@ -4,7 +4,6 @@ import ArrowsLeftRight from "~icons/ph/arrows-left-right";
 
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
-import { linkStyles } from "../styles/link.ts";
 import { color, font, media, size, space } from "../styles/tokens.stylex.ts";
 import { Legend } from "./compare-block.tsx";
 import { LabelledCheckbox } from "./labelled-checkbox.tsx";
@@ -39,19 +38,6 @@ const styles = stylex.create({
     display: "flex",
     flexWrap: "wrap",
     marginInlineStart: { default: "auto", [media.tablet]: 0 },
-  },
-  close: {
-    font: "inherit",
-    borderColor: color.lineStrong,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 1,
-    paddingBlock: space.s1,
-    paddingInline: space.s3,
-    textDecoration: "none",
-    alignItems: "center",
-    display: "inline-flex",
-    minBlockSize: space.s6,
   },
   swap: {
     gap: space.s2,
@@ -113,7 +99,7 @@ export const CompareBar = (props: {
           />
         </Show>
         <SwapLink ids={props.ids} href={props.href} />
-        <a class={css(linkStyles.base, styles.close)} href="../">
+        <a class={css(button.base)} href="../">
           Tutup
         </a>
       </div>

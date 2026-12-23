@@ -11,8 +11,9 @@ import { useSearchSubmit } from "../lib/search-form.ts";
 import { Router } from "../router.tsx";
 import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
+import { field } from "../styles/field.ts";
 import { linkClass } from "../styles/link.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { media, size, space } from "../styles/tokens.stylex.ts";
 import { accessibility } from "../styles/visually-hidden.ts";
 
 const LATEST_LAWS = 6;
@@ -33,15 +34,8 @@ const styles = stylex.create({
     display: "flex",
   },
   field: {
-    font: "inherit",
-    borderColor: color.text,
-    borderRadius: size.radius,
-    borderStyle: "solid",
-    borderWidth: 2,
     paddingBlock: space.s3,
     paddingInline: space.s4,
-    backgroundColor: color.background,
-    color: color.text,
     flexGrow: 1,
     fontSize: size.lg,
     minWidth: 0,
@@ -78,7 +72,7 @@ const Home = () => {
               Cari
             </label>
             <input
-              class={css(styles.field)}
+              class={css(field.base, styles.field)}
               id="hero-q"
               name="q"
               type="search"

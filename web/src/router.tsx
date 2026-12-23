@@ -4,7 +4,7 @@ import * as v from "valibot";
 
 import { preloadDraft, preloadDraftComparison } from "./lib/draft-page.ts";
 import { preloadLawAddress, preloadLawComparison } from "./lib/law-page.ts";
-import { LATEST, lawUrl } from "./lib/paths.ts";
+import { LATEST, lawUrl, queryOf } from "./lib/paths.ts";
 import {
   draftBillsQuery,
   draftTextQuery,
@@ -76,7 +76,7 @@ export const Router = createRouter({
       preload: ({ params, location }) => {
         preloadLawComparison(
           lawUrl(params),
-          v.parse(compareSearch, location.query)
+          v.parse(compareSearch, queryOf(location.search))
         );
       },
     }),
@@ -95,7 +95,7 @@ export const Router = createRouter({
       preload: ({ params, location }) => {
         preloadDraftComparison(
           params.slug,
-          v.parse(compareSearch, location.query)
+          v.parse(compareSearch, queryOf(location.search))
         );
       },
     }),

@@ -20,7 +20,7 @@ A bill (`/ruu/:slug/`) shows the text of its newest document with text, as a law
 
 ## Search params
 
-Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `props.location.query` with `v.parse(schema, ...)` in the page and in its preload. A schema never throws: use `v.fallback` for a value the page can ignore. Example: `regulationsSearch`, the text, filters and page of `/peraturan/`.
+Declare a valibot schema in `lib/schemas.ts`, set it as the route's `search`, and parse `queryOf(props.location.search)` (`lib/paths.ts`) with `v.parse(schema, ...)` in the page and in its preload. Not `location.query`: the router makes a memo for each key it is first asked for, under its own owner, which Solid warns of (`RUN_WITH_ANCESTOR_OWNER`). A schema never throws: use `v.fallback` for a value the page can ignore. Example: `regulationsSearch`, the text, filters and page of `/peraturan/`.
 
 ## Links
 

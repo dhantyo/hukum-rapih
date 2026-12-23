@@ -7,6 +7,7 @@ import * as v from "valibot";
 import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { billView } from "../lib/bill-view.ts";
+import { queryOf } from "../lib/paths.ts";
 import { draftBillQuery } from "../lib/queries.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import NotFound from "./not-found.tsx";
@@ -48,7 +49,9 @@ const DraftCompare = (props: RouteProps<"/ruu/:slug/bandingkan">) => {
                 onReady={() => {
                   release();
                 }}
-                search={() => v.parse(compareSearch, props.location.query)}
+                search={() =>
+                  v.parse(compareSearch, queryOf(props.location.search))
+                }
               />
             </Loading>
           </>

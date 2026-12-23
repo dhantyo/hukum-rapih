@@ -31,6 +31,9 @@ const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
 
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
+
+// WARNING: the drawer tab is fixed over the page's start edge, so a page with one clears it by this much more than the page padding.
+const CLEAR_TAB = `calc(${size.tab} + ${space.s2} - ${space.s4})`;
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
@@ -97,6 +100,16 @@ const styles = stylex.create({
       [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
     },
   },
+  besideTab: {
+    paddingInlineStart: { default: 0, [media.tablet]: CLEAR_TAB },
+  },
+  besideTabComparing: {
+    paddingInlineStart: {
+      [BELOW_SHELL]: CLEAR_TAB,
+      default: 0,
+      [media.tablet]: CLEAR_TAB,
+    },
+  },
   meta: {
     gridRow: 3,
     gridColumnEnd: "-1",
@@ -107,7 +120,7 @@ const styles = stylex.create({
     gridColumn: { default: "1 / -1", [media.shell]: 5 },
     gridRow: { default: 3, [media.shell]: 4 },
     fontSize: size.sm,
-    marginBlockEnd: { default: space.s6, [media.shell]: 0 },
+    marginBlockEnd: { default: space.s4, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
     position: { default: "static", [media.shell]: "sticky" },
     top: {
@@ -140,6 +153,7 @@ const styles = stylex.create({
   viewportFixed: { maxBlockSize: PANEL_HEIGHT },
   viewportRail: {
     maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
+    paddingBlockEnd: { default: 0, [media.shell]: space.s6 },
   },
   bar: {
     borderRadius: size.radius,
@@ -374,7 +388,13 @@ export const DocLayout = (props: {
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   return (
-    <main class={css(styles.shell, wide() && styles.shellComparing)}>
+    <main
+      class={css(
+        styles.shell,
+        wide() && styles.shellComparing,
+        hasPanel() && (wide() ? styles.besideTabComparing : styles.besideTab)
+      )}
+    >
       <div class={css(styles.full)}>
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>

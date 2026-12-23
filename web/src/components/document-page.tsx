@@ -1,17 +1,24 @@
 import { For, Match, Show, Switch } from "solid-js";
 
 import { ofKind } from "../lib/document-view.ts";
-import type { DocumentView, StatusView } from "../lib/document-view.ts";
+import type {
+  DocumentView,
+  StatusView,
+  StripVersion,
+} from "../lib/document-view.ts";
+import { tanggalSingkat, textLabel } from "../lib/labels.ts";
 import { createPageNav } from "../lib/page-nav.ts";
 import {
   createReadingPlace,
   ReadingPlaceContext,
 } from "../lib/reading-place.ts";
+import { isPresent } from "../lib/text.ts";
 import { DocLayout } from "./doc-layout.tsx";
 import { DocumentBody } from "./document-body.tsx";
 import { Toc } from "./law-toc.tsx";
 import { NoticeBar } from "./notice-bar.tsx";
 import { Provenance } from "./provenance.tsx";
+import { RailBlock } from "./rail-block.tsx";
 import { Related } from "./related.tsx";
 import { Names, StatusRow } from "./status-row.tsx";
 import { VersionStrip } from "./version-strip.tsx";
@@ -48,6 +55,19 @@ const Status = (props: { status: StatusView }) => (
     </Match>
   </Switch>
 );
+
+const readingNow = (versions: StripVersion[]) => {
+  const here = versions.find((version) => version.here);
+
+  return here === undefined
+    ? undefined
+    : [
+        textLabel(here.label),
+        isPresent(here.date) ? tanggalSingkat(here.date) : undefined,
+      ]
+        .filter(isPresent)
+        .join(" · ");
+};
 
 // WARNING: Toc rebuilds its rows whenever a prop is written, and a view is built again for any change on the page, so each prop it gets comes from a memo of `createPageNav`.
 const PanelSections = (props: {
@@ -94,15 +114,31 @@ export const DocumentPage = (props: { view: DocumentView }) => {
           <>
             <Status status={props.view.status} />
             <Show when={props.view.versions}>
-              {(strip) => (
-                <VersionStrip
-                  versions={strip().versions}
-                  base={strip().base}
-                  merged={strip().merged}
-                  compare={strip().compare}
-                  chosen={strip().chosen}
-                />
-              )}
+              {(strip) => {
+                const shown = () => (
+                  <VersionStrip
+                    versions={strip().versions}
+                    base={strip().base}
+                    merged={strip().merged}
+                    compare={strip().compare}
+                    chosen={strip().chosen}
+                  />
+                );
+
+                return (
+                  <Show when={readingNow(strip().versions)} fallback={shown()}>
+                    {(summary) => (
+                      <RailBlock
+                        title="Versi"
+                        summary={summary()}
+                        headed={false}
+                      >
+                        {shown()}
+                      </RailBlock>
+                    )}
+                  </Show>
+                );
+              }}
             </Show>
             <Related sections={props.view.related} />
           </>

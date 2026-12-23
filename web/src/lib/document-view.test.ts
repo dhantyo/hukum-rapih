@@ -619,6 +619,12 @@ const merged = (path: string) =>
     },
   }) satisfies Collection;
 
+const explained = (of: Collection) =>
+  ({
+    ...of,
+    merged: { ...of.merged, text: { ...outline, explanation: true } },
+  }) satisfies Collection;
+
 const amending = (ids: [string | undefined, string | undefined]) =>
   ({
     ...law,
@@ -694,6 +700,36 @@ describe("the notice bar", () => {
       mergedView(merged("/koleksi/ite/2024-01-02/"), { at: "comparison" })
         .notice
     ).toBeUndefined();
+  });
+
+  it("says in the notice's note where the Penjelasan comes from, and not again above the text", () => {
+    const view = mergedView(
+      explained(merged("/koleksi/ite/2024-01-02/")),
+      reading
+    );
+
+    expect(view.notice).toMatchObject({
+      note: `${MERGED_NOTE} Penjelasan menurut teks asli UU 11/2008.`,
+    });
+    expect(view.body).toMatchObject({ kind: "merged-text", note: undefined });
+  });
+
+  it("says where the Penjelasan comes from above the text when no notice can hold it", () => {
+    const view = mergedView(
+      explained({
+        ...collection,
+        merged: {
+          ...collection.merged,
+          versions: [collection.merged.versions[1]],
+        },
+      }),
+      reading
+    );
+
+    expect(view.notice).toBeUndefined();
+    expect(view.body).toMatchObject({
+      note: "Penjelasan menurut teks asli UU 11/2008.",
+    });
   });
 
   it("says 'Teks asli' on the base law's own text where a merged text exists", () => {
