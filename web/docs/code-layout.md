@@ -4,7 +4,7 @@ Where code goes and the shape each kind of file takes. Copy the named example wh
 
 ## Layout
 
-`src/` root holds only the app shell the Solid plugin finds by name (`app.tsx`, `document.tsx`), the router (`router.tsx`) and the request middleware (`middleware.ts`). Pages are in `routes/`, UI in `components/`, styles in `styles/`. `lib/` is code the browser can import (server functions, queries, schemas, search matching). `server/` is server only: `corpus.ts`, `records/`, `middleware/`.
+`src/` root holds only the app shell the Solid plugin finds by name (`app.tsx`, `document.tsx`, and `client-setup.ts`, the polyfills it runs first: decision 0074), the router (`router.tsx`) and the request middleware (`middleware.ts`). Pages are in `routes/`, UI in `components/`, styles in `styles/`. `lib/` is code the browser can import (server functions, queries, schemas, search matching). `server/` is server only: `corpus.ts`, `records/`, `middleware/`.
 
 ## Published records
 

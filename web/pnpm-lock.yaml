@@ -206,6 +206,9 @@ importers:
       '@ui-sdk/solid':
         specifier: ^0.1.0-beta.25
         version: 0.1.0-beta.25(@solidjs/web@2.0.5(solid-js@2.0.5))(@ui-sdk/core@0.1.0-beta.25)(solid-js@2.0.5)
+      core-js:
+        specifier: 3.52.0
+        version: 3.52.0
       solid-js:
         specifier: 2.0.5
         version: 2.0.5
@@ -1873,6 +1876,9 @@ packages:
   cookie@1.1.1:
     resolution: {integrity: sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ==}
     engines: {node: '>=18'}
+
+  core-js@3.52.0:
+    resolution: {integrity: sha512-mlIMGqd1XxzbdIJzEYnhj5V/z4ciyZ4V4xsw13z2ZINqviuET66XPGcqsUIWd4pcu7DIc9Ar/p9iwZV6PNDviA==}
 
   css-tree@3.2.1:
     resolution: {integrity: sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==}
@@ -3943,6 +3949,8 @@ snapshots:
   confbox@0.3.2: {}
 
   cookie@1.1.1: {}
+
+  core-js@3.52.0: {}
 
   css-tree@3.2.1:
     dependencies:
