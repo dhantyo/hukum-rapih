@@ -1,0 +1,36 @@
+# 0074 The site runs on older browsers: lowered syntax and a few polyfills
+
+Date: 2026-12-23 · Decided by the owner; change by Claude
+
+The client was built with `target: "esnext"` and called features of 2022 and later
+(`toSorted`, `Map.groupBy` …). On an older Android browser (an old Kiwi, an older Chromium) the
+first such call threw, the app did not start, and search on `/peraturan/` did nothing: the page
+kept its unfiltered list. Simulated 2026-12-23 by deleting those features in a current Chromium:
+`i.flatMap(...).toSorted is not a function`.
+
+## What
+
+- **`build.target` is Chrome 87, Edge 88, Firefox 78 and Safari 14** (`web/vite.config.ts`, Vite's
+  former default for browsers with ES modules): Rolldown writes newer syntax in older forms.
+- **Calls newer than that are polyfilled** in `web/src/client-setup.ts`, one core-js module per
+  feature (`Array.prototype.at`, `findLast`, `toReversed`, `toSorted`, `with`, `Map.groupBy`,
+  `Object.hasOwn`, `String.prototype.at`). Each patches only a browser that lacks the feature.
+  The Solid plugin's `start.clientSetup` imports the file before anything else of the app.
+- **A new call to a newer feature needs its module there.** Check the built assets with
+  `grep -l -- '.toSorted(' web/dist/client/assets/*.js` and the like, and test as above: delete
+  the feature in an init script and load the page.
+- Pagefind's own scripts (`search-index/<release>/pagefind*.js`) are not built by us; they need only
+  WebAssembly and a Worker.
+
+## Cost
+
+About 20 KB of script before compression, 6.8 KB brotli, on every page, for every browser
+(measured on the fixtures build, 2026-12-23: 304 KB to 311 KB brotli over all client scripts).
+
+## What we gave up
+
+- **`@vitejs/plugin-legacy`** (checked 2026-12-23, v8.2.7): its polyfill chunk is added to
+  `index.html`, which this server-rendered site does not use, so no page loaded it; and its
+  detection by method name took in 148 KB (48 KB brotli) of polyfills.
+- Browsers older than the target, and CSS the target lacks, are not handled. Browsers without
+  ES modules get the server's HTML only.

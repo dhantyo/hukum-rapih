@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_2023_2023-05-04.txt
   pasal_count: 9
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: f15d2c17a4853b460054bee8d9abd90238d82229f26edd5ee7906f59bf59ef69
   ocr: true
@@ -37,12 +37,12 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 8
   checks:
-    version: 2
+    version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing
     word_coverage: 0.9872
-    ocr_unknown_rate: 0.006
+    ocr_unknown_rate: 0.0058
 pdf_sha256: f15d2c17a4853b460054bee8d9abd90238d82229f26edd5ee7906f59bf59ef69
 tanggal_pengundangan: '2023-05-04'
 tanggal_berlaku: '2023-05-04'
@@ -90,5 +90,3 @@ relations:
   - body
   - menimbang
   confidence: clean
-recheck: 'preamble: a colon misread before "a." hid the Menimbang list (parser v34,
-  rule L13)'

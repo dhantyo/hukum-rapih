@@ -18,11 +18,13 @@ from ..pdf.vocabulary import DECISION_HEADS, PEMBUKAAN_HEADS, alternatives
 Node = dict[str, Any]
 
 HEAD_RE = re.compile(rf"^({alternatives(PEMBUKAAN_HEADS)})(?=[\s:]|$)\s*:?\s*")
+VERB = rf"(?:(?:[Dd]engan|DENGAN)\s+)?(?:{alternatives(DECISION_HEADS)})(?=[\s:]|$)"
 # a number before the verb ("I.", "A.", "I. A.", "Pertama:", "KESATU:") and "Dengan" are its head's
 DECISION_RE = re.compile(
     r"^((?:(?:[IVX]+|[A-Z])\.\s*(?:[A-Z]\.\s*)?|(?:PERTAMA|Pertama|KESATU|Kesatu)\s*[:,]?\s*)?"
-    rf"(?:(?:[Dd]engan|DENGAN)\s+)?(?:{alternatives(DECISION_HEADS)}))(?=[\s:]|$)\s*:?\s*")
+    rf"{VERB})\s*:?\s*")
 FIRST_ENTRY_RE = re.compile(r"^(1|a)\.\s+")
+ROMAN = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
 
 
 def _without_head(node: Node, rest: str) -> list[Node]:
@@ -46,6 +48,35 @@ def _entry_marks(text: str) -> list[re.Match[str]]:
         marks.append(found)
 
 
+def _with_own_links(text: str, links: list[Node]) -> tuple[Node, list[Node]]:
+    """A paragraph of ``text`` with the links that stand in its words, and the links left."""
+    own = [link for link in links if link["text"] in text]
+    rest = [link for link in links if link not in own]
+    return {"tag": "p", "children": [], "text": text, **({"links": own} if own else {})}, rest
+
+
+def _run_in_decisions(node: Node) -> list[Node]:
+    """A paragraph opening with a Roman-numbered decision, cut before each next one run into its
+    text ("I. Mencabut: … No. 126); II. Menetapkan: …", 2026-12-23: UU 1/1962)."""
+    text = node["text"]
+    numbered = re.match(r"([IVX]+)\.", text)
+    if numbered is None or numbered[1] not in ROMAN:
+        return [node]
+    starts = [0]
+    for numeral in ROMAN[ROMAN.index(numbered[1]) + 1:]:
+        found = re.compile(rf"\s(?={numeral}\.\s*{VERB})").search(text, starts[-1] + 1)
+        if found is None:
+            break
+        starts.append(found.end())
+    if len(starts) == 1:
+        return [node]
+    links, out = list(node.get("links", [])), []
+    for start, end in zip(starts, [*starts[1:], len(text)], strict=True):
+        p, links = _with_own_links(text[start:end].strip(), links)
+        out.append(p)
+    return out
+
+
 def _entries(node: Node) -> list[Node]:
     """A paragraph that is a run of numbered entries as a list of them, each with the links that
     stand in its words; any other paragraph as it is."""
@@ -57,10 +88,7 @@ def _entries(node: Node) -> list[Node]:
     links = list(node.get("links", []))
     items = []
     for mark, end in zip(marks, ends, strict=True):
-        words = text[mark.end():end].strip()
-        own = [link for link in links if link["text"] in words]
-        links = [link for link in links if link not in own]
-        p: Node = {"tag": "p", "children": [], "text": words, **({"links": own} if own else {})}
+        p, links = _with_own_links(text[mark.end():end].strip(), links)
         items.append({"tag": "item", "children": [p], "num": f"{mark[1]}."})
     return [{"tag": "blockList", "children": items}]
 
@@ -69,7 +97,7 @@ def _decisions(nodes: list[Node]) -> list[Node]:
     """MEMUTUSKAN's paragraphs, each that opens with a decision as a point headed by it; a list
     after a point with no text of its own ("Mencabut:" over its entries) is the point's."""
     out: list[Node] = []
-    for node in nodes:
+    for node in [d for n in nodes for d in (_run_in_decisions(n) if n["tag"] == "p" else [n])]:
         found = DECISION_RE.match(node.get("text", "")) if node["tag"] == "p" else None
         if found is not None:
             body = [e for n in _without_head(node, node["text"][found.end():]) for e in _entries(n)]

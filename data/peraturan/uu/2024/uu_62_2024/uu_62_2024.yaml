@@ -29,7 +29,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_62_2024_2024-10-17.txt
   pasal_count: 53
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: bd88111f72b624ef17070bb4748b9e63440bd264bb637b0b93ab4b6285c48de8
   ocr: true
@@ -37,7 +37,7 @@ versions:
   ocr_fixed: 0
   ocr_unknown: 45
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9972
     ocr_unknown_rate: 0.0022
@@ -62,5 +62,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'preamble: a colon misread before "a." hid the Menimbang list (parser v34,
-  rule L13)'

@@ -50,3 +50,13 @@ def test_each_entry_keeps_the_links_in_its_words():
 def test_a_part_with_no_head_stays_its_paragraphs():
     shown = [p("DENGAN RAHMAT TUHAN YANG MAHA ESA")]
     assert part("formula", "frasa", None, shown) == shown
+
+
+def test_a_decision_run_into_the_one_before_is_a_point_of_its_own():            # UU 1/1962
+    printed = "I. Mencabut: a. Ordonnantie A, dan b. Peraturan B; II. Menetapkan: UNDANG-UNDANG TENTANG X."
+    assert decisions(p(printed)) == [("I. Mencabut", [["a.", "b."]]), ("II. Menetapkan", ["UNDANG-UNDANG TENTANG X."])]
+
+
+def test_a_roman_number_without_a_verb_after_it_stays_in_the_text():
+    printed = "I. Mencabut: Peraturan No. 5 bagian II. Pasal 3."
+    assert decisions(p(printed)) == [("I. Mencabut", ["Peraturan No. 5 bagian II. Pasal 3."])]

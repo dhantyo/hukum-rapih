@@ -89,6 +89,7 @@ export default defineConfig({
     solid({
       start: {
         middleware: "./src/middleware.ts",
+        clientSetup: "./src/client-setup.ts",
         document: "./src/document.tsx",
         renderMode: "async",
         nodeServer: true,
@@ -116,6 +117,9 @@ export default defineConfig({
   },
   server: { port: 3000 },
   optimizeDeps: { exclude: ["@ui-sdk/core"] },
-  build: { target: "esnext", assetsInlineLimit: 0 },
+  build: {
+    target: ["chrome87", "edge88", "firefox78", "safari14"],
+    assetsInlineLimit: 0,
+  },
   test: { passWithNoTests: true },
 });
