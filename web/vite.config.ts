@@ -120,6 +120,20 @@ export default defineConfig({
   build: {
     target: ["chrome87", "edge88", "firefox78", "safari14"],
     assetsInlineLimit: 0,
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          // WARNING: in the entry chunk the polyfills run after every chunk it imports (decision 0074).
+          groups: [
+            {
+              name: "polyfills",
+              test: /client-setup|[\\/]core-js[\\/]/u,
+              priority: 100,
+            },
+          ],
+        },
+      },
+    },
   },
   test: { passWithNoTests: true },
 });
