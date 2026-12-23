@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_5_1963_1963-07-22.txt
   pasal_count: 8
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: fc89f208101822b8e28a0013b262e55a4e78b130b390eec68366dbe75d4657de
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9979
 pdf_sha256: fc89f208101822b8e28a0013b262e55a4e78b130b390eec68366dbe75d4657de
@@ -72,5 +72,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/47551/uu-no-4-tahun-1972
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

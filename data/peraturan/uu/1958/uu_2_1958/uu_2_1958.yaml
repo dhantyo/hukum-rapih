@@ -30,13 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1958_1958-01-11.txt
   pasal_count: 3
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 243dd444436c7b371db1b404fe404959093a20c0dad7444d462bb94e1555750c
   extra_pdf_sha256:
   - 5ce9e90902690a986f73ba2741d8886bce509805749694e0721d0e7120afd711
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9989
 pdf_sha256: b25b956f4be44421bfe77e8dde0cc4010bf5c876da7930173f62f98a6104a47c
@@ -83,5 +83,3 @@ bpk:
     reason: law first, then the attached agreement text
   tanggal_pengundangan: '1958-01-27'
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

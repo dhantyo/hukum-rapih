@@ -33,13 +33,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_31_1953_1953-12-18.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8ca54c490250e8d1f2858e0eba81c2d0d39c356787f0998d54d8bd76f86d8572
   checks:
     version: 3
     failed: []
-    word_coverage: 0.9894
+    word_coverage: 0.9893
 pdf_sha256: 85cd10b07151b2e37d00b144239c2d3676889c6caaebffab9d466db8031cfabd
 tanggal_pengundangan: '1953-12-28'
 tanggal_berlaku: '1953-12-28'
@@ -61,5 +61,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

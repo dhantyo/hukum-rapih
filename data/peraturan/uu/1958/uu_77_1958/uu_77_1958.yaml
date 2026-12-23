@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_77_1958_1958-09-02.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dd449aae24e463c12c39015fcafa839c48892141d784f2c740a06a9bbbc209c7
   checks:
@@ -67,5 +67,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/53581/perpu-no-43-tahun-1960
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

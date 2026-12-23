@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_74_1958_1958-08-11.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4dea84b8d1ec04bb4116752bddc09aee7064c94113808b5a958212979b9970c6
   checks:
@@ -74,5 +74,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52374/uu-no-87-tahun-1958
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

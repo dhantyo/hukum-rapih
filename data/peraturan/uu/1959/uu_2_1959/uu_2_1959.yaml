@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_2_1959_1959-02-12.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 09279cab11728deca480bec19219b454db441c4115bd5a334b2416175ed6a81a
   checks:
@@ -63,5 +63,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

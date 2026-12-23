@@ -34,7 +34,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_27_1959_1959-06-26.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 975d599bf3521d96bbcb6668b31c2229fd732f215e97c72f104077d9b24a9c28
   checks:
@@ -105,5 +105,3 @@ history:
       affects_wording: true
     complete: false
   changes: []
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

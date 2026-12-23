@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1958_1958-11-19.txt
   pasal_count: 16
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7e5deee27ff4755fb38702d6c4676245f235ed91ea2552fe63c9f8235e9dcf3b
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9975
 pdf_sha256: 65ac01f2444bd7ad829fe073b749369c694f4a0f429f024b535787ed169c1f50
@@ -69,5 +69,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/46026/uu-no-25-tahun-1997
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'
