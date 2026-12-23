@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_6_1962_1962-03-05.txt
   pasal_count: 12
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 354a8ef91abf4d0c48ae3769175992ad4297b932c65c2a1efbdf87c42ec8f400
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9984
 pdf_sha256: 354a8ef91abf4d0c48ae3769175992ad4297b932c65c2a1efbdf87c42ec8f400

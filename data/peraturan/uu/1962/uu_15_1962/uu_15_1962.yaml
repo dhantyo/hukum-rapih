@@ -32,13 +32,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_15_1962_1962-11-02.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 8928a72bf38acb31d56ff17e98a1f148605a580bbc3c552c8e2acd27227489dc
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9961
+    word_coverage: 0.996
 pdf_sha256: 8928a72bf38acb31d56ff17e98a1f148605a580bbc3c552c8e2acd27227489dc
 tanggal_pengundangan: '1962-11-02'
 tanggal_berlaku: '1962-05-12'

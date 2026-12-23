@@ -30,13 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_3_1961_1961-02-25.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: de8afbff4b5ca0856c59e40f9088deca89709edee7ab348e932de7e23f1184d7
   extra_pdf_sha256:
   - 03e6779c0ca3e8c3c5d44cf09c1719afe6cc2bd6f174c6fde4d826e737cd0276
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9986
 pdf_sha256: de8afbff4b5ca0856c59e40f9088deca89709edee7ab348e932de7e23f1184d7

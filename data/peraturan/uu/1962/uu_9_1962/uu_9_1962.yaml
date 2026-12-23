@@ -29,13 +29,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_9_1962_1962-06-18.txt
   pasal_count: 6
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 39d43ed2ad5f45513527553eea2e3ef3030b3077ba0ede508e603c251c648a43
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9926
+    word_coverage: 0.9925
 pdf_sha256: 39d43ed2ad5f45513527553eea2e3ef3030b3077ba0ede508e603c251c648a43
 tanggal_pengundangan: '1962-06-18'
 tanggal_berlaku: '1962-01-01'

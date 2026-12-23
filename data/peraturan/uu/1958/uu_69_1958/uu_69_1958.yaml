@@ -31,14 +31,12 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_69_1958_1958-08-09.txt
   pasal_count: 15
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: b17410beab1ad09d919af3fe002126cce4a65e544083417a9853e5046650bfbd
   checks:
-    version: 2
-    failed:
-    - name: missed_heading
-      detail: penjelasan 1
+    version: 3
+    failed: []
     word_coverage: 0.9987
 pdf_sha256: 47c4346f4ac651604fba0cd7e8e7b0c7e5f11f32741ef054dc364919ee05a69c
 tanggal_pengundangan: '1958-08-14'

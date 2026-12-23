@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_14_1962_1962-08-03.txt
   pasal_count: 7
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 93339b90cf4b2e5fd164fc9992b276f42c7282d389afc2146a334f13733b5d00
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.996
 tanggal_pengundangan: '1962-08-03'
