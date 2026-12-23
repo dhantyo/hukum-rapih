@@ -33,7 +33,7 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_22_1958_1958-07-17.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 7c8dbad0459ad5d0daa94afa5a0e57f4da5a6497871d6dbfa0e5afd78b5a27de
   checks:
@@ -68,5 +68,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/52950/uudrt-no-12-tahun-1954
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

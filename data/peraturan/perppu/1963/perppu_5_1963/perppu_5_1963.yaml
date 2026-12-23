@@ -30,11 +30,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_5_1963_1963-06-22.txt
   pasal_count: 13
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 0dd4dc16d53eb44134722ba5949cc1b1030f77de4981fd91d280fff45aa3949a
   checks:
-    version: 2
+    version: 3
     failed:
     - name: no_closing_date
       detail: no date of signing
@@ -63,5 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50247/uu-no-6-tahun-1964
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

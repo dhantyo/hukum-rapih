@@ -31,7 +31,7 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_15_1962_1962-08-03.txt
   pasal_count: 2
-  parser_version: 27
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: a6c1608c2230678cc02f91e576eb355ab8483b38d2b55ce10ba2183a34f24ff3
   checks:
@@ -53,5 +53,3 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

@@ -32,11 +32,11 @@ versions:
   date_basis: tanggal_penetapan
   text: perppu_1_1963_1963-06-03.txt
   pasal_count: 4
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: dbf1e6b9ad45192d3927d1a6ec500a9b72058d5b0d64699f56f28bbbb16fb864
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9947
 tanggal_pengundangan: '1963-06-03'
@@ -63,5 +63,3 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/50236/uu-no-4-tahun-1964
       note: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'

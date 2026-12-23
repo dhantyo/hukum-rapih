@@ -30,13 +30,13 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_10_1963_1963-09-04.txt
   pasal_count: 2
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: 4a37afb9b4477bd5f107e18805af72b8106adb2bad9eddde7e9df714762d4feb
   checks:
-    version: 2
+    version: 3
     failed: []
-    word_coverage: 0.9865
+    word_coverage: 0.9864
 pdf_sha256: 4a37afb9b4477bd5f107e18805af72b8106adb2bad9eddde7e9df714762d4feb
 tanggal_pengundangan: '1963-09-04'
 tanggal_berlaku: '1963-01-01'
@@ -58,5 +58,3 @@ bpk:
       (frenicohansen/idn-dharmasastra-archive), sha256 checked
   status_peraturan: null
 uji_materi: null
-recheck: 'page: a page-turn word ("Pasal 2. …") kept in the text (parser v35, rule
-  P21)'
