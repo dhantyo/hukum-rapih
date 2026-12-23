@@ -29,11 +29,11 @@ versions:
   date_basis: tanggal_penetapan
   text: uu_1_1962_1962-01-18.txt
   pasal_count: 44
-  parser_version: 21
+  parser_version: 35
   pdf_source: peraturan.bpk.go.id
   pdf_sha256: df0abd90c5df123d407dbdef56956b7fc2bba6a0bbb55db80454be534e74fd73
   checks:
-    version: 2
+    version: 3
     failed: []
     word_coverage: 0.9992
 pdf_sha256: df0abd90c5df123d407dbdef56956b7fc2bba6a0bbb55db80454be534e74fd73
@@ -80,5 +80,3 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
-recheck: 'body: "(1)" under point a. read as ayat ran points b to p into one; "Pasal
-  2. …" kept (parser v35, rules S48, P21)'
