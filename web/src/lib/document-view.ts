@@ -186,7 +186,13 @@ export type DocumentBody =
       pdf: string | null;
     }
   | { kind: "law-text"; path: string; lampiran: LawLampiran }
-  | { kind: "merged-text"; collection: Collection; lampiran?: LawLampiran }
+  | {
+      kind: "merged-text";
+      collection: Collection;
+      lampiran?: LawLampiran;
+      /** Where its Penjelasan comes from, above the text, when no notice holds the line. */
+      note?: string;
+    }
   | { kind: "draft-text"; slug: string; id: string }
   | {
       kind: "draft-index";

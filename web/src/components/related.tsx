@@ -1,99 +1,23 @@
-import type { JSX } from "@solidjs/web";
 import * as stylex from "@stylexjs/stylex";
-import {
-  Collapsible,
-  CollapsiblePanel,
-  CollapsibleTrigger,
-} from "@ui-sdk/solid/collapsible";
 import { For, Match, Switch } from "solid-js";
-import CaretDown from "~icons/ph/caret-down";
 
 import { ofKind } from "../lib/document-view.ts";
 import type { Fact, RelatedSection } from "../lib/document-view.ts";
 import { isPresent } from "../lib/text.ts";
 import { css } from "../styles/css.ts";
 import { linkClass } from "../styles/link.ts";
-import { disclosure, rail } from "../styles/markers.stylex.ts";
-import { motion } from "../styles/motion.stylex.ts";
-import { panel } from "../styles/panel.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 import { DraftDocuments } from "./draft-documents.tsx";
 import { DraftStages } from "./draft-stages.tsx";
-
-const IN_RAIL = stylex.when.ancestor(":is([data-rail])", rail);
-const OPEN = stylex.when.ancestor(":is([data-open])", disclosure);
+import { RailBlock } from "./rail-block.tsx";
 
 const styles = stylex.create({
-  block: {
-    marginBlockStart: {
-      default: 0,
-      [media.shell]: { [IN_RAIL]: space.s5, default: 0 },
-    },
-  },
-  heading: {
-    display: {
-      default: "none",
-      [media.shell]: { [IN_RAIL]: "block", default: "none" },
-    },
-    marginBlockEnd: space.s3,
-  },
-  trigger: {
-    font: "inherit",
-    padding: 0,
-    borderWidth: 0,
-    gap: space.s2,
-    alignItems: "center",
-    backgroundColor: "transparent",
-    color: { default: color.textMuted, ":hover": color.text },
-    cursor: "pointer",
-    display: {
-      default: "flex",
-      [media.shell]: { [IN_RAIL]: "none", default: "flex" },
-    },
-    fontSize: size.sm,
-    fontWeight: 600,
-    inlineSize: "100%",
-    justifyContent: "space-between",
-    minBlockSize: size.tap,
-    outlineColor: color.accent,
-    outlineOffset: { default: null, ":focus-visible": 2 },
-    outlineStyle: { default: null, ":focus-visible": "solid" },
-    outlineWidth: { default: null, ":focus-visible": 3 },
-  },
-  chevron: {
-    transition: { default: "transform 0.15s", [motion.reduced]: "none" },
-    transform: { [OPEN]: "rotate(180deg)", default: null },
-  },
-  content: {
-    contentVisibility: {
-      default: null,
-      [media.shell]: { [IN_RAIL]: "visible", default: null },
-    },
-  },
   factList: { margin: 0 },
   term: { color: color.textMuted, fontSize: size.xs },
   definition: { margin: 0, overflowWrap: "anywhere" },
   fact: { marginBlockEnd: space.s3 },
   compare: { fontSize: size.sm, marginBlockStart: space.s3 },
 });
-
-const RelatedBlock = (props: { title: string; children: JSX.Element }) => (
-  <Collapsible class={css(styles.block)}>
-    <h2 class={css(panel.title, styles.heading)}>{props.title}</h2>
-    <CollapsibleTrigger class={css(styles.trigger, disclosure)}>
-      {props.title}
-      <CaretDown
-        class={css(styles.chevron)}
-        width="14"
-        height="14"
-        aria-hidden="true"
-      />
-    </CollapsibleTrigger>
-    <CollapsiblePanel hiddenUntilFound class={css(styles.content)}>
-      {props.children}
-    </CollapsiblePanel>
-  </Collapsible>
-);
 
 const FactList = (props: { facts: Fact[] }) => (
   <dl class={css(styles.factList)}>
@@ -126,7 +50,7 @@ export const Related = (props: { sections: RelatedSection[] }) => (
       <Switch>
         <Match when={ofKind(section(), "facts")}>
           {(block) => (
-            <RelatedBlock title={block().title}>
+            <RailBlock title={block().title}>
               <FactList facts={block().facts} />
               <For each={block().links} keyed={false}>
                 {(link) => (
@@ -137,24 +61,24 @@ export const Related = (props: { sections: RelatedSection[] }) => (
                   </p>
                 )}
               </For>
-            </RelatedBlock>
+            </RailBlock>
           )}
         </Match>
         <Match when={ofKind(section(), "stages")}>
           {(block) => (
-            <RelatedBlock title="Perjalanan">
+            <RailBlock title="Perjalanan">
               <DraftStages stages={block().stages} />
-            </RelatedBlock>
+            </RailBlock>
           )}
         </Match>
         <Match when={ofKind(section(), "documents")}>
           {(block) => (
-            <RelatedBlock title="Dokumen dan versi">
+            <RailBlock title="Dokumen dan versi">
               <DraftDocuments
                 slug={block().slug}
                 documents={block().documents}
               />
-            </RelatedBlock>
+            </RailBlock>
           )}
         </Match>
       </Switch>

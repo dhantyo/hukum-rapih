@@ -1,7 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { Show } from "solid-js";
 
-import type { OutlinedCollectionVersion } from "../lib/collections.ts";
 import { css } from "../styles/css.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 
@@ -41,11 +39,7 @@ export const MissingAmendments = (props: { count: number }) => (
   </aside>
 );
 
-/** Under a merged text's head: where its Penjelasan comes from. */
-export const MergedNotes = (props: { version: OutlinedCollectionVersion }) => (
-  <Show when={props.version.text.explanation}>
-    <p class={css(styles.note)}>
-      Penjelasan menurut teks asli {props.version.base.label}.
-    </p>
-  </Show>
+/** Under a merged text's head: where its Penjelasan comes from, when no notice says it. */
+export const MergedNotes = (props: { note: string }) => (
+  <p class={css(styles.note)}>{props.note}</p>
 );

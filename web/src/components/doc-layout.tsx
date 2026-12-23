@@ -107,7 +107,7 @@ const styles = stylex.create({
     gridColumn: { default: "1 / -1", [media.shell]: 5 },
     gridRow: { default: 3, [media.shell]: 4 },
     fontSize: size.sm,
-    marginBlockEnd: { default: space.s6, [media.shell]: 0 },
+    marginBlockEnd: { default: space.s4, [media.shell]: 0 },
     marginBlockStart: { default: 0, [media.shell]: `calc(${space.s2} * -1)` },
     position: { default: "static", [media.shell]: "sticky" },
     top: {
@@ -140,6 +140,7 @@ const styles = stylex.create({
   viewportFixed: { maxBlockSize: PANEL_HEIGHT },
   viewportRail: {
     maxBlockSize: { default: "none", [media.shell]: PANEL_HEIGHT },
+    paddingBlockEnd: { default: 0, [media.shell]: space.s6 },
   },
   bar: {
     borderRadius: size.radius,

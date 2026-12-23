@@ -80,13 +80,15 @@ const panelOf = (collection: Collection, page: MergedPage) => {
 const bodyOf = (
   collection: Collection,
   page: MergedPage,
-  points: StripVersion[]
+  points: StripVersion[],
+  note: string | undefined
 ) => {
   if (page.at === "text") {
     return {
       kind: "merged-text",
       collection,
       lampiran: page.lampiran,
+      note,
     } satisfies DocumentBody;
   }
 
@@ -109,12 +111,25 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
 
   const points = pointsOf(collection, reading);
 
+  const explanation = version.text.explanation
+    ? `Penjelasan menurut teks asli ${version.base.label}.`
+    : undefined;
+
   const strip = {
     versions: points,
     base: version.base.href,
     merged: true,
     chosen: chosenPair(page.at === "comparison" ? page.comparison : undefined),
   } satisfies VersionStripView;
+
+  const notice = reading ? stripNotice(strip, page.comparable) : undefined;
+
+  const noted = notice !== undefined && "note" in notice ? notice : undefined;
+
+  const shown =
+    noted !== undefined && explanation !== undefined
+      ? { ...noted, note: `${noted.note} ${explanation}` }
+      : notice;
 
   return {
     jenis,
@@ -141,8 +156,13 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
     text: version.text,
     panel: panelOf(collection, page),
     related: relatedOf(collection),
-    body: bodyOf(collection, page, points),
-    notice: reading ? stripNotice(strip, page.comparable) : undefined,
+    body: bodyOf(
+      collection,
+      page,
+      points,
+      noted === undefined ? explanation : undefined
+    ),
+    notice: shown,
     comparing: !reading,
   } satisfies DocumentView;
 };

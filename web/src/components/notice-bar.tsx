@@ -1,53 +1,36 @@
 import * as stylex from "@stylexjs/stylex";
 import { For, Show } from "solid-js";
-import Info from "~icons/ph/info";
 import Warning from "~icons/ph/warning";
 
 import type { NoticeView } from "../lib/document-view.ts";
-import { button } from "../styles/button.ts";
 import { css } from "../styles/css.ts";
-import { color, media, size, space } from "../styles/tokens.stylex.ts";
+import { linkClass } from "../styles/link.ts";
+import { color, size, space } from "../styles/tokens.stylex.ts";
 
 const styles = stylex.create({
   bar: {
-    paddingBlock: space.s3,
-    paddingInline: space.s4,
-    alignItems: "center",
-    backgroundColor: color.backgroundSubtle,
+    paddingBlock: space.s1,
     borderInlineStartColor: color.lineStrong,
     borderInlineStartStyle: "solid",
-    borderInlineStartWidth: space.s1,
+    borderInlineStartWidth: 2,
     color: color.text,
-    columnGap: space.s4,
-    display: "flex",
-    flexWrap: "wrap",
     fontSize: size.sm,
     marginBlockEnd: space.s4,
-    rowGap: space.s3,
+    maxInlineSize: size.measure,
+    paddingInlineStart: space.s4,
   },
   older: { borderInlineStartColor: color.text },
-  message: {
-    margin: 0,
-    alignItems: "center",
-    columnGap: space.s2,
-    display: "flex",
-    flexBasis: { default: "100%", [media.tablet]: "auto" },
-    flexGrow: 1,
-    fontWeight: 600,
+  message: { margin: 0 },
+  which: { fontWeight: 600 },
+  icon: {
+    marginInlineEnd: space.s2,
+    verticalAlign: "-0.15em",
   },
-  icon: { flexShrink: 0 },
   note: {
     margin: 0,
     color: color.textMuted,
-    flexBasis: "100%",
     fontSize: size.xs,
-    fontWeight: 400,
-  },
-  links: {
-    columnGap: space.s2,
-    display: "flex",
-    flexWrap: "wrap",
-    rowGap: space.s2,
+    marginBlockStart: space.s1,
   },
 });
 
@@ -55,9 +38,10 @@ const noteOf = (notice: NoticeView) =>
   "note" in notice ? notice.note : undefined;
 
 /**
- * Above a law's text: which text this is and the buttons to move to another (decision 0060). A
- * merged text that is not the newest has a darker rule and a warning icon; the original and an amending law's page are
- * neutral. The words are page chrome; the law's text is never changed.
+ * Above a law's text, one inset line (decision 0060): which text this is and links to move to
+ * another, then a muted note on how it was made. A merged text that is not the newest has a darker
+ * rule and a warning icon; the original and an amending law's page are neutral. The words are page
+ * chrome; the law's text is never changed.
  */
 export const NoticeBar = (props: { notice: NoticeView }) => (
   <div
@@ -68,24 +52,21 @@ export const NoticeBar = (props: { notice: NoticeView }) => (
     )}
   >
     <p class={css(styles.message)}>
-      {props.notice.kind === "older-version" ? (
+      <Show when={props.notice.kind === "older-version"}>
         <Warning class={css(styles.icon)} aria-hidden="true" />
-      ) : (
-        <Info class={css(styles.icon)} aria-hidden="true" />
-      )}
-      {props.notice.text}
-    </p>
-    <Show when={props.notice.links.length > 0}>
-      <div class={css(styles.links)}>
-        <For each={props.notice.links} keyed={false}>
-          {(link) => (
-            <a class={css(button.base)} href={link().href}>
+      </Show>
+      <span class={css(styles.which)}>{props.notice.text}</span>
+      <For each={props.notice.links} keyed={false}>
+        {(link) => (
+          <>
+            {" · "}
+            <a class={linkClass} href={link().href}>
               {link().label}
             </a>
-          )}
-        </For>
-      </div>
-    </Show>
+          </>
+        )}
+      </For>
+    </p>
     <Show when={noteOf(props.notice)}>
       {(note) => <p class={css(styles.note)}>{note()}</p>}
     </Show>

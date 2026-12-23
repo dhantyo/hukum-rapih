@@ -241,9 +241,9 @@ const Point = (props: {
             : textLabel(props.version.label)}
         </span>
         <span class={css(styles.detail)}>
-          <Show when={props.version.date}>
-            {(date) => tanggalSingkat(date())}
-          </Show>
+          {isPresent(props.version.date)
+            ? tanggalSingkat(props.version.date)
+            : undefined}
           {laws(by, isPresent(props.version.date))}
         </span>
       </span>
