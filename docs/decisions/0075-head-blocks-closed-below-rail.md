@@ -14,8 +14,8 @@ on its start edge. The design review of 2026-12-18 recorded the gap.
 - **The version strip is a closed line below 1344px**: "Versi", then the version being read
   ("Teks setelah UU 1/2024 · 2 Jan 2024"), then a chevron that opens it. It is the same
   `RailBlock` (`web/src/components/rail-block.tsx`) as the fact blocks of decision 0050, with no
-  heading in the rail, where the strip stays open as before. In a comparison it starts closed too:
-  the column headers name the two versions.
+  heading in the rail, where the strip stays open as before. A comparison has no version being read,
+  so its strip stays open across the page and marks the two compared versions.
 - **The notice is inset text** (supersedes the look in decision 0060): a 2px rule on its start
   edge, no fill, which text this is in semibold, and the ways to another text as inline links after a
   middle dot rather than buttons. The note on automatic assembly sits under it in the small muted

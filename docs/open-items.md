@@ -42,10 +42,6 @@ Known gaps and agreed work not done yet. Remove an item when it ships.
 - UU 20/2002 (Ketenagalistrikan) is filed by BPK under "Ilmu Pengetahuan dan Teknologi", unlike UU 15/1985 and UU 30/2009, so it is drawn pale in "Pertambangan Migas, Mineral dan Energi", on UU 15/1985's line: MK ruling 001-021-022/PUU-I/2003 struck all of it on 15 December 2004 and its reasoning says UU 15/1985 applies again (decisions 0068 to 0070). Its law page still shows BPK's "Berlaku" (decision 0031 is open).
 - One MK ruling has no date (2026-12-20): 1/PUU-VIII/2010 (UU 3/1997) prints "tanggal dua puluh empat tahun dua ribu sebelas", with no month, so none is read.
 - Dev warns `RUN_WITH_ANCESTOR_OWNER` from inside `<Router>` (`app.tsx`) when `/peraturan/` loads with a query (seen 2026-12-23 on `/peraturan/?q=perkawinan`); the page hydrates and searches.
-- Design review of 2026-12-18 (rendered from the full corpus at 1440px and 390px; not done yet):
-  - Lists of laws: titles are underlined on `/peraturan/` and not on the home page (`law-rows.tsx`, `regulation-rows.tsx`); pick one.
-  - Comparison bar: two legends side by side (the icon marks and the tint swatches); "Tutup" looks unlike "Tukar kolom". One legend, each kind once with its mark and tint.
-  - `/peraturan/`: the filter labels touch the search field. Home: the search field has a 2px ink border that no other field has, beside a 1px button (`routes/home.tsx`; use `field.base`).
 
 ## Sources
 

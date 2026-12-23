@@ -114,12 +114,8 @@ export const DocumentPage = (props: { view: DocumentView }) => {
           <>
             <Status status={props.view.status} />
             <Show when={props.view.versions}>
-              {(strip) => (
-                <RailBlock
-                  title="Versi"
-                  summary={readingNow(strip().versions)}
-                  headed={false}
-                >
+              {(strip) => {
+                const shown = () => (
                   <VersionStrip
                     versions={strip().versions}
                     base={strip().base}
@@ -127,8 +123,22 @@ export const DocumentPage = (props: { view: DocumentView }) => {
                     compare={strip().compare}
                     chosen={strip().chosen}
                   />
-                </RailBlock>
-              )}
+                );
+
+                return (
+                  <Show when={readingNow(strip().versions)} fallback={shown()}>
+                    {(summary) => (
+                      <RailBlock
+                        title="Versi"
+                        summary={summary()}
+                        headed={false}
+                      >
+                        {shown()}
+                      </RailBlock>
+                    )}
+                  </Show>
+                );
+              }}
             </Show>
             <Related sections={props.view.related} />
           </>

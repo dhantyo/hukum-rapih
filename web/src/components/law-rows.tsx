@@ -27,7 +27,10 @@ const styles = stylex.create({
     borderBlockEndStyle: "solid",
     borderBlockEndWidth: 1,
   },
-  title: { textDecoration: "none", fontWeight: 600 },
+  title: {
+    textDecoration: { default: "none", ":hover": "underline" },
+    fontWeight: 600,
+  },
   meta: {
     color: color.textMuted,
     fontSize: size.sm,

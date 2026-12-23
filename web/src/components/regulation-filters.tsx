@@ -37,6 +37,7 @@ const styles = stylex.create({
     borderBlockEndWidth: 1,
     display: "flex",
     flexWrap: "wrap",
+    marginBlockStart: space.s4,
     paddingBlockEnd: space.s3,
   },
   field: {
