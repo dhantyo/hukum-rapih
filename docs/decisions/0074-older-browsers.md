@@ -15,10 +15,14 @@ kept its unfiltered list. Simulated 2026-12-23 by deleting those features in a c
 - **Calls newer than that are polyfilled** in `web/src/client-setup.ts`, one core-js module per
   feature (`Array.prototype.at`, `findLast`, `toReversed`, `toSorted`, `with`, `Map.groupBy`,
   `Object.hasOwn`, `String.prototype.at`). Each patches only a browser that lacks the feature.
-  The Solid plugin's `start.clientSetup` imports the file before anything else of the app.
+  The Solid plugin's `start.clientSetup` imports the file before anything else of the app, and a
+  `codeSplitting` group in `web/vite.config.ts` puts it and core-js in a chunk of their own. In the
+  entry chunk they ran only after every chunk it imports, too late for `search-data`, which calls
+  `toSorted` as it loads (2026-12-23: the first release of this fix still failed in production).
 - **A new call to a newer feature needs its module there.** Check the built assets with
   `grep -l -- '.toSorted(' web/dist/client/assets/*.js` and the like, and test as above: delete
-  the feature in an init script and load the page.
+  the feature in an init script and load the page, on a production build (`vite preview`): the
+  dev server loads each module on its own and hides an ordering fault.
 - Pagefind's own scripts (`search-index/<release>/pagefind*.js`) are not built by us; they need only
   WebAssembly and a Worker.
 
