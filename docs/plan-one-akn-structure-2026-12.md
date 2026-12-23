@@ -228,7 +228,14 @@ Each step is one PR. A step is merged when CI's `regression` and `report` jobs a
    budget laws of 2013-15 whose columns run together (UU 23/2013, UU 14/2015, UU 3/2015), and
    the 2003 files, where no table is read now.
 7. **PP and Perpres**: the same parser over the stored texts, measured with the self-checks, then
-   imported as records with relations first (decision 0032).
+   imported as records with relations first (decision 0032). Measured 2026-12-23 with
+   `scripts/type_report.py` (parser v33, files in name order, not yet a record's `file_order`):
+   of 4,744 PP, 4,195 pass every self-check, 20 give no pasal and 3 have no stored text (the files
+   that do not open); the most failed checks are word coverage (210), `missed_heading` (131),
+   `pasal_gap` (112) and `no_closing_date` (100). Of 2,672 Perpres, 1,984 pass, 14 give no pasal
+   and 11 have no stored text; word coverage fails in 598 (all at 0.90 or above), every other
+   check in under 35, and 5 make XML the schema refuses (control characters, a heading read in
+   the closing).
 8. **Penetapan Presiden and other 1959-1966 kinds**: find where they are first (survey 10).
 9. **Phase 3**: Perda in their own repository on this shape, after a sample of Perdasus, Perdais
    and provincial Qanun is read.
