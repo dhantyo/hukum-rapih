@@ -27,6 +27,8 @@ laws the decisions under MEMUTUSKAN ran into one paragraph ("MEMUTUSKAN: Mencabu
 
 ## What we gave up
 
-- A decision run into the text of another ("… Kedua: Menetapkan …") stays in that text.
+- A decision run into the text of another ("… Kedua: Menetapkan …") stays in that text, unless it
+  has the next Roman number ("I. Mencabut: … II. Menetapkan: …", 2026-12-23: UU 1/1962): then it is
+  cut off as a point of its own.
 - A text whose parts are not named (a Pembukaan with no head, as the UUD 1945's) shows its
   paragraphs as before.

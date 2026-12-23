@@ -19,6 +19,8 @@ def test_page_turn_words_and_split_page_numbers_are_dropped():
     assert _clean_page(page, first_page=False) == ["Pasal 2", "Isi pasal."]
     assert _clean_page(["teks", "d. bahwa . . ."], first_page=False) == ["teks"]
     assert _clean_page(["teks", "MEMUTUSKAN :.."], first_page=False) == ["teks"]
+    # 2026-12-23: UU 1/1962 prints the heading's own full stop before the ellipsis
+    assert _clean_page(["teks", "Pasal 2. …"], first_page=False) == ["teks"]
 
 
 def test_page_turn_words_in_the_middle_of_a_pdf_page():           # UU 19/2001, UU 12/1964

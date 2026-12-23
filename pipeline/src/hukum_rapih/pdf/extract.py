@@ -383,8 +383,8 @@ def _clean_page(raw: list[str], first_page: bool, header_cut: bool = False) -> l
 
 
 # Page-turn words ("catchwords"): the first words of the next page, printed at the foot of a
-# page and ending in an ellipsis: "Pasal 2…", "d. bahwa . . .", "MEMUTUSKAN :..".
-PAGE_TURN_ENDINGS = {"…", "….", "...", "....", ":..", ":...", ":…", ":…."}
+# page and ending in an ellipsis: "Pasal 2…", "Pasal 2. …", "d. bahwa . . .", "MEMUTUSKAN :..".
+PAGE_TURN_ENDINGS = {"…", "….", ".…", "...", "....", ":..", ":...", ":…", ":…."}
 
 
 def is_page_turn(line: str) -> bool:
