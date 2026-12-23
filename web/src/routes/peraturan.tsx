@@ -24,6 +24,7 @@ import {
 } from "../components/search-results.tsx";
 import { useHydrated } from "../lib/after-hydration.ts";
 import type { Catalog } from "../lib/catalog-record.ts";
+import { queryOf } from "../lib/paths.ts";
 import { draftBillsQuery, overviewQuery } from "../lib/queries.ts";
 import { rankRegulations } from "../lib/regulation-search.ts";
 import {
@@ -85,7 +86,9 @@ const Peraturan = (props: RouteProps<"/peraturan">) => {
 
   // WARNING: prerendered pages have no query string, so the text and filters apply only after hydration.
   const search = () =>
-    hydrated() ? v.parse(regulationsSearch, props.location.query) : NO_FILTER;
+    hydrated()
+      ? v.parse(regulationsSearch, queryOf(props.location.search))
+      : NO_FILTER;
 
   const addressed = () => search().q;
   const text = () => typed() ?? addressed();

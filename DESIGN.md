@@ -91,8 +91,8 @@ the strip across, and each block is one closed line that opens it. Nothing in
 the panel ends before the panel does: its scrollbar sits in the gutter. The text of a contents row and
 the grid of its pasal share one left edge. Up to 960px (and, on a page that compares versions,
 up to 1343px) the panel is a
-drawer from the left over the text (`--scrim` behind it), opened from a slim chevron tab on the
-left edge (12px wide, 44px touch target): tap it, or pull it right and the drawer follows the
+drawer from the left over the text (`--scrim` behind it), opened from a chevron tab on the
+left edge (`size.tab` wide, 44px touch target; the page's start edge clears it): tap it, or pull it right and the drawer follows the
 finger; push the drawer left to close. Past a third of its width or a flick it opens / closes,
 otherwise it goes back. Escape, the scrim or a link also close it; the page behind is inert.
 

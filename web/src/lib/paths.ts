@@ -8,6 +8,14 @@ import {
   siteJenis,
 } from "./schemas.ts";
 
+/**
+ * The fields of an address's query string (`location.search`), the last value of a repeated key.
+ * The router's own `location.query` makes a memo for each key the first time it is read, under the
+ * router's owner, which Solid warns of (`RUN_WITH_ANCESTOR_OWNER`) and which can shift hydration ids.
+ */
+export const queryOf = (search: string) =>
+  Object.fromEntries(new URLSearchParams(search));
+
 export const slashed = (path: { toString: () => string }) => {
   const href = path.toString();
 

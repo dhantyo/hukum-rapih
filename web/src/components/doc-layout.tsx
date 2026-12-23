@@ -31,6 +31,9 @@ const BELOW_SHELL = "@media (min-width: 961px) and (max-width: 1343px)";
 
 const DRAGGED = ":is([data-dragging])";
 const TAB_BORDER = "1px";
+
+// WARNING: the drawer tab is fixed over the page's start edge, so a page with one clears it by this much more than the page padding.
+const CLEAR_TAB = `calc(${size.tab} + ${space.s2} - ${space.s4})`;
 const BAR_SHOWN = ":is([data-visible])";
 const PANEL_HEIGHT = `calc(100vh - ${space.s6} - ${size.header})`;
 
@@ -95,6 +98,16 @@ const styles = stylex.create({
       default: `${size.panel} ${size.gutter} minmax(0, 1fr)`,
       [media.tablet]: "minmax(0, 1fr)",
       [media.shell]: `${size.panel} ${size.gutter} minmax(0, 1fr) ${size.gutter} ${size.rail}`,
+    },
+  },
+  besideTab: {
+    paddingInlineStart: { default: 0, [media.tablet]: CLEAR_TAB },
+  },
+  besideTabComparing: {
+    paddingInlineStart: {
+      [BELOW_SHELL]: CLEAR_TAB,
+      default: 0,
+      [media.tablet]: CLEAR_TAB,
     },
   },
   meta: {
@@ -375,7 +388,13 @@ export const DocLayout = (props: {
   const [drawerOpen, setDrawerOpen] = createSignal(false);
 
   return (
-    <main class={css(styles.shell, wide() && styles.shellComparing)}>
+    <main
+      class={css(
+        styles.shell,
+        wide() && styles.shellComparing,
+        hasPanel() && (wide() ? styles.besideTabComparing : styles.besideTab)
+      )}
+    >
       <div class={css(styles.full)}>
         <Breadcrumbs crumbs={props.crumbs} flush={props.flushCrumbs} />
       </div>

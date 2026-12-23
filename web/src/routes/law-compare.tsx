@@ -8,7 +8,7 @@ import { DocumentPage } from "../components/document-page.tsx";
 import { PageTitle } from "../components/page-title.tsx";
 import { mergedSlug, pageTitle } from "../lib/law-page.ts";
 import { mergedView } from "../lib/merged-view.ts";
-import { LATEST, lawUrl } from "../lib/paths.ts";
+import { LATEST, lawUrl, queryOf } from "../lib/paths.ts";
 import { collectionQuery, lawQuery } from "../lib/queries.ts";
 import { compareSearch } from "../lib/schemas.ts";
 import NotFound from "./not-found.tsx";
@@ -55,7 +55,10 @@ const LawCompare = (props: RouteProps<"/:jenis/:nomor?/:tahun/bandingkan">) => {
                             release();
                           }}
                           search={() =>
-                            v.parse(compareSearch, props.location.query)
+                            v.parse(
+                              compareSearch,
+                              queryOf(props.location.search)
+                            )
                           }
                         />
                       </Loading>

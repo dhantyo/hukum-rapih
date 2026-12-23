@@ -34,5 +34,7 @@ unchanged: the row positions match the live site.
   a phone. A link in the line is still the one place Bandingkan lives.
 - **The topics and the status on one line with the strip**: not tried; the topic names are as long as
   the records give them, and two topics wrap to three lines on a phone.
-- The drawer's tab (PR 143, made bigger on request) still covers the first letters of the lines it
-  sits over on a phone.
+- **12px of a narrow screen's width** on a page with the drawer's tab: the tab (PR 143, made bigger
+  on request) is fixed over the start edge and covered the first letter of each line under it, so the
+  page clears it (`CLEAR_TAB` in `web/src/components/doc-layout.tsx`); its text starts 12px further in
+  than the header's.
