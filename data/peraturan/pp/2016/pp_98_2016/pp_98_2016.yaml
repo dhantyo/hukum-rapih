@@ -1,0 +1,62 @@
+id: pp_98_2016
+akn: /akn/id/act/pp/2016/98
+type: pp
+number: '98'
+year: 2016
+title: Peraturan Pemerintah Nomor 98 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Rajawali Nusantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5819/pp-no-98-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28158/PP%20Nomor%2098%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_98_2016_2016-12-31
+  kind: asli
+  source: official
+  date: '2016-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_98_2016_2016-12-31.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee0b5fae1aaba7b3541035593419c97949b4a8be318d466f8cd31744caf4439d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+    ocr_unknown_rate: 0.0088
+tanggal_pengundangan: '2016-12-31'
+tanggal_berlaku: '2016-12-31'
+lembaran_negara: 'LN. 2016 No. 365, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5819
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28158/PP%20Nomor%2098%20Tahun%202016.pdf
+    bpk_file_id: 28158
+    filename: PP Nomor 98 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_98_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee0b5fae1aaba7b3541035593419c97949b4a8be318d466f8cd31744caf4439d
+    bytes: 441443
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

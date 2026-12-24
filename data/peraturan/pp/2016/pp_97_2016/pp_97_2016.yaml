@@ -1,0 +1,62 @@
+id: pp_97_2016
+akn: /akn/id/act/pp/2016/97
+type: pp
+number: '97'
+year: 2016
+title: Peraturan Pemerintah Nomor 97 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Boma Bisma Indra
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Boma Bisma Indra
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5818/pp-no-97-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28155/PP%20Nomor%2097%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_97_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_97_2016_2016-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: faf7aefbebbf8b7f958c1871918383f6bd17314ec5f2f4e39a8f52ad5044797c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0172
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016 No. 362, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5818
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28155/PP%20Nomor%2097%20Tahun%202016.pdf
+    bpk_file_id: 28155
+    filename: PP Nomor 97 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_97_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: faf7aefbebbf8b7f958c1871918383f6bd17314ec5f2f4e39a8f52ad5044797c
+    bytes: 709364
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

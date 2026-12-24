@@ -1,0 +1,75 @@
+id: pp_14_2017
+akn: /akn/id/act/pp/2017/14
+type: pp
+number: '14'
+year: 2017
+title: Peraturan Pemerintah Nomor 14 Tahun 2017 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 63 Tahun 2005 tentang Sistem Manajemen Sumber Daya Manusia Komisi
+  Pemberantasan Korupsi
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 63 Tahun 2005 tentang Sistem
+  Manajemen Sumber Daya Manusia Komisi Pemberantasan Korupsi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5833/pp-no-14-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40732/PP%2014%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2017_2017-04-11
+  kind: asli
+  source: official
+  date: '2017-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_14_2017_2017-04-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9558dc8e17cda70a5618f091db746c4556fa160e857457cf8fc7990579883da
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+    ocr_unknown_rate: 0.0047
+tanggal_pengundangan: '2017-04-12'
+tanggal_berlaku: '2017-04-12'
+lembaran_negara: 'LN. 2017/No. 78, TLN NO.6043, LL SETNEG : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TINDAK PIDANA KORUPSI, PENCEGAHAN KORUPSI - STRUKTUR ORGANISASI
+bpk:
+  id: 5833
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40732/PP%2014%20Tahun%202017.pdf
+    bpk_file_id: 40732
+    filename: PP 14 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_14_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9558dc8e17cda70a5618f091db746c4556fa160e857457cf8fc7990579883da
+    bytes: 323195
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_103_2012
+      citation: PP No. 103 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 63 Tahun 2005 Tentang Sistem
+        Manajemen Sumber Daya Manusia Komisi Pemberantasan Korupsi
+      url: https://peraturan.bpk.go.id/Details/5318/pp-no-103-tahun-2012
+      note: null
+    - id: pp_63_2005
+      citation: PP No. 63 Tahun 2005
+      tentang: Sistem Manajemen Sumber Daya Manusia Komisi Pemberantasan Korupsi
+      url: https://peraturan.bpk.go.id/Details/49838/pp-no-63-tahun-2005
+      note: null
+uji_materi: null

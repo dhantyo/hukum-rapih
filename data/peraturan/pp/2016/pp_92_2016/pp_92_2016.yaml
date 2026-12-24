@@ -1,0 +1,62 @@
+id: pp_92_2016
+akn: /akn/id/act/pp/2016/92
+type: pp
+number: '92'
+year: 2016
+title: Peraturan Pemerintah Nomor 92 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Jaminan Kredit
+  Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Jaminan Kredit Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5813/pp-no-92-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28142/PP%20Nomor%2092%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_92_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_92_2016_2016-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24fbf73533275382d21a2219c1571b48ecd28b957f3c1177be1695a29ccf1845
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016 No. 357, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5813
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28142/PP%20Nomor%2092%20Tahun%202016.pdf
+    bpk_file_id: 28142
+    filename: PP Nomor 92 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_92_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24fbf73533275382d21a2219c1571b48ecd28b957f3c1177be1695a29ccf1845
+    bytes: 315397
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_73_2016
+akn: /akn/id/act/pp/2016/73
+type: pp
+number: '73'
+year: 2016
+title: Peraturan Pemerintah Nomor 73 Tahun 2016 tentang Pajak Penghasilan atas Program
+  Jaminan Sosial yang Diselenggarakan Badan Penyelenggara Jaminan Sosial
+tentang: Pajak Penghasilan atas Program Jaminan Sosial yang Diselenggarakan Badan
+  Penyelenggara Jaminan Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5794/pp-no-73-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27849/PP%20Nomor%2073%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_73_2016_2016-12-30.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 05e4331669b74f07191e29aac0d4e68f0a8a00819bbbca6634081163ff49d27f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016 No. 326, TLN No. 6007, LL SETNEG : 9 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - PERPAJAKAN
+bpk:
+  id: 5794
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27849/PP%20Nomor%2073%20Tahun%202016.pdf
+    bpk_file_id: 27849
+    filename: PP Nomor 73 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_73_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 05e4331669b74f07191e29aac0d4e68f0a8a00819bbbca6634081163ff49d27f
+    bytes: 1213813
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

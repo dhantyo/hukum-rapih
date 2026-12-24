@@ -1,0 +1,60 @@
+id: pp_9_2017
+akn: /akn/id/act/pp/2017/9
+type: pp
+number: '9'
+year: 2017
+title: Peraturan Pemerintah Nomor 9 Tahun 2017 tentang Pedoman Register Perkara Anak
+  Dan Anak Korban
+tentang: Pedoman Register Perkara Anak Dan Anak Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5829/pp-no-9-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40724/PP%209%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2017_2017-03-13
+  kind: asli
+  source: official
+  date: '2017-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_9_2017_2017-03-13.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de944b6deb234d568916831f2ced13456f5d257221d271c524d094a06cee173f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 64
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0183
+tanggal_pengundangan: '2017-03-16'
+tanggal_berlaku: '2017-03-16'
+lembaran_negara: 'LN. 2017 No. 49, TLN No.6033, LL SETNEG : 20 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 5829
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40724/PP%209%20TAHUN%202017.pdf
+    bpk_file_id: 40724
+    filename: PP 9 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_9_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de944b6deb234d568916831f2ced13456f5d257221d271c524d094a06cee173f
+    bytes: 1220548
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

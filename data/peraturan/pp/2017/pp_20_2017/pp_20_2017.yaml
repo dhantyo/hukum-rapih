@@ -1,0 +1,61 @@
+id: pp_20_2017
+akn: /akn/id/act/pp/2017/20
+type: pp
+number: '20'
+year: 2017
+title: Peraturan Pemerintah Nomor 20 Tahun 2017 tentang Pengendalian Impor atau Ekspor
+  Barang yang Diduga Merupakan atau Berasal dari Hasil Pelanggaran Hak Kekayaan Intelektual
+tentang: Pengendalian Impor atau Ekspor Barang yang Diduga Merupakan atau Berasal
+  dari Hasil Pelanggaran Hak Kekayaan Intelektual
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51479/pp-no-20-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40755/PP%2020%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_2017_2017-05-30
+  kind: asli
+  source: official
+  date: '2017-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_20_2017_2017-05-30.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: af45778c98d1ab3fafe2f1adacab3b905aca1ab94a670558acd343ffccde3bbe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2017-06-02'
+tanggal_berlaku: '2017-08-01'
+lembaran_negara: 'LN. 2017/No. 108, TLN No. 6059, LL SETNEG : 13 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 51479
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40755/PP%2020%20Tahun%202017.pdf
+    bpk_file_id: 40755
+    filename: PP 20 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_20_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af45778c98d1ab3fafe2f1adacab3b905aca1ab94a670558acd343ffccde3bbe
+    bytes: 1314835
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

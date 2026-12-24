@@ -1,0 +1,73 @@
+id: pp_6_2017
+akn: /akn/id/act/pp/2017/6
+type: pp
+number: '6'
+year: 2017
+title: Peraturan Pemerintah Nomor 6 Tahun 2017 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 56 Tahun 2009 tentang Penyelenggaraan Perkeretaapian
+tentang: Perubahan atas Peraturan Pemerintah Nomor 56 Tahun 2009 tentang Penyelenggaraan
+  Perkeretaapian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5826/pp-no-6-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40670/PP%206%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2017_2017-02-20
+  kind: asli
+  source: official
+  date: '2017-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_6_2017_2017-02-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 276a9bebcf4139b680f538cb500fc14248360a950ba03d7c78b280bf2603b6a0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2017-02-21'
+tanggal_berlaku: '2017-02-21'
+lembaran_negara: 'LN. 2017 No. 29, TLN No. 6022, LL SETNEG : 24 HLM'
+subjek: BUMN - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 5826
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40670/PP%206%20TAHUN%202017.pdf
+    bpk_file_id: 40670
+    filename: PP 6 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_6_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 276a9bebcf4139b680f538cb500fc14248360a950ba03d7c78b280bf2603b6a0
+    bytes: 3172343
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_33_2021
+      citation: PP No. 33 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perkeretaapian
+      url: https://peraturan.bpk.go.id/Details/161889/pp-no-33-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_56_2009
+      citation: PP No. 56 Tahun 2009
+      tentang: Penyelenggaraan Perkeretaapian
+      url: https://peraturan.bpk.go.id/Details/4982/pp-no-56-tahun-2009
+      note: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_10_2017
+akn: /akn/id/act/pp/2017/10
+type: pp
+number: '10'
+year: 2017
+title: Peraturan Pemerintah Nomor 10 Tahun 2017 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 51 Tahun 2010 Tentang Pendirian Perusahaan Penerbit Surat Berharga Syariah
+  Negara Indonesia II
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 51 Tahun 2010 Tentang Pendirian
+  Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5830/pp-no-10-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/261133/PP%20Nomor%2010%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2017_2017-03-22
+  kind: asli
+  source: official
+  date: '2017-03-22'
+  date_basis: tanggal_penetapan
+  text: pp_10_2017_2017-03-22.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49a37b49daf5cbff452517618c84910b14f4a8db0b080d0b0fa0c214b520bf45
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2017-03-23'
+tanggal_berlaku: '2017-03-23'
+lembaran_negara: 'LN. 2017 No. 58, LL SETNEG : 4 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5830
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261133/PP%20Nomor%2010%20Tahun%202017.pdf
+    bpk_file_id: 261133
+    filename: PP Nomor 10 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_10_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 49a37b49daf5cbff452517618c84910b14f4a8db0b080d0b0fa0c214b520bf45
+    bytes: 198882
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_51_2010
+      citation: PP No. 51 Tahun 2010
+      tentang: Pendirian Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia
+        II
+      url: https://peraturan.bpk.go.id/Details/5071/pp-no-51-tahun-2010
+      note: null
+uji_materi: null

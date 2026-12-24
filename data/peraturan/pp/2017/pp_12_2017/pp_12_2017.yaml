@@ -1,0 +1,66 @@
+id: pp_12_2017
+akn: /akn/id/act/pp/2017/12
+type: pp
+number: '12'
+year: 2017
+title: Peraturan Pemerintah Nomor 12 Tahun 2017 tentang Pembinaan dan Pengawasan Penyelenggaraan
+  Pemerintahan Daerah
+tentang: Pembinaan dan Pengawasan Penyelenggaraan Pemerintahan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5832/pp-no-12-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40729/PP%2012%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2017_2017-04-05
+  kind: asli
+  source: official
+  date: '2017-04-05'
+  date_basis: tanggal_penetapan
+  text: pp_12_2017_2017-04-05.txt
+  pasal_count: 52
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f486c9d63d04eb5065912e475a575a91d418f28f35121480050e15f47507a50
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 87
+  ocr_unknown: 344
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0268
+tanggal_pengundangan: '2017-04-07'
+tanggal_berlaku: '2017-04-07'
+lembaran_negara: 'LN. 2017/No. 73, TLN No. 6041, LL SETNEG : 56HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 5832
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40729/PP%2012%20TAHUN%202017.pdf
+    bpk_file_id: 40729
+    filename: PP 12 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_12_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f486c9d63d04eb5065912e475a575a91d418f28f35121480050e15f47507a50
+    bytes: 4953664
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_79_2005
+      citation: PP No. 79 Tahun 2005
+      tentang: Pedoman Pembinaan Dan Pengawasan Penyelenggaraan Pemerintahan Daerah
+      url: https://peraturan.bpk.go.id/Details/49873/pp-no-79-tahun-2005
+      note: null
+uji_materi: null

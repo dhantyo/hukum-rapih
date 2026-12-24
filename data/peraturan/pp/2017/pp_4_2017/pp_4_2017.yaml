@@ -1,0 +1,74 @@
+id: pp_4_2017
+akn: /akn/id/act/pp/2017/4
+type: pp
+number: '4'
+year: 2017
+title: Peraturan Pemerintah Nomor 4 Tahun 2017 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 8 Tahun 2005 tentang Tata Kerja dan Susunan Organisasi Lembaga
+  Kerja Sama Tripartit
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 8 Tahun 2005 tentang Tata
+  Kerja dan Susunan Organisasi Lembaga Kerja Sama Tripartit
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5824/pp-no-4-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40662/PP%204%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2017_2017-02-02
+  kind: asli
+  source: official
+  date: '2017-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_4_2017_2017-02-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: efa8c139914dea2ffe8856403e4d2445f6c8a99d804b5a66cd3a3fa45555c2ab
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2017-02-03'
+tanggal_berlaku: '2017-02-03'
+lembaran_negara: 'LN. 2017 No. 22, TLN No.6020, LL SETNEG : 8 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 5824
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40662/PP%204%20TAHUN%202017.pdf
+    bpk_file_id: 40662
+    filename: PP 4 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_4_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: efa8c139914dea2ffe8856403e4d2445f6c8a99d804b5a66cd3a3fa45555c2ab
+    bytes: 835262
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_46_2008
+      citation: PP No. 46 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 8 Tahun 2005 Tentang Tata
+        Kerja Dan Susunan Organisasi Lembaga Kerja Sama Tripartit
+      url: https://peraturan.bpk.go.id/Details/4860/pp-no-46-tahun-2008
+      note: null
+    - id: pp_8_2005
+      citation: PP No. 8 Tahun 2005
+      tentang: Tata Kerja Dan Susunan Organisasi Lembaga Kerja Sama Tripartit
+      url: https://peraturan.bpk.go.id/Details/49323/pp-no-8-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_80_2016
+akn: /akn/id/act/pp/2016/80
+type: pp
+number: '80'
+year: 2016
+title: Peraturan Pemerintah Nomor 80 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Sarana Multi Infrastruktur
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Sarana Multi Infrastruktur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5801/pp-no-80-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27907/PP%20Nomor%2080%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_80_2016_2016-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2bfd8daa4ab0d9533edb1a131835f3760683403e6cce1dc5e48be2755bc209f4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016 No. 333, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 5801
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27907/PP%20Nomor%2080%20Tahun%202016.pdf
+    bpk_file_id: 27907
+    filename: PP Nomor 80 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_80_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2bfd8daa4ab0d9533edb1a131835f3760683403e6cce1dc5e48be2755bc209f4
+    bytes: 360197
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

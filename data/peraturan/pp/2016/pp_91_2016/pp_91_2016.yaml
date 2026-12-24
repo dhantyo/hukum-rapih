@@ -1,0 +1,62 @@
+id: pp_91_2016
+akn: /akn/id/act/pp/2016/91
+type: pp
+number: '91'
+year: 2016
+title: Peraturan Pemerintah Nomor 91 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) Pt
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) Pt Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5812/pp-no-91-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28141/PP%20Nomor%2091%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_91_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_91_2016_2016-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8becd0f5d7a3139a734ffae80c6cd23d31a4ebaf9f4c5376556cac1b745e6c7a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016 No. 356, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5812
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28141/PP%20Nomor%2091%20Tahun%202016.pdf
+    bpk_file_id: 28141
+    filename: PP Nomor 91 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_91_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8becd0f5d7a3139a734ffae80c6cd23d31a4ebaf9f4c5376556cac1b745e6c7a
+    bytes: 291541
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

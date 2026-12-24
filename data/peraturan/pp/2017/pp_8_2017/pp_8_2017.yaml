@@ -1,0 +1,61 @@
+id: pp_8_2017
+akn: /akn/id/act/pp/2017/8
+type: pp
+number: '8'
+year: 2017
+title: Peraturan Pemerintah Nomor 8 Tahun 2017 tentang Tata Cara Pelaksanaan Koordinasi,
+  Pemantauan, Evaluasi, Dan Pelaporan Sistem Peradilan Pidana Anak
+tentang: Tata Cara Pelaksanaan Koordinasi, Pemantauan, Evaluasi, Dan Pelaporan Sistem
+  Peradilan Pidana Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-03-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5828/pp-no-8-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40677/PP%208%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2017_2017-03-06
+  kind: asli
+  source: official
+  date: '2017-03-06'
+  date_basis: tanggal_penetapan
+  text: pp_8_2017_2017-03-06.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53d240289bb8eaaaf0737c9067d58f353c78244d676a459b6514a61d5c1e2a38
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2017-03-08'
+tanggal_berlaku: '2017-03-08'
+lembaran_negara: 'LN. 2017 No. 40, TLN No. 6027, LL SETNEG : 8 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 5828
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40677/PP%208%20TAHUN%202017.pdf
+    bpk_file_id: 40677
+    filename: PP 8 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_8_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53d240289bb8eaaaf0737c9067d58f353c78244d676a459b6514a61d5c1e2a38
+    bytes: 1103500
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

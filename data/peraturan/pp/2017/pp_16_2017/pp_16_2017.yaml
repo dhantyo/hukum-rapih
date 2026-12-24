@@ -1,0 +1,62 @@
+id: pp_16_2017
+akn: /akn/id/act/pp/2017/16
+type: pp
+number: '16'
+year: 2017
+title: Peraturan Pemerintah Nomor 16 Tahun 2017 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Angkasa Pura II
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Angkasa Pura II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5835/pp-no-16-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40735/PP%2016%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2017_2017-04-20
+  kind: asli
+  source: official
+  date: '2017-04-20'
+  date_basis: tanggal_penetapan
+  text: pp_16_2017_2017-04-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 00e5fb99e2596c8b6cf221d2ff02fa11dc8e250f4e1bb7d022f489d584057718
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0199
+tanggal_pengundangan: '2017-04-21'
+tanggal_berlaku: '2017-04-21'
+lembaran_negara: 'LN. 2017/No. 89, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5835
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40735/PP%2016%20Tahun%202017.pdf
+    bpk_file_id: 40735
+    filename: PP 16 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_16_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 00e5fb99e2596c8b6cf221d2ff02fa11dc8e250f4e1bb7d022f489d584057718
+    bytes: 1078413
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

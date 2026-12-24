@@ -1,0 +1,61 @@
+id: pp_90_2016
+akn: /akn/id/act/pp/2016/90
+type: pp
+number: '90'
+year: 2016
+title: Peraturan Pemerintah Nomor 90 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham PT Perkebunan Nusantara VIII
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  PT Perkebunan Nusantara VIII
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65006/pp-no-90-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/55301/PP%20Nomor%2090%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_90_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_90_2016_2016-12-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 217a691de0e088363a730a1a18876eafe965d4e15a859dba8c8c80788ac991e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+    ocr_unknown_rate: 0.0068
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: 'LN. 2016/No.352, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 65006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55301/PP%20Nomor%2090%20Tahun%202016.pdf
+    bpk_file_id: 55301
+    filename: PP Nomor 90 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_90_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 217a691de0e088363a730a1a18876eafe965d4e15a859dba8c8c80788ac991e9
+    bytes: 399770
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

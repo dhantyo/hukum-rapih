@@ -1,0 +1,67 @@
+id: pp_13_2017
+akn: /akn/id/act/pp/2017/13
+type: pp
+number: '13'
+year: 2017
+title: Peraturan Pemerintah Nomor 13 Tahun 2017 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 26 Tahun 2008 Tentang Rencana Tata Ruang Wilayah Nasional
+tentang: Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 2008 Tentang Rencana Tata
+  Ruang Wilayah Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51463/pp-no-13-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40739/PP%2013%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_2017_2017-04-07
+  kind: asli
+  source: official
+  date: '2017-04-07'
+  date_basis: tanggal_penetapan
+  text: pp_13_2017_2017-04-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 14ff26da0b9d952dd4245ea89d65e24cad00c0f14d5841305db32fd53b50fead
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 67
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2017-04-12'
+tanggal_berlaku: '2017-04-12'
+lembaran_negara: 'LN. 2017/No. 77, TLN No. 6042, LL SETNEG : 47 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 51463
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40739/PP%2013%20TAHUN%202017.pdf
+    bpk_file_id: 40739
+    filename: PP 13 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_13_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14ff26da0b9d952dd4245ea89d65e24cad00c0f14d5841305db32fd53b50fead
+    bytes: 5085510
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_26_2008
+      citation: PP No. 26 Tahun 2008
+      tentang: Rencana Tata Ruang Wilayah Nasional
+      url: https://peraturan.bpk.go.id/Details/4839/pp-no-26-tahun-2008
+      note: null
+uji_materi: null

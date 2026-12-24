@@ -1,0 +1,62 @@
+id: pp_15_2017
+akn: /akn/id/act/pp/2017/15
+type: pp
+number: '15'
+year: 2017
+title: Peraturan Pemerintah Nomor 15 Tahun 2017 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Perusahaan Umum (Perum) Lembaga Penyelenggara
+  Pelayanan Navigasi Penerbangan Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Perusahaan
+  Umum (Perum) Lembaga Penyelenggara Pelayanan Navigasi Penerbangan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5834/pp-no-15-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40734/PP%2015%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2017_2017-04-20
+  kind: asli
+  source: official
+  date: '2017-04-20'
+  date_basis: tanggal_penetapan
+  text: pp_15_2017_2017-04-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76fc8e02212d393566eea7eb19dbc762a1bb32ce6c335459a3e84e2a2c51720f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+    ocr_unknown_rate: 0.0127
+tanggal_pengundangan: '2017-04-21'
+tanggal_berlaku: '2017-04-21'
+lembaran_negara: 'LN. 2017/No. 88, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5834
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40734/PP%2015%20Tahun%202017.pdf
+    bpk_file_id: 40734
+    filename: PP 15 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_15_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76fc8e02212d393566eea7eb19dbc762a1bb32ce6c335459a3e84e2a2c51720f
+    bytes: 909469
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

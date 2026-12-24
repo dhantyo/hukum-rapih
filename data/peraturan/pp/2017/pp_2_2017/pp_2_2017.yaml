@@ -1,0 +1,77 @@
+id: pp_2_2017
+akn: /akn/id/act/pp/2017/2
+type: pp
+number: '2'
+year: 2017
+title: Peraturan Pemerintah Nomor 2 Tahun 2017 tentang Pembangunan Sarana dan Prasarana
+  Industri
+tentang: Pembangunan Sarana dan Prasarana Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5822/pp-no-2-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40652/PP%202%20TAHUN%202017%20(Batang%20Tubuh).pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2017_2017-01-11
+  kind: asli
+  source: official
+  date: '2017-01-11'
+  date_basis: tanggal_penetapan
+  text: pp_2_2017_2017-01-11.txt
+  pasal_count: 86
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c8a2c7524349ef3811b2df30b8e8ca062c9494ca1bb36929b2686f8b035d51c
+  extra_pdf_sha256:
+  - 939af8bd60d3f83c707a6c373baffdb27a55522bfeedbb8ce1df6323fa6bf27d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0033
+tanggal_pengundangan: '2017-01-12'
+tanggal_berlaku: '2017-01-11'
+lembaran_negara: 'LN. 2017 No.9, TLN NO.6016, LL SETNEG : 44 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 5822
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40652/PP%202%20TAHUN%202017%20(Batang%20Tubuh).pdf
+    bpk_file_id: 40652
+    filename: PP 2 TAHUN 2017 (Batang Tubuh).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_2_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c8a2c7524349ef3811b2df30b8e8ca062c9494ca1bb36929b2686f8b035d51c
+    bytes: 12249673
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/40653/PP%202%20TAHUN%202017%20(Penjelasan).pdf
+    bpk_file_id: 40653
+    filename: PP 2 TAHUN 2017 (Penjelasan).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_2_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 939af8bd60d3f83c707a6c373baffdb27a55522bfeedbb8ce1df6323fa6bf27d
+    bytes: 5057675
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_28_2021
+      citation: PP No. 28 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perindustrian
+      url: https://peraturan.bpk.go.id/Details/161862/pp-no-28-tahun-2021
+      note: null
+  tanggal_pengundangan: '2017-01-11'
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_3_2017
+akn: /akn/id/act/pp/2017/3
+type: pp
+number: '3'
+year: 2017
+title: Peraturan Pemerintah Nomor 3 Tahun 2017 tentang Otoritas Veteriner
+tentang: Otoritas Veteriner
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5823/pp-no-3-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40655/PP%203%20TAHUN%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2017_2017-01-20
+  kind: asli
+  source: official
+  date: '2017-01-20'
+  date_basis: tanggal_penetapan
+  text: pp_3_2017_2017-01-20.txt
+  pasal_count: 89
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89a9040a86ea9f12c54f9e8ddee899e50f5d273d6e503792237f3089ecf7ad04
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 67
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2017-01-20'
+tanggal_berlaku: '2017-01-20'
+lembaran_negara: 'LN. 2017 No. 20, TLN No. 6019, LL SETNEG : 49 HLM'
+subjek: KESEHATAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5823
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40655/PP%203%20TAHUN%202017.pdf
+    bpk_file_id: 40655
+    filename: PP 3 TAHUN 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_3_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89a9040a86ea9f12c54f9e8ddee899e50f5d273d6e503792237f3089ecf7ad04
+    bytes: 5339701
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_34_2024
+      citation: PP No. 34 Tahun 2024
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 3 Tahun 2017 tentang Otoritas
+        Veteriner
+      url: https://peraturan.bpk.go.id/Details/297167/pp-no-34-tahun-2024
+      note: null
+uji_materi: null

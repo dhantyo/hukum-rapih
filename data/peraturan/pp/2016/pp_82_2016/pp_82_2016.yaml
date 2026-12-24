@@ -1,0 +1,75 @@
+id: pp_82_2016
+akn: /akn/id/act/pp/2016/82
+type: pp
+number: '82'
+year: 2016
+title: Peraturan Pemerintah Nomor 82 Tahun 2016 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Pendidikan Dan Kebudayaan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Pendidikan Dan Kebudayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5803/pp-no-82-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27919/PP%20Nomor%2082%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_82_2016_2016-12-30.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1ea94aac1103d08c983583ef52a0de1ee3ab2eb4fc0df10d1b4d463253198fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2017-02-27'
+lembaran_negara: 'LN. 2016 No. 335, LL SETNEG : 6 HLM'
+subjek: PENDIDIKAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5803
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27919/PP%20Nomor%2082%20Tahun%202016.pdf
+    bpk_file_id: 27919
+    filename: PP Nomor 82 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_82_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1ea94aac1103d08c983583ef52a0de1ee3ab2eb4fc0df10d1b4d463253198fe
+    bytes: 1829849
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2023
+      citation: PP No. 22 Tahun 2023
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
+      url: https://peraturan.bpk.go.id/Details/246939/pp-no-22-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_41_2010
+      citation: PP No. 41 Tahun 2010
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kebudayaan Dan Pariwisata
+      url: https://peraturan.bpk.go.id/Details/5056/pp-no-41-tahun-2010
+      note: null
+uji_materi: null

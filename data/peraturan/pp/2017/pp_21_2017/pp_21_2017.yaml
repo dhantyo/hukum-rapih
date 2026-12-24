@@ -1,0 +1,60 @@
+id: pp_21_2017
+akn: /akn/id/act/pp/2017/21
+type: pp
+number: '21'
+year: 2017
+title: Peraturan Pemerintah Nomor 21 Tahun 2017 tentang Pembinaan Potensi Pencarian
+  Dan Pertoiongan
+tentang: Pembinaan Potensi Pencarian Dan Pertoiongan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51487/pp-no-21-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40763/PP%2021%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2017_2017-06-08
+  kind: asli
+  source: official
+  date: '2017-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_21_2017_2017-06-08.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 630bd229956ef9f4d4da106773436471e7a77ce5648a3146c8f127d83ae83cd7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2017-06-12'
+tanggal_berlaku: '2017-06-12'
+lembaran_negara: 'LN. 2007 No. 112, TLN No.6060, LL SETNEG : 12 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 51487
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40763/PP%2021%20Tahun%202017.pdf
+    bpk_file_id: 40763
+    filename: PP 21 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_21_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 630bd229956ef9f4d4da106773436471e7a77ce5648a3146c8f127d83ae83cd7
+    bytes: 874374
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

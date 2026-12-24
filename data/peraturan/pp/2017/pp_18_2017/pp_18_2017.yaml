@@ -1,0 +1,101 @@
+id: pp_18_2017
+akn: /akn/id/act/pp/2017/18
+type: pp
+number: '18'
+year: 2017
+title: Peraturan Pemerintah Nomor 18 Tahun 2017 tentang Hak Keuangan dan Administratif
+  Pimpinan dan Anggota Dewan Perwakilan Rakyat Daerah
+tentang: Hak Keuangan dan Administratif Pimpinan dan Anggota Dewan Perwakilan Rakyat
+  Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51469/pp-no-18-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40745/PP%2018%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2017_2017-05-30
+  kind: asli
+  source: official
+  date: '2017-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_18_2017_2017-05-30.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 518b42d7168171de2e94f621b5abb403624e5d192fff701bbcdd29de17c33d99
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0033
+tanggal_pengundangan: '2017-06-02'
+tanggal_berlaku: '2017-06-02'
+lembaran_negara: 'LN. 2007 No. 106, TLN No.6057, LL SETNEG : 21 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 51469
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40745/PP%2018%20Tahun%202017.pdf
+    bpk_file_id: 40745
+    filename: PP 18 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_18_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 518b42d7168171de2e94f621b5abb403624e5d192fff701bbcdd29de17c33d99
+    bytes: 1684555
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_1_2023
+      citation: PP No. 1 Tahun 2023
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2017 tentang Hak
+        Keuangan dan Administratif Pimpinan dan Anggota Dewan Perwakilan Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/240342/pp-no-1-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_21_2007
+      citation: PP No. 21 Tahun 2007
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 24 Tahun 2004 Tentang
+        Kedudukan Protokoler Dan Keuangan Pimpinan Dan Anggota Dewan Perwakilan Rakyat
+        Daerah
+      url: https://peraturan.bpk.go.id/Details/4743/pp-no-21-tahun-2007
+      note: sepanjang mengatur mengenai hak keuangan dan administratif pimpinan dan
+        Anggota DPRD
+    - id: pp_37_2006
+      citation: PP No. 37 Tahun 2006
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 24 Tahun 2004 Tentang
+        Kedudukan Protokoler Dan Keuangan Pimpinan Dan Anggota Dewan Perwakilan Rakyat
+        Daerah
+      url: https://peraturan.bpk.go.id/Details/49162/pp-no-37-tahun-2006
+      note: sepanjang mengatur mengenai hak keuangan dan administratif pimpinan dan
+        Anggota DPRD
+    - id: pp_37_2005
+      citation: PP No. 37 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Republik Indonesia Nomor 24 Tahun
+        2004 Tentang Kedudukan Protokoler Dan Keuangan Pimpinan Dan Anggota Dewan
+        Perwakilan Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/49497/pp-no-37-tahun-2005
+      note: sepanjang mengatur mengenai hak keuangan dan administratif pimpinan dan
+        Anggota DPRD
+    - id: pp_24_2004
+      citation: PP No. 24 Tahun 2004
+      tentang: Kedudukan Protokoler Dan Keuangan Pimpinan Dan Anggota Dewan Perwakilan
+        Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/51868/pp-no-24-tahun-2004
+      note: sepanjang mengatur mengenai hak keuangan dan administratif pimpinan dan
+        Anggota DPRD
+uji_materi: null

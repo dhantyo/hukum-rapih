@@ -1,0 +1,84 @@
+id: pp_17_2017
+akn: /akn/id/act/pp/2017/17
+type: pp
+number: '17'
+year: 2017
+title: Peraturan Pemerintah Nomor 17 Tahun 2017 tentang Sinkronisasi Proses Perencanaan
+  Dan Penganggaran Pembangunan Nasional
+tentang: Sinkronisasi Proses Perencanaan Dan Penganggaran Pembangunan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-05-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51467/pp-no-17-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/40743/PP%2017%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_2017_2017-05-24
+  kind: asli
+  source: official
+  date: '2017-05-24'
+  date_basis: tanggal_penetapan
+  text: pp_17_2017_2017-05-24.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91635ef0ac5f36cfee4504536ef1e411e50884763b81cff2942148875d35c54a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 38
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2017-05-29'
+tanggal_berlaku: '2017-05-29'
+lembaran_negara: 'LN. 2017/No.105, TLN No.6056, LL SETNEG : 24 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 51467
+  files:
+  - url: https://peraturan.bpk.go.id/Download/40743/PP%2017%20Tahun%202017.pdf
+    bpk_file_id: 40743
+    filename: PP 17 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2017/pp_17_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91635ef0ac5f36cfee4504536ef1e411e50884763b81cff2942148875d35c54a
+    bytes: 2206736
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_20_2004
+      citation: PP No. 20 Tahun 2004
+      tentang: Rencana Kerja Pemerintah
+      url: https://peraturan.bpk.go.id/Details/51857/pp-no-20-tahun-2004
+      note: null
+    Mencabut sebagian:
+    - id: pp_90_2010
+      citation: PP No. 90 Tahun 2010
+      tentang: Penyusunan Rencana Kerja Dan Anggaran Kementerian Negara / Lembaga
+      url: https://peraturan.bpk.go.id/Details/5115/pp-no-90-tahun-2010
+      note: Pasal 18, Pasal 19, Pasal 20, Pasal 2l ayat(2l,pasal 22, Pasal 23, Pasal
+        24, Pasal 25, Pasal 26 peraturan Pemerintah Nomor 4O Tahun 2006 tentang Tata
+        Cara Penyusunan Rencana Pembangunan (Lembaran Negara Republik Indonesia Tahun
+        2O06 Nomor 97, Tambahan Lembaran Negara Republik Indonesia Nomor 4664
+    - id: pp_40_2006
+      citation: PP No. 40 Tahun 2006
+      tentang: Tata Cara Penyusunan Rencana Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/49172/pp-no-40-tahun-2006
+      note: Pasal 9 ayat (1), Pasal 10 ayat (1) dan ayat (4), pasal 19 ayat (1), Pasal
+        20 ayat (1), dan Pasal 2l peraturan Pemerintah Nomor 90 Tahun 2010 tentang
+        penyusunan Rencana Kerja dan Anggaran Kementerian Negara/Lembaga (Lembaran
+        Negara Republik Indonesia Tahun 2010 Nomor 152, Tambahan Lembaran Negara Republik
+        Indonesia Nomor 5178),
+uji_materi: null
