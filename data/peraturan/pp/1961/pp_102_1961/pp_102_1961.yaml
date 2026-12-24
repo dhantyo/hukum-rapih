@@ -1,0 +1,65 @@
+id: pp_102_1961
+akn: /akn/id/act/pp/1961/102
+type: pp
+number: '102'
+year: 1961
+title: Peraturan Pemerintah Nomor 102 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Perhubungan Udara "Garuda Indonesian Airways"
+tentang: Pendirian Perusahaan Negara Perhubungan Udara "Garuda Indonesian Airways"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73026/pp-no-102-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63528/pp%20no%20102%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_102_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_102_1961_1961-04-17.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e8f7de38efc2f877d52b639a21b1c457fe084b9437c335fd432d652d0e15d44
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 126, LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 73026
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63528/pp%20no%20102%20tahun%201961.pdf
+    bpk_file_id: 63528
+    filename: pp no 102 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_102_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e8f7de38efc2f877d52b639a21b1c457fe084b9437c335fd432d652d0e15d44
+    bytes: 32664
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_67_1971
+      citation: PP No. 67 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Bangunan Negara (P.N.) Perhubungan Udara
+        "Garuda Indonesian Airways" Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69559/pp-no-67-tahun-1971
+      note: null
+uji_materi: null

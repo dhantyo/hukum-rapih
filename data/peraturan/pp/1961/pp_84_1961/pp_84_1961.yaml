@@ -1,0 +1,66 @@
+id: pp_84_1961
+akn: /akn/id/act/pp/1961/84
+type: pp
+number: '84'
+year: 1961
+title: Peraturan Pemerintah Nomor 84 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Farmasi Dan Alat Kesehatan "Nakula Farma"
+tentang: Pendirian Perusahaan Negara Farmasi Dan Alat Kesehatan "Nakula Farma"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72899/pp-no-84-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63386/pp%20no%20084%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_84_1961_1961-04-17.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0fdd8b56c13094676d7d189f403f9f502dd91613f987738a1e2de81c6caf1db8
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 10->12
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 105, LL BPHN : 8 HLM'
+subjek: KESEHATAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72899
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63386/pp%20no%20084%20tahun%201961.pdf
+    bpk_file_id: 63386
+    filename: pp no 084 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_84_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0fdd8b56c13094676d7d189f403f9f502dd91613f987738a1e2de81c6caf1db8
+    bytes: 23267
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1969
+      citation: PP No. 3 Tahun 1969
+      tentang: Pendirian Perusahaan Negara Farmasi dan Alat Kesehatan "Bhinneka Kimia
+        Farma"
+      url: https://peraturan.bpk.go.id/Details/70246/pp-no-3-tahun-1969
+      note: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: pp_100_1961
+akn: /akn/id/act/pp/1961/100
+type: pp
+number: '100'
+year: 1961
+title: Peraturan Pemerintah Nomor 100 Tahun 1961 tentang Pendirian Badan Pimpinan
+  Umum Industri Kimia
+tentang: Pendirian Badan Pimpinan Umum Industri Kimia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73020/pp-no-100-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63522/pp%20no%20100%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_100_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_100_1961_1961-04-17.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 42e2b7b1719a33ff07416b86dd45c7cf2ec1448fa9e487611ecdddeb18c7a13c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 124, LL BPHN : 9 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 73020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63522/pp%20no%20100%20tahun%201961.pdf
+    bpk_file_id: 63522
+    filename: pp no 100 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_100_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 42e2b7b1719a33ff07416b86dd45c7cf2ec1448fa9e487611ecdddeb18c7a13c
+    bytes: 37407
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1970
+      citation: PP No. 7 Tahun 1970
+      tentang: Pembubaran Badan-Badan Dan Pimpinan Umum Dalam Lingkungan Departemen
+        Perindustrian.
+      url: https://peraturan.bpk.go.id/Details/69612/pp-no-7-tahun-1970
+      note: null
+    Diubah dengan:
+    - id: pp_35_1962
+      citation: PP No. 35 Tahun 1962
+      tentang: Penambahan dan Perubahan Peraturan Pemerintah No. 100 Tahun 1961 (Lembaran-Negara
+        Tahun 1961 No. 124) Tentang Pendirian Badan Pimpinan Umum Industri Kimia (Penjelasan
+        dalam Tambahan Lembaran-Negara No. 2520)
+      url: https://peraturan.bpk.go.id/Details/72529/pp-no-35-tahun-1962
+      note: null
+uji_materi: null

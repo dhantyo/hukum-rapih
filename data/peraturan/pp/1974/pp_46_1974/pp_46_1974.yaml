@@ -21,7 +21,23 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_46_1974_1974-12-31
+  kind: asli
+  source: official
+  date: '1974-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_46_1974_1974-12-31.txt
+  pasal_count: 31
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 25debbbdc00c487c5611e2dea57420e8f35d1f1886cea77160c72f40716cf1f1
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9989
 tanggal_pengundangan: '1974-12-31'
 tanggal_berlaku: '1974-12-31'
 lembaran_negara: 'LN. 1974/ No. 67, LL Setkab : 21 HLM'
@@ -52,5 +68,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/75451/pp-no-197-tahun-1961
       note: Pasal 2 s.d. Pasal 20
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 36

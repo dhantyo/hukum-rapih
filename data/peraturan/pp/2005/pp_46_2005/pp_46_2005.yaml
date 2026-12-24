@@ -23,7 +23,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_46_2005_2005-11-11
+  kind: asli
+  source: official
+  date: '2005-11-11'
+  date_basis: tanggal_penetapan
+  text: pp_46_2005_2005-11-11.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9810ae79bd23934393c634bbfb25ec0542a0ae6025c575108c3281f83e1690b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
 tanggal_pengundangan: '2005-11-11'
 tanggal_berlaku: '2005-11-11'
 lembaran_negara: 'LN. 2005 No. 120, TLN No. 4559 LL SETNEG : 4 HLM'
@@ -41,5 +55,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 36

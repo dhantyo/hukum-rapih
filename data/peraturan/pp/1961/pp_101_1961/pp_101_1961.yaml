@@ -1,0 +1,56 @@
+id: pp_101_1961
+akn: /akn/id/act/pp/1961/101
+type: pp
+number: '101'
+year: 1961
+title: Peraturan Pemerintah Nomor 101 Tahun 1961 tentang Pembentukan Badan Pimpinan
+  Umum Perhubungan Udara
+tentang: Pembentukan Badan Pimpinan Umum Perhubungan Udara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73022/pp-no-101-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/63524/pp%20no%20101%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_101_1961_1961-04-17
+  kind: asli
+  source: official
+  date: '1961-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_101_1961_1961-04-17.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 23318fb3b185a76913899b20e77ed2bad77b32382affc82ad82293abe05c7778
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-17'
+tanggal_berlaku: '1961-03-01'
+lembaran_negara: 'LN. 1961/ 125, LL BPHN : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 73022
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63524/pp%20no%20101%20tahun%201961.pdf
+    bpk_file_id: 63524
+    filename: pp no 101 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_101_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23318fb3b185a76913899b20e77ed2bad77b32382affc82ad82293abe05c7778
+    bytes: 17866
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
