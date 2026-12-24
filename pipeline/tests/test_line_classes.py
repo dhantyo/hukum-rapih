@@ -73,6 +73,7 @@ CASES = [
     ("PP 13/1958", "Pertama:", Kind.DIKTUM, ("Pertama", "")),
     ("Perpres 26/1964", "Kedua : Peraturan Presiden ini mulai berlaku", Kind.DIKTUM,
      ("Kedua", "Peraturan Presiden ini mulai berlaku")),
+    ("PP 28/1949", "II. Pasal 2 sub C ditambah:", Kind.DIKTUM, ("II", "Pasal 2 sub C ditambah:")),
     ("UU 14/1969", "Kutipan : LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN", Kind.NOTE, ("opens",)),
     ("UU 5/1968", "Sumber: LN 1968/32; TLN NO. 2852", Kind.NOTE, ("opens",)),
     ("UU 5/1968", "--------------------------------", Kind.NOTE, ("head",)),
@@ -105,6 +106,7 @@ def test_a_line_is_of_its_class_with_its_fields(law, line, kind, fields):
     ("Pasal penutup ini berlaku", Kind.NAMED_PASAL),                  # a sentence, not a heading
     ("pertama: bahwa", Kind.DIKTUM),                                  # a word in small letters
     ("Pertama kali diadakan.", Kind.DIKTUM),
+    ("Ia. Pasal 3 dibaca:", Kind.DIKTUM),                             # a Roman numeral and a letter
 ])
 def test_a_line_that_only_looks_like_a_class_is_not_of_it(line, kind):
     assert kind not in classify(line)

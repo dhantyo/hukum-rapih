@@ -80,6 +80,13 @@ def test_misprinted_heading_numbers_confirmed_by_the_next_heading():
     assert any("printed where Pasal 3 belongs" in w for w in doc.warnings)
 
 
+def test_an_amending_laws_pasal_i_printed_as_pasal_ii_is_its_first_pasal():  # 2026-12-24: PP 6/1997
+    doc = parse_lines(["Menimbang : bahwa x;", "MEMUTUSKAN :", "Menetapkan : PERATURAN PEMERINTAH TENTANG PERUBAHAN;",
+                       "Pasal II", "Mengubah skala gaji pokok.", "Pasal II",
+                       "Peraturan Pemerintah ini mulai berlaku."])
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal II", "Pasal II"]
+
+
 def test_ocr_speck_before_a_pasal_heading():
     from hukum_rapih.pdf.lines import normalise
 
@@ -190,7 +197,18 @@ def test_a_body_of_diktum_units_is_read_as_its_units():              # 2026-12-2
     assert [b.kind for b in doc.blocks][-4:] == ["text", "item", "pasal", "text"]
 
 
-def test_a_numbered_decision_over_pasal_1_is_not_a_diktum():        # "Pertama: Mencabut …" (UU 2/1964)
-    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Pertama: Mencabut Undang-undang No. 1.",
-                       "Kedua: Menetapkan Undang-undang tentang Pajak.", "Pasal 1", "x."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1"]
+def test_a_body_of_roman_units_is_read_as_its_units():             # 2026-12-24: PP 28/1949, PP 25/1947
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Menetapkan Peraturan sebagai berikut:",
+                       "I. Pasal 2 sub B dibaca:", "a. Kantor Pusat.", "II. Pasal 2 sub C ditambah:",
+                       "Kedua:", "Peraturan ini mulai berlaku."])
+    assert [b.text for b in kinds(doc, "pasal")] == ["I", "II"]
+    assert "Kedua:" in doc.blocks[-1].text                            # not the next unit of I, II
+
+
+@pytest.mark.parametrize(("first", "second", "heading"), [
+    ("Pertama: Mencabut Undang-undang No. 1.", "Kedua: Menetapkan Undang-undang tentang Pajak.", "Pasal 1"),  # UU 2/1964
+    ("I. Membatalkan segala peraturan.", "II. Menetapkan peraturan sebagai berikut:", "Pasal I"),  # PP 15/1954
+])
+def test_a_numbered_decision_over_pasal_1_is_not_a_diktum(first, second, heading):
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", first, second, heading, "x.", "Pasal 2", "y."])
+    assert [b.label for b in kinds(doc, "pasal")] == [heading, "Pasal 2"]
