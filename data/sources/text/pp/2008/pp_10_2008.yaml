@@ -1,0 +1,26 @@
+id: pp_10_2008
+jenis: pp
+tahun: '2008'
+bpk_url: https://peraturan.bpk.go.id/Download/357640/PP%20Nomor%2010%20Tahun%202008.pdf
+sha256: af193206bd3fa43727387eb91bbdb01dd53552e39619935b8e1cc75bf708167b
+bpk_sha256: af193206bd3fa43727387eb91bbdb01dd53552e39619935b8e1cc75bf708167b
+original: mirror
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-24'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 430
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
