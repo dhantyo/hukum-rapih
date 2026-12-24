@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_28_1949_1949-12-16
+  kind: asli
+  source: official
+  date: '1949-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_28_1949_1949-12-16.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6eee2abeed67395c114fe85c012a2c56014ebd68e62941d7647b3aa083fd5a85
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
 tanggal_pengundangan: '1949-12-16'
 tanggal_berlaku: '1949-10-31'
 lembaran_negara: sipuu.setkab.go.id
@@ -39,5 +53,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37
