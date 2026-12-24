@@ -1,0 +1,67 @@
+id: pp_3_1973
+akn: /akn/id/act/pp/1973/3
+type: pp
+number: '3'
+year: 1973
+title: Peraturan Pemerintah Nomor 3 Tahun 1973 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Di Bidang Pengusahaan Bonded Warehouse
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Di Bidang Pengusahaan Bonded Warehouse
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68068/pp-no-3-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58436/PP%20NO%203%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1973_1973-01-23
+  kind: asli
+  source: official
+  date: '1973-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_3_1973_1973-01-23.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ee8ca8664946df675fb33fe3d4a056b6d45d4acd624c43e7ff6b332a4914c05
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9958
+tanggal_pengundangan: '1973-01-23'
+tanggal_berlaku: '1973-01-23'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 68068
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58436/PP%20NO%203%20TH%201973.pdf
+    bpk_file_id: 58436
+    filename: PP NO 3 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_3_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ee8ca8664946df675fb33fe3d4a056b6d45d4acd624c43e7ff6b332a4914c05
+    bytes: 32417
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1986
+      citation: PP No. 23 Tahun 1986
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT Bonded Warehouses Indonesia
+        dan Perusahaan Perseroan (Persero) PT Sasana Bhanda serta Pendirian Perusahaan
+        Perseroan (Persero) dalam Bidang Pengusahaan Kawasan Berikat (Bonded Zone)
+      url: https://peraturan.bpk.go.id/Details/71108/pp-no-23-tahun-1986
+      note: null
+uji_materi: null

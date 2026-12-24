@@ -1,0 +1,57 @@
+id: pp_34_1973
+akn: /akn/id/act/pp/1973/34
+type: pp
+number: '34'
+year: 1973
+title: Peraturan Pemerintah Nomor 34 Tahun 1973 tentang Jaminan Simpanan Uang Pada
+  Bank
+tentang: Jaminan Simpanan Uang Pada Bank
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68138/pp-no-34-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58506/PP%20NO%2034%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1973_1973-08-22
+  kind: asli
+  source: official
+  date: '1973-08-22'
+  date_basis: tanggal_penetapan
+  text: pp_34_1973_1973-08-22.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58af53e361972aff17efea8e4276a57f04c4142a1cc95880dc9c151d2706dafc
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9978
+tanggal_pengundangan: '1973-08-22'
+tanggal_berlaku: '1973-08-22'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 8 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 68138
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58506/PP%20NO%2034%20TH%201973.pdf
+    bpk_file_id: 58506
+    filename: PP NO 34 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_34_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58af53e361972aff17efea8e4276a57f04c4142a1cc95880dc9c151d2706dafc
+    bytes: 53787
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

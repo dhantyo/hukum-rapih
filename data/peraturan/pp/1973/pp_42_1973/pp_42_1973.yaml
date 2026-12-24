@@ -1,0 +1,60 @@
+id: pp_42_1973
+akn: /akn/id/act/pp/1973/42
+type: pp
+number: '42'
+year: 1973
+title: Peraturan Pemerintah Nomor 42 Tahun 1973 tentang Penyelenggaraan Transmigrasi
+tentang: Penyelenggaraan Transmigrasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68520/pp-no-42-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58913/PP%20NO%2042%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1973_1973-12-04
+  kind: asli
+  source: official
+  date: '1973-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_42_1973_1973-12-04.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a55da9b274cf05a3b6b14adc0cb55ff43ccc22f8532e92ca771fec241481aeb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1973-12-04'
+tanggal_berlaku: '1973-12-04'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 5 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 68520
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58913/PP%20NO%2042%20TH%201973.pdf
+    bpk_file_id: 58913
+    filename: PP NO 42 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_42_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a55da9b274cf05a3b6b14adc0cb55ff43ccc22f8532e92ca771fec241481aeb
+    bytes: 31471
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1999
+      citation: PP No. 2 Tahun 1999
+      tentang: Penyelenggaraan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/54127/pp-no-2-tahun-1999
+      note: null
+uji_materi: null

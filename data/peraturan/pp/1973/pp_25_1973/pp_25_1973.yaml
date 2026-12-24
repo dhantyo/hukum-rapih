@@ -1,0 +1,65 @@
+id: pp_25_1973
+akn: /akn/id/act/pp/1973/25
+type: pp
+number: '25'
+year: 1973
+title: Peraturan Pemerintah Nomor 25 Tahun 1973 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Di Bidang Perkebunan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Di Bidang Perkebunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-05-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68120/pp-no-25-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58489/PP%20NO%2025%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1973_1973-05-21
+  kind: asli
+  source: official
+  date: '1973-05-21'
+  date_basis: tanggal_penetapan
+  text: pp_25_1973_1973-05-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db8c344c50e0964b5ef72bdd57d2fcae6c97e1b3d4c2736a7d5a34c12f5fe789
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1973-05-21'
+tanggal_berlaku: '1973-05-21'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA,
+  PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68120
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58489/PP%20NO%2025%20TH%201973.pdf
+    bpk_file_id: 58489
+    filename: PP NO 25 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_25_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db8c344c50e0964b5ef72bdd57d2fcae6c97e1b3d4c2736a7d5a34c12f5fe789
+    bytes: 35388
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1983
+      citation: PP No. 6 Tahun 1983
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT. Perkebunan XII, Perusahaan Perseroan
+        PT. Perkebunan XIII, dan Perusahaan Perseroan (Persero) PT. Perkebunan XIV
+      url: https://peraturan.bpk.go.id/Details/71854/pp-no-6-tahun-1983
+      note: null
+uji_materi: null

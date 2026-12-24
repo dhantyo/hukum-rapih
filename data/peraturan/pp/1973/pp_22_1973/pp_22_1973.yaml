@@ -1,0 +1,55 @@
+id: pp_22_1973
+akn: /akn/id/act/pp/1973/22
+type: pp
+number: '22'
+year: 1973
+title: Peraturan Pemerintah Nomor 22 Tahun 1973 tentang Perluasan Daerah Kotamadya
+  Medan
+tentang: Perluasan Daerah Kotamadya Medan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68112/pp-no-22-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58481/PP%20NO%2022%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1973_1973-05-09
+  kind: asli
+  source: official
+  date: '1973-05-09'
+  date_basis: tanggal_penetapan
+  text: pp_22_1973_1973-05-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4ba8eb9a667c8f178afee59cf2e5a26197ad646dc31b267ce4b640950d9452b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1973-05-09'
+tanggal_berlaku: '1973-05-09'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 68112
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58481/PP%20NO%2022%20TH%201973.pdf
+    bpk_file_id: 58481
+    filename: PP NO 22 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_22_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4ba8eb9a667c8f178afee59cf2e5a26197ad646dc31b267ce4b640950d9452b8
+    bytes: 39542
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

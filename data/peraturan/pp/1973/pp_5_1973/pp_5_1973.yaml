@@ -1,0 +1,55 @@
+id: pp_5_1973
+akn: /akn/id/act/pp/1973/5
+type: pp
+number: '5'
+year: 1973
+title: Peraturan Pemerintah Nomor 5 Tahun 1973 tentang Perobahan Nama Propinsi Irian
+  Barat Menjadi Irian Jaya
+tentang: Perobahan Nama Propinsi Irian Barat Menjadi Irian Jaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68071/pp-no-5-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58440/PP%20NO%205%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1973_1973-03-01
+  kind: asli
+  source: official
+  date: '1973-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_5_1973_1973-03-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2913a19b62c6de2b1f5beee9110277cb5384cb24c73270affad4ad762317d8e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9891
+tanggal_pengundangan: '1973-03-01'
+tanggal_berlaku: '1973-03-01'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 2 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 68071
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58440/PP%20NO%205%20TH%201973.pdf
+    bpk_file_id: 58440
+    filename: PP NO 5 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_5_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2913a19b62c6de2b1f5beee9110277cb5384cb24c73270affad4ad762317d8e
+    bytes: 26966
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

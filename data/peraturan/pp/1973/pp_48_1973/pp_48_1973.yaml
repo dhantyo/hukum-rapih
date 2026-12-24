@@ -1,0 +1,63 @@
+id: pp_48_1973
+akn: /akn/id/act/pp/1973/48
+type: pp
+number: '48'
+year: 1973
+title: Peraturan Pemerintah Nomor 48 Tahun 1973 tentang Pedoman Penyelenggaraan Keuangan
+  Daerah
+tentang: Pedoman Penyelenggaraan Keuangan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68530/pp-no-48-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58923/PP%20NO%2048%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1973_1973-12-31
+  kind: asli
+  source: official
+  date: '1973-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_48_1973_1973-12-31.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 809ed23da159c586dfd79eb5b32f93f34ea402b9b3ebfa05be76a0f31bb837cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1973-12-31'
+tanggal_berlaku: '1973-12-31'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 24 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 68530
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58923/PP%20NO%2048%20TH%201973.pdf
+    bpk_file_id: 58923
+    filename: PP NO 48 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_48_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 809ed23da159c586dfd79eb5b32f93f34ea402b9b3ebfa05be76a0f31bb837cf
+    bytes: 71129
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1975
+      citation: PP No. 6 Tahun 1975
+      tentang: Cara Penyusunan Anggaran Pendapatan Dan Belanja Daerah, Pelaksanaan
+        Tatausaha Keuangan Daerah, Dan Penyusunan Perhitungan Anggaran Pendapatan
+        Dan Belanja Daerah Daerah
+      url: https://peraturan.bpk.go.id/Details/67672/pp-no-6-tahun-1975
+      note: null
+uji_materi: null

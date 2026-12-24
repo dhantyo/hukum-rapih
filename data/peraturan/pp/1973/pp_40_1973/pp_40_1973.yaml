@@ -1,0 +1,55 @@
+id: pp_40_1973
+akn: /akn/id/act/pp/1973/40
+type: pp
+number: '40'
+year: 1973
+title: Peraturan Pemerintah Nomor 40 Tahun 1973 tentang Pelaksanaan Sensus Pertanian
+  1973
+tentang: Pelaksanaan Sensus Pertanian 1973
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-11-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68515/pp-no-40-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58908/PP%20NO%2040%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1973_1973-11-24
+  kind: asli
+  source: official
+  date: '1973-11-24'
+  date_basis: tanggal_penetapan
+  text: pp_40_1973_1973-11-24.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f70989f637a82b3100a23dadcaecdbbfe7b4408b64e0ad7b657f11ad1c9b935
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1973-11-24'
+tanggal_berlaku: '1973-11-24'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 8 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 68515
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58908/PP%20NO%2040%20TH%201973.pdf
+    bpk_file_id: 58908
+    filename: PP NO 40 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_40_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f70989f637a82b3100a23dadcaecdbbfe7b4408b64e0ad7b657f11ad1c9b935
+    bytes: 46087
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

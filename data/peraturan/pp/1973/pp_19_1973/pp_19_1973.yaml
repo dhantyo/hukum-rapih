@@ -1,0 +1,55 @@
+id: pp_19_1973
+akn: /akn/id/act/pp/1973/19
+type: pp
+number: '19'
+year: 1973
+title: Peraturan Pemerintah Nomor 19 Tahun 1973 tentang Pengaturan Dan Pengawasan
+  Keselamatan Kerja Dibidang Pertambangan
+tentang: Pengaturan Dan Pengawasan Keselamatan Kerja Dibidang Pertambangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-04-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68104/pp-no-19-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58473/PP%20NO%2019%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1973_1973-04-14
+  kind: asli
+  source: official
+  date: '1973-04-14'
+  date_basis: tanggal_penetapan
+  text: pp_19_1973_1973-04-14.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c88bf8f7165d634af54ef479b6198cdf80de1cf63dcebc73fba16a991910f3fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1973-04-14'
+tanggal_berlaku: '1973-04-14'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 4 HLM'
+subjek: KETENAGAKERJAAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 68104
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58473/PP%20NO%2019%20TH%201973.pdf
+    bpk_file_id: 58473
+    filename: PP NO 19 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_19_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c88bf8f7165d634af54ef479b6198cdf80de1cf63dcebc73fba16a991910f3fd
+    bytes: 33601
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

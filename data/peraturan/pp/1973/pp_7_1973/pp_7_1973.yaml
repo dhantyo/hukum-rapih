@@ -1,0 +1,62 @@
+id: pp_7_1973
+akn: /akn/id/act/pp/1973/7
+type: pp
+number: '7'
+year: 1973
+title: Peraturan Pemerintah Nomor 7 Tahun 1973 tentang Pengawasan Atas Peredaran,
+  Penyimpanan Dan Penggunaan Pestisida
+tentang: Pengawasan Atas Peredaran, Penyimpanan Dan Penggunaan Pestisida
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68075/pp-no-7-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58444/PP%20NO%207%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1973_1973-03-17
+  kind: asli
+  source: official
+  date: '1973-03-17'
+  date_basis: tanggal_penetapan
+  text: pp_7_1973_1973-03-17.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b8febac52c9d6dd8b7d24665c70f52fbfd9fcb10f8ee1cd3584144981b0ece1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1973-03-17'
+tanggal_berlaku: '1973-03-17'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: LINGKUNGAN HIDUP - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 68075
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58444/PP%20NO%207%20TH%201973.pdf
+    bpk_file_id: 58444
+    filename: PP NO 7 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_7_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b8febac52c9d6dd8b7d24665c70f52fbfd9fcb10f8ee1cd3584144981b0ece1
+    bytes: 35178
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

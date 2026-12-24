@@ -1,0 +1,74 @@
+id: pp_12_1973
+akn: /akn/id/act/pp/1973/12
+type: pp
+number: '12'
+year: 1973
+title: Peraturan Pemerintah Nomor 12 Tahun 1973 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 13 Tahun 1972 Tentang Peningkatan Tunjangan Kerja Bagi Pegawai Negeri Dan
+  Pejabat Negara
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 13 Tahun 1972 Tentang Peningkatan
+  Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-03-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68086/pp-no-12-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58455/PP%20NO%2012%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1973_1973-03-28
+  kind: asli
+  source: official
+  date: '1973-03-28'
+  date_basis: tanggal_penetapan
+  text: pp_12_1973_1973-03-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0b55d3fd0fe77fcb2b342451ddcdff46c8912fad0b77e45d830f381e4ba0f27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_pengundangan: '1973-03-28'
+tanggal_berlaku: '1973-04-01'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT
+  NEGARA / PENUGASAN BUMN
+bpk:
+  id: 68086
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58455/PP%20NO%2012%20TH%201973.pdf
+    bpk_file_id: 58455
+    filename: PP NO 12 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_12_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0b55d3fd0fe77fcb2b342451ddcdff46c8912fad0b77e45d830f381e4ba0f27
+    bytes: 30732
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_35_1973
+      citation: PP No. 35 Tahun 1973
+      tentang: Perubahan Jumlah Minimal Tambahan Tunjangan Kerja Bagi Pegawai Negeri
+        Dan Pejabat Negara Sebagaimana Ditetapkan Dalam Peraturan Pemerintah Nomor
+        12 Tahun 1973
+      url: https://peraturan.bpk.go.id/Details/68139/pp-no-35-tahun-1973
+      note: null
+    Mengubah:
+    - id: pp_13_1972
+      citation: PP No. 13 Tahun 1972
+      tentang: Peningkatan Tunjangan-Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+        Sebagaimana Ditetapkan Dalam Peraturan Pemerintah Nomor 17 Tahun 1971
+      url: https://peraturan.bpk.go.id/Details/68573/pp-no-13-tahun-1972
+      note: null
+uji_materi: null

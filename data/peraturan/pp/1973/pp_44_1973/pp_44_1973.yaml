@@ -1,0 +1,66 @@
+id: pp_44_1973
+akn: /akn/id/act/pp/1973/44
+type: pp
+number: '44'
+year: 1973
+title: Peraturan Pemerintah Nomor 44 Tahun 1973 tentang Pengalihan Bentuk Perusahaan
+  Negara Perkebunan IX Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan IX Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68523/pp-no-44-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58916/PP%20NO%2044%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1973_1973-12-06
+  kind: asli
+  source: official
+  date: '1973-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_44_1973_1973-12-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9e0ad5c6bbb6b11c41a9113ba6808f493c36f8b92cfb7d0367b2a14333371ab5
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 5->5 5->7
+    word_coverage: 0.9965
+tanggal_pengundangan: '1973-12-06'
+tanggal_berlaku: '1973-12-06'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68523
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58916/PP%20NO%2044%20TH%201973.pdf
+    bpk_file_id: 58916
+    filename: PP NO 44 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_44_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9e0ad5c6bbb6b11c41a9113ba6808f493c36f8b92cfb7d0367b2a14333371ab5
+    bytes: 34782
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1996
+      citation: PP No. 7 Tahun 1996
+      tentang: Peleburan Perusahaan Perseroan (Persero) PT Perkebunan II Dan Perusahaan
+        Perseroan (Persero) PT Perkebunan IX Menjadi Perusahaan Perseroan (Persero)
+        PT Perkebunan Nusantara II
+      url: https://peraturan.bpk.go.id/Details/56440/pp-no-7-tahun-1996
+      note: null
+uji_materi: null

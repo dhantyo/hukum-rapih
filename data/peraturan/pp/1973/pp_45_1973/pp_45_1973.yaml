@@ -1,0 +1,69 @@
+id: pp_45_1973
+akn: /akn/id/act/pp/1973/45
+type: pp
+number: '45'
+year: 1973
+title: Peraturan Pemerintah Nomor 45 Tahun 1973 tentang Penglihan Bentuk Perusahaan
+  Negara Perkebunan XIV Menjadi Perusahaan Perseroan (Persero)
+tentang: Penglihan Bentuk Perusahaan Negara Perkebunan XIV Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68524/pp-no-45-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58917/PP%20NO%2045%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1973_1973-12-06
+  kind: asli
+  source: official
+  date: '1973-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_45_1973_1973-12-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76f881c003e83bb40e57ac3e9067bf52a1e5fa56ced919481055697047e8737f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1973-12-06'
+tanggal_berlaku: '1973-12-06'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68524
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58917/PP%20NO%2045%20TH%201973.pdf
+    bpk_file_id: 58917
+    filename: PP NO 45 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_45_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76f881c003e83bb40e57ac3e9067bf52a1e5fa56ced919481055697047e8737f
+    bytes: 34855
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_1981
+      citation: PP No. 10 Tahun 1981
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Di Bidang Produksi Gula
+      url: https://peraturan.bpk.go.id/Details/65368/pp-no-10-tahun-1981
+      note: null
+    Mencabut:
+    - id: pp_14_1968
+      citation: PP No. 14 Tahun 1968
+      tentang: Pendirian Perusahaan Negara Perkebunan (Aneka Tanaman Negara)
+      url: https://peraturan.bpk.go.id/Details/70301/pp-no-14-tahun-1968
+      note: null
+uji_materi: null

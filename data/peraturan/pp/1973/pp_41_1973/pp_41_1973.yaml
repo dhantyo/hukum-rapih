@@ -1,0 +1,55 @@
+id: pp_41_1973
+akn: /akn/id/act/pp/1973/41
+type: pp
+number: '41'
+year: 1973
+title: Peraturan Pemerintah Nomor 41 Tahun 1973 tentang Pemberian Tambahan Kelonggaran
+  Perpajakan Kepada "P.T. Koba Tin"
+tentang: Pemberian Tambahan Kelonggaran Perpajakan Kepada "P.T. Koba Tin"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-11-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68517/pp-no-41-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58910/PP%20NO%2041%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1973_1973-11-24
+  kind: asli
+  source: official
+  date: '1973-11-24'
+  date_basis: tanggal_penetapan
+  text: pp_41_1973_1973-11-24.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8c4aca23c378c97e7dd8e5544a6ba78070f147491164ebc455b578b154080b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1973-11-24'
+tanggal_berlaku: '1973-11-24'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 68517
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58910/PP%20NO%2041%20TH%201973.pdf
+    bpk_file_id: 58910
+    filename: PP NO 41 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_41_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8c4aca23c378c97e7dd8e5544a6ba78070f147491164ebc455b578b154080b3
+    bytes: 34619
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

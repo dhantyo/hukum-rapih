@@ -1,0 +1,63 @@
+id: pp_47_1973
+akn: /akn/id/act/pp/1973/47
+type: pp
+number: '47'
+year: 1973
+title: Peraturan Pemerintah Nomor 47 Tahun 1973 tentang Pendirian Perusahaan Umum
+  Gula Bone
+tentang: Pendirian Perusahaan Umum Gula Bone
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68527/pp-no-47-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58920/PP%20NO%2047%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1973_1973-12-06
+  kind: asli
+  source: official
+  date: '1973-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_47_1973_1973-12-06.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8ccf852a819fab39244056d1a76b2eb2aaca1f76c9fd9169734df58d1421f3d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1973-12-06'
+tanggal_berlaku: '1973-12-06'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 15 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68527
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58920/PP%20NO%2047%20TH%201973.pdf
+    bpk_file_id: 58920
+    filename: PP NO 47 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_47_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8ccf852a819fab39244056d1a76b2eb2aaca1f76c9fd9169734df58d1421f3d
+    bytes: 54212
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_43_1974
+      citation: PP No. 43 Tahun 1974
+      tentang: Pembubaran Perusahaan Umum Gula Bone Dan Penetapan Status Pabrik Gula
+        Bone Sebagai Unit Produksi Perusahaan Perseroan (Persero) Ex Perusahaan Negara
+        Perkebunan XX
+      url: https://peraturan.bpk.go.id/Details/67972/pp-no-43-tahun-1974
+      note: null
+uji_materi: null

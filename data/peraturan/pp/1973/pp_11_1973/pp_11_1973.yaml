@@ -1,0 +1,75 @@
+id: pp_11_1973
+akn: /akn/id/act/pp/1973/11
+type: pp
+number: '11'
+year: 1973
+title: Peraturan Pemerintah Nomor 11 Tahun 1973 tentang Berlakunya PGPS 1968 Di Propinsi
+  Irian Jaya
+tentang: Berlakunya PGPS 1968 Di Propinsi Irian Jaya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68084/pp-no-11-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58453/PP%20NO%2011%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1973_1973-03-24
+  kind: asli
+  source: official
+  date: '1973-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_11_1973_1973-03-24.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40fc076900ae66ae7f9888663c4cfb51a84d7f74bd366731acb2f0e342bb8a58
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.996
+tanggal_pengundangan: '1973-03-24'
+tanggal_berlaku: '1973-04-01'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 68084
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58453/PP%20NO%2011%20TH%201973.pdf
+    bpk_file_id: 58453
+    filename: PP NO 11 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_11_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40fc076900ae66ae7f9888663c4cfb51a84d7f74bd366731acb2f0e342bb8a58
+    bytes: 32977
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1977
+      citation: PP No. 7 Tahun 1977
+      tentang: Peraturan Gaji Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/67316/pp-no-7-tahun-1977
+      note: null
+    Mencabut:
+    - id: pp_23_1969
+      citation: PP No. 23 Tahun 1969
+      tentang: Perubahan Dalam Gaji/Gaji Kehormatan/Uang Kehormatan Ketua, Wakil Ketua
+        Dan Anggota-Anggota Lembaga-Lembaga Negara Tertinggi
+      url: https://peraturan.bpk.go.id/Details/70232/pp-no-23-tahun-1969
+      note: null
+    - id: pp_16_1969
+      citation: PP No. 16 Tahun 1969
+      tentang: Perubahan Peraturan Presiden Nomor 23 Tahun 1963
+      url: https://peraturan.bpk.go.id/Details/70218/pp-no-16-tahun-1969
+      note: null
+uji_materi: null

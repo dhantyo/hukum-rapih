@@ -1,0 +1,58 @@
+id: pp_17_1973
+akn: /akn/id/act/pp/1973/17
+type: pp
+number: '17'
+year: 1973
+title: Peraturan Pemerintah Nomor 17 Tahun 1973 tentang Pembuatan, Persediaan, Peredaran
+  Dan Pemakaian Vaksin, Sera Dan Bahan-Bahan Diagnostika Biologis Untuk Hewan
+tentang: Pembuatan, Persediaan, Peredaran Dan Pemakaian Vaksin, Sera Dan Bahan-Bahan
+  Diagnostika Biologis Untuk Hewan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68099/pp-no-17-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58468/PP%20NO%2017%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1973_1973-04-04
+  kind: asli
+  source: official
+  date: '1973-04-04'
+  date_basis: tanggal_penetapan
+  text: pp_17_1973_1973-04-04.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d0f1be68b51a7927654d5496b5f9a32f6730dc3cce128265cc0f05cf59e1028d
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9972
+tanggal_pengundangan: '1973-04-04'
+tanggal_berlaku: '1973-04-04'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 7 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 68099
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58468/PP%20NO%2017%20TH%201973.pdf
+    bpk_file_id: 58468
+    filename: PP NO 17 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_17_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0f1be68b51a7927654d5496b5f9a32f6730dc3cce128265cc0f05cf59e1028d
+    bytes: 37105
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

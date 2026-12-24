@@ -1,0 +1,70 @@
+id: pp_10_1973
+akn: /akn/id/act/pp/1973/10
+type: pp
+number: '10'
+year: 1973
+title: Peraturan Pemerintah Nomor 10 Tahun 1973 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Dalam Bidang Asuransi Kerugian
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Dalam Bidang Asuransi Kerugian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68081/pp-no-10-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58450/PP%20NO%2010%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1973_1973-03-24
+  kind: asli
+  source: official
+  date: '1973-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_10_1973_1973-03-24.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2a62349d4d14948600809750fc92468d73ae3fb28df48e79ffa4065b1908da31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1973-03-24'
+tanggal_berlaku: '1973-03-24'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 68081
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58450/PP%20NO%2010%20TH%201973.pdf
+    bpk_file_id: 58450
+    filename: PP NO 10 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_10_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2a62349d4d14948600809750fc92468d73ae3fb28df48e79ffa4065b1908da31
+    bytes: 34107
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_4_1971
+      citation: PP No. 4 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Asuransi Bendasraya Menajdi
+        Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69336/pp-no-4-tahun-1971
+      note: null
+    - id: pp_20_1971
+      citation: PP No. 20 Tahun 1971
+      tentang: Penyertaan Modal Negara Republik Indonesia Dalam Modal Saham Perseroan
+        Terbatas "Umum International Underwriters" ("P.T.-U.I.U")
+      url: https://peraturan.bpk.go.id/Details/69445/pp-no-20-tahun-1971
+      note: null
+uji_materi: null

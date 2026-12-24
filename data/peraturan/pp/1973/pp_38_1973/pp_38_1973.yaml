@@ -1,0 +1,63 @@
+id: pp_38_1973
+akn: /akn/id/act/pp/1973/38
+type: pp
+number: '38'
+year: 1973
+title: Peraturan Pemerintah Nomor 38 Tahun 1973 tentang Tanda Kehormatan Prasanya
+  Purnakarya Nugraha
+tentang: Tanda Kehormatan Prasanya Purnakarya Nugraha
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68510/pp-no-38-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58903/PP%20NO%2038%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1973_1973-10-24
+  kind: asli
+  source: official
+  date: '1973-10-24'
+  date_basis: tanggal_penetapan
+  text: pp_38_1973_1973-10-24.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 912f642296aa7cd40fe8d7cf42aaa1d157b5bcec71df3c2a1d4875a6c417563f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '1973-10-24'
+tanggal_berlaku: '1973-10-24'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 68510
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58903/PP%20NO%2038%20TH%201973.pdf
+    bpk_file_id: 58903
+    filename: PP NO 38 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_38_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 912f642296aa7cd40fe8d7cf42aaa1d157b5bcec71df3c2a1d4875a6c417563f
+    bytes: 40242
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_25_1979
+      citation: PP No. 25 Tahun 1979
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 38 Tahun 1973 Tentang Tanda
+        Kehormatan Parasamya Purnakarya Nugraha
+      url: https://peraturan.bpk.go.id/Details/66815/pp-no-25-tahun-1979
+      note: null
+uji_materi: null

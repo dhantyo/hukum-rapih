@@ -1,0 +1,65 @@
+id: pp_4_1974
+akn: /akn/id/act/pp/1974/4
+type: pp
+number: '4'
+year: 1974
+title: Peraturan Pemerintah Nomor 4 Tahun 1974 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Usaha Wilayah
+  Industri (Industrial Estate)
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Usaha Wilayah Industri (Industrial Estate)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-02-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67773/pp-no-4-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58130/PP%20NO%204%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1974_1974-02-19
+  kind: asli
+  source: official
+  date: '1974-02-19'
+  date_basis: tanggal_penetapan
+  text: pp_4_1974_1974-02-19.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7ae6f7f86e17e7d8c263ce473b2622d24febe5fac43ff5b83bb0a0ac92aad377
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1974-02-19'
+tanggal_berlaku: '1974-02-19'
+lembaran_negara: 'LN. 1974/ No. 6, LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67773
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58130/PP%20NO%204%20TH%201974.pdf
+    bpk_file_id: 58130
+    filename: PP NO 4 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_4_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ae6f7f86e17e7d8c263ce473b2622d24febe5fac43ff5b83bb0a0ac92aad377
+    bytes: 32824
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+uji_materi: null

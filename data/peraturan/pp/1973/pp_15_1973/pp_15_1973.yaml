@@ -1,0 +1,61 @@
+id: pp_15_1973
+akn: /akn/id/act/pp/1973/15
+type: pp
+number: '15'
+year: 1973
+title: Peraturan Pemerintah Nomor 15 Tahun 1973 tentang Pembubaran Perusahaan Negara
+  Kertas Pematang Siantar
+tentang: Pembubaran Perusahaan Negara Kertas Pematang Siantar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68093/pp-no-15-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58462/PP%20NO%2015%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1973_1973-03-31
+  kind: asli
+  source: official
+  date: '1973-03-31'
+  date_basis: tanggal_penetapan
+  text: pp_15_1973_1973-03-31.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63622d0d936b211280957e4e0fce60a3683587209039cfd485af04f37a0e4edb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9923
+tanggal_pengundangan: '1973-03-31'
+tanggal_berlaku: '1973-03-31'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68093
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58462/PP%20NO%2015%20TH%201973.pdf
+    bpk_file_id: 58462
+    filename: PP NO 15 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_15_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63622d0d936b211280957e4e0fce60a3683587209039cfd485af04f37a0e4edb
+    bytes: 28284
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_28_1962
+      citation: PP No. 28 Tahun 1962
+      tentang: Pendirian Perusahaan Negara Kertas Pematang Siantar
+      url: https://peraturan.bpk.go.id/Details/72481/pp-no-28-tahun-1962
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_32_1973
+akn: /akn/id/act/pp/1973/32
+type: pp
+number: '32'
+year: 1973
+title: Peraturan Pemerintah Nomor 32 Tahun 1973 tentang Pengalihan Bentuk Persahaan
+  Negara Perkebunan XV Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Persahaan Negara Perkebunan XV Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1973-08-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68135/pp-no-32-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58503/PP%20NO%2032%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1973_1973-08-02
+  kind: asli
+  source: official
+  date: '1973-08-02'
+  date_basis: tanggal_penetapan
+  text: pp_32_1973_1973-08-02.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed3ab8b3bf2109e7406e53800b8a5f89ece5c50d9163a32d4ef583c152b36417
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1973-08-02'
+tanggal_berlaku: '1973-08-02'
+lembaran_negara: 'LN. 1973/ , LL Setkab : 6 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68135
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58503/PP%20NO%2032%20TH%201973.pdf
+    bpk_file_id: 58503
+    filename: PP NO 32 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_32_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed3ab8b3bf2109e7406e53800b8a5f89ece5c50d9163a32d4ef583c152b36417
+    bytes: 34505
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1996
+      citation: PP No. 14 Tahun 1996
+      tentang: Peleburan Perusahaan Perseroan (Persero) PT Perkebunan XV, XVI Dan
+        Perusahaan Perseroan (Persero) PT Perkebunan XVIII Menjadi Perusahaan Perseroan
+        (Persero) PT Perkebunan Nusantara IX
+      url: https://peraturan.bpk.go.id/Details/56478/pp-no-14-tahun-1996
+      note: null
+uji_materi: null
