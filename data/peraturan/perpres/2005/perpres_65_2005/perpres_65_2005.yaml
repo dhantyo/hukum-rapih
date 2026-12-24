@@ -1,0 +1,68 @@
+id: perpres_65_2005
+akn: /akn/id/act/perpres/2005/65
+type: perpres
+number: '65'
+year: 2005
+title: Peraturan Presiden Nomor 65 Tahun 2005 tentang Komisi Nasional Anti Kekerasan
+  Terhadap Perempuan
+tentang: Komisi Nasional Anti Kekerasan Terhadap Perempuan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42592/perpres-no-65-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73266/PERPRES%20NO%2065%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_65_2005_2005-10-18
+  kind: asli
+  source: official
+  date: '2005-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_65_2005_2005-10-18.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b541c78e9fef51b005145cadf6c1b1a22238826f7ec7faa21c0e5a8557df3572
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_berlaku: '2005-10-18'
+lembaran_negara: 'LLSETKAB : 12 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42592
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73266/PERPRES%20NO%2065%20TH%202005.pdf
+    bpk_file_id: 73266
+    filename: PERPRES NO 65 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_65_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b541c78e9fef51b005145cadf6c1b1a22238826f7ec7faa21c0e5a8557df3572
+    bytes: 77540
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_8_2024
+      citation: PERPRES No. 8 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 65 Tahun 2005 tentang Komisi
+        Nasional Anti Kekerasan Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/276376/perpres-no-8-tahun-2024
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 181 Tahun 1998
+      tentang: Komisi Nasional Anti Kekerasan Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/59464/keppres-no-181-tahun-1998-komisi-nasional-anti-kekerasan-terhadap-perempuan
+      note: null
+uji_materi: null

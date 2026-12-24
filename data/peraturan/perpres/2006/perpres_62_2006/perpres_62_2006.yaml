@@ -1,0 +1,69 @@
+id: perpres_62_2006
+akn: /akn/id/act/perpres/2006/62
+type: perpres
+number: '62'
+year: 2006
+title: Peraturan Presiden Nomor 62 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Teknisi Siaran, Andalan Siaran, dan Adikara Siaran
+tentang: Tunjangan Jabatan Fungsional Teknisi Siaran, Andalan Siaran, dan Adikara
+  Siaran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41998/perpres-no-62-tahun-2006-tunjangan-jabatan-fungsional-teknisi-siaran-andalan-sia
+source_pdf_url: https://peraturan.bpk.go.id/Download/71031/PERPRES%20No.62%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96cd92271f475a338c8a5f76ee380f3d7c338a8a8670492bb9f1c3c84066229c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41998
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71031/PERPRES%20No.62%20TH%202006.pdf
+    bpk_file_id: 71031
+    filename: PERPRES No.62 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_62_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96cd92271f475a338c8a5f76ee380f3d7c338a8a8670492bb9f1c3c84066229c
+    bytes: 107835
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_68_2007
+      citation: Perpres No. 68 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Teknisi Siaran, Andalan Siaran, dan Adikara
+        Siaran
+      url: https://peraturan.bpk.go.id/Details/42124/perpres-no-68-tahun-2007-tunjangan-jabatan-fungsional-teknisi-siaran-andalan-sia
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 60 Tahun 1995
+      tentang: Tunjangan Teknisi Siaran, Andalan Siaran, Dan Adikara Siaran
+      url: https://peraturan.bpk.go.id/Details/60361/keppres-no-60-tahun-1995-tunjangan-teknisi-siaran-andalan-siaran-dan-adikara-sia
+      note: null
+uji_materi: null

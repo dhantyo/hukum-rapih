@@ -1,0 +1,53 @@
+id: perpres_5_2006
+akn: /akn/id/act/perpres/2006/5
+type: perpres
+number: '5'
+year: 2006
+title: Peraturan Presiden Nomor 5 Tahun 2006 tentang Kebijakan Energi Nasional
+tentang: Kebijakan Energi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41945/perpres-no-5-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70934/PERPRES%20No.5%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2006_2006-01-25
+  kind: asli
+  source: official
+  date: '2006-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2006_2006-01-25.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e062b5863ca4cc3118166eba6b1f93e2e4f09405343620eaf7d276a3b0ad5e5d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_berlaku: '2006-01-25'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41945
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70934/PERPRES%20No.5%20TH%202006.pdf
+    bpk_file_id: 70934
+    filename: PERPRES No.5 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_5_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e062b5863ca4cc3118166eba6b1f93e2e4f09405343620eaf7d276a3b0ad5e5d
+    bytes: 83173
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

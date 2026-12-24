@@ -1,0 +1,61 @@
+id: perpres_61_2005
+akn: /akn/id/act/perpres/2005/61
+type: perpres
+number: '61'
+year: 2005
+title: Peraturan Presiden Nomor 61 Tahun 2005 tentang Tata Cara Penyusunan dan Pengelolaan
+  Program Legislasi Nasional
+tentang: Tata Cara Penyusunan dan Pengelolaan Program Legislasi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42588/perpres-no-61-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73258/PERPRES%20NO%2061%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2005_2005-10-13
+  kind: asli
+  source: official
+  date: '2005-10-13'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2005_2005-10-13.txt
+  pasal_count: 31
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b5944dc6dc8350d1b2cd7add32be83d23ba118feeaa33bc3c5eb3e619e0bda5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_berlaku: '2005-10-13'
+lembaran_negara: 'LLSETKAB : 11 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 42588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73258/PERPRES%20NO%2061%20TH%202005.pdf
+    bpk_file_id: 73258
+    filename: PERPRES NO 61 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_61_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b5944dc6dc8350d1b2cd7add32be83d23ba118feeaa33bc3c5eb3e619e0bda5
+    bytes: 72448
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_87_2014
+      citation: PERPRES No. 87 Tahun 2014
+      tentang: Peraturan Pelaksanaan Undang-undang Nomor 12 Tahun 2011 Tentang Pembentukan
+        Peraturan Perundang-undangan
+      url: https://peraturan.bpk.go.id/Details/41581/perpres-no-87-tahun-2014
+      note: null
+uji_materi: null

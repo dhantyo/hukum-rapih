@@ -1,0 +1,69 @@
+id: perpres_65_2006
+akn: /akn/id/act/perpres/2006/65
+type: perpres
+number: '65'
+year: 2006
+title: Peraturan Presiden Nomor 65 Tahun 2006 tentang Perubahan Peraturan Presiden
+  Nomor 36 Tahun 2005 Tentang Pengadaan Tanah Bagi Pelaksanaan Pembangunan Untuk Kepentingan
+  Umum
+tentang: Perubahan Peraturan Presiden Nomor 36 Tahun 2005 Tentang Pengadaan Tanah
+  Bagi Pelaksanaan Pembangunan Untuk Kepentingan Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42001/perpres-no-65-tahun-2006-perubahan-peraturan-presiden-nomor-36-tahun-2005-tentan
+source_pdf_url: https://peraturan.bpk.go.id/Download/71035/PERPRES%20No.65%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_65_2006_2006-06-05
+  kind: asli
+  source: official
+  date: '2006-06-05'
+  date_basis: tanggal_penetapan
+  text: perpres_65_2006_2006-06-05.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 55d5705fbb79aad8621d97c8ac649c435bf0edf938e79f0b33c6e6ce50dcab1e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_berlaku: '2006-06-05'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42001
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71035/PERPRES%20No.65%20TH%202006.pdf
+    bpk_file_id: 71035
+    filename: PERPRES No.65 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_65_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 55d5705fbb79aad8621d97c8ac649c435bf0edf938e79f0b33c6e6ce50dcab1e
+    bytes: 64152
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_71_2012
+      citation: PERPRES No. 71 Tahun 2012
+      tentang: Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan
+        Umum
+      url: https://peraturan.bpk.go.id/Details/41315/perpres-no-71-tahun-2012
+      note: null
+    Mengubah:
+    - id: perpres_36_2005
+      citation: Perpres No. 36 Tahun 2005
+      tentang: Pengadaan Tanah Bagi Pelaksanaan Pembangunan Untuk Kepentingan Umum
+      url: https://peraturan.bpk.go.id/Details/42569/perpres-no-36-tahun-2005-pengadaan-tanah-bagi-pelaksanaan-pembangunan-untuk-kepe
+      note: null
+uji_materi: null

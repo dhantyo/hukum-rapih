@@ -1,0 +1,68 @@
+id: perpres_44_2006
+akn: /akn/id/act/perpres/2006/44
+type: perpres
+number: '44'
+year: 2006
+title: Peraturan Presiden Nomor 44 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pengawas Ketenagakerjaan
+tentang: Tunjangan Jabatan Fungsional Pengawas Ketenagakerjaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41980/perpres-no-44-tahun-2006-tunjangan-jabatan-fungsional-pengawas-ketenagakerjaan
+source_pdf_url: https://peraturan.bpk.go.id/Download/71012/PERPRES%20No.44%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afbfaa291af465e342f04aefc7bc0897405aa163b948d9fdb331af9259f8e4d7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71012/PERPRES%20No.44%20TH%202006.pdf
+    bpk_file_id: 71012
+    filename: PERPRES No.44 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_44_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afbfaa291af465e342f04aefc7bc0897405aa163b948d9fdb331af9259f8e4d7
+    bytes: 122489
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_51_2007
+      citation: PERPRES No. 51 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengawas Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/42107/perpres-no-51-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 25 Tahun 2004
+      tentang: Tunjangan Jabatan Fungsional Pengawas Ketenagakerjaan, Perantara Hubungan
+        Industrial, Dan Pengantar Kerja
+      url: https://peraturan.bpk.go.id/Details/55579/keppres-no-25-tahun-2004-tunjangan-jabatan-fungsional-pengawas-ketenagakerjaan-p
+      note: null
+uji_materi: null

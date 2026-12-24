@@ -1,0 +1,67 @@
+id: perpres_77_2005
+akn: /akn/id/act/perpres/2005/77
+type: perpres
+number: '77'
+year: 2005
+title: Peraturan Presiden Nomor 77 Tahun 2005 tentang Penetapan Pupuk Bersubsidi Sebagai
+  Barang dalam Pengawasan
+tentang: Penetapan Pupuk Bersubsidi Sebagai Barang dalam Pengawasan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42603/perpres-no-77-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73279/PERPRES%20NO%2077%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2005_2005-12-29
+  kind: asli
+  source: official
+  date: '2005-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2005_2005-12-29.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0d318077bd80d0d198529a092b64d9caad831f162d9642583adffd8380f1a66
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9931
+tanggal_berlaku: '2005-12-29'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 42603
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73279/PERPRES%20NO%2077%20TH%202005.pdf
+    bpk_file_id: 73279
+    filename: PERPRES NO 77 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_77_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0d318077bd80d0d198529a092b64d9caad831f162d9642583adffd8380f1a66
+    bytes: 47225
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_6_2025
+      citation: Perpres No. 6 Tahun 2025
+      tentang: Tata Kelola Pupuk Bersubsidi
+      url: https://peraturan.bpk.go.id/Details/313407/perpres-no-6-tahun-2025
+      note: null
+    Diubah dengan:
+    - id: perpres_15_2011
+      citation: PERPRES No. 15 Tahun 2011
+      tentang: Perubahan atas Peraturan Presiden Nomor 77 Tahun 2005 tentang Penetapan
+        Pupuk Bersubsidi Sebagai Barang dalam Pengawasan
+      url: https://peraturan.bpk.go.id/Details/41149/perpres-no-15-tahun-2011
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_75_2005
+akn: /akn/id/act/perpres/2005/75
+type: perpres
+number: '75'
+year: 2005
+title: Peraturan Presiden Nomor 75 Tahun 2005 tentang Sekretariat Jenderal Komisi
+  Yudisial
+tentang: Sekretariat Jenderal Komisi Yudisial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42601/perpres-no-75-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73277/PERPRES%20NO%2075%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2005_2005-12-29
+  kind: asli
+  source: official
+  date: '2005-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2005_2005-12-29.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf3e2912e533abcae7815f4a6f1b2ea4dbe8629ffb1331b7c39d97e94c70e580
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_berlaku: '2005-12-29'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42601
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73277/PERPRES%20NO%2075%20TH%202005.pdf
+    bpk_file_id: 73277
+    filename: PERPRES NO 75 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_75_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf3e2912e533abcae7815f4a6f1b2ea4dbe8629ffb1331b7c39d97e94c70e580
+    bytes: 51352
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_68_2012
+      citation: PERPRES No. 68 Tahun 2012
+      tentang: Sekretariat Jenderal Komisi Yudisial
+      url: https://peraturan.bpk.go.id/Details/41312/perpres-no-68-tahun-2012
+      note: null
+uji_materi: null

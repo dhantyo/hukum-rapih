@@ -1,0 +1,63 @@
+id: perpres_66_2005
+akn: /akn/id/act/perpres/2005/66
+type: perpres
+number: '66'
+year: 2005
+title: Peraturan Presiden Nomor 66 Tahun 2005 tentang Honorarium Bagi Anggota Dan
+  Badan Pekerja Komisi Nasional Anti Kekerasan Terhadap Perempuan
+tentang: Honorarium Bagi Anggota Dan Badan Pekerja Komisi Nasional Anti Kekerasan
+  Terhadap Perempuan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42593/perpres-no-66-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73267/PERPRES%20NO%2066%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2005_2005-10-18
+  kind: asli
+  source: official
+  date: '2005-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2005_2005-10-18.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73c43e82952a93d8c34f2f462bfc8fe5107f351c48d37ca37a5d90d8efd773b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9928
+tanggal_berlaku: '2005-10-18'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42593
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73267/PERPRES%20NO%2066%20TH%202005.pdf
+    bpk_file_id: 73267
+    filename: PERPRES NO 66 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_66_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73c43e82952a93d8c34f2f462bfc8fe5107f351c48d37ca37a5d90d8efd773b8
+    bytes: 43311
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_2_2011
+      citation: PERPRES No. 2 Tahun 2011
+      tentang: Honorarium bagi Anggota dan Badan Pekerja Komisi Nasional Anti Kekerasan
+        Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/41138/perpres-no-2-tahun-2011
+      note: null
+uji_materi: null

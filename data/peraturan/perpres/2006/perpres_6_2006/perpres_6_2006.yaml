@@ -1,0 +1,56 @@
+id: perpres_6_2006
+akn: /akn/id/act/perpres/2006/6
+type: perpres
+number: '6'
+year: 2006
+title: Peraturan Presiden Nomor 6 Tahun 2006 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Republik Singapura Mengenai Peningkatan
+  dan Perlindungan atas Penanaman Modal
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik Singapura Mengenai Peningkatan dan Perlindungan atas Penanaman Modal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-02-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42052/perpres-no-6-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70935/PERPRES%20No.6%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2006_2006-02-01
+  kind: asli
+  source: official
+  date: '2006-02-01'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2006_2006-02-01.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0080428ab7ca2705affffa0fb45c8a4d49506fb9d06971241afc26b92958e223
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9904
+tanggal_berlaku: '2006-02-01'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42052
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70935/PERPRES%20No.6%20TH%202006.pdf
+    bpk_file_id: 70935
+    filename: PERPRES No.6 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_6_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0080428ab7ca2705affffa0fb45c8a4d49506fb9d06971241afc26b92958e223
+    bytes: 27557
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

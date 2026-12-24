@@ -1,0 +1,58 @@
+id: perpres_57_2005
+akn: /akn/id/act/perpres/2005/57
+type: perpres
+number: '57'
+year: 2005
+title: Peraturan Presiden Nomor 57 Tahun 2005 tentang Perubahan Institut Agama Islam
+  Negeri Sunan Gunung Djati Bandung Menjadi Universitas Islam Negeri Sunan Gunung
+  Djati Bandung Dan Perubahan Institut Agama Islam Negeri Alauddin Makassar Menjadi
+  Universitas Islam Negeri Alauddin Makassar
+tentang: Perubahan Institut Agama Islam Negeri Sunan Gunung Djati Bandung Menjadi
+  Universitas Islam Negeri Sunan Gunung Djati Bandung Dan Perubahan Institut Agama
+  Islam Negeri Alauddin Makassar Menjadi Universitas Islam Negeri Alauddin Makassar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42586/perpres-no-57-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73249/PERPRES%20NO%2057%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2005_2005-10-10
+  kind: asli
+  source: official
+  date: '2005-10-10'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2005_2005-10-10.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 164cf4409ead7ecdf4d188360fb9da17b60f5a1da11db4e117147893b6e177bb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_berlaku: '2005-10-10'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42586
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73249/PERPRES%20NO%2057%20TH%202005.pdf
+    bpk_file_id: 73249
+    filename: PERPRES NO 57 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_57_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 164cf4409ead7ecdf4d188360fb9da17b60f5a1da11db4e117147893b6e177bb
+    bytes: 42320
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
