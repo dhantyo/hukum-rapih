@@ -1,0 +1,56 @@
+id: pp_113_2000
+akn: /akn/id/act/pp/2000/113
+type: pp
+number: '113'
+year: 2000
+title: Peraturan Pemerintah Nomor 113 Tahun 2000 tentang Penentuan Besarnya Nilai
+  Perolehan Objek Pajak Tidak Kena Pajak Bea Perolehan Hak Atas Tanah Dan Bangunan
+tentang: Penentuan Besarnya Nilai Perolehan Objek Pajak Tidak Kena Pajak Bea Perolehan
+  Hak Atas Tanah Dan Bangunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53886/pp-no-113-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43287/PP%20No.113%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_113_2000_2000-12-01
+  kind: asli
+  source: official
+  date: '2000-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_113_2000_2000-12-01.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fdd426d55be9f25d7b68c5fafa118f61d19dec218a6e90ef2fd8121685ef6021
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '2000-12-01'
+tanggal_berlaku: '2000-12-01'
+lembaran_negara: 'LN. 2000 No. 215, TLN No. 4032, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53886
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43287/PP%20No.113%20TH%202000.pdf
+    bpk_file_id: 43287
+    filename: PP No.113 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_113_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fdd426d55be9f25d7b68c5fafa118f61d19dec218a6e90ef2fd8121685ef6021
+    bytes: 53897
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

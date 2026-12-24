@@ -1,0 +1,63 @@
+id: pp_77_2000
+akn: /akn/id/act/pp/2000/77
+type: pp
+number: '77'
+year: 2000
+title: Peraturan Pemerintah Nomor 77 Tahun 2000 tentang Pemberian Tunjangan Perbaikan
+  Penghasilan Bagi Penerima Pensiun Serta Janda/Dudanya
+tentang: Pemberian Tunjangan Perbaikan Penghasilan Bagi Penerima Pensiun Serta Janda/Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53428/pp-no-77-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42810/PP%20No.77%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2000_2000-09-15
+  kind: asli
+  source: official
+  date: '2000-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_77_2000_2000-09-15.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39ad7967f438cd3efd9c1cd86735d07b965a259d3ebaa2096a8908c96c1571e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '2000-09-15'
+tanggal_berlaku: '2000-09-15'
+lembaran_negara: 'LN. 2000 No. 155, LL SETNEG : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 53428
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42810/PP%20No.77%20TH%202000.pdf
+    bpk_file_id: 42810
+    filename: PP No.77 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_77_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39ad7967f438cd3efd9c1cd86735d07b965a259d3ebaa2096a8908c96c1571e4
+    bytes: 61262
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_38_2001
+      citation: PP No. 38 Tahun 2001
+      tentang: Penghentian Pemberian Tunjangan Perbaikan Penghasilan Bagi Penerima
+        Pensiun Serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/52838/pp-no-38-tahun-2001
+      note: null
+uji_materi: null

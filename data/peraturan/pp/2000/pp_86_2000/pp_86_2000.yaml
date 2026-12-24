@@ -1,0 +1,62 @@
+id: pp_86_2000
+akn: /akn/id/act/pp/2000/86
+type: pp
+number: '86'
+year: 2000
+title: Peraturan Pemerintah Nomor 86 Tahun 2000 tentang Tata Cara Pendaftaran Jaminan
+  Fidusia Dan Biaya Pembuatan Akta Jaminan Fidusia
+tentang: Tata Cara Pendaftaran Jaminan Fidusia Dan Biaya Pembuatan Akta Jaminan Fidusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53543/pp-no-86-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42926/PP%20No.86%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_86_2000_2000-09-30
+  kind: asli
+  source: official
+  date: '2000-09-30'
+  date_basis: tanggal_penetapan
+  text: pp_86_2000_2000-09-30.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4e4ce262988bf5c5a795e221fae52e835301fb503852af4de28282eee63b0e4f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2000-09-30'
+tanggal_berlaku: '2000-09-30'
+lembaran_negara: 'LN. 2000 No. 170, LL SETNEG : 6 HLM'
+subjek: FIDUSIA DAN LEMBAGA PEMBIAYAAN
+bpk:
+  id: 53543
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42926/PP%20No.86%20TH%202000.pdf
+    bpk_file_id: 42926
+    filename: PP No.86 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_86_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4e4ce262988bf5c5a795e221fae52e835301fb503852af4de28282eee63b0e4f
+    bytes: 60717
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_2015
+      citation: PP No. 21 Tahun 2015
+      tentang: Tata Cara Pendaftaran Jaminan Fidusia Dan Biaya Pembuatan Akta Jaminan
+        Fidusia
+      url: https://peraturan.bpk.go.id/Details/5585/pp-no-21-tahun-2015
+      note: null
+uji_materi: null

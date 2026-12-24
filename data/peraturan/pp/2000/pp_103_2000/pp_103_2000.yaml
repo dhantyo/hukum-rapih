@@ -1,0 +1,63 @@
+id: pp_103_2000
+akn: /akn/id/act/pp/2000/103
+type: pp
+number: '103'
+year: 2000
+title: Peraturan Pemerintah Nomor 103 Tahun 2000 tentang Perusahaan Umum (Perum) Pegadaian
+tentang: Perusahaan Umum (Perum) Pegadaian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53682/pp-no-103-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43077/PP%20No.103%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_103_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_103_2000_2000-11-10.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1290a3aa3bca26f7dac44de37951bdf2c80c2d1c10073394542c87185c3fd57a
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 3->5 55->546 546->57
+    word_coverage: 0.9993
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 200, LL SETNEG : 24 HLM'
+subjek: BUMN
+bpk:
+  id: 53682
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43077/PP%20No.103%20TH%202000.pdf
+    bpk_file_id: 43077
+    filename: PP No.103 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_103_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1290a3aa3bca26f7dac44de37951bdf2c80c2d1c10073394542c87185c3fd57a
+    bytes: 98646
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_10_1990
+      citation: PP No. 10 Tahun 1990
+      tentang: Pengalihan Bentuk Perusahaan Jawatan (Perjan) Pegadaian Menjadi Perusahaan
+        Umum (Perum) Pegadaian
+      url: https://peraturan.bpk.go.id/Details/58821/pp-no-10-tahun-1990
+      note: null
+uji_materi: null

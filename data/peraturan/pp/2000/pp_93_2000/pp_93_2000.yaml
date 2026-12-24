@@ -1,0 +1,57 @@
+id: pp_93_2000
+akn: /akn/id/act/pp/2000/93
+type: pp
+number: '93'
+year: 2000
+title: Peraturan Pemerintah Nomor 93 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pelabuhan Indonesia I
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia I
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53654/pp-no-93-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43046/PP%20No.93%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_93_2000_2000-10-19
+  kind: asli
+  source: official
+  date: '2000-10-19'
+  date_basis: tanggal_penetapan
+  text: pp_93_2000_2000-10-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: defba5830ed0ca5216a5034c9e808ce1bb8b29e08bb21949de61be1c5bbced0a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '2000-10-19'
+tanggal_berlaku: '2000-10-19'
+lembaran_negara: 'LN. 2000 No. 183, LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53654
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43046/PP%20No.93%20TH%202000.pdf
+    bpk_file_id: 43046
+    filename: PP No.93 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_93_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: defba5830ed0ca5216a5034c9e808ce1bb8b29e08bb21949de61be1c5bbced0a
+    bytes: 59156
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

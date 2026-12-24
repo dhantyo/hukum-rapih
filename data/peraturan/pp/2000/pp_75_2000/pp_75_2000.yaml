@@ -1,0 +1,85 @@
+id: pp_75_2000
+akn: /akn/id/act/pp/2000/75
+type: pp
+number: '75'
+year: 2000
+title: Peraturan Pemerintah Nomor 75 Tahun 2000 tentang Gaji Pokok Pimpinan Lembaga
+  Tertinggi/Tinggi Negara Dan Anggota Lembaga Tinggi Negara Serta Uang Kehormatan
+  Anggota Lembaga Tertinggi Negara
+tentang: Gaji Pokok Pimpinan Lembaga Tertinggi/Tinggi Negara Dan Anggota Lembaga Tinggi
+  Negara Serta Uang Kehormatan Anggota Lembaga Tertinggi Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53423/pp-no-75-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42805/PP%20No.75%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_75_2000_2000-09-04
+  kind: asli
+  source: official
+  date: '2000-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_75_2000_2000-09-04.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c46d04692f466301c7d591b0980b4cb4e2fc17e412b5f9ee29973df8205817ff
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '2000-09-04'
+tanggal_berlaku: '2000-09-04'
+lembaran_negara: 'LN. 2000 No. 150, LL SETNEG : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 53423
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42805/PP%20No.75%20TH%202000.pdf
+    bpk_file_id: 42805
+    filename: PP No.75 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_75_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c46d04692f466301c7d591b0980b4cb4e2fc17e412b5f9ee29973df8205817ff
+    bytes: 53806
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_2000
+      citation: PP No. 9 Tahun 2000
+      tentang: Gaji Pokok Pimpinan Dan Hakim Anggota Mahkamah Agung
+      url: https://peraturan.bpk.go.id/Details/53157/pp-no-9-tahun-2000
+      note: null
+    - id: pp_19_1993
+      citation: PP No. 19 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 10 Tahun 1985 Tentang Gaji Pokok
+        Pimpinan Lembaga Tertinggi/Tinggi Negara Dan Anggota Lembaga Tinggi Negara
+        Serta Uang Kehormatan Anggota Lembaga Tertinggi/Tinggi Negara Sebagaimana
+        Telah Diubah Dengan Peraturan Pemerintah Nomor 55 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57476/pp-no-19-tahun-1993
+      note: null
+    - id: pp_55_1992
+      citation: PP No. 55 Tahun 1992
+      tentang: Perubahan Peraturan Pemerintah Nomor 10 Tahun 1985 Tentang Gaji Pokok
+        Pimpinan Lembaga Tertinggi/Tinggi Negara Dan Anggota Lembaga Tinggi Negara
+        Serta Uang Kehormatan Anggota Lembaga Tertinggi Negara
+      url: https://peraturan.bpk.go.id/Details/57881/pp-no-55-tahun-1992
+      note: null
+    - id: pp_10_1985
+      citation: PP No. 10 Tahun 1985
+      tentang: Gaji Pokok Pimpinan Lembaga Tertinggi/Tinggi Negara Dan Anggota Lembaga
+        Tinggi Negara Serta Uang Kehormatan Anggota Lembaga Tertinggi Negara
+      url: https://peraturan.bpk.go.id/Details/64465/pp-no-10-tahun-1985
+      note: null
+uji_materi: null

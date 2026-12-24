@@ -1,0 +1,57 @@
+id: pp_80_2000
+akn: /akn/id/act/pp/2000/80
+type: pp
+number: '80'
+year: 2000
+title: Peraturan Pemerintah Nomor 80 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Saham Perusahaan Perseroan (Persero) PT Kliring
+  Dan Jaminan Bursa Komoditi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Saham Perusahaan
+  Perseroan (Persero) PT Kliring Dan Jaminan Bursa Komoditi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53436/pp-no-80-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42818/PP%20No.80%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2000_2000-09-19
+  kind: asli
+  source: official
+  date: '2000-09-19'
+  date_basis: tanggal_penetapan
+  text: pp_80_2000_2000-09-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2813a012d5f6b165cf75a67f7c8b4887305d562926520f798ee0fed53cbfa440
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '2000-09-19'
+tanggal_berlaku: '2000-09-19'
+lembaran_negara: 'LN. 2000 No. 159, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53436
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42818/PP%20No.80%20TH%202000.pdf
+    bpk_file_id: 42818
+    filename: PP No.80 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_80_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2813a012d5f6b165cf75a67f7c8b4887305d562926520f798ee0fed53cbfa440
+    bytes: 56486
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

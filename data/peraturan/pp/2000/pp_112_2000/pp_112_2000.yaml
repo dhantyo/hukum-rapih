@@ -1,0 +1,63 @@
+id: pp_112_2000
+akn: /akn/id/act/pp/2000/112
+type: pp
+number: '112'
+year: 2000
+title: Peraturan Pemerintah Nomor 112 Tahun 2000 tentang Pengenaan Bea Perolehan Hak
+  Atas Tanah Dan Bangunan Karena Pemberian Hak Pengelolaan
+tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Pemberian Hak
+  Pengelolaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53863/pp-no-112-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43264/PP%20No.112%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_112_2000_2000-12-01
+  kind: asli
+  source: official
+  date: '2000-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_112_2000_2000-12-01.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 298e540d1c5a0eb25e165d64bd6e109a5ef397a38ce9634cacbaad0e2e79040e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '2000-12-01'
+tanggal_berlaku: '2000-12-01'
+lembaran_negara: 'LN.2000/No. 214, TLN No. 4031, LL SETNEG : 4 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PERPAJAKAN
+bpk:
+  id: 53863
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43264/PP%20No.112%20TH%202000.pdf
+    bpk_file_id: 43264
+    filename: PP No.112 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_112_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 298e540d1c5a0eb25e165d64bd6e109a5ef397a38ce9634cacbaad0e2e79040e
+    bytes: 58832
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_36_1997
+      citation: PP No. 36 Tahun 1997
+      tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Pemberian
+        Hak Pengelolaan
+      url: https://peraturan.bpk.go.id/Details/56357/pp-no-36-tahun-1997
+      note: null
+uji_materi: null

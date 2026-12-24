@@ -1,0 +1,66 @@
+id: pp_114_2000
+akn: /akn/id/act/pp/2000/114
+type: pp
+number: '114'
+year: 2000
+title: Peraturan Pemerintah Nomor 114 Tahun 2000 tentang Pencabutan Peraturan Pemerintah
+  No. 33 Tahun 1997 Tentang Pembagian Hasil Penerimaan Bea Perolehan Hak Atas Tanah
+  Dan Bangunan Antara Pemerintah Pusat Dan Daerah
+tentang: Pencabutan Peraturan Pemerintah No. 33 Tahun 1997 Tentang Pembagian Hasil
+  Penerimaan Bea Perolehan Hak Atas Tanah Dan Bangunan Antara Pemerintah Pusat Dan
+  Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53898/pp-no-114-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43299/PP%20No.114%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_114_2000_2000-12-01
+  kind: asli
+  source: official
+  date: '2000-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_114_2000_2000-12-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d140d83bd19e6ea895913abfa8221a72aa28927f8186b6bab3bceb20c728092f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9912
+tanggal_pengundangan: '2000-12-01'
+tanggal_berlaku: '2000-12-01'
+lembaran_negara: 'LN. 2000 No. 216, LL SETNEG : 2 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53898
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43299/PP%20No.114%20TH%202000.pdf
+    bpk_file_id: 43299
+    filename: PP No.114 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_114_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d140d83bd19e6ea895913abfa8221a72aa28927f8186b6bab3bceb20c728092f
+    bytes: 49151
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_33_1997
+      citation: PP No. 33 Tahun 1997
+      tentang: Pembagian Hasil Penerimaan Bea Perolehan Hak Atas Tanah Dan Bangunan
+        Antara Pemerintah Pusat Dan Pemerintah Daerah
+      url: https://peraturan.bpk.go.id/Details/56302/pp-no-33-tahun-1997
+      note: null
+  tanggal_pengundangan: '2001-01-01'
+uji_materi: null

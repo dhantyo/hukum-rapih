@@ -1,0 +1,94 @@
+id: pp_89_2000
+akn: /akn/id/act/pp/2000/89
+type: pp
+number: '89'
+year: 2000
+title: Peraturan Pemerintah Nomor 89 Tahun 2000 tentang Pencabutan Peraturan Pemerintah
+  Nomor 98 Tahun 1999 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan
+  Selaku Rapat Umum Pemegang Saham (RUPS) atau Pemegang Saham pada Perusahaan Perseroan
+  (Persero) dan Perseroan Terbatas yang Sebagian Sahamnya Dimiliki oleh Negara Republik
+  Indonesia kepada Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik
+  Negara Sebagaimana Telah Beberapa Kali Diubah Terakhir dengan Peraturan Pemerintah
+  Nomor 48 Tahun 2000
+tentang: Pencabutan Peraturan Pemerintah Nomor 98 Tahun 1999 tentang Pengalihan Kedudukan,
+  Tugas dan Kewenangan Menteri Keuangan Selaku Rapat Umum Pemegang Saham (RUPS) atau
+  Pemegang Saham pada Perusahaan Perseroan (Persero) dan Perseroan Terbatas yang Sebagian
+  Sahamnya Dimiliki oleh Negara Republik Indonesia kepada Menteri Negara Penanaman
+  Modal dan Pembinaan Badan Usaha Milik Negara Sebagaimana Telah Beberapa Kali Diubah
+  Terakhir dengan Peraturan Pemerintah Nomor 48 Tahun 2000
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53642/pp-no-89-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43031/PP%20No.89%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_89_2000_2000-10-10
+  kind: asli
+  source: official
+  date: '2000-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_89_2000_2000-10-10.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbac333fbdc60d376e6f4af6f4c46766b999038f83220190f75df6de8d66db6f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '2000-10-10'
+tanggal_berlaku: '2000-10-10'
+lembaran_negara: 'LN.2000/No.178, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53642
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43031/PP%20No.89%20TH%202000.pdf
+    bpk_file_id: 43031
+    filename: PP No.89 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_89_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbac333fbdc60d376e6f4af6f4c46766b999038f83220190f75df6de8d66db6f
+    bytes: 56576
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_48_2000
+      citation: PP No. 48 Tahun 2000
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 98 Tahun 1999 Tentang
+        Pengalihan Kedudukan, Tugas, dan Kewenangan Menteri Keuangan Selaku Rapat
+        Umum Pemegang Saham (RUPS) Atau Pemegang Saham Pada Perusahaan Perseroan (Persero)
+        dan Perseroan Terbatas yang Sebagian Sahamnya Dimiliki Oleh Negara Republik
+        Indonesia Kepada Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha
+        Milik Negara
+      url: https://peraturan.bpk.go.id/Details/53314/pp-no-48-tahun-2000
+      note: null
+    - id: pp_1_2000
+      citation: PP No. 1 Tahun 2000
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 98 Tahun 1999 tentang Pengalihan
+        Kedudukan, Tugas Dan Kewenangan Menteri Keuangan Selaku Rapat Umum Pemegang
+        Saham (RUPS) atau Pemegang Saham Pada Perusahaan Perseroan (Persero) dan Perseroan
+        Terbatas yang Sebagian Sahamnya Dimiliki Oleh Negara Republik Indonesia Kepada
+        Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/53138/pp-no-1-tahun-2000
+      note: null
+    - id: pp_98_1999
+      citation: PP No. 98 Tahun 1999
+      tentang: Pengalihan Kedudukan, Tugas, Dan Kewenangan Menteri Keuangan Selaku
+        Rapat Umum Pemegang Saham (Rups) Atau Pemegang Saham Pada Perusahaan Perseroan
+        (Persero) Dan Perseroan Terbatas Yang Sebagian Sahamnya Dimiliki Oleh Negara
+        Republik Indonesia Kepada Menteri Negara Penanaman Modal Dan Pembinaan Badan
+        Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/54620/pp-no-98-tahun-1999
+      note: null
+uji_materi: null

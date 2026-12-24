@@ -1,0 +1,67 @@
+id: pp_95_2000
+akn: /akn/id/act/pp/2000/95
+type: pp
+number: '95'
+year: 2000
+title: Peraturan Pemerintah Nomor 95 Tahun 2000 tentang Perusahaan Umum (Perum) Sarana
+  Pengembangan Usaha
+tentang: Perusahaan Umum (Perum) Sarana Pengembangan Usaha
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-11-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53658/pp-no-95-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43051/PP%20No.95%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_95_2000_2000-11-07
+  kind: asli
+  source: official
+  date: '2000-11-07'
+  date_basis: tanggal_penetapan
+  text: pp_95_2000_2000-11-07.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 26fd8ff72817a3ffeaf29c90fd7c530c410b221eee3987d1e8e240719705f0ea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-11-07'
+tanggal_berlaku: '2000-11-07'
+lembaran_negara: 'LN. 2000 No. 190, LL SETNEG : 32 HLM'
+subjek: BUMN
+bpk:
+  id: 53658
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43051/PP%20No.95%20TH%202000.pdf
+    bpk_file_id: 43051
+    filename: PP No.95 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_95_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 26fd8ff72817a3ffeaf29c90fd7c530c410b221eee3987d1e8e240719705f0ea
+    bytes: 102257
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_2008
+      citation: PP No. 41 Tahun 2008
+      tentang: Perusahaan Umum Perum Jaminan Kredit Indonesia
+      url: https://peraturan.bpk.go.id/Details/4855/pp-no-41-tahun-2008
+      note: null
+    Mencabut:
+    - id: pp_27_1985
+      citation: PP No. 27 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Pengembangan Keuangan Koperasi
+      url: https://peraturan.bpk.go.id/Details/64599/pp-no-27-tahun-1985
+      note: null
+uji_materi: null

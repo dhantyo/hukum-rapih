@@ -1,0 +1,75 @@
+id: pp_78_2000
+akn: /akn/id/act/pp/2000/78
+type: pp
+number: '78'
+year: 2000
+title: Peraturan Pemerintah Nomor 78 Tahun 2000 tentang Penetapan Pensiun Pokok Mantan
+  Pejabat Negara Dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Mantan Pejabat Negara Dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53432/pp-no-78-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42814/PP%20No.78%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_78_2000_2000-09-15
+  kind: asli
+  source: official
+  date: '2000-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_78_2000_2000-09-15.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27f4cd3e7fe55a577c686149f41ac294171fd8026dafdbd5042d55b754401968
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '2000-09-15'
+tanggal_berlaku: '2000-09-15'
+lembaran_negara: 'LN. 2000 No. 156, LL SETNEG : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 53432
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42814/PP%20No.78%20TH%202000.pdf
+    bpk_file_id: 42814
+    filename: PP No.78 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_78_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27f4cd3e7fe55a577c686149f41ac294171fd8026dafdbd5042d55b754401968
+    bytes: 61181
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_22_1993
+      citation: PP No. 22 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 17 Tahun 1985 Tentang Penetapan
+        Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya Sebagaimana Telah Diubah
+        Dengan Peraturan Pemerintah Nomor 58 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57484/pp-no-22-tahun-1993
+      note: null
+    - id: pp_58_1992
+      citation: PP No. 58 Tahun 1992
+      tentang: Perubahan Peraturan Pemerintah Nomor 17 Tahun 1985 Tentang Penetapan
+        Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/57889/pp-no-58-tahun-1992
+      note: null
+    - id: pp_17_1985
+      citation: PP No. 17 Tahun 1985
+      tentang: Penetapan Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/64568/pp-no-17-tahun-1985
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_79_2000
+akn: /akn/id/act/pp/2000/79
+type: pp
+number: '79'
+year: 2000
+title: Peraturan Pemerintah Nomor 79 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Batan Teknologi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Batan Teknologi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53434/pp-no-79-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42816/PP%20No.79%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2000_2000-09-19
+  kind: asli
+  source: official
+  date: '2000-09-19'
+  date_basis: tanggal_penetapan
+  text: pp_79_2000_2000-09-19.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 024302f7c82c259dc6d4b13f912191a06a4bb2cabb42460d14c501f1e47bdb88
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '2000-09-19'
+tanggal_berlaku: '2000-09-19'
+lembaran_negara: 'LN. 2000 No. 158, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53434
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42816/PP%20No.79%20TH%202000.pdf
+    bpk_file_id: 42816
+    filename: PP No.79 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_79_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 024302f7c82c259dc6d4b13f912191a06a4bb2cabb42460d14c501f1e47bdb88
+    bytes: 56896
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

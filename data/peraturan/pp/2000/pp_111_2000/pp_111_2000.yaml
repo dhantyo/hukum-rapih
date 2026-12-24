@@ -1,0 +1,64 @@
+id: pp_111_2000
+akn: /akn/id/act/pp/2000/111
+type: pp
+number: '111'
+year: 2000
+title: Peraturan Pemerintah Nomor 111 Tahun 2000 tentang Pengenaan Bea Perolehan Hak
+  Atas Tanah Dan Bangunan Karena Waris Dan Hibah Wasiat
+tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Waris Dan Hibah
+  Wasiat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53751/pp-no-111-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43148/PP%20No.111%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_111_2000_2000-12-01
+  kind: asli
+  source: official
+  date: '2000-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_111_2000_2000-12-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e61b8f0f95a95c5f0f28b72c75dc67a5a0e62f3969de43dace57cbfa278bd40
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 5->7
+    word_coverage: 0.9944
+tanggal_pengundangan: '2000-12-01'
+tanggal_berlaku: '2000-12-01'
+lembaran_negara: 'LN. 2000 No. 213, LL SETNEG : 3 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN - PERPAJAKAN
+bpk:
+  id: 53751
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43148/PP%20No.111%20TH%202000.pdf
+    bpk_file_id: 43148
+    filename: PP No.111 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_111_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e61b8f0f95a95c5f0f28b72c75dc67a5a0e62f3969de43dace57cbfa278bd40
+    bytes: 51277
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_35_1997
+      citation: PP No. 35 Tahun 1997
+      tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Hibah Wasiat
+      url: https://peraturan.bpk.go.id/Details/56306/pp-no-35-tahun-1997
+      note: null
+uji_materi: null

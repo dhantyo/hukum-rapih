@@ -1,0 +1,57 @@
+id: pp_115_2000
+akn: /akn/id/act/pp/2000/115
+type: pp
+number: '115'
+year: 2000
+title: Peraturan Pemerintah Nomor 115 Tahun 2000 tentang Pembagian Hasil Penerimaan
+  Pajak Penghasilan Orang Pribadi Dalam Negeri Dan Pajak Penghasilan Pasal 21 Antara
+  Pemerintah Pusat Dan Pemerintah Daerah
+tentang: Pembagian Hasil Penerimaan Pajak Penghasilan Orang Pribadi Dalam Negeri Dan
+  Pajak Penghasilan Pasal 21 Antara Pemerintah Pusat Dan Pemerintah Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53903/pp-no-115-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43304/PP%20No.115%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_115_2000_2000-12-05
+  kind: asli
+  source: official
+  date: '2000-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_115_2000_2000-12-05.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5be5eb51df312e7308424672686223b53cac9f6edae78eb2e6bdefb77b77621c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '2000-12-05'
+tanggal_berlaku: '2000-12-05'
+lembaran_negara: 'LN. 2000 No. 218, TLN No. 4034, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53903
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43304/PP%20No.115%20TH%202000.pdf
+    bpk_file_id: 43304
+    filename: PP No.115 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_115_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5be5eb51df312e7308424672686223b53cac9f6edae78eb2e6bdefb77b77621c
+    bytes: 56240
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

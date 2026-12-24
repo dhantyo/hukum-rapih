@@ -1,0 +1,73 @@
+id: pp_97_2000
+akn: /akn/id/act/pp/2000/97
+type: pp
+number: '97'
+year: 2000
+title: Peraturan Pemerintah Nomor 97 Tahun 2000 tentang Formasi Pegawai Negeri Sipil
+tentang: Formasi Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53662/pp-no-97-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43055/PP%20No.97%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_97_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_97_2000_2000-11-10.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 683b3e4f6515d6cbab48c2f770d1b49d8451dea41900fb8915f4872fa277e1cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 194, TLN No. 4015, LL SETNEG : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 53662
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43055/PP%20No.97%20TH%202000.pdf
+    bpk_file_id: 43055
+    filename: PP No.97 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_97_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 683b3e4f6515d6cbab48c2f770d1b49d8451dea41900fb8915f4872fa277e1cf
+    bytes: 66052
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_54_2003
+      citation: PP No. 54 Tahun 2003
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 97 Tahun 2000 Tentang Formasi
+        Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/52332/pp-no-54-tahun-2003
+      note: null
+    Mencabut:
+    - id: pp_5_1976
+      citation: PP No. 5 Tahun 1976
+      tentang: Formasi Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/67421/pp-no-5-tahun-1976
+      note: null
+uji_materi: null

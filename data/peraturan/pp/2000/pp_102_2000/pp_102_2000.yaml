@@ -1,0 +1,68 @@
+id: pp_102_2000
+akn: /akn/id/act/pp/2000/102
+type: pp
+number: '102'
+year: 2000
+title: Peraturan Pemerintah Nomor 102 Tahun 2000 tentang Standardisasi Nasional
+tentang: Standardisasi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53676/pp-no-102-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43071/PP%20No.102%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_102_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_102_2000_2000-11-10.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 84ee2d889182e426e892876542b4ea8eab509c0e9ff1d94d1d2102bc93cf9608
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9992
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 199, TLN No. 4020, LL SETNEG : 13 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 53676
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43071/PP%20No.102%20TH%202000.pdf
+    bpk_file_id: 43071
+    filename: PP No.102 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_102_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 84ee2d889182e426e892876542b4ea8eab509c0e9ff1d94d1d2102bc93cf9608
+    bytes: 91375
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2018
+      citation: PP No. 34 Tahun 2018
+      tentang: Sistem Standardisasi dan Penilaian Kesesuaian Nasional
+      url: https://peraturan.bpk.go.id/Details/89215/pp-no-34-tahun-2018
+      note: null
+    Mencabut:
+    - id: pp_15_1991
+      citation: PP No. 15 Tahun 1991
+      tentang: Standar Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/70611/pp-no-15-tahun-1991
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_107_2000
+akn: /akn/id/act/pp/2000/107
+type: pp
+number: '107'
+year: 2000
+title: Peraturan Pemerintah Nomor 107 Tahun 2000 tentang Pinjaman Daerah
+tentang: Pinjaman Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53735/pp-no-107-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43131/PP%20No.107%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_107_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_107_2000_2000-11-10.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38c1309a0124ba555177f9a7a43214c9da70d62737e758a46955fbc948d00163
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 204, TLN No. 4024, LL SETNEG : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 53735
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43131/PP%20No.107%20TH%202000.pdf
+    bpk_file_id: 43131
+    filename: PP No.107 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_107_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38c1309a0124ba555177f9a7a43214c9da70d62737e758a46955fbc948d00163
+    bytes: 83335
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

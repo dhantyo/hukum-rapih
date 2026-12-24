@@ -1,0 +1,87 @@
+id: pp_100_2000
+akn: /akn/id/act/pp/2000/100
+type: pp
+number: '100'
+year: 2000
+title: Peraturan Pemerintah Nomor 100 Tahun 2000 tentang Pengangkatan Pegawai Negeri
+  Sipil Dalam Jabatan Struktural
+tentang: Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53669/pp-no-100-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43062/PP%20No.100%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_100_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_100_2000_2000-11-10.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e5ff4866ac50aa975040723c0bbdf00caf64402d29e5c4cb0ccc781eaba81bc8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 197, TLN No. 4018, LL SETNEG : 10 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 53669
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43062/PP%20No.100%20TH%202000.pdf
+    bpk_file_id: 43062
+    filename: PP No.100 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_100_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5ff4866ac50aa975040723c0bbdf00caf64402d29e5c4cb0ccc781eaba81bc8
+    bytes: 77756
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_13_2002
+      citation: PP No. 13 Tahun 2002
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 100 Tahun 2000 Tentang Pengangkatan
+        Pegawai Negeri Sipil Dalam Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/52382/pp-no-13-tahun-2002
+      note: null
+    Mencabut:
+    - id: pp_67_1998
+      citation: PP No. 67 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1994 Tentang Pengangkatan
+        Pegawai Negeri Sipil Dalam Jabatan Struktural Sebagaimana Telah Diubah Dengan
+        Peraturan Pemerintah Nomor 49 Tahun 1998
+      url: https://peraturan.bpk.go.id/Details/55360/pp-no-67-tahun-1998
+      note: null
+    - id: pp_49_1998
+      citation: PP No. 49 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1994 Tentang Pengangkatan
+        Pegawai Negeri Sipil Dalam Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/55102/pp-no-49-tahun-1998
+      note: null
+    - id: pp_15_1994
+      citation: PP No. 15 Tahun 1994
+      tentang: Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/57194/pp-no-15-tahun-1994
+      note: null
+uji_materi: null

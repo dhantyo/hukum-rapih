@@ -1,0 +1,64 @@
+id: pp_74_2000
+akn: /akn/id/act/pp/2000/74
+type: pp
+number: '74'
+year: 2000
+title: Peraturan Pemerintah Nomor 74 Tahun 2000 tentang Pemberian Tunjangan Perbaikan
+  Penghasilan Bagi Pegawai Negeri, Hakim Dan Pejabat Negara
+tentang: Pemberian Tunjangan Perbaikan Penghasilan Bagi Pegawai Negeri, Hakim Dan
+  Pejabat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53420/pp-no-74-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42802/PP%20No.74%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2000_2000-09-04
+  kind: asli
+  source: official
+  date: '2000-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_74_2000_2000-09-04.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 064ec3c34532263c742beaf2562f6b21fb000c84a85d2b191a1992774d108eca
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '2000-09-04'
+tanggal_berlaku: '2000-09-04'
+lembaran_negara: 'LN. 2000 No. 149, LL SETNEG : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 53420
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42802/PP%20No.74%20TH%202000.pdf
+    bpk_file_id: 42802
+    filename: PP No.74 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_74_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 064ec3c34532263c742beaf2562f6b21fb000c84a85d2b191a1992774d108eca
+    bytes: 61158
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_2001
+      citation: PP No. 37 Tahun 2001
+      tentang: Penghentian Pemberian Tunjangan Perbaikan Penghasilan Bagi Pegawai
+        Negeri, Hakim, Dan Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/52836/pp-no-37-tahun-2001
+      note: null
+uji_materi: null

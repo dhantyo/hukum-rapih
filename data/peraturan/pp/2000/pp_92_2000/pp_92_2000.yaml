@@ -1,0 +1,63 @@
+id: pp_92_2000
+akn: /akn/id/act/pp/2000/92
+type: pp
+number: '92'
+year: 2000
+title: Peraturan Pemerintah Nomor 92 Tahun 2000 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Tenaga Kerja Dan Transmigrasi
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Tenaga Kerja Dan Transmigrasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53653/pp-no-92-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43044/PP%20No.92%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_92_2000_2000-10-16
+  kind: asli
+  source: official
+  date: '2000-10-16'
+  date_basis: tanggal_penetapan
+  text: pp_92_2000_2000-10-16.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51f758e2c8d14ac86d83daf8d8a200fcd34b95ee02e356662fbb9216d91a77c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '2000-10-16'
+tanggal_berlaku: '2000-09-16'
+lembaran_negara: 'LN. 2000 No. 181, TLN No. 4009, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 53653
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43044/PP%20No.92%20TH%202000.pdf
+    bpk_file_id: 43044
+    filename: PP No.92 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_92_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51f758e2c8d14ac86d83daf8d8a200fcd34b95ee02e356662fbb9216d91a77c4
+    bytes: 58342
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_65_2012
+      citation: PP No. 65 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Tenaga Kerja Dan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/5278/pp-no-65-tahun-2012
+      note: null
+uji_materi: null

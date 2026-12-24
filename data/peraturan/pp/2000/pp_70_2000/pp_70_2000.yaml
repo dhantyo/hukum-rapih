@@ -1,0 +1,57 @@
+id: pp_70_2000
+akn: /akn/id/act/pp/2000/70
+type: pp
+number: '70'
+year: 2000
+title: Peraturan Pemerintah Nomor 70 Tahun 2000 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Penerbangan Garuda Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Penerbangan Garuda Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53360/pp-no-70-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42742/PP%20No.70%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2000_2000-08-21
+  kind: asli
+  source: official
+  date: '2000-08-21'
+  date_basis: tanggal_penetapan
+  text: pp_70_2000_2000-08-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c6b9cdfcbfc0490641c5c8f8a2863c273654896ab9fb447741dc3a6ed4dbc43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '2000-08-21'
+tanggal_berlaku: '2000-08-21'
+lembaran_negara: 'LN. 2000 No. 143, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 53360
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42742/PP%20No.70%20TH%202000.pdf
+    bpk_file_id: 42742
+    filename: PP No.70 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_70_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c6b9cdfcbfc0490641c5c8f8a2863c273654896ab9fb447741dc3a6ed4dbc43
+    bytes: 57971
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

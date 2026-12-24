@@ -1,0 +1,64 @@
+id: pp_73_2000
+akn: /akn/id/act/pp/2000/73
+type: pp
+number: '73'
+year: 2000
+title: Peraturan Pemerintah Nomor 73 Tahun 2000 tentang Penetapan Pensiun Pokok Pensiunan
+  Hakim Peradilan Umum, Peradilan Tata Usaha Negara, Dan Peradilan Agama Serta Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum, Peradilan Tata Usaha
+  Negara, Dan Peradilan Agama Serta Janda/Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53366/pp-no-73-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42748/PP%20No.73%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2000_2000-08-21
+  kind: asli
+  source: official
+  date: '2000-08-21'
+  date_basis: tanggal_penetapan
+  text: pp_73_2000_2000-08-21.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: efea429bbab8d5bc8cc9b34351628febd3f921f782f0ae8f96fb4e204ea0b2a0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '2000-08-21'
+tanggal_berlaku: '2000-08-21'
+lembaran_negara: 'LN. 2000 No. 146, LL SETNEG : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - HUKUM ACARA DAN PERADILAN - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 53366
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42748/PP%20No.73%20TH%202000.pdf
+    bpk_file_id: 42748
+    filename: PP No.73 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_73_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: efea429bbab8d5bc8cc9b34351628febd3f921f782f0ae8f96fb4e204ea0b2a0
+    bytes: 56753
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2001
+      citation: PP No. 31 Tahun 2001
+      tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum, Peradilan Tata
+        Usaha Negara, Dan Peradilan Agama Serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/52799/pp-no-31-tahun-2001
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_105_2000
+akn: /akn/id/act/pp/2000/105
+type: pp
+number: '105'
+year: 2000
+title: Peraturan Pemerintah Nomor 105 Tahun 2000 tentang Pengelolaan Dan Pertanggungjawaban
+  Keuangan Daerah
+tentang: Pengelolaan Dan Pertanggungjawaban Keuangan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2000-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53729/pp-no-105-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43126/PP%20No.105%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_105_2000_2000-11-10
+  kind: asli
+  source: official
+  date: '2000-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_105_2000_2000-11-10.txt
+  pasal_count: 49
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a25cd486e7a379ad6e5a87684bb7d9cdc1406047bc0075d5e32f782417dbc58c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2000-11-10'
+tanggal_berlaku: '2000-11-10'
+lembaran_negara: 'LN. 2000 No. 202, TLN No. 4022, LL SETNEG : 16 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 53729
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43126/PP%20No.105%20TH%202000.pdf
+    bpk_file_id: 43126
+    filename: PP No.105 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_105_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a25cd486e7a379ad6e5a87684bb7d9cdc1406047bc0075d5e32f782417dbc58c
+    bytes: 108442
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_6_1975
+      citation: PP No. 6 Tahun 1975
+      tentang: Cara Penyusunan Anggaran Pendapatan Dan Belanja Daerah, Pelaksanaan
+        Tatausaha Keuangan Daerah, Dan Penyusunan Perhitungan Anggaran Pendapatan
+        Dan Belanja Daerah Daerah
+      url: https://peraturan.bpk.go.id/Details/67672/pp-no-6-tahun-1975
+      note: null
+    - id: pp_5_1975
+      citation: PP No. 5 Tahun 1975
+      tentang: Pengurusan, Pertanggungjawaban Dan Pengawasan Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/67669/pp-no-5-tahun-1975
+      note: null
+uji_materi: null

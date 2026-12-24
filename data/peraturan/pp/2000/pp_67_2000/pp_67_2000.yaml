@@ -1,0 +1,64 @@
+id: pp_67_2000
+akn: /akn/id/act/pp/2000/67
+type: pp
+number: '67'
+year: 2000
+title: Peraturan Pemerintah Nomor 67 Tahun 2000 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Lembaga Penerbangan Dan Antariksa Nasional
+  (Lapan)
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+  Penerbangan Dan Antariksa Nasional (Lapan)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53355/pp-no-67-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/42737/PP%20No.67%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_67_2000_2000-08-21
+  kind: asli
+  source: official
+  date: '2000-08-21'
+  date_basis: tanggal_penetapan
+  text: pp_67_2000_2000-08-21.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 17b5ef29c0b31930a94965639ca988e9fe2f281ed7b5d5a14b9835621f6e7b41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '2000-08-21'
+tanggal_berlaku: '2000-08-21'
+lembaran_negara: 'LN. 2000 No. 140, TLN No. 3994, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 53355
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42737/PP%20No.67%20TH%202000.pdf
+    bpk_file_id: 42737
+    filename: PP No.67 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_67_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 17b5ef29c0b31930a94965639ca988e9fe2f281ed7b5d5a14b9835621f6e7b41
+    bytes: 57428
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_2003
+      citation: PP No. 21 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+        Penerbangan Dan Antariksa Nasional
+      url: https://peraturan.bpk.go.id/Details/52182/pp-no-21-tahun-2003
+      note: null
+uji_materi: null

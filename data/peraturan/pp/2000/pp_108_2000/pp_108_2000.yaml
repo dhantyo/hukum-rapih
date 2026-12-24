@@ -1,0 +1,64 @@
+id: pp_108_2000
+akn: /akn/id/act/pp/2000/108
+type: pp
+number: '108'
+year: 2000
+title: Peraturan Pemerintah Nomor 108 Tahun 2000 tentang Tatacara Pertanggungjawaban
+  Kepala Daerah
+tentang: Tatacara Pertanggungjawaban Kepala Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2000-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53737/pp-no-108-tahun-2000
+source_pdf_url: https://peraturan.bpk.go.id/Download/43133/PP%20No.108%20TH%202000.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_108_2000_2000-11-30
+  kind: asli
+  source: official
+  date: '2000-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_108_2000_2000-11-30.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b48e94ef0c40dbb4968f14e4b071c1b31a153b9eb19e22417da1457b603c636f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2000-11-30'
+tanggal_berlaku: '2000-11-30'
+lembaran_negara: 'LN. 2000 No. 209, TLN No. 4027, LL SETNEG : 12 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+  - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 53737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/43133/PP%20No.108%20TH%202000.pdf
+    bpk_file_id: 43133
+    filename: PP No.108 TH 2000.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2000/pp_108_2000.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b48e94ef0c40dbb4968f14e4b071c1b31a153b9eb19e22417da1457b603c636f
+    bytes: 81441
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2007
+      citation: PP No. 3 Tahun 2007
+      tentang: Laporan Penyelenggaraan Pemerintah Daerah Kepada Pemerintah Laporan
+        Keterangan Pertanggungjawaban Kepala Daerah Kepada Dewan Perwakilan Rakyat
+        Daerah Dan Informasi Laporan Penyelenggaraan Pemerintahan Daerah Kepada Masyarakat
+      url: https://peraturan.bpk.go.id/Details/4723/pp-no-3-tahun-2007
+      note: null
+uji_materi: null
