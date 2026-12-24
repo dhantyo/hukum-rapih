@@ -1,0 +1,66 @@
+id: pp_26_2013
+akn: /akn/id/act/pp/2013/26
+type: pp
+number: '26'
+year: 2013
+title: Peraturan Pemerintah Nomor 26 Tahun 2013 tentang Penetapan Pensiun Pokok Purnawirawan
+  Warakawuri Duda Tunjangan Anak Yatim Piatu Anak Yatim Piatu Dan Tunjangan Orang
+  Tua Anggota Tentara Nasional Indonesia
+tentang: Penetapan Pensiun Pokok Purnawirawan Warakawuri Duda Tunjangan Anak Yatim
+  Piatu Anak Yatim Piatu Dan Tunjangan Orang Tua Anggota Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5358/pp-no-26-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33504/PP%20Nomor%2026%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2013_2013-04-11
+  kind: asli
+  source: official
+  date: '2013-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_26_2013_2013-04-11.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1edf0000c11deaeb92000e4fb646fde487624d0d09b3585d6a403abb7bb85961
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-04-11'
+tanggal_berlaku: '2013-04-11'
+lembaran_negara: 'LN. 2013 No.61, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 5358
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33504/PP%20Nomor%2026%20Tahun%202013.pdf
+    bpk_file_id: 33504
+    filename: PP Nomor 26 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_26_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1edf0000c11deaeb92000e4fb646fde487624d0d09b3585d6a403abb7bb85961
+    bytes: 316635
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_2012
+      citation: PP No. 19 Tahun 2012
+      tentang: Penetapan Pensiun Pokok Purnawirawan Warakawuri Duda Tunjangan Anak
+        Yatimpiatu Anak Yatim Piatu Dan Tunjangan Orang Tua Anggota Tentara Nasional
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/5231/pp-no-19-tahun-2012
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: pp_64_2013
+akn: /akn/id/act/pp/2013/64
+type: pp
+number: '64'
+year: 2013
+title: Peraturan Pemerintah Nomor 64 Tahun 2013 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Dalam Negeri
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5399/pp-no-64-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33653/PP%20Nomor%2064%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2013_2013-10-01
+  kind: asli
+  source: official
+  date: '2013-10-01'
+  date_basis: tanggal_penetapan
+  text: pp_64_2013_2013-10-01.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9d1abddabfbdd87a18a1589d5650fbcbca3e71012bcd88aaefbfb637a8e2637a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-10-02'
+tanggal_berlaku: '2013-10-02'
+lembaran_negara: 'LN. 2013 No. 158, TLN No. 5450, LL SETNEG : 6 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5399
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33653/PP%20Nomor%2064%20Tahun%202013.pdf
+    bpk_file_id: 33653
+    filename: PP Nomor 64 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_64_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9d1abddabfbdd87a18a1589d5650fbcbca3e71012bcd88aaefbfb637a8e2637a
+    bytes: 280969
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2023
+      citation: PP No. 10 Tahun 2023
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/244680/pp-no-10-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_71_2009
+      citation: PP No. 71 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Departemen Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/4997/pp-no-71-tahun-2009
+      note: null
+uji_materi: null

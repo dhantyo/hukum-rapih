@@ -1,0 +1,60 @@
+id: pp_33_2013
+akn: /akn/id/act/pp/2013/33
+type: pp
+number: '33'
+year: 2013
+title: Peraturan Pemerintah Nomor 33 Tahun 2013 tentang Perluasan Kesempatan Kerja
+tentang: Perluasan Kesempatan Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5365/pp-no-33-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/244271/PP%20Nomor%2033%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2013_2013-05-18
+  kind: asli
+  source: official
+  date: '2013-05-18'
+  date_basis: tanggal_penetapan
+  text: pp_33_2013_2013-05-18.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3fcdca77227340d4c1bb5f6ce861e4108624421babd127cb58ceb8f0bcc3fdbc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2013-05-08'
+tanggal_berlaku: '2013-05-18'
+lembaran_negara: 'LN. 2013 No. 75, TLN No. 5413, LL SETNEG : 8 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 5365
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244271/PP%20Nomor%2033%20Tahun%202013.pdf
+    bpk_file_id: 244271
+    filename: PP Nomor 33 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_33_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3fcdca77227340d4c1bb5f6ce861e4108624421babd127cb58ceb8f0bcc3fdbc
+    bytes: 6195298
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2013-05-18'
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_36_2013
+akn: /akn/id/act/pp/2013/36
+type: pp
+number: '36'
+year: 2013
+title: Peraturan Pemerintah Nomor 36 Tahun 2013 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada PT Kertas Padalarang
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Kertas Padalarang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5368/pp-no-36-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33526/PP%20Nomor%2036%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2013_2013-05-08
+  kind: asli
+  source: official
+  date: '2013-05-08'
+  date_basis: tanggal_penetapan
+  text: pp_36_2013_2013-05-08.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d2ec754630aaa66891dc1f63a0666e58c3329b96b0a69897727b70220559c34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-08'
+tanggal_berlaku: '2013-05-08'
+lembaran_negara: 'LN. 2013 No. 78, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 5368
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33526/PP%20Nomor%2036%20Tahun%202013.pdf
+    bpk_file_id: 33526
+    filename: PP Nomor 36 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_36_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d2ec754630aaa66891dc1f63a0666e58c3329b96b0a69897727b70220559c34
+    bytes: 60051
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

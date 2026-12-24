@@ -1,0 +1,61 @@
+id: pp_65_2013
+akn: /akn/id/act/pp/2013/65
+type: pp
+number: '65'
+year: 2013
+title: Peraturan Pemerintah Nomor 65 Tahun 2013 tentang Statuta Universitas Institut
+  Teknologi Bandung
+tentang: Statuta Universitas Institut Teknologi Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5400/pp-no-65-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33657/PP%20Nomor%2065%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2013_2013-10-14
+  kind: asli
+  source: official
+  date: '2013-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_65_2013_2013-10-14.txt
+  pasal_count: 66
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dc13b57d73b1a6f48d99dddb90a4e27ae7684f2cd1429fbfec4aedd59b0bbb4d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-10-14'
+tanggal_berlaku: '2013-10-14'
+lembaran_negara: 'LN. 2013 No. 163, TLN No. 5452, LL SETNEG : 46 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5400
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33657/PP%20Nomor%2065%20Tahun%202013.pdf
+    bpk_file_id: 33657
+    filename: PP Nomor 65 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_65_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dc13b57d73b1a6f48d99dddb90a4e27ae7684f2cd1429fbfec4aedd59b0bbb4d
+    bytes: 677925
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_155_2000
+      citation: PP No. 155 Tahun 2000
+      tentang: Penetapan Institut Teknologi Bandung Sebagai Badan Hukum Milik Negara
+      url: https://peraturan.bpk.go.id/Details/54060/pp-no-155-tahun-2000
+      note: null
+uji_materi: null

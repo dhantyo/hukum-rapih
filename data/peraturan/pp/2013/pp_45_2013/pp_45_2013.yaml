@@ -1,0 +1,80 @@
+id: pp_45_2013
+akn: /akn/id/act/pp/2013/45
+type: pp
+number: '45'
+year: 2013
+title: Peraturan Pemerintah Nomor 45 Tahun 2013 tentang Tata Cara Pelaksanaan Anggaran
+  Pendapatan Dan Belanja Negara
+tentang: Tata Cara Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-06-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5377/pp-no-45-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33564/PP%20Nomor%2045%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2013_2013-06-07
+  kind: asli
+  source: official
+  date: '2013-06-07'
+  date_basis: tanggal_penetapan
+  text: pp_45_2013_2013-06-07.txt
+  pasal_count: 182
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ba8f3f75d0de574876cde3cc46d7eececa888cadc8f9e8ac9411a24a8a9ffe75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-06-07'
+tanggal_berlaku: '2013-06-07'
+lembaran_negara: 'LN. 2013 No. 103, TLN No. 5423, LL SETNEG : 75 HLM'
+subjek: APBN
+bpk:
+  id: 5377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33564/PP%20Nomor%2045%20Tahun%202013.pdf
+    bpk_file_id: 33564
+    filename: PP Nomor 45 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_45_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba8f3f75d0de574876cde3cc46d7eececa888cadc8f9e8ac9411a24a8a9ffe75
+    bytes: 578338
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_50_2018
+      citation: PP No. 50 Tahun 2018
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 45 Tahun 2013 tentang Tata
+        Cara Pelaksanaan Anggaran Pendapatan dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/99183/pp-no-50-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_53_2010
+      citation: Perpres No. 53 Tahun 2010
+      tentang: Perubahan Kedua atas Keputusan Presiden Nomor 42 Tahun 2002 tentang
+        Pedoman Pelaksanaan Anggaran Pendapatan dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/41062/perpres-no-53-tahun-2010-perubahan-kedua-atas-keputusan-presiden-nomor-42-tahun
+      note: null
+    - id: null
+      citation: Keppres No. 72 Tahun 2004
+      tentang: Perubahan Atas Keputusan Presiden Nomor 42 Tahun 2002 Tentang Pedoman
+        Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/55755/keppres-no-72-tahun-2004-perubahan-atas-keputusan-presiden-nomor-42-tahun-2002-t
+      note: null
+    - id: null
+      citation: KEPPRES No. 42 Tahun 2002
+      tentang: Pedoman Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/56675/keppres-no-42-tahun-2002
+      note: null
+uji_materi: null

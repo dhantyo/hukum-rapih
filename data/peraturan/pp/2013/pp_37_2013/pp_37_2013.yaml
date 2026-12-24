@@ -1,0 +1,57 @@
+id: pp_37_2013
+akn: /akn/id/act/pp/2013/37
+type: pp
+number: '37'
+year: 2013
+title: Peraturan Pemerintah Nomor 37 Tahun 2013 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada Perusahaan Perseroan Persero PT Primissima
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada Perusahaan Perseroan
+  Persero PT Primissima
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5369/pp-no-37-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33528/PP%20Nomor%2037%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2013_2013-05-08
+  kind: asli
+  source: official
+  date: '2013-05-08'
+  date_basis: tanggal_penetapan
+  text: pp_37_2013_2013-05-08.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3532e6ca8b37df203b17225ac18a1429c8d63cb669cc0a59d5af1c5db0e3dbb1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-08'
+tanggal_berlaku: '2013-05-08'
+lembaran_negara: 'LN. 2013 No. 79, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 5369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33528/PP%20Nomor%2037%20Tahun%202013.pdf
+    bpk_file_id: 33528
+    filename: PP Nomor 37 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_37_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3532e6ca8b37df203b17225ac18a1429c8d63cb669cc0a59d5af1c5db0e3dbb1
+    bytes: 99775
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

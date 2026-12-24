@@ -1,0 +1,68 @@
+id: pp_25_2013
+akn: /akn/id/act/pp/2013/25
+type: pp
+number: '25'
+year: 2013
+title: Peraturan Pemerintah Nomor 25 Tahun 2013 tentang Penetapan Pensiun Pokok Pensiunan
+  Pegawai Negeri Sipil Dan Janda Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5357/pp-no-25-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33503/PP%20Nomor%2025%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2013_2013-04-11
+  kind: asli
+  source: official
+  date: '2013-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_25_2013_2013-04-11.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1feba04d8fea07c6dfb21d567fc2cc36fad04585f549ada3a8d06edf757d0810
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-04-11'
+tanggal_berlaku: '2013-04-11'
+lembaran_negara: 'LN. 2013 No.60, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 5357
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33503/PP%20Nomor%2025%20Tahun%202013.pdf
+    bpk_file_id: 33503
+    filename: PP Nomor 25 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_25_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1feba04d8fea07c6dfb21d567fc2cc36fad04585f549ada3a8d06edf757d0810
+    bytes: 317525
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_2014
+      citation: PP No. 37 Tahun 2014
+      tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/5475/pp-no-37-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_18_2012
+      citation: PP No. 18 Tahun 2012
+      tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda Dudanya
+      url: https://peraturan.bpk.go.id/Details/5230/pp-no-18-tahun-2012
+      note: null
+uji_materi: null

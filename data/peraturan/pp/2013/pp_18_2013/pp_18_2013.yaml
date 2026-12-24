@@ -1,0 +1,84 @@
+id: pp_18_2013
+akn: /akn/id/act/pp/2013/18
+type: pp
+number: '18'
+year: 2013
+title: Peraturan Pemerintah Nomor 18 Tahun 2013 tentang Tata Cara Pengunduran Diri
+  Kepala Daerah Wakil Kepala Daerah Dan Pegawai Negeri Yang Akan Menjadi Bakal Calon
+  Anggota DPR DPD DPRD Provinsi Dan DPRD Kabupaten Kota Serta Pelaksanaan Cuti Pejabat
+  Negara Dalam Kampanye Pemilu
+tentang: Tata Cara Pengunduran Diri Kepala Daerah Wakil Kepala Daerah Dan Pegawai
+  Negeri Yang Akan Menjadi Bakal Calon Anggota DPR DPD DPRD Provinsi Dan DPRD Kabupaten
+  Kota Serta Pelaksanaan Cuti Pejabat Negara Dalam Kampanye Pemilu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5350/pp-no-18-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33475/PP%20Nomor%2018%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2013_2013-03-01
+  kind: asli
+  source: official
+  date: '2013-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_18_2013_2013-03-01.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e65344d1ca021764bf737dd4b9b9f59960549de76b9203c481ec2df2319f4bbf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-03-01'
+tanggal_berlaku: '2013-03-01'
+lembaran_negara: 'LN. 2013 No. 41, TLN No. 5405, LL SETNEG : 14 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 5350
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33475/PP%20Nomor%2018%20Tahun%202013.pdf
+    bpk_file_id: 33475
+    filename: PP Nomor 18 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_18_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e65344d1ca021764bf737dd4b9b9f59960549de76b9203c481ec2df2319f4bbf
+    bytes: 187101
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_2018
+      citation: PP No. 32 Tahun 2018
+      tentang: Tata Cara Pengunduran Diri dalam Pencalonan Anggota Dewan Perwakilan
+        Rakyat, Anggota Dewan Perwakilan Daerah, Anggota Dewan Perwakilan Rakyat Daerah,
+        Presiden, dan Wakil Presiden, Permintaan Izin dalam Pencalonan Presiden dan
+        Wakil Presiden, Serta Cuti dalam Pelaksanaan Kampanye Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/85938/pp-no-32-tahun-2018
+      note: null
+    Diubah dengan:
+    - id: pp_29_2014
+      citation: PP No. 29 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 2013 Tentang Tata
+        Cara Pengunduran Diri Kepala Daerah, Wakil Kepala Daerah Dan Pegawai Negeri
+        Yang Akan Menjadi Bakal Calon Anggota DPR, DPD, DPRD Provinsi Dan DPRD Kabupaten/Kota
+        Serta Pelaksanaan Cuti Pejabat Negara Dalam Kampanye Pemilu
+      url: https://peraturan.bpk.go.id/Details/5466/pp-no-29-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_14_2009
+      citation: PP No. 14 Tahun 2009
+      tentang: Tata Cara Bagi Pejabat Negara Dalam Melaksanakan Kampanye Pemilihan
+        Umum
+      url: https://peraturan.bpk.go.id/Details/4928/pp-no-14-tahun-2009
+      note: null
+uji_materi: null

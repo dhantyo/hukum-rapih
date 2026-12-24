@@ -1,0 +1,71 @@
+id: pp_34_2013
+akn: /akn/id/act/pp/2013/34
+type: pp
+number: '34'
+year: 2013
+title: Peraturan Pemerintah Nomor 34 Tahun 2013 tentang Pencabutan Peraturan Pemerintah
+  Nomor 11 Tahun 2000 Tentang Penambahan Penyertaan Modal Negara Republik Indonesia
+  Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Kertas Leces
+tentang: Pencabutan Peraturan Pemerintah Nomor 11 Tahun 2000 Tentang Penambahan Penyertaan
+  Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero
+  PT Kertas Leces
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5366/pp-no-34-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33519/PP%20Nomor%2034%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2013_2013-05-08
+  kind: asli
+  source: official
+  date: '2013-05-08'
+  date_basis: tanggal_penetapan
+  text: pp_34_2013_2013-05-08.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: edc3eebf08217d4d6ad703fce0ad00b6ab72cb7b98a9ce82725899caecd61eba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-08'
+tanggal_berlaku: '2013-05-08'
+lembaran_negara: 'LN. 2013 No. 76, LL SETNEG : 2 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5366
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33519/PP%20Nomor%2034%20Tahun%202013.pdf
+    bpk_file_id: 33519
+    filename: PP Nomor 34 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_34_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: edc3eebf08217d4d6ad703fce0ad00b6ab72cb7b98a9ce82725899caecd61eba
+    bytes: 60954
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 42 Tahun 2003
+      tentang: Honorarium Bagi Anggota Komisi Nasional Hak Asasi Manusia Dan Tunjangan
+        Ketua Dan Wakil Ketua Komisi Nasional Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/56165/keppres-no-42-tahun-2003-honorarium-bagi-anggota-komisi-nasional-hak-asasi-manus
+      note: null
+    - id: pp_11_2000
+      citation: PP No. 11 Tahun 2000
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Kertas Leces
+      url: https://peraturan.bpk.go.id/Details/53160/pp-no-11-tahun-2000
+      note: null
+uji_materi: null

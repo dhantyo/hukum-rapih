@@ -1,0 +1,61 @@
+id: pp_66_2013
+akn: /akn/id/act/pp/2013/66
+type: pp
+number: '66'
+year: 2013
+title: Peraturan Pemerintah Nomor 66 Tahun 2013 tentang Statuta Universitas Institut
+  Pertanian Bogor
+tentang: Statuta Universitas Institut Pertanian Bogor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5401/pp-no-66-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33659/PP%20Nomor%2066%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2013_2013-10-14
+  kind: asli
+  source: official
+  date: '2013-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_66_2013_2013-10-14.txt
+  pasal_count: 105
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28437a644d38799758a5842dc1a721276f7019b8742d58da0f1f182577d86f59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2013-10-14'
+tanggal_berlaku: '2013-10-14'
+lembaran_negara: 'LN. 2013 No. 164, TLN No. 5453, LL SETNEG : 58 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5401
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33659/PP%20Nomor%2066%20Tahun%202013.pdf
+    bpk_file_id: 33659
+    filename: PP Nomor 66 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_66_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28437a644d38799758a5842dc1a721276f7019b8742d58da0f1f182577d86f59
+    bytes: 391641
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_154_2000
+      citation: PP No. 154 Tahun 2000
+      tentang: Penetapan Institut Pertanian Bogor Sebagai Badan Hukum Milik Negara
+      url: https://peraturan.bpk.go.id/Details/54057/pp-no-154-tahun-2000
+      note: null
+uji_materi: null

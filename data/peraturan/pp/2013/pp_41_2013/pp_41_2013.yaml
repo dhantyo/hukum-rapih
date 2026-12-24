@@ -1,0 +1,71 @@
+id: pp_41_2013
+akn: /akn/id/act/pp/2013/41
+type: pp
+number: '41'
+year: 2013
+title: Peraturan Pemerintah Nomor 41 Tahun 2013 tentang Barang Kena Pajak yang Tergolong
+  Mewah Berupa Kendaraan Bermotor yang Dikenakan Pajak Penjualan atas Barang Mewah
+tentang: Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenakan
+  Pajak Penjualan atas Barang Mewah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5373/pp-no-41-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33559/PP%20Nomor%2041%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2013_2013-05-23
+  kind: asli
+  source: official
+  date: '2013-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_41_2013_2013-05-23.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1feec6044245cab79d904fc5a41faad90ac7d24acdc16eeee1d78b829735029e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-23'
+tanggal_berlaku: '2013-05-23'
+lembaran_negara: 'LN. 2013 No. 97, TLN No.5420, LL SETNEG : 10 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH - PERPAJAKAN
+bpk:
+  id: 5373
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33559/PP%20Nomor%2041%20Tahun%202013.pdf
+    bpk_file_id: 33559
+    filename: PP Nomor 41 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_41_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1feec6044245cab79d904fc5a41faad90ac7d24acdc16eeee1d78b829735029e
+    bytes: 130986
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2019
+      citation: PP No. 73 Tahun 2019
+      tentang: Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang
+        Dikenai Pajak Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/122493/pp-no-73-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: pp_22_2014
+      citation: PP No. 22 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 41 Tahun 2013 Tentang Barang
+        Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermotor Yang Dikenai Pajak
+        Penjualan Atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5459/pp-no-22-tahun-2014
+      note: null
+uji_materi: null
