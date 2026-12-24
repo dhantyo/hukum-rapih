@@ -1,0 +1,62 @@
+id: pp_69_1948
+akn: /akn/id/act/pp/1948/69
+type: pp
+number: '69'
+year: 1948
+title: Peraturan Pemerintah Nomor 69 Tahun 1948 tentang Perubahan Dalam Undang-Undang
+  Nomor 20 Tahun 1948 Tentang Larangan Penimbunan Barang Penting.
+tentang: Perubahan Dalam Undang-Undang Nomor 20 Tahun 1948 Tentang Larangan Penimbunan
+  Barang Penting.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63972/pp-no-69-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54184/PP%20No%2069%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_69_1948_1948-11-18
+  kind: asli
+  source: official
+  date: '1948-11-18'
+  date_basis: tanggal_penetapan
+  text: pp_69_1948_1948-11-18.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54e86d672aba12e6a961e5a2ba243c53259dc02b28e317cb5d899fcd68796117
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-11-18'
+tanggal_berlaku: '1948-11-18'
+lembaran_negara: bphn.go.id
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 63972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54184/PP%20No%2069%20Tahun%201948.pdf
+    bpk_file_id: 54184
+    filename: PP No 69 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_69_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54e86d672aba12e6a961e5a2ba243c53259dc02b28e317cb5d899fcd68796117
+    bytes: 25967
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_20_1948
+      citation: PP No. 20 Tahun 1948
+      tentang: Pemberian Ijin Kepada Pedagang Untuk Menimbun Barang Penting
+      url: https://peraturan.bpk.go.id/Details/63055/pp-no-20-tahun-1948
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_29_1948
+akn: /akn/id/act/pp/1948/29
+type: pp
+number: '29'
+year: 1948
+title: Peraturan Pemerintah Nomor 29 Tahun 1948 tentang Pemberian Kekuasaan Mengeluarkan
+  Surat Paksa untuk Memungut Pajak
+tentang: Pemberian Kekuasaan Mengeluarkan Surat Paksa untuk Memungut Pajak
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63414/pp-no-29-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53630/PP%20No%2029%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1948_1948-09-27
+  kind: asli
+  source: official
+  date: '1948-09-27'
+  date_basis: tanggal_penetapan
+  text: pp_29_1948_1948-09-27.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f71dd3b004e3cee5cc683bc94b1a621a20acb2aa751c23665505571970adc666
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9908
+tanggal_pengundangan: '1948-09-27'
+tanggal_berlaku: '1948-09-01'
+lembaran_negara: kemenkumham.go.id
+subjek: PERPAJAKAN
+bpk:
+  id: 63414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53630/PP%20No%2029%20Tahun%201948-kumham.pdf
+    bpk_file_id: 53630
+    filename: PP No 29 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_29_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f71dd3b004e3cee5cc683bc94b1a621a20acb2aa751c23665505571970adc666
+    bytes: 38739
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

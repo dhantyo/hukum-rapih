@@ -1,0 +1,86 @@
+id: pp_21_1948
+akn: /akn/id/act/pp/1948/21
+type: pp
+number: '21'
+year: 1948
+title: Peraturan Pemerintah Nomor 21 Tahun 1948 tentang Gaji Pegawai Negeri 1948
+tentang: Gaji Pegawai Negeri 1948
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1948-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63377/pp-no-21-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/67025/PP%20No.%2021%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1948_1948-09-09
+  kind: asli
+  source: official
+  date: '1948-09-09'
+  date_basis: tanggal_penetapan
+  text: pp_21_1948_1948-09-09.txt
+  pasal_count: 27
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52b4d543fcae756345c5bf7bd8eabb417bd5df48ded4a2750dec5b9c909f49e5
+  checks:
+    version: 3
+    failed:
+    - name: page_furniture
+      detail: page no. 3
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-09-11'
+tanggal_berlaku: '1948-05-01'
+lembaran_negara: https://peraturan.bkpm.go.id
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 63377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67025/PP%20No.%2021%20Tahun%201948.pdf
+    bpk_file_id: 67025
+    filename: PP No. 21 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_21_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52b4d543fcae756345c5bf7bd8eabb417bd5df48ded4a2750dec5b9c909f49e5
+    bytes: 525661
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1955
+      citation: PP No. 23 Tahun 1955
+      tentang: Peraturan Tentang Gaji Pegawai Negeri Sipil Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/77133/pp-no-23-tahun-1955
+      note: null
+    Diubah dengan:
+    - id: pp_59_1954
+      citation: PP No. 59 Tahun 1954
+      tentang: Kedudukan dan Gaji Para Pejabat Gubernur
+      url: https://peraturan.bpk.go.id/Details/77679/pp-no-59-tahun-1954
+      note: null
+    - id: pp_9_1953
+      citation: PP No. 9 Tahun 1953
+      tentang: Gaji Penjabat Thesaurir Jenderal dan Perubahan Kedudukan Anggauta Dewan
+        Pengawas Keuangan
+      url: https://peraturan.bpk.go.id/Details/77718/pp-no-9-tahun-1953
+      note: null
+    - id: pp_5_1949
+      citation: PP No. 5 Tahun 1949
+      tentang: Perubahan dan Tambahan Dalam Peraturan Gaji Pegawai Negeri Tahun 1948,
+        Termuat Dalam Peraturan Pemerintah Nomor 21 Tahun 1948
+      url: https://peraturan.bpk.go.id/Details/64054/pp-no-5-tahun-1949
+      note: null
+    - id: pp_17_1949
+      citation: PP No. 17 Tahun 1949
+      tentang: Mengadakan Perubahan Dan Tambahan Dalam P.G.P. 1948
+      url: https://peraturan.bpk.go.id/Details/64130/pp-no-17-tahun-1949
+      note: null
+uji_materi: null

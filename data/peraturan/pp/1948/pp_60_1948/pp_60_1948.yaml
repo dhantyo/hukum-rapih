@@ -1,0 +1,55 @@
+id: pp_60_1948
+akn: /akn/id/act/pp/1948/60
+type: pp
+number: '60'
+year: 1948
+title: Peraturan Pemerintah Nomor 60 Tahun 1948 tentang Susunan Dan Tugas Kewajiban
+  Kementerian Kehakiman
+tentang: Susunan Dan Tugas Kewajiban Kementerian Kehakiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63935/pp-no-60-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54146/PP%20No%2060%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_1948_1948-10-30
+  kind: asli
+  source: official
+  date: '1948-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_60_1948_1948-10-30.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e6be8455bac08332d5fbe92bf4dedc8df9e544593a40d20d1568dfd459784a1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1948-10-30'
+tanggal_berlaku: '1948-10-30'
+lembaran_negara: kemenkumham.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 63935
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54146/PP%20No%2060%20Tahun%201948.pdf
+    bpk_file_id: 54146
+    filename: PP No 60 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_60_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e6be8455bac08332d5fbe92bf4dedc8df9e544593a40d20d1568dfd459784a1
+    bytes: 70578
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

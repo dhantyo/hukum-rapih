@@ -1,0 +1,55 @@
+id: pp_53_1948
+akn: /akn/id/act/pp/1948/53
+type: pp
+number: '53'
+year: 1948
+title: Peraturan Pemerintah Nomor 53 Tahun 1948 tentang Cara Mengurusnya Tawanan Politik
+  (Madiun)
+tentang: Cara Mengurusnya Tawanan Politik (Madiun)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63911/pp-no-53-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54121/PP%20No%2053%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1948_1948-10-26
+  kind: asli
+  source: official
+  date: '1948-10-26'
+  date_basis: tanggal_penetapan
+  text: pp_53_1948_1948-10-26.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8562e0b86cb2d63ff7f62641bbba51a07213f0d0cdf069dcf2ee9c533ec22807
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '1948-10-26'
+tanggal_berlaku: '1948-10-26'
+lembaran_negara: kemenkumham.go.id
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 63911
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54121/PP%20No%2053%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54121
+    filename: PP No 53 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_53_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8562e0b86cb2d63ff7f62641bbba51a07213f0d0cdf069dcf2ee9c533ec22807
+    bytes: 42972
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

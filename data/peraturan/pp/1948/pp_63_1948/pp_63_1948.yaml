@@ -1,0 +1,55 @@
+id: pp_63_1948
+akn: /akn/id/act/pp/1948/63
+type: pp
+number: '63'
+year: 1948
+title: Peraturan Pemerintah Nomor 63 Tahun 1948 tentang Pembatasan Pengeluaran Bahan
+  Makanan dan Ternak Dari Daerah Republik Indonesia
+tentang: Pembatasan Pengeluaran Bahan Makanan dan Ternak Dari Daerah Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63943/pp-no-63-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54154/PP%20No%2063%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_1948_1948-11-06
+  kind: asli
+  source: official
+  date: '1948-11-06'
+  date_basis: tanggal_penetapan
+  text: pp_63_1948_1948-11-06.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbea4bdb1b5bfbd10c6c299b7ebfde2fd0f2c1d197a5aa797e3f5c499cecd8d6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1948-11-06'
+tanggal_berlaku: '1948-11-06'
+lembaran_negara: kemenkumham.go.id
+subjek: PENGADAAN BARANG / JASA
+bpk:
+  id: 63943
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54154/PP%20No%2063%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54154
+    filename: PP No 63 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_63_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbea4bdb1b5bfbd10c6c299b7ebfde2fd0f2c1d197a5aa797e3f5c499cecd8d6
+    bytes: 48333
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

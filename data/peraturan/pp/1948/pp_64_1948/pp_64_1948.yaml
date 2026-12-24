@@ -1,0 +1,55 @@
+id: pp_64_1948
+akn: /akn/id/act/pp/1948/64
+type: pp
+number: '64'
+year: 1948
+title: Peraturan Pemerintah Nomor 64 Tahun 1948 tentang Militairisasii Pusat Perkebunan
+  Perkebunan Negara
+tentang: Militairisasii Pusat Perkebunan Perkebunan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63951/pp-no-64-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54162/PP%20No%2064%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1948_1948-11-09
+  kind: asli
+  source: official
+  date: '1948-11-09'
+  date_basis: tanggal_penetapan
+  text: pp_64_1948_1948-11-09.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7252a80f0a8adb45b23e5ab086e29265b1321a77c4e1f4a4dccdab8edab131f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9873
+tanggal_pengundangan: '1948-11-09'
+tanggal_berlaku: '1948-11-09'
+lembaran_negara: kemenkumham.go.id
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 63951
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54162/PP%20No%2064%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54162
+    filename: PP No 64 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_64_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7252a80f0a8adb45b23e5ab086e29265b1321a77c4e1f4a4dccdab8edab131f
+    bytes: 36235
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

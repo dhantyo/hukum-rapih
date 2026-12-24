@@ -1,0 +1,54 @@
+id: pp_23_1948
+akn: /akn/id/act/pp/1948/23
+type: pp
+number: '23'
+year: 1948
+title: Peraturan Pemerintah Nomor 23 Tahun 1948 tentang Penyesuaian Inpassing Pegawai
+  Dalam Peraturan Gaji Pegawai
+tentang: Penyesuaian Inpassing Pegawai Dalam Peraturan Gaji Pegawai
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-09-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63382/pp-no-23-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/69260/PP%20No%2023%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1948_1948-09-16
+  kind: asli
+  source: official
+  date: '1948-09-16'
+  date_basis: tanggal_penetapan
+  text: pp_23_1948_1948-09-16.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c4b5538ac60d397b2b3ae530428c877b8a45550d94d45ccd516d37fb71c648b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-09-16'
+lembaran_negara: http://peraturan.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 63382
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69260/PP%20No%2023%20Tahun%201948.pdf
+    bpk_file_id: 69260
+    filename: PP No 23 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_23_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c4b5538ac60d397b2b3ae530428c877b8a45550d94d45ccd516d37fb71c648b
+    bytes: 28979
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

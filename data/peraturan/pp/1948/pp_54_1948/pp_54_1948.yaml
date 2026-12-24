@@ -1,0 +1,68 @@
+id: pp_54_1948
+akn: /akn/id/act/pp/1948/54
+type: pp
+number: '54'
+year: 1948
+title: Peraturan Pemerintah Nomor 54 Tahun 1948 tentang Penetapan Pembatasan Harga
+  Dan Barang-Barang Penting
+tentang: Penetapan Pembatasan Harga Dan Barang-Barang Penting
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63914/pp-no-54-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54124/PP%20No%2054%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1948_1948-10-28
+  kind: asli
+  source: official
+  date: '1948-10-28'
+  date_basis: tanggal_penetapan
+  text: pp_54_1948_1948-10-28.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6efa83aef30b7c73c64b102900fa66117bf152d1b8d5162a3dde204ae493d89e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1948-10-28'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PENGADAAN BARANG / JASA
+bpk:
+  id: 63914
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54124/PP%20No%2054%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54124
+    filename: PP No 54 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_54_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6efa83aef30b7c73c64b102900fa66117bf152d1b8d5162a3dde204ae493d89e
+    bytes: 48786
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_77_1948
+      citation: PP No. 77 Tahun 1948
+      tentang: Mengadakan Perubahan Dalam Peraturan Tahun 1948 Nomor 54 Dari hal Pembatasan
+        Harga
+      url: https://peraturan.bpk.go.id/Details/63988/pp-no-77-tahun-1948
+      note: null
+    Mencabut:
+    - id: null
+      citation: Dengan berlakunya peraturan ini, maka Peraturan Menteri Kemakmuran
+        No. 12 tahun 1947 (tentang Peraturan Penetapan harga barang-barang) dicabut.
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

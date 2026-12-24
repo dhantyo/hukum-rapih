@@ -1,0 +1,55 @@
+id: pp_26_1948
+akn: /akn/id/act/pp/1948/26
+type: pp
+number: '26'
+year: 1948
+title: Peraturan Pemerintah Nomor 26 Tahun 1948 tentang Mempercepat Pemeriksaan Perkara
+  Pidana dalam keadaan bahaya
+tentang: Mempercepat Pemeriksaan Perkara Pidana dalam keadaan bahaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-09-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63395/pp-no-26-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53612/PP%20No%2026%20Tahun%201948%20-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1948_1948-09-24
+  kind: asli
+  source: official
+  date: '1948-09-24'
+  date_basis: tanggal_penetapan
+  text: pp_26_1948_1948-09-24.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d15973a5980cca5f410ef59d3ad8197042ff24c3f2cff2e985eba2875a12a12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.982
+tanggal_pengundangan: '1948-09-25'
+tanggal_berlaku: '1948-09-25'
+lembaran_negara: kemenkumham.go.id
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 63395
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53612/PP%20No%2026%20Tahun%201948%20-kumham.pdf
+    bpk_file_id: 53612
+    filename: PP No 26 Tahun 1948 -kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_26_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d15973a5980cca5f410ef59d3ad8197042ff24c3f2cff2e985eba2875a12a12
+    bytes: 34816
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_30_1948
+akn: /akn/id/act/pp/1948/30
+type: pp
+number: '30'
+year: 1948
+title: Peraturan Pemerintah Nomor 30 Tahun 1948 tentang Pemberian Tunjangan Kepada
+  Bekas Pegawai Negeri serta Janda dan Anak Piatunya (Perubahan Atas Peraturan Pemerintah
+  Nomor 14 Tahun 1947)
+tentang: Pemberian Tunjangan Kepada Bekas Pegawai Negeri serta Janda dan Anak Piatunya
+  (Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 1947)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63415/pp-no-30-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53631/PP%20No%2030%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1948_1948-09-27
+  kind: asli
+  source: official
+  date: '1948-09-27'
+  date_basis: tanggal_penetapan
+  text: pp_30_1948_1948-09-27.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68b4276ef506cdd00e03247971530a5e46d7d74dc5d2069e40f12704a4e33511
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9881
+tanggal_pengundangan: '1948-09-27'
+tanggal_berlaku: '1948-10-01'
+lembaran_negara: sipuu.setkab.go.id
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 63415
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53631/PP%20No%2030%20Tahun%201948.pdf
+    bpk_file_id: 53631
+    filename: PP No 30 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_30_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68b4276ef506cdd00e03247971530a5e46d7d74dc5d2069e40f12704a4e33511
+    bytes: 37979
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: pp_14_1947
+      citation: PP No. 14 Tahun 1947
+      tentang: Tunjangan Kepada Bekas Pegawai Negeri serta Janda dan Anak Piatunya.
+      url: https://peraturan.bpk.go.id/Details/62825/pp-no-14-tahun-1947
+      note: null
+uji_materi: null

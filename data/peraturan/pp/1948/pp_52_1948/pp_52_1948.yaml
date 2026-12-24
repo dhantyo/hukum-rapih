@@ -1,0 +1,57 @@
+id: pp_52_1948
+akn: /akn/id/act/pp/1948/52
+type: pp
+number: '52'
+year: 1948
+title: Peraturan Pemerintah Nomor 52 Tahun 1948 tentang Militairisasi, Percetakan,
+  Peraturan tentang Percetakan Yang Dibawah Pengawasan Pemerintah Dijadikan Perusahaan
+  Dibawah Pengawasan Angkatan Perang
+tentang: Militairisasi, Percetakan, Peraturan tentang Percetakan Yang Dibawah Pengawasan
+  Pemerintah Dijadikan Perusahaan Dibawah Pengawasan Angkatan Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63907/pp-no-52-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54117/PP%20No%2052%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1948_1948-10-23
+  kind: asli
+  source: official
+  date: '1948-10-23'
+  date_basis: tanggal_penetapan
+  text: pp_52_1948_1948-10-23.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1653ceead9a37eb0d33ce0d9a9a5b1789a466c57b41a16d554d1a041546aceb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9888
+tanggal_pengundangan: '1948-10-23'
+tanggal_berlaku: '1948-10-23'
+lembaran_negara: kemenkumham.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63907
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54117/PP%20No%2052%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54117
+    filename: PP No 52 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_52_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1653ceead9a37eb0d33ce0d9a9a5b1789a466c57b41a16d554d1a041546aceb
+    bytes: 37966
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

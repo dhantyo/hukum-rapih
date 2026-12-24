@@ -1,0 +1,56 @@
+id: pp_27_1948
+akn: /akn/id/act/pp/1948/27
+type: pp
+number: '27'
+year: 1948
+title: Peraturan Pemerintah Nomor 27 Tahun 1948 tentang Kejahatan-kejahatan dalam
+  Keadaan Bahaya yang dapat Dihukum dengan Hukuman Mati
+tentang: Kejahatan-kejahatan dalam Keadaan Bahaya yang dapat Dihukum dengan Hukuman
+  Mati
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-09-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63397/pp-no-27-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53613/PP%20No%2027%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1948_1948-09-24
+  kind: asli
+  source: official
+  date: '1948-09-24'
+  date_basis: tanggal_penetapan
+  text: pp_27_1948_1948-09-24.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca0bfb8e85ae5fb8a59ae71e585db247ef8f330ec28b9a90d66bb53621fdca44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9929
+tanggal_pengundangan: '1948-09-25'
+tanggal_berlaku: '1948-09-25'
+lembaran_negara: kemenkumham.go.id
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 63397
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53613/PP%20No%2027%20Tahun%201948-kumham.pdf
+    bpk_file_id: 53613
+    filename: PP No 27 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_27_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca0bfb8e85ae5fb8a59ae71e585db247ef8f330ec28b9a90d66bb53621fdca44
+    bytes: 39529
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

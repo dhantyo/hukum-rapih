@@ -1,0 +1,56 @@
+id: pp_55_1948
+akn: /akn/id/act/pp/1948/55
+type: pp
+number: '55'
+year: 1948
+title: Peraturan Pemerintah Nomor 55 Tahun 1948 tentang Perusahaan Tambang Minyak
+  Dijadikan Perusahaan Dibawah Pengawasan Angkatan Perang
+tentang: Perusahaan Tambang Minyak Dijadikan Perusahaan Dibawah Pengawasan Angkatan
+  Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63917/pp-no-55-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54127/PP%20No%2055%20Tahun%201948-Kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1948_1948-10-30
+  kind: asli
+  source: official
+  date: '1948-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_55_1948_1948-10-30.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6066b929f10ef21bc6cda2868f166cfbc975ed92480df76cfad13a92feb42073
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.988
+tanggal_pengundangan: '1948-10-30'
+tanggal_berlaku: '1948-10-30'
+lembaran_negara: kemenkumham.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63917
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54127/PP%20No%2055%20Tahun%201948-Kumham.pdf
+    bpk_file_id: 54127
+    filename: PP No 55 Tahun 1948-Kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_55_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6066b929f10ef21bc6cda2868f166cfbc975ed92480df76cfad13a92feb42073
+    bytes: 37219
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

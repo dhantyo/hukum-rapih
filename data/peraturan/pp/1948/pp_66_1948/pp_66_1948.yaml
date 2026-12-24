@@ -1,0 +1,62 @@
+id: pp_66_1948
+akn: /akn/id/act/pp/1948/66
+type: pp
+number: '66'
+year: 1948
+title: Peraturan Pemerintah Nomor 66 Tahun 1948 tentang Mengadakan Perubahan Dalam
+  Peraturan Pemerintah Nomor 25 Tahun 1948 Dari Hal Surat Tanda Hutang Negara
+tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah Nomor 25 Tahun 1948 Dari
+  Hal Surat Tanda Hutang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63958/pp-no-66-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54170/PP%20No%2066%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_1948_1948-11-13
+  kind: asli
+  source: official
+  date: '1948-11-13'
+  date_basis: tanggal_penetapan
+  text: pp_66_1948_1948-11-13.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ac422bc71219f28ead42dbcf86ed007274dffa29caa51b6598d724ff9d8f9884
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9792
+tanggal_pengundangan: '1948-11-13'
+tanggal_berlaku: '1948-09-21'
+lembaran_negara: kemenkumham.go.id
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 63958
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54170/PP%20No%2066%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54170
+    filename: PP No 66 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_66_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ac422bc71219f28ead42dbcf86ed007274dffa29caa51b6598d724ff9d8f9884
+    bytes: 32912
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: pp_25_1948
+      citation: PP No. 25 Tahun 1948
+      tentang: Surat Tanda Hutang Negara
+      url: https://peraturan.bpk.go.id/Details/63391/pp-no-25-tahun-1948
+      note: null
+uji_materi: null

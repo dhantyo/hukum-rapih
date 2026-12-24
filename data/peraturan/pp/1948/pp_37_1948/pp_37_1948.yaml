@@ -1,0 +1,76 @@
+id: pp_37_1948
+akn: /akn/id/act/pp/1948/37
+type: pp
+number: '37'
+year: 1948
+title: Peraturan Pemerintah Nomor 37 Tahun 1948 tentang Susunan dan kekuasaan Pengadilan/
+  Kejaksaan dalam Lingkungan Peradilan Ketentaraan.
+tentang: Susunan dan kekuasaan Pengadilan/ Kejaksaan dalam Lingkungan Peradilan Ketentaraan.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63439/pp-no-37-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53655/PP%20No%2037%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1948_1948-10-01
+  kind: asli
+  source: official
+  date: '1948-10-01'
+  date_basis: tanggal_penetapan
+  text: pp_37_1948_1948-10-01.txt
+  pasal_count: 34
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 572a68211cf9d01d0b8a576a06b331ce9b83acec69c03ee49c4b610e890d2def
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-10-01'
+tanggal_berlaku: '1948-10-01'
+lembaran_negara: bphn.go.id
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 63439
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53655/PP%20No%2037%20Tahun%201948.pdf
+    bpk_file_id: 53655
+    filename: PP No 37 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_37_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 572a68211cf9d01d0b8a576a06b331ce9b83acec69c03ee49c4b610e890d2def
+    bytes: 46608
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_61_1948
+      citation: PP No. 61 Tahun 1948
+      tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah Nomor 37 Tahun 1948
+      url: https://peraturan.bpk.go.id/Details/63940/pp-no-61-tahun-1948
+      note: null
+    - id: pp_49_1948
+      citation: PP No. 49 Tahun 1948
+      tentang: Perubahan Beberapa Pasal Dari Peraturan Pemerintah No.37. Tahun 1948
+        Tentang Susunan dan Kekuasaan Pengadilan /Kejaksaan Dalam Lingkungan Peradilan
+        Ketentaraan
+      url: https://peraturan.bpk.go.id/Details/63876/pp-no-49-tahun-1948
+      note: null
+    Diubah sebagian dengan:
+    - id: pp_74_1948
+      citation: PP No. 74 Tahun 1948
+      tentang: Pengadilan Tentara. Susunan dan Kekuasaan. Peraturan Tentang Mengadakan
+        Perubahan Dalam Peraturan Pemerintah Tahun 1948 Nomor 37 Dari Hal Susunan
+        dan Kekuasaan Pengadilan/Kejaksaan Tentara.
+      url: https://peraturan.bpk.go.id/Details/63983/pp-no-74-tahun-1948
+      note: null
+uji_materi: null

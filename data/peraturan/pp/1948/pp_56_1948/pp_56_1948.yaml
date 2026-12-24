@@ -1,0 +1,55 @@
+id: pp_56_1948
+akn: /akn/id/act/pp/1948/56
+type: pp
+number: '56'
+year: 1948
+title: Peraturan Pemerintah Nomor 56 Tahun 1948 tentang B.P.P.G.N. Dijadikan Badan
+  Dibawah Pengawasan Angkatan Perang
+tentang: B.P.P.G.N. Dijadikan Badan Dibawah Pengawasan Angkatan Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63920/pp-no-56-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54130/PP%20No%2056%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1948_1948-10-30
+  kind: asli
+  source: official
+  date: '1948-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_56_1948_1948-10-30.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f41152c2fd1eb534347cb621658415f7471642ff95bed63b81a6f8566c908be
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9887
+tanggal_pengundangan: '1948-10-30'
+tanggal_berlaku: '1948-10-30'
+lembaran_negara: kemenkumham.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63920
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54130/PP%20No%2056%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54130
+    filename: PP No 56 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_56_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f41152c2fd1eb534347cb621658415f7471642ff95bed63b81a6f8566c908be
+    bytes: 36973
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

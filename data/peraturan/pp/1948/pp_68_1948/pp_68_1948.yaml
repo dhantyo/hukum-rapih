@@ -1,0 +1,63 @@
+id: pp_68_1948
+akn: /akn/id/act/pp/1948/68
+type: pp
+number: '68'
+year: 1948
+title: Peraturan Pemerintah Nomor 68 Tahun 1948 tentang Mengadakan Perubahan Dalam
+  Undang-Undang Nomor 29 Tahun 1948 Dari Hal Pemberian Kemungkinan Kepada Pedagang
+  Untuk Menyimpan Jagung, Gaplek dan Lain Sebagainya
+tentang: Mengadakan Perubahan Dalam Undang-Undang Nomor 29 Tahun 1948 Dari Hal Pemberian
+  Kemungkinan Kepada Pedagang Untuk Menyimpan Jagung, Gaplek dan Lain Sebagainya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63969/pp-no-68-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54180/PP%20No%2068%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_1948_1948-11-18
+  kind: asli
+  source: official
+  date: '1948-11-18'
+  date_basis: tanggal_penetapan
+  text: pp_68_1948_1948-11-18.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b999335bcc79164091caeb2ed70388c5302241b663297ef5c43903d0dbe5cb40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_pengundangan: '1948-11-18'
+tanggal_berlaku: '1948-11-18'
+lembaran_negara: kemenkumham.go.id
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 63969
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54180/PP%20No%2068%20Tahun%201948.pdf
+    bpk_file_id: 54180
+    filename: PP No 68 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_68_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b999335bcc79164091caeb2ed70388c5302241b663297ef5c43903d0dbe5cb40
+    bytes: 42138
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: uu_29_1948
+      citation: UU No. 29 Tahun 1948
+      tentang: Pemberantasan Penimbunan Barang Penting
+      url: https://peraturan.bpk.go.id/Details/25876/uu-no-29-tahun-1948
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_38_1948
+akn: /akn/id/act/pp/1948/38
+type: pp
+number: '38'
+year: 1948
+title: Peraturan Pemerintah Nomor 38 Tahun 1948 tentang Mengadakan Perubahan dalam
+  Undang-Undang No. 8 tahun 1946 dari hal hukum Acara Pidana.
+tentang: Mengadakan Perubahan dalam Undang-Undang No. 8 tahun 1946 dari hal hukum
+  Acara Pidana.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63441/pp-no-38-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53657/PP%20No%2038%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1948_1948-10-01
+  kind: asli
+  source: official
+  date: '1948-10-01'
+  date_basis: tanggal_penetapan
+  text: pp_38_1948_1948-10-01.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db97db21e12a1a3f21599cd684a3f7026698a09887ef45fbdf9b17d695028212
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-10-01'
+tanggal_berlaku: '1948-10-01'
+lembaran_negara: bphn.go.id
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 63441
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53657/PP%20No%2038%20Tahun%201948.pdf
+    bpk_file_id: 53657
+    filename: PP No 38 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_38_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db97db21e12a1a3f21599cd684a3f7026698a09887ef45fbdf9b17d695028212
+    bytes: 17141
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: uu_8_1946
+      citation: UU No. 8 Tahun 1946
+      tentang: Peraturan tentang Hukum Acara Pidana Guna Pengadilan Tentara
+      url: https://peraturan.bpk.go.id/Details/25091/uu-no-8-tahun-1946
+      note: null
+uji_materi: null

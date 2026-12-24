@@ -1,0 +1,62 @@
+id: pp_61_1948
+akn: /akn/id/act/pp/1948/61
+type: pp
+number: '61'
+year: 1948
+title: Peraturan Pemerintah Nomor 61 Tahun 1948 tentang Mengadakan Perubahan Dalam
+  Peraturan Pemerintah Nomor 37 Tahun 1948
+tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah Nomor 37 Tahun 1948
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63940/pp-no-61-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54151/PP%20No%2061%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1948_1948-11-06
+  kind: asli
+  source: official
+  date: '1948-11-06'
+  date_basis: tanggal_penetapan
+  text: pp_61_1948_1948-11-06.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f407c4569cf52bd1357262d640ab9709b8d2215c06b5ba19f8c501a8d27d5595
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9827
+tanggal_pengundangan: '1948-11-06'
+tanggal_berlaku: '1948-10-01'
+lembaran_negara: kemenkumham.go.id
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 63940
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54151/PP%20No%2061%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54151
+    filename: PP No 61 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_61_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f407c4569cf52bd1357262d640ab9709b8d2215c06b5ba19f8c501a8d27d5595
+    bytes: 33683
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_37_1948
+      citation: PP No. 37 Tahun 1948
+      tentang: Susunan dan kekuasaan Pengadilan/ Kejaksaan dalam Lingkungan Peradilan
+        Ketentaraan.
+      url: https://peraturan.bpk.go.id/Details/63439/pp-no-37-tahun-1948
+      note: null
+uji_materi: null

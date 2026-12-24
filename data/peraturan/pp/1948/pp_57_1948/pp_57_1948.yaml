@@ -1,0 +1,56 @@
+id: pp_57_1948
+akn: /akn/id/act/pp/1948/57
+type: pp
+number: '57'
+year: 1948
+title: Peraturan Pemerintah Nomor 57 Tahun 1948 tentang Perusahaan Perkebunan Republik
+  Indonesia Dijadikan Perusahaan Dibawah Pengawasan Angkatan Perang
+tentang: Perusahaan Perkebunan Republik Indonesia Dijadikan Perusahaan Dibawah Pengawasan
+  Angkatan Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63924/pp-no-57-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54134/PP%20No%2057%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1948_1948-10-30
+  kind: asli
+  source: official
+  date: '1948-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_57_1948_1948-10-30.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7a06ff868cf3c5a53c3f3e1d7bdc3e9ff9b1d5da94f609716c14c8423ff6e268
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9877
+tanggal_pengundangan: '1948-10-30'
+tanggal_berlaku: '1948-10-30'
+lembaran_negara: kemenkumham.go.id
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63924
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54134/PP%20No%2057%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54134
+    filename: PP No 57 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_57_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7a06ff868cf3c5a53c3f3e1d7bdc3e9ff9b1d5da94f609716c14c8423ff6e268
+    bytes: 37180
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

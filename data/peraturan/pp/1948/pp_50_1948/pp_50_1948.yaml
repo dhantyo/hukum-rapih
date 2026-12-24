@@ -1,0 +1,55 @@
+id: pp_50_1948
+akn: /akn/id/act/pp/1948/50
+type: pp
+number: '50'
+year: 1948
+title: Peraturan Pemerintah Nomor 50 Tahun 1948 tentang Militarisasi Beberapa Perusahaan
+  Didalam Lingkungan Kementerian Keuangan
+tentang: Militarisasi Beberapa Perusahaan Didalam Lingkungan Kementerian Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63895/pp-no-50-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/67201/PP%20No.%2050%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1948_1948-10-22
+  kind: asli
+  source: official
+  date: '1948-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_50_1948_1948-10-22.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 499ccc9ac258d08726e8eacdfcbc5e5aacbe3ee90438b950546b9781eeff2bd6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-10-22'
+tanggal_berlaku: '1948-10-21'
+lembaran_negara: bphn.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63895
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67201/PP%20No.%2050%20Tahun%201948.pdf
+    bpk_file_id: 67201
+    filename: PP No. 50 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_50_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 499ccc9ac258d08726e8eacdfcbc5e5aacbe3ee90438b950546b9781eeff2bd6
+    bytes: 29371
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

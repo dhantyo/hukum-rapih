@@ -1,0 +1,55 @@
+id: pp_58_1948
+akn: /akn/id/act/pp/1948/58
+type: pp
+number: '58'
+year: 1948
+title: Peraturan Pemerintah Nomor 58 Tahun 1948 tentang Badan Textiel Negara Dijadikan
+  Badan Dibawah Pengawasan Angkatan Perang
+tentang: Badan Textiel Negara Dijadikan Badan Dibawah Pengawasan Angkatan Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63931/pp-no-58-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54141/PP%20No%2058%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_1948_1948-10-30
+  kind: asli
+  source: official
+  date: '1948-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_58_1948_1948-10-30.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 342251807f402ada23439fd9700102312b3ff2942fe2f83648367a73879a1afb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9878
+tanggal_pengundangan: '1948-10-30'
+tanggal_berlaku: '1948-10-30'
+lembaran_negara: kemenkumham.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63931
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54141/PP%20No%2058%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54141
+    filename: PP No 58 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_58_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 342251807f402ada23439fd9700102312b3ff2942fe2f83648367a73879a1afb
+    bytes: 37748
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

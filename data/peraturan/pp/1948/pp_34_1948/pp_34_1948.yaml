@@ -1,0 +1,68 @@
+id: pp_34_1948
+akn: /akn/id/act/pp/1948/34
+type: pp
+number: '34'
+year: 1948
+title: Peraturan Pemerintah Nomor 34 Tahun 1948 tentang Peredaran Uang Dengan Perantaraan
+  Bank.
+tentang: Peredaran Uang Dengan Perantaraan Bank.
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1948-09-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63436/pp-no-34-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53652/PP%20No%2034%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1948_1948-09-29
+  kind: asli
+  source: official
+  date: '1948-09-29'
+  date_basis: tanggal_penetapan
+  text: pp_34_1948_1948-09-29.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa3d736384d039017be317fff8d53410466c325b3b60ea8a4a62506609ee0ed1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-09-29'
+tanggal_berlaku: '1948-09-29'
+lembaran_negara: bphn.go.id
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 63436
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53652/PP%20No%2034%20Tahun%201948.pdf
+    bpk_file_id: 53652
+    filename: PP No 34 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_34_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa3d736384d039017be317fff8d53410466c325b3b60ea8a4a62506609ee0ed1
+    bytes: 20629
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_32_1948
+      citation: UU No. 32 Tahun 1948
+      tentang: Peredaran Uang dengan Perantaraan Bank
+      url: https://peraturan.bpk.go.id/Details/25888/uu-no-32-tahun-1948
+      note: null
+    Mencabut:
+    - id: pp_14_1948
+      citation: PP No. 14 Tahun 1948
+      tentang: Peraturan Peredaran Uang Dengan Perantaraan Bank Bank Berhubung Dengan
+        Adanya Uang Palsu
+      url: https://peraturan.bpk.go.id/Details/63032/pp-no-14-tahun-1948
+      note: null
+uji_materi: null
