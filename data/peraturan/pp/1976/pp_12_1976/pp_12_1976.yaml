@@ -1,0 +1,65 @@
+id: pp_12_1976
+akn: /akn/id/act/pp/1976/12
+type: pp
+number: '12'
+year: 1976
+title: Peraturan Pemerintah Nomor 12 Tahun 1976 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Industri Pesawat
+  Terbang
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Industri Pesawat Terbang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67432/pp-no-12-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57771/PP%20NO%2012%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1976_1976-04-05
+  kind: asli
+  source: official
+  date: '1976-04-05'
+  date_basis: tanggal_penetapan
+  text: pp_12_1976_1976-04-05.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c8ca53881c33eaed3150c92f047f41a085a253c5af168959ce24bfe0dc118c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1976-04-05'
+tanggal_berlaku: '1976-04-05'
+lembaran_negara: 'LN. 1976, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67432
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57771/PP%20NO%2012%20TH%201976.pdf
+    bpk_file_id: 57771
+    filename: PP NO 12 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_12_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c8ca53881c33eaed3150c92f047f41a085a253c5af168959ce24bfe0dc118c9
+    bytes: 33420
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_2022
+      citation: PP No. 5 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT LEN Industri
+      url: https://peraturan.bpk.go.id/Details/195875/pp-no-5-tahun-2022
+      note: null
+uji_materi: null

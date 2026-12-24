@@ -1,0 +1,66 @@
+id: pp_14_1975
+akn: /akn/id/act/pp/1975/14
+type: pp
+number: '14'
+year: 1975
+title: Peraturan Pemerintah Nomor 14 Tahun 1975 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 35 Tahun 1974 (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 48) Tentang
+  Pengalihan Bentuk Perusahaan Umum Petro Kimia Gresik Menjadi Perusahaan Perseroan
+  (Persero)
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 1974 (Lembaran Negara
+  Republik Indonesia Tahun 1974 Nomor 48) Tentang Pengalihan Bentuk Perusahaan Umum
+  Petro Kimia Gresik Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67688/pp-no-14-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58030/PP%20NO%2014%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1975_1975-04-17
+  kind: asli
+  source: official
+  date: '1975-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_14_1975_1975-04-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7a284d5f907883c38f250c19c0ed15bc2cc427a418afb1cd0a99ee7d0be4a921
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9911
+tanggal_pengundangan: '1975-04-17'
+tanggal_berlaku: '1975-04-17'
+lembaran_negara: 'LN. 1975/ No. 18, LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67688
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58030/PP%20NO%2014%20TH%201975.pdf
+    bpk_file_id: 58030
+    filename: PP NO 14 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_14_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7a284d5f907883c38f250c19c0ed15bc2cc427a418afb1cd0a99ee7d0be4a921
+    bytes: 25393
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_35_1974
+      citation: PP No. 35 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Umum Petro Kimia Gresik Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67952/pp-no-35-tahun-1974
+      note: null
+uji_materi: null

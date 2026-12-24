@@ -1,0 +1,66 @@
+id: pp_26_1975
+akn: /akn/id/act/pp/1975/26
+type: pp
+number: '26'
+year: 1975
+title: Peraturan Pemerintah Nomor 26 Tahun 1975 tentang Pembentukan Kota Administratip
+  Banjar Baru
+tentang: Pembentukan Kota Administratip Banjar Baru
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67758/pp-no-26-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58108/PP%20NO%2026%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1975_1975-10-24
+  kind: asli
+  source: official
+  date: '1975-10-24'
+  date_basis: tanggal_penetapan
+  text: pp_26_1975_1975-10-24.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ddd8730c19bf8d8b1db805239b65c90d0117a178279bb053156366654a14cfa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1975-10-24'
+tanggal_berlaku: '1975-10-24'
+lembaran_negara: 'LN. 1975/ No. 36, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67758
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58108/PP%20NO%2026%20TH%201975.pdf
+    bpk_file_id: 58108
+    filename: PP NO 26 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_26_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ddd8730c19bf8d8b1db805239b65c90d0117a178279bb053156366654a14cfa
+    bytes: 34062
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_9_2001
+      citation: UU No. 9 Tahun 2001
+      tentang: Pembentukan Kota Cimahi
+      url: https://peraturan.bpk.go.id/Details/44874/uu-no-9-tahun-2001
+      note: null
+    - id: null
+      citation: ''
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

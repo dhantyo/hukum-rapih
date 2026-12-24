@@ -1,0 +1,55 @@
+id: pp_16_1976
+akn: /akn/id/act/pp/1976/16
+type: pp
+number: '16'
+year: 1976
+title: Peraturan Pemerintah Nomor 16 Tahun 1976 tentang Perluasan Kotamadya Daerah
+  Tingkat II Semarang
+tentang: Perluasan Kotamadya Daerah Tingkat II Semarang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1976-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67553/pp-no-16-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57892/PP%20NO%2016%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1976_1976-04-26
+  kind: asli
+  source: official
+  date: '1976-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_16_1976_1976-04-26.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06da3fc3c962c4a300289e9bcb8626727594310582c9f5d2393995b66cd837b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1976-04-26'
+tanggal_berlaku: '1976-04-26'
+lembaran_negara: 'LN. 1976, LL Setkab : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67553
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57892/PP%20NO%2016%20TH%201976.pdf
+    bpk_file_id: 57892
+    filename: PP NO 16 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_16_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06da3fc3c962c4a300289e9bcb8626727594310582c9f5d2393995b66cd837b2
+    bytes: 44638
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

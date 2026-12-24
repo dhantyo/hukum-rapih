@@ -1,0 +1,63 @@
+id: pp_16_1975
+akn: /akn/id/act/pp/1975/16
+type: pp
+number: '16'
+year: 1975
+title: Peraturan Pemerintah Nomor 16 Tahun 1975 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 25 Tahun 1969 Tentang Satyalancana Pepera
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 25 Tahun 1969 Tentang Satyalancana
+  Pepera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-05-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67697/pp-no-16-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58039/PP%20NO%2016%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1975_1975-05-05
+  kind: asli
+  source: official
+  date: '1975-05-05'
+  date_basis: tanggal_penetapan
+  text: pp_16_1975_1975-05-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1db14de79d52bd367097f993ac2378d9030bf59ca452185ce5486031f81ac883
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1975-05-05'
+tanggal_berlaku: '1975-05-05'
+lembaran_negara: 'LN. 1975/ No. 20, TLN No. 3054, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 67697
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58039/PP%20NO%2016%20TH%201975.pdf
+    bpk_file_id: 58039
+    filename: PP NO 16 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_16_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1db14de79d52bd367097f993ac2378d9030bf59ca452185ce5486031f81ac883
+    bytes: 30114
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_25_1969
+      citation: PP No. 25 Tahun 1969
+      tentang: Satya lencana Pepera
+      url: https://peraturan.bpk.go.id/Details/70234/pp-no-25-tahun-1969
+      note: null
+uji_materi: null

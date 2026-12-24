@@ -1,0 +1,67 @@
+id: pp_25_1976
+akn: /akn/id/act/pp/1976/25
+type: pp
+number: '25'
+year: 1976
+title: Peraturan Pemerintah Nomor 25 Tahun 1976 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) "Dana Reksa"
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) "Dana Reksa"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1976-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67564/pp-no-25-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57903/PP%20NO%2025%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1976_1976-12-27
+  kind: asli
+  source: official
+  date: '1976-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_25_1976_1976-12-27.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e63c9055ab157dc05e1d5a4f75bfdc07b5dda69ccec053bd3749a224c9a15ab6
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9953
+tanggal_pengundangan: '1976-12-27'
+tanggal_berlaku: '1976-12-27'
+lembaran_negara: 'LN. 1976, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67564
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57903/PP%20NO%2025%20TH%201976.pdf
+    bpk_file_id: 57903
+    filename: PP NO 25 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_25_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e63c9055ab157dc05e1d5a4f75bfdc07b5dda69ccec053bd3749a224c9a15ab6
+    bytes: 25053
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_113_2021
+      citation: PP No. 113 Tahun 2021
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 25 Tahun 1976 tentang Penyertaan
+        Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero)
+        "Dana Reksa"
+      url: https://peraturan.bpk.go.id/Details/186628/pp-no-113-tahun-2021
+      note: null
+uji_materi: null

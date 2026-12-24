@@ -1,0 +1,62 @@
+id: pp_1_1977
+akn: /akn/id/act/pp/1977/1
+type: pp
+number: '1'
+year: 1977
+title: Peraturan Pemerintah Nomor 1 Tahun 1977 tentang Pengalihan Bentuk Perusahaan
+  Negara Biro Klasifikasi Indonesia Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Biro Klasifikasi Indonesia Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1977-01-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67063/pp-no-1-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57395/PP%20NO%201%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1977_1977-01-31
+  kind: asli
+  source: official
+  date: '1977-01-31'
+  date_basis: tanggal_penetapan
+  text: pp_1_1977_1977-01-31.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bb88ca3e7e4c4ab512481c00ba745a05d549d723cea8abaa5b9901cb24381128
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1977-01-31'
+tanggal_berlaku: '1977-01-31'
+lembaran_negara: 'LN. 1977/ No. 1 LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67063
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57395/PP%20NO%201%20TH%201977.pdf
+    bpk_file_id: 57395
+    filename: PP NO 1 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_1_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bb88ca3e7e4c4ab512481c00ba745a05d549d723cea8abaa5b9901cb24381128
+    bytes: 34748
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_28_1964
+      citation: PP No. 28 Tahun 1964
+      tentang: Pendirian Perusahaan Negara Biro Klasifikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/71976/pp-no-28-tahun-1964
+      note: null
+uji_materi: null

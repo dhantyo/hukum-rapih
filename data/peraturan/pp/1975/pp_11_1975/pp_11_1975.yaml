@@ -1,0 +1,61 @@
+id: pp_11_1975
+akn: /akn/id/act/pp/1975/11
+type: pp
+number: '11'
+year: 1975
+title: Peraturan Pemerintah Nomor 11 Tahun 1975 tentang Keselamatan Kerja Terhadap
+  Radiasi
+tentang: Keselamatan Kerja Terhadap Radiasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67681/pp-no-11-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58023/PP%20NO%2011%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1975_1975-04-16
+  kind: asli
+  source: official
+  date: '1975-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_11_1975_1975-04-16.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c93995c9cbb63474c4cd9e18e90870babdc72712a7c9621f3cd022c86390f1f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '1975-04-16'
+tanggal_berlaku: '1975-04-16'
+lembaran_negara: 'LN. 1975/ No. 15, TLN No. 3047, LL Setkab : 10 HLM'
+subjek: KESEHATAN - KETENAGAKERJAAN - LINGKUNGAN HIDUP
+bpk:
+  id: 67681
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58023/PP%20NO%2011%20TH%201975.pdf
+    bpk_file_id: 58023
+    filename: PP NO 11 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_11_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c93995c9cbb63474c4cd9e18e90870babdc72712a7c9621f3cd022c86390f1f
+    bytes: 46853
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_63_2000
+      citation: PP No. 63 Tahun 2000
+      tentang: Keselamatan Dan Kesehatan Terhadap Pemanfaatan Radiasi Pengion
+      url: https://peraturan.bpk.go.id/Details/53347/pp-no-63-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_15_1976
+akn: /akn/id/act/pp/1976/15
+type: pp
+number: '15'
+year: 1976
+title: Peraturan Pemerintah Nomor 15 Tahun 1976 tentang Penetapan Penggunaan Sisa
+  Laba Bersih Bank-Bank Milik Negara
+tentang: Penetapan Penggunaan Sisa Laba Bersih Bank-Bank Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1976-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67552/pp-no-15-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57891/PP%20NO%2015%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1976_1976-04-23
+  kind: asli
+  source: official
+  date: '1976-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_15_1976_1976-04-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f52fe4b98424a64751246b3bf05f8c96ccdbcffbb62f1da81f660fff88e01ce7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1976-04-23'
+tanggal_berlaku: '1976-04-23'
+lembaran_negara: 'LN. 1976, LL Setkab : 4 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 67552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57891/PP%20NO%2015%20TH%201976.pdf
+    bpk_file_id: 57891
+    filename: PP NO 15 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_15_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f52fe4b98424a64751246b3bf05f8c96ccdbcffbb62f1da81f660fff88e01ce7
+    bytes: 23953
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

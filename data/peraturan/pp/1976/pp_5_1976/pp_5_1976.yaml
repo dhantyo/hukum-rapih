@@ -1,0 +1,72 @@
+id: pp_5_1976
+akn: /akn/id/act/pp/1976/5
+type: pp
+number: '5'
+year: 1976
+title: Peraturan Pemerintah Nomor 5 Tahun 1976 tentang Formasi Pegawai Negeri Sipil
+tentang: Formasi Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67421/pp-no-5-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57760/PP%20NO%205%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1976_1976-02-18
+  kind: asli
+  source: official
+  date: '1976-02-18'
+  date_basis: tanggal_penetapan
+  text: pp_5_1976_1976-02-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fec45e105a927fd7eecbf6b45f9fbebecc70478e39cba616c82c000c67eb412b
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 3->5
+    - name: missed_heading
+      detail: body 1
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9971
+tanggal_pengundangan: '1976-02-18'
+tanggal_berlaku: '1976-02-18'
+lembaran_negara: 'LN. 1976, LL Setkab : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 67421
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57760/PP%20NO%205%20TH%201976.pdf
+    bpk_file_id: 57760
+    filename: PP NO 5 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_5_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fec45e105a927fd7eecbf6b45f9fbebecc70478e39cba616c82c000c67eb412b
+    bytes: 36197
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_97_2000
+      citation: PP No. 97 Tahun 2000
+      tentang: Formasi Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53662/pp-no-97-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_59_1951
+      citation: PP No. 59 Tahun 1951
+      tentang: Pengangkatan Pegawai Negeri Tetap
+      url: https://peraturan.bpk.go.id/Details/77686/pp-no-59-tahun-1951
+      note: null
+uji_materi: null

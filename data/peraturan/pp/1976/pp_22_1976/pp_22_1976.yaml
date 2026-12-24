@@ -1,0 +1,61 @@
+id: pp_22_1976
+akn: /akn/id/act/pp/1976/22
+type: pp
+number: '22'
+year: 1976
+title: Peraturan Pemerintah Nomor 22 Tahun 1976 tentang Pembentukan Kota Administratip
+  Tasikmalaya
+tentang: Pembentukan Kota Administratip Tasikmalaya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67560/pp-no-22-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57899/PP%20NO%2022%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1976_1976-10-02
+  kind: asli
+  source: official
+  date: '1976-10-02'
+  date_basis: tanggal_penetapan
+  text: pp_22_1976_1976-10-02.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f01a4fcd927ca53ef1b32fce9c2d90b860fb0d2be451a8d6252970daddd30d00
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1976-10-02'
+tanggal_berlaku: '1976-10-02'
+lembaran_negara: 'LN. 1976, LL Setkab : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67560
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57899/PP%20NO%2022%20TH%201976.pdf
+    bpk_file_id: 57899
+    filename: PP NO 22 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_22_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f01a4fcd927ca53ef1b32fce9c2d90b860fb0d2be451a8d6252970daddd30d00
+    bytes: 31385
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_10_2001
+      citation: UU No. 10 Tahun 2001
+      tentang: Pembentukan Kota Tasikmalaya
+      url: https://peraturan.bpk.go.id/Details/44878/uu-no-10-tahun-2001
+      note: null
+uji_materi: null

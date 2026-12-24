@@ -1,0 +1,61 @@
+id: pp_29_1975
+akn: /akn/id/act/pp/1975/29
+type: pp
+number: '29'
+year: 1975
+title: Peraturan Pemerintah Nomor 29 Tahun 1975 tentang Pembentukan Kota Administratip
+  Cimahi
+tentang: Pembentukan Kota Administratip Cimahi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67761/pp-no-29-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58111/PP%20NO%2029%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1975_1975-12-09
+  kind: asli
+  source: official
+  date: '1975-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_29_1975_1975-12-09.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 13ae31cda62f0d9479b52b0f6dde66d89594045e887d68767db98ef4ea38ae51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1975-12-09'
+tanggal_berlaku: '1975-12-09'
+lembaran_negara: 'LN. 1975/ No. 41, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67761
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58111/PP%20NO%2029%20TH%201975.pdf
+    bpk_file_id: 58111
+    filename: PP NO 29 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_29_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13ae31cda62f0d9479b52b0f6dde66d89594045e887d68767db98ef4ea38ae51
+    bytes: 33853
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_9_2001
+      citation: UU No. 9 Tahun 2001
+      tentang: Pembentukan Kota Cimahi
+      url: https://peraturan.bpk.go.id/Details/44874/uu-no-9-tahun-2001
+      note: null
+uji_materi: null
