@@ -1,0 +1,62 @@
+id: pp_1_1975
+akn: /akn/id/act/pp/1975/1
+type: pp
+number: '1'
+year: 1975
+title: Peraturan Pemerintah Nomor 1 Tahun 1975 tentang Pengalihan Bentuk Perusahaan
+  Umum Semen Tonasa Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum Semen Tonasa Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67568/pp-no-1-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/57907/PP%20NO%201%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1975_1975-01-09
+  kind: asli
+  source: official
+  date: '1975-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_1_1975_1975-01-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: adf2ed425436fee69d61b9f631485eea10c9c7e770e2db4ad130438f80b0ed7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1975-01-09'
+tanggal_berlaku: '1975-01-09'
+lembaran_negara: 'LN. 1975/ No. 1, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67568
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57907/PP%20NO%201%20TH%201975.pdf
+    bpk_file_id: 57907
+    filename: PP NO 1 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_1_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: adf2ed425436fee69d61b9f631485eea10c9c7e770e2db4ad130438f80b0ed7d
+    bytes: 33010
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_54_1971
+      citation: PP No. 54 Tahun 1971
+      tentang: Pendirian Perusahaan Umum Semen Sentosa
+      url: https://peraturan.bpk.go.id/Details/69509/pp-no-54-tahun-1971
+      note: null
+uji_materi: null

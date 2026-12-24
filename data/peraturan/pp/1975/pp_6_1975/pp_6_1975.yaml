@@ -1,0 +1,70 @@
+id: pp_6_1975
+akn: /akn/id/act/pp/1975/6
+type: pp
+number: '6'
+year: 1975
+title: Peraturan Pemerintah Nomor 6 Tahun 1975 tentang Cara Penyusunan Anggaran Pendapatan
+  Dan Belanja Daerah, Pelaksanaan Tatausaha Keuangan Daerah, Dan Penyusunan Perhitungan
+  Anggaran Pendapatan Dan Belanja Daerah Daerah
+tentang: Cara Penyusunan Anggaran Pendapatan Dan Belanja Daerah, Pelaksanaan Tatausaha
+  Keuangan Daerah, Dan Penyusunan Perhitungan Anggaran Pendapatan Dan Belanja Daerah
+  Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67672/pp-no-6-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58014/PP%20NO%206%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1975_1975-02-26
+  kind: asli
+  source: official
+  date: '1975-02-26'
+  date_basis: tanggal_penetapan
+  text: pp_6_1975_1975-02-26.txt
+  pasal_count: 43
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d0373b360d5292d6dd69a6c04e97f7fb013e6f40f509535f8ee2b23b42995028
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1975-02-26'
+tanggal_berlaku: '1975-02-26'
+lembaran_negara: 'LN. 1975/ No. 6, LL Setkab : 23 HLM'
+subjek: APBD
+bpk:
+  id: 67672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58014/PP%20NO%206%20TH%201975.pdf
+    bpk_file_id: 58014
+    filename: PP NO 6 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_6_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0373b360d5292d6dd69a6c04e97f7fb013e6f40f509535f8ee2b23b42995028
+    bytes: 61830
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_105_2000
+      citation: PP No. 105 Tahun 2000
+      tentang: Pengelolaan Dan Pertanggungjawaban Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/53729/pp-no-105-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_48_1973
+      citation: PP No. 48 Tahun 1973
+      tentang: Pedoman Penyelenggaraan Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/68530/pp-no-48-tahun-1973
+      note: null
+uji_materi: null

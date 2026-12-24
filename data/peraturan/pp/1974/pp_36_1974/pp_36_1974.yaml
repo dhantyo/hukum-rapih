@@ -1,0 +1,67 @@
+id: pp_36_1974
+akn: /akn/id/act/pp/1974/36
+type: pp
+number: '36'
+year: 1974
+title: Peraturan Pemerintah Nomor 36 Tahun 1974 tentang Perusahaan Umum Telekomunikasi
+tentang: Perusahaan Umum Telekomunikasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67955/pp-no-36-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58321/PP%20NO%2036%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1974_1974-10-11
+  kind: asli
+  source: official
+  date: '1974-10-11'
+  date_basis: tanggal_penetapan
+  text: pp_36_1974_1974-10-11.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 99da973cbfe2e14de9496f262382573a4dd1a3125f94049ed654f7d383c015b4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1974-10-11'
+tanggal_berlaku: '1974-10-11'
+lembaran_negara: 'LN. 1974/ No. 50, LL Setkab : 21 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TELEKOMUNIKASI,
+  INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 67955
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58321/PP%20NO%2036%20TH%201974.pdf
+    bpk_file_id: 58321
+    filename: PP NO 36 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_36_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 99da973cbfe2e14de9496f262382573a4dd1a3125f94049ed654f7d383c015b4
+    bytes: 60235
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_1984
+      citation: PP No. 21 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/71373/pp-no-21-tahun-1984
+      note: null
+    Mencabut:
+    - id: pp_30_1965
+      citation: PP No. 30 Tahun 1965
+      tentang: Pendirian Perusahaan Negara Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/71425/pp-no-30-tahun-1965
+      note: null
+uji_materi: null

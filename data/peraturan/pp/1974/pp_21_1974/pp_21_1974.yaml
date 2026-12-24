@@ -1,0 +1,56 @@
+id: pp_21_1974
+akn: /akn/id/act/pp/1974/21
+type: pp
+number: '21'
+year: 1974
+title: Peraturan Pemerintah Nomor 21 Tahun 1974 tentang Penetapan Status Proyek Gula
+  "Cot Girek" Sebagai Unit Produksi Perusahaan Negara Perkebunan XVI
+tentang: Penetapan Status Proyek Gula "Cot Girek" Sebagai Unit Produksi Perusahaan
+  Negara Perkebunan XVI
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67922/pp-no-21-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58289/PP%20NO%2021%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1974_1974-04-25
+  kind: asli
+  source: official
+  date: '1974-04-25'
+  date_basis: tanggal_penetapan
+  text: pp_21_1974_1974-04-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e748b8f69b572d0bf098edf5276bc1a7c3ab4af0ca40ded4a04340015dbd200
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1974-04-25'
+tanggal_berlaku: '1974-04-25'
+lembaran_negara: 'LN. 1974/ No. 25, LL Setkab : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67922
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58289/PP%20NO%2021%20TH%201974.pdf
+    bpk_file_id: 58289
+    filename: PP NO 21 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_21_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e748b8f69b572d0bf098edf5276bc1a7c3ab4af0ca40ded4a04340015dbd200
+    bytes: 31499
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

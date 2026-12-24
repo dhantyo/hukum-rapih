@@ -1,0 +1,56 @@
+id: pp_39_1974
+akn: /akn/id/act/pp/1974/39
+type: pp
+number: '39'
+year: 1974
+title: Peraturan Pemerintah Nomor 39 Tahun 1974 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Dalam Perusahaan Perseroan (Persero) P.T. Perkebunan XVIII
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Dalam Perusahaan Perseroan
+  (Persero) P.T. Perkebunan XVIII
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-11-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67961/pp-no-39-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58327/PP%20NO%2039%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1974_1974-11-11
+  kind: asli
+  source: official
+  date: '1974-11-11'
+  date_basis: tanggal_penetapan
+  text: pp_39_1974_1974-11-11.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b83358f48394e86aa3815a70a3cdbbbc2b8d5465f9c317899b1086749ce47292
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1974-11-11'
+tanggal_berlaku: '1974-11-11'
+lembaran_negara: 'LN. 1974/ No. 56, LL Setkab : 5 HLM'
+subjek: BUMN - KEHUTANAN DAN PERKEBUNAN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 67961
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58327/PP%20NO%2039%20TH%201974.pdf
+    bpk_file_id: 58327
+    filename: PP NO 39 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_39_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b83358f48394e86aa3815a70a3cdbbbc2b8d5465f9c317899b1086749ce47292
+    bytes: 31802
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

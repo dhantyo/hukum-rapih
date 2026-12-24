@@ -1,0 +1,55 @@
+id: pp_45_1974
+akn: /akn/id/act/pp/1974/45
+type: pp
+number: '45'
+year: 1974
+title: Peraturan Pemerintah Nomor 45 Tahun 1974 tentang Perubahan Batas Wilayah Daerah
+  Khusus Ibukota Jakarta
+tentang: Perubahan Batas Wilayah Daerah Khusus Ibukota Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67976/pp-no-45-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58342/PP%20NO%2045%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1974_1974-12-28
+  kind: asli
+  source: official
+  date: '1974-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_45_1974_1974-12-28.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 84f0ee3c32778397f5e6981f5a2341f4a952ed48ef2e59e75e0481d0b9c85602
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1974-12-28'
+tanggal_berlaku: '1974-12-28'
+lembaran_negara: 'LN. 1974/ No. 66, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67976
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58342/PP%20NO%2045%20TH%201974.pdf
+    bpk_file_id: 58342
+    filename: PP NO 45 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_45_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 84f0ee3c32778397f5e6981f5a2341f4a952ed48ef2e59e75e0481d0b9c85602
+    bytes: 35962
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

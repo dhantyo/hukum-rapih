@@ -1,0 +1,72 @@
+id: pp_7_1975
+akn: /akn/id/act/pp/1975/7
+type: pp
+number: '7'
+year: 1975
+title: Peraturan Pemerintah Nomor 7 Tahun 1975 tentang Berlakunya Peraturan Gaji Angkatan
+  Bersenjata Republik Indonesia Tahun 1968 Di Propinsi Irian Jaya
+tentang: Berlakunya Peraturan Gaji Angkatan Bersenjata Republik Indonesia Tahun 1968
+  Di Propinsi Irian Jaya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-03-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67674/pp-no-7-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58016/PP%20NO%207%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1975_1975-03-07
+  kind: asli
+  source: official
+  date: '1975-03-07'
+  date_basis: tanggal_penetapan
+  text: pp_7_1975_1975-03-07.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fb1fdf0b4847680c3c03243f8ae3edb4e133f34bb27c292ce6acdedb8ef3d5b9
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9974
+tanggal_pengundangan: '1975-03-07'
+tanggal_berlaku: '1974-04-01'
+lembaran_negara: 'LN. 1975/ No. 7, TLN No. 3047, LL Setkab : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 67674
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58016/PP%20NO%207%20TH%201975.pdf
+    bpk_file_id: 58016
+    filename: PP NO 7 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_7_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fb1fdf0b4847680c3c03243f8ae3edb4e133f34bb27c292ce6acdedb8ef3d5b9
+    bytes: 34849
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_1977
+      citation: PP No. 18 Tahun 1977
+      tentang: Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67351/pp-no-18-tahun-1977
+      note: null
+    Mencabut:
+    - id: pp_13_1969
+      citation: PP No. 13 Tahun 1969
+      tentang: Penghasilan Bagi Anggota Angkatan Bersenjata Republik Indonesia Di
+        Daerah Propinsi Irian Barat
+      url: https://peraturan.bpk.go.id/Details/70212/pp-no-13-tahun-1969
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_12_1974
+akn: /akn/id/act/pp/1974/12
+type: pp
+number: '12'
+year: 1974
+title: Peraturan Pemerintah Nomor 12 Tahun 1974 tentang Tunjangan Kerja Khusus Bagi
+  Guru, Petugas Paramedis, Peneliti, Hakim Dan Panitera
+tentang: Tunjangan Kerja Khusus Bagi Guru, Petugas Paramedis, Peneliti, Hakim Dan
+  Panitera
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67841/pp-no-12-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58198/PP%20NO%2012%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1974_1974-03-16
+  kind: asli
+  source: official
+  date: '1974-03-16'
+  date_basis: tanggal_penetapan
+  text: pp_12_1974_1974-03-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bec8f760f2fff49623521c4c55a126eb4b17ea1912d4ebb036c73e68b37dc531
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1974-03-16'
+tanggal_berlaku: '1974-04-01'
+lembaran_negara: 'LN. 1974/ No. 15, TLN No. 3028, LL Setkab : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KESEHATAN - PENDIDIKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 67841
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58198/PP%20NO%2012%20TH%201974.pdf
+    bpk_file_id: 58198
+    filename: PP NO 12 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_12_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bec8f760f2fff49623521c4c55a126eb4b17ea1912d4ebb036c73e68b37dc531
+    bytes: 41614
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_1974
+      citation: PP No. 41 Tahun 1974
+      tentang: Tunjangan Kerja Bagi Pegawai Negeri Dan Pejabat Negara
+      url: https://peraturan.bpk.go.id/Details/67966/pp-no-41-tahun-1974
+      note: null
+uji_materi: null

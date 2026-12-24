@@ -1,0 +1,69 @@
+id: pp_26_1974
+akn: /akn/id/act/pp/1974/26
+type: pp
+number: '26'
+year: 1974
+title: Peraturan Pemerintah Nomor 26 Tahun 1974 tentang Pengalihan Bentuk Perusahaan
+  Negara Aneka Tambang Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Aneka Tambang Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-06-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67932/pp-no-26-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58298/PP%20NO%2026%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1974_1974-06-14
+  kind: asli
+  source: official
+  date: '1974-06-14'
+  date_basis: tanggal_penetapan
+  text: pp_26_1974_1974-06-14.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0c6d54beb76075e424cadb414d15ace6404838800679a853f16ceb2449fa580
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1974-06-14'
+tanggal_berlaku: '1974-06-14'
+lembaran_negara: 'LN. 1974/ No. 33, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67932
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58298/PP%20NO%2026%20TH%201974.pdf
+    bpk_file_id: 58298
+    filename: PP NO 26 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_26_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0c6d54beb76075e424cadb414d15ace6404838800679a853f16ceb2449fa580
+    bytes: 33963
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2017
+      citation: PP No. 47 Tahun 2017
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Indonesia Asahan Aluminium
+      url: https://peraturan.bpk.go.id/Details/64703/pp-no-47-tahun-2017
+      note: null
+    Mencabut:
+    - id: pp_22_1968
+      citation: PP No. 22 Tahun 1968
+      tentang: Pendirian Perusahaan Negara Aneka Tambang
+      url: https://peraturan.bpk.go.id/Details/70629/pp-no-22-tahun-1968
+      note: null
+uji_materi: null

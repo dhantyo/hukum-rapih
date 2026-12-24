@@ -1,0 +1,69 @@
+id: pp_32_1974
+akn: /akn/id/act/pp/1974/32
+type: pp
+number: '32'
+year: 1974
+title: Peraturan Pemerintah Nomor 32 Tahun 1974 tentang Pengalihan Bentuk Perusahaan
+  Kehutanan Negara Kalimantan Selatan Menjadi Perusahaan Perseroan (Pesero)
+tentang: Pengalihan Bentuk Perusahaan Kehutanan Negara Kalimantan Selatan Menjadi
+  Perusahaan Perseroan (Pesero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67944/pp-no-32-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58310/PP%20NO%2032%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1974_1974-09-04
+  kind: asli
+  source: official
+  date: '1974-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_32_1974_1974-09-04.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1bfb512d7900279f1c891d25cf6143904bd2c26c411880cf9d5949ca742d429
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1974-09-04'
+tanggal_berlaku: '1974-09-04'
+lembaran_negara: 'LN. 1974/ No. 43, LL Setkab : 7 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67944
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58310/PP%20NO%2032%20TH%201974.pdf
+    bpk_file_id: 58310
+    filename: PP NO 32 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_32_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1bfb512d7900279f1c891d25cf6143904bd2c26c411880cf9d5949ca742d429
+    bytes: 35225
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2014
+      citation: PP No. 73 Tahun 2014
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Perusahaan Umum Perum Kehutanan Negara
+      url: https://peraturan.bpk.go.id/Details/5515/pp-no-73-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_27_1961
+      citation: PP No. 27 Tahun 1961
+      tentang: Pendirian Perusahaan Kehutanan Negara Kalimantan Selatan
+      url: https://peraturan.bpk.go.id/Details/72743/pp-no-27-tahun-1961
+      note: null
+uji_materi: null

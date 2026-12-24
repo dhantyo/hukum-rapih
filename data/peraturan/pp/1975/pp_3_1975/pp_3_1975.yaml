@@ -1,0 +1,62 @@
+id: pp_3_1975
+akn: /akn/id/act/pp/1975/3
+type: pp
+number: '3'
+year: 1975
+title: Peraturan Pemerintah Nomor 3 Tahun 1975 tentang Pembubaran Dana Kesejahteraan
+  Pegawai Negeri
+tentang: Pembubaran Dana Kesejahteraan Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67570/pp-no-3-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/57909/PP%20NO%203%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1975_1975-02-20
+  kind: asli
+  source: official
+  date: '1975-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_3_1975_1975-02-20.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78a66912e31ecd3ccee2ccc18e2c1b6d87e96dc6fb103d14a6759a4eb3841fac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9929
+tanggal_pengundangan: '1975-02-20'
+tanggal_berlaku: '1975-02-20'
+lembaran_negara: 'LN. 1975/ No. 3, LL Setkab : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN,
+  DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 67570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57909/PP%20NO%203%20TH%201975.pdf
+    bpk_file_id: 57909
+    filename: PP NO 3 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_3_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78a66912e31ecd3ccee2ccc18e2c1b6d87e96dc6fb103d14a6759a4eb3841fac
+    bytes: 26256
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_11_1963
+      citation: PP No. 11 Tahun 1963
+      tentang: Dana Kesejahteraan Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/72127/pp-no-11-tahun-1963
+      note: null
+uji_materi: null
