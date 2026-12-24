@@ -1,0 +1,70 @@
+id: perpres_71_2022
+akn: /akn/id/act/perpres/2022/71
+type: perpres
+number: '71'
+year: 2022
+title: Peraturan Presiden Nomor 71 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pranata Sumber Daya Manusia Aparatur
+tentang: Tunjangan Jabatan Fungsional Pranata Sumber Daya Manusia Aparatur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/207691/perpres-no-71-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/201745/Perpres%20Nomor%2071%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_71_2022_2022-04-27
+  kind: asli
+  source: official
+  date: '2022-04-27'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2022_2022-04-27.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51d94a5963a32850c8ba603e61ff3e6ec8ce0162d9824ffbc518e72a03eb3105
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2022-04-27'
+tanggal_berlaku: '2022-04-27'
+lembaran_negara: 'LN.2022/No.111, jdih.setneg.go.id: 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 207691
+  files:
+  - url: https://peraturan.bpk.go.id/Download/201745/Perpres%20Nomor%2071%20Tahun%202022.pdf
+    bpk_file_id: 201745
+    filename: Perpres Nomor 71 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_71_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51d94a5963a32850c8ba603e61ff3e6ec8ce0162d9824ffbc518e72a03eb3105
+    bytes: 487378
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: perpres_17_2013
+      citation: PERPRES No. 17 Tahun 2013
+      tentang: Tunjangan Jabatan Fungsional Analisis Kepegawaian
+      url: https://peraturan.bpk.go.id/Details/41387/perpres-no-17-tahun-2013
+      note: Ketentuan yang mengatur mengenai Tunjangan Jabatan Fungsional Analis Kepegawaian
+        Pelaksana, Analis Kepegawaian Pelaksana Lanjutan, dan Analis Kepegawaian Penyelia
+        sebagaimana diatur dalam Perpres Nomor 17 Tahun 2013 tentang Tunjangan Jabatan
+        Fungsional Analis Kepegawaian, dicabut dan dinyatakan tidak berlaku.
+uji_materi: null

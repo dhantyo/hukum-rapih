@@ -1,0 +1,61 @@
+id: perpres_48_2022
+akn: /akn/id/act/perpres/2022/48
+type: perpres
+number: '48'
+year: 2022
+title: Peraturan Presiden Nomor 48 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pranata Informasi Diplomatik
+tentang: Tunjangan Jabatan Fungsional Pranata Informasi Diplomatik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/205209/perpres-no-48-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/199222/Perpres%20Nomor%2048%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_48_2022_2022-04-04
+  kind: asli
+  source: official
+  date: '2022-04-04'
+  date_basis: tanggal_penetapan
+  text: perpres_48_2022_2022-04-04.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fa5b43c3471291e64f3ff954a88157f52abf7a8c3d70b1a47acecc800b378640
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0089
+tanggal_pengundangan: '2022-04-04'
+tanggal_berlaku: '2022-04-04'
+lembaran_negara: 'LN.2022/No. 82, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 205209
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199222/Perpres%20Nomor%2048%20Tahun%202022.pdf
+    bpk_file_id: 199222
+    filename: Perpres Nomor 48 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_48_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fa5b43c3471291e64f3ff954a88157f52abf7a8c3d70b1a47acecc800b378640
+    bytes: 281806
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

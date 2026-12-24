@@ -1,0 +1,61 @@
+id: perpres_47_2022
+akn: /akn/id/act/perpres/2022/47
+type: perpres
+number: '47'
+year: 2022
+title: Peraturan Presiden Nomor 47 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Penata Kanselerai
+tentang: Tunjangan Jabatan Fungsional Penata Kanselerai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/205208/perpres-no-47-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/199221/Perpres%20Nomor%2047%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2022_2022-04-04
+  kind: asli
+  source: official
+  date: '2022-04-04'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2022_2022-04-04.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1cad4886df1eaf7eccca20f49bb4eacd49bd9f9aa5ab5744a7a23bc45bb3604c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0413
+tanggal_pengundangan: '2022-04-04'
+tanggal_berlaku: '2022-04-04'
+lembaran_negara: 'LN.2022/No. 81, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 205208
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199221/Perpres%20Nomor%2047%20Tahun%202022.pdf
+    bpk_file_id: 199221
+    filename: Perpres Nomor 47 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_47_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cad4886df1eaf7eccca20f49bb4eacd49bd9f9aa5ab5744a7a23bc45bb3604c
+    bytes: 510178
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

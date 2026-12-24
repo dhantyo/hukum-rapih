@@ -1,0 +1,67 @@
+id: perpres_59_2022
+akn: /akn/id/act/perpres/2022/59
+type: perpres
+number: '59'
+year: 2022
+title: Peraturan Presiden Nomor 59 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pengembang Teknologi Nuklir
+tentang: Tunjangan Jabatan Fungsional Pengembang Teknologi Nuklir
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/206055/perpres-no-59-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/200080/Perpres%20Nomor%2059%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_59_2022_2022-04-11
+  kind: asli
+  source: official
+  date: '2022-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_59_2022_2022-04-11.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ae1a847b82271a27398c1d69a5308b848e9a005fc1ad1eb179440c147dc5ca2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0128
+tanggal_pengundangan: '2022-04-11'
+tanggal_berlaku: '2022-04-11'
+lembaran_negara: 'LN.2022/No.95, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 206055
+  files:
+  - url: https://peraturan.bpk.go.id/Download/200080/Perpres%20Nomor%2059%20Tahun%202022.pdf
+    bpk_file_id: 200080
+    filename: Perpres Nomor 59 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_59_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ae1a847b82271a27398c1d69a5308b848e9a005fc1ad1eb179440c147dc5ca2
+    bytes: 315906
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_95_2015
+      citation: PERPRES No. 95 Tahun 2015
+      tentang: Tunjangan Jabatan Fungsional Pranata Nuklir
+      url: https://peraturan.bpk.go.id/Details/41844/perpres-no-95-tahun-2015
+      note: null
+uji_materi: null

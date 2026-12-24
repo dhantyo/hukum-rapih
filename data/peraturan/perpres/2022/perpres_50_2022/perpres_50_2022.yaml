@@ -1,0 +1,61 @@
+id: perpres_50_2022
+akn: /akn/id/act/perpres/2022/50
+type: perpres
+number: '50'
+year: 2022
+title: Peraturan Presiden Nomor 50 Tahun 2022 tentang Penghasilan Pejabat Administrasi
+  yang Terdampak Penataan Birokrasi
+tentang: Penghasilan Pejabat Administrasi yang Terdampak Penataan Birokrasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/205211/perpres-no-50-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/199224/Perpres%20Nomor%2050%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2022_2022-04-04
+  kind: asli
+  source: official
+  date: '2022-04-04'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2022_2022-04-04.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 08c736237c5a9df2490ea65a5e36a07251641628420670bfc1e43ee88aa00848
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0058
+tanggal_pengundangan: '2022-04-04'
+tanggal_berlaku: '2022-04-04'
+lembaran_negara: 'LN.2022/No. 84, jdih.setneg.go.id: 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 205211
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199224/Perpres%20Nomor%2050%20Tahun%202022.pdf
+    bpk_file_id: 199224
+    filename: Perpres Nomor 50 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_50_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 08c736237c5a9df2490ea65a5e36a07251641628420670bfc1e43ee88aa00848
+    bytes: 331248
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
