@@ -1,0 +1,69 @@
+id: perpres_104_2012
+akn: /akn/id/act/perpres/2012/104
+type: perpres
+number: '104'
+year: 2012
+title: Peraturan Presiden Nomor 104 Tahun 2012 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan
+  dan Perlindungan Anak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41349/perpres-no-104-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/250438/Peraturan%20Presiden%20No%20104%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_104_2012_2012-11-17
+  kind: asli
+  source: official
+  date: '2012-11-17'
+  date_basis: tanggal_penetapan
+  text: perpres_104_2012_2012-11-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 75dccfdedfcc4d9d169b3bc4cb1aded393145bfde6215f987b552ed1fc01d987
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2012-11-19'
+tanggal_berlaku: '2012-11-19'
+lembaran_negara: 'LN.2012/NO.242, LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41349
+  files:
+  - url: https://peraturan.bpk.go.id/Download/250438/Peraturan%20Presiden%20No%20104%20Tahun%202012.pdf
+    bpk_file_id: 250438
+    filename: Peraturan Presiden No 104 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_104_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 75dccfdedfcc4d9d169b3bc4cb1aded393145bfde6215f987b552ed1fc01d987
+    bytes: 1050456
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_153_2015
+      citation: PERPRES No. 153 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan
+        dan Perlindungan Anak
+      url: https://peraturan.bpk.go.id/Details/41912/perpres-no-153-tahun-2015
+      note: null
+uji_materi: null

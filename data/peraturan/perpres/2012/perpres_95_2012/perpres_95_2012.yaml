@@ -1,0 +1,56 @@
+id: perpres_95_2012
+akn: /akn/id/act/perpres/2012/95
+type: perpres
+number: '95'
+year: 2012
+title: Peraturan Presiden Nomor 95 Tahun 2012 tentang Pengalihan Pelaksanaan Tugas
+  dan Fungsi Kegiatan Usaha Hulu Minyak dan Gas Bumi
+tentang: Pengalihan Pelaksanaan Tugas dan Fungsi Kegiatan Usaha Hulu Minyak dan Gas
+  Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-11-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41340/perpres-no-95-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69250/Peraturan%20Presiden%20No%2095%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_95_2012_2012-11-13
+  kind: asli
+  source: official
+  date: '2012-11-13'
+  date_basis: tanggal_penetapan
+  text: perpres_95_2012_2012-11-13.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68c7056ef01760346aa837a4ebb16fcd39d2ddefaec67f2779e61b822c3283f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-11-13'
+tanggal_berlaku: '2012-11-13'
+lembaran_negara: 'LN.2012/NO.226, LL SETKAB : 4 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41340
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69250/Peraturan%20Presiden%20No%2095%20Tahun%202012.pdf
+    bpk_file_id: 69250
+    filename: Peraturan Presiden No 95 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_95_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68c7056ef01760346aa837a4ebb16fcd39d2ddefaec67f2779e61b822c3283f7
+    bytes: 52407
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

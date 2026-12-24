@@ -1,0 +1,56 @@
+id: perpres_87_2012
+akn: /akn/id/act/perpres/2012/87
+type: perpres
+number: '87'
+year: 2012
+title: Peraturan Presiden Nomor 87 Tahun 2012 tentang Tunjangan Jabatan Fungsional
+  Kepaniteraan Mahkamah Konstitusi
+tentang: Tunjangan Jabatan Fungsional Kepaniteraan Mahkamah Konstitusi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-10-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41332/perpres-no-87-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69237/Peraturan%20Presiden%20No%2087%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2012_2012-10-29
+  kind: asli
+  source: official
+  date: '2012-10-29'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2012_2012-10-29.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f94e2092a55ef9a64f1cfaf8f16ae72c9c96cac20943366512a756bf26f94aa2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-30'
+tanggal_berlaku: '2012-10-30'
+lembaran_negara: 'LN.2012/NO.211, LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41332
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69237/Peraturan%20Presiden%20No%2087%20Tahun%202012.pdf
+    bpk_file_id: 69237
+    filename: Peraturan Presiden No 87 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_87_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f94e2092a55ef9a64f1cfaf8f16ae72c9c96cac20943366512a756bf26f94aa2
+    bytes: 46291
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

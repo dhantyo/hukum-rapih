@@ -1,0 +1,63 @@
+id: perpres_74_2012
+akn: /akn/id/act/perpres/2012/74
+type: perpres
+number: '74'
+year: 2012
+title: Peraturan Presiden Nomor 74 Tahun 2012 tentang Pertanggungjawaban Kerugian
+  Nuklir
+tentang: Pertanggungjawaban Kerugian Nuklir
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-08-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41317/perpres-no-74-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69215/Peraturan%20Presiden%20No%2074%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2012_2012-08-16
+  kind: asli
+  source: official
+  date: '2012-08-16'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2012_2012-08-16.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9d55bf973e016f45b6e47f574668869641d96cba92d03e0ad0b39a4e5ad1563
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-08-24'
+tanggal_berlaku: '2012-08-24'
+lembaran_negara: 'LN.2012/NO.165, LL SETKAB : 8 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 41317
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69215/Peraturan%20Presiden%20No%2074%20Tahun%202012.pdf
+    bpk_file_id: 69215
+    filename: Peraturan Presiden No 74 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_74_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9d55bf973e016f45b6e47f574668869641d96cba92d03e0ad0b39a4e5ad1563
+    bytes: 70854
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69216/Peraturan%20Presiden%20No%2074%20Tahun%202012_Lampiran.pdf
+    bpk_file_id: 69216
+    filename: Peraturan Presiden No 74 Tahun 2012_Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_74_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c27ae6fdea9e52da6353c928f16c737c70cc2d2231e86063da62066fb87b96b
+    bytes: 40242
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

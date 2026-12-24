@@ -1,0 +1,63 @@
+id: perpres_102_2012
+akn: /akn/id/act/perpres/2012/102
+type: perpres
+number: '102'
+year: 2012
+title: Peraturan Presiden Nomor 102 Tahun 2012 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Riset dan Teknologi
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Riset dan Teknologi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41347/perpres-no-102-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69262/Peraturan%20Presiden%20No%20102%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2012_2012-11-17
+  kind: asli
+  source: official
+  date: '2012-11-17'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2012_2012-11-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 585f020feda7ce770af3d5e449ef1019d1b40772ddc24172d341e836e811802c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-11-19'
+tanggal_berlaku: '2012-11-19'
+lembaran_negara: 'LN.2012/NO.240, LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41347
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69262/Peraturan%20Presiden%20No%20102%20Tahun%202012.pdf
+    bpk_file_id: 69262
+    filename: Peraturan Presiden No 102 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_102_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 585f020feda7ce770af3d5e449ef1019d1b40772ddc24172d341e836e811802c
+    bytes: 72537
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_138_2015
+      citation: PERPRES No. 138 Tahun 2015
+      tentang: Tunjangan Kinerja di Lingkungan Kementerian Riset Teknologi dan Pendidikan
+        Tinggi
+      url: https://peraturan.bpk.go.id/Details/41892/perpres-no-138-tahun-2015
+      note: null
+uji_materi: null

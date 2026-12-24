@@ -1,0 +1,62 @@
+id: perpres_114_2012
+akn: /akn/id/act/perpres/2012/114
+type: perpres
+number: '114'
+year: 2012
+title: Peraturan Presiden Nomor 114 Tahun 2012 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Arsip Nasional Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Arsip Nasional Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41359/perpres-no-114-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69274/Peraturan%20Presiden%20No%20114%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_114_2012_2012-11-17
+  kind: asli
+  source: official
+  date: '2012-11-17'
+  date_basis: tanggal_penetapan
+  text: perpres_114_2012_2012-11-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3fe4c65638a38411f99bb263bbb27d758677f548f70814e2fc67d5163c9fb627
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-11-19'
+tanggal_berlaku: '2012-11-19'
+lembaran_negara: 'LN.2012/NO.252, LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41359
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69274/Peraturan%20Presiden%20No%20114%20Tahun%202012.pdf
+    bpk_file_id: 69274
+    filename: Peraturan Presiden No 114 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_114_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3fe4c65638a38411f99bb263bbb27d758677f548f70814e2fc67d5163c9fb627
+    bytes: 72321
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_121_2015
+      citation: PERPRES No. 121 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Arsip Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41873/perpres-no-121-tahun-2015
+      note: null
+uji_materi: null

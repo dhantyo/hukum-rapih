@@ -1,0 +1,70 @@
+id: perpres_83_2012
+akn: /akn/id/act/perpres/2012/83
+type: perpres
+number: '83'
+year: 2012
+title: Peraturan Presiden Nomor 83 Tahun 2012 tentang Organisasi dan Tata Kerja Instansi
+  Vertikal Kementerian Hukum dan Hak Asasi Manusia
+tentang: Organisasi dan Tata Kerja Instansi Vertikal Kementerian Hukum dan Hak Asasi
+  Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41328/perpres-no-83-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69233/Peraturan%20Presiden%20No%2083%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2012_2012-10-17
+  kind: asli
+  source: official
+  date: '2012-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2012_2012-10-17.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a03c2a1ca368db302eabdd54adb32bd92c3d9a527939cf9b531125f4d004c9ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-17'
+tanggal_berlaku: '2012-10-17'
+lembaran_negara: 'LN.2012/NO.194, LL SETKAB : 12 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 41328
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69233/Peraturan%20Presiden%20No%2083%20Tahun%202012.pdf
+    bpk_file_id: 69233
+    filename: Peraturan Presiden No 83 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_83_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a03c2a1ca368db302eabdd54adb32bd92c3d9a527939cf9b531125f4d004c9ba
+    bytes: 84318
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_155_2024
+      citation: Perpres No. 155 Tahun 2024
+      tentang: Kementerian Hukum
+      url: https://peraturan.bpk.go.id/Details/306674/perpres-no-155-tahun-2024
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 64 Tahun 2004
+      tentang: Kedudukan, Tugas, Fungsi, Susunan Organisasi, Dan Tata Kerja Instansi
+        Vertikal Di Lingkungan Departemen Kehakiman Dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/55740/keppres-no-64-tahun-2004-kedudukan-tugas-fungsi-susunan-organisasi-dan-tata-kerj
+      note: null
+uji_materi: null

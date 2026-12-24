@@ -1,0 +1,81 @@
+id: perpres_80_2012
+akn: /akn/id/act/perpres/2012/80
+type: perpres
+number: '80'
+year: 2012
+title: Peraturan Presiden Nomor 80 Tahun 2012 tentang Organisasi, Tugas, Fungsi, Wewenang,
+  dan Tata Kerja Sekretariat Jenderal Badan Pengawas Pemilihan Umum, Sekretariat Badan
+  Pengawas Pemilihan Umum Provinsi, Sekretariat Panitia Pengawas Pemilihan Umum Kabupaten/kota,
+  dan Sekretariat Panitia Pengawas Pemilihan Umum Kecamatan
+tentang: Organisasi, Tugas, Fungsi, Wewenang, dan Tata Kerja Sekretariat Jenderal
+  Badan Pengawas Pemilihan Umum, Sekretariat Badan Pengawas Pemilihan Umum Provinsi,
+  Sekretariat Panitia Pengawas Pemilihan Umum Kabupaten/kota, dan Sekretariat Panitia
+  Pengawas Pemilihan Umum Kecamatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-09-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41324/perpres-no-80-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69228/Peraturan%20Presiden%20No%2080%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2012_2012-09-22
+  kind: asli
+  source: official
+  date: '2012-09-22'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2012_2012-09-22.txt
+  pasal_count: 39
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06e1d77063930e54f9978a4bae036ffbff229826b85c1e332f92edae3b8293d6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-09-26'
+tanggal_berlaku: '2012-09-26'
+lembaran_negara: 'LN.2012/NO.181, LL SETKAB : 18 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69228/Peraturan%20Presiden%20No%2080%20Tahun%202012.pdf
+    bpk_file_id: 69228
+    filename: Peraturan Presiden No 80 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_80_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06e1d77063930e54f9978a4bae036ffbff229826b85c1e332f92edae3b8293d6
+    bytes: 77928
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_68_2018
+      citation: PERPRES No. 68 Tahun 2018
+      tentang: Kedudukan, Tugas, Fungsi, Wewenang, Organisasi, dan Tata Kerja Sekretariat
+        Jenderal Badan Pengawas Pemilihan Umum, Sekretariat Badan Pengawas Pemilihan
+        Umum Provinsi, dan Sekretariat Badan Pengawas Pemilihan Umum Kabupaten/Kota
+      url: https://peraturan.bpk.go.id/Details/89959/perpres-no-68-tahun-2018
+      note: null
+    - id: perpres_67_2018
+      citation: PERPRES No. 67 Tahun 2018
+      tentang: Kedudukan, Tugas, Fungsi, Wewenang, Organisasi, dan Tata Kerja Sekretariat
+        Dewan Kehormatan Penyelenggara Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/89958/perpres-no-67-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_49_2008
+      citation: PERPRES No. 49 Tahun 2008
+      tentang: Pola Organisasi dan Tata Kerja Sekretariat Badan Pengawas Pemilihan
+        Umum dan Sekretariat Panitia Pengawas Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/42258/perpres-no-49-tahun-2008
+      note: null
+uji_materi: null

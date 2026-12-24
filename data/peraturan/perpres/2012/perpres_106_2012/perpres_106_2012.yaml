@@ -1,0 +1,63 @@
+id: perpres_106_2012
+akn: /akn/id/act/perpres/2012/106
+type: perpres
+number: '106'
+year: 2012
+title: Peraturan Presiden Nomor 106 Tahun 2012 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Koordinasi Penanaman Modal
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Koordinasi Penanaman Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41351/perpres-no-106-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69266/Peraturan%20Presiden%20No%20106%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_106_2012_2012-11-17
+  kind: asli
+  source: official
+  date: '2012-11-17'
+  date_basis: tanggal_penetapan
+  text: perpres_106_2012_2012-11-17.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 433b52cc6c5e5e8ac8b52ebca748885158c7726ac2864cc0772b927ced40daed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-11-19'
+tanggal_berlaku: '2012-11-19'
+lembaran_negara: 'LN.2012/NO.244, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41351
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69266/Peraturan%20Presiden%20No%20106%20Tahun%202012.pdf
+    bpk_file_id: 69266
+    filename: Peraturan Presiden No 106 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_106_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 433b52cc6c5e5e8ac8b52ebca748885158c7726ac2864cc0772b927ced40daed
+    bytes: 73634
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_33_2016
+      citation: PERPRES No. 33 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Koordinasi Penanaman
+        Modal
+      url: https://peraturan.bpk.go.id/Details/40241/perpres-no-33-tahun-2016
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: perpres_75_2012
+akn: /akn/id/act/perpres/2012/75
+type: perpres
+number: '75'
+year: 2012
+title: Peraturan Presiden Nomor 75 Tahun 2012 tentang Pengesahan International Cocoa
+  Agreement 2010 (Persetujuan Kakao Internasional 2010)
+tentang: Pengesahan International Cocoa Agreement 2010 (Persetujuan Kakao Internasional
+  2010)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-09-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41319/perpres-no-75-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69217/Peraturan%20Presiden%20No%2075%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2012_2012-09-03
+  kind: asli
+  source: official
+  date: '2012-09-03'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2012_2012-09-03.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 67ec707375d94802b0ad5ebb93b753a4d2f2cf7571f639f9ec6522e6a16d4fa9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-09-03'
+tanggal_berlaku: '2012-09-03'
+lembaran_negara: 'LN.2012/NO.172, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41319
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69217/Peraturan%20Presiden%20No%2075%20Tahun%202012.pdf
+    bpk_file_id: 69217
+    filename: Peraturan Presiden No 75 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_75_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 67ec707375d94802b0ad5ebb93b753a4d2f2cf7571f639f9ec6522e6a16d4fa9
+    bytes: 61270
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69218/Peraturan%20Presiden%20No%2075%20Tahun%202012_Lampiran.pdf
+    bpk_file_id: 69218
+    filename: Peraturan Presiden No 75 Tahun 2012_Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_75_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 02f308ed7365dd7d15360f72561a1941a57b6354981c921d73764be7930d8d9f
+    bytes: 154455
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

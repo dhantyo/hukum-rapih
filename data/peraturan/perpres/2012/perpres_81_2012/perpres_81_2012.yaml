@@ -1,0 +1,68 @@
+id: perpres_81_2012
+akn: /akn/id/act/perpres/2012/81
+type: perpres
+number: '81'
+year: 2012
+title: Peraturan Presiden Nomor 81 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 67 Tahun 2012 tentang Biaya Penyelenggaraan Ibadah Haji Tahun 1433H/2012M
+tentang: Perubahan atas Peraturan Presiden Nomor 67 Tahun 2012 tentang Biaya Penyelenggaraan
+  Ibadah Haji Tahun 1433H/2012M
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41325/perpres-no-81-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69230/Peraturan%20Presiden%20No%2081%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2012_2012-10-12
+  kind: asli
+  source: official
+  date: '2012-10-12'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2012_2012-10-12.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d75762c497b41467e60dc063f39853a6a16c818aaa8c37569081aa0b1a1c2d22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-15'
+tanggal_berlaku: '2012-10-15'
+lembaran_negara: 'LN.2012/NO.185, LL SETKAB : 4 HLM'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 41325
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69230/Peraturan%20Presiden%20No%2081%20Tahun%202012.pdf
+    bpk_file_id: 69230
+    filename: Peraturan Presiden No 81 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_81_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d75762c497b41467e60dc063f39853a6a16c818aaa8c37569081aa0b1a1c2d22
+    bytes: 142980
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_31_2013
+      citation: PERPRES No. 31 Tahun 2013
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1434H/2013M
+      url: https://peraturan.bpk.go.id/Details/41401/perpres-no-31-tahun-2013
+      note: null
+    Mengubah:
+    - id: perpres_67_2012
+      citation: PERPRES No. 67 Tahun 2012
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1433H/2012M
+      url: https://peraturan.bpk.go.id/Details/41311/perpres-no-67-tahun-2012
+      note: null
+uji_materi: null

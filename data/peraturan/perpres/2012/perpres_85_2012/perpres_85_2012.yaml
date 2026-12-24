@@ -1,0 +1,69 @@
+id: perpres_85_2012
+akn: /akn/id/act/perpres/2012/85
+type: perpres
+number: '85'
+year: 2012
+title: Peraturan Presiden Nomor 85 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 10 Tahun 2006 tentang Badan Pertanahan Nasional
+tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2006 tentang Badan Pertanahan
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41330/perpres-no-85-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69235/Peraturan%20Presiden%20No%2085%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2012_2012-10-25
+  kind: asli
+  source: official
+  date: '2012-10-25'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2012_2012-10-25.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7441991314ee8c2cba6a4118cd6bfbea847f2ac6a03b4754db2b7fd85e826776
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-29'
+tanggal_berlaku: '2012-10-29'
+lembaran_negara: 'LN.2012/NO.209, LL SETKAB : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41330
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69235/Peraturan%20Presiden%20No%2085%20Tahun%202012.pdf
+    bpk_file_id: 69235
+    filename: Peraturan Presiden No 85 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_85_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7441991314ee8c2cba6a4118cd6bfbea847f2ac6a03b4754db2b7fd85e826776
+    bytes: 142359
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_63_2013
+      citation: PERPRES No. 63 Tahun 2013
+      tentang: Badan Pertanahan Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41433/perpres-no-63-tahun-2013
+      note: null
+    Mengubah:
+    - id: perpres_10_2006
+      citation: PERPRES No. 10 Tahun 2006
+      tentang: Badan Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/41949/perpres-no-10-tahun-2006
+      note: null
+uji_materi: null

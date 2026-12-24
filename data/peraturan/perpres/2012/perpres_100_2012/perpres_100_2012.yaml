@@ -1,0 +1,70 @@
+id: perpres_100_2012
+akn: /akn/id/act/perpres/2012/100
+type: perpres
+number: '100'
+year: 2012
+title: Peraturan Presiden Nomor 100 Tahun 2012 tentang Tunjangan Jabatan Fungsional
+  Peneliti
+tentang: Tunjangan Jabatan Fungsional Peneliti
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-11-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41345/perpres-no-100-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69258/Peraturan%20Presiden%20No%20100%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2012_2012-11-17
+  kind: asli
+  source: official
+  date: '2012-11-17'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2012_2012-11-17.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e1e659170e35abdeeff92c267d557e8e1ebdae4d69c709de1033a961c2da531
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-11-19'
+tanggal_berlaku: '2012-11-19'
+lembaran_negara: 'LN.2012/NO.238, LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41345
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69258/Peraturan%20Presiden%20No%20100%20Tahun%202012.pdf
+    bpk_file_id: 69258
+    filename: Peraturan Presiden No 100 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_100_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e1e659170e35abdeeff92c267d557e8e1ebdae4d69c709de1033a961c2da531
+    bytes: 58308
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69259/Peraturan%20Presiden%20No%20100%20Tahun%202012%20File%201.pdf
+    bpk_file_id: 69259
+    filename: Peraturan Presiden No 100 Tahun 2012 File 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_100_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 21bb2e437090ea8c6c855e0bff67a3052eb89aac5257d5c4e5e84c4390ba26e8
+    bytes: 51020
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_30_2007
+      citation: PERPRES No. 30 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Peneliti
+      url: https://peraturan.bpk.go.id/Details/68861/perpres-no-30-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,76 @@
+id: perpres_86_2012
+akn: /akn/id/act/perpres/2012/86
+type: perpres
+number: '86'
+year: 2012
+title: Peraturan Presiden Nomor 86 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 90 Tahun 2007 tentang Badan Koordinasi Penanaman Modal
+tentang: Perubahan atas Peraturan Presiden Nomor 90 Tahun 2007 tentang Badan Koordinasi
+  Penanaman Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41331/perpres-no-86-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69236/Peraturan%20Presiden%20No%2086%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2012_2012-10-25
+  kind: asli
+  source: official
+  date: '2012-10-25'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2012_2012-10-25.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 624c8eed07af86b57764e4c8fd5c11fdb1f89f55cd04f776a42767785016e63d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-10-29'
+tanggal_berlaku: '2012-10-29'
+lembaran_negara: 'LN.2012/NO.210, LL SETKAB : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 41331
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69236/Peraturan%20Presiden%20No%2086%20Tahun%202012.pdf
+    bpk_file_id: 69236
+    filename: Peraturan Presiden No 86 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_86_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 624c8eed07af86b57764e4c8fd5c11fdb1f89f55cd04f776a42767785016e63d
+    bytes: 350770
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_64_2021
+      citation: PERPRES No. 64 Tahun 2021
+      tentang: Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/174379/perpres-no-64-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: perpres_24_2020
+      citation: PERPRES No. 24 Tahun 2020
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 90 Tahun 2007 tentang
+        Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/131394/perpres-no-24-tahun-2020
+      note: null
+    Mengubah:
+    - id: perpres_90_2007
+      citation: PERPRES No. 90 Tahun 2007
+      tentang: Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42141/perpres-no-90-tahun-2007
+      note: null
+uji_materi: null

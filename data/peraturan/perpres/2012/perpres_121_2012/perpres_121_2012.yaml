@@ -1,0 +1,55 @@
+id: perpres_121_2012
+akn: /akn/id/act/perpres/2012/121
+type: perpres
+number: '121'
+year: 2012
+title: Peraturan Presiden Nomor 121 Tahun 2012 tentang Rehabilitasi Wilayah Pesisir
+  dan Pulau-pulau Kecil
+tentang: Rehabilitasi Wilayah Pesisir dan Pulau-pulau Kecil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41366/perpres-no-121-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69281/Peraturan%20Presiden%20No%20121%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_121_2012_2012-12-05
+  kind: asli
+  source: official
+  date: '2012-12-05'
+  date_basis: tanggal_penetapan
+  text: perpres_121_2012_2012-12-05.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 599a00503cef246d17d67075a901f49cb2191695cee22df249a29cf558ee99fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-06'
+tanggal_berlaku: '2012-12-06'
+lembaran_negara: 'LN.2012/NO.266, LL SETKAB : 14 HLM'
+subjek: LINGKUNGAN HIDUP - PERIKANAN DAN KELAUTAN
+bpk:
+  id: 41366
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69281/Peraturan%20Presiden%20No%20121%20Tahun%202012.pdf
+    bpk_file_id: 69281
+    filename: Peraturan Presiden No 121 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_121_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 599a00503cef246d17d67075a901f49cb2191695cee22df249a29cf558ee99fd
+    bytes: 118161
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
