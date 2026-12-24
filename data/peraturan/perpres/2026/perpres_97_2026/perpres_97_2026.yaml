@@ -1,0 +1,78 @@
+id: perpres_97_2026
+akn: /akn/id/act/perpres/2026/97
+type: perpres
+number: '97'
+year: 2026
+title: Peraturan Presiden Nomor 97 Tahun 2026 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi
+  Kementerian Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361915/perpres-no-97-tahun-2026-perubahan-ketiga-atas-peraturan-presiden-nomor-140-tahu
+source_pdf_url: https://peraturan.bpk.go.id/Download/427833/Perpres%20Nomor%2097%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2026_2026-09-30
+  kind: asli
+  source: official
+  date: '2026-09-30'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2026_2026-09-30.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 69f6413d266eefc23ea6a3e3be85bc4cdb5cb51e7cfc94fcdff4cfe380741830
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2026-09-30'
+tanggal_berlaku: '2026-09-30'
+lembaran_negara: 'LN 2026 (146): 5 hlm.; jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 361915
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427833/Perpres%20Nomor%2097%20Tahun%202026.pdf
+    bpk_file_id: 427833
+    filename: Perpres Nomor 97 Tahun 2026.pdf
+    sha256: 69f6413d266eefc23ea6a3e3be85bc4cdb5cb51e7cfc94fcdff4cfe380741830
+    bytes: 486014
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_90_2025
+      citation: Perpres No. 90 Tahun 2025
+      tentang: Perubahan atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi
+        Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/331563/perpres-no-90-tahun-2025
+      note: null
+    - id: perpres_103_2025
+      citation: Perpres No. 103 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 140 Tahun 2024 tentang
+        Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/361917/perpres-no-103-tahun-2025-perubahan-kedua-atas-peraturan-presiden-nomor-140-tahu
+      note: null
+    - id: perpres_140_2024
+      citation: Perpres No. 140 Tahun 2024
+      tentang: Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/305099/perpres-no-140-tahun-2024
+      note: null
+uji_materi: null

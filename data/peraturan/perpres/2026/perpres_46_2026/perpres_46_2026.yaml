@@ -1,0 +1,68 @@
+id: perpres_46_2026
+akn: /akn/id/act/perpres/2026/46
+type: perpres
+number: '46'
+year: 2026
+title: Peraturan Presiden Nomor 46 Tahun 2026 tentang Perubahan atas Peraturan Presiden
+  Nomor 17 Tahun 2018 tentang Penyelenggaraan Penanggulangan Bencana dalam Keadaan
+  Tertentu
+tentang: Perubahan atas Peraturan Presiden Nomor 17 Tahun 2018 tentang Penyelenggaraan
+  Penanggulangan Bencana dalam Keadaan Tertentu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-07-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/354148/perpres-no-46-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/418099/Perpres%20No.%2046%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2026_2026-07-16
+  kind: asli
+  source: official
+  date: '2026-07-16'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2026_2026-07-16.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b50c9163e166a0768e2bfbc0d16e905889edda4fb907ab37136a0ff5af4bf28
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0157
+tanggal_pengundangan: '2026-07-16'
+tanggal_berlaku: '2026-07-16'
+lembaran_negara: 'LN 2026 (83) : 4 hlm.; jdih.bnpb.go.id'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 354148
+  files:
+  - url: https://peraturan.bpk.go.id/Download/418099/Perpres%20No.%2046%20Tahun%202026.pdf
+    bpk_file_id: 418099
+    filename: Perpres No. 46 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_46_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b50c9163e166a0768e2bfbc0d16e905889edda4fb907ab37136a0ff5af4bf28
+    bytes: 1609620
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_17_2018
+      citation: PERPRES No. 17 Tahun 2018
+      tentang: Penyelenggaraan Penanggulangan Bencana Dalam Keadaan Tertentu
+      url: https://peraturan.bpk.go.id/Details/77911/perpres-no-17-tahun-2018
+      note: null
+uji_materi: null

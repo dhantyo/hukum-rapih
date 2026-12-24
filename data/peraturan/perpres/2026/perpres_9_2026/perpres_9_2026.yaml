@@ -1,0 +1,72 @@
+id: perpres_9_2026
+akn: /akn/id/act/perpres/2026/9
+type: perpres
+number: '9'
+year: 2026
+title: Peraturan Presiden Nomor 9 Tahun 2026 tentang Badan Nasional Penanggulangan
+  Terorisme
+tentang: Badan Nasional Penanggulangan Terorisme
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/347933/perpres-no-9-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411508/Perpres%20Nomor%209%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2026_2026-02-09
+  kind: asli
+  source: official
+  date: '2026-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2026_2026-02-09.txt
+  pasal_count: 58
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15f944f6a305cbc6d534851c67162087f11561f9531c81e5ebf06d035759e18c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 61
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.017
+tanggal_pengundangan: '2026-02-09'
+tanggal_berlaku: '2026-02-09'
+lembaran_negara: 'LN 2026 (16) : 20 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 347933
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411508/Perpres%20Nomor%209%20Tahun%202026.pdf
+    bpk_file_id: 411508
+    filename: Perpres Nomor 9 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_9_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15f944f6a305cbc6d534851c67162087f11561f9531c81e5ebf06d035759e18c
+    bytes: 1277585
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_12_2012
+      citation: PERPRES No. 12 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 46 Tahun 2010 tentang Badan
+        Nasional Penanggulangan Terorisme
+      url: https://peraturan.bpk.go.id/Details/41255/perpres-no-12-tahun-2012
+      note: null
+    - id: perpres_46_2010
+      citation: PERPRES No. 46 Tahun 2010
+      tentang: Badan Nasional Penanggulangan Terorisme
+      url: https://peraturan.bpk.go.id/Details/41087/perpres-no-46-tahun-2010
+      note: null
+uji_materi: null

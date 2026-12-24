@@ -1,0 +1,65 @@
+id: perpres_17_2026
+akn: /akn/id/act/perpres/2026/17
+type: perpres
+number: '17'
+year: 2026
+title: Peraturan Presiden Nomor 17 Tahun 2026 tentang Kantor Staf Presiden
+tentang: Kantor Staf Presiden
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349418/perpres-no-17-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413104/Perpres%20No.%2017%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2026_2026-03-27
+  kind: asli
+  source: official
+  date: '2026-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2026_2026-03-27.txt
+  pasal_count: 52
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73b32624e69afaa03df858b49c6421258a72f148b5e92e76d07dfd5811dc513c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2026-03-27'
+tanggal_berlaku: '2026-03-27'
+lembaran_negara: 'LN 2026 (30) : 18 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 349418
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413104/Perpres%20No.%2017%20Tahun%202026.pdf
+    bpk_file_id: 413104
+    filename: Perpres No. 17 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_17_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73b32624e69afaa03df858b49c6421258a72f148b5e92e76d07dfd5811dc513c
+    bytes: 1600158
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_83_2019
+      citation: PERPRES No. 83 Tahun 2019
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/127676/perpres-no-83-tahun-2019
+      note: null
+uji_materi: null

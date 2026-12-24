@@ -1,0 +1,65 @@
+id: perpres_13_2026
+akn: /akn/id/act/perpres/2026/13
+type: perpres
+number: '13'
+year: 2026
+title: Peraturan Presiden Nomor 13 Tahun 2026 tentang Pengelolaan Kesehatan
+tentang: Pengelolaan Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348120/perpres-no-13-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411695/Perpres%20Nomor%2013%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2026_2026-03-11
+  kind: asli
+  source: official
+  date: '2026-03-11'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2026_2026-03-11.txt
+  pasal_count: 29
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f7858f33b64e6c60577d00ca208afe843e7a92a885047820df2becc730100e9a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 127
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2026-03-11'
+tanggal_berlaku: '2026-03-11'
+lembaran_negara: 'LN 2026 (25) : 13 hlm.; jdih.setneg.go.id'
+subjek: KESEHATAN
+bpk:
+  id: 348120
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411695/Perpres%20Nomor%2013%20Tahun%202026.pdf
+    bpk_file_id: 411695
+    filename: Perpres Nomor 13 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_13_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f7858f33b64e6c60577d00ca208afe843e7a92a885047820df2becc730100e9a
+    bytes: 24553358
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_72_2012
+      citation: PERPRES No. 72 Tahun 2012
+      tentang: Sistem Kesehatan Nasional
+      url: https://peraturan.bpk.go.id/Details/41327/perpres-no-72-tahun-2012
+      note: null
+uji_materi: null

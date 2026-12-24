@@ -1,0 +1,64 @@
+id: perpres_40_2026
+akn: /akn/id/act/perpres/2026/40
+type: perpres
+number: '40'
+year: 2026
+title: Peraturan Presiden Nomor 40 Tahun 2026 tentang Pembentukan Kejaksaan Negeri
+  Pangandaran, Kejaksaan Negeri Kabupaten Serang, Kejaksaan Negeri Tana Tidung, Kejaksaan
+  Negeri Kubu Raya, Kejaksaan Negeri Lima Puluh Kota, Kejaksaan Negeri Raja Ampat,
+  dan Kejaksan Negeri Pesisir Barat
+tentang: Pembentukan Kejaksaan Negeri Pangandaran, Kejaksaan Negeri Kabupaten Serang,
+  Kejaksaan Negeri Tana Tidung, Kejaksaan Negeri Kubu Raya, Kejaksaan Negeri Lima
+  Puluh Kota, Kejaksaan Negeri Raja Ampat, dan Kejaksan Negeri Pesisir Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351535/perpres-no-40-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415317/Perpres%20No.%2039%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2026_2026-07-02
+  kind: asli
+  source: official
+  date: '2026-07-02'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2026_2026-07-02.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0837e33c5f2aaaeacb7e195a07af8172015cc1de30f3f0016ac95bb707b2e2c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2026-07-02'
+tanggal_berlaku: '2026-07-02'
+lembaran_negara: 'LN 2026 (76) : 7 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 351535
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415317/Perpres%20No.%2039%20Tahun%202026.pdf
+    bpk_file_id: 415317
+    filename: Perpres No. 39 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_40_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0837e33c5f2aaaeacb7e195a07af8172015cc1de30f3f0016ac95bb707b2e2c
+    bytes: 645806
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: perpres_99_2026
+akn: /akn/id/act/perpres/2026/99
+type: perpres
+number: '99'
+year: 2026
+title: Peraturan Presiden Nomor 99 Tahun 2026 tentang Kementerian Koordinator Bidang
+  Hilirisasi dan Energi
+tentang: Kementerian Koordinator Bidang Hilirisasi dan Energi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361922/perpres-no-99-tahun-2026-kementerian-koordinator-bidang-hilirisasi-dan-energi
+source_pdf_url: https://peraturan.bpk.go.id/Download/427840/Perpres%20Nomor%2099%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2026_2026-09-30
+  kind: asli
+  source: official
+  date: '2026-09-30'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2026_2026-09-30.txt
+  pasal_count: 46
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a0264855b8fbbc2427077a16479a39052c317dcf1a48461aa9ec97d192fb74e4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2026-09-30'
+tanggal_berlaku: '2026-09-30'
+lembaran_negara: 'LN 2026 (148): 18 hlm.; jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 361922
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427840/Perpres%20Nomor%2099%20Tahun%202026.pdf
+    bpk_file_id: 427840
+    filename: Perpres Nomor 99 Tahun 2026.pdf
+    sha256: a0264855b8fbbc2427077a16479a39052c317dcf1a48461aa9ec97d192fb74e4
+    bytes: 1462367
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

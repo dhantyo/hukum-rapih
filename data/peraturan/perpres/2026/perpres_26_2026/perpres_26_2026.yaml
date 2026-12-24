@@ -1,0 +1,61 @@
+id: perpres_26_2026
+akn: /akn/id/act/perpres/2026/26
+type: perpres
+number: '26'
+year: 2026
+title: Peraturan Presiden Nomor 26 Tahun 2026 tentang Pengadaan Minyak Bumi, Bahan
+  Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional
+tentang: Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas
+  untuk Ketahanan Energi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349426/perpres-no-26-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413115/Perpres%20No.%2026%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_2026_2026-04-30
+  kind: asli
+  source: official
+  date: '2026-04-30'
+  date_basis: tanggal_penetapan
+  text: perpres_26_2026_2026-04-30.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5a9bff42a8b7ddf39788eaa8fb7a09d604ca6577f1c7fb8187cfa6773b916c74
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2026-04-30'
+tanggal_berlaku: '2026-04-30'
+lembaran_negara: 'LN 2026 (48) : 10 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 349426
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413115/Perpres%20No.%2026%20Tahun%202026.pdf
+    bpk_file_id: 413115
+    filename: Perpres No. 26 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_26_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5a9bff42a8b7ddf39788eaa8fb7a09d604ca6577f1c7fb8187cfa6773b916c74
+    bytes: 837324
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

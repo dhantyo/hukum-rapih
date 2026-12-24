@@ -1,0 +1,108 @@
+id: perpres_118_2025
+akn: /akn/id/act/perpres/2025/118
+type: perpres
+number: '118'
+year: 2025
+title: Peraturan Presiden Nomor 118 Tahun 2025 tentang Rincian Anggaran Pendapatan
+  dan Belanja Negara Tahun Anggaran 2026
+tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2026
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-11-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/341138/perpres-no-118-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/404242/Perpres%20Nomor%20118%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_118_2025_2025-11-28
+  kind: asli
+  source: official
+  date: '2025-11-28'
+  date_basis: tanggal_penetapan
+  text: perpres_118_2025_2025-11-28.txt
+  pasal_count: 13
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35b5950db5c0970a8d8726d9963fe65b6ed649bf9899f6c1a677d088935d53cb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2025-11-28'
+tanggal_berlaku: '2025-11-28'
+lembaran_negara: 'LN 2025 (186) : 11 hlm.; jdih.setneg.go.id'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 341138
+  files:
+  - url: https://peraturan.bpk.go.id/Download/404242/Perpres%20Nomor%20118%20Tahun%202025.pdf
+    bpk_file_id: 404242
+    filename: Perpres Nomor 118 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35b5950db5c0970a8d8726d9963fe65b6ed649bf9899f6c1a677d088935d53cb
+    bytes: 879856
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404243/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20I,%20II,%20IV.pdf
+    bpk_file_id: 404243
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran I, II, IV.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5bcfea97d148439d0747e17a796f0ebf69fa4f061b52321fbdbbfb3a5dc967a5
+    bytes: 2765958
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404244/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20III%20(1-300).pdf
+    bpk_file_id: 404244
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran III (1-300).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef1da9d822f1605caf3fb864c53ce161bde9e1633c5bf0c9717d4bf81cca8175
+    bytes: 17106777
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404245/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20III%20(301-604).pdf
+    bpk_file_id: 404245
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran III (301-604).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aca0bc4b76f34b813a69767593d3b70e203d2843801e7df1c03d47c1207f3d79
+    bytes: 36746411
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404246/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20V%20(1-622).pdf
+    bpk_file_id: 404246
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran V (1-622).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0edd2c3d30e95485dee3f6ca16c61458e257848a2158a15228300d467edae6f9
+    bytes: 33431184
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404247/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20V%20(623-1077).pdf
+    bpk_file_id: 404247
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran V (623-1077).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fae44fa5b78cdeda680a9f132f37a5a861f3847f240226614926b559080a8938
+    bytes: 25034242
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/404248/Perpres%20Nomor%20118%20Tahun%202025%20-%20Lampiran%20VI,%20VII.pdf
+    bpk_file_id: 404248
+    filename: Perpres Nomor 118 Tahun 2025 - Lampiran VI, VII.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_118_2025_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25d3f87abf30e1f4329c7095578997ad2931ec085a6495799d47f6d26818a143
+    bytes: 265013
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

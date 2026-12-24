@@ -1,0 +1,85 @@
+id: perpres_30_2026
+akn: /akn/id/act/perpres/2026/30
+type: perpres
+number: '30'
+year: 2026
+title: Peraturan Presiden Nomor 30 Tahun 2026 tentang Pengesahan International Coffee
+  Agreement 2022 (Persetujuan Kopi Internasional 2022)
+tentang: Pengesahan International Coffee Agreement 2022 (Persetujuan Kopi Internasional
+  2022)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-05-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349428/perpres-no-30-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413117/Perpres%20No.%2030%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2026_2026-05-12
+  kind: asli
+  source: official
+  date: '2026-05-12'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2026_2026-05-12.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b193bab50bf7a2d7cc1e9596bef023a537dbf53fd51222455a16793ca32b429
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.015
+tanggal_pengundangan: '2026-05-12'
+tanggal_berlaku: '2026-05-12'
+lembaran_negara: 'LN 2026 (55) : 3 hlm.; jdih.setneg.go.id'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN /
+  KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 349428
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413117/Perpres%20No.%2030%20Tahun%202026.pdf
+    bpk_file_id: 413117
+    filename: Perpres No. 30 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_30_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b193bab50bf7a2d7cc1e9596bef023a537dbf53fd51222455a16793ca32b429
+    bytes: 328094
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/413118/Perpres%20No.%2030%20Tahun%202026%20-%20Naskah%20Resmi.pdf
+    bpk_file_id: 413118
+    filename: Perpres No. 30 Tahun 2026 - Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_30_2026_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 522dd0a45da62eb774631b59183dd18b48fe1af42c5045963917e757429c5b33
+    bytes: 2653967
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/413119/Perpres%20No.%2030%20Tahun%202026%20-%20Naskah%20Terjemahan.pdf
+    bpk_file_id: 413119
+    filename: Perpres No. 30 Tahun 2026 - Naskah Terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_30_2026_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 612fcec65bc188beab152abb4bb38b339b2cc128cdfd98740b92e8878f93a7f1
+    bytes: 504654
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_63_2008
+      citation: PERPRES No. 63 Tahun 2008
+      tentang: Pengesahan International Coffee Agreement 2007 (Persetujuan Kopi Internasional
+        2007)
+      url: https://peraturan.bpk.go.id/Details/42277/perpres-no-63-tahun-2008
+      note: null
+uji_materi: null

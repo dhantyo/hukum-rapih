@@ -1,0 +1,62 @@
+id: perpres_8_2026
+akn: /akn/id/act/perpres/2026/8
+type: perpres
+number: '8'
+year: 2026
+title: Peraturan Presiden Nomor 8 Tahun 2026 tentang Rencana Aksi Nasional Pencegahan
+  dan Penanggulangan Ekstremisme Berbasis Kekerasan yang Mengarah pada Terorisme Tahun
+  2026-2029
+tentang: Rencana Aksi Nasional Pencegahan dan Penanggulangan Ekstremisme Berbasis
+  Kekerasan yang Mengarah pada Terorisme Tahun 2026-2029
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/347932/perpres-no-8-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411507/Perpres%20Nomor%208%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2026_2026-02-09
+  kind: asli
+  source: official
+  date: '2026-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2026_2026-02-09.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f736eadb77dafd8ebccbfc9f8ab269151b72bd19614866a66a1eab6bf6a789a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 133
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2026-02-09'
+tanggal_berlaku: '2026-02-09'
+lembaran_negara: 'LN 2026 (15) : 9 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TERORISME
+bpk:
+  id: 347932
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411507/Perpres%20Nomor%208%20Tahun%202026.pdf
+    bpk_file_id: 411507
+    filename: Perpres Nomor 8 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_8_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f736eadb77dafd8ebccbfc9f8ab269151b72bd19614866a66a1eab6bf6a789a
+    bytes: 10556818
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

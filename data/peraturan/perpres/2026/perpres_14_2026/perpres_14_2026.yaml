@@ -1,0 +1,61 @@
+id: perpres_14_2026
+akn: /akn/id/act/perpres/2026/14
+type: perpres
+number: '14'
+year: 2026
+title: Peraturan Presiden Nomor 14 Tahun 2026 tentang Percepatan Pelaksanaan Penyediaan
+  Infrastruktur Pascapanen dalam rangka Ketahanan Pangan Nasional
+tentang: Percepatan Pelaksanaan Penyediaan Infrastruktur Pascapanen dalam rangka Ketahanan
+  Pangan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348121/perpres-no-14-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411696/Perpres%20Nomor%2014%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_2026_2026-03-11
+  kind: asli
+  source: official
+  date: '2026-03-11'
+  date_basis: tanggal_penetapan
+  text: perpres_14_2026_2026-03-11.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95f26af53e49fb16852b9bb4bead54026edd51e3d0c6f4abbd8caf7055e93ded
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2026-03-11'
+tanggal_berlaku: '2026-03-11'
+lembaran_negara: 'LN 2026 (26) : 19 hlm.; jdih.setneg.go.id'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 348121
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411696/Perpres%20Nomor%2014%20Tahun%202026.pdf
+    bpk_file_id: 411696
+    filename: Perpres Nomor 14 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_14_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95f26af53e49fb16852b9bb4bead54026edd51e3d0c6f4abbd8caf7055e93ded
+    bytes: 1211128
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

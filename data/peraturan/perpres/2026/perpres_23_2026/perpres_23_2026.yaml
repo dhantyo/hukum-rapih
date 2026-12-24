@@ -1,0 +1,73 @@
+id: perpres_23_2026
+akn: /akn/id/act/perpres/2026/23
+type: perpres
+number: '23'
+year: 2026
+title: Peraturan Presiden Nomor 23 Tahun 2026 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Malaysia tentang Perdagangan Perbatasan
+  (Agreement between the Government of the Republic of Indonesia and the Government
+  of Malaysia on Border Trade)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Malaysia tentang Perdagangan Perbatasan (Agreement between the Government of the
+  Republic of Indonesia and the Government of Malaysia on Border Trade)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349424/perpres-no-23-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413110/Perpres%20No.%2023%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2026_2026-04-22
+  kind: asli
+  source: official
+  date: '2026-04-22'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2026_2026-04-22.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d06efb5929a80102ac306138fa2fad4d22685f6ab1c728b70402fc2a8b2d80f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0227
+tanggal_pengundangan: '2026-04-22'
+tanggal_berlaku: '2026-04-22'
+lembaran_negara: 'LN 2026 (44) : 4 hlm.; jdih.setneg.go.id'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 349424
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413110/Perpres%20No.%2023%20Tahun%202026.pdf
+    bpk_file_id: 413110
+    filename: Perpres No. 23 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_23_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d06efb5929a80102ac306138fa2fad4d22685f6ab1c728b70402fc2a8b2d80f
+    bytes: 282328
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/413111/Perpres%20No.%2023%20Tahun%202026%20-%20Salinan%20Naskah%20Resmi.pdf
+    bpk_file_id: 413111
+    filename: Perpres No. 23 Tahun 2026 - Salinan Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_23_2026_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8573c445f1c47352c99fb04e0aedaa56238c9cc155b91027a4cdaa8686438d94
+    bytes: 18599439
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

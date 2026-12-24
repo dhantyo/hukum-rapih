@@ -1,0 +1,73 @@
+id: perpres_15_2026
+akn: /akn/id/act/perpres/2026/15
+type: perpres
+number: '15'
+year: 2026
+title: Peraturan Presiden Nomor 15 Tahun 2026 tentang Hak Keuangan dan Fasilitas Lainnya
+  bagi Ketua dan Anggota Dewan Pertimbangan Presiden Republik Indonesia
+tentang: Hak Keuangan dan Fasilitas Lainnya bagi Ketua dan Anggota Dewan Pertimbangan
+  Presiden Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349416/perpres-no-15-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413102/Perpres%20No.%2015%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2026_2026-03-27
+  kind: asli
+  source: official
+  date: '2026-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2026_2026-03-27.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8765281551f67358e2278daa61663acb6655db93b499f863323709138ae4591a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0101
+tanggal_pengundangan: '2026-03-27'
+tanggal_berlaku: '2026-03-27'
+lembaran_negara: 'LN 2026 (28) : 5 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 349416
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413102/Perpres%20No.%2015%20Tahun%202026.pdf
+    bpk_file_id: 413102
+    filename: Perpres No. 15 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_15_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8765281551f67358e2278daa61663acb6655db93b499f863323709138ae4591a
+    bytes: 396246
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: perpres_96_2007
+      citation: PERPRES No. 96 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2007 tentang Tata
+        Kerja Dewan Pertimbangan Presiden dan Sekretariat Dewan Pertimbangan Presiden
+      url: https://peraturan.bpk.go.id/Details/42146/perpres-no-96-tahun-2007
+      note: Ketentuan dalam Peraturan Presiden Nomor 96 Tahun 2007 tentang Perubahan
+        atas Peraturan Presiden Nomor 10 Tahun 2007 tentang Tata Kerja Dewan Pertimbangan
+        Presiden dan Sekretariat Dewan Pertimbangan Presiden sepanjang yang mengatur
+        mengenai hak keuangan dan fasilitas lainnya bagi Ketua dan Anggota Deuian
+        Pertimbangan Presiden Republik Indonesia, dinyatakan tidak berlaku.
+uji_materi: null

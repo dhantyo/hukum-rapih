@@ -1,0 +1,67 @@
+id: perpres_16_2026
+akn: /akn/id/act/perpres/2026/16
+type: perpres
+number: '16'
+year: 2026
+title: Peraturan Presiden Nomor 16 Tahun 2026 tentang Perubahan atas Peraturan Presiden
+  Nomor 173 Tahun 2024 tentang Kementerian Perhubungan
+tentang: Perubahan atas Peraturan Presiden Nomor 173 Tahun 2024 tentang Kementerian
+  Perhubungan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349417/perpres-no-16-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413103/Perpres%20No.%2016%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2026_2026-03-27
+  kind: asli
+  source: official
+  date: '2026-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2026_2026-03-27.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d4590be1cdb04b390ce90fa818a59c66df36bc8c71cb52aa4a9f10675fa485cf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0155
+tanggal_pengundangan: '2026-03-27'
+tanggal_berlaku: '2026-03-27'
+lembaran_negara: 'LN 2026 (29) : 3 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 349417
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413103/Perpres%20No.%2016%20Tahun%202026.pdf
+    bpk_file_id: 413103
+    filename: Perpres No. 16 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_16_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d4590be1cdb04b390ce90fa818a59c66df36bc8c71cb52aa4a9f10675fa485cf
+    bytes: 482090
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_173_2024
+      citation: Perpres No. 173 Tahun 2024
+      tentang: Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/306856/perpres-no-173-tahun-2024
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_6_2026
+akn: /akn/id/act/perpres/2026/6
+type: perpres
+number: '6'
+year: 2026
+title: Peraturan Presiden Nomor 6 Tahun 2026 tentang Perubahan atas Peraturan Presiden
+  Nomor 188 Tahun 2024 tentang Kementerian Pendidikan Dasar dan Menengah
+tentang: Perubahan atas Peraturan Presiden Nomor 188 Tahun 2024 tentang Kementerian
+  Pendidikan Dasar dan Menengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/347930/perpres-no-6-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411505/Perpres%20Nomor%206%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2026_2026-02-09
+  kind: asli
+  source: official
+  date: '2026-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2026_2026-02-09.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f916a743cbc8102749e9126d0897bc62c1f95ec7887b7988f0e5d84d7f66a95c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2026-02-09'
+tanggal_berlaku: '2026-02-09'
+lembaran_negara: 'LN 2026 (13) : 14 hlm; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 347930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411505/Perpres%20Nomor%206%20Tahun%202026.pdf
+    bpk_file_id: 411505
+    filename: Perpres Nomor 6 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_6_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f916a743cbc8102749e9126d0897bc62c1f95ec7887b7988f0e5d84d7f66a95c
+    bytes: 856893
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_188_2024
+      citation: Perpres No. 188 Tahun 2024
+      tentang: Kementerian Pendidikan Dasar dan Menengah
+      url: https://peraturan.bpk.go.id/Details/306926/perpres-no-188-tahun-2024
+      note: null
+uji_materi: null

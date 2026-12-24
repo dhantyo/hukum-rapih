@@ -1,0 +1,60 @@
+id: perpres_37_2026
+akn: /akn/id/act/perpres/2026/37
+type: perpres
+number: '37'
+year: 2026
+title: Peraturan Presiden Nomor 37 Tahun 2026 tentang Rencana Induk Ekonomi Kreatif
+  Tahun 2026-2045
+tentang: Rencana Induk Ekonomi Kreatif Tahun 2026-2045
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351523/perpres-no-37-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415303/Perpres%20No.%2037%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2026_2026-07-02
+  kind: asli
+  source: official
+  date: '2026-07-02'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2026_2026-07-02.txt
+  pasal_count: 21
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 09c76afcfc2ce1f2a9c7b8caa3735625ae77f074f4db337aa27a8a74f91f7e5c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 227
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0116
+tanggal_pengundangan: '2026-07-02'
+tanggal_berlaku: '2026-07-02'
+lembaran_negara: 'LN 2026 (70) : 11 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN
+bpk:
+  id: 351523
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415303/Perpres%20No.%2037%20Tahun%202026.pdf
+    bpk_file_id: 415303
+    filename: Perpres No. 37 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_37_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 09c76afcfc2ce1f2a9c7b8caa3735625ae77f074f4db337aa27a8a74f91f7e5c
+    bytes: 8320518
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

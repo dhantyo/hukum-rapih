@@ -1,0 +1,65 @@
+id: perpres_12_2026
+akn: /akn/id/act/perpres/2026/12
+type: perpres
+number: '12'
+year: 2026
+title: Peraturan Presiden Nomor 12 Tahun 2026 tentang Pemberian Penghargaan Olahraga
+tentang: Pemberian Penghargaan Olahraga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348119/perpres-no-12-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411694/Perpres%20Nomor%2012%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2026_2026-03-11
+  kind: asli
+  source: official
+  date: '2026-03-11'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2026_2026-03-11.txt
+  pasal_count: 57
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 99f1d3e88cc9e9781120d22efa86c4ee265cbcac478a4cce0cccdb4907d9f549
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2026-03-11'
+tanggal_berlaku: '2026-03-11'
+lembaran_negara: 'LN 2026 (24) : 32 hlm.; jdih.setneg.go.id'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 348119
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411694/Perpres%20Nomor%2012%20Tahun%202026.pdf
+    bpk_file_id: 411694
+    filename: Perpres Nomor 12 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_12_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 99f1d3e88cc9e9781120d22efa86c4ee265cbcac478a4cce0cccdb4907d9f549
+    bytes: 3878721
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_44_2014
+      citation: PERPRES No. 44 Tahun 2014
+      tentang: Pemberian Penghargaan Olahraga
+      url: https://peraturan.bpk.go.id/Details/41532/perpres-no-44-tahun-2014
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: perpres_34_2026
+akn: /akn/id/act/perpres/2026/34
+type: perpres
+number: '34'
+year: 2026
+title: Peraturan Presiden Nomor 34 Tahun 2026 tentang Pendidik Klinis
+tentang: Pendidik Klinis
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-06-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351511/perpres-no-34-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415291/Perpres%20No.%2034%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2026_2026-06-15
+  kind: asli
+  source: official
+  date: '2026-06-15'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2026_2026-06-15.txt
+  pasal_count: 20
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fd2b8be6d083b7aa1d007693114d925734c1978cfb541f1e61dc2cb3025425da
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.009
+tanggal_pengundangan: '2026-06-15'
+tanggal_berlaku: '2026-06-15'
+lembaran_negara: 'LN 2026 (61) : 8 hlm.; jdih.setneg.go.id'
+subjek: KESEHATAN - PENDIDIKAN
+bpk:
+  id: 351511
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415291/Perpres%20No.%2034%20Tahun%202026.pdf
+    bpk_file_id: 415291
+    filename: Perpres No. 34 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_34_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fd2b8be6d083b7aa1d007693114d925734c1978cfb541f1e61dc2cb3025425da
+    bytes: 574151
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_7_2026
+akn: /akn/id/act/perpres/2026/7
+type: perpres
+number: '7'
+year: 2026
+title: Peraturan Presiden Nomor 7 Tahun 2026 tentang Perubahan atas Peraturan Presiden
+  Nomor 189 Tahun 2024 tentang Kementerian Pendidikan Tinggi, Sains, dan Teknologi
+tentang: Perubahan atas Peraturan Presiden Nomor 189 Tahun 2024 tentang Kementerian
+  Pendidikan Tinggi, Sains, dan Teknologi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/347931/perpres-no-7-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411506/Perpres%20Nomor%207%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2026_2026-02-09
+  kind: asli
+  source: official
+  date: '2026-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2026_2026-02-09.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ebd3afb20186620e8416d7d8af9017004541f448bb2bf3c4819699c6e3ff233
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0093
+tanggal_pengundangan: '2026-02-09'
+tanggal_berlaku: '2026-02-09'
+lembaran_negara: 'LN 2026 (14) : 5 hlm.; jdih.setneg.go.id'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 347931
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411506/Perpres%20Nomor%207%20Tahun%202026.pdf
+    bpk_file_id: 411506
+    filename: Perpres Nomor 7 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_7_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ebd3afb20186620e8416d7d8af9017004541f448bb2bf3c4819699c6e3ff233
+    bytes: 276551
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_189_2024
+      citation: Perpres No. 189 Tahun 2024
+      tentang: Kementerian Pendidikan Tinggi, Sains, dan Teknologi
+      url: https://peraturan.bpk.go.id/Details/306927/perpres-no-189-tahun-2024
+      note: null
+uji_materi: null

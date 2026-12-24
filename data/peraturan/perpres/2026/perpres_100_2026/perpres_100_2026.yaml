@@ -1,0 +1,64 @@
+id: perpres_100_2026
+akn: /akn/id/act/perpres/2026/100
+type: perpres
+number: '100'
+year: 2026
+title: Peraturan Presiden Nomor 100 Tahun 2026 tentang Badan Reforma Agraria Nasional
+tentang: Badan Reforma Agraria Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361923/perpres-no-100-tahun-2026-badan-reforma-agraria-nasional
+source_pdf_url: https://peraturan.bpk.go.id/Download/427841/Perpres%20Nomor%20100%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2026_2026-09-30
+  kind: asli
+  source: official
+  date: '2026-09-30'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2026_2026-09-30.txt
+  pasal_count: 57
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6da40afe3bbf3c4a12df945d5ce872530ad9f6b06b612cb78f588995537d9c71
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0198
+tanggal_pengundangan: '2026-09-30'
+tanggal_berlaku: '2026-09-30'
+lembaran_negara: 'LN 2026 (149): 22 hlm.; jdih.setneg.go.id'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 361923
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427841/Perpres%20Nomor%20100%20Tahun%202026.pdf
+    bpk_file_id: 427841
+    filename: Perpres Nomor 100 Tahun 2026.pdf
+    sha256: 6da40afe3bbf3c4a12df945d5ce872530ad9f6b06b612cb78f588995537d9c71
+    bytes: 1528039
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_62_2023
+      citation: PERPRES No. 62 Tahun 2023
+      tentang: Percepatan Pelaksanaan Reforma Agraria
+      url: https://peraturan.bpk.go.id/Details/265755/perpres-no-62-tahun-2023
+      note: null
+uji_materi: null

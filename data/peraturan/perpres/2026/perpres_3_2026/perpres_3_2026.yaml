@@ -1,0 +1,60 @@
+id: perpres_3_2026
+akn: /akn/id/act/perpres/2026/3
+type: perpres
+number: '3'
+year: 2026
+title: Peraturan Presiden Nomor 3 Tahun 2026 tentang Pencegahan dan Penanganan Anak
+  Tidak Sekolah
+tentang: Pencegahan dan Penanganan Anak Tidak Sekolah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348123/perpres-no-3-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411698/Perpres%20Nomor%203%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2026_2026-01-26
+  kind: asli
+  source: official
+  date: '2026-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2026_2026-01-26.txt
+  pasal_count: 35
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46f1ad2133458614c54f2cb670af6b1665f56ce492e0bd8a387bab53318114c4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 140
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0101
+tanggal_pengundangan: '2026-01-26'
+tanggal_berlaku: '2026-01-26'
+lembaran_negara: 'LN 2026 (8) : 21 hlm.; jdih.setneg.go.id'
+subjek: PENDIDIKAN - KELUARGA, PERLINDUNGAN ANAK, PEREMPUAN / WANITA
+bpk:
+  id: 348123
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411698/Perpres%20Nomor%203%20Tahun%202026.pdf
+    bpk_file_id: 411698
+    filename: Perpres Nomor 3 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2026/perpres_3_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46f1ad2133458614c54f2cb670af6b1665f56ce492e0bd8a387bab53318114c4
+    bytes: 5663316
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
