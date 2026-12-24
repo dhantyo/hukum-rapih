@@ -1,0 +1,62 @@
+id: pp_46_1995
+akn: /akn/id/act/pp/1995/46
+type: pp
+number: '46'
+year: 1995
+title: Peraturan Pemerintah Nomor 46 Tahun 1995 tentang Tata Cara Pemeriksaan Di Bidang
+  Pasar Modal
+tentang: Tata Cara Pemeriksaan Di Bidang Pasar Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57118/pp-no-46-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46571/PP%20No.%2046%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1995_1995-12-30
+  kind: asli
+  source: official
+  date: '1995-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_46_1995_1995-12-30.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59609b048acafcf963b42c3c0cfa1a6ed325e7e36458d53fb29e320d97055a38
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1995-12-30'
+tanggal_berlaku: '1995-12-30'
+lembaran_negara: 'LN. 1995 No. 87, TLN No. 3618, LL Setkab : 12 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 57118
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46571/PP%20No.%2046%20Th%201995.pdf
+    bpk_file_id: 46571
+    filename: PP No. 46 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_46_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59609b048acafcf963b42c3c0cfa1a6ed325e7e36458d53fb29e320d97055a38
+    bytes: 53487
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_42_2019
+      citation: PP No. 42 Tahun 2019
+      tentang: Pencabutan Peraturan Pemerintah Nomor 46 Tahun 1995 tentang Tata Cara
+        Pemeriksaan di Bidang Pasar Modal
+      url: https://peraturan.bpk.go.id/Details/110267/pp-no-42-tahun-2019
+      note: null
+uji_materi: null

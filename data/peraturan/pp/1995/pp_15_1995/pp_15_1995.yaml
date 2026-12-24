@@ -1,0 +1,58 @@
+id: pp_15_1995
+akn: /akn/id/act/pp/1995/15
+type: pp
+number: '15'
+year: 1995
+title: Peraturan Pemerintah Nomor 15 Tahun 1995 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Semen Tonasa
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Semen Tonasa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57046/pp-no-15-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46500/PP%20No.%2015%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1995_1995-06-16
+  kind: asli
+  source: official
+  date: '1995-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_15_1995_1995-06-16.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62575f93407d667fdfcf8b0bbc2e2916856128d435ee668d6fc7459dd03417aa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '1995-06-16'
+tanggal_berlaku: '1995-06-16'
+lembaran_negara: 'LN. 1995 No. 28, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 57046
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46500/PP%20No.%2015%20Th%201995.pdf
+    bpk_file_id: 46500
+    filename: PP No. 15 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_15_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62575f93407d667fdfcf8b0bbc2e2916856128d435ee668d6fc7459dd03417aa
+    bytes: 31778
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

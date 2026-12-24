@@ -1,0 +1,69 @@
+id: pp_34_1995
+akn: /akn/id/act/pp/1995/34
+type: pp
+number: '34'
+year: 1995
+title: Peraturan Pemerintah Nomor 34 Tahun 1995 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Indonesia Farma Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Indonesia Farma Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-09-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57080/pp-no-34-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46534/PP%20No.%2034%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1995_1995-09-21
+  kind: asli
+  source: official
+  date: '1995-09-21'
+  date_basis: tanggal_penetapan
+  text: pp_34_1995_1995-09-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0529b2660c0cce70eb1dc3a6f0debef1173ba3d89ed24403bd446b6b11f3ae68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1995-09-21'
+tanggal_berlaku: '1995-09-21'
+lembaran_negara: 'LN. 1995/No. 57, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57080
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46534/PP%20No.%2034%20Th%201995.pdf
+    bpk_file_id: 46534
+    filename: PP No. 34 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_34_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0529b2660c0cce70eb1dc3a6f0debef1173ba3d89ed24403bd446b6b11f3ae68
+    bytes: 35137
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_76_2019
+      citation: PP No. 76 Tahun 2019
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bio Farma
+      url: https://peraturan.bpk.go.id/Details/122031/pp-no-76-tahun-2019
+      note: null
+    Mencabut:
+    - id: pp_36_1984
+      citation: PP No. 36 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Indonesia Farma
+      url: https://peraturan.bpk.go.id/Details/71400/pp-no-36-tahun-1984
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_23_1995
+akn: /akn/id/act/pp/1995/23
+type: pp
+number: '23'
+year: 1995
+title: Peraturan Pemerintah Nomor 23 Tahun 1995 tentang Pembentukan 2 (Dua) Kecamatan
+  Di Wilayah Kabupaten Daerah Tingkat II Gunung Kidul Dalam Wilayah Propinsi Daerah
+  Istimewa Yogyakarta
+tentang: Pembentukan 2 (Dua) Kecamatan Di Wilayah Kabupaten Daerah Tingkat II Gunung
+  Kidul Dalam Wilayah Propinsi Daerah Istimewa Yogyakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57060/pp-no-23-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46514/PP%20No.%2023%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1995_1995-08-03
+  kind: asli
+  source: official
+  date: '1995-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_23_1995_1995-08-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58a615f8136e50fceb66d754203447ea8707000eeed0acfcf267656a81867be7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1995-08-03'
+tanggal_berlaku: '1995-08-03'
+lembaran_negara: 'LN. 1995 No. 43, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 57060
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46514/PP%20No.%2023%20Th%201995.pdf
+    bpk_file_id: 46514
+    filename: PP No. 23 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_23_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58a615f8136e50fceb66d754203447ea8707000eeed0acfcf267656a81867be7
+    bytes: 31689
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

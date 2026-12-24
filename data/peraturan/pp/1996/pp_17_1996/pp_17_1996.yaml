@@ -1,0 +1,88 @@
+id: pp_17_1996
+akn: /akn/id/act/pp/1996/17
+type: pp
+number: '17'
+year: 1996
+title: Peraturan Pemerintah Nomor 17 Tahun 1996 tentang Peleburan Perusahaan Perseroan
+  (Persero) PT Perkebunan XXIII, Perusahaan Perseroan (Persero) PT Perkebunan XXVI,
+  Dan Perusahaan Perseroan (Persero) PT Perkebunan XXIX Menjadi Perusahaan Perseroan
+  (Persero) PT Perkebunan Nusantara XII
+tentang: Peleburan Perusahaan Perseroan (Persero) PT Perkebunan XXIII, Perusahaan
+  Perseroan (Persero) PT Perkebunan XXVI, Dan Perusahaan Perseroan (Persero) PT Perkebunan
+  XXIX Menjadi Perusahaan Perseroan (Persero) PT Perkebunan Nusantara XII
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56484/pp-no-17-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46002/PP%20No.%2017%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1996_1996-02-14
+  kind: asli
+  source: official
+  date: '1996-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_17_1996_1996-02-14.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9510ee305dd7d1f803478e2aac55ab95dd229b0b5d4c66b0ca90ec7b0ea0554b
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9974
+tanggal_pengundangan: '1996-02-14'
+tanggal_berlaku: '1996-02-14'
+lembaran_negara: 'LN. 1996, LL Setkab : 9 HLM'
+subjek: BUMN - KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 56484
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46002/PP%20No.%2017%20Th%201996.pdf
+    bpk_file_id: 46002
+    filename: PP No. 17 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_17_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9510ee305dd7d1f803478e2aac55ab95dd229b0b5d4c66b0ca90ec7b0ea0554b
+    bytes: 38446
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_72_2014
+      citation: PP No. 72 Tahun 2014
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan Persero PT Perkebunan Nusantara III
+      url: https://peraturan.bpk.go.id/Details/5514/pp-no-72-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_8_1971
+      citation: PP No. 8 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XXIII Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69347/pp-no-8-tahun-1971
+      note: null
+    - id: pp_74_1971
+      citation: PP No. 74 Tahun 1971
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Dalam Bidang Perkebunan
+      url: https://peraturan.bpk.go.id/Details/69566/pp-no-74-tahun-1971
+      note: null
+    - id: pp_64_1971
+      citation: PP No. 64 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XXVI Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69556/pp-no-64-tahun-1971
+      note: null
+uji_materi: null

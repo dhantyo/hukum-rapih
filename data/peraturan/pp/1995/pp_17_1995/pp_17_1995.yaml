@@ -1,0 +1,56 @@
+id: pp_17_1995
+akn: /akn/id/act/pp/1995/17
+type: pp
+number: '17'
+year: 1995
+title: Peraturan Pemerintah Nomor 17 Tahun 1995 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1994/95 Ke Tahun Anggaran 1995/96
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1994/95 Ke Tahun
+  Anggaran 1995/96
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-06-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57049/pp-no-17-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46503/PP%20No.%2017%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1995_1995-06-27
+  kind: asli
+  source: official
+  date: '1995-06-27'
+  date_basis: tanggal_penetapan
+  text: pp_17_1995_1995-06-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44c1360c61526c3dc2dd747edbb7bd7e372cae0f7e5ded1ece37b08c92b3d6d7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1995-06-27'
+tanggal_berlaku: '1995-06-27'
+lembaran_negara: 'LN. 1995 No. 33, TLN No. 3598, LL Setkab : 4 HLM'
+subjek: APBN
+bpk:
+  id: 57049
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46503/PP%20No.%2017%20Th%201995.pdf
+    bpk_file_id: 46503
+    filename: PP No. 17 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_17_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44c1360c61526c3dc2dd747edbb7bd7e372cae0f7e5ded1ece37b08c92b3d6d7
+    bytes: 33559
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

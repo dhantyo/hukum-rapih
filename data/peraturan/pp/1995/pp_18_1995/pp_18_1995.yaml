@@ -1,0 +1,69 @@
+id: pp_18_1995
+akn: /akn/id/act/pp/1995/18
+type: pp
+number: '18'
+year: 1995
+title: Peraturan Pemerintah Nomor 18 Tahun 1995 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Sang Hyang Seri Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Sang Hyang Seri Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57051/pp-no-18-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46505/PP%20No.%2018%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1995_1995-06-28
+  kind: asli
+  source: official
+  date: '1995-06-28'
+  date_basis: tanggal_penetapan
+  text: pp_18_1995_1995-06-28.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35cc55cbc9b40b64223cf97c3a3b633b5044733b328fbf7557159c8ce6d81680
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1995-06-28'
+tanggal_berlaku: '1995-06-28'
+lembaran_negara: 'LN. 1995 No. 34, LL Setkab : 7 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 57051
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46505/PP%20No.%2018%20Th%201995.pdf
+    bpk_file_id: 46505
+    filename: PP No. 18 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_18_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35cc55cbc9b40b64223cf97c3a3b633b5044733b328fbf7557159c8ce6d81680
+    bytes: 35359
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_118_2021
+      citation: PP No. 118 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia
+      url: https://peraturan.bpk.go.id/Details/196146/pp-no-118-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_44_1985
+      citation: PP No. 44 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Sang Hyang Seri
+      url: https://peraturan.bpk.go.id/Details/64683/pp-no-44-tahun-1985
+      note: null
+uji_materi: null

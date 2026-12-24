@@ -1,0 +1,64 @@
+id: pp_4_1996
+akn: /akn/id/act/pp/1996/4
+type: pp
+number: '4'
+year: 1996
+title: Peraturan Pemerintah Nomor 4 Tahun 1996 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Nuklir
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Nuklir
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-01-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56426/pp-no-4-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/45929/PP%20No.%204%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1996_1996-01-29
+  kind: asli
+  source: official
+  date: '1996-01-29'
+  date_basis: tanggal_penetapan
+  text: pp_4_1996_1996-01-29.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58f9cd315d669c90c2969d159720f6983bf763e3e96627aeeeb608e9998610ed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1996-01-29'
+tanggal_berlaku: '1996-01-29'
+lembaran_negara: 'LN. 1996, LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 56426
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45929/PP%20No.%204%20Th%201996.pdf
+    bpk_file_id: 45929
+    filename: PP No. 4 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_4_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58f9cd315d669c90c2969d159720f6983bf763e3e96627aeeeb608e9998610ed
+    bytes: 33643
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2022
+      citation: PP No. 10 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bio Farma
+      url: https://peraturan.bpk.go.id/Details/199750/pp-no-10-tahun-2022
+      note: null
+uji_materi: null

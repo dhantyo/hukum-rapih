@@ -1,0 +1,65 @@
+id: pp_30_1995
+akn: /akn/id/act/pp/1995/30
+type: pp
+number: '30'
+year: 1995
+title: Peraturan Pemerintah Nomor 30 Tahun 1995 tentang Perlakuan Perpajakan Dalam
+  Rangka Kegiatan Konstruksi Dan Kegiatan Operasi Pembangunan Proyek Pengembangan
+  Pulau Bintan Dan Pulau Karimun
+tentang: Perlakuan Perpajakan Dalam Rangka Kegiatan Konstruksi Dan Kegiatan Operasi
+  Pembangunan Proyek Pengembangan Pulau Bintan Dan Pulau Karimun
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-08-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57072/pp-no-30-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46526/PP%20No.%2030%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1995_1995-08-24
+  kind: asli
+  source: official
+  date: '1995-08-24'
+  date_basis: tanggal_penetapan
+  text: pp_30_1995_1995-08-24.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d1ecb2c5f75b005caefd2fa147cfa5de78271c15ebfcf89355c9ee151aa4af94
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1995-08-24'
+tanggal_berlaku: '1995-08-24'
+lembaran_negara: 'LN. 1995 No. 52, TLN No. 3604, LL Setkab : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 57072
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46526/PP%20No.%2030%20Th%201995.pdf
+    bpk_file_id: 46526
+    filename: PP No. 30 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_30_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d1ecb2c5f75b005caefd2fa147cfa5de78271c15ebfcf89355c9ee151aa4af94
+    bytes: 35155
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2009
+      citation: PP No. 2 Tahun 2009
+      tentang: Perlakuan Kepabeanan Perpajakan Dan Cukai Serta Pengawasan Atas Pemasukan
+        Dan Pengeluaran Barang Ke Dan Dari Serta Berada Di Kawasan Yang Telah Ditunjuk
+        Sebagai Kawasan Perdagangan Bebas Dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/4912/pp-no-2-tahun-2009
+      note: null
+uji_materi: null

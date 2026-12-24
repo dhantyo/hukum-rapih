@@ -1,0 +1,57 @@
+id: pp_3_1996
+akn: /akn/id/act/pp/1996/3
+type: pp
+number: '3'
+year: 1996
+title: Peraturan Pemerintah Nomor 3 Tahun 1996 tentang Perlakuan Perpajakan Bagi Pengusaha
+  Kena Pajak Berstatus Entrepot Produksi Untuk Tujuan Ekspor (Epte) Dan Perusahaan
+  Pengolahan Di Kawasan Berikat (Kb)
+tentang: Perlakuan Perpajakan Bagi Pengusaha Kena Pajak Berstatus Entrepot Produksi
+  Untuk Tujuan Ekspor (Epte) Dan Perusahaan Pengolahan Di Kawasan Berikat (Kb)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56421/pp-no-3-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/45924/PP%20No.%203%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1996_1996-01-25
+  kind: asli
+  source: official
+  date: '1996-01-25'
+  date_basis: tanggal_penetapan
+  text: pp_3_1996_1996-01-25.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 56eecff9fbf3472d8a6489e8cb866db19b634f804af1bbf1a0b525f5cc8d90e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '1996-01-25'
+tanggal_berlaku: '1996-01-25'
+lembaran_negara: 'LN. 1996 No. 3, TLN No. 3621, LL Setkab : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 56421
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45924/PP%20No.%203%20Th%201996.pdf
+    bpk_file_id: 45924
+    filename: PP No. 3 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_3_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 56eecff9fbf3472d8a6489e8cb866db19b634f804af1bbf1a0b525f5cc8d90e6
+    bytes: 35295
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

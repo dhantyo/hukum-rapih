@@ -1,0 +1,62 @@
+id: pp_36_1995
+akn: /akn/id/act/pp/1995/36
+type: pp
+number: '36'
+year: 1995
+title: Peraturan Pemerintah Nomor 36 Tahun 1995 tentang Penetapan Badan Penyelenggara
+  Program Jaminan Sosial Tenaga Kerja
+tentang: Penetapan Badan Penyelenggara Program Jaminan Sosial Tenaga Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-09-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57085/pp-no-36-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46539/PP%20No.%2036%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1995_1995-09-22
+  kind: asli
+  source: official
+  date: '1995-09-22'
+  date_basis: tanggal_penetapan
+  text: pp_36_1995_1995-09-22.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9e97eadc61bb7a315a894773f1a3853315f26990dd4c618fc49331686a2ba6f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '1995-09-22'
+tanggal_berlaku: '1995-09-22'
+lembaran_negara: 'LN. 1995 No. 59, LL Setkab : 5 HLM'
+subjek: KETENAGAKERJAAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 57085
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46539/PP%20No.%2036%20Th%201995.pdf
+    bpk_file_id: 46539
+    filename: PP No. 36 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_36_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9e97eadc61bb7a315a894773f1a3853315f26990dd4c618fc49331686a2ba6f
+    bytes: 31682
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_1990
+      citation: PP No. 19 Tahun 1990
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Asuransi Sosial Tenaga Kerja
+        Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/60492/pp-no-19-tahun-1990
+      note: null
+uji_materi: null

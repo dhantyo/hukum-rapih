@@ -1,0 +1,63 @@
+id: pp_16_1995
+akn: /akn/id/act/pp/1995/16
+type: pp
+number: '16'
+year: 1995
+title: Peraturan Pemerintah Nomor 16 Tahun 1995 tentang Penetapan Pensiun Pokok Pensiunan
+  Hakim Dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Hakim Dan Janda/Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57047/pp-no-16-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46501/PP%20No.%2016%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1995_1995-06-23
+  kind: asli
+  source: official
+  date: '1995-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_16_1995_1995-06-23.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8df0a983e4d87f332ef6f341b7c0e2d2fb016411d3d103d91d8f2fadb68cd22e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1995-06-23'
+tanggal_berlaku: '1995-06-23'
+lembaran_negara: 'LN. 1995 No. 32, LL Setkab : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 57047
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46501/PP%20No.%2016%20Th%201995.pdf
+    bpk_file_id: 46501
+    filename: PP No. 16 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_16_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8df0a983e4d87f332ef6f341b7c0e2d2fb016411d3d103d91d8f2fadb68cd22e
+    bytes: 32031
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2001
+      citation: PP No. 31 Tahun 2001
+      tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum, Peradilan Tata
+        Usaha Negara, Dan Peradilan Agama Serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/52799/pp-no-31-tahun-2001
+      note: null
+uji_materi: null

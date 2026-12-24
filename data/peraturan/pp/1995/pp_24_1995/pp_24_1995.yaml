@@ -1,0 +1,57 @@
+id: pp_24_1995
+akn: /akn/id/act/pp/1995/24
+type: pp
+number: '24'
+year: 1995
+title: Peraturan Pemerintah Nomor 24 Tahun 1995 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Kedalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Angkasa Pura II
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Angkasa Pura II
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57061/pp-no-24-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46515/PP%20No.%2024%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1995_1995-08-10
+  kind: asli
+  source: official
+  date: '1995-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_24_1995_1995-08-10.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 16ec0b5c20c80cfd30a7c87438926f2ecc3f045c56458b4f5aaafd44c564fca8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1995-08-10'
+tanggal_berlaku: '1995-08-10'
+lembaran_negara: 'LN. 1995 No. 45, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 57061
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46515/PP%20No.%2024%20Th%201995.pdf
+    bpk_file_id: 46515
+    filename: PP No. 24 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_24_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 16ec0b5c20c80cfd30a7c87438926f2ecc3f045c56458b4f5aaafd44c564fca8
+    bytes: 33957
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_44_1995
+akn: /akn/id/act/pp/1995/44
+type: pp
+number: '44'
+year: 1995
+title: Peraturan Pemerintah Nomor 44 Tahun 1995 tentang Pembenihan Tanaman
+tentang: Pembenihan Tanaman
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1995-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/57111/pp-no-44-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/46564/PP%20No.%2044%20Th%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1995_1995-12-30
+  kind: asli
+  source: official
+  date: '1995-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_44_1995_1995-12-30.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a50509e83f5e165e9d6348f93aaa29bcc593fc261fe23d91aa9ab0ec1a65b7b4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1995-12-30'
+tanggal_berlaku: '1995-12-30'
+lembaran_negara: 'LN. 1995 No. 85, TLN No. 3616, LL Setkab : 27 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 57111
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46564/PP%20No.%2044%20Th%201995.pdf
+    bpk_file_id: 46564
+    filename: PP No. 44 Th 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_44_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a50509e83f5e165e9d6348f93aaa29bcc593fc261fe23d91aa9ab0ec1a65b7b4
+    bytes: 98220
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

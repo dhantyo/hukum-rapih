@@ -1,0 +1,55 @@
+id: pp_31_1995
+akn: /akn/id/act/pp/1995/31
+type: pp
+number: '31'
+year: 1995
+title: Peraturan Pemerintah Nomor 31 Tahun 1995 tentang Komisi Banding Paten
+tentang: Komisi Banding Paten
+short_name: null
+status: berlaku
+tanggal_penetapan: '1995-08-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70432/pp-no-31-tahun-1995
+source_pdf_url: https://peraturan.bpk.go.id/Download/60865/PP%20No.%2031%20Th%20%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1995_1995-08-29
+  kind: asli
+  source: official
+  date: '1995-08-29'
+  date_basis: tanggal_penetapan
+  text: pp_31_1995_1995-08-29.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38fffb98b5f6fe9cfe434d8a49dfb0a0d776602c7a6b074163ba91219d4c69da
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1995-08-29'
+tanggal_berlaku: '1995-08-29'
+lembaran_negara: 'LN.1995/NO.54, TLN NO.3606, LL SETNEG : 17 HLM.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI
+  / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 70432
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60865/PP%20No.%2031%20Th%20%201995.pdf
+    bpk_file_id: 60865
+    filename: PP No. 31 Th  1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1995/pp_31_1995.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38fffb98b5f6fe9cfe434d8a49dfb0a0d776602c7a6b074163ba91219d4c69da
+    bytes: 70339
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_8_1996
+akn: /akn/id/act/pp/1996/8
+type: pp
+number: '8'
+year: 1996
+title: Peraturan Pemerintah Nomor 8 Tahun 1996 tentang Peleburan Perusahaan Perseroan
+  (Persero) PT. Perkebunan III, Perusahaan Perseroan (Persero) PT. Perkebunan IV,
+  Dan Perusahaan Perseroan (Persero) PT. Perkebunan V, Menjadi PT Perkebunan Nusantara
+  III
+tentang: Peleburan Perusahaan Perseroan (Persero) PT. Perkebunan III, Perusahaan Perseroan
+  (Persero) PT. Perkebunan IV, Dan Perusahaan Perseroan (Persero) PT. Perkebunan V,
+  Menjadi PT Perkebunan Nusantara III
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56456/pp-no-8-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/45962/PP%20No.%208%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1996_1996-02-14
+  kind: asli
+  source: official
+  date: '1996-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_8_1996_1996-02-14.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c761b49651fde72219f1b38e13d778accefc77245f5c601b8c61a22fddd22699
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '1996-02-14'
+tanggal_berlaku: '1996-02-14'
+lembaran_negara: 'LN. 1996, LL Setkab : 9 HLM'
+subjek: BUMN - KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 56456
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45962/PP%20No.%208%20Th%201996.pdf
+    bpk_file_id: 45962
+    filename: PP No. 8 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_8_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c761b49651fde72219f1b38e13d778accefc77245f5c601b8c61a22fddd22699
+    bytes: 38800
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_1971
+      citation: PP No. 9 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan III Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69350/pp-no-9-tahun-1971
+      note: null
+    - id: pp_27_1971
+      citation: PP No. 27 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan V Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69482/pp-no-27-tahun-1971
+      note: null
+    - id: pp_26_1971
+      citation: PP No. 26 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan IV Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69480/pp-no-26-tahun-1971
+      note: null
+uji_materi: null
