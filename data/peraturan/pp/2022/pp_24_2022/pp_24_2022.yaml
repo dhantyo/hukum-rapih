@@ -1,0 +1,59 @@
+id: pp_24_2022
+akn: /akn/id/act/pp/2022/24
+type: pp
+number: '24'
+year: 2022
+title: Peraturan Pemerintah Nomor 24 Tahun 2022 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 24 Tahun 2019 tentang Ekonomi Kreatif
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 24 Tahun 2019 tentang Ekonomi Kreatif
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/216815/pp-no-24-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/211167/PP%20Nomor%2024%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2022_2022-07-12
+  kind: asli
+  source: official
+  date: '2022-07-12'
+  date_basis: tanggal_penetapan
+  text: pp_24_2022_2022-07-12.txt
+  pasal_count: 41
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46cda97275b222073c4d688abab07f5155847c983831bc51cd0f077234315444
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2022-07-12'
+lembaran_negara: 'LN.2022/No.151, TLN No.6802, jdih.setneg.go.id: 19 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN - PEREKONOMIAN - KOPERASI, UMKM
+bpk:
+  id: 216815
+  files:
+  - url: https://peraturan.bpk.go.id/Download/211167/PP%20Nomor%2024%20Tahun%202022.pdf
+    bpk_file_id: 211167
+    filename: PP Nomor 24 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_24_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46cda97275b222073c4d688abab07f5155847c983831bc51cd0f077234315444
+    bytes: 2882472
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

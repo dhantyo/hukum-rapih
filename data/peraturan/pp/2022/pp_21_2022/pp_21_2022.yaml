@@ -1,0 +1,70 @@
+id: pp_21_2022
+akn: /akn/id/act/pp/2022/21
+type: pp
+number: '21'
+year: 2022
+title: Peraturan Pemerintah Nomor 21 Tahun 2022 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 2 Tahun 2007 tentang Tata Cara Memperoleh Kehilangan Pembatalan Dan Memperoleh
+  Kembali Kewarganegaraan Republik Indonesia
+tentang: Perubahan atas Peraturan Pemerintah Nomor 2 Tahun 2007 tentang Tata Cara
+  Memperoleh Kehilangan Pembatalan Dan Memperoleh Kembali Kewarganegaraan Republik
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/211179/pp-no-21-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/205326/PP%20Nomor%2021%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2022_2022-05-31
+  kind: asli
+  source: official
+  date: '2022-05-31'
+  date_basis: tanggal_penetapan
+  text: pp_21_2022_2022-05-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 749cf81427c28b33768739fa100abd74f2c6d1949a615c71f7d73149a86d3989
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2022-05-31'
+tanggal_berlaku: '2022-05-31'
+lembaran_negara: 'LN.2022/No.130, TLN No.6798, jdih.setneg.go.id: 16 hlm.'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 211179
+  files:
+  - url: https://peraturan.bpk.go.id/Download/205326/PP%20Nomor%2021%20Tahun%202022.pdf
+    bpk_file_id: 205326
+    filename: PP Nomor 21 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_21_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 749cf81427c28b33768739fa100abd74f2c6d1949a615c71f7d73149a86d3989
+    bytes: 1435958
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_2_2007
+      citation: PP No. 2 Tahun 2007
+      tentang: Tata Cara Memperoleh Kehilangan Pembatalan Dan Memperoleh Kembali Kewarganegaraan
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/4722/pp-no-2-tahun-2007
+      note: null
+uji_materi: null

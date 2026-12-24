@@ -1,0 +1,67 @@
+id: pp_12_2022
+akn: /akn/id/act/pp/2022/12
+type: pp
+number: '12'
+year: 2022
+title: Peraturan Pemerintah Nomor 12 Tahun 2022 tentang Forum Koordinasi Pimpinan
+  di Daerah
+tentang: Forum Koordinasi Pimpinan di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/201605/pp-no-12-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/195564/PP%20Nomor%2012%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2022_2022-02-25
+  kind: asli
+  source: official
+  date: '2022-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_12_2022_2022-02-25.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cabd92081dff11f7c67262980b4e8c3d52750035f21051c6a166b69e0b6c229
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 141
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0375
+tanggal_pengundangan: '2022-02-25'
+tanggal_berlaku: '2022-02-25'
+lembaran_negara: 'LN.2022/No.54, TLN No.6770, jdih.setneg.go.id : 17 hlm.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 201605
+  files:
+  - url: https://peraturan.bpk.go.id/Download/195564/PP%20Nomor%2012%20Tahun%202022.pdf
+    bpk_file_id: 195564
+    filename: PP Nomor 12 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_12_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cabd92081dff11f7c67262980b4e8c3d52750035f21051c6a166b69e0b6c229
+    bytes: 1307133
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: pp_17_2018
+      citation: PP No. 17 Tahun 2018
+      tentang: Kecamatan
+      url: https://peraturan.bpk.go.id/Details/77921/pp-no-17-tahun-2018
+      note: PP ini mencabut Pasal 15, Pasal 16, dan Pasal 28 ayat (2) PP Nomor 17
+        Tahun 2018.
+uji_materi: null

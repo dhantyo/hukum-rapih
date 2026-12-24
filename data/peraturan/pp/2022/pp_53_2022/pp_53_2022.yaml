@@ -1,0 +1,62 @@
+id: pp_53_2022
+akn: /akn/id/act/pp/2022/53
+type: pp
+number: '53'
+year: 2022
+title: Peraturan Pemerintah Nomor 53 Tahun 2022 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Penjaminan Infrastruktur Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Penjaminan Infrastruktur Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/232977/pp-no-53-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/280227/PP%20Nomor%2053%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2022_2022-12-12
+  kind: asli
+  source: official
+  date: '2022-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_53_2022_2022-12-12.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1f65ee26adbab26817f440822214fd553004f49f71a03f46aefba3a203080e78
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0084
+tanggal_pengundangan: '2022-12-12'
+tanggal_berlaku: '2022-12-12'
+lembaran_negara: 'LN.2022/No.229, jdih.setneg.go.id: 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 232977
+  files:
+  - url: https://peraturan.bpk.go.id/Download/280227/PP%20Nomor%2053%20Tahun%202022.pdf
+    bpk_file_id: 280227
+    filename: PP Nomor 53 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_53_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1f65ee26adbab26817f440822214fd553004f49f71a03f46aefba3a203080e78
+    bytes: 326295
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

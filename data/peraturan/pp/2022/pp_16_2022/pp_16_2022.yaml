@@ -1,0 +1,77 @@
+id: pp_16_2022
+akn: /akn/id/act/pp/2022/16
+type: pp
+number: '16'
+year: 2022
+title: Peraturan Pemerintah Nomor 16 Tahun 2022 tentang Pemberian Tunjangan Hari Raya
+  dan Gaji Ketiga Belas kepada Aparatur Negara, Pensiunan, Penerima Pensiun, dan Penerima
+  Tunjangan Tahun 2022
+tentang: Pemberian Tunjangan Hari Raya dan Gaji Ketiga Belas kepada Aparatur Negara,
+  Pensiunan, Penerima Pensiun, dan Penerima Tunjangan Tahun 2022
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2022-04-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/206237/pp-no-16-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/200264/PP%20Nomor%2016%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2022_2022-04-13
+  kind: asli
+  source: official
+  date: '2022-04-13'
+  date_basis: tanggal_penetapan
+  text: pp_16_2022_2022-04-13.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9d59f42e079156bd3ec806137084d7f403fa8bebd8d0d57481f020c93f8b793d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2022-04-13'
+tanggal_berlaku: '2022-04-13'
+lembaran_negara: 'LN.2022/No.98, TLN No.6787, jdih.setkab.go.id: 21 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 206237
+  files:
+  - url: https://peraturan.bpk.go.id/Download/200264/PP%20Nomor%2016%20Tahun%202022.pdf
+    bpk_file_id: 200264
+    filename: PP Nomor 16 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_16_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9d59f42e079156bd3ec806137084d7f403fa8bebd8d0d57481f020c93f8b793d
+    bytes: 2848402
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_2023
+      citation: PP No. 15 Tahun 2023
+      tentang: Pemberian Tunjangan Hari Raya dan Gaji Ketiga Belas kepada Aparatur
+        Negara, Pensiunan, Penerima Pensiun, dan Penerima Tunjangan Tahun 2023
+      url: https://peraturan.bpk.go.id/Details/246381/pp-no-15-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_63_2021
+      citation: PP No. 63 Tahun 2021
+      tentang: Pemberian Tunjangan Hari Raya dan Gaji Ketiga Belas kepada Aparatur
+        Negara, Pensiunan, Penerima Pensiun, dan Penerima Tunjangan Tahun 2021
+      url: https://peraturan.bpk.go.id/Details/166183/pp-no-63-tahun-2021
+      note: null
+uji_materi: null

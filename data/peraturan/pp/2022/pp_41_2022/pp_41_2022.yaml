@@ -1,0 +1,60 @@
+id: pp_41_2022
+akn: /akn/id/act/pp/2022/41
+type: pp
+number: '41'
+year: 2022
+title: Peraturan Pemerintah Nomor 41 Tahun 2022 tentang Kawasan Ekonomi Khusus Sanur
+tentang: Kawasan Ekonomi Khusus Sanur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/230500/pp-no-41-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/242947/PP%20Nomor%2041%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2022_2022-11-01
+  kind: asli
+  source: official
+  date: '2022-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_41_2022_2022-11-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e7d6c929a77d3ed80eb4ff2a91c0e931c96cab836eef659f09b931f58b4a7b2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 56
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0383
+tanggal_pengundangan: '2022-11-01'
+tanggal_berlaku: '2022-11-01'
+lembaran_negara: 'LN.2022/No.211, TLN No.6828, jdih.setneg.go.id: 5 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN - KAWASAN EKONOMI
+  KHUSUS / KEK
+bpk:
+  id: 230500
+  files:
+  - url: https://peraturan.bpk.go.id/Download/242947/PP%20Nomor%2041%20Tahun%202022.pdf
+    bpk_file_id: 242947
+    filename: PP Nomor 41 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_41_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e7d6c929a77d3ed80eb4ff2a91c0e931c96cab836eef659f09b931f58b4a7b2
+    bytes: 665345
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

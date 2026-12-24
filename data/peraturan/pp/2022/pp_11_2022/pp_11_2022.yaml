@@ -1,0 +1,70 @@
+id: pp_11_2022
+akn: /akn/id/act/pp/2022/11
+type: pp
+number: '11'
+year: 2022
+title: Peraturan Pemerintah Nomor 11 Tahun 2022 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 4 Tahun 2016 tentang Pemasukan Ternak dan/atau Produk Hewan dalam Hal Tertentu
+  yang Berasal dari Negara atau Zona dalam Suatu Negara Asal Pemasukan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 4 Tahun 2016 tentang Pemasukan
+  Ternak dan/atau Produk Hewan dalam Hal Tertentu yang Berasal dari Negara atau Zona
+  dalam Suatu Negara Asal Pemasukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/200335/pp-no-11-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/194273/PP%20Nomor%2011%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2022_2022-02-24
+  kind: asli
+  source: official
+  date: '2022-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_11_2022_2022-02-24.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 34c7905a6a26f05b4acd2b30caaf6977a2e0da7eaaa627604a2efb6713d53ea3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2022-02-24'
+tanggal_berlaku: '2022-02-24'
+lembaran_negara: 'LN.2022/No.52, TLN No.6768, jdih.setneg.go.id : 6 hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 200335
+  files:
+  - url: https://peraturan.bpk.go.id/Download/194273/PP%20Nomor%2011%20Tahun%202022.pdf
+    bpk_file_id: 194273
+    filename: PP Nomor 11 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_11_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34c7905a6a26f05b4acd2b30caaf6977a2e0da7eaaa627604a2efb6713d53ea3
+    bytes: 539809
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_4_2016
+      citation: PP No. 4 Tahun 2016
+      tentang: Pemasukan Ternak dan/atau Produk Hewan Dalam Hal Tertentu yang Berasal
+        dari Negara atau Zona Dalam Suatu Negara Asal Pemasukan
+      url: https://peraturan.bpk.go.id/Details/5725/pp-no-4-tahun-2016
+      note: null
+uji_materi: null

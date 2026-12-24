@@ -1,0 +1,61 @@
+id: pp_22_2022
+akn: /akn/id/act/pp/2022/22
+type: pp
+number: '22'
+year: 2022
+title: Peraturan Pemerintah Nomor 22 Tahun 2022 tentang Penempatan dan Pelindungan
+  Awak Kapal Niaga Migran dan Awak Kapal Perikanan Migran
+tentang: Penempatan dan Pelindungan Awak Kapal Niaga Migran dan Awak Kapal Perikanan
+  Migran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/211685/pp-no-22-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/205858/PP%2022%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_2022_2022-06-08
+  kind: asli
+  source: official
+  date: '2022-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_22_2022_2022-06-08.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8cac8106750a1fb1ceb93e3cd3e227a9d7f733fb9f81b84be2a8cb92aeaa967d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2022-06-08'
+tanggal_berlaku: '2022-06-08'
+lembaran_negara: 'LN.2022/No.132, TLN No.6799, jdih.setneg.go.id: 34 hlm.'
+subjek: KETENAGAKERJAAN - PERIKANAN DAN KELAUTAN
+bpk:
+  id: 211685
+  files:
+  - url: https://peraturan.bpk.go.id/Download/205858/PP%2022%20Tahun%202022.pdf
+    bpk_file_id: 205858
+    filename: PP 22 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_22_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8cac8106750a1fb1ceb93e3cd3e227a9d7f733fb9f81b84be2a8cb92aeaa967d
+    bytes: 2784199
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,72 @@
+id: pp_50_2022
+akn: /akn/id/act/pp/2022/50
+type: pp
+number: '50'
+year: 2022
+title: Peraturan Pemerintah Nomor 50 Tahun 2022 tentang Tata Cara Pelaksanaan Hak
+  dan Pemenuhan Kewajiban Perpajakan
+tentang: Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban Perpajakan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/232952/pp-no-50-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/280141/PP%20Nomor%2050%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2022_2022-12-12
+  kind: asli
+  source: official
+  date: '2022-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_50_2022_2022-12-12.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52164e0e8d3b50dde96cb0d72eb6e5ea7c9ffadac7fad2e39c4544d70d550a8b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2022-12-12'
+tanggal_berlaku: '2022-12-12'
+lembaran_negara: 'LN.2022/No.226, TLN No.6834, jdih.setneg.go.id: 69 hlm.'
+subjek: PERPAJAKAN
+bpk:
+  id: 232952
+  files:
+  - url: https://peraturan.bpk.go.id/Download/280141/PP%20Nomor%2050%20Tahun%202022.pdf
+    bpk_file_id: 280141
+    filename: PP Nomor 50 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_50_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52164e0e8d3b50dde96cb0d72eb6e5ea7c9ffadac7fad2e39c4544d70d550a8b
+    bytes: 13435578
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_74_2011
+      citation: PP No. 74 Tahun 2011
+      tentang: Tata Cara Pelaksanaan Hak Dan Pemenuhan Kewajiban Perpajakan
+      url: https://peraturan.bpk.go.id/Details/5207/pp-no-74-tahun-2011
+      note: null
+    Mencabut sebagian:
+    - id: pp_9_2021
+      citation: PP No. 9 Tahun 2021
+      tentang: Perlakuan Perpajakan Untuk Mendukung Kemudahan Berusaha
+      url: https://peraturan.bpk.go.id/Details/161839/pp-no-9-tahun-2021
+      note: Pasal 6 dan Pasal 9 PP Nomor 9 Tahun 2021 dicabut dengan PP ini
+uji_materi: null

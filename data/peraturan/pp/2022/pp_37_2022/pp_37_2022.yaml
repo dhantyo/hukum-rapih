@@ -1,0 +1,71 @@
+id: pp_37_2022
+akn: /akn/id/act/pp/2022/37
+type: pp
+number: '37'
+year: 2022
+title: Peraturan Pemerintah Nomor 37 Tahun 2022 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Negeri Surabaya
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Negeri Surabaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/230383/pp-no-37-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/240999/PP%20Nomor%2037%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2022_2022-10-20
+  kind: asli
+  source: official
+  date: '2022-10-20'
+  date_basis: tanggal_penetapan
+  text: pp_37_2022_2022-10-20.txt
+  pasal_count: 109
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 068c592b513e9643a3fe4dad5444f0e9d01f9b0cc91420ac0116a2bb989034e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 348
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0279
+tanggal_pengundangan: '2022-10-20'
+tanggal_berlaku: '2022-10-20'
+lembaran_negara: 'LN.2022/No.198, TLN No.6825, jdih.setneg.go.id: 60 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 230383
+  files:
+  - url: https://peraturan.bpk.go.id/Download/240999/PP%20Nomor%2037%20Tahun%202022.pdf
+    bpk_file_id: 240999
+    filename: PP Nomor 37 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_37_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 068c592b513e9643a3fe4dad5444f0e9d01f9b0cc91420ac0116a2bb989034e6
+    bytes: 4492801
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permen Ristekdikti No. 79 Tahun 2017
+      tentang: Statuta Universitas Negeri Surabaya
+      url: https://peraturan.bpk.go.id/Details/141118/permen-ristekdikti-no-79-tahun-2017
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 15 Tahun 2016
+      tentang: Organisasi Dan Tata Kerja Universitas Negeri Surabaya
+      url: https://peraturan.bpk.go.id/Details/141243/permen-ristekdikti-no-15-tahun-2016
+      note: null
+uji_materi: null

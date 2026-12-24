@@ -1,0 +1,71 @@
+id: pp_36_2022
+akn: /akn/id/act/pp/2022/36
+type: pp
+number: '36'
+year: 2022
+title: Peraturan Pemerintah Nomor 36 Tahun 2022 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Negeri Semarang
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Negeri Semarang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/230382/pp-no-36-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/240958/PP%20Nomor%2036%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2022_2022-10-20
+  kind: asli
+  source: official
+  date: '2022-10-20'
+  date_basis: tanggal_penetapan
+  text: pp_36_2022_2022-10-20.txt
+  pasal_count: 109
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e9172b6f682f6428097c57d58b8a57c965f262fc6c27a36f0263e8b9cfe8fac9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 77
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2022-10-20'
+tanggal_berlaku: '2022-10-20'
+lembaran_negara: 'LN.2022/No.197, TLN No.6824, jdih.setneg.go.id: 59 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 230382
+  files:
+  - url: https://peraturan.bpk.go.id/Download/240958/PP%20Nomor%2036%20Tahun%202022.pdf
+    bpk_file_id: 240958
+    filename: PP Nomor 36 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_36_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e9172b6f682f6428097c57d58b8a57c965f262fc6c27a36f0263e8b9cfe8fac9
+    bytes: 4403363
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permen Ristekdikti No. 49 Tahun 2016
+      tentang: Statuta Universitas Negeri Semarang
+      url: https://peraturan.bpk.go.id/Details/141296/permen-ristekdikti-no-49-tahun-2016
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 23 Tahun 2015
+      tentang: Organisasi Dan Tata Kerja Universitas Negeri Semarang
+      url: https://peraturan.bpk.go.id/Details/141998/permen-ristekdikti-no-23-tahun-2015
+      note: null
+uji_materi: null

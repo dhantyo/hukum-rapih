@@ -1,0 +1,77 @@
+id: pp_38_2022
+akn: /akn/id/act/pp/2022/38
+type: pp
+number: '38'
+year: 2022
+title: Peraturan Pemerintah Nomor 38 Tahun 2022 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Syiah Kuala
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Syiah Kuala
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/230387/pp-no-38-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/241070/PP%20Nomor%2038%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2022_2022-10-20
+  kind: asli
+  source: official
+  date: '2022-10-20'
+  date_basis: tanggal_penetapan
+  text: pp_38_2022_2022-10-20.txt
+  pasal_count: 107
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95f68b837f8dae80b8c00a8f85e1f398fd38ba09421b52ce82cd8f62e197b77d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 90
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0075
+tanggal_pengundangan: '2022-10-20'
+tanggal_berlaku: '2022-10-20'
+lembaran_negara: 'LN.2022/No.199, TLN No.6826, jdih.setneg.go.id: 57 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 230387
+  files:
+  - url: https://peraturan.bpk.go.id/Download/241070/PP%20Nomor%2038%20Tahun%202022.pdf
+    bpk_file_id: 241070
+    filename: PP Nomor 38 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_38_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95f68b837f8dae80b8c00a8f85e1f398fd38ba09421b52ce82cd8f62e197b77d
+    bytes: 4404525
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permen Ristekdikti No. 99 Tahun 2016
+      tentang: Statuta Universitas Syiah Kuala
+      url: https://peraturan.bpk.go.id/Details/141860/permen-ristekdikti-no-99-tahun-2016
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 124 Tahun 2016
+      tentang: Perubahan Atas Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi
+        Nomor 48 Tahun 2015 Tentang Organisasi Dan Tata Kerja Universitas Syiah Kuala
+      url: https://peraturan.bpk.go.id/Details/141911/permen-ristekdikti-no-124-tahun-2016
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 48 Tahun 2015
+      tentang: Organisasi Dan Tata Kerja Universitas Syiah Kuala
+      url: https://peraturan.bpk.go.id/Details/141913/permen-ristekdikti-no-48-tahun-2015
+      note: null
+uji_materi: null

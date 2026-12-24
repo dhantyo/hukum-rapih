@@ -1,0 +1,60 @@
+id: pp_8_2022
+akn: /akn/id/act/pp/2022/8
+type: pp
+number: '8'
+year: 2022
+title: Peraturan Pemerintah Nomor 8 Tahun 2022 tentang Koordinasi Penyelenggaraan
+  Ibadah Haji
+tentang: Koordinasi Penyelenggaraan Ibadah Haji
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/197964/pp-no-8-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/191851/PP%20Nomor%208%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2022_2022-02-09
+  kind: asli
+  source: official
+  date: '2022-02-09'
+  date_basis: tanggal_penetapan
+  text: pp_8_2022_2022-02-09.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c6f82a5589a759f09e2e513c3f2a802526e96f1029269bb5299c951eda0ab5a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2022-02-09'
+tanggal_berlaku: '2022-02-09'
+lembaran_negara: 'LN.2022/No.38, TLN No.6765, jdih.setneg.go.id: 15 hlm.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 197964
+  files:
+  - url: https://peraturan.bpk.go.id/Download/191851/PP%20Nomor%208%20Tahun%202022.pdf
+    bpk_file_id: 191851
+    filename: PP Nomor 8 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_8_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c6f82a5589a759f09e2e513c3f2a802526e96f1029269bb5299c951eda0ab5a
+    bytes: 906949
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_20_2022
+akn: /akn/id/act/pp/2022/20
+type: pp
+number: '20'
+year: 2022
+title: Peraturan Pemerintah Nomor 20 Tahun 2022 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 84 Tahun 2014 tentang Penjualan Barang Milik Negara/Daerah Berupa Kendaraan
+  Perorangan Dinas
+tentang: Perubahan atas Peraturan Pemerintah Nomor 84 Tahun 2014 tentang Penjualan
+  Barang Milik Negara/Daerah Berupa Kendaraan Perorangan Dinas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/210576/pp-no-20-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/204697/PP%20Nomor%2020%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_2022_2022-05-20
+  kind: asli
+  source: official
+  date: '2022-05-20'
+  date_basis: tanggal_penetapan
+  text: pp_20_2022_2022-05-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 830f39ef2ba5aa653a66832f1a61ab49920684c0517c974421cfd29fcfb6eb2f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2022-05-20'
+tanggal_berlaku: '2022-05-20'
+lembaran_negara: 'LN.2022/No.127, TLN No.6797, jdih.setneg.go.id: 15 hlm.'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 210576
+  files:
+  - url: https://peraturan.bpk.go.id/Download/204697/PP%20Nomor%2020%20Tahun%202022.pdf
+    bpk_file_id: 204697
+    filename: PP Nomor 20 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_20_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 830f39ef2ba5aa653a66832f1a61ab49920684c0517c974421cfd29fcfb6eb2f
+    bytes: 1341953
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_84_2014
+      citation: PP No. 84 Tahun 2014
+      tentang: Penjualan Barang Milik Negara Daerah Berupa Kendaraan Perorangan Dinas
+      url: https://peraturan.bpk.go.id/Details/5528/pp-no-84-tahun-2014
+      note: null
+uji_materi: null

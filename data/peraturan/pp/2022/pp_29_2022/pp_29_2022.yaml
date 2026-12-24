@@ -1,0 +1,76 @@
+id: pp_29_2022
+akn: /akn/id/act/pp/2022/29
+type: pp
+number: '29'
+year: 2022
+title: Peraturan Pemerintah Nomor 29 Tahun 2022 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 10 Tahun 2014 tentang Persyaratan dan Tata Cara Penetapan Lembaga Pelaksana
+  Penjaminan Resi Gudang
+tentang: Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 2014 tentang Persyaratan
+  dan Tata Cara Penetapan Lembaga Pelaksana Penjaminan Resi Gudang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/224436/pp-no-29-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/219049/PP%20Nomor%2029%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_2022_2022-09-09
+  kind: asli
+  source: official
+  date: '2022-09-09'
+  date_basis: tanggal_penetapan
+  text: pp_29_2022_2022-09-09.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e26ce3988a2860d23411244aa6175eae1a97d35ccfac22d175eeb8dc51a0a375
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2022-09-09'
+tanggal_berlaku: '2022-09-09'
+lembaran_negara: 'LN.2022/No.176, TLN No.6815, jdih.setneg.go.id: 4 hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 224436
+  files:
+  - url: https://peraturan.bpk.go.id/Download/219049/PP%20Nomor%2029%20Tahun%202022.pdf
+    bpk_file_id: 219049
+    filename: PP Nomor 29 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_29_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e26ce3988a2860d23411244aa6175eae1a97d35ccfac22d175eeb8dc51a0a375
+    bytes: 373570
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_1_2016
+      citation: PP No. 1 Tahun 2016
+      tentang: Lembaga Pelaksana Penjaminan Sistem Resi Gudang
+      url: https://peraturan.bpk.go.id/Details/5722/pp-no-1-tahun-2016
+      note: null
+    Mengubah:
+    - id: pp_10_2014
+      citation: PP No. 10 Tahun 2014
+      tentang: Persyaratan dan Tata Cara Penetapan Lembaga Pelaksana Penjaminan Resi
+        Gudang
+      url: https://peraturan.bpk.go.id/Details/5447/pp-no-10-tahun-2014
+      note: null
+uji_materi: null

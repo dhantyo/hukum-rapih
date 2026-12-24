@@ -1,0 +1,69 @@
+id: pp_33_2022
+akn: /akn/id/act/pp/2022/33
+type: pp
+number: '33'
+year: 2022
+title: Peraturan Pemerintah Nomor 33 Tahun 2022 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Semen Indonesia Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Semen Indonesia Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-09-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/228908/pp-no-33-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/223741/PP%20Nomor%2033%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2022_2022-09-21
+  kind: asli
+  source: official
+  date: '2022-09-21'
+  date_basis: tanggal_penetapan
+  text: pp_33_2022_2022-09-21.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c5c89b5461f6f961e2f6c7cfb36327eb8d77752ed3f03419748169ec15ffd1d8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2022-09-21'
+tanggal_berlaku: '2022-09-21'
+lembaran_negara: 'LN.2022/No.187, jdih.setneg.go.id: 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 228908
+  files:
+  - url: https://peraturan.bpk.go.id/Download/223741/PP%20Nomor%2033%20Tahun%202022.pdf
+    bpk_file_id: 223741
+    filename: PP Nomor 33 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_33_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c5c89b5461f6f961e2f6c7cfb36327eb8d77752ed3f03419748169ec15ffd1d8
+    bytes: 463406
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_10_1978
+      citation: PP No. 10 Tahun 1978
+      tentang: Penyertaan Modal Negara Republik Indonesia Ke Dalam Perseroan Terbatas
+        Semen Baturaja Yang Bergerak Di Bidang Industri Semen
+      url: https://peraturan.bpk.go.id/Details/66914/pp-no-10-tahun-1978
+      note: null
+uji_materi: null

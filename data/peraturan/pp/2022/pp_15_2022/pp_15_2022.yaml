@@ -1,0 +1,70 @@
+id: pp_15_2022
+akn: /akn/id/act/pp/2022/15
+type: pp
+number: '15'
+year: 2022
+title: Peraturan Pemerintah Nomor 15 Tahun 2022 tentang Perlakuan Perpajakan dan/atau
+  Penerimaan Negara Bukan Pajak di Bidang Usaha Pertambangan Batubara
+tentang: Perlakuan Perpajakan dan/atau Penerimaan Negara Bukan Pajak di Bidang Usaha
+  Pertambangan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/206051/pp-no-15-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/200076/PP%20Nomor%2015%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2022_2022-04-11
+  kind: asli
+  source: official
+  date: '2022-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_15_2022_2022-04-11.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03f0795830c2de66b50861c958c4ab4027d5b15b099a94c2eb337580ff5bf9e8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 130
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0141
+tanggal_pengundangan: '2022-04-11'
+tanggal_berlaku: '2022-04-18'
+lembaran_negara: 'LN.2022/No.90, TLN No.6786, jdih.setneg.go.id: 29 hlm.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+  - PERPAJAKAN
+bpk:
+  id: 206051
+  files:
+  - url: https://peraturan.bpk.go.id/Download/200076/PP%20Nomor%2015%20Tahun%202022.pdf
+    bpk_file_id: 200076
+    filename: PP Nomor 15 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_15_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03f0795830c2de66b50861c958c4ab4027d5b15b099a94c2eb337580ff5bf9e8
+    bytes: 3185887
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_18_2025
+      citation: PP No. 18 Tahun 2025
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 15 Tahun 2022 tentang Perlakuan
+        Perpajakan dan/atau Penerimaan Negara Bukan Pajak di Bidang Usaha Pertambangan
+        Batubara
+      url: https://peraturan.bpk.go.id/Details/320043/pp-no-18-tahun-2025
+      note: null
+uji_materi: null
