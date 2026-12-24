@@ -1,0 +1,72 @@
+id: perpres_86_2006
+akn: /akn/id/act/perpres/2006/86
+type: perpres
+number: '86'
+year: 2006
+title: Peraturan Presiden Nomor 86 Tahun 2006 tentang Pemberian Jaminan Pemerintah
+  Untuk Percepatan Pembangunan Pembangkit Tenaga Listrik yang Menggunakan Batubara
+tentang: Pemberian Jaminan Pemerintah Untuk Percepatan Pembangunan Pembangkit Tenaga
+  Listrik yang Menggunakan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42020/perpres-no-86-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71138/PERPRES%20No.86%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2006_2006-10-18
+  kind: asli
+  source: official
+  date: '2006-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2006_2006-10-18.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: efbe6f902a35ff35a4bd069122db6e4f3d96e130e22849b16a67b3fa08c6e563
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+tanggal_berlaku: '2006-10-18'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71138/PERPRES%20No.86%20TH%202006.pdf
+    bpk_file_id: 71138
+    filename: PERPRES No.86 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_86_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: efbe6f902a35ff35a4bd069122db6e4f3d96e130e22849b16a67b3fa08c6e563
+    bytes: 29697
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_91_2007
+      citation: PERPRES No. 91 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 86 Tahun 2006 tentang Pemberian
+        Jaminan Pemerintah untuk Percepatan Pembangunan Pembangkit Tenaga Listrik
+        yang Menggunakan Batubara
+      url: https://peraturan.bpk.go.id/Details/42142/perpres-no-91-tahun-2007
+      note: null
+    Mencabut sebagian:
+    - id: null
+      citation: KEPPRES No. 59 Tahun 1972
+      tentang: Penerimaan Kredit Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/78262/keppres-no-59-tahun-1972
+      note: Dengan berlakunya Peraturan Presiden ini, Keputusan Presiden Nomor 59
+        Tahun 1972 tentang Penerimaan Kredit Luar Negeri, sepanjang menyangkut pembangunan
+        proyek yang dilaksanakan oleh PT Perusahaan Listrik Negara (Persero) sebagaimana
+        dimaksud dalam Pasal 1, dinyatakan tidak berlaku.
+uji_materi: null

@@ -1,0 +1,54 @@
+id: perpres_93_2006
+akn: /akn/id/act/perpres/2006/93
+type: perpres
+number: '93'
+year: 2006
+title: Peraturan Presiden Nomor 93 Tahun 2006 tentang Rincian Anggaran Belanja Pemerintah
+  Pusat Tahun Anggaran 2007
+tentang: Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2007
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42027/perpres-no-93-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71144/PERPRES%20No.93%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_93_2006_2006-11-30
+  kind: asli
+  source: official
+  date: '2006-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_93_2006_2006-11-30.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7dd46e1938c89ff0fb609f3549943eea884f1fa8303eb22bb99ac08aab8a0d78
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2006-11-30'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42027
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71144/PERPRES%20No.93%20TH%202006.pdf
+    bpk_file_id: 71144
+    filename: PERPRES No.93 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_93_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7dd46e1938c89ff0fb609f3549943eea884f1fa8303eb22bb99ac08aab8a0d78
+    bytes: 46252
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

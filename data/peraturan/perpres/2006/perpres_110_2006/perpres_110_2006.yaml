@@ -1,0 +1,64 @@
+id: perpres_110_2006
+akn: /akn/id/act/perpres/2006/110
+type: perpres
+number: '110'
+year: 2006
+title: Peraturan Presiden Nomor 110 Tahun 2006 tentang Honorarium Bagi Ketua, Wakil
+  Ketua, dan Anggota Badan Nasional Sertifikasi Profesi
+tentang: Honorarium Bagi Ketua, Wakil Ketua, dan Anggota Badan Nasional Sertifikasi
+  Profesi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42039/perpres-no-110-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/72199/PRPS%20NO%20110%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_110_2006_2006
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_110_2006_2006.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b601fb9a5e5601b6642e39f7acc2b21d71be629df75cb6a2e607f11c832527b6
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9909
+lembaran_negara: 'LLSETKAB : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42039
+  files:
+  - url: https://peraturan.bpk.go.id/Download/72199/PRPS%20NO%20110%20TH%202006.pdf
+    bpk_file_id: 72199
+    filename: PRPS NO 110 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_110_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b601fb9a5e5601b6642e39f7acc2b21d71be629df75cb6a2e607f11c832527b6
+    bytes: 39630
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_20_2021
+      citation: PERPRES No. 20 Tahun 2021
+      tentang: Hak Keuangan dan Fasilitas Bagi Ketua, Wakil Ketua, dan Anggota Badan
+        Nasional Sertifikasi Profesi
+      url: https://peraturan.bpk.go.id/Details/164850/perpres-no-20-tahun-2021
+      note: null
+uji_materi: null

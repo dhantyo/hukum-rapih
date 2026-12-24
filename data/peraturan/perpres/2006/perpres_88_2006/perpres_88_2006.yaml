@@ -1,0 +1,64 @@
+id: perpres_88_2006
+akn: /akn/id/act/perpres/2006/88
+type: perpres
+number: '88'
+year: 2006
+title: Peraturan Presiden Nomor 88 Tahun 2006 tentang Tunjangan Risiko Bahaya Keselamatan
+  dan Kesehatan dalam Penyelenggaraan Pemasyarakatan Bagi Pegawai Negeri Sipil yang
+  diangkat Sebagai Petugas Pemasyarakatan
+tentang: Tunjangan Risiko Bahaya Keselamatan dan Kesehatan dalam Penyelenggaraan Pemasyarakatan
+  Bagi Pegawai Negeri Sipil yang diangkat Sebagai Petugas Pemasyarakatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-10-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42022/perpres-no-88-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/75338/PERPRES%20No.88%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2006_2006-10-26
+  kind: asli
+  source: official
+  date: '2006-10-26'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2006_2006-10-26.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 770005fa2822c849440bd90c2a3f5bf2e351a440b9c9858ec4cf0ca68c943764
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2006-10-26'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42022
+  files:
+  - url: https://peraturan.bpk.go.id/Download/75338/PERPRES%20No.88%20TH%202006.pdf
+    bpk_file_id: 75338
+    filename: PERPRES No.88 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_88_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 770005fa2822c849440bd90c2a3f5bf2e351a440b9c9858ec4cf0ca68c943764
+    bytes: 104613
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_40_2011
+      citation: PERPRES No. 40 Tahun 2011
+      tentang: Tunjangan Kinerja bagi Pegawai di Lingkungan Kementerian Hukum dan
+        Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/41204/perpres-no-40-tahun-2011
+      note: null
+uji_materi: null

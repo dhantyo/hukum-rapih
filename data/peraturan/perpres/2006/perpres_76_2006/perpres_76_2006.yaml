@@ -1,0 +1,67 @@
+id: perpres_76_2006
+akn: /akn/id/act/perpres/2006/76
+type: perpres
+number: '76'
+year: 2006
+title: Peraturan Presiden Nomor 76 Tahun 2006 tentang Perubahan Peraturan Presiden
+  Nomor 34 Tahun 2005 Tentang Susunan Organisasi dan Tata Kerja Serta Hak Keuangan
+  Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe
+  Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara
+tentang: Perubahan Peraturan Presiden Nomor 34 Tahun 2005 Tentang Susunan Organisasi
+  dan Tata Kerja Serta Hak Keuangan Badan Rehabilitasi dan Rekonstruksi Wilayah dan
+  Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi
+  Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42010/perpres-no-76-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71050/PERPRES%20No.76%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2006_2006-07-19
+  kind: asli
+  source: official
+  date: '2006-07-19'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2006_2006-07-19.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59e51054fa63792b0e9acc87ba3631833b20798a2857ed47479c8baa1cd66864
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_berlaku: '2006-07-19'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 42010
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71050/PERPRES%20No.76%20TH%202006.pdf
+    bpk_file_id: 71050
+    filename: PERPRES No.76 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_76_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59e51054fa63792b0e9acc87ba3631833b20798a2857ed47479c8baa1cd66864
+    bytes: 58576
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_34_2005
+      citation: PERPRES No. 34 Tahun 2005
+      tentang: Susunan Organisasi dan Tata Kerja Serta Hak Keuangan Badan Rehabilitasi
+        dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam
+        dan Kepulauan Nias Provinsi Sumatera Utara
+      url: https://peraturan.bpk.go.id/Details/42567/perpres-no-34-tahun-2005
+      note: null
+uji_materi: null

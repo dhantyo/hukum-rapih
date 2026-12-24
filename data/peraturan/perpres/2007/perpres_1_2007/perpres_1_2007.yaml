@@ -1,0 +1,61 @@
+id: perpres_1_2007
+akn: /akn/id/act/perpres/2007/1
+type: perpres
+number: '1'
+year: 2007
+title: Peraturan Presiden Nomor 1 Tahun 2007 tentang Pengesahan, Pengundangan, Dan
+  Penyebarluasan Peraturan Perundang-Undangan
+tentang: Pengesahan, Pengundangan, Dan Penyebarluasan Peraturan Perundang-Undangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68771/perpres-no-1-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59187/PERPRES%20NO%201%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2007_2007-01-25
+  kind: asli
+  source: official
+  date: '2007-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2007_2007-01-25.txt
+  pasal_count: 36
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 37a69ea6f0b2eeeacf48ca79140547c60f298c7b300527ee4dc50e5c264d43bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_berlaku: '2007-01-25'
+lembaran_negara: 'LN.2007 , LL SETNEG : 20 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 68771
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59187/PERPRES%20NO%201%20TH%202007.pdf
+    bpk_file_id: 59187
+    filename: PERPRES NO 1 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_1_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37a69ea6f0b2eeeacf48ca79140547c60f298c7b300527ee4dc50e5c264d43bf
+    bytes: 127634
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_87_2014
+      citation: PERPRES No. 87 Tahun 2014
+      tentang: Peraturan Pelaksanaan Undang-undang Nomor 12 Tahun 2011 Tentang Pembentukan
+        Peraturan Perundang-undangan
+      url: https://peraturan.bpk.go.id/Details/41581/perpres-no-87-tahun-2014
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: perpres_112_2006
+akn: /akn/id/act/perpres/2006/112
+type: perpres
+number: '112'
+year: 2006
+title: Peraturan Presiden Nomor 112 Tahun 2006 tentang Tim Nasional Pembakuan Nama
+  Rupabumi
+tentang: Tim Nasional Pembakuan Nama Rupabumi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42041/perpres-no-112-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/73189/PRPS%20NO%20112%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_112_2006_2006-12-29
+  kind: asli
+  source: official
+  date: '2006-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_112_2006_2006-12-29.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 83514682f2571aa112db6cd7f3832b1272f367b7d32326dfab2ea22377433776
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_berlaku: '2006-12-29'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 42041
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73189/PRPS%20NO%20112%20TH%202006.pdf
+    bpk_file_id: 73189
+    filename: PRPS NO 112 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_112_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 83514682f2571aa112db6cd7f3832b1272f367b7d32326dfab2ea22377433776
+    bytes: 49883
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_116_2016
+      citation: PERPRES No. 116 Tahun 2016
+      tentang: Pembubaran Badan Benih Nasional, Badan Pengendalian Bimbingan Massal,
+        Dewan Pemantapan Ketahanan Ekonomi Dan Keuangan, Komite Pengarah Pengembangan
+        Kawasan Ekonomi Khusus Di Pulau Batam, Pulau Bintan, Dan Pulau Karimun, Tim
+        Nasional Pembakuan Nama Rupabumi, Dewan Kelautan Indonesia, Dewan Nasional
+        Kawasan Perdagangan Bebas Dan Pelabuhan Bebas, Badan Koordinasi Penataan Ruang
+        Nasional, Dan Komisi Nasional Pengendalian Zoonosis
+      url: https://peraturan.bpk.go.id/Details/41020/perpres-no-116-tahun-2016
+      note: null
+uji_materi: null

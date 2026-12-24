@@ -1,0 +1,55 @@
+id: perpres_100_2006
+akn: /akn/id/act/perpres/2006/100
+type: perpres
+number: '100'
+year: 2006
+title: Peraturan Presiden Nomor 100 Tahun 2006 tentang Penyelesaian Administrasi Kepegawaian
+  Bagi Pegawai Negeri Sipil Korban Konflik dan/atau Terlibat dalam Gerakan Aceh Merdeka
+tentang: Penyelesaian Administrasi Kepegawaian Bagi Pegawai Negeri Sipil Korban Konflik
+  dan/atau Terlibat dalam Gerakan Aceh Merdeka
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42031/perpres-no-100-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71152/PRPS%20NO%20100%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2006_2006-12-12
+  kind: asli
+  source: official
+  date: '2006-12-12'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2006_2006-12-12.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6a591afd877a28cbbc02fb9c2b47056b1e8cf853b48c8de124dba921c51c8600
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_berlaku: '2006-12-12'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42031
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71152/PRPS%20NO%20100%20TH%202006.pdf
+    bpk_file_id: 71152
+    filename: PRPS NO 100 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_100_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6a591afd877a28cbbc02fb9c2b47056b1e8cf853b48c8de124dba921c51c8600
+    bytes: 67123
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
