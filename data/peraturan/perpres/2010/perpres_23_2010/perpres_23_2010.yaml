@@ -1,0 +1,68 @@
+id: perpres_23_2010
+akn: /akn/id/act/perpres/2010/23
+type: perpres
+number: '23'
+year: 2010
+title: Peraturan Presiden Nomor 23 Tahun 2010 tentang Badan Narkotika Nasional
+tentang: Badan Narkotika Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41042/perpres-no-23-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69745/perpres%20No.23%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2010_2010-04-12
+  kind: asli
+  source: official
+  date: '2010-04-12'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2010_2010-04-12.txt
+  pasal_count: 74
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 678eadb1e1447e9ad9fb66127b4ceb053a153dbfb71e57035ef1028651d6d02a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_berlaku: '2010-04-12'
+lembaran_negara: 'LL SETKAB : 33 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41042
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69745/perpres%20No.23%20Tahun%202010.pdf
+    bpk_file_id: 69745
+    filename: perpres No.23 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_23_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 678eadb1e1447e9ad9fb66127b4ceb053a153dbfb71e57035ef1028651d6d02a
+    bytes: 88566
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_47_2019
+      citation: PERPRES No. 47 Tahun 2019
+      tentang: Perubahan atas Peraturan Presiden Nomor 23 Tahun 2010 tentang Badan
+        Narkotika Nasional
+      url: https://peraturan.bpk.go.id/Details/111891/perpres-no-47-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_83_2007
+      citation: PERPRES No. 83 Tahun 2007
+      tentang: Badan Narkotika Nasional, Badan Narkotika Provinsi, dan Badan Narkotika
+        Kabupaten/Kota
+      url: https://peraturan.bpk.go.id/Details/42136/perpres-no-83-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_22_2010
+akn: /akn/id/act/perpres/2010/22
+type: perpres
+number: '22'
+year: 2010
+title: Peraturan Presiden Nomor 22 Tahun 2010 tentang Program Indonesia Emas
+tentang: Program Indonesia Emas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41041/perpres-no-22-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69744/perpres%20No.22%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2010_2010-03-27
+  kind: asli
+  source: official
+  date: '2010-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2010_2010-03-27.txt
+  pasal_count: 47
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: daf04ff54fee69aa6aace96eddaa83d6f3c9a89478cf7271f5dbbc7f39d5a3f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_berlaku: '2010-03-27'
+lembaran_negara: 'LL SETKAB : 23 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41041
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69744/perpres%20No.22%20Tahun%202010.pdf
+    bpk_file_id: 69744
+    filename: perpres No.22 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_22_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: daf04ff54fee69aa6aace96eddaa83d6f3c9a89478cf7271f5dbbc7f39d5a3f0
+    bytes: 84640
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_95_2017
+      citation: PERPRES No. 95 Tahun 2017
+      tentang: Peningkatan Prestasi Olahraga Nasional
+      url: https://peraturan.bpk.go.id/Details/73199/perpres-no-95-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: perpres_15_2016
+      citation: PERPRES No. 15 Tahun 2016
+      tentang: Perubahan atas Peraturan Presiden Nomor 22 Tahun 2010 Tentang Program
+        Indonesia Emas
+      url: https://peraturan.bpk.go.id/Details/39759/perpres-no-15-tahun-2016
+      note: null
+uji_materi: null

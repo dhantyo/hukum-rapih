@@ -1,0 +1,61 @@
+id: perpres_16_2010
+akn: /akn/id/act/perpres/2010/16
+type: perpres
+number: '16'
+year: 2010
+title: Peraturan Presiden Nomor 16 Tahun 2010 tentang Penggunaan Bahasa Indonesia
+  dalam Pidato Resmi Presiden dan/atau Wakil Presiden Serta Pejabat Negara Lainnya
+tentang: Penggunaan Bahasa Indonesia dalam Pidato Resmi Presiden dan/atau Wakil Presiden
+  Serta Pejabat Negara Lainnya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41039/perpres-no-16-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69731/Perpres%20No.16%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2010_2010-03-01
+  kind: asli
+  source: official
+  date: '2010-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2010_2010-03-01.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71c9cbf76d9c9195ec4101cfa13af9c5d3957647f9d016368799b9ae4fd20873
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_berlaku: '2010-03-01'
+lembaran_negara: 'LL SETKAB : 9 HLM'
+subjek: KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41039
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69731/Perpres%20No.16%20Tahun%202010.pdf
+    bpk_file_id: 69731
+    filename: Perpres No.16 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_16_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71c9cbf76d9c9195ec4101cfa13af9c5d3957647f9d016368799b9ae4fd20873
+    bytes: 43094
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_63_2019
+      citation: PERPRES No. 63 Tahun 2019
+      tentang: Penggunaan Bahasa Indonesia
+      url: https://peraturan.bpk.go.id/Details/121661/perpres-no-63-tahun-2019
+      note: null
+uji_materi: null

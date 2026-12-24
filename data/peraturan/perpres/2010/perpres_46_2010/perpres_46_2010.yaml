@@ -1,0 +1,67 @@
+id: perpres_46_2010
+akn: /akn/id/act/perpres/2010/46
+type: perpres
+number: '46'
+year: 2010
+title: Peraturan Presiden Nomor 46 Tahun 2010 tentang Badan Nasional Penanggulangan
+  Terorisme
+tentang: Badan Nasional Penanggulangan Terorisme
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-07-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41087/perpres-no-46-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69843/Perpres%20No.46%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2010_2010-07-16
+  kind: asli
+  source: official
+  date: '2010-07-16'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2010_2010-07-16.txt
+  pasal_count: 50
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5a96d48278ff7ebb81a3e0b81424189a24a378f1726a74d2477bca6c24f4970e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_berlaku: '2010-07-16'
+lembaran_negara: 'LL SETKAB : 19 HLM'
+subjek: TERORISME - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41087
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69843/Perpres%20No.46%20Tahun%202010.pdf
+    bpk_file_id: 69843
+    filename: Perpres No.46 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_46_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5a96d48278ff7ebb81a3e0b81424189a24a378f1726a74d2477bca6c24f4970e
+    bytes: 85971
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_9_2026
+      citation: Perpres No. 9 Tahun 2026
+      tentang: Badan Nasional Penanggulangan Terorisme
+      url: https://peraturan.bpk.go.id/Details/347933/perpres-no-9-tahun-2026
+      note: null
+    Diubah dengan:
+    - id: perpres_12_2012
+      citation: PERPRES No. 12 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 46 Tahun 2010 tentang Badan
+        Nasional Penanggulangan Terorisme
+      url: https://peraturan.bpk.go.id/Details/41255/perpres-no-12-tahun-2012
+      note: null
+uji_materi: null

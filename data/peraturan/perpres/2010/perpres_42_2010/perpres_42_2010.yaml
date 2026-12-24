@@ -1,0 +1,61 @@
+id: perpres_42_2010
+akn: /akn/id/act/perpres/2010/42
+type: perpres
+number: '42'
+year: 2010
+title: Peraturan Presiden Nomor 42 Tahun 2010 tentang Komite Kebijakan Industri Pertahanan
+tentang: Komite Kebijakan Industri Pertahanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41090/perpres-no-42-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69835/Perpres%20No.42%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2010_2010-06-17
+  kind: asli
+  source: official
+  date: '2010-06-17'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2010_2010-06-17.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 70d03fc2b16adf70dae27ad28ce4fd663ffd566aceda50aa79020f3d3ab2c5fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2010-06-17'
+lembaran_negara: 'LL SETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERTAHANAN DAN KEAMANAN, MILITER - DASAR PEMBENTUKAN KEMENTERIAN
+  / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41090
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69835/Perpres%20No.42%20Tahun%202010.pdf
+    bpk_file_id: 69835
+    filename: Perpres No.42 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_42_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 70d03fc2b16adf70dae27ad28ce4fd663ffd566aceda50aa79020f3d3ab2c5fd
+    bytes: 56695
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_59_2013
+      citation: PERPRES No. 59 Tahun 2013
+      tentang: Organisasi, Tata Kerja, dan Sekretariat Komite Kebijakan Industri Pertahanan
+      url: https://peraturan.bpk.go.id/Details/41429/perpres-no-59-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_11_2010
+akn: /akn/id/act/perpres/2010/11
+type: perpres
+number: '11'
+year: 2010
+title: Peraturan Presiden Nomor 11 Tahun 2010 tentang Kerja Sama Pemerintah Aceh dengan
+  Lembaga atau Badan di Luar Negeri
+tentang: Kerja Sama Pemerintah Aceh dengan Lembaga atau Badan di Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41035/perpres-no-11-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69717/Perpres%20No.11%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2010_2010-01-28
+  kind: asli
+  source: official
+  date: '2010-01-28'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2010_2010-01-28.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8d3e13f82627c757b38a0ebad43410b3f876c4717336d93431652cd3e1a973f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_berlaku: '2010-01-28'
+lembaran_negara: 'LL SETKAB : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - HUBUNGAN INTERNASIONAL / KERJA SAMA
+  INTERNASIONAL
+bpk:
+  id: 41035
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69717/Perpres%20No.11%20Tahun%202010.pdf
+    bpk_file_id: 69717
+    filename: Perpres No.11 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_11_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8d3e13f82627c757b38a0ebad43410b3f876c4717336d93431652cd3e1a973f
+    bytes: 43311
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

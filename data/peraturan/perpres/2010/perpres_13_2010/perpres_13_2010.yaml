@@ -1,0 +1,89 @@
+id: perpres_13_2010
+akn: /akn/id/act/perpres/2010/13
+type: perpres
+number: '13'
+year: 2010
+title: Peraturan Presiden Nomor 13 Tahun 2010 tentang Perubahan atas Peraturan Presiden
+  Nomor 67 Tahun 2005 tentang Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan
+  Infrastruktur
+tentang: Perubahan atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama Pemerintah
+  dengan Badan Usaha dalam Penyediaan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41037/perpres-no-13-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69722/Perpres%20No.13%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2010_2010-01-28
+  kind: asli
+  source: official
+  date: '2010-01-28'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2010_2010-01-28.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f849e21bf48790104e6a23e778659d57eef1bd20f3dd01834e11560c947d5ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_berlaku: '2010-01-28'
+lembaran_negara: 'LL SETKAB : 16 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 41037
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69722/Perpres%20No.13%20Tahun%202010.pdf
+    bpk_file_id: 69722
+    filename: Perpres No.13 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_13_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f849e21bf48790104e6a23e778659d57eef1bd20f3dd01834e11560c947d5ac
+    bytes: 229454
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69723/Perpres%20No.13%20Tahun%202010%20-%20Lampiran.pdf
+    bpk_file_id: 69723
+    filename: Perpres No.13 Tahun 2010 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_13_2010_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c69a77c144b2149dcd33cbfe21c2cc740474791247befde48854b9e903cd5ba9
+    bytes: 82102
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2015
+      citation: PERPRES No. 38 Tahun 2015
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41764/perpres-no-38-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_66_2013
+      citation: PERPRES No. 66 Tahun 2013
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha Dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41436/perpres-no-66-tahun-2013
+      note: null
+    - id: perpres_56_2011
+      citation: PERPRES No. 56 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41175/perpres-no-56-tahun-2011
+      note: null
+    Mengubah:
+    - id: perpres_67_2005
+      citation: PERPRES No. 67 Tahun 2005
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/42594/perpres-no-67-tahun-2005
+      note: null
+uji_materi: null

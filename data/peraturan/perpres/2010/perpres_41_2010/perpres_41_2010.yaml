@@ -1,0 +1,68 @@
+id: perpres_41_2010
+akn: /akn/id/act/perpres/2010/41
+type: perpres
+number: '41'
+year: 2010
+title: Peraturan Presiden Nomor 41 Tahun 2010 tentang Kebijakan Umum Pertahanan Negara
+  Tahun 2010-2014
+tentang: Kebijakan Umum Pertahanan Negara Tahun 2010-2014
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41089/perpres-no-41-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69831/Perpres%20No.41%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_41_2010_2010-06-17
+  kind: asli
+  source: official
+  date: '2010-06-17'
+  date_basis: tanggal_penetapan
+  text: perpres_41_2010_2010-06-17.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e7bd800cdebd10e44e2fee6d26cf56837e505d5c40b903a0b28f08160a3e955
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+tanggal_berlaku: '2010-06-17'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41089
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69831/Perpres%20No.41%20Tahun%202010.pdf
+    bpk_file_id: 69831
+    filename: Perpres No.41 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_41_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e7bd800cdebd10e44e2fee6d26cf56837e505d5c40b903a0b28f08160a3e955
+    bytes: 71124
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69832/Perpres%20No.41%20tahun%202010%20-%20Lamp.pdf
+    bpk_file_id: 69832
+    filename: Perpres No.41 tahun 2010 - Lamp.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_41_2010_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba4e1cb83e21ab8e52c7ecc60fd03f0b5a291f9dad54d4270b40eade00e0dc5f
+    bytes: 120448
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_7_2008
+      citation: PERPRES No. 7 Tahun 2008
+      tentang: Kebijakan Umum Pertahanan Negara
+      url: https://peraturan.bpk.go.id/Details/42194/perpres-no-7-tahun-2008
+      note: null
+uji_materi: null

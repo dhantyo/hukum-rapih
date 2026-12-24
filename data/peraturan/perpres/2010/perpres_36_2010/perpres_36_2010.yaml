@@ -1,0 +1,85 @@
+id: perpres_36_2010
+akn: /akn/id/act/perpres/2010/36
+type: perpres
+number: '36'
+year: 2010
+title: Peraturan Presiden Nomor 36 Tahun 2010 tentang Daftar Bidang Usaha yang Tertutup
+  dan Bidang Usaha yang Terbuka dengan Persyaratan di Bidang Penanaman Modal
+tentang: Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan Persyaratan
+  di Bidang Penanaman Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40390/perpres-no-36-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/30051/PERPRES%20Nomor%2036%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_36_2010_2010-05-25
+  kind: asli
+  source: official
+  date: '2010-05-25'
+  date_basis: tanggal_penetapan
+  text: perpres_36_2010_2010-05-25.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52490dd778abd7529c92bf477bca866210f9be65011a512d388bed0f32d7a3f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2010-05-25'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 40390
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30051/PERPRES%20Nomor%2036%20Tahun%202010.pdf
+    bpk_file_id: 30051
+    filename: PERPRES Nomor 36 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_36_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52490dd778abd7529c92bf477bca866210f9be65011a512d388bed0f32d7a3f0
+    bytes: 45865
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69819/Perpres%20No.36%20Tahun%202010%20-%20Lamp.rar
+    bpk_file_id: 69819
+    filename: Perpres No.36 Tahun 2010 - Lamp.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_36_2010_2_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54cf001cb7316946b893b156837a4d726ad09137db66a262c806fbf8eb26853c
+    bytes: 573327
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_39_2014
+      citation: PERPRES No. 39 Tahun 2014
+      tentang: Daftar Bidang Usaha Yang Tertutup Dan Bidang Usaha Yang Terbuka Dengan
+        Persyaratan Di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/40388/perpres-no-39-tahun-2014
+      note: null
+    Mencabut:
+    - id: perpres_77_2007
+      citation: PERPRES No. 77 Tahun 2007
+      tentang: Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan
+        Persyaratan di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42133/perpres-no-77-tahun-2007
+      note: null
+    - id: perpres_111_2007
+      citation: PERPRES No. 111 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 77 Tahun 2007 tentang Daftar
+        Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan Persyaratan
+        di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42156/perpres-no-111-tahun-2007
+      note: null
+uji_materi: null

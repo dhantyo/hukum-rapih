@@ -1,0 +1,55 @@
+id: perpres_28_2010
+akn: /akn/id/act/perpres/2010/28
+type: perpres
+number: '28'
+year: 2010
+title: Peraturan Presiden Nomor 28 Tahun 2010 tentang Tata Cara Pengangkatan dan Pemberhentian
+  Anggota Komisi Pengawas Haji Indonesia
+tentang: Tata Cara Pengangkatan dan Pemberhentian Anggota Komisi Pengawas Haji Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41047/perpres-no-28-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69765/Perpres%20No.28%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2010_2010-05-11
+  kind: asli
+  source: official
+  date: '2010-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2010_2010-05-11.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f90754b3fd61eecc1b5320709440425860db09603b40b1449a1869649311c0bc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_berlaku: '2010-05-11'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41047
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69765/Perpres%20No.28%20Tahun%202010.pdf
+    bpk_file_id: 69765
+    filename: Perpres No.28 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_28_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f90754b3fd61eecc1b5320709440425860db09603b40b1449a1869649311c0bc
+    bytes: 54912
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

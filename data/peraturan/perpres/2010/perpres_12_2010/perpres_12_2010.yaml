@@ -1,0 +1,60 @@
+id: perpres_12_2010
+akn: /akn/id/act/perpres/2010/12
+type: perpres
+number: '12'
+year: 2010
+title: Peraturan Presiden Nomor 12 Tahun 2010 tentang Badan Nasional Pengelola Perbatasan
+tentang: Badan Nasional Pengelola Perbatasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41036/perpres-no-12-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69719/Perpres%20No.12%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2010_2010-01-28
+  kind: asli
+  source: official
+  date: '2010-01-28'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2010_2010-01-28.txt
+  pasal_count: 25
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 43d5ad9aa46ea1d705156caa3a1c6adb6334194cbe5d4f21c9cc51681fb8b1b5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_berlaku: '2010-01-28'
+lembaran_negara: 'LL SETKAB : 15 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41036
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69719/Perpres%20No.12%20Tahun%202010.pdf
+    bpk_file_id: 69719
+    filename: Perpres No.12 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_12_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 43d5ad9aa46ea1d705156caa3a1c6adb6334194cbe5d4f21c9cc51681fb8b1b5
+    bytes: 53138
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_44_2017
+      citation: PERPRES No. 44 Tahun 2017
+      tentang: Perubahan atas Peraturan Presiden No.12 Tahun 2010 tentang Badan Nasional
+        Pengelola Perbatasan
+      url: https://peraturan.bpk.go.id/Details/62231/perpres-no-44-tahun-2017
+      note: null
+uji_materi: null

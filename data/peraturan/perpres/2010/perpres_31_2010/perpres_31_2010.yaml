@@ -1,0 +1,73 @@
+id: perpres_31_2010
+akn: /akn/id/act/perpres/2010/31
+type: perpres
+number: '31'
+year: 2010
+title: Peraturan Presiden Nomor 31 Tahun 2010 tentang Komite Ekonomi Nasional
+tentang: Komite Ekonomi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41049/perpres-no-31-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69776/Perpres%20No.31%20tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2010_2010-05-20
+  kind: asli
+  source: official
+  date: '2010-05-20'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2010_2010-05-20.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96cdea57249b243ceb522994e727391f9f871cba6e2dcc07fc7b452e8ca5212f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+tanggal_berlaku: '2010-05-20'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41049
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69776/Perpres%20No.31%20tahun%202010.pdf
+    bpk_file_id: 69776
+    filename: Perpres No.31 tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_31_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96cdea57249b243ceb522994e727391f9f871cba6e2dcc07fc7b452e8ca5212f
+    bytes: 57900
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_163_2014
+      citation: PERPRES No. 163 Tahun 2014
+      tentang: Pembubaran Komite Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/41681/perpres-no-163-tahun-2014
+      note: null
+    Diubah dengan:
+    - id: perpres_14_2013
+      citation: PERPRES No. 14 Tahun 2013
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 31 Tahun 2010 tentang
+        Komite Ekonomi Sosial
+      url: https://peraturan.bpk.go.id/Details/41383/perpres-no-14-tahun-2013
+      note: null
+    - id: perpres_22_2012
+      citation: PERPRES No. 22 Tahun 2012
+      tentang: Perubahan Atas Peraturan Presiden Nomor 31 Tahun 2010 Tentang Komite
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/41265/perpres-no-22-tahun-2012
+      note: null
+uji_materi: null

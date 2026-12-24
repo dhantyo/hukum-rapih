@@ -1,0 +1,63 @@
+id: perpres_26_2010
+akn: /akn/id/act/perpres/2010/26
+type: perpres
+number: '26'
+year: 2010
+title: Peraturan Presiden Nomor 26 Tahun 2010 tentang Transparansi Pendapatan Negara
+  dan Pendapatan Daerah yang Diperoleh dari Industri Ekstraktif
+tentang: Transparansi Pendapatan Negara dan Pendapatan Daerah yang Diperoleh dari
+  Industri Ekstraktif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41045/perpres-no-26-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69761/Perpres%20No.26%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_2010_2010-04-23
+  kind: asli
+  source: official
+  date: '2010-04-23'
+  date_basis: tanggal_penetapan
+  text: perpres_26_2010_2010-04-23.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d455f8dd2802e952412781ea381dd304e9153f1f38ba7fe42f92864285505d8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_berlaku: '2010-04-23'
+lembaran_negara: 'LL SETKAB : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+  - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41045
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69761/Perpres%20No.26%20Tahun%202010.pdf
+    bpk_file_id: 69761
+    filename: Perpres No.26 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_26_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d455f8dd2802e952412781ea381dd304e9153f1f38ba7fe42f92864285505d8
+    bytes: 63356
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2020
+      citation: PERPRES No. 82 Tahun 2020
+      tentang: Komite Penanganan Corona Virus Disease 2019 (COVID-19) dan Pemulihan
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
+      note: null
+uji_materi: null

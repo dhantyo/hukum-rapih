@@ -1,0 +1,70 @@
+id: perpres_50_2010
+akn: /akn/id/act/perpres/2010/50
+type: perpres
+number: '50'
+year: 2010
+title: Peraturan Presiden Nomor 50 Tahun 2010 tentang Satuan Tugas Unit Polisi Berseragam
+  (Formed Police Unit /FPU) Indonesia dalam Misi Pemeliharaan Perdamaian di Darfur,
+  Sudan
+tentang: Satuan Tugas Unit Polisi Berseragam (Formed Police Unit /FPU) Indonesia dalam
+  Misi Pemeliharaan Perdamaian di Darfur, Sudan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41107/perpres-no-50-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69849/Perpres%20No.50%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2010_2010-07-19
+  kind: asli
+  source: official
+  date: '2010-07-19'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2010_2010-07-19.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 88bc442c9bb96f2e140984d290e1d8b062eab464010444fbabf7eb8cce7f3577
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2010-07-19'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 41107
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69849/Perpres%20No.50%20Tahun%202010.pdf
+    bpk_file_id: 69849
+    filename: Perpres No.50 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_50_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 88bc442c9bb96f2e140984d290e1d8b062eab464010444fbabf7eb8cce7f3577
+    bytes: 113658
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 4 Tahun 2008
+      tentang: Satuan Tugas Unit Polisi Berseragam (Formed Police Unit/FPU Indonesia
+        Dalam Misi Pemeliharaan Perdamaian Di Darfur, Sudan
+      url: https://peraturan.bpk.go.id/Details/55440/keppres-no-4-tahun-2008-satuan-tugas-unit-polisi-berseragam-formed-police-unitfp
+      note: null
+    - id: null
+      citation: Keppres No. 23 Tahun 2008
+      tentang: Penambahan Pasukan Satuan Tugas Unit Polisi Berseragam (Formed Police
+        Unit/FPU) Indonesia Dalam Misi Pemeliharaan Perdamaian Di Darfur, Sudan
+      url: https://peraturan.bpk.go.id/Details/55459/keppres-no-23-tahun-2008-penambahan-pasukan-satuan-tugas-unit-polisi-berseragam
+      note: null
+uji_materi: null

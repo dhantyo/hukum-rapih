@@ -1,0 +1,53 @@
+id: perpres_21_2010
+akn: /akn/id/act/perpres/2010/21
+type: perpres
+number: '21'
+year: 2010
+title: Peraturan Presiden Nomor 21 Tahun 2010 tentang Pengawasan Ketenagakerjaan
+tentang: Pengawasan Ketenagakerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41040/perpres-no-21-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69742/perpres%20No.21%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2010_2010-03-19
+  kind: asli
+  source: official
+  date: '2010-03-19'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2010_2010-03-19.txt
+  pasal_count: 39
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e67fcdae0faf597ec9127b52e098d47b71fa7bd54454d7e00ff6c062ee7e0ab4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_berlaku: '2010-03-19'
+lembaran_negara: 'LL SETKAB : 19 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 41040
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69742/perpres%20No.21%20Tahun%202010.pdf
+    bpk_file_id: 69742
+    filename: perpres No.21 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_21_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e67fcdae0faf597ec9127b52e098d47b71fa7bd54454d7e00ff6c062ee7e0ab4
+    bytes: 77785
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
