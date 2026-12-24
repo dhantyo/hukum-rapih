@@ -1,0 +1,61 @@
+id: pp_19_1956
+akn: /akn/id/act/pp/1956/19
+type: pp
+number: '19'
+year: 1956
+title: Peraturan Pemerintah Nomor 19 Tahun 1956 tentang Tambahan Peraturan Pemerintah
+  No. 9 Tahun 1954 Dengan Pasal 81a
+tentang: Tambahan Peraturan Pemerintah No. 9 Tahun 1954 Dengan Pasal 81a
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76986/pp-no-19-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67977/PP%20No.%2019%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1956_1956-07-26
+  kind: asli
+  source: official
+  date: '1956-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_19_1956_1956-07-26.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f19ad5c01b030c6b1e783a4511cd06efb42f6d518544f9139597630aebb68fbf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-08-22'
+tanggal_berlaku: '1956-07-26'
+lembaran_negara: 'LN. 1956/No. 34, TLN. No. 1032, LLBPHN : 2 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 76986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67977/PP%20No.%2019%20Tahun%201956.pdf
+    bpk_file_id: 67977
+    filename: PP No. 19 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_19_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f19ad5c01b030c6b1e783a4511cd06efb42f6d518544f9139597630aebb68fbf
+    bytes: 24722
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_9_1954
+      citation: PP No. 9 Tahun 1954
+      tentang: Penyelenggaraan Undang-Undang Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/77300/pp-no-9-tahun-1954
+      note: null
+uji_materi: null

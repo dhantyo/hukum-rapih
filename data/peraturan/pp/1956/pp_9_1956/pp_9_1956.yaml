@@ -1,0 +1,64 @@
+id: pp_9_1956
+akn: /akn/id/act/pp/1956/9
+type: pp
+number: '9'
+year: 1956
+title: Peraturan Pemerintah Nomor 9 Tahun 1956 tentang Perjalanan Luar Negeri Tenaga
+  Bangsa Asing
+tentang: Perjalanan Luar Negeri Tenaga Bangsa Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76959/pp-no-9-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67950/PP%20No.%209%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1956_1956-03-19
+  kind: asli
+  source: official
+  date: '1956-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_9_1956_1956-03-19.txt
+  pasal_count: 20
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57ea74c0e8444739fe243ec5e54c337bda1434e7f3bd8abf39f3d72ec403211b
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 8
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-03-22'
+tanggal_berlaku: '1956-03-22'
+lembaran_negara: 'LN. 1956/No. 15, TLN. No. 972, LLBPHN : 7 HLM'
+subjek: KETENAGAKERJAAN - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 76959
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67950/PP%20No.%209%20Tahun%201956.pdf
+    bpk_file_id: 67950
+    filename: PP No. 9 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_9_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57ea74c0e8444739fe243ec5e54c337bda1434e7f3bd8abf39f3d72ec403211b
+    bytes: 44938
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Koninklijk Besluit tanggal 22 Juni 1916 No. 13 beserta "Overtochtsreglement",
+        yang terlampir pada Koninklijk Besluit itu (Staatsblad 1916 No. 605)
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

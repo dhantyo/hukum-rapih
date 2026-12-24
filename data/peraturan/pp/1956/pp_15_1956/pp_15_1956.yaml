@@ -1,0 +1,74 @@
+id: pp_15_1956
+akn: /akn/id/act/pp/1956/15
+type: pp
+number: '15'
+year: 1956
+title: Peraturan Pemerintah Nomor 15 Tahun 1956 tentang Dewan Ekonomi dan Perencanaan
+tentang: Dewan Ekonomi dan Perencanaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1956-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76971/pp-no-15-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67962/PP%20No.%2015%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1956_1956-06-06
+  kind: asli
+  source: official
+  date: '1956-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_15_1956_1956-06-06.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 464638a4ee069dcbee2e145389afede8c408418f8f69592d5b6651cecf1ad6df
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-06-13'
+tanggal_berlaku: '1956-06-13'
+lembaran_negara: 'LN. 1956/no. 28, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76971
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67962/PP%20No.%2015%20Tahun%201956.pdf
+    bpk_file_id: 67962
+    filename: PP No. 15 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_15_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 464638a4ee069dcbee2e145389afede8c408418f8f69592d5b6651cecf1ad6df
+    bytes: 25606
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_1957
+      citation: PP No. 34 Tahun 1957
+      tentang: Dewan Ekonomi dan Pembangunan
+      url: https://peraturan.bpk.go.id/Details/76728/pp-no-34-tahun-1957
+      note: null
+    Mencabut:
+    - id: pp_2_1952
+      citation: PP No. 2 Tahun 1952
+      tentang: Dewan Perancang Negara
+      url: https://peraturan.bpk.go.id/Details/77433/pp-no-2-tahun-1952
+      note: null
+    - id: null
+      citation: Keputusan Presiden Republik Indonesia No. 51 tahun 1955 (Berita-Negara
+        tahun 1955 No. 30) yang telah diubah dengan Keputusan Presiden Republik Indonesia
+        No. 192 tahun 1955 (Berita-Negara tahun 1955 No. 84).
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

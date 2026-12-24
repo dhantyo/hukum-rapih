@@ -1,0 +1,57 @@
+id: pp_3_1956
+akn: /akn/id/act/pp/1956/3
+type: pp
+number: '3'
+year: 1956
+title: Peraturan Pemerintah Nomor 3 Tahun 1956 tentang Penetapan Besarnya Pemungutan
+  Termaksud dalam Pasal 11 "Krosok Ordonnantie 1937" (Lembaran-Negara 1937 No. 604)
+  Untuk Tahun 1956
+tentang: Penetapan Besarnya Pemungutan Termaksud dalam Pasal 11 "Krosok Ordonnantie
+  1937" (Lembaran-Negara 1937 No. 604) Untuk Tahun 1956
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-02-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76927/pp-no-3-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67918/PP%20No.%203%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1956_1956-02-16
+  kind: asli
+  source: official
+  date: '1956-02-16'
+  date_basis: tanggal_penetapan
+  text: pp_3_1956_1956-02-16.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 011ae42ad6e37fa31d33d612cfd79146938eae3e303b1ca8a68212b1efaeb9d5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-02-29'
+tanggal_berlaku: '1956-01-01'
+lembaran_negara: 'LN. 1956/No. 6, TLN. No. 958, LLBPHN : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 76927
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67918/PP%20No.%203%20Tahun%201956.pdf
+    bpk_file_id: 67918
+    filename: PP No. 3 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_3_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 011ae42ad6e37fa31d33d612cfd79146938eae3e303b1ca8a68212b1efaeb9d5
+    bytes: 25464
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

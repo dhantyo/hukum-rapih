@@ -1,0 +1,63 @@
+id: pp_13_1956
+akn: /akn/id/act/pp/1956/13
+type: pp
+number: '13'
+year: 1956
+title: Peraturan Pemerintah Nomor 13 Tahun 1956 tentang Pengubahan Bedrijfsreglementeringsverordening
+  Textielbedrijven 1940
+tentang: Pengubahan Bedrijfsreglementeringsverordening Textielbedrijven 1940
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76968/pp-no-13-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67959/PP%20No.%2013%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1956_1956-03-19
+  kind: asli
+  source: official
+  date: '1956-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_13_1956_1956-03-19.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d01422cdf357cfa665ad8aae5295eb9a6ecf8977e6a2d2da23124d2e8f8503a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-03-26'
+tanggal_berlaku: '1956-03-19'
+lembaran_negara: 'LN. 1956/No. 24, TLN. No. 976, LLBPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 76968
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67959/PP%20No.%2013%20Tahun%201956.pdf
+    bpk_file_id: 67959
+    filename: PP No. 13 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_13_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d01422cdf357cfa665ad8aae5295eb9a6ecf8977e6a2d2da23124d2e8f8503a
+    bytes: 24504
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: null
+      citation: Bedrijfsreglementeringsverordening Textielbedrijven 1940 (Staatsblad
+        1940 NO. 518 sebagai sejak telah.dirubah dan ditambah terakhir dengan Lembaran-Negara
+        1951 No. 73)
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_30_1956
+akn: /akn/id/act/pp/1956/30
+type: pp
+number: '30'
+year: 1956
+title: Peraturan Pemerintah Nomor 30 Tahun 1956 tentang Tambahan Peraturan Pemerintah
+  Cukai Tembakau (Staatsblad 1932 No. 560)
+tentang: Tambahan Peraturan Pemerintah Cukai Tembakau (Staatsblad 1932 No. 560)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-11-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77006/pp-no-30-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67997/PP%20No.%2030%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1956_1956-11-07
+  kind: asli
+  source: official
+  date: '1956-11-07'
+  date_basis: tanggal_penetapan
+  text: pp_30_1956_1956-11-07.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca9275a6cbef2d453b332488a7185e689e5f25956e136004cb28ebf6524daef6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-11-24'
+tanggal_berlaku: '1956-11-24'
+lembaran_negara: 'LN. 1956/No. 61, TLN. No. 1093, LLBPHN : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 77006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67997/PP%20No.%2030%20Tahun%201956.pdf
+    bpk_file_id: 67997
+    filename: PP No. 30 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_30_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca9275a6cbef2d453b332488a7185e689e5f25956e136004cb28ebf6524daef6
+    bytes: 27789
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_54_1959
+      citation: PP No. 54 Tahun 1959
+      tentang: Pengubahan dan Tambahan Tabaks-Accijns-Verordening (Staatsblad 1932
+        NO. 560)
+      url: https://peraturan.bpk.go.id/Details/76162/pp-no-54-tahun-1959
+      note: null
+uji_materi: null

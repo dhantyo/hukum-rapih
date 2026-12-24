@@ -1,0 +1,65 @@
+id: pp_7_1957
+akn: /akn/id/act/pp/1957/7
+type: pp
+number: '7'
+year: 1957
+title: Peraturan Pemerintah Nomor 7 Tahun 1957 tentang Susunan Kementerian Pertahanan
+tentang: Susunan Kementerian Pertahanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1957-01-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76660/pp-no-7-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/67563/PP%20No.%20007%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1957_1957-01-30
+  kind: asli
+  source: official
+  date: '1957-01-30'
+  date_basis: tanggal_penetapan
+  text: pp_7_1957_1957-01-30.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 865ec99e8884534195d52eef20e5ebd3ccdead273f89fd2fa4da1e4199b1a72b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1957-02-13'
+tanggal_berlaku: '1957-02-13'
+lembaran_negara: 'LN. 1957/No. 14, TLN. No. 1168, LLBPHN : 7 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 76660
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67563/PP%20No.%20007%20Tahun%201957.pdf
+    bpk_file_id: 67563
+    filename: PP No. 007 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_7_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 865ec99e8884534195d52eef20e5ebd3ccdead273f89fd2fa4da1e4199b1a72b
+    bytes: 42775
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_11_1955
+      citation: PP No. 11 Tahun 1955
+      tentang: Gabungan Kepala-Kepala Staf
+      url: https://peraturan.bpk.go.id/Details/77103/pp-no-11-tahun-1955
+      note: null
+    - id: pp_35_1953
+      citation: PP No. 35 Tahun 1953
+      tentang: Susunan dan Pimpinan Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/77798/pp-no-35-tahun-1953
+      note: null
+uji_materi: null

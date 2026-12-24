@@ -1,0 +1,64 @@
+id: pp_6_1957
+akn: /akn/id/act/pp/1957/6
+type: pp
+number: '6'
+year: 1957
+title: Peraturan Pemerintah Nomor 6 Tahun 1957 tentang Tunjangan Yang Bersifat Pensiun
+  Kepada Bekas Pemegang Jabatan Presiden dan Wakil
+tentang: Tunjangan Yang Bersifat Pensiun Kepada Bekas Pemegang Jabatan Presiden dan
+  Wakil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1957-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/84717/pp-no-6-tahun-1957
+source_pdf_url: https://peraturan.bpk.go.id/Download/75541/PP%20No.%20006%20Tahun%201957.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1957_1957-02-06
+  kind: asli
+  source: official
+  date: '1957-02-06'
+  date_basis: tanggal_penetapan
+  text: pp_6_1957_1957-02-06.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44c7383a2cfd0b4b0b826bff6997dba1793cc8c64a894e7eafa91be6590f310c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '1957-02-08'
+tanggal_berlaku: '1956-12-01'
+lembaran_negara: 'LN 1957/ No. 13, LL Setneg : 5 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 84717
+  files:
+  - url: https://peraturan.bpk.go.id/Download/75541/PP%20No.%20006%20Tahun%201957.pdf
+    bpk_file_id: 75541
+    filename: PP No. 006 Tahun 1957.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1957/pp_6_1957.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44c7383a2cfd0b4b0b826bff6997dba1793cc8c64a894e7eafa91be6590f310c
+    bytes: 32002
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_1978
+      citation: PP No. 5 Tahun 1978
+      tentang: Kedudukan Keuangan Presiden Dan Wakil Presiden Serta Bekas Presiden
+        Dan Bekas Wakil Presiden Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/66901/pp-no-5-tahun-1978
+      note: null
+uji_materi: null

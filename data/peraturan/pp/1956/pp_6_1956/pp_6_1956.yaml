@@ -1,0 +1,55 @@
+id: pp_6_1956
+akn: /akn/id/act/pp/1956/6
+type: pp
+number: '6'
+year: 1956
+title: Peraturan Pemerintah Nomor 6 Tahun 1956 tentang Urusan Pembelian Minyak Kayu
+  Putih
+tentang: Urusan Pembelian Minyak Kayu Putih
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76953/pp-no-6-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67944/PP%20No.%206%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1956_1956-02-07
+  kind: asli
+  source: official
+  date: '1956-02-07'
+  date_basis: tanggal_penetapan
+  text: pp_6_1956_1956-02-07.txt
+  pasal_count: 18
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 501322eaf6557a9d582f477f59076e9b4f65fe9fe578be987166e86c97537f96
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-03-05'
+tanggal_berlaku: '1956-03-05'
+lembaran_negara: 'LN. 1956/No. 9, TLN. No. 961, LLBPHN : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 76953
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67944/PP%20No.%206%20Tahun%201956.pdf
+    bpk_file_id: 67944
+    filename: PP No. 6 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_6_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 501322eaf6557a9d582f477f59076e9b4f65fe9fe578be987166e86c97537f96
+    bytes: 37680
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
