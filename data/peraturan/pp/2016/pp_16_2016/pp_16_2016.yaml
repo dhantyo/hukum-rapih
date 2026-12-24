@@ -1,0 +1,58 @@
+id: pp_16_2016
+akn: /akn/id/act/pp/2016/16
+type: pp
+number: '16'
+year: 2016
+title: Peraturan Pemerintah Nomor 16 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan Persero PT Perusahaan
+  Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5737/pp-no-16-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27214/PP%20Nomor%2016%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2016_2016-05-25
+  kind: asli
+  source: official
+  date: '2016-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_16_2016_2016-05-25.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afc16c3daf8a63baab8e7223e9a616faadac26cf13bc1f87481bb056f9a59c94
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-05-27'
+tanggal_berlaku: '2016-05-27'
+lembaran_negara: 'LN.2016/NO.104, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 5737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27214/PP%20Nomor%2016%20Tahun%202016.pdf
+    bpk_file_id: 27214
+    filename: PP Nomor 16 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_16_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afc16c3daf8a63baab8e7223e9a616faadac26cf13bc1f87481bb056f9a59c94
+    bytes: 1055955
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

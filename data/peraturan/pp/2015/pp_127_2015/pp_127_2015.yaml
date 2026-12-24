@@ -1,0 +1,63 @@
+id: pp_127_2015
+akn: /akn/id/act/pp/2015/127
+type: pp
+number: '127'
+year: 2015
+title: Peraturan Pemerintah Nomor 127 Tahun 2015 tentang Perubahan Atas Peraturan
+  Pemerintah Nomor 57 Tahun 2008 Tentang Perusahaan Penerbit Surat Berharga Syariah
+  Negara Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 57 Tahun 2008 Tentang Perusahaan
+  Penerbit Surat Berharga Syariah Negara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5706/pp-no-127-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28517/PP%20Nomor%20127%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_127_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_127_2015_2015-12-28.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9e3293a0919c1369a6c17f3b539d60cfb889de5de4594fa49d046e582eaecc7b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 350, LL SETNEG : 4 HLM'
+subjek: FIDUSIA DAN LEMBAGA PEMBIAYAAN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28517/PP%20Nomor%20127%20Tahun%202015.pdf
+    bpk_file_id: 28517
+    filename: PP Nomor 127 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_127_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9e3293a0919c1369a6c17f3b539d60cfb889de5de4594fa49d046e582eaecc7b
+    bytes: 149640
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_57_2008
+      citation: PP No. 57 Tahun 2008
+      tentang: Pendirian Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia
+      url: https://peraturan.bpk.go.id/Details/4873/pp-no-57-tahun-2008
+      note: null
+uji_materi: null

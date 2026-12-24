@@ -1,0 +1,74 @@
+id: pp_123_2015
+akn: /akn/id/act/pp/2015/123
+type: pp
+number: '123'
+year: 2015
+title: Peraturan Pemerintah Nomor 123 Tahun 2015 tentang Perubahan Atas Peraturan
+  Pemerintah Nomor 131 Tahun 2000 Tentang Pajak Penghasilan Atas Bunga Deposito Dan
+  Tabungan Serta Diskonto Sertifikat Bank Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 131 Tahun 2000 Tentang Pajak Penghasilan
+  Atas Bunga Deposito Dan Tabungan Serta Diskonto Sertifikat Bank Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5702/pp-no-123-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28482/PP%20Nomor%20123%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_123_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_123_2015_2015-12-28.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cb91324b39e036f984967b3fb68317b63a4507c4ef409a966280c796908041d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 346, TLN No. 5803, LL SETNEG : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERPAJAKAN
+bpk:
+  id: 5702
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28482/PP%20Nomor%20123%20Tahun%202015.pdf
+    bpk_file_id: 28482
+    filename: PP Nomor 123 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_123_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cb91324b39e036f984967b3fb68317b63a4507c4ef409a966280c796908041d
+    bytes: 231876
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_22_2024
+      citation: PP No. 22 Tahun 2024
+      tentang: Perlakuan Pajak Penghasilan atas Penghasilan dari Penempatan Devisa
+        Hasil Ekspor Sumber Daya Alam pada Instrumen Moneter dan/atau Instrumen Keuangan
+        Tertentu di Indonesia
+      url: https://peraturan.bpk.go.id/Details/286310/pp-no-22-tahun-2024
+      note: Ketentuan Pasal 2 yang mengatur mengenai pengenaan Pajak Penghasilan atas
+        bunga dari deposito yang dananya bersumber dari DHE SDA, dicabut dan dinyatakan
+        tidak berlaku.
+    Mengubah:
+    - id: pp_131_2000
+      citation: PP No. 131 Tahun 2000
+      tentang: Pajak Penghasilan Atas Bunga Deposito Dan Tabungan Serta Diskonto Sertifikat
+        Bank Indonesia
+      url: https://peraturan.bpk.go.id/Details/53960/pp-no-131-tahun-2000
+      note: null
+uji_materi: null

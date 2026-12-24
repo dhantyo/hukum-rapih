@@ -1,0 +1,77 @@
+id: pp_9_2016
+akn: /akn/id/act/pp/2016/9
+type: pp
+number: '9'
+year: 2016
+title: Peraturan Pemerintah Nomor 9 Tahun 2016 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 18 Tahun 2015 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di
+  Bidang-Bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu
+tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2015 tentang Fasilitas
+  Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang Usaha Tertentu dan/atau
+  di Daerah-daerah Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-04-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5730/pp-no-9-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28135/PP%20Nomor%209%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2016_2016-04-15
+  kind: asli
+  source: official
+  date: '2016-04-15'
+  date_basis: tanggal_penetapan
+  text: pp_9_2016_2016-04-15.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c1cb89c709a7a8055abea7d0213a9b08e065840bafeb68192211ba38f9dee65
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 235
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0325
+tanggal_pengundangan: '2016-04-22'
+tanggal_berlaku: '2016-05-07'
+lembaran_negara: 'LN.2016 No. 72, TLN NO.5873, LL SETNEG : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 5730
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28135/PP%20Nomor%209%20Tahun%202016.pdf
+    bpk_file_id: 28135
+    filename: PP Nomor 9 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_9_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c1cb89c709a7a8055abea7d0213a9b08e065840bafeb68192211ba38f9dee65
+    bytes: 3191870
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_78_2019
+      citation: PP No. 78 Tahun 2019
+      tentang: Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang
+        Usaha Tertentu dan/atau di Daerah-Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/126141/pp-no-78-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_18_2015
+      citation: PP No. 18 Tahun 2015
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-bidang
+        Usaha Tertentu Dan Atau Di Daerah-daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/5582/pp-no-18-tahun-2015
+      note: null
+uji_materi: null

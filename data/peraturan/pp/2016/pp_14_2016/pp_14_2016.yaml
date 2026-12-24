@@ -1,0 +1,79 @@
+id: pp_14_2016
+akn: /akn/id/act/pp/2016/14
+type: pp
+number: '14'
+year: 2016
+title: Peraturan Pemerintah Nomor 14 Tahun 2016 tentang Penyelenggaraan Perumahan
+  dan Kawasan Permukiman
+tentang: Penyelenggaraan Perumahan dan Kawasan Permukiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5735/pp-no-14-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27191/PP%20Nomor%2014%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2016_2016-05-25
+  kind: asli
+  source: official
+  date: '2016-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_14_2016_2016-05-25.txt
+  pasal_count: 143
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea9fbd80ff0be26c7fdadb19d3694095384ee555f0f4f17eb97c106126b5bc82
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2016-05-27'
+tanggal_berlaku: '2016-05-27'
+lembaran_negara: 'LN.2016/NO.101, TLN NO.5883, LL SETNEG : 87 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN
+  PENANGGULANGAN BENCANA
+bpk:
+  id: 5735
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27191/PP%20Nomor%2014%20Tahun%202016.pdf
+    bpk_file_id: 27191
+    filename: PP Nomor 14 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_14_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea9fbd80ff0be26c7fdadb19d3694095384ee555f0f4f17eb97c106126b5bc82
+    bytes: 8186592
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_12_2021
+      citation: PP No. 12 Tahun 2021
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2016 tentang Penyelenggaraan
+        Perumahan dan Kawasan Permukiman
+      url: https://peraturan.bpk.go.id/Details/161842/pp-no-12-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_80_1999
+      citation: PP No. 80 Tahun 1999
+      tentang: Kawasan Siap Bangun Dan Lingkungan Siap Bangun Yang Berdiri Sendiri
+      url: https://peraturan.bpk.go.id/Details/54574/pp-no-80-tahun-1999
+      note: null
+    - id: pp_44_1994
+      citation: PP No. 44 Tahun 1994
+      tentang: Penghunian Rumah Oleh Bukan Pemilik
+      url: https://peraturan.bpk.go.id/Details/57275/pp-no-44-tahun-1994
+      note: null
+uji_materi: null

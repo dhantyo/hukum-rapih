@@ -1,0 +1,83 @@
+id: pp_5_2016
+akn: /akn/id/act/pp/2016/5
+type: pp
+number: '5'
+year: 2016
+title: Peraturan Pemerintah Nomor 5 Tahun 2016 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga Administrasi Negara
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Lembaga Administrasi Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5726/pp-no-5-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27750/PP%20Nomor%205%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2016_2016-03-11
+  kind: asli
+  source: official
+  date: '2016-03-11'
+  date_basis: tanggal_penetapan
+  text: pp_5_2016_2016-03-11.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5cf4c28cff68c8aff5f5000e1260dbcb8d1191fb1b2bc242f52e3b21a30e5b3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0092
+tanggal_pengundangan: '2016-03-15'
+tanggal_berlaku: '2016-04-13'
+lembaran_negara: 'LN. 2016 No. 47, TLN No. 5858, LL SETNEG : 5 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5726
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27750/PP%20Nomor%205%20Tahun%202016.pdf
+    bpk_file_id: 27750
+    filename: PP Nomor 5 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_5_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5cf4c28cff68c8aff5f5000e1260dbcb8d1191fb1b2bc242f52e3b21a30e5b3
+    bytes: 11471786
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_2021
+      citation: PP No. 60 Tahun 2021
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/165477/pp-no-60-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: pp_30_2018
+      citation: PP No. 30 Tahun 2018
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 5 Tahun 2016 tentang Jenis
+        dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga
+        Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/85930/pp-no-30-tahun-2018
+      note: null
+    Mencabut:
+    - id: pp_73_2009
+      citation: PP No. 73 Tahun 2009
+      tentang: Jenis Dan Taif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/4999/pp-no-73-tahun-2009
+      note: null
+uji_materi: null

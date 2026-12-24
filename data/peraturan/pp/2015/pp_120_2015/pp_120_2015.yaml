@@ -1,0 +1,56 @@
+id: pp_120_2015
+akn: /akn/id/act/pp/2015/120
+type: pp
+number: '120'
+year: 2015
+title: Peraturan Pemerintah Nomor 120 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Pindad
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Pindad
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5699/pp-no-120-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28460/PP%20Nomor%20120%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_120_2015_2015-12-23
+  kind: asli
+  source: official
+  date: '2015-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_120_2015_2015-12-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2365e1770e076547cf368b40086c33d6151839d571da079db31cb0964490015
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 342, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5699
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28460/PP%20Nomor%20120%20Tahun%202015.pdf
+    bpk_file_id: 28460
+    filename: PP Nomor 120 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_120_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2365e1770e076547cf368b40086c33d6151839d571da079db31cb0964490015
+    bytes: 135765
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

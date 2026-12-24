@@ -1,0 +1,62 @@
+id: pp_1_2016
+akn: /akn/id/act/pp/2016/1
+type: pp
+number: '1'
+year: 2016
+title: Peraturan Pemerintah Nomor 1 Tahun 2016 tentang Lembaga Pelaksana Penjaminan
+  Sistem Resi Gudang
+tentang: Lembaga Pelaksana Penjaminan Sistem Resi Gudang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5722/pp-no-1-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28170/PP%20Nomor%201%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2016_2016-01-07
+  kind: asli
+  source: official
+  date: '2016-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_1_2016_2016-01-07.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da2cfd56e1ffd0402e2ca549c82fed9fa536768fb9416623517feb04f48637c0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-01-08'
+tanggal_berlaku: '2016-01-08'
+lembaran_negara: 'LN.2016/No. 2, TLN No. 5833, LL SETNEG : 17 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - FIDUSIA DAN LEMBAGA PEMBIAYAAN
+bpk:
+  id: 5722
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28170/PP%20Nomor%201%20Tahun%202016.pdf
+    bpk_file_id: 28170
+    filename: PP Nomor 1 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_1_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da2cfd56e1ffd0402e2ca549c82fed9fa536768fb9416623517feb04f48637c0
+    bytes: 346740
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_29_2022
+      citation: PP No. 29 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 2014 tentang Persyaratan
+        dan Tata Cara Penetapan Lembaga Pelaksana Penjaminan Resi Gudang
+      url: https://peraturan.bpk.go.id/Details/224436/pp-no-29-tahun-2022
+      note: null
+uji_materi: null

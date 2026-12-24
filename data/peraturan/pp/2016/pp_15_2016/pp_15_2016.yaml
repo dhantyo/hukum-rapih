@@ -1,0 +1,68 @@
+id: pp_15_2016
+akn: /akn/id/act/pp/2016/15
+type: pp
+number: '15'
+year: 2016
+title: Peraturan Pemerintah Nomor 15 Tahun 2016 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Perhubungan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Perhubungan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5736/pp-no-15-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27207/PP%20Nomor%2015%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2016_2016-05-25
+  kind: asli
+  source: official
+  date: '2016-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_15_2016_2016-05-25.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d80891090726ea6854a7be885d3e0d697cf3cf15ffb23c94d050fb580c1875cf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 47
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0156
+tanggal_pengundangan: '2016-05-27'
+tanggal_berlaku: '2016-06-27'
+lembaran_negara: 'LN.2016/NO.102, TLN NO.5884, LL SETNEG : 13 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5736
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27207/PP%20Nomor%2015%20Tahun%202016.pdf
+    bpk_file_id: 27207
+    filename: PP Nomor 15 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_15_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d80891090726ea6854a7be885d3e0d697cf3cf15ffb23c94d050fb580c1875cf
+    bytes: 1570038
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_11_2015
+      citation: PP No. 11 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/5572/pp-no-11-tahun-2015
+      note: null
+uji_materi: null

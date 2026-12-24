@@ -1,0 +1,57 @@
+id: pp_132_2015
+akn: /akn/id/act/pp/2015/132
+type: pp
+number: '132'
+year: 2015
+title: Peraturan Pemerintah Nomor 132 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero Asuransi
+  Kredit Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero Asuransi Kredit Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5711/pp-no-132-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28549/PP%20Nomor%20132%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_132_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_132_2015_2015-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a95fb5d55fb0d723c0db3babadf921d0e6a48f578a7fc04d9f00f3e11b619e0f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 355, LL SETNEG : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5711
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28549/PP%20Nomor%20132%20Tahun%202015.pdf
+    bpk_file_id: 28549
+    filename: PP Nomor 132 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_132_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a95fb5d55fb0d723c0db3babadf921d0e6a48f578a7fc04d9f00f3e11b619e0f
+    bytes: 132690
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

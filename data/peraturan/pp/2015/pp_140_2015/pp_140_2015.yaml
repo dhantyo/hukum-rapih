@@ -1,0 +1,57 @@
+id: pp_140_2015
+akn: /akn/id/act/pp/2015/140
+type: pp
+number: '140'
+year: 2015
+title: Peraturan Pemerintah Nomor 140 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Perkebunan
+  Nusantara XII
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Perkebunan Nusantara XII
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5719/pp-no-140-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28606/PP%20Nomor%20140%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_140_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_140_2015_2015-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eaa4cdc099047c87e99e22cff0dca16ad1d360a51b01b14315654770068faec0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 363, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5719
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28606/PP%20Nomor%20140%20Tahun%202015.pdf
+    bpk_file_id: 28606
+    filename: PP Nomor 140 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_140_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eaa4cdc099047c87e99e22cff0dca16ad1d360a51b01b14315654770068faec0
+    bytes: 133191
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

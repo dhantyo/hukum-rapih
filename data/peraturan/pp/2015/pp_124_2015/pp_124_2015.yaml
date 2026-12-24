@@ -1,0 +1,57 @@
+id: pp_124_2015
+akn: /akn/id/act/pp/2015/124
+type: pp
+number: '124'
+year: 2015
+title: Peraturan Pemerintah Nomor 124 Tahun 2015 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Badan Penyelenggara Jaminan Sosial
+  Kesehatan
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Badan Penyelenggara Jaminan Sosial Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5703/pp-no-124-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/28487/PP%20Nomor%20124%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_124_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_124_2015_2015-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1795fa16b60f2924b3445fbcf0fbce22fb2b76c8c79612c271a7078360422b14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-12-28'
+tanggal_berlaku: '2015-12-28'
+lembaran_negara: 'LN. 2015 No. 347, LL SETNEG : 3 HLM'
+subjek: KESEHATAN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5703
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28487/PP%20Nomor%20124%20Tahun%202015.pdf
+    bpk_file_id: 28487
+    filename: PP Nomor 124 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2015/pp_124_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1795fa16b60f2924b3445fbcf0fbce22fb2b76c8c79612c271a7078360422b14
+    bytes: 119902
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
