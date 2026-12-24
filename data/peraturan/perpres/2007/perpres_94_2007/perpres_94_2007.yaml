@@ -1,0 +1,56 @@
+id: perpres_94_2007
+akn: /akn/id/act/perpres/2007/94
+type: perpres
+number: '94'
+year: 2007
+title: Peraturan Presiden Nomor 94 Tahun 2007 tentang Pengendalian dan Pengawasan
+  atas Pengadaan dan Penyaluran Bahan Obat, Obat Spesifik dan Alat Kesehatan yang
+  Berfungsi Sebagai Obat
+tentang: Pengendalian dan Pengawasan atas Pengadaan dan Penyaluran Bahan Obat, Obat
+  Spesifik dan Alat Kesehatan yang Berfungsi Sebagai Obat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42144/perpres-no-94-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70858/PERPRES%20NO%2094%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2007_2007-10-23
+  kind: asli
+  source: official
+  date: '2007-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2007_2007-10-23.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9af7e6e965ab8fc63b4ca965cbb17b1503f8cf3a9cdd4c05ff2a9c53705e2923
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_berlaku: '2007-10-23'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 42144
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70858/PERPRES%20NO%2094%20TH%202007.pdf
+    bpk_file_id: 70858
+    filename: PERPRES NO 94 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_94_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9af7e6e965ab8fc63b4ca965cbb17b1503f8cf3a9cdd4c05ff2a9c53705e2923
+    bytes: 36227
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

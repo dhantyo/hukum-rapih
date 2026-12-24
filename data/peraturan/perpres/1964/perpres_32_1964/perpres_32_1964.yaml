@@ -1,0 +1,60 @@
+id: perpres_32_1964
+akn: /akn/id/act/perpres/1964/32
+type: perpres
+number: '32'
+year: 1964
+title: Peraturan Presiden Nomor 32 Tahun 1964 tentang Peraturan Tata Tertib DPR-GR
+tentang: Peraturan Tata Tertib DPR-GR
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42498/perpres-no-32-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73378/Perpres%20No.32%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_1964_1964-09-15
+  kind: asli
+  source: official
+  date: '1964-09-15'
+  date_basis: tanggal_penetapan
+  text: perpres_32_1964_1964-09-15.txt
+  pasal_count: 110
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 07e9129368390f392ed398b3bf87b933201eab2b2c3d3eadd16ba113ba3218d9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-09-15'
+tanggal_berlaku: '1964-09-15'
+lembaran_negara: 'LN. 1964/No. 91, TLN. No. 2684, LLSETKAB : 29 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 42498
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73378/Perpres%20No.32%20Tahun%201964.pdf
+    bpk_file_id: 73378
+    filename: Perpres No.32 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_32_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 07e9129368390f392ed398b3bf87b933201eab2b2c3d3eadd16ba113ba3218d9
+    bytes: 150814
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_28_1960
+      citation: PERPRES No. 28 Tahun 1960
+      tentang: Perubahan Peraturan Tata Tertib Dewan Perwakilan Rakyat Gotong Royong
+      url: https://peraturan.bpk.go.id/Details/69379/perpres-no-28-tahun-1960
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: perpres_73_2005
+akn: /akn/id/act/perpres/2005/73
+type: perpres
+number: '73'
+year: 2005
+title: Peraturan Presiden Nomor 73 Tahun 2005 tentang Rincian Anggaran Belanja Pemerintah
+  Pusat Tahun Anggaran 2006
+tentang: Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2006
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42599/perpres-no-73-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73274/PERPRES%20NO%2073%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2005_2005-11-30
+  kind: asli
+  source: official
+  date: '2005-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2005_2005-11-30.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4865abe9ad3cd864647ca9fd3fe47f1e43d2a02a1739dc900e81b72803202229
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_berlaku: '2005-11-30'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42599
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73274/PERPRES%20NO%2073%20TH%202005.pdf
+    bpk_file_id: 73274
+    filename: PERPRES NO 73 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_73_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4865abe9ad3cd864647ca9fd3fe47f1e43d2a02a1739dc900e81b72803202229
+    bytes: 52369
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: perpres_75_2007
+akn: /akn/id/act/perpres/2007/75
+type: perpres
+number: '75'
+year: 2007
+title: Peraturan Presiden Nomor 75 Tahun 2007 tentang Tunjangan Jabatan Fungsional
+  Pengawas Mutu Pakan
+tentang: Tunjangan Jabatan Fungsional Pengawas Mutu Pakan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42131/perpres-no-75-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70800/PERPRES%20NO%2075%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2007_2007-06-28
+  kind: asli
+  source: official
+  date: '2007-06-28'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2007_2007-06-28.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0946363f0673d713a1962b01b564f549960bc5de75f8031ded6d30b6733c6676
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+tanggal_berlaku: '2007-06-28'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42131
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70800/PERPRES%20NO%2075%20TH%202007.pdf
+    bpk_file_id: 70800
+    filename: PERPRES NO 75 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_75_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0946363f0673d713a1962b01b564f549960bc5de75f8031ded6d30b6733c6676
+    bytes: 39716
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_16_2013
+      citation: PERPRES No. 16 Tahun 2013
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Pertanian, Pengendali Organisme
+        Pengganggu Tumbuhan, Pengawas Benih Tanaman, Pengawas Bibit Ternak, Medik
+        Veteriner, Paramedik Veteriner, dan Pengaws Mutu Pakan
+      url: https://peraturan.bpk.go.id/Details/41386/perpres-no-16-tahun-2013
+      note: null
+uji_materi: null

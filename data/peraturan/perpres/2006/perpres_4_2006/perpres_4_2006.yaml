@@ -1,0 +1,68 @@
+id: perpres_4_2006
+akn: /akn/id/act/perpres/2006/4
+type: perpres
+number: '4'
+year: 2006
+title: Peraturan Presiden Nomor 4 Tahun 2006 tentang Tunjangan Jabatan Anggota dan
+  Sekretaris Pengganti Mahkamah Pelayaran
+tentang: Tunjangan Jabatan Anggota dan Sekretaris Pengganti Mahkamah Pelayaran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41944/perpres-no-4-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70932/PERPRES%20No.4%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2006_2006-01-11
+  kind: asli
+  source: official
+  date: '2006-01-11'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2006_2006-01-11.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 92b138e4968b4af5eb2894ce1a7b0f7ac1d1aeeb40b1cfa25963684b39e0019f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2006-01-11'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41944
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70932/PERPRES%20No.4%20TH%202006.pdf
+    bpk_file_id: 70932
+    filename: PERPRES No.4 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_4_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 92b138e4968b4af5eb2894ce1a7b0f7ac1d1aeeb40b1cfa25963684b39e0019f
+    bytes: 31787
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_39_2021
+      citation: PERPRES No. 39 Tahun 2021
+      tentang: Hak Keuangan bagi Anggota Panel Ahli dan Sekretaris Tim Panel Ahli
+        pada Mahkamah Pelayaran di Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/168084/perpres-no-39-tahun-2021
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 13 Tahun 2004
+      tentang: Tunjangan Jabatan Anggota Dan Sekretaris Pengganti Mahkamah Pelayaran
+      url: https://peraturan.bpk.go.id/Details/55567/keppres-no-13-tahun-2004-tunjangan-jabatan-anggota-dan-sekretaris-pengganti-mahk
+      note: null
+uji_materi: null

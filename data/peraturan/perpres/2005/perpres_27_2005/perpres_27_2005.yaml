@@ -1,0 +1,56 @@
+id: perpres_27_2005
+akn: /akn/id/act/perpres/2005/27
+type: perpres
+number: '27'
+year: 2005
+title: Peraturan Presiden Nomor 27 Tahun 2005 tentang Tata Cara Pelaksanaan Seleksi
+  dan Pemilihan Calon Anggota Komisi Kebenaran dan Rekonsiliasi
+tentang: Tata Cara Pelaksanaan Seleksi dan Pemilihan Calon Anggota Komisi Kebenaran
+  dan Rekonsiliasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-03-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42561/perpres-no-27-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73219/PERPRES%20NO%2027%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_2005_2005-03-28
+  kind: asli
+  source: official
+  date: '2005-03-28'
+  date_basis: tanggal_penetapan
+  text: perpres_27_2005_2005-03-28.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0bca38dcb31fb7c9e9a1507ebe06a222dc6ef490ab9c4e13cab5e256f95dc5ec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_berlaku: '2005-03-28'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42561
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73219/PERPRES%20NO%2027%20TH%202005.pdf
+    bpk_file_id: 73219
+    filename: PERPRES NO 27 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_27_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0bca38dcb31fb7c9e9a1507ebe06a222dc6ef490ab9c4e13cab5e256f95dc5ec
+    bytes: 36561
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

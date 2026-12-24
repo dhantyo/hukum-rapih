@@ -1,0 +1,70 @@
+id: perpres_83_2006
+akn: /akn/id/act/perpres/2006/83
+type: perpres
+number: '83'
+year: 2006
+title: Peraturan Presiden Nomor 83 Tahun 2006 tentang Dewan Ketahanan Pangan
+tentang: Dewan Ketahanan Pangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-10-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42017/perpres-no-83-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71135/PERPRES%20No.83%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2006_2006-10-04
+  kind: asli
+  source: official
+  date: '2006-10-04'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2006_2006-10-04.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 371f69255cff9280047afa525ece060a452b61446a90761c62882b6f5ebca6d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_berlaku: '2006-10-04'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42017
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71135/PERPRES%20No.83%20TH%202006.pdf
+    bpk_file_id: 71135
+    filename: PERPRES No.83 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_83_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 371f69255cff9280047afa525ece060a452b61446a90761c62882b6f5ebca6d2
+    bytes: 42458
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_112_2020
+      citation: PERPRES No. 112 Tahun 2020
+      tentang: Pembubaran Dewan Riset Nasional, Dewan Ketahanan Pangan, Badan Pengembangan
+        Wilayah Surabaya-Madura, Badan Standardisasi dan Akreditasi Nasional Keolahragaan,
+        Komisi Pengawas Haji Indonesia, Komite Ekonomi dan Industri Nasional, Badan
+        Pertimbangan Telekomunikasi, Komisi Nasional Lanjut Usia, Badan Olahraga Profesional
+        Indonesia, dan Badan Regulasi Telekomunikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/152721/perpres-no-112-tahun-2020
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 132 Tahun 2001
+      tentang: Dewan Ketahanan Pangan
+      url: https://peraturan.bpk.go.id/Details/57667/keppres-no-132-tahun-2001-dewan-ketahanan-pangan
+      note: null
+uji_materi: null

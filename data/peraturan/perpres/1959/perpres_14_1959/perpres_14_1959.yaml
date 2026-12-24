@@ -1,0 +1,62 @@
+id: perpres_14_1959
+akn: /akn/id/act/perpres/1959/14
+type: perpres
+number: '14'
+year: 1959
+title: Peraturan Presiden Nomor 14 Tahun 1959 tentang Dewan Angkatan Laut
+tentang: Dewan Angkatan Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69324/perpres-no-14-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/59759/Perpres%20No.14%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_1959_1959-12-31
+  kind: asli
+  source: official
+  date: '1959-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_14_1959_1959-12-31.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be7ab18b7bb6dc15cef97077b38cfdd0d2e89e5c7b1806d35abcdb4c6b2599ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-12-31'
+tanggal_berlaku: '1959-12-31'
+lembaran_negara: 'LN.1959/NO.152, LL PERATURAN.GO.ID : 8 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TERITORIAL INDONESIA - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 69324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59759/Perpres%20No.14%20Tahun%201959.pdf
+    bpk_file_id: 59759
+    filename: Perpres No.14 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1959/perpres_14_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be7ab18b7bb6dc15cef97077b38cfdd0d2e89e5c7b1806d35abcdb4c6b2599ba
+    bytes: 15384
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_16_1960
+      citation: PERPRES No. 16 Tahun 1960
+      tentang: Perubahan dan Tambahan Peraturan Presiden Peraturan Presiden Nomor
+        14 Tahun 1959
+      url: https://peraturan.bpk.go.id/Details/69360/perpres-no-16-tahun-1960
+      note: null
+uji_materi: null

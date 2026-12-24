@@ -1,0 +1,56 @@
+id: perpres_56_2005
+akn: /akn/id/act/perpres/2005/56
+type: perpres
+number: '56'
+year: 2005
+title: Peraturan Presiden Nomor 56 Tahun 2005 tentang Tim Monitoring dan Evaluasi
+  Program Subsidi Langsung Tunai Kepada Rumah Tangga Miskin
+tentang: Tim Monitoring dan Evaluasi Program Subsidi Langsung Tunai Kepada Rumah Tangga
+  Miskin
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42615/perpres-no-56-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73248/PERPRES%20NO%2056%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2005_2005-10-10
+  kind: asli
+  source: official
+  date: '2005-10-10'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2005_2005-10-10.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 34bedb768f6bea1cffefaeb99fcd41b6295e118a8cc6c0dcfa7302716a679497
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_berlaku: '2005-10-10'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42615
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73248/PERPRES%20NO%2056%20TH%202005.pdf
+    bpk_file_id: 73248
+    filename: PERPRES NO 56 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_56_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34bedb768f6bea1cffefaeb99fcd41b6295e118a8cc6c0dcfa7302716a679497
+    bytes: 53001
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

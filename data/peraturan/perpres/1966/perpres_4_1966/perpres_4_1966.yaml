@@ -1,0 +1,54 @@
+id: perpres_4_1966
+akn: /akn/id/act/perpres/1966/4
+type: perpres
+number: '4'
+year: 1966
+title: Peraturan Presiden Nomor 4 Tahun 1966 tentang Bonus Ekspor
+tentang: Bonus Ekspor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42534/perpres-no-4-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/73302/Perpres%20No.%204%20Tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_1966_1966-02-09
+  kind: asli
+  source: official
+  date: '1966-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_4_1966_1966-02-09.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 77efc20855e61fde0c565fe33f55dbc5893acf901d993cc76b4a7493e65eeecb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-02-11'
+tanggal_berlaku: '1966-02-11'
+lembaran_negara: 'LN. 1966/No. 9, LLSETKAB : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 42534
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73302/Perpres%20No.%204%20Tahun%201966.pdf
+    bpk_file_id: 73302
+    filename: Perpres No. 4 Tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1966/perpres_4_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 77efc20855e61fde0c565fe33f55dbc5893acf901d993cc76b4a7493e65eeecb
+    bytes: 11855
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

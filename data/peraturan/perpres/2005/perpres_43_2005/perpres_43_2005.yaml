@@ -1,0 +1,61 @@
+id: perpres_43_2005
+akn: /akn/id/act/perpres/2005/43
+type: perpres
+number: '43'
+year: 2005
+title: Peraturan Presiden Nomor 43 Tahun 2005 tentang Pengakhiran Jaminan Pemerintah
+  Terhadap Kewajiban Pembayaran Bank Perkreditan Rakyat
+tentang: Pengakhiran Jaminan Pemerintah Terhadap Kewajiban Pembayaran Bank Perkreditan
+  Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42575/perpres-no-43-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73235/PERPRES%20NO%2043%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2005_2005-05-23
+  kind: asli
+  source: official
+  date: '2005-05-23'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2005_2005-05-23.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a510855a15e0b19050f7a4b391f7548369cf5aab2ccb443f77c9362867f39fd5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2005-05-23'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 42575
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73235/PERPRES%20NO%2043%20TH%202005.pdf
+    bpk_file_id: 73235
+    filename: PERPRES NO 43 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_43_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a510855a15e0b19050f7a4b391f7548369cf5aab2ccb443f77c9362867f39fd5
+    bytes: 54587
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 193 Tahun 1998
+      tentang: Jaminan Terhadap Kewajiban Pembayaran Bank Perkreditan Rakyat
+      url: https://peraturan.bpk.go.id/Details/59486/keppres-no-193-tahun-1998
+      note: null
+uji_materi: null

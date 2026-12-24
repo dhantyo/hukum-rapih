@@ -1,0 +1,55 @@
+id: perpres_7_1965
+akn: /akn/id/act/perpres/1965/7
+type: perpres
+number: '7'
+year: 1965
+title: Peraturan Presiden Nomor 7 Tahun 1965 tentang Tunjangan Perjalanan Tetap
+tentang: Tunjangan Perjalanan Tetap
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-05-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42532/perpres-no-7-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/73317/Perpres%20No.7%20Tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_1965_1965-05-24
+  kind: asli
+  source: official
+  date: '1965-05-24'
+  date_basis: tanggal_penetapan
+  text: perpres_7_1965_1965-05-24.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 742b08962100d31d73e7d0d7908ce0ad24a00b175c0338cd4a10606d8c1726f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1965-05-24'
+tanggal_berlaku: '1965-05-24'
+lembaran_negara: 'LN. 1965/No. 42, TLN. No. 2751, LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42532
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73317/Perpres%20No.7%20Tahun%201965.pdf
+    bpk_file_id: 73317
+    filename: Perpres No.7 Tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1965/perpres_7_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 742b08962100d31d73e7d0d7908ce0ad24a00b175c0338cd4a10606d8c1726f9
+    bytes: 14639
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

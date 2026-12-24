@@ -1,0 +1,68 @@
+id: perpres_111_2006
+akn: /akn/id/act/perpres/2006/111
+type: perpres
+number: '111'
+year: 2006
+title: Peraturan Presiden Nomor 111 Tahun 2006 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Ambon Menjadi Institut Agama Islam Ambon
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Ambon Menjadi Institut Agama
+  Islam Ambon
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42040/perpres-no-111-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/73188/PRPS%20NO%20111%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_111_2006_2006
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_111_2006_2006.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3280838aa3a571a10877251351568e9b6d0deb7cddde1e01c3d8bdb065bd954
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9911
+lembaran_negara: 'LLSETKAB : 2 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42040
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73188/PRPS%20NO%20111%20TH%202006.pdf
+    bpk_file_id: 73188
+    filename: PRPS NO 111 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_111_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3280838aa3a571a10877251351568e9b6d0deb7cddde1e01c3d8bdb065bd954
+    bytes: 39714
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_60_2025
+      citation: Perpres No. 60 Tahun 2025
+      tentang: Universitas Islam Negeri Abdul Muthalib Sangadji Ambon
+      url: https://peraturan.bpk.go.id/Details/320329/perpres-no-60-tahun-2025
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 11 Tahun 1997
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri
+      url: https://peraturan.bpk.go.id/Details/59561/keppres-no-11-tahun-1997-pendirian-sekolah-tinggi-agama-islam-negeri
+      note: null
+uji_materi: null

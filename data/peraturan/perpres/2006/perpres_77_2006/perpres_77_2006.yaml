@@ -1,0 +1,61 @@
+id: perpres_77_2006
+akn: /akn/id/act/perpres/2006/77
+type: perpres
+number: '77'
+year: 2006
+title: Peraturan Presiden Nomor 77 Tahun 2006 tentang Perubahan Sekolah Tinggi Seni
+  Indonesia Surakarta Menjadi Institut Seni Indonesia Surakarta
+tentang: Perubahan Sekolah Tinggi Seni Indonesia Surakarta Menjadi Institut Seni Indonesia
+  Surakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42011/perpres-no-77-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71052/PERPRES%20No.77%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2006_2006-07-20
+  kind: asli
+  source: official
+  date: '2006-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2006_2006-07-20.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5afa932f39afe9d5e07af6d8994d710b2cc17a5256f21b24b17ef744d1fcf28
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9903
+tanggal_berlaku: '2006-07-20'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42011
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71052/PERPRES%20No.77%20TH%202006.pdf
+    bpk_file_id: 71052
+    filename: PERPRES No.77 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_77_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5afa932f39afe9d5e07af6d8994d710b2cc17a5256f21b24b17ef744d1fcf28
+    bytes: 46859
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 21 Tahun 1992
+      tentang: Pendirian Sekolah Tinggi Seni Indonesia Surakarta
+      url: https://peraturan.bpk.go.id/Details/84478/keppres-no-21-tahun-1992-pendirian-sekolah-tinggi-seni-indonesia-surakarta
+      note: null
+uji_materi: null

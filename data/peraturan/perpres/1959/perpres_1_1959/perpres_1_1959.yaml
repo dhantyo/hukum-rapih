@@ -1,0 +1,56 @@
+id: perpres_1_1959
+akn: /akn/id/act/perpres/1959/1
+type: perpres
+number: '1'
+year: 1959
+title: Peraturan Presiden Nomor 1 Tahun 1959 tentang Pembentukan Badan Pengawas Kegiatan
+  Aparatur Negara
+tentang: Pembentukan Badan Pengawas Kegiatan Aparatur Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-07-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42375/perpres-no-1-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/54182/1.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_1959_1959-07-27
+  kind: asli
+  source: official
+  date: '1959-07-27'
+  date_basis: tanggal_penetapan
+  text: perpres_1_1959_1959-07-27.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 66d2624935a756523e8c5f63ea98ed8fc3fdf040880086ac42c6ede0a86815eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1959-07-27'
+tanggal_berlaku: '1959-08-17'
+lembaran_negara: 'LN.1959/81, TLN NO. 1824, LL PERATURAN.GO.ID : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54182/1.pdf
+    bpk_file_id: 54182
+    filename: 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1959/perpres_1_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 66d2624935a756523e8c5f63ea98ed8fc3fdf040880086ac42c6ede0a86815eb
+    bytes: 88575
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

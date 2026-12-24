@@ -1,0 +1,54 @@
+id: perpres_12_1960
+akn: /akn/id/act/perpres/1960/12
+type: perpres
+number: '12'
+year: 1960
+title: Peraturan Presiden Nomor 12 Tahun 1960 tentang Dewan Pertekstilan
+tentang: Dewan Pertekstilan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-06-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69351/perpres-no-12-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59787/Perpres%20No.12%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_1960_1960-06-02
+  kind: asli
+  source: official
+  date: '1960-06-02'
+  date_basis: tanggal_penetapan
+  text: perpres_12_1960_1960-06-02.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 34825070058abec869bae581b856cbf37b0b70e36a48056cbff42391db28f36b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-06-02'
+tanggal_berlaku: '1960-06-02'
+lembaran_negara: 'LN.1960/NO. 70, TLN NO.2000, bphn.go.id : 5 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - PEREKONOMIAN
+bpk:
+  id: 69351
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59787/Perpres%20No.12%20Tahun%201960.pdf
+    bpk_file_id: 59787
+    filename: Perpres No.12 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_12_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34825070058abec869bae581b856cbf37b0b70e36a48056cbff42391db28f36b
+    bytes: 12521
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

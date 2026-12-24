@@ -1,0 +1,66 @@
+id: perpres_13_2005
+akn: /akn/id/act/perpres/2005/13
+type: perpres
+number: '13'
+year: 2005
+title: Peraturan Presiden Nomor 13 Tahun 2005 tentang Sekretariat Mahkamah Agung
+tentang: Sekretariat Mahkamah Agung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-01-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42548/perpres-no-13-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73203/PERPRES%20NO%2013%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2005_2005-01-31
+  kind: asli
+  source: official
+  date: '2005-01-31'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2005_2005-01-31.txt
+  pasal_count: 39
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32ec0b27ca9bf8fe12b1ec35a4c74b7341fc9f11c0b7b95004caea6787ece9e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_berlaku: '2005-01-31'
+lembaran_negara: 'LLSETKAB : 18 HLM'
+subjek: HUKUM ACARA DAN PERADILAN - STRUKTUR ORGANISASI
+bpk:
+  id: 42548
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73203/PERPRES%20NO%2013%20TH%202005.pdf
+    bpk_file_id: 73203
+    filename: PERPRES NO 13 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_13_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32ec0b27ca9bf8fe12b1ec35a4c74b7341fc9f11c0b7b95004caea6787ece9e4
+    bytes: 67463
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_21_2024
+      citation: PERPRES No. 21 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 13 Tahun 2005 tentang Sekretariat
+        Mahkamah Agung
+      url: https://peraturan.bpk.go.id/Details/277598/perpres-no-21-tahun-2024
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 75 Tahun 1985
+      tentang: Organisasi Kepaniteraan/Sekretariat Jenderal Mahkamah Agung
+      url: https://peraturan.bpk.go.id/Details/65062/keppres-no-75-tahun-1985-organisasi-kepaniteraansekretariat-jenderal-mahkamah-ag
+      note: null
+uji_materi: null

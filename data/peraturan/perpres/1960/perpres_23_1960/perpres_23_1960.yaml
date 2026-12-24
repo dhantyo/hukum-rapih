@@ -1,0 +1,64 @@
+id: perpres_23_1960
+akn: /akn/id/act/perpres/1960/23
+type: perpres
+number: '23'
+year: 1960
+title: Peraturan Presiden Nomor 23 Tahun 1960 tentang Perubahan Dan Tambahan Peraturan
+  Presiden No. 6 Tahun 1960 Tentang Dewan Angkutan Darat
+tentang: Perubahan Dan Tambahan Peraturan Presiden No. 6 Tahun 1960 Tentang Dewan
+  Angkutan Darat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69370/perpres-no-23-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59806/Perpres%20No.23%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_1960_2018-02-26
+  kind: asli
+  source: official
+  date: '2018-02-26'
+  date_basis: tanggal_penetapan
+  text: perpres_23_1960_2018-02-26.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 12b0fac3a68be8ddfbc2dac8494aedb01bbae9953bdc2fe6a647bb50b260b79d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-09-30'
+tanggal_berlaku: '1960-09-30'
+lembaran_negara: 'LN.1960/NO.114, bphn.go.id : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 69370
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59806/Perpres%20No.23%20Tahun%201960.pdf
+    bpk_file_id: 59806
+    filename: Perpres No.23 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_23_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12b0fac3a68be8ddfbc2dac8494aedb01bbae9953bdc2fe6a647bb50b260b79d
+    bytes: 5800
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_6_1960
+      citation: PERPRES No. 6 Tahun 1960
+      tentang: Pembentukan Dewan Angkutan Darat
+      url: https://peraturan.bpk.go.id/Details/69338/perpres-no-6-tahun-1960
+      note: null
+  tanggal_pengundangan: '2018-02-26'
+uji_materi: null

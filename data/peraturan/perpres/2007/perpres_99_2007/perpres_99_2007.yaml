@@ -1,0 +1,66 @@
+id: perpres_99_2007
+akn: /akn/id/act/perpres/2007/99
+type: perpres
+number: '99'
+year: 2007
+title: Peraturan Presiden Nomor 99 Tahun 2007 tentang Badan SAR Nasional
+tentang: Badan SAR Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-11-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42149/perpres-no-99-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70910/PERPRES%20NO%2099%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2007_2007-11-15
+  kind: asli
+  source: official
+  date: '2007-11-15'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2007_2007-11-15.txt
+  pasal_count: 49
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab2b30d88ed9d91e42399fa73272271b2dce493ffa80674cf0c37f8d939c50ff
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_berlaku: '2007-11-15'
+lembaran_negara: 'LLSETKAB : 19 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42149
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70910/PERPRES%20NO%2099%20TH%202007.pdf
+    bpk_file_id: 70910
+    filename: PERPRES NO 99 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_99_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab2b30d88ed9d91e42399fa73272271b2dce493ffa80674cf0c37f8d939c50ff
+    bytes: 77380
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_83_2016
+      citation: PERPRES No. 83 Tahun 2016
+      tentang: Badan Nasional Pencarian Dan Pertolongan
+      url: https://peraturan.bpk.go.id/Details/40987/perpres-no-83-tahun-2016
+      note: null
+    Mengubah sebagian:
+    - id: perpres_10_2005
+      citation: Perpres No. 10 Tahun 2005
+      tentang: Unit Organisasi dan Tugas Eselon I Kementerian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42546/perpres-no-10-tahun-2005-unit-organisasi-dan-tugas-eselon-i-kementerian-negara-r
+      note: null
+uji_materi: null

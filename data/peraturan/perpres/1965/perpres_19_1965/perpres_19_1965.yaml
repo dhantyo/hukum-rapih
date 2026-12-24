@@ -1,0 +1,67 @@
+id: perpres_19_1965
+akn: /akn/id/act/perpres/1965/19
+type: perpres
+number: '19'
+year: 1965
+title: Peraturan Presiden Nomor 19 Tahun 1965 tentang Perubahan Peraturan Presiden
+  Nomor 16 Tahun 1964, Tentang Kedudukan Keuangan Ketua, Wakil Ketua dan Anggota Dewan
+  Perwakilan Rakyat Gotong Royong (Lembaran-Negara Tahun 1964 Nomor 47)
+tentang: Perubahan Peraturan Presiden Nomor 16 Tahun 1964, Tentang Kedudukan Keuangan
+  Ketua, Wakil Ketua dan Anggota Dewan Perwakilan Rakyat Gotong Royong (Lembaran-Negara
+  Tahun 1964 Nomor 47)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42525/perpres-no-19-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/73334/Perpres%20No.19%20Tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_1965_1965-12-14
+  kind: asli
+  source: official
+  date: '1965-12-14'
+  date_basis: tanggal_penetapan
+  text: perpres_19_1965_1965-12-14.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 304828348f8ce7841b43aba9182c3d3001529c51217d6c65e1254161034181b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1965-12-14'
+tanggal_berlaku: '1965-10-01'
+lembaran_negara: 'LN. 1965/No. 106, LLSETKAB : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42525
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73334/Perpres%20No.19%20Tahun%201965.pdf
+    bpk_file_id: 73334
+    filename: Perpres No.19 Tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1965/perpres_19_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 304828348f8ce7841b43aba9182c3d3001529c51217d6c65e1254161034181b3
+    bytes: 8171
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_16_1964
+      citation: PERPRES No. 16 Tahun 1964
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah Nomor 209 Tahun 1961 Tentang
+        Kedudukan Keuangan Ketua, Wakil Ketua dan Anggotan DPRGR (Lembaran Negara
+        Tahun 1961 No. 250)
+      url: https://peraturan.bpk.go.id/Details/42500/perpres-no-16-tahun-1964
+      note: null
+uji_materi: null

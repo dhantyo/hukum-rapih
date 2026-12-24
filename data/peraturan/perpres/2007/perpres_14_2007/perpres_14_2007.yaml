@@ -1,0 +1,92 @@
+id: perpres_14_2007
+akn: /akn/id/act/perpres/2007/14
+type: perpres
+number: '14'
+year: 2007
+title: Peraturan Presiden Nomor 14 Tahun 2007 tentang Badan Penanggulangan Lumpur
+  Sidoarjo
+tentang: Badan Penanggulangan Lumpur Sidoarjo
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68809/perpres-no-14-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59227/PERPRES%20NO%2014%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_2007_2007
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_14_2007_2007.txt
+  pasal_count: 21
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a66292e07adc777c9336d42bd2ee0e49da61838dce3602764524348d62ff1d1c
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9979
+lembaran_negara: 'LN 2007, LL SETNEG : 11 HLM'
+subjek: BADAN LAYANAN UMUM
+bpk:
+  id: 68809
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59227/PERPRES%20NO%2014%20TH%202007.pdf
+    bpk_file_id: 59227
+    filename: PERPRES NO 14 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_14_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a66292e07adc777c9336d42bd2ee0e49da61838dce3602764524348d62ff1d1c
+    bytes: 82958
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_21_2017
+      citation: PERPRES No. 21 Tahun 2017
+      tentang: Pembubaran Badan Penanggulangan Lumpur Sidoardjo
+      url: https://peraturan.bpk.go.id/Details/62179/perpres-no-21-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: perpres_33_2013
+      citation: PERPRES No. 33 Tahun 2013
+      tentang: Perubahan Kelima atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/41403/perpres-no-33-tahun-2013
+      note: null
+    - id: perpres_37_2012
+      citation: PERPRES No. 37 Tahun 2012
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/41281/perpres-no-37-tahun-2012
+      note: null
+    - id: perpres_68_2011
+      citation: PERPRES No. 68 Tahun 2011
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/41222/perpres-no-68-tahun-2011
+      note: null
+    - id: perpres_40_2009
+      citation: PERPRES No. 40 Tahun 2009
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/42314/perpres-no-40-tahun-2009
+      note: null
+    - id: perpres_48_2008
+      citation: PERPRES No. 48 Tahun 2008
+      tentang: Perubahan atas Peraturan Presiden Nomor 14 Tahun 2007 tentang Badan
+        Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/42225/perpres-no-48-tahun-2008
+      note: null
+uji_materi: null

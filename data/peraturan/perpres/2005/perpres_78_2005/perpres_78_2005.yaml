@@ -1,0 +1,54 @@
+id: perpres_78_2005
+akn: /akn/id/act/perpres/2005/78
+type: perpres
+number: '78'
+year: 2005
+title: Peraturan Presiden Nomor 78 Tahun 2005 tentang Pengelolaan Pulau-Pulau Kecil
+  Terluar
+tentang: Pengelolaan Pulau-Pulau Kecil Terluar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42604/perpres-no-78-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73280/PERPRES%20NO%2078%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2005_2005-12-29
+  kind: asli
+  source: official
+  date: '2005-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2005_2005-12-29.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 226fb7cdbad832cccd5adee74f90f45c452c4a252e5c4bab13def077e0811337
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_berlaku: '2005-12-29'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: TERITORIAL INDONESIA
+bpk:
+  id: 42604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73280/PERPRES%20NO%2078%20TH%202005.pdf
+    bpk_file_id: 73280
+    filename: PERPRES NO 78 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_78_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 226fb7cdbad832cccd5adee74f90f45c452c4a252e5c4bab13def077e0811337
+    bytes: 133196
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

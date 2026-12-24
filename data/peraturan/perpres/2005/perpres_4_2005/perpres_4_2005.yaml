@@ -1,0 +1,57 @@
+id: perpres_4_2005
+akn: /akn/id/act/perpres/2005/4
+type: perpres
+number: '4'
+year: 2005
+title: Peraturan Presiden Nomor 4 Tahun 2005 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Republik Bolivar Venezuela Mengenai
+  Kerjasama Kebudayaan, Ilmu Pengetahuan dan Pendidikan
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik Bolivar Venezuela Mengenai Kerjasama Kebudayaan, Ilmu Pengetahuan dan Pendidikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42617/perpres-no-4-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73194/PERPRES%20NO%204%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2005_2005-01-17
+  kind: asli
+  source: official
+  date: '2005-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2005_2005-01-17.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da3c2e037e04a3cab496bd65b50556586fc9fb5838e002fd40b77eef64595eb5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9898
+tanggal_pengundangan: '2005-01-17'
+tanggal_berlaku: '2005-01-17'
+lembaran_negara: 'LN. 2005/No. 7, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42617
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73194/PERPRES%20NO%204%20TH%202005.pdf
+    bpk_file_id: 73194
+    filename: PERPRES NO 4 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_4_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da3c2e037e04a3cab496bd65b50556586fc9fb5838e002fd40b77eef64595eb5
+    bytes: 46920
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

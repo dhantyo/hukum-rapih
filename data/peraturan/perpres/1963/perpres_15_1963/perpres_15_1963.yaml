@@ -1,0 +1,54 @@
+id: perpres_15_1963
+akn: /akn/id/act/perpres/1963/15
+type: perpres
+number: '15'
+year: 1963
+title: Peraturan Presiden Nomor 15 Tahun 1963 tentang Badan Urusan Karet Rakyat
+tentang: Badan Urusan Karet Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42439/perpres-no-15-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73411/Perpres%20No.15%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_1963_1963-06-22
+  kind: asli
+  source: official
+  date: '1963-06-22'
+  date_basis: tanggal_penetapan
+  text: perpres_15_1963_1963-06-22.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 18d29dcdabd30840905a57739136fffc0b8f28eda39285c1efa5b1fb86f942c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-06-21'
+tanggal_berlaku: '1963-06-22'
+lembaran_negara: 'Ln. 1963/No. 65, LLSETKAB : 6 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42439
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73411/Perpres%20No.15%20Tahun%201963.pdf
+    bpk_file_id: 73411
+    filename: Perpres No.15 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_15_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 18d29dcdabd30840905a57739136fffc0b8f28eda39285c1efa5b1fb86f942c4
+    bytes: 14319
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

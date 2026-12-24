@@ -1,0 +1,63 @@
+id: perpres_10_1963
+akn: /akn/id/act/perpres/1963/10
+type: perpres
+number: '10'
+year: 1963
+title: Peraturan Presiden Nomor 10 Tahun 1963 tentang Distribusi Bahan/Barang Pokok
+  Keperluan Hidup Bagi Pegawai Negeri
+tentang: Distribusi Bahan/Barang Pokok Keperluan Hidup Bagi Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-05-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42441/perpres-no-10-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73406/Perpres%20No.10%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_1963_1963-05-13
+  kind: asli
+  source: official
+  date: '1963-05-13'
+  date_basis: tanggal_penetapan
+  text: perpres_10_1963_1963-05-13.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5582684059dd3ecc24bc85ebc3b1ca1e4e03ba26bad72538c488c6cc752a33cb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-13'
+tanggal_berlaku: '1963-05-01'
+lembaran_negara: 'LN. 1963/No. 36, TLN. No. 2547, LLSETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42441
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73406/Perpres%20No.10%20Tahun%201963.pdf
+    bpk_file_id: 73406
+    filename: Perpres No.10 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_10_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5582684059dd3ecc24bc85ebc3b1ca1e4e03ba26bad72538c488c6cc752a33cb
+    bytes: 10987
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_26_1964
+      citation: PERPRES No. 26 Tahun 1964
+      tentang: Perubahan/Tambahan Peraturan Presiden Nomor 10 Tahun 1963 Tentang Distribusi
+        Bahan/Barang Pokok Keperluan Hidup Bagi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/42506/perpres-no-26-tahun-1964
+      note: null
+uji_materi: null

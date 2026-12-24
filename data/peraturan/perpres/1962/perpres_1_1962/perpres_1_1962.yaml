@@ -1,0 +1,63 @@
+id: perpres_1_1962
+akn: /akn/id/act/perpres/1962/1
+type: perpres
+number: '1'
+year: 1962
+title: Peraturan Presiden Nomor 1 Tahun 1962 tentang Pemberian Ganjaran (Premi) Kepada
+  Orang-Orang yang Telah Memberikan Jasanya dalam Pengusutan Beberapa Tindak Pidana
+tentang: Pemberian Ganjaran (Premi) Kepada Orang-Orang yang Telah Memberikan Jasanya
+  dalam Pengusutan Beberapa Tindak Pidana
+short_name: null
+status: berlaku
+tanggal_penetapan: '1962-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42433/perpres-no-1-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/73424/Perpres%20No.1%20Tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_1962_1962-03-05
+  kind: asli
+  source: official
+  date: '1962-03-05'
+  date_basis: tanggal_penetapan
+  text: perpres_1_1962_1962-03-05.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5d7f1bab144c45ad2d5698f923301fef1b8a307ef71f9de1b4adc6751303cf1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-03-05'
+tanggal_berlaku: '1962-01-01'
+lembaran_negara: 'LN. 1962/No. 11, TLN. No. 2389, LLSETKAB : 4 HLM'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 42433
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73424/Perpres%20No.1%20Tahun%201962.pdf
+    bpk_file_id: 73424
+    filename: Perpres No.1 Tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1962/perpres_1_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5d7f1bab144c45ad2d5698f923301fef1b8a307ef71f9de1b4adc6751303cf1
+    bytes: 39075
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_18_1960
+      citation: PERPRES No. 18 Tahun 1960
+      tentang: Pemberian Ganjaran (Premi) Kepada Orang-Orang yang Telah Memberikan
+        Jasanya Dalam Pengusutan Beberapa Tindak Pidana
+      url: https://peraturan.bpk.go.id/Details/69364/perpres-no-18-tahun-1960
+      note: null
+uji_materi: null

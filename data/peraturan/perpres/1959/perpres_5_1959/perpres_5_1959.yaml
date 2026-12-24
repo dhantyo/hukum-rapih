@@ -1,0 +1,65 @@
+id: perpres_5_1959
+akn: /akn/id/act/perpres/1959/5
+type: perpres
+number: '5'
+year: 1959
+title: Peraturan Presiden Nomor 5 Tahun 1959 tentang Nama Jabatan, Gelar, Kedudukan
+  Dan Penghasilan Kepala Daerah Serta Kepala Dan Wakil Kepala Daerah Istimewa Yogyakarta
+tentang: Nama Jabatan, Gelar, Kedudukan Dan Penghasilan Kepala Daerah Serta Kepala
+  Dan Wakil Kepala Daerah Istimewa Yogyakarta
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1959-09-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42374/perpres-no-5-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/54200/5.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_1959_1959-09-26
+  kind: asli
+  source: official
+  date: '1959-09-26'
+  date_basis: tanggal_penetapan
+  text: perpres_5_1959_1959-09-26.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e0fbe7020da17d76144486c38b02a176310d8e0146c2daeb549c9ca17dc7f308
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-09-28'
+tanggal_berlaku: '1959-09-28'
+lembaran_negara: LN 1959/99; TLN NO. 1855
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42374
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54200/5.pdf
+    bpk_file_id: 54200
+    filename: 5.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1959/perpres_5_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e0fbe7020da17d76144486c38b02a176310d8e0146c2daeb549c9ca17dc7f308
+    bytes: 81397
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_17_1961
+      citation: PERPRES No. 17 Tahun 1961
+      tentang: Kedudukan Hukum, Nama Jabatan, Gelar, Penghasilan dan Keuntungan-Keuntungan
+        Lainnya Kepala Daerah, Kepala Daerah/Wakil Kepala Daerah Istimewa Yogyakarta
+        dan Wakil Kepala Daerah Tingkat I
+      url: https://peraturan.bpk.go.id/Details/69424/perpres-no-17-tahun-1961
+      note: null
+uji_materi: null

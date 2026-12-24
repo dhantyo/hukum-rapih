@@ -1,0 +1,68 @@
+id: perpres_28_2005
+akn: /akn/id/act/perpres/2005/28
+type: perpres
+number: '28'
+year: 2005
+title: Peraturan Presiden Nomor 28 Tahun 2005 tentang Dewan Pertimbangan Otonomi Daerah
+tentang: Dewan Pertimbangan Otonomi Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-03-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42562/perpres-no-28-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73220/PERPRES%20NO%2028%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2005_2005-03-28
+  kind: asli
+  source: official
+  date: '2005-03-28'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2005_2005-03-28.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea800cdfbc48d4c91bf79e9e014aa5d8887639df35bc493977e21ba277ae7e59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_berlaku: '2005-03-28'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN
+  KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 42562
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73220/PERPRES%20NO%2028%20TH%202005.pdf
+    bpk_file_id: 73220
+    filename: PERPRES NO 28 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_28_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea800cdfbc48d4c91bf79e9e014aa5d8887639df35bc493977e21ba277ae7e59
+    bytes: 52797
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_91_2015
+      citation: PERPRES No. 91 Tahun 2015
+      tentang: Dewan Pertimbangan Otonomi Daerah
+      url: https://peraturan.bpk.go.id/Details/41837/perpres-no-91-tahun-2015
+      note: null
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 151 Tahun 2000
+      tentang: Perubahan Atas Keputusan Presiden Nomor 49 Tahun 2000 Tentang Dewan
+        Pertimbangan Otonomi Daerah Sebagaimana Telah Diubah Dengan Keputusan Presiden
+        Nomor 84 Tahun 2000
+      url: https://peraturan.bpk.go.id/Details/58240/keppres-no-151-tahun-2000
+      note: null
+uji_materi: null

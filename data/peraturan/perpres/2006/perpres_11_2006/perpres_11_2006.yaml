@@ -1,0 +1,64 @@
+id: perpres_11_2006
+akn: /akn/id/act/perpres/2006/11
+type: perpres
+number: '11'
+year: 2006
+title: Peraturan Presiden Nomor 11 Tahun 2006 tentang Perubahan Institut Keguruan
+  dan Pendidikan Negeri Singaraja Menjadi Universitas Pendidikan Ganesha
+tentang: Perubahan Institut Keguruan dan Pendidikan Negeri Singaraja Menjadi Universitas
+  Pendidikan Ganesha
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41950/perpres-no-11-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70943/PERPRES%20No.11%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2006_2006-05-11
+  kind: asli
+  source: official
+  date: '2006-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2006_2006-05-11.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a545a4190b274cfe763aac53a46b2f867a6ba5accf058f23e9a18f39744999f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+tanggal_berlaku: '2006-05-11'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41950
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70943/PERPRES%20No.11%20TH%202006.pdf
+    bpk_file_id: 70943
+    filename: PERPRES No.11 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_11_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a545a4190b274cfe763aac53a46b2f867a6ba5accf058f23e9a18f39744999f8
+    bytes: 27968
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 19 Tahun 2001
+      tentang: Perubahan Sekolah Tinggi Keguruan Dan Ilmu Pendidikan Gorontalo Menjadi
+        Institut Keguruan Dan Ilmu Pendidikan Negeri Gorontalo Dan Sekolah Tinggi
+        Keguruan Dan Ilmu Pendidikan Singaraja Menjadi Institut Keguruan Dan Ilmu
+        Pendidikan Negeri Singaraja
+      url: https://peraturan.bpk.go.id/Details/57054/keppres-no-19-tahun-2001-perubahan-sekolah-tinggi-keguruan-dan-ilmu-pendidikan-g
+      note: null
+uji_materi: null

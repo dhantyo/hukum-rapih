@@ -1,0 +1,55 @@
+id: perpres_6_2007
+akn: /akn/id/act/perpres/2007/6
+type: perpres
+number: '6'
+year: 2007
+title: Peraturan Presiden Nomor 6 Tahun 2007 tentang Perpanjangan Batas Usia Pensiun
+  Bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Penyelidik Bumi
+tentang: Perpanjangan Batas Usia Pensiun Bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Penyelidik Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-01-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68782/perpres-no-6-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59203/PERPRES%20NO%206%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2007_2007-01-31
+  kind: asli
+  source: official
+  date: '2007-01-31'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2007_2007-01-31.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4000680a2ff9864412aef4a30021a2b896624360fdf9ce9d7f66ebd8eb5b4ff5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9922
+tanggal_berlaku: '2007-01-31'
+lembaran_negara: 'LN 2007, LL SETNEG : 3 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 68782
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59203/PERPRES%20NO%206%20TH%202007.pdf
+    bpk_file_id: 59203
+    filename: PERPRES NO 6 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_6_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4000680a2ff9864412aef4a30021a2b896624360fdf9ce9d7f66ebd8eb5b4ff5
+    bytes: 24904
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

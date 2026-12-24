@@ -1,0 +1,61 @@
+id: perpres_50_2006
+akn: /akn/id/act/perpres/2006/50
+type: perpres
+number: '50'
+year: 2006
+title: Peraturan Presiden Nomor 50 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pengawas Radiasi
+tentang: Tunjangan Jabatan Fungsional Pengawas Radiasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41986/perpres-no-50-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71018/PERPRES%20No.50%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2006_2006-05-26.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f052cf945714d9ef954ba8f32fbb1f57068fe4923411b3ba8467745538034c92
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71018/PERPRES%20No.50%20TH%202006.pdf
+    bpk_file_id: 71018
+    filename: PERPRES No.50 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_50_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f052cf945714d9ef954ba8f32fbb1f57068fe4923411b3ba8467745538034c92
+    bytes: 50077
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_57_2007
+      citation: PERPRES No. 57 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengawas Radiasi
+      url: https://peraturan.bpk.go.id/Details/42113/perpres-no-57-tahun-2007
+      note: null
+uji_materi: null

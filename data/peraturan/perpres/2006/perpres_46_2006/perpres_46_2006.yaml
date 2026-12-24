@@ -1,0 +1,70 @@
+id: perpres_46_2006
+akn: /akn/id/act/perpres/2006/46
+type: perpres
+number: '46'
+year: 2006
+title: Peraturan Presiden Nomor 46 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan Penilai Pajak Bumi dan Bangunan
+tentang: Tunjangan Jabatan Fungsional Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan
+  Penilai Pajak Bumi dan Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41982/perpres-no-46-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71014/PERPRES%20No.46%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28794030b681f855963b0b733c18ea3231aff37280f793ab7666315ce4022ae7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41982
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71014/PERPRES%20No.46%20TH%202006.pdf
+    bpk_file_id: 71014
+    filename: PERPRES No.46 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_46_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28794030b681f855963b0b733c18ea3231aff37280f793ab7666315ce4022ae7
+    bytes: 85385
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_53_2007
+      citation: PERPRES No. 53 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pemeriksa Pajak, Pemeriksa Bea dan Cukai,
+        dan Penilai Pajak Bumi dan Bangunan
+      url: https://peraturan.bpk.go.id/Details/42109/perpres-no-53-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 84 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Penilai Pajak Bumi Dan Bangunan, Pemeriksa
+        Pajak, Dan Pemeriksa Bea Dan Cukai
+      url: https://peraturan.bpk.go.id/Details/56356/keppres-no-84-tahun-2003-tunjangan-jabatan-fungsional-penilai-pajak-bumi-dan-ban
+      note: null
+uji_materi: null

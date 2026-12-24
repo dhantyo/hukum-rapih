@@ -1,0 +1,54 @@
+id: perpres_105_2007
+akn: /akn/id/act/perpres/2007/105
+type: perpres
+number: '105'
+year: 2007
+title: Peraturan Presiden Nomor 105 Tahun 2007 tentang Rincian Anggaran Belanja Pemerintah
+  Pusat Tahun Anggaran 2008
+tentang: Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2008
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42151/perpres-no-105-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70918/PERPRES%20NO%20105%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2007_2007-11-30
+  kind: asli
+  source: official
+  date: '2007-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2007_2007-11-30.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da6fc244c3c4223142e14f951a8cb4807017210a483c3f594b34b2343c270b48
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2007-11-30'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42151
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70918/PERPRES%20NO%20105%20TH%202007.pdf
+    bpk_file_id: 70918
+    filename: PERPRES NO 105 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_105_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da6fc244c3c4223142e14f951a8cb4807017210a483c3f594b34b2343c270b48
+    bytes: 53605
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

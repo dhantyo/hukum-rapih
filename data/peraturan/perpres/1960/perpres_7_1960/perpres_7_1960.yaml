@@ -1,0 +1,61 @@
+id: perpres_7_1960
+akn: /akn/id/act/perpres/1960/7
+type: perpres
+number: '7'
+year: 1960
+title: Peraturan Presiden Nomor 7 Tahun 1960 tentang Tata-Susunan Kepangkatan Kepolisian
+  Negara
+tentang: Tata-Susunan Kepangkatan Kepolisian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69339/perpres-no-7-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59775/Perpres%20No.7%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_1960_1960-04-11
+  kind: asli
+  source: official
+  date: '1960-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_7_1960_1960-04-11.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f362c5d49656ab1386d64eeea0e94c2f6d71e74d971bd4957cbb22a4d7709a9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-11'
+tanggal_berlaku: '1960-04-11'
+lembaran_negara: 'LN.1960/NO.44, TLN NO.1970, LL : 4 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 69339
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59775/Perpres%20No.7%20Tahun%201960.pdf
+    bpk_file_id: 59775
+    filename: Perpres No.7 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_7_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f362c5d49656ab1386d64eeea0e94c2f6d71e74d971bd4957cbb22a4d7709a9
+    bytes: 6473
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1973
+      citation: PP No. 24 Tahun 1973
+      tentang: Kepangkatan Militer/Polisi Dalam Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/68119/pp-no-24-tahun-1973
+      note: null
+uji_materi: null

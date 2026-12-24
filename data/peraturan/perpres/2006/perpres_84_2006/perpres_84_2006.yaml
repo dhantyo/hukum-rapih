@@ -1,0 +1,60 @@
+id: perpres_84_2006
+akn: /akn/id/act/perpres/2006/84
+type: perpres
+number: '84'
+year: 2006
+title: Peraturan Presiden Nomor 84 Tahun 2006 tentang Tata Cara Pengangkatan Konsultan
+  Hak Kekayaan Intelektual
+tentang: Tata Cara Pengangkatan Konsultan Hak Kekayaan Intelektual
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-10-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42018/perpres-no-84-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71136/PERPRES%20No.84%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2006_2006-10-04
+  kind: asli
+  source: official
+  date: '2006-10-04'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2006_2006-10-04.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c2ba192ec9c4924674170990ce876b5680384728f439e78509bcbd145671d29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_berlaku: '2006-10-04'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 42018
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71136/PERPRES%20No.84%20TH%202006.pdf
+    bpk_file_id: 71136
+    filename: PERPRES No.84 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_84_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c2ba192ec9c4924674170990ce876b5680384728f439e78509bcbd145671d29
+    bytes: 33713
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_100_2021
+      citation: PP No. 100 Tahun 2021
+      tentang: Konsultan Kekayaan Intelektual
+      url: https://peraturan.bpk.go.id/Details/179714/pp-no-100-tahun-2021
+      note: null
+uji_materi: null

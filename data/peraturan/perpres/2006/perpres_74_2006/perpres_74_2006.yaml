@@ -1,0 +1,62 @@
+id: perpres_74_2006
+akn: /akn/id/act/perpres/2006/74
+type: perpres
+number: '74'
+year: 2006
+title: Peraturan Presiden Nomor 74 Tahun 2006 tentang Perubahan atas Peraturan Presiden
+  Nomor 29 Tahun 2005 Tentang Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran
+  2005
+tentang: Perubahan atas Peraturan Presiden Nomor 29 Tahun 2005 Tentang Rincian Anggaran
+  Belanja Pemerintah Pusat Tahun Anggaran 2005
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42008/perpres-no-74-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71048/PERPRES%20No.74%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2006_2006-07-10
+  kind: asli
+  source: official
+  date: '2006-07-10'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2006_2006-07-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab72c09a634ba509edc16a2837037bcd42466725be363881e5bb1b086e818e9b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_berlaku: '2005-10-25'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42008
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71048/PERPRES%20No.74%20TH%202006.pdf
+    bpk_file_id: 71048
+    filename: PERPRES No.74 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_74_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab72c09a634ba509edc16a2837037bcd42466725be363881e5bb1b086e818e9b
+    bytes: 46047
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_29_2005
+      citation: PERPRES No. 29 Tahun 2005
+      tentang: Rincian Anggaran Belanja Pemerintah Pusat Tahun Anggaran 2005
+      url: https://peraturan.bpk.go.id/Details/42563/perpres-no-29-tahun-2005
+      note: null
+uji_materi: null

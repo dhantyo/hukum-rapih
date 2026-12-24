@@ -1,0 +1,104 @@
+id: perpres_70_2005
+akn: /akn/id/act/perpres/2005/70
+type: perpres
+number: '70'
+year: 2005
+title: Peraturan Presiden Nomor 70 Tahun 2005 tentang Perubahan Ketiga atas Keputusan
+  Presiden Nomor 80 Tahun 2003 Tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+tentang: Perubahan Ketiga atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman
+  Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-11-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42597/perpres-no-70-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73271/PERPRES%20NO%2070%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2005_2005-11-15
+  kind: asli
+  source: official
+  date: '2005-11-15'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2005_2005-11-15.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3c55eb28cdcde831de321a3b904ce456a2916f5877251dd26e45ed520e890a9f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_berlaku: '2005-11-15'
+lembaran_negara: 'LLSETKAB : 18 HLM'
+subjek: PENGADAAN BARANG / JASA
+bpk:
+  id: 42597
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73271/PERPRES%20NO%2070%20TH%202005.pdf
+    bpk_file_id: 73271
+    filename: PERPRES NO 70 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_70_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c55eb28cdcde831de321a3b904ce456a2916f5877251dd26e45ed520e890a9f
+    bytes: 120546
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_54_2010
+      citation: PERPRES No. 54 Tahun 2010
+      tentang: Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41063/perpres-no-54-tahun-2010
+      note: null
+    Diubah dengan:
+    - id: perpres_95_2007
+      citation: PERPRES No. 95 Tahun 2007
+      tentang: Perubahan Ketujuh Atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang
+        Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/42145/perpres-no-95-tahun-2007
+      note: null
+    - id: perpres_85_2006
+      citation: PERPRES No. 85 Tahun 2006
+      tentang: Perubahan Keenam atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang
+        Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/42019/perpres-no-85-tahun-2006
+      note: null
+    - id: perpres_8_2006
+      citation: PERPRES No. 8 Tahun 2006
+      tentang: Perubahan Keempat atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang
+        Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41947/perpres-no-8-tahun-2006
+      note: null
+    - id: perpres_79_2006
+      citation: PERPRES No. 79 Tahun 2006
+      tentang: Perubahan Kelima atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang
+        Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/42013/perpres-no-79-tahun-2006
+      note: null
+    Mengubah:
+    - id: perpres_32_2005
+      citation: PERPRES No. 32 Tahun 2005
+      tentang: Perubahan Kedua atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang
+        Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/42566/perpres-no-32-tahun-2005
+      note: null
+    - id: null
+      citation: KEPPRES No. 61 Tahun 2004
+      tentang: Perubahan Atas Keputusan Presiden Nomor 80 Tahun 2003 Tentang Pedoman
+        Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/55733/keppres-no-61-tahun-2004
+      note: null
+    - id: null
+      citation: KEPPRES No. 80 Tahun 2003
+      tentang: Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/56334/keppres-no-80-tahun-2003
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_37_1964
+akn: /akn/id/act/perpres/1964/37
+type: perpres
+number: '37'
+year: 1964
+title: Peraturan Presiden Nomor 37 Tahun 1964 tentang Pembentukan Lembaga Pertahanan
+  Nasional
+tentang: Pembentukan Lembaga Pertahanan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1964-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42483/perpres-no-37-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73383/Perpres%20No.37%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_1964_1964-11-25
+  kind: asli
+  source: official
+  date: '1964-11-25'
+  date_basis: tanggal_penetapan
+  text: perpres_37_1964_1964-11-25.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 375dee8910ca6db036f1b1ae52e5ac2d57d289fec271487b5048c85f5508b4ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-11-25'
+lembaran_negara: 'LN. 1964/No. 122, LLSETKAB : 6 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 42483
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73383/Perpres%20No.37%20Tahun%201964.pdf
+    bpk_file_id: 73383
+    filename: Perpres No.37 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_37_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 375dee8910ca6db036f1b1ae52e5ac2d57d289fec271487b5048c85f5508b4ba
+    bytes: 42982
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: Keppres No. 4 Tahun 1994
+      tentang: Lembaga Ketahanan Nasional
+      url: https://peraturan.bpk.go.id/Details/60489/keppres-no-4-tahun-1994-lembaga-ketahanan-nasional
+      note: null
+    Diubah dengan:
+    - id: perpres_4_1965
+      citation: PERPRES No. 4 Tahun 1965
+      tentang: Perubahan Beberapa Pasal dari Peraturan Presiden Nomor 37 Tahun 1964
+      url: https://peraturan.bpk.go.id/Details/42524/perpres-no-4-tahun-1965
+      note: null
+uji_materi: null

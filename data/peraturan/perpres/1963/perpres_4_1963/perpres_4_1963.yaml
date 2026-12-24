@@ -1,0 +1,62 @@
+id: perpres_4_1963
+akn: /akn/id/act/perpres/1963/4
+type: perpres
+number: '4'
+year: 1963
+title: Peraturan Presiden Nomor 4 Tahun 1963 tentang Pendirian Perusahaan Negara Irian
+  Bhakti
+tentang: Pendirian Perusahaan Negara Irian Bhakti
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42454/perpres-no-4-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73400/Perpres%20No.4%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_1963_1963-05-07
+  kind: asli
+  source: official
+  date: '1963-05-07'
+  date_basis: tanggal_penetapan
+  text: perpres_4_1963_1963-05-07.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a30d9cc6c2b39c659279fd2818c6bf7157d3cacb96b9a33f62689f6681a3f70a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-07'
+tanggal_berlaku: '1962-11-12'
+lembaran_negara: 'LN. 1963/No. 29, LLSETKAB : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 42454
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73400/Perpres%20No.4%20Tahun%201963.pdf
+    bpk_file_id: 73400
+    filename: Perpres No.4 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_4_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a30d9cc6c2b39c659279fd2818c6bf7157d3cacb96b9a33f62689f6681a3f70a
+    bytes: 17152
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_28_1964
+      citation: PERPRES No. 28 Tahun 1964
+      tentang: Pencabutan Peraturan Presiden No. 4 Tahun 1963 (Lembaran Negara Tahun
+        1963 No. 29) Tentang Pendirian Perusahaan Negera Irian Bhakti
+      url: https://peraturan.bpk.go.id/Details/42488/perpres-no-28-tahun-1964
+      note: null
+uji_materi: null

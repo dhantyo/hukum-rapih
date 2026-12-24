@@ -1,0 +1,66 @@
+id: perpres_70_2006
+akn: /akn/id/act/perpres/2006/70
+type: perpres
+number: '70'
+year: 2006
+title: Peraturan Presiden Nomor 70 Tahun 2006 tentang Biaya Penyelenggaraan Ibadah
+  Haji Tahun 1427 H/2006 M
+tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1427 H/2006 M
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42042/perpres-no-70-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71043/PERPRES%20No.70%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2006_2006-07-01
+  kind: asli
+  source: official
+  date: '2006-07-01'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2006_2006-07-01.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b2cf822ac379a2faa69ae8bd4425fad47a7fe0d9b15cf982ceeab6617ec6af9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_berlaku: '2006-07-01'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 42042
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71043/PERPRES%20No.70%20TH%202006.pdf
+    bpk_file_id: 71043
+    filename: PERPRES No.70 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_70_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b2cf822ac379a2faa69ae8bd4425fad47a7fe0d9b15cf982ceeab6617ec6af9
+    bytes: 47624
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_20_2007
+      citation: PERPRES No. 20 Tahun 2007
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1428 H/2007 M
+      url: https://peraturan.bpk.go.id/Details/68828/perpres-no-20-tahun-2007
+      note: null
+    Mencabut:
+    - id: perpres_45_2005
+      citation: PERPRES No. 45 Tahun 2005
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 2006
+      url: https://peraturan.bpk.go.id/Details/42610/perpres-no-45-tahun-2005
+      note: null
+uji_materi: null

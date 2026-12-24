@@ -1,0 +1,70 @@
+id: perpres_38_2005
+akn: /akn/id/act/perpres/2005/38
+type: perpres
+number: '38'
+year: 2005
+title: Peraturan Presiden Nomor 38 Tahun 2005 tentang Penghapusan Keadaan Bahaya dengan
+  Tingkatan Keadaan Darurat Sipil di Provinsi Nanggroe Aceh Darussalam
+tentang: Penghapusan Keadaan Bahaya dengan Tingkatan Keadaan Darurat Sipil di Provinsi
+  Nanggroe Aceh Darussalam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-05-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42623/perpres-no-38-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73230/PERPRES%20NO%2038%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2005_2005-05-18
+  kind: asli
+  source: official
+  date: '2005-05-18'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2005_2005-05-18.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 489023c13c8ccabac42b5f951066d4a55556adf46697bbda35184cf038a238ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_pengundangan: '2005-05-18'
+tanggal_berlaku: '2005-05-19'
+lembaran_negara: 'LN.2005/NO.42, LLSETKAB : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 42623
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73230/PERPRES%20NO%2038%20TH%202005.pdf
+    bpk_file_id: 73230
+    filename: PERPRES NO 38 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_38_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 489023c13c8ccabac42b5f951066d4a55556adf46697bbda35184cf038a238ac
+    bytes: 51632
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 43 Tahun 2004
+      tentang: Pernyataan Perubahan Status Keadaan Bahaya Dengan Tingkatan Keadaan
+        Darurat Militer Menjadi Keadaan Bahaya Dengan Tingkatan Keadaan Darurat Sipil
+        Di Provinsi Nanggroe Aceh Darussalam
+      url: https://peraturan.bpk.go.id/Details/55598/keppres-no-43-tahun-2004
+      note: null
+    - id: perpres_2_2004
+      citation: PERPRES No. 2 Tahun 2004
+      tentang: Pernyataan Perpanjangan Keadaan Bahaya Dengan Tingkatan Keadaan Darurat
+        Sipil Di Provinsi Nanggroe Aceh Darussalam
+      url: https://peraturan.bpk.go.id/Details/41936/perpres-no-2-tahun-2004
+      note: null
+uji_materi: null

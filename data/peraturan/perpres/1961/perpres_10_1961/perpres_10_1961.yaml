@@ -1,0 +1,57 @@
+id: perpres_10_1961
+akn: /akn/id/act/perpres/1961/10
+type: perpres
+number: '10'
+year: 1961
+title: Peraturan Presiden Nomor 10 Tahun 1961 tentang Pemberian Darmasarjana, Darmasiswa
+  Dan Darmatamu Kepada Cendekiawan, Mahasiswa, Pelajar Dan Pejabat Negara Asing
+tentang: Pemberian Darmasarjana, Darmasiswa Dan Darmatamu Kepada Cendekiawan, Mahasiswa,
+  Pelajar Dan Pejabat Negara Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69412/perpres-no-10-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76234/Perpres%20No.10%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_1961_1961-04-27
+  kind: asli
+  source: official
+  date: '1961-04-27'
+  date_basis: tanggal_penetapan
+  text: perpres_10_1961_1961-04-27.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f1b92ce0b68583bc5901a53d94e4416bbfd7ff169174932b69216d17cd5256fe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-27'
+tanggal_berlaku: '1961-04-27'
+lembaran_negara: 'LN.1961/NO.205,BPHN.GO.ID : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PENDIDIKAN
+bpk:
+  id: 69412
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76234/Perpres%20No.10%20Tahun%201961.pdf
+    bpk_file_id: 76234
+    filename: Perpres No.10 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_10_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f1b92ce0b68583bc5901a53d94e4416bbfd7ff169174932b69216d17cd5256fe
+    bytes: 34197
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

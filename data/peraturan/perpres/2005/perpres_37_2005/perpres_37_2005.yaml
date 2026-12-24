@@ -1,0 +1,63 @@
+id: perpres_37_2005
+akn: /akn/id/act/perpres/2005/37
+type: perpres
+number: '37'
+year: 2005
+title: Peraturan Presiden Nomor 37 Tahun 2005 tentang Honorarium Bagi Ketua, Wakil
+  Ketua, Sekretaris, dan Anggota Komisi Perlindungan Anak Indonesia
+tentang: Honorarium Bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komisi Perlindungan
+  Anak Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-05-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42570/perpres-no-37-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73229/PERPRES%20NO%2037%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2005_2005-05-12
+  kind: asli
+  source: official
+  date: '2005-05-12'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2005_2005-05-12.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2378f441434ecc60ff3762014eb77080fb17b0c1d80f8fe70ade03fec6df6a8f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9902
+tanggal_berlaku: '2005-05-12'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73229/PERPRES%20NO%2037%20TH%202005.pdf
+    bpk_file_id: 73229
+    filename: PERPRES NO 37 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_37_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2378f441434ecc60ff3762014eb77080fb17b0c1d80f8fe70ade03fec6df6a8f
+    bytes: 48600
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_85_2019
+      citation: PERPRES No. 85 Tahun 2019
+      tentang: Hak Keuangan bagi Ketua, Wakil Ketua, dan Anggota Komisi Perlindungan
+        Anak Indonesia
+      url: https://peraturan.bpk.go.id/Details/128089/perpres-no-85-tahun-2019
+      note: null
+uji_materi: null

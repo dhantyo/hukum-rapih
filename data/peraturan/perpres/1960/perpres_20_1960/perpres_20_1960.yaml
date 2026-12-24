@@ -1,0 +1,69 @@
+id: perpres_20_1960
+akn: /akn/id/act/perpres/1960/20
+type: perpres
+number: '20'
+year: 1960
+title: Peraturan Presiden Nomor 20 Tahun 1960 tentang Pemberian Penghargaan Kepada
+  Perintis Pergerakan Kebangsaan/Kemerdekaan
+tentang: Pemberian Penghargaan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69367/perpres-no-20-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59803/Perpres%20No.20%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_1960_1960-09-17
+  kind: asli
+  source: official
+  date: '1960-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_20_1960_1960-09-17.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cdc8e50a1968313f2e07927d8a24f0c4a1faeaead9b6c911fb380e7fe0da156
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-09-17'
+tanggal_berlaku: '1960-09-17'
+lembaran_negara: 'LN.1960/NO.101, bphn.go.id : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69367
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59803/Perpres%20No.20%20Tahun%201960.pdf
+    bpk_file_id: 59803
+    filename: Perpres No.20 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_20_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cdc8e50a1968313f2e07927d8a24f0c4a1faeaead9b6c911fb380e7fe0da156
+    bytes: 13699
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_5_1964
+      citation: PERPRES No. 5 Tahun 1964
+      tentang: Pemberian Penghargaan/Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan
+      url: https://peraturan.bpk.go.id/Details/42486/perpres-no-5-tahun-1964
+      note: null
+    Diubah dengan:
+    - id: perpres_15_1961
+      citation: PERPRES No. 15 Tahun 1961
+      tentang: Perubahan Dan Penambahan Peraturan Presiden Nomor 20 Tahun 1960, Tentang
+        Pemberian Penghargaan/Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan
+      url: https://peraturan.bpk.go.id/Details/69420/perpres-no-15-tahun-1961
+      note: null
+uji_materi: null

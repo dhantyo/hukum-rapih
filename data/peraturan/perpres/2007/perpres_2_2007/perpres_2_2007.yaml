@@ -1,0 +1,56 @@
+id: perpres_2_2007
+akn: /akn/id/act/perpres/2007/2
+type: perpres
+number: '2'
+year: 2007
+title: Peraturan Presiden Nomor 2 Tahun 2007 tentang Pengesahan ASEAN Tourism Agreement
+  (Persetujuan Pariwisata ASEAN)
+tentang: Pengesahan ASEAN Tourism Agreement (Persetujuan Pariwisata ASEAN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68773/perpres-no-2-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59191/PERPRES%20NO%202%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2007_2007-01-25
+  kind: asli
+  source: official
+  date: '2007-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2007_2007-01-25.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76f604fffee8db98df04bbdf422dee1bfcc43cc46ca55b35b6fa241da212918a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9897
+tanggal_pengundangan: '2007-01-25'
+tanggal_berlaku: '2007-01-25'
+lembaran_negara: 'LN 2007/ No. 32 , LL SETNEG : 3 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN /
+  KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 68773
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59191/PERPRES%20NO%202%20TH%202007.pdf
+    bpk_file_id: 59191
+    filename: PERPRES NO 2 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_2_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76f604fffee8db98df04bbdf422dee1bfcc43cc46ca55b35b6fa241da212918a
+    bytes: 31680
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

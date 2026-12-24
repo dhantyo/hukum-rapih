@@ -1,0 +1,68 @@
+id: perpres_36_2006
+akn: /akn/id/act/perpres/2006/36
+type: perpres
+number: '36'
+year: 2006
+title: Peraturan Presiden Nomor 36 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Perantara Hubungan Industrial
+tentang: Tunjangan Jabatan Fungsional Perantara Hubungan Industrial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41972/perpres-no-36-tahun-2006-tunjangan-jabatan-fungsional-perantara-hubungan-industr
+source_pdf_url: https://peraturan.bpk.go.id/Download/70982/PERPRES%20No.36%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_36_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_36_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d85f88b28993bcd8ecb0664ffef6f64d3f04bf29aea804b46fffab6041b9d0db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70982/PERPRES%20No.36%20TH%202006.pdf
+    bpk_file_id: 70982
+    filename: PERPRES No.36 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_36_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d85f88b28993bcd8ecb0664ffef6f64d3f04bf29aea804b46fffab6041b9d0db
+    bytes: 120670
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_42_2007
+      citation: PERPRES No. 42 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Perantara Hubungan Industrial
+      url: https://peraturan.bpk.go.id/Details/68893/perpres-no-42-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 25 Tahun 2004
+      tentang: Tunjangan Jabatan Fungsional Pengawas Ketenagakerjaan, Perantara Hubungan
+        Industrial, Dan Pengantar Kerja
+      url: https://peraturan.bpk.go.id/Details/55579/keppres-no-25-tahun-2004-tunjangan-jabatan-fungsional-pengawas-ketenagakerjaan-p
+      note: null
+uji_materi: null

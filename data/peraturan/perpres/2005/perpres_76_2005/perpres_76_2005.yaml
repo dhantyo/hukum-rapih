@@ -1,0 +1,54 @@
+id: perpres_76_2005
+akn: /akn/id/act/perpres/2005/76
+type: perpres
+number: '76'
+year: 2005
+title: Peraturan Presiden Nomor 76 Tahun 2005 tentang Pendirian Sekolah Tinggi Agama
+  Buddha Negeri Sriwijaya Tangerang Banten
+tentang: Pendirian Sekolah Tinggi Agama Buddha Negeri Sriwijaya Tangerang Banten
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42602/perpres-no-76-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73278/PERPRES%20NO%2076%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2005_2005-12-29
+  kind: asli
+  source: official
+  date: '2005-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2005_2005-12-29.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9b0044e70815d500ea78dee650c15ac83e49652dbc4484f162b6eedbd1d17064
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.991
+tanggal_berlaku: '2005-12-29'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42602
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73278/PERPRES%20NO%2076%20TH%202005.pdf
+    bpk_file_id: 73278
+    filename: PERPRES NO 76 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_76_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b0044e70815d500ea78dee650c15ac83e49652dbc4484f162b6eedbd1d17064
+    bytes: 36034
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

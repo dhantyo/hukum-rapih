@@ -1,0 +1,67 @@
+id: perpres_71_2005
+akn: /akn/id/act/perpres/2005/71
+type: perpres
+number: '71'
+year: 2005
+title: Peraturan Presiden Nomor 71 Tahun 2005 tentang Penyediaan dan Pendistribusian
+  Jenis Bahan Bakar Minyak Tertentu
+tentang: Penyediaan dan Pendistribusian Jenis Bahan Bakar Minyak Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42598/perpres-no-71-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73272/PERPRES%20NO%2071%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_71_2005_2005-11-16
+  kind: asli
+  source: official
+  date: '2005-11-16'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2005_2005-11-16.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab68087da1a76a7dbe86594c23bff40ae639263769d137d17083683a536e2001
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_berlaku: '2005-11-16'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 42598
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73272/PERPRES%20NO%2071%20TH%202005.pdf
+    bpk_file_id: 73272
+    filename: PERPRES NO 71 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_71_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab68087da1a76a7dbe86594c23bff40ae639263769d137d17083683a536e2001
+    bytes: 64354
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_191_2014
+      citation: PERPRES No. 191 Tahun 2014
+      tentang: Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/41710/perpres-no-191-tahun-2014
+      note: null
+    Diubah dengan:
+    - id: perpres_45_2009
+      citation: PERPRES No. 45 Tahun 2009
+      tentang: Perubahan atas Peraturan Presiden Nomor 71 Tahun 2005 tentang Penyediaan
+        dan Pendistribusian Jenis Minyak Bahan Bakar Tertentu
+      url: https://peraturan.bpk.go.id/Details/42319/perpres-no-45-tahun-2009
+      note: null
+uji_materi: null

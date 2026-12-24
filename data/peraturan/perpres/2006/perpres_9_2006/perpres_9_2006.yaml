@@ -1,0 +1,67 @@
+id: perpres_9_2006
+akn: /akn/id/act/perpres/2006/9
+type: perpres
+number: '9'
+year: 2006
+title: Peraturan Presiden Nomor 9 Tahun 2006 tentang Perubahan atas Peraturan Presiden
+  Nomor 55 Tahun 2005 Tentang Harga Jual Eceran Bahan Bakar Minyak Dalam Negeri
+tentang: Perubahan atas Peraturan Presiden Nomor 55 Tahun 2005 Tentang Harga Jual
+  Eceran Bahan Bakar Minyak Dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41948/perpres-no-9-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70940/PERPRES%20No.9%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2006_2006-04-11
+  kind: asli
+  source: official
+  date: '2006-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2006_2006-04-11.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1149c555a6551d213c0c4daa51cf001fbed9297a5d39326f462561156f83aa0a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_berlaku: '2006-04-11'
+lembaran_negara: 'LLSETKAB : 10 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41948
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70940/PERPRES%20No.9%20TH%202006.pdf
+    bpk_file_id: 70940
+    filename: PERPRES No.9 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_9_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1149c555a6551d213c0c4daa51cf001fbed9297a5d39326f462561156f83aa0a
+    bytes: 130519
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_15_2012
+      citation: PERPRES No. 15 Tahun 2012
+      tentang: Harga Jual Eceran dan Konsumen Pengguna Jenis Bahan Bakar Minyak Tertentu
+      url: https://peraturan.bpk.go.id/Details/41257/perpres-no-15-tahun-2012
+      note: null
+    Mengubah:
+    - id: perpres_55_2005
+      citation: PERPRES No. 55 Tahun 2005
+      tentang: Harga Jual Eceran Bahan Bakar Minyak Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/42584/perpres-no-55-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_53_2006
+akn: /akn/id/act/perpres/2006/53
+type: perpres
+number: '53'
+year: 2006
+title: Peraturan Presiden Nomor 53 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Penyuluh Perindustrian dan Perdagangan
+tentang: Tunjangan Jabatan Fungsional Penyuluh Perindustrian dan Perdagangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41989/perpres-no-53-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71021/PERPRES%20No.53%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f9ff856b72aa2deaf4a46e6d46e36af325cbf703ca8bf8cecd9e042927c459b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41989
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71021/PERPRES%20No.53%20TH%202006.pdf
+    bpk_file_id: 71021
+    filename: PERPRES No.53 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_53_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f9ff856b72aa2deaf4a46e6d46e36af325cbf703ca8bf8cecd9e042927c459b
+    bytes: 120689
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_60_2007
+      citation: PERPRES No. 60 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Perindustrian dan Perdagangan
+      url: https://peraturan.bpk.go.id/Details/42116/perpres-no-60-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 50 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Perindustrian Dan Perdagangan,
+        Penguji Mutu Barang, Dan Penera
+      url: https://peraturan.bpk.go.id/Details/56239/keppres-no-50-tahun-2003-tunjangan-jabatan-fungsional-penyuluh-perindustrian-dan
+      note: null
+uji_materi: null

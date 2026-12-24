@@ -1,0 +1,55 @@
+id: perpres_6_1963
+akn: /akn/id/act/perpres/1963/6
+type: perpres
+number: '6'
+year: 1963
+title: Peraturan Presiden Nomor 6 Tahun 1963 tentang Pelaksanaan Deklarasi Ekonomi
+  dibidang Impor
+tentang: Pelaksanaan Deklarasi Ekonomi dibidang Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42445/perpres-no-6-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73402/Perpres%20No.6%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_1963_1963-05-22
+  kind: asli
+  source: official
+  date: '1963-05-22'
+  date_basis: tanggal_penetapan
+  text: perpres_6_1963_1963-05-22.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1db087ae04c270f32787709b68c6ae3706a39467a8f077f690cec052f66e8bf0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-26'
+tanggal_berlaku: '1963-05-27'
+lembaran_negara: 'LN. 1963/No. 31, LLSETKAB : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 42445
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73402/Perpres%20No.6%20Tahun%201963.pdf
+    bpk_file_id: 73402
+    filename: Perpres No.6 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_6_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1db087ae04c270f32787709b68c6ae3706a39467a8f077f690cec052f66e8bf0
+    bytes: 8455
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

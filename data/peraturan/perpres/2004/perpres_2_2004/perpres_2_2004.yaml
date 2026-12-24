@@ -1,0 +1,63 @@
+id: perpres_2_2004
+akn: /akn/id/act/perpres/2004/2
+type: perpres
+number: '2'
+year: 2004
+title: Peraturan Presiden Nomor 2 Tahun 2004 tentang Pernyataan Perpanjangan Keadaan
+  Bahaya Dengan Tingkatan Keadaan Darurat Sipil Di Provinsi Nanggroe Aceh Darussalam
+tentang: Pernyataan Perpanjangan Keadaan Bahaya Dengan Tingkatan Keadaan Darurat Sipil
+  Di Provinsi Nanggroe Aceh Darussalam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-11-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41936/perpres-no-2-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/33212/PERPRES%20No.2%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2004_2004-11-18
+  kind: asli
+  source: official
+  date: '2004-11-18'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2004_2004-11-18.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cca51ef567e6f3204f0bac0594e8ca6a8eb1423b98ebfcfc2c5ddaf26d1e564
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '2004-11-18'
+tanggal_berlaku: '2004-11-19'
+lembaran_negara: LN.2004/No.160
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 41936
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33212/PERPRES%20No.2%20TH%202004.pdf
+    bpk_file_id: 33212
+    filename: PERPRES No.2 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2004/perpres_2_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cca51ef567e6f3204f0bac0594e8ca6a8eb1423b98ebfcfc2c5ddaf26d1e564
+    bytes: 41169
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2005
+      citation: PERPRES No. 38 Tahun 2005
+      tentang: Penghapusan Keadaan Bahaya dengan Tingkatan Keadaan Darurat Sipil di
+        Provinsi Nanggroe Aceh Darussalam
+      url: https://peraturan.bpk.go.id/Details/42623/perpres-no-38-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,80 @@
+id: perpres_54_2005
+akn: /akn/id/act/perpres/2005/54
+type: perpres
+number: '54'
+year: 2005
+title: Peraturan Presiden Nomor 54 Tahun 2005 tentang Tim Koordinasi Penanggulangan
+  Kemiskinan
+tentang: Tim Koordinasi Penanggulangan Kemiskinan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42583/perpres-no-54-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73246/PERPRES%20NO%2054%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2005_2005-09-10
+  kind: asli
+  source: official
+  date: '2005-09-10'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2005_2005-09-10.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb846b32b4367baf5b38c7b434e5b527e331464a99603719e1c35c7ac592dc2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_berlaku: '2005-09-10'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42583
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73246/PERPRES%20NO%2054%20TH%202005.pdf
+    bpk_file_id: 73246
+    filename: PERPRES NO 54 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_54_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb846b32b4367baf5b38c7b434e5b527e331464a99603719e1c35c7ac592dc2a
+    bytes: 60160
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_13_2009
+      citation: PERPRES No. 13 Tahun 2009
+      tentang: Koordinasi Penanggulangan Kemiskinan
+      url: https://peraturan.bpk.go.id/Details/42296/perpres-no-13-tahun-2009
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 8 Tahun 2002
+      tentang: Perubahan Atas Keputusan Presiden Nomor 124 Tahun 2001 Tentang Komite
+        Penanggulangan Kemiskinan
+      url: https://peraturan.bpk.go.id/Details/56493/keppres-no-8-tahun-2002-perubahan-atas-keputusan-presiden-nomor-124-tahun-2001-t
+      note: null
+    - id: null
+      citation: Keppres No. 34 Tahun 2002
+      tentang: Perubahan Atas Keputusan Presiden Nomor 124 Tahun 2001 Tentang Komite
+        Penanggulangan Kemiskinan Sebagaimana Telah Diubah Dengan Keputusan Presiden
+        Nomor 8 Tahun 2002
+      url: https://peraturan.bpk.go.id/Details/56657/keppres-no-34-tahun-2002-perubahan-atas-keputusan-presiden-nomor-124-tahun-2001
+      note: null
+    - id: null
+      citation: Keppres No. 124 Tahun 2001
+      tentang: Komite Penanggulangan Kemiskinan
+      url: https://peraturan.bpk.go.id/Details/57646/keppres-no-124-tahun-2001-komite-penanggulangan-kemiskinan
+      note: null
+uji_materi: null

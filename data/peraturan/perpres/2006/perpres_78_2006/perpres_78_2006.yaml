@@ -1,0 +1,60 @@
+id: perpres_78_2006
+akn: /akn/id/act/perpres/2006/78
+type: perpres
+number: '78'
+year: 2006
+title: Peraturan Presiden Nomor 78 Tahun 2006 tentang Pendirian Sekolah Tinggi Agama
+  Islam Negeri Sorong
+tentang: Pendirian Sekolah Tinggi Agama Islam Negeri Sorong
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42012/perpres-no-78-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71053/PERPRES%20No.78%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2006_2006-07-20
+  kind: asli
+  source: official
+  date: '2006-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2006_2006-07-20.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4801e9cb0bdd733c5cde6391b8c41c4928695ed1fa7b0fe21ac3b18f37261443
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9907
+tanggal_berlaku: '2006-07-20'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 42012
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71053/PERPRES%20No.78%20TH%202006.pdf
+    bpk_file_id: 71053
+    filename: PERPRES No.78 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_78_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4801e9cb0bdd733c5cde6391b8c41c4928695ed1fa7b0fe21ac3b18f37261443
+    bytes: 47208
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_40_2020
+      citation: PERPRES No. 40 Tahun 2020
+      tentang: Institut Agama Islam Negeri Sorong
+      url: https://peraturan.bpk.go.id/Details/133300/perpres-no-40-tahun-2020
+      note: null
+uji_materi: null

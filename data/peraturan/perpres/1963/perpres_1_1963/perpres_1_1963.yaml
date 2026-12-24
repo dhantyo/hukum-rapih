@@ -1,0 +1,72 @@
+id: perpres_1_1963
+akn: /akn/id/act/perpres/1963/1
+type: perpres
+number: '1'
+year: 1963
+title: Peraturan Presiden Nomor 1 Tahun 1963 tentang Perubahan dan Tambahan Peraturan-Peraturan
+  Presiden Nomor 4 dan Nomor 5 Tahun 1962 (Disempurnakan) Masing-Masing Tentang Pokok-Pokok
+  Organisasi dan Pedoman Kerja Adminstratif (Peraturan Tata-Tertib) Aparatur Pemerintahan
+  Pada Tingkat Tertinggi
+tentang: Perubahan dan Tambahan Peraturan-Peraturan Presiden Nomor 4 dan Nomor 5 Tahun
+  1962 (Disempurnakan) Masing-Masing Tentang Pokok-Pokok Organisasi dan Pedoman Kerja
+  Adminstratif (Peraturan Tata-Tertib) Aparatur Pemerintahan Pada Tingkat Tertinggi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42461/perpres-no-1-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73396/Perpres%20No.1%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_1963_1963-01-07
+  kind: asli
+  source: official
+  date: '1963-01-07'
+  date_basis: tanggal_penetapan
+  text: perpres_1_1963_1963-01-07.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 585c9de5c7a92bdd336d29c518eea9c85e36a13663626f7a4d5349b6e3325774
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-01-07'
+tanggal_berlaku: '1963-01-07'
+lembaran_negara: 'LN. 1963/No. 1, LLSETKAB : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42461
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73396/Perpres%20No.1%20Tahun%201963.pdf
+    bpk_file_id: 73396
+    filename: Perpres No.1 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_1_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 585c9de5c7a92bdd336d29c518eea9c85e36a13663626f7a4d5349b6e3325774
+    bytes: 6082
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_5_1962
+      citation: PERPRES No. 5 Tahun 1962
+      tentang: Pedoman Kerja Adminstratif (Peraturan Tata Tertib) Aparatur Pemerintahan
+        Negara Pada Tingkat Tertinggi
+      url: https://peraturan.bpk.go.id/Details/42432/perpres-no-5-tahun-1962
+      note: null
+    - id: perpres_4_1962
+      citation: PERPRES No. 4 Tahun 1962
+      tentang: Pokok-Pokok Organisasi Aparatur Pemerintahan Negara Pada Tingkat Tertinggi
+      url: https://peraturan.bpk.go.id/Details/42436/perpres-no-4-tahun-1962
+      note: null
+uji_materi: null

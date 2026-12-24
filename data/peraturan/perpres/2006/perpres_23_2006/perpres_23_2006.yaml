@@ -1,0 +1,67 @@
+id: perpres_23_2006
+akn: /akn/id/act/perpres/2006/23
+type: perpres
+number: '23'
+year: 2006
+title: Peraturan Presiden Nomor 23 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pranata Hubungan Masyarakat
+tentang: Tunjangan Jabatan Fungsional Pranata Hubungan Masyarakat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41959/perpres-no-23-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70966/PERPRES%20No.23%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cad050cb1efeeb1bcb229e482b9f4ba9c515dbe2eb6c084329bc2fa34eaa993f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41959
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70966/PERPRES%20No.23%20TH%202006.pdf
+    bpk_file_id: 70966
+    filename: PERPRES No.23 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_23_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cad050cb1efeeb1bcb229e482b9f4ba9c515dbe2eb6c084329bc2fa34eaa993f
+    bytes: 156181
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_29_2007
+      citation: PERPRES No. 29 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pranata Hubungan Masyarakat
+      url: https://peraturan.bpk.go.id/Details/68860/perpres-no-29-tahun-2007
+      note: null
+    Mencabut:
+    - id: perpres_35_2005
+      citation: PERPRES No. 35 Tahun 2005
+      tentang: Tunjangan Jabatan Fungsional Pranata Hubungan Masyarakat
+      url: https://peraturan.bpk.go.id/Details/42568/perpres-no-35-tahun-2005
+      note: null
+uji_materi: null

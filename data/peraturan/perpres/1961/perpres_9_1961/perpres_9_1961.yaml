@@ -1,0 +1,55 @@
+id: perpres_9_1961
+akn: /akn/id/act/perpres/1961/9
+type: perpres
+number: '9'
+year: 1961
+title: Peraturan Presiden Nomor 9 Tahun 1961 tentang Instruksi Bagi Kepala Jawatan
+  Akuntan Negara
+tentang: Instruksi Bagi Kepala Jawatan Akuntan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69411/perpres-no-9-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76233/Perpres%20No.9%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_1961_1961-04-27
+  kind: asli
+  source: official
+  date: '1961-04-27'
+  date_basis: tanggal_penetapan
+  text: perpres_9_1961_1961-04-27.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7fb76063553f3dccf849fb6c05bb01cbbe803bb3fefaf337fb5059f62b8b7f7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-27'
+tanggal_berlaku: '1961-04-27'
+lembaran_negara: 'LN.1961/NO.204,BPHN.GO.ID : 9 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 69411
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76233/Perpres%20No.9%20Tahun%201961.pdf
+    bpk_file_id: 76233
+    filename: Perpres No.9 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_9_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7fb76063553f3dccf849fb6c05bb01cbbe803bb3fefaf337fb5059f62b8b7f7d
+    bytes: 52313
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: perpres_3_1966
+akn: /akn/id/act/perpres/1966/3
+type: perpres
+number: '3'
+year: 1966
+title: Peraturan Presiden Nomor 3 Tahun 1966 tentang Pengamanan Bidang Iuran Negara
+tentang: Pengamanan Bidang Iuran Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1966-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42537/perpres-no-3-tahun-1966
+source_pdf_url: https://peraturan.bpk.go.id/Download/73301/Perpres%20No.%203%20Tahun%201966.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_1966_1966-02-09
+  kind: asli
+  source: official
+  date: '1966-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_3_1966_1966-02-09.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2d65c6da40ec5e286bb7231a9c9b9b09610302c15d3279981dc697a4a825837
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1966-02-09'
+tanggal_berlaku: '1966-02-09'
+lembaran_negara: 'LN. 1966/No. 8, LLSETKAB : 3 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42537
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73301/Perpres%20No.%203%20Tahun%201966.pdf
+    bpk_file_id: 73301
+    filename: Perpres No. 3 Tahun 1966.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1966/perpres_3_1966.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2d65c6da40ec5e286bb7231a9c9b9b09610302c15d3279981dc697a4a825837
+    bytes: 11900
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

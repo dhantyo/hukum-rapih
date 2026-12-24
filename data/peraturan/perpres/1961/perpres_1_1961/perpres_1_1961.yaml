@@ -1,0 +1,59 @@
+id: perpres_1_1961
+akn: /akn/id/act/perpres/1961/1
+type: perpres
+number: '1'
+year: 1961
+title: Peraturan Presiden Nomor 1 Tahun 1961 tentang Pemberian Tambahan Penghasilan
+  Kepada Bekas Menteri Republik Indonesia Dahulu Dan Bekas Anggota Badan Pekerja Komite
+  Nasional Pusat, Serta Janda Atau Anak Yatim Piatunya
+tentang: Pemberian Tambahan Penghasilan Kepada Bekas Menteri Republik Indonesia Dahulu
+  Dan Bekas Anggota Badan Pekerja Komite Nasional Pusat, Serta Janda Atau Anak Yatim
+  Piatunya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-02-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69383/perpres-no-1-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76226/Perpres%20No.1%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_1961_1961-02-11
+  kind: asli
+  source: official
+  date: '1961-02-11'
+  date_basis: tanggal_penetapan
+  text: perpres_1_1961_1961-02-11.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 720cfc4e650379b994fd741fe72c3b7515e8ad39fb72952c8cabed1ee43eae69
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-02-11'
+tanggal_berlaku: '1959-01-01'
+lembaran_negara: 'LN.1961/NO.5, TLN NO.2144, bphn.go.id : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69383
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76226/Perpres%20No.1%20Tahun%201961.pdf
+    bpk_file_id: 76226
+    filename: Perpres No.1 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_1_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 720cfc4e650379b994fd741fe72c3b7515e8ad39fb72952c8cabed1ee43eae69
+    bytes: 28465
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_109_2006
+akn: /akn/id/act/perpres/2006/109
+type: perpres
+number: '109'
+year: 2006
+title: Peraturan Presiden Nomor 109 Tahun 2006 tentang Penanggulangan Keadaan Darurat
+  Tumpahan Minyak di Laut
+tentang: Penanggulangan Keadaan Darurat Tumpahan Minyak di Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42038/perpres-no-109-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/72198/PRPS%20NO%20109%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_109_2006_2006-12-29
+  kind: asli
+  source: official
+  date: '2006-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_109_2006_2006-12-29.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 113294dfaed9a8e06df1cfc11a7fc2e0366ab78a65a51df8642e73a821950771
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2006-12-29'
+lembaran_negara: 'LLSETKAB : 17 HLM'
+subjek: LINGKUNGAN HIDUP - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 42038
+  files:
+  - url: https://peraturan.bpk.go.id/Download/72198/PRPS%20NO%20109%20TH%202006.pdf
+    bpk_file_id: 72198
+    filename: PRPS NO 109 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_109_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 113294dfaed9a8e06df1cfc11a7fc2e0366ab78a65a51df8642e73a821950771
+    bytes: 78181
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

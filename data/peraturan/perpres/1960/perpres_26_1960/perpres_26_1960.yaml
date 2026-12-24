@@ -1,0 +1,55 @@
+id: perpres_26_1960
+akn: /akn/id/act/perpres/1960/26
+type: perpres
+number: '26'
+year: 1960
+title: Peraturan Presiden Nomor 26 Tahun 1960 tentang Pemberian Hadiah Seni
+tentang: Pemberian Hadiah Seni
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-11-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69376/perpres-no-26-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59812/Perpres%20No.26%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_1960_1960-11-28
+  kind: asli
+  source: official
+  date: '1960-11-28'
+  date_basis: tanggal_penetapan
+  text: perpres_26_1960_1960-11-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4a3bc4b35acbd652b3c018794f61e2a109582278ee8cc50309d0db7fcd60c57
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-11-28'
+tanggal_berlaku: '1960-11-28'
+lembaran_negara: 'LN.1960/NO.140, bphn.go.id : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69376
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59812/Perpres%20No.26%20Tahun%201960.pdf
+    bpk_file_id: 59812
+    filename: Perpres No.26 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_26_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4a3bc4b35acbd652b3c018794f61e2a109582278ee8cc50309d0db7fcd60c57
+    bytes: 14480
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

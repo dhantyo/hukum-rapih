@@ -1,0 +1,59 @@
+id: perpres_50_2005
+akn: /akn/id/act/perpres/2005/50
+type: perpres
+number: '50'
+year: 2005
+title: Peraturan Presiden Nomor 50 Tahun 2005 tentang Lembaga Produktivitas Nasional
+tentang: Lembaga Produktivitas Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42579/perpres-no-50-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73242/PERPRES%20NO%2050%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2005_2005-08-03
+  kind: asli
+  source: official
+  date: '2005-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2005_2005-08-03.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ce95323c8815da168f03dd8ac32f6e680cc34d7dd7762051a045b4236581cfb1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_berlaku: '2005-08-03'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42579
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73242/PERPRES%20NO%2050%20TH%202005.pdf
+    bpk_file_id: 73242
+    filename: PERPRES NO 50 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_50_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ce95323c8815da168f03dd8ac32f6e680cc34d7dd7762051a045b4236581cfb1
+    bytes: 59075
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_1_2023
+      citation: PERPRES No. 1 Tahun 2023
+      tentang: Lembaga Produktivitas Nasional
+      url: https://peraturan.bpk.go.id/Details/240273/perpres-no-1-tahun-2023
+      note: null
+uji_materi: null

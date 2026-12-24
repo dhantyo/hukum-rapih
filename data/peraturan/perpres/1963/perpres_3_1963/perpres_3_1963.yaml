@@ -1,0 +1,57 @@
+id: perpres_3_1963
+akn: /akn/id/act/perpres/1963/3
+type: perpres
+number: '3'
+year: 1963
+title: Peraturan Presiden Nomor 3 Tahun 1963 tentang Peraturan Mengenai Status dan
+  Kedudukan Keuangan Pegawai Negeri Sipil dan Anggota Angkatan Kepolisian di Propinsi
+  Irian Barat
+tentang: Peraturan Mengenai Status dan Kedudukan Keuangan Pegawai Negeri Sipil dan
+  Anggota Angkatan Kepolisian di Propinsi Irian Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42457/perpres-no-3-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73399/Perpres%20No.3%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_1963_1963-04-25
+  kind: asli
+  source: official
+  date: '1963-04-25'
+  date_basis: tanggal_penetapan
+  text: perpres_3_1963_1963-04-25.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a8ca51d5e36a184778a747a073ded6b5d34131f25d603b2a6492180c8cf2c94
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-04-25'
+tanggal_berlaku: '1963-05-01'
+lembaran_negara: 'LN. 1963/No. 24, LLSETKAB : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 42457
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73399/Perpres%20No.3%20Tahun%201963.pdf
+    bpk_file_id: 73399
+    filename: Perpres No.3 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_3_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a8ca51d5e36a184778a747a073ded6b5d34131f25d603b2a6492180c8cf2c94
+    bytes: 11298
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

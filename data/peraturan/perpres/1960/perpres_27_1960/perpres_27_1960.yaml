@@ -1,0 +1,55 @@
+id: perpres_27_1960
+akn: /akn/id/act/perpres/1960/27
+type: perpres
+number: '27'
+year: 1960
+title: Peraturan Presiden Nomor 27 Tahun 1960 tentang Pemberian Hadiah Ilmiah
+tentang: Pemberian Hadiah Ilmiah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-11-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69377/perpres-no-27-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59813/Perpres%20No.27%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_1960_1960-11-28
+  kind: asli
+  source: official
+  date: '1960-11-28'
+  date_basis: tanggal_penetapan
+  text: perpres_27_1960_1960-11-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8decf5424ad7c022e9f4b63365125392b3417ece066360ddbf71503cdb5f292c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-11-28'
+tanggal_berlaku: '1960-11-28'
+lembaran_negara: 'LN.1960/NO.139, bphn.go.id : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59813/Perpres%20No.27%20Tahun%201960.pdf
+    bpk_file_id: 59813
+    filename: Perpres No.27 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_27_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8decf5424ad7c022e9f4b63365125392b3417ece066360ddbf71503cdb5f292c
+    bytes: 14358
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

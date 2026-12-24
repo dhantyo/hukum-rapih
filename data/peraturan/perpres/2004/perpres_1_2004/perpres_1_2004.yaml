@@ -1,0 +1,60 @@
+id: perpres_1_2004
+akn: /akn/id/act/perpres/2004/1
+type: perpres
+number: '1'
+year: 2004
+title: Peraturan Presiden Nomor 1 Tahun 2004 tentang Perubahan Sekolah Tinggi Agama
+  Hindu Negeri Denpasar Menjadi Institut Hindu Dharma Negeri Denpasar
+tentang: Perubahan Sekolah Tinggi Agama Hindu Negeri Denpasar Menjadi Institut Hindu
+  Dharma Negeri Denpasar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41935/perpres-no-1-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/33211/PERPRES%20No.1%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2004_2004-11-08
+  kind: asli
+  source: official
+  date: '2004-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2004_2004-11-08.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5a7111e82e54f9564c15434436ded2181cbc08f7c50ee67472bd2f77611d1b4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9911
+tanggal_berlaku: '2004-11-08'
+subjek: PENDIDIKAN
+bpk:
+  id: 41935
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33211/PERPRES%20No.1%20TH%202004.pdf
+    bpk_file_id: 33211
+    filename: PERPRES No.1 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2004/perpres_1_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5a7111e82e54f9564c15434436ded2181cbc08f7c50ee67472bd2f77611d1b4
+    bytes: 67820
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_20_2020
+      citation: PERPRES No. 20 Tahun 2020
+      tentang: Universitas Hindu Negeri I Gusti Bagus Sugriwa Denpasar
+      url: https://peraturan.bpk.go.id/Details/131389/perpres-no-20-tahun-2020
+      note: null
+uji_materi: null

@@ -1,0 +1,86 @@
+id: perpres_47_2006
+akn: /akn/id/act/perpres/2006/47
+type: perpres
+number: '47'
+year: 2006
+title: Peraturan Presiden Nomor 47 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Dokter, Dokter Gigi, Apoteker, Asisten Apoteker, Pranata Laboratorium Kesehatan,
+  Epidemiolog Kesehatan, Entomolog Kesehatan, Sanitarian, Administrator Kesehatan,
+  Penyuluh Kesehatan Masyarakat, Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer,
+  Perekam Medis, dan Teknisi Elektromedis
+tentang: Tunjangan Jabatan Fungsional Dokter, Dokter Gigi, Apoteker, Asisten Apoteker,
+  Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog Kesehatan, Sanitarian,
+  Administrator Kesehatan, Penyuluh Kesehatan Masyarakat, Perawat Gigi, Nutrisionis,
+  Bidan, Perawat, Radiografer, Perekam Medis, dan Teknisi Elektromedis
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41983/perpres-no-47-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71015/PERPRES%20No.47%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62c982e5f1a82f8723c0e0f122050207786d8b3581c8a4e789b60b9d996da78a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41983
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71015/PERPRES%20No.47%20TH%202006.pdf
+    bpk_file_id: 71015
+    filename: PERPRES No.47 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_47_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62c982e5f1a82f8723c0e0f122050207786d8b3581c8a4e789b60b9d996da78a
+    bytes: 117832
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_54_2007
+      citation: PERPRES No. 54 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional, Dokter, Dokter Gigi, Apoteker, Asisten
+        Apoteker, Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog
+        Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat,
+        Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer, Perekam Medis, dan
+        Teknisi Elektromedis
+      url: https://peraturan.bpk.go.id/Details/42110/perpres-no-54-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 5 Tahun 2004
+      tentang: Tunjangan Jabatan Fungsional Dokter, Dokter Gigi, Apoteker, Asisten
+        Apoteker, Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog
+        Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat,
+        Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer, Perekam Medis, Dan
+        Teknisi Elektromedis
+      url: https://peraturan.bpk.go.id/Details/55559/keppres-no-5-tahun-2004-tunjangan-jabatan-fungsional-dokter-dokter-gigi-apoteker
+      note: null
+    - id: null
+      citation: Keppres No. 100 Tahun 2000
+      tentang: Tunjangan Tenaga Kesehatan
+      url: https://peraturan.bpk.go.id/Details/58033/keppres-no-100-tahun-2000-tunjangan-tenaga-kesehatan
+      note: null
+uji_materi: null

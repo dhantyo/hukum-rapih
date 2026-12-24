@@ -1,0 +1,86 @@
+id: perpres_67_2005
+akn: /akn/id/act/perpres/2005/67
+type: perpres
+number: '67'
+year: 2005
+title: Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama Pemerintah dengan
+  Badan Usaha dalam Penyediaan Infrastruktur
+tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42594/perpres-no-67-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73268/PERPRES%20NO%2067%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_67_2005_2005-11-09
+  kind: asli
+  source: official
+  date: '2005-11-09'
+  date_basis: tanggal_penetapan
+  text: perpres_67_2005_2005-11-09.txt
+  pasal_count: 31
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ee4b1862a281b34a0e024654bb8368c7ee6cc66637296e0a9073bf37d1e05e2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+lembaran_negara: 'LL SETNEG : 18 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PERLINDUNGAN USAHA,
+  PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 42594
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73268/PERPRES%20NO%2067%20TH%202005.pdf
+    bpk_file_id: 73268
+    filename: PERPRES NO 67 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_67_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ee4b1862a281b34a0e024654bb8368c7ee6cc66637296e0a9073bf37d1e05e2
+    bytes: 188527
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2015
+      citation: PERPRES No. 38 Tahun 2015
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41764/perpres-no-38-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_66_2013
+      citation: PERPRES No. 66 Tahun 2013
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha Dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41436/perpres-no-66-tahun-2013
+      note: null
+    - id: perpres_56_2011
+      citation: PERPRES No. 56 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41175/perpres-no-56-tahun-2011
+      note: null
+    - id: perpres_13_2010
+      citation: PERPRES No. 13 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama
+        Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41037/perpres-no-13-tahun-2010
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 7 Tahun 1998
+      tentang: Kerjasama Pemerintah Dan Badan Usaha Swasta Dalam Pembangunan Dan Atau
+        Pengelolaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/58923/keppres-no-7-tahun-1998-kerjasama-pemerintah-dan-badan-usaha-swasta-dalam-pemban
+      note: null
+uji_materi: null

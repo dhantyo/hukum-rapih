@@ -1,0 +1,62 @@
+id: perpres_10_2007
+akn: /akn/id/act/perpres/2007/10
+type: perpres
+number: '10'
+year: 2007
+title: Peraturan Presiden Nomor 10 Tahun 2007 tentang Tata Kerja Dewan Pertimbangan
+  Presiden dan Sekretariat Dewan Pertimbangan Presiden
+tentang: Tata Kerja Dewan Pertimbangan Presiden dan Sekretariat Dewan Pertimbangan
+  Presiden
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68795/perpres-no-10-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/59216/PERPRES%20NO%2010%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2007_2007-03-09
+  kind: asli
+  source: official
+  date: '2007-03-09'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2007_2007-03-09.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a741522adebd957c718e3cea03d03e1a296f61495784c6e6d894137a1548a7eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_berlaku: '2007-03-09'
+lembaran_negara: 'LN 2007 , LL SETNEG : 8 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 68795
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59216/PERPRES%20NO%2010%20TH%202007.pdf
+    bpk_file_id: 59216
+    filename: PERPRES NO 10 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_10_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a741522adebd957c718e3cea03d03e1a296f61495784c6e6d894137a1548a7eb
+    bytes: 43891
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_96_2007
+      citation: PERPRES No. 96 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2007 tentang Tata
+        Kerja Dewan Pertimbangan Presiden dan Sekretariat Dewan Pertimbangan Presiden
+      url: https://peraturan.bpk.go.id/Details/42146/perpres-no-96-tahun-2007
+      note: null
+uji_materi: null

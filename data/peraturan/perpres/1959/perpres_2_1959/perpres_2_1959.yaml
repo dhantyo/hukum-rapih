@@ -1,0 +1,63 @@
+id: perpres_2_1959
+akn: /akn/id/act/perpres/1959/2
+type: perpres
+number: '2'
+year: 1959
+title: Peraturan Presiden Nomor 2 Tahun 1959 tentang Larangan Keanggotaan Partai Politik
+  Bagi Pejabat Negeri Warga Negara Republik Indonesia
+tentang: Larangan Keanggotaan Partai Politik Bagi Pejabat Negeri Warga Negara Republik
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-07-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42373/perpres-no-2-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/54186/2.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_1959_1959-07-27
+  kind: asli
+  source: official
+  date: '1959-07-27'
+  date_basis: tanggal_penetapan
+  text: perpres_2_1959_1959-07-27.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc031f34dc4a58d7f5e130e91f559a545529a49bef0c0d5ced43979824170b2c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-07-27'
+tanggal_berlaku: '1959-08-01'
+lembaran_negara: 'LN.1959/82, TLN NO.1825, LL PERATURAN.GO.ID : 2 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 42373
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54186/2.pdf
+    bpk_file_id: 54186
+    filename: 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1959/perpres_2_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc031f34dc4a58d7f5e130e91f559a545529a49bef0c0d5ced43979824170b2c
+    bytes: 71864
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_3_1959
+      citation: PERPRES No. 3 Tahun 1959
+      tentang: Pengubahan Peraturan Presiden Republik Indonesia No. 2 Tahun 1959 (Lembaran-Negara
+        No. 82 Tahun 1959)
+      url: https://peraturan.bpk.go.id/Details/42376/perpres-no-3-tahun-1959
+      note: null
+uji_materi: null

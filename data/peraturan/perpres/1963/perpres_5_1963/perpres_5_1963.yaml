@@ -1,0 +1,61 @@
+id: perpres_5_1963
+akn: /akn/id/act/perpres/1963/5
+type: perpres
+number: '5'
+year: 1963
+title: Peraturan Presiden Nomor 5 Tahun 1963 tentang Pelaksanaan Deklarasi Ekonomi
+  dibidang Ekspor
+tentang: Pelaksanaan Deklarasi Ekonomi dibidang Ekspor
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42444/perpres-no-5-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73401/Perpres%20No.5%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_1963_1963-05-22
+  kind: asli
+  source: official
+  date: '1963-05-22'
+  date_basis: tanggal_penetapan
+  text: perpres_5_1963_1963-05-22.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3bbd722c1b0ce0061d05cce60a910c8a6d721cad47b938606e139092f6b56cf3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-26'
+tanggal_berlaku: '1963-05-27'
+lembaran_negara: 'LN. 1963/No. 30, LLSETKAB : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 42444
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73401/Perpres%20No.5%20Tahun%201963.pdf
+    bpk_file_id: 73401
+    filename: Perpres No.5 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_5_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3bbd722c1b0ce0061d05cce60a910c8a6d721cad47b938606e139092f6b56cf3
+    bytes: 8217
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_13_1964
+      citation: PERPRES No. 13 Tahun 1964
+      tentang: Nilai Transaksi Rupiah dan Perangsang Ekspor
+      url: https://peraturan.bpk.go.id/Details/42473/perpres-no-13-tahun-1964
+      note: null
+uji_materi: null

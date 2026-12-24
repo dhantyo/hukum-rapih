@@ -1,0 +1,55 @@
+id: perpres_4_1961
+akn: /akn/id/act/perpres/1961/4
+type: perpres
+number: '4'
+year: 1961
+title: Peraturan Presiden Nomor 4 Tahun 1961 tentang Penetapan Tafsiran Resmi Dari
+  Ketetapan-Ketetapan M.P.R.S.
+tentang: Penetapan Tafsiran Resmi Dari Ketetapan-Ketetapan M.P.R.S.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69388/perpres-no-4-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76229/Perpres%20No.4%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_1961_1961-04-11
+  kind: asli
+  source: official
+  date: '1961-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_4_1961_1961-04-11.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5369331e9519e343e008ce7df2bf1fea47cb71ad1ee30410bcc9f5d22c6d88c5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-11'
+tanggal_berlaku: '1961-04-11'
+lembaran_negara: 'LN.1961/NO.108, bphn.go.id : 3 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 69388
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76229/Perpres%20No.4%20Tahun%201961.pdf
+    bpk_file_id: 76229
+    filename: Perpres No.4 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_4_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5369331e9519e343e008ce7df2bf1fea47cb71ad1ee30410bcc9f5d22c6d88c5
+    bytes: 24929
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

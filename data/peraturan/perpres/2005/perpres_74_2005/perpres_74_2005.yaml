@@ -1,0 +1,54 @@
+id: perpres_74_2005
+akn: /akn/id/act/perpres/2005/74
+type: perpres
+number: '74'
+year: 2005
+title: Peraturan Presiden Nomor 74 Tahun 2005 tentang Dana Alokasi Umum Daerah Provinsi
+  dan Kabupaten/Kota Tahun 2006
+tentang: Dana Alokasi Umum Daerah Provinsi dan Kabupaten/Kota Tahun 2006
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42600/perpres-no-74-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73276/PERPRES%20NO%2074%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2005_2005-12-11
+  kind: asli
+  source: official
+  date: '2005-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2005_2005-12-11.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e78e2e1610621b3cf284d876818244feb200a788d60ea35ce6cac1a835e4250
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_berlaku: '2006-01-01'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: APBD - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 42600
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73276/PERPRES%20NO%2074%20TH%202005.pdf
+    bpk_file_id: 73276
+    filename: PERPRES NO 74 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_74_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e78e2e1610621b3cf284d876818244feb200a788d60ea35ce6cac1a835e4250
+    bytes: 155322
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

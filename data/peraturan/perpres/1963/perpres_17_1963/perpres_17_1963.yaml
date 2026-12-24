@@ -1,0 +1,61 @@
+id: perpres_17_1963
+akn: /akn/id/act/perpres/1963/17
+type: perpres
+number: '17'
+year: 1963
+title: Peraturan Presiden Nomor 17 Tahun 1963 tentang Pemberian Perbaikan Penghasilan/Penghasilan
+  Peralihan Kepada Bekas Menteri Negara dan Ketua/Anggota Dewan Perwakilan Rakyat
+  Gotong Royong Serta Janda dan Anak Yatim Piatunya
+tentang: Pemberian Perbaikan Penghasilan/Penghasilan Peralihan Kepada Bekas Menteri
+  Negara dan Ketua/Anggota Dewan Perwakilan Rakyat Gotong Royong Serta Janda dan Anak
+  Yatim Piatunya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42450/perpres-no-17-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73413/Perpres%20No.17%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_1963_1963-08-05
+  kind: asli
+  source: official
+  date: '1963-08-05'
+  date_basis: tanggal_penetapan
+  text: perpres_17_1963_1963-08-05.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 305f5da813b90dbd392046e7242e1bc1f02fbbd4a7ed18b5a63deb544785bae1
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 5->7
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-08-05'
+tanggal_berlaku: '1963-05-01'
+lembaran_negara: 'LN. 1963/No. 83, TLN. No. 2582, LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42450
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73413/Perpres%20No.17%20Tahun%201963.pdf
+    bpk_file_id: 73413
+    filename: Perpres No.17 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_17_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 305f5da813b90dbd392046e7242e1bc1f02fbbd4a7ed18b5a63deb544785bae1
+    bytes: 15977
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,84 @@
+id: perpres_62_2005
+akn: /akn/id/act/perpres/2005/62
+type: perpres
+number: '62'
+year: 2005
+title: Peraturan Presiden Nomor 62 Tahun 2005 tentang Perubahan Peraturan Presiden
+  Nomor 9 Tahun 2005 Tentang Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata
+  Kerja Kementerian Negara Republik Indonesia
+tentang: Perubahan Peraturan Presiden Nomor 9 Tahun 2005 Tentang Kedudukan, Tugas,
+  Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42589/perpres-no-62-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/73261/PERPRES%20NO%2062%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2005_2005-10-14
+  kind: asli
+  source: official
+  date: '2005-10-14'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2005_2005-10-14.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c942dfcfbfabda6acc88c68efcc6ef2324930d30ca01c4a0697833505b6a8bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_berlaku: '2005-10-14'
+lembaran_negara: 'LLSETKAB : 19 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42589
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73261/PERPRES%20NO%2062%20TH%202005.pdf
+    bpk_file_id: 73261
+    filename: PERPRES NO 62 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2005/perpres_62_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c942dfcfbfabda6acc88c68efcc6ef2324930d30ca01c4a0697833505b6a8bd
+    bytes: 99232
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_47_2009
+      citation: PERPRES No. 47 Tahun 2009
+      tentang: Pembentukan dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/42320/perpres-no-47-tahun-2009
+      note: null
+    Diubah dengan:
+    - id: perpres_94_2006
+      citation: PERPRES No. 94 Tahun 2006
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 9 Tahun 2005 Tentang
+        Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42028/perpres-no-94-tahun-2006
+      note: null
+    - id: perpres_90_2006
+      citation: PERPRES No. 90 Tahun 2006
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 9 Tahun 2005 Tentang
+        Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42024/perpres-no-90-tahun-2006
+      note: null
+    Mengubah:
+    - id: perpres_9_2005
+      citation: Perpres No. 9 Tahun 2005
+      tentang: Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian
+        Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42545/perpres-no-9-tahun-2005-kedudukan-tugas-fungsi-susunan-organisasi-dan-tata-kerja
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: perpres_45_1964
+akn: /akn/id/act/perpres/1964/45
+type: perpres
+number: '45'
+year: 1964
+title: Peraturan Presiden Nomor 45 Tahun 1964 tentang Perubahan dan Tambahan Peraturan
+  Presiden Nomor 8 Tahun 1963, Tentang Kenaikan Tunjangan Kemahalan Umum Menurut P.G.P.N.
+  1961
+tentang: Perubahan dan Tambahan Peraturan Presiden Nomor 8 Tahun 1963, Tentang Kenaikan
+  Tunjangan Kemahalan Umum Menurut P.G.P.N. 1961
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42505/perpres-no-45-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73393/Perpres%20No.45%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_1964_1964-12-28
+  kind: asli
+  source: official
+  date: '1964-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_45_1964_1964-12-28.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e44e462ef91bbb20c7213d605a2eba91109626faed04c44ea6c3cb27a1dc406b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-12-28'
+tanggal_berlaku: '1964-12-28'
+lembaran_negara: 'LN. 1964/No. 135, LLSETKAB : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42505
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73393/Perpres%20No.45%20Tahun%201964.pdf
+    bpk_file_id: 73393
+    filename: Perpres No.45 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_45_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e44e462ef91bbb20c7213d605a2eba91109626faed04c44ea6c3cb27a1dc406b
+    bytes: 26216
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_8_1963
+      citation: PERPRES No. 8 Tahun 1963
+      tentang: Kenaikan Tunjangan Kemahalan Umum Menurut P.G.P.N. 1961
+      url: https://peraturan.bpk.go.id/Details/42442/perpres-no-8-tahun-1963
+      note: null
+uji_materi: null

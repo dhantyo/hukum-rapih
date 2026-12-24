@@ -1,0 +1,63 @@
+id: perpres_28_1964
+akn: /akn/id/act/perpres/1964/28
+type: perpres
+number: '28'
+year: 1964
+title: Peraturan Presiden Nomor 28 Tahun 1964 tentang Pencabutan Peraturan Presiden
+  No. 4 Tahun 1963 (Lembaran Negara Tahun 1963 No. 29) Tentang Pendirian Perusahaan
+  Negera Irian Bhakti
+tentang: Pencabutan Peraturan Presiden No. 4 Tahun 1963 (Lembaran Negara Tahun 1963
+  No. 29) Tentang Pendirian Perusahaan Negera Irian Bhakti
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42488/perpres-no-28-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73374/Perpres%20No.28%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_1964_1964-09-01
+  kind: asli
+  source: official
+  date: '1964-09-01'
+  date_basis: tanggal_penetapan
+  text: perpres_28_1964_1964-09-01.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1f6d027a20312bffafe0b376af1c9cf28c4cbe97bfe3de651253dd2cabb7549
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-09-01'
+tanggal_berlaku: '1964-09-01'
+lembaran_negara: 'LN. 1964/No. 79, LLSETKAB : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 42488
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73374/Perpres%20No.28%20Tahun%201964.pdf
+    bpk_file_id: 73374
+    filename: Perpres No.28 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_28_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1f6d027a20312bffafe0b376af1c9cf28c4cbe97bfe3de651253dd2cabb7549
+    bytes: 25310
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_4_1963
+      citation: PERPRES No. 4 Tahun 1963
+      tentang: Pendirian Perusahaan Negara Irian Bhakti
+      url: https://peraturan.bpk.go.id/Details/42454/perpres-no-4-tahun-1963
+      note: null
+uji_materi: null

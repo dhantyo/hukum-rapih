@@ -1,0 +1,55 @@
+id: perpres_103_2006
+akn: /akn/id/act/perpres/2006/103
+type: perpres
+number: '103'
+year: 2006
+title: Peraturan Presiden Nomor 103 Tahun 2006 tentang Pemberian Jaminan Pemerintah
+  Untuk Pembangunan Proyek Monorail Jakarta
+tentang: Pemberian Jaminan Pemerintah Untuk Pembangunan Proyek Monorail Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42032/perpres-no-103-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/72190/PRPS%20NO%20103%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_103_2006_2006-12-13
+  kind: asli
+  source: official
+  date: '2006-12-13'
+  date_basis: tanggal_penetapan
+  text: perpres_103_2006_2006-12-13.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 83324e6197ed8ccbbed19d2faed7b0f839054436343ca669ad303faa436f4ee4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9934
+tanggal_berlaku: '2006-12-13'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TRANSPORTASI DARAT / LAUT
+  / UDARA
+bpk:
+  id: 42032
+  files:
+  - url: https://peraturan.bpk.go.id/Download/72190/PRPS%20NO%20103%20TH%202006.pdf
+    bpk_file_id: 72190
+    filename: PRPS NO 103 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_103_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 83324e6197ed8ccbbed19d2faed7b0f839054436343ca669ad303faa436f4ee4
+    bytes: 30064
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

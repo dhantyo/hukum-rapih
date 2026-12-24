@@ -1,0 +1,61 @@
+id: perpres_56_2007
+akn: /akn/id/act/perpres/2007/56
+type: perpres
+number: '56'
+year: 2007
+title: Peraturan Presiden Nomor 56 Tahun 2007 tentang Tunjangan Jabatan Fungsional
+  Pengamat Meteorologi dan Geofisika
+tentang: Tunjangan Jabatan Fungsional Pengamat Meteorologi dan Geofisika
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42112/perpres-no-56-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70771/PERPRES%20NO%2056%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2007_2007-06-28
+  kind: asli
+  source: official
+  date: '2007-06-28'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2007_2007-06-28.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 897e5b4a9e6eb2b9cf511a2d5a6742d85d4663c99fd311da4087d6d57afaecb4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9947
+tanggal_berlaku: '2007-06-28'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42112
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70771/PERPRES%20NO%2056%20TH%202007.pdf
+    bpk_file_id: 70771
+    filename: PERPRES NO 56 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_56_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 897e5b4a9e6eb2b9cf511a2d5a6742d85d4663c99fd311da4087d6d57afaecb4
+    bytes: 32567
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_49_2006
+      citation: PERPRES No. 49 Tahun 2006
+      tentang: Tunjangan Jabatan Fungsional Pengamat Meteorologi dan Geofisika
+      url: https://peraturan.bpk.go.id/Details/41985/perpres-no-49-tahun-2006
+      note: null
+uji_materi: null

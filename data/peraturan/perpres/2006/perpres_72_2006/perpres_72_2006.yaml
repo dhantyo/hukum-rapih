@@ -1,0 +1,69 @@
+id: perpres_72_2006
+akn: /akn/id/act/perpres/2006/72
+type: perpres
+number: '72'
+year: 2006
+title: Peraturan Presiden Nomor 72 Tahun 2006 tentang Tim Koordinasi Percepatan Pembangunan
+  Pembangkit Tenaga Listrik
+tentang: Tim Koordinasi Percepatan Pembangunan Pembangkit Tenaga Listrik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42006/perpres-no-72-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71046/PERPRES%20No.72%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2006_2006-07-05
+  kind: asli
+  source: official
+  date: '2006-07-05'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2006_2006-07-05.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5244e4578f625215226497171afd1fcb83e499d05a9321d9c893103124a9e54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_berlaku: '2006-07-05'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71046/PERPRES%20No.72%20TH%202006.pdf
+    bpk_file_id: 71046
+    filename: PERPRES No.72 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_72_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5244e4578f625215226497171afd1fcb83e499d05a9321d9c893103124a9e54
+    bytes: 44061
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_46_2011
+      citation: PERPRES No. 46 Tahun 2011
+      tentang: Pembubaran Tim Koordinasi Percepatan Pembangunan Pembangkit Tenaga
+        Listrik
+      url: https://peraturan.bpk.go.id/Details/41167/perpres-no-46-tahun-2011
+      note: null
+    Diubah dengan:
+    - id: perpres_6_2010
+      citation: PERPRES No. 6 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 72 Tahun 2006 tentang Tim Koordinasi
+        Percepatan Pembangunan Pembangkit Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/41032/perpres-no-6-tahun-2010
+      note: null
+uji_materi: null

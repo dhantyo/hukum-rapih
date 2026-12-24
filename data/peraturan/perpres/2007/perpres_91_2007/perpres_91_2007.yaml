@@ -1,0 +1,64 @@
+id: perpres_91_2007
+akn: /akn/id/act/perpres/2007/91
+type: perpres
+number: '91'
+year: 2007
+title: Peraturan Presiden Nomor 91 Tahun 2007 tentang Perubahan atas Peraturan Presiden
+  Nomor 86 Tahun 2006 tentang Pemberian Jaminan Pemerintah untuk Percepatan Pembangunan
+  Pembangkit Tenaga Listrik yang Menggunakan Batubara
+tentang: Perubahan atas Peraturan Presiden Nomor 86 Tahun 2006 tentang Pemberian Jaminan
+  Pemerintah untuk Percepatan Pembangunan Pembangkit Tenaga Listrik yang Menggunakan
+  Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42142/perpres-no-91-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70841/PERPRES%20NO%2091%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_91_2007_2007-09-19
+  kind: asli
+  source: official
+  date: '2007-09-19'
+  date_basis: tanggal_penetapan
+  text: perpres_91_2007_2007-09-19.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79506c6504af6b139e4fd4f3a477ab22e1dccc19bb8806c2106753e6554a3e37
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_berlaku: '2007-09-19'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42142
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70841/PERPRES%20NO%2091%20TH%202007.pdf
+    bpk_file_id: 70841
+    filename: PERPRES NO 91 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_91_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79506c6504af6b139e4fd4f3a477ab22e1dccc19bb8806c2106753e6554a3e37
+    bytes: 30786
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_86_2006
+      citation: PERPRES No. 86 Tahun 2006
+      tentang: Pemberian Jaminan Pemerintah Untuk Percepatan Pembangunan Pembangkit
+        Tenaga Listrik yang Menggunakan Batubara
+      url: https://peraturan.bpk.go.id/Details/42020/perpres-no-86-tahun-2006
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_10_2006
+akn: /akn/id/act/perpres/2006/10
+type: perpres
+number: '10'
+year: 2006
+title: Peraturan Presiden Nomor 10 Tahun 2006 tentang Badan Pertanahan Nasional
+tentang: Badan Pertanahan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41949/perpres-no-10-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70941/PERPRES%20No.10%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2006_2006-04-11
+  kind: asli
+  source: official
+  date: '2006-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2006_2006-04-11.txt
+  pasal_count: 56
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a12e92a172e731eb03640e363fe2d96f484e61c8bc1be88bc7089c1af3e8ec3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_berlaku: '2006-04-11'
+lembaran_negara: 'LLSETKAB : 23 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41949
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70941/PERPRES%20No.10%20TH%202006.pdf
+    bpk_file_id: 70941
+    filename: PERPRES No.10 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_10_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a12e92a172e731eb03640e363fe2d96f484e61c8bc1be88bc7089c1af3e8ec3
+    bytes: 69172
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_63_2013
+      citation: PERPRES No. 63 Tahun 2013
+      tentang: Badan Pertanahan Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41433/perpres-no-63-tahun-2013
+      note: null
+    Diubah dengan:
+    - id: perpres_85_2012
+      citation: PERPRES No. 85 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2006 tentang Badan
+        Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/41330/perpres-no-85-tahun-2012
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_34_2006
+akn: /akn/id/act/perpres/2006/34
+type: perpres
+number: '34'
+year: 2006
+title: Peraturan Presiden Nomor 34 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Statistisi
+tentang: Tunjangan Jabatan Fungsional Statistisi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41970/perpres-no-34-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70980/PERPRES%20No.34%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3caffe7e09f8c8b922563a55dc96afa8f5ff4f913073aa5ae13595515a39fd13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70980/PERPRES%20No.34%20TH%202006.pdf
+    bpk_file_id: 70980
+    filename: PERPRES No.34 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_34_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3caffe7e09f8c8b922563a55dc96afa8f5ff4f913073aa5ae13595515a39fd13
+    bytes: 102951
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_40_2007
+      citation: PERPRES No. 40 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Statistisi
+      url: https://peraturan.bpk.go.id/Details/68886/perpres-no-40-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 19 Tahun 2004
+      tentang: Tunjangan Jabatan Fungsional Statistisi
+      url: https://peraturan.bpk.go.id/Details/55573/keppres-no-19-tahun-2004-tunjangan-jabatan-fungsional-statistisi
+      note: null
+uji_materi: null

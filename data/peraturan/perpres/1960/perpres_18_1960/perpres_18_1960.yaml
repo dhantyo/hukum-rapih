@@ -1,0 +1,71 @@
+id: perpres_18_1960
+akn: /akn/id/act/perpres/1960/18
+type: perpres
+number: '18'
+year: 1960
+title: Peraturan Presiden Nomor 18 Tahun 1960 tentang Pemberian Ganjaran (Premi) Kepada
+  Orang-Orang yang Telah Memberikan Jasanya Dalam Pengusutan Beberapa Tindak Pidana
+tentang: Pemberian Ganjaran (Premi) Kepada Orang-Orang yang Telah Memberikan Jasanya
+  Dalam Pengusutan Beberapa Tindak Pidana
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-08-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69364/perpres-no-18-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59800/Perpres%20No.18%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_1960_1960-08-24
+  kind: asli
+  source: official
+  date: '1960-08-24'
+  date_basis: tanggal_penetapan
+  text: perpres_18_1960_1960-08-24.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82fa4d24175def5c42fe7a05e444fd5f53d599e6664461c477d0b1565bab5b23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-08-24'
+tanggal_berlaku: '1960-08-24'
+lembaran_negara: 'LN.1960/NO.90, TLN NO.2033, bphn.go.id : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 69364
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59800/Perpres%20No.18%20Tahun%201960.pdf
+    bpk_file_id: 59800
+    filename: Perpres No.18 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_18_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82fa4d24175def5c42fe7a05e444fd5f53d599e6664461c477d0b1565bab5b23
+    bytes: 23414
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_1_1962
+      citation: PERPRES No. 1 Tahun 1962
+      tentang: Pemberian Ganjaran (Premi) Kepada Orang-Orang yang Telah Memberikan
+        Jasanya dalam Pengusutan Beberapa Tindak Pidana
+      url: https://peraturan.bpk.go.id/Details/42433/perpres-no-1-tahun-1962
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keputusan Presiden Republik Indonesia tanggal 14 Pebruari 1953 No.
+        30/1953
+      tentang: null
+      url: null
+      note: null
+uji_materi: null
