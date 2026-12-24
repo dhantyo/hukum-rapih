@@ -1,0 +1,61 @@
+id: pp_57_2018
+akn: /akn/id/act/pp/2018/57
+type: pp
+number: '57'
+year: 2018
+title: Peraturan Pemerintah Nomor 57 Tahun 2018 tentang Modal Awal Badan Pengelola
+  Tabungan Perumahan Rakyat
+tentang: Modal Awal Badan Pengelola Tabungan Perumahan Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99853/pp-no-57-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90563/PP%20Nomor%2057%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_57_2018_2018-12-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 33e06817604161e690b893abd13f970889bf8ac79e9cce2a99d348bb53e33c08
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9924
+    ocr_unknown_rate: 0.0047
+tanggal_pengundangan: '2018-12-31'
+tanggal_berlaku: '2018-12-31'
+lembaran_negara: 'LN.2018/NO.266, LL SETKAB : 3 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN,
+  DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 99853
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90563/PP%20Nomor%2057%20Tahun%202018.pdf
+    bpk_file_id: 90563
+    filename: PP Nomor 57 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_57_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 33e06817604161e690b893abd13f970889bf8ac79e9cce2a99d348bb53e33c08
+    bytes: 127813
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

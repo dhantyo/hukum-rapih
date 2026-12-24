@@ -1,0 +1,65 @@
+id: pp_28_2018
+akn: /akn/id/act/pp/2018/28
+type: pp
+number: '28'
+year: 2018
+title: Peraturan Pemerintah Nomor 28 Tahun 2018 tentang Kerja Sama Daerah
+tentang: Kerja Sama Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85646/pp-no-28-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76458/PP%20Nomor%2028%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2018_2018-07-12
+  kind: asli
+  source: official
+  date: '2018-07-12'
+  date_basis: tanggal_penetapan
+  text: pp_28_2018_2018-07-12.txt
+  pasal_count: 52
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d2a7cd07dd88ee99b7286ad73d2dd29102ef5690674e83c4b5905f63fd4fd7ce
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 105
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0193
+tanggal_pengundangan: '2018-07-13'
+tanggal_berlaku: '2018-07-13'
+lembaran_negara: 'LN.2018/NO.97, TLN NO.6219, LL SETKAB : 33 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 85646
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76458/PP%20Nomor%2028%20Tahun%202018.pdf
+    bpk_file_id: 76458
+    filename: PP Nomor 28 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_28_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d2a7cd07dd88ee99b7286ad73d2dd29102ef5690674e83c4b5905f63fd4fd7ce
+    bytes: 2032400
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_50_2007
+      citation: PP No. 50 Tahun 2007
+      tentang: Tata Cara Pelaksanaan Kerja Sama Daerah
+      url: https://peraturan.bpk.go.id/Details/4772/pp-no-50-tahun-2007
+      note: null
+uji_materi: null

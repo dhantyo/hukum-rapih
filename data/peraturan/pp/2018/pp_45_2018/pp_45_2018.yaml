@@ -1,0 +1,61 @@
+id: pp_45_2018
+akn: /akn/id/act/pp/2018/45
+type: pp
+number: '45'
+year: 2018
+title: Peraturan Pemerintah Nomor 45 Tahun 2018 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Perusahaan Umum (Perum) Damri
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Perusahaan
+  Umum (Perum) Damri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94826/pp-no-45-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/85314/PP%20Nomor%2045%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: pp_45_2018_2018-09-17.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e65dccf0d7db31510d46667dad8e2b8ef32e7a5d31df757b3431e5d7bc30ce2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+    ocr_unknown_rate: 0.0096
+tanggal_pengundangan: '2018-09-18'
+tanggal_berlaku: '2018-09-18'
+lembaran_negara: 'LN.2018/NO.159, LL SETNEG : 3 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 94826
+  files:
+  - url: https://peraturan.bpk.go.id/Download/85314/PP%20Nomor%2045%20Tahun%202018.pdf
+    bpk_file_id: 85314
+    filename: PP Nomor 45 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_45_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e65dccf0d7db31510d46667dad8e2b8ef32e7a5d31df757b3431e5d7bc30ce2
+    bytes: 410702
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

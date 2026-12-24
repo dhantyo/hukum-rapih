@@ -1,0 +1,62 @@
+id: pp_54_2018
+akn: /akn/id/act/pp/2018/54
+type: pp
+number: '54'
+year: 2018
+title: Peraturan Pemerintah Nomor 54 Tahun 2018 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Dirgantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Dirgantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99188/pp-no-54-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89886/PP%20Nomor%2054%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2018_2018-12-07
+  kind: asli
+  source: official
+  date: '2018-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_54_2018_2018-12-07.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 656693a73f27596ca2acf8fb0d64bc8237913cd090204c1de4979e13d44e259d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+    ocr_unknown_rate: 0.032
+tanggal_pengundangan: '2018-12-10'
+tanggal_berlaku: '2018-12-10'
+lembaran_negara: 'LN.2018/NO.233, LL SETKAB : 4 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 99188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89886/PP%20Nomor%2054%20Tahun%202018.pdf
+    bpk_file_id: 89886
+    filename: PP Nomor 54 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_54_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 656693a73f27596ca2acf8fb0d64bc8237913cd090204c1de4979e13d44e259d
+    bytes: 628462
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,76 @@
+id: pp_40_2018
+akn: /akn/id/act/pp/2018/40
+type: pp
+number: '40'
+year: 2018
+title: Peraturan Pemerintah Nomor 40 Tahun 2018 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Standardisasi Nasional
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Standardisasi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99174/pp-no-40-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89871/PP%20Nomor%2040%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2018_2018-09-14
+  kind: asli
+  source: official
+  date: '2018-09-14'
+  date_basis: tanggal_penetapan
+  text: pp_40_2018_2018-09-14.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 093360f2a1c4cea58b4f86afc94d19ce4262976d5d103249601890541d3aafff
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0046
+tanggal_pengundangan: '2018-09-17'
+tanggal_berlaku: '2018-10-17'
+lembaran_negara: 'LN.2018/NO.152, TLN NO.6247, LL SETNEG : 7 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 99174
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89871/PP%20Nomor%2040%20Tahun%202018.pdf
+    bpk_file_id: 89871
+    filename: PP Nomor 40 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_40_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 093360f2a1c4cea58b4f86afc94d19ce4262976d5d103249601890541d3aafff
+    bytes: 1014577
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_74_2019
+      citation: PP No. 74 Tahun 2019
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 40 Tahun 2018 tentang Jenis
+        dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan
+        Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/122496/pp-no-74-tahun-2019
+      note: null
+    Mencabut:
+    - id: pp_62_2007
+      citation: PP No. 62 Tahun 2007
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/4787/pp-no-62-tahun-2007
+      note: null
+uji_materi: null

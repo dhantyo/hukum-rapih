@@ -1,0 +1,65 @@
+id: pp_19_2018
+akn: /akn/id/act/pp/2018/19
+type: pp
+number: '19'
+year: 2018
+title: Peraturan Pemerintah Nomor 19 Tahun 2018 tentang Pemberian Tunjangan Hari Raya
+  dalam Tahun Anggaran 2018 kepada Pegawai Negeri Sipil, Prajurit Tentara Nasional
+  Indonesia, Anggota Kepolisian Negara Republik Indonesia, Pejabat Negara, Penerima
+  Pensiun, dan Penerima Tunjangan
+tentang: Pemberian Tunjangan Hari Raya dalam Tahun Anggaran 2018 kepada Pegawai Negeri
+  Sipil, Prajurit Tentara Nasional Indonesia, Anggota Kepolisian Negara Republik Indonesia,
+  Pejabat Negara, Penerima Pensiun, dan Penerima Tunjangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78055/pp-no-19-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/69503/PP%20Nomor%2019%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2018_2018-05-23
+  kind: asli
+  source: official
+  date: '2018-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_19_2018_2018-05-23.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1197334dddf42c9eda44f989f15833ac290fbc8f8c1ea4c1a0e0a7790e17fd7d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2018-05-23'
+tanggal_berlaku: '2018-05-23'
+lembaran_negara: 'LN.2018/NO.78, TLN NO.6208, LL SETNEG : 16 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 78055
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69503/PP%20Nomor%2019%20Tahun%202018.pdf
+    bpk_file_id: 69503
+    filename: PP Nomor 19 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_19_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1197334dddf42c9eda44f989f15833ac290fbc8f8c1ea4c1a0e0a7790e17fd7d
+    bytes: 966729
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

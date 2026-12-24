@@ -1,0 +1,60 @@
+id: pp_36_2018
+akn: /akn/id/act/pp/2018/36
+type: pp
+number: '36'
+year: 2018
+title: Peraturan Pemerintah Nomor 36 Tahun 2018 tentang Pencatatan Perjanjian Lisensi
+  Kekayaan Intelektual
+tentang: Pencatatan Perjanjian Lisensi Kekayaan Intelektual
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/89216/pp-no-36-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/80068/PP%20Nomor%2036%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2018_2018-07-26
+  kind: asli
+  source: official
+  date: '2018-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_36_2018_2018-07-26.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0320990d40ce8c24608ffebffe6c8f73e5a223c262194256a537916db606145b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2018-07-27'
+tanggal_berlaku: '2018-07-27'
+lembaran_negara: 'LN.2018/NO.115, TLN NO.6229, LL SETKAB : 10 HLM.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 89216
+  files:
+  - url: https://peraturan.bpk.go.id/Download/80068/PP%20Nomor%2036%20Tahun%202018.pdf
+    bpk_file_id: 80068
+    filename: PP Nomor 36 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_36_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0320990d40ce8c24608ffebffe6c8f73e5a223c262194256a537916db606145b
+    bytes: 909796
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

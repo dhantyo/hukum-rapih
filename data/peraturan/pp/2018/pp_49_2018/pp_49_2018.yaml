@@ -1,0 +1,60 @@
+id: pp_49_2018
+akn: /akn/id/act/pp/2018/49
+type: pp
+number: '49'
+year: 2018
+title: Peraturan Pemerintah Nomor 49 Tahun 2018 tentang Manajemen Pegawai Pemerintah
+  dengan Perjanjian Kerja
+tentang: Manajemen Pegawai Pemerintah dengan Perjanjian Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99181/pp-no-49-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89878/PP%20Nomor%2049%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2018_2018-11-22
+  kind: asli
+  source: official
+  date: '2018-11-22'
+  date_basis: tanggal_penetapan
+  text: pp_49_2018_2018-11-22.txt
+  pasal_count: 102
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a74b7ef697dff8020071b1b4ebb6aba56c79f4398e51412dcc4cd58fe0c2d65a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 282
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0297
+tanggal_pengundangan: '2018-11-28'
+tanggal_berlaku: '2018-11-28'
+lembaran_negara: 'LN.2018/NO.224, TLN NO.6264, LL SETNEG : 50 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 99181
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89878/PP%20Nomor%2049%20Tahun%202018.pdf
+    bpk_file_id: 89878
+    filename: PP Nomor 49 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_49_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a74b7ef697dff8020071b1b4ebb6aba56c79f4398e51412dcc4cd58fe0c2d65a
+    bytes: 4217916
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,92 @@
+id: pp_8_2018
+akn: /akn/id/act/pp/2018/8
+type: pp
+number: '8'
+year: 2018
+title: Peraturan Pemerintah Nomor 8 Tahun 2018 tentang Perubahan Kelima atas Peraturan
+  Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral
+  dan Batubara
+tentang: Perubahan Kelima atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan
+  Kegiatan Usaha Pertambangan Mineral dan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72810/pp-no-8-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/63294/PP%20Nomor%208%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2018_2018-03-07
+  kind: asli
+  source: official
+  date: '2018-03-07'
+  date_basis: tanggal_penetapan
+  text: pp_8_2018_2018-03-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d132a634d32ea40d47a50602af11766c5781283cf7dc1625487a01d81a3578bd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2018-03-07'
+tanggal_berlaku: '2018-03-07'
+lembaran_negara: 'LN.2018/NO.28, TLN NO.6186, LL SETKAB : 4 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 72810
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63294/PP%20Nomor%208%20Tahun%202018.pdf
+    bpk_file_id: 63294
+    filename: PP Nomor 8 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_8_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d132a634d32ea40d47a50602af11766c5781283cf7dc1625487a01d81a3578bd
+    bytes: 395085
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_1_2017
+      citation: PP No. 1 Tahun 2017
+      tentang: Perubahan Keempat atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/51377/pp-no-1-tahun-2017
+      note: null
+    - id: pp_77_2014
+      citation: PP No. 77 Tahun 2014
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral Dan Batubara
+      url: https://peraturan.bpk.go.id/Details/5520/pp-no-77-tahun-2014
+      note: null
+    - id: pp_1_2014
+      citation: PP No. 1 Tahun 2014
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/5438/pp-no-1-tahun-2014
+      note: null
+    - id: pp_24_2012
+      citation: PP No. 24 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang Pelaksanaan
+        Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/5236/pp-no-24-tahun-2012
+      note: null
+    - id: pp_23_2010
+      citation: PP No. 23 Tahun 2010
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batu Bara
+      url: https://peraturan.bpk.go.id/Details/5031/pp-no-23-tahun-2010
+      note: null
+uji_materi: null

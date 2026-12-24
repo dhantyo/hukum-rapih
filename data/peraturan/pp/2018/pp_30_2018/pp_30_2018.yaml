@@ -1,0 +1,77 @@
+id: pp_30_2018
+akn: /akn/id/act/pp/2018/30
+type: pp
+number: '30'
+year: 2018
+title: Peraturan Pemerintah Nomor 30 Tahun 2018 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 5 Tahun 2016 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak
+  yang Berlaku pada Lembaga Administrasi Negara
+tentang: Perubahan atas Peraturan Pemerintah Nomor 5 Tahun 2016 tentang Jenis dan
+  Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Administrasi
+  Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85930/pp-no-30-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76753/PP%20Nomor%2030%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2018_2018-07-17
+  kind: asli
+  source: official
+  date: '2018-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_30_2018_2018-07-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 110331f2b227fb02b13d7e2f213d8f0589cb508bdf480b63a303cd75f588c6e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2018-07-18'
+tanggal_berlaku: '2018-07-18'
+lembaran_negara: 'LN.2018/NO.102, TLN NO. 6221, LL SETKAB : 25 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 85930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76753/PP%20Nomor%2030%20Tahun%202018.pdf
+    bpk_file_id: 76753
+    filename: PP Nomor 30 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_30_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 110331f2b227fb02b13d7e2f213d8f0589cb508bdf480b63a303cd75f588c6e6
+    bytes: 1339572
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_2021
+      citation: PP No. 60 Tahun 2021
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/165477/pp-no-60-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_5_2016
+      citation: PP No. 5 Tahun 2016
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/5726/pp-no-5-tahun-2016
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_44_2018
+akn: /akn/id/act/pp/2018/44
+type: pp
+number: '44'
+year: 2018
+title: Peraturan Pemerintah Nomor 44 Tahun 2018 tentang Perubahan Struktur Kepemilikan
+  Saham Negara Melalui Penerbitan Saham Baru pada Perusahaan Perseroan (Persero) PT
+  Istaka Karya
+tentang: Perubahan Struktur Kepemilikan Saham Negara Melalui Penerbitan Saham Baru
+  pada Perusahaan Perseroan (Persero) PT Istaka Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94825/pp-no-44-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/85313/PP%20Nomor%2044%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: pp_44_2018_2018-09-17.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82121525f3c29518209fd3fcf97695013ab1a578c79754110c1890585be015bb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+    ocr_unknown_rate: 0.0265
+tanggal_pengundangan: '2018-09-18'
+tanggal_berlaku: '2018-09-18'
+lembaran_negara: 'LN.2018/NO.158, LL SETNEG : 4 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 94825
+  files:
+  - url: https://peraturan.bpk.go.id/Download/85313/PP%20Nomor%2044%20Tahun%202018.pdf
+    bpk_file_id: 85313
+    filename: PP Nomor 44 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_44_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82121525f3c29518209fd3fcf97695013ab1a578c79754110c1890585be015bb
+    bytes: 401779
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

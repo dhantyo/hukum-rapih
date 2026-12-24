@@ -1,0 +1,76 @@
+id: pp_31_2018
+akn: /akn/id/act/pp/2018/31
+type: pp
+number: '31'
+year: 2018
+title: Peraturan Pemerintah Nomor 31 Tahun 2018 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 67 Tahun 2014 Tentang Peraturan Pelaksanaan Undang-Undang Nomor
+  15 Tahun 2012 Tentang Veteran Republik Indonesia
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 67 Tahun 2014 Tentang Peraturan
+  Pelaksanaan Undang-Undang Nomor 15 Tahun 2012 Tentang Veteran Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/88910/pp-no-31-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/79759/PP%20Nomor%2031%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2018_2018-07-18
+  kind: asli
+  source: official
+  date: '2018-07-18'
+  date_basis: tanggal_penetapan
+  text: pp_31_2018_2018-07-18.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49bc45d17d5efe600b69ccc918254b1f92f1e6c8110965fd669280b31df47398
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2018-07-18'
+tanggal_berlaku: '2018-07-18'
+lembaran_negara: 'LN.2018/NO.105, TLN NO.6222, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 88910
+  files:
+  - url: https://peraturan.bpk.go.id/Download/79759/PP%20Nomor%2031%20Tahun%202018.pdf
+    bpk_file_id: 79759
+    filename: PP Nomor 31 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_31_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 49bc45d17d5efe600b69ccc918254b1f92f1e6c8110965fd669280b31df47398
+    bytes: 516014
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_23_2016
+      citation: PP No. 23 Tahun 2016
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 67 Tahun 2014 tentang Peraturan
+        Pelaksanaan Undang-undang Nomor 15 Tahun 2012 tentang Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5744/pp-no-23-tahun-2016
+      note: null
+    - id: pp_67_2014
+      citation: PP No. 67 Tahun 2014
+      tentang: Pelaksanaan Undang-Undang Nomor 15 Tahun 2012 tentang Veteran Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/5508/pp-no-67-tahun-2014
+      note: null
+uji_materi: null

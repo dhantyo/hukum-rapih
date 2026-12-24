@@ -1,0 +1,75 @@
+id: pp_23_2018
+akn: /akn/id/act/pp/2018/23
+type: pp
+number: '23'
+year: 2018
+title: Peraturan Pemerintah Nomor 23 Tahun 2018 tentang Pajak Penghasilan atas Penghasilan
+  dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto
+  Tertentu
+tentang: Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh
+  Wajib Pajak yang Memiliki Peredaran Bruto Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/82680/pp-no-23-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/74854/PP%20Nomor%2023%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2018_2018-06-08
+  kind: asli
+  source: official
+  date: '2018-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_23_2018_2018-06-08.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4667a0445bca983b01af68b81b2b75d95920c5706760f35531eb2aaffd92a53f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2018-06-08'
+tanggal_berlaku: '2018-07-01'
+lembaran_negara: 'LN.2018/NO.89, TLN NO.6214, LL SETKAB : 10 HLM.'
+subjek: PERPAJAKAN
+bpk:
+  id: 82680
+  files:
+  - url: https://peraturan.bpk.go.id/Download/74854/PP%20Nomor%2023%20Tahun%202018.pdf
+    bpk_file_id: 74854
+    filename: PP Nomor 23 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_23_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4667a0445bca983b01af68b81b2b75d95920c5706760f35531eb2aaffd92a53f
+    bytes: 1506411
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2022
+      citation: PP No. 55 Tahun 2022
+      tentang: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
+      url: https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_46_2013
+      citation: PP No. 46 Tahun 2013
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Usaha Yang Diterima Atau Diperoleh
+        Wajib Pajak Yang Memiliki Peredaran Bruto Tertentu
+      url: https://peraturan.bpk.go.id/Details/5378/pp-no-46-tahun-2013
+      note: null
+uji_materi: null

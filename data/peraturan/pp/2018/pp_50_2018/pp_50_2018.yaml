@@ -1,0 +1,68 @@
+id: pp_50_2018
+akn: /akn/id/act/pp/2018/50
+type: pp
+number: '50'
+year: 2018
+title: Peraturan Pemerintah Nomor 50 Tahun 2018 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 45 Tahun 2013 tentang Tata Cara Pelaksanaan Anggaran Pendapatan dan Belanja
+  Negara
+tentang: Perubahan atas Peraturan Pemerintah Nomor 45 Tahun 2013 tentang Tata Cara
+  Pelaksanaan Anggaran Pendapatan dan Belanja Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99183/pp-no-50-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89880/PP%20Nomor%2050%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2018_2018-12-07
+  kind: asli
+  source: official
+  date: '2018-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_50_2018_2018-12-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96db88df07438e6b1588f6cd684ff23a7692d50008d0daeacf54e99dca9dbb1b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 25
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2018-12-10'
+tanggal_berlaku: '2018-12-10'
+lembaran_negara: 'LN.2018/NO.229, TLN NO.6267, LL SETNEG : 18 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 99183
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89880/PP%20Nomor%2050%20Tahun%202018.pdf
+    bpk_file_id: 89880
+    filename: PP Nomor 50 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_50_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96db88df07438e6b1588f6cd684ff23a7692d50008d0daeacf54e99dca9dbb1b
+    bytes: 2352241
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_45_2013
+      citation: PP No. 45 Tahun 2013
+      tentang: Tata Cara Pelaksanaan Anggaran Pendapatan Dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/5377/pp-no-45-tahun-2013
+      note: null
+uji_materi: null

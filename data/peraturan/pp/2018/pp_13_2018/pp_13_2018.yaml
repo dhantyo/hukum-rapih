@@ -1,0 +1,61 @@
+id: pp_13_2018
+akn: /akn/id/act/pp/2018/13
+type: pp
+number: '13'
+year: 2018
+title: Peraturan Pemerintah Nomor 13 Tahun 2018 tentang Penelitian, Rekayasa, dan
+  Pengembangan Industri Meteorologi, Klimatologi, dan Geofistka
+tentang: Penelitian, Rekayasa, dan Pengembangan Industri Meteorologi, Klimatologi,
+  dan Geofistka
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74946/pp-no-13-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/65451/PP%20Nomor%2013%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_2018_2018-04-17
+  kind: asli
+  source: official
+  date: '2018-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_13_2018_2018-04-17.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 752482bb3652274fb0c069de1f614d1b1467340a433c7508f8ad851a417e084b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2018-04-18'
+tanggal_berlaku: '2018-04-18'
+lembaran_negara: 'LN.2018/NO.65, LL SETKAB : 14 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 74946
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65451/PP%20Nomor%2013%20Tahun%202018.pdf
+    bpk_file_id: 65451
+    filename: PP Nomor 13 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_13_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 752482bb3652274fb0c069de1f614d1b1467340a433c7508f8ad851a417e084b
+    bytes: 1295765
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

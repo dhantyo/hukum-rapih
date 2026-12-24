@@ -1,0 +1,68 @@
+id: pp_10_2018
+akn: /akn/id/act/pp/2018/10
+type: pp
+number: '10'
+year: 2018
+title: Peraturan Pemerintah Nomor 10 Tahun 2018 tentang Badan Nasional Sertifikasi
+  Profesi
+tentang: Badan Nasional Sertifikasi Profesi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72812/pp-no-10-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/63296/PP%20Nomor%2010%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2018_2018-03-15
+  kind: asli
+  source: official
+  date: '2018-03-15'
+  date_basis: tanggal_penetapan
+  text: pp_10_2018_2018-03-15.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f641f3b070c2a077aebdef75282da9ccb8c9d242debb9295d31d9a8b78e82ae5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 60
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0276
+tanggal_pengundangan: '2018-03-16'
+tanggal_berlaku: '2018-03-16'
+lembaran_negara: 'LN.2018/NO.32, TLN NO.6189, LL SETKAB : 12 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 72812
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63296/PP%20Nomor%2010%20Tahun%202018.pdf
+    bpk_file_id: 63296
+    filename: PP Nomor 10 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_10_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f641f3b070c2a077aebdef75282da9ccb8c9d242debb9295d31d9a8b78e82ae5
+    bytes: 892120
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_2004
+      citation: PP No. 23 Tahun 2004
+      tentang: Badan Nasional Sertifikasi Profesi
+      url: https://peraturan.bpk.go.id/Details/51863/pp-no-23-tahun-2004
+      note: null
+uji_materi: null

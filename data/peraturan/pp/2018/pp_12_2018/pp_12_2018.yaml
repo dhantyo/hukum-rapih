@@ -1,0 +1,68 @@
+id: pp_12_2018
+akn: /akn/id/act/pp/2018/12
+type: pp
+number: '12'
+year: 2018
+title: Peraturan Pemerintah Nomor 12 Tahun 2018 tentang Pedoman Penyusunan Tata Tertib
+  Dewan Perwakilan Rakyat Daerah Provinsi, Kabupaten, dan Kota
+tentang: Pedoman Penyusunan Tata Tertib Dewan Perwakilan Rakyat Daerah Provinsi, Kabupaten,
+  dan Kota
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77915/pp-no-12-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/69324/PP%20Nomor%2012%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2018_2018-04-12
+  kind: asli
+  source: official
+  date: '2018-04-12'
+  date_basis: tanggal_penetapan
+  text: pp_12_2018_2018-04-12.txt
+  pasal_count: 137
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93bc38f44791b60597c223baeb7e052fdb9df55542742e22d6fb650483589c1d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2018-04-16'
+tanggal_berlaku: '2018-04-16'
+lembaran_negara: 'LN.2018/NO.59, TLN NO.6197, LL SETKAB : 98 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 77915
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69324/PP%20Nomor%2012%20Tahun%202018.pdf
+    bpk_file_id: 69324
+    filename: PP Nomor 12 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_12_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93bc38f44791b60597c223baeb7e052fdb9df55542742e22d6fb650483589c1d
+    bytes: 6172432
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_16_2010
+      citation: PP No. 16 Tahun 2010
+      tentang: Pedoman Penyusunan Peraturan Dewan Perwakilan Rakyat Daerah Tentang
+        Tata Tertib Dewan Perwakilan Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/5024/pp-no-16-tahun-2010
+      note: null
+uji_materi: null

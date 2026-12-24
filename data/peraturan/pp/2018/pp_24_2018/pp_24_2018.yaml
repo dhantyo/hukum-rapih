@@ -1,0 +1,74 @@
+id: pp_24_2018
+akn: /akn/id/act/pp/2018/24
+type: pp
+number: '24'
+year: 2018
+title: Peraturan Pemerintah Nomor 24 Tahun 2018 tentang Pelayanan Perizinan Berusaha
+  Terintegrasi Secara Elektronik
+tentang: Pelayanan Perizinan Berusaha Terintegrasi Secara Elektronik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-06-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/82994/pp-no-24-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/75913/PP%20Nomor%2024%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2018_2018-06-21
+  kind: asli
+  source: official
+  date: '2018-06-21'
+  date_basis: tanggal_penetapan
+  text: pp_24_2018_2018-06-21.txt
+  pasal_count: 107
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 33bdb19616e14dc279ca63906efa56b9128ef3098c104add31e7bfceee6be108
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 62
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2018-06-21'
+tanggal_berlaku: '2018-06-21'
+lembaran_negara: 'LN.2018/NO.90, TLN NO.6215, LL SETKAB : 59 HLM.'
+subjek: APBD - APBN - PERIZINAN, PELAYANAN PUBLIK - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 82994
+  files:
+  - url: https://peraturan.bpk.go.id/Download/75913/PP%20Nomor%2024%20Tahun%202018.pdf
+    bpk_file_id: 75913
+    filename: PP Nomor 24 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_24_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 33bdb19616e14dc279ca63906efa56b9128ef3098c104add31e7bfceee6be108
+    bytes: 5607292
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/75914/PP%20Nomor%2024%20Tahun%202018%20-%20Lampiran.pdf
+    bpk_file_id: 75914
+    filename: PP Nomor 24 Tahun 2018 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_24_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 41fd964d14414dab067a24b58a94aeed60f1d7c73e4b355158ed63ab61d0b8c9
+    bytes: 11323503
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_2021
+      citation: PP No. 5 Tahun 2021
+      tentang: Penyelenggaraan Perizinan Berusaha Berbasis Risiko
+      url: https://peraturan.bpk.go.id/Details/161835/pp-no-5-tahun-2021
+      note: null
+uji_materi: null

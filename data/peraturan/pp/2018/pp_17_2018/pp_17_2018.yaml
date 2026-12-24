@@ -1,0 +1,77 @@
+id: pp_17_2018
+akn: /akn/id/act/pp/2018/17
+type: pp
+number: '17'
+year: 2018
+title: Peraturan Pemerintah Nomor 17 Tahun 2018 tentang Kecamatan
+tentang: Kecamatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77921/pp-no-17-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/69326/PP%20Nomor%2017%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_2018_2018-05-03
+  kind: asli
+  source: official
+  date: '2018-05-03'
+  date_basis: tanggal_penetapan
+  text: pp_17_2018_2018-05-03.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5be80c1d224bdbbcc4e53ac800ff0a4e8c6c63467305483bd3203f701f842a1e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2018-05-08'
+tanggal_berlaku: '2018-05-08'
+lembaran_negara: 'LN.2018/NO.73, TLN NO.6206, LL SETKAB : 28 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 77921
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69326/PP%20Nomor%2017%20Tahun%202018.pdf
+    bpk_file_id: 69326
+    filename: PP Nomor 17 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_17_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5be80c1d224bdbbcc4e53ac800ff0a4e8c6c63467305483bd3203f701f842a1e
+    bytes: 2831636
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_12_2022
+      citation: PP No. 12 Tahun 2022
+      tentang: Forum Koordinasi Pimpinan di Daerah
+      url: https://peraturan.bpk.go.id/Details/201605/pp-no-12-tahun-2022
+      note: PP ini mencabut Pasal 15, Pasal 16, dan Pasal 28 ayat (2) PP Nomor 17
+        Tahun 2018.
+    Mencabut:
+    - id: pp_19_2008
+      citation: PP No. 19 Tahun 2008
+      tentang: Kecamatan
+      url: https://peraturan.bpk.go.id/Details/4831/pp-no-19-tahun-2008
+      note: null
+    - id: pp_73_2005
+      citation: PP No. 73 Tahun 2005
+      tentang: Kelurahan
+      url: https://peraturan.bpk.go.id/Details/49854/pp-no-73-tahun-2005
+      note: null
+uji_materi: null

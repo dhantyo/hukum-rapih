@@ -1,0 +1,76 @@
+id: pp_47_2018
+akn: /akn/id/act/pp/2018/47
+type: pp
+number: '47'
+year: 2018
+title: Peraturan Pemerintah Nomor 47 Tahun 2018 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Meteorologi, Klimatologi,
+  dan Geofisika
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Meteorologi, Klimatologi, dan Geofisika
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94829/pp-no-47-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/85317/PP%20Nomor%2047%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2018_2018-09-28
+  kind: asli
+  source: official
+  date: '2018-09-28'
+  date_basis: tanggal_penetapan
+  text: pp_47_2018_2018-09-28.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59b7501d4c958549f88fb24499c06677ce07840ead6acc7931718843d64ba7ac
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0113
+tanggal_pengundangan: '2018-10-01'
+tanggal_berlaku: '2018-10-31'
+lembaran_negara: 'LN.2018/NO.173, TLN NO.6254, LL SETNEG : 7 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 94829
+  files:
+  - url: https://peraturan.bpk.go.id/Download/85317/PP%20Nomor%2047%20Tahun%202018.pdf
+    bpk_file_id: 85317
+    filename: PP Nomor 47 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_47_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59b7501d4c958549f88fb24499c06677ce07840ead6acc7931718843d64ba7ac
+    bytes: 15333284
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_2014
+      citation: PP No. 19 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 4 Tahun 2012 Tentang Jenis
+        Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan
+        Meteorologi Klimatologi Dan Geofisika
+      url: https://peraturan.bpk.go.id/Details/5456/pp-no-19-tahun-2014
+      note: null
+    - id: pp_4_2012
+      citation: PP No. 4 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Meteorologi Klimatologi Dan Geofisika
+      url: https://peraturan.bpk.go.id/Details/5216/pp-no-4-tahun-2012
+      note: null
+uji_materi: null

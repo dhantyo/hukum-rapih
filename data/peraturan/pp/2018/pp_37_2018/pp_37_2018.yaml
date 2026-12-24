@@ -1,0 +1,62 @@
+id: pp_37_2018
+akn: /akn/id/act/pp/2018/37
+type: pp
+number: '37'
+year: 2018
+title: Peraturan Pemerintah Nomor 37 Tahun 2018 tentang Perlakuan Perpajakan dan/atau
+  Penerimaan Negara Bukan Pajak di Bidang Usaha Pertambangan Mineral
+tentang: Perlakuan Perpajakan dan/atau Penerimaan Negara Bukan Pajak di Bidang Usaha
+  Pertambangan Mineral
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/88908/pp-no-37-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/79757/PP%20Nomor%2037%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2018_2018-08-01
+  kind: asli
+  source: official
+  date: '2018-08-01'
+  date_basis: tanggal_penetapan
+  text: pp_37_2018_2018-08-01.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a07e6240e0b2983bc54eb188aa6853ac267168660994fa780a692279d646d185
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 92
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0133
+tanggal_pengundangan: '2018-08-02'
+tanggal_berlaku: '2018-08-02'
+lembaran_negara: 'LN.2018/NO.122, TLN NO.6234, LL SETKAB : 21 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+  - PERPAJAKAN
+bpk:
+  id: 88908
+  files:
+  - url: https://peraturan.bpk.go.id/Download/79757/PP%20Nomor%2037%20Tahun%202018.pdf
+    bpk_file_id: 79757
+    filename: PP Nomor 37 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_37_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a07e6240e0b2983bc54eb188aa6853ac267168660994fa780a692279d646d185
+    bytes: 1997720
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

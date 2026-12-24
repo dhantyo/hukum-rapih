@@ -1,0 +1,92 @@
+id: pp_14_2018
+akn: /akn/id/act/pp/2018/14
+type: pp
+number: '14'
+year: 2018
+title: Peraturan Pemerintah Nomor 14 Tahun 2018 tentang Kepemilikan Asing pada Perusahaan
+  Perasuransian
+tentang: Kepemilikan Asing pada Perusahaan Perasuransian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74947/pp-no-14-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/65452/PP%20Nomor%2014%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2018_2018-04-17
+  kind: asli
+  source: official
+  date: '2018-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_14_2018_2018-04-17.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d55d5156facc6590a7efa88a2cdbc005ff0a4a14f07500389565eba8ea21d6ca
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2018-04-18'
+tanggal_berlaku: '2018-04-18'
+lembaran_negara: 'LN.2018/NO.66, LL SETKAB : 7 HLM.'
+subjek: ASURANSI - KEWARGANEGARAAN DAN IMIGRASI - PERLINDUNGAN USAHA, PERUSAHAAN,
+  BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74947
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65452/PP%20Nomor%2014%20Tahun%202018.pdf
+    bpk_file_id: 65452
+    filename: PP Nomor 14 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_14_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d55d5156facc6590a7efa88a2cdbc005ff0a4a14f07500389565eba8ea21d6ca
+    bytes: 861549
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_3_2020
+      citation: PP No. 3 Tahun 2020
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2018 tentang Kepemilikan
+        Asing pada Perusahaan Perasuransian
+      url: https://peraturan.bpk.go.id/Details/130716/pp-no-3-tahun-2020
+      note: null
+    Mencabut:
+    - id: pp_81_2008
+      citation: PP No. 81 Tahun 2008
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang
+        Penyelenggaraan Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/4900/pp-no-81-tahun-2008
+      note: null
+    - id: pp_39_2008
+      citation: PP No. 39 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang Penyelenggaraan
+        Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/4853/pp-no-39-tahun-2008
+      note: null
+    - id: pp_63_1999
+      citation: PP No. 63 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 73 Tahun 1992 Tentang Penyelenggaraan
+        Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/54389/pp-no-63-tahun-1999
+      note: null
+    - id: pp_73_1992
+      citation: PP No. 73 Tahun 1992
+      tentang: Penyelenggaraan Usaha Perasuransian
+      url: https://peraturan.bpk.go.id/Details/57930/pp-no-73-tahun-1992
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_34_2018
+akn: /akn/id/act/pp/2018/34
+type: pp
+number: '34'
+year: 2018
+title: Peraturan Pemerintah Nomor 34 Tahun 2018 tentang Sistem Standardisasi dan Penilaian
+  Kesesuaian Nasional
+tentang: Sistem Standardisasi dan Penilaian Kesesuaian Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/89215/pp-no-34-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/80067/PP%20Nomor%2034%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2018_2018-07-20
+  kind: asli
+  source: official
+  date: '2018-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_34_2018_2018-07-20.txt
+  pasal_count: 115
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 100763e5676aaf877666a180a70ffc2569d77cbcb762056ccd4a044045bb3fb4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 55
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2018-07-20'
+tanggal_berlaku: '2018-07-20'
+lembaran_negara: 'LN.2018/NO.110, TLN NO.6225, LL SETKAB : 46 HLM.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - JABATAN / PROFESI
+  / KEAHLIAN / SERTIFIKASI - PERINDUSTRIAN
+bpk:
+  id: 89215
+  files:
+  - url: https://peraturan.bpk.go.id/Download/80067/PP%20Nomor%2034%20Tahun%202018.pdf
+    bpk_file_id: 80067
+    filename: PP Nomor 34 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_34_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 100763e5676aaf877666a180a70ffc2569d77cbcb762056ccd4a044045bb3fb4
+    bytes: 5283662
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_102_2000
+      citation: PP No. 102 Tahun 2000
+      tentang: Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/53676/pp-no-102-tahun-2000
+      note: null
+uji_materi: null

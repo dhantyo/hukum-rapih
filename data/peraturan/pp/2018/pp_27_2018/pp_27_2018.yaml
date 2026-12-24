@@ -1,0 +1,61 @@
+id: pp_27_2018
+akn: /akn/id/act/pp/2018/27
+type: pp
+number: '27'
+year: 2018
+title: Peraturan Pemerintah Nomor 27 Tahun 2018 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Nasional Penanggulangan Bencana
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Nasional Penanggulangan Bencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85645/pp-no-27-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76457/PP%20Nomor%2027%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2018_2018-07-10
+  kind: asli
+  source: official
+  date: '2018-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_27_2018_2018-07-10.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 491ecbe73841a73167797e9322809e352d1d60bbb840e9b5627092e523a17984
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0108
+tanggal_pengundangan: '2018-07-11'
+tanggal_berlaku: '2018-08-10'
+lembaran_negara: 'LN.2018/NO.95, TLN NO.6218, LL SETKAB : 4 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 85645
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76457/PP%20Nomor%2027%20Tahun%202018.pdf
+    bpk_file_id: 76457
+    filename: PP Nomor 27 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_27_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 491ecbe73841a73167797e9322809e352d1d60bbb840e9b5627092e523a17984
+    bytes: 430162
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

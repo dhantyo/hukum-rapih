@@ -1,0 +1,74 @@
+id: pp_35_2018
+akn: /akn/id/act/pp/2018/35
+type: pp
+number: '35'
+year: 2018
+title: Peraturan Pemerintah Nomor 35 Tahun 2018 tentang Perusahaan Umum (Perum) Jaminan
+  Kredit Indonesia
+tentang: Perusahaan Umum (Perum) Jaminan Kredit Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/88905/pp-no-35-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/79754/PP%20Nomor%2035%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2018_2018-07-20
+  kind: asli
+  source: official
+  date: '2018-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_35_2018_2018-07-20.txt
+  pasal_count: 104
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b8734ad8cc5ee457d81f9ffaa3ef6dcd62a53368dc1c32cba28d4a860b66c21
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2018-07-20'
+tanggal_berlaku: '2018-07-20'
+lembaran_negara: 'LN.2018/NO.111, LL SETKAB : 62 HLM.'
+subjek: BUMN - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN -
+  DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 88905
+  files:
+  - url: https://peraturan.bpk.go.id/Download/79754/PP%20Nomor%2035%20Tahun%202018.pdf
+    bpk_file_id: 79754
+    filename: PP Nomor 35 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_35_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b8734ad8cc5ee457d81f9ffaa3ef6dcd62a53368dc1c32cba28d4a860b66c21
+    bytes: 4772498
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2020
+      citation: PP No. 11 Tahun 2020
+      tentang: Perubahan Bentuk Badan Hukum Perusahaan Umum (Perum) Jaminan Kredit
+        Indonesia Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/132200/pp-no-11-tahun-2020
+      note: null
+    Mencabut:
+    - id: pp_41_2008
+      citation: PP No. 41 Tahun 2008
+      tentang: Perusahaan Umum Perum Jaminan Kredit Indonesia
+      url: https://peraturan.bpk.go.id/Details/4855/pp-no-41-tahun-2008
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_15_2018
+akn: /akn/id/act/pp/2018/15
+type: pp
+number: '15'
+year: 2018
+title: Peraturan Pemerintah Nomor 15 Tahun 2018 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77919/pp-no-15-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/69323/PP%20Nomor%2015%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2018_2018-05-03
+  kind: asli
+  source: official
+  date: '2018-05-03'
+  date_basis: tanggal_penetapan
+  text: pp_15_2018_2018-05-03.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab6f54ec3bb8cf43466ca84fce92b13fd4c7c11b79c78fe91899a9507375ca65
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+    ocr_unknown_rate: 0.01
+tanggal_pengundangan: '2018-05-08'
+tanggal_berlaku: '2018-05-08'
+lembaran_negara: 'LN.2018/NO.71, LL SETKAB : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 77919
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69323/PP%20Nomor%2015%20Tahun%202018.pdf
+    bpk_file_id: 69323
+    filename: PP Nomor 15 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_15_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab6f54ec3bb8cf43466ca84fce92b13fd4c7c11b79c78fe91899a9507375ca65
+    bytes: 387784
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

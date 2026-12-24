@@ -1,0 +1,68 @@
+id: pp_48_2018
+akn: /akn/id/act/pp/2018/48
+type: pp
+number: '48'
+year: 2018
+title: Peraturan Pemerintah Nomor 48 Tahun 2018 tentang Tata Cara Pemberian Hibah
+  Kepada Pemerintah Asing
+tentang: Tata Cara Pemberian Hibah Kepada Pemerintah Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97803/pp-no-48-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88464/PP%20Nomor%2048%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2018_2018-10-16
+  kind: asli
+  source: official
+  date: '2018-10-16'
+  date_basis: tanggal_penetapan
+  text: pp_48_2018_2018-10-16.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a68909d95fa26cc904e3b7c5169780310c76ef1cc97e07e9bfa0d49f438664f8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2018-10-18'
+tanggal_berlaku: '2018-10-18'
+lembaran_negara: LN.2018 Nomor 183, TLN Nomor 6255
+subjek: APBN - PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PENGELOLAAN KEUANGAN NEGARA
+  / DAERAH
+bpk:
+  id: 97803
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88464/PP%20Nomor%2048%20Tahun%202018.pdf
+    bpk_file_id: 88464
+    filename: PP Nomor 48 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_48_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a68909d95fa26cc904e3b7c5169780310c76ef1cc97e07e9bfa0d49f438664f8
+    bytes: 1345397
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_57_2019
+      citation: PP No. 57 Tahun 2019
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 48 Tahun 2018 tentang Tata
+        Cara Pemberian Hibah kepada Pemerintah Asing/Lembaga Asing
+      url: https://peraturan.bpk.go.id/Details/119978/pp-no-57-tahun-2019
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_11_2018
+akn: /akn/id/act/pp/2018/11
+type: pp
+number: '11'
+year: 2018
+title: Peraturan Pemerintah Nomor 11 Tahun 2018 tentang Tata Cara Penyelenggaraan
+  Kegiatan Penginderaan Jauh
+tentang: Tata Cara Penyelenggaraan Kegiatan Penginderaan Jauh
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74944/pp-no-11-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/65449/PP%20Nomor%2011%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2018_2018-04-10
+  kind: asli
+  source: official
+  date: '2018-04-10'
+  date_basis: tanggal_penetapan
+  text: pp_11_2018_2018-04-10.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 918582df1c38323d33e5ee317459e7e4125562d83ef9c49ff30afc707d31350e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0063
+tanggal_pengundangan: '2018-04-11'
+tanggal_berlaku: '2018-04-11'
+lembaran_negara: 'LN.2018/NO.56, LL SETKAB : 31 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 74944
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65449/PP%20Nomor%2011%20Tahun%202018.pdf
+    bpk_file_id: 65449
+    filename: PP Nomor 11 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_11_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 918582df1c38323d33e5ee317459e7e4125562d83ef9c49ff30afc707d31350e
+    bytes: 2980154
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,74 @@
+id: pp_33_2018
+akn: /akn/id/act/pp/2018/33
+type: pp
+number: '33'
+year: 2018
+title: Peraturan Pemerintah Nomor 33 Tahun 2018 tentang Pelaksanaan Tugas dan Wewenang
+  Gubernur Sebagai Wakil Pemerintah Pusat
+tentang: Pelaksanaan Tugas dan Wewenang Gubernur Sebagai Wakil Pemerintah Pusat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/87158/pp-no-33-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/77966/PP%20Nomor%2033%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2018_2018-07-20
+  kind: asli
+  source: official
+  date: '2018-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_33_2018_2018-07-20.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a528d7bae10d0a9e3489f1f964c7414945814540a320d1972a02cb5c44d6275
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2018-07-20'
+tanggal_berlaku: '2018-07-20'
+lembaran_negara: 'LN.2018/NO.109, TLN NO.6224, LL SETNEG : 12 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 87158
+  files:
+  - url: https://peraturan.bpk.go.id/Download/77966/PP%20Nomor%2033%20Tahun%202018.pdf
+    bpk_file_id: 77966
+    filename: PP Nomor 33 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_33_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a528d7bae10d0a9e3489f1f964c7414945814540a320d1972a02cb5c44d6275
+    bytes: 786397
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_2011
+      citation: PP No. 23 Tahun 2011
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 19 Tahun 2010 Tentang Tata
+        Cara Pelaksanaan Tugas Dan Wewenang Serta Kedudukan Keuangan Gubernur Sebagai
+        Wakil Pemerintah Di Wilayah Provinsi
+      url: https://peraturan.bpk.go.id/Details/5152/pp-no-23-tahun-2011
+      note: null
+    - id: pp_19_2010
+      citation: PP No. 19 Tahun 2010
+      tentang: Tata Cara Pelaksanaan Tugas Dan Wewenang Serta Kedudukan Keuangan Gubernur
+        Sebagai Wakil Pemerintah Di Wilayah Provinsi
+      url: https://peraturan.bpk.go.id/Details/5027/pp-no-19-tahun-2010
+      note: null
+uji_materi: null
