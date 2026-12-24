@@ -72,7 +72,8 @@ class Writer:
             self.depth = depth
 
     def heading(self, depth: int, keyword: str, label: str, title: str = "") -> None:
-        self.line(depth, f"{keyword} {num(label)} -{(' ' + escape(title)) if title else ''}")
+        number = f" {num(label)}" if label else ""
+        self.line(depth, f"{keyword}{number} -{(' ' + escape(title)) if title else ''}")
 
 
 def _strip(label: str, prefix: str) -> str:
@@ -182,7 +183,7 @@ def _structure(w: Writer, blocks: list[Block], base: int, inside: bool = False) 
                 in_pasal, ayat_depth, level = False, None, d + 1
             elif b.kind == "pasal":
                 pasal_depth = depth["pasal"]
-                w.heading(pasal_depth, "ART", _strip(b.label, "Pasal"))
+                w.heading(pasal_depth, "ART", _strip(b.label, "Pasal"), b.text)
                 level, ayat_depth, in_pasal = pasal_depth + 1, None, True
             elif not in_pasal:
                 w.para(level, f"{b.label} {b.text}".strip() if b.kind != "text" else b.text)

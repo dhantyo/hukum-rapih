@@ -123,3 +123,9 @@ def test_word_diffs_of_400_real_paragraph_pairs_match_the_javascript_engine():
 
     assert len(expected) == 400
     assert identical >= 360      # 375 on 2026-11-25; the rest group the same edits differently
+
+
+def test_a_pasal_without_a_number_is_labelled_by_its_printed_heading():  # rule S49, PP 31/1949
+    text = "BODY\n  ART - Satu-satunya pasal.\n    Peraturan ini disahkan.\n\n  ART 2 -\n    Berlaku.\n"
+    tree = to_akn_tree(text, "/akn/id/act/pp/1949/31")
+    assert [p.label for p in collect_pasal(reader_text(tree)["body"])] == ["Satu-satunya pasal.", "Pasal 2"]

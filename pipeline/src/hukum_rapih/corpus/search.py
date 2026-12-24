@@ -82,7 +82,7 @@ def _explanation_nodes(nodes: list[Node]) -> Iterator[Node]:
 
 
 def _article_label(node: Node) -> str:
-    return trim(f"Pasal {node.get('num', '')}")
+    return node["heading"] if node.get("num") is None and node.get("heading") else trim(f"Pasal {node.get('num', '')}")
 
 
 def _block_label(node: Node) -> str:

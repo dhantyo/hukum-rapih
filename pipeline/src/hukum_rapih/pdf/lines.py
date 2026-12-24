@@ -52,6 +52,8 @@ class Kind(StrEnum):
     SALINAN = "salinan"
     ATTESTATION = "attestation"
     FATSAL = "fatsal"
+    NAMED_PASAL = "named_pasal"
+    DIKTUM = "diktum"
     NOTE = "note"
     TABLE = "table"
 
@@ -106,7 +108,13 @@ def _first(*matchers: Callable[[str], Fields | None]) -> Callable[[str], Fields 
 # --------------------------------------------------------------------------- repairs (L1-L5)
 
 PASAL_NUMBER_ALONE_RE = re.compile(r"^\d+[A-Z]?\.?$")
-OCR_DIGITS_RE = re.compile(r"^((?:PASAL|Pasal)\s*)([0-9SOolI|]*[0-9][0-9SOolI|]*)([A-Z]?\.?)$")
+# "Pasal. 1": a speck after the word
+OCR_DIGITS_RE = re.compile(r"^(PASAL|Pasal)\.?(\s*)([0-9SOolI|]*[0-9][0-9SOolI|]*)([A-Z]?\.?)$")
+# "Pasal l" alone is a misread 1 before "Pasal 2", a misread I before "Pasal Il" (UU 2/1968)
+LONE_L_RE = re.compile(r"^(?:PASAL|Pasal)\s+l\.?$")
+NEXT_PASAL_2_RE = re.compile(r"^(?:PASAL|Pasal)\.?\s*2\.?$")
+HEADING_RE = re.compile(r"^(?:PASAL|Pasal)\.?\s*\S+$")
+LONE_L_WITHIN = 400  # lines a "Pasal l" looks ahead for the next heading
 # not "Pasal 5," or "Pasal 5;" without a space: a reference broken onto its own line
 SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(?:\s*[\'‘’`´.|:]{1,2}|\s+[^\w\s]{1,2})?$")
 HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
@@ -115,7 +123,7 @@ GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 def _ocr_digits(line: str) -> str:
     m = OCR_DIGITS_RE.match(line)
-    return m[1] + m[2].translate(str.maketrans("SOolI|", "500111")) + m[3] if m else line
+    return m[1] + m[2] + m[3].translate(str.maketrans("SOolI|", "500111")) + m[4] if m else line
 
 
 def _specks(line: str) -> str:
@@ -132,7 +140,8 @@ def _glued_pasal(line: str) -> str:
 
 # applied in this order to every line not joined by L1
 REPAIRS = (
-    Repair(("L2",), "UU 12/2022 (v12): OCR's letters for digits, 'Pasal S1', 'Pasal 1lA'",
+    Repair(("L2",), "UU 12/2022 (v12): OCR's letters for digits, 'Pasal S1', 'Pasal 1lA'; "
+                    "2026-12-24: 'Pasal. 1' (PP 46/1974)",
            "test_headings::test_ocr_letters_for_digits_and_spaced_marks_in_headings", _ocr_digits),
     Repair(("L3",), "UU 135/2024, 29/2024, 11/2022 (v10-12): OCR specks, \"' Pasal 8\", 'Pasal 4 :'",
            "test_headings::test_ocr_speck_before_a_pasal_heading", _specks),
@@ -148,9 +157,16 @@ JOIN_PASAL = Repair(("L1",), "scans, UU 18/2025 (v5)", "test_headings::test_pasa
                     lambda number: f"Pasal {number.rstrip('.')}")
 
 
+def _lone_l(lines: list[str], at: int) -> str:
+    """"Pasal l" is Pasal 1 when the next heading is Pasal 2 (L2; 2026-12-24: PP 46/2005)."""
+    nxt = next((ln for ln in lines[at + 1:at + LONE_L_WITHIN] if HEADING_RE.match(ln)), "")
+    return "Pasal 1" if NEXT_PASAL_2_RE.match(nxt) else lines[at]
+
+
 def normalise(lines: list[str]) -> list[str]:
     """Read headings the same whatever their printing: ``JOIN_PASAL``, then ``REPAIRS`` on
     every line not joined. Only heading lines change."""
+    lines = [_lone_l(lines, k) if LONE_L_RE.match(ln) else ln for k, ln in enumerate(lines)]
     out: list[str] = []
     for line in lines:
         if out and out[-1] in ("Pasal", "PASAL") and PASAL_NUMBER_ALONE_RE.match(line):
@@ -167,6 +183,7 @@ def normalise(lines: list[str]) -> list[str]:
 CREST_CAPTION = {"PRESIDEN", "REPUBLIK INDONESIA", "PRESIDEN REPUBLIK INDONESIA", "SALINAN"}
 # a number in words: "Fatsal pertama", "Fatsal ke-tiga" (UU 1/1945's Penjelasan)
 ORDINAL_WORDS = r"[Pp]ertama|[Kk]esatu|[Kk]e-?(?:dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)"
+DIKTUM_WORDS = "Pertama|Kesatu|Ke(?:dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)"
 
 
 RULES = (
@@ -237,6 +254,16 @@ RULES = (
     # Nasional Daerah diadakan …"; "Fatsal 2 dimaksudkan …" is a reference (2026-11-28: UU 1/1945)
     Rule(Kind.FATSAL, ("L26",), "UU 1/1945 (v21)", "test_headings::test_fatsal_run_into_its_text_is_a_pasal",
          _regex(rf"^Fatsal\s+(\d+|{ORDINAL_WORDS})\.\s+(.+)$")),
+    # a pasal named by words, not a number: "Pasal tunggal.", "Satu-satunya pasal.", "Pasal penutup"
+    # (2026-12-24: UU 9/1949, PP 8/1946); its field is the heading as printed
+    Rule(Kind.NAMED_PASAL, ("L29",), "2026-12-24: UU 9/1949, PP 8/1946 (v37)",
+         "test_headings::test_a_pasal_named_by_words_is_a_pasal_without_a_number",
+         _regex(r"^((?i:pasal\s+(?:tunggal|satu-satunya|penutup|terakhir)|satu-satunya\s+pasal)\.?)$")),
+    # a diktum unit of a body without pasal, its text often on the same line: "Pertama: Usaha
+    # pertambangan timah …", "KEDUA." (2026-12-24: PP 13/1958, Perpres 14/1965)
+    Rule(Kind.DIKTUM, ("L30",), "2026-12-24: PP 13/1958, Perpres 14/1965 (v37)",
+         "test_headings::test_a_body_of_diktum_units_is_read_as_its_units",
+         _regex(rf"^({DIKTUM_WORDS}|{DIKTUM_WORDS.upper()})\s*[:.]\s*(.*)$")),
     # a note about the copy (plan section 4): its role is "opens", "head" (opens next to another
     # note line) or "follows" (a note only under a head)
     Rule(Kind.NOTE, ("L27",), "UU 5/1968, UU 14/1969, UU 27/1954 (v23)", "test_notes::test_copy_notes_leave_the_law_text",

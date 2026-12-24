@@ -99,6 +99,17 @@ def test_ocr_letters_for_digits_and_spaced_marks_in_headings():
     assert normalise(["Pasal II", "Pasal 5B", "Pasal 84,"]) == ["Pasal II", "Pasal 5B", "Pasal 84,"]
 
 
+@pytest.mark.parametrize(("lines", "read"), [
+    (["Pasal l", "x.", "Pasal 2"], "Pasal 1"),                        # 2026-12-24: PP 46/2005
+    (["Pasal l", "x.", "Pasal Il"], "Pasal l"),                       # 2026-12-24: UU 2/1968's Pasal I
+    (["Pasal. 1", "x.", "Pasal 2"], "Pasal 1"),                       # 2026-12-24: PP 46/1974
+])
+def test_a_misread_first_pasal_heading_is_read_by_the_next_heading(lines, read):
+    from hukum_rapih.pdf.lines import normalise
+
+    assert normalise(lines)[0] == read
+
+
 def test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n():
     from hukum_rapih.pdf.lines import normalise
 
@@ -154,3 +165,32 @@ def test_fatsal_run_into_its_text_is_a_pasal():                    # UU 1/1945's
         ("Pasal pertama", ""), ("", "Komite Nasional Daerah diadakan."), ("Pasal kedua", ""),
         ("", "Badan Perwakilan Fatsal 2 dimaksudkan untuk memberi tempat.")]
     assert "    ART pertama -" + chr(10) + "      Komite Nasional Daerah diadakan." in to_bluebell(doc)
+
+
+def test_a_pasal_named_by_words_is_a_pasal_without_a_number():       # 2026-12-24: UU 9/1949, PP 8/1946
+    from hukum_rapih.akn.bluebell import to_bluebell
+
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Satu-satunya pasal.", "Peraturan ini disahkan.",
+                       "Pasal penutup.", "Peraturan ini mulai berlaku pada hari diumumkan."])
+    text = to_bluebell(doc)
+    assert "  ART - Satu-satunya pasal." + chr(10) + "    Peraturan ini disahkan." in text
+    assert "  ART - Pasal penutup" + chr(10) in text
+
+
+def test_a_closing_pasal_named_by_words_does_not_open_the_body():
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Pasal penutup", "y."])
+    assert kinds(doc, "pasal") == []
+
+
+def test_a_body_of_diktum_units_is_read_as_its_units():              # 2026-12-24: PP 13/1958
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan :", "Pertama:", "Usaha pertambangan dilanjutkan.",
+                       "Kedua : Menteri diberi kuasa:", "a. segala peraturan tetap berlaku;",
+                       "Ketiga: Peraturan ini mulai berlaku."])
+    assert [b.text for b in kinds(doc, "pasal")] == ["Pertama", "Kedua", "Ketiga"]
+    assert [b.kind for b in doc.blocks][-4:] == ["text", "item", "pasal", "text"]
+
+
+def test_a_numbered_decision_over_pasal_1_is_not_a_diktum():        # "Pertama: Mencabut …" (UU 2/1964)
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Pertama: Mencabut Undang-undang No. 1.",
+                       "Kedua: Menetapkan Undang-undang tentang Pajak.", "Pasal 1", "x."])
+    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1"]
