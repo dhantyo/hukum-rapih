@@ -20,6 +20,7 @@ The reader in `web/` serves very large documents. UU 11/2020 alone prerenders to
 On the free plan a Worker gets 10 ms of CPU per request. An uncached render of UU 11/2020 took about 1,074 ms, and BUMN about 220 ms, so both failed with Error 1102. No tuning of a render gets 100× faster.
 
 - **Prerender every public page at build and serve it as a static asset** (decision 0019). Cloudflare serves the file without running the Worker. Use Solid's own `prerender-crawler`; do not write a crawler.
+- **The files a browser asks for after the first page live in overflow Workers** (decision 0076): the baked answers under `_static/` and the search index. A client navigation and a search run the site Worker to pass the request on; a first page load does not.
 - **Move per-request work into the browser when it cannot be prerendered.** Comparisons build in the browser from published pair files (decision 0018) on their own prerendered address (decision 0055): the shell is a static asset, so the Worker maps no pair file. Search runs over the catalog and Pagefind (decision 0020). JavaScript is required (decision 0042), so no page renders on the Worker per request.
 - **An edge cache does not rescue a render that fails.** The first, uncached request still runs into the limit. The Cache API also does nothing on `*.workers.dev`.
 
