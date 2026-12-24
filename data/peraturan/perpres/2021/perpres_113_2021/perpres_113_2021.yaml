@@ -1,0 +1,61 @@
+id: perpres_113_2021
+akn: /akn/id/act/perpres/2021/113
+type: perpres
+number: '113'
+year: 2021
+title: Peraturan Presiden Nomor 113 Tahun 2021 tentang Struktur dan Penyelenggaraan
+  Badan Bank Tanah
+tentang: Struktur dan Penyelenggaraan Badan Bank Tanah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196459/perpres-no-113-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/190319/Perpres%20Nomor%20113%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_113_2021_2021-12-27
+  kind: asli
+  source: official
+  date: '2021-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_113_2021_2021-12-27.txt
+  pasal_count: 75
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e89e6d0a3406ef6c3761b1ec71c4965d9249351b27a14c2c72d0c12080ea8ecc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2021-12-27'
+tanggal_berlaku: '2021-12-27'
+lembaran_negara: 'LN.2021/No.279, jdih.setneg.go.id : 55 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 196459
+  files:
+  - url: https://peraturan.bpk.go.id/Download/190319/Perpres%20Nomor%20113%20Tahun%202021.pdf
+    bpk_file_id: 190319
+    filename: Perpres Nomor 113 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_113_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e89e6d0a3406ef6c3761b1ec71c4965d9249351b27a14c2c72d0c12080ea8ecc
+    bytes: 2359154
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,108 @@
+id: perpres_5_2022
+akn: /akn/id/act/perpres/2022/5
+type: perpres
+number: '5'
+year: 2022
+title: Peraturan Presiden Nomor 5 Tahun 2022 tentang Rencana Zonasi Kawasan Antarwilayah
+  Teluk Tomini
+tentang: Rencana Zonasi Kawasan Antarwilayah Teluk Tomini
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196996/perpres-no-5-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/190868/Perpres%20Nomor%205%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2022_2022-01-05
+  kind: asli
+  source: official
+  date: '2022-01-05'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2022_2022-01-05.txt
+  pasal_count: 82
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4fe387361f6def0eff15636c0bac9ba51b9ea9f55c520eacda7eccfeac9945e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0081
+tanggal_pengundangan: '2022-01-05'
+tanggal_berlaku: '2022-01-05'
+lembaran_negara: 'LN.2022/No.8, jdih.setneg.go.id : 49 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TERITORIAL INDONESIA
+bpk:
+  id: 196996
+  files:
+  - url: https://peraturan.bpk.go.id/Download/190868/Perpres%20Nomor%205%20Tahun%202022.pdf
+    bpk_file_id: 190868
+    filename: Perpres Nomor 5 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f4fe387361f6def0eff15636c0bac9ba51b9ea9f55c520eacda7eccfeac9945e
+    bytes: 2907901
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190869/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20I.pdf
+    bpk_file_id: 190869
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f7fa5df64183b6943dc9f4de6d78bf4de5a588d01ddb6e20be9a33f1a593aeb
+    bytes: 532742
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190870/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20II.pdf
+    bpk_file_id: 190870
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15e51ba8a7953b7f9955fe5ee0212e2d341a398fe4cacc2b711d742b97f6b4f0
+    bytes: 1904833
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190871/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20III.pdf
+    bpk_file_id: 190871
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48c9ec1e258ba2b81d80dda11986af55cbbcac941e54c79debfbf74a8dbd40d5
+    bytes: 2353445
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190872/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20IV.pdf
+    bpk_file_id: 190872
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran IV.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f25eb033e92b8559f80ec5735ab71798c28a518ef19b8f4e738590852e044e5a
+    bytes: 71774
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190873/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20V.pdf
+    bpk_file_id: 190873
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran V.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d86ff4ad2d2c0b7bad7afa1ec4636fa5b1d56d0f73c671847d948107a72e1ac
+    bytes: 1742020
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/190874/Perpres%20Nomor%205%20Tahun%202022%20-%20Lampiran%20VI.pdf
+    bpk_file_id: 190874
+    filename: Perpres Nomor 5 Tahun 2022 - Lampiran VI.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_5_2022_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a724c93cbf709ed718dea4a7a99aa1c211022bbd5c74e0956bb9846c8235fe88
+    bytes: 642398
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

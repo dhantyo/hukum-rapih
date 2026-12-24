@@ -1,0 +1,66 @@
+id: perpres_32_2022
+akn: /akn/id/act/perpres/2022/32
+type: perpres
+number: '32'
+year: 2022
+title: Peraturan Presiden Nomor 32 Tahun 2022 tentang Neraca Komoditas
+tentang: Neraca Komoditas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2022-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/199375/perpres-no-32-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/193287/Perpres%20Nomor%2032%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2022_2022-02-21
+  kind: asli
+  source: official
+  date: '2022-02-21'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2022_2022-02-21.txt
+  pasal_count: 36
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab9d56153b469c816505ff1abe6b2a9a404120f3116d5620be62073e04bba161
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 55
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0107
+tanggal_pengundangan: '2022-02-21'
+tanggal_berlaku: '2022-02-21'
+lembaran_negara: 'LN.2022/No.48, jdih.setneg.go.id : 27 hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERIKANAN DAN KELAUTAN - PERLINDUNGAN
+  USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 199375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/193287/Perpres%20Nomor%2032%20Tahun%202022.pdf
+    bpk_file_id: 193287
+    filename: Perpres Nomor 32 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_32_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab9d56153b469c816505ff1abe6b2a9a404120f3116d5620be62073e04bba161
+    bytes: 2112016
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_61_2024
+      citation: Perpres No. 61 Tahun 2024
+      tentang: Neraca Komoditas
+      url: https://peraturan.bpk.go.id/Details/286317/perpres-no-61-tahun-2024
+      note: null
+uji_materi: null

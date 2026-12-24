@@ -1,0 +1,71 @@
+id: perpres_114_2021
+akn: /akn/id/act/perpres/2021/114
+type: perpres
+number: '114'
+year: 2021
+title: Peraturan Presiden Nomor 114 Tahun 2021 tentang Kementerian Dalam Negeri
+tentang: Kementerian Dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196122/perpres-no-114-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/189966/Perpres%20Nomor%20114%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_114_2021_2021-12-30
+  kind: asli
+  source: official
+  date: '2021-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_114_2021_2021-12-30.txt
+  pasal_count: 58
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c67c5a361f89a5eceb0128b2a7d536ac749d0c75e4dedbb2859f6b1cb01875a5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2021-12-30'
+tanggal_berlaku: '2021-12-30'
+lembaran_negara: 'LN.2021/No.286, jdih.setneg.go.id : 27 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 196122
+  files:
+  - url: https://peraturan.bpk.go.id/Download/189966/Perpres%20Nomor%20114%20Tahun%202021.pdf
+    bpk_file_id: 189966
+    filename: Perpres Nomor 114 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_114_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c67c5a361f89a5eceb0128b2a7d536ac749d0c75e4dedbb2859f6b1cb01875a5
+    bytes: 1169329
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_149_2024
+      citation: Perpres No. 149 Tahun 2024
+      tentang: Kementerian Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/306615/perpres-no-149-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_11_2015
+      citation: PERPRES No. 11 Tahun 2015
+      tentang: Kementerian Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/41732/perpres-no-11-tahun-2015
+      note: null
+uji_materi: null

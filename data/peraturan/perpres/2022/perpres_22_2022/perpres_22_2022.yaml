@@ -1,0 +1,69 @@
+id: perpres_22_2022
+akn: /akn/id/act/perpres/2022/22
+type: perpres
+number: '22'
+year: 2022
+title: Peraturan Presiden Nomor 22 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pengawas Penyelenggaraan Urusan Pemerintahan Daerah
+tentang: Tunjangan Jabatan Fungsional Pengawas Penyelenggaraan Urusan Pemerintahan
+  Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-01-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/197565/perpres-no-22-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/191453/Perpres%20Nomor%2022%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2022_2022-01-24
+  kind: asli
+  source: official
+  date: '2022-01-24'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2022_2022-01-24.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 875dc50693dd3a92dbc466e48eb6940df0df0ee54a1747bebcd371b62f9717b9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2022-01-24'
+tanggal_berlaku: '2022-01-24'
+lembaran_negara: 'LN.2022/No.32, jdih.setneg.go.id : 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 197565
+  files:
+  - url: https://peraturan.bpk.go.id/Download/191453/Perpres%20Nomor%2022%20Tahun%202022.pdf
+    bpk_file_id: 191453
+    filename: Perpres Nomor 22 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_22_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 875dc50693dd3a92dbc466e48eb6940df0df0ee54a1747bebcd371b62f9717b9
+    bytes: 318678
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_4_2012
+      citation: PERPRES No. 4 Tahun 2012
+      tentang: Tunjangan Jabatan Fungsional Pengawas Penyelenggaraan Urusan Pemerintahan
+        di Daerah
+      url: https://peraturan.bpk.go.id/Details/41243/perpres-no-4-tahun-2012
+      note: null
+uji_materi: null

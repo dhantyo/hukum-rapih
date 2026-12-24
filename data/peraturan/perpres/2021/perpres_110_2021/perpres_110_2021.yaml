@@ -1,0 +1,71 @@
+id: perpres_110_2021
+akn: /akn/id/act/perpres/2021/110
+type: perpres
+number: '110'
+year: 2021
+title: Peraturan Presiden Nomor 110 Tahun 2021 tentang Kementerian Sosial
+tentang: Kementerian Sosial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/190729/perpres-no-110-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/184451/Perpres%20Nomor%20110%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_110_2021_2021-12-14
+  kind: asli
+  source: official
+  date: '2021-12-14'
+  date_basis: tanggal_penetapan
+  text: perpres_110_2021_2021-12-14.txt
+  pasal_count: 41
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b9fe5c68150f9edf36447a5fecf4580826a0606f53afd8cba130fcac0ff001e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2021-12-14'
+tanggal_berlaku: '2021-12-14'
+lembaran_negara: 'LN.2021/No.270, jdih.setneg.go.id : 16 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 190729
+  files:
+  - url: https://peraturan.bpk.go.id/Download/184451/Perpres%20Nomor%20110%20Tahun%202021.pdf
+    bpk_file_id: 184451
+    filename: Perpres Nomor 110 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_110_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b9fe5c68150f9edf36447a5fecf4580826a0606f53afd8cba130fcac0ff001e
+    bytes: 566085
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_162_2024
+      citation: Perpres No. 162 Tahun 2024
+      tentang: Kementerian Sosial
+      url: https://peraturan.bpk.go.id/Details/306711/perpres-no-162-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_46_2015
+      citation: PERPRES No. 46 Tahun 2015
+      tentang: Kementerian Sosial
+      url: https://peraturan.bpk.go.id/Details/41782/perpres-no-46-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,79 @@
+id: perpres_112_2021
+akn: /akn/id/act/perpres/2021/112
+type: perpres
+number: '112'
+year: 2021
+title: Peraturan Presiden Nomor 112 Tahun 2021 tentang Pengesahan Fourth Protocol
+  to Amend the ASEAN Comprehensive Investment Agreement (Protokol Keempat untuk Mengubah
+  Persetujuan Penanaman Modal Menyeluruh ASEAN)
+tentang: Pengesahan Fourth Protocol to Amend the ASEAN Comprehensive Investment Agreement
+  (Protokol Keempat untuk Mengubah Persetujuan Penanaman Modal Menyeluruh ASEAN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196120/perpres-no-112-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/189962/Perpres%20Nomor%20112%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_112_2021_2021-12-17
+  kind: asli
+  source: official
+  date: '2021-12-17'
+  date_basis: tanggal_penetapan
+  text: perpres_112_2021_2021-12-17.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a64b244dd206838b67b722268288d9d8e85058c1e26f8b4c511d18162047692
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2021-12-17'
+tanggal_berlaku: '2021-12-17'
+lembaran_negara: 'LN.2021/No.274, jdih.setneg.go.id : 4 hlm.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 196120
+  files:
+  - url: https://peraturan.bpk.go.id/Download/189962/Perpres%20Nomor%20112%20Tahun%202021.pdf
+    bpk_file_id: 189962
+    filename: Perpres Nomor 112 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_112_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a64b244dd206838b67b722268288d9d8e85058c1e26f8b4c511d18162047692
+    bytes: 170813
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189964/Perpres%20Nomor%20112%20Tahun%202021%20-%20Naskah%20Terjemahan.pdf
+    bpk_file_id: 189964
+    filename: Perpres Nomor 112 Tahun 2021 - Naskah Terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_112_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aeb5fddeccbe1bf916a735403eed64bf537f7ccadba304ca0227aa141c0c90fe
+    bytes: 201364
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252173/Perpres%20Nomor%20112%20Tahun%202021%20-%20Naskah%20Resmi.pdf
+    bpk_file_id: 252173
+    filename: Perpres Nomor 112 Tahun 2021 - Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_112_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5bf8f7cc21e5eef1466a5feb53a0a98354942f287f8da348b7c07a2717b2b26
+    bytes: 2620469
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

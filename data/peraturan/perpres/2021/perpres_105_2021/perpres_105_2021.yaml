@@ -1,0 +1,70 @@
+id: perpres_105_2021
+akn: /akn/id/act/perpres/2021/105
+type: perpres
+number: '105'
+year: 2021
+title: Peraturan Presiden Nomor 105 Tahun 2021 tentang Strategi Nasional Percepatan
+  Pembangunan Daerah Tertinggal Tahun 2020-2024
+tentang: Strategi Nasional Percepatan Pembangunan Daerah Tertinggal Tahun 2020-2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/190721/perpres-no-105-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/184442/Perpres%20Nomor%20105%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2021_2021-12-10
+  kind: asli
+  source: official
+  date: '2021-12-10'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2021_2021-12-10.txt
+  pasal_count: 10
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbcea82a9556e09770efde6b589b10141332f4e372051d009455fc03af4993e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 45
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.0503 > 0.05
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0503
+tanggal_pengundangan: '2021-12-10'
+tanggal_berlaku: '2021-12-10'
+lembaran_negara: 'LN.2021/No.264, jdih.setneg.go.id : 6 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TRANSMIGRASI, DAERAH TERTINGGAL
+bpk:
+  id: 190721
+  files:
+  - url: https://peraturan.bpk.go.id/Download/184442/Perpres%20Nomor%20105%20Tahun%202021.pdf
+    bpk_file_id: 184442
+    filename: Perpres Nomor 105 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_105_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbcea82a9556e09770efde6b589b10141332f4e372051d009455fc03af4993e9
+    bytes: 240715
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/184443/Perpres%20Nomor%20105%20Tahun%202021%20-%20Lampiran_c.pdf
+    bpk_file_id: 184443
+    filename: Perpres Nomor 105 Tahun 2021 - Lampiran_c.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_105_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72b616459dca6acd4485ad329f23b5a3f06ebb74cdef864367c13d9f8c0a0dba
+    bytes: 15700028
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

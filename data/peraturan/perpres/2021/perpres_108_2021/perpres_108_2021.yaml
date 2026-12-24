@@ -1,0 +1,67 @@
+id: perpres_108_2021
+akn: /akn/id/act/perpres/2021/108
+type: perpres
+number: '108'
+year: 2021
+title: Peraturan Presiden Nomor 108 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Pengembang Teknologi Pembelajaran
+tentang: Tunjangan Jabatan Fungsional Pengembang Teknologi Pembelajaran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/190097/perpres-no-108-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/183776/Perpres%20Nomor%20108%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_108_2021_2021-12-10
+  kind: asli
+  source: official
+  date: '2021-12-10'
+  date_basis: tanggal_penetapan
+  text: perpres_108_2021_2021-12-10.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 42d2e1b48dcdf0869320463843c0f184423c0291fd3e905fca8e2135f7f0eb95
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2021-12-10'
+tanggal_berlaku: '2021-12-10'
+lembaran_negara: 'LN.2021/No.267, jdih.setneg.go.id : 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 190097
+  files:
+  - url: https://peraturan.bpk.go.id/Download/183776/Perpres%20Nomor%20108%20Tahun%202021.pdf
+    bpk_file_id: 183776
+    filename: Perpres Nomor 108 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_108_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 42d2e1b48dcdf0869320463843c0f184423c0291fd3e905fca8e2135f7f0eb95
+    bytes: 274181
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_22_2013
+      citation: PERPRES No. 22 Tahun 2013
+      tentang: Tunjangan Jabatan Fungsional Pengembang Teknologi Pembelajaran
+      url: https://peraturan.bpk.go.id/Details/41392/perpres-no-22-tahun-2013
+      note: null
+uji_materi: null

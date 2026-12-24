@@ -1,0 +1,90 @@
+id: perpres_115_2021
+akn: /akn/id/act/perpres/2021/115
+type: perpres
+number: '115'
+year: 2021
+title: Peraturan Presiden Nomor 115 Tahun 2021 tentang Pemuthakiran Rencana Kerja
+  Pemerintah Tahun 2022
+tentang: Pemuthakiran Rencana Kerja Pemerintah Tahun 2022
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/195873/perpres-no-115-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/189708/Perpres%20Nomor%20115%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_115_2021_2021-12-30
+  kind: asli
+  source: official
+  date: '2021-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_115_2021_2021-12-30.txt
+  pasal_count: 4
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1bf665c10e781e0605112ee0bd4e51a80b2fc2ea9d1b5149d78a21bfb86b3c8d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-12-30'
+tanggal_berlaku: '2021-12-30'
+lembaran_negara: 'LN.2021/No.287, jdih.setneg.go.id : 5 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 195873
+  files:
+  - url: https://peraturan.bpk.go.id/Download/189708/Perpres%20Nomor%20115%20Tahun%202021.pdf
+    bpk_file_id: 189708
+    filename: Perpres Nomor 115 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_115_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bf665c10e781e0605112ee0bd4e51a80b2fc2ea9d1b5149d78a21bfb86b3c8d
+    bytes: 241972
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189709/Perpres%20Nomor%20115%20Tahun%202021%20-%20Lampiran%20I.pdf
+    bpk_file_id: 189709
+    filename: Perpres Nomor 115 Tahun 2021 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_115_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2d95109069cf96ab7dc8eb2a61bf44ef19ac1d43684b631e95a7215c34195f64
+    bytes: 31528487
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189710/Perpres%20Nomor%20115%20Tahun%202021%20-%20Lampiran%20II.pdf
+    bpk_file_id: 189710
+    filename: Perpres Nomor 115 Tahun 2021 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_115_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c5d00ce71931ff5021700297ac89e228806a418ef0735cbae601a80570fbdea9
+    bytes: 16104838
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189711/Perpres%20Nomor%20115%20Tahun%202021%20-%20Lampiran%20III.pdf
+    bpk_file_id: 189711
+    filename: Perpres Nomor 115 Tahun 2021 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_115_2021_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e775ce4a2af66cee2c3c9bcffc57a9f9cfd8f11e549f3434d5b19dd0bd734bc
+    bytes: 8771207
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_85_2021
+      citation: PERPRES No. 85 Tahun 2021
+      tentang: Rencana Kerja Pemerintah Tahun 2022
+      url: https://peraturan.bpk.go.id/Details/177760/perpres-no-85-tahun-2021
+      note: null
+uji_materi: null

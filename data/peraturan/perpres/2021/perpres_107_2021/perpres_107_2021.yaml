@@ -1,0 +1,61 @@
+id: perpres_107_2021
+akn: /akn/id/act/perpres/2021/107
+type: perpres
+number: '107'
+year: 2021
+title: Peraturan Presiden Nomor 107 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Analis Transaksi Keuangan
+tentang: Tunjangan Jabatan Fungsional Analis Transaksi Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/190077/perpres-no-107-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/183756/Perpres%20Nomor%20107%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2021_2021-12-10
+  kind: asli
+  source: official
+  date: '2021-12-10'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2021_2021-12-10.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d0b482b878d07062307ac7dc9392da7e37f41f01156827016bbddd1455199bbb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.012
+tanggal_pengundangan: '2021-12-10'
+tanggal_berlaku: '2021-12-10'
+lembaran_negara: 'LN.2021/No.266, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 190077
+  files:
+  - url: https://peraturan.bpk.go.id/Download/183756/Perpres%20Nomor%20107%20Tahun%202021.pdf
+    bpk_file_id: 183756
+    filename: Perpres Nomor 107 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_107_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0b482b878d07062307ac7dc9392da7e37f41f01156827016bbddd1455199bbb
+    bytes: 212040
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

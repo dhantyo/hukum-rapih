@@ -1,0 +1,61 @@
+id: perpres_19_2022
+akn: /akn/id/act/perpres/2022/19
+type: perpres
+number: '19'
+year: 2022
+title: Peraturan Presiden Nomor 19 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pengawas Intelijen
+tentang: Tunjangan Jabatan Fungsional Pengawas Intelijen
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-01-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/197562/perpres-no-19-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/191450/Perpres%20Nomor%2019%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2022_2022-01-24
+  kind: asli
+  source: official
+  date: '2022-01-24'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2022_2022-01-24.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da2838f5c8d341ab9e4bf8c7dd4ab6955209f809293349ecd5a7deb319f6e394
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0107
+tanggal_pengundangan: '2022-01-24'
+tanggal_berlaku: '2022-01-24'
+lembaran_negara: 'LN.2022/No.29, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 197562
+  files:
+  - url: https://peraturan.bpk.go.id/Download/191450/Perpres%20Nomor%2019%20Tahun%202022.pdf
+    bpk_file_id: 191450
+    filename: Perpres Nomor 19 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_19_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da2838f5c8d341ab9e4bf8c7dd4ab6955209f809293349ecd5a7deb319f6e394
+    bytes: 329694
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

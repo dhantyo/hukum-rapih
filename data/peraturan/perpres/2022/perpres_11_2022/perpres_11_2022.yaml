@@ -1,0 +1,71 @@
+id: perpres_11_2022
+akn: /akn/id/act/perpres/2022/11
+type: perpres
+number: '11'
+year: 2022
+title: Peraturan Presiden Nomor 11 Tahun 2022 tentang Kementerian Perdagangan
+tentang: Kementerian Perdagangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2022-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/197003/perpres-no-11-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/190881/Perpres%20Nomor%2011%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2022_2022-01-20
+  kind: asli
+  source: official
+  date: '2022-01-20'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2022_2022-01-20.txt
+  pasal_count: 54
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7ea932178bd4a013d6c84083fb683b0c181e49047c71bb06c556bf1a17db0c90
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0009
+tanggal_pengundangan: '2022-01-20'
+tanggal_berlaku: '2022-01-20'
+lembaran_negara: 'LN.2022/No.19, jdih.setneg.go.id : 22 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 197003
+  files:
+  - url: https://peraturan.bpk.go.id/Download/190881/Perpres%20Nomor%2011%20Tahun%202022.pdf
+    bpk_file_id: 190881
+    filename: Perpres Nomor 11 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_11_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ea932178bd4a013d6c84083fb683b0c181e49047c71bb06c556bf1a17db0c90
+    bytes: 1223758
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_168_2024
+      citation: Perpres No. 168 Tahun 2024
+      tentang: Kementerian Perdagangan
+      url: https://peraturan.bpk.go.id/Details/306749/perpres-no-168-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_48_2015
+      citation: PERPRES No. 48 Tahun 2015
+      tentang: Kementerian Perdagangan
+      url: https://peraturan.bpk.go.id/Details/41784/perpres-no-48-tahun-2015
+      note: null
+uji_materi: null

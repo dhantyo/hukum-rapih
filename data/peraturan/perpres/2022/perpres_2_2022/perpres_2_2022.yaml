@@ -1,0 +1,79 @@
+id: perpres_2_2022
+akn: /akn/id/act/perpres/2022/2
+type: perpres
+number: '2'
+year: 2022
+title: Peraturan Presiden Nomor 2 Tahun 2022 tentang Pengembangan Kewirausahaan Nasional
+  Tahun 2021-2024
+tentang: Pengembangan Kewirausahaan Nasional Tahun 2021-2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-01-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/196126/perpres-no-2-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/189971/Perpres%20Nomor%202%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2022_2022-01-03
+  kind: asli
+  source: official
+  date: '2022-01-03'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2022_2022-01-03.txt
+  pasal_count: 25
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64dca4430f6677f36d28ccdb81c2dfa573f37e6233cfdc4000d846801d746bd7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2022-01-03'
+tanggal_berlaku: '2022-01-03'
+lembaran_negara: 'LN.2022/No.3, jdih.setneg.go.id : 16 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PENGELOLAAN KEUANGAN NEGARA / DAERAH - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - PEREKONOMIAN - KEBIJAKAN PEMERINTAH
+  - KOPERASI, UMKM
+bpk:
+  id: 196126
+  files:
+  - url: https://peraturan.bpk.go.id/Download/189971/Perpres%20Nomor%202%20Tahun%202022.pdf
+    bpk_file_id: 189971
+    filename: Perpres Nomor 2 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_2_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64dca4430f6677f36d28ccdb81c2dfa573f37e6233cfdc4000d846801d746bd7
+    bytes: 1122935
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189972/Perpres%20Nomor%202%20Tahun%202022%20-%20Lampiran%20I.pdf
+    bpk_file_id: 189972
+    filename: Perpres Nomor 2 Tahun 2022 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_2_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 01fb59c15f36959380e8ad5cb9f4e4bc7ebc2ff5e4da1591b595579e84068437
+    bytes: 7240501
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/189973/Perpres%20Nomor%202%20Tahun%202022%20-%20Lampiran%20II.pdf
+    bpk_file_id: 189973
+    filename: Perpres Nomor 2 Tahun 2022 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_2_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 103e405bf72ff89d3c8c5216d78bcb035c554e41c538f66c517f3c6b2168d672
+    bytes: 3334848
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_34_2022
+akn: /akn/id/act/perpres/2022/34
+type: perpres
+number: '34'
+year: 2022
+title: Peraturan Presiden Nomor 34 Tahun 2022 tentang Rencana Aksi Kebijakan Kelautan
+  Indonesia Tahun 2021-2025
+tentang: Rencana Aksi Kebijakan Kelautan Indonesia Tahun 2021-2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/200309/perpres-no-34-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/194246/Perpres%20Nomor%2034%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2022_2022-02-22
+  kind: asli
+  source: official
+  date: '2022-02-22'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2022_2022-02-22.txt
+  pasal_count: 6
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 17cad0977445b1cf900ff406bde02c6141a94016c012a40127fb1a502720c632
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2022-02-22'
+tanggal_berlaku: '2022-02-22'
+lembaran_negara: 'LN.2022/No.51, jdih.setneg.go.id : 4 hlm.'
+subjek: PERIKANAN DAN KELAUTAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 200309
+  files:
+  - url: https://peraturan.bpk.go.id/Download/194246/Perpres%20Nomor%2034%20Tahun%202022.pdf
+    bpk_file_id: 194246
+    filename: Perpres Nomor 34 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_34_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 17cad0977445b1cf900ff406bde02c6141a94016c012a40127fb1a502720c632
+    bytes: 258428
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/194250/Perpres%20Nomor%2034%20Tahun%202022%20-%20Lampiran.pdf
+    bpk_file_id: 194250
+    filename: Perpres Nomor 34 Tahun 2022 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_34_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72046855f0ea3fff5b193ce2569108f30dcd3be1f07b5094d55879640cc4fe85
+    bytes: 12656770
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

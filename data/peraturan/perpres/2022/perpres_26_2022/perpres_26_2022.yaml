@@ -1,0 +1,79 @@
+id: perpres_26_2022
+akn: /akn/id/act/perpres/2022/26
+type: perpres
+number: '26'
+year: 2022
+title: Peraturan Presiden Nomor 26 Tahun 2022 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 64 Tahun 2014 tentang Koordinasi Strategis Lintas Sektor Kepariwisataan
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 64 Tahun 2014 tentang Koordinasi
+  Strategis Lintas Sektor Kepariwisataan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/197963/perpres-no-26-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/191850/Perpres%20Nomor%20%2026%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_2022_2022-02-09
+  kind: asli
+  source: official
+  date: '2022-02-09'
+  date_basis: tanggal_penetapan
+  text: perpres_26_2022_2022-02-09.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bac93a3928d92ca226a2209c0d8d6f106bbbd382fbe2198dde364b0194f115eb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2022-02-09'
+tanggal_berlaku: '2022-02-09'
+lembaran_negara: 'LN.2022/No.40, jdih.setneg.go.id: 7 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 197963
+  files:
+  - url: https://peraturan.bpk.go.id/Download/191850/Perpres%20Nomor%20%2026%20Tahun%202022.pdf
+    bpk_file_id: 191850
+    filename: Perpres Nomor  26 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_26_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bac93a3928d92ca226a2209c0d8d6f106bbbd382fbe2198dde364b0194f115eb
+    bytes: 389982
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_14_2018
+      citation: PERPRES No. 14 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 64 Tahun 2014 tentang
+        Koordinasi Strategis Lintas Sektor Penyelenggaraan Kepariwisataan
+      url: https://peraturan.bpk.go.id/Details/99127/perpres-no-14-tahun-2018
+      note: null
+    - id: perpres_40_2017
+      citation: PERPRES No. 40 Tahun 2017
+      tentang: Perubahan Atas Peraturan Presiden No. 64 tahun 2014 tentang Koordinasi
+        Strategis Lintas Sektor Penyelenggaraan Kepariwisataan
+      url: https://peraturan.bpk.go.id/Details/62212/perpres-no-40-tahun-2017
+      note: null
+    - id: perpres_64_2014
+      citation: PERPRES No. 64 Tahun 2014
+      tentang: Koordinasi Strategis Lintas Sektor Penyelenggaraan Kepariwisataan
+      url: https://peraturan.bpk.go.id/Details/41555/perpres-no-64-tahun-2014
+      note: null
+uji_materi: null
