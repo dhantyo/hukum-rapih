@@ -1,0 +1,61 @@
+id: pp_64_1951
+akn: /akn/id/act/pp/1951/64
+type: pp
+number: '64'
+year: 1951
+title: Peraturan Pemerintah Nomor 64 Tahun 1951 tentang Mengubah Peraturan Pemerintah
+  Nomor 17 Tahun 1951
+tentang: Mengubah Peraturan Pemerintah Nomor 17 Tahun 1951
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77780/pp-no-64-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/69031/PP%20No.%2064%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1951_1951-10-31
+  kind: asli
+  source: official
+  date: '1951-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_64_1951_1951-10-31.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f1a84a2ea1d54902e7a26e196231af4a5c36ca560db61f0459683d48779ce7e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-11-07'
+tanggal_berlaku: '1951-11-01'
+lembaran_negara: 'LN 1951/No. 108, TLN No. 167, bphn.go.id : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77780
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69031/PP%20No.%2064%20Tahun%201951.pdf
+    bpk_file_id: 69031
+    filename: PP No. 64 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_64_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f1a84a2ea1d54902e7a26e196231af4a5c36ca560db61f0459683d48779ce7e6
+    bytes: 27839
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_17_1951
+      citation: PP No. 17 Tahun 1951
+      tentang: Mengubah Peraturan Pemerintah No. 16 Tahun 1950
+      url: https://peraturan.bpk.go.id/Details/77420/pp-no-17-tahun-1951
+      note: null
+uji_materi: null

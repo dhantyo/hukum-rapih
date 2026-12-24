@@ -1,0 +1,61 @@
+id: pp_28_1951
+akn: /akn/id/act/pp/1951/28
+type: pp
+number: '28'
+year: 1951
+title: Peraturan Pemerintah Nomor 28 Tahun 1951 tentang Mengubah Peraturan Lalu-Lintas
+  Jalan (Wegverkeers- Verordening, Staatsblad 1936 NO. 451).
+tentang: Mengubah Peraturan Lalu-Lintas Jalan (Wegverkeers- Verordening, Staatsblad
+  1936 NO. 451).
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77474/pp-no-28-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68524/PP%20No.%2028%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1951_1951-07-01
+  kind: asli
+  source: official
+  date: '1951-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_28_1951_1951-07-01.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3ad68e6a2168cf2025e5970f74d5d1261971a8b155b5cc63b369d7121f8e4292
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-07-23'
+tanggal_berlaku: '1951-07-01'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 77474
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68524/PP%20No.%2028%20Tahun%201951.pdf
+    bpk_file_id: 68524
+    filename: PP No. 28 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_28_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3ad68e6a2168cf2025e5970f74d5d1261971a8b155b5cc63b369d7121f8e4292
+    bytes: 45717
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_44_1954
+      citation: PP No. 44 Tahun 1954
+      tentang: Pengubahan Peraturan Lalu Lintas Jalan
+      url: https://peraturan.bpk.go.id/Details/77600/pp-no-44-tahun-1954
+      note: null
+uji_materi: null

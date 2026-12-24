@@ -1,0 +1,63 @@
+id: pp_54_1951
+akn: /akn/id/act/pp/1951/54
+type: pp
+number: '54'
+year: 1951
+title: Peraturan Pemerintah Nomor 54 Tahun 1951 tentang Dinas Pencahari Dan Pemberi
+  Pertolongan Untuk Kepentingan Kapal-Kapal Laut Dan Udara Yang Mendapat Kecelakaan
+tentang: Dinas Pencahari Dan Pemberi Pertolongan Untuk Kepentingan Kapal-Kapal Laut
+  Dan Udara Yang Mendapat Kecelakaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1951-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77665/pp-no-54-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68891/PP%20No.%2054%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1951_1951-08-14
+  kind: asli
+  source: official
+  date: '1951-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_54_1951_1951-08-14.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8cfbe75f7c4c4fec1b22c9bb325c079c3de9e94b69a2f5139333179593cc7c5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-08-20'
+tanggal_berlaku: '1951-08-20'
+lembaran_negara: 'LN 1951/No. 75 ,bphn.go.id : 4 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 77665
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68891/PP%20No.%2054%20Tahun%201951.pdf
+    bpk_file_id: 68891
+    filename: PP No. 54 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_54_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8cfbe75f7c4c4fec1b22c9bb325c079c3de9e94b69a2f5139333179593cc7c5
+    bytes: 35382
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1972
+      citation: PP No. 12 Tahun 1972
+      tentang: Pencabutan Peraturan Pemerintah Nomor 54 Tahun 1951 Tentang Dinas Pencari
+        Pemberi Pertolongan Untuk Kapalkapal Laut Dan Udara Yang Mendapat Kecelakaan
+      url: https://peraturan.bpk.go.id/Details/68571/pp-no-12-tahun-1972
+      note: null
+uji_materi: null

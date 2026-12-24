@@ -1,0 +1,62 @@
+id: pp_53_1951
+akn: /akn/id/act/pp/1951/53
+type: pp
+number: '53'
+year: 1951
+title: Peraturan Pemerintah Nomor 53 Tahun 1951 tentang Pemberian Istirahat Karena
+  Hamil
+tentang: Pemberian Istirahat Karena Hamil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1951-08-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77661/pp-no-53-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/68887/PP%20No.%2053%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1951_1951-08-02
+  kind: asli
+  source: official
+  date: '1951-08-02'
+  date_basis: tanggal_penetapan
+  text: pp_53_1951_1951-08-02.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1ef025d48dcf43508c5d2ec4105cdc48e9c332c9637a97b4e53b5e0671aa0f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-08-07'
+tanggal_berlaku: '1951-08-07'
+lembaran_negara: 'LN 1951/No. 74 , TLN No. 142, bphn.go.id : 2 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77661
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68887/PP%20No.%2053%20Tahun%201951.pdf
+    bpk_file_id: 68887
+    filename: PP No. 53 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_53_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1ef025d48dcf43508c5d2ec4105cdc48e9c332c9637a97b4e53b5e0671aa0f8
+    bytes: 31578
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1976
+      citation: PP No. 24 Tahun 1976
+      tentang: Cuti Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/67563/pp-no-24-tahun-1976
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_66_1951
+akn: /akn/id/act/pp/1951/66
+type: pp
+number: '66'
+year: 1951
+title: Peraturan Pemerintah Nomor 66 Tahun 1951 tentang Lambang Negara
+tentang: Lambang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1951-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77815/pp-no-66-tahun-1951
+source_pdf_url: https://peraturan.bpk.go.id/Download/69076/PP%20No.%2066%20Tahun%201951.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_1951_1951-10-17
+  kind: asli
+  source: official
+  date: '1951-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_66_1951_1951-10-17.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c323ebcd54c14b36c72e90ce90ebc83d8ea9a0c04e97d87717a85b9d62813f85
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1951-11-28'
+tanggal_berlaku: '1950-08-17'
+lembaran_negara: 'LN 1951/No. 111, TLN No. 176, bphn.go.id : 2 HLM.'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 77815
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69076/PP%20No.%2066%20Tahun%201951.pdf
+    bpk_file_id: 69076
+    filename: PP No. 66 Tahun 1951.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1951/pp_66_1951.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c323ebcd54c14b36c72e90ce90ebc83d8ea9a0c04e97d87717a85b9d62813f85
+    bytes: 37272
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
