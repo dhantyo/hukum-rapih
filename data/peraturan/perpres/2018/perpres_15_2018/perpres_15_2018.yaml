@@ -1,0 +1,60 @@
+id: perpres_15_2018
+akn: /akn/id/act/perpres/2018/15
+type: perpres
+number: '15'
+year: 2018
+title: Peraturan Presiden Nomor 15 Tahun 2018 tentang Percepatan Pengendalian Pencemaran
+  dan Kerusakan Daerah Aliran Sungai Citarum
+tentang: Percepatan Pengendalian Pencemaran dan Kerusakan Daerah Aliran Sungai Citarum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73584/perpres-no-15-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64074/Perpres%20Nomor%2015%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2018_2018-03-14
+  kind: asli
+  source: official
+  date: '2018-03-14'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2018_2018-03-14.txt
+  pasal_count: 21
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f9b9049b7a404607028d8501a8ed7ed90f5e957439c908a829ddcfe9d4172569
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 62
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+    ocr_unknown_rate: 0.0243
+tanggal_pengundangan: '2018-03-15'
+tanggal_berlaku: '2018-03-15'
+lembaran_negara: 'LN.2018/NO.30, LL SETKAB : 19 HLM.'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 73584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64074/Perpres%20Nomor%2015%20Tahun%202018.pdf
+    bpk_file_id: 64074
+    filename: Perpres Nomor 15 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_15_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f9b9049b7a404607028d8501a8ed7ed90f5e957439c908a829ddcfe9d4172569
+    bytes: 2466653
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

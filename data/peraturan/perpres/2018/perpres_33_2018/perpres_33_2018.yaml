@@ -1,0 +1,73 @@
+id: perpres_33_2018
+akn: /akn/id/act/perpres/2018/33
+type: perpres
+number: '33'
+year: 2018
+title: Peraturan Presiden Nomor 33 Tahun 2018 tentang Perubahan atas Peraturan Presiden
+  Nomor 75 Tahun 2015 tentang Rencana Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+tentang: Perubahan atas Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana Aksi
+  Nasional Hak Asasi Manusia Tahun 2015-2019
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-04-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73951/perpres-no-33-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64439/Perpres%20Nomor%2033%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_33_2018_2018-04-10
+  kind: asli
+  source: official
+  date: '2018-04-10'
+  date_basis: tanggal_penetapan
+  text: perpres_33_2018_2018-04-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e5ff7ebe520e2b02974dd392b70db9fdeb9346ee19a0bc3837c526a69f19ebb5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 48
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0085
+tanggal_pengundangan: '2018-04-11'
+tanggal_berlaku: '2018-04-11'
+lembaran_negara: 'LN.2018/NO.57, LL SETKAB : 5 HLM.'
+subjek: HAK ASASI MANUSIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 73951
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64439/Perpres%20Nomor%2033%20Tahun%202018.pdf
+    bpk_file_id: 64439
+    filename: Perpres Nomor 33 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_33_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5ff7ebe520e2b02974dd392b70db9fdeb9346ee19a0bc3837c526a69f19ebb5
+    bytes: 4449517
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_53_2021
+      citation: PERPRES No. 53 Tahun 2021
+      tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2021 - 2025
+      url: https://peraturan.bpk.go.id/Details/169291/perpres-no-53-tahun-2021
+      note: null
+    Mengubah:
+    - id: perpres_75_2015
+      citation: PERPRES No. 75 Tahun 2015
+      tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+      url: https://peraturan.bpk.go.id/Details/41819/perpres-no-75-tahun-2015
+      note: null
+uji_materi: null

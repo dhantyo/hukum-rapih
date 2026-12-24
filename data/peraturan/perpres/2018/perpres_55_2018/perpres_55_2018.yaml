@@ -1,0 +1,64 @@
+id: perpres_55_2018
+akn: /akn/id/act/perpres/2018/55
+type: perpres
+number: '55'
+year: 2018
+title: Peraturan Presiden Nomor 55 Tahun 2018 tentang Rencana Induk Transportasi Jakarta,
+  Bogor, Depok, Tangerang dan Bekasi Tahun 2018 - 2029
+tentang: Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang dan Bekasi Tahun
+  2018 - 2029
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/88216/perpres-no-55-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/79024/Perpres%20Nomor%2055%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2018_2018-07-20
+  kind: asli
+  source: official
+  date: '2018-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2018_2018-07-20.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b33bdc16182d26afbcdd25dc9c808d4aaacc5b6573bc774300fc34ad794daa8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 947
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.0607 > 0.05
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0607
+tanggal_pengundangan: '2018-07-20'
+tanggal_berlaku: '2018-07-20'
+lembaran_negara: 'LN.2018/NO.112, LL SETKAB : 8 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TRANSPORTASI DARAT / LAUT
+  / UDARA
+bpk:
+  id: 88216
+  files:
+  - url: https://peraturan.bpk.go.id/Download/79024/Perpres%20Nomor%2055%20Tahun%202018.pdf
+    bpk_file_id: 79024
+    filename: Perpres Nomor 55 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_55_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b33bdc16182d26afbcdd25dc9c808d4aaacc5b6573bc774300fc34ad794daa8
+    bytes: 17711302
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

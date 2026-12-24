@@ -1,0 +1,88 @@
+id: perpres_43_2018
+akn: /akn/id/act/perpres/2018/43
+type: perpres
+number: '43'
+year: 2018
+title: Peraturan Presiden Nomor 43 Tahun 2018 tentang Perubahan atas Peraturan Presiden
+  Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan
+  Bakar Minyak
+tentang: Perubahan atas Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan,
+  Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/82671/perpres-no-43-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/74843/Perpres%20Nomor%2043%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2018_2018-05-24
+  kind: asli
+  source: official
+  date: '2018-05-24'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2018_2018-05-24.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e3a290c9f320b90efd6631ed6f8f1f4fb01b359cd4b0e26518c696e8402b85e7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2018-05-25'
+tanggal_berlaku: '2018-05-25'
+lembaran_negara: 'LN.2018/NO.83, LL SETKAB : 6 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 82671
+  files:
+  - url: https://peraturan.bpk.go.id/Download/74843/Perpres%20Nomor%2043%20Tahun%202018.pdf
+    bpk_file_id: 74843
+    filename: Perpres Nomor 43 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_43_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e3a290c9f320b90efd6631ed6f8f1f4fb01b359cd4b0e26518c696e8402b85e7
+    bytes: 516902
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_69_2021
+      citation: PERPRES No. 69 Tahun 2021
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 191 Tahun 2014 tentang
+        Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/174729/perpres-no-69-tahun-2021
+      note: null
+    - id: perpres_117_2021
+      citation: PERPRES No. 117 Tahun 2021
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 191 Tahun 2014 tentang
+        Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/194758/perpres-no-117-tahun-2021
+      note: null
+    - id: perpres_66_2018
+      citation: PERPRES No. 66 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 61 Tahun 2015 tentang
+        Penghimpunan dan Penggunaan Dana Perkebunan Kelapa Sawit
+      url: https://peraturan.bpk.go.id/Details/89957/perpres-no-66-tahun-2018
+      note: null
+    Mengubah:
+    - id: perpres_191_2014
+      citation: PERPRES No. 191 Tahun 2014
+      tentang: Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/41710/perpres-no-191-tahun-2014
+      note: null
+  tanggal_pengundangan: '2018-06-25'
+uji_materi: null

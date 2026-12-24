@@ -1,0 +1,71 @@
+id: perpres_47_2018
+akn: /akn/id/act/perpres/2018/47
+type: perpres
+number: '47'
+year: 2018
+title: Peraturan Presiden Nomor 47 Tahun 2018 tentang Pengesahan Protocol Relating
+  To An Amendent To The Convention On International Civil Aviation [Article 56] (Protokol
+  Terkait Amendemen Konvensi Penerbangan Sipil Internasional [Pasal 56])
+tentang: Pengesahan Protocol Relating To An Amendent To The Convention On International
+  Civil Aviation [Article 56] (Protokol Terkait Amendemen Konvensi Penerbangan Sipil
+  Internasional [Pasal 56])
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/82679/perpres-no-47-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/74852/Perpres%20Nomor%2047%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2018_2018-06-06
+  kind: asli
+  source: official
+  date: '2018-06-06'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2018_2018-06-06.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb0f0f3cd781a705c2c5bc562a18da4b780cfaa0d4c9a471b55fe8f2f937fc2e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9946
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2018-06-07'
+tanggal_berlaku: '2018-06-07'
+lembaran_negara: 'LN.2018/NO.88, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 82679
+  files:
+  - url: https://peraturan.bpk.go.id/Download/74852/Perpres%20Nomor%2047%20Tahun%202018.pdf
+    bpk_file_id: 74852
+    filename: Perpres Nomor 47 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_47_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb0f0f3cd781a705c2c5bc562a18da4b780cfaa0d4c9a471b55fe8f2f937fc2e
+    bytes: 1046788
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/74853/Perpres%20Nomor%2047%20Tahun%202018%20-%20Lampiran.pdf
+    bpk_file_id: 74853
+    filename: Perpres Nomor 47 Tahun 2018 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_47_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e7ed15681229794dd57065f4672be8c3459a562387419e6c29ea3a8d4180a7f
+    bytes: 1263989
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

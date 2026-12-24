@@ -1,0 +1,68 @@
+id: perpres_54_2018
+akn: /akn/id/act/perpres/2018/54
+type: perpres
+number: '54'
+year: 2018
+title: Peraturan Presiden Nomor 54 Tahun 2018 tentang Strategi Nasional Pencegahan
+  Korupsi
+tentang: Strategi Nasional Pencegahan Korupsi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85918/perpres-no-54-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76741/Perpres%20Nomor%2054%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2018_2018-07-20
+  kind: asli
+  source: official
+  date: '2018-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2018_2018-07-20.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 286fe9b1457ddf0561c8e3ed51be4f91e032d1f8e15b9bb387fe36523c8672b9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2018-07-20'
+tanggal_berlaku: '2018-07-20'
+lembaran_negara: 'LN.2018/NO.108, LL SETKAB : 7 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TINDAK PIDANA KORUPSI, PENCEGAHAN
+  KORUPSI
+bpk:
+  id: 85918
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76741/Perpres%20Nomor%2054%20Tahun%202018.pdf
+    bpk_file_id: 76741
+    filename: Perpres Nomor 54 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_54_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 286fe9b1457ddf0561c8e3ed51be4f91e032d1f8e15b9bb387fe36523c8672b9
+    bytes: 1011606
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_55_2012
+      citation: PERPRES No. 55 Tahun 2012
+      tentang: Strategi Nasional Pencegahan dan Pemberantasan Korupsi Jangka Panjang
+        Tahun 2012-2025 dan Jangka Menengah Tahun 2012-2014
+      url: https://peraturan.bpk.go.id/Details/41299/perpres-no-55-tahun-2012
+      note: null
+uji_materi: null

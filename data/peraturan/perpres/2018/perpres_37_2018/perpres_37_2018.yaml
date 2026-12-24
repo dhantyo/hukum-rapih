@@ -1,0 +1,61 @@
+id: perpres_37_2018
+akn: /akn/id/act/perpres/2018/37
+type: perpres
+number: '37'
+year: 2018
+title: Peraturan Presiden Nomor 37 Tahun 2018 tentang Rencana Induk Penyelenggaraan
+  Meteorologi, Klimatologi, dan Geofisika Tahun 2017-2041
+tentang: Rencana Induk Penyelenggaraan Meteorologi, Klimatologi, dan Geofisika Tahun
+  2017-2041
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74940/perpres-no-37-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/65445/Perpres%20Nomor%2037%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2018_2018-04-17
+  kind: asli
+  source: official
+  date: '2018-04-17'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2018_2018-04-17.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc9eb097f840e636ef3361beb52d065bb849f6625f5308b7c0fab7491823a9d2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2018-04-18'
+tanggal_berlaku: '2018-04-18'
+lembaran_negara: 'LN.2018/NO.63, LL SETKAB : 5 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 74940
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65445/Perpres%20Nomor%2037%20Tahun%202018.pdf
+    bpk_file_id: 65445
+    filename: Perpres Nomor 37 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_37_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc9eb097f840e636ef3361beb52d065bb849f6625f5308b7c0fab7491823a9d2
+    bytes: 1908255
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

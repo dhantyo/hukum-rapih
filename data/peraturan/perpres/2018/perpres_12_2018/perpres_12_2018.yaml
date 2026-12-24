@@ -1,0 +1,60 @@
+id: perpres_12_2018
+akn: /akn/id/act/perpres/2018/12
+type: perpres
+number: '12'
+year: 2018
+title: Peraturan Presiden Nomor 12 Tahun 2018 tentang Institut Agama Kristen Negeri
+  Ambon
+tentang: Institut Agama Kristen Negeri Ambon
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73581/perpres-no-12-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64071/Perpres%20Nomor%2012%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2018_2018-03-01
+  kind: asli
+  source: official
+  date: '2018-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2018_2018-03-01.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 60602d7f217c2d751f8224ec053d19001b2d38c0d4bd914e2b1b7bca0761181b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9931
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2018-03-05'
+tanggal_berlaku: '2018-03-05'
+lembaran_negara: 'LN.2018/NO.22, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 73581
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64071/Perpres%20Nomor%2012%20Tahun%202018.pdf
+    bpk_file_id: 64071
+    filename: Perpres Nomor 12 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_12_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 60602d7f217c2d751f8224ec053d19001b2d38c0d4bd914e2b1b7bca0761181b
+    bytes: 248609
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,85 @@
+id: perpres_49_2018
+akn: /akn/id/act/perpres/2018/49
+type: perpres
+number: '49'
+year: 2018
+title: Peraturan Presiden Nomor 49 Tahun 2018 tentang Rencana Tata Ruang Kawasan Perbatasan
+  Negara di Provinsi Aceh dan Sumatera Utara
+tentang: Rencana Tata Ruang Kawasan Perbatasan Negara di Provinsi Aceh dan Sumatera
+  Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99129/perpres-no-49-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/89798/Perpres%20Nomor%2049%20Tahun%202018.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2018_2018-07-11
+  kind: asli
+  source: official
+  date: '2018-07-11'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2018_2018-07-11.txt
+  pasal_count: 132
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dfd05913e25c1ba2783addcd76cc3fc968e2cf64e937f4b0813c3def71127d80
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 1147
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0341
+tanggal_pengundangan: '2018-07-13'
+tanggal_berlaku: '2018-07-13'
+lembaran_negara: 'LN.2018/NO.98, LL SETKAB : 156 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 99129
+  files:
+  - url: https://peraturan.bpk.go.id/Download/89798/Perpres%20Nomor%2049%20Tahun%202018.PDF
+    bpk_file_id: 89798
+    filename: Perpres Nomor 49 Tahun 2018.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_49_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dfd05913e25c1ba2783addcd76cc3fc968e2cf64e937f4b0813c3def71127d80
+    bytes: 27529875
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/89799/Perpres%20Nomor%2049%20Tahun%202018%20-%20Lampiran%20I.PDF
+    bpk_file_id: 89799
+    filename: Perpres Nomor 49 Tahun 2018 - Lampiran I.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_49_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0fa16d05c3970982a8919be9bf60b618aa14a9f520287d30f4a26d646d4f3b4
+    bytes: 22673868
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/89800/Perpres%20Nomor%2049%20Tahun%202018%20-%20Lampiran%20II.PDF
+    bpk_file_id: 89800
+    filename: Perpres Nomor 49 Tahun 2018 - Lampiran II.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_49_2018_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: facf9d6ddd227e638b7dece7c3cbfea7a51ca21472cd010765ec85b51bc52614
+    bytes: 14926580
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/89801/Perpres%20Nomor%2049%20Tahun%202018%20-%20Lampiran%20III.PDF
+    bpk_file_id: 89801
+    filename: Perpres Nomor 49 Tahun 2018 - Lampiran III.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_49_2018_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b5991338372e4ebadd124d0dd129ba8308f7ac88d633240a67785b61e759a62
+    bytes: 33316150
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: perpres_42_2018
+akn: /akn/id/act/perpres/2018/42
+type: perpres
+number: '42'
+year: 2018
+title: Peraturan Presiden Nomor 42 Tahun 2018 tentang Hak Keuangan dan Fasilitas Lainnya
+  bagi Pimpinan, Pejabat, dan Pegawai Badan Pembinaan Ideologi Pancasila
+tentang: Hak Keuangan dan Fasilitas Lainnya bagi Pimpinan, Pejabat, dan Pegawai Badan
+  Pembinaan Ideologi Pancasila
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78642/perpres-no-42-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/70261/Perpres%20Nomor%2042%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2018_2018-05-23
+  kind: asli
+  source: official
+  date: '2018-05-23'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2018_2018-05-23.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24489b1482749e7c99b5a2d10a605a654f61e5aff092d9940c69332d38bc08cb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+    ocr_unknown_rate: 0.0074
+tanggal_pengundangan: '2018-05-23'
+tanggal_berlaku: '2018-05-23'
+lembaran_negara: 'LN.2018/NO.81, LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 78642
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70261/Perpres%20Nomor%2042%20Tahun%202018.pdf
+    bpk_file_id: 70261
+    filename: Perpres Nomor 42 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_42_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24489b1482749e7c99b5a2d10a605a654f61e5aff092d9940c69332d38bc08cb
+    bytes: 448616
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_11_2018
+akn: /akn/id/act/perpres/2018/11
+type: perpres
+number: '11'
+year: 2018
+title: Peraturan Presiden Nomor 11 Tahun 2018 tentang Institut Agama Kristen Negeri
+  Manado
+tentang: Institut Agama Kristen Negeri Manado
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73578/perpres-no-11-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64068/Perpres%20Nomor%2011%20Tahun_2018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2018_2018-03-01
+  kind: asli
+  source: official
+  date: '2018-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2018_2018-03-01.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5912ab6d92e94106e5050511faa7844bdddbb051fc5eaf5d70e4ff12bd24bdb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+    ocr_unknown_rate: 0.0044
+tanggal_pengundangan: '2018-03-05'
+tanggal_berlaku: '2018-03-05'
+lembaran_negara: 'LN.2018/NO.21, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 73578
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64068/Perpres%20Nomor%2011%20Tahun_2018.pdf
+    bpk_file_id: 64068
+    filename: Perpres Nomor 11 Tahun_2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_11_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5912ab6d92e94106e5050511faa7844bdddbb051fc5eaf5d70e4ff12bd24bdb
+    bytes: 257012
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_81_2007
+      citation: PERPRES No. 81 Tahun 2007
+      tentang: Pendirian Sekolah Tinggi Kristen Negeri Manado
+      url: https://peraturan.bpk.go.id/Details/42134/perpres-no-81-tahun-2007
+      note: null
+uji_materi: null

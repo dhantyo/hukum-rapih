@@ -1,0 +1,90 @@
+id: perpres_39_2018
+akn: /akn/id/act/perpres/2018/39
+type: perpres
+number: '39'
+year: 2018
+title: Peraturan Presiden Nomor 39 Tahun 2018 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 17 Tahun 2012 tentang Utusan Khusus Presiden, Staf Khusus Presiden
+  dan Staf Khusus Wakil Presiden
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 17 Tahun 2012 tentang Utusan
+  Khusus Presiden, Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85637/perpres-no-39-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/262337/Perpres%20Nomor%2039%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2018_2018-04-23
+  kind: asli
+  source: official
+  date: '2018-04-23'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2018_2018-04-23.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fdec0a956c7d4525f7ac3663f37e0b780a7add877a36fa61820f8e6507c02f72
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+    ocr_unknown_rate: 0.0086
+tanggal_pengundangan: '2018-04-25'
+tanggal_berlaku: '2018-04-25'
+lembaran_negara: 'LN.2018/NO.68, LL SETKAB : 4 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 85637
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262337/Perpres%20Nomor%2039%20Tahun%202018.pdf
+    bpk_file_id: 262337
+    filename: Perpres Nomor 39 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_39_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fdec0a956c7d4525f7ac3663f37e0b780a7add877a36fa61820f8e6507c02f72
+    bytes: 1202668
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_137_2024
+      citation: Perpres No. 137 Tahun 2024
+      tentang: Penasihat Khusus Presiden, Utusan Khusus Presiden, Staf Khusus Presiden,
+        dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/305127/perpres-no-137-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: perpres_56_2020
+      citation: PERPRES No. 56 Tahun 2020
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 17 Tahun 2012 tentang
+        Utusan Khusus Presiden, Staf Khusus Presiden, dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/135922/perpres-no-56-tahun-2020
+      note: null
+    Mengubah:
+    - id: perpres_55_2015
+      citation: PERPRES No. 55 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 17 Tahun 2012 tentang Utusan
+        Khusus Presiden, Staf Khusus Presiden, dan Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/41794/perpres-no-55-tahun-2015
+      note: null
+    - id: perpres_17_2012
+      citation: PERPRES No. 17 Tahun 2012
+      tentang: Utusan Khusus Presiden, Staf Khusus Presiden, dan Staf Khusus Wakil
+        Presiden
+      url: https://peraturan.bpk.go.id/Details/41260/perpres-no-17-tahun-2012
+      note: null
+uji_materi: null

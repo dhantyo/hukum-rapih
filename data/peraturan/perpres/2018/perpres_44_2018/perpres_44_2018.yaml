@@ -1,0 +1,79 @@
+id: perpres_44_2018
+akn: /akn/id/act/perpres/2018/44
+type: perpres
+number: '44'
+year: 2018
+title: Peraturan Presiden Nomor 44 Tahun 2018 tentang Indonesia National Single Window
+tentang: Indonesia National Single Window
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/82674/perpres-no-44-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/74846/Perpres%20Nomor%2044%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2018_2018-05-31
+  kind: asli
+  source: official
+  date: '2018-05-31'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2018_2018-05-31.txt
+  pasal_count: 33
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3521e144798d12ab03ca279814484e998fd50a38d135b81efaaae13d05e5f38c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0284
+tanggal_pengundangan: '2018-05-31'
+tanggal_berlaku: '2018-05-31'
+lembaran_negara: 'LN.2018/NO.85, LL SETKAB : 15 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - DASAR
+  PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - PEREKONOMIAN
+bpk:
+  id: 82674
+  files:
+  - url: https://peraturan.bpk.go.id/Download/74846/Perpres%20Nomor%2044%20Tahun%202018.pdf
+    bpk_file_id: 74846
+    filename: Perpres Nomor 44 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_44_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3521e144798d12ab03ca279814484e998fd50a38d135b81efaaae13d05e5f38c
+    bytes: 1506234
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_76_2014
+      citation: PERPRES No. 76 Tahun 2014
+      tentang: Pengelola Portal Indonesia National Single Window
+      url: https://peraturan.bpk.go.id/Details/41569/perpres-no-76-tahun-2014
+      note: null
+    - id: perpres_35_2012
+      citation: PERPRES No. 35 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2008 tentang Penggunaan
+        Sistem Elektronik dalam Kerangka Indonesia National Single Window
+      url: https://peraturan.bpk.go.id/Details/41279/perpres-no-35-tahun-2012
+      note: null
+    - id: perpres_10_2008
+      citation: PERPRES No. 10 Tahun 2008
+      tentang: Penggunaan Sistem Elektronik dalam Kerangka Indonesia National Single
+        Window
+      url: https://peraturan.bpk.go.id/Details/42197/perpres-no-10-tahun-2008
+      note: null
+uji_materi: null

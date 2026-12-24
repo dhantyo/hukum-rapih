@@ -1,0 +1,60 @@
+id: perpres_21_2018
+akn: /akn/id/act/perpres/2018/21
+type: perpres
+number: '21'
+year: 2018
+title: Peraturan Presiden Nomor 21 Tahun 2018 tentang Strategi Nasional Percepatan
+  Pembangunan Daerah Tertinggal Tahun 2015-2019
+tentang: Strategi Nasional Percepatan Pembangunan Daerah Tertinggal Tahun 2015-2019
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73926/perpres-no-21-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64414/Perpres%20Nomor%2021%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2018_2018-03-27
+  kind: asli
+  source: official
+  date: '2018-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2018_2018-03-27.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80a1b79f8ecb79275b1c048bb9fd6b49f977fc92f82d85e5f4a558f11f27662f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 49
+  ocr_unknown: 381
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0211
+tanggal_pengundangan: '2018-04-02'
+tanggal_berlaku: '2018-04-02'
+lembaran_negara: 'LN.2018/NO.41, LL SETKAB : 5 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 73926
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64414/Perpres%20Nomor%2021%20Tahun%202018.pdf
+    bpk_file_id: 64414
+    filename: Perpres Nomor 21 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_21_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80a1b79f8ecb79275b1c048bb9fd6b49f977fc92f82d85e5f4a558f11f27662f
+    bytes: 2898287
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

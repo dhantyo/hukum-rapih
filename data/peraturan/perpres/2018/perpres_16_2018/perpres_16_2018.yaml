@@ -1,0 +1,102 @@
+id: perpres_16_2018
+akn: /akn/id/act/perpres/2018/16
+type: perpres
+number: '16'
+year: 2018
+title: Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah
+tentang: Pengadaan Barang/Jasa Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73586/perpres-no-16-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64076/Perpres%20Nomor%2016%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2018_2018-03-16
+  kind: asli
+  source: official
+  date: '2018-03-16'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2018_2018-03-16.txt
+  pasal_count: 94
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da7d3d1cd1efa4d0d9f84e1bdd18e239775829086e74bc88ad0db8d9df251841
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 87
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2018-03-22'
+tanggal_berlaku: '2018-03-22'
+lembaran_negara: 'LN.2018/NO.33, LL SETKAB : 90 HLM.'
+subjek: PENGADAAN BARANG / JASA
+bpk:
+  id: 73586
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64076/Perpres%20Nomor%2016%20Tahun%202018.pdf
+    bpk_file_id: 64076
+    filename: Perpres Nomor 16 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_16_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da7d3d1cd1efa4d0d9f84e1bdd18e239775829086e74bc88ad0db8d9df251841
+    bytes: 13140431
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_46_2025
+      citation: Perpres No. 46 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang
+        Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025
+      note: null
+    - id: perpres_12_2021
+      citation: PERPRES No. 12 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan
+        Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/161828/perpres-no-12-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_4_2015
+      citation: PERPRES No. 4 Tahun 2015
+      tentang: Perubahan Keempat Atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41722/perpres-no-4-tahun-2015
+      note: null
+    - id: perpres_172_2014
+      citation: PERPRES No. 172 Tahun 2014
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41690/perpres-no-172-tahun-2014
+      note: null
+    - id: perpres_70_2012
+      citation: PERPRES No. 70 Tahun 2012
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang
+        Pengadaan Barang/jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41314/perpres-no-70-tahun-2012
+      note: null
+    - id: perpres_35_2011
+      citation: PERPRES No. 35 Tahun 2011
+      tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan
+        Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41159/perpres-no-35-tahun-2011
+      note: null
+    - id: perpres_54_2010
+      citation: PERPRES No. 54 Tahun 2010
+      tentang: Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41063/perpres-no-54-tahun-2010
+      note: null
+uji_materi: null

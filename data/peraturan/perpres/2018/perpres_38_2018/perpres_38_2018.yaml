@@ -1,0 +1,60 @@
+id: perpres_38_2018
+akn: /akn/id/act/perpres/2018/38
+type: perpres
+number: '38'
+year: 2018
+title: Peraturan Presiden Nomor 38 Tahun 2018 tentang Rencana Induk Riset Nasional
+  Tahun 2017-2045
+tentang: Rencana Induk Riset Nasional Tahun 2017-2045
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74942/perpres-no-38-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/65447/Perpres%20Nomor%2038%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2018_2018-04-17
+  kind: asli
+  source: official
+  date: '2018-04-17'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2018_2018-04-17.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24a02fa3c8fa7eafe7b9d8a9a37d2374ae67e90c01f4a7c77720fc5bbeca3272
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.013
+tanggal_pengundangan: '2018-04-18'
+tanggal_berlaku: '2018-04-18'
+lembaran_negara: 'LN.2018/NO.64, LL SETKAB : 11 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PENDIDIKAN
+bpk:
+  id: 74942
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65447/Perpres%20Nomor%2038%20Tahun%202018.pdf
+    bpk_file_id: 65447
+    filename: Perpres Nomor 38 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_38_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24a02fa3c8fa7eafe7b9d8a9a37d2374ae67e90c01f4a7c77720fc5bbeca3272
+    bytes: 3171787
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

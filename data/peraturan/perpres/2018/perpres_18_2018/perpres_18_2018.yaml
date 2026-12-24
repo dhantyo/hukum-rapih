@@ -1,0 +1,67 @@
+id: perpres_18_2018
+akn: /akn/id/act/perpres/2018/18
+type: perpres
+number: '18'
+year: 2018
+title: Peraturan Presiden Nomor 18 Tahun 2018 tentang Perubahan atas Peraturan Presiden
+  Nomor 36 Tahun 2014 tentang Dokter Kepresidenan
+tentang: Perubahan atas Peraturan Presiden Nomor 36 Tahun 2014 tentang Dokter Kepresidenan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-03-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73591/perpres-no-18-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64081/Perpres%20Nomor%2018%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2018_2018-03-26
+  kind: asli
+  source: official
+  date: '2018-03-26'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2018_2018-03-26.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 29f5ed03111e51ce84c180d41bf40d177c9f9dfa5c653397b53d26b051835cf1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0047
+tanggal_pengundangan: '2018-03-28'
+tanggal_berlaku: '2018-03-28'
+lembaran_negara: 'LN.2018/NO.37, LL SETKAB : 11 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 73591
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64081/Perpres%20Nomor%2018%20Tahun%202018.pdf
+    bpk_file_id: 64081
+    filename: Perpres Nomor 18 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_18_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 29f5ed03111e51ce84c180d41bf40d177c9f9dfa5c653397b53d26b051835cf1
+    bytes: 682221
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_36_2014
+      citation: PERPRES No. 36 Tahun 2014
+      tentang: Dokter Kepresidenan
+      url: https://peraturan.bpk.go.id/Details/41525/perpres-no-36-tahun-2014
+      note: null
+uji_materi: null

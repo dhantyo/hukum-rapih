@@ -1,0 +1,61 @@
+id: perpres_52_2018
+akn: /akn/id/act/perpres/2018/52
+type: perpres
+number: '52'
+year: 2018
+title: Peraturan Presiden Nomor 52 Tahun 2018 tentang Tunjangan Jabatan Fungsional
+  Pembina Jasa Konstruksi
+tentang: Tunjangan Jabatan Fungsional Pembina Jasa Konstruksi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85910/perpres-no-52-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76733/Perpres%20Nomor%2052%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2018_2018-07-17
+  kind: asli
+  source: official
+  date: '2018-07-17'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2018_2018-07-17.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c577c3f1b8e1e8c59d2d7b0f4259752617c9803cdeeaab80d99187cedbb0e16
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+    ocr_unknown_rate: 0.0081
+tanggal_pengundangan: '2018-07-18'
+tanggal_berlaku: '2018-07-18'
+lembaran_negara: 'LN.2018/NO.103, LL SETKAB : 4 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 85910
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76733/Perpres%20Nomor%2052%20Tahun%202018.pdf
+    bpk_file_id: 76733
+    filename: Perpres Nomor 52 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_52_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c577c3f1b8e1e8c59d2d7b0f4259752617c9803cdeeaab80d99187cedbb0e16
+    bytes: 270403
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: perpres_40_2018
+akn: /akn/id/act/perpres/2018/40
+type: perpres
+number: '40'
+year: 2018
+title: Peraturan Presiden Nomor 40 Tahun 2018 tentang Pembaruan Sistem Administrasi
+  Perpajakan
+tentang: Pembaruan Sistem Administrasi Perpajakan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77914/perpres-no-40-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/69318/Perpres%20Nomor%2040%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2018_2018-05-03
+  kind: asli
+  source: official
+  date: '2018-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2018_2018-05-03.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 44cb1f4d0db913dd876f0647023647e174ec0dfce8a7228c4f70d1388ed6ed2a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+    ocr_unknown_rate: 0.0046
+tanggal_pengundangan: '2018-05-08'
+tanggal_berlaku: '2018-05-08'
+lembaran_negara: 'LN.2018/NO.74, LL SETKAB : 18 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 77914
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69318/Perpres%20Nomor%2040%20Tahun%202018.pdf
+    bpk_file_id: 69318
+    filename: Perpres Nomor 40 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_40_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 44cb1f4d0db913dd876f0647023647e174ec0dfce8a7228c4f70d1388ed6ed2a
+    bytes: 1282073
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

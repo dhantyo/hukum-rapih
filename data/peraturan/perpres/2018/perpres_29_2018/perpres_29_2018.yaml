@@ -1,0 +1,60 @@
+id: perpres_29_2018
+akn: /akn/id/act/perpres/2018/29
+type: perpres
+number: '29'
+year: 2018
+title: Peraturan Presiden Nomor 29 Tahun 2018 tentang Institut Agama Islam Negeri
+  Parepare
+tentang: Institut Agama Islam Negeri Parepare
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73944/perpres-no-29-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64431/Perpres%20Nomor%2029%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2018_2018-04-05
+  kind: asli
+  source: official
+  date: '2018-04-05'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2018_2018-04-05.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7efe84d826f41b17aa1ee57c6bfae1fa0d05e3684e66cf154a92cde2f64e2fc7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9932
+    ocr_unknown_rate: 0.0235
+tanggal_pengundangan: '2018-04-07'
+tanggal_berlaku: '2018-04-07'
+lembaran_negara: 'LN.2018/NO.52, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 73944
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64431/Perpres%20Nomor%2029%20Tahun%202018.pdf
+    bpk_file_id: 64431
+    filename: Perpres Nomor 29 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_29_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7efe84d826f41b17aa1ee57c6bfae1fa0d05e3684e66cf154a92cde2f64e2fc7
+    bytes: 217872
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_32_2018
+akn: /akn/id/act/perpres/2018/32
+type: perpres
+number: '32'
+year: 2018
+title: Peraturan Presiden Nomor 32 Tahun 2018 tentang Badan Otorita Pengelolaan Kawasan
+  Pariwisata Labuan Bajo Flores
+tentang: Badan Otorita Pengelolaan Kawasan Pariwisata Labuan Bajo Flores
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77913/perpres-no-32-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/254525/Perpres%20Nomor%2032%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2018_2018-04-05
+  kind: asli
+  source: official
+  date: '2018-04-05'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2018_2018-04-05.txt
+  pasal_count: 34
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89e894169d93ddb6db731ce1abd77b3d4aaf00e58d328913ada37f6c94c26743
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0099
+tanggal_pengundangan: '2018-04-07'
+tanggal_berlaku: '2018-04-07'
+lembaran_negara: 'LN.2018/NO.55, LL SETKAB : 28 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 77913
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254525/Perpres%20Nomor%2032%20Tahun%202018.pdf
+    bpk_file_id: 254525
+    filename: Perpres Nomor 32 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_32_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89e894169d93ddb6db731ce1abd77b3d4aaf00e58d328913ada37f6c94c26743
+    bytes: 9332798
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

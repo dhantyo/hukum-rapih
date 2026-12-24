@@ -1,0 +1,66 @@
+id: perpres_28_2018
+akn: /akn/id/act/perpres/2018/28
+type: perpres
+number: '28'
+year: 2018
+title: Peraturan Presiden Nomor 28 Tahun 2018 tentang Institut Agama Islam Negeri
+  Madura
+tentang: Institut Agama Islam Negeri Madura
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73942/perpres-no-28-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/64429/Perpres%20Nomor%2028%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2018_2018-04-05
+  kind: asli
+  source: official
+  date: '2018-04-05'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2018_2018-04-05.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1fa3dbde919f5ef38126320ee581ec425e2f71160e2cf6cda7122910babd2b2d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9931
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2018-04-07'
+tanggal_berlaku: '2018-04-07'
+lembaran_negara: 'LN.2018/NO.51, LL SETKAB : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 73942
+  files:
+  - url: https://peraturan.bpk.go.id/Download/64429/Perpres%20Nomor%2028%20Tahun%202018.pdf
+    bpk_file_id: 64429
+    filename: Perpres Nomor 28 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_28_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1fa3dbde919f5ef38126320ee581ec425e2f71160e2cf6cda7122910babd2b2d
+    bytes: 248534
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_52_2025
+      citation: Perpres No. 52 Tahun 2025
+      tentang: Universitas Islam Negeri Madura
+      url: https://peraturan.bpk.go.id/Details/320220/perpres-no-52-tahun-2025
+      note: null
+uji_materi: null

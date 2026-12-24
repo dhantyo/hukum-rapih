@@ -1,0 +1,76 @@
+id: perpres_45_2018
+akn: /akn/id/act/perpres/2018/45
+type: perpres
+number: '45'
+year: 2018
+title: Peraturan Presiden Nomor 45 Tahun 2018 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Cekungan Bandung
+tentang: Rencana Tata Ruang Kawasan Perkotaan Cekungan Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/85639/perpres-no-45-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/76449/Perpres%20Nomor%2045%20Tahun%202018.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2018_2018-06-06
+  kind: asli
+  source: official
+  date: '2018-06-06'
+  date_basis: tanggal_penetapan
+  text: perpres_45_2018_2018-06-06.txt
+  pasal_count: 121
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f95bfa36a420629fbc7c4287ee251f119e0c30e9aa0ec3b894fa2ea0c33cb68b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 907
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0364
+tanggal_pengundangan: '2018-06-21'
+tanggal_berlaku: '2018-06-21'
+lembaran_negara: 'LN.2018/NO.91, LL SETKAB : 153 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 85639
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76449/Perpres%20Nomor%2045%20Tahun%202018.PDF
+    bpk_file_id: 76449
+    filename: Perpres Nomor 45 Tahun 2018.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_45_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f95bfa36a420629fbc7c4287ee251f119e0c30e9aa0ec3b894fa2ea0c33cb68b
+    bytes: 21889922
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/76450/Perpres%20Nomor%2045%20Tahun%202018%20-%20Lampiran%20I.PDF
+    bpk_file_id: 76450
+    filename: Perpres Nomor 45 Tahun 2018 - Lampiran I.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_45_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e39f1850ba9eb897ffde71df17b5aa0b81e395f6069135b033d5cc3b45ceec5f
+    bytes: 5799875
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/76451/Perpres%20Nomor%2045%20Tahun%202018%20-%20Lampiran%20II.PDF
+    bpk_file_id: 76451
+    filename: Perpres Nomor 45 Tahun 2018 - Lampiran II.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_45_2018_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bba225164bbfef7656c58d53e2763481d59d019a87dfe7a00b1365c80e7bea2c
+    bytes: 8912334
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
