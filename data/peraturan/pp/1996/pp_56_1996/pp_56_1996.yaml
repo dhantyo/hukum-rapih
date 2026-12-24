@@ -1,0 +1,55 @@
+id: pp_56_1996
+akn: /akn/id/act/pp/1996/56
+type: pp
+number: '56'
+year: 1996
+title: Peraturan Pemerintah Nomor 56 Tahun 1996 tentang Senjata Api Dinas Direktorat
+  Jenderal Bea Dan Cukai
+tentang: Senjata Api Dinas Direktorat Jenderal Bea Dan Cukai
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-08-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56756/pp-no-56-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46244/PP%20No.%2056%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1996_1996-08-23
+  kind: asli
+  source: official
+  date: '1996-08-23'
+  date_basis: tanggal_penetapan
+  text: pp_56_1996_1996-08-23.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3de2a9208d06a144955c866195c9a90566a8ec8ac0095de4b29ef5336d7d9f88
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1996-08-23'
+tanggal_berlaku: '1996-08-23'
+lembaran_negara: 'LN. 1996, LL Setkab : 10 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 56756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46244/PP%20No.%2056%20Th%201996.pdf
+    bpk_file_id: 46244
+    filename: PP No. 56 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_56_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3de2a9208d06a144955c866195c9a90566a8ec8ac0095de4b29ef5336d7d9f88
+    bytes: 46921
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

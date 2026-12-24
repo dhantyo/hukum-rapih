@@ -1,0 +1,54 @@
+id: pp_67_1996
+akn: /akn/id/act/pp/1996/67
+type: pp
+number: '67'
+year: 1996
+title: Peraturan Pemerintah Nomor 67 Tahun 1996 tentang Penyelenggaraan Kepariwisataan
+tentang: Penyelenggaraan Kepariwisataan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56778/pp-no-67-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46261/PP%20No.%2067%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_67_1996_1996-11-08
+  kind: asli
+  source: official
+  date: '1996-11-08'
+  date_basis: tanggal_penetapan
+  text: pp_67_1996_1996-11-08.txt
+  pasal_count: 116
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 34c3af4ba7c52b0669e5432009b2b906b41577e0e75d000f2bee213ed339539c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1996-11-08'
+tanggal_berlaku: '1996-11-08'
+lembaran_negara: 'LN. 1996, LL Setkab : 48 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 56778
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46261/PP%20No.%2067%20Th%201996.pdf
+    bpk_file_id: 46261
+    filename: PP No. 67 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_67_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34c3af4ba7c52b0669e5432009b2b906b41577e0e75d000f2bee213ed339539c
+    bytes: 124730
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

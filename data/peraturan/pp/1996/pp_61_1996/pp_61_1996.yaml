@@ -1,0 +1,57 @@
+id: pp_61_1996
+akn: /akn/id/act/pp/1996/61
+type: pp
+number: '61'
+year: 1996
+title: Peraturan Pemerintah Nomor 61 Tahun 1996 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pos Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pos Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-10-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56766/pp-no-61-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46252/PP%20No.%2061%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1996_1996-10-04
+  kind: asli
+  source: official
+  date: '1996-10-04'
+  date_basis: tanggal_penetapan
+  text: pp_61_1996_1996-10-04.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e664ad50f6e98fff2914c30b2161149e1fbd299a8e4169fafbd122a4239d60ce
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1996-10-04'
+tanggal_berlaku: '1996-10-04'
+lembaran_negara: 'LN. 1996, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56766
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46252/PP%20No.%2061%20Th%201996.pdf
+    bpk_file_id: 46252
+    filename: PP No. 61 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_61_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e664ad50f6e98fff2914c30b2161149e1fbd299a8e4169fafbd122a4239d60ce
+    bytes: 33286
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

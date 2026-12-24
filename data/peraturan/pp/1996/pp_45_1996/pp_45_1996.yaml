@@ -1,0 +1,63 @@
+id: pp_45_1996
+akn: /akn/id/act/pp/1996/45
+type: pp
+number: '45'
+year: 1996
+title: Peraturan Pemerintah Nomor 45 Tahun 1996 tentang Pajak Penghasilan Atas Penghasilan
+  Wajib Pajak Badan Untuk Usaha Industri Tertentu
+tentang: Pajak Penghasilan Atas Penghasilan Wajib Pajak Badan Untuk Usaha Industri
+  Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-07-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56737/pp-no-45-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46226/PP%20No.%2045%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1996_1996-07-08
+  kind: asli
+  source: official
+  date: '1996-07-08'
+  date_basis: tanggal_penetapan
+  text: pp_45_1996_1996-07-08.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e53d30eeb7ff88e0e6d6181e3e5d23f0c15028d83c7d1abee732c3b5fee937a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1996-07-08'
+tanggal_berlaku: '1996-07-08'
+lembaran_negara: 'LN. 1996, LL Setkab : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 56737
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46226/PP%20No.%2045%20Th%201996.pdf
+    bpk_file_id: 46226
+    filename: PP No. 45 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_45_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e53d30eeb7ff88e0e6d6181e3e5d23f0c15028d83c7d1abee732c3b5fee937a6
+    bytes: 33040
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_148_2000
+      citation: PP No. 148 Tahun 2000
+      tentang: Fasilitas Pajak Penghasilan Untuk Penanaman Modal Di Bidang-Bidang
+        Usaha Tertentu Dan Atau Di Daerah-Daerah Tertentu
+      url: https://peraturan.bpk.go.id/Details/54033/pp-no-148-tahun-2000
+      note: null
+uji_materi: null

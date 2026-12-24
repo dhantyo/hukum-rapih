@@ -1,0 +1,56 @@
+id: pp_37_1996
+akn: /akn/id/act/pp/1996/37
+type: pp
+number: '37'
+year: 1996
+title: Peraturan Pemerintah Nomor 37 Tahun 1996 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1995/1996 Ke Tahun Anggaran 1996/1997
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1995/1996 Ke Tahun
+  Anggaran 1996/1997
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56686/pp-no-37-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46183/PP%20No.%2037%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1996_1996-06-05
+  kind: asli
+  source: official
+  date: '1996-06-05'
+  date_basis: tanggal_penetapan
+  text: pp_37_1996_1996-06-05.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 523ec7c9d1917da78a0a8531170394644f8ce48bd36d94996c88c0010cdfebe6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1996-06-05'
+tanggal_berlaku: '1996-06-05'
+lembaran_negara: 'LN. 1996 No. 54,, LL Setkab : 4 HLM'
+subjek: APBN
+bpk:
+  id: 56686
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46183/PP%20No.%2037%20Th%201996.pdf
+    bpk_file_id: 46183
+    filename: PP No. 37 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_37_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 523ec7c9d1917da78a0a8531170394644f8ce48bd36d94996c88c0010cdfebe6
+    bytes: 69430
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_46_1996
+akn: /akn/id/act/pp/1996/46
+type: pp
+number: '46'
+year: 1996
+title: Peraturan Pemerintah Nomor 46 Tahun 1996 tentang Tentang Pajak Penghasilan
+  Atas Penghasilan Berupa Bunga Atau Diskonto Obligasi Yang Dijual Di Bursa Efek
+tentang: Tentang Pajak Penghasilan Atas Penghasilan Berupa Bunga Atau Diskonto Obligasi
+  Yang Dijual Di Bursa Efek
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-07-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56738/pp-no-46-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46227/PP%20No.%2046%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1996_1996-07-08
+  kind: asli
+  source: official
+  date: '1996-07-08'
+  date_basis: tanggal_penetapan
+  text: pp_46_1996_1996-07-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a90e147646cb84647226e60f7c6a21d2bb94ced99e617394dec4995ca9bd949c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1996-07-08'
+tanggal_berlaku: '1996-07-08'
+lembaran_negara: 'LN. 1996, LL Setkab : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 56738
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46227/PP%20No.%2046%20Th%201996.pdf
+    bpk_file_id: 46227
+    filename: PP No. 46 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_46_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a90e147646cb84647226e60f7c6a21d2bb94ced99e617394dec4995ca9bd949c
+    bytes: 39979
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_139_2000
+      citation: PP No. 139 Tahun 2000
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Obligasi Yang Diperdagangkan
+        Di Bursa Efek
+      url: https://peraturan.bpk.go.id/Details/54020/pp-no-139-tahun-2000
+      note: null
+uji_materi: null

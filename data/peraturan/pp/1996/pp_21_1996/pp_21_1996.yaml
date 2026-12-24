@@ -1,0 +1,54 @@
+id: pp_21_1996
+akn: /akn/id/act/pp/1996/21
+type: pp
+number: '21'
+year: 1996
+title: Peraturan Pemerintah Nomor 21 Tahun 1996 tentang Penindakan Di Bidang Kepabeanan
+tentang: Penindakan Di Bidang Kepabeanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-04-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56556/pp-no-21-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46075/PP%20No.%2021%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1996_1996-04-02
+  kind: asli
+  source: official
+  date: '1996-04-02'
+  date_basis: tanggal_penetapan
+  text: pp_21_1996_1996-04-02.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7ac2ed317c3c57905fd8d141edcb8301342c606c539674f5e9f41c54035c6087
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1996-04-02'
+tanggal_berlaku: '1996-04-02'
+lembaran_negara: 'LN. 1996 ,LL Setkab : 15 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 56556
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46075/PP%20No.%2021%20Th%201996.pdf
+    bpk_file_id: 46075
+    filename: PP No. 21 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_21_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ac2ed317c3c57905fd8d141edcb8301342c606c539674f5e9f41c54035c6087
+    bytes: 66526
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

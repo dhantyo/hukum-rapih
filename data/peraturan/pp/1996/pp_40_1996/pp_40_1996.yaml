@@ -1,0 +1,71 @@
+id: pp_40_1996
+akn: /akn/id/act/pp/1996/40
+type: pp
+number: '40'
+year: 1996
+title: Peraturan Pemerintah Nomor 40 Tahun 1996 tentang Hak Guna Usaha, Hak Guna Bangunan
+  Dan Hak Atas Tanah
+tentang: Hak Guna Usaha, Hak Guna Bangunan Dan Hak Atas Tanah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56716/pp-no-40-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46205/PP%20No.%2040%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1996_1996-06-17
+  kind: asli
+  source: official
+  date: '1996-06-17'
+  date_basis: tanggal_penetapan
+  text: pp_40_1996_1996-06-17.txt
+  pasal_count: 63
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 264e10399cf1c87521cfb1e8857fa96a5aab53b2b3a6365a84d1e18af35b9a04
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 54->56
+    word_coverage: 0.9996
+tanggal_pengundangan: '1996-06-17'
+tanggal_berlaku: '1996-06-17'
+lembaran_negara: 'LN. 1996, LL Setkab : 40 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 56716
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46205/PP%20No.%2040%20Th%201996.pdf
+    bpk_file_id: 46205
+    filename: PP No. 40 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_40_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 264e10399cf1c87521cfb1e8857fa96a5aab53b2b3a6365a84d1e18af35b9a04
+    bytes: 125212
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_2021
+      citation: PP No. 18 Tahun 2021
+      tentang: Hak Pengelolaan, Hak Atas Tanah, Satuan Rumah Susun, dan Pendaftaran
+        Tanah
+      url: https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_40_1993
+      citation: PP No. 40 Tahun 1993
+      tentang: Pemberian Hak Guna Bangunan Atas Tanah Dalam Kawasan-Kawasan Tertentu
+        Di Propinsi Riau
+      url: https://peraturan.bpk.go.id/Details/57544/pp-no-40-tahun-1993
+      note: null
+uji_materi: null

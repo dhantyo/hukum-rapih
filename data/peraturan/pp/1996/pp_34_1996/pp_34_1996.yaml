@@ -1,0 +1,61 @@
+id: pp_34_1996
+akn: /akn/id/act/pp/1996/34
+type: pp
+number: '34'
+year: 1996
+title: Peraturan Pemerintah Nomor 34 Tahun 1996 tentang Bea Masuk Antidumping Dan
+  Bea Masuk Imbalan
+tentang: Bea Masuk Antidumping Dan Bea Masuk Imbalan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-06-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56594/pp-no-34-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46111/PP%20No.%2034%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1996_1996-06-04
+  kind: asli
+  source: official
+  date: '1996-06-04'
+  date_basis: tanggal_penetapan
+  text: pp_34_1996_1996-06-04.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1cd9ffc12a7b14ffdb58bd1ba4b77a0bb925725356e4ac9e08f5fd16e8d0ce6c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1996-06-04'
+tanggal_berlaku: '1996-06-04'
+lembaran_negara: 'LN. 1996, LL Setkab : 25 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 56594
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46111/PP%20No.%2034%20Th%201996.pdf
+    bpk_file_id: 46111
+    filename: PP No. 34 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_34_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cd9ffc12a7b14ffdb58bd1ba4b77a0bb925725356e4ac9e08f5fd16e8d0ce6c
+    bytes: 76838
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2011
+      citation: PP No. 34 Tahun 2011
+      tentang: Tindakan Antidumping Tindakan Imbalan Dan Tindakan Pengamanan Perdagangan
+      url: https://peraturan.bpk.go.id/Details/5165/pp-no-34-tahun-2011
+      note: null
+uji_materi: null

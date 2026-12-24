@@ -1,0 +1,64 @@
+id: pp_28_1996
+akn: /akn/id/act/pp/1996/28
+type: pp
+number: '28'
+year: 1996
+title: Peraturan Pemerintah Nomor 28 Tahun 1996 tentang Pengelolaan Dan Investasi
+  Dana Program Jaminan Sosial Tenaga Kerja
+tentang: Pengelolaan Dan Investasi Dana Program Jaminan Sosial Tenaga Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56576/pp-no-28-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46093/PP%20No.%2028%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1996_1996-04-18
+  kind: asli
+  source: official
+  date: '1996-04-18'
+  date_basis: tanggal_penetapan
+  text: pp_28_1996_1996-04-18.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 26a2579ba847bf60e6738e73a20e441eac9ce79f0c5094a75ef447ca83bcc5dd
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 5->7
+    word_coverage: 0.999
+tanggal_pengundangan: '1996-04-18'
+tanggal_berlaku: '1996-04-18'
+lembaran_negara: 'LN. 1996 ,LL Setkab : 13 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 56576
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46093/PP%20No.%2028%20Th%201996.pdf
+    bpk_file_id: 46093
+    filename: PP No. 28 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_28_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 26a2579ba847bf60e6738e73a20e441eac9ce79f0c5094a75ef447ca83bcc5dd
+    bytes: 61056
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_45_1997
+      citation: PP No. 45 Tahun 1997
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 28 Tahun 1996 Tentang Pengelolaan
+        Dan Investasi Dana Program Jaminan Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/56381/pp-no-45-tahun-1997
+      note: null
+uji_materi: null

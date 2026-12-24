@@ -1,0 +1,57 @@
+id: pp_42_1996
+akn: /akn/id/act/pp/1996/42
+type: pp
+number: '42'
+year: 1996
+title: Peraturan Pemerintah Nomor 42 Tahun 1996 tentang Pembentukan 3 (Tiga) Kecamatan
+  Di Wilayah Kabupaten I Kotawaringin Timur Dan Kapuas Dalam Wilayah Propinsi Daerah
+  Tingkat I Kalimantan Tengah
+tentang: Pembentukan 3 (Tiga) Kecamatan Di Wilayah Kabupaten I Kotawaringin Timur
+  Dan Kapuas Dalam Wilayah Propinsi Daerah Tingkat I Kalimantan Tengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56733/pp-no-42-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46222/PP%20No.%2042%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1996_1996-06-24
+  kind: asli
+  source: official
+  date: '1996-06-24'
+  date_basis: tanggal_penetapan
+  text: pp_42_1996_1996-06-24.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 123d42c7ded6a73fa01b92b23ef203ebdbb053d862088c8f43128611d5a19e16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1996-06-24'
+tanggal_berlaku: '1996-06-24'
+lembaran_negara: 'LN. 1996, LL Setkab : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 56733
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46222/PP%20No.%2042%20Th%201996.pdf
+    bpk_file_id: 46222
+    filename: PP No. 42 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_42_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 123d42c7ded6a73fa01b92b23ef203ebdbb053d862088c8f43128611d5a19e16
+    bytes: 34733
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

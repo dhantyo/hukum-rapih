@@ -1,0 +1,65 @@
+id: pp_41_1996
+akn: /akn/id/act/pp/1996/41
+type: pp
+number: '41'
+year: 1996
+title: Peraturan Pemerintah Nomor 41 Tahun 1996 tentang Pemilikan Rumah Tempat Tinggal
+  Atau Hunian Oleh Orang Asing Yang Berkedudukan Di Indonesia
+tentang: Pemilikan Rumah Tempat Tinggal Atau Hunian Oleh Orang Asing Yang Berkedudukan
+  Di Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56718/pp-no-41-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46207/PP%20No.%2041%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1996_1996-06-17
+  kind: asli
+  source: official
+  date: '1996-06-17'
+  date_basis: tanggal_penetapan
+  text: pp_41_1996_1996-06-17.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a44e00a05fb15006a04af7cc10362225a8f86b4fecdc5964ff93e6231fb8ecf
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9982
+tanggal_pengundangan: '1996-06-17'
+tanggal_berlaku: '1996-06-17'
+lembaran_negara: 'LN. 1996, LL Setkab : 6 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 56718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46207/PP%20No.%2041%20Th%201996.pdf
+    bpk_file_id: 46207
+    filename: PP No. 41 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_41_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a44e00a05fb15006a04af7cc10362225a8f86b4fecdc5964ff93e6231fb8ecf
+    bytes: 43384
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_103_2015
+      citation: PP No. 103 Tahun 2015
+      tentang: Pemilikan Rumah Tempat Tinggal Atau Hunian Oleh Orang Asing Yang Berkedudukan
+        Di Indonesia
+      url: https://peraturan.bpk.go.id/Details/5682/pp-no-103-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: pp_66_1996
+akn: /akn/id/act/pp/1996/66
+type: pp
+number: '66'
+year: 1996
+title: Peraturan Pemerintah Nomor 66 Tahun 1996 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Penerbitan Dan Percetakan Balai Pustaka Menjadi Perusahaan Perseroan
+  (Persero) Penerbitan Dan Percetakan Balai Pustaka
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Penerbitan Dan Percetakan Balai
+  Pustaka Menjadi Perusahaan Perseroan (Persero) Penerbitan Dan Percetakan Balai Pustaka
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56777/pp-no-66-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46260/PP%20No.%2066%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_1996_1996-11-04
+  kind: asli
+  source: official
+  date: '1996-11-04'
+  date_basis: tanggal_penetapan
+  text: pp_66_1996_1996-11-04.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 893bc750c0e9e2997be30fc5be20e2b06df2b9d46725ed98960cf2393c21ec2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1996-11-04'
+tanggal_berlaku: '1996-11-04'
+lembaran_negara: 'LN. 1996, LL Setkab : 8 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 56777
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46260/PP%20No.%2066%20Th%201996.pdf
+    bpk_file_id: 46260
+    filename: PP No. 66 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_66_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 893bc750c0e9e2997be30fc5be20e2b06df2b9d46725ed98960cf2393c21ec2a
+    bytes: 36940
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_48_1985
+      citation: PP No. 48 Tahun 1985
+      tentang: Pengalihan Bentuk Perusahaan Negara Penerbitan dan Percetakan Balai
+        Pustaka Menjadi Perusahaan Umum (Perum) Penerbitan dan Percetakan Balai Pustaka
+      url: https://peraturan.bpk.go.id/Details/64688/pp-no-48-tahun-1985
+      note: null
+uji_materi: null

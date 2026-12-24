@@ -1,0 +1,87 @@
+id: pp_57_1996
+akn: /akn/id/act/pp/1996/57
+type: pp
+number: '57'
+year: 1996
+title: Peraturan Pemerintah Nomor 57 Tahun 1996 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 46 Tahun 1994 Tentang Pembayaran Pajak Penghasilan Bagi Orang Pribadi Yang
+  Bertolak Ke Luar Negeri
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 1994 Tentang Pembayaran
+  Pajak Penghasilan Bagi Orang Pribadi Yang Bertolak Ke Luar Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-08-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56758/pp-no-57-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46246/PP%20No.%2057%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1996_1996-08-18
+  kind: asli
+  source: official
+  date: '1996-08-18'
+  date_basis: tanggal_penetapan
+  text: pp_57_1996_1996-08-18.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d76eeeae14d63fb54001bbf7676a58f7ebaf2d46e64aaa54706b0b4f188c1700
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+tanggal_pengundangan: '1996-09-18'
+tanggal_berlaku: '1996-08-18'
+lembaran_negara: 'LN. 1996, LL Setkab : 7 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 56758
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46246/PP%20No.%2057%20Th%201996.pdf
+    bpk_file_id: 46246
+    filename: PP No. 57 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_57_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d76eeeae14d63fb54001bbf7676a58f7ebaf2d46e64aaa54706b0b4f188c1700
+    bytes: 39186
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_42_2000
+      citation: PP No. 42 Tahun 2000
+      tentang: Pembayaran Pajak Penghasilan Orang Pribadi Yang Akan Bertolak Ke Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/53256/pp-no-42-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_78_1999
+      citation: PP No. 78 Tahun 1999
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 46 Tahun 1994 Tentang
+        Pembayaran Pajak Penghasilan Bagi Orang Pribadi Yang Akan Bertolak Ke Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/54565/pp-no-78-tahun-1999
+      note: null
+    - id: pp_17_1998
+      citation: PP No. 17 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 1994 Tentang Pembayaran
+        Pajak Penghasilan Bagi Orang Pribadi Yang Akan Bertolak Ke Luar Negeri Sebagaimana
+        Telah Diubah Dengan Peraturan Pemerintah Nomor 57 Tahun 1998,
+      url: https://peraturan.bpk.go.id/Details/54787/pp-no-17-tahun-1998
+      note: null
+    Mengubah:
+    - id: pp_46_1994
+      citation: PP No. 46 Tahun 1994
+      tentang: Pembayaran Pajak Penghasilan Bagi Orang Pribadi Yang Bertolak Ke Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/57283/pp-no-46-tahun-1994
+      note: null
+  tanggal_pengundangan: '1996-08-18'
+uji_materi: null

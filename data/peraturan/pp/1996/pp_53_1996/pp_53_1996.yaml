@@ -1,0 +1,55 @@
+id: pp_53_1996
+akn: /akn/id/act/pp/1996/53
+type: pp
+number: '53'
+year: 1996
+title: Peraturan Pemerintah Nomor 53 Tahun 1996 tentang Pembentukan Kabupaten Simeulue
+  Di Wilayah Propinsi Daerah Istimewa Aceh
+tentang: Pembentukan Kabupaten Simeulue Di Wilayah Propinsi Daerah Istimewa Aceh
+short_name: null
+status: berlaku
+tanggal_penetapan: '1996-08-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56751/pp-no-53-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46240/PP%20No.%2053%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1996_1996-08-13
+  kind: asli
+  source: official
+  date: '1996-08-13'
+  date_basis: tanggal_penetapan
+  text: pp_53_1996_1996-08-13.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3770da281a3ddb9b52c559c4272bd967a4f81182766ccb51918e15817effb8ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1996-08-13'
+tanggal_berlaku: '1996-08-13'
+lembaran_negara: 'LN. 1996, LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 56751
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46240/PP%20No.%2053%20Th%201996.pdf
+    bpk_file_id: 46240
+    filename: PP No. 53 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_53_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3770da281a3ddb9b52c559c4272bd967a4f81182766ccb51918e15817effb8ac
+    bytes: 47740
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
