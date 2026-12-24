@@ -1,0 +1,73 @@
+id: pp_24_1984
+akn: /akn/id/act/pp/1984/24
+type: pp
+number: '24'
+year: 1984
+title: Peraturan Pemerintah Nomor 24 Tahun 1984 tentang Perusahaan Umum (Perum) Pos
+  dan Giro
+tentang: Perusahaan Umum (Perum) Pos dan Giro
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1984-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71380/pp-no-24-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/61810/PP%20NO%2024%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1984_1984-09-04
+  kind: asli
+  source: official
+  date: '1984-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_24_1984_1984-09-04.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d0f1cbd4b83e4dbaf16c76c3739dd78c70f211d954ed807a92a1ea787632653
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1984-09-04'
+tanggal_berlaku: '1984-09-04'
+lembaran_negara: 'LN.1984/NO.36, LL DITJENPP : 15 HLM.'
+subjek: BUMN - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 71380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61810/PP%20NO%2024%20TH%201984.pdf
+    bpk_file_id: 61810
+    filename: PP NO 24 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_24_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d0f1cbd4b83e4dbaf16c76c3739dd78c70f211d954ed807a92a1ea787632653
+    bytes: 82128
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_1995
+      citation: PP No. 5 Tahun 1995
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pos Dan Giro Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/57022/pp-no-5-tahun-1995
+      note: null
+    Mencabut:
+    - id: pp_9_1978
+      citation: PP No. 9 Tahun 1978
+      tentang: Perusahaan Umum Pos Dan Giro
+      url: https://peraturan.bpk.go.id/Details/66909/pp-no-9-tahun-1978
+      note: null
+    - id: pp_29_1965
+      citation: PP No. 29 Tahun 1965
+      tentang: Pendirian Perusahaan Pos Dan Giro
+      url: https://peraturan.bpk.go.id/Details/71423/pp-no-29-tahun-1965
+      note: null
+uji_materi: null

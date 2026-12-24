@@ -1,0 +1,70 @@
+id: pp_5_1984
+akn: /akn/id/act/pp/1984/5
+type: pp
+number: '5'
+year: 1984
+title: Peraturan Pemerintah Nomor 5 Tahun 1984 tentang Tanda Kehormatan Satyalancana
+  Pendidikan
+tentang: Tanda Kehormatan Satyalancana Pendidikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1984-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71348/pp-no-5-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/61787/PP%20NO%205%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1984_1984-02-25
+  kind: asli
+  source: official
+  date: '1984-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_5_1984_1984-02-25.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d0908552a107da8eb4aecfb39df5e7bab6b58c0ba90268e3fd0cb06ac7667868
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1984-02-25'
+tanggal_berlaku: '1984-02-25'
+lembaran_negara: 'LN.1984/NO.5, TLN NO.3267, LL DITJENPP : 3 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 71348
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61787/PP%20NO%205%20TH%201984.pdf
+    bpk_file_id: 61787
+    filename: PP NO 5 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_5_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0908552a107da8eb4aecfb39df5e7bab6b58c0ba90268e3fd0cb06ac7667868
+    bytes: 26628
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/315479/PP%20Nomor%205%20Tahun%201984%20-%20Lamp..pdf
+    bpk_file_id: 315479
+    filename: PP Nomor 5 Tahun 1984 - Lamp..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_5_1984_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc3b4aac90a5fe8b3bd97f4a7d7b12eda7a6a00c6d93d23387ba425b10401fd2
+    bytes: 196774
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2003
+      citation: PP No. 55 Tahun 2003
+      tentang: Tanda Kehormatan Satyalancana Pendidikan
+      url: https://peraturan.bpk.go.id/Details/52274/pp-no-55-tahun-2003
+      note: null
+uji_materi: null

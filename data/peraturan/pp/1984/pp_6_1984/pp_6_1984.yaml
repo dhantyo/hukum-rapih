@@ -1,0 +1,64 @@
+id: pp_6_1984
+akn: /akn/id/act/pp/1984/6
+type: pp
+number: '6'
+year: 1984
+title: Peraturan Pemerintah Nomor 6 Tahun 1984 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Persero di Bidang Kliring dan Jaminan
+  Bursa Komoditi
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Persero di Bidang Kliring dan Jaminan Bursa Komoditi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1984-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71349/pp-no-6-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/61788/PP%20NO%206%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1984_1984-02-28
+  kind: asli
+  source: official
+  date: '1984-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_6_1984_1984-02-28.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b952eb264900f0b5540d64a7473bddb332b81c9da99fc33ccd0a2bc66e1c39ae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1984-02-28'
+tanggal_berlaku: '1984-02-28'
+lembaran_negara: 'LN.1984/NO.6, LL DITJENPP : 3 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 71349
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61788/PP%20NO%206%20TH%201984.pdf
+    bpk_file_id: 61788
+    filename: PP NO 6 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_6_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b952eb264900f0b5540d64a7473bddb332b81c9da99fc33ccd0a2bc66e1c39ae
+    bytes: 24669
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+uji_materi: null

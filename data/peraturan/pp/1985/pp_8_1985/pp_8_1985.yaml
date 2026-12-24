@@ -1,0 +1,74 @@
+id: pp_8_1985
+akn: /akn/id/act/pp/1985/8
+type: pp
+number: '8'
+year: 1985
+title: Peraturan Pemerintah Nomor 8 Tahun 1985 tentang Perusahaan Umum (Perum) Bio
+  Farma
+tentang: Perusahaan Umum (Perum) Bio Farma
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-02-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64451/pp-no-8-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54666/PP%20NO%208%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1985_1985-02-08
+  kind: asli
+  source: official
+  date: '1985-02-08'
+  date_basis: tanggal_penetapan
+  text: pp_8_1985_1985-02-08.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94b8734a99fcf80949a3de44196d41946741fc083fcc62ced9cd0d1d4fcc432e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1985-02-08'
+tanggal_berlaku: '1985-02-08'
+lembaran_negara: 'LN. 1985 No. 11, LL Setkab : 31 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64451
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54666/PP%20NO%208%20TH%201985.pdf
+    bpk_file_id: 54666
+    filename: PP NO 8 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_8_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94b8734a99fcf80949a3de44196d41946741fc083fcc62ced9cd0d1d4fcc432e
+    bytes: 76819
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_1997
+      citation: PP No. 1 Tahun 1997
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Bio Farma Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/56051/pp-no-1-tahun-1997
+      note: null
+    Mencabut:
+    - id: pp_7_1983
+      citation: PP No. 7 Tahun 1983
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 1978 Tentang Pengalihan
+        Bentuk Perusahaan Negara Bio Farma Menjadi Perusahaan Umum
+      url: https://peraturan.bpk.go.id/Details/71856/pp-no-7-tahun-1983
+      note: null
+    - id: pp_26_1978
+      citation: PP No. 26 Tahun 1978
+      tentang: Pengalihan Bentuk Perusahaan Negara Bio Farma Menjadi Perusahaan Umum
+      url: https://peraturan.bpk.go.id/Details/67005/pp-no-26-tahun-1978
+      note: null
+uji_materi: null

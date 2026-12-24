@@ -1,0 +1,55 @@
+id: pp_1_1985
+akn: /akn/id/act/pp/1985/1
+type: pp
+number: '1'
+year: 1985
+title: Peraturan Pemerintah Nomor 1 Tahun 1985 tentang Penetapan Mulai Berlakunya
+  Undang-Undang Pajak Pertambahan Nilai 1984
+tentang: Penetapan Mulai Berlakunya Undang-Undang Pajak Pertambahan Nilai 1984
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64414/pp-no-1-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54629/PP%20NO%201%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1985_1985-01-07
+  kind: asli
+  source: official
+  date: '1985-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_1_1985_1985-01-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 29d852c6cede2806d0d1aa8e632d1924cb3fff8e87b9170e9bcc8947a7eb8d3b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.99
+tanggal_pengundangan: '1985-01-07'
+tanggal_berlaku: '1984-04-01'
+lembaran_negara: 'LN. 1985, No. 3, LL Setkab : 1 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 64414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54629/PP%20NO%201%20TH%201985.pdf
+    bpk_file_id: 54629
+    filename: PP NO 1 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_1_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 29d852c6cede2806d0d1aa8e632d1924cb3fff8e87b9170e9bcc8947a7eb8d3b
+    bytes: 19028
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_33_1984
+akn: /akn/id/act/pp/1984/33
+type: pp
+number: '33'
+year: 1984
+title: Peraturan Pemerintah Nomor 33 Tahun 1984 tentang Perusahaan Umum (Perum) Pengerukan
+tentang: Perusahaan Umum (Perum) Pengerukan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1984-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71393/pp-no-33-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/61823/PP%20NO%2033%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1984_1984-10-10
+  kind: asli
+  source: official
+  date: '1984-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_33_1984_1984-10-10.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f79ef6d63dc86c74a400c2f4ce7c05453e7d617e6d2d785a5c2d78e0934b1c01
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1984-10-10'
+tanggal_berlaku: '1984-10-10'
+lembaran_negara: 'LN.1984/NO.45, LL DITJENPP : 15 HLM.'
+subjek: BUMN
+bpk:
+  id: 71393
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61823/PP%20NO%2033%20TH%201984.pdf
+    bpk_file_id: 61823
+    filename: PP NO 33 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_33_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f79ef6d63dc86c74a400c2f4ce7c05453e7d617e6d2d785a5c2d78e0934b1c01
+    bytes: 82035
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_1991
+      citation: PP No. 9 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pengerukan Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58060/pp-no-9-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_18_1983
+      citation: PP No. 18 Tahun 1983
+      tentang: Perusahaan Umum Pengerukan
+      url: https://peraturan.bpk.go.id/Details/71867/pp-no-18-tahun-1983
+      note: null
+uji_materi: null

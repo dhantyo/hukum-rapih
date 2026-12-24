@@ -1,0 +1,55 @@
+id: pp_23_1984
+akn: /akn/id/act/pp/1984/23
+type: pp
+number: '23'
+year: 1984
+title: Peraturan Pemerintah Nomor 23 Tahun 1984 tentang Perusahaan Umum (Perum) Husada
+  Bhakti
+tentang: Perusahaan Umum (Perum) Husada Bhakti
+short_name: null
+status: berlaku
+tanggal_penetapan: '1984-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71378/pp-no-23-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/61808/PP%20NO%2023%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1984_1984-08-30
+  kind: asli
+  source: official
+  date: '1984-08-30'
+  date_basis: tanggal_penetapan
+  text: pp_23_1984_1984-08-30.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f261805c9e6cdc201a139d748f6af95bf7e6814daa8cbb50fef26dbd3b58642
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1984-08-30'
+tanggal_berlaku: '1984-08-30'
+lembaran_negara: 'LN.1984/NO.34, LL DITJENPP : 16 HLM.'
+subjek: BUMN - KESEHATAN
+bpk:
+  id: 71378
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61808/PP%20NO%2023%20TH%201984.pdf
+    bpk_file_id: 61808
+    filename: PP NO 23 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_23_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f261805c9e6cdc201a139d748f6af95bf7e6814daa8cbb50fef26dbd3b58642
+    bytes: 86304
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

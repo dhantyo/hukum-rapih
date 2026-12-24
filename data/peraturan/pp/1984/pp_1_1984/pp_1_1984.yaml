@@ -1,0 +1,60 @@
+id: pp_1_1984
+akn: /akn/id/act/pp/1984/1
+type: pp
+number: '1'
+year: 1984
+title: Peraturan Pemerintah Nomor 1 Tahun 1984 tentang Dewan Pers
+tentang: Dewan Pers
+short_name: null
+status: berlaku
+tanggal_penetapan: '1984-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64689/pp-no-1-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/54904/PP%20NO%201%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1984_1984-01-09
+  kind: asli
+  source: official
+  date: '1984-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_1_1984_1984-01-09.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5f7995170f2a239149580023d0bbb7c02aada160899f976d328b0c272f2adda
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1984-01-09'
+tanggal_berlaku: '1984-01-09'
+lembaran_negara: 'LN. 1984/No 1, LL Setkab : 7HLM'
+subjek: PERS, POS, DAN PERIKLANAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 64689
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54904/PP%20NO%201%20TH%201984.pdf
+    bpk_file_id: 54904
+    filename: PP NO 1 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_1_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5f7995170f2a239149580023d0bbb7c02aada160899f976d328b0c272f2adda
+    bytes: 63818
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_1970
+      citation: PP No. 19 Tahun 1970
+      tentang: Dewan Pers
+      url: https://peraturan.bpk.go.id/Details/69629/pp-no-19-tahun-1970
+      note: null
+uji_materi: null
