@@ -205,7 +205,10 @@ def test_a_body_of_roman_units_is_read_as_its_units():             # 2026-12-24:
     assert "Kedua:" in doc.blocks[-1].text                            # not the next unit of I, II
 
 
-def test_a_numbered_decision_over_pasal_1_is_not_a_diktum():        # "Pertama: Mencabut …" (UU 2/1964)
-    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", "Pertama: Mencabut Undang-undang No. 1.",
-                       "Kedua: Menetapkan Undang-undang tentang Pajak.", "Pasal 1", "x."])
-    assert [b.label for b in kinds(doc, "pasal")] == ["Pasal 1"]
+@pytest.mark.parametrize(("first", "second", "heading"), [
+    ("Pertama: Mencabut Undang-undang No. 1.", "Kedua: Menetapkan Undang-undang tentang Pajak.", "Pasal 1"),  # UU 2/1964
+    ("I. Membatalkan segala peraturan.", "II. Menetapkan peraturan sebagai berikut:", "Pasal I"),  # PP 15/1954
+])
+def test_a_numbered_decision_over_pasal_1_is_not_a_diktum(first, second, heading):
+    doc = parse_lines(["Menimbang : bahwa x;", "Memutuskan:", first, second, heading, "x.", "Pasal 2", "y."])
+    assert [b.label for b in kinds(doc, "pasal")] == [heading, "Pasal 2"]

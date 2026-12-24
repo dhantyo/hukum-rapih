@@ -523,9 +523,10 @@ def in_words(unit: str) -> bool:
 
 def diktum_opens(ctx: Context, line: Line, view: View) -> bool:
     """"PERTAMA:" right under MEMUTUSKAN or Menetapkan, with no Pasal 1 to come: the first diktum
-    unit (S50). A "Pertama: Mencabut …" over a law's Pasal 1 is a point of the decision formula."""
+    unit (S50). A "Pertama: Mencabut …" or "I. Membatalkan …" over a law's Pasal 1 or Pasal I is a
+    point of the decision formula (2026-12-24: PP 15/1954)."""
     under_decision = ctx.cur is not None and ctx.cur.kind == "preamble" and DECISION_RE.fullmatch(ctx.cur.label)
-    return diktum_number(line) == 1 and bool(under_decision) and next_heading(view) != 1
+    return diktum_number(line) == 1 and bool(under_decision) and next_pasal_printed(view) not in ("1", "I")
 
 
 def diktum_follows(ctx: Context, line: Line, view: View) -> bool:
