@@ -1,0 +1,63 @@
+id: perpres_10_2013
+akn: /akn/id/act/perpres/2013/10
+type: perpres
+number: '10'
+year: 2013
+title: Peraturan Presiden Nomor 10 Tahun 2013 tentang Dana Alokasi Umum Daerah Provinsi
+  dan Kabupaten/Kota Tahun Anggaran 2013
+tentang: Dana Alokasi Umum Daerah Provinsi dan Kabupaten/Kota Tahun Anggaran 2013
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41380/perpres-no-10-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67658/PERPRES%2010%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2013_2013-01-16
+  kind: asli
+  source: official
+  date: '2013-01-16'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2013_2013-01-16.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51642b3713e925bff99b103a053a1b52180623daf109ab11d1ca405365a728c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-16'
+tanggal_berlaku: '2013-01-01'
+lembaran_negara: 'LN.2013/NO.25, LL SETKAB : 6 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 41380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67658/PERPRES%2010%202013.pdf
+    bpk_file_id: 67658
+    filename: PERPRES 10 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_10_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51642b3713e925bff99b103a053a1b52180623daf109ab11d1ca405365a728c4
+    bytes: 56378
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67659/PERPRES%2010%202013%20-%20Lampiran.pdf
+    bpk_file_id: 67659
+    filename: PERPRES 10 2013 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_10_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 625cef2ab99fe58aa80b9033fbe49b87c013bd026534f64a304e729ee8791dca
+    bytes: 185813
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

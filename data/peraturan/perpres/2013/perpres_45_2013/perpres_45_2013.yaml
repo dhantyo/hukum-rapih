@@ -1,0 +1,59 @@
+id: perpres_45_2013
+akn: /akn/id/act/perpres/2013/45
+type: perpres
+number: '45'
+year: 2013
+title: Peraturan Presiden Nomor 45 Tahun 2013 tentang Koordinasi Pemulangan Tenaga
+  Kerja Indonesia
+tentang: Koordinasi Pemulangan Tenaga Kerja Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41415/perpres-no-45-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67748/Perpres%2045%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2013_2013
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_45_2013_2013.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81203224fd798057a569953c7c274c83fd0f2f721daf6a1c723bd4ab038aa7be
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-06-21'
+bpk:
+  id: 41415
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67748/Perpres%2045%202013.pdf
+    bpk_file_id: 67748
+    filename: Perpres 45 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_45_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81203224fd798057a569953c7c274c83fd0f2f721daf6a1c723bd4ab038aa7be
+    bytes: 74730
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 106 Tahun 2004
+      tentang: Tim Koordinasi Pemulangan Tenaga Kerja Indonesia Bermasalah Dan Keluarganya
+        Dari Malaysia
+      url: https://peraturan.bpk.go.id/Details/56006/keppres-no-106-tahun-2004-tim-koordinasi-pemulangan-tenaga-kerja-indonesia-berma
+      note: null
+uji_materi: null

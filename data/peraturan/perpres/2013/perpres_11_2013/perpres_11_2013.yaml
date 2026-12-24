@@ -1,0 +1,58 @@
+id: perpres_11_2013
+akn: /akn/id/act/perpres/2013/11
+type: perpres
+number: '11'
+year: 2013
+title: Peraturan Presiden Nomor 11 Tahun 2013 tentang Kedudukan Keuangan Ketua dan
+  Anggota Komisi Pemilihan Umum, Komisi Pemilihan Umum Provinsi, dan Komisi Pemilihan
+  Umum Kabupaten/Kota
+tentang: Kedudukan Keuangan Ketua dan Anggota Komisi Pemilihan Umum, Komisi Pemilihan
+  Umum Provinsi, dan Komisi Pemilihan Umum Kabupaten/Kota
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41381/perpres-no-11-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67662/PERPRES%2011%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2013_2013-01-17
+  kind: asli
+  source: official
+  date: '2013-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2013_2013-01-17.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 00fb17edfe310fc4b4f01b428ac3566d22682cce7dc31c0d5e2fccec329d726d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-18'
+tanggal_berlaku: '2013-01-18'
+lembaran_negara: 'LN.2013/NO.26, LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41381
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67662/PERPRES%2011%202013.pdf
+    bpk_file_id: 67662
+    filename: PERPRES 11 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_11_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 00fb17edfe310fc4b4f01b428ac3566d22682cce7dc31c0d5e2fccec329d726d
+    bytes: 211667
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

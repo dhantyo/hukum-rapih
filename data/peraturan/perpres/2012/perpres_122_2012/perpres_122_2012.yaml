@@ -1,0 +1,55 @@
+id: perpres_122_2012
+akn: /akn/id/act/perpres/2012/122
+type: perpres
+number: '122'
+year: 2012
+title: Peraturan Presiden Nomor 122 Tahun 2012 tentang Reklamasi di Wilayah Pesisir
+  dan Pulau-pulau Kecil
+tentang: Reklamasi di Wilayah Pesisir dan Pulau-pulau Kecil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41367/perpres-no-122-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69282/Peraturan%20Presiden%20No%20122%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_122_2012_2012-12-05
+  kind: asli
+  source: official
+  date: '2012-12-05'
+  date_basis: tanggal_penetapan
+  text: perpres_122_2012_2012-12-05.txt
+  pasal_count: 34
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5dc5fe1e08834a093b38d0b78c6be846fd63ac15bcc7fcd3adbbdb7671bfee75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-06'
+tanggal_berlaku: '2012-12-06'
+lembaran_negara: 'LN.2012/NO.267, LL SETKAB : 21 HLM'
+subjek: LINGKUNGAN HIDUP - PERIKANAN DAN KELAUTAN
+bpk:
+  id: 41367
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69282/Peraturan%20Presiden%20No%20122%20Tahun%202012.pdf
+    bpk_file_id: 69282
+    filename: Peraturan Presiden No 122 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_122_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5dc5fe1e08834a093b38d0b78c6be846fd63ac15bcc7fcd3adbbdb7671bfee75
+    bytes: 120269
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

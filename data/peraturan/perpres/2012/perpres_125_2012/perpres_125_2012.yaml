@@ -1,0 +1,55 @@
+id: perpres_125_2012
+akn: /akn/id/act/perpres/2012/125
+type: perpres
+number: '125'
+year: 2012
+title: Peraturan Presiden Nomor 125 Tahun 2012 tentang Koordinasi Penataan dan Pemberdayaan
+  Pedagang Kaki Lima
+tentang: Koordinasi Penataan dan Pemberdayaan Pedagang Kaki Lima
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41370/perpres-no-125-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69285/Peraturan%20Presiden%20No%20125%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_125_2012_2012-12-27
+  kind: asli
+  source: official
+  date: '2012-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_125_2012_2012-12-27.txt
+  pasal_count: 26
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fa8bce6cbc37042e29d9a8c0e49071722df517b52ba2364bd85b570e4a0374a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-28'
+tanggal_berlaku: '2012-12-28'
+lembaran_negara: 'LN.2012/NO.291, LL SETKAB : 14 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PEREKONOMIAN
+bpk:
+  id: 41370
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69285/Peraturan%20Presiden%20No%20125%20Tahun%202012.pdf
+    bpk_file_id: 69285
+    filename: Peraturan Presiden No 125 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_125_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fa8bce6cbc37042e29d9a8c0e49071722df517b52ba2364bd85b570e4a0374a3
+    bytes: 108210
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

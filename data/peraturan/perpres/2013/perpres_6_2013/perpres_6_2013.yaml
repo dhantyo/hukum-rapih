@@ -1,0 +1,74 @@
+id: perpres_6_2013
+akn: /akn/id/act/perpres/2013/6
+type: perpres
+number: '6'
+year: 2013
+title: Peraturan Presiden Nomor 6 Tahun 2013 tentang Pengesahan The International
+  Institute For Democracy And Electoral Assistance Statutes (Statuta Institut Internasional
+  untuk Demokrasi dan Perbantuan Pemilihan Umum)
+tentang: Pengesahan The International Institute For Democracy And Electoral Assistance
+  Statutes (Statuta Institut Internasional untuk Demokrasi dan Perbantuan Pemilihan
+  Umum)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41376/perpres-no-6-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67641/PERPRES%2006%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2013_2013-01-10
+  kind: asli
+  source: official
+  date: '2013-01-10'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2013_2013-01-10.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a616177bfd791a98e7380004ab88b8812c8598d02a7a8e2f9100c25a91da5d87
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-11'
+tanggal_berlaku: '2013-01-11'
+lembaran_negara: 'LN.2013/NO.14, LL SETKAB : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41376
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67641/PERPRES%2006%202013.pdf
+    bpk_file_id: 67641
+    filename: PERPRES 06 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_6_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a616177bfd791a98e7380004ab88b8812c8598d02a7a8e2f9100c25a91da5d87
+    bytes: 230265
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67642/PERPRES%2006%202013%20-%20Lampiran%20Inggris.docx
+    bpk_file_id: 67642
+    filename: PERPRES 06 2013 - Lampiran Inggris.docx
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_6_2013_2.docx
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a62fb0ad3c10c3c4751726c34bc0be060e34f92797d38fd93dbcbb7f289d5212
+    bytes: 22543
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67643/PERPRES%2006%202013%20-%20Lampiran%20Indonesia.docx
+    bpk_file_id: 67643
+    filename: PERPRES 06 2013 - Lampiran Indonesia.docx
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_6_2013_3.docx
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73f63e7ecdcf6caf6e76b18637622b0ce2373854d369a2cc914ddbce0a51a939
+    bytes: 30650
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

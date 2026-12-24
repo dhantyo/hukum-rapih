@@ -1,0 +1,55 @@
+id: perpres_9_2013
+akn: /akn/id/act/perpres/2013/9
+type: perpres
+number: '9'
+year: 2013
+title: Peraturan Presiden Nomor 9 Tahun 2013 tentang Penyelenggaraan Pengelolaan Kegiatan
+  Usaha Hulu Minyak dan Gas Bumi
+tentang: Penyelenggaraan Pengelolaan Kegiatan Usaha Hulu Minyak dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41379/perpres-no-9-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67653/PERPRES%2009%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2013_2013-01-10
+  kind: asli
+  source: official
+  date: '2013-01-10'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2013_2013-01-10.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e847f0ef97816bd65b0206b6a6a4fc5c071590b0fd542193df310e634286b1c0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-14'
+tanggal_berlaku: '2013-01-14'
+lembaran_negara: 'LN.2013/NO.24, LL SETKAB : 9 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41379
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67653/PERPRES%2009%202013.pdf
+    bpk_file_id: 67653
+    filename: PERPRES 09 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_9_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e847f0ef97816bd65b0206b6a6a4fc5c071590b0fd542193df310e634286b1c0
+    bytes: 66354
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

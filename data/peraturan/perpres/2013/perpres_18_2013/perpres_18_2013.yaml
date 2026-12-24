@@ -1,0 +1,76 @@
+id: perpres_18_2013
+akn: /akn/id/act/perpres/2013/18
+type: perpres
+number: '18'
+year: 2013
+title: Peraturan Presiden Nomor 18 Tahun 2013 tentang Tunjangan Jabatan Fungsional
+  Polisi Kehutanan
+tentang: Tunjangan Jabatan Fungsional Polisi Kehutanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41388/perpres-no-18-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67691/Perpres%2018%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2013_2013-03-01
+  kind: asli
+  source: official
+  date: '2013-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2013_2013-03-01.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0efd8f14a48582f6273a954208543074df96a2f0c7e6b0716f2ac6e49d2697af
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-03-06'
+tanggal_berlaku: '2013-03-06'
+lembaran_negara: 'LN.2013/NO.44, LL SETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41388
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67691/Perpres%2018%202013.pdf
+    bpk_file_id: 67691
+    filename: Perpres 18 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_18_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0efd8f14a48582f6273a954208543074df96a2f0c7e6b0716f2ac6e49d2697af
+    bytes: 58727
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67692/Perpres%2018%202013_Lampiran.pdf
+    bpk_file_id: 67692
+    filename: Perpres 18 2013_Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_18_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2deca36def7626c9ff4ff4c6678a89acdada69757970a3434b96b106b89d8806
+    bytes: 29099
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_96_2022
+      citation: PERPRES No. 96 Tahun 2022
+      tentang: Tunjangan Jabatan Fungsional Polisi Kehutanan
+      url: https://peraturan.bpk.go.id/Details/213368/perpres-no-96-tahun-2022
+      note: null
+    Mencabut:
+    - id: perpres_49_2007
+      citation: PERPRES No. 49 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Polisi Kehutanan
+      url: https://peraturan.bpk.go.id/Details/68901/perpres-no-49-tahun-2007
+      note: null
+uji_materi: null

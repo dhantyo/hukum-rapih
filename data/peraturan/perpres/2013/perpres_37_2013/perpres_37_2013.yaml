@@ -1,0 +1,54 @@
+id: perpres_37_2013
+akn: /akn/id/act/perpres/2013/37
+type: perpres
+number: '37'
+year: 2013
+title: Peraturan Presiden Nomor 37 Tahun 2013 tentang Pendirian Universitas Samudra
+tentang: Pendirian Universitas Samudra
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-05-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41407/perpres-no-37-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67735/Perpres%2037%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2013_2015-05-13
+  kind: asli
+  source: official
+  date: '2015-05-13'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2013_2015-05-13.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 66d78073485c80bb26c0e86812835b2156078d07942f42dd0fa2fc45483abd4a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-15'
+tanggal_berlaku: '2013-05-15'
+lembaran_negara: 'LN.2013/NO.89, LL SETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41407
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67735/Perpres%2037%202013.pdf
+    bpk_file_id: 67735
+    filename: Perpres 37 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_37_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 66d78073485c80bb26c0e86812835b2156078d07942f42dd0fa2fc45483abd4a
+    bytes: 69149
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

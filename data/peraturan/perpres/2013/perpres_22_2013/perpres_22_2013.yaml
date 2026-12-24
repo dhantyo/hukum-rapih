@@ -1,0 +1,62 @@
+id: perpres_22_2013
+akn: /akn/id/act/perpres/2013/22
+type: perpres
+number: '22'
+year: 2013
+title: Peraturan Presiden Nomor 22 Tahun 2013 tentang Tunjangan Jabatan Fungsional
+  Pengembang Teknologi Pembelajaran
+tentang: Tunjangan Jabatan Fungsional Pengembang Teknologi Pembelajaran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41392/perpres-no-22-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67699/Perpres%2022%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_2013_2013-03-01
+  kind: asli
+  source: official
+  date: '2013-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_22_2013_2013-03-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ff7b4aea29bd552465d94b5fbf90ce807c1270a9062c114eb5ec70efd1394917
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-03-06'
+tanggal_berlaku: '2013-03-06'
+lembaran_negara: 'LN.2013/NO.48, LL SETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41392
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67699/Perpres%2022%202013.pdf
+    bpk_file_id: 67699
+    filename: Perpres 22 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_22_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ff7b4aea29bd552465d94b5fbf90ce807c1270a9062c114eb5ec70efd1394917
+    bytes: 58258
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_108_2021
+      citation: PERPRES No. 108 Tahun 2021
+      tentang: Tunjangan Jabatan Fungsional Pengembang Teknologi Pembelajaran
+      url: https://peraturan.bpk.go.id/Details/190097/perpres-no-108-tahun-2021
+      note: null
+uji_materi: null

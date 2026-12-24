@@ -1,0 +1,77 @@
+id: perpres_124_2012
+akn: /akn/id/act/perpres/2012/124
+type: perpres
+number: '124'
+year: 2012
+title: Peraturan Presiden Nomor 124 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 33 Tahun 2010 tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+tentang: Perubahan atas Peraturan Presiden Nomor 33 Tahun 2010 tentang Dewan Nasional
+  dan Dewan Kawasan Kawasan Ekonomi Khusus
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41369/perpres-no-124-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69284/Peraturan%20Presiden%20No%20124%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_124_2012_2012-12-27
+  kind: asli
+  source: official
+  date: '2012-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_124_2012_2012-12-27.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dd31a9cec87498d6b5d65b1dd2b6055edea147f1daf8fd63e57e49e51738f9c5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-27'
+tanggal_berlaku: '2012-12-27'
+lembaran_negara: 'LN.2012/NO.289, LL SETKAB : 8 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - KAWASAN EKONOMI
+  KHUSUS / KEK
+bpk:
+  id: 41369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69284/Peraturan%20Presiden%20No%20124%20Tahun%202012.pdf
+    bpk_file_id: 69284
+    filename: Peraturan Presiden No 124 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_124_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dd31a9cec87498d6b5d65b1dd2b6055edea147f1daf8fd63e57e49e51738f9c5
+    bytes: 61460
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_2022
+      citation: PERPRES No. 8 Tahun 2022
+      tentang: Dewan Nasional, Sekretariat Jenderal Dewan Nasional, Dewan Kawasan,
+        dan Administrator Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/196128/perpres-no-8-tahun-2022
+      note: null
+    Diubah dengan:
+    - id: perpres_150_2014
+      citation: PERPRES No. 150 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 33 Tahun 2010 tentang
+        Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/41642/perpres-no-150-tahun-2014
+      note: null
+    Mengubah:
+    - id: perpres_33_2010
+      citation: PERPRES No. 33 Tahun 2010
+      tentang: Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/41051/perpres-no-33-tahun-2010
+      note: null
+uji_materi: null

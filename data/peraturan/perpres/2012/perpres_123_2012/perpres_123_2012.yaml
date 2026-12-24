@@ -1,0 +1,55 @@
+id: perpres_123_2012
+akn: /akn/id/act/perpres/2012/123
+type: perpres
+number: '123'
+year: 2012
+title: Peraturan Presiden Nomor 123 Tahun 2012 tentang Badan Koordinasi Pemberantasan
+  Rupiah Palsu
+tentang: Badan Koordinasi Pemberantasan Rupiah Palsu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41368/perpres-no-123-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69283/Peraturan%20Presiden%20No%20123%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2012_2012-12-07
+  kind: asli
+  source: official
+  date: '2012-12-07'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2012_2012-12-07.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10d09960a0c5039383988e0ea6b49944ae2a99f2c4b02cbd37aa8d9aed1d4b59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-12-10'
+tanggal_berlaku: '2012-12-10'
+lembaran_negara: 'LN.2012/NO.269, LL SETKAB : 7 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - PEREKONOMIAN
+bpk:
+  id: 41368
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69283/Peraturan%20Presiden%20No%20123%20Tahun%202012.pdf
+    bpk_file_id: 69283
+    filename: Peraturan Presiden No 123 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_123_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10d09960a0c5039383988e0ea6b49944ae2a99f2c4b02cbd37aa8d9aed1d4b59
+    bytes: 60205
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

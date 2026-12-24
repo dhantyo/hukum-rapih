@@ -1,0 +1,67 @@
+id: perpres_13_2013
+akn: /akn/id/act/perpres/2013/13
+type: perpres
+number: '13'
+year: 2013
+title: Peraturan Presiden Nomor 13 Tahun 2013 tentang Pengesahan Persetujuan Mengenai
+  Kerja Sama Teknik Antara Pemerintah Republik Indonesia dan Pemerintah Argentina
+  (Agreement On Technical Cooperation Between The Government Of The Republik Of Indonesia
+  And The Government Of The Argentine Republic)
+tentang: Pengesahan Persetujuan Mengenai Kerja Sama Teknik Antara Pemerintah Republik
+  Indonesia dan Pemerintah Argentina (Agreement On Technical Cooperation Between The
+  Government Of The Republik Of Indonesia And The Government Of The Argentine Republic)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41382/perpres-no-13-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67664/PERPRES%2013%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2013_2013-01-18
+  kind: asli
+  source: official
+  date: '2013-01-18'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2013_2013-01-18.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 575cf4e0851d976c22e2e89f1882ee7a27898dd2f9e54fb5567b6ef4664a71c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-22'
+tanggal_berlaku: '2013-01-22'
+lembaran_negara: 'LN.2013/NO.27, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41382
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67664/PERPRES%2013%202013.pdf
+    bpk_file_id: 67664
+    filename: PERPRES 13 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_13_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 575cf4e0851d976c22e2e89f1882ee7a27898dd2f9e54fb5567b6ef4664a71c4
+    bytes: 241056
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67665/Perpres%2013%202013%20-%20Lampiran2.pdf
+    bpk_file_id: 67665
+    filename: Perpres 13 2013 - Lampiran2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_13_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a60b73ec4aa6e41dee7332accc5040bdf14ce66a2b7a576f0ed9cd9ec0e737d9
+    bytes: 21175
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

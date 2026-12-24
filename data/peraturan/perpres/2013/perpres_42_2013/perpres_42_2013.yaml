@@ -1,0 +1,61 @@
+id: perpres_42_2013
+akn: /akn/id/act/perpres/2013/42
+type: perpres
+number: '42'
+year: 2013
+title: Peraturan Presiden Nomor 42 Tahun 2013 tentang Gerakan Nasional Percepatan
+  Perbaikan Gizi
+tentang: Gerakan Nasional Percepatan Perbaikan Gizi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-05-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41412/perpres-no-42-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67744/Perpres%2042%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2013_2013-05-24
+  kind: asli
+  source: official
+  date: '2013-05-24'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2013_2013-05-24.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9766dd4701c650026f91e25fcb7ec66500cf250a9c527807dabf163b8deb1aac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-05-29'
+tanggal_berlaku: '2013-05-29'
+lembaran_negara: 'LN.2013/NO.100, LL SETKAB : 16 HLM'
+subjek: KESEHATAN - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41412
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67744/Perpres%2042%202013.pdf
+    bpk_file_id: 67744
+    filename: Perpres 42 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_42_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9766dd4701c650026f91e25fcb7ec66500cf250a9c527807dabf163b8deb1aac
+    bytes: 80823
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_72_2021
+      citation: PERPRES No. 72 Tahun 2021
+      tentang: Percepatan Penurunan Stunting
+      url: https://peraturan.bpk.go.id/Details/174964/perpres-no-72-tahun-2021
+      note: null
+uji_materi: null

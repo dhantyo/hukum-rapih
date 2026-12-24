@@ -1,0 +1,72 @@
+id: perpres_7_2013
+akn: /akn/id/act/perpres/2013/7
+type: perpres
+number: '7'
+year: 2013
+title: Peraturan Presiden Nomor 7 Tahun 2013 tentang Pengesahan ASEAN Petroleum Security
+  Agreement (Persetujuan Ketahanan Minyak dan Gas Bumi ASEAN)
+tentang: Pengesahan ASEAN Petroleum Security Agreement (Persetujuan Ketahanan Minyak
+  dan Gas Bumi ASEAN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41377/perpres-no-7-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67647/PERPRES%2007%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2013_2013-01-10
+  kind: asli
+  source: official
+  date: '2013-01-10'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2013_2013-01-10.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c905d3a296634403be5a3499c8a02e7f4f64eb1b4e6766e7066393c038145d1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-01-11'
+tanggal_berlaku: '2013-01-11'
+lembaran_negara: 'LN.2013/NO.15, LL SETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67647/PERPRES%2007%202013.pdf
+    bpk_file_id: 67647
+    filename: PERPRES 07 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_7_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c905d3a296634403be5a3499c8a02e7f4f64eb1b4e6766e7066393c038145d1
+    bytes: 228128
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/250561/PERPRES%2007%202013%20-%20APSA%20INGGRIS.pdf
+    bpk_file_id: 250561
+    filename: PERPRES 07 2013 - APSA INGGRIS.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_7_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b7fb8dd2ad790b286331722133192184c4e44cfbf1d8556471cbac01410f1a83
+    bytes: 7340096
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/250562/PERPRES%2007%202013%20-%20APSA%20ANNEX.doc
+    bpk_file_id: 250562
+    filename: PERPRES 07 2013 - APSA ANNEX.doc
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_7_2013_3.doc
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76da8a70d97a1e21959b7c2004ea139a6b508744f66fe4e821b95db4ddbb3a9d
+    bytes: 83456
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

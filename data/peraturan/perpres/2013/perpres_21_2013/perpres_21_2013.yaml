@@ -1,0 +1,64 @@
+id: perpres_21_2013
+akn: /akn/id/act/perpres/2013/21
+type: perpres
+number: '21'
+year: 2013
+title: Peraturan Presiden Nomor 21 Tahun 2013 tentang Tunjangan Jabatan Fungsional
+  Pranata Laboratorium Pendidikan
+tentang: Tunjangan Jabatan Fungsional Pranata Laboratorium Pendidikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41391/perpres-no-21-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/67697/Perpres%2021%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2013_2013-03-01
+  kind: asli
+  source: official
+  date: '2013-03-01'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2013_2013-03-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5b6bc89f8201a4df4b4538e7b14176072cc2fdb8ece53680d128afd3c7d7301
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-03-06'
+tanggal_berlaku: '2013-03-06'
+lembaran_negara: 'LN.2013/NO.47, LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41391
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67697/Perpres%2021%202013.pdf
+    bpk_file_id: 67697
+    filename: Perpres 21 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_21_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5b6bc89f8201a4df4b4538e7b14176072cc2fdb8ece53680d128afd3c7d7301
+    bytes: 60189
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/67698/Perpres%2021%202013_Lampiran.pdf
+    bpk_file_id: 67698
+    filename: Perpres 21 2013_Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_21_2013_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fa0bc8bc7d65234c9446675e5d305c1ed41ac9d8d3f6a1f7fb4020928757521f
+    bytes: 22779
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

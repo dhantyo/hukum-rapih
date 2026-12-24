@@ -1,0 +1,99 @@
+id: perpres_33_2013
+akn: /akn/id/act/perpres/2013/33
+type: perpres
+number: '33'
+year: 2013
+title: Peraturan Presiden Nomor 33 Tahun 2013 tentang Perubahan Kelima atas Peraturan
+  Presiden Nomor 14 Tahun 2007 tentang Badan Penanggulangan Lumpur Sidoarjo
+tentang: Perubahan Kelima atas Peraturan Presiden Nomor 14 Tahun 2007 tentang Badan
+  Penanggulangan Lumpur Sidoarjo
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41403/perpres-no-33-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/250599/Perpres%2033%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_33_2013_2013-05-08
+  kind: asli
+  source: official
+  date: '2013-05-08'
+  date_basis: tanggal_penetapan
+  text: perpres_33_2013_2013-05-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 149686de96f280e94a12adcf438583f52ede1ba50760e9b3432f60ffc78f0ba9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 12
+  ocr_unknown: 165
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.048
+tanggal_pengundangan: '2013-05-08'
+tanggal_berlaku: '2013-05-08'
+lembaran_negara: 'LN.2013/NO.82, LL SETKAB : 13 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 41403
+  files:
+  - url: https://peraturan.bpk.go.id/Download/250599/Perpres%2033%202013.pdf
+    bpk_file_id: 250599
+    filename: Perpres 33 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_33_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 149686de96f280e94a12adcf438583f52ede1ba50760e9b3432f60ffc78f0ba9
+    bytes: 2633245
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_21_2017
+      citation: PERPRES No. 21 Tahun 2017
+      tentang: Pembubaran Badan Penanggulangan Lumpur Sidoardjo
+      url: https://peraturan.bpk.go.id/Details/62179/perpres-no-21-tahun-2017
+      note: null
+    Mengubah:
+    - id: perpres_37_2012
+      citation: PERPRES No. 37 Tahun 2012
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/41281/perpres-no-37-tahun-2012
+      note: null
+    - id: perpres_68_2011
+      citation: PERPRES No. 68 Tahun 2011
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/41222/perpres-no-68-tahun-2011
+      note: null
+    - id: perpres_40_2009
+      citation: PERPRES No. 40 Tahun 2009
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 14 Tahun 2007 tentang
+        Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/42314/perpres-no-40-tahun-2009
+      note: null
+    - id: perpres_48_2008
+      citation: PERPRES No. 48 Tahun 2008
+      tentang: Perubahan atas Peraturan Presiden Nomor 14 Tahun 2007 tentang Badan
+        Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/42225/perpres-no-48-tahun-2008
+      note: null
+    - id: perpres_14_2007
+      citation: PERPRES No. 14 Tahun 2007
+      tentang: Badan Penanggulangan Lumpur Sidoarjo
+      url: https://peraturan.bpk.go.id/Details/68809/perpres-no-14-tahun-2007
+      note: null
+uji_materi: null
