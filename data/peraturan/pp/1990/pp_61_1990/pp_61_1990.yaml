@@ -1,0 +1,55 @@
+id: pp_61_1990
+akn: /akn/id/act/pp/1990/61
+type: pp
+number: '61'
+year: 1990
+title: Peraturan Pemerintah Nomor 61 Tahun 1990 tentang Perjalanan Dinas Pimpinan
+  Dan Anggota Dewan Perwakilan Rakyat Republik Indonesia
+tentang: Perjalanan Dinas Pimpinan Dan Anggota Dewan Perwakilan Rakyat Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63584/pp-no-61-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/53784/PP%20NO%2061%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1990_1990-12-26
+  kind: asli
+  source: official
+  date: '1990-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_61_1990_1990-12-26.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 492afea8138e4270621297a186dba78d0d2b0ab940a3c159d5eedf519c8fe83c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_pengundangan: '1990-12-26'
+tanggal_berlaku: '1990-12-26'
+lembaran_negara: 'LN. 1990, LL Setkab : 8 HLM'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 63584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53784/PP%20NO%2061%20TH%201990.pdf
+    bpk_file_id: 53784
+    filename: PP NO 61 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_61_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 492afea8138e4270621297a186dba78d0d2b0ab940a3c159d5eedf519c8fe83c
+    bytes: 47571
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

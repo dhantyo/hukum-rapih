@@ -1,0 +1,61 @@
+id: pp_62_1990
+akn: /akn/id/act/pp/1990/62
+type: pp
+number: '62'
+year: 1990
+title: Peraturan Pemerintah Nomor 62 Tahun 1990 tentang Ketentuan Keprotokolan Mengenai
+  Tata Tempat, Tata Upacara Dan Tata Penghormatan
+tentang: Ketentuan Keprotokolan Mengenai Tata Tempat, Tata Upacara Dan Tata Penghormatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63585/pp-no-62-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/53785/PP%20NO%2062%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_1990_1990-12-26
+  kind: asli
+  source: official
+  date: '1990-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_62_1990_1990-12-26.txt
+  pasal_count: 35
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96a608d57adad52599d61acb4043d0a6f7320fa29d2b3b5f2d61df007602d0a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1990-12-26'
+tanggal_berlaku: '1990-12-26'
+lembaran_negara: 'LN. 1990, LL Setkab : 18 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 63585
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53785/PP%20NO%2062%20TH%201990.pdf
+    bpk_file_id: 53785
+    filename: PP NO 62 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_62_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96a608d57adad52599d61acb4043d0a6f7320fa29d2b3b5f2d61df007602d0a6
+    bytes: 94194
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_39_2018
+      citation: PP No. 39 Tahun 2018
+      tentang: Pelaksanaan Undang-Undang Nomor 9 Tahun 2010 tentang Keprotokolan
+      url: https://peraturan.bpk.go.id/Details/92041/pp-no-39-tahun-2018
+      note: null
+uji_materi: null

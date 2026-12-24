@@ -1,0 +1,70 @@
+id: pp_45_1990
+akn: /akn/id/act/pp/1990/45
+type: pp
+number: '45'
+year: 1990
+title: Peraturan Pemerintah Nomor 45 Tahun 1990 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 10 Tahun 1983 tentang Izin Perkawinan dan Perceraian bagi Pegawai Negeri Sipil
+tentang: Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 1983 tentang Izin Perkawinan
+  dan Perceraian bagi Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60959/pp-no-45-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50958/PP%20NO%2045%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1990_1990-09-06
+  kind: asli
+  source: official
+  date: '1990-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_45_1990_1990-09-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5f3dc3086523cfb686ff9483e4781474048949f0bd75a5cbfa219d590b66580
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1990-09-06'
+tanggal_berlaku: '1990-09-06'
+lembaran_negara: 'LN. 1990, No. 61, TLN No. 3424, LL Setkab : 7 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 60959
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50958/PP%20NO%2045%20TH%201990.pdf
+    bpk_file_id: 50958
+    filename: PP NO 45 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_45_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5f3dc3086523cfb686ff9483e4781474048949f0bd75a5cbfa219d590b66580
+    bytes: 46414
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/375134/PP%20Nomor%2045%20Tahun%201990%20-ln.pdf
+    bpk_file_id: 375134
+    filename: PP Nomor 45 Tahun 1990 -ln.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_45_1990_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f53f8aa990545efcb2c28426a76e16ba7efd5c3aba59a0628fc4293cf62571c
+    bytes: 547865
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_10_1983
+      citation: PP No. 10 Tahun 1983
+      tentang: Izin Perkawinan Dan Perceraian Bagi Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/64898/pp-no-10-tahun-1983
+      note: null
+uji_materi: null

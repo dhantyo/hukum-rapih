@@ -1,0 +1,65 @@
+id: pp_23_1991
+akn: /akn/id/act/pp/1991/23
+type: pp
+number: '23'
+year: 1991
+title: Peraturan Pemerintah Nomor 23 Tahun 1991 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Bidang Pengusahaan Hutan
+  Di Sumatera Bagian Selatan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Bidang Pengusahaan Hutan Di Sumatera Bagian Selatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58151/pp-no-23-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47640/PP%20NO%2023%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1991_1991-04-01
+  kind: asli
+  source: official
+  date: '1991-04-01'
+  date_basis: tanggal_penetapan
+  text: pp_23_1991_1991-04-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 855fbd3fea34f379531b469b0f86528d9e537c091e8a40427bbf388673799cc6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1991-04-01'
+tanggal_berlaku: '1991-04-01'
+lembaran_negara: 'LN. 1991, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 58151
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47640/PP%20NO%2023%20TH%201991.pdf
+    bpk_file_id: 47640
+    filename: PP NO 23 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_23_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 855fbd3fea34f379531b469b0f86528d9e537c091e8a40427bbf388673799cc6
+    bytes: 28205
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2014
+      citation: PP No. 73 Tahun 2014
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Perusahaan Umum Perum Kehutanan Negara
+      url: https://peraturan.bpk.go.id/Details/5515/pp-no-73-tahun-2014
+      note: null
+uji_materi: null

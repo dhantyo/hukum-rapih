@@ -1,0 +1,69 @@
+id: pp_9_1991
+akn: /akn/id/act/pp/1991/9
+type: pp
+number: '9'
+year: 1991
+title: Peraturan Pemerintah Nomor 9 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Pengerukan Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pengerukan Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58060/pp-no-9-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47541/PP%20NO%209%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1991_1991-02-07
+  kind: asli
+  source: official
+  date: '1991-02-07'
+  date_basis: tanggal_penetapan
+  text: pp_9_1991_1991-02-07.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b25758265f66f081d83e2e779e6100eb4127a1a5a16c88202b866ca0752f2a6c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '1991-02-07'
+tanggal_berlaku: '1991-02-07'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58060
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47541/PP%20NO%209%20TH%201991.pdf
+    bpk_file_id: 47541
+    filename: PP NO 9 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_9_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b25758265f66f081d83e2e779e6100eb4127a1a5a16c88202b866ca0752f2a6c
+    bytes: 30653
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_71_2013
+      citation: PP No. 71 Tahun 2013
+      tentang: Pencabutan Peraturan Pemerintah Nomor 9 Tahun 1991 Tentang Pengalihan
+        Bentuk Perusahaan Umum Perum Pengerukan Menjadi Perusahaan Perseroan Persero
+      url: https://peraturan.bpk.go.id/Details/5406/pp-no-71-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_33_1984
+      citation: PP No. 33 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Pengerukan
+      url: https://peraturan.bpk.go.id/Details/71393/pp-no-33-tahun-1984
+      note: null
+uji_materi: null

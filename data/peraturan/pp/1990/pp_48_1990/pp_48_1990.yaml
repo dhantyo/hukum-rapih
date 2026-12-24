@@ -1,0 +1,58 @@
+id: pp_48_1990
+akn: /akn/id/act/pp/1990/48
+type: pp
+number: '48'
+year: 1990
+title: Peraturan Pemerintah Nomor 48 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Virama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Virama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/61755/pp-no-48-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/51796/PP%20NO%2048%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1990_1990-09-20
+  kind: asli
+  source: official
+  date: '1990-09-20'
+  date_basis: tanggal_penetapan
+  text: pp_48_1990_1990-09-20.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 56290eff7d3b0d818e5baf72a2fca55a32ffb9b913bd5432eaa3e9115671fe0e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '1990-09-20'
+tanggal_berlaku: '1990-09-20'
+lembaran_negara: 'LN. 1990, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 61755
+  files:
+  - url: https://peraturan.bpk.go.id/Download/51796/PP%20NO%2048%20TH%201990.pdf
+    bpk_file_id: 51796
+    filename: PP NO 48 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_48_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 56290eff7d3b0d818e5baf72a2fca55a32ffb9b913bd5432eaa3e9115671fe0e
+    bytes: 25090
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

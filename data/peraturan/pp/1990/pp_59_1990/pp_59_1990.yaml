@@ -1,0 +1,71 @@
+id: pp_59_1990
+akn: /akn/id/act/pp/1990/59
+type: pp
+number: '59'
+year: 1990
+title: Peraturan Pemerintah Nomor 59 Tahun 1990 tentang Penggabungan Perusahaan Perseroan
+  (Persero) PT. Dok Dan Perkapalan Tanjung Priok, Perusahaan Perseroan (Persero) PT.
+  Pelita Bahari, Dan Perusahaan Perseroan (Persero) PT. Kodja.
+tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Dok Dan Perkapalan Tanjung
+  Priok, Perusahaan Perseroan (Persero) PT. Pelita Bahari, Dan Perusahaan Perseroan
+  (Persero) PT. Kodja.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63580/pp-no-59-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/53780/PP%20NO%2059%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_1990_1990-12-13
+  kind: asli
+  source: official
+  date: '1990-12-13'
+  date_basis: tanggal_penetapan
+  text: pp_59_1990_1990-12-13.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f27605d46b525517a87cf377d99857b05f3288e733103b833c8d7a83f3a50c10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1990-12-13'
+tanggal_berlaku: '1990-12-13'
+lembaran_negara: 'LN. 1990, LL Setkab : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63580
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53780/PP%20NO%2059%20TH%201990.pdf
+    bpk_file_id: 53780
+    filename: PP NO 59 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_59_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f27605d46b525517a87cf377d99857b05f3288e733103b833c8d7a83f3a50c10
+    bytes: 27572
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_3_1977
+      citation: PP No. 3 Tahun 1977
+      tentang: Penyertaan Modal Negara Republik Indonesia Dalam Perseroan Terbatas
+        Pelita Bahari
+      url: https://peraturan.bpk.go.id/Details/67300/pp-no-3-tahun-1977
+      note: null
+    - id: pp_8_1972
+      citation: PP No. 8 Tahun 1972
+      tentang: Pengalihan Bentuk Perusahaan Negara Dok Kapal Tanjung Priok Menjadi
+        Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/68567/pp-no-8-tahun-1972
+      note: null
+uji_materi: null

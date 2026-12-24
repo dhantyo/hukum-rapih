@@ -1,0 +1,69 @@
+id: pp_17_1991
+akn: /akn/id/act/pp/1991/17
+type: pp
+number: '17'
+year: 1991
+title: Peraturan Pemerintah Nomor 17 Tahun 1991 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Dahana Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Dahana Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58069/pp-no-17-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47550/PP%20NO%2017%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1991_1991-03-09
+  kind: asli
+  source: official
+  date: '1991-03-09'
+  date_basis: tanggal_penetapan
+  text: pp_17_1991_1991-03-09.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 222e6e0c5b05c246b113b98c420bb0f92ca8e76c1753e6c0bfc6266274b6d244
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1991-03-09'
+tanggal_berlaku: '1991-03-09'
+lembaran_negara: 'LN. 1991, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58069
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47550/PP%20NO%2017%20TH%201991.pdf
+    bpk_file_id: 47550
+    filename: PP NO 17 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_17_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 222e6e0c5b05c246b113b98c420bb0f92ca8e76c1753e6c0bfc6266274b6d244
+    bytes: 29595
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_2022
+      citation: PP No. 5 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT LEN Industri
+      url: https://peraturan.bpk.go.id/Details/195875/pp-no-5-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_36_1973
+      citation: PP No. 36 Tahun 1973
+      tentang: Pendirian Perusahaan Umum Dahana
+      url: https://peraturan.bpk.go.id/Details/68141/pp-no-36-tahun-1973
+      note: null
+uji_materi: null

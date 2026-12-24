@@ -1,0 +1,57 @@
+id: pp_44_1990
+akn: /akn/id/act/pp/1990/44
+type: pp
+number: '44'
+year: 1990
+title: Peraturan Pemerintah Nomor 44 Tahun 1990 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Sawahlunto, Kabupaten Daerah Tingkat II Sawahlunto/Sijunjung dan
+  Kabupaten Daerah Tingkat II Solok
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Sawahlunto, Kabupaten
+  Daerah Tingkat II Sawahlunto/Sijunjung dan Kabupaten Daerah Tingkat II Solok
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60958/pp-no-44-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50957/PP%20NO%2044%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1990_1990-09-01
+  kind: asli
+  source: official
+  date: '1990-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_44_1990_1990-09-01.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b9322c948ca2030f30f6f3b509c94d28a2a5659ae8176f3fcc31db443c5721af
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1990-09-01'
+tanggal_berlaku: '1990-09-01'
+lembaran_negara: 'LN. 1990, LL Setkab : 14 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - TERITORIAL INDONESIA
+bpk:
+  id: 60958
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50957/PP%20NO%2044%20TH%201990.pdf
+    bpk_file_id: 50957
+    filename: PP NO 44 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_44_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b9322c948ca2030f30f6f3b509c94d28a2a5659ae8176f3fcc31db443c5721af
+    bytes: 55466
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

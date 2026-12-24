@@ -1,0 +1,66 @@
+id: pp_15_1991
+akn: /akn/id/act/pp/1991/15
+type: pp
+number: '15'
+year: 1991
+title: Peraturan Pemerintah Nomor 15 Tahun 1991 tentang Standar Nasional Indonesia
+tentang: Standar Nasional Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1991-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/70611/pp-no-15-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/61063/PP%20NO%2015%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1991_1991-03-01
+  kind: asli
+  source: official
+  date: '1991-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_15_1991_1991-03-01.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: acbce2991d82ecef036d3e4da5c1653f6c74cb30af999693d04d1809ec582a51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1991-03-01'
+tanggal_berlaku: '1991-03-01'
+lembaran_negara: 'LN.1991/NO.19, TLN NO.3434, LL BPHN : 8 HLM.'
+subjek: PERLINDUNGAN KONSUMEN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 70611
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61063/PP%20NO%2015%20TH%201991.pdf
+    bpk_file_id: 61063
+    filename: PP NO 15 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_15_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: acbce2991d82ecef036d3e4da5c1653f6c74cb30af999693d04d1809ec582a51
+    bytes: 55133
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_102_2000
+      citation: PP No. 102 Tahun 2000
+      tentang: Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/53676/pp-no-102-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_9_1964
+      citation: PP No. 9 Tahun 1964
+      tentang: Standar Industri
+      url: https://peraturan.bpk.go.id/Details/71521/pp-no-9-tahun-1964
+      note: null
+uji_materi: null

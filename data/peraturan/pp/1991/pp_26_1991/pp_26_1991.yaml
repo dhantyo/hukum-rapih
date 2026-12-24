@@ -1,0 +1,63 @@
+id: pp_26_1991
+akn: /akn/id/act/pp/1991/26
+type: pp
+number: '26'
+year: 1991
+title: Peraturan Pemerintah Nomor 26 Tahun 1991 tentang Tata Cara Pemberhentian Dengan
+  Hormat, Pemberhentian Tidak Dengan Hormat, Dan Pemberhentian Sementara Serta Hak-Hak
+  Hakim Agung Dan Hakim Yang Dikenakan Pemberhentian
+tentang: Tata Cara Pemberhentian Dengan Hormat, Pemberhentian Tidak Dengan Hormat,
+  Dan Pemberhentian Sementara Serta Hak-Hak Hakim Agung Dan Hakim Yang Dikenakan Pemberhentian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-05-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58164/pp-no-26-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47653/PP%20NO%2026%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1991_1991-05-02
+  kind: asli
+  source: official
+  date: '1991-05-02'
+  date_basis: tanggal_penetapan
+  text: pp_26_1991_1991-05-02.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e53f7075efae217cc740ca439dd008fb5ad8eb7190c151671d042eeee87dd7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1991-05-02'
+tanggal_berlaku: '1991-05-02'
+lembaran_negara: 'LN. 1991, LL Setkab : 12 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 58164
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47653/PP%20NO%2026%20TH%201991.pdf
+    bpk_file_id: 47653
+    filename: PP NO 26 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_26_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e53f7075efae217cc740ca439dd008fb5ad8eb7190c151671d042eeee87dd7d
+    bytes: 71601
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: pp_30_1980
+      citation: PP No. 30 Tahun 1980
+      tentang: Peraturan Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66626/pp-no-30-tahun-1980
+      note: null
+uji_materi: null

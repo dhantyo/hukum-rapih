@@ -1,0 +1,67 @@
+id: pp_41_1990
+akn: /akn/id/act/pp/1990/41
+type: pp
+number: '41'
+year: 1990
+title: Peraturan Pemerintah Nomor 41 Tahun 1990 tentang Masa Bakti Dan Izin Kerja
+  Apoteker
+tentang: Masa Bakti Dan Izin Kerja Apoteker
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-08-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60951/pp-no-41-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50950/PP%20NO%2041%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1990_1990-08-23
+  kind: asli
+  source: official
+  date: '1990-08-23'
+  date_basis: tanggal_penetapan
+  text: pp_41_1990_1990-08-23.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c121794bcd2331fd4c7d5f83dc2a7edaaaef6b896b44021535ed41f0afec3ded
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1990-08-23'
+tanggal_berlaku: '1990-08-23'
+lembaran_negara: 'LN. 1990, LL Setkab : 9 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 60951
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50950/PP%20NO%2041%20TH%201990.pdf
+    bpk_file_id: 50950
+    filename: PP NO 41 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_41_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c121794bcd2331fd4c7d5f83dc2a7edaaaef6b896b44021535ed41f0afec3ded
+    bytes: 57036
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_2009
+      citation: PP No. 51 Tahun 2009
+      tentang: Pekerjaan Kefarmasian
+      url: https://peraturan.bpk.go.id/Details/4975/pp-no-51-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_36_1964
+      citation: PP No. 36 Tahun 1964
+      tentang: Pendaftaran Ijazah dan Pemberian Izin Menjalankan Pekerjaan Dokter/Dokter-Gigi/Apoteker
+      url: https://peraturan.bpk.go.id/Details/72042/pp-no-36-tahun-1964
+      note: null
+uji_materi: null

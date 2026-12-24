@@ -1,0 +1,56 @@
+id: pp_18_1991
+akn: /akn/id/act/pp/1991/18
+type: pp
+number: '18'
+year: 1991
+title: Peraturan Pemerintah Nomor 18 Tahun 1991 tentang Ketentuan Konversi Hak Atas
+  Tanah Di Propinsi Daerah Tingkat I Timor Timur Menurut Undang-Undang Pokok Agraria
+tentang: Ketentuan Konversi Hak Atas Tanah Di Propinsi Daerah Tingkat I Timor Timur
+  Menurut Undang-Undang Pokok Agraria
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58071/pp-no-18-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47552/PP%20NO%2018%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1991_1991-03-13
+  kind: asli
+  source: official
+  date: '1991-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_18_1991_1991-03-13.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe00a95c75457a82a8e7ab20cffeccb2f5c73bcd0617b9c636f53b95b7de2150
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1991-03-13'
+tanggal_berlaku: '1991-07-01'
+lembaran_negara: 'LN. 1991, LL Setkab : 10 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 58071
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47552/PP%20NO%2018%20TH%201991.pdf
+    bpk_file_id: 47552
+    filename: PP NO 18 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_18_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe00a95c75457a82a8e7ab20cffeccb2f5c73bcd0617b9c636f53b95b7de2150
+    bytes: 49516
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

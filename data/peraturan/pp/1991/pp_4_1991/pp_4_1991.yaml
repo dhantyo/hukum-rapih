@@ -1,0 +1,58 @@
+id: pp_4_1991
+akn: /akn/id/act/pp/1991/4
+type: pp
+number: '4'
+year: 1991
+title: Peraturan Pemerintah Nomor 4 Tahun 1991 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Semen Kupang
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Semen Kupang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58055/pp-no-4-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47535/PP%20NO%204%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1991_1991-01-04
+  kind: asli
+  source: official
+  date: '1991-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_4_1991_1991-01-04.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 753332f388b3785d3285803f506b0b94f26d19e1bf8c5ad5b1d9c7eadd04c760
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1991-01-04'
+tanggal_berlaku: '1991-01-04'
+lembaran_negara: 'LN. 1991, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 58055
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47535/PP%20NO%204%20TH%201991.pdf
+    bpk_file_id: 47535
+    filename: PP NO 4 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_4_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 753332f388b3785d3285803f506b0b94f26d19e1bf8c5ad5b1d9c7eadd04c760
+    bytes: 29031
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

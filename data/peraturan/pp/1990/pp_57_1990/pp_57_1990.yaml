@@ -1,0 +1,63 @@
+id: pp_57_1990
+akn: /akn/id/act/pp/1990/57
+type: pp
+number: '57'
+year: 1990
+title: Peraturan Pemerintah Nomor 57 Tahun 1990 tentang Pengalihan Bentuk Perusahaan
+  Jawatan (Perjan) Kereta Api Menjadi Perusahaan Umum (Perum) Kereta Api
+tentang: Pengalihan Bentuk Perusahaan Jawatan (Perjan) Kereta Api Menjadi Perusahaan
+  Umum (Perum) Kereta Api
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63576/pp-no-57-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/53776/PP%20NO%2057%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1990_1990-10-30
+  kind: asli
+  source: official
+  date: '1990-10-30'
+  date_basis: tanggal_penetapan
+  text: pp_57_1990_1990-10-30.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 018414ccbf364d9f939102d27e7f8cdb93f80a008890d1c914f34783b704b190
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1990-10-30'
+tanggal_berlaku: '1990-10-30'
+lembaran_negara: 'LN. 1990, LL Setkab : 32 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63576
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53776/PP%20NO%2057%20TH%201990.pdf
+    bpk_file_id: 53776
+    filename: PP NO 57 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_57_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 018414ccbf364d9f939102d27e7f8cdb93f80a008890d1c914f34783b704b190
+    bytes: 95367
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_1998
+      citation: PP No. 19 Tahun 1998
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Kereta Api Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/54794/pp-no-19-tahun-1998
+      note: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: pp_55_1990
+akn: /akn/id/act/pp/1990/55
+type: pp
+number: '55'
+year: 1990
+title: Peraturan Pemerintah Nomor 55 Tahun 1990 tentang Perusahaan Perseroan (Persero)
+  Yang Menjual Sahamnya Kepada Masyarakat Melalui Pasar Modal
+tentang: Perusahaan Perseroan (Persero) Yang Menjual Sahamnya Kepada Masyarakat Melalui
+  Pasar Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63570/pp-no-55-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/53769/PP%20NO%2055%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1990_1990-10-24
+  kind: asli
+  source: official
+  date: '1990-10-24'
+  date_basis: tanggal_penetapan
+  text: pp_55_1990_1990-10-24.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cb2dcf50764b8e085fea341b0944e086afe0a98bb7339178aa67faf2c05e1620
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1990-10-24'
+tanggal_berlaku: '1990-10-24'
+lembaran_negara: 'LN. 1990, LL Setkab : 9 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PERLINDUNGAN USAHA, PERUSAHAAN,
+  BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53769/PP%20NO%2055%20TH%201990.pdf
+    bpk_file_id: 53769
+    filename: PP NO 55 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_55_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb2dcf50764b8e085fea341b0944e086afe0a98bb7339178aa67faf2c05e1620
+    bytes: 49284
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1998
+      citation: PP No. 12 Tahun 1998
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/54766/pp-no-12-tahun-1998
+      note: null
+    Diubah dengan:
+    - id: pp_59_1996
+      citation: PP No. 59 Tahun 1996
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 55 Tahun 1990 Tentang Perusahaan
+        Perseroan (Persero) Yang Menjual Sahamnya Kepada Masyarakat Melalui Pasar
+        Modal
+      url: https://peraturan.bpk.go.id/Details/56762/pp-no-59-tahun-1996
+      note: null
+uji_materi: null

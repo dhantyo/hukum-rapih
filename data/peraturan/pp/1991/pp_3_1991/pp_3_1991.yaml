@@ -1,0 +1,58 @@
+id: pp_3_1991
+akn: /akn/id/act/pp/1991/3
+type: pp
+number: '3'
+year: 1991
+title: Peraturan Pemerintah Nomor 3 Tahun 1991 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Semen Baturaja
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Semen Baturaja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58054/pp-no-3-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47534/PP%20NO%203%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1991_1991-01-04
+  kind: asli
+  source: official
+  date: '1991-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_3_1991_1991-01-04.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e0f7981e64de8e409fc791eeb28ad2425cd715ee66bfc8694dd6101a0914854d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1991-01-04'
+tanggal_berlaku: '1991-01-04'
+lembaran_negara: 'LN. 1991, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 58054
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47534/PP%20NO%203%20TH%201991.pdf
+    bpk_file_id: 47534
+    filename: PP NO 3 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_3_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e0f7981e64de8e409fc791eeb28ad2425cd715ee66bfc8694dd6101a0914854d
+    bytes: 26437
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

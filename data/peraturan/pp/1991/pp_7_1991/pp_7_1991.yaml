@@ -1,0 +1,55 @@
+id: pp_7_1991
+akn: /akn/id/act/pp/1991/7
+type: pp
+number: '7'
+year: 1991
+title: Peraturan Pemerintah Nomor 7 Tahun 1991 tentang Penerapan Undang-Undang Nomor
+  5 Tahun 1986 Tentang Peradilan Tata Usaha Negara
+tentang: Penerapan Undang-Undang Nomor 5 Tahun 1986 Tentang Peradilan Tata Usaha Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1991-01-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58058/pp-no-7-tahun-1991
+source_pdf_url: https://peraturan.bpk.go.id/Download/47539/PP%20No%207%20TH%201991.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1991_1991-01-14
+  kind: asli
+  source: official
+  date: '1991-01-14'
+  date_basis: tanggal_penetapan
+  text: pp_7_1991_1991-01-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1e23585f928e1a9e5d7d9e93e08f74f048c99fac42441b96757036e249f8615
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9892
+tanggal_pengundangan: '1991-01-14'
+tanggal_berlaku: '1991-01-14'
+lembaran_negara: 'LN. 1991, LL Setkab : 2 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 58058
+  files:
+  - url: https://peraturan.bpk.go.id/Download/47539/PP%20No%207%20TH%201991.pdf
+    bpk_file_id: 47539
+    filename: PP No 7 TH 1991.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1991/pp_7_1991.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1e23585f928e1a9e5d7d9e93e08f74f048c99fac42441b96757036e249f8615
+    bytes: 21148
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
