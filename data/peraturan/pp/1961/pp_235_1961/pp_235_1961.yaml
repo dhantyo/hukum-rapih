@@ -1,0 +1,55 @@
+id: pp_235_1961
+akn: /akn/id/act/pp/1961/235
+type: pp
+number: '235'
+year: 1961
+title: Peraturan Pemerintah Nomor 235 Tahun 1961 tentang Penentuan Perusahaan-Perusahaan
+  Farmasi Milik Belanda Yang Dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan-Perusahaan Farmasi Milik Belanda Yang Dikenakan Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76758/pp-no-235-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67741/pp%20no%20235%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_235_1961_1961-11-20
+  kind: asli
+  source: official
+  date: '1961-11-20'
+  date_basis: tanggal_penetapan
+  text: pp_235_1961_1961-11-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ecf7cf8931dcd41bb35ccb6e71052cd87cb428e608685e7c46f648c686b29256
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-11-20'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1961/298, TLN No. 2351, LL BPHN : 2 HLM'
+subjek: KESEHATAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 76758
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67741/pp%20no%20235%20tahun%201961.pdf
+    bpk_file_id: 67741
+    filename: pp no 235 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_235_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ecf7cf8931dcd41bb35ccb6e71052cd87cb428e608685e7c46f648c686b29256
+    bytes: 10562
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

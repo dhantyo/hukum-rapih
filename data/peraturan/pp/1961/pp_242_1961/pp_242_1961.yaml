@@ -1,0 +1,72 @@
+id: pp_242_1961
+akn: /akn/id/act/pp/1961/242
+type: pp
+number: '242'
+year: 1961
+title: Peraturan Pemerintah Nomor 242 Tahun 1961 tentang Perubahan Dan Penambahan
+  Peraturan Pemerintah Nomor 26 Tahun 1959 Tentang Pos Dalam Negeri (Lembaran-Negara
+  Tahun 1959 Nomor 41)
+tentang: Perubahan Dan Penambahan Peraturan Pemerintah Nomor 26 Tahun 1959 Tentang
+  Pos Dalam Negeri (Lembaran-Negara Tahun 1959 Nomor 41)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76829/pp-no-242-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67821/pp%20no%20242%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_242_1961_1961-12-21
+  kind: asli
+  source: official
+  date: '1961-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_242_1961_1961-12-21.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6976c1279c24b34907df8e03a47fb713b3132936764b714c2cd8d823dd3012a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-12-21'
+tanggal_berlaku: '1962-01-01'
+lembaran_negara: 'LN. 1961/308, TLN No. 2367, LL BPHN : 2 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 76829
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67821/pp%20no%20242%20tahun%201961.pdf
+    bpk_file_id: 67821
+    filename: pp no 242 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_242_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6976c1279c24b34907df8e03a47fb713b3132936764b714c2cd8d823dd3012a
+    bytes: 17598
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_1963
+      citation: PP No. 23 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 26 Tahun 1959 (Lembaran
+        Negara Tahun 1959 No. 41) Tentang Pos Dalam Negeri yang Telah Diubah dan Ditambah
+        dengan Peraturan Pemerintah No. 242 Tahun 1961 (Lembaran Negara Tahun 1961
+        No. 308)
+      url: https://peraturan.bpk.go.id/Details/72153/pp-no-23-tahun-1963
+      note: null
+    Mengubah:
+    - id: pp_26_1959
+      citation: PP No. 26 Tahun 1959
+      tentang: Pos dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/75778/pp-no-26-tahun-1959
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_243_1961
+akn: /akn/id/act/pp/1961/243
+type: pp
+number: '243'
+year: 1961
+title: Peraturan Pemerintah Nomor 243 Tahun 1961 tentang Ketentuan-Ketentuan Pokok
+  Mengenai Gabungan Perusahaan Sejenis
+tentang: Ketentuan-Ketentuan Pokok Mengenai Gabungan Perusahaan Sejenis
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76831/pp-no-243-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67823/pp%20no%20243%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_243_1961_1961-12-23
+  kind: asli
+  source: official
+  date: '1961-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_243_1961_1961-12-23.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53d7cd06e559275d95ce3041afc518d76fe9396b1904df6b05d3b45d0243ecf9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-12-23'
+tanggal_berlaku: '1961-12-23'
+lembaran_negara: 'LN. 1961/309,, LL BPHN : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 76831
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67823/pp%20no%20243%20tahun%201961.pdf
+    bpk_file_id: 67823
+    filename: pp no 243 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_243_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53d7cd06e559275d95ce3041afc518d76fe9396b1904df6b05d3b45d0243ecf9
+    bytes: 22998
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

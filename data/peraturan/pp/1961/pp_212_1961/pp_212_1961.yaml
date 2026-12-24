@@ -1,0 +1,79 @@
+id: pp_212_1961
+akn: /akn/id/act/pp/1961/212
+type: pp
+number: '212'
+year: 1961
+title: Peraturan Pemerintah Nomor 212 Tahun 1961 tentang Kedudukan Keuangan Ketua,
+  Wakil Ketua, Anggota Dan Sekretaris Jenderal/Sekretaris Dewan Perancang Nasional
+tentang: Kedudukan Keuangan Ketua, Wakil Ketua, Anggota Dan Sekretaris Jenderal/Sekretaris
+  Dewan Perancang Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75785/pp-no-212-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66537/pp%20no%20212%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_212_1961_1961-06-30
+  kind: asli
+  source: official
+  date: '1961-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_212_1961_1961-06-30.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71451e5d36650fdf04484af95f7cd3c4d9ea054cd7aa90ae7da559410fc3c9f7
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-06-30'
+tanggal_berlaku: '1961-06-30'
+lembaran_negara: 'LN. 1961/253, TLN No. 2297, LL BPHN : 6 HLM'
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 75785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66537/pp%20no%20212%20tahun%201961.pdf
+    bpk_file_id: 66537
+    filename: pp no 212 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_212_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71451e5d36650fdf04484af95f7cd3c4d9ea054cd7aa90ae7da559410fc3c9f7
+    bytes: 32379
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_3_1964
+      citation: PP No. 3 Tahun 1964
+      tentang: Perubahan Dan Tambahan Peraturan Pemerintah No. 212 Tahun 1961 (Lembaran
+        Negara Tahun 1961 No. 253) Tentang Kedudukan Keuangan Ketua, Wakil Ketua,
+        Anggota Dan Sekretaris Jenderal/Sekretaris Dewan Perancang Nasional
+      url: https://peraturan.bpk.go.id/Details/71474/pp-no-3-tahun-1964
+      note: null
+    - id: pp_4_1963
+      citation: PP No. 4 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan-Peraturan Pemerintah No. 208 tahun
+        1961, No. 211 Tahun 1961 dan No. 212 Tahun 1961
+      url: https://peraturan.bpk.go.id/Details/72096/pp-no-4-tahun-1963
+      note: null
+    Mencabut:
+    - id: pp_58_1959
+      citation: PP No. 58 Tahun 1959
+      tentang: Kedudukan Keuangan Ketua, Wakil Ketua, Anggota dan Sekretaris Jenderal/Sekretaris
+        Dewan Perancang Nasional
+      url: https://peraturan.bpk.go.id/Details/76173/pp-no-58-tahun-1959
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_224_1961
+akn: /akn/id/act/pp/1961/224
+type: pp
+number: '224'
+year: 1961
+title: Peraturan Pemerintah Nomor 224 Tahun 1961 tentang Pelaksanaan Pembagian Tanah
+  Dan Pemberian Ganti Kerugian
+tentang: Pelaksanaan Pembagian Tanah Dan Pemberian Ganti Kerugian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76714/pp-no-224-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67646/pp%20no%20224%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_224_1961_1961-09-19
+  kind: asli
+  source: official
+  date: '1961-09-19'
+  date_basis: tanggal_penetapan
+  text: pp_224_1961_1961-09-19.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1988b560d418692cc06259ceef96eabf304206517ec95ed2317dc7278aa2a625
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-09-19'
+tanggal_berlaku: '1961-09-24'
+lembaran_negara: 'LN. 1961/280, TLN No. 2322, LL BPHN : 9 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 76714
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67646/pp%20no%20224%20tahun%201961.pdf
+    bpk_file_id: 67646
+    filename: pp no 224 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_224_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1988b560d418692cc06259ceef96eabf304206517ec95ed2317dc7278aa2a625
+    bytes: 76115
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_41_1964
+      citation: PP No. 41 Tahun 1964
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 224 Tahun 1961 Tentang
+        Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian
+      url: https://peraturan.bpk.go.id/Details/72068/pp-no-41-tahun-1964
+      note: null
+uji_materi: null

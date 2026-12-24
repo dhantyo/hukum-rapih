@@ -1,0 +1,56 @@
+id: pp_4_1962
+akn: /akn/id/act/pp/1962/4
+type: pp
+number: '4'
+year: 1962
+title: Peraturan Pemerintah Nomor 4 Tahun 1962 tentang Pemberian Satyalancana Wira
+  Karya
+tentang: Pemberian Satyalancana Wira Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1962-03-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72345/pp-no-4-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/62825/pp%20no%20004%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1962_1962-03-06
+  kind: asli
+  source: official
+  date: '1962-03-06'
+  date_basis: tanggal_penetapan
+  text: pp_4_1962_1962-03-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6abbf4ea19a4e7cbf1e56b6090908f92a8a04d573100efa41d2c857b77aa0a30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-03-06'
+tanggal_berlaku: '1962-03-06'
+lembaran_negara: 'LN. 1962/No. 13, TLN. No. 2391, LL : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 72345
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62825/pp%20no%20004%20tahun%201962.pdf
+    bpk_file_id: 62825
+    filename: pp no 004 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_4_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6abbf4ea19a4e7cbf1e56b6090908f92a8a04d573100efa41d2c857b77aa0a30
+    bytes: 12726
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

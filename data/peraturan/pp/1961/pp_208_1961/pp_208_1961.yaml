@@ -1,0 +1,70 @@
+id: pp_208_1961
+akn: /akn/id/act/pp/1961/208
+type: pp
+number: '208'
+year: 1961
+title: Peraturan Pemerintah Nomor 208 Tahun 1961 tentang Kedudukan Keuangan Ketua,
+  Wakil Ketua Dan Anggota Majelis Permusyawaratan Rakyat Sementa
+tentang: Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota Majelis Permusyawaratan
+  Rakyat Sementa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75738/pp-no-208-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66479/pp%20no%20208%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_208_1961_1961-06-30
+  kind: asli
+  source: official
+  date: '1961-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_208_1961_1961-06-30.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 188069fcc5b0ae2a19b205aac0df234bf3c1789b3ba99ad75b1bdb7694107187
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-06-30'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/249, TLN No. 2293, LL BPHN : 6 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 75738
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66479/pp%20no%20208%20tahun%201961.pdf
+    bpk_file_id: 66479
+    filename: pp no 208 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_208_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 188069fcc5b0ae2a19b205aac0df234bf3c1789b3ba99ad75b1bdb7694107187
+    bytes: 30838
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_4_1963
+      citation: PP No. 4 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan-Peraturan Pemerintah No. 208 tahun
+        1961, No. 211 Tahun 1961 dan No. 212 Tahun 1961
+      url: https://peraturan.bpk.go.id/Details/72096/pp-no-4-tahun-1963
+      note: null
+    Mencabut:
+    - id: pp_40_1960
+      citation: PP No. 40 Tahun 1960
+      tentang: Kedudukan Keuangan Ketua, Wakil Ketua dan Anggota Majelis Permusyawaratan
+        Rakyat Sementara
+      url: https://peraturan.bpk.go.id/Details/74993/pp-no-40-tahun-1960
+      note: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_234_1961
+akn: /akn/id/act/pp/1961/234
+type: pp
+number: '234'
+year: 1961
+title: Peraturan Pemerintah Nomor 234 Tahun 1961 tentang Perubahan Dan Penambahan
+  Peraturan Pemerintah Nomor 27 Tahun 1954, Tentang Pemberian Porsekot Hari Raya Kepada
+  Pegawai Negeri
+tentang: Perubahan Dan Penambahan Peraturan Pemerintah Nomor 27 Tahun 1954, Tentang
+  Pemberian Porsekot Hari Raya Kepada Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76756/pp-no-234-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67736/pp%20no%20234%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_234_1961_1961-11-06
+  kind: asli
+  source: official
+  date: '1961-11-06'
+  date_basis: tanggal_penetapan
+  text: pp_234_1961_1961-11-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0321ac4e9900a8fbadc1d696981d3048ba1bcdcaa00eabd087b586e96f60a70f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1961-11-06'
+tanggal_berlaku: '1960-03-10'
+lembaran_negara: 'LN. 1961/297, TLN No. 2350, LL BPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67736/pp%20no%20234%20tahun%201961.pdf
+    bpk_file_id: 67736
+    filename: pp no 234 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_234_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0321ac4e9900a8fbadc1d696981d3048ba1bcdcaa00eabd087b586e96f60a70f
+    bytes: 13864
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_27_1954
+      citation: PP No. 27 Tahun 1954
+      tentang: Pemberian Persekot Hari Raya Kepada Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/77492/pp-no-27-tahun-1954
+      note: null
+uji_materi: null

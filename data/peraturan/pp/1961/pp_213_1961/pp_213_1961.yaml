@@ -1,0 +1,62 @@
+id: pp_213_1961
+akn: /akn/id/act/pp/1961/213
+type: pp
+number: '213'
+year: 1961
+title: Peraturan Pemerintah Nomor 213 Tahun 1961 tentang Pembentukan Badan Pimpinan
+  Umum Asuransi Jiwa
+tentang: Pembentukan Badan Pimpinan Umum Asuransi Jiwa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75787/pp-no-213-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66540/pp%20no%20213%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_213_1961_1961-07-12
+  kind: asli
+  source: official
+  date: '1961-07-12'
+  date_basis: tanggal_penetapan
+  text: pp_213_1961_1961-07-12.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0740efd220e1b3df7e5c7b1469aa92c0c4d9cec2a31123117f629258325c899
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-07-12'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/256, LL BPHN : 6 HLM'
+subjek: ASURANSI
+bpk:
+  id: 75787
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66540/pp%20no%20213%20tahun%201961.pdf
+    bpk_file_id: 66540
+    filename: pp no 213 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_213_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0740efd220e1b3df7e5c7b1469aa92c0c4d9cec2a31123117f629258325c899
+    bytes: 21391
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_39_1965
+      citation: PP No. 39 Tahun 1965
+      tentang: Pembubaran Badan Pimpinan Umum Asuransi Kerugian, Asuransi Jiwa Serta
+        Dana Tabungan Dan Asuransi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/71440/pp-no-39-tahun-1965
+      note: null
+uji_materi: null

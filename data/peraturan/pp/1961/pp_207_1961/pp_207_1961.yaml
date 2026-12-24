@@ -1,0 +1,61 @@
+id: pp_207_1961
+akn: /akn/id/act/pp/1961/207
+type: pp
+number: '207'
+year: 1961
+title: Peraturan Pemerintah Nomor 207 Tahun 1961 tentang Kedudukan Keuangan Menteri
+  Pertama, Wakil Menteri Pertama Dan Menteri
+tentang: Kedudukan Keuangan Menteri Pertama, Wakil Menteri Pertama Dan Menteri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75735/pp-no-207-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66475/pp%20no%20207%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_207_1961_1961-06-30
+  kind: asli
+  source: official
+  date: '1961-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_207_1961_1961-06-30.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a7c3419689cb58b3dab2ec075b2b376276f89a3e9ae5d000f14cf778a1a38be
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-06-30'
+tanggal_berlaku: '1961-06-30'
+lembaran_negara: 'LN. 1961/248, TLN No. 2292, LL BPHN : 3 HLM'
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 75735
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66475/pp%20no%20207%20tahun%201961.pdf
+    bpk_file_id: 66475
+    filename: pp no 207 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_207_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a7c3419689cb58b3dab2ec075b2b376276f89a3e9ae5d000f14cf778a1a38be
+    bytes: 17918
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_1967
+      citation: PP No. 17 Tahun 1967
+      tentang: Kedudukan Keuangan Menteri Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70799/pp-no-17-tahun-1967
+      note: null
+uji_materi: null

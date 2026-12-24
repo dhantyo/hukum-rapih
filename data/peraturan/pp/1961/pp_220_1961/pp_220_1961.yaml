@@ -1,0 +1,63 @@
+id: pp_220_1961
+akn: /akn/id/act/pp/1961/220
+type: pp
+number: '220'
+year: 1961
+title: Peraturan Pemerintah Nomor 220 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Perkapalan Alir Menjaya
+tentang: Pendirian Perusahaan Negara Perkapalan Alir Menjaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75877/pp-no-220-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66645/pp%20no%20220%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_220_1961_1961-08-28
+  kind: asli
+  source: official
+  date: '1961-08-28'
+  date_basis: tanggal_penetapan
+  text: pp_220_1961_1961-08-28.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94c114e317cf89ac2595af1d099c6aa2dcda783e002f8d5a2ce66681ad0760e5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-08-28'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/269, LL BPHN : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 75877
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66645/pp%20no%20220%20tahun%201961.pdf
+    bpk_file_id: 66645
+    filename: pp no 220 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_220_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94c114e317cf89ac2595af1d099c6aa2dcda783e002f8d5a2ce66681ad0760e5
+    bytes: 28877
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_28_1979
+      citation: PP No. 28 Tahun 1979
+      tentang: Pembubaran Perusahaan Negara Perkapalan Dan Dok Alirmenjaya Dan Penggabungannya
+        Ke Dalam Perusahaan Perseroan (Persero) PT. Galangan Koja Indonesia
+      url: https://peraturan.bpk.go.id/Details/66826/pp-no-28-tahun-1979
+      note: null
+uji_materi: null

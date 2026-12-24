@@ -1,0 +1,68 @@
+id: pp_6_1962
+akn: /akn/id/act/pp/1962/6
+type: pp
+number: '6'
+year: 1962
+title: Peraturan Pemerintah Nomor 6 Tahun 1962 tentang Perubahan Dan Tambahan Ketentuan
+  Penyelenggaraan Aturan Bea Meterai 1921
+tentang: Perubahan Dan Tambahan Ketentuan Penyelenggaraan Aturan Bea Meterai 1921
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1962-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72350/pp-no-6-tahun-1962
+source_pdf_url: https://peraturan.bpk.go.id/Download/62830/pp%20no%20006%20tahun%201962.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1962_1962-06-30
+  kind: asli
+  source: official
+  date: '1962-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_6_1962_1962-06-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f13df6ad33f226f4a27af796d76316e9ed8d8f531963edf522a8b6af04b3b03
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1962-06-30'
+tanggal_berlaku: '1962-06-30'
+lembaran_negara: 'LN. 1962/No. 32, TLN. No. 2448, LL : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERS, POS, DAN PERIKLANAN - PERLINDUNGAN
+  KONSUMEN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 72350
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62830/pp%20no%20006%20tahun%201962.pdf
+    bpk_file_id: 62830
+    filename: pp no 006 tahun 1962.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1962/pp_6_1962.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f13df6ad33f226f4a27af796d76316e9ed8d8f531963edf522a8b6af04b3b03
+    bytes: 13739
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_1964
+      citation: PP No. 6 Tahun 1964
+      tentang: Tarip Uang Tera
+      url: https://peraturan.bpk.go.id/Details/71477/pp-no-6-tahun-1964
+      note: null
+    Mengubah:
+    - id: pp_9_1960
+      citation: PP No. 9 Tahun 1960
+      tentang: Penambahan Ketentuan Penyelenggaraan "Aturan Bea Meterai 1921"
+      url: https://peraturan.bpk.go.id/Details/74515/pp-no-9-tahun-1960
+      note: null
+uji_materi: null

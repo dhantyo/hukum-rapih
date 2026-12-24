@@ -1,0 +1,56 @@
+id: pp_237_1961
+akn: /akn/id/act/pp/1961/237
+type: pp
+number: '237'
+year: 1961
+title: Peraturan Pemerintah Nomor 237 Tahun 1961 tentang Susunan, Wewenang Dan Tugas
+  Kewajiban Dewan Penempatan Sarjana
+tentang: Susunan, Wewenang Dan Tugas Kewajiban Dewan Penempatan Sarjana
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/78363/pp-no-237-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/69974/pp%20no%20237%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_237_1961_1961-11-29
+  kind: asli
+  source: official
+  date: '1961-11-29'
+  date_basis: tanggal_penetapan
+  text: pp_237_1961_1961-11-29.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6ed778026b85cb7c5d43426571f3a838f7f06cb8c2b0a9f40e2caa803c023a23
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 13->15
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-11-29'
+lembaran_negara: 'LN. 1961/301 , LTN No 2360, LL Kumham : 6 HLM'
+subjek: KETENAGAKERJAAN - PENDIDIKAN
+bpk:
+  id: 78363
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69974/pp%20no%20237%20tahun%201961.pdf
+    bpk_file_id: 69974
+    filename: pp no 237 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_237_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ed778026b85cb7c5d43426571f3a838f7f06cb8c2b0a9f40e2caa803c023a23
+    bytes: 25297
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

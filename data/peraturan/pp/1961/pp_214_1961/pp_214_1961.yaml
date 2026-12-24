@@ -1,0 +1,55 @@
+id: pp_214_1961
+akn: /akn/id/act/pp/1961/214
+type: pp
+number: '214'
+year: 1961
+title: Peraturan Pemerintah Nomor 214 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Asuransi Jiwa Eka Sejahtera
+tentang: Pendirian Perusahaan Negara Asuransi Jiwa Eka Sejahtera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75788/pp-no-214-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66541/pp%20no%20214%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_214_1961_1961-07-12
+  kind: asli
+  source: official
+  date: '1961-07-12'
+  date_basis: tanggal_penetapan
+  text: pp_214_1961_1961-07-12.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 85ec8fa6443d8472aea49933f29d6ea22653f2ff44061be05a7eef835228717c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-07-12'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/257, LL BPHN : 8 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75788
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66541/pp%20no%20214%20tahun%201961.pdf
+    bpk_file_id: 66541
+    filename: pp no 214 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_214_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 85ec8fa6443d8472aea49933f29d6ea22653f2ff44061be05a7eef835228717c
+    bytes: 32000
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

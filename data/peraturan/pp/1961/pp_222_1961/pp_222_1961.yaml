@@ -1,0 +1,62 @@
+id: pp_222_1961
+akn: /akn/id/act/pp/1961/222
+type: pp
+number: '222'
+year: 1961
+title: Peraturan Pemerintah Nomor 222 Tahun 1961 tentang Pembubaran Badan Pengawas
+  Bank-Bank Belanda
+tentang: Pembubaran Badan Pengawas Bank-Bank Belanda
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76706/pp-no-222-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67635/pp%20no%20222%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_222_1961_1961-09-06
+  kind: asli
+  source: official
+  date: '1961-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_222_1961_1961-09-06.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dc19240bed2e0bf54ea85e3a61cb8a1e7d5b48cfd1bffb547ac996f3bd1d7782
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-09-06'
+tanggal_berlaku: '1961-02-01'
+lembaran_negara: 'LN. 1961/277, TLN No. 2319, LL BPHN : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 76706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67635/pp%20no%20222%20tahun%201961.pdf
+    bpk_file_id: 67635
+    filename: pp no 222 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_222_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dc19240bed2e0bf54ea85e3a61cb8a1e7d5b48cfd1bffb547ac996f3bd1d7782
+    bytes: 12947
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_22_1958
+      citation: PP No. 22 Tahun 1958
+      tentang: Penempatan Semua Bank Belanda dibawah Penguasaan Pemerintah Republik
+        Indonesia dan Pembentukan Badan Pengawas Bank-Bank
+      url: https://peraturan.bpk.go.id/Details/76277/pp-no-22-tahun-1958
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_245_1961
+akn: /akn/id/act/pp/1961/245
+type: pp
+number: '245'
+year: 1961
+title: Peraturan Pemerintah Nomor 245 Tahun 1961 tentang Pendirian Badan Pimpinan
+  Umum Pos Dan Telekomunikasi
+tentang: Pendirian Badan Pimpinan Umum Pos Dan Telekomunikasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76833/pp-no-245-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/67825/pp%20no%20245%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_245_1961_1961-12-30
+  kind: asli
+  source: official
+  date: '1961-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_245_1961_1961-12-30.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: df577a8f8eec2ef65ea7adb3c3c91f4860bca1f300b15d24c79ba8fcab1a3f82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-12-30'
+tanggal_berlaku: '1962-01-01'
+lembaran_negara: 'LN. 1961/313,, LL BPHN : 6 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+  - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 76833
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67825/pp%20no%20245%20tahun%201961.pdf
+    bpk_file_id: 67825
+    filename: pp no 245 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_245_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: df577a8f8eec2ef65ea7adb3c3c91f4860bca1f300b15d24c79ba8fcab1a3f82
+    bytes: 16068
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
