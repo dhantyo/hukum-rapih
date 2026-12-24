@@ -29,7 +29,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_30_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2014_2014-04-21.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 018824609f53948c37ecaf0fd0db09fe6ef47acb00b9d3cdaed95812b6f68787
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+    ocr_unknown_rate: 0.0083
 tanggal_pengundangan: '2014-04-23'
 tanggal_berlaku: '2014-04-23'
 lembaran_negara: 'LN.2014/NO.85, LL SETKAB : 4 HLM.'
@@ -79,5 +98,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

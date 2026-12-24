@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_5_2010_2010-01-20
+  kind: asli
+  source: official
+  date: '2010-01-20'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2010_2010-01-20.txt
+  pasal_count: 7
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e769b2e83da75e41c684ad785ad82339d1962315389486b5f43b2a87eab143d0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
 tanggal_berlaku: '2010-01-20'
 lembaran_negara: 'LL SETKAB : 7 HLM'
 subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
@@ -38,5 +52,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

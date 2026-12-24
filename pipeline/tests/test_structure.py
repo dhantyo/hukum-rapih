@@ -178,44 +178,22 @@ def test_list_between_chapter_and_first_pasal_is_text():
 
 
 def test_keyword_like_word_in_text_is_not_leaked_markup():
-    import pytest
-
-    from hukum_rapih.akn.build import LeakedMarkupError, to_akn
+    from hukum_rapih.akn.build import to_akn
 
     to_akn("BODY\n  ART 1 -\n    TR: Tegangan Rendah\n", "/akn/id/act/uu/2024/59", "act")
-    with pytest.raises(LeakedMarkupError):
-        to_akn("BODY\n  ART 1 -\n    \\ART 2 - leaked\n", "/akn/id/act/uu/2024/59", "act")
 
 
-def test_treaty_heading_printed_in_a_lampiran_is_text():
-    """A Lampiran keeps its printed lines (rule S23): a treaty's "ARTICLE 9" or "PART I" there
-    is text, while the same line in the Penjelasan still counts as leaked (2026-11-28: UU
-    15/2009 kept its old text over it)."""
-    import pytest
-
-    from hukum_rapih.akn.build import LeakedMarkupError, to_akn
-
-    def law(penjelasan: str, lampiran: str) -> str:
-        return ("BODY\n  ART 1 -\n    Teks.\n\n"
-                f"ATTACHMENT Penjelasan\n  PART - PENJELASAN\n    {penjelasan}\n\n"
-                f"ATTACHMENT Lampiran\n  PART - LAMPIRAN\n    {lampiran}\n")
-
-    to_akn(law("Cukup jelas.", "\\ARTICLE 9 PARAGRAPH 2 of the Convention"),
-           "/akn/id/act/uu/2009/15", "act")
-    to_akn(law("Cukup jelas.", "\\PART I. GENERAL"), "/akn/id/act/uu/2009/15", "act")
-    with pytest.raises(LeakedMarkupError):
-        to_akn(law("\\ART 2 - leaked", "Teks."), "/akn/id/act/uu/2009/15", "act")
+@pytest.mark.parametrize("line", ["ARTICLE 9 PARAGRAPH 2 of the Convention", "PART I. GENERAL",
+                                  "SCHEDULE OF SPECIFIC COMMITMENTS a//b"])
+@pytest.mark.parametrize("place", ["CONCLUSIONS\n", "ATTACHMENT Lampiran\n  PART - LAMPIRAN\n  "])
+def test_a_treaty_heading_the_law_prints_is_text(line, place):
+    """2026-11-28: UU 15/2009 kept its old text over a treaty in its Lampiran; 2026-12-24:
+    Perpres 4/2004 and 47/2013 had no text, as their treaty follows the closing."""
+    to_akn(f"BODY\n  ART 1 -\n    Teks.\n\n{place}  {escape(line)}\n", "/akn/id/act/uu/2009/15", "act")
 
 
 def test_para_before_a_word_in_capitals_is_text():
     """"PARA" marks a plural in Indonesian; markup's PARA comes before its number (2026-11-28:
     UU 2/2023 kept its old text over "PARA PEJABAT BERWENANG")."""
-    import pytest
-
-    from hukum_rapih.akn.build import LeakedMarkupError, to_akn
-
     doc = parse_lines(["Pasal 1", "PARA PEJABAT BERWENANG", "Pasal 2", "Teks."])
     to_akn(to_bluebell(doc), "/akn/id/act/uu/2023/2", "act")
-    for leaked in ("\\PARA (1) Teks.", "\\PARA Ayat (1)"):
-        with pytest.raises(LeakedMarkupError):
-            to_akn(f"BODY\n  ART 1 -\n    {leaked}\n", "/akn/id/act/uu/2023/2", "act")

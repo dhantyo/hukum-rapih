@@ -13,7 +13,12 @@ get no role.
 - A file boundary is a hard break: no line joins across it.
 - The joined text must open with the law's front matter and its pasal must run on across each
   joint; otherwise the record is flagged and the stored text stays.
-- Until a record is ordered, today's rule applies (`sources/peraturan_bpk.py`, `is_penjelasan`).
+- Until a record is ordered, the file named by the law's citation alone is read, else the first
+  one not named a Penjelasan, then the Penjelasan files (`files_to_read` in
+  `sources/peraturan_bpk.py`; 2026-12-24: BPK lists a Lampiran or a translation first for 18
+  Perpres and PP, and 6 of them showed it as the law).
+- An attachment that is not read and cannot be downloaded (a `.rar`) is left out of the import
+  and does not keep the law from its text (2026-12-24: Perpres 32/2011).
 
 ## Why
 

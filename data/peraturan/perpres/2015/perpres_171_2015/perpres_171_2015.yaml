@@ -23,7 +23,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_171_2015_2015-12-28
+  kind: asli
+  source: official
+  date: '2015-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_171_2015_2015-12-28.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d965c4bc0c75fb759e4b68189bbaf783a97b7e01e8a76f75801ffb48f44e0b70
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9918
+    ocr_unknown_rate: 0.0076
 tanggal_pengundangan: '2015-12-29'
 tanggal_berlaku: '2015-12-29'
 lembaran_negara: 'LN.2015/NO.414, LL SETKAB : 3 HLM'
@@ -57,5 +76,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

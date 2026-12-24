@@ -35,21 +35,19 @@ versions:
   date: '2014-12-01'
   date_basis: tanggal_penetapan
   text: perpres_173_2014_2014-12-01.txt
-  pasal_count: 15
-  parser_version: 39
+  pasal_count: 3
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: 29cd1365f356370e822587abc935a67b72ca1d6f27c7947fa67f6fc6a88bce44
+  pdf_sha256: 06f2c3500c3f456d8c8720f189a6d7ff3168c5fdb77b3c4e6b746aa40c807cc3
   ocr: true
   ocr_engine: indra
-  ocr_fixed: 1
-  ocr_unknown: 20
+  ocr_fixed: 2
+  ocr_unknown: 1
   checks:
     version: 3
-    failed:
-    - name: no_closing_date
-      detail: no date of signing
-    word_coverage: 0.9993
-    ocr_unknown_rate: 0.0065
+    failed: []
+    word_coverage: 0.9939
+    ocr_unknown_rate: 0.0019
 tanggal_pengundangan: '2014-12-03'
 tanggal_berlaku: '2014-12-03'
 lembaran_negara: 'LN.2014/NO.370, LL SETKAB : 4 HLM.'

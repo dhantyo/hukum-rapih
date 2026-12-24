@@ -127,7 +127,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 31)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 32)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

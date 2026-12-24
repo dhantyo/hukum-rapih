@@ -123,6 +123,14 @@ def test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n():
     assert normalise(["PasalI", "PASAL 3", "Pasal12"]) == ["Pasal I", "Pasal 3", "Pasal 12"]
 
 
+def test_a_misread_pasal_heading_does_not_swallow_the_pasal_after_it():
+    """2026-12-24: PP 22/2021's scan reads "Pasai 385" and "Pasai 387", and Pasal 385 to 534
+    became text of 384; its "Fasal 521" and "Fasal 522" did the same."""
+    doc = parse_lines(["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Pasai 2", "Dua.", "Pasal 3", "Tiga.",
+                       "Fasal 4", "Empat.", "Pasal 5", "Lima."])
+    assert [b.label for b in kinds(doc, "pasal")] == [f"Pasal {n}" for n in range(1, 6)]
+
+
 def test_bab_numbered_in_words():                                     # 1950s: "Bab Pertama"
     doc = parse_lines(["Menimbang : a. bahwa x;", "Bab Pertama", "Ketentuan Umum", "Pasal 1", "x.",
                        "Bab Kedua", "Pajak", "Pasal 2", "y."])

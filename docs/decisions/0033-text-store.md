@@ -22,6 +22,11 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   and its version records the copy's hash. The other way round, a record imported from the
   repaired copy (`fetched_from` names its archive.org URL) takes the stored text of BPK's own
   file (`stored_original`; 2026-12-24).
+- The archive unpacks a zip BPK lists and maps each file in it to the zip's URL. For such a file
+  `reparse-bpk` takes the one stored text that opens with the law's number and its Menimbang
+  (`stored_body`; 2026-12-24: Perpres 54/2010, 56/2010, 5/2010).
+- A Word file (the Perpres of 1959, PP 3/1945) is made a PDF by LibreOffice and read like one
+  (`pdf/word.py`; 2026-12-24).
 - The `.txt` holds every printed line of every page, one per line, each page closed by a line
   holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
   finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.lines_of` gives the

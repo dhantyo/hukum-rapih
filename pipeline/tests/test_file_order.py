@@ -125,9 +125,9 @@ def test_a_bad_answer_is_reported_and_left_in_place(tmp_path):
 
 # ---- the join ------------------------------------------------------------------------------
 
-def test_without_an_order_only_the_first_file_not_named_penjelasan_is_read():
+def test_without_an_order_only_the_file_named_by_the_law_itself_is_read():
     # UU 23/1968: BPK lists its Lampiran first, so the law itself was never read
-    assert ids(bpk.files_to_read(record()["bpk"])) == [LAMPIRAN]
+    assert ids(bpk.files_to_read(record()["bpk"])) == [LAW]
 
 
 def test_an_order_is_read_as_given_without_the_skipped_files():
@@ -137,7 +137,7 @@ def test_an_order_is_read_as_given_without_the_skipped_files():
 def test_an_order_that_no_longer_names_every_file_is_set_aside():
     rec = record(file_order=ANSWER)
     rec["bpk"]["files"].append(bpk_file(40, "UU Nomor 1 Tahun 2020 penjelasan.pdf"))  # BPK added one
-    assert ids(bpk.files_to_read(rec["bpk"])) == [LAMPIRAN, 40]                     # today's rule
+    assert ids(bpk.files_to_read(rec["bpk"])) == [LAW, 40]                          # the rule without an order
     assert file_order.needs_order(rec)                                               # queued again
 
 

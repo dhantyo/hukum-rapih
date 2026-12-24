@@ -26,7 +26,26 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_43_2016_2016-05-04
+  kind: asli
+  source: official
+  date: '2016-05-04'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2016_2016-05-04.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 49c04f7ac3c90ae5e56efd0e7a82579ecef2e3518c7983a040c82283885a58a7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+    ocr_unknown_rate: 0.0044
 tanggal_pengundangan: '2016-05-10'
 tanggal_berlaku: '2016-05-10'
 lembaran_negara: 'LN.2016/NO.92, LL SETNEG : 4 HLM'
@@ -61,5 +80,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 39

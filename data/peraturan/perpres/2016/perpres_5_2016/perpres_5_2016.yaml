@@ -39,22 +39,18 @@ versions:
   date_basis: tanggal_penetapan
   text: perpres_5_2016_2016-01-08.txt
   pasal_count: 2
-  parser_version: 39
+  parser_version: 40
   pdf_source: peraturan.bpk.go.id
-  pdf_sha256: cb13f6fd5f259a62c7d72f4f8ce7d6992f1dd947be35d556ed54ad03443012bd
+  pdf_sha256: ff025ceed2a57e35ef82754314e00da5e34b0b48adaa39d48312602e80b3c254
   ocr: true
   ocr_engine: indra
   ocr_fixed: 0
-  ocr_unknown: 6
+  ocr_unknown: 10
   checks:
     version: 3
-    failed:
-    - name: front_matter
-      detail: title followed by BODY
-    - name: no_closing_date
-      detail: no date of signing
-    word_coverage: 0.9972
-    ocr_unknown_rate: 0.0085
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0079
 tanggal_pengundangan: '2016-01-12'
 tanggal_berlaku: '2016-01-12'
 lembaran_negara: 'LN.2016/No.5, bphn.go.id : 4 HLM'

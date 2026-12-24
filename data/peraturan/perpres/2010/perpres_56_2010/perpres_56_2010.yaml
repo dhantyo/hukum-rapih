@@ -30,7 +30,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_56_2010_2010-08-30
+  kind: asli
+  source: official
+  date: '2010-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2010_2010-08-30.txt
+  pasal_count: 3
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f3d9a21ec3ab6c84c566edca82ffbba8a35b195c237bf13813e8c676db252c2b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9946
 tanggal_pengundangan: '2010-08-30'
 tanggal_berlaku: '2010-08-30'
 lembaran_negara: 'LN.2010/NO.104, LL SETKAB : 4 HLM'
@@ -48,6 +62,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-parse_error: 'FileDataError: Failed to open file ''/tmp/tmpdpedwsxq/1.pdf'' as type
-  pdf.'
 parser_version_tried: 39
