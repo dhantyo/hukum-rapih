@@ -72,7 +72,7 @@ class Collections:
             relations = law.relationships
             if law.id in taken or not relations["amended_by"] or relations["amends"]:
                 continue
-            slug = slugify(law.subject or law.id) or law.id
+            slug = slugify(law.subject) or slugify(law.id)
             if slug in slugs:
                 slug = f"{slug}-{law.year}"
             slugs.add(slug)

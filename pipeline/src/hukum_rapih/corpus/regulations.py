@@ -211,7 +211,7 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
     return Regulation(
         id=rec["id"], akn=rec["akn"], type=rec["type"], number=number, year=rec["year"],
         title=title,
-        subject=judul(_CITATION.sub("", rec["tentang"])) if rec["tentang"] else "",
+        subject=_subject(rec["tentang"]),
         subjek=_subjects(rec.get("subjek")),
         status=STRUCK if struck else _status(rec["status"]),
         tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
@@ -228,6 +228,12 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
                         if rel["type"] == "substitution" and rel["confidence"] == "clean"},
         struck=struck,
     )
+
+
+def _subject(tentang: str | None) -> str:
+    """What a law is about, "" when BPK gives no words for it (UU 15/1950: "----------------------")."""
+    subject = judul(_CITATION.sub("", tentang)) if tentang else ""
+    return subject if any(c.isalnum() for c in subject) else ""
 
 
 def _struck(rulings: list[dict] | None) -> Ruling | None:

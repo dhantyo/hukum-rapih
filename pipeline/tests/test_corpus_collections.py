@@ -421,3 +421,12 @@ def test_a_ruling_that_undid_an_amendment_gives_the_text_before_it(tmp_path):
     assert [v["id"] for v in _read(folder, "perubahan")["versions"]] == ["uu_4_2009", "uu_3_2020", ruling]
     compared = json.loads((folder / "comparisons" / f"uu_4_2009...{ruling}.json").read_text())
     assert compared["pasal"] == []                                 # the text as enacted again
+
+
+def test_a_law_whose_subject_is_only_dashes_has_a_collection_named_by_its_number(tmp_path):   # UU 15/1950
+    data = tmp_path / "data"
+    _amended_family(data, AMENDING, order=1)
+    path = data / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    path.write_text(yaml.safe_dump({**yaml.safe_load(path.read_text()), "tentang": "----------------------"}))
+    koleksi = Laws(data).collections.of("uu_4_2009")
+    assert (koleksi.slug, koleksi.name) == ("uu-4-2009", "Undang-Undang Nomor 4 Tahun 2009")
