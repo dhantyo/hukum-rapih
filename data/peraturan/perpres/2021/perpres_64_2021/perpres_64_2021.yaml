@@ -1,0 +1,84 @@
+id: perpres_64_2021
+akn: /akn/id/act/perpres/2021/64
+type: perpres
+number: '64'
+year: 2021
+title: Peraturan Presiden Nomor 64 Tahun 2021 tentang Badan Koordinasi Penanaman Modal
+tentang: Badan Koordinasi Penanaman Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-07-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174379/perpres-no-64-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/167575/Perpres%20Nomor%2064%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_64_2021_2021-07-29
+  kind: asli
+  source: official
+  date: '2021-07-29'
+  date_basis: tanggal_penetapan
+  text: perpres_64_2021_2021-07-29.txt
+  pasal_count: 63
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bb583034726953fd5bad1ce8fd49edb4825e446770de8300b04a3df02f298db8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2021-07-29'
+tanggal_berlaku: '2021-07-29'
+lembaran_negara: 'LN.2021/No.160, jdih.setneg.go.id : 25 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA /
+  BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 174379
+  files:
+  - url: https://peraturan.bpk.go.id/Download/167575/Perpres%20Nomor%2064%20Tahun%202021.pdf
+    bpk_file_id: 167575
+    filename: Perpres Nomor 64 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_64_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bb583034726953fd5bad1ce8fd49edb4825e446770de8300b04a3df02f298db8
+    bytes: 1049269
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_185_2024
+      citation: Perpres No. 185 Tahun 2024
+      tentang: Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/306754/perpres-no-185-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_24_2020
+      citation: PERPRES No. 24 Tahun 2020
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 90 Tahun 2007 tentang
+        Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/131394/perpres-no-24-tahun-2020
+      note: null
+    - id: perpres_86_2012
+      citation: PERPRES No. 86 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 90 Tahun 2007 tentang Badan
+        Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/41331/perpres-no-86-tahun-2012
+      note: null
+    - id: perpres_90_2007
+      citation: PERPRES No. 90 Tahun 2007
+      tentang: Badan Koordinasi Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42141/perpres-no-90-tahun-2007
+      note: null
+uji_materi: null

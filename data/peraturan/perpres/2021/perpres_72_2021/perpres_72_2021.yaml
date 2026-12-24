@@ -1,0 +1,67 @@
+id: perpres_72_2021
+akn: /akn/id/act/perpres/2021/72
+type: perpres
+number: '72'
+year: 2021
+title: Peraturan Presiden Nomor 72 Tahun 2021 tentang Percepatan Penurunan Stunting
+tentang: Percepatan Penurunan Stunting
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174964/perpres-no-72-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168225/Perpres%20Nomor%2072%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2021_2021-08-05
+  kind: asli
+  source: official
+  date: '2021-08-05'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2021_2021-08-05.txt
+  pasal_count: 31
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a5e45c480665a94f7d7947468d84279564f2b3d141a8621856ed849c0056083
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0056
+tanggal_pengundangan: '2021-08-05'
+tanggal_berlaku: '2021-08-05'
+lembaran_negara: 'LN.2021/No.172, jdih.setneg.go.id : 23 hlm.'
+subjek: KESEHATAN - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN
+  / DEWAN / STAF KHUSUS / TIM / PANITIA - KEBIJAKAN PEMERINTAH - KELUARGA, PERLINDUNGAN
+  ANAK, PEREMPUAN / WANITA
+bpk:
+  id: 174964
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168225/Perpres%20Nomor%2072%20Tahun%202021.pdf
+    bpk_file_id: 168225
+    filename: Perpres Nomor 72 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_72_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a5e45c480665a94f7d7947468d84279564f2b3d141a8621856ed849c0056083
+    bytes: 2539036
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_42_2013
+      citation: PERPRES No. 42 Tahun 2013
+      tentang: Gerakan Nasional Percepatan Perbaikan Gizi
+      url: https://peraturan.bpk.go.id/Details/41412/perpres-no-42-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: perpres_67_2021
+akn: /akn/id/act/perpres/2021/67
+type: perpres
+number: '67'
+year: 2021
+title: Peraturan Presiden Nomor 67 Tahun 2021 tentang Penanggulangan Tuberkulosis
+tentang: Penanggulangan Tuberkulosis
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174557/perpres-no-67-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/167753/Perpres%20Nomor%2067%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_67_2021_2021-08-02
+  kind: asli
+  source: official
+  date: '2021-08-02'
+  date_basis: tanggal_penetapan
+  text: perpres_67_2021_2021-08-02.txt
+  pasal_count: 33
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d6935f21f655900c328d45f9a8f4d794c3ae3861b6fa9844c1ec3b0fcf83b517
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 73
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2021-08-02'
+tanggal_berlaku: '2021-08-02'
+lembaran_negara: 'LN.2021/No.166, jdih.setneg.go.id : 27 hlm.'
+subjek: KESEHATAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 174557
+  files:
+  - url: https://peraturan.bpk.go.id/Download/167753/Perpres%20Nomor%2067%20Tahun%202021.pdf
+    bpk_file_id: 167753
+    filename: Perpres Nomor 67 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_67_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d6935f21f655900c328d45f9a8f4d794c3ae3861b6fa9844c1ec3b0fcf83b517
+    bytes: 3840272
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

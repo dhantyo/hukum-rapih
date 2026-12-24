@@ -1,0 +1,61 @@
+id: perpres_83_2021
+akn: /akn/id/act/perpres/2021/83
+type: perpres
+number: '83'
+year: 2021
+title: Peraturan Presiden Nomor 83 Tahun 2021 tentang Pencantuman dan Pemanfaatan
+  Nomor Induk Kependudukan dan/atau Nomor Pokok Wajib Pajak dalam Pelayanan Publik
+tentang: Pencantuman dan Pemanfaatan Nomor Induk Kependudukan dan/atau Nomor Pokok
+  Wajib Pajak dalam Pelayanan Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/178085/perpres-no-83-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/171470/Perpres%20Nomor%2083%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2021_2021-09-09
+  kind: asli
+  source: official
+  date: '2021-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2021_2021-09-09.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 01acea04c67f03e6ec10cf24ce3b84778dbab439a7b4e1dfcb43abfdfe611303
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0047
+tanggal_pengundangan: '2021-09-09'
+tanggal_berlaku: '2021-09-09'
+lembaran_negara: 'LN.2021/No.209, jdih.setneg.go.id : 8 hlm.'
+subjek: PERIZINAN, PELAYANAN PUBLIK - PERPAJAKAN
+bpk:
+  id: 178085
+  files:
+  - url: https://peraturan.bpk.go.id/Download/171470/Perpres%20Nomor%2083%20Tahun%202021.pdf
+    bpk_file_id: 171470
+    filename: Perpres Nomor 83 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_83_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 01acea04c67f03e6ec10cf24ce3b84778dbab439a7b4e1dfcb43abfdfe611303
+    bytes: 421233
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

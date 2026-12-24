@@ -1,0 +1,73 @@
+id: perpres_77_2021
+akn: /akn/id/act/perpres/2021/77
+type: perpres
+number: '77'
+year: 2021
+title: Peraturan Presiden Nomor 77 Tahun 2021 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 60 Tahun 2012 tentang Wakil Menteri
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 60 Tahun 2012 tentang Wakil
+  Menteri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175825/perpres-no-77-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/169137/Perpres%20Nomor%2077%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2021_2021-08-19
+  kind: asli
+  source: official
+  date: '2021-08-19'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2021_2021-08-19.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4be56416848e2698ef0f33a3cbe8b2aa88bdf5b79d5defd5bb52827311be6f88
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2021-08-19'
+tanggal_berlaku: '2021-08-19'
+lembaran_negara: 'LN.2021/No.187, jdih.setneg.go.id : 4 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 175825
+  files:
+  - url: https://peraturan.bpk.go.id/Download/169137/Perpres%20Nomor%2077%20Tahun%202021.pdf
+    bpk_file_id: 169137
+    filename: Perpres Nomor 77 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_77_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4be56416848e2698ef0f33a3cbe8b2aa88bdf5b79d5defd5bb52827311be6f88
+    bytes: 220137
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_134_2014
+      citation: PERPRES No. 134 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 60 Tahun 2012 tentang Wakil
+        Menteri
+      url: https://peraturan.bpk.go.id/Details/41634/perpres-no-134-tahun-2014
+      note: null
+    - id: perpres_60_2012
+      citation: PERPRES No. 60 Tahun 2012
+      tentang: Wakil Menteri
+      url: https://peraturan.bpk.go.id/Details/41304/perpres-no-60-tahun-2012
+      note: null
+uji_materi: null

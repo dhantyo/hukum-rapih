@@ -1,0 +1,70 @@
+id: perpres_60_2021
+akn: /akn/id/act/perpres/2021/60
+type: perpres
+number: '60'
+year: 2021
+title: Peraturan Presiden Nomor 60 Tahun 2021 tentang Penyelamatan Danau Prioritas
+  Nasional
+tentang: Penyelamatan Danau Prioritas Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/171165/perpres-no-60-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/164328/Perpres%20Nomor%2060%20Tahun%202021.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_60_2021_2021-06-22
+  kind: asli
+  source: official
+  date: '2021-06-22'
+  date_basis: tanggal_penetapan
+  text: perpres_60_2021_2021-06-22.txt
+  pasal_count: 21
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ccbf68ab55e008d9cb48be9d652b09a8f92efe054df5670cd7665d17fa2033fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-06-30'
+tanggal_berlaku: '2021-06-30'
+lembaran_negara: 'LN.2021/No.143, jdih.setkab.go.id : 14 hlm.'
+subjek: LINGKUNGAN HIDUP - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE
+  / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - SUMBER DAYA ALAM - AIR, SISTEM PENYEDIAAN
+  AIR MINUM
+bpk:
+  id: 171165
+  files:
+  - url: https://peraturan.bpk.go.id/Download/164328/Perpres%20Nomor%2060%20Tahun%202021.PDF
+    bpk_file_id: 164328
+    filename: Perpres Nomor 60 Tahun 2021.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_60_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ccbf68ab55e008d9cb48be9d652b09a8f92efe054df5670cd7665d17fa2033fb
+    bytes: 1962240
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/164358/Perpres%20Nomor%2060%20Tahun%202021%20-%20Lampiran(1).pdf
+    bpk_file_id: 164358
+    filename: Perpres Nomor 60 Tahun 2021 - Lampiran(1).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_60_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6806cb2c799e12144378270b7ab23049dd537ea6b82edfe76759bca3cc6ecbd6
+    bytes: 11900474
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

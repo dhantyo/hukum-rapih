@@ -1,0 +1,61 @@
+id: perpres_94_2021
+akn: /akn/id/act/perpres/2021/94
+type: perpres
+number: '94'
+year: 2021
+title: Peraturan Presiden Nomor 94 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Widyaprada
+tentang: Tunjangan Jabatan Fungsional Widyaprada
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/181811/perpres-no-94-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/175211/Perpres%20Nomor%2094%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2021_2021-10-07
+  kind: asli
+  source: official
+  date: '2021-10-07'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2021_2021-10-07.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c01416309941ed71a27b4053b9ceb2a37550fcc9c384d703399928a2b9f8e41b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.043
+tanggal_pengundangan: '2021-10-07'
+tanggal_berlaku: '2021-10-07'
+lembaran_negara: 'LN.2021/No.235, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 181811
+  files:
+  - url: https://peraturan.bpk.go.id/Download/175211/Perpres%20Nomor%2094%20Tahun%202021.pdf
+    bpk_file_id: 175211
+    filename: Perpres Nomor 94 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_94_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c01416309941ed71a27b4053b9ceb2a37550fcc9c384d703399928a2b9f8e41b
+    bytes: 345513
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_61_2021
+akn: /akn/id/act/perpres/2021/61
+type: perpres
+number: '61'
+year: 2021
+title: Peraturan Presiden Nomor 61 Tahun 2021 tentang Universitas Islam Negeri Datokarama
+  Palu
+tentang: Universitas Islam Negeri Datokarama Palu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-07-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/172515/perpres-no-61-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/165690/Pepres%20Nomor%2061%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2021_2021-07-08
+  kind: asli
+  source: official
+  date: '2021-07-08'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2021_2021-07-08.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27a935e3b523cdfa3a52209e92614d41c6374496702bd03ced48da8ddf975b56
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.0278
+tanggal_pengundangan: '2021-07-12'
+tanggal_berlaku: '2021-07-12'
+lembaran_negara: 'LN.2021/No.153, jdih.setkab.go.id : 5 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 172515
+  files:
+  - url: https://peraturan.bpk.go.id/Download/165690/Pepres%20Nomor%2061%20Tahun%202021.pdf
+    bpk_file_id: 165690
+    filename: Pepres Nomor 61 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_61_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27a935e3b523cdfa3a52209e92614d41c6374496702bd03ced48da8ddf975b56
+    bytes: 415126
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_51_2013
+      citation: PERPRES No. 51 Tahun 2013
+      tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Palu Menjadi Institut Agama
+        Islam Negeri Palu
+      url: https://peraturan.bpk.go.id/Details/41421/perpres-no-51-tahun-2013
+      note: null
+uji_materi: null

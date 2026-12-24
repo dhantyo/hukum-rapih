@@ -1,0 +1,62 @@
+id: perpres_68_2021
+akn: /akn/id/act/perpres/2021/68
+type: perpres
+number: '68'
+year: 2021
+title: Peraturan Presiden Nomor 68 Tahun 2021 tentang Pemberian Persetujuan Presiden
+  terhadap Rancangan Peraturan Menteri/Kepala Lembaga
+tentang: Pemberian Persetujuan Presiden terhadap Rancangan Peraturan Menteri/Kepala
+  Lembaga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-08-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174970/perpres-no-68-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168231/Perpres%20Nomor%2068%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_68_2021_2021-08-02
+  kind: asli
+  source: official
+  date: '2021-08-02'
+  date_basis: tanggal_penetapan
+  text: perpres_68_2021_2021-08-02.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 284faccd88a58bec34366b82b54ac837302a0f30764b8a7e1f45bde88f40db75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2021-08-06'
+tanggal_berlaku: '2021-08-06'
+lembaran_negara: 'LN.2021/No.173, peraturan.go.id : 6 hlm.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 174970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168231/Perpres%20Nomor%2068%20Tahun%202021.pdf
+    bpk_file_id: 168231
+    filename: Perpres Nomor 68 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_68_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 284faccd88a58bec34366b82b54ac837302a0f30764b8a7e1f45bde88f40db75
+    bytes: 125309
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_148_2024
+      citation: Perpres No. 148 Tahun 2024
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/306600/perpres-no-148-tahun-2024
+      note: null
+uji_materi: null

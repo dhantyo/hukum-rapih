@@ -1,0 +1,90 @@
+id: perpres_53_2021
+akn: /akn/id/act/perpres/2021/53
+type: perpres
+number: '53'
+year: 2021
+title: Peraturan Presiden Nomor 53 Tahun 2021 tentang Rencana Aksi Nasional Hak Asasi
+  Manusia Tahun 2021 - 2025
+tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2021 - 2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/169291/perpres-no-53-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/162388/Perpres%20Nomor%2053%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2021_2021-06-08
+  kind: asli
+  source: official
+  date: '2021-06-08'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2021_2021-06-08.txt
+  pasal_count: 11
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e86c11810206a18dd31f366e085ba4cbbe53470d63074e1eb33a38f1b6115752
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0242
+tanggal_pengundangan: '2021-06-08'
+tanggal_berlaku: '2021-06-08'
+lembaran_negara: 'LN.2021/No.135, jdih.setkab.go.id : 6 hlm.'
+subjek: HAK ASASI MANUSIA - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE
+  / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN DAN
+  RENCANA KERJA
+bpk:
+  id: 169291
+  files:
+  - url: https://peraturan.bpk.go.id/Download/162388/Perpres%20Nomor%2053%20Tahun%202021.pdf
+    bpk_file_id: 162388
+    filename: Perpres Nomor 53 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_53_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e86c11810206a18dd31f366e085ba4cbbe53470d63074e1eb33a38f1b6115752
+    bytes: 461587
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/162389/Perpres%20Nomor%2053%20Tahun%202021%20-%20Lampiran%20I.pdf
+    bpk_file_id: 162389
+    filename: Perpres Nomor 53 Tahun 2021 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_53_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5adf4e8bdd85344eb2c8033fbccecc4eff034b4e7326ee28c501fe454d804cb
+    bytes: 648503
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/162390/Perpres%20Nomor%2053%20Tahun%202021%20-%20Lampiran%20II.pdf
+    bpk_file_id: 162390
+    filename: Perpres Nomor 53 Tahun 2021 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_53_2021_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b1f9c5338e6ea6fe7c6b7e59df7c15768a125926300132299f66894cae23d2d
+    bytes: 1918098
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_33_2018
+      citation: PERPRES No. 33 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana
+        Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+      url: https://peraturan.bpk.go.id/Details/73951/perpres-no-33-tahun-2018
+      note: null
+    - id: perpres_75_2015
+      citation: PERPRES No. 75 Tahun 2015
+      tentang: Rencana Aksi Nasional Hak Asasi Manusia Tahun 2015-2019
+      url: https://peraturan.bpk.go.id/Details/41819/perpres-no-75-tahun-2015
+      note: null
+uji_materi: null

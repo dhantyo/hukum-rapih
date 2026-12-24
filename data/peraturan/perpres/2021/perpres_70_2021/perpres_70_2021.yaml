@@ -1,0 +1,70 @@
+id: perpres_70_2021
+akn: /akn/id/act/perpres/2021/70
+type: perpres
+number: '70'
+year: 2021
+title: Peraturan Presiden Nomor 70 Tahun 2021 tentang Perubahan atas Peraturan Presiden
+  Nomor 104 Tahun 2007 tentang Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied
+  Petroleum Gas Tabung 3 Kilogram
+tentang: Perubahan atas Peraturan Presiden Nomor 104 Tahun 2007 tentang Penyediaan,
+  Pendistribusian, dan Penetapan Harga Liquefied Petroleum Gas Tabung 3 Kilogram
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174748/perpres-no-70-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/167977/Perpres%20Nomor%2070%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2021_2021-08-03
+  kind: asli
+  source: official
+  date: '2021-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2021_2021-08-03.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9cbb5c68ff79d04a258598313a0ef584dd72385159b9c6cf58a4aae45e60dcc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2021-08-03'
+tanggal_berlaku: '2021-08-03'
+lembaran_negara: 'LN.2021/No.170, jdih.setneg.go.id : 6 hlm.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN,
+  DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 174748
+  files:
+  - url: https://peraturan.bpk.go.id/Download/167977/Perpres%20Nomor%2070%20Tahun%202021.pdf
+    bpk_file_id: 167977
+    filename: Perpres Nomor 70 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_70_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9cbb5c68ff79d04a258598313a0ef584dd72385159b9c6cf58a4aae45e60dcc
+    bytes: 370488
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_104_2007
+      citation: PERPRES No. 104 Tahun 2007
+      tentang: Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied Petroleum
+        Gas Tabung 3 Kilogram
+      url: https://peraturan.bpk.go.id/Details/42150/perpres-no-104-tahun-2007
+      note: null
+uji_materi: null

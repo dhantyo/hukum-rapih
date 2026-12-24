@@ -1,0 +1,72 @@
+id: perpres_80_2021
+akn: /akn/id/act/perpres/2021/80
+type: perpres
+number: '80'
+year: 2021
+title: Peraturan Presiden Nomor 80 Tahun 2021 tentang Kementerian Perencanaan Pembangunan
+  Nasional
+tentang: Kementerian Perencanaan Pembangunan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/176798/perpres-no-80-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/170147/Perpres%20Nomor%2080%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2021_2021-08-31
+  kind: asli
+  source: official
+  date: '2021-08-31'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2021_2021-08-31.txt
+  pasal_count: 28
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a71d2e58eef922261a785c8a57dec9457ff6e60f0836c130c81f5a3667c86b4f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2021-08-31'
+tanggal_berlaku: '2021-08-31'
+lembaran_negara: 'LN.2021/No.204, jdih.setneg.go.id : 11 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 176798
+  files:
+  - url: https://peraturan.bpk.go.id/Download/170147/Perpres%20Nomor%2080%20Tahun%202021.pdf
+    bpk_file_id: 170147
+    filename: Perpres Nomor 80 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_80_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a71d2e58eef922261a785c8a57dec9457ff6e60f0836c130c81f5a3667c86b4f
+    bytes: 536276
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_194_2024
+      citation: Perpres No. 194 Tahun 2024
+      tentang: Kementerian Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/306937/perpres-no-194-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_65_2015
+      citation: PERPRES No. 65 Tahun 2015
+      tentang: Kementerian Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/41804/perpres-no-65-tahun-2015
+      note: null
+uji_materi: null

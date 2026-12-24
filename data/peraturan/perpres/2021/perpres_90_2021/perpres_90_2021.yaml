@@ -1,0 +1,75 @@
+id: perpres_90_2021
+akn: /akn/id/act/perpres/2021/90
+type: perpres
+number: '90'
+year: 2021
+title: Peraturan Presiden Nomor 90 Tahun 2021 tentang Pengesahan Persetujuan Perdagangan
+  Preferensial antara Pemerintah Republik Indonesia dan Pemerintah Republik Mozambik
+  (Preferential Trade Agreement Between the Government of the Republic of Indonesia
+  and the Government of the Republic of Mozambique)
+tentang: Pengesahan Persetujuan Perdagangan Preferensial antara Pemerintah Republik
+  Indonesia dan Pemerintah Republik Mozambik (Preferential Trade Agreement Between
+  the Government of the Republic of Indonesia and the Government of the Republic of
+  Mozambique)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/184677/perpres-no-90-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/178114/Perpres%20Nomor%2090%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_90_2021_2021-10-06
+  kind: asli
+  source: official
+  date: '2021-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_90_2021_2021-10-06.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a354d02d77fa5a71c40b1a59f7dc8f44bcbc100ebf9f4194111d7766b160b223
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0196
+tanggal_pengundangan: '2021-10-06'
+tanggal_berlaku: '2021-10-06'
+lembaran_negara: 'LN.2021/No.229, jdih.setneg.go.id : 4 hlm.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - HUBUNGAN INTERNASIONAL
+  / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 184677
+  files:
+  - url: https://peraturan.bpk.go.id/Download/178114/Perpres%20Nomor%2090%20Tahun%202021.pdf
+    bpk_file_id: 178114
+    filename: Perpres Nomor 90 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_90_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a354d02d77fa5a71c40b1a59f7dc8f44bcbc100ebf9f4194111d7766b160b223
+    bytes: 164533
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/178115/Perpres%20Nomor%2090%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 178115
+    filename: Perpres Nomor 90 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_90_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbeaef0ec05a4c61e41f541c3e7f18fc51788835ed6d67e2e22cba8aebd922f6
+    bytes: 11032027
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

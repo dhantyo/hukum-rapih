@@ -1,0 +1,60 @@
+id: perpres_89_2021
+akn: /akn/id/act/perpres/2021/89
+type: perpres
+number: '89'
+year: 2021
+title: Peraturan Presiden Nomor 89 Tahun 2021 tentang Penyelenggaraan Mal Pelayanan
+  Publik
+tentang: Penyelenggaraan Mal Pelayanan Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/178103/perpres-no-89-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/171488/Perpres%20Nomor%2089%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_89_2021_2021-09-15
+  kind: asli
+  source: official
+  date: '2021-09-15'
+  date_basis: tanggal_penetapan
+  text: perpres_89_2021_2021-09-15.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 99a37c6969549d76f2cf67279aab04bdc7bb9b73d32cbc3b5c08bb81d96b5e4c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2021-09-15'
+tanggal_berlaku: '2021-09-15'
+lembaran_negara: 'LN.2021/No.222, jdih.setneg.go.id : 11 hlm.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 178103
+  files:
+  - url: https://peraturan.bpk.go.id/Download/171488/Perpres%20Nomor%2089%20Tahun%202021.pdf
+    bpk_file_id: 171488
+    filename: Perpres Nomor 89 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_89_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 99a37c6969549d76f2cf67279aab04bdc7bb9b73d32cbc3b5c08bb81d96b5e4c
+    bytes: 438583
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

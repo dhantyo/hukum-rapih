@@ -1,0 +1,69 @@
+id: perpres_87_2021
+akn: /akn/id/act/perpres/2021/87
+type: perpres
+number: '87'
+year: 2021
+title: Peraturan Presiden Nomor 87 Tahun 2021 tentang Percepatan Pembangunan Kawasan
+  Rebana dan Kawasan Jawa Barat Bagian Selatan
+tentang: Percepatan Pembangunan Kawasan Rebana dan Kawasan Jawa Barat Bagian Selatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/179928/perpres-no-87-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/173321/Perpres%20Nomor%2087%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2021_2021-09-09
+  kind: asli
+  source: official
+  date: '2021-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2021_2021-09-09.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7a8e4667daad0c2358b05d63a001776fa398672982531dfa9f18204479ad4fe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2021-09-10'
+tanggal_berlaku: '2021-09-10'
+lembaran_negara: 'LN.2021/No.215, jdih.setneg.go.id : 7 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENANAMAN MODAL
+  DAN INVESTASI - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN
+bpk:
+  id: 179928
+  files:
+  - url: https://peraturan.bpk.go.id/Download/173321/Perpres%20Nomor%2087%20Tahun%202021.pdf
+    bpk_file_id: 173321
+    filename: Perpres Nomor 87 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_87_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7a8e4667daad0c2358b05d63a001776fa398672982531dfa9f18204479ad4fe
+    bytes: 1816157
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/173324/Perpres%20Nomor%2087%20Tahun%202021%20-%20Lampiran-.pdf
+    bpk_file_id: 173324
+    filename: Perpres Nomor 87 Tahun 2021 - Lampiran-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_87_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d4159f001626a911f4ff194260133e8d5efb5a91133a20506d94741eb1da307
+    bytes: 5758883
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

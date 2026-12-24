@@ -1,0 +1,67 @@
+id: perpres_99_2021
+akn: /akn/id/act/perpres/2021/99
+type: perpres
+number: '99'
+year: 2021
+title: Peraturan Presiden Nomor 99 Tahun 2021 tentang Tunjangan Jabatan Fungsional
+  Penyuluh Keluarga Berencana
+tentang: Tunjangan Jabatan Fungsional Penyuluh Keluarga Berencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/187125/perpres-no-99-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/180702/Perpres%20Nomor%2099%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2021_2021-11-09
+  kind: asli
+  source: official
+  date: '2021-11-09'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2021_2021-11-09.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3cea99bab7e7e807a72023c4049af059087d8d8d02629d97ac5b2f5a79f572f9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0074
+tanggal_pengundangan: '2021-11-09'
+tanggal_berlaku: '2021-11-09'
+lembaran_negara: 'LN.2021/No.250, jdih.setneg.go.id : 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 187125
+  files:
+  - url: https://peraturan.bpk.go.id/Download/180702/Perpres%20Nomor%2099%20Tahun%202021.pdf
+    bpk_file_id: 180702
+    filename: Perpres Nomor 99 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_99_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3cea99bab7e7e807a72023c4049af059087d8d8d02629d97ac5b2f5a79f572f9
+    bytes: 242231
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_26_2014
+      citation: PERPRES No. 26 Tahun 2014
+      tentang: Tunjangan Jabatan Fungsional Penyuluh Keluarga Berencana
+      url: https://peraturan.bpk.go.id/Details/41512/perpres-no-26-tahun-2014
+      note: null
+uji_materi: null

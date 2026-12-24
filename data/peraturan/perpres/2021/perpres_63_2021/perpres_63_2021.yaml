@@ -1,0 +1,65 @@
+id: perpres_63_2021
+akn: /akn/id/act/perpres/2021/63
+type: perpres
+number: '63'
+year: 2021
+title: Peraturan Presiden Nomor 63 Tahun 2021 tentang Kementerian Investasi
+tentang: Kementerian Investasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-07-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174377/perpres-no-63-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/167573/Perpres%20Nomor%2063%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2021_2021-07-29
+  kind: asli
+  source: official
+  date: '2021-07-29'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2021_2021-07-29.txt
+  pasal_count: 26
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da97bcaad59257b9779fca66af3f6ba09b14c5e25440a815df9c78611fd15f2a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2021-07-29'
+tanggal_berlaku: '2021-07-29'
+lembaran_negara: 'LN.2021/No.159, jdih.setneg.go.id : 10 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 174377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/167573/Perpres%20Nomor%2063%20Tahun%202021.pdf
+    bpk_file_id: 167573
+    filename: Perpres Nomor 63 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_63_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da97bcaad59257b9779fca66af3f6ba09b14c5e25440a815df9c78611fd15f2a
+    bytes: 404163
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_184_2024
+      citation: Perpres No. 184 Tahun 2024
+      tentang: Kementerian Investasi dan Hilirasi
+      url: https://peraturan.bpk.go.id/Details/306781/perpres-no-184-tahun-2024
+      note: null
+uji_materi: null

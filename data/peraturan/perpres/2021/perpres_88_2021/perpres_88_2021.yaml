@@ -1,0 +1,59 @@
+id: perpres_88_2021
+akn: /akn/id/act/perpres/2021/88
+type: perpres
+number: '88'
+year: 2021
+title: Peraturan Presiden Nomor 88 Tahun 2021 tentang Strategi Nasional Kelanjutusiaan
+tentang: Strategi Nasional Kelanjutusiaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/178090/perpres-no-88-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/171475/Perpres%20Nomor%2088%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2021_2021-09-14
+  kind: asli
+  source: official
+  date: '2021-09-14'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2021_2021-09-14.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aced185631632a4eda6d6f2630ad2f1411c50db59bda8769a37fa2a817cf4f06
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 36
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+    ocr_unknown_rate: 0.0317
+tanggal_pengundangan: '2021-09-15'
+tanggal_berlaku: '2021-09-15'
+lembaran_negara: 'LN.2021/No.221, jdih.setneg.go.id : 10 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 178090
+  files:
+  - url: https://peraturan.bpk.go.id/Download/171475/Perpres%20Nomor%2088%20Tahun%202021.pdf
+    bpk_file_id: 171475
+    filename: Perpres Nomor 88 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_88_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aced185631632a4eda6d6f2630ad2f1411c50db59bda8769a37fa2a817cf4f06
+    bytes: 1663913
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

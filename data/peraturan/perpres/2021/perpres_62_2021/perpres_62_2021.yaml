@@ -1,0 +1,79 @@
+id: perpres_62_2021
+akn: /akn/id/act/perpres/2021/62
+type: perpres
+number: '62'
+year: 2021
+title: Peraturan Presiden Nomor 62 Tahun 2021 tentang Kementerian Pendidikan, Kebudayaan,
+  Riset, dan Teknologi
+tentang: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-07-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/173504/perpres-no-62-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/166697/Perpres%20Nomor%2062%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2021_2021-07-15
+  kind: asli
+  source: official
+  date: '2021-07-15'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2021_2021-07-15.txt
+  pasal_count: 53
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5576c0bb2b22c39abf88527122751efb68da81f5c069c50d7a7e25a2b6e8b29
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2021-07-16'
+tanggal_berlaku: '2021-07-16'
+lembaran_negara: 'LN.2021/No.156, jdih.setkab.go.id : 26 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN - PENDIDIKAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 173504
+  files:
+  - url: https://peraturan.bpk.go.id/Download/166697/Perpres%20Nomor%2062%20Tahun%202021.pdf
+    bpk_file_id: 166697
+    filename: Perpres Nomor 62 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_62_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5576c0bb2b22c39abf88527122751efb68da81f5c069c50d7a7e25a2b6e8b29
+    bytes: 1119440
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_188_2024
+      citation: Perpres No. 188 Tahun 2024
+      tentang: Kementerian Pendidikan Dasar dan Menengah
+      url: https://peraturan.bpk.go.id/Details/306926/perpres-no-188-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_82_2019
+      citation: PERPRES No. 82 Tahun 2019
+      tentang: Kementerian Pendidikan dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/127675/perpres-no-82-tahun-2019
+      note: null
+    - id: null
+      citation: Peraturan Presiden Nomor 50 Tahun 2020 tentang Kementerian Riset dan
+        Teknologi
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

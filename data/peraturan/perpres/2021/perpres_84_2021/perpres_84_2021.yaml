@@ -1,0 +1,68 @@
+id: perpres_84_2021
+akn: /akn/id/act/perpres/2021/84
+type: perpres
+number: '84'
+year: 2021
+title: Peraturan Presiden Nomor 84 Tahun 2021 tentang Rencana Induk Destinasi Pariwisata
+  Nasional Lombok-Gili Tramena Tahun 2020-2044
+tentang: Rencana Induk Destinasi Pariwisata Nasional Lombok-Gili Tramena Tahun 2020-2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/188972/perpres-no-84-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/182641/Perpres%20Nomor%2084%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2021_2021-09-09
+  kind: asli
+  source: official
+  date: '2021-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2021_2021-09-09.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f249aece9a61ef423dca778b36a99ab95832a2b79406f2dfbeea2ae069b1b6f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 71
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0496
+tanggal_pengundangan: '2021-09-09'
+tanggal_berlaku: '2021-09-09'
+lembaran_negara: 'LN.2021/No.210, jdih.setneg.go.id : 8 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 188972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/182641/Perpres%20Nomor%2084%20Tahun%202021.pdf
+    bpk_file_id: 182641
+    filename: Perpres Nomor 84 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_84_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f249aece9a61ef423dca778b36a99ab95832a2b79406f2dfbeea2ae069b1b6f
+    bytes: 485501
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/182642/Perpres%20Nomor%2084%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 182642
+    filename: Perpres Nomor 84 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_84_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de4f0977524a337761d6b0544ed35f0fd3f362bdaad8053c4ceb691bc5ce4dde
+    bytes: 11499316
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

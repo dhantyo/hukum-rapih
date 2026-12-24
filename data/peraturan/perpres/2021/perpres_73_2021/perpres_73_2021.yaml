@@ -1,0 +1,91 @@
+id: perpres_73_2021
+akn: /akn/id/act/perpres/2021/73
+type: perpres
+number: '73'
+year: 2021
+title: Peraturan Presiden Nomor 73 Tahun 2021 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 53 Tahun 2012 tentang Kewajiban Pelayanan Publik dan Subsidi Angkutan
+  Perintis Bidang Perkeretaapian, Biaya Penggunaan Prasarana Perkeretaapian Milik
+  Negara, Serta Perawatan dan Pengoperasian Prasarana Perkeretaapian Milik Negara
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 53 Tahun 2012 tentang Kewajiban
+  Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian, Biaya Penggunaan
+  Prasarana Perkeretaapian Milik Negara, Serta Perawatan dan Pengoperasian Prasarana
+  Perkeretaapian Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175137/perpres-no-73-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168412/Perpres%20Nomor%2073%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2021_2021-08-10
+  kind: asli
+  source: official
+  date: '2021-08-10'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2021_2021-08-10.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab530fe89fe2ea401b32ffe771740335871edf6874e8b9e2e3076dd39db77ad3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2021-08-10'
+tanggal_berlaku: '2021-08-10'
+lembaran_negara: 'LN.2021/No.180, jdih.setneg.go.id : 8 hlm.'
+subjek: BUMN - TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK - SUBSIDI,
+  PSO
+bpk:
+  id: 175137
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168412/Perpres%20Nomor%2073%20Tahun%202021.pdf
+    bpk_file_id: 168412
+    filename: Perpres Nomor 73 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_73_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab530fe89fe2ea401b32ffe771740335871edf6874e8b9e2e3076dd39db77ad3
+    bytes: 415140
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_33_2024
+      citation: PERPRES No. 33 Tahun 2024
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 53 Tahun 2012 tentang
+        Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian,
+        Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, serta Perawatan dan
+        Pengoperasian Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/278464/perpres-no-33-tahun-2024
+      note: null
+    Mengubah:
+    - id: perpres_124_2015
+      citation: PERPRES No. 124 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 53 Tahun 2012 tentang Kewajiban
+        Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian, Biaya
+        Penggunaan Prasarana Perkeretaapian Milik Negara, Serta Perawatan dan Pengoperasian
+        Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/41880/perpres-no-124-tahun-2015
+      note: null
+    - id: perpres_53_2012
+      citation: PERPRES No. 53 Tahun 2012
+      tentang: Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian,
+        Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, Serta Perawatan dan
+        Pengoperasian Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/41297/perpres-no-53-tahun-2012
+      note: null
+uji_materi: null

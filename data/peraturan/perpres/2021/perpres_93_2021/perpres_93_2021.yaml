@@ -1,0 +1,78 @@
+id: perpres_93_2021
+akn: /akn/id/act/perpres/2021/93
+type: perpres
+number: '93'
+year: 2021
+title: Peraturan Presiden Nomor 93 Tahun 2021 tentang Perubahan atas Peraturan Presiden
+  Nomor 107 Tahun 2015 tentang Percepatan Penyelenggaraan Prasarana dan Sarana Kereta
+  Cepat antara Jakarta dan Bandung
+tentang: Perubahan atas Peraturan Presiden Nomor 107 Tahun 2015 tentang Percepatan
+  Penyelenggaraan Prasarana dan Sarana Kereta Cepat antara Jakarta dan Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/180082/perpres-no-93-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/173476/Perpres%20Nomor%2093%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_93_2021_2021-10-06
+  kind: asli
+  source: official
+  date: '2021-10-06'
+  date_basis: tanggal_penetapan
+  text: perpres_93_2021_2021-10-06.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63b26d802cc4ce164321cf63c78c65c63bf6998740ee1bf8ed32a1d49c55a8ec
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2021-10-06'
+tanggal_berlaku: '2021-10-06'
+lembaran_negara: 'LN.2021/No.232, jdih.setneg.go.id : 11 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 180082
+  files:
+  - url: https://peraturan.bpk.go.id/Download/173476/Perpres%20Nomor%2093%20Tahun%202021.pdf
+    bpk_file_id: 173476
+    filename: Perpres Nomor 93 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2021/perpres_93_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63b26d802cc4ce164321cf63c78c65c63bf6998740ee1bf8ed32a1d49c55a8ec
+    bytes: 492338
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_29_2026
+      citation: Perpres No. 29 Tahun 2026
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 107 Tahun 2015 tentang
+        Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat Antara Jakarta
+        dan Bandung
+      url: https://peraturan.bpk.go.id/Details/349427/perpres-no-29-tahun-2026
+      note: null
+    Mengubah:
+    - id: perpres_107_2015
+      citation: PERPRES No. 107 Tahun 2015
+      tentang: Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat antara
+        Jakarta dan Bandung
+      url: https://peraturan.bpk.go.id/Details/41856/perpres-no-107-tahun-2015
+      note: null
+uji_materi: null
