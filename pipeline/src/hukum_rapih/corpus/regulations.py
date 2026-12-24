@@ -26,7 +26,7 @@ JENIS = {
 }
 # The types the site has pages for, as ``SITE_JENIS`` in ``web/src/lib/schemas.ts`` (decisions
 # 0047, 0063 and 0076); Keppres 150/1959 is in data/ (decision 0027) but not shown.
-SITE_TYPES = frozenset({"uu", "perppu", "pp", "uud", "uud-perubahan"})
+SITE_TYPES = frozenset({"uu", "perppu", "pp", "perpres", "uud", "uud-perubahan"})
 # The constitution its amendments amend: they are cited after it, "Perubahan Kedua UUD 1945".
 UUD_CITE = "UUD 1945"
 ORDINALS = ["", "pertama", "kedua", "ketiga", "keempat", "kelima", "keenam", "ketujuh",
