@@ -1,0 +1,66 @@
+id: perpres_150_2024
+akn: /akn/id/act/perpres/2024/150
+type: perpres
+number: '150'
+year: 2024
+title: Peraturan Presiden Nomor 150 Tahun 2024 tentang Kementerian Luar Negeri
+tentang: Kementerian Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306631/perpres-no-150-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366900/Perpres%20Nomor%20150%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_150_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_150_2024_2024-11-05.txt
+  pasal_count: 86
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 456d09001ddddaf18e9e0202eee00776472158600b1973ce3da99d7172d66c1a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 20
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0028
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (346) : 34 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306631
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366900/Perpres%20Nomor%20150%20Tahun%202024.pdf
+    bpk_file_id: 366900
+    filename: Perpres Nomor 150 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_150_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 456d09001ddddaf18e9e0202eee00776472158600b1973ce3da99d7172d66c1a
+    bytes: 2526752
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_116_2020
+      citation: PERPRES No. 116 Tahun 2020
+      tentang: Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/154668/perpres-no-116-tahun-2020
+      note: null
+uji_materi: null

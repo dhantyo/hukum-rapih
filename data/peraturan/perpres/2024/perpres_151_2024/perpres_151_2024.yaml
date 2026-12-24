@@ -1,0 +1,73 @@
+id: perpres_151_2024
+akn: /akn/id/act/perpres/2024/151
+type: perpres
+number: '151'
+year: 2024
+title: Peraturan Presiden Nomor 151 Tahun 2024 tentang Kementerian Pertahanan
+tentang: Kementerian Pertahanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306641/perpres-no-151-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366913/Perpres%20Nomor%20151%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_151_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_151_2024_2024-11-05.txt
+  pasal_count: 76
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ba3c61301e985f95b5a027590207f8c34ac2bc055953920a1eb4152f3e3e12bd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (347) : 27 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306641
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366913/Perpres%20Nomor%20151%20Tahun%202024.pdf
+    bpk_file_id: 366913
+    filename: Perpres Nomor 151 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_151_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba3c61301e985f95b5a027590207f8c34ac2bc055953920a1eb4152f3e3e12bd
+    bytes: 2914584
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_85_2025
+      citation: Perpres No. 85 Tahun 2025
+      tentang: Perubahan atas Peraturan Presiden Nomor 151 Tahun 2024 tentang Kementerian
+        Pertahanan
+      url: https://peraturan.bpk.go.id/Details/329010/perpres-no-85-tahun-2025
+      note: null
+    Mencabut:
+    - id: perpres_94_2022
+      citation: PERPRES No. 94 Tahun 2022
+      tentang: Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/213447/perpres-no-94-tahun-2022
+      note: null
+uji_materi: null

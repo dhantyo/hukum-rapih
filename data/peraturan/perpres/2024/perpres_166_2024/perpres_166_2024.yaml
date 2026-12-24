@@ -1,0 +1,61 @@
+id: perpres_166_2024
+akn: /akn/id/act/perpres/2024/166
+type: perpres
+number: '166'
+year: 2024
+title: Peraturan Presiden Nomor 166 Tahun 2024 tentang Badan Pelindungan Pekerja Migran
+  Indonesia
+tentang: Badan Pelindungan Pekerja Migran Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306741/perpres-no-166-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367024/Perpres%20Nomor%20166%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_166_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_166_2024_2024-11-05.txt
+  pasal_count: 24
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 957dad88d2cc18ae5d610ed4100b1d3d26014b1a25c6889a0165e46e8421296b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (362) : 9 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306741
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367024/Perpres%20Nomor%20166%20Tahun%202024.pdf
+    bpk_file_id: 367024
+    filename: Perpres Nomor 166 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_166_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 957dad88d2cc18ae5d610ed4100b1d3d26014b1a25c6889a0165e46e8421296b
+    bytes: 556709
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,84 @@
+id: perpres_123_2024
+akn: /akn/id/act/perpres/2024/123
+type: perpres
+number: '123'
+year: 2024
+title: Peraturan Presiden Nomor 123 Tahun 2024 tentang Rencana Tata Ruang Kawasan
+  Strategis Nasional Kawasan Lanskap Subak-Bali
+tentang: Rencana Tata Ruang Kawasan Strategis Nasional Kawasan Lanskap Subak-Bali
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/308182/perpres-no-123-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/368621/Perpres%20Nomor%20123%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_123_2024_2024-10-15
+  kind: asli
+  source: official
+  date: '2024-10-15'
+  date_basis: tanggal_penetapan
+  text: perpres_123_2024_2024-10-15.txt
+  pasal_count: 92
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fb17c61ce476c443318efee47942fd4b99f88567164e08f085770d1747808f86
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 745
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0303
+tanggal_pengundangan: '2024-10-15'
+tanggal_berlaku: '2024-10-15'
+lembaran_negara: 'LN 2024 (224) : 122 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 308182
+  files:
+  - url: https://peraturan.bpk.go.id/Download/368621/Perpres%20Nomor%20123%20Tahun%202024.pdf
+    bpk_file_id: 368621
+    filename: Perpres Nomor 123 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_123_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fb17c61ce476c443318efee47942fd4b99f88567164e08f085770d1747808f86
+    bytes: 14573154
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/368675/Perpres%20Nomor%20123%20Tahun%202024%20-%20Lampiran%20I.pdf
+    bpk_file_id: 368675
+    filename: Perpres Nomor 123 Tahun 2024 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_123_2024_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f0bf48fe0d1fa016e8fb582baf38b7c17c1b0f1329eee6b07bfcb64e3a186d2
+    bytes: 6681839
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/368676/Perpres%20Nomor%20123%20Tahun%202024%20-%20Lampiran%20II.pdf
+    bpk_file_id: 368676
+    filename: Perpres Nomor 123 Tahun 2024 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_123_2024_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 25f2c1779883c60bb2c7a760d00accf5a3bb518a2684c79efed99eb666b00a1a
+    bytes: 6152145
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/368677/Perpres%20Nomor%20123%20Tahun%202024%20-%20Lampiran%20III.pdf
+    bpk_file_id: 368677
+    filename: Perpres Nomor 123 Tahun 2024 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_123_2024_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e9d9e6d2385ad3844f03d119a92b2e5dad417bcc6b8aa27188242414215afde
+    bytes: 9129350
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_169_2024
+akn: /akn/id/act/perpres/2024/169
+type: perpres
+number: '169'
+year: 2024
+title: Peraturan Presiden Nomor 169 Tahun 2024 tentang Kementerian Energi dan Sumber
+  Daya Mineral
+tentang: Kementerian Energi dan Sumber Daya Mineral
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306750/perpres-no-169-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367036/Perpres%20Nomor%20169%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_169_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_169_2024_2024-11-05.txt
+  pasal_count: 55
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad27b3f0ddcf3f1642444ff54e8ad26eadecbc766153d8b01e42bff354dcb1d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (365) : 19 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - KETATANEGARAAN, KENEGARAAN - DASAR
+  PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 306750
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367036/Perpres%20Nomor%20169%20Tahun%202024.pdf
+    bpk_file_id: 367036
+    filename: Perpres Nomor 169 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_169_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad27b3f0ddcf3f1642444ff54e8ad26eadecbc766153d8b01e42bff354dcb1d1
+    bytes: 1342889
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_97_2021
+      citation: PERPRES No. 97 Tahun 2021
+      tentang: Kementerian Energi dan Sumber Daya Mineral
+      url: https://peraturan.bpk.go.id/Details/187119/perpres-no-97-tahun-2021
+      note: null
+uji_materi: null

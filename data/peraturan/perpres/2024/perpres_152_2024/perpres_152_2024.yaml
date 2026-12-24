@@ -1,0 +1,86 @@
+id: perpres_152_2024
+akn: /akn/id/act/perpres/2024/152
+type: perpres
+number: '152'
+year: 2024
+title: Peraturan Presiden Nomor 152 Tahun 2024 tentang Kementerian Agama
+tentang: Kementerian Agama
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306650/perpres-no-152-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366925/Perpres%20Nomor%20152%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_152_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_152_2024_2024-11-05.txt
+  pasal_count: 81
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10b1d33da2b91aa2b2ccd9dbcb8ca40d0bd21e77c4d918c970390c64c44495e5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (348) : 29 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306650
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366925/Perpres%20Nomor%20152%20Tahun%202024.pdf
+    bpk_file_id: 366925
+    filename: Perpres Nomor 152 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_152_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10b1d33da2b91aa2b2ccd9dbcb8ca40d0bd21e77c4d918c970390c64c44495e5
+    bytes: 2174100
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: perpres_92_2025
+      citation: Perpres No. 92 Tahun 2025
+      tentang: Kementerian Haji dan Umrah
+      url: https://peraturan.bpk.go.id/Details/331574/perpres-no-92-tahun-2025
+      note: Ketentuan sepanjang yang mengatur mengenai tugas dan fungsi di bidang
+        penyelenggaraan haji dan umrah dalam Perpres Nomor 152 Tahun 2024, dicabut
+        dan dinyatakan tidak berlaku.
+    Diubah dengan:
+    - id: perpres_18_2026
+      citation: Perpres No. 18 Tahun 2026
+      tentang: Perubahan atas Peraturan Presiden Nomor 152 Tahun 2024 tentang Kementerian
+        Agama
+      url: https://peraturan.bpk.go.id/Details/349419/perpres-no-18-tahun-2026
+      note: null
+    Mencabut:
+    - id: perpres_12_2023
+      citation: PERPRES No. 12 Tahun 2023
+      tentang: Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/241254/perpres-no-12-tahun-2023
+      note: null
+    - id: perpres_63_2011
+      citation: PERPRES No. 63 Tahun 2011
+      tentang: Organisasi dan Tata Kerja Instansi Vertikal Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/41181/perpres-no-63-tahun-2011
+      note: null
+uji_materi: null

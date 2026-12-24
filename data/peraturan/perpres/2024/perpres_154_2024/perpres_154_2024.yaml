@@ -1,0 +1,66 @@
+id: perpres_154_2024
+akn: /akn/id/act/perpres/2024/154
+type: perpres
+number: '154'
+year: 2024
+title: Peraturan Presiden Nomor 154 Tahun 2024 tentang Badan Penyelenggara Haji
+tentang: Badan Penyelenggara Haji
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306669/perpres-no-154-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366947/Perpres%20Nomor%20154%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_154_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_154_2024_2024-11-05.txt
+  pasal_count: 53
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ebfe4917c41e3959c4f16aa9299d8e575219d440343fc0ef49d5f4ce8723a6b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (350) : 17 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306669
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366947/Perpres%20Nomor%20154%20Tahun%202024.pdf
+    bpk_file_id: 366947
+    filename: Perpres Nomor 154 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_154_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ebfe4917c41e3959c4f16aa9299d8e575219d440343fc0ef49d5f4ce8723a6b
+    bytes: 1075703
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_92_2025
+      citation: Perpres No. 92 Tahun 2025
+      tentang: Kementerian Haji dan Umrah
+      url: https://peraturan.bpk.go.id/Details/331574/perpres-no-92-tahun-2025
+      note: null
+uji_materi: null

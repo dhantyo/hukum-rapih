@@ -1,0 +1,84 @@
+id: perpres_148_2024
+akn: /akn/id/act/perpres/2024/148
+type: perpres
+number: '148'
+year: 2024
+title: Peraturan Presiden Nomor 148 Tahun 2024 tentang Kementerian Sekretariat Negara
+tentang: Kementerian Sekretariat Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306600/perpres-no-148-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366869/Perpres%20Nomor%20148%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_148_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_148_2024_2024-11-05.txt
+  pasal_count: 130
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 483f031877c444b1e9ebfe15392875a3a983a1579dabe605415885a702b48f25
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (344) : 50 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306600
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366869/Perpres%20Nomor%20148%20Tahun%202024.pdf
+    bpk_file_id: 366869
+    filename: Perpres Nomor 148 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_148_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 483f031877c444b1e9ebfe15392875a3a983a1579dabe605415885a702b48f25
+    bytes: 9965813
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_1_2026
+      citation: Perpres No. 1 Tahun 2026
+      tentang: Perubahan atas Peraturan Presiden Nomor 148 Tahun 2024 tentang Kementerian
+        Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/343427/perpres-no-1-tahun-2026
+      note: null
+    Mencabut:
+    - id: perpres_68_2021
+      citation: PERPRES No. 68 Tahun 2021
+      tentang: Pemberian Persetujuan Presiden terhadap Rancangan Peraturan Menteri/Kepala
+        Lembaga
+      url: https://peraturan.bpk.go.id/Details/174970/perpres-no-68-tahun-2021
+      note: null
+    - id: perpres_55_2020
+      citation: PERPRES No. 55 Tahun 2020
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/135921/perpres-no-55-tahun-2020
+      note: null
+    - id: perpres_31_2020
+      citation: PERPRES No. 31 Tahun 2020
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/132209/perpres-no-31-tahun-2020
+      note: null
+uji_materi: null

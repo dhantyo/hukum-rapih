@@ -1,0 +1,66 @@
+id: perpres_158_2024
+akn: /akn/id/act/perpres/2024/158
+type: perpres
+number: '158'
+year: 2024
+title: Peraturan Presiden Nomor 158 Tahun 2024 tentang Kementerian Keuangan
+tentang: Kementerian Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306691/perpres-no-158-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366975/Perpres%20Nomor%20158%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_158_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_158_2024_2024-11-05.txt
+  pasal_count: 98
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf165bb10bbd07231866cc47f00101360aba78329da90e0e2a9dda0840a49b8e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (354) : 41 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306691
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366975/Perpres%20Nomor%20158%20Tahun%202024.pdf
+    bpk_file_id: 366975
+    filename: Perpres Nomor 158 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_158_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf165bb10bbd07231866cc47f00101360aba78329da90e0e2a9dda0840a49b8e
+    bytes: 2798315
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_57_2020
+      citation: PERPRES No. 57 Tahun 2020
+      tentang: Kementerian Keuangan
+      url: https://peraturan.bpk.go.id/Details/136092/perpres-no-57-tahun-2020
+      note: null
+uji_materi: null
