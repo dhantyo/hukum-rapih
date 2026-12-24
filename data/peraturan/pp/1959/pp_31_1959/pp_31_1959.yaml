@@ -1,0 +1,62 @@
+id: pp_31_1959
+akn: /akn/id/act/pp/1959/31
+type: pp
+number: '31'
+year: 1959
+title: Peraturan Pemerintah Nomor 31 Tahun 1959 tentang Tanda Kehormatan Satyalancana
+  Karya Satya
+tentang: Tanda Kehormatan Satyalancana Karya Satya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1959-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75786/pp-no-31-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66539/PP%20No%20031%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1959_1959-06-26
+  kind: asli
+  source: official
+  date: '1959-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_31_1959_1959-06-26.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1f7dd7eed98c65990dda2daa8a63759564934d8345b6f6318ce54d61179e6f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-07-04'
+tanggal_berlaku: '1959-07-04'
+lembaran_negara: 'LN. 1959/No. 51, TLN. No. 1796, LLBPHN : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 75786
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66539/PP%20No%20031%20Tahun%201959.pdf
+    bpk_file_id: 66539
+    filename: PP No 031 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_31_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1f7dd7eed98c65990dda2daa8a63759564934d8345b6f6318ce54d61179e6f2
+    bytes: 43088
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_25_1994
+      citation: PP No. 25 Tahun 1994
+      tentang: Tanda Kehormatan Satyalancana Karya Satya
+      url: https://peraturan.bpk.go.id/Details/57216/pp-no-25-tahun-1994
+      note: null
+uji_materi: null

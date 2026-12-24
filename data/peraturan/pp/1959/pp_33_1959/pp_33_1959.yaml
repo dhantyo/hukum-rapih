@@ -1,0 +1,57 @@
+id: pp_33_1959
+akn: /akn/id/act/pp/1959/33
+type: pp
+number: '33'
+year: 1959
+title: Peraturan Pemerintah Nomor 33 Tahun 1959 tentang Penentuan Perusahaan Dagang
+  yang Besar Milik Belanda Beserta Cabang-Cabangnya dan Anak-Anak Perusahaannya yang
+  dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan Dagang yang Besar Milik Belanda Beserta Cabang-Cabangnya
+  dan Anak-Anak Perusahaannya yang dikenakan Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75790/pp-no-33-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66543/PP%20No%20033%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1959_1959-06-26
+  kind: asli
+  source: official
+  date: '1959-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_33_1959_1959-06-26.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4fd11de50a677fc258e861c683f7e976a8c2bf0156a0c32e5e85e900dd31b8a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-07-04'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 53, TLN. No. 1798, LLBPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75790
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66543/PP%20No%20033%20Tahun%201959.pdf
+    bpk_file_id: 66543
+    filename: PP No 033 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_33_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f4fd11de50a677fc258e861c683f7e976a8c2bf0156a0c32e5e85e900dd31b8a
+    bytes: 30925
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

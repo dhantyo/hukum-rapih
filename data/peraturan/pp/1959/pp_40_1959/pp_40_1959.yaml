@@ -1,0 +1,55 @@
+id: pp_40_1959
+akn: /akn/id/act/pp/1959/40
+type: pp
+number: '40'
+year: 1959
+title: Peraturan Pemerintah Nomor 40 Tahun 1959 tentang Nasionalisasi Perusahaan-Perusahaan
+  Milik Belanda
+tentang: Nasionalisasi Perusahaan-Perusahaan Milik Belanda
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-07-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75802/pp-no-40-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66556/PP%20No%20040%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1959_1959-07-25
+  kind: asli
+  source: official
+  date: '1959-07-25'
+  date_basis: tanggal_penetapan
+  text: pp_40_1959_1959-07-25.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e7b5ce81d0710f364e8ece35e5c4250302ad74d69351e30c8e9a0a929c6e547f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-08-19'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 86, LLBPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75802
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66556/PP%20No%20040%20Tahun%201959.pdf
+    bpk_file_id: 66556
+    filename: PP No 040 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_40_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e7b5ce81d0710f364e8ece35e5c4250302ad74d69351e30c8e9a0a929c6e547f
+    bytes: 27121
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

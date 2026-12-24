@@ -1,0 +1,61 @@
+id: pp_54_1959
+akn: /akn/id/act/pp/1959/54
+type: pp
+number: '54'
+year: 1959
+title: Peraturan Pemerintah Nomor 54 Tahun 1959 tentang Pengubahan dan Tambahan Tabaks-Accijns-Verordening
+  (Staatsblad 1932 NO. 560)
+tentang: Pengubahan dan Tambahan Tabaks-Accijns-Verordening (Staatsblad 1932 NO. 560)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76162/pp-no-54-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66985/PP%20No%20054%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1959_1959-11-16
+  kind: asli
+  source: official
+  date: '1959-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_54_1959_1959-11-16.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc4607919919e313921c4cd01dc65b564052686896486ed1eb26a32e389ae893
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-11-16'
+tanggal_berlaku: '1960-01-01'
+lembaran_negara: 'LN. 1959/No. 132, TLN. No. 1904, LLBPHN : 4 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 76162
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66985/PP%20No%20054%20Tahun%201959.pdf
+    bpk_file_id: 66985
+    filename: PP No 054 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_54_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc4607919919e313921c4cd01dc65b564052686896486ed1eb26a32e389ae893
+    bytes: 41645
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_30_1956
+      citation: PP No. 30 Tahun 1956
+      tentang: Tambahan Peraturan Pemerintah Cukai Tembakau (Staatsblad 1932 No. 560)
+      url: https://peraturan.bpk.go.id/Details/77006/pp-no-30-tahun-1956
+      note: null
+uji_materi: null

@@ -1,0 +1,73 @@
+id: pp_9_1960
+akn: /akn/id/act/pp/1960/9
+type: pp
+number: '9'
+year: 1960
+title: Peraturan Pemerintah Nomor 9 Tahun 1960 tentang Penambahan Ketentuan Penyelenggaraan
+  "Aturan Bea Meterai 1921"
+tentang: Penambahan Ketentuan Penyelenggaraan "Aturan Bea Meterai 1921"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74515/pp-no-9-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65012/pp%20no%20009%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1960_1960-02-18
+  kind: asli
+  source: official
+  date: '1960-02-18'
+  date_basis: tanggal_penetapan
+  text: pp_9_1960_1960-02-18.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3af28c05f16db874ce8ba9b34b486aed0926ff964bcfb391cc25499d3388c746
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-02-18'
+tanggal_berlaku: '1960-01-01'
+lembaran_negara: 'LN. 1960/ 21, LL BPHN : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 74515
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65012/pp%20no%20009%20tahun%201960.pdf
+    bpk_file_id: 65012
+    filename: pp no 009 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_9_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3af28c05f16db874ce8ba9b34b486aed0926ff964bcfb391cc25499d3388c746
+    bytes: 25000
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_6_1962
+      citation: PP No. 6 Tahun 1962
+      tentang: Perubahan Dan Tambahan Ketentuan Penyelenggaraan Aturan Bea Meterai
+        1921
+      url: https://peraturan.bpk.go.id/Details/72350/pp-no-6-tahun-1962
+      note: null
+    Mengubah:
+    - id: null
+      citation: Staatsblad 1921 No. 621
+      tentang: null
+      url: null
+      note: null
+    - id: null
+      citation: ''
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

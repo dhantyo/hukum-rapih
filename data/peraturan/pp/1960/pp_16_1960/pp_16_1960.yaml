@@ -1,0 +1,69 @@
+id: pp_16_1960
+akn: /akn/id/act/pp/1960/16
+type: pp
+number: '16'
+year: 1960
+title: Peraturan Pemerintah Nomor 16 Tahun 1960 tentang Permintaan dan Pelaksanaan
+  Bantuan Militer
+tentang: Permintaan dan Pelaksanaan Bantuan Militer
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74569/pp-no-16-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65068/pp%20no%20016%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1960_1960-04-11
+  kind: asli
+  source: official
+  date: '1960-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_16_1960_1960-04-11.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a6a281ba1ee48bb457f5e7487351be53a56445050d3bb49749983f20de63273
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-11'
+tanggal_berlaku: '1960-04-11'
+lembaran_negara: 'LN. 1960/No. 45, TLN. No. 1971, LL : 5 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 74569
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65068/pp%20no%20016%20tahun%201960.pdf
+    bpk_file_id: 65068
+    filename: pp no 016 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_16_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a6a281ba1ee48bb457f5e7487351be53a56445050d3bb49749983f20de63273
+    bytes: 40211
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_44_1960
+      citation: PP No. 44 Tahun 1960
+      tentang: Penambahan Peraturan Pemerintah No. 13 Tahun 1960 (Lembaran Negara
+        Tahun 1960 No. 35) Tentang Penentuan Perusahaan Bank Di Indonesia Milik Belanda
+        Yang Dikenakan Nasionalisasi
+      url: https://peraturan.bpk.go.id/Details/75008/pp-no-44-tahun-1960
+      note: null
+    Mencabut:
+    - id: pp_63_1954
+      citation: PP No. 63 Tahun 1954
+      tentang: Permintaan dan Pelaksanaan Bantuan Militer
+      url: https://peraturan.bpk.go.id/Details/77684/pp-no-63-tahun-1954
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_46_1959
+akn: /akn/id/act/pp/1959/46
+type: pp
+number: '46'
+year: 1959
+title: Peraturan Pemerintah Nomor 46 Tahun 1959 tentang Sumpah Ketua, Wakil Ketua
+  dan Anggota Badan Pengawas Kegiatan Aparatur Negara
+tentang: Sumpah Ketua, Wakil Ketua dan Anggota Badan Pengawas Kegiatan Aparatur Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-09-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76091/pp-no-46-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66894/PP%20No%20046%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1959_1959-09-28
+  kind: asli
+  source: official
+  date: '1959-09-28'
+  date_basis: tanggal_penetapan
+  text: pp_46_1959_1959-09-28.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81038fcfdb42d68d3ead0b2dc5aa71bf179628298a9ee61e1b5a4b158f69668c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-09-29'
+tanggal_berlaku: '1959-09-29'
+lembaran_negara: 'LN. 1959/No. 116, TLN. No. 1878, LLBPHN : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 76091
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66894/PP%20No%20046%20Tahun%201959.pdf
+    bpk_file_id: 66894
+    filename: PP No 046 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_46_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81038fcfdb42d68d3ead0b2dc5aa71bf179628298a9ee61e1b5a4b158f69668c
+    bytes: 42717
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

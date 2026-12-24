@@ -1,0 +1,55 @@
+id: pp_56_1959
+akn: /akn/id/act/pp/1959/56
+type: pp
+number: '56'
+year: 1959
+title: Peraturan Pemerintah Nomor 56 Tahun 1959 tentang Sumpah Kepala dan Wakil Kepala
+  Badan Pusat Intelligence
+tentang: Sumpah Kepala dan Wakil Kepala Badan Pusat Intelligence
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76168/pp-no-56-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66993/PP%20No%20056%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_1959_1959-11-25
+  kind: asli
+  source: official
+  date: '1959-11-25'
+  date_basis: tanggal_penetapan
+  text: pp_56_1959_1959-11-25.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2507603e172c4a9632baf8f3f0e4ef5e3e36c36a254655fbba99ceb140ca57dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-11-26'
+tanggal_berlaku: '1959-11-26'
+lembaran_negara: 'LN. 1959/No. 134, LLBPHN : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 76168
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66993/PP%20No%20056%20Tahun%201959.pdf
+    bpk_file_id: 66993
+    filename: PP No 056 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_56_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2507603e172c4a9632baf8f3f0e4ef5e3e36c36a254655fbba99ceb140ca57dd
+    bytes: 31060
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

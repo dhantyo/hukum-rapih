@@ -1,0 +1,56 @@
+id: pp_5_1960
+akn: /akn/id/act/pp/1960/5
+type: pp
+number: '5'
+year: 1960
+title: Peraturan Pemerintah Nomor 5 Tahun 1960 tentang Pendidikan Kejuruan Dan/Atau
+  Latihan Kerja Bagi Para Veteran Pejuang Kemerdekaan Republik Indonesia
+tentang: Pendidikan Kejuruan Dan/Atau Latihan Kerja Bagi Para Veteran Pejuang Kemerdekaan
+  Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-01-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74509/pp-no-5-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65006/pp%20no%20005%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1960_1960-01-27
+  kind: asli
+  source: official
+  date: '1960-01-27'
+  date_basis: tanggal_penetapan
+  text: pp_5_1960_1960-01-27.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f17b85b436aac300ddc5b65c175e7cda77a0b8542bf0d213e725e59a6f519db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1960-01-27'
+tanggal_berlaku: '1960-01-27'
+lembaran_negara: 'LN. 1960/ 9, TLN No 1930, LL BPHN : 2 HLM'
+subjek: PENDIDIKAN - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 74509
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65006/pp%20no%20005%20tahun%201960.pdf
+    bpk_file_id: 65006
+    filename: pp no 005 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_5_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f17b85b436aac300ddc5b65c175e7cda77a0b8542bf0d213e725e59a6f519db
+    bytes: 27208
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

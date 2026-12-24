@@ -1,0 +1,63 @@
+id: pp_59_1959
+akn: /akn/id/act/pp/1959/59
+type: pp
+number: '59'
+year: 1959
+title: Peraturan Pemerintah Nomor 59 Tahun 1959 tentang Kedudukan Keuangan Wakil Ketua,
+  Anggota dan Sekretaris Jenderal/Sekretaris Dewan Pertimbangan Agung Sementara Republik
+tentang: Kedudukan Keuangan Wakil Ketua, Anggota dan Sekretaris Jenderal/Sekretaris
+  Dewan Pertimbangan Agung Sementara Republik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1959-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76176/pp-no-59-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/67001/PP%20No%20059%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_1959_1959-12-09
+  kind: asli
+  source: official
+  date: '1959-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_59_1959_1959-12-09.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1014cca865c387b1274b0e8db3afb0ec873c4a0461ba4665c82c4fcdcda2d54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1959-12-09'
+tanggal_berlaku: '1959-07-30'
+lembaran_negara: 'LN. 1959/No. 137, TLN. No. 1906, LLBPHN : 6 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - STRUKTUR ORGANISASI
+bpk:
+  id: 76176
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67001/PP%20No%20059%20Tahun%201959.pdf
+    bpk_file_id: 67001
+    filename: PP No 059 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_59_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1014cca865c387b1274b0e8db3afb0ec873c4a0461ba4665c82c4fcdcda2d54
+    bytes: 48152
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_211_1961
+      citation: PP No. 211 Tahun 1961
+      tentang: Kedudukan Keuangan Wakil Ketua, Anggota Dan Sekretaris Jenderal/Sekretaris
+        Dewan Pertimbangan Agung Sementara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/75783/pp-no-211-tahun-1961
+      note: null
+uji_materi: null

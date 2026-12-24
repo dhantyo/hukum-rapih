@@ -1,0 +1,61 @@
+id: pp_43_1959
+akn: /akn/id/act/pp/1959/43
+type: pp
+number: '43'
+year: 1959
+title: Peraturan Pemerintah Nomor 43 Tahun 1959 tentang Penetapan Harga Mata Uang
+  Rupiah
+tentang: Penetapan Harga Mata Uang Rupiah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1959-08-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75805/pp-no-43-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66559/PP%20No%20043%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1959_1959-08-24
+  kind: asli
+  source: official
+  date: '1959-08-24'
+  date_basis: tanggal_penetapan
+  text: pp_43_1959_1959-08-24.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ebd812db280af2b1958d8d1eccc688c092574a44c7d1c9790104665405568ce
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-08-24'
+tanggal_berlaku: '1959-08-25'
+lembaran_negara: 'LN. 1959/No. 93, LLBPHN : 1 HLM'
+subjek: PEREKONOMIAN - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 75805
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66559/PP%20No%20043%20Tahun%201959.pdf
+    bpk_file_id: 66559
+    filename: PP No 043 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_43_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ebd812db280af2b1958d8d1eccc688c092574a44c7d1c9790104665405568ce
+    bytes: 22376
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_1967
+      citation: PP No. 9 Tahun 1967
+      tentang: Penarikan Kembali Nilai Lawan Rupiah
+      url: https://peraturan.bpk.go.id/Details/70759/pp-no-9-tahun-1967
+      note: null
+uji_materi: null

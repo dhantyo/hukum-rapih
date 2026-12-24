@@ -1,0 +1,56 @@
+id: pp_41_1959
+akn: /akn/id/act/pp/1959/41
+type: pp
+number: '41'
+year: 1959
+title: Peraturan Pemerintah Nomor 41 Tahun 1959 tentang Nasionalisasi Perusahaan Kereta-Api
+  dan Tilpon Milik Belanda
+tentang: Nasionalisasi Perusahaan Kereta-Api dan Tilpon Milik Belanda
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-07-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75803/pp-no-41-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66557/PP%20No%20041%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1959_1959-07-25
+  kind: asli
+  source: official
+  date: '1959-07-25'
+  date_basis: tanggal_penetapan
+  text: pp_41_1959_1959-07-25.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78cec05b5ac35a33f952e9b9a3110e093ad0180f144c52ed9f771bf2fa221983
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-08-19'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 87, LLBPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TELEKOMUNIKASI,
+  INFORMATIKA, SIBER, DAN INTERNET - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 75803
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66557/PP%20No%20041%20Tahun%201959.pdf
+    bpk_file_id: 66557
+    filename: PP No 041 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_41_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78cec05b5ac35a33f952e9b9a3110e093ad0180f144c52ed9f771bf2fa221983
+    bytes: 25902
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

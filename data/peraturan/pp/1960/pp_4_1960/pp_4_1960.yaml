@@ -1,0 +1,55 @@
+id: pp_4_1960
+akn: /akn/id/act/pp/1960/4
+type: pp
+number: '4'
+year: 1960
+title: Peraturan Pemerintah Nomor 4 Tahun 1960 tentang Organisasi Pembantu Penguasa
+  Dalam Keadaan Bahaya Di Pusat
+tentang: Organisasi Pembantu Penguasa Dalam Keadaan Bahaya Di Pusat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74506/pp-no-4-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65003/pp%20no%20004%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1960_1960-01-16
+  kind: asli
+  source: official
+  date: '1960-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_4_1960_1960-01-16.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 00fedce9bd21d1cac7d5d3ab359a6b2a00d2e571d31bad00f672113abf9ab966
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-01-16'
+tanggal_berlaku: '1960-01-16'
+lembaran_negara: 'LN. 1960/ 4, TLN No 1926, LL BPHN : 2 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 74506
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65003/pp%20no%20004%20tahun%201960.pdf
+    bpk_file_id: 65003
+    filename: pp no 004 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_4_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 00fedce9bd21d1cac7d5d3ab359a6b2a00d2e571d31bad00f672113abf9ab966
+    bytes: 25797
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: pp_44_1959
+akn: /akn/id/act/pp/1959/44
+type: pp
+number: '44'
+year: 1959
+title: Peraturan Pemerintah Nomor 44 Tahun 1959 tentang Pengubahan Peraturan Pemerintah
+  No. 1 Tahun 1959 (Lembaran Negara No. 2 Tahun 1959) Tentang Pelaksanaan Undang-Undang
+  Tentang Dewan Perancang Nasional
+tentang: Pengubahan Peraturan Pemerintah No. 1 Tahun 1959 (Lembaran Negara No. 2 Tahun
+  1959) Tentang Pelaksanaan Undang-Undang Tentang Dewan Perancang Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-09-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75808/pp-no-44-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66562/PP%20No%20044%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1959_1959-09-28
+  kind: asli
+  source: official
+  date: '1959-09-28'
+  date_basis: tanggal_penetapan
+  text: pp_44_1959_1959-09-28.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d751ea078c6eebf721dc4297936d13cbdb7c7a0c74ce368b01d202aea6d8e81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1959-09-29'
+tanggal_berlaku: '1959-09-29'
+lembaran_negara: 'LN. 1959/No. 114, TLN. 1876, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 75808
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66562/PP%20No%20044%20Tahun%201959.pdf
+    bpk_file_id: 66562
+    filename: PP No 044 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_44_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d751ea078c6eebf721dc4297936d13cbdb7c7a0c74ce368b01d202aea6d8e81
+    bytes: 37554
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_1_1959
+      citation: PP No. 1 Tahun 1959
+      tentang: Pelaksanaan Undang-Undang Dewan Perancang Nasional
+      url: https://peraturan.bpk.go.id/Details/75696/pp-no-1-tahun-1959
+      note: null
+uji_materi: null

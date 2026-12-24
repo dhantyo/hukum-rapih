@@ -1,0 +1,65 @@
+id: pp_12_1960
+akn: /akn/id/act/pp/1960/12
+type: pp
+number: '12'
+year: 1960
+title: Peraturan Pemerintah Nomor 12 Tahun 1960 tentang Perubahan Peraturan Pemerintah
+  No. 38 Tahun 1958 Setelah diubah dan ditambah dengan Peraturan Pemerintah No. 15
+  Tahun 1959
+tentang: Perubahan Peraturan Pemerintah No. 38 Tahun 1958 Setelah diubah dan ditambah
+  dengan Peraturan Pemerintah No. 15 Tahun 1959
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74559/pp-no-12-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65057/pp%20no%20012%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1960_1960-03-23
+  kind: asli
+  source: official
+  date: '1960-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_12_1960_1960-03-23.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d602c54b5c8c7797a65139b831bf63f30b88ae5258509dfb56603fbf1adabc3c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-03-23'
+tanggal_berlaku: '1960-03-23'
+lembaran_negara: 'LN. 1960/No. 33, LL : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 74559
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65057/pp%20no%20012%20tahun%201960.pdf
+    bpk_file_id: 65057
+    filename: pp no 012 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_12_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d602c54b5c8c7797a65139b831bf63f30b88ae5258509dfb56603fbf1adabc3c
+    bytes: 25484
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_38_1958
+      citation: PP No. 38 Tahun 1958
+      tentang: Pendaftaran Penyaringan dan Pengakuan Veteran Pejuang Kementerian Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/76328/pp-no-38-tahun-1958
+      note: null
+uji_materi: null

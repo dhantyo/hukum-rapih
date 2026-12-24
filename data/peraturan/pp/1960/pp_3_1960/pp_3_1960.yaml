@@ -1,0 +1,55 @@
+id: pp_3_1960
+akn: /akn/id/act/pp/1960/3
+type: pp
+number: '3'
+year: 1960
+title: Peraturan Pemerintah Nomor 3 Tahun 1960 tentang Penentuan Perusahaan Asuransi
+  Kerugian Milik Belanda Yang Dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan Asuransi Kerugian Milik Belanda Yang Dikenakan Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74504/pp-no-3-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65001/pp%20no%20003%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1960_1960-01-16
+  kind: asli
+  source: official
+  date: '1960-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_3_1960_1960-01-16.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 440b99434bc5eac9b1ee391b849728b8afe64f3337d3496e79194147f55e6b23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-01-16'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1960/ 6, TLN No 1928, LL BPHN : 2 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74504
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65001/pp%20no%20003%20tahun%201960.pdf
+    bpk_file_id: 65001
+    filename: pp no 003 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_3_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 440b99434bc5eac9b1ee391b849728b8afe64f3337d3496e79194147f55e6b23
+    bytes: 26392
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

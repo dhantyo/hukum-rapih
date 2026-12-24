@@ -1,0 +1,65 @@
+id: pp_53_1959
+akn: /akn/id/act/pp/1959/53
+type: pp
+number: '53'
+year: 1959
+title: Peraturan Pemerintah Nomor 53 Tahun 1959 tentang Penyakit Karantina
+tentang: Penyakit Karantina
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1959-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76123/pp-no-53-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66935/PP%20No%20053%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1959_1959-10-19
+  kind: asli
+  source: official
+  date: '1959-10-19'
+  date_basis: tanggal_penetapan
+  text: pp_53_1959_1959-10-19.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed97c3aa89e10f3ac88894cee2aba69e6c05df619f5e101930093940cd883bbb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-10-29'
+tanggal_berlaku: '1959-10-29'
+lembaran_negara: 'LN. 1959/No. 126, LLBPHN : 2 HLM'
+subjek: KESEHATAN - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 76123
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66935/PP%20No%20053%20Tahun%201959.pdf
+    bpk_file_id: 66935
+    filename: PP No 053 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_53_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed97c3aa89e10f3ac88894cee2aba69e6c05df619f5e101930093940cd883bbb
+    bytes: 26117
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_1_1962
+      citation: UU No. 1 Tahun 1962
+      tentang: Karantina Laut
+      url: https://peraturan.bpk.go.id/Details/50665/uu-no-1-tahun-1962
+      note: null
+    - id: pp_11_1961
+      citation: PP No. 11 Tahun 1961
+      tentang: Penyakit Karantina
+      url: https://peraturan.bpk.go.id/Details/72696/pp-no-11-tahun-1961
+      note: null
+uji_materi: null

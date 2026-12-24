@@ -1,0 +1,56 @@
+id: pp_49_1959
+akn: /akn/id/act/pp/1959/49
+type: pp
+number: '49'
+year: 1959
+title: Peraturan Pemerintah Nomor 49 Tahun 1959 tentang Peraturan Tata Tertib Dewan
+  Perancang Nasional
+tentang: Peraturan Tata Tertib Dewan Perancang Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76100/pp-no-49-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66903/PP%20No%20049%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_1959_1959-10-14
+  kind: asli
+  source: official
+  date: '1959-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_49_1959_1959-10-14.txt
+  pasal_count: 74
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2bd174a1857118a074217c9a877df9db5f5d5885d1e65a2b18a5add7514d5496
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-10-14'
+tanggal_berlaku: '1959-10-14'
+lembaran_negara: 'LN. 1959/No. 120, LLBPHN : 23 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76100
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66903/PP%20No%20049%20Tahun%201959.pdf
+    bpk_file_id: 66903
+    filename: PP No 049 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_49_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2bd174a1857118a074217c9a877df9db5f5d5885d1e65a2b18a5add7514d5496
+    bytes: 105443
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

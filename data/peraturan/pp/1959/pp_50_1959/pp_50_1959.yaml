@@ -1,0 +1,56 @@
+id: pp_50_1959
+akn: /akn/id/act/pp/1959/50
+type: pp
+number: '50'
+year: 1959
+title: Peraturan Pemerintah Nomor 50 Tahun 1959 tentang Penentuan Perusahaan Perindustrian/Pertambangan
+  Milik Belanda yang dikenakan Nasionalisasi
+tentang: Penentuan Perusahaan Perindustrian/Pertambangan Milik Belanda yang dikenakan
+  Nasionalisasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1959-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76101/pp-no-50-tahun-1959
+source_pdf_url: https://peraturan.bpk.go.id/Download/66906/PP%20No%20050%20Tahun%201959.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1959_1959-10-14
+  kind: asli
+  source: official
+  date: '1959-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_50_1959_1959-10-14.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c01dea5be3844407365db34a6eaf8e1557cacdbbcce5e71687498b9bd53a444e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1959-10-14'
+tanggal_berlaku: '1957-12-03'
+lembaran_negara: 'LN. 1959/No. 121, TLN. No. 1889, LLBPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 76101
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66906/PP%20No%20050%20Tahun%201959.pdf
+    bpk_file_id: 66906
+    filename: PP No 050 Tahun 1959.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1959/pp_50_1959.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c01dea5be3844407365db34a6eaf8e1557cacdbbcce5e71687498b9bd53a444e
+    bytes: 30400
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

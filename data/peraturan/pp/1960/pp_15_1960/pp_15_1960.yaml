@@ -1,0 +1,67 @@
+id: pp_15_1960
+akn: /akn/id/act/pp/1960/15
+type: pp
+number: '15'
+year: 1960
+title: Peraturan Pemerintah Nomor 15 Tahun 1960 tentang Dewan Penerbangan
+tentang: Dewan Penerbangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1960-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74566/pp-no-15-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/65064/pp%20no%20015%20tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1960_1960-04-11
+  kind: asli
+  source: official
+  date: '1960-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_15_1960_1960-04-11.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 268f37dff6a324d6b96d3dc9faa6d131750c09297c6f193f49af0ee25ed7850e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-04-11'
+tanggal_berlaku: '1960-04-11'
+lembaran_negara: 'LN. 1960/No. 43, TLN. No. 1969, LL: 3 hlm'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 74566
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65064/pp%20no%20015%20tahun%201960.pdf
+    bpk_file_id: 65064
+    filename: pp no 015 tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1960/pp_15_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 268f37dff6a324d6b96d3dc9faa6d131750c09297c6f193f49af0ee25ed7850e
+    bytes: 28997
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_24_1963
+      citation: PERPRES No. 24 Tahun 1963
+      tentang: Dewan Penerbangan dan Angkasa Luar Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42440/perpres-no-24-tahun-1963
+      note: null
+    Mencabut:
+    - id: pp_5_1955
+      citation: PP No. 5 Tahun 1955
+      tentang: Dewan Penerbangan
+      url: https://peraturan.bpk.go.id/Details/77083/pp-no-5-tahun-1955
+      note: null
+uji_materi: null
