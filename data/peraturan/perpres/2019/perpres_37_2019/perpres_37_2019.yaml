@@ -1,0 +1,60 @@
+id: perpres_37_2019
+akn: /akn/id/act/perpres/2019/37
+type: perpres
+number: '37'
+year: 2019
+title: Peraturan Presiden Nomor 37 Tahun 2019 tentang Jabatan Fungsional Tentara Nasional
+  Indonesia
+tentang: Jabatan Fungsional Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/108810/perpres-no-37-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/99824/Perpres%20Nomor%2037%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2019_2019-06-12
+  kind: asli
+  source: official
+  date: '2019-06-12'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2019_2019-06-12.txt
+  pasal_count: 30
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 45127ebe0f97aeb302003a82c63c823255b2576164dbb9155aeb7cb7d78b4a1b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2019-06-17'
+tanggal_berlaku: '2019-06-17'
+lembaran_negara: 'LN.2019/NO.110, LL SETNEG : 12 HLM.'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 108810
+  files:
+  - url: https://peraturan.bpk.go.id/Download/99824/Perpres%20Nomor%2037%20Tahun%202019.pdf
+    bpk_file_id: 99824
+    filename: Perpres Nomor 37 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_37_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 45127ebe0f97aeb302003a82c63c823255b2576164dbb9155aeb7cb7d78b4a1b
+    bytes: 601012
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

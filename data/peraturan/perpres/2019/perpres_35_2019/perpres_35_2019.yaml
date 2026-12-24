@@ -1,0 +1,69 @@
+id: perpres_35_2019
+akn: /akn/id/act/perpres/2019/35
+type: perpres
+number: '35'
+year: 2019
+title: Peraturan Presiden Nomor 35 Tahun 2019 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Sekretariat Jenderal Lembaga Perlindungan Saksi dan Korban
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Lembaga Perlindungan
+  Saksi dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/108807/perpres-no-35-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/99821/Perpres%20Nomor%2035%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2019_2019-06-12
+  kind: asli
+  source: official
+  date: '2019-06-12'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2019_2019-06-12.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 429d1a40c3521a019a40057e53255ebd314fe55491c92025a7b85eaa2db5ebae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0058
+tanggal_pengundangan: '2019-06-17'
+tanggal_berlaku: '2019-06-17'
+lembaran_negara: 'LN.2019/NO.108, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 108807
+  files:
+  - url: https://peraturan.bpk.go.id/Download/99821/Perpres%20Nomor%2035%20Tahun%202019.pdf
+    bpk_file_id: 99821
+    filename: Perpres Nomor 35 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_35_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 429d1a40c3521a019a40057e53255ebd314fe55491c92025a7b85eaa2db5ebae
+    bytes: 488756
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_13_2017
+      citation: PERPRES No. 13 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Sekretariat Jenderal Lembaga
+        Perlindungan Saksi dan Korban
+      url: https://peraturan.bpk.go.id/Details/62163/perpres-no-13-tahun-2017
+      note: null
+uji_materi: null

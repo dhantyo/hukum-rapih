@@ -1,0 +1,78 @@
+id: perpres_38_2019
+akn: /akn/id/act/perpres/2019/38
+type: perpres
+number: '38'
+year: 2019
+title: Peraturan Presiden Nomor 38 Tahun 2019 tentang Penyediaan, Pendistribusian,
+  dan Penetapan Harga Liquefied Petroleum Gas untuk Kapal Penangkap Ikan Bagi Nelayan
+  Sasaran dan Mesin Pompa Air Bagi Petani Sasaran
+tentang: Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied Petroleum Gas
+  untuk Kapal Penangkap Ikan Bagi Nelayan Sasaran dan Mesin Pompa Air Bagi Petani
+  Sasaran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/108811/perpres-no-38-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/99825/Perpres%20Nomor%2038%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2019_2019-06-12
+  kind: asli
+  source: official
+  date: '2019-06-12'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2019_2019-06-12.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 23adebbe9f392529877070e6d4cbe285476e127bef6cdd151f782b2ea9de0102
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0068
+tanggal_pengundangan: '2019-06-17'
+tanggal_berlaku: '2019-06-17'
+lembaran_negara: 'LN.2019/NO.111, LL SETNEG : 11 HLM.'
+subjek: PERIKANAN DAN KELAUTAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 108811
+  files:
+  - url: https://peraturan.bpk.go.id/Download/99825/Perpres%20Nomor%2038%20Tahun%202019.pdf
+    bpk_file_id: 99825
+    filename: Perpres Nomor 38 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_38_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23adebbe9f392529877070e6d4cbe285476e127bef6cdd151f782b2ea9de0102
+    bytes: 410654
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_71_2021
+      citation: PERPRES No. 71 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 38 Tahun 2019 tentang Penyediaan,
+        Pendistribusian, dan Penetapan Harga Liquefied Petroleum Gas untuk Kapal Penangkap
+        Ikan bagi Nelayan Sasaran dan Mesin Pompa Air bagi Petani Sasaran
+      url: https://peraturan.bpk.go.id/Details/174749/perpres-no-71-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_126_2015
+      citation: PERPRES No. 126 Tahun 2015
+      tentang: Penyediaan, Pendistribusian, dan Penetapan Harga Liquified Petroleum
+        Gas untuk Kapal Perikanan bagi Nelayan Kecil
+      url: https://peraturan.bpk.go.id/Details/41882/perpres-no-126-tahun-2015
+      note: null
+uji_materi: null

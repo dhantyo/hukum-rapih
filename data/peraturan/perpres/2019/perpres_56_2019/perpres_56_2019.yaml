@@ -1,0 +1,63 @@
+id: perpres_56_2019
+akn: /akn/id/act/perpres/2019/56
+type: perpres
+number: '56'
+year: 2019
+title: Peraturan Presiden Nomor 56 Tahun 2019 tentang Rencana Aksi Nasional Pengelolaan
+  Terpadu Taman Nasional dan Kawasan Konservasi Perairan Nasional Tahun 2018-2025
+tentang: Rencana Aksi Nasional Pengelolaan Terpadu Taman Nasional dan Kawasan Konservasi
+  Perairan Nasional Tahun 2018-2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121654/perpres-no-56-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112429/Perpres%20Nomor%2056%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2019_2019-08-14
+  kind: asli
+  source: official
+  date: '2019-08-14'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2019_2019-08-14.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7be85b34d0357c3df62587ac3d8e50ebd8e8e254f79ec0e3cdd3da12a9f06f85
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 82
+  ocr_unknown: 962
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.1184 > 0.05
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.1184
+tanggal_pengundangan: '2019-08-28'
+tanggal_berlaku: '2019-08-28'
+lembaran_negara: 'LN.2019/NO.151, JDIH.SETNEG.GO.ID : 9 HLM.'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 121654
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112429/Perpres%20Nomor%2056%20Tahun%202019.pdf
+    bpk_file_id: 112429
+    filename: Perpres Nomor 56 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_56_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7be85b34d0357c3df62587ac3d8e50ebd8e8e254f79ec0e3cdd3da12a9f06f85
+    bytes: 2529667
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

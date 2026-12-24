@@ -1,0 +1,67 @@
+id: perpres_63_2019
+akn: /akn/id/act/perpres/2019/63
+type: perpres
+number: '63'
+year: 2019
+title: Peraturan Presiden Nomor 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia
+tentang: Penggunaan Bahasa Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121661/perpres-no-63-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112437/Perpres%20Nomor%2063%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2019_2019-09-30
+  kind: asli
+  source: official
+  date: '2019-09-30'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2019_2019-09-30.txt
+  pasal_count: 44
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8dfb50ab506f4975d9552ffbb3b4cc887a83297d23cd76ff3dba3aa0d4e60c9f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2019-09-30'
+tanggal_berlaku: '2019-09-30'
+lembaran_negara: 'LN.2019/NO.180, JDIH.SETNEG.GO.ID : 28 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KETATANEGARAAN, KENEGARAAN - KEBIJAKAN
+  PEMERINTAH
+bpk:
+  id: 121661
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112437/Perpres%20Nomor%2063%20Tahun%202019.pdf
+    bpk_file_id: 112437
+    filename: Perpres Nomor 63 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_63_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8dfb50ab506f4975d9552ffbb3b4cc887a83297d23cd76ff3dba3aa0d4e60c9f
+    bytes: 1193922
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_16_2010
+      citation: PERPRES No. 16 Tahun 2010
+      tentang: Penggunaan Bahasa Indonesia dalam Pidato Resmi Presiden dan/atau Wakil
+        Presiden Serta Pejabat Negara Lainnya
+      url: https://peraturan.bpk.go.id/Details/41039/perpres-no-16-tahun-2010
+      note: null
+uji_materi: null

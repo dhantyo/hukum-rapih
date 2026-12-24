@@ -1,0 +1,62 @@
+id: perpres_28_2019
+akn: /akn/id/act/perpres/2019/28
+type: perpres
+number: '28'
+year: 2019
+title: Peraturan Presiden Nomor 28 Tahun 2019 tentang Tunjangan Jabatan Fungsional
+  Pembimbing Kemasyarakatan dan Tunjangan Jabatan Fungsional Asisten Pembimbing Kemasyarakatan
+tentang: Tunjangan Jabatan Fungsional Pembimbing Kemasyarakatan dan Tunjangan Jabatan
+  Fungsional Asisten Pembimbing Kemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106023/perpres-no-28-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96983/Perpres%20Nomor%2028%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2019_2019-04-29
+  kind: asli
+  source: official
+  date: '2019-04-29'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2019_2019-04-29.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b73ebb8f73b6f3908c632bd3cc611b0a5dca8141c9e3f0cc31c4051bb357427f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0106
+tanggal_pengundangan: '2019-05-02'
+tanggal_berlaku: '2019-05-02'
+lembaran_negara: 'LN.2019/NO.85, LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 106023
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96983/Perpres%20Nomor%2028%20Tahun%202019.pdf
+    bpk_file_id: 96983
+    filename: Perpres Nomor 28 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_28_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b73ebb8f73b6f3908c632bd3cc611b0a5dca8141c9e3f0cc31c4051bb357427f
+    bytes: 300142
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

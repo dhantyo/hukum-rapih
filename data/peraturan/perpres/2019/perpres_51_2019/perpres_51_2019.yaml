@@ -1,0 +1,76 @@
+id: perpres_51_2019
+akn: /akn/id/act/perpres/2019/51
+type: perpres
+number: '51'
+year: 2019
+title: Peraturan Presiden Nomor 51 Tahun 2019 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Sekretariat Jenderal Komisi Nasional Hak Asasi Manusia
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Sekretariat Jenderal Komisi Nasional
+  Hak Asasi Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/113122/perpres-no-51-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/104071/Perpres%20Nomor%2051%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2019_2019-07-19
+  kind: asli
+  source: official
+  date: '2019-07-19'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2019_2019-07-19.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5725de9f796dfe8c7efd513b4d674f8f9d662a8cd7b6277241be1fb5569a06fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.008
+tanggal_pengundangan: '2019-07-23'
+tanggal_berlaku: '2019-07-23'
+lembaran_negara: 'LN.2018, Nomor 136, setneg. go.id : 7 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 113122
+  files:
+  - url: https://peraturan.bpk.go.id/Download/104071/Perpres%20Nomor%2051%20Tahun%202019.pdf
+    bpk_file_id: 104071
+    filename: Perpres Nomor 51 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_51_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5725de9f796dfe8c7efd513b4d674f8f9d662a8cd7b6277241be1fb5569a06fb
+    bytes: 344238
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_94_2024
+      citation: Perpres No. 94 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi
+        Nasional Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/297162/perpres-no-94-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_114_2014
+      citation: PERPRES No. 114 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi
+        Nasional Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/41610/perpres-no-114-tahun-2014
+      note: null
+uji_materi: null

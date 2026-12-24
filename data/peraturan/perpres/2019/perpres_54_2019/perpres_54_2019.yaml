@@ -1,0 +1,74 @@
+id: perpres_54_2019
+akn: /akn/id/act/perpres/2019/54
+type: perpres
+number: '54'
+year: 2019
+title: Peraturan Presiden Nomor 54 Tahun 2019 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Republik San Marino Untuk Pertukaran
+  Informasi Berkenaan dengan Keperluan Perpajakan (Agreement Between The Government
+  Of The Republic Of Indonesia And The Government Of Republic Of San Marino For The
+  Exchange Of Information Relating To Tax Matters)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik San Marino Untuk Pertukaran Informasi Berkenaan dengan Keperluan Perpajakan
+  (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of Republic Of San Marino For The Exchange Of Information Relating To Tax Matters)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-08-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121653/perpres-no-54-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112427/Perpres%20Nomor%2054%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2019_2019-08-07
+  kind: asli
+  source: official
+  date: '2019-08-07'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2019_2019-08-07.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3073dad4ece8972ef70d113392c76ec6aa427aabccecd6209c39a9002df9ac39
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2019-08-12'
+tanggal_berlaku: '2019-08-12'
+lembaran_negara: 'LN.2019/NO.145, JDIH.SETNEG.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 121653
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112427/Perpres%20Nomor%2054%20Tahun%202019.pdf
+    bpk_file_id: 112427
+    filename: Perpres Nomor 54 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_54_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3073dad4ece8972ef70d113392c76ec6aa427aabccecd6209c39a9002df9ac39
+    bytes: 283022
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/112428/Perpres%20Nomor%2054%20Tahun%202019%20-%20Lamp..pdf
+    bpk_file_id: 112428
+    filename: Perpres Nomor 54 Tahun 2019 - Lamp..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_54_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8af6f5edce75c534302413895ebb15acc011635db57aa6234be54c915b88af6
+    bytes: 8118537
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

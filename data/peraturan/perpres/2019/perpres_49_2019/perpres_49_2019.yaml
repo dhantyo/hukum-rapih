@@ -1,0 +1,58 @@
+id: perpres_49_2019
+akn: /akn/id/act/perpres/2019/49
+type: perpres
+number: '49'
+year: 2019
+title: Peraturan Presiden Nomor 49 Tahun 2019 tentang Pengesahan Third Protocol To
+  Amend The Asean Comprehensive Investment Agreement (Protokol Ketiga Untuk Mengubah
+  Persetujuan Penanaman Modal Menyeluruh Asean)
+tentang: Pengesahan Third Protocol To Amend The Asean Comprehensive Investment Agreement
+  (Protokol Ketiga Untuk Mengubah Persetujuan Penanaman Modal Menyeluruh Asean)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/113117/perpres-no-49-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/104065/Perpres%20Nomor%2049%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2019_2019-07-04
+  kind: asli
+  source: official
+  date: '2019-07-04'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2019_2019-07-04.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f3fdeaf720cb38633d7c6ab2c4d44a5251693608cadf4cdef95a6989e1270a1b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-07-08'
+lembaran_negara: http://peraturan.go.id
+subjek: PENANAMAN MODAL DAN INVESTASI - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN
+  / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 113117
+  files:
+  - url: https://peraturan.bpk.go.id/Download/104065/Perpres%20Nomor%2049%20Tahun%202019.pdf
+    bpk_file_id: 104065
+    filename: Perpres Nomor 49 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_49_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f3fdeaf720cb38633d7c6ab2c4d44a5251693608cadf4cdef95a6989e1270a1b
+    bytes: 169838
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

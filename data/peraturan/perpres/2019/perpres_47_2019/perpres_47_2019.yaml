@@ -1,0 +1,68 @@
+id: perpres_47_2019
+akn: /akn/id/act/perpres/2019/47
+type: perpres
+number: '47'
+year: 2019
+title: Peraturan Presiden Nomor 47 Tahun 2019 tentang Perubahan atas Peraturan Presiden
+  Nomor 23 Tahun 2010 tentang Badan Narkotika Nasional
+tentang: Perubahan atas Peraturan Presiden Nomor 23 Tahun 2010 tentang Badan Narkotika
+  Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/111891/perpres-no-47-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/102841/Perpres%20Nomor%2047%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2019_2019-07-04
+  kind: asli
+  source: official
+  date: '2019-07-04'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2019_2019-07-04.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f847df74acff37db976934df38a3c03217bb6894656d88bbe84219d13dcf914
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0109
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-07-08'
+lembaran_negara: 'LN.2019/NO.128, SIPUU.SETNEG.GO.ID : 4 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 111891
+  files:
+  - url: https://peraturan.bpk.go.id/Download/102841/Perpres%20Nomor%2047%20Tahun%202019.pdf
+    bpk_file_id: 102841
+    filename: Perpres Nomor 47 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_47_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f847df74acff37db976934df38a3c03217bb6894656d88bbe84219d13dcf914
+    bytes: 139499
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_23_2010
+      citation: PERPRES No. 23 Tahun 2010
+      tentang: Badan Narkotika Nasional
+      url: https://peraturan.bpk.go.id/Details/41042/perpres-no-23-tahun-2010
+      note: null
+uji_materi: null

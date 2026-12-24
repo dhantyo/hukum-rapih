@@ -1,0 +1,62 @@
+id: perpres_43_2019
+akn: /akn/id/act/perpres/2019/43
+type: perpres
+number: '43'
+year: 2019
+title: Peraturan Presiden Nomor 43 Tahun 2019 tentang Pembangunan, Rehabilitasi, atau
+  Renovasi Pasar Rakyat, Prasarana Perguruan Tinggi, Perguruan Tinggi Keagamaan Islam,
+  dan Satuan Pendidikan Dasar dan Menengah
+tentang: Pembangunan, Rehabilitasi, atau Renovasi Pasar Rakyat, Prasarana Perguruan
+  Tinggi, Perguruan Tinggi Keagamaan Islam, dan Satuan Pendidikan Dasar dan Menengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/116970/perpres-no-43-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/107869/Perpres%20Nomor%2043%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2019_2019-07-03
+  kind: asli
+  source: official
+  date: '2019-07-03'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2019_2019-07-03.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7fb2ef8c45008b7538a1a54f32ac71a49056b18044f58bc83bc31cb0553e96d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 120
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.023
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-07-08'
+lembaran_negara: 'LN.2019/NO.124, SIPUU.SETKAB.GO.ID, LL : 9 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENDIDIKAN - PEREKONOMIAN
+bpk:
+  id: 116970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/107869/Perpres%20Nomor%2043%20Tahun%202019.pdf
+    bpk_file_id: 107869
+    filename: Perpres Nomor 43 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_43_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7fb2ef8c45008b7538a1a54f32ac71a49056b18044f58bc83bc31cb0553e96d
+    bytes: 1686290
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

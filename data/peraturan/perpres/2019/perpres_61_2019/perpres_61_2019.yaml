@@ -1,0 +1,61 @@
+id: perpres_61_2019
+akn: /akn/id/act/perpres/2019/61
+type: perpres
+number: '61'
+year: 2019
+title: Peraturan Presiden Nomor 61 Tahun 2019 tentang Rencana Kerja Pemerintah Tahun
+  2020
+tentang: Rencana Kerja Pemerintah Tahun 2020
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/123698/perpres-no-61-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/114497/Perpres%20Nomor%2061%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2019_2019-10-25
+  kind: asli
+  source: official
+  date: '2019-10-25'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2019_2019-10-25.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5a23184adb37b4a67a93bbeb15ef6fa64212acb1dccb812fbaf08f4f9be3f8d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2019-09-26'
+tanggal_berlaku: '2019-10-26'
+lembaran_negara: 'LN. 2019 No. 174, LL SETNEG : 8HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 123698
+  files:
+  - url: https://peraturan.bpk.go.id/Download/114497/Perpres%20Nomor%2061%20Tahun%202019.pdf
+    bpk_file_id: 114497
+    filename: Perpres Nomor 61 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_61_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5a23184adb37b4a67a93bbeb15ef6fa64212acb1dccb812fbaf08f4f9be3f8d
+    bytes: 29406307
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2019-10-26'
+uji_materi: null

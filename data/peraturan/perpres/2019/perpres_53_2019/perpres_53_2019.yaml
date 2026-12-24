@@ -1,0 +1,61 @@
+id: perpres_53_2019
+akn: /akn/id/act/perpres/2019/53
+type: perpres
+number: '53'
+year: 2019
+title: Peraturan Presiden Nomor 53 Tahun 2019 tentang Tunjangan Jabatan Fungsional
+  Kataloger
+tentang: Tunjangan Jabatan Fungsional Kataloger
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/113127/perpres-no-53-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/104076/Perpres%20Nomor%2053%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2019_2019-07-26
+  kind: asli
+  source: official
+  date: '2019-07-26'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2019_2019-07-26.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81b071ecf1bd50c65225ff7c6c1455665c791b88d4d3cc7728c9ca1c50436973
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 28
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0445
+tanggal_pengundangan: '2019-07-31'
+tanggal_berlaku: '2019-07-31'
+lembaran_negara: 'LN.2019/No.141, Setkab.go.id : 4 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 113127
+  files:
+  - url: https://peraturan.bpk.go.id/Download/104076/Perpres%20Nomor%2053%20Tahun%202019.pdf
+    bpk_file_id: 104076
+    filename: Perpres Nomor 53 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_53_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81b071ecf1bd50c65225ff7c6c1455665c791b88d4d3cc7728c9ca1c50436973
+    bytes: 185411
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

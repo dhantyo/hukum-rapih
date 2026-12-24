@@ -1,0 +1,85 @@
+id: perpres_66_2019
+akn: /akn/id/act/perpres/2019/66
+type: perpres
+number: '66'
+year: 2019
+title: Peraturan Presiden Nomor 66 Tahun 2019 tentang Susunan Organisasi Tentara Nasional
+  Indonesia
+tentang: Susunan Organisasi Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/123703/perpres-no-66-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/114502/Perpres%20Nomor%2066%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2019_2019-10-18
+  kind: asli
+  source: official
+  date: '2019-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2019_2019-10-18.txt
+  pasal_count: 203
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28334f1115afdff85d3be927971f5824a23f0c7e9b95fe86aada41a88a5fd9a0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 85
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2019-10-18'
+tanggal_berlaku: '2019-10-18'
+lembaran_negara: 'LN. 2019 No. 199, LL SETNEG : 106 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 123703
+  files:
+  - url: https://peraturan.bpk.go.id/Download/114502/Perpres%20Nomor%2066%20Tahun%202019.pdf
+    bpk_file_id: 114502
+    filename: Perpres Nomor 66 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_66_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28334f1115afdff85d3be927971f5824a23f0c7e9b95fe86aada41a88a5fd9a0
+    bytes: 5570460
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_84_2025
+      citation: Perpres No. 84 Tahun 2025
+      tentang: Perubahan atas Peraturan Presiden Nomor 66 Tahun 2019 tentang Susunan
+        Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/329006/perpres-no-84-tahun-2025
+      note: null
+    Mencabut:
+    - id: perpres_42_2019
+      citation: PERPRES No. 42 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 10 Tahun 2010 tentang
+        Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/111887/perpres-no-42-tahun-2019
+      note: null
+    - id: perpres_62_2016
+      citation: PERPRES No. 62 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 10 Tahun 2010 Tentang Susunan
+        Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/40966/perpres-no-62-tahun-2016
+      note: null
+    - id: perpres_10_2010
+      citation: PERPRES No. 10 Tahun 2010
+      tentang: Susunan Organisasi Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/41108/perpres-no-10-tahun-2010
+      note: null
+uji_materi: null

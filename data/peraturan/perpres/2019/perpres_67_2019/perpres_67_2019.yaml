@@ -1,0 +1,63 @@
+id: perpres_67_2019
+akn: /akn/id/act/perpres/2019/67
+type: perpres
+number: '67'
+year: 2019
+title: Peraturan Presiden Nomor 67 Tahun 2019 tentang Penataan Tugas dan Fungsi Kementerian
+  Negara Kabinet Indonesia Maju Periode Tahun 2019-2024
+tentang: Penataan Tugas dan Fungsi Kementerian Negara Kabinet Indonesia Maju Periode
+  Tahun 2019-2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122752/perpres-no-67-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/113537/Perpres%20Nomor%2067%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_67_2019_2019-10-23
+  kind: asli
+  source: official
+  date: '2019-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_67_2019_2019-10-23.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bb6a7686b2123c8403e2b456d1e514d83405ab8dee2bedab763665aeb6b36a7e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0016
+tanggal_pengundangan: '2019-10-24'
+tanggal_berlaku: '2019-10-24'
+lembaran_negara: 'LN.2019/NO.202, JDIH.SETKAB.GO.ID : 13 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 122752
+  files:
+  - url: https://peraturan.bpk.go.id/Download/113537/Perpres%20Nomor%2067%20Tahun%202019.pdf
+    bpk_file_id: 113537
+    filename: Perpres Nomor 67 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_67_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bb6a7686b2123c8403e2b456d1e514d83405ab8dee2bedab763665aeb6b36a7e
+    bytes: 527214
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

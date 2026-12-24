@@ -1,0 +1,74 @@
+id: perpres_24_2019
+akn: /akn/id/act/perpres/2019/24
+type: perpres
+number: '24'
+year: 2019
+title: Peraturan Presiden Nomor 24 Tahun 2019 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Ekonomi Kreatif
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Ekonomi Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106020/perpres-no-24-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96980/Perpres%20Nomor%2024%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_24_2019_2019-04-26
+  kind: asli
+  source: official
+  date: '2019-04-26'
+  date_basis: tanggal_penetapan
+  text: perpres_24_2019_2019-04-26.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b2b21e4a6832a02b1bb43d75acfa4aa5157e12f3505d0f1afe2172df76dac00
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2019-04-29'
+tanggal_berlaku: '2019-04-29'
+lembaran_negara: 'LN.2019/NO.80, LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 106020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96980/Perpres%20Nomor%2024%20Tahun%202019.pdf
+    bpk_file_id: 96980
+    filename: Perpres Nomor 24 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_24_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b2b21e4a6832a02b1bb43d75acfa4aa5157e12f3505d0f1afe2172df76dac00
+    bytes: 476682
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_54_2021
+      citation: PERPRES No. 54 Tahun 2021
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pariwisata dan
+        Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/169295/perpres-no-54-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_38_2016
+      citation: PERPRES No. 38 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/40274/perpres-no-38-tahun-2016
+      note: null
+uji_materi: null

@@ -1,0 +1,73 @@
+id: perpres_40_2019
+akn: /akn/id/act/perpres/2019/40
+type: perpres
+number: '40'
+year: 2019
+title: Peraturan Presiden Nomor 40 Tahun 2019 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Ilmu Pengetahuan Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ilmu Pengetahuan Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110256/perpres-no-40-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101268/Perpres%20Nomor%2040%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2019_2019-06-18
+  kind: asli
+  source: official
+  date: '2019-06-18'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2019_2019-06-18.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64a8dcf25d1801b8239029bd2d848d1cfd8a0eed181f7b25e23f2bd4c14f26a5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0071
+tanggal_pengundangan: '2019-06-25'
+tanggal_berlaku: '2019-06-25'
+lembaran_negara: 'LN.2019/NO.113, LL SETNEG : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 110256
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101268/Perpres%20Nomor%2040%20Tahun%202019.pdf
+    bpk_file_id: 101268
+    filename: Perpres Nomor 40 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_40_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64a8dcf25d1801b8239029bd2d848d1cfd8a0eed181f7b25e23f2bd4c14f26a5
+    bytes: 450031
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_104_2022
+      citation: PERPRES No. 104 Tahun 2022
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/221241/perpres-no-104-tahun-2022
+      note: null
+    Mencabut:
+    - id: perpres_123_2015
+      citation: PERPRES No. 123 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ilmu Pengetahuan Indonesia
+      url: https://peraturan.bpk.go.id/Details/41875/perpres-no-123-tahun-2015
+      note: null
+uji_materi: null

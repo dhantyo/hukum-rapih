@@ -1,0 +1,68 @@
+id: perpres_46_2019
+akn: /akn/id/act/perpres/2019/46
+type: perpres
+number: '46'
+year: 2019
+title: Peraturan Presiden Nomor 46 Tahun 2019 tentang Pemberian Jaminan dan Subsidi
+  Bunga oleh Pemerintah Pusat dalam Rangka Percepatan Penyediaan Air Minum
+tentang: Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka Percepatan
+  Penyediaan Air Minum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/111890/perpres-no-46-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/102840/Perpres%20Nomor%2046%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2019_2019-07-04
+  kind: asli
+  source: official
+  date: '2019-07-04'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2019_2019-07-04.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f589a0b803841fb475323ed2475cdb4b7c19bbd16454c491de7bb2369fac1c92
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-07-08'
+lembaran_negara: 'LN.2019/NO.127, SIPUU.SETNEG.GO.ID : 15 HLM.'
+subjek: SUMBER DAYA ALAM - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 111890
+  files:
+  - url: https://peraturan.bpk.go.id/Download/102840/Perpres%20Nomor%2046%20Tahun%202019.pdf
+    bpk_file_id: 102840
+    filename: Perpres Nomor 46 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_46_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f589a0b803841fb475323ed2475cdb4b7c19bbd16454c491de7bb2369fac1c92
+    bytes: 783850
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_29_2009
+      citation: PERPRES No. 29 Tahun 2009
+      tentang: Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka
+        Percepatan Penyediaan Air Minum
+      url: https://peraturan.bpk.go.id/Details/42308/perpres-no-29-tahun-2009
+      note: null
+uji_materi: null

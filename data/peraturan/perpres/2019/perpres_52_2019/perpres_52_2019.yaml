@@ -1,0 +1,62 @@
+id: perpres_52_2019
+akn: /akn/id/act/perpres/2019/52
+type: perpres
+number: '52'
+year: 2019
+title: Peraturan Presiden Nomor 52 Tahun 2019 tentang Pengesahan Statute For The Standards
+  And Metrology Institute For Islamic Countries (Statuta Institut Standar dan Metrologi
+  Untuk Negara Islam)
+tentang: Pengesahan Statute For The Standards And Metrology Institute For Islamic
+  Countries (Statuta Institut Standar dan Metrologi Untuk Negara Islam)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121650/perpres-no-52-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112424/Perpres%20Nomor%2052%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2019_2019-07-19
+  kind: asli
+  source: official
+  date: '2019-07-19'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2019_2019-07-19.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 749cad9bdd5628e887b700ed620e6e9bd6119642549e317fb39fb7a1c95eca3b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2019-07-24'
+tanggal_berlaku: '2019-07-24'
+lembaran_negara: 'LN.2019/NO.137, JDIH.SETNEG.GO.ID : 3 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 121650
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112424/Perpres%20Nomor%2052%20Tahun%202019.pdf
+    bpk_file_id: 112424
+    filename: Perpres Nomor 52 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_52_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 749cad9bdd5628e887b700ed620e6e9bd6119642549e317fb39fb7a1c95eca3b
+    bytes: 135617
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

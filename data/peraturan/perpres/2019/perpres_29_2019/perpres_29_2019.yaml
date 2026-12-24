@@ -1,0 +1,67 @@
+id: perpres_29_2019
+akn: /akn/id/act/perpres/2019/29
+type: perpres
+number: '29'
+year: 2019
+title: Peraturan Presiden Nomor 29 Tahun 2019 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Persemakmuran Bahama untuk Pertukaran
+  Informasi Berkenaan dengan Keperluan Perpajakan (Agreement Between the Government
+  of the Republic of Indonesia and the Government of the Commonwealth of the Bahamas
+  For The Exchange of Information Relating to Tax Matters)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Persemakmuran Bahama untuk Pertukaran Informasi Berkenaan dengan Keperluan Perpajakan
+  (Agreement Between the Government of the Republic of Indonesia and the Government
+  of the Commonwealth of the Bahamas For The Exchange of Information Relating to Tax
+  Matters)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110252/perpres-no-29-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101264/Perpres%20Nomor%2029%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2019_2019-05-08
+  kind: asli
+  source: official
+  date: '2019-05-08'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2019_2019-05-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 56405c68172462af8c7a49036711e98baca6feb2b575ed94e53b6d246a2075a1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2019-05-09'
+tanggal_berlaku: '2019-05-09'
+lembaran_negara: 'LN.2019/NO.96, LL SETNEG : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 110252
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101264/Perpres%20Nomor%2029%20Tahun%202019.pdf
+    bpk_file_id: 101264
+    filename: Perpres Nomor 29 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_29_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 56405c68172462af8c7a49036711e98baca6feb2b575ed94e53b6d246a2075a1
+    bytes: 285776
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

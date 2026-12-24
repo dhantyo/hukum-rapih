@@ -1,0 +1,67 @@
+id: perpres_30_2019
+akn: /akn/id/act/perpres/2019/30
+type: perpres
+number: '30'
+year: 2019
+title: Peraturan Presiden Nomor 30 Tahun 2019 tentang Keanggotaan dan Kontribusi Indonesia
+  pada Organisasi Internasional
+tentang: Keanggotaan dan Kontribusi Indonesia pada Organisasi Internasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-05-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110255/perpres-no-30-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/254430/Perpres%20Nomor%2030%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2019_2019-05-10
+  kind: asli
+  source: official
+  date: '2019-05-10'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2019_2019-05-10.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8c82412799e831b7bae61dcb7046f1704225070656fcc0e3b72376accc5528d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2019-05-16'
+tanggal_berlaku: '2019-05-16'
+lembaran_negara: 'LN.2019/NO.97, LL SETNEG : 15 HLM.'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 110255
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254430/Perpres%20Nomor%2030%20Tahun%202019.pdf
+    bpk_file_id: 254430
+    filename: Perpres Nomor 30 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_30_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8c82412799e831b7bae61dcb7046f1704225070656fcc0e3b72376accc5528d
+    bytes: 7143923
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 64 Tahun 1999
+      tentang: Keanggotaan Indonesia Dan Kontribusi Pemerintah Republik Indonesia
+        Pada Organisasi-Organisasi Internasional
+      url: https://peraturan.bpk.go.id/Details/58404/keppres-no-64-tahun-1999-keanggotaan-indonesia-dan-kontribusi-pemerintah-republi
+      note: null
+uji_materi: null
