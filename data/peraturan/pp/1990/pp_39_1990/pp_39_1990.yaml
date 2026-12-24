@@ -1,0 +1,73 @@
+id: pp_39_1990
+akn: /akn/id/act/pp/1990/39
+type: pp
+number: '39'
+year: 1990
+title: Peraturan Pemerintah Nomor 39 Tahun 1990 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Perikanan Maluku Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Perikanan Maluku Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60947/pp-no-39-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50943/PP%20NO%2039%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1990_1990-08-22
+  kind: asli
+  source: official
+  date: '1990-08-22'
+  date_basis: tanggal_penetapan
+  text: pp_39_1990_1990-08-22.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6838b9f6c04bf40136d15abe01aedb735a670f302a38dfc9a3d61fffc3b33176
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '1990-08-22'
+tanggal_berlaku: '1990-08-22'
+lembaran_negara: 'LN. 1990, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 60947
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50943/PP%20NO%2039%20TH%201990.pdf
+    bpk_file_id: 50943
+    filename: PP NO 39 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_39_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6838b9f6c04bf40136d15abe01aedb735a670f302a38dfc9a3d61fffc3b33176
+    bytes: 29403
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_1998
+      citation: PP No. 21 Tahun 1998
+      tentang: Pembubaran Perusahaan Umum (Perum) Perikanan Maluku, Penggabungan Perusahaan
+        Perseroan (Persero) PT Perikani, Perusahaan Perseroan (Persero) PT Tirta Raya
+        Mina, Dan Perusahaan Perseroan (Persero) PT Perikanan Samodra Besar Ke Dalam
+        Perusahaan Perseroan (Persero) PT Usaha Mina Serta Penambahan Penyertaan Modal
+        Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+        PT Usaha Mina
+      url: https://peraturan.bpk.go.id/Details/54804/pp-no-21-tahun-1998
+      note: null
+    Mencabut:
+    - id: pp_33_1974
+      citation: PP No. 33 Tahun 1974
+      tentang: Perusahaan Umum Perikanan Maluku
+      url: https://peraturan.bpk.go.id/Details/67947/pp-no-33-tahun-1974
+      note: null
+uji_materi: null

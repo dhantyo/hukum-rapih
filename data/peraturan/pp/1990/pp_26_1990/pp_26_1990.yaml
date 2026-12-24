@@ -1,0 +1,57 @@
+id: pp_26_1990
+akn: /akn/id/act/pp/1990/26
+type: pp
+number: '26'
+year: 1990
+title: Peraturan Pemerintah Nomor 26 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Gas Negara (PGN)
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Gas Negara (PGN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60860/pp-no-26-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50820/PP%20NO%2026%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1990_1990-07-03
+  kind: asli
+  source: official
+  date: '1990-07-03'
+  date_basis: tanggal_penetapan
+  text: pp_26_1990_1990-07-03.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0db91706eb1a35d3039339af01c0f073c04c605f89df6d12f540e44f43bae55
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+tanggal_pengundangan: '1990-07-03'
+tanggal_berlaku: '1990-07-03'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 60860
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50820/PP%20NO%2026%20TH%201990.pdf
+    bpk_file_id: 50820
+    filename: PP NO 26 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_26_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0db91706eb1a35d3039339af01c0f073c04c605f89df6d12f540e44f43bae55
+    bytes: 23119
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

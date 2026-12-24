@@ -1,0 +1,55 @@
+id: pp_9_1990
+akn: /akn/id/act/pp/1990/9
+type: pp
+number: '9'
+year: 1990
+title: Peraturan Pemerintah Nomor 9 Tahun 1990 tentang Perubahan Regeringsverordening
+  Pembebasan Cukai Alkohol Sulingan
+tentang: Perubahan Regeringsverordening Pembebasan Cukai Alkohol Sulingan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-04-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58819/pp-no-9-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48342/PP%20NO%209%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1990_1990-04-07
+  kind: asli
+  source: official
+  date: '1990-04-07'
+  date_basis: tanggal_penetapan
+  text: pp_9_1990_1990-04-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4ca37d0bfd82199eccf53c82c9d412f66ba8d5ab9b05d0d3df425ce21673e85c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1990-04-07'
+tanggal_berlaku: '1990-04-07'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 58819
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48342/PP%20NO%209%20TH%201990.pdf
+    bpk_file_id: 48342
+    filename: PP NO 9 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_9_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4ca37d0bfd82199eccf53c82c9d412f66ba8d5ab9b05d0d3df425ce21673e85c
+    bytes: 27165
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

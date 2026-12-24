@@ -1,0 +1,57 @@
+id: pp_5_1990
+akn: /akn/id/act/pp/1990/5
+type: pp
+number: '5'
+year: 1990
+title: Peraturan Pemerintah Nomor 5 Tahun 1990 tentang Perusahaan Umum (Perum) Jasa
+  Tirta
+tentang: Perusahaan Umum (Perum) Jasa Tirta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58535/pp-no-5-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48029/PP%20NO%205%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1990_1990-02-12
+  kind: asli
+  source: official
+  date: '1990-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_5_1990_1990-02-12.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc6c3973edf23527d9b1d0a240091494c184a127a807642ee474fed88bce1f49
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9994
+tanggal_pengundangan: '1990-02-12'
+tanggal_berlaku: '1990-02-12'
+lembaran_negara: 'LN. 1990, LL Setkab : 28 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58535
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48029/PP%20NO%205%20TH%201990.pdf
+    bpk_file_id: 48029
+    filename: PP NO 5 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_5_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc6c3973edf23527d9b1d0a240091494c184a127a807642ee474fed88bce1f49
+    bytes: 88438
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

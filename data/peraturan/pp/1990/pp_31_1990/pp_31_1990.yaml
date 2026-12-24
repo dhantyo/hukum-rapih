@@ -1,0 +1,67 @@
+id: pp_31_1990
+akn: /akn/id/act/pp/1990/31
+type: pp
+number: '31'
+year: 1990
+title: Peraturan Pemerintah Nomor 31 Tahun 1990 tentang Pembubaran Perusahaan Perseroan
+  (Persero) PT. Pusat Perkayuan Marunda Dan Penambahan Penyertaan Modal Negara Yang
+  Berasal Dari Kekayaan Negara Hasil Likuidasi Perusahaan Perseroan (Persero) Tersebut
+  Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT. Kawasan Berikat Nusantara
+tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Pusat Perkayuan Marunda Dan
+  Penambahan Penyertaan Modal Negara Yang Berasal Dari Kekayaan Negara Hasil Likuidasi
+  Perusahaan Perseroan (Persero) Tersebut Ke Dalam Modal Saham Perusahaan Perseroan
+  (Persero) PT. Kawasan Berikat Nusantara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60926/pp-no-31-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50923/PP%20NO%2031%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1990_1990-07-17
+  kind: asli
+  source: official
+  date: '1990-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_31_1990_1990-07-17.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d6c33e619158964fd64df6a37f4973aa8e78ff97fb320899420bffb5750e9242
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1990-07-17'
+tanggal_berlaku: '1990-07-17'
+lembaran_negara: 'LN. 1990, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 60926
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50923/PP%20NO%2031%20TH%201990.pdf
+    bpk_file_id: 50923
+    filename: PP NO 31 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_31_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d6c33e619158964fd64df6a37f4973aa8e78ff97fb320899420bffb5750e9242
+    bytes: 28008
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_14_1984
+      citation: PP No. 14 Tahun 1984
+      tentang: Penyertaan Modal Negera Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Dalam Bidang Usaha Distribusi Dan Pengolahan Kayu
+      url: https://peraturan.bpk.go.id/Details/64862/pp-no-14-tahun-1984
+      note: null
+uji_materi: null

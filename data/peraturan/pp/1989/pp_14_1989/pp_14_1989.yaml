@@ -1,0 +1,56 @@
+id: pp_14_1989
+akn: /akn/id/act/pp/1989/14
+type: pp
+number: '14'
+year: 1989
+title: Peraturan Pemerintah Nomor 14 Tahun 1989 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1988/1989 Ke Tahun Anggaran 1989/1990
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1988/1989 Ke Tahun
+  Anggaran 1989/1990
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63633/pp-no-14-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53835/PP%20NO%2014%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1989_1989-09-27
+  kind: asli
+  source: official
+  date: '1989-09-27'
+  date_basis: tanggal_penetapan
+  text: pp_14_1989_1989-09-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 20271551abae67307df2a8f3eeb127f3ebd24e34305dfaf7fe91d8823b2bcaa7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1989-09-27'
+tanggal_berlaku: '1989-04-01'
+lembaran_negara: 'LN. 1989, LL Setkab : 3 HLM'
+subjek: APBD - APBN
+bpk:
+  id: 63633
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53835/PP%20NO%2014%20TH%201989.pdf
+    bpk_file_id: 53835
+    filename: PP NO 14 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_14_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 20271551abae67307df2a8f3eeb127f3ebd24e34305dfaf7fe91d8823b2bcaa7
+    bytes: 27536
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

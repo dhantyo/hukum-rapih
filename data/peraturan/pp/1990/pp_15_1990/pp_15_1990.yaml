@@ -1,0 +1,67 @@
+id: pp_15_1990
+akn: /akn/id/act/pp/1990/15
+type: pp
+number: '15'
+year: 1990
+title: Peraturan Pemerintah Nomor 15 Tahun 1990 tentang Usaha Perikanan
+tentang: Usaha Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58848/pp-no-15-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48371/PP%20NO%2015%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1990_1990-05-28
+  kind: asli
+  source: official
+  date: '1990-05-28'
+  date_basis: tanggal_penetapan
+  text: pp_15_1990_1990-05-28.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5df00a34436a2d36f8015ed99abe287bbba6c7621e365292cc369f9f2ecc0ba5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1990-05-28'
+tanggal_berlaku: '1990-05-28'
+lembaran_negara: 'LN. 1990, LL Setkab : 15 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 58848
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48371/PP%20NO%2015%20TH%201990.pdf
+    bpk_file_id: 48371
+    filename: PP NO 15 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_15_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5df00a34436a2d36f8015ed99abe287bbba6c7621e365292cc369f9f2ecc0ba5
+    bytes: 72510
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_141_2000
+      citation: PP No. 141 Tahun 2000
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang
+        Usaha Perikanan
+      url: https://peraturan.bpk.go.id/Details/54023/pp-no-141-tahun-2000
+      note: null
+    - id: pp_46_1993
+      citation: PP No. 46 Tahun 1993
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 1990 Tentang Usaha
+        Perikanan
+      url: https://peraturan.bpk.go.id/Details/57559/pp-no-46-tahun-1993
+      note: null
+uji_materi: null

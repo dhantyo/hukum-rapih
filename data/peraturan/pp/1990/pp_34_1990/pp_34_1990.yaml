@@ -1,0 +1,66 @@
+id: pp_34_1990
+akn: /akn/id/act/pp/1990/34
+type: pp
+number: '34'
+year: 1990
+title: Peraturan Pemerintah Nomor 34 Tahun 1990 tentang Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Pengelolaan Kawasan Industri Tertentu Yang Diberikan Status
+  Sebagai Kawasan Berikat
+tentang: Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Pengelolaan Kawasan
+  Industri Tertentu Yang Diberikan Status Sebagai Kawasan Berikat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-07-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60935/pp-no-34-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50931/PP%20NO%2034%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1990_1990-07-24
+  kind: asli
+  source: official
+  date: '1990-07-24'
+  date_basis: tanggal_penetapan
+  text: pp_34_1990_1990-07-24.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f52c9c8527b1569477ae31996e128e59f6b964db161d32cf7a3605dcc7bdfdfb
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9957
+tanggal_pengundangan: '1990-07-24'
+tanggal_berlaku: '1990-07-24'
+lembaran_negara: 'LN. 1990, LL Setkab : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 60935
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50931/PP%20NO%2034%20TH%201990.pdf
+    bpk_file_id: 50931
+    filename: PP NO 34 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_34_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f52c9c8527b1569477ae31996e128e59f6b964db161d32cf7a3605dcc7bdfdfb
+    bytes: 27121
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_38_1994
+      citation: PP No. 38 Tahun 1994
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT Pengelola Kawasan Berikat
+        Indonesia Ke Dalam Perusahaan Perseroan (Persero) PT Kawasan Berikat Nusantara
+      url: https://peraturan.bpk.go.id/Details/57252/pp-no-38-tahun-1994
+      note: null
+uji_materi: null

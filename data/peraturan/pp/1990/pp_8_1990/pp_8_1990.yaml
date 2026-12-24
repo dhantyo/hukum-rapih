@@ -1,0 +1,61 @@
+id: pp_8_1990
+akn: /akn/id/act/pp/1990/8
+type: pp
+number: '8'
+year: 1990
+title: Peraturan Pemerintah Nomor 8 Tahun 1990 tentang Jalan Tol
+tentang: Jalan Tol
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58817/pp-no-8-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48340/PP%20NO%208%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1990_1990-03-24
+  kind: asli
+  source: official
+  date: '1990-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_8_1990_1990-03-24.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27144289d1a9e57691f237e14c24f677995cf5668967f806f88260d1e46b4308
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1990-03-24'
+tanggal_berlaku: '1990-02-24'
+lembaran_negara: 'LN. 1990, LL Setkab : 21 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 58817
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48340/PP%20NO%208%20TH%201990.pdf
+    bpk_file_id: 48340
+    filename: PP NO 8 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_8_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27144289d1a9e57691f237e14c24f677995cf5668967f806f88260d1e46b4308
+    bytes: 108804
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_40_2001
+      citation: PP No. 40 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 8 Tahun 1990 Tentang Jalan
+        Tol
+      url: https://peraturan.bpk.go.id/Details/52840/pp-no-40-tahun-2001
+      note: null
+uji_materi: null

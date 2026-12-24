@@ -1,0 +1,68 @@
+id: pp_10_1990
+akn: /akn/id/act/pp/1990/10
+type: pp
+number: '10'
+year: 1990
+title: Peraturan Pemerintah Nomor 10 Tahun 1990 tentang Pengalihan Bentuk Perusahaan
+  Jawatan (Perjan) Pegadaian Menjadi Perusahaan Umum (Perum) Pegadaian
+tentang: Pengalihan Bentuk Perusahaan Jawatan (Perjan) Pegadaian Menjadi Perusahaan
+  Umum (Perum) Pegadaian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-04-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58821/pp-no-10-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48344/PP%20NO%2010%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1990_1990-04-10
+  kind: asli
+  source: official
+  date: '1990-04-10'
+  date_basis: tanggal_penetapan
+  text: pp_10_1990_1990-04-10.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aadb5c0dff9de455b072a835fe1bae16c65ac01f96e434dbd6f1886958960b31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1990-04-10'
+tanggal_berlaku: '1990-04-10'
+lembaran_negara: 'LN. 1990, LL Setkab : 29 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58821
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48344/PP%20NO%2010%20TH%201990.pdf
+    bpk_file_id: 48344
+    filename: PP NO 10 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_10_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aadb5c0dff9de455b072a835fe1bae16c65ac01f96e434dbd6f1886958960b31
+    bytes: 87214
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_103_2000
+      citation: PP No. 103 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Pegadaian
+      url: https://peraturan.bpk.go.id/Details/53682/pp-no-103-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_7_1969
+      citation: PP No. 7 Tahun 1969
+      tentang: Perubahan Bentuk Perusahaan Negara Pegadaian Menjadi Jawatan Pegadaian
+      url: https://peraturan.bpk.go.id/Details/70197/pp-no-7-tahun-1969
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_2_1990
+akn: /akn/id/act/pp/1990/2
+type: pp
+number: '2'
+year: 1990
+title: Peraturan Pemerintah Nomor 2 Tahun 1990 tentang Perusahaan Umum (Perum) Prasarana
+  Perikanan Samudera
+tentang: Perusahaan Umum (Perum) Prasarana Perikanan Samudera
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58530/pp-no-2-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48024/PP%20NO%202%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1990_1990-01-20
+  kind: asli
+  source: official
+  date: '1990-01-20'
+  date_basis: tanggal_penetapan
+  text: pp_2_1990_1990-01-20.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 67013cc95180a1be64473285851d97e03562620b164357c82c6154b1a25370f0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1990-01-20'
+tanggal_berlaku: '1990-01-20'
+lembaran_negara: 'LN. 1990, LL Setkab : 28 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58530
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48024/PP%20NO%202%20TH%201990.pdf
+    bpk_file_id: 48024
+    filename: PP NO 2 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_2_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 67013cc95180a1be64473285851d97e03562620b164357c82c6154b1a25370f0
+    bytes: 89607
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2000
+      citation: PP No. 23 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Prasarana Perikanan Samudera
+      url: https://peraturan.bpk.go.id/Details/53199/pp-no-23-tahun-2000
+      note: null
+uji_materi: null

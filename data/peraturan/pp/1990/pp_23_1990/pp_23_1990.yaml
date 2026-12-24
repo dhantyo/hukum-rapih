@@ -1,0 +1,56 @@
+id: pp_23_1990
+akn: /akn/id/act/pp/1990/23
+type: pp
+number: '23'
+year: 1990
+title: Peraturan Pemerintah Nomor 23 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Umum (Perum) Telekomunikasi
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Umum (Perum) Telekomunikasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-06-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60822/pp-no-23-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50752/PP%20NO%2023%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1990_1990-06-15
+  kind: asli
+  source: official
+  date: '1990-06-15'
+  date_basis: tanggal_penetapan
+  text: pp_23_1990_1990-06-15.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b6223f30f3cf92cb48e2907dacb03e2646713b7224c6436777c80346a8dcf35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+tanggal_pengundangan: '1990-06-15'
+tanggal_berlaku: '1990-06-15'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 60822
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50752/PP%20NO%2023%20TH%201990.pdf
+    bpk_file_id: 50752
+    filename: PP NO 23 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_23_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b6223f30f3cf92cb48e2907dacb03e2646713b7224c6436777c80346a8dcf35
+    bytes: 23060
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

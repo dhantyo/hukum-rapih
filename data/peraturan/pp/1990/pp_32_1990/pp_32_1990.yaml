@@ -1,0 +1,66 @@
+id: pp_32_1990
+akn: /akn/id/act/pp/1990/32
+type: pp
+number: '32'
+year: 1990
+title: Peraturan Pemerintah Nomor 32 Tahun 1990 tentang Penarikan Kembali Sebagian
+  Kekayaan Negara Yang Tertanam Dalam Perusahaan Perseroan (Persero) Industri Sandang
+  I
+tentang: Penarikan Kembali Sebagian Kekayaan Negara Yang Tertanam Dalam Perusahaan
+  Perseroan (Persero) Industri Sandang I
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60930/pp-no-32-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50927/PP%20NO%2032%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1990_1990-07-19
+  kind: asli
+  source: official
+  date: '1990-07-19'
+  date_basis: tanggal_penetapan
+  text: pp_32_1990_1990-07-19.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1cfa0d535e34ea2671aef1bd8fb00d1a5f50cf7a4c7dc2bc3023396b3ecb2a4f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9933
+tanggal_pengundangan: '1990-07-19'
+tanggal_berlaku: '1990-07-19'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: BUMN - PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PENGELOLAAN KEUANGAN NEGARA
+  / DAERAH
+bpk:
+  id: 60930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50927/PP%20NO%2032%20TH%201990.pdf
+    bpk_file_id: 50927
+    filename: PP NO 32 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_32_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cfa0d535e34ea2671aef1bd8fb00d1a5f50cf7a4c7dc2bc3023396b3ecb2a4f
+    bytes: 22559
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_31_1991
+      citation: PP No. 31 Tahun 1991
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 1990 Tentang Penarikan
+        Kembali Sebagian Kekayaan Negara Yang Tertanam Dalam Modal Saham Perusahaan
+        Perseroan (Persero) PT. Industri Sandang I
+      url: https://peraturan.bpk.go.id/Details/58171/pp-no-31-tahun-1991
+      note: null
+uji_materi: null

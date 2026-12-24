@@ -1,0 +1,63 @@
+id: pp_16_1990
+akn: /akn/id/act/pp/1990/16
+type: pp
+number: '16'
+year: 1990
+title: Peraturan Pemerintah Nomor 16 Tahun 1990 tentang Uang Jasa Para Anggota Dan
+  Sekretaris Dewan Komisaris Pemerintah Untuk Pertamina
+tentang: Uang Jasa Para Anggota Dan Sekretaris Dewan Komisaris Pemerintah Untuk Pertamina
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58863/pp-no-16-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48386/PP%20NO%2016%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1990_1990-05-28
+  kind: asli
+  source: official
+  date: '1990-05-28'
+  date_basis: tanggal_penetapan
+  text: pp_16_1990_1990-05-28.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c091d35ffc31bbee90b581985b036aef431e66aeb1b500968de62a74ee6641c3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9921
+tanggal_pengundangan: '1990-05-28'
+tanggal_berlaku: '1990-05-28'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: BUMN - HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN,
+  HAK LAINNYA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58863
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48386/PP%20NO%2016%20TH%201990.pdf
+    bpk_file_id: 48386
+    filename: PP NO 16 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_16_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c091d35ffc31bbee90b581985b036aef431e66aeb1b500968de62a74ee6641c3
+    bytes: 22680
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_35_1972
+      citation: PP No. 35 Tahun 1972
+      tentang: Pemberian Uang Jasa Kepada Anggota Dan Sekretaris Dewan Komisaris Pemerintah
+        Pada Pertamina
+      url: https://peraturan.bpk.go.id/Details/68618/pp-no-35-tahun-1972
+      note: null
+uji_materi: null

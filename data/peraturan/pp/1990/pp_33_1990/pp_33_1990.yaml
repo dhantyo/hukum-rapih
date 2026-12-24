@@ -1,0 +1,58 @@
+id: pp_33_1990
+akn: /akn/id/act/pp/1990/33
+type: pp
+number: '33'
+year: 1990
+title: Peraturan Pemerintah Nomor 33 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Kimia Farma
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Kimia Farma
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60932/pp-no-33-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50929/PP%20NO%2033%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1990_1990-07-20
+  kind: asli
+  source: official
+  date: '1990-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_33_1990_1990-07-20.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3c927b45a13ae5c3f28ecb79f20784c68345299e4c5c7002a1fa5debb6cc3bd4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1990-07-20'
+tanggal_berlaku: '1990-07-20'
+lembaran_negara: 'LN. 1990, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 60932
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50929/PP%20NO%2033%20TH%201990.pdf
+    bpk_file_id: 50929
+    filename: PP NO 33 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_33_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c927b45a13ae5c3f28ecb79f20784c68345299e4c5c7002a1fa5debb6cc3bd4
+    bytes: 25060
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

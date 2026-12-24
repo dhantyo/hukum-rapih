@@ -1,0 +1,57 @@
+id: pp_1_1990
+akn: /akn/id/act/pp/1990/1
+type: pp
+number: '1'
+year: 1990
+title: Peraturan Pemerintah Nomor 1 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pos Dan Giro
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pos Dan Giro
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58529/pp-no-1-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48023/PP%20NO%201%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1990_1990-01-09
+  kind: asli
+  source: official
+  date: '1990-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_1_1990_1990-01-09.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9b6e8d70d5fff3c1a49163511a98c8f2015b70d07081c1a6a55636f0c7debbf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '1990-01-09'
+tanggal_berlaku: '1990-01-09'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 58529
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48023/PP%20NO%201%20TH%201990.pdf
+    bpk_file_id: 48023
+    filename: PP NO 1 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_1_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9b6e8d70d5fff3c1a49163511a98c8f2015b70d07081c1a6a55636f0c7debbf
+    bytes: 21928
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

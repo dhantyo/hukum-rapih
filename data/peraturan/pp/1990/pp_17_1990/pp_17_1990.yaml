@@ -1,0 +1,74 @@
+id: pp_17_1990
+akn: /akn/id/act/pp/1990/17
+type: pp
+number: '17'
+year: 1990
+title: Peraturan Pemerintah Nomor 17 Tahun 1990 tentang Perusahaan Umum (Perum) Listrik
+  Negara
+tentang: Perusahaan Umum (Perum) Listrik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60487/pp-no-17-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50309/PP%20NO%2017%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1990_1990-05-28
+  kind: asli
+  source: official
+  date: '1990-05-28'
+  date_basis: tanggal_penetapan
+  text: pp_17_1990_1990-05-28.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 966eb552c033762af22c5341124b0c59bce5fc68f1d9d3ba4af00d0d037fdab9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1990-05-28'
+tanggal_berlaku: '1990-05-28'
+lembaran_negara: 'LN. 1990, LL Setkab : 31 HLM'
+subjek: BUMN - SUMBER DAYA ALAM
+bpk:
+  id: 60487
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50309/PP%20NO%2017%20TH%201990.pdf
+    bpk_file_id: 50309
+    filename: PP NO 17 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_17_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 966eb552c033762af22c5341124b0c59bce5fc68f1d9d3ba4af00d0d037fdab9
+    bytes: 89380
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1994
+      citation: PP No. 23 Tahun 1994
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Listrik Negara Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/57212/pp-no-23-tahun-1994
+      note: null
+    Mencabut:
+    - id: pp_54_1981
+      citation: PP No. 54 Tahun 1981
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1972 Tentang Perusahaan
+        Umum Listrik Negara
+      url: https://peraturan.bpk.go.id/Details/66470/pp-no-54-tahun-1981
+      note: null
+    - id: pp_18_1972
+      citation: PP No. 18 Tahun 1972
+      tentang: Perusahaan Umum "Listrik Negara"
+      url: https://peraturan.bpk.go.id/Details/68584/pp-no-18-tahun-1972
+      note: null
+uji_materi: null

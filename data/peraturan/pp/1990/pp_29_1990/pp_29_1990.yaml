@@ -1,0 +1,67 @@
+id: pp_29_1990
+akn: /akn/id/act/pp/1990/29
+type: pp
+number: '29'
+year: 1990
+title: Peraturan Pemerintah Nomor 29 Tahun 1990 tentang Pendidikan Menengah
+tentang: Pendidikan Menengah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60867/pp-no-29-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50830/PP%20NO%2029%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1990_1990-07-10
+  kind: asli
+  source: official
+  date: '1990-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_29_1990_1990-07-10.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 33494753b7720aceae095a0a3037997f8ddc15ede76cf58689f5d1b9bf3372ae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1990-07-10'
+tanggal_berlaku: '1990-07-10'
+lembaran_negara: 'LN. 1990, LL Setkab : 21 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 60867
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50830/PP%20NO%2029%20TH%201990.pdf
+    bpk_file_id: 50830
+    filename: PP NO 29 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_29_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 33494753b7720aceae095a0a3037997f8ddc15ede76cf58689f5d1b9bf3372ae
+    bytes: 97476
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+    Diubah dengan:
+    - id: pp_56_1998
+      citation: PP No. 56 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 29 Tahun 1990 Tentang Pendidikan
+        Menengah
+      url: https://peraturan.bpk.go.id/Details/55179/pp-no-56-tahun-1998
+      note: null
+uji_materi: null

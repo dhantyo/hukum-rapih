@@ -1,0 +1,101 @@
+id: pp_30_1990
+akn: /akn/id/act/pp/1990/30
+type: pp
+number: '30'
+year: 1990
+title: Peraturan Pemerintah Nomor 30 Tahun 1990 tentang Pendidikan Tinggi
+tentang: Pendidikan Tinggi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50832/PP%20NO%2030%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1990_1990-07-10
+  kind: asli
+  source: official
+  date: '1990-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_30_1990_1990-07-10.txt
+  pasal_count: 125
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ee27ae809a9da347eb5f5eb190e82430c7d1a6d2d0f35d24cd71bad1dcdb038
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 103->105
+    word_coverage: 0.9998
+tanggal_pengundangan: '1990-07-10'
+tanggal_berlaku: '1990-07-10'
+lembaran_negara: 'LN. 1990, LL Setkab : 69 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 60869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50832/PP%20NO%2030%20TH%201990.pdf
+    bpk_file_id: 50832
+    filename: PP NO 30 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_30_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ee27ae809a9da347eb5f5eb190e82430c7d1a6d2d0f35d24cd71bad1dcdb038
+    bytes: 282854
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_1999
+      citation: PP No. 60 Tahun 1999
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/54383/pp-no-60-tahun-1999
+      note: null
+    Diubah dengan:
+    - id: pp_57_1998
+      citation: PP No. 57 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 30 Tahun 1990 Tentang Pendidikan
+        Tinggi
+      url: https://peraturan.bpk.go.id/Details/55251/pp-no-57-tahun-1998
+      note: null
+    Mencabut:
+    - id: pp_3_1988
+      citation: PP No. 3 Tahun 1988
+      tentang: Pokok-Pokok Organisasi Sekolah Tinggi Dan Akademi
+      url: https://peraturan.bpk.go.id/Details/63842/pp-no-3-tahun-1988
+      note: null
+    - id: pp_27_1981
+      citation: PP No. 27 Tahun 1981
+      tentang: Penataan Fakultas Pada Universitas/Institut Negeri
+      url: https://peraturan.bpk.go.id/Details/66338/pp-no-27-tahun-1981
+      note: null
+    - id: pp_27_1981
+      citation: PP No. 27 Tahun 1981
+      tentang: Penataan Fakultas Pada Universitas/Institut Negeri
+      url: https://peraturan.bpk.go.id/Details/66338/pp-no-27-tahun-1981
+      note: null
+    - id: pp_5_1980
+      citation: PP No. 5 Tahun 1980
+      tentang: Pokok-Pokok Organisasi Universitas/Institut Negeri
+      url: https://peraturan.bpk.go.id/Details/66531/pp-no-5-tahun-1980
+      note: null
+    - id: pp_43_1980
+      citation: PP No. 43 Tahun 1980
+      tentang: Pedoman Pemberian Gelar Doktor Kehormatan (Doctor Honoris Causa)
+      url: https://peraturan.bpk.go.id/Details/66646/pp-no-43-tahun-1980
+      note: null
+    - id: pp_14_1965
+      citation: PP No. 14 Tahun 1965
+      tentang: Ancaman Pidana Terhadap Tindak Pidana Termaksud Dalam Undang-Undang
+        No. 22 Tahun 1961, Tentang Perguruan Tinggi (L.N. 1961, No. 302)
+      url: https://peraturan.bpk.go.id/Details/71300/pp-no-14-tahun-1965
+      note: null
+uji_materi: null

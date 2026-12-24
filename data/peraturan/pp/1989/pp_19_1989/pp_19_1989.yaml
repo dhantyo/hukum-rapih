@@ -1,0 +1,57 @@
+id: pp_19_1989
+akn: /akn/id/act/pp/1989/19
+type: pp
+number: '19'
+year: 1989
+title: Peraturan Pemerintah Nomor 19 Tahun 1989 tentang Penambahan Penyertaan Modal
+  Negera Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Sang Hyang Seri
+tentang: Penambahan Penyertaan Modal Negera Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Sang Hyang Seri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63641/pp-no-19-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53845/PP%20NO%2019%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1989_1989-11-09
+  kind: asli
+  source: official
+  date: '1989-11-09'
+  date_basis: tanggal_penetapan
+  text: pp_19_1989_1989-11-09.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 61be49df67fe5d0abed4f340ab486a5346d58df947158e0ecee4288d4d1dcab1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+tanggal_pengundangan: '1989-11-09'
+tanggal_berlaku: '1989-11-09'
+lembaran_negara: 'LN. 1989, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63641
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53845/PP%20NO%2019%20TH%201989.pdf
+    bpk_file_id: 53845
+    filename: PP NO 19 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_19_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 61be49df67fe5d0abed4f340ab486a5346d58df947158e0ecee4288d4d1dcab1
+    bytes: 22734
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

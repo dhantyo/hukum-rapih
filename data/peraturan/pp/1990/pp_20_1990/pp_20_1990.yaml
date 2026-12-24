@@ -1,0 +1,60 @@
+id: pp_20_1990
+akn: /akn/id/act/pp/1990/20
+type: pp
+number: '20'
+year: 1990
+title: Peraturan Pemerintah Nomor 20 Tahun 1990 tentang Pengendalian Pencemaran Air
+tentang: Pengendalian Pencemaran Air
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60494/pp-no-20-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50317/PP%20NO%2020%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1990_1990-06-05
+  kind: asli
+  source: official
+  date: '1990-06-05'
+  date_basis: tanggal_penetapan
+  text: pp_20_1990_1990-06-05.txt
+  pasal_count: 43
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c5dc51be6ea422d893fb38268deac56dcd4b3a771217999bd8bb8ac9f764b71d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1990-06-05'
+tanggal_berlaku: '1990-06-05'
+lembaran_negara: 'LN. 1990, LL Setkab : 19 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 60494
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50317/PP%20NO%2020%20TH%201990.pdf
+    bpk_file_id: 50317
+    filename: PP NO 20 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_20_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c5dc51be6ea422d893fb38268deac56dcd4b3a771217999bd8bb8ac9f764b71d
+    bytes: 99774
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_82_2001
+      citation: PP No. 82 Tahun 2001
+      tentang: Pengelolaan Kualitas Air Dan Pengendalian Pencemaran Air
+      url: https://peraturan.bpk.go.id/Details/53103/pp-no-82-tahun-2001
+      note: null
+uji_materi: null

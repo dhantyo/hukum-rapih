@@ -1,0 +1,62 @@
+id: pp_12_1990
+akn: /akn/id/act/pp/1990/12
+type: pp
+number: '12'
+year: 1990
+title: Peraturan Pemerintah Nomor 12 Tahun 1990 tentang Penjualan Seluruh Saham Perusahaan
+  Perseroan (Persero) PT. Leppin
+tentang: Penjualan Seluruh Saham Perusahaan Perseroan (Persero) PT. Leppin
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58840/pp-no-12-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48363/PP%20NO%2012%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1990_1990-04-25
+  kind: asli
+  source: official
+  date: '1990-04-25'
+  date_basis: tanggal_penetapan
+  text: pp_12_1990_1990-04-25.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 146c5daa4bbc15ae6d9d54c951b2296f0a050f1dc7a96a34760be7419e8ead39
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1990-04-25'
+tanggal_berlaku: '1990-04-25'
+lembaran_negara: 'LN. 1990, LL Setkab : 25 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58840
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48363/PP%20NO%2012%20TH%201990.pdf
+    bpk_file_id: 48363
+    filename: PP NO 12 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_12_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 146c5daa4bbc15ae6d9d54c951b2296f0a050f1dc7a96a34760be7419e8ead39
+    bytes: 24717
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_46_1970
+      citation: PP No. 46 Tahun 1970
+      tentang: Pengalihan Bentuk Perusahaan Negara Pembangunan Industri Rakyat (P.N.P.R.
+        Leppin Karya Yasa) Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70139/pp-no-46-tahun-1970
+      note: null
+uji_materi: null

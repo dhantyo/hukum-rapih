@@ -1,0 +1,69 @@
+id: pp_19_1990
+akn: /akn/id/act/pp/1990/19
+type: pp
+number: '19'
+year: 1990
+title: Peraturan Pemerintah Nomor 19 Tahun 1990 tentang Pengalihan Bentuk Perusahaan
+  Umum (Perum) Asuransi Sosial Tenaga Kerja Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Asuransi Sosial Tenaga Kerja Menjadi
+  Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60492/pp-no-19-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50315/PP%20NO%2019%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1990_1990-05-30
+  kind: asli
+  source: official
+  date: '1990-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_1990_1990-05-30.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3bb8f4494b478bceb642256d1466c62a5b63133e65ce8170527c16516b9edf64
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1990-05-30'
+tanggal_berlaku: '1990-05-30'
+lembaran_negara: 'LN. 1990, LL Setkab : 6 HLM'
+subjek: ASURANSI - KETENAGAKERJAAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 60492
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50315/PP%20NO%2019%20TH%201990.pdf
+    bpk_file_id: 50315
+    filename: PP NO 19 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_19_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3bb8f4494b478bceb642256d1466c62a5b63133e65ce8170527c16516b9edf64
+    bytes: 29871
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_1995
+      citation: PP No. 36 Tahun 1995
+      tentang: Penetapan Badan Penyelenggara Program Jaminan Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/57085/pp-no-36-tahun-1995
+      note: null
+    Mencabut:
+    - id: pp_34_1977
+      citation: PP No. 34 Tahun 1977
+      tentang: Pendirian Perusahaan Umum Asuransi Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/67392/pp-no-34-tahun-1977
+      note: null
+uji_materi: null

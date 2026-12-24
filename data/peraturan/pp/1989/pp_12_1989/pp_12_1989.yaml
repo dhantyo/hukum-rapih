@@ -1,0 +1,58 @@
+id: pp_12_1989
+akn: /akn/id/act/pp/1989/12
+type: pp
+number: '12'
+year: 1989
+title: Peraturan Pemerintah Nomor 12 Tahun 1989 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Perkebunan IX
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Perkebunan IX
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63629/pp-no-12-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53831/PP%20NO%2012%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1989_1989-08-30
+  kind: asli
+  source: official
+  date: '1989-08-30'
+  date_basis: tanggal_penetapan
+  text: pp_12_1989_1989-08-30.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a0bb84edb308271d86f7a761a073a10d8eb6a7013739c26526549e2acdfc8da
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1989-08-30'
+tanggal_berlaku: '1989-08-30'
+lembaran_negara: 'LN. 1989, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63629
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53831/PP%20NO%2012%20TH%201989.pdf
+    bpk_file_id: 53831
+    filename: PP NO 12 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_12_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a0bb84edb308271d86f7a761a073a10d8eb6a7013739c26526549e2acdfc8da
+    bytes: 25213
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

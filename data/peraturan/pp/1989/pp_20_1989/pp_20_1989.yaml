@@ -1,0 +1,55 @@
+id: pp_20_1989
+akn: /akn/id/act/pp/1989/20
+type: pp
+number: '20'
+year: 1989
+title: Peraturan Pemerintah Nomor 20 Tahun 1989 tentang Pembentukan Kota Administratip
+  Bontang
+tentang: Pembentukan Kota Administratip Bontang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63643/pp-no-20-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53847/PP%20NO%2020%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1989_1989-12-01
+  kind: asli
+  source: official
+  date: '1989-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_20_1989_1989-12-01.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 37b888be7858d65e41932f8687b8db5d86494f243766f2161239a45d3cb1ddfe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1989-12-01'
+tanggal_berlaku: '1989-12-01'
+lembaran_negara: 'LN. 1989, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63643
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53847/PP%20NO%2020%20TH%201989.pdf
+    bpk_file_id: 53847
+    filename: PP NO 20 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_20_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37b888be7858d65e41932f8687b8db5d86494f243766f2161239a45d3cb1ddfe
+    bytes: 37161
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

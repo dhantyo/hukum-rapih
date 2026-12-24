@@ -1,0 +1,63 @@
+id: pp_38_1990
+akn: /akn/id/act/pp/1990/38
+type: pp
+number: '38'
+year: 1990
+title: Peraturan Pemerintah Nomor 38 Tahun 1990 tentang Penjualan Seluruh Saham Perusahaan
+  Perseroan (Persero) PT. Industri Marmer Indonesia Tulungagung
+tentang: Penjualan Seluruh Saham Perusahaan Perseroan (Persero) PT. Industri Marmer
+  Indonesia Tulungagung
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-08-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60945/pp-no-38-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50941/PP%20NO%2038%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1990_1990-08-15
+  kind: asli
+  source: official
+  date: '1990-08-15'
+  date_basis: tanggal_penetapan
+  text: pp_38_1990_1990-08-15.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6a0690f2439e5b8d129eba6b9cc189618e0af38f48166af7c1e4f964786ef3fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_pengundangan: '1990-08-15'
+tanggal_berlaku: '1990-08-15'
+lembaran_negara: 'LN. 1990, LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 60945
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50941/PP%20NO%2038%20TH%201990.pdf
+    bpk_file_id: 50941
+    filename: PP NO 38 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_38_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6a0690f2439e5b8d129eba6b9cc189618e0af38f48166af7c1e4f964786ef3fd
+    bytes: 24937
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_36_1970
+      citation: PP No. 36 Tahun 1970
+      tentang: Penyertaan Modal Negara Untuk Pendirian Perusahaan Perseroan Industri
+        Marmer Indonesia
+      url: https://peraturan.bpk.go.id/Details/70110/pp-no-36-tahun-1970
+      note: null
+uji_materi: null

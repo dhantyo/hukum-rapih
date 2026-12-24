@@ -1,0 +1,60 @@
+id: pp_27_1990
+akn: /akn/id/act/pp/1990/27
+type: pp
+number: '27'
+year: 1990
+title: Peraturan Pemerintah Nomor 27 Tahun 1990 tentang Pendidikan Prasekolah
+tentang: Pendidikan Prasekolah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1990-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60861/pp-no-27-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50824/PP%20NO%2027%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1990_1990-07-10
+  kind: asli
+  source: official
+  date: '1990-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_27_1990_1990-07-10.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 910273655fca72a97570eede1bc3330437227acc009893ccb0f545f270308ea2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1990-07-10'
+tanggal_berlaku: '1990-07-10'
+lembaran_negara: 'LN. 1990, LL Setkab : 11 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 60861
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50824/PP%20NO%2027%20TH%201990.pdf
+    bpk_file_id: 50824
+    filename: PP NO 27 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_27_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 910273655fca72a97570eede1bc3330437227acc009893ccb0f545f270308ea2
+    bytes: 61702
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: pp_22_1989
+akn: /akn/id/act/pp/1989/22
+type: pp
+number: '22'
+year: 1989
+title: Peraturan Pemerintah Nomor 22 Tahun 1989 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Kertas Leces
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Kertas Leces
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63646/pp-no-22-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53851/PP%20NO%2022%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1989_1989-12-09
+  kind: asli
+  source: official
+  date: '1989-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_22_1989_1989-12-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a28ea15cee5359ff5f5b0d603914ab5a98026e3764827226ea80904074ca0b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1989-12-09'
+tanggal_berlaku: '1989-12-09'
+lembaran_negara: 'LN. 1989, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63646
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53851/PP%20NO%2022%20TH%201989.pdf
+    bpk_file_id: 53851
+    filename: PP NO 22 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_22_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a28ea15cee5359ff5f5b0d603914ab5a98026e3764827226ea80904074ca0b2
+    bytes: 26888
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

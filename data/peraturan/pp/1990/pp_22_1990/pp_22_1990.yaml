@@ -1,0 +1,63 @@
+id: pp_22_1990
+akn: /akn/id/act/pp/1990/22
+type: pp
+number: '22'
+year: 1990
+title: Peraturan Pemerintah Nomor 22 Tahun 1990 tentang Penyerahan Sebagian Urusan
+  Pemerintahan Dalam Bidang Lalulintas Dan Angkutan Jalan Kepada Daerah Tingkat I
+  Dan Daerah Tingkat II
+tentang: Penyerahan Sebagian Urusan Pemerintahan Dalam Bidang Lalulintas Dan Angkutan
+  Jalan Kepada Daerah Tingkat I Dan Daerah Tingkat II
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-06-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60818/pp-no-22-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50748/PP%20NO%2022%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1990_1990-06-14
+  kind: asli
+  source: official
+  date: '1990-06-14'
+  date_basis: tanggal_penetapan
+  text: pp_22_1990_1990-06-14.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 248520098764b70fd0a297d842bc4862840bdb622b8147480f3367d5f2fdc95a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1990-06-14'
+tanggal_berlaku: '1990-06-14'
+lembaran_negara: 'LN. 1990, LL Setkab : 14 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 60818
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50748/PP%20NO%2022%20TH%201990.pdf
+    bpk_file_id: 50748
+    filename: PP NO 22 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_22_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 248520098764b70fd0a297d842bc4862840bdb622b8147480f3367d5f2fdc95a
+    bytes: 76816
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_16_1958
+      citation: PP No. 16 Tahun 1958
+      tentang: Penyerahan Urusan Lalu-Lintas Jalan Kepada Daerah Tingkat Ke-I
+      url: https://peraturan.bpk.go.id/Details/76256/pp-no-16-tahun-1958
+      note: null
+uji_materi: null

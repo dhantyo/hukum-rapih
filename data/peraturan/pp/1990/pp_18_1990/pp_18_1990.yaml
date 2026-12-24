@@ -1,0 +1,62 @@
+id: pp_18_1990
+akn: /akn/id/act/pp/1990/18
+type: pp
+number: '18'
+year: 1990
+title: Peraturan Pemerintah Nomor 18 Tahun 1990 tentang Perubahan Peraturan Pemerintah
+  Nomor 33 Tahun 1977 Tentang Asuransi Sosial Tenaga Kerja
+tentang: Perubahan Peraturan Pemerintah Nomor 33 Tahun 1977 Tentang Asuransi Sosial
+  Tenaga Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60490/pp-no-18-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50313/PP%20NO%2018%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1990_1990-05-30
+  kind: asli
+  source: official
+  date: '1990-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_18_1990_1990-05-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ff6f5d133c2ba803452650d2c99a4b8c22b9c7de7574a99feb5635395815813
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9882
+tanggal_pengundangan: '1990-05-30'
+tanggal_berlaku: '1990-05-30'
+lembaran_negara: 'LN. 1990, LL Setkab : 3 HLM'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 60490
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50313/PP%20NO%2018%20TH%201990.pdf
+    bpk_file_id: 50313
+    filename: PP NO 18 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_18_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ff6f5d133c2ba803452650d2c99a4b8c22b9c7de7574a99feb5635395815813
+    bytes: 21597
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_33_1977
+      citation: PP No. 33 Tahun 1977
+      tentang: Asuransi Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/67389/pp-no-33-tahun-1977
+      note: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_21_1990
+akn: /akn/id/act/pp/1990/21
+type: pp
+number: '21'
+year: 1990
+title: Peraturan Pemerintah Nomor 21 Tahun 1990 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Dok Dan Perkapalan Surabaya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Dok Dan Perkapalan Surabaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-07-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/60499/pp-no-21-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/50323/PP%20NO%2021%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1990_1990-07-13
+  kind: asli
+  source: official
+  date: '1990-07-13'
+  date_basis: tanggal_penetapan
+  text: pp_21_1990_1990-07-13.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da5969cf3beb7fbcab9facca7d8f97e5150327f344307a1a39772f5c41678d5d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1990-06-13'
+tanggal_berlaku: '1990-06-13'
+lembaran_negara: 'LN. 1990, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 60499
+  files:
+  - url: https://peraturan.bpk.go.id/Download/50323/PP%20NO%2021%20TH%201990.pdf
+    bpk_file_id: 50323
+    filename: PP NO 21 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_21_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da5969cf3beb7fbcab9facca7d8f97e5150327f344307a1a39772f5c41678d5d
+    bytes: 25503
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '1990-07-13'
+uji_materi: null

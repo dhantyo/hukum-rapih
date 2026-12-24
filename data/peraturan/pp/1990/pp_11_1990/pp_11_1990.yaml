@@ -1,0 +1,67 @@
+id: pp_11_1990
+akn: /akn/id/act/pp/1990/11
+type: pp
+number: '11'
+year: 1990
+title: Peraturan Pemerintah Nomor 11 Tahun 1990 tentang Pembubaran Perusahaan Perseroan
+  (Persero) PT. Karya Mina Dan Penambahan Penyertaan Modal Negara Yang Berasal Dari
+  Kekayaan Negara Hasil Likuidasi Perusahaan Perseroan (Persero) PT. Karya Mina Ke
+  Dalam Modal Saham Perusahaan Perseroan (Persero) PT. Karya Mina
+tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Karya Mina Dan Penambahan Penyertaan
+  Modal Negara Yang Berasal Dari Kekayaan Negara Hasil Likuidasi Perusahaan Perseroan
+  (Persero) PT. Karya Mina Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Karya Mina
+short_name: null
+status: berlaku
+tanggal_penetapan: '1990-04-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/58837/pp-no-11-tahun-1990
+source_pdf_url: https://peraturan.bpk.go.id/Download/48360/PP%20NO%2011%20TH%201990.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1990_1990-04-23
+  kind: asli
+  source: official
+  date: '1990-04-23'
+  date_basis: tanggal_penetapan
+  text: pp_11_1990_1990-04-23.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8f50b00e34a0ada487a8a531db66a9a03cae38e7928ebfe1efbfa4e77c06e3e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1990-04-23'
+tanggal_berlaku: '1990-04-23'
+lembaran_negara: 'LN. 1990, LL Setkab : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 58837
+  files:
+  - url: https://peraturan.bpk.go.id/Download/48360/PP%20NO%2011%20TH%201990.pdf
+    bpk_file_id: 48360
+    filename: PP NO 11 TH 1990.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1990/pp_11_1990.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8f50b00e34a0ada487a8a531db66a9a03cae38e7928ebfe1efbfa4e77c06e3e
+    bytes: 26592
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_4_1972
+      citation: PP No. 4 Tahun 1972
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Di Bidang Perikanan Laut (Riau)
+      url: https://peraturan.bpk.go.id/Details/68550/pp-no-4-tahun-1972
+      note: null
+uji_materi: null

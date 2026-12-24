@@ -1,0 +1,76 @@
+id: pp_21_1989
+akn: /akn/id/act/pp/1989/21
+type: pp
+number: '21'
+year: 1989
+title: Peraturan Pemerintah Nomor 21 Tahun 1989 tentang Pajak Penghasilan Atas Bunga
+  Deposito Berjangka, Sertifikat Deposito Dan Tabungan
+tentang: Pajak Penghasilan Atas Bunga Deposito Berjangka, Sertifikat Deposito Dan
+  Tabungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1989-12-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63644/pp-no-21-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53849/PP%20NO%2021%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1989_1989-12-01
+  kind: asli
+  source: official
+  date: '1989-12-01'
+  date_basis: tanggal_penetapan
+  text: pp_21_1989_1989-12-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4c7c48902a128977705be19d254470a4cc218b1ad96df8da155df98ab1705a96
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_pengundangan: '1989-12-01'
+tanggal_berlaku: '1989-12-01'
+lembaran_negara: 'LN. 1989, LL Setkab : 5 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERPAJAKAN
+bpk:
+  id: 63644
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53849/PP%20NO%2021%20TH%201989.pdf
+    bpk_file_id: 53849
+    filename: PP NO 21 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_21_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4c7c48902a128977705be19d254470a4cc218b1ad96df8da155df98ab1705a96
+    bytes: 40324
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_74_1991
+      citation: PP No. 74 Tahun 1991
+      tentang: Pajak Penghasilan Atas Bunga Deposito Berjangka, Sertifikat Bank Indonesia,
+        Sertifikat Deposito Dan Tabungan
+      url: https://peraturan.bpk.go.id/Details/58425/pp-no-74-tahun-1991
+      note: null
+    Diubah dengan:
+    - id: pp_54_1990
+      citation: PP No. 54 Tahun 1990
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 21 Tahun 1989 Tentang Pajak
+        Penghasilan Atas Bunga Deposito Berjangka, Sertifikat Deposito Dan Tabungan
+      url: https://peraturan.bpk.go.id/Details/63568/pp-no-54-tahun-1990
+      note: null
+    Mencabut:
+    - id: pp_13_1988
+      citation: PP No. 13 Tahun 1988
+      tentang: Pajak Atas Bunga Deposito Berjangka Sertifikat Deposito Dan Tabungan
+      url: https://peraturan.bpk.go.id/Details/63871/pp-no-13-tahun-1988
+      note: null
+uji_materi: null
