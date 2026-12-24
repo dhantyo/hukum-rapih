@@ -1,0 +1,74 @@
+id: perpres_49_2023
+akn: /akn/id/act/perpres/2023/49
+type: perpres
+number: '49'
+year: 2023
+title: Peraturan Presiden Nomor 49 Tahun 2023 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 69 Tahun 2008 tentang Gugus Tugas Pencegahan dan Penanganan Tindak
+  Pidana Perdagangan Orang
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 69 Tahun 2008 tentang Gugus
+  Tugas Pencegahan dan Penanganan Tindak Pidana Perdagangan Orang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/258462/perpres-no-49-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/315391/Perpres%20Nomor%2049%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2023_2023-08-10
+  kind: asli
+  source: official
+  date: '2023-08-10'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2023_2023-08-10.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6cc78b8efc7d4838f960ccb34532dc9097aa3f67fb34be134abf8be5046076e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2023-08-10'
+tanggal_berlaku: '2023-08-10'
+lembaran_negara: 'LN 2023 (107) : 7 hlm., jdih.setneg.go.id'
+subjek: HAK ASASI MANUSIA - TINDAK PIDANA
+bpk:
+  id: 258462
+  files:
+  - url: https://peraturan.bpk.go.id/Download/315391/Perpres%20Nomor%2049%20Tahun%202023.pdf
+    bpk_file_id: 315391
+    filename: Perpres Nomor 49 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_49_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6cc78b8efc7d4838f960ccb34532dc9097aa3f67fb34be134abf8be5046076e9
+    bytes: 372624
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_22_2021
+      citation: PERPRES No. 22 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 69 Tahun 2008 tentang Gugus
+        Tugas Pencegahan dan Penanganan Tindak Pidana Perdagangan Orang
+      url: https://peraturan.bpk.go.id/Details/165370/perpres-no-22-tahun-2021
+      note: null
+    - id: perpres_69_2008
+      citation: PERPRES No. 69 Tahun 2008
+      tentang: Gugus Tugas Pencegahan dan Penanganan Tindak Pidana Perdagangan Orang
+      url: https://peraturan.bpk.go.id/Details/42234/perpres-no-69-tahun-2008
+      note: null
+uji_materi: null

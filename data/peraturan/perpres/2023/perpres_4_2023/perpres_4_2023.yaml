@@ -1,0 +1,392 @@
+id: perpres_4_2023
+akn: /akn/id/act/perpres/2023/4
+type: perpres
+number: '4'
+year: 2023
+title: Peraturan Presiden Nomor 4 Tahun 2023 tentang Rencana Detail Tata Ruang Kawasan
+  Perbatasan Negara pada Pusat Pelayanan Pintu Gerbang Motaain, Wini, dan Motamasin
+  di Provinsi Nusa Tenggara Timur
+tentang: Rencana Detail Tata Ruang Kawasan Perbatasan Negara pada Pusat Pelayanan
+  Pintu Gerbang Motaain, Wini, dan Motamasin di Provinsi Nusa Tenggara Timur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/243629/perpres-no-4-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/299414/Perpres%20Nomor%204%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2023_2023-01-19
+  kind: asli
+  source: official
+  date: '2023-01-19'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2023_2023-01-19.txt
+  pasal_count: 168
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ca41155560d822214f9d5e1f2d9a85f061300fedd2369b538f2c181eb654a9d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 388
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 77->75 75->79
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0105
+tanggal_pengundangan: '2023-01-19'
+tanggal_berlaku: '2023-01-19'
+lembaran_negara: 'LN.2023/No.12, jdih.setneg.go.id: 189 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TERITORIAL INDONESIA
+bpk:
+  id: 243629
+  files:
+  - url: https://peraturan.bpk.go.id/Download/299414/Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299414
+    filename: Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ca41155560d822214f9d5e1f2d9a85f061300fedd2369b538f2c181eb654a9d
+    bytes: 16564779
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299417/2.%20Lampiran%20IA%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299417
+    filename: 2. Lampiran IA Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8fb23d41510b8215cabe4f82612da4d2b449373f8bf7c8ab7b94aa3895f1d70e
+    bytes: 6538058
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299418/3.%20Lampiran%20IB%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299418
+    filename: 3. Lampiran IB Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c435a437ddbabbea234dfa769369af4765bfd969dbb52ff2c3324c27abd36c7
+    bytes: 6759509
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299419/4.%20Lampiran%20IC%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299419
+    filename: 4. Lampiran IC Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb5e26f09272dd1f4b5c944a30db8d87ec525e8c3a933cd4af1d32c4917c6476
+    bytes: 6904847
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299420/5.%20Lampiran%20ID%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299420
+    filename: 5. Lampiran ID Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13ce6d7078fb5e257736439fc38f805c581cd87a68edd8d513fe99389313bdf4
+    bytes: 7447682
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299421/6.%20Lampiran%20IE%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299421
+    filename: 6. Lampiran IE Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ffd869b379b18b5828d66cebfdaa6bc9f9c031dcd861d45304f80ba6e7d2aa0
+    bytes: 6793165
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299425/7.%20Lampiran%20IF%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299425
+    filename: 7. Lampiran IF Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b76c164299ed69722e7288126ae8f1454addaa5c3d55da34b13177c3c1a3b9f
+    bytes: 7207867
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299426/8.%20Lampiran%20IG%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299426
+    filename: 8. Lampiran IG Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b1b643de772a5fdfbb27b3c2255ad103e6e681ca016f4fdff44b1026c3c7f13
+    bytes: 6831325
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299427/9.%20Lampiran%20IH%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299427
+    filename: 9. Lampiran IH Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a857a15a75c7e1c1e29c318ca92890537aa0aef95e992370b2f0096a939ed855
+    bytes: 7230844
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299428/10.%20Lampiran%20II%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299428
+    filename: 10. Lampiran II Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_10.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2147cebb2d5b60a0fbba9fcbec89191dfd7757dea1363cbc1b91f8cc3e08abbd
+    bytes: 6778134
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299429/11.%20Lampiran%20IJ%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299429
+    filename: 11. Lampiran IJ Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_11.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 60c70578838257e74d071ddc8062b1a493a94c53e860c2e60b32ef443cbb0832
+    bytes: 7244926
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299430/12.%20Lampiran%20IK%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299430
+    filename: 12. Lampiran IK Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_12.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 914e00cf6bcaaffbcc1166b2f9894eed01ceed0733498559a71c88884261b1a1
+    bytes: 6813380
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299432/13.%20Lampiran%20IL%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299432
+    filename: 13. Lampiran IL Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_13.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72de0f815a2a16a30262543beabf348ced7b6b0278bd93cfd555fc4ec804910c
+    bytes: 7726546
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299433/14.%20Lampiran%20IM%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299433
+    filename: 14. Lampiran IM Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_14.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7523b588768664bf1bc6bf568ffe88261ba67cdf09cb9f875f4fb7c7e031a42f
+    bytes: 3772795
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299434/15.%20Lampiran%20IN%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299434
+    filename: 15. Lampiran IN Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_15.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2dfde444821871dbb76e05a6e20b927a43a63bb9617e563b81673772e3d2c365
+    bytes: 1394468
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299435/16.%20Lampiran%20IIA%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299435
+    filename: 16. Lampiran IIA Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_16.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5af06fd0b7194eaee254d20c591a95f1f3607baf4b4e664e8a8f302aeebeb18
+    bytes: 4323876
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299437/17.%20Lampiran%20IIB%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299437
+    filename: 17. Lampiran IIB Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_17.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27b74b1994bf0e68831d004c1774ef94c03a3eaeedaa1d3a6047e90430409745
+    bytes: 4349813
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299438/18.%20Lampiran%20IIC%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299438
+    filename: 18. Lampiran IIC Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_18.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3af93017b7941be1b24837d2d6faa28f70a31ee84e7ef7d9fb5f4ace67e7aaa
+    bytes: 4355619
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299440/19.%20Lampiran%20IID%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299440
+    filename: 19. Lampiran IID Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_19.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d17a29382f288f3a413d7cb52f21759b3c63a1f70517207663b9da91341ebe7
+    bytes: 4342938
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299441/20.%20Lampiran%20IIE%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299441
+    filename: 20. Lampiran IIE Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_20.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f1cdcc4ca374adda8f6c624ed906395af6c4688f80e7356073caf065ecc59c9
+    bytes: 4134543
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299442/21.%20Lampiran%20IIF%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299442
+    filename: 21. Lampiran IIF Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_21.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6dc730a93e8244b9ecb0578b405aadffd78a82b3fec3a505a60d820c5fd63425
+    bytes: 4517196
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299443/22.%20Lampiran%20IIG%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299443
+    filename: 22. Lampiran IIG Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_22.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 01a336d78b5e3284ed72d16f00d812a71e840bf623cbe29c2ddb4e5423dcece1
+    bytes: 4015062
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299444/23.%20Lampiran%20IIH%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299444
+    filename: 23. Lampiran IIH Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_23.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2de6e0ce951072cb6fc2b5aaab4fb5fb3665f50dcd52744bf381198c574c9cd4
+    bytes: 4268577
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299445/24.%20Lampiran%20III%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299445
+    filename: 24. Lampiran III Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_24.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cd436cea0c7ac8b5627f994f8ed8ce11988d1f1857b024730ff2f5a97dfab03
+    bytes: 3982832
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299446/25.%20Lampiran%20IIJ%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299446
+    filename: 25. Lampiran IIJ Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_25.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14cc9a3df3bf5efec0fc9660a3d0a1c51609581feb0557ea40e1cf4fb294020d
+    bytes: 4145419
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299448/26.%20Lampiran%20IIK%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299448
+    filename: 26. Lampiran IIK Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_26.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cb4da54fd1e093846ff5e546a2c39d5166bed118e3bc38d8cb9821e75391ce23
+    bytes: 4174660
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299449/27.%20Lampiran%20IIL%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299449
+    filename: 27. Lampiran IIL Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_27.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3dcaee1215d2eed37c0a5c9915e55c20414e8d777471f41ccf3819f6291da54e
+    bytes: 4938961
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299450/28.%20Lampiran%20IIM%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299450
+    filename: 28. Lampiran IIM Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_28.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 13a51978a6358544f02d368618dd97892203b31e8fadaac07422a95563d11a2d
+    bytes: 3891815
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299451/29.%20Lampiran%20IIN%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299451
+    filename: 29. Lampiran IIN Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_29.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9557b30d2382bbe80eac6ac8f92064a09155dbe7b2b43bfa35f91538ebcf5ef9
+    bytes: 1458886
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299452/30.%20Lampiran%20IIIA%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299452
+    filename: 30. Lampiran IIIA Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_30.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ca06b1e9f7087271e3a720d96ceb8dfcebe89d3c5dfc1af929a0909eb87253c
+    bytes: 3609365
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299453/31.%20Lampiran%20IIIB%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299453
+    filename: 31. Lampiran IIIB Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_31.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bf590026630054ef295d2d08887ca6e40a2f56741eb9e0a47512c72c281cb70
+    bytes: 3763686
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299454/32.%20Lampiran%20IIIC%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299454
+    filename: 32. Lampiran IIIC Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_32.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa0636eb229127e6f5153c5a900ae678fd442429f7250dc65ea9b3cac88a9c0a
+    bytes: 3775058
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299455/33.%20Lampiran%20IIID%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299455
+    filename: 33. Lampiran IIID Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_33.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 02dfa2332c929632e9faae365f0fd6f88903b6608958ecf00bf7261d0a31bd66
+    bytes: 3448658
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299456/34.%20Lampiran%20IIIE%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299456
+    filename: 34. Lampiran IIIE Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_34.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 29e2cdbf8c78041934a2e082ec77db5ff2989c6e21b0086a0328993aa5aed3e1
+    bytes: 3721404
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299457/35.%20Lampiran%20IIIF%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299457
+    filename: 35. Lampiran IIIF Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_35.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f90d3488b4693a9b8427c9103d24984d4518b976f61f2afa57e332104433b03c
+    bytes: 3402873
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299458/36.%20Lampiran%20IIIG%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299458
+    filename: 36. Lampiran IIIG Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_36.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e0b86e4661af59e2b023220437f47be06754a026ee93361a4285c3f4132e120f
+    bytes: 3798584
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299459/37.%20Lampiran%20IIIH%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299459
+    filename: 37. Lampiran IIIH Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_37.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93f24741dc62f069a4cb0f29a88f1e68b16b5618e36f9946e7ff63eceda36eee
+    bytes: 3512698
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299460/38.%20Lampiran%20IIII%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299460
+    filename: 38. Lampiran IIII Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_38.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 694cc2daa69e97c3432ef9f4bc9cf88f9c257e5dbf8bd3bcad862eac93254dbd
+    bytes: 3544158
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299461/39.%20Lampiran%20IIIJ%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299461
+    filename: 39. Lampiran IIIJ Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_39.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 288a0db547be83dbdc1af01b58a0f0b067fb9a63b3f5aacd9529d80b6126d014
+    bytes: 3524270
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299462/40.%20Lampiran%20IIIK%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299462
+    filename: 40. Lampiran IIIK Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_40.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e0fe8ad08a10e4f340cbd5bd79049baf8ca870afb148d0b6c2b5f06dbd45874
+    bytes: 4374681
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299464/41.%20Lampiran%20IIIL%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299464
+    filename: 41. Lampiran IIIL Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_41.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6ac72a7aa454c4a31b1dd32405b07da044c04e32c1c0e46770e1421473306c7
+    bytes: 3647002
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/299465/42.%20Lampiran%20IIIM%20Salinan%20Perpres%20Nomor%204%20Tahun%202023.pdf
+    bpk_file_id: 299465
+    filename: 42. Lampiran IIIM Salinan Perpres Nomor 4 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_4_2023_42.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bceba19a2a49f7cd9646a1f6601ef44e173b21aa3c9a7830e9a4a46aea64a45
+    bytes: 1334861
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

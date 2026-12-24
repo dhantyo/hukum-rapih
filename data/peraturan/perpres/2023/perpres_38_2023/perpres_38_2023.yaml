@@ -1,0 +1,81 @@
+id: perpres_38_2023
+akn: /akn/id/act/perpres/2023/38
+type: perpres
+number: '38'
+year: 2023
+title: Peraturan Presiden Nomor 38 Tahun 2023 tentang Kementerian Kelautan dan Perikanan
+tentang: Kementerian Kelautan dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2023-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/250833/perpres-no-38-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/307434/Perpres%20Nomor%2038%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2023_2023-06-16
+  kind: asli
+  source: official
+  date: '2023-06-16'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2023_2023-06-16.txt
+  pasal_count: 50
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ee04410dc6f8bccd858cb55d15ac0f6c88f67fb0b12f1f50e8961b8043060a12
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 12
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 32->35
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2023-06-16'
+tanggal_berlaku: '2023-06-16'
+lembaran_negara: 'LN.2023/No.89, jdih.setneg.go.id: 20 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 250833
+  files:
+  - url: https://peraturan.bpk.go.id/Download/307434/Perpres%20Nomor%2038%20Tahun%202023.pdf
+    bpk_file_id: 307434
+    filename: Perpres Nomor 38 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_38_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ee04410dc6f8bccd858cb55d15ac0f6c88f67fb0b12f1f50e8961b8043060a12
+    bytes: 1427118
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_193_2024
+      citation: Perpres No. 193 Tahun 2024
+      tentang: Kementerian Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/306935/perpres-no-193-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_2_2017
+      citation: PERPRES No. 2 Tahun 2017
+      tentang: Perubahan Atas Peraturan Presiden No 63 Tahun 2015 Tentang Kementerian
+        Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/62144/perpres-no-2-tahun-2017
+      note: null
+    - id: perpres_63_2015
+      citation: PERPRES No. 63 Tahun 2015
+      tentang: Kementerian Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/41803/perpres-no-63-tahun-2015
+      note: null
+uji_materi: null

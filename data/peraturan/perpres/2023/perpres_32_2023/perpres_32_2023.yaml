@@ -1,0 +1,69 @@
+id: perpres_32_2023
+akn: /akn/id/act/perpres/2023/32
+type: perpres
+number: '32'
+year: 2023
+title: Peraturan Presiden Nomor 32 Tahun 2023 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pendayagunaan Aparatur
+  Negara dan Reformasi Birokrasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-06-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/250664/perpres-no-32-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/307255/Perpres%20Nomor%2032%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2023_2023-06-13
+  kind: asli
+  source: official
+  date: '2023-06-13'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2023_2023-06-13.txt
+  pasal_count: 15
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4af2cfa2e90ca8a801d6a34d782c075335366ce24408fadcac47eab7fbcd506e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0074
+tanggal_pengundangan: '2023-06-13'
+tanggal_berlaku: '2023-06-13'
+lembaran_negara: 'LN.2023/No.78, jdih.setneg.go.id: 7 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 250664
+  files:
+  - url: https://peraturan.bpk.go.id/Download/307255/Perpres%20Nomor%2032%20Tahun%202023.pdf
+    bpk_file_id: 307255
+    filename: Perpres Nomor 32 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_32_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4af2cfa2e90ca8a801d6a34d782c075335366ce24408fadcac47eab7fbcd506e
+    bytes: 816262
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_114_2017
+      citation: PERPRES No. 114 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pendayagunaan Aparatur
+        Negara dan Reformasi Birokrasi
+      url: https://peraturan.bpk.go.id/Details/73458/perpres-no-114-tahun-2017
+      note: null
+uji_materi: null

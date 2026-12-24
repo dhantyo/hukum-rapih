@@ -1,0 +1,61 @@
+id: perpres_35_2023
+akn: /akn/id/act/perpres/2023/35
+type: perpres
+number: '35'
+year: 2023
+title: Peraturan Presiden Nomor 35 Tahun 2023 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Pangan Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pangan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/250767/perpres-no-35-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/307363/Perpres%20Nomor%2035%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2023_2023-06-16
+  kind: asli
+  source: official
+  date: '2023-06-16'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2023_2023-06-16.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 61aa7293ed6b2842da5b96165f6cc25d0ff3bb34a3ef5546718a44ec4ede11c3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0098
+tanggal_pengundangan: '2023-06-16'
+tanggal_berlaku: '2023-06-16'
+lembaran_negara: 'LN.2023/No.86, jdih.setneg.go.id: 6 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 250767
+  files:
+  - url: https://peraturan.bpk.go.id/Download/307363/Perpres%20Nomor%2035%20Tahun%202023.pdf
+    bpk_file_id: 307363
+    filename: Perpres Nomor 35 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_35_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 61aa7293ed6b2842da5b96165f6cc25d0ff3bb34a3ef5546718a44ec4ede11c3
+    bytes: 456675
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
