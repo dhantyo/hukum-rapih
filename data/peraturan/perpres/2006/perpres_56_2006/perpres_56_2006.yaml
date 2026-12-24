@@ -1,0 +1,67 @@
+id: perpres_56_2006
+akn: /akn/id/act/perpres/2006/56
+type: perpres
+number: '56'
+year: 2006
+title: Peraturan Presiden Nomor 56 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Penggerak Swadaya Masyarakat
+tentang: Tunjangan Jabatan Fungsional Penggerak Swadaya Masyarakat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41992/perpres-no-56-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71025/PERPRES%20No.56%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e530f6a4d2c0417e247ca7c29a6131f7195e3e482714a34c0f85ccabb7ae66fc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41992
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71025/PERPRES%20No.56%20TH%202006.pdf
+    bpk_file_id: 71025
+    filename: PERPRES No.56 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_56_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e530f6a4d2c0417e247ca7c29a6131f7195e3e482714a34c0f85ccabb7ae66fc
+    bytes: 117049
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_63_2007
+      citation: PERPRES No. 63 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Penggerak Swadaya Masyarakat
+      url: https://peraturan.bpk.go.id/Details/42119/perpres-no-63-tahun-2007
+      note: null
+    Mencabut:
+    - id: perpres_8_2005
+      citation: PERPRES No. 8 Tahun 2005
+      tentang: Tunjangan Jabatan Fungsional Penggerak Swadaya Masyarakat
+      url: https://peraturan.bpk.go.id/Details/42544/perpres-no-8-tahun-2005
+      note: null
+uji_materi: null

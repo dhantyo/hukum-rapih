@@ -1,0 +1,67 @@
+id: perpres_31_2006
+akn: /akn/id/act/perpres/2006/31
+type: perpres
+number: '31'
+year: 2006
+title: Peraturan Presiden Nomor 31 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Surveyor Pemetaan
+tentang: Tunjangan Jabatan Fungsional Surveyor Pemetaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41967/perpres-no-31-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70977/PERPRES%20No.31%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e6a90c0abd819930d03e62d2f38030331c2c194a7cf255ff9384ca159864ddf8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41967
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70977/PERPRES%20No.31%20TH%202006.pdf
+    bpk_file_id: 70977
+    filename: PERPRES No.31 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_31_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6a90c0abd819930d03e62d2f38030331c2c194a7cf255ff9384ca159864ddf8
+    bytes: 85585
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_37_2007
+      citation: PERPRES No. 37 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Surveyor Pemetaan
+      url: https://peraturan.bpk.go.id/Details/68875/perpres-no-37-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 51 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Surveyor Pemetaan
+      url: https://peraturan.bpk.go.id/Details/56244/keppres-no-51-tahun-2003-tunjangan-jabatan-fungsional-surveyor-pemetaan
+      note: null
+uji_materi: null

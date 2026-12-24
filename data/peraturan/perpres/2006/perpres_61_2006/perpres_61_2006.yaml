@@ -1,0 +1,67 @@
+id: perpres_61_2006
+akn: /akn/id/act/perpres/2006/61
+type: perpres
+number: '61'
+year: 2006
+title: Peraturan Presiden Nomor 61 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pengamat Gunungapi
+tentang: Tunjangan Jabatan Fungsional Pengamat Gunungapi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41997/perpres-no-61-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/71030/PERPRES%20No.61%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2006_2006-05-26.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2b57608d2d688b8f4347608f78126574774ea899d1c55748f4f3f75f9391bac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41997
+  files:
+  - url: https://peraturan.bpk.go.id/Download/71030/PERPRES%20No.61%20TH%202006.pdf
+    bpk_file_id: 71030
+    filename: PERPRES No.61 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_61_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2b57608d2d688b8f4347608f78126574774ea899d1c55748f4f3f75f9391bac
+    bytes: 49739
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_67_2007
+      citation: PERPRES No. 67 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengamat Gunungapi
+      url: https://peraturan.bpk.go.id/Details/42123/perpres-no-67-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 94 Tahun 2001
+      tentang: Tunjangan Jabatan Fungsional Pengamat Gunung Api
+      url: https://peraturan.bpk.go.id/Details/57327/keppres-no-94-tahun-2001-tunjangan-jabatan-fungsional-pengamat-gunung-api
+      note: null
+uji_materi: null

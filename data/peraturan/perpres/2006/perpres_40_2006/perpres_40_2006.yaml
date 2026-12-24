@@ -1,0 +1,77 @@
+id: perpres_40_2006
+akn: /akn/id/act/perpres/2006/40
+type: perpres
+number: '40'
+year: 2006
+title: Peraturan Presiden Nomor 40 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Arsiparis dan Pustakawan
+tentang: Tunjangan Jabatan Fungsional Arsiparis dan Pustakawan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41976/perpres-no-40-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70987/PERPRES%20No.40%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ace78c1cc878955384241b6b2c4c30df1e10540bb6480f88c4be94c087eba9d0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41976
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70987/PERPRES%20No.40%20TH%202006.pdf
+    bpk_file_id: 70987
+    filename: PERPRES No.40 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_40_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ace78c1cc878955384241b6b2c4c30df1e10540bb6480f88c4be94c087eba9d0
+    bytes: 60775
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: perpres_47_2007
+      citation: PERPRES No. 47 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pustakawan
+      url: https://peraturan.bpk.go.id/Details/68899/perpres-no-47-tahun-2007
+      note: null
+    - id: perpres_46_2007
+      citation: PERPRES No. 46 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Arsiparis
+      url: https://peraturan.bpk.go.id/Details/68898/perpres-no-46-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 86 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Pustakawan
+      url: https://peraturan.bpk.go.id/Details/56359/keppres-no-86-tahun-2003-tunjangan-jabatan-fungsional-pustakawan
+      note: null
+    - id: null
+      citation: Keppres No. 2 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Arsiparis
+      url: https://peraturan.bpk.go.id/Details/56049/keppres-no-2-tahun-2003-tunjangan-jabatan-fungsional-arsiparis
+      note: null
+uji_materi: null

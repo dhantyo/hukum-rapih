@@ -1,0 +1,67 @@
+id: perpres_29_2006
+akn: /akn/id/act/perpres/2006/29
+type: perpres
+number: '29'
+year: 2006
+title: Peraturan Presiden Nomor 29 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Pengendali Dampak Lingkungan
+tentang: Tunjangan Jabatan Fungsional Pengendali Dampak Lingkungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42051/perpres-no-29-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70974/PERPRES%20No.29%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa2cb3fea7b74a4969f3db36f0573005c01f311471268d08a1ae84ac3cf048b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42051
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70974/PERPRES%20No.29%20TH%202006.pdf
+    bpk_file_id: 70974
+    filename: PERPRES No.29 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_29_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa2cb3fea7b74a4969f3db36f0573005c01f311471268d08a1ae84ac3cf048b1
+    bytes: 99676
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_35_2007
+      citation: PERPRES No. 35 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengendali Dampak Lingkungan
+      url: https://peraturan.bpk.go.id/Details/68866/perpres-no-35-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 100 Tahun 2004
+      tentang: Tunjangan Jabatan Fungsional Pengendali Dampak Lingkungan
+      url: https://peraturan.bpk.go.id/Details/55971/keppres-no-100-tahun-2004-tunjangan-jabatan-fungsional-pengendali-dampak-lingkun
+      note: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: perpres_30_2006
+akn: /akn/id/act/perpres/2006/30
+type: perpres
+number: '30'
+year: 2006
+title: Peraturan Presiden Nomor 30 Tahun 2006 tentang Tunjangan Jabatan Fungsional
+  Teknik Pengairan, Teknik Jalan dan Jembatan, Teknik Tata Bangunan dan Perumahan,
+  dan Teknik Penyehatan Lingkungan
+tentang: Tunjangan Jabatan Fungsional Teknik Pengairan, Teknik Jalan dan Jembatan,
+  Teknik Tata Bangunan dan Perumahan, dan Teknik Penyehatan Lingkungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41966/perpres-no-30-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70976/PERPRES%20No.30%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2006_2006-05-26
+  kind: asli
+  source: official
+  date: '2006-05-26'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2006_2006-05-26.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d14968a4798b0bb81016c9901e4c6c6cc6581854a2ea01eb3310aba5c5a33792
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+tanggal_berlaku: '2006-05-26'
+lembaran_negara: 'LLSETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41966
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70976/PERPRES%20No.30%20TH%202006.pdf
+    bpk_file_id: 70976
+    filename: PERPRES No.30 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_30_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d14968a4798b0bb81016c9901e4c6c6cc6581854a2ea01eb3310aba5c5a33792
+    bytes: 168055
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2007
+      citation: PERPRES No. 36 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Teknik Pengairan, Teknik Jalan dan Jembatan,
+        Teknik Tata Bangunan dan Perumahan, dan Teknik Penyehatan Lingkungan
+      url: https://peraturan.bpk.go.id/Details/68871/perpres-no-36-tahun-2007
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 68 Tahun 2003
+      tentang: Tunjangan Jabatan Fungsional Teknik Pengairan, Teknik Jalan Dan Jembatan,
+        Teknik Tata Bangunan Dan Perumahan, Dan Teknik Penyehatan Lingkungan
+      url: https://peraturan.bpk.go.id/Details/56301/keppres-no-68-tahun-2003-tunjangan-jabatan-fungsional-teknik-pengairan-teknik-ja
+      note: null
+uji_materi: null

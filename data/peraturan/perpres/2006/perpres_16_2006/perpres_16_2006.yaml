@@ -1,0 +1,58 @@
+id: perpres_16_2006
+akn: /akn/id/act/perpres/2006/16
+type: perpres
+number: '16'
+year: 2006
+title: Peraturan Presiden Nomor 16 Tahun 2006 tentang Pengesahan Protocol To Amend
+  The Basic Agreement On The ASEAN Industrial Cooperation Scheme (Protokol Perubahan
+  Persetujuan Dasar Skema Kerjasama Industri ASEAN)
+tentang: Pengesahan Protocol To Amend The Basic Agreement On The ASEAN Industrial
+  Cooperation Scheme (Protokol Perubahan Persetujuan Dasar Skema Kerjasama Industri
+  ASEAN)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42053/perpres-no-16-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/70954/PERPRES%20No.16%20TH%202006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2006_2006-05-11
+  kind: asli
+  source: official
+  date: '2006-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2006_2006-05-11.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc90debaf701886fc20e310a65b43432ae617973fba854d86517a8c48662c7ab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9919
+tanggal_pengundangan: '2006-05-11'
+tanggal_berlaku: '2006-05-11'
+lembaran_negara: 'LN. 2006/No. 41, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42053
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70954/PERPRES%20No.16%20TH%202006.pdf
+    bpk_file_id: 70954
+    filename: PERPRES No.16 TH 2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2006/perpres_16_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc90debaf701886fc20e310a65b43432ae617973fba854d86517a8c48662c7ab
+    bytes: 77371
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
