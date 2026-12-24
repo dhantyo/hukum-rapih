@@ -1,0 +1,26 @@
+id: pp_13_2008
+jenis: pp
+tahun: '2008'
+bpk_url: https://peraturan.bpk.go.id/Download/357642/PP%20Nomor%2013%20Tahun%202008.pdf
+sha256: 25f82c1e7f4d578da8f02a77c7da744a3c193545c5964cfbd04c72fba2092f8c
+bpk_sha256: 25f82c1e7f4d578da8f02a77c7da744a3c193545c5964cfbd04c72fba2092f8c
+original: mirror
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-24'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 600
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

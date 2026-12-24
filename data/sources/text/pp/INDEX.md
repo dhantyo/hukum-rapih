@@ -1,9 +1,9 @@
 # PP: stored texts
 
-4,997 of 5,156 files read: ✅ 4,918 · 🟡 74 · 🔴 2 · 🗺️ 0 · ⛔ 3.
+5,022 of 5,156 files read: ✅ 4,940 · 🟡 77 · 🔴 2 · 🗺️ 0 · ⛔ 3.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (79)
+## To read again (82)
 
 - ⛔ [pp_18_1976](1976/pp_18_1976.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmp058pfvzd/pp_18_1976.pdf' as type pdf.
 - ⛔ [pp_34_1971](1971/pp_34_1971.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmpjfvkrxp7/pp_34_1971.pdf' as type pdf.
@@ -28,6 +28,7 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_22_2021_1_1](2021/pp_22_2021_1_1.txt) · 57 pages · 84.6%: 85% of the words are known; page 5: under 70% of its words known; page 6: under 70% of its words known; page 7: under 70% of its words known; page 8: under 70% 
 - 🟡 [pp_8_1977_2](1977/pp_8_1977_2.txt) · 36 pages · 84.6%: 85% of the words are known; page 12: under 70% of its words known; page 32: under 70% of its words known
 - 🟡 [pp_5_1983](1983/pp_5_1983.txt) · 12 pages · 85.1%: 85% of the words are known; page 3: under 70% of its words known; page 8: under 70% of its words known
+- 🟡 [pp_12_2008](2008/pp_12_2008.txt) · 5 pages · 85.3%: 85% of the words are known; page 5: under 70% of its words known
 - 🟡 [pp_3_1992](1992/pp_3_1992.txt) · 26 pages · 85.3%: 85% of the words are known
 - 🟡 [pp_69_2021_2](2021/pp_69_2021_2.txt) · 1 pages · 85.3%: 85% of the words are known
 - 🟡 [pp_22_2021_1_5](2021/pp_22_2021_1_5.txt) · 4 pages · 85.5%: 86% of the words are known; page 3: under 70% of its words known
@@ -81,9 +82,11 @@ Written by `text-store.yml` (decision 0033).
 - 🟡 [pp_12_1993](1993/pp_12_1993.txt) · 10 pages · 95.8%: page 5: under 70% of its words known
 - 🟡 [pp_32_2024](2024/pp_32_2024.txt) · 65 pages · 96.1%: page 63: under 70% of its words known
 - 🟡 [pp_49_1982](1982/pp_49_1982.txt) · 7 pages · 96.5%: page 3: under 70% of its words known
+- 🟡 [pp_29_2008](2008/pp_29_2008.txt) · 98 pages · 97.1%: page 94: under 70% of its words known; page 95: under 70% of its words known
 - 🟡 [pp_80_2015](2015/pp_80_2015.txt) · 78 pages · 97.2%: page 78: under 70% of its words known
 - 🟡 [pp_5_1977](1977/pp_5_1977.txt) · 51 pages · 97.6%: page 13: a picture and no text; page 35: a picture and no text
 - 🟡 [pp_7_1977_2](1977/pp_7_1977_2.txt) · 3 pages · 97.7%: page 2: a picture and no text
+- 🟡 [pp_31_2008](2008/pp_31_2008.txt) · 7 pages · 99.2%: page 7: a picture and no text
 
 ## 2026 (27)
 
@@ -1770,9 +1773,34 @@ Written by `text-store.yml` (decision 0033).
 - ✅ [pp_77_2009](2009/pp_77_2009.txt) · 4 pages · 99.4%
 - ✅ [pp_78_2009](2009/pp_78_2009.txt) · 4 pages · 99.4%
 
-## 2008 (1)
+## 2008 (26)
 
+- ✅ [pp_1_2008](2008/pp_1_2008.txt) · 23 pages · 99.9%
+- ✅ [pp_2_2008](2008/pp_2_2008.txt) · 12 pages · 98.5%
 - ✅ [pp_10_2008](2008/pp_10_2008.txt) · 4 pages · 99.3%
+- ✅ [pp_11_2008](2008/pp_11_2008.txt) · 5 pages · 99.7%
+- 🟡 [pp_12_2008](2008/pp_12_2008.txt) · 5 pages · 85.3%
+- ✅ [pp_13_2008](2008/pp_13_2008.txt) · 5 pages · 99.0%
+- ✅ [pp_15_2008](2008/pp_15_2008.txt) · 119 pages · 99.1%
+- ✅ [pp_16_2008](2008/pp_16_2008.txt) · 6 pages · 100.0%
+- ✅ [pp_17_2008](2008/pp_17_2008.txt) · 6 pages · 100.0%
+- ✅ [pp_18_2008](2008/pp_18_2008.txt) · 7 pages · 97.8%
+- ✅ [pp_19_2008](2008/pp_19_2008.txt) · 31 pages · 99.7%
+- ✅ [pp_20_2008](2008/pp_20_2008.txt) · 17 pages · 100.0%
+- ✅ [pp_21_2008](2008/pp_21_2008.txt) · 73 pages · 99.7%
+- ✅ [pp_22_2008](2008/pp_22_2008.txt) · 22 pages · 99.6%
+- ✅ [pp_23_2008](2008/pp_23_2008.txt) · 15 pages · 99.9%
+- ✅ [pp_24_2008](2008/pp_24_2008.txt) · 13 pages · 99.1%
+- ✅ [pp_25_2008](2008/pp_25_2008.txt) · 6 pages · 100.0%
+- ✅ [pp_26_2008](2008/pp_26_2008.txt) · 123 pages · 99.4%
+- ✅ [pp_27_2008](2008/pp_27_2008.txt) · 7 pages · 99.9%
+- ✅ [pp_28_2008](2008/pp_28_2008.txt) · 10 pages · 99.6%
+- 🟡 [pp_29_2008](2008/pp_29_2008.txt) · 98 pages · 97.1%
+- ✅ [pp_30_2008](2008/pp_30_2008.txt) · 40 pages · 99.7%
+- 🟡 [pp_31_2008](2008/pp_31_2008.txt) · 7 pages · 99.2%
+- ✅ [pp_32_2008](2008/pp_32_2008.txt) · 4 pages · 100.0%
+- ✅ [pp_33_2008](2008/pp_33_2008.txt) · 4 pages · 100.0%
+- ✅ [pp_34_2008](2008/pp_34_2008.txt) · 4 pages · 100.0%
 
 ## 2006 (62)
 
