@@ -1,0 +1,77 @@
+id: pp_36_1985
+akn: /akn/id/act/pp/1985/36
+type: pp
+number: '36'
+year: 1985
+title: Peraturan Pemerintah Nomor 36 Tahun 1985 tentang Pelaksanaan Undang-Undang
+  Nomor 16 Tahun 1969 Tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat,
+  Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah Sebagaimana Telah Diubah
+  dengan Undang-Undang Nomor 5 Tahun 1975 dan Undang-Undang Nomor 2 Tahun 1985
+tentang: Pelaksanaan Undang-Undang Nomor 16 Tahun 1969 Tentang Susunan dan Kedudukan
+  Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat
+  Daerah Sebagaimana Telah Diubah dengan Undang-Undang Nomor 5 Tahun 1975 dan Undang-Undang
+  Nomor 2 Tahun 1985
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64654/pp-no-36-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54869/PP%20NO%2036%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1985_1985-07-10
+  kind: asli
+  source: official
+  date: '1985-07-10'
+  date_basis: tanggal_penetapan
+  text: pp_36_1985_1985-07-10.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5227bdf6695f4ab12cac431b5799703ef74736018b5c5098da39a87b4cf9a5f4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1985-07-10'
+tanggal_berlaku: '1985-07-10'
+lembaran_negara: 'LN. 1985 No. 51, TLN. No. 3302, LL Setkab : 36 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 64654
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54869/PP%20NO%2036%20TH%201985.pdf
+    bpk_file_id: 54869
+    filename: PP NO 36 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_36_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5227bdf6695f4ab12cac431b5799703ef74736018b5c5098da39a87b4cf9a5f4
+    bytes: 220070
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_20_1995
+      citation: PP No. 20 Tahun 1995
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 1985 tentang Pelaksanaan
+        Undang-Undang Nomor 16 Tahun 1969 tentang Susunan dan Kedudukan Majelis Permusyawaratan
+        Rakyat, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah Sebagaima
+        Telah Beberapa Kali diubah, Terakhir dengan Undang-Undang Nomor 5 Tahun 1995
+      url: https://peraturan.bpk.go.id/Details/57056/pp-no-20-tahun-1995
+      note: null
+    Mencabut:
+    - id: pp_2_1976
+      citation: PP No. 2 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 16 Tahun 1969 Tentang Susunan Dan Kedudukan
+        Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat Dan Dewan Perwakilan
+        Rakyat Daerah Sebagaimana Diubah Dengan Undang-Undang Nomor 5 Tahun 1975
+      url: https://peraturan.bpk.go.id/Details/67400/pp-no-2-tahun-1976
+      note: null
+uji_materi: null

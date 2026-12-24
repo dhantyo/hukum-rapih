@@ -1,0 +1,61 @@
+id: pp_17_1983
+akn: /akn/id/act/pp/1983/17
+type: pp
+number: '17'
+year: 1983
+title: Peraturan Pemerintah Nomor 17 Tahun 1983 tentang Perusahaan Umum Pelabuhan
+  IV
+tentang: Perusahaan Umum Pelabuhan IV
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71864/pp-no-17-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/62316/PP%20No.%2017%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1983_1983-04-30
+  kind: asli
+  source: official
+  date: '1983-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_17_1983_1983-04-30.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db9ea63aae9c55a76e0806c86d7a5231405f30107cdc4659b3b132d327c88c77
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1983-04-30'
+tanggal_berlaku: '1983-05-01'
+lembaran_negara: 'LN. 1983/No. 21, LL DITJENPP : 12 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 71864
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62316/PP%20No.%2017%20TH%201983.pdf
+    bpk_file_id: 62316
+    filename: PP No. 17 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_17_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db9ea63aae9c55a76e0806c86d7a5231405f30107cdc4659b3b132d327c88c77
+    bytes: 69029
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1985
+      citation: PP No. 7 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Pelabuhan IV
+      url: https://peraturan.bpk.go.id/Details/64448/pp-no-7-tahun-1985
+      note: null
+uji_materi: null

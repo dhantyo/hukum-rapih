@@ -1,0 +1,61 @@
+id: pp_38_1983
+akn: /akn/id/act/pp/1983/38
+type: pp
+number: '38'
+year: 1983
+title: Peraturan Pemerintah Nomor 38 Tahun 1983 tentang Pelaksanaan Undang-Undang
+  Pajak Pertambahan Nilai 1984
+tentang: Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64945/pp-no-38-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/55241/PP%20NO.%2038%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1983_1983-12-31
+  kind: asli
+  source: official
+  date: '1983-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_38_1983_1983-12-31.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ac0d0d817a94ef7cf00b6a27abab73f6d1c07402783dfcc9fcf30b2abd05ee80
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1983-12-31'
+tanggal_berlaku: '1984-07-01'
+lembaran_negara: 'LN. 1983/No 55, LL Setkab : 9 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 64945
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55241/PP%20NO.%2038%20TH%201983.pdf
+    bpk_file_id: 55241
+    filename: PP NO. 38 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_38_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ac0d0d817a94ef7cf00b6a27abab73f6d1c07402783dfcc9fcf30b2abd05ee80
+    bytes: 43787
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_1985
+      citation: PP No. 22 Tahun 1985
+      tentang: Pelaksanaan Undang-Undang Pajak Pertambahan Nilai 1984
+      url: https://peraturan.bpk.go.id/Details/64580/pp-no-22-tahun-1985
+      note: null
+uji_materi: null

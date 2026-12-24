@@ -1,0 +1,61 @@
+id: pp_36_1983
+akn: /akn/id/act/pp/1983/36
+type: pp
+number: '36'
+year: 1983
+title: Peraturan Pemerintah Nomor 36 Tahun 1983 tentang Pelaksanaan Undang-Undang
+  Pajak Penghasilan 1984
+tentang: Pelaksanaan Undang-Undang Pajak Penghasilan 1984
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71910/pp-no-36-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/62362/PP%20NO.%2036%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1983_1983-12-31
+  kind: asli
+  source: official
+  date: '1983-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_36_1983_1983-12-31.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91d0b83833108d64cbb91821742772ec43d75e15bb4fff8d45eedaabdc9c806c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1983-12-31'
+tanggal_berlaku: '1983-12-31'
+lembaran_negara: 'LN. 1983/No. 53, LL DITJENPP : 6 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 71910
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62362/PP%20NO.%2036%20TH%201983.pdf
+    bpk_file_id: 62362
+    filename: PP NO. 36 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_36_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91d0b83833108d64cbb91821742772ec43d75e15bb4fff8d45eedaabdc9c806c
+    bytes: 43329
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_42_1985
+      citation: PP No. 42 Tahun 1985
+      tentang: Pelaksanaan Undang-Undang Pajak Penghasilan 1984
+      url: https://peraturan.bpk.go.id/Details/64680/pp-no-42-tahun-1985
+      note: null
+uji_materi: null

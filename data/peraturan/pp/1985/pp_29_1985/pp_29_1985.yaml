@@ -1,0 +1,60 @@
+id: pp_29_1985
+akn: /akn/id/act/pp/1985/29
+type: pp
+number: '29'
+year: 1985
+title: Peraturan Pemerintah Nomor 29 Tahun 1985 tentang Sensus Ekonomi
+tentang: Sensus Ekonomi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-06-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64609/pp-no-29-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54824/PP%20NO%2029%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1985_1985-06-10
+  kind: asli
+  source: official
+  date: '1985-06-10'
+  date_basis: tanggal_penetapan
+  text: pp_29_1985_1985-06-10.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 302d79a77080cfeae5040727cdc98a6d5e565d2535105416031d0e715cfba398
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '1985-06-10'
+tanggal_berlaku: '1985-06-10'
+lembaran_negara: 'LN. 1985 No. 40, TLN. No. 3295 , LL Setkab : 7 HLM'
+subjek: PEREKONOMIAN
+bpk:
+  id: 64609
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54824/PP%20NO%2029%20TH%201985.pdf
+    bpk_file_id: 54824
+    filename: PP NO 29 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_29_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 302d79a77080cfeae5040727cdc98a6d5e565d2535105416031d0e715cfba398
+    bytes: 91038
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_1999
+      citation: PP No. 51 Tahun 1999
+      tentang: Penyelenggaraan Statistik
+      url: https://peraturan.bpk.go.id/Details/54353/pp-no-51-tahun-1999
+      note: null
+uji_materi: null

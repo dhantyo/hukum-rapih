@@ -1,0 +1,100 @@
+id: pp_13_1983
+akn: /akn/id/act/pp/1983/13
+type: pp
+number: '13'
+year: 1983
+title: Peraturan Pemerintah Nomor 13 Tahun 1983 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 18 Tahun 1977 Tentang Peraturan Gaji Anggota Angkatan Bersenjata Republik
+  Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+  Gaji Anggota Angkatan Bersenjata Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1983-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64939/pp-no-13-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/55233/PP%20NO.%2013%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1983_1983-04-30
+  kind: asli
+  source: official
+  date: '1983-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_13_1983_1983-04-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea4d42fbe6436aa0b450d5df2b6f26383b036dcb505e72104bd8806a08bd411d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1983-04-30'
+tanggal_berlaku: '1983-04-30'
+lembaran_negara: 'LN. 1983/No 17, LL Setkab : 13HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64939
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55233/PP%20NO.%2013%20TH%201983.pdf
+    bpk_file_id: 55233
+    filename: PP NO. 13 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_13_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea4d42fbe6436aa0b450d5df2b6f26383b036dcb505e72104bd8806a08bd411d
+    bytes: 31873
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_7_1997
+      citation: PP No. 7 Tahun 1997
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 1977 tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Lima
+        Kali Diubah, Terakhir dengan Peraturan Pemerintah Nomor 47 Tahun 1993
+      url: https://peraturan.bpk.go.id/Details/56067/pp-no-7-tahun-1997
+      note: null
+    - id: pp_47_1993
+      citation: PP No. 47 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Empat
+        Kali Diubah, Terakhir Dengan Peraturan Pemerintah Nomor 80 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57608/pp-no-47-tahun-1993
+      note: null
+    - id: pp_80_1992
+      citation: PP No. 80 Tahun 1992
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Talah Tiga
+        Kali Diubah Dengan Peraturan Pemerintah Nomor 36 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/57951/pp-no-80-tahun-1992
+      note: null
+    - id: pp_36_1991
+      citation: PP No. 36 Tahun 1991
+      tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Dua
+        Kali Diubah, Terakhir Dengan Peraturan Pemerintah Nomor 20 Tahun 1985
+      url: https://peraturan.bpk.go.id/Details/58176/pp-no-36-tahun-1991
+      note: null
+    - id: pp_20_1985
+      citation: PP No. 20 Tahun 1985
+      tentang: Perubahan Peraturan Pemerintah Nomor 18 Tahun 1977 Tentang Peraturan
+        Gaji Anggota Angkatan Bersenjata Republik Indonesia Sebagaimana Telah Diubah
+        Dengan Peraturan Pemerintah Nomor 13 Tahun 1983
+      url: https://peraturan.bpk.go.id/Details/64574/pp-no-20-tahun-1985
+      note: null
+    Mengubah:
+    - id: pp_18_1977
+      citation: PP No. 18 Tahun 1977
+      tentang: Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67351/pp-no-18-tahun-1977
+      note: null
+uji_materi: null

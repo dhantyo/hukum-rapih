@@ -1,0 +1,68 @@
+id: pp_7_1985
+akn: /akn/id/act/pp/1985/7
+type: pp
+number: '7'
+year: 1985
+title: Peraturan Pemerintah Nomor 7 Tahun 1985 tentang Perusahaan Umum (Perum) Pelabuhan
+  IV
+tentang: Perusahaan Umum (Perum) Pelabuhan IV
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64448/pp-no-7-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54663/PP%20NO%207%20TH%201995.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1985_1985-02-05
+  kind: asli
+  source: official
+  date: '1985-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_7_1985_1985-02-05.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae03d56af35b25f343fab86306d9e01745979772d30de60019c14a889d3072f1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1985-02-05'
+tanggal_berlaku: '1984-01-01'
+lembaran_negara: 'LN. 1985 No. 10, LL Setkab : 33 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64448
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54663/PP%20NO%207%20TH%201995.pdf
+    bpk_file_id: 54663
+    filename: PP NO 7 TH 1995.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_7_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae03d56af35b25f343fab86306d9e01745979772d30de60019c14a889d3072f1
+    bytes: 81773
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_1991
+      citation: PP No. 59 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan IV Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58390/pp-no-59-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_17_1983
+      citation: PP No. 17 Tahun 1983
+      tentang: Perusahaan Umum Pelabuhan IV
+      url: https://peraturan.bpk.go.id/Details/71864/pp-no-17-tahun-1983
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_48_1982
+akn: /akn/id/act/pp/1982/48
+type: pp
+number: '48'
+year: 1982
+title: Peraturan Pemerintah Nomor 48 Tahun 1982 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Blitar
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Blitar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71917/pp-no-48-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/62369/PP%20NO%2048%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1982_1982-12-21
+  kind: asli
+  source: official
+  date: '1982-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_48_1982_1982-12-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76c1ecc018846f59afb976fb2159e2be3b02cb608da1064acdd9580ed6f62082
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+tanggal_pengundangan: '1982-12-21'
+tanggal_berlaku: '1982-12-21'
+lembaran_negara: 'LN. 1982/No. 75, TLN. No. 3243, LL SETKAB : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 71917
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62369/PP%20NO%2048%20TH%201982.pdf
+    bpk_file_id: 62369
+    filename: PP NO 48 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_48_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76c1ecc018846f59afb976fb2159e2be3b02cb608da1064acdd9580ed6f62082
+    bytes: 34479
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

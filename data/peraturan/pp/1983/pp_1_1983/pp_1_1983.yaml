@@ -1,0 +1,67 @@
+id: pp_1_1983
+akn: /akn/id/act/pp/1983/1
+type: pp
+number: '1'
+year: 1983
+title: Peraturan Pemerintah Nomor 1 Tahun 1983 tentang Perlakuan Terhadap Calon Pegawai
+  Negeri Sipil Yang Tewas Atau Cacat Akibat Kecelakaan Karena Dinas
+tentang: Perlakuan Terhadap Calon Pegawai Negeri Sipil Yang Tewas Atau Cacat Akibat
+  Kecelakaan Karena Dinas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64896/pp-no-1-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/55169/PP%20NO.%201%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1983_1983-01-19
+  kind: asli
+  source: official
+  date: '1983-01-19'
+  date_basis: tanggal_penetapan
+  text: pp_1_1983_1983-01-19.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d40f641b828c58323c4b61417d9ddc37ab7c0e0352022e4b0fb43e342246ac5e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9933
+tanggal_pengundangan: '1983-01-19'
+tanggal_berlaku: '1981-04-28'
+lembaran_negara: 'LN. 1983/No 1, LL Setkab : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 64896
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55169/PP%20NO.%201%20TH%201983.pdf
+    bpk_file_id: 55169
+    filename: PP NO. 1 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_1_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d40f641b828c58323c4b61417d9ddc37ab7c0e0352022e4b0fb43e342246ac5e
+    bytes: 25459
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_99_2000
+      citation: PP No. 99 Tahun 2000
+      tentang: Kenaikan Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53666/pp-no-99-tahun-2000
+      note: null
+    - id: pp_98_2000
+      citation: PP No. 98 Tahun 2000
+      tentang: Pengadaan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53664/pp-no-98-tahun-2000
+      note: null
+uji_materi: null

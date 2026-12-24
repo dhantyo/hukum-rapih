@@ -1,0 +1,60 @@
+id: pp_22_1983
+akn: /akn/id/act/pp/1983/22
+type: pp
+number: '22'
+year: 1983
+title: Peraturan Pemerintah Nomor 22 Tahun 1983 tentang Kesehatan Masyarakat Veteriner
+tentang: Kesehatan Masyarakat Veteriner
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-06-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71877/pp-no-22-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/62329/PP%20NO.%2022%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1983_1983-06-13
+  kind: asli
+  source: official
+  date: '1983-06-13'
+  date_basis: tanggal_penetapan
+  text: pp_22_1983_1983-06-13.txt
+  pasal_count: 30
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c6ff7dc027c653b952139986f6cf8e1d8c681a15ceac1615734320b79d256a27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1983-06-13'
+tanggal_berlaku: '1983-06-13'
+lembaran_negara: 'LN. 1983/No. 28, TLN. No. 3253, LL DITJENPP : 9 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 71877
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62329/PP%20NO.%2022%20TH%201983.pdf
+    bpk_file_id: 62329
+    filename: PP NO. 22 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_22_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c6ff7dc027c653b952139986f6cf8e1d8c681a15ceac1615734320b79d256a27
+    bytes: 56664
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_95_2012
+      citation: PP No. 95 Tahun 2012
+      tentang: Kesehatan Masyarakat Veteriner Dan Kesejahteraan Hewan
+      url: https://peraturan.bpk.go.id/Details/5310/pp-no-95-tahun-2012
+      note: null
+uji_materi: null

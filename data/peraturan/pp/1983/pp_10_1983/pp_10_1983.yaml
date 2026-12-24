@@ -1,0 +1,64 @@
+id: pp_10_1983
+akn: /akn/id/act/pp/1983/10
+type: pp
+number: '10'
+year: 1983
+title: Peraturan Pemerintah Nomor 10 Tahun 1983 tentang Izin Perkawinan Dan Perceraian
+  Bagi Pegawai Negeri Sipil
+tentang: Izin Perkawinan Dan Perceraian Bagi Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1983-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64898/pp-no-10-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/55171/PP%20NO.%2010%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1983_1983-04-21
+  kind: asli
+  source: official
+  date: '1983-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_10_1983_1983-04-21.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b11fef4048e77e306d82bceb86cb4eaa2af4d232ff40e9ea2efa1a48eaeb9c00
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9991
+tanggal_pengundangan: '1983-04-21'
+tanggal_berlaku: '1983-04-21'
+lembaran_negara: 'LN. 1983/No 13, TLN No. 3250 , LL Setkab : 9 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 64898
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55171/PP%20NO.%2010%20TH%201983.pdf
+    bpk_file_id: 55171
+    filename: PP NO. 10 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_10_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b11fef4048e77e306d82bceb86cb4eaa2af4d232ff40e9ea2efa1a48eaeb9c00
+    bytes: 52549
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_45_1990
+      citation: PP No. 45 Tahun 1990
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 1983 tentang Izin
+        Perkawinan dan Perceraian bagi Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/60959/pp-no-45-tahun-1990
+      note: null
+uji_materi: null

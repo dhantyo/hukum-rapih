@@ -1,0 +1,57 @@
+id: pp_12_1986
+akn: /akn/id/act/pp/1986/12
+type: pp
+number: '12'
+year: 1986
+title: Peraturan Pemerintah Nomor 12 Tahun 1986 tentang Pelaksanaan Undang-Undang
+  Nomor 10 Tahun 1980 Tentang Tanda Kehormatan Bintang Budaya Parama Dharma
+tentang: Pelaksanaan Undang-Undang Nomor 10 Tahun 1980 Tentang Tanda Kehormatan Bintang
+  Budaya Parama Dharma
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64370/pp-no-12-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/54585/PP%20NO%2012%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1986_1986-02-26
+  kind: asli
+  source: official
+  date: '1986-02-26'
+  date_basis: tanggal_penetapan
+  text: pp_12_1986_1986-02-26.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f76f220862c0a6d8fe4f81209ad68672301256f110095ed819e561d9b434d5a3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1986-02-26'
+tanggal_berlaku: '1986-02-26'
+lembaran_negara: 'LN. 1986, No. 16, TLN No 3324, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64370
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54585/PP%20NO%2012%20TH%201986.pdf
+    bpk_file_id: 54585
+    filename: PP NO 12 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_12_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f76f220862c0a6d8fe4f81209ad68672301256f110095ed819e561d9b434d5a3
+    bytes: 37307
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

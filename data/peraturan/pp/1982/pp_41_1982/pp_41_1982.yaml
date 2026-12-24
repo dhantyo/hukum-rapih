@@ -1,0 +1,57 @@
+id: pp_41_1982
+akn: /akn/id/act/pp/1982/41
+type: pp
+number: '41'
+year: 1982
+title: Peraturan Pemerintah Nomor 41 Tahun 1982 tentang Kewajiban Dan Tata Cara Penyetoran
+  Pendapatan Pemerintah Dari Hasil Operasi Pertamina Sendiri Dan Kontrak Production
+  Sharing
+tentang: Kewajiban Dan Tata Cara Penyetoran Pendapatan Pemerintah Dari Hasil Operasi
+  Pertamina Sendiri Dan Kontrak Production Sharing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65254/pp-no-41-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55554/PP%20NO%2041%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1982_1982-12-16
+  kind: asli
+  source: official
+  date: '1982-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_41_1982_1982-12-16.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0789236d9118446b23453c6fa93a88a30d881af49a065ec8ea97ff64d415e10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '1982-12-16'
+tanggal_berlaku: '1982-12-16'
+lembaran_negara: 'LN. 1982/ No. 68, TLN No. 3239, LL Setkab : 5 HLM'
+subjek: BUMN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 65254
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55554/PP%20NO%2041%20TH%201982.pdf
+    bpk_file_id: 55554
+    filename: PP NO 41 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_41_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0789236d9118446b23453c6fa93a88a30d881af49a065ec8ea97ff64d415e10
+    bytes: 34601
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: pp_40_1985
+akn: /akn/id/act/pp/1985/40
+type: pp
+number: '40'
+year: 1985
+title: Peraturan Pemerintah Nomor 40 Tahun 1985 tentang Tunjangan Pajak Penghasilan
+  Bagi Pejabat Negara, Pegawai Negeri Sipil, Anggota Angkatan Bersenjata Republik
+  Indonesia, Dan Para Pensiunan Atas Penghasilan Berupa Gaji, Honorarium, Uang Pensiun,
+  Dan Tunjangan-Tunjangan Lainnya Yang Dibebankan Kepada Keuangan Negara
+tentang: Tunjangan Pajak Penghasilan Bagi Pejabat Negara, Pegawai Negeri Sipil, Anggota
+  Angkatan Bersenjata Republik Indonesia, Dan Para Pensiunan Atas Penghasilan Berupa
+  Gaji, Honorarium, Uang Pensiun, Dan Tunjangan-Tunjangan Lainnya Yang Dibebankan
+  Kepada Keuangan Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64678/pp-no-40-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54893/PP%20NO%2040%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1985_1985-09-06
+  kind: asli
+  source: official
+  date: '1985-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_40_1985_1985-09-06.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b8ae7d6ac569ceeaf4f1c5d37ea21c88db4c68dc3ef25610757688344b4d0c8d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '1985-09-06'
+tanggal_berlaku: '1985-09-06'
+lembaran_negara: 'LN. 1985 , LL Setkab : 3 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PERPAJAKAN
+bpk:
+  id: 64678
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54893/PP%20NO%2040%20TH%201985.pdf
+    bpk_file_id: 54893
+    filename: PP NO 40 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_40_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8ae7d6ac569ceeaf4f1c5d37ea21c88db4c68dc3ef25610757688344b4d0c8d
+    bytes: 77239
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_45_1994
+      citation: PP No. 45 Tahun 1994
+      tentang: Pajak Penghasilan Bagi Pejabat Negara, Pegawai Negeri Sipil, Anggota
+        Angkatan Bersenjata Republik Indonesia, Dan Para Pensiunan Atas Penghasilan
+        Yang Dibebankan Kepada Keuangan Negara Atau Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/57278/pp-no-45-tahun-1994
+      note: null
+    Mencabut:
+    - id: pp_4_1964
+      citation: PP No. 4 Tahun 1964
+      tentang: Pajak Pendapatan Dari Gaji Pegawai Negeri Dalam Mata Uang Rupiah Yang
+        Dibebankan Kepada Keuangan Umum Indonesia
+      url: https://peraturan.bpk.go.id/Details/71473/pp-no-4-tahun-1964
+      note: null
+uji_materi: null

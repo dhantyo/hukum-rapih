@@ -1,0 +1,55 @@
+id: pp_46_1982
+akn: /akn/id/act/pp/1982/46
+type: pp
+number: '46'
+year: 1982
+title: Peraturan Pemerintah Nomor 46 Tahun 1982 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Pasuruan
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Pasuruan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65262/pp-no-46-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55562/PP%20NO%2046%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1982_1982-12-21
+  kind: asli
+  source: official
+  date: '1982-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_46_1982_1982-12-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dcaf4a6331b2f2079d4d674bc3d717dcda1c141a2afaab20c00f90bdf27f2f99
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1982-12-21'
+tanggal_berlaku: '1982-12-21'
+lembaran_negara: 'LN. 1982/ No. 73 , TLN No. 3241, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65262
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55562/PP%20NO%2046%20TH%201982.pdf
+    bpk_file_id: 55562
+    filename: PP NO 46 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_46_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dcaf4a6331b2f2079d4d674bc3d717dcda1c141a2afaab20c00f90bdf27f2f99
+    bytes: 35624
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

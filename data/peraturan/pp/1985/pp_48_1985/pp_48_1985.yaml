@@ -1,0 +1,71 @@
+id: pp_48_1985
+akn: /akn/id/act/pp/1985/48
+type: pp
+number: '48'
+year: 1985
+title: Peraturan Pemerintah Nomor 48 Tahun 1985 tentang Pengalihan Bentuk Perusahaan
+  Negara Penerbitan dan Percetakan Balai Pustaka Menjadi Perusahaan Umum (Perum) Penerbitan
+  dan Percetakan Balai Pustaka
+tentang: Pengalihan Bentuk Perusahaan Negara Penerbitan dan Percetakan Balai Pustaka
+  Menjadi Perusahaan Umum (Perum) Penerbitan dan Percetakan Balai Pustaka
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64688/pp-no-48-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54903/PP%20NO%2048%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1985_1985-12-28
+  kind: asli
+  source: official
+  date: '1985-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_48_1985_1985-12-28.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 919c4927e690f067fb9662639b0473b2d4a7ba906acd5553425ca916d6fe6dea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1985-12-28'
+tanggal_berlaku: '1985-12-28'
+lembaran_negara: 'LN. 1985/No. 72, LL Setkab : 29 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64688
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54903/PP%20NO%2048%20TH%201985.pdf
+    bpk_file_id: 54903
+    filename: PP NO 48 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_48_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 919c4927e690f067fb9662639b0473b2d4a7ba906acd5553425ca916d6fe6dea
+    bytes: 135718
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_66_1996
+      citation: PP No. 66 Tahun 1996
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Penerbitan Dan Percetakan
+        Balai Pustaka Menjadi Perusahaan Perseroan (Persero) Penerbitan Dan Percetakan
+        Balai Pustaka
+      url: https://peraturan.bpk.go.id/Details/56777/pp-no-66-tahun-1996
+      note: null
+    Mencabut:
+    - id: pp_42_1963
+      citation: PP No. 42 Tahun 1963
+      tentang: Pendirian Perusahaan Negara Penerbitan Balai Pustaka
+      url: https://peraturan.bpk.go.id/Details/72295/pp-no-42-tahun-1963
+      note: null
+uji_materi: null

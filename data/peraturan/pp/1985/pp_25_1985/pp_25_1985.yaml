@@ -1,0 +1,62 @@
+id: pp_25_1985
+akn: /akn/id/act/pp/1985/25
+type: pp
+number: '25'
+year: 1985
+title: Peraturan Pemerintah Nomor 25 Tahun 1985 tentang Perubahan Peraturan Pemerintah
+  Nomor 2 Tahun 1969 Tentang Penyelenggaraan Dan Pengusahaan Angkutan Laut
+tentang: Perubahan Peraturan Pemerintah Nomor 2 Tahun 1969 Tentang Penyelenggaraan
+  Dan Pengusahaan Angkutan Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64591/pp-no-25-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54806/PP%20NO%2025%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1985_1985-04-11
+  kind: asli
+  source: official
+  date: '1985-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_25_1985_1985-04-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e7945124de161ec1c970cce7d5c1ce178e55faaf6ae386215e0a67b92f127f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+tanggal_pengundangan: '1985-04-11'
+tanggal_berlaku: '1985-04-11'
+lembaran_negara: 'LN. 1985 No. 33, TLN. No. 3292, LL Setkab : 3 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 64591
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54806/PP%20NO%2025%20TH%201985.pdf
+    bpk_file_id: 54806
+    filename: PP NO 25 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_25_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e7945124de161ec1c970cce7d5c1ce178e55faaf6ae386215e0a67b92f127f9
+    bytes: 78451
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_2_1969
+      citation: PP No. 2 Tahun 1969
+      tentang: Penyelenggaraan Dan Pengusahaan Angkutan Laut
+      url: https://peraturan.bpk.go.id/Details/70190/pp-no-2-tahun-1969
+      note: null
+uji_materi: null

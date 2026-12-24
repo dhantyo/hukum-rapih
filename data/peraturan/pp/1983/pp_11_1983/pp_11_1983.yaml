@@ -1,0 +1,73 @@
+id: pp_11_1983
+akn: /akn/id/act/pp/1983/11
+type: pp
+number: '11'
+year: 1983
+title: Peraturan Pemerintah Nomor 11 Tahun 1983 tentang Pembinaan Kepelabuhanan
+tentang: Pembinaan Kepelabuhanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1983-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64903/pp-no-11-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/55176/PP%20NO.%2011%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1983_1983-04-25
+  kind: asli
+  source: official
+  date: '1983-04-25'
+  date_basis: tanggal_penetapan
+  text: pp_11_1983_1983-04-25.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 77347067a7cadf7b8aadbe29df676498fdf0a33b0ba653bb099fa063c886b3d7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1983-04-25'
+tanggal_berlaku: '1983-04-25'
+lembaran_negara: 'LN. 1983/No 14, TLN No. 3251 LL Setkab : 9 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 64903
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55176/PP%20NO.%2011%20TH%201983.pdf
+    bpk_file_id: 55176
+    filename: PP NO. 11 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_11_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 77347067a7cadf7b8aadbe29df676498fdf0a33b0ba653bb099fa063c886b3d7
+    bytes: 58667
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_70_1996
+      citation: PP No. 70 Tahun 1996
+      tentang: Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/56789/pp-no-70-tahun-1996
+      note: null
+    Diubah dengan:
+    - id: pp_23_1985
+      citation: PP No. 23 Tahun 1985
+      tentang: Perubahan Peraturan Pemerintah Nomor 11 Tahun 1983 Tentang Pembinaan
+        Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/64584/pp-no-23-tahun-1985
+      note: null
+    Mencabut:
+    - id: pp_1_1969
+      citation: PP No. 1 Tahun 1969
+      tentang: Susunan Dan Tata Kerja Kepelabuhanan Dan Daerah Pelayaran
+      url: https://peraturan.bpk.go.id/Details/70188/pp-no-1-tahun-1969
+      note: null
+uji_materi: null

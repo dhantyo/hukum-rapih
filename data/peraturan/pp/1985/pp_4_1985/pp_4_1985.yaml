@@ -1,0 +1,68 @@
+id: pp_4_1985
+akn: /akn/id/act/pp/1985/4
+type: pp
+number: '4'
+year: 1985
+title: Peraturan Pemerintah Nomor 4 Tahun 1985 tentang Perusahaan Umum (Perum) Pelabuhan
+  I
+tentang: Perusahaan Umum (Perum) Pelabuhan I
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64433/pp-no-4-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54648/PP%20NO%204%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1985_1985-02-05
+  kind: asli
+  source: official
+  date: '1985-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_4_1985_1985-02-05.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 508e83542220140d34a86ce9abf66d68f71974a0fb2a8bb08393c9e3772254f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1985-02-05'
+tanggal_berlaku: '1984-01-01'
+lembaran_negara: 'LN. 1985 No. 7, LL Setkab : 33 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64433
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54648/PP%20NO%204%20TH%201985.pdf
+    bpk_file_id: 54648
+    filename: PP NO 4 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_4_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 508e83542220140d34a86ce9abf66d68f71974a0fb2a8bb08393c9e3772254f8
+    bytes: 81664
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_56_1991
+      citation: PP No. 56 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Pelabuhan I Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58381/pp-no-56-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_14_1983
+      citation: PP No. 14 Tahun 1983
+      tentang: Perusahaan Umum Pelabuhan I
+      url: https://peraturan.bpk.go.id/Details/64929/pp-no-14-tahun-1983
+      note: null
+uji_materi: null

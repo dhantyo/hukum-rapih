@@ -1,0 +1,62 @@
+id: pp_2_1986
+akn: /akn/id/act/pp/1986/2
+type: pp
+number: '2'
+year: 1986
+title: Peraturan Pemerintah Nomor 2 Tahun 1986 tentang Pemindahan Ibukota Kabupaten
+  Daerah Tingkat II Bandung dari Wilayah Kotamadya Daerah Tingkat II Ke Kota Soreang
+  di Wilayah Kabupaten Daerah Tingkat II Bandung
+tentang: Pemindahan Ibukota Kabupaten Daerah Tingkat II Bandung dari Wilayah Kotamadya
+  Daerah Tingkat II Ke Kota Soreang di Wilayah Kabupaten Daerah Tingkat II Bandung
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64330/pp-no-2-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/244281/PP%20NO%202%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1986_1986-01-16
+  kind: asli
+  source: official
+  date: '1986-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_2_1986_1986-01-16.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a50a491a742c0c7c1f0b930a863e5e9967823a12b8a032afbd215d9a1776bb4b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+    ocr_unknown_rate: 0.0391
+tanggal_pengundangan: '1986-01-16'
+tanggal_berlaku: '1986-01-16'
+lembaran_negara: 'LN. 1986, No. 2, LL Setkab : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64330
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244281/PP%20NO%202%20TH%201986.pdf
+    bpk_file_id: 244281
+    filename: PP NO 2 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_2_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a50a491a742c0c7c1f0b930a863e5e9967823a12b8a032afbd215d9a1776bb4b
+    bytes: 1371173
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

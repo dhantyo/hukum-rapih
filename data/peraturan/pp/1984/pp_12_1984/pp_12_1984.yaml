@@ -1,0 +1,56 @@
+id: pp_12_1984
+akn: /akn/id/act/pp/1984/12
+type: pp
+number: '12'
+year: 1984
+title: Peraturan Pemerintah Nomor 12 Tahun 1984 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Pangkal Pinang dan Kabupaten Daerah Tingkat II Bangka
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Pangkal Pinang dan Kabupaten
+  Daerah Tingkat II Bangka
+short_name: null
+status: berlaku
+tanggal_penetapan: '1984-05-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64858/pp-no-12-tahun-1984
+source_pdf_url: https://peraturan.bpk.go.id/Download/55130/PP%20NO%2012%20TH%201984.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1984_1984-05-10
+  kind: asli
+  source: official
+  date: '1984-05-10'
+  date_basis: tanggal_penetapan
+  text: pp_12_1984_1984-05-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b22f78fd3c87ef7acb312c5396606c20bde3e27bda22f79ec015f5ac1023bb4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1984-05-10'
+tanggal_berlaku: '1984-05-10'
+lembaran_negara: 'LN. 1984/No 15, TLN. No. 3269, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64858
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55130/PP%20NO%2012%20TH%201984.pdf
+    bpk_file_id: 55130
+    filename: PP NO 12 TH 1984.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1984/pp_12_1984.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b22f78fd3c87ef7acb312c5396606c20bde3e27bda22f79ec015f5ac1023bb4
+    bytes: 70252
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

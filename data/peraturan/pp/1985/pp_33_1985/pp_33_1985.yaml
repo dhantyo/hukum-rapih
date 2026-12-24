@@ -1,0 +1,62 @@
+id: pp_33_1985
+akn: /akn/id/act/pp/1985/33
+type: pp
+number: '33'
+year: 1985
+title: Peraturan Pemerintah Nomor 33 Tahun 1985 tentang Pokok-Pokok Organisasi Institut
+  Agama Islam Negeri
+tentang: Pokok-Pokok Organisasi Institut Agama Islam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64647/pp-no-33-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54862/PP%20NO%2033%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1985_1985-07-04
+  kind: asli
+  source: official
+  date: '1985-07-04'
+  date_basis: tanggal_penetapan
+  text: pp_33_1985_1985-07-04.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b48cfd9fc046322b4787a80d6e2a594903cdd865884d2ffb1d673a79c02358b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1985-07-04'
+tanggal_berlaku: '1985-07-04'
+lembaran_negara: 'LN. 1985 , LL Setkab : 22 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 64647
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54862/PP%20NO%2033%20TH%201985.pdf
+    bpk_file_id: 54862
+    filename: PP NO 33 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_33_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b48cfd9fc046322b4787a80d6e2a594903cdd865884d2ffb1d673a79c02358b2
+    bytes: 133370
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_1991
+      citation: PP No. 13 Tahun 1991
+      tentang: Pencabutan Peraturan Pemerintah Nomor 33 Tahun 1985 Tentang Pokok-Pokok
+        Organisasi Institut Agama Islam Negeri
+      url: https://peraturan.bpk.go.id/Details/58065/pp-no-13-tahun-1991
+      note: null
+uji_materi: null

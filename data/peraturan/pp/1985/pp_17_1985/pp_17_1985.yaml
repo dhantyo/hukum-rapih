@@ -1,0 +1,76 @@
+id: pp_17_1985
+akn: /akn/id/act/pp/1985/17
+type: pp
+number: '17'
+year: 1985
+title: Peraturan Pemerintah Nomor 17 Tahun 1985 tentang Penetapan Pensiun Pokok Bekas
+  Pejabat Negara Dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-03-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64568/pp-no-17-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54783/PP%20NO%2017%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1985_1985-03-08
+  kind: asli
+  source: official
+  date: '1985-03-08'
+  date_basis: tanggal_penetapan
+  text: pp_17_1985_1985-03-08.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58b50a3a22c5a3d324fa8824d368f49432f0ecd26332f3980588e9c87edd71a2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1985-03-08'
+tanggal_berlaku: '1985-04-01'
+lembaran_negara: 'LN. 1985 , LL Setkab : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64568
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54783/PP%20NO%2017%20TH%201985.pdf
+    bpk_file_id: 54783
+    filename: PP NO 17 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_17_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58b50a3a22c5a3d324fa8824d368f49432f0ecd26332f3980588e9c87edd71a2
+    bytes: 30835
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_78_2000
+      citation: PP No. 78 Tahun 2000
+      tentang: Penetapan Pensiun Pokok Mantan Pejabat Negara Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/53432/pp-no-78-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_22_1993
+      citation: PP No. 22 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 17 Tahun 1985 Tentang Penetapan
+        Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya Sebagaimana Telah Diubah
+        Dengan Peraturan Pemerintah Nomor 58 Tahun 1992
+      url: https://peraturan.bpk.go.id/Details/57484/pp-no-22-tahun-1993
+      note: null
+    - id: pp_58_1992
+      citation: PP No. 58 Tahun 1992
+      tentang: Perubahan Peraturan Pemerintah Nomor 17 Tahun 1985 Tentang Penetapan
+        Pensiun Pokok Bekas Pejabat Negara Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/57889/pp-no-58-tahun-1992
+      note: null
+uji_materi: null
