@@ -1,18 +1,33 @@
 import { pixels, SKIPPED_BOX } from "./fold-sizes.ts";
+import { READING_LINE } from "./reading-place.ts";
 
 const INPUTS = ["wheel", "touchmove", "keydown", "mousedown"] as const;
 const SUBPIXEL = 0.5;
+const LINE_CLEARANCE = 1;
+
+/** The window around a landing: the room under the header, the header's height, the target's
+ * `scroll-margin-top` and the reading line, each in px from the window's top edge but `room`. */
+export interface Landing {
+  room: number;
+  header: number;
+  margin: number;
+  line: number;
+}
 
 /**
  * Where a target's top edge sits below the window's top edge: the target is centred in the room
- * under the header, and one taller than that room starts at `margin` below the header.
+ * under the header, but never at or below the reading line, so the BAB it is in is the BAB being
+ * read (`reading-place.ts`); one taller than the room starts at `margin` below the header.
  */
-export const placeFor = (
-  height: number,
-  room: number,
-  header: number,
-  margin: number
-) => header + Math.max(margin, (room - Math.min(height, room)) / 2);
+export const placeFor = (height: number, at: Landing) =>
+  at.header +
+  Math.max(
+    at.margin,
+    Math.min(
+      (at.room - Math.min(height, at.room)) / 2,
+      at.line - at.header - LINE_CLEARANCE
+    )
+  );
 
 /** How far to scroll so a target `top` px below the window's top edge sits `place` px below it; less than half a pixel is no shift. */
 export const shiftToHold = (top: number, place: number) =>
@@ -28,6 +43,23 @@ export const shiftToHold = (top: number, place: number) =>
  */
 export const HASH_RESTORE_SCRIPT =
   'if (location.hash) { history.scrollRestoration = "manual"; }';
+
+/**
+ * The id a link leads to when it names the hash the page is already at (`current`, the address),
+ * else `undefined`. The browser jumps to such a link itself and fires no `hashchange`, so the
+ * landing that a new hash gets (`holdHash`) has to be asked for again.
+ */
+export const repeatedHash = (href: string, current: string) => {
+  const to = new URL(href, current);
+  const here = new URL(current);
+
+  return to.hash.length > 1 &&
+    to.hash === here.hash &&
+    to.pathname === here.pathname &&
+    to.search === here.search
+    ? decodeURIComponent(to.hash.slice(1))
+    : undefined;
+};
 
 let release: (() => void) | undefined;
 
@@ -80,7 +112,12 @@ export const holdHash = (target: Element) => {
 
     const shift = shiftToHold(
       top,
-      placeFor(height, window.innerHeight - header, header, margin)
+      placeFor(height, {
+        room: window.innerHeight - header,
+        header,
+        margin,
+        line: window.innerHeight * READING_LINE,
+      })
     );
 
     if (target.isConnected && shift !== 0) {
