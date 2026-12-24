@@ -1,0 +1,72 @@
+id: pp_56_2020
+akn: /akn/id/act/pp/2020/56
+type: pp
+number: '56'
+year: 2020
+title: Peraturan Pemerintah Nomor 56 Tahun 2020 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Sebelas Maret
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Sebelas Maret
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/147972/pp-no-56-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/139906/PP%20Nomor%2056%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2020_2020-10-06
+  kind: asli
+  source: official
+  date: '2020-10-06'
+  date_basis: tanggal_penetapan
+  text: pp_56_2020_2020-10-06.txt
+  pasal_count: 102
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 31d0cee29b0c28e515975ce664af2a49f88187da9f7115776f89b9843292b849
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 92
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0072
+tanggal_pengundangan: '2020-10-06'
+tanggal_berlaku: '2020-10-06'
+lembaran_negara: 'LN.2020/No.228, TLN No.6562, jdih.setneg.go.id : 62 hlm.'
+subjek: PENDIDIKAN
+bpk:
+  id: 147972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/139906/PP%20Nomor%2056%20Tahun%202020.pdf
+    bpk_file_id: 139906
+    filename: PP Nomor 56 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_56_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31d0cee29b0c28e515975ce664af2a49f88187da9f7115776f89b9843292b849
+    bytes: 4200170
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permen Ristekdikti No. 73 Tahun 2017
+      tentang: Organisasi Dan Tata Kerja Universitas Sebelas Maret
+      url: https://peraturan.bpk.go.id/Details/141100/permen-ristekdikti-no-73-tahun-2017
+      note: null
+    - id: null
+      citation: Keputusan Menteri Pendidikan dan Kebudayaan Nomor 112/O/2004 tentang
+        Statuta Universitas Negeri Sebelas Maret Surakarta
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

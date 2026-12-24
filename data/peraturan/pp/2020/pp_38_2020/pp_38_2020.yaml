@@ -1,0 +1,62 @@
+id: pp_38_2020
+akn: /akn/id/act/pp/2020/38
+type: pp
+number: '38'
+year: 2020
+title: Peraturan Pemerintah Nomor 38 Tahun 2020 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Angkasa Pura II
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Angkasa Pura II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-07-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/141896/pp-no-38-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/133303/PP%20Nomor%2038%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2020_2020-07-16
+  kind: asli
+  source: official
+  date: '2020-07-16'
+  date_basis: tanggal_penetapan
+  text: pp_38_2020_2020-07-16.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a66f2f054bd018e511184c9dcad5828e2a509ba1f06517659806d44744b6d515
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0121
+tanggal_pengundangan: '2020-07-20'
+tanggal_berlaku: '2020-07-20'
+lembaran_negara: 'LN.2020/NO.172, jdih.setkab.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 141896
+  files:
+  - url: https://peraturan.bpk.go.id/Download/133303/PP%20Nomor%2038%20Tahun%202020.pdf
+    bpk_file_id: 133303
+    filename: PP Nomor 38 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_38_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a66f2f054bd018e511184c9dcad5828e2a509ba1f06517659806d44744b6d515
+    bytes: 636963
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

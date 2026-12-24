@@ -1,0 +1,70 @@
+id: pp_15_2020
+akn: /akn/id/act/pp/2020/15
+type: pp
+number: '15'
+year: 2020
+title: Peraturan Pemerintah Nomor 15 Tahun 2020 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara Republik Indonesia Untuk Pendirian
+  Perusahaan Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional
+tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan
+  Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan Dalam Bidang
+  Pengembangan Usaha Swasta Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/133060/pp-no-15-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123846/PP%20Nomor%2015%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2020_2020-02-26
+  kind: asli
+  source: official
+  date: '2020-02-26'
+  date_basis: tanggal_penetapan
+  text: pp_15_2020_2020-02-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a18754a880e160d8ce49b7f1f8aa5fd262d70666bee4adc4576c5bb161acfb05
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2020-02-28'
+tanggal_berlaku: '2020-02-28'
+lembaran_negara: 'LN.2020/NO.61, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PEREKONOMIAN
+bpk:
+  id: 133060
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123846/PP%20Nomor%2015%20Tahun%202020.pdf
+    bpk_file_id: 123846
+    filename: PP Nomor 15 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_15_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a18754a880e160d8ce49b7f1f8aa5fd262d70666bee4adc4576c5bb161acfb05
+    bytes: 179019
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_18_1973
+      citation: PP No. 18 Tahun 1973
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional
+      url: https://peraturan.bpk.go.id/Details/68101/pp-no-18-tahun-1973
+      note: null
+uji_materi: null

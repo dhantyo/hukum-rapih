@@ -1,0 +1,74 @@
+id: pp_11_2020
+akn: /akn/id/act/pp/2020/11
+type: pp
+number: '11'
+year: 2020
+title: Peraturan Pemerintah Nomor 11 Tahun 2020 tentang Perubahan Bentuk Badan Hukum
+  Perusahaan Umum (Perum) Jaminan Kredit Indonesia Menjadi Perusahaan Perseroan (Persero)
+tentang: Perubahan Bentuk Badan Hukum Perusahaan Umum (Perum) Jaminan Kredit Indonesia
+  Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132200/pp-no-11-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122993/PP%20Nomor%2011%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2020_2020-02-14
+  kind: asli
+  source: official
+  date: '2020-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_11_2020_2020-02-14.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2ed9a5cfab44e6093b495babd7a58bc1717515c9c7f79bb74b6aa088bb80ba5a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2020-02-17'
+tanggal_berlaku: '2020-02-17'
+lembaran_negara: 'LN.2020/NO.42, JDIH.SETKAB.GO.ID : 6 HLM.'
+subjek: BUMN
+bpk:
+  id: 132200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122993/PP%20Nomor%2011%20Tahun%202020.pdf
+    bpk_file_id: 122993
+    filename: PP Nomor 11 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_11_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2ed9a5cfab44e6093b495babd7a58bc1717515c9c7f79bb74b6aa088bb80ba5a
+    bytes: 818004
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_2020
+      citation: PP No. 20 Tahun 2020
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bahana Pembinaan Usaha Indonesia
+      url: https://peraturan.bpk.go.id/Details/134809/pp-no-20-tahun-2020
+      note: null
+    Mencabut:
+    - id: pp_35_2018
+      citation: PP No. 35 Tahun 2018
+      tentang: Perusahaan Umum (Perum) Jaminan Kredit Indonesia
+      url: https://peraturan.bpk.go.id/Details/88905/pp-no-35-tahun-2018
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_13_2020
+akn: /akn/id/act/pp/2020/13
+type: pp
+number: '13'
+year: 2020
+title: Peraturan Pemerintah Nomor 13 Tahun 2020 tentang Akomodasi yang Layak untuk
+  Peserta Didik Penyandang Disabilitas
+tentang: Akomodasi yang Layak untuk Peserta Didik Penyandang Disabilitas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132596/pp-no-13-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123381/PP%20Nomor%2013%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_2020_2020-02-20
+  kind: asli
+  source: official
+  date: '2020-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_13_2020_2020-02-20.txt
+  pasal_count: 44
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f8ffaa3a678dfadde871115816c5773e6bfa12b6e9694a0915ee5fb2b61621c0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2020-02-24'
+tanggal_berlaku: '2020-02-24'
+lembaran_negara: 'LN.2020/NO.56, TLN NO.6473, JDIH.SETKAB.GO.ID : 33 HLM.'
+subjek: HAK ASASI MANUSIA - PENDIDIKAN
+bpk:
+  id: 132596
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123381/PP%20Nomor%2013%20Tahun%202020.pdf
+    bpk_file_id: 123381
+    filename: PP Nomor 13 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_13_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f8ffaa3a678dfadde871115816c5773e6bfa12b6e9694a0915ee5fb2b61621c0
+    bytes: 1852988
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

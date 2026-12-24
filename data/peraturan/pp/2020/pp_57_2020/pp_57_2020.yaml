@@ -1,0 +1,78 @@
+id: pp_57_2020
+akn: /akn/id/act/pp/2020/57
+type: pp
+number: '57'
+year: 2020
+title: Peraturan Pemerintah Nomor 57 Tahun 2020 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 5 Tahun 2005 Tentang Penyertaan Modal Negara Republik Indonesia
+  Untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Pembiayaan Sekunder Perumahan
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 5 Tahun 2005 Tentang Penyertaan
+  Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) di
+  Bidang Pembiayaan Sekunder Perumahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-10-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/148479/pp-no-57-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/140473/PP%20Nomor%2057%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2020_2020-10-08
+  kind: asli
+  source: official
+  date: '2020-10-08'
+  date_basis: tanggal_penetapan
+  text: pp_57_2020_2020-10-08.txt
+  pasal_count: 1
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3d86b3c4303396f8e0d578e8586febe9333c8e2c954d4d9d587c2ff6968dce7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0102
+tanggal_pengundangan: '2020-10-12'
+tanggal_berlaku: '2020-10-12'
+lembaran_negara: 'LN.2020/No.229, jdih.setkab.go.id : 5 hlm'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERUMAHAN, PERMUKIMAN - COVID-19 /
+  CORONA
+bpk:
+  id: 148479
+  files:
+  - url: https://peraturan.bpk.go.id/Download/140473/PP%20Nomor%2057%20Tahun%202020.pdf
+    bpk_file_id: 140473
+    filename: PP Nomor 57 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_57_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a3d86b3c4303396f8e0d578e8586febe9333c8e2c954d4d9d587c2ff6968dce7
+    bytes: 198137
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_75_2011
+      citation: PP No. 75 Tahun 2011
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 2005 Tentang Penyertaan
+        Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan Persero
+        Di Bidang Pembiayaan Sekunder Perumahan
+      url: https://peraturan.bpk.go.id/Details/5208/pp-no-75-tahun-2011
+      note: null
+    - id: pp_5_2005
+      citation: PP No. 5 Tahun 2005
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Di Bidang Pembiayaan Sekunder Perumahan
+      url: https://peraturan.bpk.go.id/Details/49297/pp-no-5-tahun-2005
+      note: null
+uji_materi: null

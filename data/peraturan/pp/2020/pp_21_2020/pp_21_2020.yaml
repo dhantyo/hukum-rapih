@@ -1,0 +1,68 @@
+id: pp_21_2020
+akn: /akn/id/act/pp/2020/21
+type: pp
+number: '21'
+year: 2020
+title: Peraturan Pemerintah Nomor 21 Tahun 2020 tentang Pembatasan Sosial Berskala
+  Besar dalam Rangka Percepatan Penanganan Corona Virus Disease 2019 (COVID-19)
+tentang: Pembatasan Sosial Berskala Besar dalam Rangka Percepatan Penanganan Corona
+  Virus Disease 2019 (COVID-19)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135059/pp-no-21-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/125896/PP%20Nomor%2021%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2020_2020-03-31
+  kind: asli
+  source: official
+  date: '2020-03-31'
+  date_basis: tanggal_penetapan
+  text: pp_21_2020_2020-03-31.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 529f4d6d9af460401d44885cf9cdff0b589078221690f9cf949145833f3dae72
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0104
+tanggal_pengundangan: '2020-03-31'
+tanggal_berlaku: '2020-03-31'
+lembaran_negara: 'LN.2020/NO.91, TLN NO.6487, JDIH.SETNEG.GO.ID : 5 HLM.'
+subjek: KESEHATAN - PENDIDIKAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA - PERTAHANAN DAN KEAMANAN, MILITER - COVID-19 / CORONA
+bpk:
+  id: 135059
+  files:
+  - url: https://peraturan.bpk.go.id/Download/125896/PP%20Nomor%2021%20Tahun%202020.pdf
+    bpk_file_id: 125896
+    filename: PP Nomor 21 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_21_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 529f4d6d9af460401d44885cf9cdff0b589078221690f9cf949145833f3dae72
+    bytes: 403998
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

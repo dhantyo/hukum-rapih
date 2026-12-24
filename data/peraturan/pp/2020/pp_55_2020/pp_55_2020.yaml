@@ -1,0 +1,78 @@
+id: pp_55_2020
+akn: /akn/id/act/pp/2020/55
+type: pp
+number: '55'
+year: 2020
+title: Peraturan Pemerintah Nomor 55 Tahun 2020 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 35 Tahun 2009 tentang Penyertaan Modal Negara Republik Indonesia
+  untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Penjaminan Infrastruktur
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 35 Tahun 2009 tentang Penyertaan
+  Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di
+  Bidang Penjaminan Infrastruktur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/147947/pp-no-55-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/139880/PP%20Nomor%2055%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2020_2020-09-29
+  kind: asli
+  source: official
+  date: '2020-09-29'
+  date_basis: tanggal_penetapan
+  text: pp_55_2020_2020-09-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 195609cb42f06f6cc4dc83a5c7e57ed83a7fcb6d82036890aef8a49598343586
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2020-09-30'
+tanggal_berlaku: '2020-09-30'
+lembaran_negara: 'LN.2020/No.224, jdih.setkab.go.id : 4 hlm.'
+subjek: BUMN - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENANAMAN
+  MODAL DAN INVESTASI - COVID-19 / CORONA
+bpk:
+  id: 147947
+  files:
+  - url: https://peraturan.bpk.go.id/Download/139880/PP%20Nomor%2055%20Tahun%202020.pdf
+    bpk_file_id: 139880
+    filename: PP Nomor 55 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_55_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 195609cb42f06f6cc4dc83a5c7e57ed83a7fcb6d82036890aef8a49598343586
+    bytes: 351225
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_50_2016
+      citation: PP No. 50 Tahun 2016
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2009 Tentang Penyertaan
+        Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan (Persero)
+        Di Bidang Penjaminan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/5771/pp-no-50-tahun-2016
+      note: null
+    - id: pp_35_2009
+      citation: PP No. 35 Tahun 2009
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Persero Di Bidang Penjaminan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/4953/pp-no-35-tahun-2009
+      note: null
+uji_materi: null

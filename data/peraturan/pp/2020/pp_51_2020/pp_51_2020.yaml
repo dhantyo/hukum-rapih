@@ -1,0 +1,87 @@
+id: pp_51_2020
+akn: /akn/id/act/pp/2020/51
+type: pp
+number: '51'
+year: 2020
+title: Peraturan Pemerintah Nomor 51 Tahun 2020 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 31 Tahun 2013 tentang Peraturan Pelaksanaan Undang-undang Nomor
+  6 Tahun 2011 tentang Keimigrasian
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 31 Tahun 2013 tentang Peraturan
+  Pelaksanaan Undang-undang Nomor 6 Tahun 2011 tentang Keimigrasian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/146654/pp-no-51-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/138480/PP%20Nomor%2051%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2020_2020-09-10
+  kind: asli
+  source: official
+  date: '2020-09-10'
+  date_basis: tanggal_penetapan
+  text: pp_51_2020_2020-09-10.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dacfcd4fceead7b8f15cb833fb5cf42b24d150ae60ce829700e25d4d7a40be1c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 11
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2020-09-11'
+tanggal_berlaku: '2020-09-11'
+lembaran_negara: 'LN.2020/No.203, TLN No.6553, jdih.setneg.go.id : 13 hlm.'
+subjek: KEWARGANEGARAAN DAN IMIGRASI - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 146654
+  files:
+  - url: https://peraturan.bpk.go.id/Download/138480/PP%20Nomor%2051%20Tahun%202020.pdf
+    bpk_file_id: 138480
+    filename: PP Nomor 51 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_51_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dacfcd4fceead7b8f15cb833fb5cf42b24d150ae60ce829700e25d4d7a40be1c
+    bytes: 803943
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_40_2023
+      citation: PP No. 40 Tahun 2023
+      tentang: Perubahan Keempat atas Peraturan Pemerintah Nomor 31 Tahun 2013 tentang
+        Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/257736/pp-no-40-tahun-2023
+      note: null
+    - id: pp_48_2021
+      citation: PP No. 48 Tahun 2021
+      tentang: Perubahan Ketiga atas Peraturan Pemerintah Nomor 31 Tahun 2013 tentang
+        Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 Tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/161984/pp-no-48-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_26_2016
+      citation: PP No. 26 Tahun 2016
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 31 Tahun 2013 tentang Peraturan
+        Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5747/pp-no-26-tahun-2016
+      note: null
+    - id: pp_31_2013
+      citation: PP No. 31 Tahun 2013
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2011 tentang Keimigrasian
+      url: https://peraturan.bpk.go.id/Details/5363/pp-no-31-tahun-2013
+      note: null
+uji_materi: null

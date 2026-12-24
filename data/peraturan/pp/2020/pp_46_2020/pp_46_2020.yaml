@@ -1,0 +1,66 @@
+id: pp_46_2020
+akn: /akn/id/act/pp/2020/46
+type: pp
+number: '46'
+year: 2020
+title: Peraturan Pemerintah Nomor 46 Tahun 2020 tentang Syarat dan Tata Cara Pencatatan
+  Pengalihan Paten
+tentang: Syarat dan Tata Cara Pencatatan Pengalihan Paten
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/144353/pp-no-46-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/135907/PP%20Nomor%2046%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2020_2020-08-10
+  kind: asli
+  source: official
+  date: '2020-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_46_2020_2020-08-10.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e282e4bbee52792ccadc467b2860dc1053c4b4ee61f7853ea06027dd926df213
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2020-08-11'
+tanggal_berlaku: '2020-08-11'
+lembaran_negara: 'LN.2020/No.191, TLN No. 6546, jdih.setkab.go.id : 12 hlm.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 144353
+  files:
+  - url: https://peraturan.bpk.go.id/Download/135907/PP%20Nomor%2046%20Tahun%202020.pdf
+    bpk_file_id: 135907
+    filename: PP Nomor 46 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_46_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e282e4bbee52792ccadc467b2860dc1053c4b4ee61f7853ea06027dd926df213
+    bytes: 990219
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_37_2010
+      citation: PERPRES No. 37 Tahun 2010
+      tentang: Syarat dan Tata Cara Pencatatan Pengalihan Paten
+      url: https://peraturan.bpk.go.id/Details/41110/perpres-no-37-tahun-2010
+      note: null
+uji_materi: null

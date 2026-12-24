@@ -1,0 +1,72 @@
+id: pp_54_2020
+akn: /akn/id/act/pp/2020/54
+type: pp
+number: '54'
+year: 2020
+title: Peraturan Pemerintah Nomor 54 Tahun 2020 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 102 Tahun 2015 Tentang Asuransi Sosial Prajurit Tentara Nasional Indonesia,
+  Anggota Kepolisian Negara Republik Indonesia, dan Pegawai Aparatur Sipil Negara
+  di Lingkungan Kementerian Pertahanan dan Kepolisian Negara Republik Indonesia
+tentang: Perubahan atas Peraturan Pemerintah Nomor 102 Tahun 2015 Tentang Asuransi
+  Sosial Prajurit Tentara Nasional Indonesia, Anggota Kepolisian Negara Republik Indonesia,
+  dan Pegawai Aparatur Sipil Negara di Lingkungan Kementerian Pertahanan dan Kepolisian
+  Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-09-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/148475/pp-no-54-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/140469/PP%20Nomor%2054%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2020_2020-09-29
+  kind: asli
+  source: official
+  date: '2020-09-29'
+  date_basis: tanggal_penetapan
+  text: pp_54_2020_2020-09-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cdfbe9b381e582cdeb5f31888ae3309c19f4375b9928635799c9327a947e7d4f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 13
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2020-09-30'
+tanggal_berlaku: '2020-09-30'
+lembaran_negara: 'LN.2020/No.223, TLN No.6559, jdih.setkab.go.id : 21 hlm'
+subjek: ASURANSI
+bpk:
+  id: 148475
+  files:
+  - url: https://peraturan.bpk.go.id/Download/140469/PP%20Nomor%2054%20Tahun%202020.pdf
+    bpk_file_id: 140469
+    filename: PP Nomor 54 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_54_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cdfbe9b381e582cdeb5f31888ae3309c19f4375b9928635799c9327a947e7d4f
+    bytes: 3245042
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_102_2015
+      citation: PP No. 102 Tahun 2015
+      tentang: Asuransi Sosial Prajurit TNI Anggota POLRI Dan Pegawai Aparatur Sipil
+        Negara Di Lingkungan Kementerian Pertahanan Dan Kepolisian Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5681/pp-no-102-tahun-2015
+      note: null
+uji_materi: null

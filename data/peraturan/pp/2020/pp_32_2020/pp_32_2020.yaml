@@ -1,0 +1,62 @@
+id: pp_32_2020
+akn: /akn/id/act/pp/2020/32
+type: pp
+number: '32'
+year: 2020
+title: Peraturan Pemerintah Nomor 32 Tahun 2020 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Hutama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Hutama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-07-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/141037/pp-no-32-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/132423/PP%20Nomor%2032%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2020_2020-07-06
+  kind: asli
+  source: official
+  date: '2020-07-06'
+  date_basis: tanggal_penetapan
+  text: pp_32_2020_2020-07-06.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b5eacc8664be164220525e0aa3def2d0b1dfc52d16f35d7c8a5b4cb32eb0851
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0093
+tanggal_pengundangan: '2020-07-06'
+tanggal_berlaku: '2020-07-06'
+lembaran_negara: 'LN.2020/NO.163, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 141037
+  files:
+  - url: https://peraturan.bpk.go.id/Download/132423/PP%20Nomor%2032%20Tahun%202020.pdf
+    bpk_file_id: 132423
+    filename: PP Nomor 32 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_32_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b5eacc8664be164220525e0aa3def2d0b1dfc52d16f35d7c8a5b4cb32eb0851
+    bytes: 293141
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

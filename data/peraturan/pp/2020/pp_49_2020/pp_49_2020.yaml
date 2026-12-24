@@ -1,0 +1,63 @@
+id: pp_49_2020
+akn: /akn/id/act/pp/2020/49
+type: pp
+number: '49'
+year: 2020
+title: Peraturan Pemerintah Nomor 49 Tahun 2020 tentang Penyesuaian Iuran Program
+  Jaminan Sosial Ketenagakerjaan Selama Bencana Nonalam Penyebaran Corona Virus Disease
+  2019 (COVID-19)
+tentang: Penyesuaian Iuran Program Jaminan Sosial Ketenagakerjaan Selama Bencana Nonalam
+  Penyebaran Corona Virus Disease 2019 (COVID-19)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/144869/pp-no-49-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/136653/PP%20Nomor%2049%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2020_2020-08-31
+  kind: asli
+  source: official
+  date: '2020-08-31'
+  date_basis: tanggal_penetapan
+  text: pp_49_2020_2020-08-31.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2dba6dbf5cccf97c23862a7317a8243bc53b174a5d485a85356ce5cf81f17e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2020-09-01'
+tanggal_berlaku: '2020-09-01'
+lembaran_negara: 'LN.2020/No.199, TLN No.6551, jdih.setneg.go.id : 20 hlm.'
+subjek: KETENAGAKERJAAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA - COVID-19 / CORONA
+bpk:
+  id: 144869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/136653/PP%20Nomor%2049%20Tahun%202020.pdf
+    bpk_file_id: 136653
+    filename: PP Nomor 49 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_49_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2dba6dbf5cccf97c23862a7317a8243bc53b174a5d485a85356ce5cf81f17e6
+    bytes: 1413946
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

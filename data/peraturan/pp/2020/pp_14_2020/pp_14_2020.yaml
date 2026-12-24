@@ -1,0 +1,61 @@
+id: pp_14_2020
+akn: /akn/id/act/pp/2020/14
+type: pp
+number: '14'
+year: 2020
+title: Peraturan Pemerintah Nomor 14 Tahun 2020 tentang Perubahan Nama Kabupaten Toba
+  Samosir Menjadi Kabupaten Toba di Provinsi Sumatera Utara
+tentang: Perubahan Nama Kabupaten Toba Samosir Menjadi Kabupaten Toba di Provinsi
+  Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/133059/pp-no-14-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123845/PP%20Nomor%2014%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2020_2020-02-24
+  kind: asli
+  source: official
+  date: '2020-02-24'
+  date_basis: tanggal_penetapan
+  text: pp_14_2020_2020-02-24.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f9888f84a2f80b1116ed6a5fe570a9aaf8d80fb5c0d1410e533d43addb703638
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0106
+tanggal_pengundangan: '2020-02-26'
+tanggal_berlaku: '2020-02-26'
+lembaran_negara: 'LN.2020/NO.59, TLN NO.6474, JDIH.SETKAB.GO.ID : 5 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 133059
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123845/PP%20Nomor%2014%20Tahun%202020.pdf
+    bpk_file_id: 123845
+    filename: PP Nomor 14 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_14_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f9888f84a2f80b1116ed6a5fe570a9aaf8d80fb5c0d1410e533d43addb703638
+    bytes: 269691
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

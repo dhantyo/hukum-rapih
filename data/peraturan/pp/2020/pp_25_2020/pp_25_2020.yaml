@@ -1,0 +1,79 @@
+id: pp_25_2020
+akn: /akn/id/act/pp/2020/25
+type: pp
+number: '25'
+year: 2020
+title: Peraturan Pemerintah Nomor 25 Tahun 2020 tentang Penyelenggaraan Tabungan Perumahan
+  Rakyat
+tentang: Penyelenggaraan Tabungan Perumahan Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/137950/pp-no-25-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/129016/PP%20Nomor%2025%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2020_2020-05-20
+  kind: asli
+  source: official
+  date: '2020-05-20'
+  date_basis: tanggal_penetapan
+  text: pp_25_2020_2020-05-20.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7f9e79cb79cf334a23f966b36ec261e2deceeff36a455d432949834a508d3d3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 242
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0264
+tanggal_pengundangan: '2020-05-20'
+tanggal_berlaku: '2020-05-20'
+lembaran_negara: 'LN.2020/NO.136, TLN NO.6517, JDIH.SETNEG.GO.ID : 38 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERUMAHAN, PERMUKIMAN
+bpk:
+  id: 137950
+  files:
+  - url: https://peraturan.bpk.go.id/Download/129016/PP%20Nomor%2025%20Tahun%202020.pdf
+    bpk_file_id: 129016
+    filename: PP Nomor 25 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_25_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7f9e79cb79cf334a23f966b36ec261e2deceeff36a455d432949834a508d3d3
+    bytes: 2512438
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_21_2024
+      citation: PP No. 21 Tahun 2024
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 25 Tahun 2020 tentang Penyelenggaraan
+        Tabungan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/286236/pp-no-21-tahun-2024
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 46 Tahun 1994
+      tentang: Perubahan Atas Keputusan Presiden Nomor 14 Tahun 1993 Tentang Tabungan
+        Perumahan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/60687/keppres-no-46-tahun-1994-perubahan-atas-keputusan-presiden-nomor-14-tahun-1993-t
+      note: null
+    - id: null
+      citation: Keppres No. 14 Tahun 1993
+      tentang: Tabungan Perumahan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/61902/keppres-no-14-tahun-1993-tabungan-perumahan-pegawai-negeri-sipil
+      note: null
+uji_materi: null
