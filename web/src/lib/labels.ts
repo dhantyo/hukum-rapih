@@ -31,6 +31,7 @@ export const JENIS = {
     label: "Peraturan Pemerintah Pengganti Undang-Undang",
     cite: "Perppu",
   },
+  pp: { label: "Peraturan Pemerintah", cite: "PP" },
 } as const satisfies Record<SiteJenis, { label: string; cite: string }>;
 
 const ORDINALS = ["", "Pertama", "Kedua", "Ketiga", "Keempat"];
