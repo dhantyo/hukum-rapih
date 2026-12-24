@@ -1,0 +1,56 @@
+id: pp_20_1947
+akn: /akn/id/act/pp/1947/20
+type: pp
+number: '20'
+year: 1947
+title: Peraturan Pemerintah Nomor 20 Tahun 1947 tentang Peraturan Promes Negara
+tentang: Peraturan Promes Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75829/pp-no-20-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/66583/PP%20No.20%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1947_1947-07-26
+  kind: asli
+  source: official
+  date: '1947-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_20_1947_1947-07-26.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5ffc79372e1b2baa3e66a806c2afb9f61c4e8640d713d65c818bb15e3102972
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 4->6
+    word_coverage: 0.9959
+tanggal_pengundangan: '1947-07-26'
+tanggal_berlaku: '1947-07-26'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 75829
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66583/PP%20No.20%20Tahun%201947.pdf
+    bpk_file_id: 66583
+    filename: PP No.20 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_20_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5ffc79372e1b2baa3e66a806c2afb9f61c4e8640d713d65c818bb15e3102972
+    bytes: 49138
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

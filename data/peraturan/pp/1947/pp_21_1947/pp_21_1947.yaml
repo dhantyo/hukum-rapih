@@ -1,0 +1,55 @@
+id: pp_21_1947
+akn: /akn/id/act/pp/1947/21
+type: pp
+number: '21'
+year: 1947
+title: Peraturan Pemerintah Nomor 21 Tahun 1947 tentang Peraturan tentang Penempatan
+  Komisaris Negara di Luar Jawa
+tentang: Peraturan tentang Penempatan Komisaris Negara di Luar Jawa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-07-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62869/pp-no-21-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/53079/PP%20No.21%20Tahun1947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1947_1947-07-27
+  kind: asli
+  source: official
+  date: '1947-07-27'
+  date_basis: tanggal_penetapan
+  text: pp_21_1947_1947-07-27.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e739792c06e1ea9d49b94be04cbf0ccecf75f32d054b98272d6180e8c20f9d00
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.98
+tanggal_pengundangan: '1947-08-19'
+tanggal_berlaku: '1947-07-27'
+lembaran_negara: kemenkumham.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53079/PP%20No.21%20Tahun1947.pdf
+    bpk_file_id: 53079
+    filename: PP No.21 Tahun1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_21_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e739792c06e1ea9d49b94be04cbf0ccecf75f32d054b98272d6180e8c20f9d00
+    bytes: 32858
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

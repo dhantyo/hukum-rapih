@@ -1,0 +1,64 @@
+id: pp_17_1947
+akn: /akn/id/act/pp/1947/17
+type: pp
+number: '17'
+year: 1947
+title: Peraturan Pemerintah Nomor 17 Tahun 1947 tentang Peraturan Tentang Penyelenggaraan
+  Rumah Negeri Untuk Para Menteri
+tentang: Peraturan Tentang Penyelenggaraan Rumah Negeri Untuk Para Menteri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62842/pp-no-17-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/53052/PP%20No.17%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1947_1947-06-25
+  kind: asli
+  source: official
+  date: '1947-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_17_1947_1947-06-25.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4810c50955081f721a39f97badcb39cfed7ae5e05fc96f9f8d16bcdfbf871fc8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9922
+tanggal_pengundangan: '1947-07-14'
+tanggal_berlaku: '1947-06-01'
+lembaran_negara: peraturan.go.id
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 62842
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53052/PP%20No.17%20Tahun%201947.pdf
+    bpk_file_id: 53052
+    filename: PP No.17 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_17_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4810c50955081f721a39f97badcb39cfed7ae5e05fc96f9f8d16bcdfbf871fc8
+    bytes: 41446
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_25_1947
+      citation: PP No. 25 Tahun 1947
+      tentang: Peraturan Mengadakan Perubahan Dalam Peraturan Pemerintah 1947 Nomor
+        17, Dari Hal Penyelenggaraan Rumah Negeri Untuk Menteri
+      url: https://peraturan.bpk.go.id/Details/62877/pp-no-25-tahun-1947
+      note: null
+  tanggal_pengundangan: '1947-06-14'
+uji_materi: null

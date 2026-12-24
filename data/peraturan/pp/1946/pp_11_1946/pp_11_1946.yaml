@@ -1,0 +1,49 @@
+id: pp_11_1946
+akn: /akn/id/act/pp/1946/11
+type: pp
+number: '11'
+year: 1946
+title: Peraturan Pemerintah Nomor 11 Tahun 1946 tentang Peraturan Tentang Mencabut
+  Peraturan No.6 Tahun 1946 Tentang Mahkamah Tentara Agung Luar Biasa
+tentang: Peraturan Tentang Mencabut Peraturan No.6 Tahun 1946 Tentang Mahkamah Tentara
+  Agung Luar Biasa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1946-11-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62774/pp-no-11-tahun-1946
+source_pdf_url: https://peraturan.bpk.go.id/Download/52983/PP%20No.%2011%20Tahun%201946.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions: []
+tanggal_pengundangan: '1946-11-09'
+lembaran_negara: sipuu.setkab.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62774
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52983/PP%20No.%2011%20Tahun%201946.pdf
+    bpk_file_id: 52983
+    filename: PP No. 11 Tahun 1946.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1946/pp_11_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e110c43d1c1b1312c052314d19269c7f47b4ee34e94f8516fb934c6c18b0d8d
+    bytes: 33995
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_6_1946
+      citation: PP No. 6 Tahun 1946
+      tentang: Mengadakan Mahkamah Tentara Agung Luar Biasa
+      url: https://peraturan.bpk.go.id/Details/62757/pp-no-6-tahun-1946
+      note: null
+uji_materi: null
+pdf_quality: image_only_or_unparsed
+parser_version_tried: 37

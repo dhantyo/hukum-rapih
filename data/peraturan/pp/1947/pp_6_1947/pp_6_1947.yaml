@@ -1,0 +1,55 @@
+id: pp_6_1947
+akn: /akn/id/act/pp/1947/6
+type: pp
+number: '6'
+year: 1947
+title: Peraturan Pemerintah Nomor 6 Tahun 1947 tentang Menghapuskan Larangan Keluar
+  Masuk Barang Dari dan Ke Daerah
+tentang: Menghapuskan Larangan Keluar Masuk Barang Dari dan Ke Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-03-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62792/pp-no-6-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/66192/PP%20No.6%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1947_1947-03-30
+  kind: asli
+  source: official
+  date: '1947-03-30'
+  date_basis: tanggal_penetapan
+  text: pp_6_1947_1947-03-30.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bd7e7038d134c95da7700cc9c6bbec76f6e53ffba00e8a809da39a85877cb4e9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1947-03-31'
+tanggal_berlaku: '1947-03-31'
+lembaran_negara: kemenkumham.go.id
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 62792
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66192/PP%20No.6%20Tahun%201947.pdf
+    bpk_file_id: 66192
+    filename: PP No.6 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_6_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bd7e7038d134c95da7700cc9c6bbec76f6e53ffba00e8a809da39a85877cb4e9
+    bytes: 45592
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

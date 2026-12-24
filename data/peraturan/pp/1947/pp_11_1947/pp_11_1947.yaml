@@ -1,0 +1,62 @@
+id: pp_11_1947
+akn: /akn/id/act/pp/1947/11
+type: pp
+number: '11'
+year: 1947
+title: Peraturan Pemerintah Nomor 11 Tahun 1947 tentang Mengurus Barang-Barang yang
+  di Rampas dan Barang-Barang Bukti
+tentang: Mengurus Barang-Barang yang di Rampas dan Barang-Barang Bukti
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-05-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62810/pp-no-11-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/66267/PP%20No.11%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1947_1947-05-08
+  kind: asli
+  source: official
+  date: '1947-05-08'
+  date_basis: tanggal_penetapan
+  text: pp_11_1947_1947-05-08.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b1e826c0ef01aa4c85d348d9e7077641932d29ee24426fbe2263d7730793fb8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '1947-05-08'
+lembaran_negara: 'sipuu.setkab.go.id : 2 Hlm'
+subjek: HUKUM ACARA DAN PERADILAN - HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 62810
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66267/PP%20No.11%20Tahun%201947.pdf
+    bpk_file_id: 66267
+    filename: PP No.11 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_11_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b1e826c0ef01aa4c85d348d9e7077641932d29ee24426fbe2263d7730793fb8
+    bytes: 46806
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: pp_43_1948
+      citation: PP No. 43 Tahun 1948
+      tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah No. 11 tahun 1947 dari
+        hal Barang-Barang yang Dirampas atas Kekuatan Keputusan Pengadilan, Serta
+        Barang-Barang Bukti yang Tidak Diambil Oleh yang Berhak
+      url: https://peraturan.bpk.go.id/Details/63840/pp-no-43-tahun-1948
+      note: null
+uji_materi: null

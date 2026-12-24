@@ -1,0 +1,55 @@
+id: pp_9_1946
+akn: /akn/id/act/pp/1946/9
+type: pp
+number: '9'
+year: 1946
+title: Peraturan Pemerintah Nomor 9 Tahun 1946 tentang Susunan Peraturan Akan Menjalankan
+  Undang-Undang Tahun 1946 NO.12 Dari Hal Pembaharuan Susunan Komite Nasional Pusat
+tentang: Susunan Peraturan Akan Menjalankan Undang-Undang Tahun 1946 NO.12 Dari Hal
+  Pembaharuan Susunan Komite Nasional Pusat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1946-09-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62773/pp-no-9-tahun-1946
+source_pdf_url: https://peraturan.bpk.go.id/Download/52982/PP%20No.%209%20Tahun%201946.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1946_1946-09-18
+  kind: asli
+  source: official
+  date: '1946-09-18'
+  date_basis: tanggal_penetapan
+  text: pp_9_1946_1946-09-18.txt
+  pasal_count: 47
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2931ceb4d9e089ba70cbe835c87d2104e101e4b9a5072df0daaee02f73895d81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1946-09-18'
+lembaran_negara: kemenkumham.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62773
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52982/PP%20No.%209%20Tahun%201946.pdf
+    bpk_file_id: 52982
+    filename: PP No. 9 Tahun 1946.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1946/pp_9_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2931ceb4d9e089ba70cbe835c87d2104e101e4b9a5072df0daaee02f73895d81
+    bytes: 88322
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_24_1947
+akn: /akn/id/act/pp/1947/24
+type: pp
+number: '24'
+year: 1947
+title: Peraturan Pemerintah Nomor 24 Tahun 1947 tentang Peraturan Sumpah Jabatan Pegawai
+  Polisi
+tentang: Peraturan Sumpah Jabatan Pegawai Polisi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1947-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62875/pp-no-24-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/53085/PP%20No.24%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1947_1947-09-04
+  kind: asli
+  source: official
+  date: '1947-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_24_1947_1947-09-04.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8a17147d3b663c3a7716b8ba2f46d02cd940bac4752e0c5ba2783cf2d9c4cce4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1947-09-04'
+tanggal_berlaku: '1947-09-04'
+lembaran_negara: kemenkumham.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 62875
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53085/PP%20No.24%20Tahun%201947.pdf
+    bpk_file_id: 53085
+    filename: PP No.24 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_24_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8a17147d3b663c3a7716b8ba2f46d02cd940bac4752e0c5ba2783cf2d9c4cce4
+    bytes: 47247
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_11_1959
+      citation: PERPRES No. 11 Tahun 1959
+      tentang: Sumpah Jabatan Pegawai Negeri Sipil dan Anggota Angkatan Perang
+      url: https://peraturan.bpk.go.id/Details/69321/perpres-no-11-tahun-1959
+      note: null
+uji_materi: null

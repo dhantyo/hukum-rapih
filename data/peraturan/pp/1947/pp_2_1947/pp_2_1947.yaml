@@ -1,0 +1,59 @@
+id: pp_2_1947
+akn: /akn/id/act/pp/1947/2
+type: pp
+number: '2'
+year: 1947
+title: Peraturan Pemerintah Nomor 2 Tahun 1947 tentang Pembentukan Badan Industri
+  Negara yang Berkewajiban Mengurus dan Mengatur Perindustrian
+tentang: Pembentukan Badan Industri Negara yang Berkewajiban Mengurus dan Mengatur
+  Perindustrian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62788/pp-no-2-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/66106/PP%20No.2%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1947_1947-02-18
+  kind: asli
+  source: official
+  date: '1947-02-18'
+  date_basis: tanggal_penetapan
+  text: pp_2_1947_1947-02-18.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82e4060d238421f5d5ed75a61c161529f24d4f87199142939c96b37659d3a535
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 2
+    word_coverage: 1.0
+tanggal_pengundangan: '1947-02-18'
+tanggal_berlaku: '1947-03-01'
+lembaran_negara: kemenkumham.go.id
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62788
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66106/PP%20No.2%20Tahun%201947.pdf
+    bpk_file_id: 66106
+    filename: PP No.2 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_2_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82e4060d238421f5d5ed75a61c161529f24d4f87199142939c96b37659d3a535
+    bytes: 65965
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

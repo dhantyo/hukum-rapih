@@ -1,0 +1,55 @@
+id: pp_15_1948
+akn: /akn/id/act/pp/1948/15
+type: pp
+number: '15'
+year: 1948
+title: Peraturan Pemerintah Nomor 15 Tahun 1948 tentang Menghitung Ternak Dalam Tahun
+  1948
+tentang: Menghitung Ternak Dalam Tahun 1948
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63033/pp-no-15-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53247/PP%20No%2015%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1948_1948-07-09
+  kind: asli
+  source: official
+  date: '1948-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_15_1948_1948-07-09.txt
+  pasal_count: 19
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d53c7a71745b64a4817b9d0c6419a7be9aa782554b9d5ad21e5e582c3852723e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-07-09'
+tanggal_berlaku: '1948-07-09'
+lembaran_negara: kemenkumham.go.id
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 63033
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53247/PP%20No%2015%20Tahun%201948.pdf
+    bpk_file_id: 53247
+    filename: PP No 15 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_15_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d53c7a71745b64a4817b9d0c6419a7be9aa782554b9d5ad21e5e582c3852723e
+    bytes: 44598
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

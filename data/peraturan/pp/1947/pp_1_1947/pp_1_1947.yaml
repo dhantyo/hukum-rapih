@@ -1,0 +1,54 @@
+id: pp_1_1947
+akn: /akn/id/act/pp/1947/1
+type: pp
+number: '1'
+year: 1947
+title: Peraturan Pemerintah Nomor 1 Tahun 1947 tentang Menetapkan Tarif Bea Keluar
+tentang: Menetapkan Tarif Bea Keluar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62775/pp-no-1-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/66104/PP%20No.1%20Tahun%201947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1947_1947-01-06
+  kind: asli
+  source: official
+  date: '1947-01-06'
+  date_basis: tanggal_penetapan
+  text: pp_1_1947_1947-01-06.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b37271779625c8688f57326bd3bada09c9267d49c93a375d1112d8154c963e3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1947-01-06'
+tanggal_berlaku: '1947-01-01'
+lembaran_negara: sipuu.setkab.go.id
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 62775
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66104/PP%20No.1%20Tahun%201947.pdf
+    bpk_file_id: 66104
+    filename: PP No.1 Tahun 1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_1_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b37271779625c8688f57326bd3bada09c9267d49c93a375d1112d8154c963e3
+    bytes: 49794
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,72 @@
+id: pp_26_1947
+akn: /akn/id/act/pp/1947/26
+type: pp
+number: '26'
+year: 1947
+title: Peraturan Pemerintah Nomor 26 Tahun 1947 tentang Permohonan Grasi
+tentang: Permohonan Grasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62880/pp-no-26-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/53090/PP%20No.26%20Tahun1947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1947_1947-12-18
+  kind: asli
+  source: official
+  date: '1947-12-18'
+  date_basis: tanggal_penetapan
+  text: pp_26_1947_1947-12-18.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e54cc7796255420760853ea009f13438f180e39a615fed5bb2f2593d3560da3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9924
+tanggal_pengundangan: '1947-12-18'
+tanggal_berlaku: '1947-12-18'
+lembaran_negara: sipuu.setkab.go.id
+subjek: HUKUM ACARA DAN PERADILAN - HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 62880
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53090/PP%20No.26%20Tahun1947.pdf
+    bpk_file_id: 53090
+    filename: PP No.26 Tahun1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_26_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e54cc7796255420760853ea009f13438f180e39a615fed5bb2f2593d3560da3
+    bytes: 36923
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_3_1948
+      citation: PP No. 3 Tahun 1948
+      tentang: Permohonan Grasi
+      url: https://peraturan.bpk.go.id/Details/63006/pp-no-3-tahun-1948
+      note: null
+    Mengubah:
+    - id: pp_7_1947
+      citation: PP No. 7 Tahun 1947
+      tentang: Mengadakan Peraturan Permohonan Grasi Yang Sesuai Dengan Keadaan Sekarang
+      url: https://peraturan.bpk.go.id/Details/62794/pp-no-7-tahun-1947
+      note: null
+    - id: pp_18_1947
+      citation: PP No. 18 Tahun 1947
+      tentang: Mengadakan Perubahan dan Tambahan Lembaran Dalam Peraturan Pemerintah
+        Nomor 7 Tahun 1947 Dari Hal Permohonan Grasi
+      url: https://peraturan.bpk.go.id/Details/62846/pp-no-18-tahun-1947
+      note: null
+uji_materi: null

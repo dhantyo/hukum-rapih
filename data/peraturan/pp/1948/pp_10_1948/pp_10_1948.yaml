@@ -1,0 +1,62 @@
+id: pp_10_1948
+akn: /akn/id/act/pp/1948/10
+type: pp
+number: '10'
+year: 1948
+title: Peraturan Pemerintah Nomor 10 Tahun 1948 tentang Peraturan yang mengatur Komisariat
+  Pemerintah Pusat di Sumatra
+tentang: Peraturan yang mengatur Komisariat Pemerintah Pusat di Sumatra
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-05-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63018/pp-no-10-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53232/PP%20No%2010%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1948_1948-05-29
+  kind: asli
+  source: official
+  date: '1948-05-29'
+  date_basis: tanggal_penetapan
+  text: pp_10_1948_1948-05-29.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b320334946b9699a31101cd7969627e7fcfdf9fc70c7f53c4f76036be440a01d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-05-29'
+tanggal_berlaku: '1948-05-29'
+lembaran_negara: kemenkumham.go.id
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63018
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53232/PP%20No%2010%20Tahun%201948.pdf
+    bpk_file_id: 53232
+    filename: PP No 10 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_10_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b320334946b9699a31101cd7969627e7fcfdf9fc70c7f53c4f76036be440a01d
+    bytes: 35355
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: pp_42_1948
+      citation: PP No. 42 Tahun 1948
+      tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah No. 10 Tahun 1948 dari
+        hal Pemerintahan di Sumatera
+      url: https://peraturan.bpk.go.id/Details/63838/pp-no-42-tahun-1948
+      note: null
+uji_materi: null

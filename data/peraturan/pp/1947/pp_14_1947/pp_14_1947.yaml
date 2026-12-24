@@ -1,0 +1,62 @@
+id: pp_14_1947
+akn: /akn/id/act/pp/1947/14
+type: pp
+number: '14'
+year: 1947
+title: Peraturan Pemerintah Nomor 14 Tahun 1947 tentang Tunjangan Kepada Bekas Pegawai
+  Negeri serta Janda dan Anak Piatunya.
+tentang: Tunjangan Kepada Bekas Pegawai Negeri serta Janda dan Anak Piatunya.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1947-06-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62825/pp-no-14-tahun-1947
+source_pdf_url: https://peraturan.bpk.go.id/Download/53035/PP%20No.14%20Tahun1947.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1947_1947-06-10
+  kind: asli
+  source: official
+  date: '1947-06-10'
+  date_basis: tanggal_penetapan
+  text: pp_14_1947_1947-06-10.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f33146142f0e7db827e537ce03eecf78a1670cacb24ba32c79d33cbc72420af3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1947-06-10'
+tanggal_berlaku: '1947-06-01'
+lembaran_negara: kemenkumham.go.id
+subjek: APBN
+bpk:
+  id: 62825
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53035/PP%20No.14%20Tahun1947.pdf
+    bpk_file_id: 53035
+    filename: PP No.14 Tahun1947.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1947/pp_14_1947.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f33146142f0e7db827e537ce03eecf78a1670cacb24ba32c79d33cbc72420af3
+    bytes: 60901
+    archive_url: null
+  status_peraturan:
+    Diubah sebagian dengan:
+    - id: pp_30_1948
+      citation: PP No. 30 Tahun 1948
+      tentang: Pemberian Tunjangan Kepada Bekas Pegawai Negeri serta Janda dan Anak
+        Piatunya (Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 1947)
+      url: https://peraturan.bpk.go.id/Details/63415/pp-no-30-tahun-1948
+      note: null
+uji_materi: null

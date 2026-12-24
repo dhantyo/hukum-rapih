@@ -1,0 +1,67 @@
+id: pp_18_1948
+akn: /akn/id/act/pp/1948/18
+type: pp
+number: '18'
+year: 1948
+title: Peraturan Pemerintah Nomor 18 Tahun 1948 tentang Mengadakan Perubahan Dalam
+  Peraturan Pemerintah No. 2, Tahun 1948 Dari Hal Peraturan Kecelakaan
+tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah No. 2, Tahun 1948 Dari Hal
+  Peraturan Kecelakaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63046/pp-no-18-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53260/PP%20No%2018%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1948_1948
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: pp_18_1948_1948.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 85a2061c02191ce7354d8ae1ea51ad236b6cb472b4cf89d5acf90afcbf22eed4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '1948-07-21'
+lembaran_negara: kemenkumham.go.id
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 63046
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53260/PP%20No%2018%20Tahun%201948.pdf
+    bpk_file_id: 53260
+    filename: PP No 18 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_18_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 85a2061c02191ce7354d8ae1ea51ad236b6cb472b4cf89d5acf90afcbf22eed4
+    bytes: 35146
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_3_1992
+      citation: UU No. 3 Tahun 1992
+      tentang: Jaminan Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/46595/uu-no-3-tahun-1992
+      note: null
+    Mengubah:
+    - id: pp_2_1948
+      citation: PP No. 2 Tahun 1948
+      tentang: Peraturan Kecelakaan 1947
+      url: https://peraturan.bpk.go.id/Details/63004/pp-no-2-tahun-1948
+      note: null
+uji_materi: null

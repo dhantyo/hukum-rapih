@@ -1,0 +1,61 @@
+id: pp_12_1948
+akn: /akn/id/act/pp/1948/12
+type: pp
+number: '12'
+year: 1948
+title: Peraturan Pemerintah Nomor 12 Tahun 1948 tentang Mengadakan Perubahan Dalam
+  Undang Undang Bea Materai 1921
+tentang: Mengadakan Perubahan Dalam Undang Undang Bea Materai 1921
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63029/pp-no-12-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/53243/PP%20No%2012%20Tahun%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1948_1948-05-30
+  kind: asli
+  source: official
+  date: '1948-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_12_1948_1948-05-30.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b8725898f5d180e38a993ec9060cc56e7154aee51faaf857439db4997589f6e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1948-05-31'
+tanggal_berlaku: '1948-04-15'
+lembaran_negara: kemenkumham.go.id
+subjek: PERPAJAKAN
+bpk:
+  id: 63029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53243/PP%20No%2012%20Tahun%201948.pdf
+    bpk_file_id: 53243
+    filename: PP No 12 Tahun 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_12_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8725898f5d180e38a993ec9060cc56e7154aee51faaf857439db4997589f6e6
+    bytes: 26022
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_3_1947
+      citation: PP No. 3 Tahun 1947
+      tentang: Mengubah Bentuk Materai-Tempel, Materai-Dagang dan Materai-Upah
+      url: https://peraturan.bpk.go.id/Details/62789/pp-no-3-tahun-1947
+      note: null
+uji_materi: null

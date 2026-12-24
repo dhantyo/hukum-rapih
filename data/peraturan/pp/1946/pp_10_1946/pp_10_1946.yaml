@@ -1,0 +1,57 @@
+id: pp_10_1946
+akn: /akn/id/act/pp/1946/10
+type: pp
+number: '10'
+year: 1946
+title: Peraturan Pemerintah Nomor 10 Tahun 1946 tentang Pembentukan Kantor Pusat Pemilihan
+  Untuk Menjalankan Administrasi Pemilihan Dewan Perwakilan Rakyat
+tentang: Pembentukan Kantor Pusat Pemilihan Untuk Menjalankan Administrasi Pemilihan
+  Dewan Perwakilan Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1946-09-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62770/pp-no-10-tahun-1946
+source_pdf_url: https://peraturan.bpk.go.id/Download/52978/PP%20No.%2010%20Tahun%201946.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1946_1946-09-26
+  kind: asli
+  source: official
+  date: '1946-09-26'
+  date_basis: tanggal_penetapan
+  text: pp_10_1946_1946-09-26.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3b34259439ef213aa9ae9c1de34c7ff4d3910d91f8c0e4cdac9f38a3f561d4b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1946-09-26'
+tanggal_berlaku: '1946-09-26'
+lembaran_negara: peraturan.go.id
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 62770
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52978/PP%20No.%2010%20Tahun%201946.pdf
+    bpk_file_id: 52978
+    filename: PP No. 10 Tahun 1946.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1946/pp_10_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3b34259439ef213aa9ae9c1de34c7ff4d3910d91f8c0e4cdac9f38a3f561d4b
+    bytes: 39988
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
