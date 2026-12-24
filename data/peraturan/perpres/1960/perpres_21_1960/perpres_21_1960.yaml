@@ -1,0 +1,56 @@
+id: perpres_21_1960
+akn: /akn/id/act/perpres/1960/21
+type: perpres
+number: '21'
+year: 1960
+title: Peraturan Presiden Nomor 21 Tahun 1960 tentang Tambahan Peraturan Presiden
+  No. 11 Tahun 1959, Tentang Sumpah Jabatan Pegawai Negeri Dan Anggota Angkatan Perang
+tentang: Tambahan Peraturan Presiden No. 11 Tahun 1959, Tentang Sumpah Jabatan Pegawai
+  Negeri Dan Anggota Angkatan Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69368/perpres-no-21-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59804/Perpres%20No.21%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_1960_1960-09-17
+  kind: asli
+  source: official
+  date: '1960-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_21_1960_1960-09-17.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79ed8aeac30c3140eb60e1bed8cc61e8442be06ced11e545a0b0993a9a62dfac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-09-17'
+tanggal_berlaku: '1960-09-17'
+lembaran_negara: 'LN.1960/NO.102, bphn.go.id : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 69368
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59804/Perpres%20No.21%20Tahun%201960.pdf
+    bpk_file_id: 59804
+    filename: Perpres No.21 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_21_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79ed8aeac30c3140eb60e1bed8cc61e8442be06ced11e545a0b0993a9a62dfac
+    bytes: 5935
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

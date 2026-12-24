@@ -1,0 +1,64 @@
+id: perpres_11_1961
+akn: /akn/id/act/perpres/1961/11
+type: perpres
+number: '11'
+year: 1961
+title: Peraturan Presiden Nomor 11 Tahun 1961 tentang Perubahan Dan Penambahan Peraturan
+  Presiden Nomor 15 Tahun 1960 Tentang Organisasi Penyelenggaraan Pembangunan Masyarakat
+  Desa
+tentang: Perubahan Dan Penambahan Peraturan Presiden Nomor 15 Tahun 1960 Tentang Organisasi
+  Penyelenggaraan Pembangunan Masyarakat Desa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69414/perpres-no-11-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76235/Perpres%20No.11%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_1961_1961-05-06
+  kind: asli
+  source: official
+  date: '1961-05-06'
+  date_basis: tanggal_penetapan
+  text: perpres_11_1961_1961-05-06.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3998ec0403e0478746dae1a34df99cfbb9d5848243c40433469f174717ce1c67
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-05-06'
+tanggal_berlaku: '1961-05-06'
+lembaran_negara: 'LN.1961/NO.213, TLN NO.2272, BPHN.GO.ID : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 69414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76235/Perpres%20No.11%20Tahun%201961.pdf
+    bpk_file_id: 76235
+    filename: Perpres No.11 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_11_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3998ec0403e0478746dae1a34df99cfbb9d5848243c40433469f174717ce1c67
+    bytes: 32328
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_15_1960
+      citation: PERPRES No. 15 Tahun 1960
+      tentang: Organisasi Penyelenggaraan Pembangunan Masyarakat Desa
+      url: https://peraturan.bpk.go.id/Details/69358/perpres-no-15-tahun-1960
+      note: null
+uji_materi: null

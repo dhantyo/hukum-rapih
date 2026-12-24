@@ -1,0 +1,55 @@
+id: perpres_7_1963
+akn: /akn/id/act/perpres/1963/7
+type: perpres
+number: '7'
+year: 1963
+title: Peraturan Presiden Nomor 7 Tahun 1963 tentang Aktivitas Perusahaan Dagang Negara
+  dalam Rangka Pelaksanaan Deklarasi Ekonomi
+tentang: Aktivitas Perusahaan Dagang Negara dalam Rangka Pelaksanaan Deklarasi Ekonomi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42437/perpres-no-7-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73403/Perpres%20No.7%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_1963_1963-05-22
+  kind: asli
+  source: official
+  date: '1963-05-22'
+  date_basis: tanggal_penetapan
+  text: perpres_7_1963_1963-05-22.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0771ce3a82b620f8cd2141798abde213a9271a55299ff3eb7ba0d96d8e8d1d89
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-26'
+tanggal_berlaku: '1963-05-27'
+lembaran_negara: 'LN. 1963/No. 33, LLSETKAB : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 42437
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73403/Perpres%20No.7%20Tahun%201963.pdf
+    bpk_file_id: 73403
+    filename: Perpres No.7 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_7_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0771ce3a82b620f8cd2141798abde213a9271a55299ff3eb7ba0d96d8e8d1d89
+    bytes: 9662
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

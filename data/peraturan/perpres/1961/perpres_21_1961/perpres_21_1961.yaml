@@ -1,0 +1,57 @@
+id: perpres_21_1961
+akn: /akn/id/act/perpres/1961/21
+type: perpres
+number: '21'
+year: 1961
+title: Peraturan Presiden Nomor 21 Tahun 1961 tentang Penetapan Prioritas Dan Prosedur
+  Kredit Luar Negeri Dalam Hubungan Pelaksanaan Proyek-Proyek Pembangunan Nasional
+  Semesta Berencana
+tentang: Penetapan Prioritas Dan Prosedur Kredit Luar Negeri Dalam Hubungan Pelaksanaan
+  Proyek-Proyek Pembangunan Nasional Semesta Berencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69429/perpres-no-21-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76250/Perpres%20No.21%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_1961_1961-12-30
+  kind: asli
+  source: official
+  date: '1961-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_21_1961_1961-12-30.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1d2e912ef49aeac804a1360552a140b1423ea616f92666002883d8f185f28c22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-12-30'
+tanggal_berlaku: '1961-12-30'
+lembaran_negara: 'LN.1961/NO.314, TLN NO.2371,BPHN.GO.ID : 4 HLM'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 69429
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76250/Perpres%20No.21%20Tahun%201961.pdf
+    bpk_file_id: 76250
+    filename: Perpres No.21 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_21_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1d2e912ef49aeac804a1360552a140b1423ea616f92666002883d8f185f28c22
+    bytes: 35578
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_19_1960
+akn: /akn/id/act/perpres/1960/19
+type: perpres
+number: '19'
+year: 1960
+title: Peraturan Presiden Nomor 19 Tahun 1960 tentang Susunan Dewan Maritim
+tentang: Susunan Dewan Maritim
+short_name: null
+status: berlaku
+tanggal_penetapan: '1960-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69365/perpres-no-19-tahun-1960
+source_pdf_url: https://peraturan.bpk.go.id/Download/59801/Perpres%20No.19%20Tahun%201960.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_1960_1960-08-30
+  kind: asli
+  source: official
+  date: '1960-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_19_1960_1960-08-30.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 21aa54fdd9cb405ba88d22b09cbb4716593f3e6c5ec0c78319c277abdd7bf4d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1960-08-30'
+tanggal_berlaku: '1960-08-30'
+lembaran_negara: 'LN.1960/NO.100, TLN NO.2037, bphn.go.id : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 69365
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59801/Perpres%20No.19%20Tahun%201960.pdf
+    bpk_file_id: 59801
+    filename: Perpres No.19 Tahun 1960.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1960/perpres_19_1960.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 21aa54fdd9cb405ba88d22b09cbb4716593f3e6c5ec0c78319c277abdd7bf4d2
+    bytes: 12313
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

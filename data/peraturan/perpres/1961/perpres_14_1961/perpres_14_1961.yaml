@@ -1,0 +1,66 @@
+id: perpres_14_1961
+akn: /akn/id/act/perpres/1961/14
+type: perpres
+number: '14'
+year: 1961
+title: Peraturan Presiden Nomor 14 Tahun 1961 tentang Panitia Penyelesaian Masalah
+  Pemberontakan Dan Gerombolan Yang Menyerah
+tentang: Panitia Penyelesaian Masalah Pemberontakan Dan Gerombolan Yang Menyerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-08-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69417/perpres-no-14-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76238/Perpres%20No.14%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_1961_1961-08-17
+  kind: asli
+  source: official
+  date: '1961-08-17'
+  date_basis: tanggal_penetapan
+  text: perpres_14_1961_1961-08-17.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38a8207925f542198cb6a4e9adc1a566530c4ed80da125d8a5c54a3331e9841e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-08-17'
+tanggal_berlaku: '1961-08-17'
+lembaran_negara: 'LN.1961/NO.270,BPHN.GO.ID : 6 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 69417
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76238/Perpres%20No.14%20Tahun%201961.pdf
+    bpk_file_id: 76238
+    filename: Perpres No.14 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_14_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38a8207925f542198cb6a4e9adc1a566530c4ed80da125d8a5c54a3331e9841e
+    bytes: 40005
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_25_1958
+      citation: PP No. 25 Tahun 1958
+      tentang: Badan Koordinasi Penyaluran
+      url: https://peraturan.bpk.go.id/Details/76283/pp-no-25-tahun-1958
+      note: null
+    - id: null
+      citation: Keppres Nomor 54 Tahun 1955
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

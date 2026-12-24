@@ -1,0 +1,55 @@
+id: perpres_5_1961
+akn: /akn/id/act/perpres/1961/5
+type: perpres
+number: '5'
+year: 1961
+title: Peraturan Presiden Nomor 5 Tahun 1961 tentang Segi-Segi Protokoler Dalam Tindakan-Kepolisian
+  Terhadap Anggota Pimpinan M.P.R.S.
+tentang: Segi-Segi Protokoler Dalam Tindakan-Kepolisian Terhadap Anggota Pimpinan
+  M.P.R.S.
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69391/perpres-no-5-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/76230/Perpres%20No.5%20Tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_1961_1961-04-11
+  kind: asli
+  source: official
+  date: '1961-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_5_1961_1961-04-11.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef5b0751215f84779f5a300b09a3651972ce2df1d1dd2654d9d8812a4c725297
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '1961-04-11'
+lembaran_negara: 'LN.1961/NO.109, bphn.go.id : 5 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 69391
+  files:
+  - url: https://peraturan.bpk.go.id/Download/76230/Perpres%20No.5%20Tahun%201961.pdf
+    bpk_file_id: 76230
+    filename: Perpres No.5 Tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1961/perpres_5_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef5b0751215f84779f5a300b09a3651972ce2df1d1dd2654d9d8812a4c725297
+    bytes: 28091
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
