@@ -16,7 +16,8 @@ source_url: https://peraturan.bpk.go.id/Details/46710/uu-no-5-tahun-1990
 source_pdf_url: https://peraturan.bpk.go.id/Download/35455/UU%20Nomor%205%20Tahun%201990.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_32_2024
   revokes: []
   revoked_by: []
   enacts: []
@@ -99,3 +100,192 @@ relations:
   - body
   confidence: reported
   note: names no UU, UU Darurat or Perppu
+history:
+  points:
+  - id: uu_5_1990_1990-08-10
+    kind: asli
+    date: '1990-08-10'
+    date_basis: tanggal_berlaku
+    text: uu_5_1990_1990-08-10.txt
+  - id: uu_5_1990_2024-08-07
+    kind: gabungan
+    date: '2024-08-07'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_32_2024
+    order: 1
+    counts:
+      diubah: 18
+      disisipkan: 9
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_32_2024
+      instruction: 18
+      header: BAB X dihapus.
+      affects_wording: true
+    complete: false
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_32_2024
+    instruction: 1
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '4'
+    type: diubah
+    by: uu_32_2024
+    instruction: 2
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 5A
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 3
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '8'
+    type: diubah
+    by: uu_32_2024
+    instruction: 4
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_32_2024
+    instruction: 5
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '11'
+    type: diubah
+    by: uu_32_2024
+    instruction: 6
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '13'
+    type: diubah
+    by: uu_32_2024
+    instruction: 7
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_32_2024
+    instruction: 8
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '19'
+    type: diubah
+    by: uu_32_2024
+    instruction: 9
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '21'
+    type: diubah
+    by: uu_32_2024
+    instruction: 10
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_32_2024
+    instruction: 11
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '26'
+    type: diubah
+    by: uu_32_2024
+    instruction: 12
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '31'
+    type: diubah
+    by: uu_32_2024
+    instruction: 13
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '33'
+    type: diubah
+    by: uu_32_2024
+    instruction: 14
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '34'
+    type: diubah
+    by: uu_32_2024
+    instruction: 15
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 36A
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 16
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '37'
+    type: diubah
+    by: uu_32_2024
+    instruction: 17
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '39'
+    type: diubah
+    by: uu_32_2024
+    instruction: 19
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 39A
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 20
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 39B
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 20
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '40'
+    type: diubah
+    by: uu_32_2024
+    instruction: 21
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 40A
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 22
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 40B
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 22
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 40C
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 22
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_32_2024
+    instruction: 23
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 43A
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 24
+    point: uu_5_1990_2024-08-07
+    wording: read
+  - pasal: 43B
+    type: disisipkan
+    by: uu_32_2024
+    instruction: 24
+    point: uu_5_1990_2024-08-07
+    wording: read

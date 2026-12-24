@@ -95,18 +95,26 @@ export const whenInPage = (id: string, then: (target: Element) => void) => {
 
 const hold = (
   target: Element,
-  placeOf: (height: number, header: number, margin: number) => number
+  placeOf: (height: number, header: number, margin: number) => number,
+  again: (replacement: Element) => void
 ) => {
   release?.();
 
   const margin = pixels(getComputedStyle(target).scrollMarginTop) || 0;
 
   const settle = () => {
+    if (!target.isConnected) {
+      stop();
+      release = whenInPage(target.id, again);
+
+      return;
+    }
+
     const { top, height } = target.getBoundingClientRect();
     const header = document.querySelector("header")?.offsetHeight ?? 0;
     const shift = shiftToHold(top, placeOf(height, header, margin));
 
-    if (target.isConnected && shift !== 0) {
+    if (shift !== 0) {
       window.scrollBy({ top: shift, behavior: "instant" });
     }
   };
@@ -125,6 +133,7 @@ const hold = (
 
   target.scrollIntoView();
   settle();
+  watch.observe(target);
 
   for (const box of document.querySelectorAll(`[${SKIPPED_BOX}]`)) {
     watch.observe(box);
@@ -143,20 +152,33 @@ const hold = (
  * `#pasal-176` followed from another page ended 9,000 px past the pasal. This brings `target`
  * to the middle of the window once and keeps it there: a skipped box that changes size (above the target, or the
  * one that holds it) moves the target, and the observer scrolls back before the frame is drawn.
- * The reader's first input ends it, as does the next call.
+ * The reader's first input ends it, as does the next call. A client navigation can draw the text
+ * twice: when `target` leaves the page, `again` gets the element that takes its id.
  */
-export const holdHash = (target: Element) => {
-  hold(target, (height, header, margin) =>
-    placeFor(height, {
-      room: window.innerHeight - header,
-      header,
-      margin,
-      line: window.innerHeight * READING_LINE,
-    })
+export const holdHash: (
+  target: Element,
+  again?: (replacement: Element) => void
+) => void = (target, again = holdHash) => {
+  hold(
+    target,
+    (height, header, margin) =>
+      placeFor(height, {
+        room: window.innerHeight - header,
+        header,
+        margin,
+        line: window.innerHeight * READING_LINE,
+      }),
+    again
   );
 };
 
 /** Holds `target` with its top edge `top` px below the window's top edge, as `holdHash` holds a hash's target (decision 0080). */
 export const holdAt = (target: Element, top: number) => {
-  hold(target, () => top);
+  hold(
+    target,
+    () => top,
+    (replacement) => {
+      holdAt(replacement, top);
+    }
+  );
 };

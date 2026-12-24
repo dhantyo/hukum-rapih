@@ -19,10 +19,37 @@ source_url: https://peraturan.go.id/id/uu-no-15-tahun-1950
 source_pdf_url: null
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_18_1951
   revokes: []
   revoked_by:
   - uu_123_2024
   enacts: []
   enacted_by: []
 versions: []
+history:
+  points:
+  - id: uu_15_1950_1950-01-01
+    kind: asli
+    date: '1950-01-01'
+    date_basis: tanggal_penetapan
+  - id: uu_15_1950_1951-10-15
+    kind: gabungan
+    date: '1951-10-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_18_1951
+    order: 1
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_18_1951
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
+  changes: []

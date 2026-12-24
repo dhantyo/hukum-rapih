@@ -151,6 +151,11 @@ def _references(meta: _Meta, rec: dict) -> None:
     for law in dict.fromkeys([law for _, law in related] + amending):
         kind = next((RELATIONS[key][0] for key, other in related if other == law), "passiveRef")
         meta.ref(kind, law, work_uri(law), cite_id(law))
+    for point in _points(rec):
+        if point["kind"] == "putusan":
+            for number in point["putusan"]:
+                meta.ref("jurisprudence", _ruling_eid(number), f"/akn/id/judgment/mk/{point['date']}/"
+                         f"{slugify(number)}", f"Putusan MK {number}")
 
 
 def _modifications(meta: _Meta, rec: dict) -> None:
@@ -197,6 +202,8 @@ def _events(rec: dict, revoked_on: dict[str, str]) -> list[dict]:
     events += [_event(_amendment(law), point["date"], law, "amendment")
                for point in _points(rec) if point["kind"] == "gabungan" and _full(point["date"])
                for law in point["after"]]
+    events += [_event(f"putusan-{point['date']}", point["date"], _ruling_eid(point["putusan"][0]),
+                      "amendment") for point in _points(rec) if point["kind"] == "putusan"]
     repeal = _repeal(revoked_on)
     if repeal:
         events.append(_event(_repeal_eid(repeal), revoked_on[repeal], repeal, "repeal"))
@@ -250,12 +257,18 @@ def _start(point: dict) -> str | None:
     """The lifecycle event a history point starts at."""
     if point["kind"] == "gabungan":
         return _amendment(point["after"][0]) if _full(point["date"]) else None
+    if point["kind"] == "putusan":
+        return f"putusan-{point['date']}"
     return EVENTS.get(point["date_basis"])
 
 
 def _repeal(revoked_on: dict[str, str]) -> str | None:
     """The revoking law whose revocation took effect first."""
     return min(revoked_on, key=revoked_on.get) if revoked_on else None
+
+
+def _ruling_eid(number: str) -> str:
+    return f"putusan-mk-{slugify(number)}"
 
 
 def _amendment(law: str) -> str:

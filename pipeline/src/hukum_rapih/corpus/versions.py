@@ -45,6 +45,11 @@ def point_href(koleksi: Koleksi, point: dict, latest: dict) -> str:
     return f"/{koleksi.path}{point['date']}/"
 
 
+def ruling_names(point: dict) -> str:
+    """"Putusan MK 1/PUU-XII/2014 dan 2/PUU-XII/2014", the rulings of a ``putusan`` point."""
+    return f"Putusan MK {' dan '.join(point['putusan'])}"
+
+
 def _counts(counts: dict | None) -> str:
     if not counts:
         return ""
@@ -76,6 +81,9 @@ def version_rows(koleksi: Koleksi) -> list[VersionRow]:
         asli = point["kind"] == "asli"
         if asli:
             label, sub = "Teks asli", cite_id(base.id)
+        elif point["kind"] == "putusan":
+            label = f"Setelah {ruling_names(point)}"
+            sub = f"membatalkan {' dan '.join(cite_id(i) for i in point['undoes'])}"
         else:
             label = f"Setelah {' dan '.join(cite_id(i) for i in point.get('after') or [])}"
             sub = " · ".join(filter(None, [
@@ -86,5 +94,5 @@ def version_rows(koleksi: Koleksi) -> list[VersionRow]:
             "point", label, sub, point["date"], is_latest and in_force, point,
             point_href(koleksi, point, latest)
             if (asli or base.has_text) and has_page(point, latest) else None,
-            [base.id] if asli else list(point.get("after") or [])))
+            [base.id] if asli else list(point.get("after") or [point["id"]])))
     return rows

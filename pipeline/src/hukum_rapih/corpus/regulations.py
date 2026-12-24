@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -107,6 +107,9 @@ class Regulation:
     folder: Path                    # where the record and its texts are
     archive_url: str | None
     repeals: tuple[Repeal, ...] = ()  # what its own text says it revokes (``relations``)
+    # the laws it amends as an omnibus law, whose changes are not read: law id -> its own pasal
+    # that changes it (decision 0083)
+    unread_changes: dict[str, str] = field(default_factory=dict)
     struck: Ruling | None = None    # the dated MK ruling that the whole of it does not bind
 
     @property
@@ -208,7 +211,7 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
     return Regulation(
         id=rec["id"], akn=rec["akn"], type=rec["type"], number=number, year=rec["year"],
         title=title,
-        subject=judul(_CITATION.sub("", rec["tentang"])) if rec["tentang"] else "",
+        subject=_subject(rec["tentang"]),
         subjek=_subjects(rec.get("subjek")),
         status=STRUCK if struck else _status(rec["status"]),
         tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
@@ -220,8 +223,17 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
         repeals=_repeals(rec.get("relations")),
+        unread_changes={rel["target"]: rel["at"].removeprefix("Pasal ")
+                        for rel in rec.get("relations") or ()
+                        if rel["type"] == "substitution" and rel["confidence"] == "clean"},
         struck=struck,
     )
+
+
+def _subject(tentang: str | None) -> str:
+    """What a law is about, "" when BPK gives no words for it (UU 15/1950: "----------------------")."""
+    subject = judul(_CITATION.sub("", tentang)) if tentang else ""
+    return subject if any(c.isalnum() for c in subject) else ""
 
 
 def _struck(rulings: list[dict] | None) -> Ruling | None:

@@ -104,6 +104,17 @@ export const internalLink = matching(
 
 export const webLink = v.pipe(v.string(), v.url(), v.regex(/^https?:\/\//u));
 
+/** What an omnibus law changed in a law whose text here does not hold it: `pasal` of the omnibus law makes the change (decision 0083). */
+export const unreadChange = v.object({
+  label: v.string(),
+  subject: v.string(),
+  pasal: v.string(),
+  enactedBy: v.optional(v.string()),
+  href: v.optional(
+    matching("/(?:uu|perppu)/[a-z0-9]+/\\d{4}/(?:#pasal-[a-z0-9]+)?")
+  ),
+});
+
 /** An MK ruling that the whole of a law does not bind, read out on `date` (decision 0068): its PDF on BPK. */
 export const mkRuling = v.object({
   putusan: v.string(),

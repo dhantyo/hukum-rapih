@@ -23,6 +23,13 @@ LegalResourceImpact) and Laws.Africa's points in time:
         not_applied: [...]            # instructions not split into pasal changes (headings,
                                       # Penjelasan, or not readable: those make it incomplete)
         complete: true                # every pasal's wording is known at this point
+      - id: uu_24_2003_2014-02-13
+        kind: putusan                 # MK struck an amending law down and says this law applies
+        date: '2014-02-13'            # again as before it (decision 0082); the day it was read out
+        date_basis: putusan
+        putusan: [1/PUU-XII/2014]
+        undoes: [perppu_1_2013, uu_4_2014]   # their changes count no more from here on
+        missing_before: 0             # and the fields above, as they stand without them
       changes:                        # every change to a pasal, oldest first
       - pasal: '4'
         type: diubah                  # diubah | disisipkan | dihapus
@@ -38,6 +45,7 @@ the original text and the amending laws' instructions (pipeline/src/hukum_rapih/
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from . import amendments
@@ -47,12 +55,59 @@ from .relations import _pasal_numbers
 DATE_FIELDS = ("tanggal_berlaku", "tanggal_pengundangan", "tanggal_penetapan")
 
 
-def took_effect(rec: dict) -> tuple[str | None, str | None]:
-    """When a regulation took effect, as precisely as the record knows, and which field said so."""
+# "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+ON_PROMULGATION = re.compile(r"mulai\s+berlaku\s+(?:pada|sejak)\s+(?:hari\s+dan\s+)?tanggal\s+diundangkan",
+                             re.IGNORECASE)
+
+
+def took_effect(rec: dict, text: str = "") -> tuple[str | None, str | None]:
+    """When a regulation took effect, as precisely as the record knows, and which field said so. A
+    later ``tanggal_berlaku`` than the promulgation is BPK's typing error where ``text``, the
+    regulation's own, says it took effect then (2026-12-24: UU 51/2009, "2017-10-29"); an earlier
+    one is a law with retroactive force."""
+    berlaku, diundangkan = (str(rec.get(f) or "") for f in DATE_FIELDS[:2])
+    if diundangkan and berlaku > diundangkan \
+            and ON_PROMULGATION.search(text.split("ATTACHMENT Penjelasan")[0]):
+        return diundangkan, "tanggal_pengundangan"
     for f in DATE_FIELDS:
         if rec.get(f):
             return str(rec[f]), f
     return (str(rec["year"]), "year") if rec.get("year") else (None, None)
+
+
+def _undoings(rec: dict, recs: dict[str, dict]) -> list[dict]:
+    """The MK rulings that struck down a law amending this one and say this one applies again, one
+    per day, oldest first, each with the amending laws it undoes: the struck law, and the Perppu it
+    enacted ("beserta lampirannya"). Only dated ones: an undated one binds from no known day."""
+    by_ids = rec["relationships"]["amended_by"]
+    found: dict[str, dict] = {}
+    for by in by_ids:
+        amending = recs.get(by) or {}
+        for ruling in amending.get("uji_materi") or []:
+            parts = {(part["kind"], part["target"]) for part in ruling.get("parts") or []}
+            if not ruling.get("date") or not {("whole_law", by), ("revives", rec["id"])} <= parts:
+                continue
+            day = found.setdefault(ruling["date"], {"date": ruling["date"], "putusan": [], "undoes": set()})
+            day["putusan"].append(ruling["putusan"])
+            day["undoes"] |= {by, *(amending["relationships"].get("enacts") or [])}
+    return [{**day, "putusan": sorted(day["putusan"]),
+             "undoes": [by for by in by_ids if by in day["undoes"]]}
+            for _, day in sorted(found.items())]
+
+
+def undone_by(points: list[dict]) -> set[str]:
+    """The amending laws whose changes the rulings among ``points`` undid."""
+    return {by for point in points if point["kind"] == "putusan" for by in point["undoes"]}
+
+
+def _still_unreadable(changes: list[dict], before: list[str]) -> list[str]:
+    """The pasal whose latest wording among ``changes`` could not be read, and those in ``before``
+    (unreadable so far) that one of ``changes`` made so: a later change of one ayat only does not
+    make a pasal readable, and a change does not say it was one."""
+    latest = {change["pasal"]: change["wording"] for change in changes}
+    made = {change["pasal"] for change in changes if change["wording"] == "unreadable"}
+    return [pasal for pasal, wording in latest.items()
+            if wording == "unreadable" or (pasal in made and pasal in before)]
 
 
 def _text(rec: dict, folder: Path) -> str:
@@ -79,13 +134,29 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
     unreadable: list[str] = []
     # the pasal the text has so far: where an instruction "changes or adds", one it does not have
     # yet is inserted (``amendments.CHANGES_OR_ADDS``)
-    has = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
-    blind = False                                # an amending law whose changes we cannot read
+    enacted_pasal = _pasal_numbers(rec, folders[rec["id"]]) if original else set()
+    has = set(enacted_pasal)
+    blind: set[str] = set()                      # the amending laws whose changes we cannot read
+
+    def undo(ruling: dict) -> None:
+        nonlocal has, unreadable, blind
+        points.append(point := {"id": f"{rec['id']}_{ruling['date']}", "kind": "putusan",
+                                "date": ruling["date"], "date_basis": "putusan",
+                                "putusan": ruling["putusan"], "undoes": ruling["undoes"]})
+        undone = undone_by(points)
+        kept = [change for change in changes if change["by"] not in undone]
+        has = enacted_pasal | {change["pasal"] for change in kept}
+        unreadable, blind = _still_unreadable(kept, unreadable), blind - undone
+        point.update(missing_before=missing, unreadable=sorted(unreadable, key=amendments._key),
+                     complete=missing == 0 and not unreadable and original is not None and not blind)
+
+    undoings = _undoings(rec, recs)
     for by in by_ids:
         amending = recs.get(by)
         relationships = (amending or {}).get("relationships") or {}
         entry = next((a for a in relationships.get("amends") or [] if a.get("id") == rec["id"]), None)
-        found = amendments.instructions(_text(amending, folders[by])) if amending else []
+        text = _text(amending, folders[by]) if amending else ""
+        found = amendments.instructions(text) if text else []
         # A law that makes a Perppu which amended this law a law ("Penetapan Peraturan Pemerintah
         # Pengganti Undang-Undang Nomor 1 Tahun 2016 ... menjadi Undang-Undang") adds no change
         # of its own: the Perppu's are merged at the Perppu's point. It joins that point and
@@ -100,7 +171,9 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
         order = (entry or {}).get("order") or seen + 1
         missing += max(0, order - seen - 1)
         seen = max(seen + 1, order)
-        when, when_basis = took_effect(amending) if amending else (None, None)
+        when, when_basis = took_effect(amending, text) if amending else (None, None)
+        while undoings and when and undoings[0]["date"] < when:
+            undo(undoings.pop(0))
         point_id = f"{rec['id']}_{when}"
         if points[-1]["id"] == point_id and points[-1]["kind"] == "gabungan":
             point = points[-1]                       # same day: one point (Laws.Africa does too)
@@ -142,15 +215,18 @@ def history_of(rec: dict, recs: dict[str, dict], folders: dict[str, Path]) -> di
                     if kind != "dihapus" and num not in unreadable:
                         unreadable.append(num)
             if not (entry or {}).get("changes"):
-                blind = True
+                blind.add(by)
                 point["not_applied"].append({"by": by, "instruction": None,
                                              "header": "teks perubahan belum dapat dibaca",
                                              "affects_wording": True})
         point["missing_before"] = missing
         point["unreadable"] = sorted(unreadable, key=amendments._key)
-        blind = blind or blind_here or not (found or enacts)
+        if blind_here or not (found or enacts):
+            blind.add(by)
         point["complete"] = (missing == 0 and not unreadable and original is not None
                              and not blind)
+    for ruling in undoings:
+        undo(ruling)
     return {"points": points, "changes": changes}
 
 

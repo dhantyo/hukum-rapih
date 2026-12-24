@@ -99,3 +99,18 @@ def test_revoked_per_source_status(tmp_path):
     new = yaml.safe_load((tmp_path / "peraturan/uu/2007/uu_40_2007/uu_40_2007.yaml").read_text())
     assert old["relationships"]["revoked_by"] == ["uu_40_2007"]
     assert new["relationships"]["revokes"] == ["uu_1_1995"]
+
+
+@pytest.mark.parametrize(("title", "target"), [      # 2026-12-24: these amended no law we knew of
+    ("PERUBAHAN KEDUA ATAS UU NOMOR 5 TAHUN 1986 TENTANG PERADILAN TATA USAHA NEGARA", "uu_5_1986"),
+    ("PERUBAHAN ATAS UNDANG.UNDANG NOMOR 5 TAHUN I99O TENTANG KONSERVASI", "uu_5_1990"),
+    ("PERUBAHAN ATAS UNDANG-UNDANG NOMOR 39 TAHUN 2OO8 TENTANG KEMENTERIAN NEGARA", "uu_39_2008"),
+])
+def test_an_abbreviated_or_misread_citation_names_its_law(title, target):
+    assert [a["id"] for a in from_title(title)["amends"]] == [target]
+
+
+def test_a_revocation_amends_nothing_its_target_amended():     # UU 3/2010
+    found = from_title("PENCABUTAN PERATURAN PEMERINTAH PENGGANTI UU NO. 4 TAHUN 2009 TENTANG PERUBAHAN "
+                       "ATAS UU NO. 30 TAHUN 2002 TENTANG KOMISI PEMBERANTASAN TINDAK PIDANA KORUPSI")
+    assert (found["amends"], found["revokes"]) == ([], ["perppu_4_2009"])

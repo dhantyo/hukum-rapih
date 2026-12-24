@@ -13,12 +13,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from .. import amendments
+from .. import amendments, omnibus
 from ..akn.build import to_akn_tree
 from ..pictures import read_manifests
 from .koleksi import Collections, Koleksi, ordinal
 from .lampiran import PICTURES_PATH, lampiran_pages, named_lampiran
-from .reader_text import Lampiran, read_lampiran, reader_text, resolve_text_links
+from .reader_text import Lampiran, pasal_key, read_lampiran, reader_text, resolve_text_links
 from .regulations import (
     SITE_TYPES,
     STATUS_LABEL,
@@ -73,6 +73,8 @@ class Laws:
         self._pictures_root = data_dir / "sources" / "pictures"
         self._amending: dict[str, dict | None] = {}
         self._rows: dict[str, list] = {}
+        self._omnibus = [law for law in self.regulations.all if law.unread_changes]
+        self._omnibus_text: dict[str, str] = {}
 
     def pictures(self, law: Regulation) -> dict[str, list[dict]]:
         """The kept pictures of a law's Lampiran (decision 0024), by the Lampiran's name."""
@@ -162,6 +164,28 @@ class Laws:
         if koleksi.slug not in self._rows:
             self._rows[koleksi.slug] = version_rows(koleksi)
         return self._rows[koleksi.slug]
+
+    def unread_changes(self, law: Regulation, until: str | None = None) -> list[dict[str, Any]]:
+        """The omnibus laws in force that amend ``law`` with changes its text here does not hold
+        (decision 0083), oldest first, each with the pasal that makes them; with ``until``, only
+        those made by that day. A repealed one (UU 11/2020) is left to the law that replaced it."""
+        found = [source for source in self._omnibus if law.id in source.unread_changes
+                 and source.status not in ("dicabut", "tidak_berlaku")
+                 and (until is None or (source.tanggal_penetapan or "") <= until)]
+        return [self._unread_change(source, law)
+                for source in sorted(found, key=lambda s: s.tanggal_penetapan or "")]
+
+    def _unread_change(self, source: Regulation, law: Regulation) -> dict[str, Any]:
+        pasal = source.unread_changes[law.id]
+        if source.id not in self._omnibus_text:
+            self._omnibus_text[source.id] = (source.folder / source.text_version["text"]).read_text() \
+                if source.has_text else ""
+        opens = omnibus.opens(self._omnibus_text[source.id], pasal, f"Nomor {law.number} Tahun {law.year}")
+        href = self.href(source.id)
+        enacted = next(iter(source.relationships["enacted_by"]), None)
+        return {"label": cite_id(source.id), "subject": source.subject, "pasal": pasal,
+                "enactedBy": UNDEFINED if enacted is None else cite_id(enacted),
+                "href": UNDEFINED if href is None else f"{href}#pasal-{pasal_key(pasal)}" if opens else href}
 
     def _revokers(self, law: Regulation) -> list[dict]:
         regs = self.regulations
@@ -281,6 +305,10 @@ class Laws:
             "revokedBy": self._revokers(law),
             "struck": UNDEFINED if law.struck is None else law.struck.record(),
             "revived": self._revived(law),
+            # said on the newest text only: here when no merged version follows it
+            "unread": (not (koleksi and has_text and koleksi.base.id == law.id
+                            and len(self.rows_of(koleksi)) > 1)
+                       and self.unread_changes(law)) or UNDEFINED,
             "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),

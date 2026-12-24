@@ -12,6 +12,7 @@ import type {
   VersionStripView,
 } from "./document-view.ts";
 import { regulationsUrl } from "./regulations.ts";
+import { unreadNotice } from "./unread-notice.ts";
 import { stripNotice } from "./version-notice.ts";
 import { chosenPair, columnOptions } from "./version-pair.ts";
 
@@ -163,6 +164,7 @@ export const mergedView = (collection: Collection, page: MergedPage) => {
       noted === undefined ? explanation : undefined
     ),
     notice: shown,
+    warning: reading ? unreadNotice(version.unread) : undefined,
     comparing: !reading,
   } satisfies DocumentView;
 };

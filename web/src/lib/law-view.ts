@@ -15,6 +15,7 @@ import { hasMergedVersion, lawAddress, lawCompareUrl } from "./paths.ts";
 import { regulationsUrl } from "./regulations.ts";
 import { isPresent } from "./text.ts";
 import { lawHeading } from "./titles.ts";
+import { unreadNotice } from "./unread-notice.ts";
 import { stripNotice } from "./version-notice.ts";
 import { COMPARE_LABEL } from "./version-pair.ts";
 
@@ -218,6 +219,7 @@ export const lawView = (law: OutlinedLaw) => {
       law.family === undefined || strip === undefined
         ? undefined
         : noticeOf(law.family, strip),
+    warning: law.text ? unreadNotice(law.unread) : undefined,
     comparing: false,
   } satisfies DocumentView;
 };

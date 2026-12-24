@@ -30,6 +30,7 @@ permissions:
 concurrency:
   group: import-peraturan
   cancel-in-progress: false
+  queue: max # wait in line; the default keeps one waiting run and cancels the rest
 
 jobs:
   import:

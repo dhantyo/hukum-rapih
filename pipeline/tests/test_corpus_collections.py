@@ -400,3 +400,33 @@ def test_a_version_dated_only_by_its_year_has_no_page_of_its_own(tmp_path):
         ("Teks asli", "2009-01-12", "/uu/4/2009/"), ("Setelah UU 3/2020", "2020", None),
         ("Setelah UU 5/2022", "2022-03-01", "/koleksi/pertambangan/")]
     assert "2020.json" not in {p.name for p in folder.iterdir()}
+
+
+def test_a_ruling_that_undid_an_amendment_gives_the_text_before_it(tmp_path):
+    """Decision 0082, as UU 24/2003: UU 3/2020 amends UU 4/2009 and is struck down in 2021."""
+    data = tmp_path / "data"
+    _amended_family(data, AMENDING, order=1)
+    path = data / "peraturan" / "uu" / "2020" / "uu_3_2020" / "uu_3_2020.yaml"
+    record = yaml.safe_load(path.read_text())
+    record["uji_materi"] = [{
+        "putusan": "1/PUU-XIX/2021", "url": "https://example.org/p.pdf", "amar": None, "date": "2021-05-04",
+        "parts": [{"kind": "whole_law", "target": "uu_3_2020"}, {"kind": "revives", "target": "uu_4_2009"}]}]
+    path.write_text(yaml.safe_dump(record, allow_unicode=True))
+    folder = _export(data, tmp_path / "out") / "pertambangan-mineral-dan-batubara"
+    latest = _read(folder, "latest")
+    assert latest["versions"][-1]["label"] == "Setelah Putusan MK 1/PUU-XIX/2021"
+    assert latest["notes"] == {}                                   # no change counts any more
+    assert "4" in _read(folder, "2020-06-10")["notes"]
+    ruling = "uu_4_2009_2021-05-04"
+    assert [v["id"] for v in _read(folder, "perubahan")["versions"]] == ["uu_4_2009", "uu_3_2020", ruling]
+    compared = json.loads((folder / "comparisons" / f"uu_4_2009...{ruling}.json").read_text())
+    assert compared["pasal"] == []                                 # the text as enacted again
+
+
+def test_a_law_whose_subject_is_only_dashes_has_a_collection_named_by_its_number(tmp_path):   # UU 15/1950
+    data = tmp_path / "data"
+    _amended_family(data, AMENDING, order=1)
+    path = data / "peraturan" / "uu" / "2009" / "uu_4_2009" / "uu_4_2009.yaml"
+    path.write_text(yaml.safe_dump({**yaml.safe_load(path.read_text()), "tentang": "----------------------"}))
+    koleksi = Laws(data).collections.of("uu_4_2009")
+    assert (koleksi.slug, koleksi.name) == ("uu-4-2009", "Undang-Undang Nomor 4 Tahun 2009")

@@ -130,7 +130,7 @@ const openAround = (target: Element) => {
 
 const revealTarget = (target: Element) => {
   openAround(target);
-  holdHash(target);
+  holdHash(target, revealTarget);
 };
 
 const landAgain = (event: MouseEvent) => {

@@ -148,6 +148,9 @@ export const DocumentPage = (props: { view: DocumentView }) => {
         panel={<PanelSections sections={props.view.panel.sections} nav={nav} />}
         comparing={props.view.comparing}
       >
+        <Show when={props.view.warning}>
+          {(warning) => <NoticeBar notice={warning()} />}
+        </Show>
         <Show when={props.view.notice}>
           {(notice) => <NoticeBar notice={notice()} />}
         </Show>
