@@ -1,0 +1,62 @@
+id: pp_10_2011
+akn: /akn/id/act/pp/2011/10
+type: pp
+number: '10'
+year: 2011
+title: Peraturan Pemerintah Nomor 10 Tahun 2011 tentang Tata Cara Pengadaan Pinjaman
+  Luar Negeri Dan Penerimaan Hibah
+tentang: Tata Cara Pengadaan Pinjaman Luar Negeri Dan Penerimaan Hibah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5132/pp-no-10-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35425/PP%20No.10%20TH%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2011_2011-02-12
+  kind: asli
+  source: official
+  date: '2011-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_10_2011_2011-02-12.txt
+  pasal_count: 87
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48e1c875324f451930653fff185f5de076e93de02ae77f527a4c1892e6273408
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-02-12'
+tanggal_berlaku: '2011-02-12'
+lembaran_negara: 'LN. 2011 No. 23, TLN No. 5202, LL SETNEG : 39 HLM'
+subjek: PENGADAAN BARANG / JASA - PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 5132
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35425/PP%20No.10%20TH%202011.pdf
+    bpk_file_id: 35425
+    filename: PP No.10 TH 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_10_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48e1c875324f451930653fff185f5de076e93de02ae77f527a4c1892e6273408
+    bytes: 180119
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_2006
+      citation: PP No. 2 Tahun 2006
+      tentang: Tata Cara Pengadaan Pinjaman Dan/Atau Penerimaan Hibah Serta Penerusan
+        Pinjaman Dan/Atau Hibah Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/49010/pp-no-2-tahun-2006
+      note: null
+uji_materi: null

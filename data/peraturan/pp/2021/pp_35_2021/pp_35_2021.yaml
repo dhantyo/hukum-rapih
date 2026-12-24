@@ -1,0 +1,61 @@
+id: pp_35_2021
+akn: /akn/id/act/pp/2021/35
+type: pp
+number: '35'
+year: 2021
+title: Peraturan Pemerintah Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu,
+  Alih Daya, Waktu Kerja dan Waktu Istirahat, dan Pemutusan Hubungan Kerja
+tentang: Perjanjian Kerja Waktu Tertentu, Alih Daya, Waktu Kerja dan Waktu Istirahat,
+  dan Pemutusan Hubungan Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161904/pp-no-35-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154582/PP%20Nomor%2035%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_35_2021_2021-02-02.txt
+  pasal_count: 66
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d1f40e0c2fe3410631b71241ca98ca071a2c87be5af3c412a8aae24223b7ec20
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0068
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.45, TLN No.6647, jdih.setkab.go.id : 42 hlm.'
+subjek: KETENAGAKERJAAN - CIPTA KERJA
+bpk:
+  id: 161904
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154582/PP%20Nomor%2035%20Tahun%202021.pdf
+    bpk_file_id: 154582
+    filename: PP Nomor 35 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_35_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d1f40e0c2fe3410631b71241ca98ca071a2c87be5af3c412a8aae24223b7ec20
+    bytes: 2516999
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
