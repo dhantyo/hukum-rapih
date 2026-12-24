@@ -1,0 +1,62 @@
+id: pp_61_2019
+akn: /akn/id/act/pp/2019/61
+type: pp
+number: '61'
+year: 2019
+title: Peraturan Pemerintah Nomor 61 Tahun 2019 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Hutama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Hutama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121672/pp-no-61-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112448/PP%20Nomor%2061%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2019_2019-09-06
+  kind: asli
+  source: official
+  date: '2019-09-06'
+  date_basis: tanggal_penetapan
+  text: pp_61_2019_2019-09-06.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dad1986421b4c90faa31c17e92c77ae81b89ee629cce079303fcc903d1b7b021
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 9
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2019-09-12'
+tanggal_berlaku: '2019-09-12'
+lembaran_negara: 'LN.2019/NO.162, JDIH.SETNEG.GO.ID : 3 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 121672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112448/PP%20Nomor%2061%20Tahun%202019.pdf
+    bpk_file_id: 112448
+    filename: PP Nomor 61 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_61_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dad1986421b4c90faa31c17e92c77ae81b89ee629cce079303fcc903d1b7b021
+    bytes: 162012
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_53_2019
+akn: /akn/id/act/pp/2019/53
+type: pp
+number: '53'
+year: 2019
+title: Peraturan Pemerintah Nomor 53 Tahun 2019 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Arsip Nasional Republik Indonesia
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Arsip Nasional Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/116981/pp-no-53-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/107882/PP%20Nomor%2053%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2019_2019-07-26
+  kind: asli
+  source: official
+  date: '2019-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_53_2019_2019-07-26.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4475d206906910f2a7ca20f78c13aba3f87cfee08822b23c14f6e79d2b07ea17
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2019-07-31'
+tanggal_berlaku: '2019-08-30'
+lembaran_negara: 'LN.2019/NO.139, TLN NO.6369, SIPUU.SETKAB.GO.ID : 6 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 116981
+  files:
+  - url: https://peraturan.bpk.go.id/Download/107882/PP%20Nomor%2053%20Tahun%202019.pdf
+    bpk_file_id: 107882
+    filename: PP Nomor 53 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_53_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4475d206906910f2a7ca20f78c13aba3f87cfee08822b23c14f6e79d2b07ea17
+    bytes: 821400
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_63_2014
+      citation: PP No. 63 Tahun 2014
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Arsip Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5504/pp-no-63-tahun-2014
+      note: null
+uji_materi: null

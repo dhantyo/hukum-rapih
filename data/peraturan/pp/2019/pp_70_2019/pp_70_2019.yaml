@@ -1,0 +1,62 @@
+id: pp_70_2019
+akn: /akn/id/act/pp/2019/70
+type: pp
+number: '70'
+year: 2019
+title: Peraturan Pemerintah Nomor 70 Tahun 2019 tentang Perencanaan, Penyelenggaraan,
+  dan Evaluasi terhadap Penghormatan, Pelindungan, dan Pemenuhan Hak Penyandang Disabilitas
+tentang: Perencanaan, Penyelenggaraan, dan Evaluasi terhadap Penghormatan, Pelindungan,
+  dan Pemenuhan Hak Penyandang Disabilitas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121952/pp-no-70-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112721/PP%20Nomor%2070%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2019_2019-10-02
+  kind: asli
+  source: official
+  date: '2019-10-02'
+  date_basis: tanggal_penetapan
+  text: pp_70_2019_2019-10-02.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72e2b854400949fdf2300013727fd31601cdbc5e52cf82edc3f9658749f6d650
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 84
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0072
+tanggal_pengundangan: '2019-10-04'
+tanggal_berlaku: '2019-10-04'
+lembaran_negara: 'LN.2019/NO.184, TLN NO.6399, JDIH.SETNEG.GO.ID : 15 HLM.'
+subjek: HAK ASASI MANUSIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN
+  PEMERINTAH
+bpk:
+  id: 121952
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112721/PP%20Nomor%2070%20Tahun%202019.pdf
+    bpk_file_id: 112721
+    filename: PP Nomor 70 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_70_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72e2b854400949fdf2300013727fd31601cdbc5e52cf82edc3f9658749f6d650
+    bytes: 4350589
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

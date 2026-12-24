@@ -1,0 +1,62 @@
+id: pp_58_2019
+akn: /akn/id/act/pp/2019/58
+type: pp
+number: '58'
+year: 2019
+title: Peraturan Pemerintah Nomor 58 Tahun 2019 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Sarana Multigriya Finansial
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Sarana Multigriya Finansial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-09-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/120627/pp-no-58-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/111349/PP%20Nomor%2058%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2019_2019-09-05
+  kind: asli
+  source: official
+  date: '2019-09-05'
+  date_basis: tanggal_penetapan
+  text: pp_58_2019_2019-09-05.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 942b3dbf8ba2ec62fa42d3ebda1e4e28a112dbac3c626b01321dae482c56b25a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2019-09-09'
+tanggal_berlaku: '2019-09-09'
+lembaran_negara: 'LN.2019/NO.157, SIPUU.SETKAB.GO.ID, LL : 4 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 120627
+  files:
+  - url: https://peraturan.bpk.go.id/Download/111349/PP%20Nomor%2058%20Tahun%202019.pdf
+    bpk_file_id: 111349
+    filename: PP Nomor 58 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_58_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 942b3dbf8ba2ec62fa42d3ebda1e4e28a112dbac3c626b01321dae482c56b25a
+    bytes: 264356
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

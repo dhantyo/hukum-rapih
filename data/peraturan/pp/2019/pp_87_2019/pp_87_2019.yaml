@@ -1,0 +1,60 @@
+id: pp_87_2019
+akn: /akn/id/act/pp/2019/87
+type: pp
+number: '87'
+year: 2019
+title: Peraturan Pemerintah Nomor 87 Tahun 2019 tentang Perusahaan Asuransi Berbentuk
+  Usaha Bersama
+tentang: Perusahaan Asuransi Berbentuk Usaha Bersama
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/129231/pp-no-87-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/120146/PP%20Nomor%2087%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2019_2019-12-26
+  kind: asli
+  source: official
+  date: '2019-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_87_2019_2019-12-26.txt
+  pasal_count: 122
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 496dd7104f49bab1644100649693b6a41308914aec4e0db45e27903b1b4acab0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2019-12-26'
+tanggal_berlaku: '2019-12-26'
+lembaran_negara: 'LN.2019/NO.250, TLN NO.6443, JDIH.SETNEG.GO.ID : 61 HLM.'
+subjek: ASURANSI
+bpk:
+  id: 129231
+  files:
+  - url: https://peraturan.bpk.go.id/Download/120146/PP%20Nomor%2087%20Tahun%202019.pdf
+    bpk_file_id: 120146
+    filename: PP Nomor 87 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_87_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 496dd7104f49bab1644100649693b6a41308914aec4e0db45e27903b1b4acab0
+    bytes: 4219373
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

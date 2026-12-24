@@ -1,0 +1,65 @@
+id: pp_88_2019
+akn: /akn/id/act/pp/2019/88
+type: pp
+number: '88'
+year: 2019
+title: Peraturan Pemerintah Nomor 88 Tahun 2019 tentang Kesehatan Kerja
+tentang: Kesehatan Kerja
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/128642/pp-no-88-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/119577/PP%20Nomor%2088%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_88_2019_2019-12-26
+  kind: asli
+  source: official
+  date: '2019-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_88_2019_2019-12-26.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 82f8d1f83e90b58b8f86b28cbc42ee6d259b22b038d53ab0baca64bce91f6a9b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 8
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0044
+tanggal_pengundangan: '2019-12-26'
+tanggal_berlaku: '2019-12-26'
+lembaran_negara: 'LN.2019/NO.251, TLN NO.6444, JDIH.SETNEG.GO.ID : 14 HLM.'
+subjek: KESEHATAN - KETENAGAKERJAAN
+bpk:
+  id: 128642
+  files:
+  - url: https://peraturan.bpk.go.id/Download/119577/PP%20Nomor%2088%20Tahun%202019.pdf
+    bpk_file_id: 119577
+    filename: PP Nomor 88 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_88_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 82f8d1f83e90b58b8f86b28cbc42ee6d259b22b038d53ab0baca64bce91f6a9b
+    bytes: 1024772
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

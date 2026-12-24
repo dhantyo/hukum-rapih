@@ -1,0 +1,82 @@
+id: pp_73_2019
+akn: /akn/id/act/pp/2019/73
+type: pp
+number: '73'
+year: 2019
+title: Peraturan Pemerintah Nomor 73 Tahun 2019 tentang Barang Kena Pajak yang Tergolong
+  Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan atas Barang Mewah
+tentang: Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai
+  Pajak Penjualan atas Barang Mewah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122493/pp-no-73-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/113261/PP%20Nomor%2073%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2019_2019-10-15
+  kind: asli
+  source: official
+  date: '2019-10-15'
+  date_basis: tanggal_penetapan
+  text: pp_73_2019_2019-10-15.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f839cfb3f58381221be8f1190c2114c42b9456ac025cf354eac6334f936d2f63
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2019-10-16'
+lembaran_negara: 'LN.2019/NO.189, TLN NO.6404, JDIH.SETNEG.GO.ID : 27 HLM.'
+subjek: PERPAJAKAN
+bpk:
+  id: 122493
+  files:
+  - url: https://peraturan.bpk.go.id/Download/113261/PP%20Nomor%2073%20Tahun%202019.pdf
+    bpk_file_id: 113261
+    filename: PP Nomor 73 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_73_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f839cfb3f58381221be8f1190c2114c42b9456ac025cf354eac6334f936d2f63
+    bytes: 1683454
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_74_2021
+      citation: PP No. 74 Tahun 2021
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 73 Tahun 2019 tentang Barang
+        Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak
+        Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/171112/pp-no-74-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_22_2014
+      citation: PP No. 22 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 41 Tahun 2013 Tentang Barang
+        Kena Pajak Yang Tergolong Mewah Berupa Kendaraan Bermotor Yang Dikenai Pajak
+        Penjualan Atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5459/pp-no-22-tahun-2014
+      note: null
+    - id: pp_41_2013
+      citation: PP No. 41 Tahun 2013
+      tentang: Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang
+        Dikenakan Pajak Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5373/pp-no-41-tahun-2013
+      note: null
+uji_materi: null

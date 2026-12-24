@@ -1,0 +1,60 @@
+id: pp_5_2020
+akn: /akn/id/act/pp/2020/5
+type: pp
+number: '5'
+year: 2020
+title: Peraturan Pemerintah Nomor 5 Tahun 2020 tentang Sistem Informasi Perdagangan
+tentang: Sistem Informasi Perdagangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/130718/pp-no-5-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/121553/PP%20Nomor%205%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2020_2020-01-16
+  kind: asli
+  source: official
+  date: '2020-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_5_2020_2020-01-16.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f98f9f35d524478a4a32a6e2fd26349cab36f353a1f05030ba3cdf2730f4fcc0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2020-01-20'
+tanggal_berlaku: '2020-01-20'
+lembaran_negara: 'LN.2020/NO.9, TLN NO.6458, JDIH.SETKAB.GO.ID : 9 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 130718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/121553/PP%20Nomor%205%20Tahun%202020.pdf
+    bpk_file_id: 121553
+    filename: PP Nomor 5 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_5_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f98f9f35d524478a4a32a6e2fd26349cab36f353a1f05030ba3cdf2730f4fcc0
+    bytes: 723668
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

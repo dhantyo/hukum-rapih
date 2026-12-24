@@ -1,0 +1,59 @@
+id: pp_84_2019
+akn: /akn/id/act/pp/2019/84
+type: pp
+number: '84'
+year: 2019
+title: Peraturan Pemerintah Nomor 84 Tahun 2019 tentang Kawasan Ekonomi Khusus Likupang
+tentang: Kawasan Ekonomi Khusus Likupang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127705/pp-no-84-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118710/PP%20Nomor%2084%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_84_2019_2019-12-06
+  kind: asli
+  source: official
+  date: '2019-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_84_2019_2019-12-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e46845441af78a06a6167676bfd336438c5296fb26040a0e08d4c6b274be57b7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.018
+tanggal_pengundangan: '2019-12-10'
+tanggal_berlaku: '2019-12-10'
+lembaran_negara: 'LN.2019/NO.234, TLN NO.6430, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PARIWISATA DAN KEBUDAYAAN - PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 127705
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118710/PP%20Nomor%2084%20Tahun%202019.pdf
+    bpk_file_id: 118710
+    filename: PP Nomor 84 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_84_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e46845441af78a06a6167676bfd336438c5296fb26040a0e08d4c6b274be57b7
+    bytes: 428979
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

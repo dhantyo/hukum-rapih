@@ -1,0 +1,78 @@
+id: pp_1_2020
+akn: /akn/id/act/pp/2020/1
+type: pp
+number: '1'
+year: 2020
+title: Peraturan Pemerintah Nomor 1 Tahun 2020 tentang Penyelenggaraan Kawasan Ekonomi
+  Khusus
+tentang: Penyelenggaraan Kawasan Ekonomi Khusus
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/130710/pp-no-1-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/121546/PP%20Nomor%201%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2020_2020-01-06
+  kind: asli
+  source: official
+  date: '2020-01-06'
+  date_basis: tanggal_penetapan
+  text: pp_1_2020_2020-01-06.txt
+  pasal_count: 61
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d07f7ff917621f9153bb45a9241d5f1650f0281fe7184fa20aedb5f534ce6cc4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0077
+tanggal_pengundangan: '2020-01-08'
+tanggal_berlaku: '2020-01-08'
+lembaran_negara: 'LN.2020/NO.2, TLN NO.6453, JDIH.SETKAB.GO.ID : 35 HLM.'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 130710
+  files:
+  - url: https://peraturan.bpk.go.id/Download/121546/PP%20Nomor%201%20Tahun%202020.pdf
+    bpk_file_id: 121546
+    filename: PP Nomor 1 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_1_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d07f7ff917621f9153bb45a9241d5f1650f0281fe7184fa20aedb5f534ce6cc4
+    bytes: 2624159
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_40_2021
+      citation: PP No. 40 Tahun 2021
+      tentang: Penyelenggaraan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/161949/pp-no-40-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_100_2012
+      citation: PP No. 100 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 2 Tahun 2011 Tentang Penyelenggaraan
+        Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/5315/pp-no-100-tahun-2012
+      note: null
+    - id: pp_2_2011
+      citation: PP No. 2 Tahun 2011
+      tentang: Penyelengaraan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/5122/pp-no-2-tahun-2011
+      note: null
+uji_materi: null

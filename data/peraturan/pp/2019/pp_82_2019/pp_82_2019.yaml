@@ -1,0 +1,91 @@
+id: pp_82_2019
+akn: /akn/id/act/pp/2019/82
+type: pp
+number: '82'
+year: 2019
+title: Peraturan Pemerintah Nomor 82 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 44 Tahun 2015 tentang Penyelenggaraan Program Jaminan Kecelakaan Kerja dan
+  Jaminan Kematian
+tentang: Perubahan atas Peraturan Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan
+  Program Jaminan Kecelakaan Kerja dan Jaminan Kematian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127681/pp-no-82-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118685/PP%20Nomor%2082%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_2019_2019-11-29
+  kind: asli
+  source: official
+  date: '2019-11-29'
+  date_basis: tanggal_penetapan
+  text: pp_82_2019_2019-11-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f7253b82ef64334c7b7db9bcb1c1db9ee507b5015eef40ba24a74b1551b6935
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2019-12-02'
+tanggal_berlaku: '2019-12-02'
+lembaran_negara: 'LN.2019/NO.231, TLN NO.6427, JDIH.SETKAB.GO.ID : 6 HLM.'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 127681
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118685/PP%20Nomor%2082%20Tahun%202019.pdf
+    bpk_file_id: 118685
+    filename: PP Nomor 82 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_82_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f7253b82ef64334c7b7db9bcb1c1db9ee507b5015eef40ba24a74b1551b6935
+    bytes: 526404
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/118686/PP%20Nomor%2082%20Tahun%202019%20-%20Lamp%20I.pdf
+    bpk_file_id: 118686
+    filename: PP Nomor 82 Tahun 2019 - Lamp I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_82_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a61e91755ff3522f1c25862c5ec1e7ddf74630157f4fe950225e99aa2aa79e10
+    bytes: 396924
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/118687/PP%20Nomor%2082%20Tahun%202019%20-%20Lamp%20III.pdf
+    bpk_file_id: 118687
+    filename: PP Nomor 82 Tahun 2019 - Lamp III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_82_2019_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4ebe465cb5d18b3fdfcddf8319c65c9d9a60b846f9f8318dde9b680038e68f65
+    bytes: 405453
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_49_2023
+      citation: PP No. 49 Tahun 2023
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 44 Tahun 2015 tentang
+        Penyelenggaraan Program Jaminan Kecelakaan Kerja dan Jaminan Kematian
+      url: https://peraturan.bpk.go.id/Details/266186/pp-no-49-tahun-2023
+      note: null
+    Mengubah:
+    - id: pp_44_2015
+      citation: PP No. 44 Tahun 2015
+      tentang: Penyelenggaraan Program Jaminan Kecelakaan Kerja Dan Jaminan Kematian
+      url: https://peraturan.bpk.go.id/Details/5612/pp-no-44-tahun-2015
+      note: null
+uji_materi: null

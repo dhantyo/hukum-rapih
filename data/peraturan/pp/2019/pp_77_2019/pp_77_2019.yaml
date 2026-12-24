@@ -1,0 +1,68 @@
+id: pp_77_2019
+akn: /akn/id/act/pp/2019/77
+type: pp
+number: '77'
+year: 2019
+title: Peraturan Pemerintah Nomor 77 Tahun 2019 tentang Pencegahan Tindak Pidana Terorisme
+  dan Pelindungan terhadap Penyidik, Penuntut Umum, Hakim, dan Petugas Pemasyarakatan
+tentang: Pencegahan Tindak Pidana Terorisme dan Pelindungan terhadap Penyidik, Penuntut
+  Umum, Hakim, dan Petugas Pemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/124406/pp-no-77-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/115363/PP%20Nomor%2077%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2019_2019-11-12
+  kind: asli
+  source: official
+  date: '2019-11-12'
+  date_basis: tanggal_penetapan
+  text: pp_77_2019_2019-11-12.txt
+  pasal_count: 78
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c906f0394b99f0bfcc407e58c61028550140afc539df03e94c50078e70b16ea
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 84
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0115
+tanggal_pengundangan: '2019-11-13'
+tanggal_berlaku: '2019-11-13'
+lembaran_negara: 'LN.2019/NO.217, TLN NO.6417, JDIH.SETNEG.GO.ID : 37 HLM.'
+subjek: TERORISME - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 124406
+  files:
+  - url: https://peraturan.bpk.go.id/Download/115363/PP%20Nomor%2077%20Tahun%202019.pdf
+    bpk_file_id: 115363
+    filename: PP Nomor 77 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_77_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c906f0394b99f0bfcc407e58c61028550140afc539df03e94c50078e70b16ea
+    bytes: 2040068
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_24_2003
+      citation: PP No. 24 Tahun 2003
+      tentang: Tata Cara Perlindungan Terhadap Saksi, Penyidik, Penuntut Umum, Dan
+        Hakim Dalam Perkara Tindak Pidana Terorisme
+      url: https://peraturan.bpk.go.id/Details/52186/pp-no-24-tahun-2003
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_52_2019
+akn: /akn/id/act/pp/2019/52
+type: pp
+number: '52'
+year: 2019
+title: Peraturan Pemerintah Nomor 52 Tahun 2019 tentang Penyelenggaraan Kesejahteraan
+  Sosial Bagi Penyandang Disabilitas
+tentang: Penyelenggaraan Kesejahteraan Sosial Bagi Penyandang Disabilitas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/116978/pp-no-52-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/107879/PP%20Nomor%2052%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2019_2019-07-26
+  kind: asli
+  source: official
+  date: '2019-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_52_2019_2019-07-26.txt
+  pasal_count: 79
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 513d5f00fbf5c7fd74e86cd994bb89b25d2d990edc67ff0744385d2803e205c8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2019-07-31'
+tanggal_berlaku: '2019-07-31'
+lembaran_negara: 'LN.2019/NO.138, TLN NO.6368, SIPUU.SETKAB.GO.ID : 42 HLM.'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA - KEBIJAKAN
+  PEMERINTAH
+bpk:
+  id: 116978
+  files:
+  - url: https://peraturan.bpk.go.id/Download/107879/PP%20Nomor%2052%20Tahun%202019.pdf
+    bpk_file_id: 107879
+    filename: PP Nomor 52 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_52_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 513d5f00fbf5c7fd74e86cd994bb89b25d2d990edc67ff0744385d2803e205c8
+    bytes: 2233349
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_43_1998
+      citation: PP No. 43 Tahun 1998
+      tentang: Upaya Peningkatan Kesejahteraan Sosial Penyandang Cacat
+      url: https://peraturan.bpk.go.id/Details/55074/pp-no-43-tahun-1998
+      note: null
+uji_materi: null

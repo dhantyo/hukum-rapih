@@ -1,0 +1,61 @@
+id: pp_80_2019
+akn: /akn/id/act/pp/2019/80
+type: pp
+number: '80'
+year: 2019
+title: Peraturan Pemerintah Nomor 80 Tahun 2019 tentang Perdagangan Melalui Sistem
+  Elektronik
+tentang: Perdagangan Melalui Sistem Elektronik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/126143/pp-no-80-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/117172/PP%20Nomor%2080%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2019_2019-11-20
+  kind: asli
+  source: official
+  date: '2019-11-20'
+  date_basis: tanggal_penetapan
+  text: pp_80_2019_2019-11-20.txt
+  pasal_count: 82
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0daaea7cbca497ace602bcb10d83ff54a2a9d162985a0dc8a7f4f8694452b0b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 232
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0198
+tanggal_pengundangan: '2019-11-25'
+tanggal_berlaku: '2019-11-25'
+lembaran_negara: 'LN.2019/NO.222, TLN NO.6420, JDIH.SETKAB.GO.ID : 39 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 126143
+  files:
+  - url: https://peraturan.bpk.go.id/Download/117172/PP%20Nomor%2080%20Tahun%202019.pdf
+    bpk_file_id: 117172
+    filename: PP Nomor 80 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_80_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0daaea7cbca497ace602bcb10d83ff54a2a9d162985a0dc8a7f4f8694452b0b
+    bytes: 5931253
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_85_2019
+akn: /akn/id/act/pp/2019/85
+type: pp
+number: '85'
+year: 2019
+title: Peraturan Pemerintah Nomor 85 Tahun 2019 tentang Kawasan Ekonomi Khusus Kendal
+tentang: Kawasan Ekonomi Khusus Kendal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127706/pp-no-85-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118711/PP%20Nomor%2085%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_85_2019_2019-12-11
+  kind: asli
+  source: official
+  date: '2019-12-11'
+  date_basis: tanggal_penetapan
+  text: pp_85_2019_2019-12-11.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: daaa7666a21c3f76f0d879a2c1c110a87962890ab4f4e99e00e251f571ccc25a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0381
+tanggal_pengundangan: '2019-12-18'
+tanggal_berlaku: '2019-12-18'
+lembaran_negara: 'LN.2019/NO.237, TLN NO.6432, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PEREKONOMIAN - PERINDUSTRIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 127706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118711/PP%20Nomor%2085%20Tahun%202019.pdf
+    bpk_file_id: 118711
+    filename: PP Nomor 85 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_85_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: daaa7666a21c3f76f0d879a2c1c110a87962890ab4f4e99e00e251f571ccc25a
+    bytes: 662159
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

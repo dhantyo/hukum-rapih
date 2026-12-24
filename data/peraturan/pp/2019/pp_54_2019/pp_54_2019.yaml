@@ -1,0 +1,61 @@
+id: pp_54_2019
+akn: /akn/id/act/pp/2019/54
+type: pp
+number: '54'
+year: 2019
+title: Peraturan Pemerintah Nomor 54 Tahun 2019 tentang Jenis dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Komisi Pemberantasan Korupsi
+tentang: Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Komisi Pemberantasan Korupsi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/116986/pp-no-54-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/107887/PP%20Nomor%2054%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2019_2019-07-26
+  kind: asli
+  source: official
+  date: '2019-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_54_2019_2019-07-26.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5a96c539cba5d6312972825a49c92b2cf321f2824802a3af5fa340fd2e889021
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2019-07-31'
+tanggal_berlaku: '2019-07-31'
+lembaran_negara: 'LN.2019/NO.140, TLN NO.6370, SIPUU.SETKAB.GO.ID : 4 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 116986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/107887/PP%20Nomor%2054%20Tahun%202019.pdf
+    bpk_file_id: 107887
+    filename: PP Nomor 54 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_54_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5a96c539cba5d6312972825a49c92b2cf321f2824802a3af5fa340fd2e889021
+    bytes: 478379
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

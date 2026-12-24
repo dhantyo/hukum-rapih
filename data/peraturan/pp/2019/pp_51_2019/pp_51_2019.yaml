@@ -1,0 +1,62 @@
+id: pp_51_2019
+akn: /akn/id/act/pp/2019/51
+type: pp
+number: '51'
+year: 2019
+title: Peraturan Pemerintah Nomor 51 Tahun 2019 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/113130/pp-no-51-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/104079/PP%20Nomor%2051%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2019_2019-07-19
+  kind: asli
+  source: official
+  date: '2019-07-19'
+  date_basis: tanggal_penetapan
+  text: pp_51_2019_2019-07-19.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4ebc256b1767b3c5105a11c517a6c373657e65ad96696ebe4d647fbb6a3d058c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0055
+tanggal_pengundangan: '2019-07-23'
+tanggal_berlaku: '2019-07-23'
+lembaran_negara: 'LN.2019/NO.135, SIPUU.SETKAB.GO.ID, LL SETNEG : 4 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 113130
+  files:
+  - url: https://peraturan.bpk.go.id/Download/104079/PP%20Nomor%2051%20Tahun%202019.pdf
+    bpk_file_id: 104079
+    filename: PP Nomor 51 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_51_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4ebc256b1767b3c5105a11c517a6c373657e65ad96696ebe4d647fbb6a3d058c
+    bytes: 259500
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

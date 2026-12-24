@@ -1,0 +1,68 @@
+id: pp_89_2019
+akn: /akn/id/act/pp/2019/89
+type: pp
+number: '89'
+year: 2019
+title: Peraturan Pemerintah Nomor 89 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 59 Tahun 2001 tentang Lembaga Perlindungan Konsumen Swadaya Masyarakat
+tentang: Perubahan atas Peraturan Pemerintah Nomor 59 Tahun 2001 tentang Lembaga Perlindungan
+  Konsumen Swadaya Masyarakat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/129232/pp-no-89-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/120147/PP%20Nomor%2089%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_89_2019_2019-12-30
+  kind: asli
+  source: official
+  date: '2019-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_89_2019_2019-12-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 12ab77d3aa4b939aa7f6c181b6983b1f60671bc71331289fb2fbbbc6613982bd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0154
+tanggal_pengundangan: '2019-12-31'
+tanggal_berlaku: '2019-12-31'
+lembaran_negara: 'LN.2019/NO.258, TLN NO.6446, JDIH.SETNEG.GO.ID : 5 HLM.'
+subjek: PERLINDUNGAN KONSUMEN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN /
+  ORGANISASI
+bpk:
+  id: 129232
+  files:
+  - url: https://peraturan.bpk.go.id/Download/120147/PP%20Nomor%2089%20Tahun%202019.pdf
+    bpk_file_id: 120147
+    filename: PP Nomor 89 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_89_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12ab77d3aa4b939aa7f6c181b6983b1f60671bc71331289fb2fbbbc6613982bd
+    bytes: 389000
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_59_2001
+      citation: PP No. 59 Tahun 2001
+      tentang: Lembaga Perlindungan Konsumen Swadaya Masyarakat
+      url: https://peraturan.bpk.go.id/Details/52960/pp-no-59-tahun-2001
+      note: null
+uji_materi: null

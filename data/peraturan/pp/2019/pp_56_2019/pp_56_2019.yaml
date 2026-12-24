@@ -1,0 +1,68 @@
+id: pp_56_2019
+akn: /akn/id/act/pp/2019/56
+type: pp
+number: '56'
+year: 2019
+title: Peraturan Pemerintah Nomor 56 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 39 Tahun 2018 tentang Pelaksanaan Undang-Undang Nomor 9 Tahun 2010 tentang
+  Keprotokolan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 39 Tahun 2018 tentang Pelaksanaan
+  Undang-Undang Nomor 9 Tahun 2010 tentang Keprotokolan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-08-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/117003/pp-no-56-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/107904/PP%20Nomor%2056%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2019_2019-08-15
+  kind: asli
+  source: official
+  date: '2019-08-15'
+  date_basis: tanggal_penetapan
+  text: pp_56_2019_2019-08-15.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c84ab64d2bb3bc240a47afcd55b5d40f04a38a1c36cf7bc42a59fbdb52f6319
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0125
+tanggal_pengundangan: '2019-08-15'
+tanggal_berlaku: '2019-08-15'
+lembaran_negara: 'LN.2019/NO.149, TLN NO.6375, SIPUU.SETKAB.GO.ID : 11 HLM.'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 117003
+  files:
+  - url: https://peraturan.bpk.go.id/Download/107904/PP%20Nomor%2056%20Tahun%202019.pdf
+    bpk_file_id: 107904
+    filename: PP Nomor 56 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_56_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c84ab64d2bb3bc240a47afcd55b5d40f04a38a1c36cf7bc42a59fbdb52f6319
+    bytes: 740806
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_39_2018
+      citation: PP No. 39 Tahun 2018
+      tentang: Pelaksanaan Undang-Undang Nomor 9 Tahun 2010 tentang Keprotokolan
+      url: https://peraturan.bpk.go.id/Details/92041/pp-no-39-tahun-2018
+      note: null
+uji_materi: null

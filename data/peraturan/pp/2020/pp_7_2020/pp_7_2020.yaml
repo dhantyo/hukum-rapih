@@ -1,0 +1,67 @@
+id: pp_7_2020
+akn: /akn/id/act/pp/2020/7
+type: pp
+number: '7'
+year: 2020
+title: Peraturan Pemerintah Nomor 7 Tahun 2020 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 17 Tahun 2007 tentang Penyelenggaraan Pekan dan Kejuaraan Olahraga
+tentang: Perubahan atas Peraturan Pemerintah Nomor 17 Tahun 2007 tentang Penyelenggaraan
+  Pekan dan Kejuaraan Olahraga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131395/pp-no-7-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122205/PP%20Nomor%207%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2020_2020-01-24
+  kind: asli
+  source: official
+  date: '2020-01-24'
+  date_basis: tanggal_penetapan
+  text: pp_7_2020_2020-01-24.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5370186c4c13a2c0e74ce3eaddf05510d7d01f9d9e072b9a14b43be93cdfd3c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2020-01-27'
+tanggal_berlaku: '2020-01-27'
+lembaran_negara: 'LN.2020/NO.27, TLN NO.6460, JDIH.SETKAB.GO.ID : 10 HLM.'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 131395
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122205/PP%20Nomor%207%20Tahun%202020.pdf
+    bpk_file_id: 122205
+    filename: PP Nomor 7 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_7_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5370186c4c13a2c0e74ce3eaddf05510d7d01f9d9e072b9a14b43be93cdfd3c
+    bytes: 609499
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_17_2007
+      citation: PP No. 17 Tahun 2007
+      tentang: Penyelenggaraan Pekan Dan Kejuaraan Olahraga
+      url: https://peraturan.bpk.go.id/Details/4738/pp-no-17-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,80 @@
+id: pp_50_2019
+akn: /akn/id/act/pp/2019/50
+type: pp
+number: '50'
+year: 2019
+title: Peraturan Pemerintah Nomor 50 Tahun 2019 tentang Impor dan Penyerahan Alat
+  Angkutan Tertentu Serta Penyerahan dan Pemanfaatan Jasa Kena Pajak Terkait Alat
+  Angkutan Tertentu yang Tidak Dipungut Pajak Pertambahan Nilai
+tentang: Impor dan Penyerahan Alat Angkutan Tertentu Serta Penyerahan dan Pemanfaatan
+  Jasa Kena Pajak Terkait Alat Angkutan Tertentu yang Tidak Dipungut Pajak Pertambahan
+  Nilai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-07-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/111901/pp-no-50-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/102849/PP%20Nomor%2050%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2019_2019-07-04
+  kind: asli
+  source: official
+  date: '2019-07-04'
+  date_basis: tanggal_penetapan
+  text: pp_50_2019_2019-07-04.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89e4d0fc0cffbfab8852283395d98cfb0a85d05875178f9354faf905fcb48764
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-09-06'
+lembaran_negara: 'LN.2019/NO.133, TLN NO.6366, LL SETNEG : 9 HLM.'
+subjek: PERPAJAKAN
+bpk:
+  id: 111901
+  files:
+  - url: https://peraturan.bpk.go.id/Download/102849/PP%20Nomor%2050%20Tahun%202019.pdf
+    bpk_file_id: 102849
+    filename: PP Nomor 50 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_50_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89e4d0fc0cffbfab8852283395d98cfb0a85d05875178f9354faf905fcb48764
+    bytes: 652461
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_49_2022
+      citation: PP No. 49 Tahun 2022
+      tentang: Pajak Pertambahan Nilai Dibebaskan dan Pajak Pertambahan Nilai atau
+        Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah Tidak Dipungut
+        atas Impor dan/atau Penyerahan Barang Kena Pajak Tertentu dan/atau Penyerahan
+        Jasa Kena Pajak Tertentu dan/atau Pemanfaatan Jasa Kena Pajak Tertentu dari
+        Luar Daerah Pabean
+      url: https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_69_2015
+      citation: PP No. 69 Tahun 2015
+      tentang: Impor Dan Penyerahan Alat Angkut Tertentu Dan Penyerahan Jasa Kena
+        Pajak Terkait Alat Angkut Tertentu Yang Tidak Dipungut Pajak Pertambahan Nilai
+      url: https://peraturan.bpk.go.id/Details/5646/pp-no-69-tahun-2015
+      note: null
+uji_materi: null

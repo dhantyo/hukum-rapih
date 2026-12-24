@@ -1,0 +1,65 @@
+id: pp_6_2020
+akn: /akn/id/act/pp/2020/6
+type: pp
+number: '6'
+year: 2020
+title: Peraturan Pemerintah Nomor 6 Tahun 2020 tentang Bangunan dan Instalasi di Laut
+tentang: Bangunan dan Instalasi di Laut
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131846/pp-no-6-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122640/PP%20Nomor%206%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2020_2020-01-23
+  kind: asli
+  source: official
+  date: '2020-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_6_2020_2020-01-23.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32c58668eb5d010236d1ec316b05adc837d6b6585ed5bf94dfef4f36f7336fb9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 8
+  ocr_unknown: 69
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0066
+tanggal_pengundangan: '2020-01-27'
+tanggal_berlaku: '2020-01-27'
+lembaran_negara: 'LN.2020/NO.26, TLN NO.6459, JDIH.SETKAB.GO.ID : 33 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PERIKANAN DAN KELAUTAN
+bpk:
+  id: 131846
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122640/PP%20Nomor%206%20Tahun%202020.pdf
+    bpk_file_id: 122640
+    filename: PP Nomor 6 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2020/pp_6_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32c58668eb5d010236d1ec316b05adc837d6b6585ed5bf94dfef4f36f7336fb9
+    bytes: 2408599
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_2021
+      citation: PP No. 27 Tahun 2021
+      tentang: Penyelenggaraan Bidang Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/161858/pp-no-27-tahun-2021
+      note: null
+uji_materi: null

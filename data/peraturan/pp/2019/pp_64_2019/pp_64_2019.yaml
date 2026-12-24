@@ -1,0 +1,76 @@
+id: pp_64_2019
+akn: /akn/id/act/pp/2019/64
+type: pp
+number: '64'
+year: 2019
+title: Peraturan Pemerintah Nomor 64 Tahun 2019 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Kesehatan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-09-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/120630/pp-no-64-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/111352/PP%20Nomor%2064%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2019_2019-09-12
+  kind: asli
+  source: official
+  date: '2019-09-12'
+  date_basis: tanggal_penetapan
+  text: pp_64_2019_2019-09-12.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57665d7e769aef571b0a535e38e9298a86504b9a8fe552bf3081c2d28e1b9b79
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2019-09-17'
+tanggal_berlaku: '2019-10-17'
+lembaran_negara: 'LN.2019/NO.167, TLN NO.6386, JDIH.SETNEG.GO.ID : 8 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 120630
+  files:
+  - url: https://peraturan.bpk.go.id/Download/111352/PP%20Nomor%2064%20Tahun%202019.pdf
+    bpk_file_id: 111352
+    filename: PP Nomor 64 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_64_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57665d7e769aef571b0a535e38e9298a86504b9a8fe552bf3081c2d28e1b9b79
+    bytes: 552191
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/111353/PP%20Nomor%2064%20Tahun%202019%20-%20Lampiran.pdf
+    bpk_file_id: 111353
+    filename: PP Nomor 64 Tahun 2019 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_64_2019_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d0d925dc3f627cc0964cadb3633aec96eaaa0fcea2d4c8ffb5eb4009ed0241fb
+    bytes: 8845344
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_21_2013
+      citation: PP No. 21 Tahun 2013
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kesehatan
+      url: https://peraturan.bpk.go.id/Details/5353/pp-no-21-tahun-2013
+      note: null
+uji_materi: null

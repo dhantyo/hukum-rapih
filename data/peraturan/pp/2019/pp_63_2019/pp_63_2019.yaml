@@ -1,0 +1,71 @@
+id: pp_63_2019
+akn: /akn/id/act/pp/2019/63
+type: pp
+number: '63'
+year: 2019
+title: Peraturan Pemerintah Nomor 63 Tahun 2019 tentang Investasi Pemerintah
+tentang: Investasi Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-09-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/121675/pp-no-63-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112451/PP%20Nomor%2063%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2019_2019-09-12
+  kind: asli
+  source: official
+  date: '2019-09-12'
+  date_basis: tanggal_penetapan
+  text: pp_63_2019_2019-09-12.txt
+  pasal_count: 60
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e0729b9f5585ecf8eb1d43c9ac4013c429dbbedb825806a1401f7930b5b031eb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2019-09-17'
+tanggal_berlaku: '2019-09-17'
+lembaran_negara: 'LN.2019/NO.166, TLN NO.6385, JDIH.SETNEG.GO.ID : 24 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 121675
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112451/PP%20Nomor%2063%20Tahun%202019.pdf
+    bpk_file_id: 112451
+    filename: PP Nomor 63 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_63_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e0729b9f5585ecf8eb1d43c9ac4013c429dbbedb825806a1401f7930b5b031eb
+    bytes: 1653883
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_49_2011
+      citation: PP No. 49 Tahun 2011
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2008 Tentang Investasi
+        Pemerintah
+      url: https://peraturan.bpk.go.id/Details/5182/pp-no-49-tahun-2011
+      note: null
+    - id: pp_1_2008
+      citation: PP No. 1 Tahun 2008
+      tentang: Investasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/4812/pp-no-1-tahun-2008
+      note: null
+uji_materi: null

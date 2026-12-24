@@ -1,0 +1,75 @@
+id: pp_76_2019
+akn: /akn/id/act/pp/2019/76
+type: pp
+number: '76'
+year: 2019
+title: Peraturan Pemerintah Nomor 76 Tahun 2019 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bio Farma
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bio Farma
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122031/pp-no-76-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112817/PP%20Nomor%2076%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_2019_2019-10-15
+  kind: asli
+  source: official
+  date: '2019-10-15'
+  date_basis: tanggal_penetapan
+  text: pp_76_2019_2019-10-15.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d3f098297b5e5a4bf3b84fdbd828637584ba4469e030427345957c827a979f9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0335
+tanggal_pengundangan: '2019-10-17'
+tanggal_berlaku: '2019-10-17'
+lembaran_negara: 'LN.2019/NO.194, JDIH.SETNEG.GO.ID : 5 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 122031
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112817/PP%20Nomor%2076%20Tahun%202019.pdf
+    bpk_file_id: 112817
+    filename: PP Nomor 76 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_76_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d3f098297b5e5a4bf3b84fdbd828637584ba4469e030427345957c827a979f9
+    bytes: 311928
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_34_1995
+      citation: PP No. 34 Tahun 1995
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Indonesia Farma Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/57080/pp-no-34-tahun-1995
+      note: null
+    - id: pp_16_1971
+      citation: PP No. 16 Tahun 1971
+      tentang: Pengalihan Bentuk Perusahaan Negara Farmasi Dan Alat Kesehatan "Bhinneka
+        Kimia Farma"Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/69402/pp-no-16-tahun-1971
+      note: null
+uji_materi: null

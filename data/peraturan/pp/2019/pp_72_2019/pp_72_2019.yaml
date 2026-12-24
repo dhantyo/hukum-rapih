@@ -1,0 +1,68 @@
+id: pp_72_2019
+akn: /akn/id/act/pp/2019/72
+type: pp
+number: '72'
+year: 2019
+title: Peraturan Pemerintah Nomor 72 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 18 Tahun 2016 tentang Perangkat Daerah
+tentang: Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat
+  Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122033/pp-no-72-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/112819/PP%20Nomor%2072%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2019_2019-10-14
+  kind: asli
+  source: official
+  date: '2019-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_72_2019_2019-10-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 12e347982bacca9f25240374a7c2898a976301e37a7031e39abddcfa93496c85
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 14
+  ocr_unknown: 18
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0029
+tanggal_pengundangan: '2019-10-15'
+tanggal_berlaku: '2019-10-15'
+lembaran_negara: 'LN.2019/NO.187, TLN NO.6402, JDIH.SETNEG.GO.ID : 31 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 122033
+  files:
+  - url: https://peraturan.bpk.go.id/Download/112819/PP%20Nomor%2072%20Tahun%202019.pdf
+    bpk_file_id: 112819
+    filename: PP Nomor 72 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_72_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12e347982bacca9f25240374a7c2898a976301e37a7031e39abddcfa93496c85
+    bytes: 1666249
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_18_2016
+      citation: PP No. 18 Tahun 2016
+      tentang: Perangkat Daerah
+      url: https://peraturan.bpk.go.id/Details/5739/pp-no-18-tahun-2016
+      note: null
+uji_materi: null
