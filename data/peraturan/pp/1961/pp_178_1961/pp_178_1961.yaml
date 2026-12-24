@@ -1,0 +1,61 @@
+id: pp_178_1961
+akn: /akn/id/act/pp/1961/178
+type: pp
+number: '178'
+year: 1961
+title: Peraturan Pemerintah Nomor 178 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Pegadaian
+tentang: Pendirian Perusahaan Negara Pegadaian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75025/pp-no-178-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65543/pp%20no%20178%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_178_1961_1961-05-03
+  kind: asli
+  source: official
+  date: '1961-05-03'
+  date_basis: tanggal_penetapan
+  text: pp_178_1961_1961-05-03.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d618c87844a5e7ec4b4af52ced221154d6e1f32ebccac6468b88ee55efda304
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-05-03'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/209, , LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75025
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65543/pp%20no%20178%20tahun%201961.pdf
+    bpk_file_id: 65543
+    filename: pp no 178 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_178_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d618c87844a5e7ec4b4af52ced221154d6e1f32ebccac6468b88ee55efda304
+    bytes: 30703
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1969
+      citation: PP No. 7 Tahun 1969
+      tentang: Perubahan Bentuk Perusahaan Negara Pegadaian Menjadi Jawatan Pegadaian
+      url: https://peraturan.bpk.go.id/Details/70197/pp-no-7-tahun-1969
+      note: null
+uji_materi: null

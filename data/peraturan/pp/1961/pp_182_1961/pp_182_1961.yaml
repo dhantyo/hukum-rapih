@@ -1,0 +1,57 @@
+id: pp_182_1961
+akn: /akn/id/act/pp/1961/182
+type: pp
+number: '182'
+year: 1961
+title: Peraturan Pemerintah Nomor 182 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Industri Pemintalan
+tentang: Pendirian Perusahaan Negara Industri Pemintalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-05-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75401/pp-no-182-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65926/pp%20no%20182%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_182_1961_1961-05-12
+  kind: asli
+  source: official
+  date: '1961-05-12'
+  date_basis: tanggal_penetapan
+  text: pp_182_1961_1961-05-12.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d34a9922d55684ddbc87efe47ef7fd218b354dcf0b26500c9d5dbf2c67e0a2db
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 3
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-05-12'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 219, LL BPHN : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75401
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65926/pp%20no%20182%20tahun%201961.pdf
+    bpk_file_id: 65926
+    filename: pp no 182 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_182_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d34a9922d55684ddbc87efe47ef7fd218b354dcf0b26500c9d5dbf2c67e0a2db
+    bytes: 26655
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

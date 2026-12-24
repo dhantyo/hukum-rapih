@@ -1,0 +1,56 @@
+id: pp_201_1961
+akn: /akn/id/act/pp/1961/201
+type: pp
+number: '201'
+year: 1961
+title: Peraturan Pemerintah Nomor 201 Tahun 1961 tentang Peraturan Penyesuaian Pangkat
+  Dan Gaji Dari PGPN 1955 Ke PGPN 1961
+tentang: Peraturan Penyesuaian Pangkat Dan Gaji Dari PGPN 1955 Ke PGPN 1961
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-06-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75531/pp-no-201-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66118/pp%20no%20201%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_201_1961_1961-06-09
+  kind: asli
+  source: official
+  date: '1961-06-09'
+  date_basis: tanggal_penetapan
+  text: pp_201_1961_1961-06-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3c7f976b5d6b38a572dd9b1481eb166cdaa4c781eb186ba2b244fe8d9b8be7b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-06-09'
+tanggal_berlaku: '1961-06-09'
+lembaran_negara: 'LN. 1961/ 240, TLN No 2281 LL BPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 75531
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66118/pp%20no%20201%20tahun%201961.pdf
+    bpk_file_id: 66118
+    filename: pp no 201 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_201_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c7f976b5d6b38a572dd9b1481eb166cdaa4c781eb186ba2b244fe8d9b8be7b2
+    bytes: 17841
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

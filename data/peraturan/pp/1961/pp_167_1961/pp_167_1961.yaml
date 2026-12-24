@@ -1,0 +1,61 @@
+id: pp_167_1961
+akn: /akn/id/act/pp/1961/167
+type: pp
+number: '167'
+year: 1961
+title: Peraturan Pemerintah Nomor 167 Tahun 1961 tentang Pendirian Perusahaan Perkebunan
+  Negara Kesatuan Jawa Timur III
+tentang: Pendirian Perusahaan Perkebunan Negara Kesatuan Jawa Timur III
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/74986/pp-no-167-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65506/pp%20no%20167%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_167_1961_1961-04-26
+  kind: asli
+  source: official
+  date: '1961-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_167_1961_1961-04-26.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1228f95caa0881e8e46f003ae3564a6fc3f1756000a4e3ed65a29d227464961
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-26'
+tanggal_berlaku: '1961-01-01'
+lembaran_negara: 'LN. 1961/ 192, TLN No 2255, LL BPHN : 9 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 74986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65506/pp%20no%20167%20tahun%201961.pdf
+    bpk_file_id: 65506
+    filename: pp no 167 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_167_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1228f95caa0881e8e46f003ae3564a6fc3f1756000a4e3ed65a29d227464961
+    bytes: 38901
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_1963
+      citation: PP No. 1 Tahun 1963
+      tentang: Pendirian Perusahaan-Perusahaan Perkebunan Gula Negara
+      url: https://peraturan.bpk.go.id/Details/72082/pp-no-1-tahun-1963
+      note: null
+uji_materi: null

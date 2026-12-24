@@ -1,0 +1,71 @@
+id: pp_199_1961
+akn: /akn/id/act/pp/1961/199
+type: pp
+number: '199'
+year: 1961
+title: Peraturan Pemerintah Nomor 199 Tahun 1961 tentang Pendirian Perusahaan Negara
+  Pertambangan Minyak Dan Gas Nasional
+tentang: Pendirian Perusahaan Negara Pertambangan Minyak Dan Gas Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1961-06-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75517/pp-no-199-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/66091/pp%20no%20199%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_199_1961_1961-06-05
+  kind: asli
+  source: official
+  date: '1961-06-05'
+  date_basis: tanggal_penetapan
+  text: pp_199_1961_1961-06-05.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1b9cdd40a4442dff55be6cdaabd82df84dd59d86e60f3746313c7fe4c271a18
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-06-05'
+tanggal_berlaku: '1961-06-01'
+lembaran_negara: 'LN. 1960/ 237, LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 75517
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66091/pp%20no%20199%20tahun%201961.pdf
+    bpk_file_id: 66091
+    filename: pp no 199 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_199_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1b9cdd40a4442dff55be6cdaabd82df84dd59d86e60f3746313c7fe4c271a18
+    bytes: 29723
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_1966
+      citation: PP No. 9 Tahun 1966
+      tentang: Pembubaran Perusahaan Negara Pertambangan Minyak Dan Gas Nasional (P.N.
+        Permigan) Termaksud Dalam Peraturan Pemerintah Nomor 199 Tahun 1961
+      url: https://peraturan.bpk.go.id/Details/70869/pp-no-9-tahun-1966
+      note: null
+    Diubah dengan:
+    - id: pp_45_1963
+      citation: PP No. 45 Tahun 1963
+      tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 199 Tahun 1961 (Lembaran
+        Negara Tahun 1961 No. 237) Tentang Pendirian Perusahaan Negara Pertambangan
+        Minyak dan Gas Nasional (Permigan)
+      url: https://peraturan.bpk.go.id/Details/72311/pp-no-45-tahun-1963
+      note: null
+uji_materi: null

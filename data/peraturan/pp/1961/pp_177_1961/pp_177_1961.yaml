@@ -1,0 +1,64 @@
+id: pp_177_1961
+akn: /akn/id/act/pp/1961/177
+type: pp
+number: '177'
+year: 1961
+title: Peraturan Pemerintah Nomor 177 Tahun 1961 tentang Perubahan Dan Tambahan Peraturan
+  Pemerintah Nomor 42 Tahun 1954 (Lembaran-Negara Tahun 1954 No. 73), Tentang Pembatasan
+  Perusahaan Penggilingan Padi Dan Penyosohan Beras
+tentang: Perubahan Dan Tambahan Peraturan Pemerintah Nomor 42 Tahun 1954 (Lembaran-Negara
+  Tahun 1954 No. 73), Tentang Pembatasan Perusahaan Penggilingan Padi Dan Penyosohan
+  Beras
+short_name: null
+status: berlaku
+tanggal_penetapan: '1961-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/75017/pp-no-177-tahun-1961
+source_pdf_url: https://peraturan.bpk.go.id/Download/65535/pp%20no%20177%20tahun%201961.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_177_1961_1961-04-27
+  kind: asli
+  source: official
+  date: '1961-04-27'
+  date_basis: tanggal_penetapan
+  text: pp_177_1961_1961-04-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f13f1640f9efae299f2205109f4cff6f5537a1c5df14eb0efb32012fb6476e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1961-04-27'
+tanggal_berlaku: '1961-04-27'
+lembaran_negara: 'LN. 1961/ 206, TLN No 2269, LL BPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 75017
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65535/pp%20no%20177%20tahun%201961.pdf
+    bpk_file_id: 65535
+    filename: pp no 177 tahun 1961.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1961/pp_177_1961.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f13f1640f9efae299f2205109f4cff6f5537a1c5df14eb0efb32012fb6476e4
+    bytes: 12234
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_42_1954
+      citation: PP No. 42 Tahun 1954
+      tentang: Pembatasan Perusahaan Penggilingan Padi dan Penyosohan Beras
+      url: https://peraturan.bpk.go.id/Details/77597/pp-no-42-tahun-1954
+      note: null
+uji_materi: null
