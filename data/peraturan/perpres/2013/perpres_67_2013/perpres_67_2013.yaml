@@ -1,0 +1,60 @@
+id: perpres_67_2013
+akn: /akn/id/act/perpres/2013/67
+type: perpres
+number: '67'
+year: 2013
+title: Peraturan Presiden Nomor 67 Tahun 2013 tentang Koordinasi Intelijen Negara
+tentang: Koordinasi Intelijen Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41437/perpres-no-67-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251079/Perpres%2067%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_67_2013_2013-11-04
+  kind: asli
+  source: official
+  date: '2013-11-04'
+  date_basis: tanggal_penetapan
+  text: perpres_67_2013_2013-11-04.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f28b2eab09a760dd63846b1a9b25f0c925a8a254d9301300cef6b9d74583ffbe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 20
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+    ocr_unknown_rate: 0.0195
+tanggal_pengundangan: '2013-11-06'
+tanggal_berlaku: '2013-11-06'
+lembaran_negara: 'LN.2013/NO.171, LL SETKAB : 9 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 41437
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251079/Perpres%2067%202013.pdf
+    bpk_file_id: 251079
+    filename: Perpres 67 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_67_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f28b2eab09a760dd63846b1a9b25f0c925a8a254d9301300cef6b9d74583ffbe
+    bytes: 1069359
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

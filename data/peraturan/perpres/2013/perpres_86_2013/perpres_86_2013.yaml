@@ -1,0 +1,68 @@
+id: perpres_86_2013
+akn: /akn/id/act/perpres/2013/86
+type: perpres
+number: '86'
+year: 2013
+title: Peraturan Presiden Nomor 86 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pekerjaan Umum
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41456/perpres-no-86-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251141/Perpres%2086%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2013_2013-12-11.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51f012426621e7db0c665c8c4e3a440ed0ec8a61b2102065e326d1df618ea062
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.205, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41456
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251141/Perpres%2086%202013.pdf
+    bpk_file_id: 251141
+    filename: Perpres 86 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_86_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51f012426621e7db0c665c8c4e3a440ed0ec8a61b2102065e326d1df618ea062
+    bytes: 4057892
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_152_2015
+      citation: PERPRES No. 152 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pekerjaan Umum
+        dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/41911/perpres-no-152-tahun-2015
+      note: null
+uji_materi: null

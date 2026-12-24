@@ -1,0 +1,62 @@
+id: perpres_53_2013
+akn: /akn/id/act/perpres/2013/53
+type: perpres
+number: '53'
+year: 2013
+title: Peraturan Presiden Nomor 53 Tahun 2013 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Pontianak Menjadi Institut Agama Islam Negeri Pontianak
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Pontianak Menjadi Institut Agama
+  Islam Negeri Pontianak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-07-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41423/perpres-no-53-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68630/Perpres%2053%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2013_2013-07-30
+  kind: asli
+  source: official
+  date: '2013-07-30'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2013_2013-07-30.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8df86a9601c57f3b2d1b76aadc52ad3182b6418527bdaf2777ec8b4befc9f269
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-08-06'
+tanggal_berlaku: '2013-08-06'
+lembaran_negara: 'LN.2013/NO.123, LL SETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41423
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68630/Perpres%2053%202013.pdf
+    bpk_file_id: 68630
+    filename: Perpres 53 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_53_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8df86a9601c57f3b2d1b76aadc52ad3182b6418527bdaf2777ec8b4befc9f269
+    bytes: 188202
+    archive_url: null
+  status_peraturan:
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 11 Tahun 1997
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri
+      url: https://peraturan.bpk.go.id/Details/59561/keppres-no-11-tahun-1997-pendirian-sekolah-tinggi-agama-islam-negeri
+      note: null
+uji_materi: null

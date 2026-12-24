@@ -1,0 +1,68 @@
+id: perpres_51_2013
+akn: /akn/id/act/perpres/2013/51
+type: perpres
+number: '51'
+year: 2013
+title: Peraturan Presiden Nomor 51 Tahun 2013 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Palu Menjadi Institut Agama Islam Negeri Palu
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Palu Menjadi Institut Agama Islam
+  Negeri Palu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41421/perpres-no-51-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68627/Perpres%2051%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2013_2013-08-30
+  kind: asli
+  source: official
+  date: '2013-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2013_2013-08-30.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7300bb155a1684f0b2f59d1e9687233d7e05c853618a01fa1fc0d7d684e57180
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-08-06'
+tanggal_berlaku: '2013-08-06'
+lembaran_negara: 'LN.2013/NO.121, LL SETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41421
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68627/Perpres%2051%202013.pdf
+    bpk_file_id: 68627
+    filename: Perpres 51 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_51_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7300bb155a1684f0b2f59d1e9687233d7e05c853618a01fa1fc0d7d684e57180
+    bytes: 188178
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_61_2021
+      citation: PERPRES No. 61 Tahun 2021
+      tentang: Universitas Islam Negeri Datokarama Palu
+      url: https://peraturan.bpk.go.id/Details/172515/perpres-no-61-tahun-2021
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 11 Tahun 1997
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri
+      url: https://peraturan.bpk.go.id/Details/59561/keppres-no-11-tahun-1997-pendirian-sekolah-tinggi-agama-islam-negeri
+      note: null
+uji_materi: null

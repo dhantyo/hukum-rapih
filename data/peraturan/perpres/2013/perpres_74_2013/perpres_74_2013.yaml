@@ -1,0 +1,61 @@
+id: perpres_74_2013
+akn: /akn/id/act/perpres/2013/74
+type: perpres
+number: '74'
+year: 2013
+title: Peraturan Presiden Nomor 74 Tahun 2013 tentang Pengendalian dan Pengawasan
+  Minuman Beralkohol
+tentang: Pengendalian dan Pengawasan Minuman Beralkohol
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41444/perpres-no-74-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68677/Perpres%2074%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2013_2013-12-06
+  kind: asli
+  source: official
+  date: '2013-12-06'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2013_2013-12-06.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc8097616db2f0bf69f02a17ccd7ed5b21eebdcd4aa04698e4d6e6e91fee65eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-06'
+tanggal_berlaku: '2013-12-06'
+lembaran_negara: 'LN.2013/NO.190, LL SETKAB : 7 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 41444
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68677/Perpres%2074%202013.pdf
+    bpk_file_id: 68677
+    filename: Perpres 74 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_74_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc8097616db2f0bf69f02a17ccd7ed5b21eebdcd4aa04698e4d6e6e91fee65eb
+    bytes: 192170
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 3 Tahun 1997
+      tentang: Pengawasan Dan Pengendalian Minuman Beralkohol
+      url: https://peraturan.bpk.go.id/Details/59535/keppres-no-3-tahun-1997-pengawasan-dan-pengendalian-minuman-beralkohol
+      note: null
+uji_materi: null

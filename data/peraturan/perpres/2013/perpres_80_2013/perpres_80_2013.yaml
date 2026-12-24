@@ -1,0 +1,67 @@
+id: perpres_80_2013
+akn: /akn/id/act/perpres/2013/80
+type: perpres
+number: '80'
+year: 2013
+title: Peraturan Presiden Nomor 80 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Kelautan dan Perikanan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kelautan dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41450/perpres-no-80-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251124/Perpres%2080%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2013_2013-12-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8328a27c70f094c01bb5fe0750cc2af381250e752a51183feafd724902f7e4e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.199, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41450
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251124/Perpres%2080%202013.pdf
+    bpk_file_id: 251124
+    filename: Perpres 80 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_80_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8328a27c70f094c01bb5fe0750cc2af381250e752a51183feafd724902f7e4e
+    bytes: 4020269
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_136_2015
+      citation: PERPRES No. 136 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kalautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/41889/perpres-no-136-tahun-2015
+      note: null
+uji_materi: null

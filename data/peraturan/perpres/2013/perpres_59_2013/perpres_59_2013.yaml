@@ -1,0 +1,67 @@
+id: perpres_59_2013
+akn: /akn/id/act/perpres/2013/59
+type: perpres
+number: '59'
+year: 2013
+title: Peraturan Presiden Nomor 59 Tahun 2013 tentang Organisasi, Tata Kerja, dan
+  Sekretariat Komite Kebijakan Industri Pertahanan
+tentang: Organisasi, Tata Kerja, dan Sekretariat Komite Kebijakan Industri Pertahanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-07-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41429/perpres-no-59-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251072/Perpres%2059%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_59_2013_2013-07-30
+  kind: asli
+  source: official
+  date: '2013-07-30'
+  date_basis: tanggal_penetapan
+  text: perpres_59_2013_2013-07-30.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 660fff40bcde1f737fa772d489e295da443e94cfdab97e824d324eb5aa5ae44e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.034
+tanggal_pengundangan: '2013-08-06'
+tanggal_berlaku: '2013-08-06'
+lembaran_negara: 'LN.2013/NO.129, LL SETKAB : 11 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41429
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251072/Perpres%2059%202013.pdf
+    bpk_file_id: 251072
+    filename: Perpres 59 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_59_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 660fff40bcde1f737fa772d489e295da443e94cfdab97e824d324eb5aa5ae44e
+    bytes: 1305655
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_42_2010
+      citation: PERPRES No. 42 Tahun 2010
+      tentang: Komite Kebijakan Industri Pertahanan
+      url: https://peraturan.bpk.go.id/Details/41090/perpres-no-42-tahun-2010
+      note: null
+uji_materi: null

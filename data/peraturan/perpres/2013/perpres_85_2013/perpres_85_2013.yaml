@@ -1,0 +1,68 @@
+id: perpres_85_2013
+akn: /akn/id/act/perpres/2013/85
+type: perpres
+number: '85'
+year: 2013
+title: Peraturan Presiden Nomor 85 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pariwisata dan Ekonomi Kreatif
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pariwisata dan Ekonomi
+  Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41455/perpres-no-85-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251139/Perpres%2085%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2013_2013-12-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d97c5659394b48b3a68a4a324aa41b7152c642ec5fd741e3e2617fb401cf37ad
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.204, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41455
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251139/Perpres%2085%202013.pdf
+    bpk_file_id: 251139
+    filename: Perpres 85 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_85_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d97c5659394b48b3a68a4a324aa41b7152c642ec5fd741e3e2617fb401cf37ad
+    bytes: 4031469
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_143_2015
+      citation: PERPRES No. 143 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pariwisata
+      url: https://peraturan.bpk.go.id/Details/41903/perpres-no-143-tahun-2015
+      note: null
+uji_materi: null

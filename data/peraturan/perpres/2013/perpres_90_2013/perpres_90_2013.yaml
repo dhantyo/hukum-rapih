@@ -1,0 +1,67 @@
+id: perpres_90_2013
+akn: /akn/id/act/perpres/2013/90
+type: perpres
+number: '90'
+year: 2013
+title: Peraturan Presiden Nomor 90 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Perhubungan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perhubungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41460/perpres-no-90-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251150/Perpres%2090%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_90_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_90_2013_2013-12-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53610acaebcf19989a29c7cbe387de4ccf1bf80aaeb6ea34a58f67b58acd65d8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0071
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.209, LL SETKAB : 9 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41460
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251150/Perpres%2090%202013.pdf
+    bpk_file_id: 251150
+    filename: Perpres 90 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_90_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53610acaebcf19989a29c7cbe387de4ccf1bf80aaeb6ea34a58f67b58acd65d8
+    bytes: 3931468
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_133_2015
+      citation: PERPRES No. 133 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/41886/perpres-no-133-tahun-2015
+      note: null
+uji_materi: null

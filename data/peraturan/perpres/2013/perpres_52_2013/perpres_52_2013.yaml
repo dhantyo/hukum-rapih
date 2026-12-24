@@ -1,0 +1,68 @@
+id: perpres_52_2013
+akn: /akn/id/act/perpres/2013/52
+type: perpres
+number: '52'
+year: 2013
+title: Peraturan Presiden Nomor 52 Tahun 2013 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Padangsidempuan Menjadi Institut Agama Islam Negeri Padangsidimpuan
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Padangsidempuan Menjadi Institut
+  Agama Islam Negeri Padangsidimpuan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41422/perpres-no-52-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68628/Perpres%2052%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2013_2013-08-30
+  kind: asli
+  source: official
+  date: '2013-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2013_2013-08-30.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7664524751d1a8a015053fc0a33a0eb710d67e0d5b80ca1301346ed00630fde8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-08-06'
+tanggal_berlaku: '2013-08-06'
+lembaran_negara: 'LN.2013/NO.122, LL SETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41422
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68628/Perpres%2052%202013.pdf
+    bpk_file_id: 68628
+    filename: Perpres 52 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_52_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7664524751d1a8a015053fc0a33a0eb710d67e0d5b80ca1301346ed00630fde8
+    bytes: 188364
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_87_2022
+      citation: PERPRES No. 87 Tahun 2022
+      tentang: Universitas Islam Negeri Syekh Ali Hasan Ahmad Addary Padangsidimpuan
+      url: https://peraturan.bpk.go.id/Details/211938/perpres-no-87-tahun-2022
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: ''
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

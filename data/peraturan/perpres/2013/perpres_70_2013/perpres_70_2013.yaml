@@ -1,0 +1,62 @@
+id: perpres_70_2013
+akn: /akn/id/act/perpres/2013/70
+type: perpres
+number: '70'
+year: 2013
+title: Peraturan Presiden Nomor 70 Tahun 2013 tentang Perpanjangan Batas Usia Pensiun
+  Bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Pengawas Penyelenggaraan
+  Urusan Pemerintahan di Daerah
+tentang: Perpanjangan Batas Usia Pensiun Bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Pengawas Penyelenggaraan Urusan Pemerintahan di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41440/perpres-no-70-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/262264/Perpres%2070%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2013_2013-11-11
+  kind: asli
+  source: official
+  date: '2013-11-11'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2013_2013-11-11.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 22c826298011a4b60b529e8f47dc3a7dd4cba1408e670720c7090c2334af88fd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2013-11-12'
+tanggal_berlaku: '2013-11-12'
+lembaran_negara: 'LN.2013/NO.177, LL SETKAB : 5 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 41440
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262264/Perpres%2070%202013.pdf
+    bpk_file_id: 262264
+    filename: Perpres 70 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_70_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 22c826298011a4b60b529e8f47dc3a7dd4cba1408e670720c7090c2334af88fd
+    bytes: 634131
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

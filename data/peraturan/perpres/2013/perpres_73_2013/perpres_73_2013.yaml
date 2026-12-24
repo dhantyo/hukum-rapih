@@ -1,0 +1,75 @@
+id: perpres_73_2013
+akn: /akn/id/act/perpres/2013/73
+type: perpres
+number: '73'
+year: 2013
+title: Peraturan Presiden Nomor 73 Tahun 2013 tentang Perubahan atas Peraturan Presiden
+  Nomor 49 Tahun 2012 tentang Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi
+tentang: Perubahan atas Peraturan Presiden Nomor 49 Tahun 2012 tentang Kepaniteraan
+  dan Sekretariat Jenderal Mahkamah Konstitusi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41443/perpres-no-73-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251098/Perpres%2073%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2013_2013-11-15
+  kind: asli
+  source: official
+  date: '2013-11-15'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2013_2013-11-15.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94eb262f2b190508745362d3ff03dbb7d5a02518abb20796cc33b855c50c73bb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2013-11-18'
+tanggal_berlaku: '2013-11-18'
+lembaran_negara: 'LN.2013/NO.183, LL SETKAB : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 41443
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251098/Perpres%2073%202013.pdf
+    bpk_file_id: 251098
+    filename: Perpres 73 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_73_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94eb262f2b190508745362d3ff03dbb7d5a02518abb20796cc33b855c50c73bb
+    bytes: 688625
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_65_2017
+      citation: PERPRES No. 65 Tahun 2017
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 49 Tahun 2012 tentang
+        Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi
+      url: https://peraturan.bpk.go.id/Details/73015/perpres-no-65-tahun-2017
+      note: null
+    Mengubah:
+    - id: perpres_49_2012
+      citation: PERPRES No. 49 Tahun 2012
+      tentang: Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi
+      url: https://peraturan.bpk.go.id/Details/41293/perpres-no-49-tahun-2012
+      note: null
+uji_materi: null

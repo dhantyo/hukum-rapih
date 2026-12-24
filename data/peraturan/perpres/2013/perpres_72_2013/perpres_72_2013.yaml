@@ -1,0 +1,67 @@
+id: perpres_72_2013
+akn: /akn/id/act/perpres/2013/72
+type: perpres
+number: '72'
+year: 2013
+title: Peraturan Presiden Nomor 72 Tahun 2013 tentang Tunjangan Jabatan Fungsional
+  Pamong Belajar dan Penilik
+tentang: Tunjangan Jabatan Fungsional Pamong Belajar dan Penilik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41442/perpres-no-72-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251095/Perpres%2072%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2013_2013-11-12
+  kind: asli
+  source: official
+  date: '2013-11-12'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2013_2013-11-12.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53178a688318b77dd51eb0e82cc37308abf7b40478a218a7bc136a4ce7f042d5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+    ocr_unknown_rate: 0.0082
+tanggal_pengundangan: '2013-11-13'
+tanggal_berlaku: '2013-11-13'
+lembaran_negara: 'LN.2013/NO.179, LL SETKAB : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41442
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251095/Perpres%2072%202013.pdf
+    bpk_file_id: 251095
+    filename: Perpres 72 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_72_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53178a688318b77dd51eb0e82cc37308abf7b40478a218a7bc136a4ce7f042d5
+    bytes: 2837994
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_108_2007
+      citation: PERPRES No. 108 Tahun 2007
+      tentang: Tunjangan Tenaga Kependidikan
+      url: https://peraturan.bpk.go.id/Details/42154/perpres-no-108-tahun-2007
+      note: null
+uji_materi: null

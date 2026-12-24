@@ -1,0 +1,67 @@
+id: perpres_75_2013
+akn: /akn/id/act/perpres/2013/75
+type: perpres
+number: '75'
+year: 2013
+title: Peraturan Presiden Nomor 75 Tahun 2013 tentang Tunjangan Jabatan Fungsional
+  Pengawas Lingkungan Hidup
+tentang: Tunjangan Jabatan Fungsional Pengawas Lingkungan Hidup
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41446/perpres-no-75-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/262266/Perpres%2075%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2013_2013-12-06
+  kind: asli
+  source: official
+  date: '2013-12-06'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2013_2013-12-06.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38efc6f368fd9a741cb9899acb254fce79a448c1be1bd1a32837082ede946d73
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2013-12-09'
+tanggal_berlaku: '2013-12-09'
+lembaran_negara: 'LN.2013/NO.192, LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41446
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262266/Perpres%2075%202013.pdf
+    bpk_file_id: 262266
+    filename: Perpres 75 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_75_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38efc6f368fd9a741cb9899acb254fce79a448c1be1bd1a32837082ede946d73
+    bytes: 622591
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_89_2022
+      citation: PERPRES No. 89 Tahun 2022
+      tentang: Tunjangan Jabatan Fungsional Pengawas Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/211708/perpres-no-89-tahun-2022
+      note: null
+uji_materi: null

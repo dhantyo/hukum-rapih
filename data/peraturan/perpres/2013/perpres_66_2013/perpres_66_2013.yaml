@@ -1,0 +1,82 @@
+id: perpres_66_2013
+akn: /akn/id/act/perpres/2013/66
+type: perpres
+number: '66'
+year: 2013
+title: Peraturan Presiden Nomor 66 Tahun 2013 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 67 Tahun 2005 tentang Kerjasama Pemerintah dengan Badan Usaha Dalam
+  Penyediaan Infrastruktur
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama
+  Pemerintah dengan Badan Usaha Dalam Penyediaan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41436/perpres-no-66-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68659/Perpres%2066%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2013_2013-10-01
+  kind: asli
+  source: official
+  date: '2013-10-01'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2013_2013-10-01.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 60158d326e4d900209c3ee0594ab3fbb801ed17cacee639078357d47d7af42a7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-10-02'
+tanggal_berlaku: '2013-10-02'
+lembaran_negara: 'LN.2013/NO.161, LL SETKAB : 4 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41436
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68659/Perpres%2066%202013.pdf
+    bpk_file_id: 68659
+    filename: Perpres 66 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_66_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 60158d326e4d900209c3ee0594ab3fbb801ed17cacee639078357d47d7af42a7
+    bytes: 88081
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2015
+      citation: PERPRES No. 38 Tahun 2015
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41764/perpres-no-38-tahun-2015
+      note: null
+    Mengubah:
+    - id: perpres_56_2011
+      citation: PERPRES No. 56 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 67 Tahun 2005 tentang
+        Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41175/perpres-no-56-tahun-2011
+      note: null
+    - id: perpres_13_2010
+      citation: PERPRES No. 13 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 67 Tahun 2005 tentang Kerjasama
+        Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41037/perpres-no-13-tahun-2010
+      note: null
+    - id: perpres_67_2005
+      citation: PERPRES No. 67 Tahun 2005
+      tentang: Kerjasama Pemerintah dengan Badan Usaha dalam Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/42594/perpres-no-67-tahun-2005
+      note: null
+uji_materi: null

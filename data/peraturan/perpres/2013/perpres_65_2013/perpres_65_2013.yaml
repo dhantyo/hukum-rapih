@@ -1,0 +1,56 @@
+id: perpres_65_2013
+akn: /akn/id/act/perpres/2013/65
+type: perpres
+number: '65'
+year: 2013
+title: Peraturan Presiden Nomor 65 Tahun 2013 tentang Perubahan Institut Agama Islam
+  Negeri Sunan Ampel Surabaya Menjadi Universitas Islam Negeri Sunan Ampel Surabaya
+tentang: Perubahan Institut Agama Islam Negeri Sunan Ampel Surabaya Menjadi Universitas
+  Islam Negeri Sunan Ampel Surabaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41435/perpres-no-65-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68658/Perpres%2065%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_65_2013_2013-10-01
+  kind: asli
+  source: official
+  date: '2013-10-01'
+  date_basis: tanggal_penetapan
+  text: perpres_65_2013_2013-10-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9477cabcfb45701089f3d6c39b0e6746bcb3c81e54b2b11fe98f4c5fb8cef2af
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-10-02'
+tanggal_berlaku: '2013-10-02'
+lembaran_negara: 'LN.2013/NO.160, LL SETKAB : 6 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41435
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68658/Perpres%2065%202013.pdf
+    bpk_file_id: 68658
+    filename: Perpres 65 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_65_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9477cabcfb45701089f3d6c39b0e6746bcb3c81e54b2b11fe98f4c5fb8cef2af
+    bytes: 56479
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

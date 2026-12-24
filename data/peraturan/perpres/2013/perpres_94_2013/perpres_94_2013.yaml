@@ -1,0 +1,67 @@
+id: perpres_94_2013
+akn: /akn/id/act/perpres/2013/94
+type: perpres
+number: '94'
+year: 2013
+title: Peraturan Presiden Nomor 94 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Intelejen Negara
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Intelejen Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41464/perpres-no-94-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251157/Perpres%2094%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2013_2013-12-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a84fdc6f951649ed91ad0d927624b8f0ad7b1b9f870946b17cfe09270ff96e05
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0049
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.213, LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41464
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251157/Perpres%2094%202013.pdf
+    bpk_file_id: 251157
+    filename: Perpres 94 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_94_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a84fdc6f951649ed91ad0d927624b8f0ad7b1b9f870946b17cfe09270ff96e05
+    bytes: 3460965
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_170_2015
+      citation: PERPRES No. 170 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Intelijen Negara
+      url: https://peraturan.bpk.go.id/Details/41929/perpres-no-170-tahun-2015
+      note: null
+uji_materi: null

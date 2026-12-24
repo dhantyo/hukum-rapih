@@ -1,0 +1,60 @@
+id: perpres_76_2013
+akn: /akn/id/act/perpres/2013/76
+type: perpres
+number: '76'
+year: 2013
+title: Peraturan Presiden Nomor 76 Tahun 2013 tentang Pengelolaan Pengaduan Pelayanan
+  Publik
+tentang: Pengelolaan Pengaduan Pelayanan Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41445/perpres-no-76-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/262265/Perpres%2076%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2013_2013-12-06
+  kind: asli
+  source: official
+  date: '2013-12-06'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2013_2013-12-06.txt
+  pasal_count: 21
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79ff9c66c97312c5bb6d03a2a40060b52fe23da2b940194e7201c2d223ac15e1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2013-12-06'
+tanggal_berlaku: '2013-12-06'
+lembaran_negara: 'LN.2013/NO.191, LL SETKAB : 14 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 41445
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262265/Perpres%2076%202013.pdf
+    bpk_file_id: 262265
+    filename: Perpres 76 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_76_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79ff9c66c97312c5bb6d03a2a40060b52fe23da2b940194e7201c2d223ac15e1
+    bytes: 1698077
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
