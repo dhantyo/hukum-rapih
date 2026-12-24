@@ -1,0 +1,56 @@
+id: pp_4_1946
+akn: /akn/id/act/pp/1946/4
+type: pp
+number: '4'
+year: 1946
+title: Peraturan Pemerintah Nomor 4 Tahun 1946 tentang Pembentukan Pusat Perkebunan
+  Negara
+tentang: Pembentukan Pusat Perkebunan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1946-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62772/pp-no-4-tahun-1946
+source_pdf_url: https://peraturan.bpk.go.id/Download/66083/PP%20No.%204%20%20Tahun%201946.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1946_1946-06-06
+  kind: asli
+  source: official
+  date: '1946-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_4_1946_1946-06-06.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e621e0d8bd23255f38c8f6986b08b62a83d7a38185f02ca637cb4afefa2f14d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1946-06-06'
+tanggal_berlaku: '1946-06-06'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEHUTANAN DAN PERKEBUNAN - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI /
+  KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 62772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66083/PP%20No.%204%20%20Tahun%201946.pdf
+    bpk_file_id: 66083
+    filename: PP No. 4  Tahun 1946.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1946/pp_4_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e621e0d8bd23255f38c8f6986b08b62a83d7a38185f02ca637cb4afefa2f14d
+    bytes: 51389
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

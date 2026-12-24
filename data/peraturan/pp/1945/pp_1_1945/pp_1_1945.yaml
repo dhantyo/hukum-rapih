@@ -1,0 +1,63 @@
+id: pp_1_1945
+akn: /akn/id/act/pp/1945/1
+type: pp
+number: '1'
+year: 1945
+title: Peraturan Pemerintah Nomor 1 Tahun 1945 tentang Tentang Dan Mulai Berlakunja
+  Undang-Undang Dan Peraturan Pemerintah
+tentang: Tentang Dan Mulai Berlakunja Undang-Undang Dan Peraturan Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1945-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77857/pp-no-1-tahun-1945
+source_pdf_url: https://peraturan.bpk.go.id/Download/69137/PP%20No.1%20Tahun%201945.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1945_1945-10-10
+  kind: asli
+  source: official
+  date: '1945-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_1_1945_1945-10-10.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72a2b763e61c2b5cd1ee847ed4d7add6825959103ed5bc0da845d85cf306efff
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: title followed by BODY
+    word_coverage: 0.9799
+tanggal_pengundangan: '1945-10-10'
+tanggal_berlaku: '1945-10-10'
+lembaran_negara: 'sipuu.setkab.go.id : 1 HLM.'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 77857
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69137/PP%20No.1%20Tahun%201945.pdf
+    bpk_file_id: 69137
+    filename: PP No.1 Tahun 1945.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1945/pp_1_1945.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72a2b763e61c2b5cd1ee847ed4d7add6825959103ed5bc0da845d85cf306efff
+    bytes: 38130
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_1_1950
+      citation: UU No. 1 Tahun 1950
+      tentang: Susunan, Kekuasaan, dan Jalan-Pengadilan Mahkamah Agung Indonesia
+      url: https://peraturan.bpk.go.id/Details/25969/uu-no-1-tahun-1950
+      note: null
+uji_materi: null

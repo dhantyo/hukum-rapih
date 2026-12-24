@@ -1,0 +1,63 @@
+id: pp_2_1945
+akn: /akn/id/act/pp/1945/2
+type: pp
+number: '2'
+year: 1945
+title: Peraturan Pemerintah Nomor 2 Tahun 1945 tentang Masih Tetap Berlakunya Segala
+  Badan-Badan Negara dan Peraturan-Peraturan yang Ada Sampai Berdirinya Negara Republik
+  Indonesia Pada Tanggal 17 Agustus 1945, Selama Belum Diadakan yang Baru Menurut
+  Undang-Undang Dasar
+tentang: Masih Tetap Berlakunya Segala Badan-Badan Negara dan Peraturan-Peraturan
+  yang Ada Sampai Berdirinya Negara Republik Indonesia Pada Tanggal 17 Agustus 1945,
+  Selama Belum Diadakan yang Baru Menurut Undang-Undang Dasar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1945-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77867/pp-no-2-tahun-1945
+source_pdf_url: https://peraturan.bpk.go.id/Download/69148/PP%20No.2%20Tahun%201945.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1945_1945-10-10
+  kind: asli
+  source: official
+  date: '1945-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_2_1945_1945-10-10.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0fa179645cfed818e97b0ef2d32cf64ece4168984f1e2f0796d423e2239b9450
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: title followed by BODY
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1945-10-10'
+tanggal_berlaku: '1945-08-17'
+lembaran_negara: 'bphn.go.id : 1 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 77867
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69148/PP%20No.2%20Tahun%201945.pdf
+    bpk_file_id: 69148
+    filename: PP No.2 Tahun 1945.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1945/pp_2_1945.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0fa179645cfed818e97b0ef2d32cf64ece4168984f1e2f0796d423e2239b9450
+    bytes: 10948
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

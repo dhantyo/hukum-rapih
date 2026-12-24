@@ -1,0 +1,65 @@
+id: pp_2_1946
+akn: /akn/id/act/pp/1946/2
+type: pp
+number: '2'
+year: 1946
+title: Peraturan Pemerintah Nomor 2 Tahun 1946 tentang Peraturan tentang Susunan dan
+  Pemilihan Anggota Komite Nasional Pusat
+tentang: Peraturan tentang Susunan dan Pemilihan Anggota Komite Nasional Pusat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1946-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/62749/pp-no-2-tahun-1946
+source_pdf_url: https://peraturan.bpk.go.id/Download/52955/PP%20No.%202%20Tahun%201946.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1946_1946-04-18
+  kind: asli
+  source: official
+  date: '1946-04-18'
+  date_basis: tanggal_penetapan
+  text: pp_2_1946_1946-04-18.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4eba8174b83c1ce1aa4eac818bbf464aea1a7a447fa34c959423b4df5dea294b
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 19
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1946-04-18'
+tanggal_berlaku: '1946-04-18'
+lembaran_negara: peraturan.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 62749
+  files:
+  - url: https://peraturan.bpk.go.id/Download/52955/PP%20No.%202%20Tahun%201946.pdf
+    bpk_file_id: 52955
+    filename: PP No. 2 Tahun 1946.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1946/pp_2_1946.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4eba8174b83c1ce1aa4eac818bbf464aea1a7a447fa34c959423b4df5dea294b
+    bytes: 55776
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_12_1946
+      citation: UU No. 12 Tahun 1946
+      tentang: Pembaharuan Komite Nasional Pusat
+      url: https://peraturan.bpk.go.id/Details/25152/uu-no-12-tahun-1946
+      note: null
+uji_materi: null
