@@ -1,0 +1,55 @@
+id: pp_5_1983
+akn: /akn/id/act/pp/1983/5
+type: pp
+number: '5'
+year: 1983
+title: Peraturan Pemerintah Nomor 5 Tahun 1983 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Banda Aceh
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Banda Aceh
+short_name: null
+status: berlaku
+tanggal_penetapan: '1983-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71853/pp-no-5-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/62305/PP%20NO.%205%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1983_1983-02-14
+  kind: asli
+  source: official
+  date: '1983-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_5_1983_1983-02-14.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 91bfd736e48de76ccb56b50c95c3381da37de1cd3c6dd5d18b2e2b231183da75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1983-02-14'
+tanggal_berlaku: '1983-02-14'
+lembaran_negara: 'LN. 1983/No. 5, TLN. No. 3247, LL DITJENPP : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 71853
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62305/PP%20NO.%205%20TH%201983.pdf
+    bpk_file_id: 62305
+    filename: PP NO. 5 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_5_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91bfd736e48de76ccb56b50c95c3381da37de1cd3c6dd5d18b2e2b231183da75
+    bytes: 51079
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

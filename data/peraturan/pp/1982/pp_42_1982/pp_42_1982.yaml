@@ -1,0 +1,57 @@
+id: pp_42_1982
+akn: /akn/id/act/pp/1982/42
+type: pp
+number: '42'
+year: 1982
+title: Peraturan Pemerintah Nomor 42 Tahun 1982 tentang Pembentukan Kecamatan Teluk
+  Segara Dan Kecamatan Gading Cempaka Di Kotamadya Daerah Tingkat II Bengkulu Dalam
+  Wilayah Propinsi Daerah Tingkat I Bengkulu
+tentang: Pembentukan Kecamatan Teluk Segara Dan Kecamatan Gading Cempaka Di Kotamadya
+  Daerah Tingkat II Bengkulu Dalam Wilayah Propinsi Daerah Tingkat I Bengkulu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65255/pp-no-42-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55555/PP%20NO%2042%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1982_1982-12-18
+  kind: asli
+  source: official
+  date: '1982-12-18'
+  date_basis: tanggal_penetapan
+  text: pp_42_1982_1982-12-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4c1c84a0b0c4c81b7061ae1cc41e9d3ae288d3ef6cac9da8847d1b1dd8d1b86
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1982-12-18'
+tanggal_berlaku: '1982-12-18'
+lembaran_negara: 'LN. 1982/ No. 69 , LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65255
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55555/PP%20NO%2042%20TH%201982.pdf
+    bpk_file_id: 55555
+    filename: PP NO 42 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_42_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f4c1c84a0b0c4c81b7061ae1cc41e9d3ae288d3ef6cac9da8847d1b1dd8d1b86
+    bytes: 26818
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

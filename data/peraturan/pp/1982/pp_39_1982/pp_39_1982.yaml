@@ -1,0 +1,55 @@
+id: pp_39_1982
+akn: /akn/id/act/pp/1982/39
+type: pp
+number: '39'
+year: 1982
+title: Peraturan Pemerintah Nomor 39 Tahun 1982 tentang Pemberian Bantuan Kepada Perguruan
+  Tinggi Swasta
+tentang: Pemberian Bantuan Kepada Perguruan Tinggi Swasta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65205/pp-no-39-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55501/PP%20NO%2039%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1982_1982-12-14
+  kind: asli
+  source: official
+  date: '1982-12-14'
+  date_basis: tanggal_penetapan
+  text: pp_39_1982_1982-12-14.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c13ce6efac0edb36d057e0954cf5c5d5e16d53ff27a61f8aba80f3eb68610a0d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1982-12-14'
+tanggal_berlaku: '1982-12-14'
+lembaran_negara: 'LN. 1982/ No. 66 , TLN No. 3238, LL Setkab : 6 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 65205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55501/PP%20NO%2039%20TH%201982.pdf
+    bpk_file_id: 55501
+    filename: PP NO 39 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_39_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c13ce6efac0edb36d057e0954cf5c5d5e16d53ff27a61f8aba80f3eb68610a0d
+    bytes: 41958
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

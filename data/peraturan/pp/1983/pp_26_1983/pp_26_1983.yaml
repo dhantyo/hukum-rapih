@@ -1,0 +1,67 @@
+id: pp_26_1983
+akn: /akn/id/act/pp/1983/26
+type: pp
+number: '26'
+year: 1983
+title: Peraturan Pemerintah Nomor 26 Tahun 1983 tentang Tarif Biaya Tera
+tentang: Tarif Biaya Tera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1983-07-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71883/pp-no-26-tahun-1983
+source_pdf_url: https://peraturan.bpk.go.id/Download/62335/PP%20NO.%2026%20TH%201983.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1983_1983-07-11
+  kind: asli
+  source: official
+  date: '1983-07-11'
+  date_basis: tanggal_penetapan
+  text: pp_26_1983_1983-07-11.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6fadfcf5fff7412b6a1e9d00a1826ceabddeb55024796a8c8aa38fad69b26568
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1983-07-11'
+tanggal_berlaku: '1983-07-11'
+lembaran_negara: 'LN. 1983/No. 35, TLN. No. 3257, LL DITJENPP : 7 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 71883
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62335/PP%20NO.%2026%20TH%201983.pdf
+    bpk_file_id: 62335
+    filename: PP NO. 26 TH 1983.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1983/pp_26_1983.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6fadfcf5fff7412b6a1e9d00a1826ceabddeb55024796a8c8aa38fad69b26568
+    bytes: 60484
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_16_1986
+      citation: PP No. 16 Tahun 1986
+      tentang: Perubahan Peraturan Pemerintah Nomor 26 Tahun 1983 tentang Tarif Biaya
+        Tera
+      url: https://peraturan.bpk.go.id/Details/71100/pp-no-16-tahun-1986
+      note: null
+    Mencabut:
+    - id: pp_27_1974
+      citation: PP No. 27 Tahun 1974
+      tentang: Tarip Uang Tera
+      url: https://peraturan.bpk.go.id/Details/67933/pp-no-27-tahun-1974
+      note: null
+uji_materi: null

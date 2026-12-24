@@ -1,0 +1,55 @@
+id: pp_45_1982
+akn: /akn/id/act/pp/1982/45
+type: pp
+number: '45'
+year: 1982
+title: Peraturan Pemerintah Nomor 45 Tahun 1982 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat Ii Probolinggo
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat Ii Probolinggo
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65260/pp-no-45-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55560/PP%20NO%2045%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1982_1982-12-21
+  kind: asli
+  source: official
+  date: '1982-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_45_1982_1982-12-21.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e837d20b2147e7260cb44a2b42a90e1a97aa1030e0d101f6b58b5681a651ca5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1982-12-21'
+tanggal_berlaku: '1982-12-21'
+lembaran_negara: 'LN. 1982/ No. 72 , TLN No. 3240, LL Setkab : 5HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65260
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55560/PP%20NO%2045%20TH%201982.pdf
+    bpk_file_id: 55560
+    filename: PP NO 45 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_45_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e837d20b2147e7260cb44a2b42a90e1a97aa1030e0d101f6b58b5681a651ca5
+    bytes: 35951
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
