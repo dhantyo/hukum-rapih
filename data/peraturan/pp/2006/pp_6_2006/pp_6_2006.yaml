@@ -1,0 +1,67 @@
+id: pp_6_2006
+akn: /akn/id/act/pp/2006/6
+type: pp
+number: '6'
+year: 2006
+title: Peraturan Pemerintah Nomor 6 Tahun 2006 tentang Pengelolaan Barang Milik Negara/Daerah
+tentang: Pengelolaan Barang Milik Negara/Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49027/pp-no-6-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38296/PP_no_6_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2006_2006-03-14
+  kind: asli
+  source: official
+  date: '2006-03-14'
+  date_basis: tanggal_penetapan
+  text: pp_6_2006_2006-03-14.txt
+  pasal_count: 86
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 606b35ce09ced5dbd219f709d93e6479415aa776de2d655444d1968eb9725c54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-03-14'
+tanggal_berlaku: '2006-03-14'
+lembaran_negara: 'LN. 2006 No. 20, TLN No. 4609 LL SETNEG : 52 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 49027
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38296/PP_no_6_th_2006.pdf
+    bpk_file_id: 38296
+    filename: PP_no_6_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_6_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 606b35ce09ced5dbd219f709d93e6479415aa776de2d655444d1968eb9725c54
+    bytes: 112036
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_2014
+      citation: PP No. 27 Tahun 2014
+      tentang: Pengelolaan Barang Milik Negara / Daerah
+      url: https://peraturan.bpk.go.id/Details/5464/pp-no-27-tahun-2014
+      note: null
+    Diubah dengan:
+    - id: pp_38_2008
+      citation: PP No. 38 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 2006 Tentang Pengelolaan
+        Barang Milik Negara Daerah
+      url: https://peraturan.bpk.go.id/Details/4852/pp-no-38-tahun-2008
+      note: null
+uji_materi: null

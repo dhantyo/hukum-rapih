@@ -1,0 +1,55 @@
+id: pp_49_2005
+akn: /akn/id/act/pp/2005/49
+type: pp
+number: '49'
+year: 2005
+title: Peraturan Pemerintah Nomor 49 Tahun 2005 tentang Pedoman Kegiatan Peliputan
+  Lembaga Penyiaran Asing
+tentang: Pedoman Kegiatan Peliputan Lembaga Penyiaran Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49669/pp-no-49-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38947/PP%20NO%2049%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2005_2005-11-16
+  kind: asli
+  source: official
+  date: '2005-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_49_2005_2005-11-16.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 937a9e2f5f70b52adce3af3449f471141ce7e8ddc50eb3ba926edace2c0f0876
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '2005-11-16'
+tanggal_berlaku: '2005-11-16'
+lembaran_negara: 'LN. 2005 No. 126, TLN No. 4565, LL SETNEG : 5 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 49669
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38947/PP%20NO%2049%20TH%202005.pdf
+    bpk_file_id: 38947
+    filename: PP NO 49 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_49_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 937a9e2f5f70b52adce3af3449f471141ce7e8ddc50eb3ba926edace2c0f0876
+    bytes: 52447
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

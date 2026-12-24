@@ -1,0 +1,60 @@
+id: pp_55_2005
+akn: /akn/id/act/pp/2005/55
+type: pp
+number: '55'
+year: 2005
+title: Peraturan Pemerintah Nomor 55 Tahun 2005 tentang Dana Perimbangan
+tentang: Dana Perimbangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49713/pp-no-55-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38991/PP%20NO%2055%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2005_2005-12-09
+  kind: asli
+  source: official
+  date: '2005-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_55_2005_2005-12-09.txt
+  pasal_count: 72
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f3f6909cfa6046afad0ce56d3c6eace0333ab138e0356e3bfc7c6b1cfbc54214
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2005-12-09'
+tanggal_berlaku: '2005-12-09'
+lembaran_negara: 'LN. 2005 No. 137, TLN No. 4575 LL SETNEG : 32 HLM'
+subjek: APBD - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49713
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38991/PP%20NO%2055%20TH%202005.pdf
+    bpk_file_id: 38991
+    filename: PP NO 55 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_55_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f3f6909cfa6046afad0ce56d3c6eace0333ab138e0356e3bfc7c6b1cfbc54214
+    bytes: 331417
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_2023
+      citation: PP No. 37 Tahun 2023
+      tentang: Pengelolaan Transfer ke Daerah
+      url: https://peraturan.bpk.go.id/Details/256399/pp-no-37-tahun-2023
+      note: null
+uji_materi: null

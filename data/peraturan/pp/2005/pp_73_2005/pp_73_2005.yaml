@@ -1,0 +1,60 @@
+id: pp_73_2005
+akn: /akn/id/act/pp/2005/73
+type: pp
+number: '73'
+year: 2005
+title: Peraturan Pemerintah Nomor 73 Tahun 2005 tentang Kelurahan
+tentang: Kelurahan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49854/pp-no-73-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39132/PP%20NO%2073%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_73_2005_2005-12-30.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e97eb7dbc762e712963d688b94875003a1c5493df2b5092412d3e198e538cdf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 159, TLN No. 4588, LL SETNEG : 15 HLM'
+subjek: DESA
+bpk:
+  id: 49854
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39132/PP%20NO%2073%20TH%202005.pdf
+    bpk_file_id: 39132
+    filename: PP NO 73 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_73_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e97eb7dbc762e712963d688b94875003a1c5493df2b5092412d3e198e538cdf
+    bytes: 142466
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_2018
+      citation: PP No. 17 Tahun 2018
+      tentang: Kecamatan
+      url: https://peraturan.bpk.go.id/Details/77921/pp-no-17-tahun-2018
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_76_2005
+akn: /akn/id/act/pp/2005/76
+type: pp
+number: '76'
+year: 2005
+title: Peraturan Pemerintah Nomor 76 Tahun 2005 tentang Tata Cara Penatausahaan, Pertanggungjawaban,
+  Dan Publikasi Informasi Atas Pengelolaan Surat Utang Negara
+tentang: Tata Cara Penatausahaan, Pertanggungjawaban, Dan Publikasi Informasi Atas
+  Pengelolaan Surat Utang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49863/pp-no-76-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39141/PP%20NO%2076%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_76_2005_2005-12-30.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80d3ac8ea3dd567f836bf0160d17805d18e3782f18e19407b5d77ea9c7674cfe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 162, TLN No. 4590, LL SETNEG : 8 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - PERS, POS, DAN PERIKLANAN - PIUTANG,
+  UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 49863
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39141/PP%20NO%2076%20TH%202005.pdf
+    bpk_file_id: 39141
+    filename: PP NO 76 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_76_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80d3ac8ea3dd567f836bf0160d17805d18e3782f18e19407b5d77ea9c7674cfe
+    bytes: 115177
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

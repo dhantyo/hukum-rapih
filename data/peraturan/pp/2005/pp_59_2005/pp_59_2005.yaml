@@ -1,0 +1,57 @@
+id: pp_59_2005
+akn: /akn/id/act/pp/2005/59
+type: pp
+number: '59'
+year: 2005
+title: Peraturan Pemerintah Nomor 59 Tahun 2005 tentang Penambahan Penyertaan Modal
+  Pemerintah Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT Merpati Nusantara Airlines
+tentang: Penambahan Penyertaan Modal Pemerintah Republik Indonesia Ke Dalam Modal
+  Saham Perusahaan Perseroan (Persero) PT Merpati Nusantara Airlines
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49740/pp-no-59-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39018/PP%20NO%2059%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2005_2005-12-12
+  kind: asli
+  source: official
+  date: '2005-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_59_2005_2005-12-12.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d407816ca8826fd7c793f9843be11ef549f73f389da27e121763bf0fa62ca5fb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '2005-12-12'
+tanggal_berlaku: '2005-12-12'
+lembaran_negara: 'LN. 2005 No. 141, LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 49740
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39018/PP%20NO%2059%20TH%202005.pdf
+    bpk_file_id: 39018
+    filename: PP NO 59 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_59_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d407816ca8826fd7c793f9843be11ef549f73f389da27e121763bf0fa62ca5fb
+    bytes: 54716
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

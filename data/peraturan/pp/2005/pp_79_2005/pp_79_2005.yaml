@@ -1,0 +1,61 @@
+id: pp_79_2005
+akn: /akn/id/act/pp/2005/79
+type: pp
+number: '79'
+year: 2005
+title: Peraturan Pemerintah Nomor 79 Tahun 2005 tentang Pedoman Pembinaan Dan Pengawasan
+  Penyelenggaraan Pemerintahan Daerah
+tentang: Pedoman Pembinaan Dan Pengawasan Penyelenggaraan Pemerintahan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49873/pp-no-79-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39151/PP%20NO%2079%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_79_2005_2005-12-30.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4891440245e216fcda306f0deb62e705e6d739f9157a3518b9c4572ac7b01eee
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 165, TLN No. 4593, LL SETNEG : 20 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49873
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39151/PP%20NO%2079%20TH%202005.pdf
+    bpk_file_id: 39151
+    filename: PP NO 79 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_79_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4891440245e216fcda306f0deb62e705e6d739f9157a3518b9c4572ac7b01eee
+    bytes: 160783
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_2017
+      citation: PP No. 12 Tahun 2017
+      tentang: Pembinaan dan Pengawasan Penyelenggaraan Pemerintahan Daerah
+      url: https://peraturan.bpk.go.id/Details/5832/pp-no-12-tahun-2017
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_39_2005
+akn: /akn/id/act/pp/2005/39
+type: pp
+number: '39'
+year: 2005
+title: Peraturan Pemerintah Nomor 39 Tahun 2005 tentang Penjaminan Simpanan Nasabah
+  Bank Berdasarkan Prinsip Syariah
+tentang: Penjaminan Simpanan Nasabah Bank Berdasarkan Prinsip Syariah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49502/pp-no-39-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38781/PP%20NO%2039%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2005_2005-10-12
+  kind: asli
+  source: official
+  date: '2005-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_39_2005_2005-10-12.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 583f89f4c3a98e409c3eb8ad1e1992358484506972b61e8aa045dbcf0bbd26b8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '2005-10-12'
+tanggal_berlaku: '2005-10-12'
+lembaran_negara: 'LN. 2005 No. 96, TLN No. 4542, LL SETNEG : 4 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 49502
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38781/PP%20NO%2039%20TH%202005.pdf
+    bpk_file_id: 38781
+    filename: PP NO 39 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_39_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 583f89f4c3a98e409c3eb8ad1e1992358484506972b61e8aa045dbcf0bbd26b8
+    bytes: 75003
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

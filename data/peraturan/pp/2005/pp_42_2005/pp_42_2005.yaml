@@ -1,0 +1,63 @@
+id: pp_42_2005
+akn: /akn/id/act/pp/2005/42
+type: pp
+number: '42'
+year: 2005
+title: Peraturan Pemerintah Nomor 42 Tahun 2005 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Arsip Nasional Republik Indonesia
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Arsip Nasional Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49635/pp-no-42-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38914/PP%20NO%2042%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2005_2005-10-25
+  kind: asli
+  source: official
+  date: '2005-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_42_2005_2005-10-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 76bab98175a6e2176ddbfe6c1b1b95e62ce1b4b9b21ff09345698e8a0a22f228
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '2005-10-25'
+tanggal_berlaku: '2005-10-25'
+lembaran_negara: 'LN. 2005 No. 114, TLN No. 4553 LL SETNEG : 4 HLM'
+subjek: ARSIP - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49635
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38914/PP%20NO%2042%20TH%202005.pdf
+    bpk_file_id: 38914
+    filename: PP NO 42 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_42_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76bab98175a6e2176ddbfe6c1b1b95e62ce1b4b9b21ff09345698e8a0a22f228
+    bytes: 192051
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_63_2014
+      citation: PP No. 63 Tahun 2014
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Arsip Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5504/pp-no-63-tahun-2014
+      note: null
+uji_materi: null

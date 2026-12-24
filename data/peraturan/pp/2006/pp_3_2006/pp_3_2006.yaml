@@ -1,0 +1,56 @@
+id: pp_3_2006
+akn: /akn/id/act/pp/2006/3
+type: pp
+number: '3'
+year: 2006
+title: Peraturan Pemerintah Nomor 3 Tahun 2006 tentang Pemindahan Ibukota Kabupaten
+  Kupang Dari Wilayah Kota Kupang Ke Wilayah Oelamasi Kabupaten Kupang
+tentang: Pemindahan Ibukota Kabupaten Kupang Dari Wilayah Kota Kupang Ke Wilayah Oelamasi
+  Kabupaten Kupang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-02-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49020/pp-no-3-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38289/PP_no_3_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2006_2006-02-03
+  kind: asli
+  source: official
+  date: '2006-02-03'
+  date_basis: tanggal_penetapan
+  text: pp_3_2006_2006-02-03.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be54660791d09c5dc8000230a347b25f38c822c63d88ea1c613276b6c237eb25
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-02-03'
+tanggal_berlaku: '2006-02-03'
+lembaran_negara: 'LN. 2006 No. 10, TLN No.4603, LL SETNEG : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38289/PP_no_3_th_2006.pdf
+    bpk_file_id: 38289
+    filename: PP_no_3_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_3_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be54660791d09c5dc8000230a347b25f38c822c63d88ea1c613276b6c237eb25
+    bytes: 12143
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

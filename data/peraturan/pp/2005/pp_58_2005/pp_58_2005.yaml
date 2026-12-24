@@ -1,0 +1,60 @@
+id: pp_58_2005
+akn: /akn/id/act/pp/2005/58
+type: pp
+number: '58'
+year: 2005
+title: Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah
+tentang: Pengelolaan Keuangan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49730/pp-no-58-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39008/PP%20NO%2058%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2005_2005-12-09
+  kind: asli
+  source: official
+  date: '2005-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_58_2005_2005-12-09.txt
+  pasal_count: 158
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58267e1b1deeda3d9b0ea29a42949455006995875bd99f9981a11d81d9c0ed6b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2005-12-09'
+tanggal_berlaku: '2005-12-09'
+lembaran_negara: 'LN. 2005 No. 140, TLN No. 4578 LL SETNEG : 69 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 49730
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39008/PP%20NO%2058%20TH%202005.pdf
+    bpk_file_id: 39008
+    filename: PP NO 58 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_58_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 58267e1b1deeda3d9b0ea29a42949455006995875bd99f9981a11d81d9c0ed6b
+    bytes: 287840
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_2019
+      citation: PP No. 12 Tahun 2019
+      tentang: Pengelolaan Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/103888/pp-no-12-tahun-2019
+      note: null
+uji_materi: null

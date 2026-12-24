@@ -1,0 +1,55 @@
+id: pp_4_2006
+akn: /akn/id/act/pp/2006/4
+type: pp
+number: '4'
+year: 2006
+title: Peraturan Pemerintah Nomor 4 Tahun 2006 tentang Penyelenggaraan Dan Kerja Sama
+  Pemulihan Korban Kekerasan Dalam Rumah Tangga
+tentang: Penyelenggaraan Dan Kerja Sama Pemulihan Korban Kekerasan Dalam Rumah Tangga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49024/pp-no-4-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38293/PP_no_4_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2006_2006-02-13
+  kind: asli
+  source: official
+  date: '2006-02-13'
+  date_basis: tanggal_penetapan
+  text: pp_4_2006_2006-02-13.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 080a79c9db01e4b91181bcc9b3609bb3a79bb8a0082599e8dd290cd389e1723b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2006-02-13'
+tanggal_berlaku: '2006-02-13'
+lembaran_negara: 'LN. 2006 No. 15, TLN No. 4604 LL SETNEG : 10 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 49024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38293/PP_no_4_th_2006.pdf
+    bpk_file_id: 38293
+    filename: PP_no_4_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_4_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 080a79c9db01e4b91181bcc9b3609bb3a79bb8a0082599e8dd290cd389e1723b
+    bytes: 22267
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

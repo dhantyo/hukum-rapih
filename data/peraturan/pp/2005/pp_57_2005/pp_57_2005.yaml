@@ -1,0 +1,60 @@
+id: pp_57_2005
+akn: /akn/id/act/pp/2005/57
+type: pp
+number: '57'
+year: 2005
+title: Peraturan Pemerintah Nomor 57 Tahun 2005 tentang Hibah Kepada Daerah
+tentang: Hibah Kepada Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49726/pp-no-57-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39004/PP%20NO%2057%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2005_2005-12-09
+  kind: asli
+  source: official
+  date: '2005-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_57_2005_2005-12-09.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ed04c5109b7cc269d4bd1210195eab0dc0cd1ee2623526f08fe1804fc040e83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2005-12-09'
+tanggal_berlaku: '2005-12-09'
+lembaran_negara: 'LN. 2005 No. 139, TLN No. 4577, LL SETNEG : 7 HLM'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 49726
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39004/PP%20NO%2057%20TH%202005.pdf
+    bpk_file_id: 39004
+    filename: PP NO 57 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_57_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ed04c5109b7cc269d4bd1210195eab0dc0cd1ee2623526f08fe1804fc040e83
+    bytes: 84122
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2012
+      citation: PP No. 2 Tahun 2012
+      tentang: Hibah Daerah
+      url: https://peraturan.bpk.go.id/Details/5214/pp-no-2-tahun-2012
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_54_2005
+akn: /akn/id/act/pp/2005/54
+type: pp
+number: '54'
+year: 2005
+title: Peraturan Pemerintah Nomor 54 Tahun 2005 tentang Pinjaman Daerah
+tentang: Pinjaman Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49704/pp-no-54-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38982/PP%20NO%2054%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2005_2005-12-09
+  kind: asli
+  source: official
+  date: '2005-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_54_2005_2005-12-09.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 04689dc0dac74edf928b95279bef6841bd928a61a7e03c0a5cece000992ab217
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2005-12-09'
+tanggal_berlaku: '2005-12-09'
+lembaran_negara: 'LN. 2005 No. 136, TLN No. 4574 LL SETNEG : 18 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49704
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38982/PP%20NO%2054%20TH%202005.pdf
+    bpk_file_id: 38982
+    filename: PP NO 54 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_54_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04689dc0dac74edf928b95279bef6841bd928a61a7e03c0a5cece000992ab217
+    bytes: 199026
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2011
+      citation: PP No. 30 Tahun 2011
+      tentang: Pinjaman Daerah
+      url: https://peraturan.bpk.go.id/Details/5160/pp-no-30-tahun-2011
+      note: null
+uji_materi: null

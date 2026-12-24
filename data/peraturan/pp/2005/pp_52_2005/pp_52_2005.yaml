@@ -1,0 +1,63 @@
+id: pp_52_2005
+akn: /akn/id/act/pp/2005/52
+type: pp
+number: '52'
+year: 2005
+title: Peraturan Pemerintah Nomor 52 Tahun 2005 tentang Penyelenggaraan Penyiaran
+  Lembaga Penyiaran Berlangganan
+tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Berlangganan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49688/pp-no-52-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38966/PP%20NO%2052%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2005_2005-11-16
+  kind: asli
+  source: official
+  date: '2005-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_52_2005_2005-11-16.txt
+  pasal_count: 68
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54fd58a821e2cc9f0dc377ac426c50ec45252da109ff5745457367bb1b17d3fb
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '2005-11-16'
+tanggal_berlaku: '2005-11-16'
+lembaran_negara: 'LN. 2005 No. 129, TLN No. 4568 LL SETNEG : 28 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 49688
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38966/PP%20NO%2052%20TH%202005.pdf
+    bpk_file_id: 38966
+    filename: PP NO 52 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_52_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54fd58a821e2cc9f0dc377ac426c50ec45252da109ff5745457367bb1b17d3fb
+    bytes: 171944
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_46_2021
+      citation: PP No. 46 Tahun 2021
+      tentang: Pos, Telekomunikasi, dan Penyiaran
+      url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_56_2005
+akn: /akn/id/act/pp/2005/56
+type: pp
+number: '56'
+year: 2005
+title: Peraturan Pemerintah Nomor 56 Tahun 2005 tentang Sistem Informasi Keuangan
+  Daerah
+tentang: Sistem Informasi Keuangan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49722/pp-no-56-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39000/PP%20NO%2056%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2005_2005-12-09
+  kind: asli
+  source: official
+  date: '2005-12-09'
+  date_basis: tanggal_penetapan
+  text: pp_56_2005_2005-12-09.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 245db6215e2b80d1f6684f63e99ad39498d8d200289ce5ef058c99e1cbaeac15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2005-12-09'
+tanggal_berlaku: '2005-12-09'
+lembaran_negara: 'LN. 2005 No. 138, TLN No. 4576, LL SETNEG : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 49722
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39000/PP%20NO%2056%20TH%202005.pdf
+    bpk_file_id: 39000
+    filename: PP NO 56 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_56_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 245db6215e2b80d1f6684f63e99ad39498d8d200289ce5ef058c99e1cbaeac15
+    bytes: 135746
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_2024
+      citation: PP No. 1 Tahun 2024
+      tentang: Harmonisasi Kebijakan Fiskal Nasional
+      url: https://peraturan.bpk.go.id/Details/274666/pp-no-1-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: pp_65_2010
+      citation: PP No. 65 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 56 Tahun 2005 Tentang Sistem
+        Informasi Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/5089/pp-no-65-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_72_2005
+akn: /akn/id/act/pp/2005/72
+type: pp
+number: '72'
+year: 2005
+title: Peraturan Pemerintah Nomor 72 Tahun 2005 tentang Desa
+tentang: Desa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49852/pp-no-72-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39130/PP%20NO%2072%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_72_2005_2005-12-30.txt
+  pasal_count: 107
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f53847c969ce95941360f20df8f3a5a05d1e5681a575fe669820776bc8fcf5eb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 158, TLN No. 4587, LL SETNEG : 45 HLM'
+subjek: DESA
+bpk:
+  id: 49852
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39130/PP%20NO%2072%20TH%202005.pdf
+    bpk_file_id: 39130
+    filename: PP NO 72 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_72_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f53847c969ce95941360f20df8f3a5a05d1e5681a575fe669820776bc8fcf5eb
+    bytes: 323184
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_43_2014
+      citation: PP No. 43 Tahun 2014
+      tentang: Peraturan Pelaksanaan Undang-undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/5482/pp-no-43-tahun-2014
+      note: null
+uji_materi: null

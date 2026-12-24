@@ -1,0 +1,61 @@
+id: pp_50_2005
+akn: /akn/id/act/pp/2005/50
+type: pp
+number: '50'
+year: 2005
+title: Peraturan Pemerintah Nomor 50 Tahun 2005 tentang Penyelenggaraan Penyiaran
+  Lembaga Penyiaran Swasta
+tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Swasta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49674/pp-no-50-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38952/PP%20NO%2050%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2005_2005-11-16
+  kind: asli
+  source: official
+  date: '2005-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_50_2005_2005-11-16.txt
+  pasal_count: 73
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe8a51bc89befcaf3577bb4186a3a9e389655eda122dbb3088e501ff30c98a16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2005-11-16'
+tanggal_berlaku: '2005-11-16'
+lembaran_negara: 'LN. 2005 No. 127, TLN No. 4566 LL SETNEG : 38 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 49674
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38952/PP%20NO%2050%20TH%202005.pdf
+    bpk_file_id: 38952
+    filename: PP NO 50 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_50_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe8a51bc89befcaf3577bb4186a3a9e389655eda122dbb3088e501ff30c98a16
+    bytes: 261743
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_46_2021
+      citation: PP No. 46 Tahun 2021
+      tentang: Pos, Telekomunikasi, dan Penyiaran
+      url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+      note: null
+uji_materi: null

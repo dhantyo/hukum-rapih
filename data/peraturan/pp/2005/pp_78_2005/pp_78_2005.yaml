@@ -1,0 +1,70 @@
+id: pp_78_2005
+akn: /akn/id/act/pp/2005/78
+type: pp
+number: '78'
+year: 2005
+title: Peraturan Pemerintah Nomor 78 Tahun 2005 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga Administrasi Negara
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Lembaga Administrasi Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49869/pp-no-78-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39147/PP%20NO%2078%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_78_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_78_2005_2005-12-30.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a95bbea9fc92e1ab8841dca462c2a3f44a4e481a966e300c45455e4eefe2b34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 164 TLN No.4592, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39147/PP%20NO%2078%20TH%202005.pdf
+    bpk_file_id: 39147
+    filename: PP NO 78 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_78_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a95bbea9fc92e1ab8841dca462c2a3f44a4e481a966e300c45455e4eefe2b34
+    bytes: 208086
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_73_2009
+      citation: PP No. 73 Tahun 2009
+      tentang: Jenis Dan Taif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/4999/pp-no-73-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_32_2002
+      citation: PP No. 32 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+        Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/52435/pp-no-32-tahun-2002
+      note: null
+uji_materi: null

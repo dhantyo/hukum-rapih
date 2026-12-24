@@ -1,0 +1,56 @@
+id: pp_43_2005
+akn: /akn/id/act/pp/2005/43
+type: pp
+number: '43'
+year: 2005
+title: Peraturan Pemerintah Nomor 43 Tahun 2005 tentang Penggabungan, Peleburan, Pengambilalihan,
+  dan Perubahan Bentuk Badan Hukum Badan Usaha Milik Negara
+tentang: Penggabungan, Peleburan, Pengambilalihan, dan Perubahan Bentuk Badan Hukum
+  Badan Usaha Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49638/pp-no-43-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38917/PP%20NO%2043%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2005_2005-10-25
+  kind: asli
+  source: official
+  date: '2005-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_43_2005_2005-10-25.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 678db15a703acf98d8376b816f485ff0f0ae7b02511286b8e52550996b7f51cc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2005-10-25'
+tanggal_berlaku: '2005-10-25'
+lembaran_negara: 'LN. 2005 No. 115, TLN No. 4554, LL SETNEG : 21 HLM'
+subjek: BUMN
+bpk:
+  id: 49638
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38917/PP%20NO%2043%20TH%202005.pdf
+    bpk_file_id: 38917
+    filename: PP NO 43 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_43_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 678db15a703acf98d8376b816f485ff0f0ae7b02511286b8e52550996b7f51cc
+    bytes: 159609
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

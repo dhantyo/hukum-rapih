@@ -1,0 +1,70 @@
+id: pp_7_2006
+akn: /akn/id/act/pp/2006/7
+type: pp
+number: '7'
+year: 2006
+title: Peraturan Pemerintah Nomor 7 Tahun 2006 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kesehatan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Departemen Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49028/pp-no-7-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38297/PP_no_7_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2006_2006-04-03
+  kind: asli
+  source: official
+  date: '2006-04-03'
+  date_basis: tanggal_penetapan
+  text: pp_7_2006_2006-04-03.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b03acb2b24f98b037497cb6d0aa8af4c36bbd84dd88cd1c573d13ea9bc0124c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-04-03'
+tanggal_berlaku: '2006-04-03'
+lembaran_negara: 'LN. 2006 No. 24, TLN No. 4613 LL SETNEG : 4 HLM'
+subjek: KESEHATAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49028
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38297/PP_no_7_th_2006.pdf
+    bpk_file_id: 38297
+    filename: PP_no_7_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_7_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b03acb2b24f98b037497cb6d0aa8af4c36bbd84dd88cd1c573d13ea9bc0124c1
+    bytes: 9206
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2009
+      citation: PP No. 13 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Departemen Kesehatan
+      url: https://peraturan.bpk.go.id/Details/4926/pp-no-13-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_43_2001
+      citation: PP No. 43 Tahun 2001
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kesehatan Dan Kesejahteraan Sosial
+      url: https://peraturan.bpk.go.id/Details/52847/pp-no-43-tahun-2001
+      note: null
+uji_materi: null

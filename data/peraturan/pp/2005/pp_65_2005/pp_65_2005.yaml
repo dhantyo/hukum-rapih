@@ -1,0 +1,61 @@
+id: pp_65_2005
+akn: /akn/id/act/pp/2005/65
+type: pp
+number: '65'
+year: 2005
+title: Peraturan Pemerintah Nomor 65 Tahun 2005 tentang Pedoman Penyusunan Dan Penerapan
+  Standar Pelayanan Minimal
+tentang: Pedoman Penyusunan Dan Penerapan Standar Pelayanan Minimal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49844/pp-no-65-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39122/PP%20NO%2065%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2005_2005-12-28
+  kind: asli
+  source: official
+  date: '2005-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_65_2005_2005-12-28.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e913c105c45de20781c1f5b7a63dd0df817014e1e0a9c158b7388f7d450b4bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2005-12-28'
+tanggal_berlaku: '2005-12-28'
+lembaran_negara: 'LN. 2005 No. 150, TLN No. 4585, LL SETNEG : 11 HLM'
+subjek: PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 49844
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39122/PP%20NO%2065%20TH%202005.pdf
+    bpk_file_id: 39122
+    filename: PP NO 65 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_65_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e913c105c45de20781c1f5b7a63dd0df817014e1e0a9c158b7388f7d450b4bd
+    bytes: 111144
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2018
+      citation: PP No. 2 Tahun 2018
+      tentang: Standar Pelayanan Minimal
+      url: https://peraturan.bpk.go.id/Details/67029/pp-no-2-tahun-2018
+      note: null
+uji_materi: null

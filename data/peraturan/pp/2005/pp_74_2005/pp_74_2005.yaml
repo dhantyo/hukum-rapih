@@ -1,0 +1,55 @@
+id: pp_74_2005
+akn: /akn/id/act/pp/2005/74
+type: pp
+number: '74'
+year: 2005
+title: Peraturan Pemerintah Nomor 74 Tahun 2005 tentang Perubahan Nama Kabupaten Polewali
+  Mamasa Menjadi Kabupaten Polewali Mandar
+tentang: Perubahan Nama Kabupaten Polewali Mamasa Menjadi Kabupaten Polewali Mandar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49856/pp-no-74-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39134/PP%20NO%2074%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2005_2005-12-30
+  kind: asli
+  source: official
+  date: '2005-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_74_2005_2005-12-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7595b0f6ec89188356fa09695c20b722484866ccc4cc5127d2120840938062f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '2005-12-30'
+tanggal_berlaku: '2005-12-30'
+lembaran_negara: 'LN. 2005 No. 160, LL SETNEG : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49856
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39134/PP%20NO%2074%20TH%202005.pdf
+    bpk_file_id: 39134
+    filename: PP NO 74 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_74_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7595b0f6ec89188356fa09695c20b722484866ccc4cc5127d2120840938062f
+    bytes: 64338
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

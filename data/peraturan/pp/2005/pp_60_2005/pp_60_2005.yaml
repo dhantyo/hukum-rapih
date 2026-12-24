@@ -1,0 +1,57 @@
+id: pp_60_2005
+akn: /akn/id/act/pp/2005/60
+type: pp
+number: '60'
+year: 2005
+title: Peraturan Pemerintah Nomor 60 Tahun 2005 tentang Penambahan Penyertaan Modal
+  Pemerintah Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT Kertas Kraft Aceh
+tentang: Penambahan Penyertaan Modal Pemerintah Republik Indonesia Ke Dalam Modal
+  Saham Perusahaan Perseroan (Persero) PT Kertas Kraft Aceh
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49743/pp-no-60-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39021/PP%20NO%2060%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2005_2005-12-12
+  kind: asli
+  source: official
+  date: '2005-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_60_2005_2005-12-12.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c89d65b4bb204989016407fa09c530e68bfed3614423efe8ee95c265bcc8e0e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '2005-12-12'
+tanggal_berlaku: '2005-12-12'
+lembaran_negara: 'LN. 2005 No. 142, LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 49743
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39021/PP%20NO%2060%20TH%202005.pdf
+    bpk_file_id: 39021
+    filename: PP NO 60 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_60_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c89d65b4bb204989016407fa09c530e68bfed3614423efe8ee95c265bcc8e0e
+    bytes: 57405
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

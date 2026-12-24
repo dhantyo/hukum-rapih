@@ -1,0 +1,63 @@
+id: pp_62_2005
+akn: /akn/id/act/pp/2005/62
+type: pp
+number: '62'
+year: 2005
+title: Peraturan Pemerintah Nomor 62 Tahun 2005 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pusat Statistik
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49842/pp-no-62-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/39120/PP%20NO%2062%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2005_2005-12-12
+  kind: asli
+  source: official
+  date: '2005-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_62_2005_2005-12-12.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9e32f30f942135f0899df954eab9eb6486d917ad5e4635e6b06388c344e14f7c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2005-12-12'
+tanggal_berlaku: '2005-12-12'
+lembaran_negara: 'LN. 2005 No. 144, TLN No. 4579, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49842
+  files:
+  - url: https://peraturan.bpk.go.id/Download/39120/PP%20NO%2062%20TH%202005.pdf
+    bpk_file_id: 39120
+    filename: PP NO 62 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_62_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9e32f30f942135f0899df954eab9eb6486d917ad5e4635e6b06388c344e14f7c
+    bytes: 358785
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_54_2009
+      citation: PP No. 54 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/4979/pp-no-54-tahun-2009
+      note: null
+uji_materi: null

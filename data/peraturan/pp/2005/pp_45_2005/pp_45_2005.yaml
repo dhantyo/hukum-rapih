@@ -1,0 +1,64 @@
+id: pp_45_2005
+akn: /akn/id/act/pp/2005/45
+type: pp
+number: '45'
+year: 2005
+title: Peraturan Pemerintah Nomor 45 Tahun 2005 tentang Pendirian, Pengurusan, Pengawasan,
+  dan Pembubaran Badan Usaha Milik Negara
+tentang: Pendirian, Pengurusan, Pengawasan, dan Pembubaran Badan Usaha Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49657/pp-no-45-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38935/PP%20NO%2045%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2005_2005-10-25
+  kind: asli
+  source: official
+  date: '2005-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_45_2005_2005-10-25.txt
+  pasal_count: 105
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5bbb51d92dd3eb15105ba287567fcd5571ae264de38cc7c5446e85b14038abdc
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 2
+    word_coverage: 0.9997
+tanggal_pengundangan: '2005-10-25'
+tanggal_berlaku: '2005-10-25'
+lembaran_negara: 'LN. 2005/No. 117, TLN No.4556, LL SETNEG : 45 HLM'
+subjek: BUMN
+bpk:
+  id: 49657
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38935/PP%20NO%2045%20TH%202005.pdf
+    bpk_file_id: 38935
+    filename: PP NO 45 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_45_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5bbb51d92dd3eb15105ba287567fcd5571ae264de38cc7c5446e85b14038abdc
+    bytes: 309018
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_2022
+      citation: PP No. 23 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 45 Tahun 2005 tentang Pendirian,
+        Pengurusan, Pengawasan, dan Pembubaran Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/211963/pp-no-23-tahun-2022
+      note: null
+uji_materi: null
