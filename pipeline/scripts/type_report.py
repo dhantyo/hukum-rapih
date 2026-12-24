@@ -24,10 +24,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
 
 from hukum_rapih.akn.bluebell import to_bluebell
-from hukum_rapih.checks import CHECKS, run_checks, words
+from hukum_rapih.checks import CHECKS, read_words, run_checks
 from hukum_rapih.pdf.extract import clean_lines
 from hukum_rapih.pdf.structure import parse_files
-from hukum_rapih.pdf.tables import printed
 from hukum_rapih.textstore import lines_of
 
 STORE = HERE.parent.parent / "data" / "sources" / "text"
@@ -57,7 +56,7 @@ def measure(item: tuple[str, list[Path]]) -> dict:
         text = to_bluebell(doc)
         lines = [line for file in cleaned for line in file]
         checks = run_checks({"id": reg, "akn": f"/akn/id/act/{jenis}/{year}/{number}"}, text,
-                            words("\n".join(map(printed, lines))))
+                            read_words(lines, doc.left_out))
     except Exception as e:  # noqa: BLE001 - one that breaks the parser is a row of the report
         return row | {"error": f"{type(e).__name__}: {e}"[:200]}
     return row | {"pasal": doc.pasal_count, "failed": checks.failed, "coverage": checks.word_coverage}
@@ -94,7 +93,7 @@ def write_tsv(rows: list[dict], out: Path) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("jenis", choices=["pp", "perpres"])
+    ap.add_argument("jenis", choices=["uu", "perppu", "pp", "perpres"])
     ap.add_argument("--out", type=Path, help="write one row per regulation (TSV)")
     ap.add_argument("--sample", type=int, help="measure N regulations picked at random (seed 0)")
     args = ap.parse_args()
