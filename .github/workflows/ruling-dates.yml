@@ -27,6 +27,7 @@ permissions:
 concurrency:
   group: import-peraturan # never together with other jobs that write data/
   cancel-in-progress: false
+  queue: max # wait in line; the default keeps one waiting run and cancels the rest
 
 jobs:
   rulings:

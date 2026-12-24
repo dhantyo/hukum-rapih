@@ -83,7 +83,8 @@ jobs:
       - name: Lint workflows with actionlint
         run: |
           bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.7/scripts/download-actionlint.bash) 1.7.7
-          ./actionlint -color -shellcheck= -verbose
+          # actionlint (up to 1.7.12) does not know `queue`, which GitHub documents for concurrency
+          ./actionlint -color -shellcheck= -verbose -ignore 'unexpected key "queue" for "concurrency" section'
 
   no-pdfs:
     runs-on: ubuntu-latest
