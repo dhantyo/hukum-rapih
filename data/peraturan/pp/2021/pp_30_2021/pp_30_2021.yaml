@@ -1,0 +1,83 @@
+id: pp_30_2021
+akn: /akn/id/act/pp/2021/30
+type: pp
+number: '30'
+year: 2021
+title: Peraturan Pemerintah Nomor 30 Tahun 2021 tentang Penyelenggaraan Bidang Lalu
+  Lintas dan Angkutan Jalan
+tentang: Penyelenggaraan Bidang Lalu Lintas dan Angkutan Jalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161874/pp-no-30-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154551/PP%20Nomor%2030%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_30_2021_2021-02-02.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3232a2918d7c0e5df21d0e9cc217b1bb7dd888482ba8dc5008db185f713afcee
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.40, TLN No.6642, jdih.setkab.go.id : 43 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - TRANSPORTASI DARAT
+  / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK - LALU LINTAS, JALAN - CIPTA KERJA
+bpk:
+  id: 161874
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154551/PP%20Nomor%2030%20Tahun%202021.pdf
+    bpk_file_id: 154551
+    filename: PP Nomor 30 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_30_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3232a2918d7c0e5df21d0e9cc217b1bb7dd888482ba8dc5008db185f713afcee
+    bytes: 2341236
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_74_2014
+      citation: PP No. 74 Tahun 2014
+      tentang: Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/5516/pp-no-74-tahun-2014
+      note: null
+    - id: pp_79_2013
+      citation: PP No. 79 Tahun 2013
+      tentang: Jaringan Lalu Lintas Dan Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/5414/pp-no-79-tahun-2013
+      note: null
+    - id: pp_55_2012
+      citation: PP No. 55 Tahun 2012
+      tentang: Kendaraan
+      url: https://peraturan.bpk.go.id/Details/5268/pp-no-55-tahun-2012
+      note: null
+    - id: pp_32_2011
+      citation: PP No. 32 Tahun 2011
+      tentang: Manajemen Dan Rekayasa Analisis Dampak Serta Manajemen Kebutuhan Lalu
+        Lintas
+      url: https://peraturan.bpk.go.id/Details/5162/pp-no-32-tahun-2011
+      note: null
+uji_materi: null

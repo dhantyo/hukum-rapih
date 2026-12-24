@@ -1,0 +1,62 @@
+id: pp_77_2021
+akn: /akn/id/act/pp/2021/77
+type: pp
+number: '77'
+year: 2021
+title: Peraturan Pemerintah Nomor 77 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Hutama Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Hutama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/174707/pp-no-77-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/167936/PP%20Nomor%2077%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2021_2021-08-03
+  kind: asli
+  source: official
+  date: '2021-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_77_2021_2021-08-03.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e4589ed5162a43b327b7d9b980a9cd9c11047110ef827e582b57033fb301a37
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0069
+tanggal_pengundangan: '2021-08-03'
+tanggal_berlaku: '2021-08-03'
+lembaran_negara: 'LN.2021/No.168, jdih.setneg.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 174707
+  files:
+  - url: https://peraturan.bpk.go.id/Download/167936/PP%20Nomor%2077%20Tahun%202021.pdf
+    bpk_file_id: 167936
+    filename: PP Nomor 77 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_77_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e4589ed5162a43b327b7d9b980a9cd9c11047110ef827e582b57033fb301a37
+    bytes: 270926
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

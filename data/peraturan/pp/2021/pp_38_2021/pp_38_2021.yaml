@@ -1,0 +1,61 @@
+id: pp_38_2021
+akn: /akn/id/act/pp/2021/38
+type: pp
+number: '38'
+year: 2021
+title: Peraturan Pemerintah Nomor 38 Tahun 2021 tentang Rekening Penampungan Biaya
+  Perjalanan Ibadah Umrah
+tentang: Rekening Penampungan Biaya Perjalanan Ibadah Umrah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161922/pp-no-38-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154600/PP%20Nomor%2038%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_38_2021_2021-02-02.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bde3a0e70cd55ced9a8d11269d633e6e30a2c9dc43d7ea98c0a0270c04897ce8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 47
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0378
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.48, TLN No.6650, jdih.setkab.go.id : 7 hlm.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PERLINDUNGAN KONSUMEN - CIPTA
+  KERJA
+bpk:
+  id: 161922
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154600/PP%20Nomor%2038%20Tahun%202021.pdf
+    bpk_file_id: 154600
+    filename: PP Nomor 38 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_38_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bde3a0e70cd55ced9a8d11269d633e6e30a2c9dc43d7ea98c0a0270c04897ce8
+    bytes: 362943
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

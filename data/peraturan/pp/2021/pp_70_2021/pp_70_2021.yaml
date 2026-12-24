@@ -1,0 +1,68 @@
+id: pp_70_2021
+akn: /akn/id/act/pp/2021/70
+type: pp
+number: '70'
+year: 2021
+title: Peraturan Pemerintah Nomor 70 Tahun 2021 tentang Penyerahan Barang Kena Pajak
+  Tertentu yang Bersifat Strategis yang Tidak Dipungut Pajak Pertambahan Nilai
+tentang: Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang Tidak
+  Dipungut Pajak Pertambahan Nilai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/172035/pp-no-70-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/165203/PP%20Nomor%2070%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2021_2021-06-28
+  kind: asli
+  source: official
+  date: '2021-06-28'
+  date_basis: tanggal_penetapan
+  text: pp_70_2021_2021-06-28.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 83c9e992f4f29ed0ad13b5cdbe78e48be0cec003a75fec9cd1a567b6a41ce513
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-06-28'
+tanggal_berlaku: '2021-07-28'
+lembaran_negara: 'LN.2021/No.141, TLN No.6688, jdih.setkab.go.id : 5 hlm.'
+subjek: PERPAJAKAN
+bpk:
+  id: 172035
+  files:
+  - url: https://peraturan.bpk.go.id/Download/165203/PP%20Nomor%2070%20Tahun%202021.pdf
+    bpk_file_id: 165203
+    filename: PP Nomor 70 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_70_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 83c9e992f4f29ed0ad13b5cdbe78e48be0cec003a75fec9cd1a567b6a41ce513
+    bytes: 453461
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_106_2015
+      citation: PP No. 106 Tahun 2015
+      tentang: Penyerahan Barang Kena Pajak Tertentu Yang Bersifat Strategis Yang
+        Tidak Dipungut Pajak Pertambahan Nilai
+      url: https://peraturan.bpk.go.id/Details/5685/pp-no-106-tahun-2015
+      note: null
+uji_materi: null

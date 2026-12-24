@@ -1,0 +1,81 @@
+id: pp_27_2021
+akn: /akn/id/act/pp/2021/27
+type: pp
+number: '27'
+year: 2021
+title: Peraturan Pemerintah Nomor 27 Tahun 2021 tentang Penyelenggaraan Bidang Kelautan
+  dan Perikanan
+tentang: Penyelenggaraan Bidang Kelautan dan Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161858/pp-no-27-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154534/PP%20Nomor%2027%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_27_2021_2021-02-02.txt
+  pasal_count: 298
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 51f9c3286613a15584579f47a3d3219f82ce0c5f847ccaa0aabb8a5e7ae21be3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 407
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0092
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.37, TLN No.6639, jdih.setkab.go.id : 215 hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PENANAMAN MODAL DAN INVESTASI - PERIKANAN
+  DAN KELAUTAN - PERIZINAN, PELAYANAN PUBLIK - CIPTA KERJA
+bpk:
+  id: 161858
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154534/PP%20Nomor%2027%20Tahun%202021.pdf
+    bpk_file_id: 154534
+    filename: PP Nomor 27 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_27_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 51f9c3286613a15584579f47a3d3219f82ce0c5f847ccaa0aabb8a5e7ae21be3
+    bytes: 12209645
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_11_2023
+      citation: PP No. 11 Tahun 2023
+      tentang: Penangkapan Ikan Terukur
+      url: https://peraturan.bpk.go.id/Details/244907/pp-no-11-tahun-2023
+      note: Pasal 49 ayat (1) Peraturan Pemerintah Nomor 27 Tahun 2021 tentang Penyelenggaraan
+        Bidang Kelautan dan Perikan, dicabut dan dinyatakan tidak berlaku.
+    Mencabut:
+    - id: pp_6_2020
+      citation: PP No. 6 Tahun 2020
+      tentang: Bangunan dan Instalasi di Laut
+      url: https://peraturan.bpk.go.id/Details/131846/pp-no-6-tahun-2020
+      note: null
+    Mengubah:
+    - id: pp_57_2015
+      citation: PP No. 57 Tahun 2015
+      tentang: Sistem Jaminan Mutu Dan Keamanan Hasil Perikanan Serta Peningkatan
+        Nilai Tambah Produk Hasil Perikanan
+      url: https://peraturan.bpk.go.id/Details/5631/pp-no-57-tahun-2015
+      note: null
+uji_materi: null

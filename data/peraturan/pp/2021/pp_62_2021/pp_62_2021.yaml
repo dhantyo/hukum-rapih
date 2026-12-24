@@ -1,0 +1,83 @@
+id: pp_62_2021
+akn: /akn/id/act/pp/2021/62
+type: pp
+number: '62'
+year: 2021
+title: Peraturan Pemerintah Nomor 62 Tahun 2021 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Ilmu Pengetahuan Indonesia
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Lembaga Ilmu Pengetahuan Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-04-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/165947/pp-no-62-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/158854/PP%20Nomor%2062%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2021_2021-04-19
+  kind: asli
+  source: official
+  date: '2021-04-19'
+  date_basis: tanggal_penetapan
+  text: pp_62_2021_2021-04-19.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15500022b92298c5a3bff17922cffc9c641a0337ae50ffcd4f4de4e10e66003b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2021-04-20'
+tanggal_berlaku: '2021-05-20'
+lembaran_negara: 'LN.2021/No.102, TLN No.6681, jdih.setkab.go.id : 6 hlm.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 165947
+  files:
+  - url: https://peraturan.bpk.go.id/Download/158854/PP%20Nomor%2062%20Tahun%202021.pdf
+    bpk_file_id: 158854
+    filename: PP Nomor 62 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_62_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15500022b92298c5a3bff17922cffc9c641a0337ae50ffcd4f4de4e10e66003b
+    bytes: 435407
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/158855/PP%20Nomor%2062%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 158855
+    filename: PP Nomor 62 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_62_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 47115f427148430678e163dda3a1058d916633cf492cf93fc63af2840317b5d7
+    bytes: 404518
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2026
+      citation: PP No. 13 Tahun 2026
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/349363/pp-no-13-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_32_2016
+      citation: PP No. 32 Tahun 2016
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Lembaga Ilmu Pengetahuan Indonesia
+      url: https://peraturan.bpk.go.id/Details/5753/pp-no-32-tahun-2016
+      note: null
+uji_materi: null

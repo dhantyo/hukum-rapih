@@ -1,0 +1,77 @@
+id: pp_66_2021
+akn: /akn/id/act/pp/2021/66
+type: pp
+number: '66'
+year: 2021
+title: Peraturan Pemerintah Nomor 66 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Biro Klasifikasi Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Biro Klasifikasi Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/166869/pp-no-66-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/159796/PP%20Nomor%2066%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2021_2021-05-04
+  kind: asli
+  source: official
+  date: '2021-05-04'
+  date_basis: tanggal_penetapan
+  text: pp_66_2021_2021-05-04.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a34d5138a1be2956461b289b26939db50b0861f09b3ba185d98f8fe800c78f13
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2021-05-05'
+tanggal_berlaku: '2021-05-05'
+lembaran_negara: 'LN.2021/No.111, jdih.setkab.go.id : 5 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 166869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/159796/PP%20Nomor%2066%20Tahun%202021.pdf
+    bpk_file_id: 159796
+    filename: PP Nomor 66 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_66_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a34d5138a1be2956461b289b26939db50b0861f09b3ba185d98f8fe800c78f13
+    bytes: 410830
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_45_1991
+      citation: PP No. 45 Tahun 1991
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perseroan
+        Terbatas Dalam Bidang Jasa Pemeriksaan Pra-Pengapalan Impor Indonesia Di Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/58197/pp-no-45-tahun-1991
+      note: null
+    - id: null
+      citation: Surat Keputusan Menteri Perekonomian Nomor 11.460a/M tanggal 20 September
+        1956 tentang Pendirian sebuah mixed-enterprise berbentuk Perseroan Terbatas
+        dengan nama "Superintending Company of Indonesia Ltd"
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

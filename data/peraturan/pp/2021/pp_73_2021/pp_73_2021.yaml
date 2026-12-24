@@ -1,0 +1,75 @@
+id: pp_73_2021
+akn: /akn/id/act/pp/2021/73
+type: pp
+number: '73'
+year: 2021
+title: Peraturan Pemerintah Nomor 73 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Bank Rakyat Indonesia Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Bank Rakyat Indonesia Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/171110/pp-no-73-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/164273/PP%20Nomor%2073%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2021_2021-07-02
+  kind: asli
+  source: official
+  date: '2021-07-02'
+  date_basis: tanggal_penetapan
+  text: pp_73_2021_2021-07-02.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bea49234580c5bb639c9d88eca72a45235c9c5f54a4f0432dabfba8d75b47628
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2021-07-02'
+tanggal_berlaku: '2021-07-02'
+lembaran_negara: 'LN.2021/No.149, jdih.setkab.go.id : 6 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 171110
+  files:
+  - url: https://peraturan.bpk.go.id/Download/164273/PP%20Nomor%2073%20Tahun%202021.pdf
+    bpk_file_id: 164273
+    filename: PP Nomor 73 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_73_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bea49234580c5bb639c9d88eca72a45235c9c5f54a4f0432dabfba8d75b47628
+    bytes: 327703
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_51_2011
+      citation: PP No. 51 Tahun 2011
+      tentang: Perubahan Bentuk Badan Hukum Perusahaan Umum Perum Pegadaian Menjadi
+        Perusahaan Perseroan Persero
+      url: https://peraturan.bpk.go.id/Details/5184/pp-no-51-tahun-2011
+      note: null
+    - id: pp_38_1999
+      citation: PP No. 38 Tahun 1999
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Dalam Rangka Pengembangan Koperasi, Usaha Kecil Dan Menengah
+      url: https://peraturan.bpk.go.id/Details/54324/pp-no-38-tahun-1999
+      note: null
+uji_materi: null

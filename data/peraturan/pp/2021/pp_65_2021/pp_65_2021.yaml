@@ -1,0 +1,69 @@
+id: pp_65_2021
+akn: /akn/id/act/pp/2021/65
+type: pp
+number: '65'
+year: 2021
+title: Peraturan Pemerintah Nomor 65 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-05-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/166866/pp-no-65-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/159792/PP%20Nomor%2065%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2021_2021-05-04
+  kind: asli
+  source: official
+  date: '2021-05-04'
+  date_basis: tanggal_penetapan
+  text: pp_65_2021_2021-05-04.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 85a06453b1559e27f4614801489bacf2ad2be30c6b2edc55bc40dd5e354868b0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2021-05-05'
+tanggal_berlaku: '2021-05-05'
+lembaran_negara: 'LN.2021/No.110, jdih.setkab.go.id : 5 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 166866
+  files:
+  - url: https://peraturan.bpk.go.id/Download/159792/PP%20Nomor%2065%20Tahun%202021.pdf
+    bpk_file_id: 159792
+    filename: PP Nomor 65 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_65_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 85a06453b1559e27f4614801489bacf2ad2be30c6b2edc55bc40dd5e354868b0
+    bytes: 238118
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_1993
+      citation: PP No. 2 Tahun 1993
+      tentang: Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham PT.
+        Konservasi Energi Abadi (PT. Koneba)
+      url: https://peraturan.bpk.go.id/Details/57445/pp-no-2-tahun-1993
+      note: null
+uji_materi: null

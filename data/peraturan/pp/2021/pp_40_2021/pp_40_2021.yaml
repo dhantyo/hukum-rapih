@@ -1,0 +1,72 @@
+id: pp_40_2021
+akn: /akn/id/act/pp/2021/40
+type: pp
+number: '40'
+year: 2021
+title: Peraturan Pemerintah Nomor 40 Tahun 2021 tentang Penyelenggaraan Kawasan Ekonomi
+  Khusus
+tentang: Penyelenggaraan Kawasan Ekonomi Khusus
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161949/pp-no-40-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154627/PP%20Nomor%2040%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_40_2021_2021-02-02.txt
+  pasal_count: 166
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b3e9a56f22d8b76069f25d41dfc4e61218cc0f2f46cdc3820f5d004a6afc504
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 77
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.50, TLN No.6652, jdih.setkab.go.id : 93 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERIZINAN, PELAYANAN PUBLIK - PEREKONOMIAN
+  - CIPTA KERJA - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 161949
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154627/PP%20Nomor%2040%20Tahun%202021.pdf
+    bpk_file_id: 154627
+    filename: PP Nomor 40 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_40_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b3e9a56f22d8b76069f25d41dfc4e61218cc0f2f46cdc3820f5d004a6afc504
+    bytes: 5696086
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_12_2020
+      citation: PP No. 12 Tahun 2020
+      tentang: Fasilitas dan Kemudahan di Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/133058/pp-no-12-tahun-2020
+      note: null
+    - id: pp_1_2020
+      citation: PP No. 1 Tahun 2020
+      tentang: Penyelenggaraan Kawasan Ekonomi Khusus
+      url: https://peraturan.bpk.go.id/Details/130710/pp-no-1-tahun-2020
+      note: null
+uji_materi: null

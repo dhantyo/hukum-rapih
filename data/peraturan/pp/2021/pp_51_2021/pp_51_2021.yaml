@@ -1,0 +1,82 @@
+id: pp_51_2021
+akn: /akn/id/act/pp/2021/51
+type: pp
+number: '51'
+year: 2021
+title: Peraturan Pemerintah Nomor 51 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Pengelola Aset
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/162496/pp-no-51-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/155178/PP%20Nomor%2051%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2021_2021-02-15
+  kind: asli
+  source: official
+  date: '2021-02-15'
+  date_basis: tanggal_penetapan
+  text: pp_51_2021_2021-02-15.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59d3e9dd64c80c6441a726730784a9d478a7ad5c4716218f652e05b556a3318f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0284
+tanggal_pengundangan: '2021-02-17'
+tanggal_berlaku: '2021-02-17'
+lembaran_negara: 'LN.2021/No.68, jdih.setkab.go.id : 6 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 162496
+  files:
+  - url: https://peraturan.bpk.go.id/Download/155178/PP%20Nomor%2051%20Tahun%202021.pdf
+    bpk_file_id: 155178
+    filename: PP Nomor 51 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_51_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59d3e9dd64c80c6441a726730784a9d478a7ad5c4716218f652e05b556a3318f
+    bytes: 329669
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_87_2008
+      citation: PP No. 87 Tahun 2008
+      tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Prasadah Pamunah
+        Limbah Industri
+      url: https://peraturan.bpk.go.id/Details/4907/pp-no-87-tahun-2008
+      note: null
+    - id: pp_72_1996
+      citation: PP No. 72 Tahun 1996
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan Terbatas Dalam Bidang Usaha Kawasan Industri
+      url: https://peraturan.bpk.go.id/Details/56793/pp-no-72-tahun-1996
+      note: null
+    - id: pp_49_1993
+      citation: PP No. 49 Tahun 1993
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perseroan
+        Terbatas Dalam Bidang Jasa Pengolahan Limbah Industri Bahan Berbahaya Dan
+        Beracun Di Cileungsi - Bogor, Jawa Barat
+      url: https://peraturan.bpk.go.id/Details/57613/pp-no-49-tahun-1993
+      note: null
+uji_materi: null

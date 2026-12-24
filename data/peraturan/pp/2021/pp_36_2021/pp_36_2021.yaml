@@ -1,0 +1,77 @@
+id: pp_36_2021
+akn: /akn/id/act/pp/2021/36
+type: pp
+number: '36'
+year: 2021
+title: Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan
+tentang: Pengupahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161909/pp-no-36-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154587/PP%20Nomor%2036%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_36_2021_2021-02-02.txt
+  pasal_count: 86
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc5c7671cb02ed8715ad577d1e9a852995ef52143eb394f90a81b583381afc9b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 28
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.46, TLN No.6648, jdih.setkab.go.id : 57 hlm.'
+subjek: KETENAGAKERJAAN - CIPTA KERJA
+bpk:
+  id: 161909
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154587/PP%20Nomor%2036%20Tahun%202021.pdf
+    bpk_file_id: 154587
+    filename: PP Nomor 36 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_36_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc5c7671cb02ed8715ad577d1e9a852995ef52143eb394f90a81b583381afc9b
+    bytes: 2912650
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_49_2025
+      citation: PP No. 49 Tahun 2025
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang
+        Pengupahan
+      url: https://peraturan.bpk.go.id/Details/339037/pp-no-49-tahun-2025
+      note: null
+    - id: pp_51_2023
+      citation: PP No. 51 Tahun 2023
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan
+      url: https://peraturan.bpk.go.id/Details/270269/pp-no-51-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_78_2015
+      citation: PP No. 78 Tahun 2015
+      tentang: Pengupahan
+      url: https://peraturan.bpk.go.id/Details/5656/pp-no-78-tahun-2015
+      note: null
+uji_materi: null

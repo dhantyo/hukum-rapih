@@ -1,0 +1,65 @@
+id: pp_34_2021
+akn: /akn/id/act/pp/2021/34
+type: pp
+number: '34'
+year: 2021
+title: Peraturan Pemerintah Nomor 34 Tahun 2021 tentang Penggunaan Tenaga Kerja Asing
+tentang: Penggunaan Tenaga Kerja Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161898/pp-no-34-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154576/PP%20Nomor%2034%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_34_2021_2021-02-02.txt
+  pasal_count: 48
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d829b03be160133556df086128b596f3cca2081944ce0ed3e34118172a4a86e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 97
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0151
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-04-01'
+lembaran_negara: 'LN.2021/No.44, TLN No.6646, jdih.setkab.go.id : 28 hlm.'
+subjek: KETENAGAKERJAAN - KEWARGANEGARAAN DAN IMIGRASI - CIPTA KERJA
+bpk:
+  id: 161898
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154576/PP%20Nomor%2034%20Tahun%202021.pdf
+    bpk_file_id: 154576
+    filename: PP Nomor 34 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_34_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d829b03be160133556df086128b596f3cca2081944ce0ed3e34118172a4a86e
+    bytes: 3212328
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_20_2018
+      citation: PERPRES No. 20 Tahun 2018
+      tentang: Penggunaan Tenaga Kerja Asing
+      url: https://peraturan.bpk.go.id/Details/73594/perpres-no-20-tahun-2018
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: pp_52_2021
+akn: /akn/id/act/pp/2021/52
+type: pp
+number: '52'
+year: 2021
+title: Peraturan Pemerintah Nomor 52 Tahun 2021 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  ASDP Indonesia Ferry
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT ASDP Indonesia Ferry
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/163402/pp-no-52-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156149/PP%20Nomor%2052%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_2021_2021-03-03
+  kind: asli
+  source: official
+  date: '2021-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_52_2021_2021-03-03.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6856d9533b1f838e9c52d655e0ec43cd91ce869663f9c22df26fde35592befef
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.014
+tanggal_pengundangan: '2021-03-04'
+tanggal_berlaku: '2021-03-04'
+lembaran_negara: 'LN.2021/No.73, jdih.setkab.go.id : 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 163402
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156149/PP%20Nomor%2052%20Tahun%202021.pdf
+    bpk_file_id: 156149
+    filename: PP Nomor 52 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_52_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6856d9533b1f838e9c52d655e0ec43cd91ce869663f9c22df26fde35592befef
+    bytes: 297542
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/156150/PP%20Nomor%2052%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 156150
+    filename: PP Nomor 52 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_52_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68d37e4850038c46c216f4206b156a5509f49060b156489f230ff5865afa41e0
+    bytes: 149344
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

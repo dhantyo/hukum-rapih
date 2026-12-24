@@ -1,0 +1,61 @@
+id: pp_49_2021
+akn: /akn/id/act/pp/2021/49
+type: pp
+number: '49'
+year: 2021
+title: Peraturan Pemerintah Nomor 49 Tahun 2021 tentang Perlakuan Perpajakan atas
+  Transaksi yang Melibatkan Lembaga Pengelola Investasi dan/atau Entitas yang Dimilikinya
+tentang: Perlakuan Perpajakan atas Transaksi yang Melibatkan Lembaga Pengelola Investasi
+  dan/atau Entitas yang Dimilikinya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161976/pp-no-49-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154655/PP%20Nomor%2049%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_49_2021_2021-02-02.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5b97021a0a0230dc7212c9d21d255f729c0b693dfc81628ae655d8efededfa2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 9
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/NO.59, TLN NO.6661, https://jdih.setneg.go.id : 12 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERPAJAKAN
+bpk:
+  id: 161976
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154655/PP%20Nomor%2049%20Tahun%202021.pdf
+    bpk_file_id: 154655
+    filename: PP Nomor 49 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_49_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5b97021a0a0230dc7212c9d21d255f729c0b693dfc81628ae655d8efededfa2
+    bytes: 1126651
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

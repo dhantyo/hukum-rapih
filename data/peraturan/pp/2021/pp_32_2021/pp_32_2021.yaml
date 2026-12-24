@@ -1,0 +1,66 @@
+id: pp_32_2021
+akn: /akn/id/act/pp/2021/32
+type: pp
+number: '32'
+year: 2021
+title: Peraturan Pemerintah Nomor 32 Tahun 2021 tentang Penyelenggaraan Bidang Penerbangan
+tentang: Penyelenggaraan Bidang Penerbangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161888/pp-no-32-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154565/PP%20Nomor%2032%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_32_2021_2021-02-02.txt
+  pasal_count: 136
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1bdc6ec81e2fc3741e7352012b3c7f809395e7371af03199a6f894fb0820aa47
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 81
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.42, TLN No.6644, jdih.setkab.go.id : 64 hlm.'
+subjek: PENANAMAN MODAL DAN INVESTASI - TRANSPORTASI DARAT / LAUT / UDARA - CIPTA
+  KERJA
+bpk:
+  id: 161888
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154565/PP%20Nomor%2032%20Tahun%202021.pdf
+    bpk_file_id: 154565
+    filename: PP Nomor 32 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_32_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bdc6ec81e2fc3741e7352012b3c7f809395e7371af03199a6f894fb0820aa47
+    bytes: 3310387
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_40_2012
+      citation: PP No. 40 Tahun 2012
+      tentang: Pembangunan dan Pelestarian Lingkungan Hidup Bandar Udara
+      url: https://peraturan.bpk.go.id/Details/5252/pp-no-40-tahun-2012
+      note: null
+uji_materi: null

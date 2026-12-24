@@ -1,0 +1,96 @@
+id: pp_46_2021
+akn: /akn/id/act/pp/2021/46
+type: pp
+number: '46'
+year: 2021
+title: Peraturan Pemerintah Nomor 46 Tahun 2021 tentang Pos, Telekomunikasi, dan Penyiaran
+tentang: Pos, Telekomunikasi, dan Penyiaran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154649/PP%20Nomor%2046%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_46_2021_2021-02-02.txt
+  pasal_count: 103
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 99689010eddc07331306d7bd9259e8bbe919e5b0b618ae56d4d0602ab624f2e0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 176
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0114
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.56, TLN No.6658, jdih.setkab.go.id : 73 hlm.'
+subjek: PERS, POS, DAN PERIKLANAN - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+  - CIPTA KERJA
+bpk:
+  id: 161970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154649/PP%20Nomor%2046%20Tahun%202021.pdf
+    bpk_file_id: 154649
+    filename: PP Nomor 46 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_46_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 99689010eddc07331306d7bd9259e8bbe919e5b0b618ae56d4d0602ab624f2e0
+    bytes: 4594046
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_15_2013
+      citation: PP No. 15 Tahun 2013
+      tentang: Pelaksanaan Undang Undang Nomor 38 Tahun 2009 Tentang Pos
+      url: https://peraturan.bpk.go.id/Details/5347/pp-no-15-tahun-2013
+      note: null
+    - id: pp_52_2005
+      citation: PP No. 52 Tahun 2005
+      tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Berlangganan
+      url: https://peraturan.bpk.go.id/Details/49688/pp-no-52-tahun-2005
+      note: null
+    - id: pp_51_2005
+      citation: PP No. 51 Tahun 2005
+      tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Komunitas
+      url: https://peraturan.bpk.go.id/Details/49678/pp-no-51-tahun-2005
+      note: null
+    - id: pp_50_2005
+      citation: PP No. 50 Tahun 2005
+      tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Swasta
+      url: https://peraturan.bpk.go.id/Details/49674/pp-no-50-tahun-2005
+      note: null
+    - id: pp_11_2005
+      citation: PP No. 11 Tahun 2005
+      tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Publik
+      url: https://peraturan.bpk.go.id/Details/49339/pp-no-11-tahun-2005
+      note: null
+    - id: pp_53_2000
+      citation: PP No. 53 Tahun 2000
+      tentang: Penggunaan Spektrum Frekuensi Radio Dan Orbit Satelit
+      url: https://peraturan.bpk.go.id/Details/53326/pp-no-53-tahun-2000
+      note: null
+    - id: pp_52_2000
+      citation: PP No. 52 Tahun 2000
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,73 @@
+id: pp_47_2021
+akn: /akn/id/act/pp/2021/47
+type: pp
+number: '47'
+year: 2021
+title: Peraturan Pemerintah Nomor 47 Tahun 2021 tentang Penyelenggaraan Bidang Perumahsakitan
+tentang: Penyelenggaraan Bidang Perumahsakitan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161982/pp-no-47-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154661/PP%20Nomor%2047%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_47_2021_2021-02-02.txt
+  pasal_count: 85
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f4573552e428a004aef7c27a8633ec3ac0dd1ff817c2433560b1e4b9ff253c40
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 39
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.57, TLN No.6659, jdih.setkab.go.id : 59 hlm.'
+subjek: KESEHATAN - PERIZINAN, PELAYANAN PUBLIK - CIPTA KERJA
+bpk:
+  id: 161982
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154661/PP%20Nomor%2047%20Tahun%202021.pdf
+    bpk_file_id: 154661
+    filename: PP Nomor 47 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_47_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f4573552e428a004aef7c27a8633ec3ac0dd1ff817c2433560b1e4b9ff253c40
+    bytes: 2786809
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/154662/PP%20Nomor%2047%20Tahun%202021%20-%20Lampiran.pdf
+    bpk_file_id: 154662
+    filename: PP Nomor 47 Tahun 2021 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_47_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06bec6fc10cc07b890c224ca047745a785498426a1995d8d858a3167e20b5342
+    bytes: 5292689
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

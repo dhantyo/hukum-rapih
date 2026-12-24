@@ -1,0 +1,74 @@
+id: pp_55_2021
+akn: /akn/id/act/pp/2021/55
+type: pp
+number: '55'
+year: 2021
+title: Peraturan Pemerintah Nomor 55 Tahun 2021 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 13 Tahun 2018 tentang Serah Simpan Karya Cetak dan Karya Rekam
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 13 Tahun 2018 tentang Serah Simpan
+  Karya Cetak dan Karya Rekam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/163995/pp-no-55-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156802/PP%20Nomor%2055%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2021_2021-03-08
+  kind: asli
+  source: official
+  date: '2021-03-08'
+  date_basis: tanggal_penetapan
+  text: pp_55_2021_2021-03-08.txt
+  pasal_count: 35
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c19b33759213c34fd571e17832c37fde6a4efe23a2628d317585073af8adf41
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2021-03-09'
+tanggal_berlaku: '2021-03-09'
+lembaran_negara: 'LN.2021/No.77, TLN No.6667, jdih.setkab.go.id : 19 hlm.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - ILMU PENGETAHUAN DAN TEKNOLOGI
+bpk:
+  id: 163995
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156802/PP%20Nomor%2055%20Tahun%202021.pdf
+    bpk_file_id: 156802
+    filename: PP Nomor 55 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_55_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c19b33759213c34fd571e17832c37fde6a4efe23a2628d317585073af8adf41
+    bytes: 1464804
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_1999
+      citation: PP No. 23 Tahun 1999
+      tentang: Pelaksanaan Serah-Simpan Dan Pengelolaan Karya Rekam Film Ceritera
+        Atau Film Dokumenter
+      url: https://peraturan.bpk.go.id/Details/54269/pp-no-23-tahun-1999
+      note: null
+    - id: pp_70_1991
+      citation: PP No. 70 Tahun 1991
+      tentang: Pelaksanaan Undang-Undang Nomor 4 Tahun 1990 Tentang Serah-Simpan Karya
+        Cetak Dan Karya-Rekam
+      url: https://peraturan.bpk.go.id/Details/58408/pp-no-70-tahun-1991
+      note: null
+uji_materi: null

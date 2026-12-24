@@ -1,0 +1,102 @@
+id: pp_57_2021
+akn: /akn/id/act/pp/2021/57
+type: pp
+number: '57'
+year: 2021
+title: Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan
+tentang: Standar Nasional Pendidikan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/165024/pp-no-57-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/157902/PP%20Nomor%2057%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2021_2021-03-30
+  kind: asli
+  source: official
+  date: '2021-03-30'
+  date_basis: tanggal_penetapan
+  text: pp_57_2021_2021-03-30.txt
+  pasal_count: 59
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbb13f94829eb02c3097883c7b4b7e4027ae0cd710504ec9ceba7cd8717887f2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2021-03-31'
+tanggal_berlaku: '2021-03-31'
+lembaran_negara: 'LN.2021/No.87, TLN No.6676, jdih.setneg.go.id : 35 hlm.'
+subjek: PENDIDIKAN - STANDAR / PEDOMAN
+bpk:
+  id: 165024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/157902/PP%20Nomor%2057%20Tahun%202021.pdf
+    bpk_file_id: 157902
+    filename: PP Nomor 57 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_57_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbb13f94829eb02c3097883c7b4b7e4027ae0cd710504ec9ceba7cd8717887f2
+    bytes: 1878734
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_4_2022
+      citation: PP No. 4 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 57 Tahun 2021 tentang Standar
+        Nasional Pendidikan
+      url: https://peraturan.bpk.go.id/Details/196151/pp-no-4-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_13_2015
+      citation: PP No. 13 Tahun 2015
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 19 Tahun 2005 Tentang
+        Standar Nasional Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5575/pp-no-13-tahun-2015
+      note: null
+    - id: pp_32_2013
+      citation: PP No. 32 Tahun 2013
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 19 Tahun 2005 Tentang Standar
+        Nasional Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5364/pp-no-32-tahun-2013
+      note: null
+    - id: pp_19_2005
+      citation: PP No. 19 Tahun 2005
+      tentang: Standar Nasional Pendidikan
+      url: https://peraturan.bpk.go.id/Details/49369/pp-no-19-tahun-2005
+      note: null
+    Mencabut sebagian:
+    - id: pp_66_2010
+      citation: PP No. 66 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 2010 Tentang Pengelolaan
+        Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5090/pp-no-66-tahun-2010
+      note: Ketentuan mengenai ujian akhir sekolah berstandar nasional sebagaimana
+        diatur dalam Pasal 74 ayat (4) dan ujian nasional sebagaimana diatur dalam
+        Pasal 82 ayat (4), Pasal 123 ayat (1) huruf b, dan Pasal 161 ayat (3) huruf
+        c, dicabut.
+    - id: pp_17_2010
+      citation: PP No. 17 Tahun 2010
+      tentang: Pengelolaan Dan Penyelenggaraan Pendidikan
+      url: https://peraturan.bpk.go.id/Details/5025/pp-no-17-tahun-2010
+      note: Ketentuan mengenai ujian akhir sekolah berstandar nasional sebagaimana
+        diatur dalam Pasal 74 ayat (4) dan ujian nasional sebagaimana diatur dalam
+        Pasal 82 ayat (4), Pasal 123 ayat (1) huruf b, dan Pasal 161 ayat (3) huruf
+        c, dicabut.
+uji_materi: null

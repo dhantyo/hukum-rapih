@@ -1,0 +1,61 @@
+id: pp_56_2021
+akn: /akn/id/act/pp/2021/56
+type: pp
+number: '56'
+year: 2021
+title: Peraturan Pemerintah Nomor 56 Tahun 2021 tentang Pengelolaan Royalti Hak Cipta
+  Lagu dan/atau Musik
+tentang: Pengelolaan Royalti Hak Cipta Lagu dan/atau Musik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164434/pp-no-56-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/157247/PP%20Nomor%2056%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2021_2021-03-30
+  kind: asli
+  source: official
+  date: '2021-03-30'
+  date_basis: tanggal_penetapan
+  text: pp_56_2021_2021-03-30.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e44b64ce450f128cbed8c299f8b37112867c690b9dd20dc335c0e9aefd803ac
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0178
+tanggal_pengundangan: '2021-03-31'
+tanggal_berlaku: '2021-03-31'
+lembaran_negara: 'LN.2021/No.86, TLN No.6675, jdih.setkab.go.id : 13 hlm.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA /
+  BADAN / ORGANISASI
+bpk:
+  id: 164434
+  files:
+  - url: https://peraturan.bpk.go.id/Download/157247/PP%20Nomor%2056%20Tahun%202021.pdf
+    bpk_file_id: 157247
+    filename: PP Nomor 56 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_56_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e44b64ce450f128cbed8c299f8b37112867c690b9dd20dc335c0e9aefd803ac
+    bytes: 883552
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,76 @@
+id: pp_54_2021
+akn: /akn/id/act/pp/2021/54
+type: pp
+number: '54'
+year: 2021
+title: Peraturan Pemerintah Nomor 54 Tahun 2021 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Perindustrian
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Perindustrian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-03-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/164063/pp-no-54-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156872/PP%20Nomor%2054%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2021_2021-03-08
+  kind: asli
+  source: official
+  date: '2021-03-08'
+  date_basis: tanggal_penetapan
+  text: pp_54_2021_2021-03-08.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc86ac88db98c0f45ff5213692268c489bd128cd05fa15d6d1e91e6808ff3f45
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2021-03-09'
+tanggal_berlaku: '2021-03-24'
+lembaran_negara: 'LN.2021/No.76, TLN No.6666, jdih.setkab.go.id : 8 hlm.'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 164063
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156872/PP%20Nomor%2054%20Tahun%202021.pdf
+    bpk_file_id: 156872
+    filename: PP Nomor 54 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_54_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc86ac88db98c0f45ff5213692268c489bd128cd05fa15d6d1e91e6808ff3f45
+    bytes: 413533
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/156873/PP%20Nomor%2054%20Tahun%202021%20-%20Lamp..pdf
+    bpk_file_id: 156873
+    filename: PP Nomor 54 Tahun 2021 - Lamp..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_54_2021_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef92cc1815d52187a8bf1c38767514b254b8b940c6af17ae4aeddd38fb25623f
+    bytes: 7276528
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_47_2011
+      citation: PP No. 47 Tahun 2011
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Perindustrian
+      url: https://peraturan.bpk.go.id/Details/5180/pp-no-47-tahun-2011
+      note: null
+uji_materi: null

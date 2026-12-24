@@ -1,0 +1,2786 @@
+PREFACE
+  PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 45 TAHUN 2021 TENTANG PENYELENGGARAAN INFORMASI GEOSPASIAL
+
+PREAMBLE
+  P{name frasa} DENGAN RAHMAT TUHAN YANG MAHA ESA
+
+  P{name jabatan} PRESIDEN REPUBLIK INDONESIA,
+
+  P{name menimbang} Menimbang: bahwa untuk melaksanakan ketentuan Pasal 20 dan Pasal 185 huruf b Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Penyelenggaraan Informasi Geospasial;
+
+  BLOCKLIST{name mengingat}
+    Mengingat:
+
+    ITEM 1.
+      Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+
+    ITEM 2.
+      Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 5214);
+
+    ITEM 3.
+      Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573);
+
+  P{name keputusan} MEMUTUSKAN:
+
+  P{name keputusan} Menetapkan: PERATURAN PEMERINTAH TENTANG PENYELENGGARAAN INFORMASI GEOSPASIAL.
+
+BODY
+  CHAPTER I - KETENTUAN UMUM
+
+    ART 1 -
+      Dalam Peraturan Pemerintah ini, yang dimaksud dengan:
+
+      POINT 1.
+        Geospasial atau ruang kebumian adalah aspek keruangan yang menunjukkan lokasi, letak, dan posisi suatu objek atau kejadian yang berada di bawah, pada, atau di atas permukaan bumi yang dinyatakan dalam sistem koordinat tertentu.
+
+      POINT 2.
+        Data Geospasial yang selanjutnya disingkat DG adalah data tentang lokasi geografis, dimensi atau ukuran, dan/atau karakteristik objek alam dan/atau buatan manusia yang berada di bawah, pada, atau di atas permukaan bumi.
+
+      POINT 3.
+        Informasi Geospasial yang selanjutnya disingkat IG adalah DG yang sudah diolah sehingga dapat digunakan sebagai alat bantu dalam perumusan kebijakan, pengambilan keputusan, dan/atau pelaksanaan kegiatan yang berhubungan dengan ruang kebumian.
+
+      POINT 4.
+        Informasi Geospasial Dasar yang selanjutnya disingkat IGD adalah IG yang berisi tentang objek yang dapat dilihat secara langsung atau diukur dari kenampakan fisik di muka bumi dan yang tidak berubah dalam waktu yang relatif lama.
+
+      POINT 5.
+        Informasi Geospasial Tematik yang selanjutnya disingkat IGT adalah IG yang menggambarkan satu atau lebih tema tertentu yang dibuat mengacu pada IGD.
+
+      POINT 6.
+        Infrastruktur Informasi Geospasial yang selanjutnya disingkat Infrastruktur IG adalah sarana dan prasarana yang digunakan untuk memperlancar penyelenggaraan IG.
+
+      POINT 7.
+        Pemutakhiran adalah pembaharuan data dan informasi.
+
+      POINT 8.
+        Jaring Kontrol Geodesi adalah sebaran titik kontrol geodesi yang terintegrasi dalam satu kerangka referensi.
+
+      POINT 9.
+        Jaring Kontrol Horizontal Nasional yang selanjutnya disingkat JKHN adalah sebaran titik kontrol geodesi horizontal yang terhubung satu sama lain dalam satu kerangka referensi.
+
+      POINT 10.
+        Jaring Kontrol Vertikal Nasional yang selanjutnya disingkat JKVN adalah sebaran titik kontrol geodesi vertikal yang terhubung satu sama lain dalam satu kerangka referensi.
+
+      POINT 11.
+        Jaring Kontrol Gayaberat Nasional yang selanjutnya disingkat JKGN adalah sebaran titik kontrol geodesi gayaberat yang terhubung satu sama lain dalam satu kerangka referensi.
+
+      POINT 12.
+        Sistem Referensi Geospasial Indonesia yang selanjutnya disingkat SRGI adalah sistem referensi koordinat yang digunakan secara nasional dan konsisten untuk seluruh wilayah Negara Kesatuan Republik Indonesia serta kompatibel dengan sistem referensi geospasial global.
+
+      POINT 13.
+        Peta Rupabumi Indonesia adalah peta dasar yang memberikan informasi yang mencakup wilayah darat, pantai, dan laut.
+
+      POINT 14.
+        Skala adalah angka perbandingan antara jarak dalam suatu IG dengan jarak sebenarnya di muka bumi.
+
+      POINT 15.
+        Rencana Induk Penyelenggaraan IG adalah daftar program dan kegiatan penyelenggaraan IG yang akan dilaksanakan oleh Instansi Pemerintah dan Pemerintah Daerah secara menyeluruh dan sinkron dalam kurun waktu dan wilayah tertentu sesuai dengan prioritas kebutuhan pembangunan nasional.
+
+      POINT 16.
+        Bahaya adalah kondisi yang dapat menimbulkan ancaman keselamatan atau mendatangkan kecelakaan atau kerugian pada manusia atau barang.
+
+      POINT 17.
+        Wahana adalah sarana angkut yang dilengkapi dengan peralatan pengumpulan DG.
+
+      POINT 18.
+        Perangkat Lunak adalah kode pemrograman yang digunakan untuk menjalankan suatu sistem atau aplikasi pada sebuah perangkat keras.
+
+      POINT 19.
+        Perangkat Lunak Pengolah DG dan IG yang Bersifat Bebas dan Terbuka adalah Perangkat Lunak Pengolah DG dan IG yang didapatkan tanpa mengeluarkan biaya serta dapat diakses oleh Setiap Orang untuk digunakan, dimodifikasi, dan disebarluaskan kembali.
+
+      POINT 20.
+        Format adalah standar satuan/ukuran yang digunakan secara umum oleh masyarakat luas.
+
+      POINT 21.
+        Duplikat IGT adalah salinan IGT baik berupa Format cetak atau digital.
+
+      POINT 22.
+        Penyelenggara IG adalah Instansi Pemerintah, Pemerintah Daerah, dan Setiap Orang.
+
+      POINT 23.
+        Badan adalah lembaga pemerintah nonkementerian yang mempunyai tugas, fungsi, dan kewenangan yang membidangi urusan tertentu dalam hal ini bidang penyelenggaraan IGD.
+
+      POINT 24.
+        Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+      POINT 25.
+        Instansi Pemerintah adalah kementerian dan lembaga pemerintah nonkementerian.
+
+      POINT 26.
+        Pemerintah Daerah adalah kepala daerah sebagai unsur penyelenggara pemerintahan daerah yang memimpin pelaksanaan urusan pemerintahan yang menjadi kewenangan daerah otonom.
+
+      POINT 27.
+        Perangkat Daerah adalah unsur pembantu kepala daerah dan Dewan Perwakilan Rakyat Daerah dalam penyelenggaraan urusan pemerintahan yang menjadi kewenangan daerah.
+
+      POINT 28.
+        Lembaga Pemberi adalah Instansi Pemerintah atau Pemerintah Daerah yang menyelenggarakan IGT.
+
+      POINT 29.
+        Lembaga Penerima adalah Instansi Pemerintah atau Perangkat Daerah yang bertanggung jawab di bidang perpustakaan dan/atau di bidang kearsipan.
+
+      POINT 30.
+        Setiap Orang adalah orang perseorangan, kelompok orang, atau Badan Usaha.
+
+      POINT 31.
+        Pembangun Perangkat Lunak adalah Setiap Orang yang membuat suatu Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka.
+
+      POINT 32.
+        Pengembang Perangkat Lunak adalah Setiap Orang yang mengembangkan suatu Perangkat Lunak yang sudah ada untuk mengolah DG dan IG yang bersifat bebas dan terbuka.
+
+      POINT 33.
+        Pengguna Perangkat Lunak adalah Setiap Orang yang menggunakan Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka.
+
+      POINT 34.
+        Pengguna IG adalah Instansi Pemerintah, Pemerintah Daerah, dan Setiap Orang yang menggunakan IG.
+
+      POINT 35.
+        Tim Verifikasi adalah tim penilai yang melakukan pengecekan dan penyaringan usulan pemberian insentif.
+
+      POINT 36.
+        Wahana Milik Asing adalah sarana angkut berbendera atau teregistrasi selain Indonesia yang dilengkapi dengan peralatan pengumpulan DG.
+
+      POINT 37.
+        Badan Usaha adalah badan usaha milik negara, badan usaha milik daerah, atau badan usaha yang berbadan hukum.
+
+      POINT 38.
+        Tenaga Profesional yang Tersertifikasi di Bidang IG adalah profesi, tenaga ahli, atau tenaga terampil yang memenuhi kualifikasi akademik tertentu dan kompetensi tertentu di bidang IG.
+
+      POINT 39.
+        Hari adalah hari kerja sesuai dengan yang ditetapkan oleh Pemerintah Pusat.
+
+    ART 2 -
+      Ruang lingkup Peraturan Pemerintah ini meliputi:
+
+      POINT a.
+        jenis IG;
+
+      POINT b.
+        Penyelenggara IG;
+
+      POINT c.
+        penyelenggaraan IG;
+
+      POINT d.
+        pelaksana di bidang IG;
+
+      POINT e.
+        penyelenggaraan dan Pemutakhiran IGD;
+
+      POINT f.
+        pembinaan IG; dan
+
+      POINT g.
+        sanksi administratif.
+
+  CHAPTER II - JENIS INFORMASI GEOSPASIAL
+
+    PART Kesatu - Umum
+
+      ART 3 -
+        Jenis IG terdiri atas:
+
+        POINT a.
+          IGD; dan
+
+        POINT b.
+          IGT.
+
+    PART Kedua - Informasi Geospasial Dasar
+
+      ART 4 -
+        IGD sebagaimana dimaksud dalam Pasal 3 huruf a terdiri atas:
+
+        POINT a.
+          Jaring Kontrol Geodesi; dan
+
+        POINT b.
+          peta dasar.
+
+      ART 5 -
+        PARA (1)
+          Jaring Kontrol Geodesi sebagaimana dimaksud dalam Pasal 4 huruf a meliputi:
+
+          POINT a.
+            JKHN;
+
+          POINT b.
+            JKVN; dan
+
+          POINT c.
+            JKGN.
+
+        PARA (2)
+          Jaring Kontrol Geodesi sebagaimana dimaksud pada ayat (1) merupakan realisasi SRGI.
+
+        PARA (3)
+          SRGI sebagaimana dimaksud pada ayat (2) terdiri atas:
+
+          POINT a.
+            SRGI horizontal; dan
+
+          POINT b.
+            SRGI vertikal.
+
+        PARA (4)
+          SRGI horizontal sebagaimana dimaksud pada ayat (3) huruf a meliputi:
+
+          POINT a.
+            sistem referensi koordinat;
+
+          POINT b.
+            kerangka referensi koordinat;
+
+          POINT c.
+            datum geodetik; dan
+
+          POINT d.
+            perubahan nilai koordinat sebagai fungsi waktu.
+
+        PARA (5)
+          SRGI vertikal sebagaimana dimaksud pada ayat (3) huruf b berupa geoid.
+
+        PARA (6)
+          Ketentuan lebih lanjut mengenai SRGI sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Kepala Badan.
+
+      ART 6 -
+        PARA (1)
+          Peta dasar sebagaimana dimaksud dalam Pasal 4 huruf b terdiri atas unsur:
+
+          POINT a.
+            garis pantai;
+
+          POINT b.
+            hipsografi;
+
+          POINT c.
+            perairan;
+
+          POINT d.
+            nama rupabumi;
+
+          POINT e.
+            batas wilayah;
+
+          POINT f.
+            transportasi dan utilitas;
+
+          POINT g.
+            bangunan dan fasilitas umum; dan
+
+          POINT h.
+            penutup lahan.
+
+        PARA (2)
+          Peta dasar sebagaimana dimaksud pada ayat (1) berupa Peta Rupabumi Indonesia.
+
+        PARA (3)
+          Peta Rupabumi Indonesia sebagaimana dimaksud pada ayat (2) mengintegrasikan seluruh unsur peta dasar sebagaimana dimaksud pada ayat (1) yang terletak di wilayah darat, pantai, dan laut.
+
+      ART 7 -
+        PARA (1)
+          Garis pantai sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a merupakan garis pertemuan antara daratan dengan lautan yang dipengaruhi oleh pasang surut air laut.
+
+        PARA (2)
+          Garis pantai sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+          POINT a.
+            garis pantai pasang tertinggi;
+
+          POINT b.
+            garis pantai muka air laut rata-rata; dan
+
+          POINT c.
+            garis pantai surut terendah.
+
+        PARA (3)
+          Garis pantai sebagaimana dimaksud pada ayat (2) digambarkan secara terintegrasi dalam Peta Rupabumi Indonesia.
+
+        PARA (4)
+          Penentuan garis pantai sebagaimana dimaksud pada ayat (3) mengacu pada JKVN.
+
+        PARA (5)
+          Dalam hal tidak tersedia JKVN sebagaimana dimaksud pada ayat (4), garis pantai mengacu pada geoid.
+
+      ART 8 -
+        PARA (1)
+          Hipsografi sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf b merupakan garis khayal untuk menggambarkan semua titik yang mempunyai ketinggian yang sama di permukaan bumi atau kedalaman yang sama di dasar laut.
+
+        PARA (2)
+          Hipsografi sebagaimana dimaksud pada ayat (1) digambarkan secara terintegrasi pada Peta Rupabumi Indonesia.
+
+        PARA (3)
+          Hipsografi sebagaimana dimaksud pada ayat (2) mengacu pada geoid.
+
+      ART 9 -
+        PARA (1)
+          Nama rupabumi sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf d merupakan nama yang diberikan pada unsur rupabumi.
+
+        PARA (2)
+          Nama rupabumi digambarkan secara terintegrasi pada Peta Rupabumi Indonesia.
+
+        PARA (3)
+          Nama rupabumi mencakup nama rupabumi dari unsur rupabumi yang berada di wilayah darat, pantai, dan laut.
+
+        PARA (4)
+          Nama rupabumi diselenggarakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+      ART 10 -
+        PARA (1)
+          Batas wilayah sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf e terdiri atas:
+
+          POINT a.
+            batas negara; dan
+
+          POINT b.
+            batas wilayah administrasi.
+
+        PARA (2)
+          Batas negara sebagaimana dimaksud pada ayat (1) huruf a terdiri atas:
+
+          POINT a.
+            batas darat; dan
+
+          POINT b.
+            batas maritim.
+
+        PARA (3)
+          Batas wilayah administrasi sebagaimana dimaksud pada ayat (1) huruf b terdiri atas:
+
+          POINT a.
+            batas provinsi;
+
+          POINT b.
+            batas kabupaten/kota;
+
+          POINT c.
+            batas kecamatan; dan
+
+          POINT d.
+            batas desa/kelurahan.
+
+        PARA (4)
+          Batas negara sebagaimana dimaksud pada ayat (2) dan batas wilayah administrasi sebagaimana dimaksud pada ayat (3) digambarkan pada Peta Rupabumi Indonesia berdasarkan dokumen yang mengikat secara hukum yang diterbitkan oleh Instansi Pemerintah yang berwenang.
+
+        PARA (5)
+          Dalam hal belum terdapat dokumen yang mengikat secara hukum sebagaimana dimaksud pada ayat (4), digunakan batas wilayah sementara yang penggambarannya dibedakan dengan menggunakan simbol dan/atau warna khusus.
+
+      ART 11 -
+        PARA (1)
+          Peta Rupabumi Indonesia diselenggarakan pada Skala 1:1.000, 1:5.000, 1:25.000, 1:50.000, 1:250.000, 1:1.000.000.
+
+        PARA (2)
+          Peta Rupabumi Indonesia pada Skala 1:1.000 sebagaimana dimaksud pada ayat (1) diselenggarakan di wilayah tertentu sesuai dengan kebutuhan.
+
+        PARA (3)
+          Peta Rupabumi Indonesia selain pada Skala sebagaimana dimaksud pada ayat (1) dapat diselenggarakan pada Skala lain sesuai dengan kebutuhan.
+
+    PART Ketiga - Informasi Geospasial Tematik
+
+      ART 12 -
+        PARA (1)
+          IGT sebagaimana dimaksud dalam Pasal 3 huruf b wajib mengacu pada IGD.
+
+        PARA (2)
+          Dalam hal terdapat IGD yang paling mutakhir, penyelenggara IGT wajib menyelaraskan IGT yang menjadi tanggung jawabnya dengan IGD yang paling mutakhir.
+
+        PARA (3)
+          Dalam hal IGD belum tersedia, penyelenggara IGT dapat:
+
+          POINT a.
+            menggunakan IGD yang paling sesuai yang pernah dibuat untuk kepentingan sendiri; atau
+
+          POINT b.
+            bekerja sama dengan Badan dalam membuat IGD untuk kepentingan sendiri, dengan mengikuti standar dan spesifikasi teknis yang ditetapkan oleh Badan.
+
+        PARA (4)
+          Penggunaan IGD dan pembuatan IGD oleh penyelenggara IGT sebagaimana dimaksud pada ayat (3) harus mendapat persetujuan Badan.
+
+        PARA (5)
+          Permohonan persetujuan penggunaan IGD sebagaimana dimaksud pada ayat (3) huruf a harus dilengkapi dengan paling sedikit:
+
+          POINT a.
+            surat permohonan;
+
+          POINT b.
+            spesifikasi teknis IGT yang akan dibuat;
+
+          POINT c.
+            cakupan area pembuatan IGT; dan
+
+          POINT d.
+            IGD yang akan digunakan disertai dengan metadata yang paling sedikit memuat informasi tentang tahun pembuatan, sumber data, metode pembuatan, dan informasi kualitas.
+
+        PARA (6)
+          Permohonan persetujuan pembuatan IGD sebagaimana dimaksud pada ayat (3) huruf b harus dilengkapi dengan paling sedikit:
+
+          POINT a.
+            surat permohonan;
+
+          POINT b.
+            spesifikasi teknis IGT yang akan dibuat; dan
+
+          POINT c.
+            cakupan area pembuatan IGT.
+
+        PARA (7)
+          Pemberian persetujuan penggunaan IGD sebagaimana dimaksud pada ayat (5) dilaksanakan paling lama 10 (sepuluh) Hari terhitung sejak permohonan persetujuan dinyatakan lengkap oleh Badan.
+
+        PARA (8)
+          Pemberian persetujuan pembuatan IGD sebagaimana dimaksud pada ayat (6) dilaksanakan paling lama 5 (lima) Hari terhitung sejak permohonan persetujuan dinyatakan lengkap oleh Badan.
+
+        PARA (9)
+          Ketentuan lebih lanjut mengenai pemberian persetujuan Badan sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Kepala Badan.
+
+      ART 13 -
+        PARA (1)
+          Salinan IGD yang dibuat oleh penyelenggara IGT wajib diserahkan ke Badan.
+
+        PARA (2)
+          Badan dapat menyebarluaskan salinan IGD sebagaimana dimaksud pada ayat (1) yang dibuat oleh penyelenggara IGT.
+
+  CHAPTER III - PENYELENGGARA INFORMASI GEOSPASIAL
+
+    ART 14 -
+      PARA (1)
+        IGD diselenggarakan oleh Badan.
+
+      PARA (2)
+        IGT diselenggarakan oleh:
+
+        POINT a.
+          Instansi Pemerintah;
+
+        POINT b.
+          Pemerintah Daerah; atau
+
+        POINT c.
+          Setiap Orang.
+
+      PARA (3)
+        Instansi Pemerintah dan Pemerintah Daerah menyelenggarakan IGT berdasarkan tugas, fungsi, dan kewenangan sesuai dengan ketentuan peraturan perundang-undangan.
+
+      PARA (4)
+        Instansi Pemerintah yang bertanggung jawab terhadap penyelenggaraan IGT sebagaimana dimaksud pada ayat (3) ditetapkan oleh kepala Badan.
+
+      PARA (5)
+        Badan dapat menyelenggarakan IGT berdasarkan penugasan dari Pemerintah Pusat.
+
+  CHAPTER IV - PENYELENGGARAAN INFORMASI GEOSPASIAL
+
+    PART Kesatu - Umum
+
+      ART 15 -
+        PARA (1)
+          Penyelenggaraan IG mengacu pada Rencana Induk Penyelenggaraan IG.
+
+        PARA (2)
+          Rencana Induk Penyelenggaraan IG sebagaimana dimaksud pada ayat (1) disusun dengan memperhatikan paling sedikit:
+
+          POINT a.
+            ketersediaan IG yang mutakhir;
+
+          POINT b.
+            kebutuhan pembangunan nasional;
+
+          POINT c.
+            kebijakan prioritas nasional; dan
+
+          POINT d.
+            perkembangan ilmu pengetahuan dan teknologi.
+
+        PARA (3)
+          Penyusunan Rencana Induk Penyelenggaraan IG sebagaimana dimaksud pada ayat (2) dikoordinasikan bersama oleh Badan dan kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional dengan melibatkan Instansi Pemerintah, Pemerintah Daerah, dan Setiap Orang.
+
+        PARA (4)
+          Rencana Induk Penyelenggaraan IG disusun untuk jangka waktu 25 (dua puluh lima) tahun dan ditinjau ulang setiap 5 (lima) tahun atau sewaktu-waktu sesuai dengan perkembangan kebutuhan pembangunan nasional.
+
+        PARA (5)
+          Rencana Induk Penyelenggaraan IG ditetapkan oleh kepala Badan.
+
+      ART 16 -
+        Penyelenggaraan IG dilakukan melalui kegiatan:
+
+        POINT a.
+          pengumpulan DG;
+
+        POINT b.
+          pengolahan DG dan IG;
+
+        POINT c.
+          penyimpanan dan pengamanan DG dan IG;
+
+        POINT d.
+          penyebarluasan DG dan IG; dan
+
+        POINT e.
+          penggunaan IG.
+
+    PART Kedua - Pengumpulan Data Geospasial
+
+      ART 17 -
+        PARA (1)
+          Pengumpulan DG sebagaimana dimaksud dalam Pasal 16 huruf a dilakukan pada seluruh ruang di wilayah Negara Kesatuan Republik Indonesia dan wilayah yurisdiksinya.
+
+        PARA (2)
+          Pengumpulan DG sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+          POINT a.
+            DG Dasar; dan
+
+          POINT b.
+            DG Tematik.
+
+        PARA (3)
+          Pengumpulan DG sebagaimana dimaksud pada ayat (2) harus sesuai dengan standar pengumpulan DG.
+
+        PARA (4)
+          Ketentuan lebih lanjut mengenai standar pengumpulan DG diatur dengan Peraturan Kepala Badan.
+
+      ART 18 -
+        Pengumpul DG wajib melaporkan kegiatan pengumpulan DG yang dilaksanakan kepada Pemerintah Pusat melalui Badan.
+
+      ART 19 -
+        PARA (1)
+          Pengumpul DG wajib menyerahkan salinan DG kepada Pemerintah Pusat.
+
+        PARA (2)
+          Penyerahan salinan DG sebagaimana dimaksud pada ayat (1) dikoordinasikan oleh Badan.
+
+      ART 20 -
+        PARA (1)
+          Pengumpulan DG sebagaimana dimaksud dalam Pasal 17 dilakukan dengan:
+
+          POINT a.
+            survei dengan menggunakan instrumentasi ukur dan/atau rekam, yang dilakukan di darat, pada Wahana air, pada Wahana udara, dan/atau pada Wahana angkasa;
+
+          POINT b.
+            pencacahan; dan/atau
+
+          POINT c.
+            cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi.
+
+        PARA (2)
+          Dalam melakukan pengumpulan DG sebagaimana dimaksud pada ayat (1), posisi DG harus mengacu pada SRGI.
+
+      ART 21 -
+        Pengumpulan DG dapat dilakukan melalui kerja sama antar Penyelenggara IG.
+
+      ART 22 -
+        Kerja sama pengumpulan DG yang dilakukan oleh Instansi Pemerintah dan/atau Pemerintah Daerah harus dilakukan secara efektif dan efisien.
+
+      ART 23 -
+        Pengumpulan DG harus memperoleh persetujuan dari Pemerintah Pusat apabila:
+
+        POINT a.
+          dilakukan di daerah terlarang;
+
+        POINT b.
+          berpotensi menimbulkan Bahaya;
+
+        POINT c.
+          menggunakan Wahana Milik Asing selain satelit; atau
+
+        POINT d.
+          menggunakan tenaga asing.
+
+      ART 24 -
+        Pengumpulan DG yang dilakukan di daerah terlarang sebagaimana dimaksud dalam Pasal 23 huruf a dapat berupa pengumpulan DG yang dilaksanakan di:
+
+        POINT a.
+          kawasan keamanan; atau
+
+        POINT b.
+          wilayah pertahanan.
+
+      ART 25 -
+        Pengumpulan DG yang berpotensi menimbulkan Bahaya sebagaimana dimaksud dalam Pasal 23 huruf b meliputi pengumpulan DG yang dilaksanakan di wilayah yang berpotensi mengakibatkan Bahaya untuk:
+
+        POINT a.
+          pengumpul DG;
+
+        POINT b.
+          objek pengumpulan DG; dan/atau
+
+        POINT c.
+          lingkungan di sekitar objek pengumpulan DG.
+
+      ART 26 -
+        Pengumpulan DG yang menggunakan Wahana Milik Asing selain satelit sebagaimana dimaksud dalam Pasal 23 huruf c meliputi kegiatan pengumpulan DG yang menggunakan:
+
+        POINT a.
+          Wahana darat milik asing;
+
+        POINT b.
+          Wahana air milik asing; dan/atau
+
+        POINT c.
+          Wahana udara milik asing.
+
+      ART 27 -
+        PARA (1)
+          Pengumpulan DG yang menggunakan tenaga asing sebagaimana dimaksud dalam Pasal 23 huruf d meliputi kegiatan pengumpulan DG yang dilaksanakan oleh warga negara selain warga negara Indonesia, lembaga asing, atau Badan Usaha asing.
+
+        PARA (2)
+          Penggunaan tenaga asing sebagaimana dimaksud pada ayat (1) hanya dapat dilakukan dalam rangka alih pengetahuan/teknologi atau dalam hal kualifikasi yang dibutuhkan belum dapat dipenuhi oleh warga negara Indonesia, lembaga nasional, dan Badan Usaha nasional.
+
+      ART 28 -
+        PARA (1)
+          Pengumpul DG dapat melaksanakan pengumpulan DG sebagaimana dimaksud dalam Pasal 23 setelah memperoleh persetujuan dari Pemerintah Pusat.
+
+        PARA (2)
+          Badan mengoordinasikan perolehan persetujuan dari Instansi Pemerintah di lingkungan Pemerintah Pusat yang terkait dengan pengumpulan DG.
+
+      ART 29 -
+        PARA (1)
+          Untuk memperoleh persetujuan pengumpulan DG sebagaimana dimaksud dalam Pasal 28, pengumpul DG harus mengajukan permohonan persetujuan.
+
+        PARA (2)
+          Untuk pengumpulan DG yang dilakukan di daerah terlarang sebagaimana dimaksud dalam Pasal 24 atau menimbulkan Bahaya sebagaimana dimaksud dalam Pasal 25, permohonan persetujuan paling sedikit memuat:
+
+          POINT a.
+            identitas pemohon;
+
+          POINT b.
+            maksud dan tujuan;
+
+          POINT c.
+            rencana daerah yang akan dilakukan pengumpulan DG;
+
+          POINT d.
+            rencana waktu kegiatan pengumpulan DG;
+
+          POINT e.
+            rencana aktivitas yang akan dilakukan dalam kegiatan pengumpulan DG;
+
+          POINT f.
+            potensi Bahaya;
+
+          POINT g.
+            daftar personil pengumpulan DG; dan
+
+          POINT h.
+            spesifikasi alat dan Wahana yang akan digunakan dalam pengumpulan DG.
+
+        PARA (3)
+          Untuk pengumpulan DG yang menggunakan Wahana Milik Asing selain satelit sebagaimana dimaksud dalam Pasal 26, permohonan persetujuan paling sedikit memuat:
+
+          POINT a.
+            identitas pemohon;
+
+          POINT b.
+            maksud dan tujuan;
+
+          POINT c.
+            rencana daerah yang akan dilakukan pengumpulan;
+
+          POINT d.
+            rencana waktu kegiatan pengumpulan;
+
+          POINT e.
+            rencana aktivitas yang akan dilakukan dalam kegiatan pengumpulan DG;
+
+          POINT f.
+            alasan penggunaan Wahana Milik Asing;
+
+          POINT g.
+            spesifikasi Wahana Milik Asing yang digunakan; dan
+
+          POINT h.
+            jangka waktu penggunaan Wahana Milik Asing.
+
+        PARA (4)
+          Untuk pengumpulan DG yang menggunakan tenaga asing sebagaimana dimaksud dalam Pasal 27, permohonan persetujuan paling sedikit memuat:
+
+          POINT a.
+            identitas pemohon;
+
+          POINT b.
+            maksud dan tujuan;
+
+          POINT c.
+            rencana daerah yang akan dilakukan pengumpulan;
+
+          POINT d.
+            rencana waktu kegiatan pengumpulan;
+
+          POINT e.
+            aktivitas yang akan dilakukan dalam kegiatan pengumpulan;
+
+          POINT f.
+            alasan penggunaan tenaga asing;
+
+          POINT g.
+            jabatan dan/atau kedudukan tenaga asing dalam struktur organisasi perusahaan yang bersangkutan;
+
+          POINT h.
+            jangka waktu penggunaan tenaga asing; dan
+
+          POINT i.
+            penunjukan tenaga kerja Indonesia sebagai pendamping tenaga asing yang dipekerjakan.
+
+      ART 30 -
+        PARA (1)
+          Permohonan persetujuan sebagaimana dimaksud dalam Pasal 29 diajukan melalui sistem perolehan persetujuan secara elektronik.
+
+        PARA (2)
+          Sistem perolehan persetujuan secara elektronik sebagaimana dimaksud pada ayat (1) dibangun dan dikelola oleh Badan.
+
+      ART 31 -
+        Badan mengeluarkan tanda penerimaan permohonan terhadap permohonan persetujuan yang diterima secara lengkap dan benar.
+
+      ART 32 -
+        PARA (1)
+          Keputusan berupa menyetujui atau menolak permohonan yang telah mendapat tanda penerimaan permohonan dikeluarkan oleh Instansi Pemerintah yang terkait dengan pengumpulan DG paling lama 20 (dua puluh) Hari sejak diterbitkannya tanda penerimaan permohonan.
+
+        PARA (2)
+          Dalam hal semua Instansi Pemerintah yang terkait dengan pengumpulan DG menyetujui permohonan persetujuan, Badan menerbitkan persetujuan pengumpulan DG.
+
+        PARA (3)
+          Dalam hal Instansi Pemerintah yang terkait dengan pengumpulan DG tidak menerbitkan persetujuan atau penolakan permohonan selama jangka waktu sebagaimana dimaksud pada ayat (1), maka permohonan dianggap disetujui.
+
+        PARA (4)
+          Dalam hal terdapat Instansi Pemerintah yang terkait dengan pengumpulan DG yang menolak permohonan persetujuan, keterangan penolakan harus disertai dengan alasan penolakan.
+
+        PARA (5)
+          Badan meneruskan keterangan penolakan dan alasan penolakan sebagaimana dimaksud pada ayat (4) kepada pemohon persetujuan.
+
+      ART 33 -
+        PARA (1)
+          Pengumpulan DG wajib dilaksanakan sesuai dengan persetujuan pengumpulan DG yang telah diterbitkan.
+
+        PARA (2)
+          Badan menunjuk petugas untuk mengawasi pelaksanaan pengumpulan DG sebagaimana dimaksud pada ayat (1).
+
+        PARA (3)
+          Petugas sebagaimana dimaksud pada ayat (2) dapat berasal dari Badan atau Instansi Pemerintah yang terkait dengan pengumpulan DG.
+
+        PARA (4)
+          Ketentuan lebih lanjut mengenai tata cara penunjukan, tugas, wewenang, dan pengawasan kinerja petugas diatur dengan Peraturan Kepala Badan.
+
+      ART 34 -
+        PARA (1)
+          Pengumpul DG yang telah memperoleh persetujuan wajib melakukan pelaporan kepada pemberi persetujuan.
+
+        PARA (2)
+          Pelaporan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara berkala dan/atau setelah kegiatan pengumpulan DG selesai dilakukan.
+
+      ART 35 -
+        PARA (1)
+          Pengumpul DG wajib menyerahkan salinan DG yang telah dikumpulkan beserta metadata kepada Badan.
+
+        PARA (2)
+          Ketentuan lebih lanjut mengenai tata cara penyerahan salinan DG dan metadata sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan.
+
+      ART 36 -
+        PARA (1)
+          Pengumpul DG yang tidak melaksanakan ketentuan dalam persetujuan pengumpulan DG atau tidak menyerahkan salinan DG yang dikumpulkan beserta metadatanya sebagaimana dimaksud dalam Pasal 35 ayat (1), dikenakan sanksi administratif.
+
+        PARA (2)
+          Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa:
+
+          POINT a.
+            penghentian kegiatan;
+
+          POINT b.
+            pencabutan persetujuan kegiatan;
+
+          POINT c.
+            pencantuman dalam daftar hitam pemberian persetujuan; dan/atau
+
+          POINT d.
+            denda administratif.
+
+        PARA (3)
+          Ketentuan lebih lanjut mengenai tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Kepala Badan.
+
+    PART Ketiga - Pengolahan Data Geospasial dan Informasi Geospasial
+
+      ART 37 -
+        Pengolahan DG dan IG sebagaimana dimaksud dalam Pasal 16 huruf b merupakan proses atau cara mengolah DG dan IG.
+
+      ART 38 -
+        Pengolahan DG dan IG sebagaimana dimaksud dalam Pasal 37 harus dilakukan di dalam negeri.
+
+      ART 39 -
+        PARA (1)
+          Dalam hal tertentu, pengolahan DG dan IG dapat dilakukan di luar negeri.
+
+        PARA (2)
+          Pengolahan DG dan IG di luar negeri sebagaimana dimaksud pada ayat (1) dilakukan apabila sumber daya manusia dan/atau peralatan yang dibutuhkan belum tersedia di dalam negeri.
+
+      ART 40 -
+        Dalam hal pengolahan DG dan IG dilakukan di luar negeri sebagaimana dimaksud dalam Pasal 39, harus mempertimbangkan aspek paling sedikit:
+
+        POINT a.
+          alih teknologi;
+
+        POINT b.
+          peningkatan sumber daya manusia; dan
+
+        POINT c.
+          keamanan.
+
+      ART 41 -
+        Pengolahan DG dan IG yang dilakukan di luar negeri harus mendapat persetujuan dari Badan.
+
+      ART 42 -
+        Ketentuan lebih lanjut mengenai tata cara pemberian persetujuan pengolahan DG dan IG di luar negeri diatur dengan Peraturan Kepala Badan.
+
+      ART 43 -
+        Pengolahan DG dan IG dilakukan dengan menggunakan Perangkat Lunak yang berlisensi dan/atau Bersifat Bebas dan Terbuka.
+
+      ART 44 -
+        PARA (1)
+          Pemerintah Pusat memberikan insentif kepada Setiap Orang yang membangun, mengembangkan, dan/atau menggunakan Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka.
+
+        PARA (2)
+          Pemerintah Daerah dapat memberikan insentif kepada Setiap Orang yang membangun, mengembangkan, dan/atau menggunakan Perangkat Lunak Pengolah DG dan IG yang Bersifat Bebas dan Terbuka yang memberikan kontribusi kepada Pemerintah Daerah yang bersangkutan.
+
+      ART 45 -
+        Bentuk insentif sebagaimana dimaksud dalam Pasal 44 berupa:
+
+        POINT a.
+          penghargaan;
+
+        POINT b.
+          penilaian khusus dalam proses pengadaan barang/jasa;
+
+        POINT c.
+          pemberian kegiatan peningkatan sumber daya manusia di bidang Perangkat Lunak;
+
+        POINT d.
+          penyediaan sarana pengolahan DG dan IG; dan/atau
+
+        POINT e.
+          penghargaan lain yang ditetapkan oleh kepala Badan.
+
+      ART 46 -
+        PARA (1)
+          Penghargaan sebagaimana dimaksud dalam Pasal 45 huruf a berupa piagam atau sertifikat.
+
+        PARA (2)
+          Penilaian khusus dalam proses pengadaan barang/jasa sebagaimana dimaksud dalam Pasal 45 huruf b berupa penambahan nilai dalam evaluasi teknis dalam proses pengadaan barang/jasa.
+
+        PARA (3)
+          Pemberian kegiatan peningkatan sumber daya manusia di bidang Perangkat Lunak sebagaimana dimaksud dalam Pasal 45 huruf c berupa pelatihan dan/atau lokakarya.
+
+        PARA (4)
+          Penyediaan sarana pengolahan DG dan IG sebagaimana dimaksud dalam Pasal 45 huruf d berupa penyediaan penyimpanan Perangkat Lunak pengolah DG dan IG dan penyediaan server.
+
+      ART 47 -
+        PARA (1)
+          Pemberian insentif dilakukan melalui proses pengusulan.
+
+        PARA (2)
+          Pengusulan sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Instansi Pemerintah, Pemerintah Daerah, atau Setiap Orang.
+
+        PARA (3)
+          Usulan calon penerima insentif sebagaimana dimaksud pada ayat (2) disampaikan secara tertulis kepada menteri/kepala lembaga pemerintah nonkementerian, gubernur, atau bupati/wali kota calon pemberi insentif untuk dilakukan penilaian.
+
+      ART 48 -
+        PARA (1)
+          Dalam proses penilaian pemberian insentif, menteri/kepala lembaga pemerintah nonkementerian, gubernur, atau bupati/wali kota membentuk Tim Verifikasi.
+
+        PARA (2)
+          Tim Verifikasi sebagaimana dimaksud pada ayat (1) terdiri atas perwakilan instansi calon pemberi insentif, akademisi, dunia usaha, dan masyarakat.
+
+      ART 49 -
+        PARA (1)
+          Tim Verifikasi sebagaimana dimaksud dalam Pasal 48 bertugas:
+
+          POINT a.
+            melakukan verifikasi terhadap usulan calon penerima insentif;
+
+          POINT b.
+            menentukan hasil verifikasi calon penerima insentif dan rekomendasi jenis insentif; dan
+
+          POINT c.
+            memberikan hasil verifikasi calon penerima Insentif dan rekomendasi jenis insentif kepada menteri/kepala lembaga pemerintah nonkementerian, gubernur, atau bupati/wali kota.
+
+        PARA (2)
+          Tim Verifikasi sebagaimana dimaksud pada ayat (1) berjumlah ganjil.
+
+      ART 50 -
+        Menteri/kepala lembaga pemerintah nonkementerian, gubernur, atau bupati/wali kota sebagaimana dimaksud dalam Pasal 49 ayat (1) huruf c, dalam memberikan persetujuan atau penolakan harus berdasarkan pada hasil verifikasi calon penerima insentif dan rekomendasi jenis insentif yang disampaikan Tim Verifikasi.
+
+      ART 51 -
+        Pemberian insentif berupa penilaian khusus dalam proses pengadaan barang/jasa sebagaimana dimaksud dalam Pasal 46 ayat (2) dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
+
+      ART 52 -
+        Pemberian insentif berupa kegiatan peningkatan sumber daya manusia di bidang Perangkat Lunak sebagaimana dimaksud dalam Pasal 46 ayat (3) dilakukan untuk tingkat Pembangun Perangkat Lunak, Pengembang Perangkat Lunak, dan Pengguna Perangkat Lunak.
+
+      ART 53 -
+        Pemberian insentif berupa penyediaan sarana pengolahan DG dan IG sebagaimana dimaksud dalam Pasal 46 ayat (4) dilakukan dengan:
+
+        POINT a.
+          penyediaan sarana untuk menyimpan Perangkat Lunak pengolah DG dan IG yang bebas dan terbuka; dan
+
+        POINT b.
+          penyediaan server yang dapat diakses dengan mudah oleh Pengguna Perangkat Lunak.
+
+      ART 54 -
+        Dalam hal insentif diberikan oleh selain Badan, pemberian insentif diinformasikan kepada Badan.
+
+      ART 55 -
+        Kriteria penerima penghargaan sebagaimana dimaksud dalam Pasal 45 huruf a kepada Pembangun Perangkat Lunak meliputi:
+
+        POINT a.
+          membuat Perangkat Lunak baru yang belum pernah dibuat sebelumnya;
+
+        POINT b.
+          Perangkat Lunak telah digunakan oleh paling sedikit 50 (lima puluh) Pengguna Perangkat Lunak yang dibuktikan dengan tanda bukti perolehan secara sah;
+
+        POINT c.
+          Perangkat Lunak dirasakan manfaatnya oleh Pengguna Perangkat Lunak yang dibuktikan dengan tanda bukti kemanfaatan secara sah; dan
+
+        POINT d.
+          kriteria lain yang ditentukan oleh Tim Verifikasi.
+
+      ART 56 -
+        Kriteria penerima penghargaan sebagaimana dimaksud dalam Pasal 45 huruf a kepada Pengembang Perangkat Lunak meliputi:
+
+        POINT a.
+          Pengembang Perangkat Lunak mengembangkan Perangkat Lunak yang telah ada sehingga lebih bermanfaat dan mudah untuk digunakan;
+
+        POINT b.
+          Perangkat Lunak dirasakan manfaatnya oleh paling sedikit 50 (lima puluh) Pengguna Perangkat Lunak yang dibuktikan dengan tanda bukti kemanfaatan secara sah; dan
+
+        POINT c.
+          kriteria lain yang ditentukan oleh Tim Verifikasi.
+
+      ART 57 -
+        Kriteria penerima penghargaan sebagaimana dimaksud dalam Pasal 45 huruf a kepada Pengguna Perangkat Lunak meliputi:
+
+        POINT a.
+          Pengguna Perangkat Lunak menggunakan Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka dalam jangka waktu paling singkat 1 (satu) tahun;
+
+        POINT b.
+          Pengguna Perangkat Lunak menunjukkan DG dan/atau IG yang dihasilkan dengan menggunakan Perangkat Lunak sebagaimana dimaksud pada huruf a; dan
+
+        POINT c.
+          kriteria lain yang ditentukan oleh Tim Verifikasi.
+
+      ART 58 -
+        Kriteria penerima penilaian khusus dalam proses pengadaan barang/jasa sebagaimana dimaksud dalam Pasal 45 huruf b kepada Pembangun Perangkat Lunak meliputi:
+
+        POINT a.
+          Pembangun Perangkat Lunak membuat Perangkat Lunak baru yang belum pernah dibuat sebelumnya dan akan memiliki nama yang baru;
+
+        POINT b.
+          Perangkat Lunak akan bermanfaat bagi paling sedikit 100 (seratus) Pengguna Perangkat Lunak yang dibuktikan dengan tanda bukti kemanfaatan secara sah; dan
+
+        POINT c.
+          kriteria lain yang ditentukan oleh Tim Verifikasi.
+
+      ART 59 -
+        Kriteria penerima penilaian khusus dalam proses pengadaan barang/jasa sebagaimana dimaksud dalam Pasal 45 huruf b kepada Pengembang Perangkat Lunak meliputi:
+
+        POINT a.
+          Pengembang Perangkat Lunak mengembangkan Perangkat Lunak yang telah ada sehingga lebih bermanfaat dan mudah untuk digunakan;
+
+        POINT b.
+          Perangkat Lunak digunakan oleh paling sedikit 100 (seratus) Pengguna Perangkat Lunak yang dibuktikan dengan tanda bukti perolehan secara sah; dan
+
+        POINT c.
+          kriteria lain yang ditentukan oleh Tim Verifikasi.
+
+      ART 60 -
+        Kriteria penerima pemberian kegiatan peningkatan sumber daya manusia di bidang Perangkat Lunak sebagaimana dimaksud dalam Pasal 45 huruf c meliputi:
+
+        POINT a.
+          Instansi Pemerintah atau Pemerintah Daerah yang menggunakan Perangkat Lunak IG yang bebas dan terbuka; dan
+
+        POINT b.
+          Pengembang Perangkat Lunak yang mengembangkan Perangkat Lunak IG yang bebas dan terbuka.
+
+      ART 61 -
+        Kriteria penerima penyediaan sarana pengolahan DG dan IG sebagaimana dimaksud dalam Pasal 45 huruf d meliputi:
+
+        POINT a.
+          Penyelenggara IG yang memiliki komitmen pembangunan, pengembangan, dan penggunaan Perangkat Lunak pengolah DG dan IG yang bebas dan terbuka; dan
+
+        POINT b.
+          Pembangun Perangkat Lunak dan Pengembang Perangkat Lunak pengolah DG dan IG yang bebas dan terbuka.
+
+      ART 62 -
+        PARA (1)
+          Selain SetiapOrang yang membangun, mengembangkan, dan/atau menggunakan Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka sebagaimana dimaksud dalam Pasal 44, Pemerintah Pusat dan Pemerintah Daerah dapat memberikan insentif kepada Setiap Orang yang menemukan inovasi dalam penyelenggaraan IG.
+
+        PARA (2)
+          Ketentuan dalam Pasal 45 sampai dengan Pasal 54 berlaku mutatis mutandis terhadap pemberian insentif kepada Setiap Orang yang menemukan inovasi dalam penyelenggaraan IG sebagaimana dimaksud pada ayat (1).
+
+    PART Keempat - Penyimpanan dan Pengamanan Data Geospasial
+
+      dan Informasi Geospasial
+
+      ART 63 -
+        PARA (1)
+          Penyimpanan dan pengamanan DG dan IG sebagaimana dimaksud dalam Pasal 16 huruf c merupakan cara menempatkan DG dan IG pada tempat yang aman dan tidak rusak atau hilang untuk menjamin ketersediaan IG.
+
+        PARA (2)
+          Penyimpanan dan pengamanan DG dan IG sebagaimana dimaksud pada ayat (1) harus dilakukan oleh Penyelenggara IG.
+
+        PARA (3)
+          Selain oleh Penyelenggara IG, penyimpanan dan pengamanan DG dan IG sebagaimana dimaksud pada ayat (1) harus dilakukan oleh Lembaga Penerima.
+
+      ART 64 -
+        PARA (1)
+          Untuk menjamin ketersediaan IGT nasional, Lembaga Pemberi wajib membuat Duplikat IGT yang diselenggarakannya.
+
+        PARA (2)
+          Duplikat IGT sebagaimana dimaksud pada ayat (1) wajib diserahkan kepada Lembaga Penerima.
+
+        PARA (3)
+          Duplikat IGT yang telah diserahkan kepada Lembaga Penerima sebagaimana dimaksud pada ayat (2) harus dapat diakses kembali oleh Lembaga Pemberi.
+
+      ART 65 -
+        Duplikat IGT sebagaimana dimaksud dalam Pasal 64 meliputi:
+
+        POINT a.
+          Duplikat IGT sebagai bahan perpustakaan; dan
+
+        POINT b.
+          Duplikat IGT sebagai arsip.
+
+      ART 66 -
+        PARA (1)
+          Duplikat IGT sebagai bahan perpustakaan yang diselenggarakan oleh Instansi Pemerintah diserahkan kepada Instansi Pemerintah yang bertanggung jawab di bidang perpustakaan.
+
+        PARA (2)
+          Duplikat IGT sebagai bahan perpustakaan yang diselenggarakan oleh Pemerintah Daerah diserahkan kepada Perangkat Daerah yang bertanggung jawab di bidang perpustakaan.
+
+      ART 67 -
+        PARA (1)
+          Duplikat IGT sebagai arsip yang diselenggarakan oleh Instansi Pemerintah diserahkan kepada Instansi Pemerintah yang bertanggung jawab di bidang kearsipan.
+
+        PARA (2)
+          Duplikat IGT sebagai arsip yang diselenggarakan oleh Pemerintah Daerah diserahkan kepada Perangkat Daerah yang bertanggung jawab di bidang kearsipan.
+
+      ART 68 -
+        PARA (1)
+          Penyerahan Duplikat IGT dari Lembaga Pemberi kepada Lembaga Penerima dicatat dalam berita acara serah terima.
+
+        PARA (2)
+          Berita acara serah terima sebagaimana dimaksud pada ayat (1) disepakati oleh Lembaga Pemberi dan Lembaga Penerima.
+
+        PARA (3)
+          Dalam hal Duplikat IGT sebagai arsip, Duplikat IGT yang diserahkan kepada Lembaga Penerima disertai dokumen autentikasi dari penyelenggara IGT.
+
+      ART 69 -
+        PARA (1)
+          Duplikat IGT sebagai bahan perpustakaan sebagaimana dimaksud dalam Pasal 65 huruf a diserahkan paling lambat 3 (tiga) bulan sejak hasil penyelenggaraan IGT diterbitkan.
+
+        PARA (2)
+          Duplikat IGT sebagai arsip sebagaimana dimaksud dalam Pasal 65 huruf b diserahkan paling lambat 2 (dua) tahun sejak penyelenggaraan IGT selesai sesuai dengan ketentuan peraturan perundang-undangan.
+
+      ART 70 -
+        Lembaga Penerima wajib melaksanakan:
+
+        POINT a.
+          penyimpanan dan pengamanan Duplikat IGT;
+
+        POINT b.
+          penyediaan akses terhadap Duplikat IGT bagi Instansi Pemerintah, Pemerintah Daerah, dan/atau Setiap Orang sesuai dengan ketentuan peraturan perundang-undangan; dan
+
+        POINT c.
+          pembuatan sarana bantu penemuan kembali Duplikat IGT.
+
+      ART 71 -
+        Duplikat IGT sebagaimana dimaksud dalam Pasal 65 memiliki bentuk penyajian berupa:
+
+        POINT a.
+          tabel informasi berkoordinat;
+
+        POINT b.
+          peta cetak dalam bentuk lembaran atau buku atlas;
+
+        POINT c.
+          peta digital;
+
+        POINT d.
+          peta interaktif; dan/atau
+
+        POINT e.
+          peta multimedia.
+
+      ART 72 -
+        Tabel informasi berkoordinat sebagaimana dimaksud dalam Pasal 71 huruf a dan peta cetak dalam bentuk lembaran atau buku atlas sebagaimana dimaksud dalam Pasal 71 huruf b diserahkan dalam bentuk:
+
+        POINT a.
+          cetak; dan
+
+        POINT b.
+          digital.
+
+      ART 73 -
+        PARA (1)
+          Tabel informasi berkoordinat sebagaimana dimaksud dalam Pasal 71 huruf a dalam bentuk digital dibuat dengan Format saji.
+
+        PARA (2)
+          Peta cetak dalam bentuk lembaran atau buku atlas sebagaimana dimaksud dalam Pasal 71 huruf b dalam bentuk digital dibuat dengan Format asli dan Format saji.
+
+      ART 74 -
+        Peta digital sebagaimana dimaksud dalam Pasal 71 huruf c dibuat dengan Format asli dan Format saji.
+
+      ART 75 -
+        PARA (1)
+          Peta interaktif sebagaimana dimaksud dalam Pasal 71 huruf d dan peta multimedia sebagaimana dimaksud dalam Pasal 71 huruf e dibuat dengan Format asli dan Format saji.
+
+        PARA (2)
+          Peta interaktif dan peta multimedia sebagaimana dimaksud pada ayat (1) diserahkan beserta Perangkat Lunaknya.
+
+      ART 76 -
+        Ketentuan lebih lanjut mengenai penyimpanan dan pengamanan DG dan IG diatur dengan Peraturan Kepala Badan.
+
+    PART Kelima - Penyebarluasan Data Geospasial dan Informasi Geospasial
+
+      ART 77 -
+        PARA (1)
+          Penyebarluasan DG dan IG sebagaimana dimaksud dalam Pasal 16 huruf d merupakan kegiatan pemberian akses, pendistribusian, dan pertukaran DG dan IG yang dapat dilakukan melalui media elektronik dan media cetak.
+
+        PARA (2)
+          Penyebarluasan DG dan IG yang dilakukan melalui media elektronik sebagaimana dimaksud pada ayat (1) yang berupa jaringan IG nasional.
+
+        PARA (3)
+          Penyebarluasan DG dan IG sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+      ART 78 -
+        Penyelenggara IG wajib menyebarluaskan IG yang diselenggarakannya melalui jaringan IG nasional.
+
+    PART Keenam - Penggunaan Informasi Geospasial
+
+      ART 79 -
+        PARA (1)
+          Penggunaan IG sebagaimana dimaksud dalam Pasal 16 huruf e merupakan kegiatan untuk memperoleh manfaat baik langsung maupun tidak langsung.
+
+        PARA (2)
+          Penggunaan IG sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+    PART Ketujuh - Pembangunan Infrastruktur Informasi Geospasial
+
+      SUBPART 1 - Umum
+
+        ART 80 -
+          PARA (1)
+            Pemerintah Pusat wajib memfasilitasi pembangunan Infrastruktur IG untuk memperlancar penyelenggaraan IG.
+
+          PARA (2)
+            Infrastruktur IG sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+            POINT a.
+              kebijakan;
+
+            POINT b.
+              kelembagaan;
+
+            POINT c.
+              teknologi;
+
+            POINT d.
+              standar; dan
+
+            POINT e.
+              sumber daya manusia.
+
+          PARA (3)
+            Pembangunan Infrastruktur IG dilaksanakan oleh Penyelenggara IG.
+
+          PARA (4)
+            Fasilitasi pembangunan Infrastruktur IG sebagaimana dimaksud pada ayat (1) dilakukan oleh Badan.
+
+          PARA (5)
+            Dalam melakukan fasilitasi pembangunan Infrastruktur IG sebagaimana dimaksud pada ayat (4), Badan dapat melibatkan Instansi Pemerintah, Pemerintah Daerah, lembaga pendidikan, dan/atau Setiap Orang.
+
+      SUBPART 2 - Kebijakan
+
+        ART 81 -
+          Kebijakan sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf a terdiri atas:
+
+          POINT a.
+            kebijakan IG nasional; dan
+
+          POINT b.
+            kebijakan IG Instansi Pemerintah.
+
+        ART 82 -
+          Kebijakan IG nasional sebagaimana dimaksud dalam Pasal 81 huruf a dituangkan dalam rencana pembangunan jangka menengah nasional dan Rencana Induk Penyelenggaraan IG.
+
+        ART 83 -
+          PARA (1)
+            Kebijakan IG nasional sebagaimana dimaksud dalam Pasal 82 menjadi acuan dalam penyusunan rencana aksi penyelenggaraan IG nasional.
+
+          PARA (2)
+            Rencana aksi penyelenggaraan IG nasional sebagaimana dimaksud pada ayat (1) disusun oleh seluruh pemangku kepentingan di bidang IG melalui rapat koordinasi nasional IG.
+
+          PARA (3)
+            Penyelenggaraan rapat koordinasi nasional IG sebagaimana dimaksud pada ayat (2) dikoordinasikan oleh Badan dan kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional.
+
+          PARA (4)
+            Rencana aksi penyelenggaraan IG nasional sebagaimana dimaksud pada ayat (2) ditetapkan oleh kepala Badan.
+
+          PARA (5)
+            Rencana aksi penyelenggaraan IG nasional digunakan sebagai acuan dalam penyusunan rencana kerja Pemerintah dan Pemerintah Daerah.
+
+          PARA (6)
+            Rencana aksi penyelenggaraan IG nasional dievaluasi setiap tahun melalui rapat koordinasi nasional IG.
+
+        ART 84 -
+          PARA (1)
+            Kebijakan IG Instansi Pemerintah sebagaimana dimaksud dalam Pasal 81 huruf b harus disusun berdasarkan kebijakan IG nasional dan rencana aksi penyelenggaraan IG nasional.
+
+          PARA (2)
+            Kebijakan IG Instansi Pemerintah ditetapkan oleh masing-masing menteri/kepala lembaga pemerintah nonkementerian.
+
+        ART 85 -
+          PARA (1)
+            Instansi Pemerintah dan Pemerintah Daerah dapat mengusulkan penyelenggaraan IG di luar rencana aksi penyelenggaraan IG nasional kepada kepala Badan.
+
+          PARA (2)
+            Ketentuan mengenai pengusulan penyelenggaraan IG di luar rencana aksi sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan.
+
+      SUBPART 3 - Kelembagaan
+
+        ART 86 -
+          PARA (1)
+            Kelembagaan sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf b merupakan wadah dalam penyelenggaraan IG.
+
+          PARA (2)
+            Kelembagaan sebagaimana dimaksud pada ayat (1) difasilitasi melalui forum pertemuan antar pemangku kepentingan yang terdiri atas unsur:
+
+            POINT a.
+              Instansi Pemerintah;
+
+            POINT b.
+              Pemerintah Daerah; dan
+
+            POINT c.
+              Setiap Orang.
+
+          PARA (3)
+            Forum pertemuan sebagaimana dimaksud pada ayat (2) diselenggarakan secara berkala oleh Badan.
+
+      SUBPART 4 - Teknologi
+
+        ART 87 -
+          Teknologi sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf c merupakan sarana untuk mendukung penyelenggaraan IG.
+
+        ART 88 -
+          PARA (1)
+            Instansi Pemerintah dan Pemerintah Daerah dalam melakukan pembangunan dan/atau pengembangan teknologi sebagaimana dimaksud dalam Pasal 87 harus sesuai dengan kriteria teknis.
+
+          PARA (2)
+            Kriteria teknis sebagaimana dimaksud pada ayat (1) ditetapkan oleh kepala Badan.
+
+        ART 89 -
+          PARA (1)
+            Dalam melakukan pembangunan dan/atau pengembangan teknologi sebagaimana dimaksud dalam Pasal 88, Instansi Pemerintah dan Pemerintah Daerah dapat melaksanakan kerja sama dengan pihak lain.
+
+          PARA (2)
+            Kerja sama sebagaimana dimaksud pada ayat (1) wajib memuat ketentuan mengenai peningkatan kapasitas sumber daya manusia dan alih teknologi.
+
+      SUBPART 5 - Standar
+
+        ART 90 -
+          PARA (1)
+            Standar sebagaimana dimaksud dalam Pasal 80 ayat
+
+          PARA (2)
+            huruf d digunakan sebagai acuan baku dalam kegiatan penyelenggaraan IG. (2) Standar sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+            POINT a.
+              standar nasional indonesia; dan/atau
+
+            POINT b.
+              spesifikasi teknis lainnya.
+
+        ART 91 -
+          Standar nasional indonesia sebagaimana dimaksud dalam Pasal 90 ayat (2) huruf a dapat diberlakukan secara wajib oleh Penyelenggara IG.
+
+        ART 92 -
+          Penyelenggara IG melakukan sosialisasi dan evaluasi berkala terhadap standar nasional indonesia dan/atau spesifikasi teknis lainnya sesuai dengan kewenangannya.
+
+      SUBPART 6 - Sumber Daya Manusia
+
+        ART 93 -
+          PARA (1)
+            Sumber daya manusia sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf e wajib ditingkatkan kapasitasnya dalam penyelenggaraan IG.
+
+          PARA (2)
+            Peningkatan kapasitas sebagaimana dimaksud pada ayat (1) dilaksanakan melalui:
+
+            POINT a.
+              pendidikan
+
+            POINT b.
+              pelatihan; dan/atau
+
+            POINT c.
+              penelitian.
+
+          PARA (3)
+            Pendidikan sebagaimana dimaksud pada ayat (2) huruf a dilakukan oleh lembaga pendidikan formal di bidang IG.
+
+          PARA (4)
+            Penyusunan kurikulum lembaga pendidikan formal di bidang IG sebagaimana dimaksud pada ayat (3) dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan setelah mendapat masukan dari Badan.
+
+          PARA (5)
+            Pelatihan sebagaimana dimaksud pada ayat (2) huruf b dilakukan oleh lembaga pelatihan yang telah mendapat akreditasi sesuai dengan ketentuan peraturan perundang-undangan.
+
+          PARA (6)
+            Penelitian sebagaimana dimaksud pada ayat (2) huruf c dilakukan oleh Penyelenggara IG sesuai dengan ketentuan peraturan perundang-undangan.
+
+        ART 94 -
+          PARA (1)
+            Sumber daya manusia sebagaimana dimaksud dalam Pasal 93 yang merupakan tenaga profesional di bidang IG harus tersertifikasi.
+
+          PARA (2)
+            Sertifikasi sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+  CHAPTER V - PELAKSANA DI BIDANG INFORMASI GEOSPASIAL
+
+    ART 95 -
+      PARA (1)
+        Kegiatan penyelenggaraan IG oleh Instansi Pemerintah atau Pemerintah Daerah dapat dilaksanakan oleh Setiap Orang.
+
+      PARA (2)
+        Setiap Orang sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+        POINT a.
+          orang perseorangan;
+
+        POINT b.
+          kelompok orang; atau
+
+        POINT c.
+          Badan Usaha.
+
+    ART 96 -
+      PARA (1)
+        Pelaksanaan IG yang dilakukan oleh orang perseorangan sebagaimana dimaksud dalam Pasal 95 ayat (2) huruf a wajib memenuhi kualifikasi sebagai Tenaga Profesional yang Tersertifikasi di Bidang IG.
+
+      PARA (2)
+        Tenaga Profesional yang Tersertifikasi di Bidang IG sebagaimana dimaksud pada ayat (1) terdiri atas:
+
+        POINT a.
+          profesi bidang IG;
+
+        POINT b.
+          tenaga ahli bidang IG; dan
+
+        POINT c.
+          tenaga terampil bidang IG.
+
+    ART 97 -
+      PARA (1)
+        Profesi bidang IG sebagaimana dimaksud dalam Pasal 96 ayat (2) huruf a harus dilakukan seseorang yang memiliki:
+
+        POINT a.
+          kualifikasi akademik di bidang IG; dan
+
+        POINT b.
+          kompetensi tertentu di bidang IG.
+
+      PARA (2)
+        Profesi bidang IG sebagaimana dimaksud pada ayat (1) berwenang melakukan praktik keprofesian di bidang IG tertentu.
+
+      PARA (3)
+        Profesi bidang IG sebagaimana dimaksud pada ayat (1) harus teregistrasi.
+
+      PARA (4)
+        Profesi bidang IG sebagaimana dimaksud pada ayat (2) terdiri atas:
+
+        POINT a.
+          geografer; dan
+
+        POINT b.
+          surveyor.
+
+      PARA (5)
+        Geografer sebagaimana dimaksud pada ayat (4) huruf a merupakan profesi bidang IG dengan kualifikasi akademik dan keahlian teknis tertentu untuk melakukan satu atau lebih dari pekerjaan yang berupa:
+
+        POINT a.
+          mengumpulkan DG, yang meliputi atmosfer, biosfer, litosfer, pedosfer, hidrosfer, dan antroposfer yang memenuhi spesifikasi dan ketelitian sesuai standar pemetaan yang berlaku;
+
+        POINT b.
+          menganalisis DG dengan menggunakan prinsip interaksi, interelasi, dan interdependensi melalui pendekatan keruangan (spatial approach), ekologis (ecological approach), dan kompleks kewilayahan (regional complex approach);
+
+        POINT c.
+          mengintegrasikan DG dengan data tertentu; dan
+
+        POINT d.
+          melakukan penelitian dan pengembangan pemodelan dan teknik analisis DG untuk menjawab tantangan di masa yang akan datang.
+
+      PARA (6)
+        Surveyor sebagaimana dimaksud pada ayat (4) huruf b merupakan profesi bidang IG dengan kualifikasi akademik dan keahlian teknis tertentu untuk melakukan satu atau lebih dari pekerjaan yang berupa:
+
+        POINT a.
+          menentukan, mengukur, dan menggambarkan DG berupa permukaan bumi, objek tiga dimensi, titik di lapangan, dan jalur tertentu;
+
+        POINT b.
+          mengumpulkan, mengolah, menganalisis, dan menginterpretasikan DG berupa permukaan bumi beserta objek yang berada diatasnya dan IG lainnya yang terkait;
+
+        POINT c.
+          menggunakan DG dan IG yang dihasilkan untuk keperluan pembangunan nasional, penyelenggaraan pemerintahan yang efisien dan efektif, serta mendukung berbagai aspek kehidupan masyarakat, baik di darat maupun di laut; dan
+
+        POINT d.
+          melakukan penelitian dan pengembangan terkait praktik profesi sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c.
+
+    ART 98 -
+      PARA (1)
+        Registrasi sebagaimana dimaksud dalam Pasal 97 ayat (3) dilaksanakan oleh Badan berdasarkan rekomendasi dari organisasi profesi bidang IG.
+
+      PARA (2)
+        Untuk dapat dilakukan registrasi, profesi bidang IG harus memenuhi persyaratan yang meliputi:
+
+        POINT a.
+          memiliki kualifikasi akademik setingkat sarjana di bidang IG tertentu;
+
+        POINT b.
+          memiliki bukti telah lulus pendidikan profesi;
+
+        POINT c.
+          memiliki sertifikat kompetensi tingkat ahli di bidang IG;
+
+        POINT d.
+          memiliki pengalaman kerja di bidang IG terkait paling singkat 2 (dua) tahun; dan
+
+        POINT e.
+          mendapat rekomendasi dari organisasi profesi bidang IG terkait.
+
+      PARA (3)
+        Profesi bidang IG yang telah diregistrasi mendapatkan surat tanda registrasi.
+
+      PARA (4)
+        Surat tanda registrasi sebagaimana dimaksud pada ayat (3) merupakan bukti tertulis yang diterbitkan oleh Badan kepada profesi bidang IG tertentu yang telah memenuhi persyaratan registrasi sebagaimana dimaksud pada ayat (2) dan diakui secara hukum sebagai pemberian kewenangan untuk melakukan praktik keprofesian.
+
+      PARA (5)
+        Jika terjadi kesalahan praktik keprofesian dan pelanggaran kode etik yang dilakukan oleh profesi bidang IG yang bersangkutan, surat tanda registrasi sebagaimana dimaksud pada ayat (3) dapat dicabut.
+
+    ART 99 -
+      PARA (1)
+        Pendidikan profesi sebagaimana dimaksud dalam Pasal 98 ayat (2) huruf b diselenggarakan oleh perguruan tinggi yang menyelengarakan pendidikan tinggi di bidang geografi untuk profesi geografer dan pendidikan tinggi di bidang teknik geodesi dan/atau geomatika untuk profesi surveyor.
+
+      PARA (2)
+        Pendidikan profesi sebagaimana dimaksud pada ayat (1) dapat berupa program rekognisi pembelajaran lampau bagi calon profesi bidang IG yang sudah memiliki pengalaman dan kompetensi yang memadai.
+
+      PARA (3)
+        Pendidikan profesi sebagaimana dimaksud pada ayat (1) dan program rekognisi pembelajaran lampau sebagaimana dimaksud pada ayat (2) dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
+
+    ART 100 -
+      PARA (1)
+        Organisasi profesi bidang IG sebagaimana dimaksud dalam Pasal 98 ayat (2) huruf e bertanggung jawab melakukan pembinaan keprofesian serta menetapkan, menerapkan, dan menegakkan kode etik profesi bagi para anggotanya.
+
+      PARA (2)
+        Organisasi profesi bidang IG sebagaimana dimaksud pada ayat (1) hanya 1 (satu) organisasi profesi untuk setiap profesi bidang IG.
+
+      PARA (3)
+        Organisasi profesi bidang IG sebagaimana dimaksud pada ayat (2) harus terdaftar di Badan.
+
+    ART 101 -
+      PARA (1)
+        Tenaga ahli bidang IG sebagaimana dimaksud dalam Pasal 96 ayat (2) huruf b merupakan tenaga profesional yang memiliki kualifikasi akademik setingkat sarjana dan memiliki kompetensi ahli tertentu di bidang IG selain profesi bidang IG.
+
+      PARA (2)
+        Tenaga ahli bidang IG sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan yang meliputi:
+
+        POINT a.
+          memiliki sertifikat kompetensi tingkat ahli bidang IG; dan
+
+        POINT b.
+          memiliki pengalaman kerja di bidang IG terkait paling singkat 2 (dua) tahun.
+
+      PARA (3)
+        Kompetensi ahli tertentu di bidang IG sebagaimana dimaksud pada ayat (2) huruf a dibuktikan dengan sertifikat kompetensi.
+
+    ART 102 -
+      PARA (1)
+        Tenaga terampil bidang IG sebagaimana dimaksud dalam Pasal 96 ayat (2) huruf c merupakan seseorang yang memiliki kualifikasi akademik paling rendah setingkat sekolah menengah atas dan memiliki kemampuan kerja meliputi aspek pengetahuan, keterampilan, dan sikap kerja di bidang IG.
+
+      PARA (2)
+        Kemampuan kerja sebagaimana dimaksud pada ayat (1) dibuktikan dengan sertifikat kompetensi tingkat terampil bidang IG.
+
+    ART 103 -
+      Ketentuan lebih lanjut mengenai Tenaga Profesional yang Tersertifikasi di Bidang IG sebagaimana dimaksud dalam Pasal 96 ayat (2) diatur dengan Peraturan Kepala Badan.
+
+    ART 104 -
+      PARA (1)
+        Sertifikat kompetensi sebagaimana dimaksud dalam Pasal 98 ayat (2) huruf c, Pasal 101 ayat (2) huruf a, dan Pasal 102 ayat (2) merupakan bukti tertulis yang diberikan kepada tenaga profesional di bidang IG dan telah lulus uji kompetensi.
+
+      PARA (2)
+        Sertifikat kompetensi sebagaimana dimaksud pada ayat (1) diterbitkan oleh lembaga yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+
+      PARA (3)
+        Ketentuan lebih lanjut mengenai pelaksanaan sertifikasi kompetensi diatur dengan Peraturan Kepala Badan.
+
+    ART 105 -
+      PARA (1)
+        Pelaksanaan IG yang dilakukan oleh kelompok orang sebagaimana dimaksud dalam Pasal 95 ayat (2) huruf b wajib:
+
+        POINT a.
+          memenuhi klasifikasi dan kualifikasi sebagai penyedia jasa di bidang IG; dan
+
+        POINT b.
+          memiliki Tenaga Profesional yang Tersertifikasi di Bidang IG.
+
+      PARA (2)
+        Pemenuhan klasifikasi dan kualifikasi sebagai penyedia jasa di bidang IG sebagaimana dimaksud pada ayat (1) huruf a dibuktikan dengan surat keterangan sebagai penyedia jasa di bidang IG.
+
+      PARA (3)
+        Tenaga Profesional yang Tersertifikasi di Bidang IG sebagaimana dimaksud pada ayat (1) huruf b wajib memenuhi ketentuan pelaksanaan IG yang dilakukan oleh orang perseorangan sebagaimana dimaksud dalam Pasal 96 sampai dengan Pasal 103.
+
+    ART 106 -
+      PARA (1)
+        Pelaksanaan IG yang dilakukan oleh Badan Usaha sebagaimana dimaksud dalam Pasal 95 ayat (2) huruf c wajib memenuhi:
+
+        POINT a.
+          persyaratan administratif; dan
+
+        POINT b.
+          persyaratan teknis.
+
+      PARA (2)
+        Persyaratan administratif sebagaimana dimaksud pada ayat (1) huruf a meliputi.
+
+        POINT a.
+          akta pendirian badan hukum Indonesia; dan
+
+        POINT b.
+          izin usaha sesuai dengan ketentuan peraturan perundang-undangan.
+
+      PARA (3)
+        Persyaratan teknis sebagaimana dimaksud pada ayat (1) huruf b meliputi:
+
+        POINT a.
+          memenuhi klasifikasi dan kualifikasi sebagai penyedia jasa di bidang IG; dan
+
+        POINT b.
+          memiliki Tenaga Profesional yang Tersertifikasi di Bidang IG.
+
+      PARA (4)
+        Pemenuhan klasifikasi dan kualifikasi sebagai penyedia jasa di bidang IG sebagaimana dimaksud pada ayat (3) huruf a dibuktikan dengan sertifikat penyedia jasa di bidang IG.
+
+      PARA (5)
+        Tenaga Profesional yang Tersertifikasi di Bidang IG sebagaimana dimaksud pada ayat (3) huruf b wajib memenuhi ketentuan pelaksanaan IG yang dilakukan oleh orang perseorangan sebagaimana dimaksud dalam Pasal 96 sampai dengan Pasal 103.
+
+    ART 107 -
+      PARA (1)
+        Surat keterangan sebagai penyedia jasa di bidang IG sebagaimana dimaksud dalam Pasal 105 ayat (2) dan sertifikat penyedia jasa di bidang IG sebagaimana dimaksud dalam Pasal 106 ayat (4) diterbitkan oleh lembaga sertifikasi yang telah mendapatkan akreditasi dari lembaga yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+
+      PARA (2)
+        Dalam melaksanakan akreditasi sebagaimana dimaksud pada ayat (1), lembaga yang berwenang harus melibatkan Badan.
+
+      PARA (3)
+        Ketentuan lebih lanjut mengenai tata cara sertifikasi penyedia jasa di bidang IG sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan.
+
+  CHAPTER VI - PENYELENGGARAAN DAN PEMUTAKHIRAN INFORMASI GEOSPASIAL DASAR
+
+    PART Kesatu - Penyelenggaraan Informasi Geospasial Dasar
+
+      ART 108 -
+        PARA (1)
+          Penyelenggaraan IGD dilaksanakan dengan menggunakan metode dan tata cara tertentu.
+
+        PARA (2)
+          Metode dan tata cara sebagaimana dimaksud pada ayat (1) disusun dengan memperhatikan:
+
+          POINT a.
+            perkembangan ilmu pengetahuan dan teknologi; dan
+
+          POINT b.
+            standar dan/atau spesifikasi teknis yang berlaku secara nasional dan/atau internasional.
+
+        PARA (3)
+          Ketentuan lebih lanjut mengenai metode dan tata cara sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Kepala Badan.
+
+      ART 109 -
+        PARA (1)
+          Untuk mendukung penyelenggaraan IGD, Badan menyelenggarakan sistem informasi IGD.
+
+        PARA (2)
+          Sistem informasi IGD sebagaimana dimaksud pada ayat (1) memuat tingkat kemutakhiran IGD di setiap wilayah.
+
+      ART 110 -
+        PARA (1)
+          Dalam penyelenggaraan IGD, Badan dapat melibatkan Instansi Pemerintah, Pemerintah Daerah, dan/atau Setiap Orang.
+
+        PARA (2)
+          Badan melakukan koordinasi, supervisi, verifikasi, dan validasi terhadap penyelenggaraan IGD sebagaimana dimaksud pada ayat (1).
+
+        PARA (3)
+          Ketentuan lebih lanjut mengenai tata cara penyelenggaraan IGD sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan.
+
+      ART 111 -
+        PARA (1)
+          IGD ditetapkan oleh Pemerintah Pusat.
+
+        PARA (2)
+          Penetapan IGD sebagaimana dimaksud pada ayat (1) dilakukan oleh kepala Badan.
+
+    PART Kedua - Pemutakhiran Informasi Geospasial Dasar
+
+      ART 112 -
+        Ketentuan mengenai penyelenggaraan IGD sebagaimana dimaksud dalam Pasal 108 sampai dengan Pasal 111 berlaku secara mutatis mutandis terhadap Pemutakhiran IGD.
+
+      ART 113 -
+        PARA (1)
+          Pemutakhiran IGD dilakukan dalam jangka waktu tertentu.
+
+        PARA (2)
+          Jangka waktu tertentu sebagaimana dimaksud pada ayat (1) meliputi:
+
+          POINT a.
+            Pemutakhiran dalam jangka waktu tertentu; dan
+
+          POINT b.
+            Pemutakhiran sewaktu-waktu.
+
+        PARA (3)
+          Pemutakhiran IGD dilaksanakan terhadap:
+
+          POINT a.
+            Jaring Kontrol Geodesi; dan
+
+          POINT b.
+            peta dasar.
+
+        PARA (4)
+          Pemutakhiran Jaring Kontrol Geodesi sebagaimana dimaksud pada ayat (3) huruf a dilakukan terhadap:
+
+          POINT a.
+            nilai unsur Jaring Kontrol Geodesi;
+
+          POINT b.
+            sarana fisik Jaring Kontrol Geodesi; dan/atau
+
+          POINT c.
+            SRGI.
+
+        PARA (5)
+          Pemutakhiran peta dasar sebagaimana dimaksud pada ayat (3) huruf b dilakukan terhadap:
+
+          POINT a.
+            nilai koordinat; dan/atau
+
+          POINT b.
+            unsur peta dasar.
+
+      ART 114 -
+        Pemutakhiran dalam jangka waktu tertentu sebagaimana dimaksud dalam Pasal 113 ayat (2) huruf a terhadap IGD dilaksanakan paling cepat setiap 1 (satu) tahun dan paling lambat setiap 5 (lima) tahun.
+
+      ART 115 -
+        PARA (1)
+          Pemuktahiran sewaktu-waktu sebagaimana dimaksud dalam Pasal 113 ayat (2) huruf b terhadap IGD dilaksanakan dalam hal:
+
+          POINT a.
+            terjadi peristiwa tertentu yang berakibat berubahnya IGD dalam suatu wilayah dan mempengaruhi pola dan struktur kehidupan masyarakat; atau
+
+          POINT b.
+            tersedianya IGD di wilayah yang sama dengan Skala yang lebih besar atau ketelitian yang lebih tinggi.
+
+        PARA (2)
+          Pemutakhiran sewaktu-waktu sebagaimana dimaksud pada ayat (1) dilaksanakan secara menyeluruh pada wilayah terdampak yang mengalami perubahan IGD.
+
+      ART 116 -
+        PARA (1)
+          Kepala Badan menetapkan IGD yang telah dilakukan Pemutakhiran dalam jangka waktu tertentu sebagaimana dimaksud dalam Pasal 114 dan Pemutakhiran sewaktu-waktu sebagaimana dimaksud dalam Pasal 115.
+
+        PARA (2)
+          Untuk hasil Pemutakhiran sewaktu-waktu terhadap IGD sebagaimana dimaksud dalam Pasal 115, penetapan IGD dapat dilaksanakan kurang dari 5 (lima) tahun.
+
+      ART 117 -
+        Ketentuan lebih lanjut mengenai Pemutakhiran IGD diatur dengan Peraturan Kepala Badan.
+
+  CHAPTER VII - PEMBINAAN INFORMASI GEOSPASIAL
+
+    ART 118 -
+      PARA (1)
+        Pembinaan terhadap penyelenggaraan IG dilakukan oleh Badan.
+
+      PARA (2)
+        Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan kepada:
+
+        POINT a.
+          penyelenggara IGT; dan
+
+        POINT b.
+          Pengguna IG.
+
+      PARA (3)
+        Penyelenggara IGT dan Pengguna IG sebagaimana dimaksud pada ayat (2) meliputi:
+
+        POINT a.
+          Instansi Pemerintah;
+
+        POINT b.
+          Pemerintah Daerah; dan/atau
+
+        POINT c.
+          Setiap Orang.
+
+    ART 119 -
+      PARA (1)
+        Pembinaan kepada penyelenggara IGT sebagaimana dimaksud dalam Pasal 118 ayat (2) huruf a dilakukan melalui:
+
+        POINT a.
+          pengaturan dalam bentuk penerbitan peraturan perundang-undangan, pedoman, standar, dan spesifikasi teknis serta sosialisasinya;
+
+        POINT b.
+          pemberian bimbingan, supervisi, pendidikan, dan pelatihan;
+
+        POINT c.
+          perencanaan, penelitian,pengembangan, pemantauan, dan evaluasi; dan/atau
+
+        POINT d.
+          penyelenggaraan jabatan fungsional secara nasional untuk sumber daya manusia di Instansi Pemerintah dan Pemerintah Daerah.
+
+      PARA (2)
+        Dalam melaksanakan pembinaan sebagaimana dimaksud pada ayat (1) Badan berkoordinasi dengan penyelenggara IGT sesuai dengan ketentuan peraturan perundang-undangan.
+
+    ART 120 -
+      Pembinaan kepada Pengguna IG sebagaimana dimaksud dalam Pasal 118 ayat (2) huruf b dilakukan melalui:
+
+      POINT a.
+        sosialisasi keberadaan IG beserta kemungkinan pemanfaatannya; dan/atau
+
+      POINT b.
+        pendidikan dan pelatihan teknis penggunaan IG.
+
+    ART 121 -
+      PARA (1)
+        Pengaturan dalam bentuk penerbitan sebagaimana dimaksud dalam Pasal 119 ayat (1) huruf a dilakukan dalam bentuk media cetak dan/atau elektronik sesuai dengan ketentuan peraturan perundang-undangan.
+
+      PARA (2)
+        Sosialisasi sebagaimana dimaksud dalam Pasal 120 huruf a dapat dilakukan dengan media cetak, elektronik, dan/atau tatap muka.
+
+    ART 122 -
+      Pemberian bimbingan, supervisi, pendidikan, dan pelatihan kepada penyelenggara IGT sebagaimana dimaksud dalam Pasal 119 ayat (1) huruf b dilakukan oleh Badan dalam bentuk:
+
+      POINT a.
+        menyelenggarakan bimbingan teknis, seminar, dan/atau lokakarya;
+
+      POINT b.
+        melakukan pendampingan dan pengawasan penyelenggaraan IGT;
+
+      POINT c.
+        mengambil keputusan apabila terjadi permasalahan terkait penyelenggaraan IGT; dan/atau
+
+      POINT d.
+        memberikan masukan kurikulum, menyediakan fasilitas pendidikan dan pelatihan, pemberian beasiswa, penyediaan fasilitas magang, dan pembelajaran jarak jauh.
+
+    ART 123 -
+      Perencanaan, penelitian, pengembangan, pemantauan, dan evaluasi sebagaimana dimaksud dalam Pasal 119 ayat (1) huruf c dilakukan oleh Badan dengan melibatkan penyelenggara IGT.
+
+    ART 124 -
+      PARA (1)
+        Penyelenggaraan jabatan fungsional secara nasional untuk sumber daya manusia di Instansi Pemerintah dan Pemerintah Daerah sebagaimana dimaksud dalam Pasal 119 ayat (1) huruf d dilakukan oleh Badan sebagai instansi pembina jabatan fungsional di bidang IG.
+
+      PARA (2)
+        Penyelenggaraan jabatan fungsional sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+    ART 125 -
+      Sosialisasi keberadaan IG beserta kemungkinan pemanfaatannya sebagaimana dimaksud dalam Pasal 120 huruf a dilakukan oleh Badan melalui:
+
+      POINT a.
+        publikasi di media cetak dan elektronik;
+
+      POINT b.
+        pameran;
+
+      POINT c.
+        lokakarya; dan/atau
+
+      POINT d.
+        sosialisasi lainnya.
+
+    ART 126 -
+      Pendidikan dan pelatihan teknis penggunaan IG sebagaimana dimaksud dalam Pasal 120 huruf b dilakukan oleh Badan paling sedikit melalui pemberian asistensi, konsultasi, dan/atau pendampingan.
+
+    ART 127 -
+      Pembinaan dalam bentuk pendidikan dan pelatihan kepada Instansi Pemerintah atau Pemerintah Daerah dilakukan secara berkala.
+
+    ART 128 -
+      Badan dapat bekerja sama dengan pihak lain dalam melakukan pembinaan.
+
+  CHAPTER VIII - TATA CARA PELAKSANAAN SANKSI ADMINISTRATIF
+
+    ART 129 -
+      Setiap Orang yang melanggar ketentuan Pasal 20, Pasal 36, Pasal 46, Pasal 49 ayat (2), Pasal 50, atau Pasal 55 Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja dikenai sanksi administratif. Pasai 130 Sanksi administratif sebagaimana dimaksud dalam Pasal 129 berupa:
+
+      POINT a.
+        peringatan tertulis;
+
+      POINT b.
+        penghentian sementara sebagian atau seluruh kegiatan;
+
+      POINT c.
+        denda administratif; dan/atau
+
+      POINT d.
+        pencabutan izin.
+
+    ART 131 -
+      Sanksi administratif sebagaimana dimaksud dalam Pasal 130 diberikan oleh:
+
+      POINT a.
+        Kepala Badan sesuai dengan kewenangannya untuk pelanggaran terhadap ketentuan Pasal 20, Pasal 36, Pasal 46, Pasal 49 ayat (2), Pasal 50, atau Pasal 55 Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja; atau
+
+      POINT b.
+        Menteri, pimpinan lembaga pemerintah nonkementerian selain kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya untuk pelanggaran terhadap ketentuan Pasal 50 Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja.
+
+    ART 132 -
+      PARA (1)
+        Sanksi administratif berupa peringatan tertulis sebagaimana dimaksud dalam Pasal 130 huruf a dikenakan kepada Setiap Orang yang melanggar ketentuan Pasal 20, Pasal 36, Pasal 46, Pasal 49 ayat
+
+      PARA (2)
+        , Pasal 50, atau Pasal 55 Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja. (2) Peringatan tertulis sebagaimana dimaksud pada ayat (1) diberikan dalam bentuk surat yang memuat: a rincian pelanggaran; b. kewajiban untuk menyesuaikan dengan standar dan/atau ketentuan teknis; dan c. tindakan pengenaan sanksi berikutnya yang akan diberikan.
+
+      PARA (3)
+        Peringatan tertulis sebagaimana dimaksud pada ayat (2) diberikan paling banyak 2 (dua) kali dengan tenggat waktu masing-masing 5 (lima) Hari terhitung sejak diterimanya peringatan tertulis.
+
+    ART 133 -
+      PARA (1)
+        Sanksi administratif berupa penghentian sementara sebagian atau seluruh kegiatan sebagaimana dimaksud dalam Pasal 130 huruf b dikenakan kepada Setiap Orang yang tidak mengindahkan surat peringatan tertulis kedua sebagaimana dimaksud dalam Pasal 132 ayat (3).
+
+      PARA (2)
+        Penghentian sementara sebagian atau seluruh kegiatan sebagaimana dimaksud pada ayat (1) dilakukan dengan menerbitkan keputusan penghentian sementara kegiatan.
+
+      PARA (3)
+        Dalam hal keputusan penghentian sementara kegiatan sebagaimana dimaksud pada ayat (2) tidak dilaksanakan, dapat dilakukan upaya paksa berupa penyegelan dan/atau penghentian kegiatan.
+
+      PARA (4)
+        Setelah kegiatan dihentikan, dilakukan pengawasan agar kegiatan yang dihentikan tidak beroperasi kembali sampai dengan terpenuhinya kewajiban sebagaimana dimaksud dalam keputusan penghentian sementara kegiatan.
+
+    ART 134 -
+      PARA (1)
+        Sanksi administratif berupa denda administratif sebagaimana dimaksud dalam Pasal 130 huruf c dikenakan kepada Setiap Orang yang melanggar ketentuan Pasal 46 Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja dan tidak mengindahkan peringatan tertulis kedua sebagaimana dimaksud dalam Pasal 132 ayat (3).
+
+      PARA (2)
+        Denda administratif sebagaimana dimaksud pada ayat (1) dikenakan paling banyak Rp100.000.000,00 (seratus juta rupiah).
+
+    ART 135 -
+      PARA (1)
+        Sanksi administratif berupa pencabutan. izin sebagaimana dimaksud dalam Pasal 130 huruf d dikenakan kepada Setiap Orang yang melanggar tidak mengindahkan peringatan tertulis kedua sebagaimana dimaksud dalam Pasal 132 ayat (3).
+
+      PARA (2)
+        Sanksi administratif sebagaimana dimaksud pada ayat (1) dilakukan dengan cara menerbitkan keputusan pencabutan izin.
+
+      PARA (3)
+        Keputusan pencabutan izin sebagaimana dimaksud pada ayat (2) disampaikan kepada Setiap Orang yang melakukan pelanggaran.
+
+      PARA (4)
+        Setiap Orang yang melakukan pelanggaran sebagaimana dimaksud pada ayat (3) wajib menghentikan kegiatan yang telah dicabut izinnya.
+
+      PARA (5)
+        Apabila Setiap Orang yang melakukan pelanggaran tidak menghentikan kegiatan yang telah dicabut izinnya, pejabat yang memberikan sanksi melakukan tindakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+  CHAPTER IX - KETENTUAN PERALIHAN
+
+    ART 136 -
+      PARA (1)
+        Izin pengumpulan DG yang sudah terbit sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku sampai dengan berakhirnya masa berlaku izin pengumpulan DG.
+
+      PARA (2)
+        Instansi Pemerintah atau Pemerintah Daerah yang menerbitkan izin pengumpulan DG sebagaimana dimaksud pada ayat (1) wajib menyampaikan salinan izin pengumpulan DG ke Badan.
+
+    ART 137 -
+      PARA (1)
+        Pada saat Peraturan Pemerintah ini mulai berlaku, izin pengumpulan DG. yang sedang dalam proses permohonan disesuaikan dengan ketentuan Peraturan Pemerintah ini.
+
+      PARA (2)
+        Instansi Pemerintah atau Pemerintah Daerah yang akan menerbitkan izin pengumpulan DG terhadap permohonan sebagaimana dimaksud pada ayat (1) wajib menyampaikan perkembangan proses permohonan izin pengumpulan DG sebagaimana dimaksud pada ayat (1) ke Badan.
+
+  CHAPTER X - KETENTUAN PENUTUP
+
+    ART 138 -
+      IGD yang tersedia harus ditetapkan oleh kepala Badan paling lambat 3 (tiga) bulan sejak Peraturan Pemerintah ini diundangkan.
+
+    ART 139 -
+      Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 9 Tahun 2014 tentang Pelaksanaan Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 5502), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
+
+    ART 140 -
+      Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 9 Tahun 2014 tentang Pelaksanaan Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 5502), dicabut dan dinyatakan tidak berlaku.
+
+    ART 141 -
+      Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.
+
+CONCLUSIONS
+  Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+
+  Ditetapkan di Jakarta
+
+  pada tanggal 2 Februari 2021
+
+  PRESIDEN REPUBLIK INDONESIA,
+
+  ttd.
+
+  JOKO WIDODO
+
+  Diundangkan di Jakarta
+
+  pada tanggal 2 Februari 2021
+
+  MENTERI HUKUM DAN HAK ASASI MANUSIA
+
+  REPUBLIK INDONESIA,
+
+  ttd.
+
+  YASONNA H. LAOLY
+
+  LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2021 NOMOR 55
+
+ATTACHMENT Penjelasan
+  PART - PENJELASAN
+    PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 45 TAHUN 2021 TENTANG PENYELENGGARAAN INFORMASI GEOSPASIAL
+
+  PART I - UMUM
+    Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja mengamanatkan adanya beberapa pengaturan lebih lanjut yang menjelaskan mengenai beberapa ketentuan. Di antaranya adalah jangka waktu Pemutakhiran IGD; tata cara memperoleh izin pengumpulan DG; bentuk dan tata cara pemberian insentif bagi Setiap Orang yang dapat membangun, mengembangkan, dan/atau menggunakan Perangkat Lunak pengolah DG dan IG yang Bersifat Bebas dan Terbuka; tata cara penyerahan IGT; kebijakan, kelembagaan, teknologi, standar, dan sumber daya manusia Infrastruktur IG; pembinaan penyelenggaraan IGT; dan tata cara pelaksanaan sanksi administratif.
+
+    Seiring dengan perkembangan ilmu pengetahuan, teknologi, dan kebijakan nasional, informasi geospasial semakin dibutuhkan oleh seluruh pemangku kepentingan pembangunan di Indonesia. Oleh sebab itu, maka informasi geospasial beserta kegiatan penyelenggaraannya dari hulu sampai dengan ke hilir, di dalamnya termasuk kegiatan survei dan pemetaan, semakin memegang peranan penting. Perumusan kebijakan, pengambilan keputusan, dan/atau pelaksanaan kegiatan yang berhubungan dengan ruang kebumian adalah beberapa diantaranya.
+
+    IG sangat berguna sebagai salah satu pendukung utama pengambilan kebijakan dalam rangka mengoptimalkan pembangunan di bidang ekonomi, sosial, budaya, dan ketahanan nasional, khususnya dalam pengelolaan sumber daya alam, penyusunan rencana tata ruang, perencanaan lokasi investasi, penentuan garis batas wilayah. Selain itu, mengingat negara Indonesia berada di dalam wilayah yang memiliki kondisi geografis, geologis, hidrologis, dan demografis yang rawan terhadap terjadinya bencana dengan frekuensi yang cukup tinggi, kebutuhan terhadap IG terkait penanggulangan bencana juga menjadi suatu kebutuhan yang primer.
+
+    Dengan menyadari pentingnya IG di semua sektor kehidupan, ketersediaan IG yang mutakhir dan akurat menjadi suatu keharusan. Hal ini untuk menghindari adanya kekeliruan, kesalahan, dan tumpang tindih informasi yang berakibat pada ketidakpastian hukum, inefisiensi anggaran dan inefektifitas informasi.
+
+    Namun, ketersediaan IG yang akurat dan mutakhir akan menjadi sia-sia jika tidak disampaikan kepada pihak yang membutuhkan untuk digunakan. Oleh sebab itu, Infrastruktur IG juga menjadi salah satu bagian yang tidak dapat diabaikan. Pemberian insentif adalah salah satu sarana yang digunakan untuk menumbuhkembangkan penyebarluasan dan penggunaan IG di Indonesia. Selain melalui insentif, pembangunan Infrastruktur IG juga membutuhkan kebijakan, kelembagaan, teknologi, standar, dan sumber daya manusia. Lima hal ini menjadi pondasi utama pembangunan Infrastruktur IG.
+
+    Pengaturan lebih lanjut mengenai beberapa ketentuan di dalam Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial menjadi suatu kewajiban yang harus dipenuhi agar ketersediaan IG yang mutakhir dan akurat sebagaimana cita-cita Undang-Undang tersebut dapat terwujud.
+
+  PART II - PASAL DEMI PASAL
+    ART 1 -
+      Cukup jelas.
+
+    ART 2 -
+      Cukup jelas.
+
+    ART 3 -
+      Cukup jelas.
+
+    ART 4 -
+      Cukup jelas.
+
+    ART 5 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        PARA Huruf a
+          SRGI horizontal digunakan sebagai acuan dalam penentuan posisi horizontal suatu IG.
+
+        PARA Huruf b
+          SRGI vertikal digunakan sebagai acuan dalam penentuan posisi vertikal atau tinggi suatu IG.
+
+      PARA Ayat (4)
+        PARA Huruf a
+          Yang dimaksud dengan “sistem referensi koordinat” merupakan sistem koordinat geosentrik 3 (tiga) dimensi dengan ketentuan:
+
+          BLOCKLIST
+            ITEM a.
+              titik pusat sistem koordinat berimpit dengan pusat massa bumi sebagaimana digunakan dalam International Terrestrial Reference System (ITRS);
+
+            ITEM b.
+              satuan dari sistem koordinat berdasarkan sistem Satuan Internasional (SI); dan
+
+            ITEM c.
+              orientasi sistem koordinat bersifat equatorial, dimana sumbu Z searah dengan sumbu rotasi bumi, sumbu X adalah perpotongan bidang (equator dengan garis bujur yang melalui (greenwich) (greenwich meridian), dan sumbu Y berpotongan tegak lurus terhadap sumbu X dan Z pada bidang (equaton sesuai dengan kaidah sistem koordinat tangan kanan, sebagaimana digunakan dalam International Terrestrial Reference System (ITRS).
+
+        PARA Huruf b
+          Yang dimaksud dengan “kerangka referensi koordinat” merupakan realisasi dari sistem referensi koordinat, yaitu berupa Jaring Kontrol Geodesi di mana nilai koordinat awal didefinisikan pada epoch tertentu dan Jaring Kontrol Geodesi terikat kepada kerangka referensi global International Terrestrial Reference Frame (ITRF).
+
+        PARA Huruf c
+          Datum geodetik mendefinisikan hubungan secara geometris antara sistem referensi koordinat dengan permukaan bumi yang dimodelkan oleh elipsoida referensi yaitu elipsoida referensi World Geodetic System 1984 (WGS84), di mana titik pusat elipsoida referensi berimpit dengan titik pusat massa bumi yang digunakan dalam International Terrestrial Reference System (ITRS).
+
+        PARA Huruf d
+          Perubahan nilai koordinat sebagai fungsi waktu merupakan vektor perubahan nilai koordinat dalam kurun waktu tertentu dari suatu titik kontrol geodesi yang diakibatkan oleh pengaruh pergerakan lempeng tektonik dan deformasi kerak bumi.
+
+      PARA Ayat (5)
+        Yang dimaksud dengan “geoid” adalah bidang ekuipotensial medan gayaberat bumi yang berimpit dengan muka laut rata-rata global, yang digunakan sebagai bidang acuan untuk penentuan posisi vertikal atau tinggi suatu titik di permukaan bumi.
+
+        Geoid yang berlaku di Indonesia disebut Geoid Indonesia atau Indonesian Geoid disingkat InaGeoid.
+
+      PARA Ayat (6)
+        Cukup jelas.
+
+    ART 6 -
+      PARA Ayat (1)
+        Penyajian peta dasar dapat berupa peta cetak atau digital, baik dua dimensi maupun tiga dimensi dengan Skala dan kaidah tertentu.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+    ART 7 -
+      Cukup jelas.
+
+    ART 8 -
+      PARA Ayat (1)
+        Hipsografi menampilkan relief atau perbedaan ketinggian permukaan bumi baik di darat maupun di laut, yang digambarkan dengan:
+
+        BLOCKLIST
+          ITEM a.
+            titik ketinggian dan/atau garis kontur ketinggian untuk wilayah darat; dan
+
+          ITEM b.
+            titik kedalaman, batimetri dan/atau garis kontur kedalaman untuk wilayah laut.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+    ART 9 -
+      PARA Ayat (1)
+        Yang dimaksud dengan “unsur rupabumi” adalah bagian dari permukaan bumi beserta objek yang berada di atasnya, pada, atau di bawahnya yang dapat dikenali identitasnya berupa unsur alami maupun unsur buatan.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+    ART 10 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        PARA Huruf a
+          Yang dimaksud dengan “batas darat” adalah batas antara Negara Kesatuan Republik Indonesia dengan negara tetangga yang bersebelahan di darat.
+
+        PARA Huruf b
+          Yang dimaksud dengan “batas maritim” adalah batas antara Negara Kesatuan Republik Indonesia dengan negara tetangga yang bersebelahan dan berseberangan di laut untuk zona maritim laut teritorial, zona ekonomi eksklusif, dan landas kontinen.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Yang dimaksud dengan “dokumen yang mengikat secara hukum” antara lain:
+
+        BLOCKLIST
+          ITEM a.
+            batas negara di darat dan maritim dalam bentuk perjanjian internasional, baik bilateral/trilateral, dengan negara tetangga;
+
+          ITEM b.
+            batas maritim yang bersifat unilateral mengacu kepada peraturan perundang-undangan dan hukum internasional;
+
+          ITEM c.
+            batas wilayah provinsi dan kabupaten/kota dalam bentuk peraturan menteri dalam negeri; dan
+
+          ITEM d.
+            batas wilayah kecamatan, desa/kelurahan dalam bentuk peraturan bupati/wali kota.
+
+      PARA Ayat (5)
+        Cukup jelas.
+
+    ART 11 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “wilayah tertentu sesuai dengan kebutuhan” antara lain:
+
+        BLOCKLIST
+          ITEM a.
+            kota besar dan/atau kota metropolitan beserta wilayah pengembangannya;
+
+          ITEM b.
+            wilayah dengan pertumbuhan ekonomi tinggi;
+
+          ITEM c.
+            wilayah rawan bencana terutama wilayah rawan banjir dan/atau tsunami; dan
+
+          ITEM d.
+            wilayah lain sesuai kebutuhan prioritas pembangunan nasional atau kebijakan nasional yang bersifat strategis.
+
+      PARA Ayat (3)
+        Yang dimaksud dengan “sesuai dengan kebutuhan” antara lain kebutuhan prioritas pembangunan nasional, kebijakan nasional yang bersifat strategis, atau penanggulangan bencana.
+
+    ART 12 -
+      PARA Ayat (1)
+        Salah satu bentuk penyajian IGT adalah dalam bentuk peta cetak atau digital, baik dua dimensi maupun tiga dimensi dengan Skala dan kaidah tertentu, yang selanjutnya disebut peta tematik.
+
+        Yang dimaksud dengan “mengacu pada IGD” adalah IGD dijadikan sebagai referensi posisi dan/atau geometris untuk pembuatan IGT.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+      PARA Ayat (5)
+        Cukup jelas.
+
+      PARA Ayat (6)
+        Cukup jelas.
+
+      PARA Ayat (7)
+        Cukup jelas.
+
+      PARA Ayat (8)
+        Cukup jelas.
+
+      PARA Ayat (9)
+        Cukup jelas.
+
+    ART 13 -
+      Cukup jelas.
+
+    ART 14 -
+      Cukup jelas.
+
+    ART 15 -
+      Cukup jelas.
+
+    ART 16 -
+      Cukup jelas.
+
+    ART 17 -
+      PARA Ayat (1)
+        Yang dimaksud dengan “wilayah Negara Kesatuan Republik Indonesia” adalah salah satu unsur negara yang merupakan satu kesatuan wilayah daratan, perairan pedalaman, perairan kepulauan, dan laut teritorial beserta dasar laut dan tanah dibawahnya serta ruang udara diatasnya, termasuk seluruh sumber kekayaan yang terkandung di dalamnya.
+
+        Yang dimaksud dengan "wilayah yurisdiksi” adalah wilayah di luar wilayah negara yang terdiri atas zona ekonomi eksklusif, landas kontinen, dan zona tambahan dimana negara memiliki hak-hak berdaulat dan kewenangan tertentu lainnya sebagaimana diatur di dalam peraturan perundang-undangan dan hukum internasional.
+
+      PARA Ayat (2)
+        PARA Huruf a
+          Yang dimaksud dengan “DG Dasar” adalah DG yang digunakan sebagai dasar dalam pembuatan peta dasar.
+
+          DG Dasar antara lain berupa foto udara/citra tegak resolusi tinggi (Orthorectified Imagery) dan Digital Elevation Model (DEM). Foto udara/citra tegak resolusi tinggi dapat dihasilkan melalui survei udara dan/atau penginderaan jauh menggunakan sensor optis, radar. dan/atau lidar.
+
+          Sedangkan Digital Elevation Model (DEM) terdiri atas model permukaan bumi berikut objek yang berada di atasnya/Digital Surface Model (DSM) dan model permukaan bumi tanpa objek yang berada di atasnya/ Digital Terrain Model (DTM).
+
+        PARA Huruf b
+          Yang dimaksud dengan “DG tematik” adalah DG dengan tema tertentu yang digunakan dalam pembuatan peta tematik.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+    ART 18 -
+      Cukup jelas.
+
+    ART 19 -
+      Cukup jelas.
+
+    ART 20 -
+      Cukup jelas.
+
+    ART 21 -
+      Cukup jelas.
+
+    ART 22 -
+      Yang dimaksud dengan “efektif dan efisien” adalah kerja sama pengumpulan DG, termasuk di dalamnya kegiatan dalam rangka Pemutakhiran IG, dilakukan dengan tidak tumpang tindih, baik dari sisi biaya maupun ketersediaan DG yang akan dikumpulkan.
+
+    ART 23 -
+      Cukup jelas.
+
+    ART 24 -
+      Cukup jelas.
+
+    ART 25 -
+      PARA Huruf a
+        Cukup jelas.
+
+      PARA Huruf b
+        Yang dimaksud dengan “Bahaya untuk objek pengumpulan DG” adalah kegiatan pengumpulan DG yang memungkinkan terjadinya efek yang bersifat negatif terhadap objek pengumpulan DG, misalnya alat pengumpulan DG yang digunakan merusak lokasi dimana alat tersebut digunakan atau DG yang dikumpulkan terkait dengan lokasi rahasia pertahanan dan keamanan negara.
+
+      PARA Huruf c
+        Cukup jelas.
+
+    ART 26 -
+      PARA Huruf a
+        Yang dimaksud dengan “Wahana darat milik asing” antara lain kendaraan roda dua, tiga, empat, dan enam, serta kereta api.
+
+      PARA Huruf b
+        Yang dimaksud dengan “Wahana air milik asing” antara lain kapal layar, kapal motor, dan kapal selam.
+
+      PARA Huruf c
+        Yang dimaksud dengan “Wahana udara milik asing” antara lain pesawat terbang, balon udara, dan UAV (Unmanned Aerial Vehicle).
+
+    ART 27 -
+      Cukup jelas.
+
+    ART 28 -
+      Cukup jelas.
+
+    ART 29 -
+      Cukup jelas.
+
+    ART 30 -
+      Cukup jelas.
+
+    ART 31 -
+      Cukup jelas.
+
+    ART 32 -
+      Cukup jelas.
+
+    ART 33 -
+      Cukup jelas.
+
+    ART 34 -
+      Cukup jelas.
+
+    ART 35 -
+      Cukup jelas.
+
+    ART 36 -
+      Cukup jelas.
+
+    ART 37 -
+      Cukup jelas.
+
+    ART 38 -
+      Cukup jelas.
+
+    ART 39 -
+      Cukup jelas.
+
+    ART 40 -
+      PARA Huruf a
+        Cukup jelas.
+
+      PARA Huruf b
+        Cukup jelas.
+
+      PARA Huruf c
+        Yang dimaksud dengan “keamanan” adalah terkait dengan keamanan substansi dari data yang diolah, misalnya apabila data yang akan diolah menyangkut masalah pertahanan dan keamanan.
+
+    ART 41 -
+      Cukup jelas.
+
+    ART 42 -
+      Cukup jelas.
+
+    ART 43 -
+      Cukup jelas.
+
+    ART 44 -
+      Cukup jelas.
+
+    ART 45 -
+      Cukup jelas.
+
+    ART 46 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “penambahan nilai dalam evaluasi teknis” antara lain pemberian bobot penilaian berdasarkan peran penggunaan Perangkat Lunak dalam menyelesaikan pekerjaan.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+    ART 47 -
+      Cukup jelas.
+
+    ART 48 -
+      Cukup jelas.
+
+    ART 49 -
+      Cukup jelas.
+
+    ART 50 -
+      Cukup jelas.
+
+    ART 51 -
+      Cukup jelas.
+
+    ART 52 -
+      Cukup jelas.
+
+    ART 53 -
+      PARA Huruf a
+        Yang dimaksud dengan “sarana untuk menyimpan Perangkat Lunak pengolah DG dan IG” antara lain berupa storage, desktop, mobile devices atau prasarana lain yang dibutuhkan, yang dapat pula berfungsi untuk pengembangan dan pengoperasian Perangkat Lunak pengolah DG dan IG.
+
+      PARA Huruf b
+        Cukup jelas.
+
+    ART 54 -
+      Cukup jelas.
+
+    ART 55 -
+      PARA Huruf a
+        Cukup jelas.
+
+      PARA Huruf b
+        Yang dimaksud dengan “tanda bukti perolehan secara sah” antara lain dengan menunjukkan bukti pengunduhan Perangkat Lunak melalui media laman.
+
+      PARA Huruf c
+        Yang dimaksud dengan “dirasakan manfaatnya oleh Pengguna Perangkat Lunak” antara lain dengan menunjukkan bukti rekomendasi Perangkat Lunak oleh Pengguna Perangkat Lunak.
+
+      PARA Huruf d
+        Cukup jelas.
+
+    ART 56 -
+      Cukup jelas.
+
+    ART 57 -
+      Cukup jelas.
+
+    ART 58 -
+      Cukup jelas.
+
+    ART 59 -
+      Cukup jelas.
+
+    ART 60 -
+      Cukup jelas.
+
+    ART 61 -
+      Cukup jelas.
+
+    ART 62 -
+      Cukup jelas.
+
+    ART 63 -
+      Cukup jelas.
+
+    ART 64 -
+      Cukup jelas.
+
+    ART 65 -
+      PARA Huruf a
+        Yang dimaksud dengan “Duplikat IGT sebagai bahan perpustakaan” adalah semua hasil karya tulis, karya cetak, dan/atau karya rekam.
+
+      PARA Huruf b
+        Yang dimaksud dengan “Duplikat IGT sebagai arsip” adalah Duplikat IGT yang sudah d:autentikasi sesuai dengan aslinya oleh penyelenggara IGT.
+
+    ART 66 -
+      Cukup jelas.
+
+    ART 67 -
+      Cukup jelas.
+
+    ART 68 -
+      PARA Ayat (1)
+        Yang dimaksud dengan “berita acara serah terima” adalah dapat memuat di antaranya pihak yang menyerahkan, pihak yang menerima, daftar IGT yang diserahkan, sifat kerahasiaan, dan ketentuan mengenai Penerimaan Negara Bukan Pajak (PNBP) penyelenggara IGT.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Yang dimaksud dengan “autentikasi” adalah Duplikat IGT yang telah melewati proses penentuan bahwa Duplikat IGT tersebut dinyatakan asli.
+
+    ART 69 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “peraturan perundang-undangan” antara lain peraturan perundang-undangan di bidang kearsipan.
+
+    ART 70 -
+      PARA Huruf a
+        Cukup jelas.
+
+      PARA Huruf b
+        Yang dimaksud dengan “peraturan perundang-undangan” adalah peraturan perundang-undangan di bidang keterbukaan informasi publik.
+
+      PARA Huruf c
+        Pembuatan sarana bantu penemuan kembali Duplikat IGT dimaksudkan untuk memudahkan penelusuran kembali Duplikat IGT yang pernah diterima.
+
+    ART 71 -
+      PARA Huruf a
+        Yang dimaksud dengan “tabel informasi berkoordinat” adalah kumpulan satu atau lebih koordinat beserta informasi yang melekat pada koordinat tersebut.
+
+      PARA Huruf b
+        Yang dimaksud dengan “peta cetak” adalah IG yang disajikan pada sebuah lembaran kertas dengan ukuran dan Skala tertentu yang disajikan menurut kaidah kartografis.
+
+      PARA Huruf c
+        Yang dimaksud dengan “peta digital” adalah peta dalam Format digital tertentu yang dapat diakses dengan menggunakan perangkat keras dan Perangkat Lunak tertentu.
+
+      PARA Huruf d
+        Yang dimaksud dengan “peta interaktif” adalah peta digital yang memberikan fasilitas interaksi antara Pengguna IG dan peta tersebut.
+
+      PARA Huruf e
+        Yang dimaksud dengan “peta multimedia” adalah peta digital yang dilengkapi dengan fasilitas media audiovisual.
+
+    ART 72 -
+      PARA Huruf a
+        Yang dimaksud dengan “cetak” antara lain buku atau dokumen tertulis lainnya.
+
+      PARA Huruf b
+        Yang dimaksud dengan “digital” antara lain CD, DVD, atau hard disk eksternal.
+
+    ART 73 -
+      PARA Ayat (1)
+        Yang dimaksud dengan “Format saji” antara lain berupa Format html, gml, jpeg, gif, atau PDF serta dapat diakses menggunakan Perangkat Lunak penyajian yang sudah lazim dikenal atau tersedia bebas biaya.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “Format asli” antara lain berupa Format sensor (tif, rinex) atau yang memerlukan software tersendiri untuk menggunakannya, seperti software geo-dbase, dan/atau geo-reference (autocad, arc/ gis-format, freehand).
+
+    ART 74 -
+      Cukup jelas.
+
+    ART 75 -
+      Cukup jelas.
+
+    ART 76 -
+      Cukup jelas.
+
+    ART 77 -
+      Cukup jelas.
+
+    ART 78 -
+      Cukup jelas.
+
+    ART 79 -
+      Cukup jelas.
+
+    ART 80 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        PARA Huruf a
+          Kebijakan bertujuan untuk mewujudkan integrasi IG yang tersebar pada Penyelenggara IG dan kemudahan akses data dan informasi terkini yang akurat bagi Pengguna IG. Sasaran kebijakan IG adalah:
+
+          BLOCKLIST
+            ITEM 1.
+              terintegrasinya data yang dihasilkan antar Penyelenggara IG sehingga tidak terjadi tumpang tindih kegiatan dan anggaran penyelenggaraan IG; dan
+
+            ITEM 2.
+              terpenuhinya kebutuhan Pengguna IG akan IG yang terkini, akurat, dan dapat dipertanggungjawabkan secara cepat dan efisien.
+
+        PARA Huruf b
+          Cukup jelas.
+
+        PARA Huruf c
+          Cukup jelas.
+
+        PARA Huruf d
+          Cukup jelas.
+
+        PARA Huruf e
+          Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+      PARA Ayat (5)
+        Cukup jelas.
+
+    ART 81 -
+      Cukup jelas.
+
+    ART 82 -
+      Cukup jelas.
+
+    ART 83 -
+      Cukup jelas.
+
+    ART 84 -
+      Cukup jelas.
+
+    ART 85 -
+      Cukup jelas.
+
+    ART 86 -
+      Cukup jelas.
+
+    ART 87 -
+      Cukup jelas.
+
+    ART 88 -
+      Cukup jelas.
+
+    ART 89 -
+      PARA Ayat (1)
+        Yang dimaksud dengan “pihak lain” antara lain swasta nasional, pemerintah negara asing, lembaga asing, atau swasta asing.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+    ART 90 -
+      Cukup jelas.
+
+    ART 91 -
+      Cukup jelas.
+
+    ART 92 -
+      Cukup jelas.
+
+    ART 93 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Yang dimaksud dengan “lembaga pendidikan formal di bidang IG” antara lain sekolah menengah kejuruan dan perguruan tinggi yang memiliki muatan kurikulum pendidikan terkait bidang IG.
+
+      PARA Ayat (4)
+        Cukup jelas.
+
+      PARA Ayat (5)
+        Cukup jelas.
+
+      PARA Ayat (6)
+        Cukup jelas.
+
+    ART 94 -
+      Cukup jelas.
+
+    ART 95 -
+      Cukup jelas.
+
+    ART 96 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        PARA Huruf a
+          Yang dimaksud “profesi” adalah panggilan untuk melakukan pekerjaan terpelajar yang diakui, dengan kompetensi dan kepakaran dari pendidikan, pelatihan, dan pengalaman.
+
+        PARA Huruf b
+          Cukup jelas.
+
+        PARA Huruf c
+          Cukup jelas.
+
+    ART 97 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        PARA Huruf a
+          Cukup jelas.
+
+        PARA Huruf b
+          Jenis surveyor antara lain surveyor kadaster, surveyor terestris, surveyor fotogrametris, surveyor hidrografi, surveyor pemetaan, dan lainnya yang memenuhi persyaratan sebagai surveyor.
+
+      PARA Ayat (5)
+        PARA Huruf a
+          Cukup jelas.
+
+        PARA Huruf b
+          Cukup jelas.
+
+        PARA Huruf c
+          Yang dimaksud dengan “data tertentu” antara lain berupa data kependudukan dan sosial budaya, ekonomi dan infrastruktur, kehutanan dan penutup/penggunaan lahan, geomorfologi dan sumber daya lahan, sumber daya air dan atmosfer, geopolitik dan geostrategis, kebencanaan, kemaritiman dan wilayah kepulauan, dan/atau pengembangan wilayah.
+
+        PARA Huruf d
+          Cukup jelas.
+
+      PARA Ayat (6)
+        Cukup jelas.
+
+    ART 98 -
+      Cukup jelas.
+
+    ART 99 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “rekognisi pembelajaran lampau” adalah pengakuan atas capaian pembelajaran seseorang yang diperoleh dari pendidikan formal atau nonformal atau informal, dan/atau pengalaman kerja ke dalam pendidikan formal.
+
+        Capaian pembelajaran sebagaimana dimaksud di atas adalah kemampuan yang diperoleh melalui internalisasi pengetahuan, sikap, keterampilan, kompetensi, dan/atau akumulasi pengalaman kerja.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+    ART 100 -
+      Cukup jelas.
+
+    ART 101 -
+      Cukup jelas.
+
+    ART 102 -
+      Cukup jelas.
+
+    ART 103 -
+      Cukup jelas.
+
+    ART 104 -
+      Cukup jelas.
+
+    ART 105 -
+      Cukup jelas.
+
+    ART 106 -
+      Cukup jelas.
+
+    ART 107 -
+      Cukup jelas.
+
+    ART 108 -
+      Cukup jelas.
+
+    ART 109 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Yang dimaksud dengan “wilayah” adalah ruang yang merupakan kesatuan geografis beserta segenap unsur terkait padanya, yang batas dan sistemnya ditentukan berdasarkan aspek administratif dan/atau fungsional.
+
+    ART 110 -
+      Cukup jelas.
+
+    ART 111 -
+      Cukup jelas.
+
+    ART 112 -
+      Cukup jelas.
+
+    ART 113 -
+      PARA Ayat (1)
+        Cukup jelas.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+      PARA Ayat (3)
+        Cukup jelas.
+
+      PARA Ayat (4)
+        PARA Huruf a
+          Yang dimaksud dengan “nilai unsur Jaring Kontrol Geodesi” terdiri atas:
+
+          BLOCKLIST
+            ITEM a.
+              nilai koordinat horizontal;
+
+            ITEM b.
+              nilai koordinat vertikal; dan/atau
+
+            ITEM c.
+              nilai gayaberat.
+
+        PARA Huruf b
+          Yang dimaksud dengan “sarana fisik Jaring Kontrol Geodesi” antara lain berupa pilar, bangunan, alat pengamatan/pengukuran, peralatan pendukung, komunikasi data, dan sarana fisik lainnya yang dibutuhkan untuk menjaga kestabilan nilai unsur serta keberlangsungan pengamatan/pengukuran pada Jaring Kontrol Geodesi.
+
+        PARA Huruf c
+          Cukup jelas.
+
+      PARA Ayat (5)
+        Cukup jelas.
+
+    ART 114 -
+      Cukup jelas.
+
+    ART 115 -
+      PARA Ayat (1)
+        PARA Huruf a
+          Yang dimaksud dengan “peristiwa tertentu” antara lain:
+
+          BLOCKLIST
+            ITEM a.
+              bencana alam;
+
+            ITEM b.
+              perang;
+
+            ITEM c.
+              pemekaran atau perubahan wilayah administratif; atau
+
+            ITEM d.
+              kejadian lainnya yang berakibat berubahnya unsur IGD.
+
+        PARA Huruf b
+          Cukup jelas.
+
+      PARA Ayat (2)
+        Cukup jelas.
+
+    ART 116 -
+      Cukup jelas.
+
+    ART 117 -
+      Cukup jelas.
+
+    ART 118 -
+      Cukup jelas.
+
+    ART 119 -
+      Cukup jelas.
+
+    ART 120 -
+      Cukup jelas.
+
+    ART 121 -
+      Cukup jelas.
+
+    ART 122 -
+      Cukup jelas.
+
+    ART 123 -
+      Cukup jelas.
+
+    ART 124 -
+      Cukup jelas.
+
+    ART 125 -
+      Cukup jelas.
+
+    ART 126 -
+      Cukup jelas.
+
+    ART 127 -
+      Cukup jelas.
+
+    ART 128 -
+      Cukup jelas.
+
+    ART 129 -
+      Cukup jelas.
+
+    ART 130 -
+      Cukup jelas.
+
+    ART 131 -
+      Cukup jelas.
+
+    ART 132 -
+      Cukup jelas.
+
+    ART 133 -
+      Cukup jelas.
+
+    ART 134 -
+      Cukup jelas.
+
+    ART 135 -
+      Cukup jelas.
+
+    ART 136 -
+      Cukup jelas.
+
+    ART 137 -
+      Cukup jelas.
+
+    ART 138 -
+      Cukup jelas.
+
+    ART 139 -
+      Cukup jelas.
+
+    ART 140 -
+      Cukup jelas.
+
+    ART 141 -
+      Cukup jelas.
+
+  TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 6657

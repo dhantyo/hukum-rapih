@@ -1,0 +1,70 @@
+id: pp_61_2021
+akn: /akn/id/act/pp/2021/61
+type: pp
+number: '61'
+year: 2021
+title: Peraturan Pemerintah Nomor 61 Tahun 2021 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 43 Tahun 2015 tentang Pihak Pelapor Dalam Pencegahan dan Pemberantasan Tindak
+  Pidana Pencucian Uang
+tentang: Perubahan atas Peraturan Pemerintah Nomor 43 Tahun 2015 tentang Pihak Pelapor
+  Dalam Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-04-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/165479/pp-no-61-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/158374/PP%20Nomor%2061%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2021_2021-04-13
+  kind: asli
+  source: official
+  date: '2021-04-13'
+  date_basis: tanggal_penetapan
+  text: pp_61_2021_2021-04-13.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1c51b3de55db6f90152f9957b513c1c61518031d6e39643a70fd3efabe143e7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2021-04-14'
+tanggal_berlaku: '2021-04-14'
+lembaran_negara: 'LN.2021/No.100, TLN No.6680, jdih.setneg.go.id : 6 hlm.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PENCUCIAN UANG - TINDAK PIDANA KORUPSI, PENCEGAHAN
+  KORUPSI
+bpk:
+  id: 165479
+  files:
+  - url: https://peraturan.bpk.go.id/Download/158374/PP%20Nomor%2061%20Tahun%202021.pdf
+    bpk_file_id: 158374
+    filename: PP Nomor 61 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_61_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1c51b3de55db6f90152f9957b513c1c61518031d6e39643a70fd3efabe143e7
+    bytes: 578830
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_43_2015
+      citation: PP No. 43 Tahun 2015
+      tentang: Pihak Pelapor Dalam Pencegahan Dan Pemberantasan Tindak Pidana Pencucian
+        Uang
+      url: https://peraturan.bpk.go.id/Details/5611/pp-no-43-tahun-2015
+      note: null
+uji_materi: null

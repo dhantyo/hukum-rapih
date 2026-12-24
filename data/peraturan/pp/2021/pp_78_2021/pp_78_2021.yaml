@@ -1,0 +1,59 @@
+id: pp_78_2021
+akn: /akn/id/act/pp/2021/78
+type: pp
+number: '78'
+year: 2021
+title: Peraturan Pemerintah Nomor 78 Tahun 2021 tentang Perlindungan Khusus bagi Anak
+tentang: Perlindungan Khusus bagi Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-08-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/175276/pp-no-78-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/168553/PP%20Nomor%2078%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_78_2021_2021-08-10
+  kind: asli
+  source: official
+  date: '2021-08-10'
+  date_basis: tanggal_penetapan
+  text: pp_78_2021_2021-08-10.txt
+  pasal_count: 95
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38f6da563fc4466b735d1c40f250d81c0a6fbf02fd326b8d4a8c36bfc1959792
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2021-08-10'
+tanggal_berlaku: '2021-08-10'
+lembaran_negara: 'LN.2021/No.174, TLN No.6704, jdih.setneg.go.id : 57 hlm.'
+subjek: HAK ASASI MANUSIA - KELUARGA, PERLINDUNGAN ANAK, PEREMPUAN / WANITA
+bpk:
+  id: 175276
+  files:
+  - url: https://peraturan.bpk.go.id/Download/168553/PP%20Nomor%2078%20Tahun%202021.pdf
+    bpk_file_id: 168553
+    filename: PP Nomor 78 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_78_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38f6da563fc4466b735d1c40f250d81c0a6fbf02fd326b8d4a8c36bfc1959792
+    bytes: 3520459
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_43_2021
+akn: /akn/id/act/pp/2021/43
+type: pp
+number: '43'
+year: 2021
+title: Peraturan Pemerintah Nomor 43 Tahun 2021 tentang Penyelesaian Ketidaksesuaian
+  Tata Ruang, Kawasan Hutan, Izin, dan/atau Hak Atas Tanah
+tentang: Penyelesaian Ketidaksesuaian Tata Ruang, Kawasan Hutan, Izin, dan/atau Hak
+  Atas Tanah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2021-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161964/pp-no-43-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/154643/PP%20Nomor%2043%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2021_2021-02-02
+  kind: asli
+  source: official
+  date: '2021-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_43_2021_2021-02-02.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9c797a8d2f783d75ad5684b4779733093b58c0c3f18bec7eda1c8631d7755251
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 211
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0363
+tanggal_pengundangan: '2021-02-02'
+tanggal_berlaku: '2021-02-02'
+lembaran_negara: 'LN.2021/No.53, TLN No.6655, jdih.setkab.go.id : 27 hlm.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KEHUTANAN DAN PERKEBUNAN - PENANAMAN MODAL
+  DAN INVESTASI - PERIZINAN, PELAYANAN PUBLIK - CIPTA KERJA
+bpk:
+  id: 161964
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154643/PP%20Nomor%2043%20Tahun%202021.pdf
+    bpk_file_id: 154643
+    filename: PP Nomor 43 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_43_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c797a8d2f783d75ad5684b4779733093b58c0c3f18bec7eda1c8631d7755251
+    bytes: 1857490
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

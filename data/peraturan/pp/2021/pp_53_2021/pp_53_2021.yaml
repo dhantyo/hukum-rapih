@@ -1,0 +1,73 @@
+id: pp_53_2021
+akn: /akn/id/act/pp/2021/53
+type: pp
+number: '53'
+year: 2021
+title: Peraturan Pemerintah Nomor 53 Tahun 2021 tentang Transplantasi Organ dan Jaringan
+  Tubuh
+tentang: Transplantasi Organ dan Jaringan Tubuh
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2021-03-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/163994/pp-no-53-tahun-2021
+source_pdf_url: https://peraturan.bpk.go.id/Download/156801/PP%20Nomor%2053%20Tahun%202021.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2021_2021-03-04
+  kind: asli
+  source: official
+  date: '2021-03-04'
+  date_basis: tanggal_penetapan
+  text: pp_53_2021_2021-03-04.txt
+  pasal_count: 69
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ab769781daede881576b2aa24b03c4735f1ba0ea0708bad20876d81a47e9083
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 181
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0254
+tanggal_pengundangan: '2021-03-05'
+tanggal_berlaku: '2021-03-05'
+lembaran_negara: 'LN.2021/No.75, TLN No.6665, jdih.setkab.go.id : 38 hlm.'
+subjek: KESEHATAN
+bpk:
+  id: 163994
+  files:
+  - url: https://peraturan.bpk.go.id/Download/156801/PP%20Nomor%2053%20Tahun%202021.pdf
+    bpk_file_id: 156801
+    filename: PP Nomor 53 Tahun 2021.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2021/pp_53_2021.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ab769781daede881576b2aa24b03c4735f1ba0ea0708bad20876d81a47e9083
+    bytes: 1799918
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_18_1981
+      citation: PP No. 18 Tahun 1981
+      tentang: Bedah Mayat Klinis Dan Bedah Mayat Anatomis Serta Transplantasi Alat
+        Atau Jaringan Tubuh Manusia
+      url: https://peraturan.bpk.go.id/Details/65486/pp-no-18-tahun-1981
+      note: null
+uji_materi: null
