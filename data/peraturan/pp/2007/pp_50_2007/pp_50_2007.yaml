@@ -1,0 +1,59 @@
+id: pp_50_2007
+akn: /akn/id/act/pp/2007/50
+type: pp
+number: '50'
+year: 2007
+title: Peraturan Pemerintah Nomor 50 Tahun 2007 tentang Tata Cara Pelaksanaan Kerja
+  Sama Daerah
+tentang: Tata Cara Pelaksanaan Kerja Sama Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4772/pp-no-50-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37885/PP%2050%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2007_2007-08-22
+  kind: asli
+  source: official
+  date: '2007-08-22'
+  date_basis: tanggal_penetapan
+  text: pp_50_2007_2007-08-22.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 36b8e7f21dc32efcc16a30cf133b38c5d8d7b66024b0cf8fd750e69faa1c72cb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2007-08-22'
+tanggal_berlaku: '2007-08-22'
+lembaran_negara: 'LN. 2007 No. 112, TLN No. 4761, LL SETNEG : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 4772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37885/PP%2050%20Tahun%202007.pdf
+    bpk_file_id: 37885
+    filename: PP 50 Tahun 2007.pdf
+    sha256: 36b8e7f21dc32efcc16a30cf133b38c5d8d7b66024b0cf8fd750e69faa1c72cb
+    bytes: 127642
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2018
+      citation: PP No. 28 Tahun 2018
+      tentang: Kerja Sama Daerah
+      url: https://peraturan.bpk.go.id/Details/85646/pp-no-28-tahun-2018
+      note: null
+uji_materi: null

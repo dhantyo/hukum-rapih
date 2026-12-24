@@ -1,0 +1,64 @@
+id: pp_41_2007
+akn: /akn/id/act/pp/2007/41
+type: pp
+number: '41'
+year: 2007
+title: Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah
+tentang: Organisasi Perangkat Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4763/pp-no-41-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37868/PP%2041%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2007_2008-07-23
+  kind: asli
+  source: official
+  date: '2008-07-23'
+  date_basis: tanggal_penetapan
+  text: pp_41_2007_2008-07-23.txt
+  pasal_count: 53
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2c121b532c6bc31f41f782a0f577c9b4f4c69b9816ede6d92b2f589a5fd26cd9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2007-07-23'
+tanggal_berlaku: '2007-07-23'
+lembaran_negara: 'LN. 2007 No. 89, TLN No. 4741, LL SETNEG : 37 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 4763
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37868/PP%2041%20Tahun%202007.pdf
+    bpk_file_id: 37868
+    filename: PP 41 Tahun 2007.pdf
+    sha256: 2c121b532c6bc31f41f782a0f577c9b4f4c69b9816ede6d92b2f589a5fd26cd9
+    bytes: 277247
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_2016
+      citation: PP No. 18 Tahun 2016
+      tentang: Perangkat Daerah
+      url: https://peraturan.bpk.go.id/Details/5739/pp-no-18-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_8_2003
+      citation: PP No. 8 Tahun 2003
+      tentang: Pedoman Organisasi Perangkat Daerah
+      url: https://peraturan.bpk.go.id/Details/52108/pp-no-8-tahun-2003
+      note: null
+uji_materi: null

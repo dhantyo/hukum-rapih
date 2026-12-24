@@ -1,0 +1,70 @@
+id: pp_14_2007
+akn: /akn/id/act/pp/2007/14
+type: pp
+number: '14'
+year: 2007
+title: Peraturan Pemerintah Nomor 14 Tahun 2007 tentang Penetapan Pensiun Pokok Pensiunan
+  Hakim Peradilan Umum Peradilan Tata Usaha Negara Dan Peradilan Agama Serta Janda
+  Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum Peradilan Tata Usaha
+  Negara Dan Peradilan Agama Serta Janda Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4735/pp-no-14-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37553/PP%2014%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2007_2007-01-10
+  kind: asli
+  source: official
+  date: '2007-01-10'
+  date_basis: tanggal_penetapan
+  text: pp_14_2007_2007-01-10.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d79e817c733fff0fe4e11bfe30866e75f2e587f5a87d6f0522c7476ad88cc5f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '2007-01-10'
+tanggal_berlaku: '2007-01-10'
+lembaran_negara: 'LN. 2007 No. 30, LL SETNEG : 6 HLM'
+subjek: HUKUM ACARA DAN PERADILAN - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI
+  / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 4735
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37553/PP%2014%20Tahun%202007.pdf
+    bpk_file_id: 37553
+    filename: PP 14 Tahun 2007.pdf
+    sha256: d79e817c733fff0fe4e11bfe30866e75f2e587f5a87d6f0522c7476ad88cc5f9
+    bytes: 60630
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_2008
+      citation: PP No. 15 Tahun 2008
+      tentang: Penetapan Pokok Pensiunan Hakim Peradilan Umum Peradilan Tata Usaha
+        Negara Dan Peradilan Agama Dan Janda Dudanya
+      url: https://peraturan.bpk.go.id/Details/4827/pp-no-15-tahun-2008
+      note: null
+    Mencabut:
+    - id: pp_71_2005
+      citation: PP No. 71 Tahun 2005
+      tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum, Peradilan Tata
+        Usaha Negara, Dan Peradilan Agama Serta Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/49850/pp-no-71-tahun-2005
+      note: null
+uji_materi: null

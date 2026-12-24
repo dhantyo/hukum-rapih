@@ -1,0 +1,64 @@
+id: pp_42_2007
+akn: /akn/id/act/pp/2007/42
+type: pp
+number: '42'
+year: 2007
+title: Peraturan Pemerintah Nomor 42 Tahun 2007 tentang Waralaba
+tentang: Waralaba
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4764/pp-no-42-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37869/PP%2042%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2007_2007-07-23
+  kind: asli
+  source: official
+  date: '2007-07-23'
+  date_basis: tanggal_penetapan
+  text: pp_42_2007_2007-07-23.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 073786e7677f2b49d53e30e685b40673e8d7cc35ed30f90a429b6ab916d7d82f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '2007-07-23'
+tanggal_berlaku: '2007-07-23'
+lembaran_negara: 'LN. 2007 No. 90, TLN No. 4742, LL SETNEG : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 4764
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37869/PP%2042%20Tahun%202007.pdf
+    bpk_file_id: 37869
+    filename: PP 42 Tahun 2007.pdf
+    sha256: 073786e7677f2b49d53e30e685b40673e8d7cc35ed30f90a429b6ab916d7d82f
+    bytes: 124286
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_35_2024
+      citation: PP No. 35 Tahun 2024
+      tentang: Waralaba
+      url: https://peraturan.bpk.go.id/Details/297489/pp-no-35-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_16_1997
+      citation: PP No. 16 Tahun 1997
+      tentang: Waralaba
+      url: https://peraturan.bpk.go.id/Details/56246/pp-no-16-tahun-1997
+      note: null
+uji_materi: null

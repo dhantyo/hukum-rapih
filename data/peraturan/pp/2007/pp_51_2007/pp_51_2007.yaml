@@ -1,0 +1,59 @@
+id: pp_51_2007
+akn: /akn/id/act/pp/2007/51
+type: pp
+number: '51'
+year: 2007
+title: Peraturan Pemerintah Nomor 51 Tahun 2007 tentang Indikasi Geografis
+tentang: Indikasi Geografis
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4773/pp-no-51-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37888/PP%2051%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2007_2007-09-04
+  kind: asli
+  source: official
+  date: '2007-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_51_2007_2007-09-04.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f627d25c7f0c29cab2b8435506c91fd61ceac1ba006879c1c1798584ff681ca
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2007-09-04'
+tanggal_berlaku: '2007-09-04'
+lembaran_negara: 'LN. 2007 No. 115, TLN No. 4763, LL SETNEG : 23 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 4773
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37888/PP%2051%20Tahun%202007.pdf
+    bpk_file_id: 37888
+    filename: PP 51 Tahun 2007.pdf
+    sha256: 4f627d25c7f0c29cab2b8435506c91fd61ceac1ba006879c1c1798584ff681ca
+    bytes: 187570
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_90_2019
+      citation: PP No. 90 Tahun 2019
+      tentang: Tata Cara Permohonan, Pemeriksaan, dan Penyelesaian Banding pada Komisi
+        Banding Merek
+      url: https://peraturan.bpk.go.id/Details/129234/pp-no-90-tahun-2019
+      note: null
+uji_materi: null
