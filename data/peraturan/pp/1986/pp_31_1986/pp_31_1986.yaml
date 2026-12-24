@@ -1,0 +1,65 @@
+id: pp_31_1986
+akn: /akn/id/act/pp/1986/31
+type: pp
+number: '31'
+year: 1986
+title: Peraturan Pemerintah Nomor 31 Tahun 1986 tentang Tata Cara Pemeriksaan di Bidang
+  Perpajakan
+tentang: Tata Cara Pemeriksaan di Bidang Perpajakan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1986-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71129/pp-no-31-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61544/PP%20NO%2031%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1986_1986-07-28
+  kind: asli
+  source: official
+  date: '1986-07-28'
+  date_basis: tanggal_penetapan
+  text: pp_31_1986_1986-07-28.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c877cdb37d5b08d162abe53b591c0594733754553948760ba81dad0171d63ed1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-07-28'
+tanggal_berlaku: '1986-07-28'
+lembaran_negara: 'LN.1986/NO.46, TLN NO.3339, LL BPHN : 8 HLM.'
+subjek: PERPAJAKAN
+bpk:
+  id: 71129
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61544/PP%20NO%2031%20TH%201986.pdf
+    bpk_file_id: 61544
+    filename: PP NO 31 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_31_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c877cdb37d5b08d162abe53b591c0594733754553948760ba81dad0171d63ed1
+    bytes: 91471
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_43_1994
+      citation: PP No. 43 Tahun 1994
+      tentang: Pencabutan Atas Peraturan Pemerintah Republik Indonesia Nomor 35 Tahun
+        1983 Tentang Pendaftaran, Pemberian Nomor Pokok Wajib Pajak, Penyampaian Surat
+        Pemberitahuan, Dan Persyaratan Pengajuan Keberatan, Dan Atas Peraturan Pemerintah
+        Republik Indonesia Nomor 31 Tahun 1986 Tentang Tata Cara Pemeriksaan Di Bidang
+        Perpajakan
+      url: https://peraturan.bpk.go.id/Details/57267/pp-no-43-tahun-1994
+      note: null
+uji_materi: null

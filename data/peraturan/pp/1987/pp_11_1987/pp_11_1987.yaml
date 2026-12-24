@@ -1,0 +1,69 @@
+id: pp_11_1987
+akn: /akn/id/act/pp/1987/11
+type: pp
+number: '11'
+year: 1987
+title: Peraturan Pemerintah Nomor 11 Tahun 1987 tentang Pembubaran Perusahaan Umum
+  (Perum) Perkebunan Kapas Indonesia Dan Penambahan Penyertaan Modal Negara Republik
+  Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT. Perkebunan XVIII,
+  Perusahaan Perseroan (Persero) PT. Perkebunan XXIII, Perusahaan Perseroan (Persero)
+  PT. Perkebunan XXVI, Dan Perusahaan Perseroan (Persero) PT. Perkebunan XXVII
+tentang: Pembubaran Perusahaan Umum (Perum) Perkebunan Kapas Indonesia Dan Penambahan
+  Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan
+  (Persero) PT. Perkebunan XVIII, Perusahaan Perseroan (Persero) PT. Perkebunan XXIII,
+  Perusahaan Perseroan (Persero) PT. Perkebunan XXVI, Dan Perusahaan Perseroan (Persero)
+  PT. Perkebunan XXVII
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64052/pp-no-11-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54267/PP%20NO%2011%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1987_1987-05-25
+  kind: asli
+  source: official
+  date: '1987-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_11_1987_1987-05-25.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 45bdb833d0db818825fbdd2d5853b1b26bc8171e8bf3ea78a376d5cce318630d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1987-05-25'
+tanggal_berlaku: '1987-05-25'
+lembaran_negara: 'LN. 1987, No. 18, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64052
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54267/PP%20NO%2011%20TH%201987.pdf
+    bpk_file_id: 54267
+    filename: PP NO 11 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_11_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 45bdb833d0db818825fbdd2d5853b1b26bc8171e8bf3ea78a376d5cce318630d
+    bytes: 29347
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_37_1972
+      citation: PP No. 37 Tahun 1972
+      tentang: Pendirian Perusahaan Umum Perkebunan Kapas Indonesia
+      url: https://peraturan.bpk.go.id/Details/68622/pp-no-37-tahun-1972
+      note: null
+uji_materi: null

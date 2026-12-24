@@ -1,0 +1,63 @@
+id: pp_14_1987
+akn: /akn/id/act/pp/1987/14
+type: pp
+number: '14'
+year: 1987
+title: Peraturan Pemerintah Nomor 14 Tahun 1987 tentang Penyerahan Sebagian Urusan
+  Pemerintah Di Bidang Pekerjaan Umum Kepada Daerah
+tentang: Penyerahan Sebagian Urusan Pemerintah Di Bidang Pekerjaan Umum Kepada Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-06-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64128/pp-no-14-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54339/PP%20NO%2014%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1987_1987-06-27
+  kind: asli
+  source: official
+  date: '1987-06-27'
+  date_basis: tanggal_penetapan
+  text: pp_14_1987_1987-06-27.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: af4b8285d6d4c7cf0c1e53251b725f3475e21ae457ad5791570008184b9b392b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1987-06-27'
+tanggal_berlaku: '1987-06-27'
+lembaran_negara: 'LN. 1987, No. 25, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64128
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54339/PP%20NO%2014%20TH%201987.pdf
+    bpk_file_id: 54339
+    filename: PP NO 14 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_14_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af4b8285d6d4c7cf0c1e53251b725f3475e21ae457ad5791570008184b9b392b
+    bytes: 77741
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_18_1953
+      citation: PP No. 18 Tahun 1953
+      tentang: Pelaksanaan Penyerahan Sebagian dari Urusan Pemerintah Pusat Mengenai
+        Pekerjaan Umum Kepada Propinsi Propinsi dan Penegasan Urusan Mengenai Pekerjaan
+        Umum dari Daerah-Daerah Otonom Kabupaten, Kota Besar dan Kota Kecil
+      url: https://peraturan.bpk.go.id/Details/77751/pp-no-18-tahun-1953
+      note: null
+uji_materi: null

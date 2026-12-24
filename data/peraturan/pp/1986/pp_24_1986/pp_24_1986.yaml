@@ -1,0 +1,63 @@
+id: pp_24_1986
+akn: /akn/id/act/pp/1986/24
+type: pp
+number: '24'
+year: 1986
+title: Peraturan Pemerintah Nomor 24 Tahun 1986 tentang Jangka Waktu Izin Perusahaan
+  Penanaman Modal Asing
+tentang: Jangka Waktu Izin Perusahaan Penanaman Modal Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71111/pp-no-24-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61525/PP%20NO%2024%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1986_1986-05-06
+  kind: asli
+  source: official
+  date: '1986-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_24_1986_1986-05-06.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8e78381121c90d238cfe2da5a2da330a81eb85495d8dd0888475213f172fc676
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-05-06'
+tanggal_berlaku: '1986-05-06'
+lembaran_negara: 'LN.1986/NO.32, TLN NO.3335, LL DITJEN PP : 2 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 71111
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61525/PP%20NO%2024%20TH%201986.pdf
+    bpk_file_id: 61525
+    filename: PP NO 24 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_24_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8e78381121c90d238cfe2da5a2da330a81eb85495d8dd0888475213f172fc676
+    bytes: 23743
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_9_1993
+      citation: PP No. 9 Tahun 1993
+      tentang: Perubahan Peraturan Pemerintah Nomor 24 Tahun 1986 Tentang Jangka Waktu
+        Izin Perusahaan Penanaman Modal Asing.
+      url: https://peraturan.bpk.go.id/Details/57454/pp-no-9-tahun-1993
+      note: null
+uji_materi: null

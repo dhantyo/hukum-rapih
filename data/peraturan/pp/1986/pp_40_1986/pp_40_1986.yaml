@@ -1,0 +1,55 @@
+id: pp_40_1986
+akn: /akn/id/act/pp/1986/40
+type: pp
+number: '40'
+year: 1986
+title: Peraturan Pemerintah Nomor 40 Tahun 1986 tentang Pembentukan Kota Administratif
+  Cilegon
+tentang: Pembentukan Kota Administratif Cilegon
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71142/pp-no-40-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61557/PP%20NO%2040%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1986_1986-09-17
+  kind: asli
+  source: official
+  date: '1986-09-17'
+  date_basis: tanggal_penetapan
+  text: pp_40_1986_1986-09-17.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e59d9ca18f4b341963490d03e7dcc5c71fdb8fa3536ec83838d3af37af4b622a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-09-17'
+tanggal_berlaku: '1986-09-17'
+lembaran_negara: 'LN.1986/NO.60, LL DITJEN PP : 6 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 71142
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61557/PP%20NO%2040%20TH%201986.pdf
+    bpk_file_id: 61557
+    filename: PP NO 40 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_40_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e59d9ca18f4b341963490d03e7dcc5c71fdb8fa3536ec83838d3af37af4b622a
+    bytes: 29769
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

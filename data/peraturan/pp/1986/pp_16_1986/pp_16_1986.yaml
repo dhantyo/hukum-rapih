@@ -1,0 +1,61 @@
+id: pp_16_1986
+akn: /akn/id/act/pp/1986/16
+type: pp
+number: '16'
+year: 1986
+title: Peraturan Pemerintah Nomor 16 Tahun 1986 tentang Perubahan Peraturan Pemerintah
+  Nomor 26 Tahun 1983 tentang Tarif Biaya Tera
+tentang: Perubahan Peraturan Pemerintah Nomor 26 Tahun 1983 tentang Tarif Biaya Tera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71100/pp-no-16-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61515/PP%20NO%2016%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1986_1986-03-22
+  kind: asli
+  source: official
+  date: '1986-03-22'
+  date_basis: tanggal_penetapan
+  text: pp_16_1986_1986-03-22.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48ff366391abc24acdd36ba30233be24deae673179e92047f30e5afa8f40dd60
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1986-03-22'
+tanggal_berlaku: '1986-03-22'
+lembaran_negara: 'LN.1986/NO.22, TLN NO.3329, LL BPHN : 5 HLM.'
+subjek: PERLINDUNGAN KONSUMEN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 71100
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61515/PP%20NO%2016%20TH%201986.pdf
+    bpk_file_id: 61515
+    filename: PP NO 16 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_16_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48ff366391abc24acdd36ba30233be24deae673179e92047f30e5afa8f40dd60
+    bytes: 74460
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_26_1983
+      citation: PP No. 26 Tahun 1983
+      tentang: Tarif Biaya Tera
+      url: https://peraturan.bpk.go.id/Details/71883/pp-no-26-tahun-1983
+      note: null
+uji_materi: null

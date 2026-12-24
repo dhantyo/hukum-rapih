@@ -1,0 +1,58 @@
+id: pp_3_1987
+akn: /akn/id/act/pp/1987/3
+type: pp
+number: '3'
+year: 1987
+title: Peraturan Pemerintah Nomor 3 Tahun 1987 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Jasa Marga
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Jasa Marga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64006/pp-no-3-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54222/PP%20NO%203%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1987_1987-01-10
+  kind: asli
+  source: official
+  date: '1987-01-10'
+  date_basis: tanggal_penetapan
+  text: pp_3_1987_1987-01-10.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35b190e6bf6eff3bd0e258c866f67da7b589dd014329359639ad9670ffc8cdc0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '1987-01-10'
+tanggal_berlaku: '1987-01-10'
+lembaran_negara: 'LN. 1987, No. 3, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54222/PP%20NO%203%20TH%201987.pdf
+    bpk_file_id: 54222
+    filename: PP NO 3 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_3_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35b190e6bf6eff3bd0e258c866f67da7b589dd014329359639ad9670ffc8cdc0
+    bytes: 26086
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

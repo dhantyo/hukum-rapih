@@ -1,0 +1,55 @@
+id: pp_47_1986
+akn: /akn/id/act/pp/1986/47
+type: pp
+number: '47'
+year: 1986
+title: Peraturan Pemerintah Nomor 47 Tahun 1986 tentang Bea Masuk Tambahan atas Barang
+  Impor
+tentang: Bea Masuk Tambahan atas Barang Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71310/pp-no-47-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61742/PP%20NO%2047%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1986_1986-10-25
+  kind: asli
+  source: official
+  date: '1986-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_47_1986_1986-10-25.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 50dd2cf5c62dbee411aca1faa811d9f7d408b3a1cc9bc6ec86fa02e40b5cb773
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-10-25'
+tanggal_berlaku: '1986-10-25'
+lembaran_negara: 'LN. 1986/No. 69, www.djpp.depkumham.go.id : 2 Hlm.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 71310
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61742/PP%20NO%2047%20TH%201986.pdf
+    bpk_file_id: 61742
+    filename: PP NO 47 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_47_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 50dd2cf5c62dbee411aca1faa811d9f7d408b3a1cc9bc6ec86fa02e40b5cb773
+    bytes: 18228
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_6_1987
+akn: /akn/id/act/pp/1987/6
+type: pp
+number: '6'
+year: 1987
+title: Peraturan Pemerintah Nomor 6 Tahun 1987 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1985/1986 Ke Tahun Anggaran 1986/1987
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1985/1986 Ke Tahun
+  Anggaran 1986/1987
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64012/pp-no-6-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54228/PP%20NO%206%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1987_1987-01-23
+  kind: asli
+  source: official
+  date: '1987-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_6_1987_1987-01-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d663c4d962d0e924d0da56fbf536be00d124079048d42fdda3734aa01a510dc6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1987-01-23'
+tanggal_berlaku: '1986-04-01'
+lembaran_negara: 'LN. 1987, No. 7, TLN No. 3345, LL Setkab : 2 HLM'
+subjek: APBN
+bpk:
+  id: 64012
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54228/PP%20NO%206%20TH%201987.pdf
+    bpk_file_id: 54228
+    filename: PP NO 6 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_6_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d663c4d962d0e924d0da56fbf536be00d124079048d42fdda3734aa01a510dc6
+    bytes: 27544
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

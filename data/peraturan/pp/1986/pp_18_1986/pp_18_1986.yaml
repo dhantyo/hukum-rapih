@@ -1,0 +1,56 @@
+id: pp_18_1986
+akn: /akn/id/act/pp/1986/18
+type: pp
+number: '18'
+year: 1986
+title: Peraturan Pemerintah Nomor 18 Tahun 1986 tentang Pelaksanaan Undang-Undang
+  Nomor 8 Tahun 1985 tentang Organisasi Kemasyarakatan
+tentang: Pelaksanaan Undang-Undang Nomor 8 Tahun 1985 tentang Organisasi Kemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71102/pp-no-18-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61517/PP%20NO%2018%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1986_1986-04-04
+  kind: asli
+  source: official
+  date: '1986-04-04'
+  date_basis: tanggal_penetapan
+  text: pp_18_1986_1986-04-04.txt
+  pasal_count: 30
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f7b7a9e766e1afd0ac78435696479df157017745e4e1aef3dc25316d149aa1a2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-04-04'
+tanggal_berlaku: '1986-04-04'
+lembaran_negara: 'LN.1986/NO.24, TLN NO.3331, LL DITJEN PP : 10 HLM.'
+subjek: HAK ASASI MANUSIA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 71102
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61517/PP%20NO%2018%20TH%201986.pdf
+    bpk_file_id: 61517
+    filename: PP NO 18 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_18_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f7b7a9e766e1afd0ac78435696479df157017745e4e1aef3dc25316d149aa1a2
+    bytes: 53750
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '1986-03-29'
+uji_materi: null

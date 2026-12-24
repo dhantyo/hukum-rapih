@@ -1,0 +1,64 @@
+id: pp_19_1986
+akn: /akn/id/act/pp/1986/19
+type: pp
+number: '19'
+year: 1986
+title: Peraturan Pemerintah Nomor 19 Tahun 1986 tentang Pelaksanaan Undang-Undang
+  Nomor 3 Tahun 1975 Tentang Partai Politik dan Golongan Karya Sebagaimana Telah Diubah
+  dengan Undang-Undang Nomor 3 Tahun 1985
+tentang: Pelaksanaan Undang-Undang Nomor 3 Tahun 1975 Tentang Partai Politik dan Golongan
+  Karya Sebagaimana Telah Diubah dengan Undang-Undang Nomor 3 Tahun 1985
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-04-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71103/pp-no-19-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61518/PP%20NO%2019%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1986_1986-04-14
+  kind: asli
+  source: official
+  date: '1986-04-14'
+  date_basis: tanggal_penetapan
+  text: pp_19_1986_1986-04-14.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa399577df2dbc61e6028aeda72a14e55b0c9b82c5baab5a2cc3861ea6c6030f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-04-14'
+tanggal_berlaku: '1986-04-14'
+lembaran_negara: 'LN.1986/NO.25, TLN NO.3332, LL DITJEN PP : 8 HLM.'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 71103
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61518/PP%20NO%2019%20TH%201986.pdf
+    bpk_file_id: 61518
+    filename: PP NO 19 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_19_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa399577df2dbc61e6028aeda72a14e55b0c9b82c5baab5a2cc3861ea6c6030f
+    bytes: 48183
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_1976
+      citation: PP No. 9 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 3 Tahun 1975 Tentang Partai Politik
+        Dan Golongan Karya
+      url: https://peraturan.bpk.go.id/Details/67428/pp-no-9-tahun-1976
+      note: null
+uji_materi: null

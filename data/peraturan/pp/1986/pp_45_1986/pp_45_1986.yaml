@@ -1,0 +1,56 @@
+id: pp_45_1986
+akn: /akn/id/act/pp/1986/45
+type: pp
+number: '45'
+year: 1986
+title: Peraturan Pemerintah Nomor 45 Tahun 1986 tentang Penyesuaian Harga atau Nilai
+  Perolehan Harta Berkenaan dengan Perubahan Nilai Tukar Rupiah
+tentang: Penyesuaian Harga atau Nilai Perolehan Harta Berkenaan dengan Perubahan Nilai
+  Tukar Rupiah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71306/pp-no-45-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61738/PP%20NO%2045%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1986_1986-10-02
+  kind: asli
+  source: official
+  date: '1986-10-02'
+  date_basis: tanggal_penetapan
+  text: pp_45_1986_1986-10-02.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d94ee07a72525715ddb9f295e69633d751248a313737d6bd5868498eb9ec0b13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-10-02'
+tanggal_berlaku: '1986-10-02'
+lembaran_negara: 'LN. 1986/No. 67, TLN. No. 3341, www.djpp.depkumham.go.id : 8 Hlm.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERPAJAKAN - PEREKONOMIAN
+bpk:
+  id: 71306
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61738/PP%20NO%2045%20TH%201986.pdf
+    bpk_file_id: 61738
+    filename: PP NO 45 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_45_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d94ee07a72525715ddb9f295e69633d751248a313737d6bd5868498eb9ec0b13
+    bytes: 37710
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

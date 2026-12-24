@@ -1,0 +1,56 @@
+id: pp_5_1987
+akn: /akn/id/act/pp/1987/5
+type: pp
+number: '5'
+year: 1987
+title: Peraturan Pemerintah Nomor 5 Tahun 1987 tentang Perlakuan Terhadap Penerima
+  Pensiun/Tunjangan Yang Hilang
+tentang: Perlakuan Terhadap Penerima Pensiun/Tunjangan Yang Hilang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64009/pp-no-5-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54225/PP%20NO%205%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1987_1987-01-22
+  kind: asli
+  source: official
+  date: '1987-01-22'
+  date_basis: tanggal_penetapan
+  text: pp_5_1987_1987-01-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2ab3bf29cc0a28d7abf8da4edf35220c622f48a12d8649f4ff3ba63e26bd9a43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1987-01-22'
+tanggal_berlaku: '1987-01-22'
+lembaran_negara: 'LN. 1987, No. 6, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64009
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54225/PP%20NO%205%20TH%201987.pdf
+    bpk_file_id: 54225
+    filename: PP NO 5 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_5_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2ab3bf29cc0a28d7abf8da4edf35220c622f48a12d8649f4ff3ba63e26bd9a43
+    bytes: 26989
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

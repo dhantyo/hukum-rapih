@@ -1,0 +1,59 @@
+id: pp_2_1987
+akn: /akn/id/act/pp/1987/2
+type: pp
+number: '2'
+year: 1987
+title: Peraturan Pemerintah Nomor 2 Tahun 1987 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Perusahaan Hotel Dan Tourist Nasional (Natour Ltd)
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Perusahaan Hotel Dan Tourist Nasional (Natour
+  Ltd)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63999/pp-no-2-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54215/PP%20NO%202%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1987_1987-01-09
+  kind: asli
+  source: official
+  date: '1987-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_2_1987_1987-01-09.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b82ac2905f98492107b64dec60b4af04e359509192c97c1390e6d3cab4a821e8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1987-01-09'
+tanggal_berlaku: '1987-01-09'
+lembaran_negara: 'LN. 1987, No. 2, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63999
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54215/PP%20NO%202%20TH%201987.pdf
+    bpk_file_id: 54215
+    filename: PP NO 2 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_2_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b82ac2905f98492107b64dec60b4af04e359509192c97c1390e6d3cab4a821e8
+    bytes: 25983
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_13_1987
+akn: /akn/id/act/pp/1987/13
+type: pp
+number: '13'
+year: 1987
+title: Peraturan Pemerintah Nomor 13 Tahun 1987 tentang Izin Usaha Industri
+tentang: Izin Usaha Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-06-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64122/pp-no-13-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54336/PP%20NO%2013%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1987_1987-06-03
+  kind: asli
+  source: official
+  date: '1987-06-03'
+  date_basis: tanggal_penetapan
+  text: pp_13_1987_1987-06-03.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7a1a3ec0a572105f0aba5e8730c2469f1560c9522feec1df9f9b2fd77d8da8c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1987-06-03'
+tanggal_berlaku: '1987-06-03'
+lembaran_negara: 'LN. 1987, No. 21, TLN Mo. 3352, LL Setkab : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERIZINAN, PELAYANAN
+  PUBLIK
+bpk:
+  id: 64122
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54336/PP%20NO%2013%20TH%201987.pdf
+    bpk_file_id: 54336
+    filename: PP NO 13 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_13_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7a1a3ec0a572105f0aba5e8730c2469f1560c9522feec1df9f9b2fd77d8da8c
+    bytes: 52302
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_1957
+      citation: PP No. 53 Tahun 1957
+      tentang: Perubahan Peraturan Pemerintah No. 1 Tahun 1957 (Lembaran-Negara No.
+        7 Tahun 1957) Tentang Penyaluran Perusahaan-Perusahaan
+      url: https://peraturan.bpk.go.id/Details/76889/pp-no-53-tahun-1957
+      note: null
+    - id: pp_1_1957
+      citation: PP No. 1 Tahun 1957
+      tentang: Penyaluran Perusahaan-Perusahaan
+      url: https://peraturan.bpk.go.id/Details/76654/pp-no-1-tahun-1957
+      note: null
+uji_materi: null

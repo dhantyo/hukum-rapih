@@ -1,0 +1,74 @@
+id: pp_7_1987
+akn: /akn/id/act/pp/1987/7
+type: pp
+number: '7'
+year: 1987
+title: Peraturan Pemerintah Nomor 7 Tahun 1987 tentang Penyerahan Sebagian Urusan
+  Pemerintahan Dalam Bidang Kesehatan Kepada Daerah
+tentang: Penyerahan Sebagian Urusan Pemerintahan Dalam Bidang Kesehatan Kepada Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64035/pp-no-7-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54250/PP%20NO%207%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1987_1987-02-04
+  kind: asli
+  source: official
+  date: '1987-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_7_1987_1987-02-04.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a12fab3ce807cb19fdf86ae719d9066f9a51434e8fec8a4675a211c2201218cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1987-02-04'
+tanggal_berlaku: '1987-02-04'
+lembaran_negara: 'LN. 1987, No. 9, LL Setkab : 8 HLM'
+subjek: KESEHATAN - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64035
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54250/PP%20NO%207%20TH%201987.pdf
+    bpk_file_id: 54250
+    filename: PP NO 7 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_7_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a12fab3ce807cb19fdf86ae719d9066f9a51434e8fec8a4675a211c2201218cd
+    bytes: 69979
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_51_1952
+      citation: PP No. 51 Tahun 1952
+      tentang: Pelaksanaan Penyerahan Sebagian Dari Urusan Pemerintah Pusat Mengenai
+        Kesehatan Kepada Daerah-Daerah Swatantra Propinsi Di Sumatera
+      url: https://peraturan.bpk.go.id/Details/78140/pp-no-51-tahun-1952
+      note: null
+    - id: pp_50_1952
+      citation: PP No. 50 Tahun 1952
+      tentang: Pelaksanaan Penyerahan Sebagian Urusan Pemerintah Pusat Mengenai Kesehatan
+        Kepada Daerah-Daerah Swatantra Kabupaten, Kota Besar Dan Kota Kecil Di Jawa
+      url: https://peraturan.bpk.go.id/Details/78138/pp-no-50-tahun-1952
+      note: null
+    - id: pp_49_1952
+      citation: PP No. 49 Tahun 1952
+      tentang: Pelaksanaan Penyerahan Sebagaimana Urusan Pemerintah Pusat Mengenai
+        Kesehatan Kepada Daerah-Daerah Swatantra Propinsi Di Jawa
+      url: https://peraturan.bpk.go.id/Details/78137/pp-no-49-tahun-1952
+      note: null
+uji_materi: null

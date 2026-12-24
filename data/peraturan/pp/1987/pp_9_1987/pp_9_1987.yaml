@@ -1,0 +1,55 @@
+id: pp_9_1987
+akn: /akn/id/act/pp/1987/9
+type: pp
+number: '9'
+year: 1987
+title: Peraturan Pemerintah Nomor 9 Tahun 1987 tentang Penyediaan Penggunaan Tanah
+  Untuk Keperluan Tempat Pemakaman
+tentang: Penyediaan Penggunaan Tanah Untuk Keperluan Tempat Pemakaman
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-05-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64044/pp-no-9-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54259/PP%20NO%209%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1987_1987-05-05
+  kind: asli
+  source: official
+  date: '1987-05-05'
+  date_basis: tanggal_penetapan
+  text: pp_9_1987_1987-05-05.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b065945b480634222d575daf3658afcaf3d90ddb948acb31e487e0f2f91e8465
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1987-05-05'
+tanggal_berlaku: '1987-05-05'
+lembaran_negara: 'LN. 1987, No. 15, TLN No. 3350, LL Setkab : 6 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 64044
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54259/PP%20NO%209%20TH%201987.pdf
+    bpk_file_id: 54259
+    filename: PP NO 9 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_9_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b065945b480634222d575daf3658afcaf3d90ddb948acb31e487e0f2f91e8465
+    bytes: 66853
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

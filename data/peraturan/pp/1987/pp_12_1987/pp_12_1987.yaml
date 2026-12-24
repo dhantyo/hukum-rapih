@@ -1,0 +1,58 @@
+id: pp_12_1987
+akn: /akn/id/act/pp/1987/12
+type: pp
+number: '12'
+year: 1987
+title: Peraturan Pemerintah Nomor 12 Tahun 1987 tentang Penambahan Dan Penyertaan
+  Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT. Bhanda Ghara Reksa
+tentang: Penambahan Dan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+  Saham Perusahaan Perseroan (Persero) PT. Bhanda Ghara Reksa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64119/pp-no-12-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54333/PP%20NO%2012%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1987_1987-05-25
+  kind: asli
+  source: official
+  date: '1987-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_12_1987_1987-05-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbe2d565dfa3075df6bad6469b44fb1932c494718caedc01b6b8fe5fb18af314
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1987-05-25'
+tanggal_berlaku: '1987-05-25'
+lembaran_negara: 'LN. 1987, No. 19, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64119
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54333/PP%20NO%2012%20TH%201987.pdf
+    bpk_file_id: 54333
+    filename: PP NO 12 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_12_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbe2d565dfa3075df6bad6469b44fb1932c494718caedc01b6b8fe5fb18af314
+    bytes: 26488
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

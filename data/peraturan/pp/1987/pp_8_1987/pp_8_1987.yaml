@@ -1,0 +1,58 @@
+id: pp_8_1987
+akn: /akn/id/act/pp/1987/8
+type: pp
+number: '8'
+year: 1987
+title: Peraturan Pemerintah Nomor 8 Tahun 1987 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Saham Perusahaan Perseroan (Persero) PT. Virama
+  Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Saham Perusahaan
+  Perseroan (Persero) PT. Virama Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64040/pp-no-8-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54255/PP%20NO%208%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1987_1987-02-04
+  kind: asli
+  source: official
+  date: '1987-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_8_1987_1987-02-04.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de52ac50733a80535318512d5ae8f0213104e729d7447776550d228e399e99ae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1987-02-04'
+tanggal_berlaku: '1987-02-04'
+lembaran_negara: 'LN. 1987, No. 10, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64040
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54255/PP%20NO%208%20TH%201987.pdf
+    bpk_file_id: 54255
+    filename: PP NO 8 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_8_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de52ac50733a80535318512d5ae8f0213104e729d7447776550d228e399e99ae
+    bytes: 27403
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

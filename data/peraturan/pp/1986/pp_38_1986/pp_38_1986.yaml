@@ -1,0 +1,56 @@
+id: pp_38_1986
+akn: /akn/id/act/pp/1986/38
+type: pp
+number: '38'
+year: 1986
+title: Peraturan Pemerintah Nomor 38 Tahun 1986 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Umum (Perum) Pengerukan
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Umum (Perum) Pengerukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-08-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71140/pp-no-38-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61555/PP%20NO%2038%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1986_1986-08-26
+  kind: asli
+  source: official
+  date: '1986-08-26'
+  date_basis: tanggal_penetapan
+  text: pp_38_1986_1986-08-26.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1f53476515ef19e07c5617d9c2e989358c32633dc872d215d47d0720b4b1ca8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-08-26'
+tanggal_berlaku: '1986-08-26'
+lembaran_negara: 'LN.1986/NO.54, LL DITJEN PP : 2 HLM.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 71140
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61555/PP%20NO%2038%20TH%201986.pdf
+    bpk_file_id: 61555
+    filename: PP NO 38 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_38_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1f53476515ef19e07c5617d9c2e989358c32633dc872d215d47d0720b4b1ca8
+    bytes: 19348
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

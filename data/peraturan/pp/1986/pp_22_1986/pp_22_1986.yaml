@@ -1,0 +1,79 @@
+id: pp_22_1986
+akn: /akn/id/act/pp/1986/22
+type: pp
+number: '22'
+year: 1986
+title: Peraturan Pemerintah Nomor 22 Tahun 1986 tentang Kawasan Berikat Bonded Zone
+tentang: Kawasan Berikat Bonded Zone
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1986-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71107/pp-no-22-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/61521/PP%20NO%2022%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1986_1986-05-06
+  kind: asli
+  source: official
+  date: '1986-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_22_1986_1986-05-06.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 709bdcff66bfc829fd959915cfa8e9dd8810996bea2c72316e965265ac28e7cb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-05-06'
+tanggal_berlaku: '1986-05-06'
+lembaran_negara: 'LN.1986/NO.30, TLN NO.3334, LL DITJEN PP : 5 HLM.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN - PEREKONOMIAN
+bpk:
+  id: 71107
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61521/PP%20NO%2022%20TH%201986.pdf
+    bpk_file_id: 61521
+    filename: PP NO 22 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_22_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 709bdcff66bfc829fd959915cfa8e9dd8810996bea2c72316e965265ac28e7cb
+    bytes: 43947
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_1996
+      citation: PP No. 33 Tahun 1996
+      tentang: Tempat Penimbunan Berikat
+      url: https://peraturan.bpk.go.id/Details/56589/pp-no-33-tahun-1996
+      note: null
+    Diubah dengan:
+    - id: pp_14_1990
+      citation: PP No. 14 Tahun 1990
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1986 Tentang Kawasan
+        Berikat (Bonded Zone)
+      url: https://peraturan.bpk.go.id/Details/58846/pp-no-14-tahun-1990
+      note: null
+    Mencabut:
+    - id: pp_31_1977
+      citation: PP No. 31 Tahun 1977
+      tentang: Perubahan Peraturan Pemerintah Nomor 20 Tahun 1972 Tentang Bonded Werehouse
+      url: https://peraturan.bpk.go.id/Details/67375/pp-no-31-tahun-1977
+      note: null
+    - id: pp_20_1972
+      citation: PP No. 20 Tahun 1972
+      tentang: Bonded Warehouse
+      url: https://peraturan.bpk.go.id/Details/68589/pp-no-20-tahun-1972
+      note: null
+uji_materi: null
