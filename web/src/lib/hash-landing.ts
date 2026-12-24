@@ -93,15 +93,10 @@ export const whenInPage = (id: string, then: (target: Element) => void) => {
   };
 };
 
-/**
- * WARNING: a skipped fold takes its real height when it is first drawn, and the browser's own
- * scroll anchoring does not always undo what that does to the place of a target: UU 11/2020
- * `#pasal-176` followed from another page ended 9,000 px past the pasal. This brings `target`
- * to the middle of the window once and keeps it there: a skipped box that changes size (above the target, or the
- * one that holds it) moves the target, and the observer scrolls back before the frame is drawn.
- * The reader's first input ends it, as does the next call.
- */
-export const holdHash = (target: Element) => {
+const hold = (
+  target: Element,
+  placeOf: (height: number, header: number, margin: number) => number
+) => {
   release?.();
 
   const margin = pixels(getComputedStyle(target).scrollMarginTop) || 0;
@@ -109,26 +104,17 @@ export const holdHash = (target: Element) => {
   const settle = () => {
     const { top, height } = target.getBoundingClientRect();
     const header = document.querySelector("header")?.offsetHeight ?? 0;
-
-    const shift = shiftToHold(
-      top,
-      placeFor(height, {
-        room: window.innerHeight - header,
-        header,
-        margin,
-        line: window.innerHeight * READING_LINE,
-      })
-    );
+    const shift = shiftToHold(top, placeOf(height, header, margin));
 
     if (target.isConnected && shift !== 0) {
       window.scrollBy({ top: shift, behavior: "instant" });
     }
   };
 
-  const hold = new ResizeObserver(settle);
+  const watch = new ResizeObserver(settle);
 
   const stop = () => {
-    hold.disconnect();
+    watch.disconnect();
 
     for (const input of INPUTS) {
       window.removeEventListener(input, stop);
@@ -141,7 +127,7 @@ export const holdHash = (target: Element) => {
   settle();
 
   for (const box of document.querySelectorAll(`[${SKIPPED_BOX}]`)) {
-    hold.observe(box);
+    watch.observe(box);
   }
 
   for (const input of INPUTS) {
@@ -149,4 +135,28 @@ export const holdHash = (target: Element) => {
   }
 
   release = stop;
+};
+
+/**
+ * WARNING: a skipped fold takes its real height when it is first drawn, and the browser's own
+ * scroll anchoring does not always undo what that does to the place of a target: UU 11/2020
+ * `#pasal-176` followed from another page ended 9,000 px past the pasal. This brings `target`
+ * to the middle of the window once and keeps it there: a skipped box that changes size (above the target, or the
+ * one that holds it) moves the target, and the observer scrolls back before the frame is drawn.
+ * The reader's first input ends it, as does the next call.
+ */
+export const holdHash = (target: Element) => {
+  hold(target, (height, header, margin) =>
+    placeFor(height, {
+      room: window.innerHeight - header,
+      header,
+      margin,
+      line: window.innerHeight * READING_LINE,
+    })
+  );
+};
+
+/** Holds `target` with its top edge `top` px below the window's top edge, as `holdHash` holds a hash's target (decision 0080). */
+export const holdAt = (target: Element, top: number) => {
+  hold(target, () => top);
 };
