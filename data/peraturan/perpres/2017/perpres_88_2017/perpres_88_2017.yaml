@@ -1,0 +1,66 @@
+id: perpres_88_2017
+akn: /akn/id/act/perpres/2017/88
+type: perpres
+number: '88'
+year: 2017
+title: Peraturan Presiden Nomor 88 Tahun 2017 tentang Penyelesaian Penguasaan Tanah
+  Dalam Kawasan Hutan
+tentang: Penyelesaian Penguasaan Tanah Dalam Kawasan Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73169/perpres-no-88-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63662/Perpres%20Nomor%2088%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2017_2017-09-06
+  kind: asli
+  source: official
+  date: '2017-09-06'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2017_2017-09-06.txt
+  pasal_count: 35
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f35c9f7fec955645189781449aacde216526cda45517fb0c925c3f4b2b915f12
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0125
+tanggal_pengundangan: '2017-09-11'
+tanggal_berlaku: '2017-09-11'
+lembaran_negara: 'LN.2017/NO.196, LL SETKAB : 22 HLM.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 73169
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63662/Perpres%20Nomor%2088%20Tahun%202017.pdf
+    bpk_file_id: 63662
+    filename: Perpres Nomor 88 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_88_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f35c9f7fec955645189781449aacde216526cda45517fb0c925c3f4b2b915f12
+    bytes: 1962356
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_62_2023
+      citation: PERPRES No. 62 Tahun 2023
+      tentang: Percepatan Pelaksanaan Reforma Agraria
+      url: https://peraturan.bpk.go.id/Details/265755/perpres-no-62-tahun-2023
+      note: null
+uji_materi: null

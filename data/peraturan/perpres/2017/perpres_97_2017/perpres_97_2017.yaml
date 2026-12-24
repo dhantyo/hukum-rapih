@@ -1,0 +1,77 @@
+id: perpres_97_2017
+akn: /akn/id/act/perpres/2017/97
+type: perpres
+number: '97'
+year: 2017
+title: Peraturan Presiden Nomor 97 Tahun 2017 tentang Kebijakan dan Strategi Nasional
+  Pengelolaan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga
+tentang: Kebijakan dan Strategi Nasional Pengelolaan Sampah Rumah Tangga dan Sampah
+  Sejenis Sampah Rumah Tangga
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73225/perpres-no-97-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63709/Perpres%20Nomor%2097%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2017_2017-10-23
+  kind: asli
+  source: official
+  date: '2017-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2017_2017-10-23.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fbb68af3ab1a5656f0306ffea52be304dd7bf3b6b25b926534c95e3b1ce54961
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 85
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0286
+tanggal_pengundangan: '2017-10-24'
+tanggal_berlaku: '2017-10-24'
+lembaran_negara: 'LN.2017/NO.223, LL SETKAB : 15 HLM.'
+subjek: KESEHATAN - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 73225
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63709/Perpres%20Nomor%2097%20Tahun%202017.pdf
+    bpk_file_id: 63709
+    filename: Perpres Nomor 97 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_97_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fbb68af3ab1a5656f0306ffea52be304dd7bf3b6b25b926534c95e3b1ce54961
+    bytes: 1142645
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63710/Perpres%20Nomor%2097%20Tahun%202017%20-%20Lampiran%20I.pdf
+    bpk_file_id: 63710
+    filename: Perpres Nomor 97 Tahun 2017 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_97_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d5f30d23f22d49521290236518870c98a4b74b8bfad2fd39ec11b10b9cbb0c4
+    bytes: 103671
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63711/Perpres%20Nomor%2097%20Tahun%202017%20-%20Lampiran%20II.pdf
+    bpk_file_id: 63711
+    filename: Perpres Nomor 97 Tahun 2017 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_97_2017_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32321647acd20fb268c53438a73247dea4fd16b24d9ae8521937d06084c36457
+    bytes: 4227618
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

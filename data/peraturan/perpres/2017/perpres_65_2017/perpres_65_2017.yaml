@@ -1,0 +1,75 @@
+id: perpres_65_2017
+akn: /akn/id/act/perpres/2017/65
+type: perpres
+number: '65'
+year: 2017
+title: Peraturan Presiden Nomor 65 Tahun 2017 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 49 Tahun 2012 tentang Kepaniteraan dan Sekretariat Jenderal Mahkamah
+  Konstitusi
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 49 Tahun 2012 tentang Kepaniteraan
+  dan Sekretariat Jenderal Mahkamah Konstitusi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73015/perpres-no-65-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63517/Perpres%20Nomor%2065%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_65_2017_2017-07-12
+  kind: asli
+  source: official
+  date: '2017-07-12'
+  date_basis: tanggal_penetapan
+  text: perpres_65_2017_2017-07-12.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b06faedc7d68d460bd2f725fc742cab804f0d492cf37664bc4729b05f733655
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2017-07-17'
+tanggal_berlaku: '2017-07-17'
+lembaran_negara: 'LN.2017/NO.158, LL SETKAB : 10 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73015
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63517/Perpres%20Nomor%2065%20Tahun%202017.pdf
+    bpk_file_id: 63517
+    filename: Perpres Nomor 65 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_65_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b06faedc7d68d460bd2f725fc742cab804f0d492cf37664bc4729b05f733655
+    bytes: 532424
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_73_2013
+      citation: PERPRES No. 73 Tahun 2013
+      tentang: Perubahan atas Peraturan Presiden Nomor 49 Tahun 2012 tentang Kepaniteraan
+        dan Sekretariat Jenderal Mahkamah Konstitusi
+      url: https://peraturan.bpk.go.id/Details/41443/perpres-no-73-tahun-2013
+      note: null
+    - id: perpres_49_2012
+      citation: PERPRES No. 49 Tahun 2012
+      tentang: Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi
+      url: https://peraturan.bpk.go.id/Details/41293/perpres-no-49-tahun-2012
+      note: null
+uji_materi: null

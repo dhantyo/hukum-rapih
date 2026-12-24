@@ -1,0 +1,60 @@
+id: perpres_64_2017
+akn: /akn/id/act/perpres/2017/64
+type: perpres
+number: '64'
+year: 2017
+title: Peraturan Presiden Nomor 64 Tahun 2017 tentang Dosen di Lingkungan Universitas
+  Pertahanan
+tentang: Dosen di Lingkungan Universitas Pertahanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73013/perpres-no-64-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63515/Perpres%20Nomor%2064%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_64_2017_2017-07-12
+  kind: asli
+  source: official
+  date: '2017-07-12'
+  date_basis: tanggal_penetapan
+  text: perpres_64_2017_2017-07-12.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bed6435dd0f9a76c64070a5d5e4e3f57006c9b06bf89a74a28c117799d3fb911
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2017-07-17'
+tanggal_berlaku: '2017-07-17'
+lembaran_negara: 'LN.2017/NO.157, LL SETKAB : 15 HLM.'
+subjek: PENDIDIKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 73013
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63515/Perpres%20Nomor%2064%20Tahun%202017.pdf
+    bpk_file_id: 63515
+    filename: Perpres Nomor 64 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_64_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bed6435dd0f9a76c64070a5d5e4e3f57006c9b06bf89a74a28c117799d3fb911
+    bytes: 819012
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

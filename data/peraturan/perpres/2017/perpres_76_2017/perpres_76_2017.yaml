@@ -1,0 +1,60 @@
+id: perpres_76_2017
+akn: /akn/id/act/perpres/2017/76
+type: perpres
+number: '76'
+year: 2017
+title: Peraturan Presiden Nomor 76 Tahun 2017 tentang Fasilitas Bagi Masyarakat Indonesia
+  di Luar Negeri
+tentang: Fasilitas Bagi Masyarakat Indonesia di Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73126/perpres-no-76-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/262332/Perpres%20Nomor%2076%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2017_2017-08-03
+  kind: asli
+  source: official
+  date: '2017-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2017_2017-08-03.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7bb5d0e0ee2ee9fd0d7c50adda5f043e97667bea1b5221738cb4800e06d09c3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+    ocr_unknown_rate: 0.0203
+tanggal_pengundangan: '2017-08-04'
+tanggal_berlaku: '2017-08-04'
+lembaran_negara: 'LN.2017/NO.178, LL SETKAB : 5 HLM.'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 73126
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262332/Perpres%20Nomor%2076%20Tahun%202017.pdf
+    bpk_file_id: 262332
+    filename: Perpres Nomor 76 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_76_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7bb5d0e0ee2ee9fd0d7c50adda5f043e97667bea1b5221738cb4800e06d09c3
+    bytes: 2098864
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

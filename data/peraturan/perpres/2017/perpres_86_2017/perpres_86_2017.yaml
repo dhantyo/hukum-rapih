@@ -1,0 +1,66 @@
+id: perpres_86_2017
+akn: /akn/id/act/perpres/2017/86
+type: perpres
+number: '86'
+year: 2017
+title: Peraturan Presiden Nomor 86 Tahun 2017 tentang Rincian Anggaran Pendapatan
+  dan Belanja Negara Tahun Anggaran 2017
+tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2017
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73164/perpres-no-86-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63659/Perpres%20Nomor%2086%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2017_2017-08-30
+  kind: asli
+  source: official
+  date: '2017-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2017_2017-08-30.txt
+  pasal_count: 15
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78db7f0ffd15d189eb8d1c567fd8ab056a8c07a0c1615f16f2ae8a4c295393a8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+    ocr_unknown_rate: 0.0009
+tanggal_pengundangan: '2017-08-31'
+tanggal_berlaku: '2017-08-31'
+lembaran_negara: 'LN.2017/NO.194, LL SETKAB : 12 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 73164
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63659/Perpres%20Nomor%2086%20Tahun%202017.pdf
+    bpk_file_id: 63659
+    filename: Perpres Nomor 86 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_86_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78db7f0ffd15d189eb8d1c567fd8ab056a8c07a0c1615f16f2ae8a4c295393a8
+    bytes: 872944
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_97_2016
+      citation: PERPRES No. 97 Tahun 2016
+      tentang: Rincian Anggaran Pendapatan Dan Belanja Negara Tahun Anggaran 2017
+      url: https://peraturan.bpk.go.id/Details/41001/perpres-no-97-tahun-2016
+      note: null
+uji_materi: null

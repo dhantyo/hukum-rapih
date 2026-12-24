@@ -1,0 +1,58 @@
+id: perpres_84_2017
+akn: /akn/id/act/perpres/2017/84
+type: perpres
+number: '84'
+year: 2017
+title: Peraturan Presiden Nomor 84 Tahun 2017 tentang Pengesahan Protocol Of 1988
+  Relating To The International Convention On Load Lines,1966 (Protokol 1988 Terkait
+  dengan Konvensi Internasional tentang Garis Muat Kapal, 1966)
+tentang: Pengesahan Protocol Of 1988 Relating To The International Convention On Load
+  Lines,1966 (Protokol 1988 Terkait dengan Konvensi Internasional tentang Garis Muat
+  Kapal, 1966)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73144/perpres-no-84-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63639/Perpres%20Nomor%2084%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2017_2017-08-21
+  kind: asli
+  source: official
+  date: '2017-08-21'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2017_2017-08-21.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc59d0cedfc4ff95870834bf74390b846b6b49beec96a8f27497d7ee98aa395c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-08-23'
+tanggal_berlaku: '2017-08-23'
+lembaran_negara: 'LN.2017/NO.189, LL PERATURAN.GO.ID: 3 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 73144
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63639/Perpres%20Nomor%2084%20Tahun%202017.pdf
+    bpk_file_id: 63639
+    filename: Perpres Nomor 84 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_84_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc59d0cedfc4ff95870834bf74390b846b6b49beec96a8f27497d7ee98aa395c
+    bytes: 126209
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

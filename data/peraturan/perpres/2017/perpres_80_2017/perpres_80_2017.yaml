@@ -1,0 +1,60 @@
+id: perpres_80_2017
+akn: /akn/id/act/perpres/2017/80
+type: perpres
+number: '80'
+year: 2017
+title: Peraturan Presiden Nomor 80 Tahun 2017 tentang Badan Pengawas Obat dan Makanan
+tentang: Badan Pengawas Obat dan Makanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73132/perpres-no-80-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63627/Perpres%20Nomor%2080%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2017_2017-08-09
+  kind: asli
+  source: official
+  date: '2017-08-09'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2017_2017-08-09.txt
+  pasal_count: 57
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a58a886c255e5f4e2592d0ea3f22b1e7b6512d8118f9d1d7a81f74ff770920ea
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2017-08-09'
+tanggal_berlaku: '2017-08-09'
+lembaran_negara: 'LN.2017/NO.180, LL SETKAB : 24 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 73132
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63627/Perpres%20Nomor%2080%20Tahun%202017.pdf
+    bpk_file_id: 63627
+    filename: Perpres Nomor 80 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_80_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a58a886c255e5f4e2592d0ea3f22b1e7b6512d8118f9d1d7a81f74ff770920ea
+    bytes: 1490337
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

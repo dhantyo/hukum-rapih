@@ -1,0 +1,73 @@
+id: perpres_94_2017
+akn: /akn/id/act/perpres/2017/94
+type: perpres
+number: '94'
+year: 2017
+title: Peraturan Presiden Nomor 94 Tahun 2017 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Informasi Geospasial
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Informasi Geospasial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73194/perpres-no-94-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63678/Perpres%20Nomor%2094%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2017_2017-10-11
+  kind: asli
+  source: official
+  date: '2017-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2017_2017-10-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79c855143d92752eacbe944678e47bb2366662f705b19e2c7fc02499675dc24a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+    ocr_unknown_rate: 0.0063
+tanggal_pengundangan: '2017-10-12'
+tanggal_berlaku: '2017-10-12'
+lembaran_negara: 'LN.2017/NO.218, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 73194
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63678/Perpres%20Nomor%2094%20Tahun%202017.pdf
+    bpk_file_id: 63678
+    filename: Perpres Nomor 94 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_94_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79c855143d92752eacbe944678e47bb2366662f705b19e2c7fc02499675dc24a
+    bytes: 498724
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2019
+      citation: PERPRES No. 36 Tahun 2019
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Informasi Geospasial
+      url: https://peraturan.bpk.go.id/Details/108809/perpres-no-36-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_111_2014
+      citation: PERPRES No. 111 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Informasi Geospasial
+      url: https://peraturan.bpk.go.id/Details/41607/perpres-no-111-tahun-2014
+      note: null
+uji_materi: null

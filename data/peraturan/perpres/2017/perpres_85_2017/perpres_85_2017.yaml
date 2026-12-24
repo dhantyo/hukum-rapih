@@ -1,0 +1,71 @@
+id: perpres_85_2017
+akn: /akn/id/act/perpres/2017/85
+type: perpres
+number: '85'
+year: 2017
+title: Peraturan Presiden Nomor 85 Tahun 2017 tentang Pengesahan Articles Of Agreement
+  Of The Islamic Corporation For The Insurance Of Investment And Export Credit (Pasal
+  Persetujuan Korporasi Islam Untuk Asuransi Investasi dan Kredit Ekspor)
+tentang: Pengesahan Articles Of Agreement Of The Islamic Corporation For The Insurance
+  Of Investment And Export Credit (Pasal Persetujuan Korporasi Islam Untuk Asuransi
+  Investasi dan Kredit Ekspor)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73147/perpres-no-85-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63642/Perpres%20Nomor%2085%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2017_2017-08-28
+  kind: asli
+  source: official
+  date: '2017-08-28'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2017_2017-08-28.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dede478e23d54cb70f23c9252526303a700f3324ebf0ede0cf48192dd8648465
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9924
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2017-08-31'
+tanggal_berlaku: '2017-08-31'
+lembaran_negara: 'LN.2017/NO.193, LL SETKAB : 3 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 73147
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63642/Perpres%20Nomor%2085%20Tahun%202017.pdf
+    bpk_file_id: 63642
+    filename: Perpres Nomor 85 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_85_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dede478e23d54cb70f23c9252526303a700f3324ebf0ede0cf48192dd8648465
+    bytes: 196392
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63643/Perpres%20Nomor%2085%20Tahun%202017%20-%20Naskah%20Resmi.pdf
+    bpk_file_id: 63643
+    filename: Perpres Nomor 85 Tahun 2017 - Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_85_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04bba808a656c74e12e6e5179f766092bb49de861b39eb06f12675d94ec6dd15
+    bytes: 7069614
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

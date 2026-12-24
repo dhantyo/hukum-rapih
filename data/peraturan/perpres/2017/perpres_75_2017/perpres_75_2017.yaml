@@ -1,0 +1,60 @@
+id: perpres_75_2017
+akn: /akn/id/act/perpres/2017/75
+type: perpres
+number: '75'
+year: 2017
+title: Peraturan Presiden Nomor 75 Tahun 2017 tentang Penilaian Kembali Barang Milik
+  Negara/Daerah
+tentang: Penilaian Kembali Barang Milik Negara/Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73125/perpres-no-75-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63617/Perpres%20Nomor%2075%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2017_2017-08-01
+  kind: asli
+  source: official
+  date: '2017-08-01'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2017_2017-08-01.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8a7f5bcfd9d22f1f7999a840a410d2800d300bb72ed3b18f4f5b6e8ae3f32e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2017-08-02'
+tanggal_berlaku: '2017-08-02'
+lembaran_negara: 'LN.2017/NO.161, LL SETKAB : 8 HLM.'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 73125
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63617/Perpres%20Nomor%2075%20Tahun%202017.pdf
+    bpk_file_id: 63617
+    filename: Perpres Nomor 75 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_75_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8a7f5bcfd9d22f1f7999a840a410d2800d300bb72ed3b18f4f5b6e8ae3f32e6
+    bytes: 488245
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

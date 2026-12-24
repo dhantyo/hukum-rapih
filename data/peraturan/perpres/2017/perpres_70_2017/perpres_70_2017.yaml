@@ -1,0 +1,77 @@
+id: perpres_70_2017
+akn: /akn/id/act/perpres/2017/70
+type: perpres
+number: '70'
+year: 2017
+title: Peraturan Presiden Nomor 70 Tahun 2017 tentang Penyelenggaraan Kewajiban Pelayanan
+  Publik untuk Angkutan Barang dari dan ke Daerah Tertinggal, Terpencil, Terluar,
+  dan Perbatasan
+tentang: Penyelenggaraan Kewajiban Pelayanan Publik untuk Angkutan Barang dari dan
+  ke Daerah Tertinggal, Terpencil, Terluar, dan Perbatasan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-07-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73090/perpres-no-70-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/254621/Perpres%20Nomor%2070%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2017_2017-07-18
+  kind: asli
+  source: official
+  date: '2017-07-18'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2017_2017-07-18.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ce539b2e0c13bb792cdaa0bdd9a13eb891099043b3b0842db4cf943b8d27461
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2017-07-21'
+tanggal_berlaku: '2017-07-21'
+lembaran_negara: 'LN.2017/NO.165, LL SETKAB : 11 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TERITORIAL INDONESIA - TRANSPORTASI
+  DARAT / LAUT / UDARA
+bpk:
+  id: 73090
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254621/Perpres%20Nomor%2070%20Tahun%202017.pdf
+    bpk_file_id: 254621
+    filename: Perpres Nomor 70 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_70_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ce539b2e0c13bb792cdaa0bdd9a13eb891099043b3b0842db4cf943b8d27461
+    bytes: 3243126
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_27_2021
+      citation: PERPRES No. 27 Tahun 2021
+      tentang: Penyelenggaraan Kewajiban Pelayanan Publik untuk Angkutan Barang dari
+        dan ke Daerah Tertinggal, Terpencil, Terluar, dan Perbatasan
+      url: https://peraturan.bpk.go.id/Details/165696/perpres-no-27-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_106_2015
+      citation: PERPRES No. 106 Tahun 2015
+      tentang: Penyelenggaraan Kewajiban Pelayanan Publik untuk Angkutan Barang di
+        Laut
+      url: https://peraturan.bpk.go.id/Details/41855/perpres-no-106-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: perpres_81_2017
+akn: /akn/id/act/perpres/2017/81
+type: perpres
+number: '81'
+year: 2017
+title: Peraturan Presiden Nomor 81 Tahun 2017 tentang Penugasan Kepada PT Hutama Karya
+  (Persero) untuk Mengusahakan Jalan Tol Ruas Akses Tanjung Priok
+tentang: Penugasan Kepada PT Hutama Karya (Persero) untuk Mengusahakan Jalan Tol Ruas
+  Akses Tanjung Priok
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73133/perpres-no-81-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63628/Perpres%20Nomor%2081%20Tahun%202017.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2017_2017-08-16
+  kind: asli
+  source: official
+  date: '2017-08-16'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2017_2017-08-16.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5c743fe9ee69e26eaa8b687be73f625fe71a451dca97ee6ac113fa604fbe503
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '2017-08-18'
+tanggal_berlaku: '2017-08-18'
+lembaran_negara: 'LN.2017/NO.185, LL SETKAB : 7 HLM.'
+subjek: BUMN - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 73133
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63628/Perpres%20Nomor%2081%20Tahun%202017.PDF
+    bpk_file_id: 63628
+    filename: Perpres Nomor 81 Tahun 2017.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_81_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5c743fe9ee69e26eaa8b687be73f625fe71a451dca97ee6ac113fa604fbe503
+    bytes: 2393202
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,64 @@
+id: perpres_56_2017
+akn: /akn/id/act/perpres/2017/56
+type: perpres
+number: '56'
+year: 2017
+title: Peraturan Presiden Nomor 56 Tahun 2017 tentang Penanganan Dampak Sosial Kemasyarakatan
+  dalam Rangka Penyediaan Tanah untuk Proyek Strategis Nasional
+tentang: Penanganan Dampak Sosial Kemasyarakatan dalam Rangka Penyediaan Tanah untuk
+  Proyek Strategis Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72965/perpres-no-56-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63460/Perpres%20Nomor%2056%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_56_2017_2017-05-31
+  kind: asli
+  source: official
+  date: '2017-05-31'
+  date_basis: tanggal_penetapan
+  text: perpres_56_2017_2017-05-31.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b33659ec004a6c39e4be3c8e378c94748c84406bbdd6ee45388fd218843a6c06
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-06-02'
+tanggal_berlaku: '2017-06-02'
+lembaran_negara: 'LN.2017/NO.110, LL PERATURAN.GO.ID: 7 HLM.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PENGADAAN BARANG / JASA - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 72965
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63460/Perpres%20Nomor%2056%20Tahun%202017.pdf
+    bpk_file_id: 63460
+    filename: Perpres Nomor 56 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_56_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b33659ec004a6c39e4be3c8e378c94748c84406bbdd6ee45388fd218843a6c06
+    bytes: 95067
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_62_2018
+      citation: PERPRES No. 62 Tahun 2018
+      tentang: Penanganan Dampak Sosial Kemasyarakatan dalam Rangka Penyediaan Tanah
+        untuk Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/89952/perpres-no-62-tahun-2018
+      note: null
+uji_materi: null

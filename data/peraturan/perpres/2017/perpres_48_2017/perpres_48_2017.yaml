@@ -1,0 +1,55 @@
+id: perpres_48_2017
+akn: /akn/id/act/perpres/2017/48
+type: perpres
+number: '48'
+year: 2017
+title: Peraturan Presiden Nomor 48 Tahun 2017 tentang Penyelenggaraan Asian Games
+  XVIII Tahun 2018
+tentang: Penyelenggaraan Asian Games XVIII Tahun 2018
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72906/perpres-no-48-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63393/Perpres%20Nomor%2048%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_48_2017_2017-04-18
+  kind: asli
+  source: official
+  date: '2017-04-18'
+  date_basis: tanggal_penetapan
+  text: perpres_48_2017_2017-04-18.txt
+  pasal_count: 23
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2947ebd0279c883d3de339ad042cd9bb2281c7c5ee2504dde3ffe431300997bb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-04-21'
+tanggal_berlaku: '2017-04-21'
+lembaran_negara: 'LN.2017/NO.90, LL SETKAB : 14 HLM.'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 72906
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63393/Perpres%20Nomor%2048%20Tahun%202017.pdf
+    bpk_file_id: 63393
+    filename: Perpres Nomor 48 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_48_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2947ebd0279c883d3de339ad042cd9bb2281c7c5ee2504dde3ffe431300997bb
+    bytes: 128350
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

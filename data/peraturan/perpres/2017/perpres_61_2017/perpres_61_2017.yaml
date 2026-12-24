@@ -1,0 +1,86 @@
+id: perpres_61_2017
+akn: /akn/id/act/perpres/2017/61
+type: perpres
+number: '61'
+year: 2017
+title: Peraturan Presiden Nomor 61 Tahun 2017 tentang Pengesahan Agreement on The
+  Establishment of The Regional Secretariat For The Implementation of The Asean Mutual
+  Recognition Arrangement on Tourism Professionals (Persetujuan tentang Pembentukan
+  Sekretariat Regional untuk Pelaksanaan Pengaturan Saling Pengakuan Tenaga Profesional
+  Pariwisata Asean)
+tentang: Pengesahan Agreement on The Establishment of The Regional Secretariat For
+  The Implementation of The Asean Mutual Recognition Arrangement on Tourism Professionals
+  (Persetujuan tentang Pembentukan Sekretariat Regional untuk Pelaksanaan Pengaturan
+  Saling Pengakuan Tenaga Profesional Pariwisata Asean)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72980/perpres-no-61-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63482/Perpres%20Nomor%2061%20Tahun%202017%20-%20Terjemahan.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_61_2017_2017-07-10
+  kind: asli
+  source: official
+  date: '2017-07-10'
+  date_basis: tanggal_penetapan
+  text: perpres_61_2017_2017-07-10.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4453ccb9ec79e2b14663919468988053aa1c20ca8a2b74cc155f289c34e9470
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 18
+  checks:
+    version: 3
+    failed:
+    - name: front_matter
+      detail: title of 533 words > 400
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0079
+tanggal_pengundangan: '2017-07-11'
+tanggal_berlaku: '2017-07-11'
+lembaran_negara: 'LN.2017/NO.140, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 72980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63482/Perpres%20Nomor%2061%20Tahun%202017%20-%20Terjemahan.pdf
+    bpk_file_id: 63482
+    filename: Perpres Nomor 61 Tahun 2017 - Terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_61_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4453ccb9ec79e2b14663919468988053aa1c20ca8a2b74cc155f289c34e9470
+    bytes: 611131
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254607/Perpres%20Nomor%2061%20Tahun%202017.pdf
+    bpk_file_id: 254607
+    filename: Perpres Nomor 61 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_61_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 851346294997d8daec2f203fcde512f7c75855df2871a26522872c3c2038fb24
+    bytes: 249126
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254608/Perpres%20Nomor%2061%20Tahun%202017%20-%20Naskah%20Resmi.pdf
+    bpk_file_id: 254608
+    filename: Perpres Nomor 61 Tahun 2017 - Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_61_2017_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0132b638929237ce059c51be8d9d58a7cf0967f64817002b74d7261026e890d5
+    bytes: 4477603
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

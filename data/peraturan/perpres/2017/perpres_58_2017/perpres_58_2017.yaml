@@ -1,0 +1,88 @@
+id: perpres_58_2017
+akn: /akn/id/act/perpres/2017/58
+type: perpres
+number: '58'
+year: 2017
+title: Peraturan Presiden Nomor 58 Tahun 2017 tentang Perubahan atas Peraturan Presiden
+  Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional
+tentang: Perubahan atas Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan
+  Proyek Strategis Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-06-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72972/perpres-no-58-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/254599/Perpres%20Nomor%2058%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_58_2017_2017-06-15
+  kind: asli
+  source: official
+  date: '2017-06-15'
+  date_basis: tanggal_penetapan
+  text: perpres_58_2017_2017-06-15.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 74d038ea231bb3a975c2f13f4f293531019a15be45950d16b2f8d6963d4069a8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2017-06-16'
+tanggal_berlaku: '2017-06-16'
+lembaran_negara: 'LN.2017/NO.119, LL SETKAB : 8 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 72972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254599/Perpres%20Nomor%2058%20Tahun%202017.pdf
+    bpk_file_id: 254599
+    filename: Perpres Nomor 58 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_58_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 74d038ea231bb3a975c2f13f4f293531019a15be45950d16b2f8d6963d4069a8
+    bytes: 1494541
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254600/Perpres%20Nomor%2058%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 254600
+    filename: Perpres Nomor 58 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_58_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0275ee899af10c8464f7ea414a3123374c25a846f8232e76e8054ad5e1cb06e
+    bytes: 4328556
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_109_2020
+      citation: PERPRES No. 109 Tahun 2020
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 3 Tahun 2016 tentang
+        Percepatan Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/152706/perpres-no-109-tahun-2020
+      note: null
+    - id: perpres_56_2018
+      citation: PERPRES No. 56 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 3 Tahun 2016 tentang
+        Percepatan Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/88217/perpres-no-56-tahun-2018
+      note: null
+    Mengubah:
+    - id: perpres_3_2016
+      citation: PERPRES No. 3 Tahun 2016
+      tentang: Percepatan Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/38201/perpres-no-3-tahun-2016
+      note: null
+uji_materi: null

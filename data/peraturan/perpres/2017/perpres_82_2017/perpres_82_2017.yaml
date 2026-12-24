@@ -1,0 +1,63 @@
+id: perpres_82_2017
+akn: /akn/id/act/perpres/2017/82
+type: perpres
+number: '82'
+year: 2017
+title: Peraturan Presiden Nomor 82 Tahun 2017 tentang Tim Perunding Perjanjian Perdagangan
+  Internasional
+tentang: Tim Perunding Perjanjian Perdagangan Internasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-08-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73136/perpres-no-82-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63631/Perpres%20Nomor%2082%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2017_2017-08-18
+  kind: asli
+  source: official
+  date: '2017-08-18'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2017_2017-08-18.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e62ad596005b6e5b329e696cfe4f2492347afec421b319e2ce8452a31b7de90
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-08-22'
+tanggal_berlaku: '2017-08-22'
+lembaran_negara: 'LN.2017/NO.187, LL PERATURAN.GO.ID: 8 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 73136
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63631/Perpres%20Nomor%2082%20Tahun%202017.pdf
+    bpk_file_id: 63631
+    filename: Perpres Nomor 82 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_82_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e62ad596005b6e5b329e696cfe4f2492347afec421b319e2ce8452a31b7de90
+    bytes: 99756
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_24_2022
+      citation: PERPRES No. 24 Tahun 2022
+      tentang: Perubahan atas Peraturan Presiden Nomor 82 Tahun 2017 tentang Tim Perunding
+        Perjanjian Perdagangan Internasional
+      url: https://peraturan.bpk.go.id/Details/197435/perpres-no-24-tahun-2022
+      note: null
+uji_materi: null

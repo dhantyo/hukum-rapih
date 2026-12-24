@@ -1,0 +1,60 @@
+id: perpres_46_2017
+akn: /akn/id/act/perpres/2017/46
+type: perpres
+number: '46'
+year: 2017
+title: Peraturan Presiden Nomor 46 Tahun 2017 tentang Badan Otorita Pengelola Kawasan
+  Pariwisata Borobudur
+tentang: Badan Otorita Pengelola Kawasan Pariwisata Borobudur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72903/perpres-no-46-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63390/Perpres%20Nomor%2046%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2017_2017-04-11
+  kind: asli
+  source: official
+  date: '2017-04-11'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2017_2017-04-11.txt
+  pasal_count: 35
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 680cbd62ff6bda6be9687b411d9076fc2aa2e98ea44d46fd014433f4b3e23068
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 55
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0142
+tanggal_pengundangan: '2017-04-12'
+tanggal_berlaku: '2017-04-12'
+lembaran_negara: 'LN.2017/NO.84, LL SETKAB : 23 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 72903
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63390/Perpres%20Nomor%2046%20Tahun%202017.pdf
+    bpk_file_id: 63390
+    filename: Perpres Nomor 46 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_46_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 680cbd62ff6bda6be9687b411d9076fc2aa2e98ea44d46fd014433f4b3e23068
+    bytes: 6645023
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

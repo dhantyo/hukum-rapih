@@ -1,0 +1,66 @@
+id: perpres_71_2017
+akn: /akn/id/act/perpres/2017/71
+type: perpres
+number: '71'
+year: 2017
+title: Peraturan Presiden Nomor 71 Tahun 2017 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia dan Pemerintah Kerajaan Inggris Raya dan Irlandia
+  Utara tentang Pelayanan Angkutan Udara (Agreement Between The Government of The
+  Republic of Indonesia and The Government of The United Kingdom of Great Britain
+  and Northern Ireland Concerning Air Services)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia dan Pemerintah
+  Kerajaan Inggris Raya dan Irlandia Utara tentang Pelayanan Angkutan Udara (Agreement
+  Between The Government of The Republic of Indonesia and The Government of The United
+  Kingdom of Great Britain and Northern Ireland Concerning Air Services)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73094/perpres-no-71-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63585/Perpres%20Nomor%2071%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_71_2017_2017-07-20
+  kind: asli
+  source: official
+  date: '2017-07-20'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2017_2017-07-20.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbab26086cfc32678a854730070da5fe864b07632ccce636bf7b9709d953a835
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2017-07-27'
+tanggal_berlaku: '2017-07-27'
+lembaran_negara: 'LN.2017/NO.173, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 73094
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63585/Perpres%20Nomor%2071%20Tahun%202017.pdf
+    bpk_file_id: 63585
+    filename: Perpres Nomor 71 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_71_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbab26086cfc32678a854730070da5fe864b07632ccce636bf7b9709d953a835
+    bytes: 1009035
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

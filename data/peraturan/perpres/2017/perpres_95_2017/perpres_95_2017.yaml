@@ -1,0 +1,78 @@
+id: perpres_95_2017
+akn: /akn/id/act/perpres/2017/95
+type: perpres
+number: '95'
+year: 2017
+title: Peraturan Presiden Nomor 95 Tahun 2017 tentang Peningkatan Prestasi Olahraga
+  Nasional
+tentang: Peningkatan Prestasi Olahraga Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-10-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73199/perpres-no-95-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63683/Perpres%20Nomor%2095%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_95_2017_2017-10-19
+  kind: asli
+  source: official
+  date: '2017-10-19'
+  date_basis: tanggal_penetapan
+  text: perpres_95_2017_2017-10-19.txt
+  pasal_count: 28
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8eb19649cc1136d73257021b6efa4d2c2939be1d018a2d9d81b17e127a3b246
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2017-10-20'
+tanggal_berlaku: '2017-10-20'
+lembaran_negara: 'LN.2017/NO.221, LL SETKAB : 15 HLM.'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 73199
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63683/Perpres%20Nomor%2095%20Tahun%202017.pdf
+    bpk_file_id: 63683
+    filename: Perpres Nomor 95 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_95_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8eb19649cc1136d73257021b6efa4d2c2939be1d018a2d9d81b17e127a3b246
+    bytes: 1179414
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_86_2021
+      citation: PERPRES No. 86 Tahun 2021
+      tentang: Desain Besar Olahraga Nasional
+      url: https://peraturan.bpk.go.id/Details/177407/perpres-no-86-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_15_2016
+      citation: PERPRES No. 15 Tahun 2016
+      tentang: Perubahan atas Peraturan Presiden Nomor 22 Tahun 2010 Tentang Program
+        Indonesia Emas
+      url: https://peraturan.bpk.go.id/Details/39759/perpres-no-15-tahun-2016
+      note: null
+    - id: perpres_22_2010
+      citation: PERPRES No. 22 Tahun 2010
+      tentang: Program Indonesia Emas
+      url: https://peraturan.bpk.go.id/Details/41041/perpres-no-22-tahun-2010
+      note: null
+uji_materi: null

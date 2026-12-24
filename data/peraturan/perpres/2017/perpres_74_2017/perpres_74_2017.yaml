@@ -1,0 +1,78 @@
+id: perpres_74_2017
+akn: /akn/id/act/perpres/2017/74
+type: perpres
+number: '74'
+year: 2017
+title: Peraturan Presiden Nomor 74 Tahun 2017 tentang Peta Jalan Sistem Perdagangan
+  Nasional Berbasis Elektronik (Road Map e-Commerce) Tahun 2017-2019
+tentang: Peta Jalan Sistem Perdagangan Nasional Berbasis Elektronik (Road Map e-Commerce)
+  Tahun 2017-2019
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-07-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73107/perpres-no-74-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/254624/Perpres%20Nomor%2074%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2017_2017-07-21
+  kind: asli
+  source: official
+  date: '2017-07-21'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2017_2017-07-21.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a914a31903f8b7dd1df614622270a1bdbfe7dbc1f4647719afc19360bf0041fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0156
+tanggal_pengundangan: '2017-08-03'
+tanggal_berlaku: '2017-08-03'
+lembaran_negara: 'LN.2017/NO.176, LL SETKAB : 8 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+  - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 73107
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254624/Perpres%20Nomor%2074%20Tahun%202017.pdf
+    bpk_file_id: 254624
+    filename: Perpres Nomor 74 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_74_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a914a31903f8b7dd1df614622270a1bdbfe7dbc1f4647719afc19360bf0041fb
+    bytes: 1397498
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254625/Perpres%20Nomor%2074%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 254625
+    filename: Perpres Nomor 74 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_74_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7d845607dea533cc40985ba81a8b2699488299f9444cb2e44ce0eb5b081f19b
+    bytes: 4158446
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2020
+      citation: PERPRES No. 82 Tahun 2020
+      tentang: Komite Penanganan Corona Virus Disease 2019 (COVID-19) dan Pemulihan
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
+      note: null
+uji_materi: null

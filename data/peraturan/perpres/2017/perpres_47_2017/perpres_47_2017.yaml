@@ -1,0 +1,61 @@
+id: perpres_47_2017
+akn: /akn/id/act/perpres/2017/47
+type: perpres
+number: '47'
+year: 2017
+title: Peraturan Presiden Nomor 47 Tahun 2017 tentang Penyediaan Lampu Tenaga Surya
+  Hemat Energi bagi Masyarakat yang Belum Mendapatkan Akses Listrik
+tentang: Penyediaan Lampu Tenaga Surya Hemat Energi bagi Masyarakat yang Belum Mendapatkan
+  Akses Listrik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72904/perpres-no-47-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/254597/Perpres%20Nomor%2047%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2017_2017-04-12
+  kind: asli
+  source: official
+  date: '2017-04-12'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2017_2017-04-12.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35e741c6f954787ad295d756b19b7e471540030f4a6d2156055db48f52ef5f43
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+    ocr_unknown_rate: 0.0405
+tanggal_pengundangan: '2017-04-13'
+tanggal_berlaku: '2017-04-13'
+lembaran_negara: 'LN.2017/NO.86, LL SETKAB : 7 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 72904
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254597/Perpres%20Nomor%2047%20Tahun%202017.pdf
+    bpk_file_id: 254597
+    filename: Perpres Nomor 47 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_47_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35e741c6f954787ad295d756b19b7e471540030f4a6d2156055db48f52ef5f43
+    bytes: 1779580
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

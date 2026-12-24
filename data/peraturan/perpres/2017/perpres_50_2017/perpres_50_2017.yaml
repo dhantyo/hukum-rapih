@@ -1,0 +1,68 @@
+id: perpres_50_2017
+akn: /akn/id/act/perpres/2017/50
+type: perpres
+number: '50'
+year: 2017
+title: Peraturan Presiden Nomor 50 Tahun 2017 tentang Strategi Nasional Perlindungan
+  Konsumen
+tentang: Strategi Nasional Perlindungan Konsumen
+short_name: null
+status: berlaku
+tanggal_penetapan: '2017-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72912/perpres-no-50-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/262328/Perpres%20Nomor%2050%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2017_2017-05-03
+  kind: asli
+  source: official
+  date: '2017-05-03'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2017_2017-05-03.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 157f5173ccd8e50a61b9616fde246e93818f00b8a5c662cdbf013d00d90226cf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2017-05-08'
+tanggal_berlaku: '2017-05-08'
+lembaran_negara: 'LN.2017/NO.96, LL SETKAB : 6 HLM.'
+subjek: PERLINDUNGAN KONSUMEN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72912
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262328/Perpres%20Nomor%2050%20Tahun%202017.pdf
+    bpk_file_id: 262328
+    filename: Perpres Nomor 50 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_50_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 157f5173ccd8e50a61b9616fde246e93818f00b8a5c662cdbf013d00d90226cf
+    bytes: 1609158
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262329/Perpres%20Nomor%2050%20Tahun%202017%20-%20Lampiran.pdf
+    bpk_file_id: 262329
+    filename: Perpres Nomor 50 Tahun 2017 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_50_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f041f77a4e9ce59e0b4743dd776f825299a658df7c3c709df85ddd5331af311
+    bytes: 21350133
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

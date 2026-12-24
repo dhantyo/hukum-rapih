@@ -1,0 +1,87 @@
+id: perpres_78_2017
+akn: /akn/id/act/perpres/2017/78
+type: perpres
+number: '78'
+year: 2017
+title: Peraturan Presiden Nomor 78 Tahun 2017 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Kendal, Demak, Ungaran, Salatiga, Semarang, dan Purwodadi
+tentang: Rencana Tata Ruang Kawasan Perkotaan Kendal, Demak, Ungaran, Salatiga, Semarang,
+  dan Purwodadi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/73129/perpres-no-78-tahun-2017
+source_pdf_url: https://peraturan.bpk.go.id/Download/63621/Perpres%20Nomor%2078%20Tahun%202017.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2017_2017-08-03
+  kind: asli
+  source: official
+  date: '2017-08-03'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2017_2017-08-03.txt
+  pasal_count: 125
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 658310a1b5db43a5755106c5849703ca664064d933130cc93188c963e9057cb7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2017-08-16'
+tanggal_berlaku: '2017-08-16'
+lembaran_negara: 'LN.2017/NO.181, LL PERATURAN.GO.ID: 118 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 73129
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63621/Perpres%20Nomor%2078%20Tahun%202017.pdf
+    bpk_file_id: 63621
+    filename: Perpres Nomor 78 Tahun 2017.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_78_2017.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 658310a1b5db43a5755106c5849703ca664064d933130cc93188c963e9057cb7
+    bytes: 422573
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63622/Perpres%20Nomor%2078%20Tahun%202017%20-%20Lampiran%20I.pdf
+    bpk_file_id: 63622
+    filename: Perpres Nomor 78 Tahun 2017 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_78_2017_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 76a1c3233b8da95e2f3ab01d48994261c9d7691afe921d1dc1492753085248e9
+    bytes: 4515951
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/63623/Perpres%20Nomor%2078%20Tahun%202017%20-%20Lampiran%20II.pdf
+    bpk_file_id: 63623
+    filename: Perpres Nomor 78 Tahun 2017 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_78_2017_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ae977dbc76fa00dbcccc3023edf3ade923806a0fc5932b7054314337000c439
+    bytes: 7120572
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/64019/Perpres%20Nomor%2078%20Tahun%202017%20-%20Lampiran%20III.pdf
+    bpk_file_id: 64019
+    filename: Perpres Nomor 78 Tahun 2017 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2017/perpres_78_2017_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1648c8b703882c6dac873e7afe9c5f0fb34256b2c9fd6c8d3b2803b221c2c60e
+    bytes: 1113556
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_60_2022
+      citation: PERPRES No. 60 Tahun 2022
+      tentang: Rencana Tata Ruang Kawasan Strategis Nasional Kawasan Perkotaan Kendal,
+        Demak, Ungaran, Salatiga, Semarang, dan Purwodadi
+      url: https://peraturan.bpk.go.id/Details/207333/perpres-no-60-tahun-2022
+      note: null
+uji_materi: null
