@@ -1,0 +1,67 @@
+id: perpres_120_2022
+akn: /akn/id/act/perpres/2022/120
+type: perpres
+number: '120'
+year: 2022
+title: Peraturan Presiden Nomor 120 Tahun 2022 tentang Penugasan Khusus Dalam Rangka
+  Percepatan Pelaksanaan Pembangunan Infrastruktur
+tentang: Penugasan Khusus Dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2022-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/227575/perpres-no-120-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/222384/Perpres%20Nomor%20120%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_120_2022_2022-09-27
+  kind: asli
+  source: official
+  date: '2022-09-27'
+  date_basis: tanggal_penetapan
+  text: perpres_120_2022_2022-09-27.txt
+  pasal_count: 10
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 198745252c44000cab9447c7f399683688a1b374aed2faf08c36582d5fa96fe6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0066
+tanggal_pengundangan: '2022-09-27'
+tanggal_berlaku: '2022-09-27'
+lembaran_negara: 'LN.2022/No.193, jdih.setneg.go.id: 6 hlm.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PELIMPAHAN KEWENANGAN
+  / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 227575
+  files:
+  - url: https://peraturan.bpk.go.id/Download/222384/Perpres%20Nomor%20120%20Tahun%202022.pdf
+    bpk_file_id: 222384
+    filename: Perpres Nomor 120 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_120_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 198745252c44000cab9447c7f399683688a1b374aed2faf08c36582d5fa96fe6
+    bytes: 368008
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_21_2026
+      citation: Perpres No. 21 Tahun 2026
+      tentang: Penugasan Khusus Dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/349422/perpres-no-21-tahun-2026
+      note: null
+uji_materi: null

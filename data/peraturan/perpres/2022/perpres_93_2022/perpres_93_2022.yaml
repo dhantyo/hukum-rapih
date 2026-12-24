@@ -1,0 +1,74 @@
+id: perpres_93_2022
+akn: /akn/id/act/perpres/2022/93
+type: perpres
+number: '93'
+year: 2022
+title: Peraturan Presiden Nomor 93 Tahun 2022 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 106 Tahun 2007 tentang Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 106 Tahun 2007 tentang Lembaga
+  Kebijakan Pengadaan Barang/Jasa Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/213359/perpres-no-93-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/207603/Perpres%20Nomor%2093%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_93_2022_2022-06-17
+  kind: asli
+  source: official
+  date: '2022-06-17'
+  date_basis: tanggal_penetapan
+  text: perpres_93_2022_2022-06-17.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 429315f56850a3e80e2f20140c6244fa086cba03c71191233c78665806eee211
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2022-06-17'
+tanggal_berlaku: '2022-06-17'
+lembaran_negara: 'LN.2022/No.144, jdih.setneg.go.id: 7 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 213359
+  files:
+  - url: https://peraturan.bpk.go.id/Download/207603/Perpres%20Nomor%2093%20Tahun%202022.pdf
+    bpk_file_id: 207603
+    filename: Perpres Nomor 93 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_93_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 429315f56850a3e80e2f20140c6244fa086cba03c71191233c78665806eee211
+    bytes: 801136
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_157_2014
+      citation: PERPRES No. 157 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 106 Tahun 2007 tentang Lembaga
+        Kebijakan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/41672/perpres-no-157-tahun-2014
+      note: null
+    - id: perpres_106_2007
+      citation: PERPRES No. 106 Tahun 2007
+      tentang: Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah
+      url: https://peraturan.bpk.go.id/Details/42152/perpres-no-106-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_90_2022
+akn: /akn/id/act/perpres/2022/90
+type: perpres
+number: '90'
+year: 2022
+title: Peraturan Presiden Nomor 90 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Pengendali Dampak Lingkungan
+tentang: Tunjangan Jabatan Fungsional Pengendali Dampak Lingkungan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/211718/perpres-no-90-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/205892/Perpres%20Nomor%2090%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_90_2022_2022-06-08
+  kind: asli
+  source: official
+  date: '2022-06-08'
+  date_basis: tanggal_penetapan
+  text: perpres_90_2022_2022-06-08.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed39521ff84fb32155297913c941e95ab627d08ab1137db000cb7291261edd26
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0101
+tanggal_pengundangan: '2022-06-08'
+tanggal_berlaku: '2022-06-08'
+lembaran_negara: 'LN.2022/No.140, jdih.setneg.go.id: 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 211718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/205892/Perpres%20Nomor%2090%20Tahun%202022.pdf
+    bpk_file_id: 205892
+    filename: Perpres Nomor 90 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_90_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed39521ff84fb32155297913c941e95ab627d08ab1137db000cb7291261edd26
+    bytes: 319217
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_35_2007
+      citation: PERPRES No. 35 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Pengendali Dampak Lingkungan
+      url: https://peraturan.bpk.go.id/Details/68866/perpres-no-35-tahun-2007
+      note: null
+uji_materi: null

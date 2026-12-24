@@ -1,0 +1,67 @@
+id: perpres_114_2022
+akn: /akn/id/act/perpres/2022/114
+type: perpres
+number: '114'
+year: 2022
+title: Peraturan Presiden Nomor 114 Tahun 2022 tentang Strategi Kebudayaan
+tentang: Strategi Kebudayaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/225310/perpres-no-114-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/219948/Perpres%20Nomor%20114%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_114_2022_2022-09-14
+  kind: asli
+  source: official
+  date: '2022-09-14'
+  date_basis: tanggal_penetapan
+  text: perpres_114_2022_2022-09-14.txt
+  pasal_count: 5
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2bf2f868dad2d4b4de7dc80b79127d046ba5246d8437a0f6b1630535c1f58e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0063
+tanggal_pengundangan: '2022-09-14'
+tanggal_berlaku: '2022-09-14'
+lembaran_negara: 'LN.2022/No.183, jdih.setneg.go.id: 7 hlm.'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 225310
+  files:
+  - url: https://peraturan.bpk.go.id/Download/219948/Perpres%20Nomor%20114%20Tahun%202022.pdf
+    bpk_file_id: 219948
+    filename: Perpres Nomor 114 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_114_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2bf2f868dad2d4b4de7dc80b79127d046ba5246d8437a0f6b1630535c1f58e9
+    bytes: 573079
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/219949/Perpres%20Nomor%20114%20Tahun%202022%20-%20lampiran.pdf
+    bpk_file_id: 219949
+    filename: Perpres Nomor 114 Tahun 2022 - lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_114_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2c80909fbdecac1086698bd0812237f15e92f2de7238f391b8086546ef732fb9
+    bytes: 12229420
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

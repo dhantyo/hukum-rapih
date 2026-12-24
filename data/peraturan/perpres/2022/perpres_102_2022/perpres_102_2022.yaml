@@ -1,0 +1,67 @@
+id: perpres_102_2022
+akn: /akn/id/act/perpres/2022/102
+type: perpres
+number: '102'
+year: 2022
+title: Peraturan Presiden Nomor 102 Tahun 2022 tentang Komite Nasional Keselamatan
+  Transportasi
+tentang: Komite Nasional Keselamatan Transportasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-07-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/216824/perpres-no-102-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/262361/Perpres%20Nomor%20102%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2022_2022-07-15
+  kind: asli
+  source: official
+  date: '2022-07-15'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2022_2022-07-15.txt
+  pasal_count: 35
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ba2c67e7e56427c202dd319c16c87dfdb97b050a3a1245ccc08d89ec3aa957a1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 93
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0386
+tanggal_pengundangan: '2022-07-15'
+tanggal_berlaku: '2022-07-15'
+lembaran_negara: 'LN.2022/No.154, jdih.setneg.go.id: 13 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 216824
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262361/Perpres%20Nomor%20102%20Tahun%202022.pdf
+    bpk_file_id: 262361
+    filename: Perpres Nomor 102 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_102_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba2c67e7e56427c202dd319c16c87dfdb97b050a3a1245ccc08d89ec3aa957a1
+    bytes: 444959
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_2_2012
+      citation: PERPRES No. 2 Tahun 2012
+      tentang: Komite Nasional Keselamatan Transportasi
+      url: https://peraturan.bpk.go.id/Details/41246/perpres-no-2-tahun-2012
+      note: null
+uji_materi: null

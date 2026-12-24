@@ -1,0 +1,60 @@
+id: perpres_134_2022
+akn: /akn/id/act/perpres/2022/134
+type: perpres
+number: '134'
+year: 2022
+title: Peraturan Presiden Nomor 134 Tahun 2022 tentang Pemutakhiran Rencana Kerja
+  Pemerintah Tahun 2023
+tentang: Pemutakhiran Rencana Kerja Pemerintah Tahun 2023
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/240105/perpres-no-134-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/295003/Perpres%20Nomor%20134%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_134_2022_2022-12-31
+  kind: asli
+  source: official
+  date: '2022-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_134_2022_2022-12-31.txt
+  pasal_count: 4
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 739adda55e7bbe2ead98b71d68937b10576e4cd21c7003e87b7880948a280b5a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 71
+  ocr_unknown: 3876
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0182
+tanggal_pengundangan: '2022-12-31'
+tanggal_berlaku: '2022-12-31'
+lembaran_negara: 'LN.2022/No.242, jdih.setneg.go.id: 4 hlm.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 240105
+  files:
+  - url: https://peraturan.bpk.go.id/Download/295003/Perpres%20Nomor%20134%20Tahun%202022.pdf
+    bpk_file_id: 295003
+    filename: Perpres Nomor 134 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_134_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 739adda55e7bbe2ead98b71d68937b10576e4cd21c7003e87b7880948a280b5a
+    bytes: 54811360
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
