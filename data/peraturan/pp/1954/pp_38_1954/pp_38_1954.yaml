@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_38_1954_1954-05-19
+  kind: asli
+  source: official
+  date: '1954-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_38_1954_1954-05-19.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ff4aee347f292d1e6be248f5443945ce5218cf73ed58dd10d223092c99e33c68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1954-05-24'
 lembaran_negara: 'LN. 1954/No. 63, TLN. No. 587, LLBPHN : 2 HLM'
 subjek: PEREKONOMIAN
@@ -50,5 +64,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/77756/pp-no-20-tahun-1953
       note: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37

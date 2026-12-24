@@ -21,7 +21,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_56_1957_1957-11-18
+  kind: asli
+  source: official
+  date: '1957-11-18'
+  date_basis: tanggal_penetapan
+  text: pp_56_1957_1957-11-18.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 58cccccbc7ac61d35c1ca3e81dde417fee731cd39a5a1f2004c85996072e0a45
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1957-11-21'
 lembaran_negara: 'LN. 1957/No. 154, TLN. No. 1470, LLBPHN : 2 HLM'
 subjek: PERBANKAN, LEMBAGA KEUANGAN - PEREKONOMIAN
@@ -38,5 +52,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37

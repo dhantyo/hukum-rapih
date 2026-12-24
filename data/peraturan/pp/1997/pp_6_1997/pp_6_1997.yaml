@@ -24,7 +24,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: pp_6_1997_1997-03-26
+  kind: asli
+  source: official
+  date: '1997-03-26'
+  date_basis: tanggal_penetapan
+  text: pp_6_1997_1997-03-26.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c25772bb4fe6b7b60d94c8738c5270a697450db7f6007e95316dd08299eaf98
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
 tanggal_pengundangan: '1997-03-26'
 tanggal_berlaku: '1997-03-26'
 lembaran_negara: 'LN. 1997 No. 19, LL Setkab : 2 HLM'
@@ -162,5 +176,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/67316/pp-no-7-tahun-1977
       note: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 37
