@@ -1,0 +1,69 @@
+id: pp_33_2006
+akn: /akn/id/act/pp/2006/33
+type: pp
+number: '33'
+year: 2006
+title: Peraturan Pemerintah Nomor 33 Tahun 2006 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 14 Tahun 2005 Tentang Tata Cara Penghapusan Piutang Negara/Daerah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 2005 Tentang Tata Cara
+  Penghapusan Piutang Negara/Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49129/pp-no-33-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38399/PP_no_33_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2006_2006-10-06
+  kind: asli
+  source: official
+  date: '2006-10-06'
+  date_basis: tanggal_penetapan
+  text: pp_33_2006_2006-10-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d1f67bb05e7da3342255349729da117f4744a5b07d89710b361f36e742337122
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-10-06'
+tanggal_berlaku: '2006-10-06'
+lembaran_negara: 'LN. 2006 No. 83, TLN No. 4662 LL SETNEG : 4 HLM'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 49129
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38399/PP_no_33_th_2006.pdf
+    bpk_file_id: 38399
+    filename: PP_no_33_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_33_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d1f67bb05e7da3342255349729da117f4744a5b07d89710b361f36e742337122
+    bytes: 10721
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_35_2017
+      citation: PP No. 35 Tahun 2017
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 14 Tahun 2005 tentang
+        Tata Cara Penghapusan Piutang Negara/Daerah
+      url: https://peraturan.bpk.go.id/Details/51625/pp-no-35-tahun-2017
+      note: null
+    Mengubah:
+    - id: pp_14_2005
+      citation: PP No. 14 Tahun 2005
+      tentang: Tata Cara Penghapusan Piutang Negara/Daerah
+      url: https://peraturan.bpk.go.id/Details/49346/pp-no-14-tahun-2005
+      note: null
+uji_materi: null

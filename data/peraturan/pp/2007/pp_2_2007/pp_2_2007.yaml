@@ -1,0 +1,75 @@
+id: pp_2_2007
+akn: /akn/id/act/pp/2007/2
+type: pp
+number: '2'
+year: 2007
+title: Peraturan Pemerintah Nomor 2 Tahun 2007 tentang Tata Cara Memperoleh Kehilangan
+  Pembatalan Dan Memperoleh Kembali Kewarganegaraan Republik Indonesia
+tentang: Tata Cara Memperoleh Kehilangan Pembatalan Dan Memperoleh Kembali Kewarganegaraan
+  Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4722/pp-no-2-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37564/PP%202%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2007_2007-01-02
+  kind: asli
+  source: official
+  date: '2007-01-02'
+  date_basis: tanggal_penetapan
+  text: pp_2_2007_2007-01-02.txt
+  pasal_count: 69
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8220a516e05e55824bf3dac3f47ba7306a786037780f4751064b14ff213607f7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2007-01-02'
+tanggal_berlaku: '2007-01-02'
+lembaran_negara: 'LN. 2007 No. 2, TLN No. 4676, LL SETNEG : 69 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 4722
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37564/PP%202%20Tahun%202007.pdf
+    bpk_file_id: 37564
+    filename: PP 2 Tahun 2007.pdf
+    sha256: 8220a516e05e55824bf3dac3f47ba7306a786037780f4751064b14ff213607f7
+    bytes: 229011
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_21_2022
+      citation: PP No. 21 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 2 Tahun 2007 tentang Tata
+        Cara Memperoleh Kehilangan Pembatalan Dan Memperoleh Kembali Kewarganegaraan
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/211179/pp-no-21-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_13_1976
+      citation: PP No. 13 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 3 Tahun 1976 Tentang Perubahan Pasal
+        18 Undang-Undang Nomor 62 Tahun 1958 Tentang Kewarganegaraan Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67433/pp-no-13-tahun-1976
+      note: null
+    - id: pp_67_1958
+      citation: PP No. 67 Tahun 1958
+      tentang: Pelaksanaan Undang-Undang No. 62 Tahun 1958 Tentang Kewarganegaraan
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/76647/pp-no-67-tahun-1958
+      note: null
+uji_materi: null

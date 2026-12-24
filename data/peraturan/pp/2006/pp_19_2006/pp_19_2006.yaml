@@ -1,0 +1,71 @@
+id: pp_19_2006
+akn: /akn/id/act/pp/2006/19
+type: pp
+number: '19'
+year: 2006
+title: Peraturan Pemerintah Nomor 19 Tahun 2006 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 62 Tahun 2002 Tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang
+  Berlaku Pada Departemen Kelautan Dan Perikanan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 62 Tahun 2002 Tentang Tarif Atas
+  Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kelautan Dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49066/pp-no-19-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38335/PP_no_19_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2006_2006-05-30
+  kind: asli
+  source: official
+  date: '2006-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_2006_2006-05-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 207f98a05bc980540a58c04f2da46bd73d6929996da543a2cf2ec6f2a90da318
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-05-30'
+tanggal_berlaku: '2006-05-30'
+lembaran_negara: 'LN. 2006 No. 45, TLN No. 4623 LL SETNEG : 10 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49066
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38335/PP_no_19_th_2006.pdf
+    bpk_file_id: 38335
+    filename: PP_no_19_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_19_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 207f98a05bc980540a58c04f2da46bd73d6929996da543a2cf2ec6f2a90da318
+    bytes: 23596
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_2015
+      citation: PP No. 75 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/5652/pp-no-75-tahun-2015
+      note: null
+    Mengubah:
+    - id: pp_62_2002
+      citation: PP No. 62 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/52598/pp-no-62-tahun-2002
+      note: null
+uji_materi: null

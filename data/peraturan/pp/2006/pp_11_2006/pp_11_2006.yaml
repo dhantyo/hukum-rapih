@@ -1,0 +1,61 @@
+id: pp_11_2006
+akn: /akn/id/act/pp/2006/11
+type: pp
+number: '11'
+year: 2006
+title: Peraturan Pemerintah Nomor 11 Tahun 2006 tentang Pajak Penghasilan Atas Diskonto
+  Surat Perbendaharaan Negara
+tentang: Pajak Penghasilan Atas Diskonto Surat Perbendaharaan Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-04-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49043/pp-no-11-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38312/PP_no_11_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2006_2006-04-15
+  kind: asli
+  source: official
+  date: '2006-04-15'
+  date_basis: tanggal_penetapan
+  text: pp_11_2006_2006-04-15.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46f4b8aaa23ac65789f56c36984ef2a9346bc4e2948761fff26daa3270f7369a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-04-15'
+tanggal_berlaku: '2006-04-15'
+lembaran_negara: 'LN. 2006 No. 30, TLN No. 4618 LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 49043
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38312/PP_no_11_th_2006.pdf
+    bpk_file_id: 38312
+    filename: PP_no_11_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_11_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 46f4b8aaa23ac65789f56c36984ef2a9346bc4e2948761fff26daa3270f7369a
+    bytes: 9543
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_2008
+      citation: PP No. 27 Tahun 2008
+      tentang: Pajak Penghasilan Atas Diskonto Surat Perbendaharaan Negara
+      url: https://peraturan.bpk.go.id/Details/4840/pp-no-27-tahun-2008
+      note: null
+uji_materi: null

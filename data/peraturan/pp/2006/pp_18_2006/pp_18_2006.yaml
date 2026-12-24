@@ -1,0 +1,70 @@
+id: pp_18_2006
+akn: /akn/id/act/pp/2006/18
+type: pp
+number: '18'
+year: 2006
+title: Peraturan Pemerintah Nomor 18 Tahun 2006 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 69 Tahun 2005 Tentang Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil
+  Dan Janda/Dudanya
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 69 Tahun 2005 Tentang Penetapan
+  Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda/Dudanya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-04-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49063/pp-no-18-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38332/PP_no_18_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2006_2006-04-20
+  kind: asli
+  source: official
+  date: '2006-04-20'
+  date_basis: tanggal_penetapan
+  text: pp_18_2006_2006-04-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3df03b400d28604eb27b972639c2c036ea416aaf05f16d4d530d74099e814e9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-04-20'
+tanggal_berlaku: '2006-04-20'
+lembaran_negara: 'LN. 2006 No. 39 LL SETNEG : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 49063
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38332/PP_no_18_th_2006.pdf
+    bpk_file_id: 38332
+    filename: PP_no_18_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_18_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3df03b400d28604eb27b972639c2c036ea416aaf05f16d4d530d74099e814e9
+    bytes: 7539
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2007
+      citation: PP No. 13 Tahun 2007
+      tentang: Penetapan Pensiun Pokok Pegawai Negeri Sipil Dan Janda Dudanya
+      url: https://peraturan.bpk.go.id/Details/4734/pp-no-13-tahun-2007
+      note: null
+    Mengubah:
+    - id: pp_69_2005
+      citation: PP No. 69 Tahun 2005
+      tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda/Dudanya
+      url: https://peraturan.bpk.go.id/Details/49848/pp-no-69-tahun-2005
+      note: null
+uji_materi: null

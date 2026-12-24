@@ -1,0 +1,61 @@
+id: pp_30_2006
+akn: /akn/id/act/pp/2006/30
+type: pp
+number: '30'
+year: 2006
+title: Peraturan Pemerintah Nomor 30 Tahun 2006 tentang Penetapan Universitas Airlangga
+  Sebagai Badan Hukum Milik Negara
+tentang: Penetapan Universitas Airlangga Sebagai Badan Hukum Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2006-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49121/pp-no-30-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38391/PP_no_30_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2006_2006-09-14
+  kind: asli
+  source: official
+  date: '2006-09-14'
+  date_basis: tanggal_penetapan
+  text: pp_30_2006_2006-09-14.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9424cb9d3fa7e01956c921ad9bf359f979cd0582ee960670735e7deccff14f7c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-09-14'
+tanggal_berlaku: '2006-09-14'
+lembaran_negara: 'LN. 2006 No. 66, LL SETNEG : 32 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 49121
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38391/PP_no_30_th_2006.pdf
+    bpk_file_id: 38391
+    filename: PP_no_30_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_30_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9424cb9d3fa7e01956c921ad9bf359f979cd0582ee960670735e7deccff14f7c
+    bytes: 45215
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2014
+      citation: PP No. 30 Tahun 2014
+      tentang: Statuta Universitas Airlangga
+      url: https://peraturan.bpk.go.id/Details/5468/pp-no-30-tahun-2014
+      note: null
+uji_materi: null

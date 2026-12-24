@@ -1,0 +1,60 @@
+id: pp_34_2006
+akn: /akn/id/act/pp/2006/34
+type: pp
+number: '34'
+year: 2006
+title: Peraturan Pemerintah Nomor 34 Tahun 2006 tentang Jalan
+tentang: Jalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2006-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49132/pp-no-34-tahun-2006
+source_pdf_url: https://peraturan.bpk.go.id/Download/38403/PP_no_34_th_2006.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2006_2006-10-31
+  kind: asli
+  source: official
+  date: '2006-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_34_2006_2006-10-31.txt
+  pasal_count: 126
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b43cf058584568d10e60c9a7c68578326929c61ef0742b11314574bfbfcf8b33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2006-10-31'
+tanggal_berlaku: '2006-10-31'
+lembaran_negara: 'LN. 2006 No.86, TLN No. 4655 LL SETNEG : 54 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 49132
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38403/PP_no_34_th_2006.pdf
+    bpk_file_id: 38403
+    filename: PP_no_34_th_2006.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2006/pp_34_2006.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b43cf058584568d10e60c9a7c68578326929c61ef0742b11314574bfbfcf8b33
+    bytes: 165042
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_26_1985
+      citation: PP No. 26 Tahun 1985
+      tentang: Jalan
+      url: https://peraturan.bpk.go.id/Details/64596/pp-no-26-tahun-1985
+      note: null
+uji_materi: null
