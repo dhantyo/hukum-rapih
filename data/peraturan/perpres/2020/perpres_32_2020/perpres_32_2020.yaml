@@ -1,0 +1,68 @@
+id: perpres_32_2020
+akn: /akn/id/act/perpres/2020/32
+type: perpres
+number: '32'
+year: 2020
+title: Peraturan Presiden Nomor 32 Tahun 2020 tentang Pembiayaan Infrastruktur Melalui
+  Hak Pengelolaan Terbatas
+tentang: Pembiayaan Infrastruktur Melalui Hak Pengelolaan Terbatas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132212/perpres-no-32-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123004/Perpres%20Nomor%2032%20Tahun%202020.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_32_2020_2020-02-14
+  kind: asli
+  source: official
+  date: '2020-02-14'
+  date_basis: tanggal_penetapan
+  text: perpres_32_2020_2020-02-14.txt
+  pasal_count: 37
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e4a2f1b1eb7e87fd8678a7ca7674f83d1a4d99d7b0d92682e2dfb060c585221
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.011
+tanggal_pengundangan: '2020-02-18'
+tanggal_berlaku: '2020-02-18'
+lembaran_negara: 'LN.2020/NO.46, JDIH.SETKAB.GO.ID : 20 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENGELOLAAN BARANG
+  MILIK NEGARA / DAERAH
+bpk:
+  id: 132212
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123004/Perpres%20Nomor%2032%20Tahun%202020.PDF
+    bpk_file_id: 123004
+    filename: Perpres Nomor 32 Tahun 2020.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_32_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e4a2f1b1eb7e87fd8678a7ca7674f83d1a4d99d7b0d92682e2dfb060c585221
+    bytes: 4905998
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_66_2024
+      citation: Perpres No. 66 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 32 Tahun 2020 tentang Pembiayaan
+        Infrastruktur Melalui Hak Pengelolaan Terbatas
+      url: https://peraturan.bpk.go.id/Details/290297/perpres-no-66-tahun-2024
+      note: null
+uji_materi: null

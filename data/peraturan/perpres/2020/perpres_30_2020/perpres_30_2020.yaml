@@ -1,0 +1,75 @@
+id: perpres_30_2020
+akn: /akn/id/act/perpres/2020/30
+type: perpres
+number: '30'
+year: 2020
+title: Peraturan Presiden Nomor 30 Tahun 2020 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Federasi Mikronesia Mengenai Pembebasan
+  Visa Bagi Pemegang Paspor Diplomatik dan Paspor Dinas (Agreement Between the Government
+  of The Republic of Indonesia and the Government of the Federated States of Micronesia
+  on Exemption of Visa Requirements for Holders of Diplomatic and Service Passports)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Federasi Mikronesia Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik dan
+  Paspor Dinas (Agreement Between the Government of The Republic of Indonesia and
+  the Government of the Federated States of Micronesia on Exemption of Visa Requirements
+  for Holders of Diplomatic and Service Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132590/perpres-no-30-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123372/Perpres%20Nomor%2030%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2020_2020-02-13
+  kind: asli
+  source: official
+  date: '2020-02-13'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2020_2020-02-13.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 277ef604d43eb6cf1b6e2fb70fffdca688dfc66e3619c9e3da9697483f2f04df
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0098
+tanggal_pengundangan: '2020-02-17'
+tanggal_berlaku: '2020-02-17'
+lembaran_negara: 'LN.2020/NO.44, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 132590
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123372/Perpres%20Nomor%2030%20Tahun%202020.pdf
+    bpk_file_id: 123372
+    filename: Perpres Nomor 30 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_30_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 277ef604d43eb6cf1b6e2fb70fffdca688dfc66e3619c9e3da9697483f2f04df
+    bytes: 172963
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/262346/Perpres%20Nomor%2030%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 262346
+    filename: Perpres Nomor 30 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_30_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef93e1325e6d1aef0392f00b0bfe4c252c4b433a5859e90935c8d480b3b5b653
+    bytes: 3492681
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,72 @@
+id: perpres_35_2020
+akn: /akn/id/act/perpres/2020/35
+type: perpres
+number: '35'
+year: 2020
+title: Peraturan Presiden Nomor 35 Tahun 2020 tentang Kementerian Koordinator Bidang
+  Pembangunan Manusia dan Kebudayaan
+tentang: Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/133051/perpres-no-35-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123837/Perpres%20Nomor%2035%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2020_2020-02-25
+  kind: asli
+  source: official
+  date: '2020-02-25'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2020_2020-02-25.txt
+  pasal_count: 49
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6a2f763f23d39eb4035d15a7516ff7b0264b15c74326b0d002fd28a8bd8c51c0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2020-02-26'
+tanggal_berlaku: '2020-02-26'
+lembaran_negara: 'LN.2020/NO.60, JDIH.SETKAB.GO.ID : 22 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 133051
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123837/Perpres%20Nomor%2035%20Tahun%202020.pdf
+    bpk_file_id: 123837
+    filename: Perpres Nomor 35 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_35_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6a2f763f23d39eb4035d15a7516ff7b0264b15c74326b0d002fd28a8bd8c51c0
+    bytes: 1116225
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_144_2024
+      citation: Perpres No. 144 Tahun 2024
+      tentang: Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/306486/perpres-no-144-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_9_2015
+      citation: PERPRES No. 9 Tahun 2015
+      tentang: Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/41730/perpres-no-9-tahun-2015
+      note: null
+uji_materi: null

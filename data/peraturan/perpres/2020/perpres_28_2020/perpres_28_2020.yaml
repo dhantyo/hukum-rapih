@@ -1,0 +1,66 @@
+id: perpres_28_2020
+akn: /akn/id/act/perpres/2020/28
+type: perpres
+number: '28'
+year: 2020
+title: Peraturan Presiden Nomor 28 Tahun 2020 tentang Komite Nasional Ekonomi dan
+  Keuangan Syariah
+tentang: Komite Nasional Ekonomi dan Keuangan Syariah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132021/perpres-no-28-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122814/Perpres%20Nomor%2028%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2020_2020-02-07
+  kind: asli
+  source: official
+  date: '2020-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2020_2020-02-07.txt
+  pasal_count: 34
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2995197907a0e331d68a84cd5822f51abfbd0c84e6c212a1029f6b22eb383c60
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0187
+tanggal_pengundangan: '2020-02-10'
+tanggal_berlaku: '2020-02-10'
+lembaran_negara: 'LN.2020/NO.41, JDIH.SETKAB.GO.ID : 13 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 132021
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122814/Perpres%20Nomor%2028%20Tahun%202020.pdf
+    bpk_file_id: 122814
+    filename: Perpres Nomor 28 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_28_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2995197907a0e331d68a84cd5822f51abfbd0c84e6c212a1029f6b22eb383c60
+    bytes: 589854
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_91_2016
+      citation: PERPRES No. 91 Tahun 2016
+      tentang: Komite Nasional Keuangan Syariah
+      url: https://peraturan.bpk.go.id/Details/40995/perpres-no-91-tahun-2016
+      note: null
+uji_materi: null

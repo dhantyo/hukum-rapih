@@ -1,0 +1,71 @@
+id: perpres_57_2020
+akn: /akn/id/act/perpres/2020/57
+type: perpres
+number: '57'
+year: 2020
+title: Peraturan Presiden Nomor 57 Tahun 2020 tentang Kementerian Keuangan
+tentang: Kementerian Keuangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-04-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/136092/perpres-no-57-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/126956/Perpres%20Nomor%2057%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2020_2020-04-08
+  kind: asli
+  source: official
+  date: '2020-04-08'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2020_2020-04-08.txt
+  pasal_count: 84
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 04e56508f65fb3d79d3e57bde8a0c650a4703aa9be83533b324f56cd60ef6820
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2020-04-14'
+tanggal_berlaku: '2020-04-14'
+lembaran_negara: 'LN.2020/NO.98, JDIH.SETNEG.GO.ID : 34 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 136092
+  files:
+  - url: https://peraturan.bpk.go.id/Download/126956/Perpres%20Nomor%2057%20Tahun%202020.pdf
+    bpk_file_id: 126956
+    filename: Perpres Nomor 57 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_57_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 04e56508f65fb3d79d3e57bde8a0c650a4703aa9be83533b324f56cd60ef6820
+    bytes: 1707663
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_158_2024
+      citation: Perpres No. 158 Tahun 2024
+      tentang: Kementerian Keuangan
+      url: https://peraturan.bpk.go.id/Details/306691/perpres-no-158-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_28_2015
+      citation: PERPRES No. 28 Tahun 2015
+      tentang: Kementerian Keuangan
+      url: https://peraturan.bpk.go.id/Details/41757/perpres-no-28-tahun-2015
+      note: null
+uji_materi: null

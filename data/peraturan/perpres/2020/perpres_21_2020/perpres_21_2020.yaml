@@ -1,0 +1,67 @@
+id: perpres_21_2020
+akn: /akn/id/act/perpres/2020/21
+type: perpres
+number: '21'
+year: 2020
+title: Peraturan Presiden Nomor 21 Tahun 2020 tentang Institut Agama Hindu Negeri
+  Gde Pudja Mataram
+tentang: Institut Agama Hindu Negeri Gde Pudja Mataram
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131390/perpres-no-21-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122201/Perpres%20Nomor%2021%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2020_2020-01-23
+  kind: asli
+  source: official
+  date: '2020-01-23'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2020_2020-01-23.txt
+  pasal_count: 6
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 153131981604515ea75ca6c323319c036b8ff2f33e2c0884a550b2786c8ed411
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 18
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0364
+tanggal_pengundangan: '2020-01-27'
+tanggal_berlaku: '2020-01-27'
+lembaran_negara: 'LN.2020/NO.32, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 131390
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122201/Perpres%20Nomor%2021%20Tahun%202020.pdf
+    bpk_file_id: 122201
+    filename: Perpres Nomor 21 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_21_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 153131981604515ea75ca6c323319c036b8ff2f33e2c0884a550b2786c8ed411
+    bytes: 164067
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 27 Tahun 2001
+      tentang: Pendirian Sekolah Tinggi Agama Hindu Tampung Penyang, Palangkaraya
+        Dan Sekolah Tinggi Agama Hindu Gde Pudja, Mataram
+      url: https://peraturan.bpk.go.id/Details/57100/keppres-no-27-tahun-2001-pendirian-sekolah-tinggi-agama-hindu-tampung-penyang-pa
+      note: null
+uji_materi: null

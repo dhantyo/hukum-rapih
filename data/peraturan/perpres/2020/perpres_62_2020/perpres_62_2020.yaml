@@ -1,0 +1,62 @@
+id: perpres_62_2020
+akn: /akn/id/act/perpres/2020/62
+type: perpres
+number: '62'
+year: 2020
+title: Peraturan Presiden Nomor 62 Tahun 2020 tentang Hak Keuangan dan Fasilitas Lain
+  bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komisi Kejaksaan Republik Indonesia
+tentang: Hak Keuangan dan Fasilitas Lain bagi Ketua, Wakil Ketua, Sekretaris, dan
+  Anggota Komisi Kejaksaan Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/136859/perpres-no-62-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/127766/Perpres%20Nomor%2062%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2020_2020-04-27
+  kind: asli
+  source: official
+  date: '2020-04-27'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2020_2020-04-27.txt
+  pasal_count: 6
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae72490442f8253ac6131685dead49180d054cc1204fde3b8f404942382d8850
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0075
+tanggal_pengundangan: '2020-04-29'
+tanggal_berlaku: '2020-04-29'
+lembaran_negara: 'LN.2020/NO.118; JDIH.SETNEG.GO.ID : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 136859
+  files:
+  - url: https://peraturan.bpk.go.id/Download/127766/Perpres%20Nomor%2062%20Tahun%202020.pdf
+    bpk_file_id: 127766
+    filename: Perpres Nomor 62 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_62_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae72490442f8253ac6131685dead49180d054cc1204fde3b8f404942382d8850
+    bytes: 124003
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

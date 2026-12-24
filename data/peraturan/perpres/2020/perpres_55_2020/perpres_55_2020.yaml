@@ -1,0 +1,72 @@
+id: perpres_55_2020
+akn: /akn/id/act/perpres/2020/55
+type: perpres
+number: '55'
+year: 2020
+title: Peraturan Presiden Nomor 55 Tahun 2020 tentang Sekretariat Kabinet
+tentang: Sekretariat Kabinet
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135921/perpres-no-55-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/126784/Perpres%20Nomor%2055%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2020_2020-04-06
+  kind: asli
+  source: official
+  date: '2020-04-06'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2020_2020-04-06.txt
+  pasal_count: 58
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 993ab1c058f5a5a3e27235291b1cb8d4a2cd3d2dc5831a3b1c0641822c4dc312
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0009
+tanggal_pengundangan: '2020-04-06'
+tanggal_berlaku: '2020-04-06'
+lembaran_negara: 'LN.2020/NO.95, JDIH.SETNEG.GO.ID : 28 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 135921
+  files:
+  - url: https://peraturan.bpk.go.id/Download/126784/Perpres%20Nomor%2055%20Tahun%202020.pdf
+    bpk_file_id: 126784
+    filename: Perpres Nomor 55 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_55_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 993ab1c058f5a5a3e27235291b1cb8d4a2cd3d2dc5831a3b1c0641822c4dc312
+    bytes: 1321634
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_148_2024
+      citation: Perpres No. 148 Tahun 2024
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/306600/perpres-no-148-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_25_2015
+      citation: PERPRES No. 25 Tahun 2015
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/41753/perpres-no-25-tahun-2015
+      note: null
+uji_materi: null

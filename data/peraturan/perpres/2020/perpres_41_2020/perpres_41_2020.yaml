@@ -1,0 +1,67 @@
+id: perpres_41_2020
+akn: /akn/id/act/perpres/2020/41
+type: perpres
+number: '41'
+year: 2020
+title: Peraturan Presiden Nomor 41 Tahun 2020 tentang Institut Agama Islam Negeri
+  Takengon
+tentang: Institut Agama Islam Negeri Takengon
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/133302/perpres-no-41-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/124089/Perpres%20Nomor%2041%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_41_2020_2020-02-28
+  kind: asli
+  source: official
+  date: '2020-02-28'
+  date_basis: tanggal_penetapan
+  text: perpres_41_2020_2020-02-28.txt
+  pasal_count: 6
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40a922ae5285d78557ac162165db2ecfad020cba310f0803052d31367204b4fd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0339
+tanggal_pengundangan: '2020-02-28'
+tanggal_berlaku: '2020-02-28'
+lembaran_negara: 'LN.2020/NO.71, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 133302
+  files:
+  - url: https://peraturan.bpk.go.id/Download/124089/Perpres%20Nomor%2041%20Tahun%202020.pdf
+    bpk_file_id: 124089
+    filename: Perpres Nomor 41 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_41_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40a922ae5285d78557ac162165db2ecfad020cba310f0803052d31367204b4fd
+    bytes: 392611
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_50_2012
+      citation: PERPRES No. 50 Tahun 2012
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri Gajah Putih Takengon, Aceh
+        Tengah, Aceh
+      url: https://peraturan.bpk.go.id/Details/41294/perpres-no-50-tahun-2012
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: perpres_52_2020
+akn: /akn/id/act/perpres/2020/52
+type: perpres
+number: '52'
+year: 2020
+title: Peraturan Presiden Nomor 52 Tahun 2020 tentang Pembangunan Fasilitas Observasi
+  dan Penampungan dalam Penanggulangan Corona Virus Disease 2019 (Covid-19) atau Penyakit
+  Infeksi Emerging di Pulau Galang, Kota Batam, Provinsi Kepulauan Riau
+tentang: Pembangunan Fasilitas Observasi dan Penampungan dalam Penanggulangan Corona
+  Virus Disease 2019 (Covid-19) atau Penyakit Infeksi Emerging di Pulau Galang, Kota
+  Batam, Provinsi Kepulauan Riau
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-03-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135106/perpres-no-52-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/125948/Perpres%20Nomor%2052%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2020_2020-03-31
+  kind: asli
+  source: official
+  date: '2020-03-31'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2020_2020-03-31.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 875465f25341c5cd253e3347c2290683092ff0c86d19845fcac54960d95c8a0d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2020-03-31'
+tanggal_berlaku: '2020-03-31'
+lembaran_negara: 'LN.2020, No.92, https://jdih.setneg.go.id : 7 Hlm'
+subjek: KESEHATAN - COVID-19 / CORONA
+bpk:
+  id: 135106
+  files:
+  - url: https://peraturan.bpk.go.id/Download/125948/Perpres%20Nomor%2052%20Tahun%202020.pdf
+    bpk_file_id: 125948
+    filename: Perpres Nomor 52 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_52_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 875465f25341c5cd253e3347c2290683092ff0c86d19845fcac54960d95c8a0d
+    bytes: 295172
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

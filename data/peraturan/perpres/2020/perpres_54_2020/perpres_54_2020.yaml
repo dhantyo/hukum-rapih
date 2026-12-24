@@ -1,0 +1,82 @@
+id: perpres_54_2020
+akn: /akn/id/act/perpres/2020/54
+type: perpres
+number: '54'
+year: 2020
+title: Peraturan Presiden Nomor 54 Tahun 2020 tentang Perubahan Postur dan Rincian
+  Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020
+tentang: Perubahan Postur dan Rincian Anggaran Pendapatan dan Belanja Negara Tahun
+  Anggaran 2020
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-04-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135243/perpres-no-54-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/126091/Perpres%20Nomor%2054%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_54_2020_2020-04-03
+  kind: asli
+  source: official
+  date: '2020-04-03'
+  date_basis: tanggal_penetapan
+  text: perpres_54_2020_2020-04-03.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a75f3155e53d975e687187514e4c2b31f439d8a89829a55b5ab05150741c99da
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 11
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.006
+tanggal_pengundangan: '2020-04-03'
+tanggal_berlaku: '2020-04-03'
+lembaran_negara: 'LN.2020/NO.94, JDIH.SETNEG.GO.ID : 11 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH - COVID-19 / CORONA
+bpk:
+  id: 135243
+  files:
+  - url: https://peraturan.bpk.go.id/Download/126091/Perpres%20Nomor%2054%20Tahun%202020.pdf
+    bpk_file_id: 126091
+    filename: Perpres Nomor 54 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_54_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a75f3155e53d975e687187514e4c2b31f439d8a89829a55b5ab05150741c99da
+    bytes: 565356
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/126092/Perpres%20Nomor%2054%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 126092
+    filename: Perpres Nomor 54 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_54_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2288fa110d07ca527252b63e7257d219455d7e3966c28119f91c6f79dda24243
+    bytes: 1168917
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_72_2020
+      citation: PERPRES No. 72 Tahun 2020
+      tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2020 tentang Perubahan
+        Postur dan Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020
+      url: https://peraturan.bpk.go.id/Details/139576/perpres-no-72-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_78_2019
+      citation: PERPRES No. 78 Tahun 2019
+      tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020
+      url: https://peraturan.bpk.go.id/Details/135245/perpres-no-78-tahun-2019
+      note: null
+uji_materi: null

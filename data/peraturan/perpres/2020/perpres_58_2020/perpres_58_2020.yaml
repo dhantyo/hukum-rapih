@@ -1,0 +1,60 @@
+id: perpres_58_2020
+akn: /akn/id/act/perpres/2020/58
+type: perpres
+number: '58'
+year: 2020
+title: Peraturan Presiden Nomor 58 Tahun 2020 tentang Penataan dan Penyederhanaan
+  Perizinan Impor
+tentang: Penataan dan Penyederhanaan Perizinan Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-04-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/136173/perpres-no-58-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/254319/Perpres%20Nomor%2058%20Tahun%202020.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_58_2020_2020-04-08
+  kind: asli
+  source: official
+  date: '2020-04-08'
+  date_basis: tanggal_penetapan
+  text: perpres_58_2020_2020-04-08.txt
+  pasal_count: 11
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e465136831ca318748d27f40037cd24b2ba03b5a6fa65bd8892ba2a5cfec4dae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2020-04-14'
+tanggal_berlaku: '2020-04-14'
+lembaran_negara: 'LN.2020/NO.99, JDIH.SETKAB.GO.ID : 7 HLM.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 136173
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254319/Perpres%20Nomor%2058%20Tahun%202020.PDF
+    bpk_file_id: 254319
+    filename: Perpres Nomor 58 Tahun 2020.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_58_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e465136831ca318748d27f40037cd24b2ba03b5a6fa65bd8892ba2a5cfec4dae
+    bytes: 1040023
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

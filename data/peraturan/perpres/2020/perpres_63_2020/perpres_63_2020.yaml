@@ -1,0 +1,61 @@
+id: perpres_63_2020
+akn: /akn/id/act/perpres/2020/63
+type: perpres
+number: '63'
+year: 2020
+title: Peraturan Presiden Nomor 63 Tahun 2020 tentang Penetapan Daerah Tertinggal
+  Tahun 2020-2024
+tentang: Penetapan Daerah Tertinggal Tahun 2020-2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/136563/perpres-no-63-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/127452/Perpres%20Nomor%2063%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2020_2020-04-27
+  kind: asli
+  source: official
+  date: '2020-04-27'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2020_2020-04-27.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79335ac1e234f28caf276f8bdab087872910f706f341d35bddc672e209cb4529
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2020-04-29'
+tanggal_berlaku: '2020-04-29'
+lembaran_negara: 'LN.2020/NO.119, JDIH.SETNEG.GO.ID : 5 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN,
+  DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 136563
+  files:
+  - url: https://peraturan.bpk.go.id/Download/127452/Perpres%20Nomor%2063%20Tahun%202020.pdf
+    bpk_file_id: 127452
+    filename: Perpres Nomor 63 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_63_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79335ac1e234f28caf276f8bdab087872910f706f341d35bddc672e209cb4529
+    bytes: 347961
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

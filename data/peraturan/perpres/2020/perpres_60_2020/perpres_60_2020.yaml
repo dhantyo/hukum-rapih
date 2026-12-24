@@ -1,0 +1,94 @@
+id: perpres_60_2020
+akn: /akn/id/act/perpres/2020/60
+type: perpres
+number: '60'
+year: 2020
+title: Peraturan Presiden Nomor 60 Tahun 2020 tentang Rencana Tata Ruang Kawasan Perkotaan
+  Jakarta, Bogor, Depok, Tangerang, Bekasi, Puncak, dan Cianjur
+tentang: Rencana Tata Ruang Kawasan Perkotaan Jakarta, Bogor, Depok, Tangerang, Bekasi,
+  Puncak, dan Cianjur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-04-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/136499/perpres-no-60-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/199214/Perpres%20Nomor%2060%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_60_2020_2020-04-13
+  kind: asli
+  source: official
+  date: '2020-04-13'
+  date_basis: tanggal_penetapan
+  text: perpres_60_2020_2020-04-13.txt
+  pasal_count: 141
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79e45d7f8c38c13c0e6f7f163b2aeb77d41590134d0e3310a971bc35ec700d3d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2345
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.0585 > 0.05
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0585
+tanggal_pengundangan: '2020-04-16'
+tanggal_berlaku: '2020-04-16'
+lembaran_negara: 'LN.2020/NO.101, JDIH.SETKAB.GO.ID : 199 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 136499
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199214/Perpres%20Nomor%2060%20Tahun%202020.pdf
+    bpk_file_id: 199214
+    filename: Perpres Nomor 60 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_60_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79e45d7f8c38c13c0e6f7f163b2aeb77d41590134d0e3310a971bc35ec700d3d
+    bytes: 56872113
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/199215/Perpres%20Nomor%2060%20Tahun%202020%20-%20Lampiran%20I.pdf
+    bpk_file_id: 199215
+    filename: Perpres Nomor 60 Tahun 2020 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_60_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bbfc7b448fd99d8a5c535ab51079fa7067c9a75f10c3bdc609fc45d3165bcce0
+    bytes: 36676483
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/199216/Perpres%20Nomor%2060%20Tahun%202020%20-%20Lampiran%20II.pdf
+    bpk_file_id: 199216
+    filename: Perpres Nomor 60 Tahun 2020 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_60_2020_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6c755d2df40c976c723b50ca80b760444d91d26f04d2db339d53b935b14bab0
+    bytes: 37307068
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/199217/Perpres%20Nomor%2060%20Tahun%202020%20-%20Lampiran%20III_c.pdf
+    bpk_file_id: 199217
+    filename: Perpres Nomor 60 Tahun 2020 - Lampiran III_c.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_60_2020_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d41619d76499f554b8c3d47c38230a53c95b33f3674520af87112e3a38f20457
+    bytes: 69706037
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_54_2008
+      citation: PERPRES No. 54 Tahun 2008
+      tentang: Penataan Ruang Kawasan Jakarta, Bogor, Depok, Tangerang, Bekasi, Puncak,
+        Cianjur
+      url: https://peraturan.bpk.go.id/Details/42229/perpres-no-54-tahun-2008
+      note: null
+uji_materi: null

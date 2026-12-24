@@ -1,0 +1,70 @@
+id: perpres_34_2020
+akn: /akn/id/act/perpres/2020/34
+type: perpres
+number: '34'
+year: 2020
+title: Peraturan Presiden Nomor 34 Tahun 2020 tentang Pengesahan Asean - Hong Kong,
+  China Free Trade Agreement (Persetujuan Perdagangan Bebas Asean - Hong Kong, Republik
+  Rakyat Tiongkok)
+tentang: Pengesahan Asean - Hong Kong, China Free Trade Agreement (Persetujuan Perdagangan
+  Bebas Asean - Hong Kong, Republik Rakyat Tiongkok)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/133048/perpres-no-34-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/123833/Perpres%20Nomor%2034%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2020_2020-02-20
+  kind: asli
+  source: official
+  date: '2020-02-20'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2020_2020-02-20.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 963a344bd2cedf5cee07261eb1eeb5fdc01c2cacdb6b21a8f3b212f1b3da732e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2020-02-24'
+tanggal_berlaku: '2020-02-24'
+lembaran_negara: 'LN.2020/NO.58, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 133048
+  files:
+  - url: https://peraturan.bpk.go.id/Download/123833/Perpres%20Nomor%2034%20Tahun%202020.pdf
+    bpk_file_id: 123833
+    filename: Perpres Nomor 34 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_34_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 963a344bd2cedf5cee07261eb1eeb5fdc01c2cacdb6b21a8f3b212f1b3da732e
+    bytes: 250783
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/123834/Perpres%20Nomor%2034%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 123834
+    filename: Perpres Nomor 34 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_34_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7dfa15f1d97e547d815d5f24416d814baeb0ea76a815288407834338ca8c3e01
+    bytes: 1887936
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

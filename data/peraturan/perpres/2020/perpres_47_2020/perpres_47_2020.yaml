@@ -1,0 +1,74 @@
+id: perpres_47_2020
+akn: /akn/id/act/perpres/2020/47
+type: perpres
+number: '47'
+year: 2020
+title: Peraturan Presiden Nomor 47 Tahun 2020 tentang Kementerian Agraria dan Tata
+  Ruang
+tentang: Kementerian Agraria dan Tata Ruang
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-03-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135445/perpres-no-47-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/126298/Perpres%20Nomor%2047%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_47_2020_2020-03-26
+  kind: asli
+  source: official
+  date: '2020-03-26'
+  date_basis: tanggal_penetapan
+  text: perpres_47_2020_2020-03-26.txt
+  pasal_count: 54
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f9fb4487256046a22da4d1bd2ecfcef7649655c5a61bdc81e1d2fd07133d9a78
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2020-03-26'
+tanggal_berlaku: '2020-03-26'
+lembaran_negara: 'LN.2020/NO.83, JDIH.SETNEG.GO.ID : 25 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 135445
+  files:
+  - url: https://peraturan.bpk.go.id/Download/126298/Perpres%20Nomor%2047%20Tahun%202020.pdf
+    bpk_file_id: 126298
+    filename: Perpres Nomor 47 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_47_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f9fb4487256046a22da4d1bd2ecfcef7649655c5a61bdc81e1d2fd07133d9a78
+    bytes: 1104982
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_176_2024
+      citation: Perpres No. 176 Tahun 2024
+      tentang: Kementerian Agraria dan Tata Ruang
+      url: https://peraturan.bpk.go.id/Details/306891/perpres-no-176-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_17_2015
+      citation: PERPRES No. 17 Tahun 2015
+      tentang: Kementerian Agraria Dan Tata Ruang
+      url: https://peraturan.bpk.go.id/Details/41739/perpres-no-17-tahun-2015
+      note: null
+uji_materi: null

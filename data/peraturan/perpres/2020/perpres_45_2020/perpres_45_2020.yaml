@@ -1,0 +1,73 @@
+id: perpres_45_2020
+akn: /akn/id/act/perpres/2020/45
+type: perpres
+number: '45'
+year: 2020
+title: Peraturan Presiden Nomor 45 Tahun 2020 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Papua Nugini Terkait Angkutan Udara
+  (Agreement Between the Government of the Republic of Indonesia and the Government
+  of the Independent State of Papua New Guinea Relating to Air Transport)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Papua Nugini Terkait Angkutan Udara (Agreement Between the Government of the Republic
+  of Indonesia and the Government of the Independent State of Papua New Guinea Relating
+  to Air Transport)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/135046/perpres-no-45-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/125881/Perpres%20Nomor%2045%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2020_2020-03-18
+  kind: asli
+  source: official
+  date: '2020-03-18'
+  date_basis: tanggal_penetapan
+  text: perpres_45_2020_2020-03-18.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 07b6847d4e34f4605b3a0db6cf325056b73e6d37b2161cc3a88697c171ab1731
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0109
+tanggal_pengundangan: '2020-03-23'
+tanggal_berlaku: '2020-03-23'
+lembaran_negara: 'LN.2020/NO.80, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 135046
+  files:
+  - url: https://peraturan.bpk.go.id/Download/125881/Perpres%20Nomor%2045%20Tahun%202020.pdf
+    bpk_file_id: 125881
+    filename: Perpres Nomor 45 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_45_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 07b6847d4e34f4605b3a0db6cf325056b73e6d37b2161cc3a88697c171ab1731
+    bytes: 166391
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254307/Perpres%20Nomor%2045%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 254307
+    filename: Perpres Nomor 45 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_45_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c4b3239d0a6a772b2d5f22112cff586b1a769d5d223febd8a107bf1f1188f0e
+    bytes: 2972593
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

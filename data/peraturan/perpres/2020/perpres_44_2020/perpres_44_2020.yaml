@@ -1,0 +1,66 @@
+id: perpres_44_2020
+akn: /akn/id/act/perpres/2020/44
+type: perpres
+number: '44'
+year: 2020
+title: Peraturan Presiden Nomor 44 Tahun 2020 tentang Sistem Sertifikasi Perkebunan
+  Kelapa Sawit Berkelanjutan Indonesia
+tentang: Sistem Sertifikasi Perkebunan Kelapa Sawit Berkelanjutan Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/134802/perpres-no-44-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/125621/Perpres%20Nomor%2044%20Tahun%202020.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2020_2020-03-13
+  kind: asli
+  source: official
+  date: '2020-03-13'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2020_2020-03-13.txt
+  pasal_count: 30
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbfc009f1a0259b2334920a58325db955e6886a7ea680ed21e1b545021cb9405
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 144
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0466
+tanggal_pengundangan: '2020-03-16'
+tanggal_berlaku: '2020-03-16'
+lembaran_negara: 'LN.2020/NO.75, JDIH.SETKAB.GO.ID : 22 HLM.'
+subjek: KEHUTANAN DAN PERKEBUNAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 134802
+  files:
+  - url: https://peraturan.bpk.go.id/Download/125621/Perpres%20Nomor%2044%20Tahun%202020.PDF
+    bpk_file_id: 125621
+    filename: Perpres Nomor 44 Tahun 2020.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_44_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbfc009f1a0259b2334920a58325db955e6886a7ea680ed21e1b545021cb9405
+    bytes: 4771298
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_16_2025
+      citation: Perpres No. 16 Tahun 2025
+      tentang: Sistem Sertifikasi Kelapa Sawit Berkelanjutan Indonesia
+      url: https://peraturan.bpk.go.id/Details/316704/perpres-no-16-tahun-2025
+      note: null
+uji_materi: null

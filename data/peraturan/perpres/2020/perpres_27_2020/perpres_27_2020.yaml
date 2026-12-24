@@ -1,0 +1,85 @@
+id: perpres_27_2020
+akn: /akn/id/act/perpres/2020/27
+type: perpres
+number: '27'
+year: 2020
+title: Peraturan Presiden Nomor 27 Tahun 2020 tentang Kementerian Pekerjaan Umum dan
+  Perumahan Rakyat
+tentang: Kementerian Pekerjaan Umum dan Perumahan Rakyat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132020/perpres-no-27-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122813/Perpres%20Nomor%2027%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_2020_2020-02-07
+  kind: asli
+  source: official
+  date: '2020-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_27_2020_2020-02-07.txt
+  pasal_count: 56
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c39662dc1c7f4cdb26c497d426e62d8e046b5f396612e602bfa4d7d2404f8936
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2020-02-10'
+tanggal_berlaku: '2020-02-10'
+lembaran_negara: 'LN.2020/NO.40, JDIH.SETKAB.GO.ID : 23 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 132020
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122813/Perpres%20Nomor%2027%20Tahun%202020.pdf
+    bpk_file_id: 122813
+    filename: Perpres Nomor 27 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_27_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c39662dc1c7f4cdb26c497d426e62d8e046b5f396612e602bfa4d7d2404f8936
+    bytes: 1121966
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_170_2024
+      citation: Perpres No. 170 Tahun 2024
+      tentang: Kementerian Pekerjaan Umum
+      url: https://peraturan.bpk.go.id/Details/306752/perpres-no-170-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: perpres_24_2024
+      citation: PERPRES No. 24 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 27 Tahun 2020 tentang Kementerian
+        Pekerjaan Umum dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/277602/perpres-no-24-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_135_2018
+      citation: PERPRES No. 135 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 15 Tahun 2015 tentang Kementerian
+        Pekerjaan Umum dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/99843/perpres-no-135-tahun-2018
+      note: null
+    - id: perpres_15_2015
+      citation: PERPRES No. 15 Tahun 2015
+      tentang: Kementerian Pekerjaan Umum Dan Perumahan Rakyat
+      url: https://peraturan.bpk.go.id/Details/41737/perpres-no-15-tahun-2015
+      note: null
+uji_materi: null

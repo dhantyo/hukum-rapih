@@ -1,0 +1,69 @@
+id: perpres_38_2020
+akn: /akn/id/act/perpres/2020/38
+type: perpres
+number: '38'
+year: 2020
+title: Peraturan Presiden Nomor 38 Tahun 2020 tentang Jenis Jabatan yang Dapat Diisi
+  oleh Pegawai Pemerintah dengan Perjanjian Kerja
+tentang: Jenis Jabatan yang Dapat Diisi oleh Pegawai Pemerintah dengan Perjanjian
+  Kerja
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/134786/perpres-no-38-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/125601/Perpres%20Nomor%2038%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2020_2020-02-26
+  kind: asli
+  source: official
+  date: '2020-02-26'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2020_2020-02-26.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 464cc63b8940834c1fd132236156bb2f0e031077e867ed0e7a7a1191e27d0aae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.009
+tanggal_pengundangan: '2020-02-28'
+tanggal_berlaku: '2020-02-28'
+lembaran_negara: 'LN.2020/NO.65, JDIH.SETKAB.GO.ID : 8 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 134786
+  files:
+  - url: https://peraturan.bpk.go.id/Download/125601/Perpres%20Nomor%2038%20Tahun%202020.pdf
+    bpk_file_id: 125601
+    filename: Perpres Nomor 38 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_38_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 464cc63b8940834c1fd132236156bb2f0e031077e867ed0e7a7a1191e27d0aae
+    bytes: 735927
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/125602/Perpres%20Nomor%2038%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 125602
+    filename: Perpres Nomor 38 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_38_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d898eb388270d11dd6467523305e47569965480a7a1fb32ee36fa2ce5d58973
+    bytes: 226511
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
