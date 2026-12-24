@@ -131,6 +131,18 @@ def _intro(element: etree._Element) -> str | None:
     return "".join(found.itertext()) if found is not None else None
 
 
+def _unique(eid: str, used: set[str]) -> str:
+    """The entry's id, with a count after it when its number came before: a sublist the parser
+    runs into the list numbers from 1 again (2026-12-24: PP 6/1967's Mengingat 5, a minister's
+    decisions 1. to 8.)."""
+    found, n = eid, 1
+    while found in used:
+        n += 1
+        found = f"{eid}_{n}"
+    used.add(found)
+    return found
+
+
 def _container(part: str, blocks: list[etree._Element], n: int) -> etree._Element:
     tag, child_tag, short, child_short = _SHAPE[part]
     first = blocks[0]
@@ -145,12 +157,12 @@ def _container(part: str, blocks: list[etree._Element], n: int) -> etree._Elemen
     if (intro := _intro(first)) is not None:
         wrap = etree.SubElement(box, etree.QName(first, "intro").text, eId=f"{eid}__intro_1")
         etree.SubElement(wrap, etree.QName(first, "p").text).text = intro
-    k = 0
+    k, used = 0, set()
     for block in blocks:
         for num, content in _entries(block):
             k += 1
-            entry = etree.SubElement(box, etree.QName(first, child_tag).text,
-                                     eId=f"{eid}__{child_short}_{num.rstrip('.') or k}")
+            entry_id = _unique(f"{eid}__{child_short}_{num.rstrip('.') or k}", used)
+            entry = etree.SubElement(box, etree.QName(first, child_tag).text, eId=entry_id)
             if num:
                 etree.SubElement(entry, etree.QName(first, "num").text).text = num
             for c in content:
