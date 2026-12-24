@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/43516/68ppu001.doc
 sha256: 601d7f13a0b40fd6fedc9f6614a9a11d7662a133530ece0b8b1b39f084a3145c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-15'
-pages: 0
-verdict: failed
-problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmphs6nh2dl/perppu_1_1968.pdf''
-    as type pdf.']
+read_on: '2026-12-24'
+pages: 13
+quality:
+  words: 2971
+  known: 0.991
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

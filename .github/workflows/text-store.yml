@@ -63,6 +63,7 @@ jobs:
       - name: "Install (OCR for scanned pages: Indra, Tesseract as fallback; Hunspell judges the text)"
         run: |
           # Dutch, Portuguese, French, Spanish, German, Czech: pages in textstore.LANGUAGES
+          sudo apt-get update -qq   # the image's package list names LibreOffice files that are gone (404, 2026-12-24)
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us \
             hunspell-nl hunspell-pt-pt hunspell-pt-br hunspell-fr hunspell-es hunspell-de-de hunspell-cs libreoffice-writer-nogui >/dev/null   # Word files (pdf/word.py)
           cd pipeline && uv sync --extra ocr
