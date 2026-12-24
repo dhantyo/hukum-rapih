@@ -1,0 +1,57 @@
+id: pp_10_1986
+akn: /akn/id/act/pp/1986/10
+type: pp
+number: '10'
+year: 1986
+title: Peraturan Pemerintah Nomor 10 Tahun 1986 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Binjai, Kabupaten Daerah Tingkat II Langkat Dan Kabupaten Daerah
+  Tingkat II Deli Serdang
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Binjai, Kabupaten Daerah
+  Tingkat II Langkat Dan Kabupaten Daerah Tingkat II Deli Serdang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64362/pp-no-10-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/54577/PP%20NO%2010%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1986_1986-02-06
+  kind: asli
+  source: official
+  date: '1986-02-06'
+  date_basis: tanggal_penetapan
+  text: pp_10_1986_1986-02-06.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2bbdfa177d06e266df0c7b08e203fe64fb41b5f1cd822aa0e4720637bd87c6b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1986-02-06'
+tanggal_berlaku: '1986-02-06'
+lembaran_negara: 'LN. 1986, No. 11, TLN No 3322, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64362
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54577/PP%20NO%2010%20TH%201986.pdf
+    bpk_file_id: 54577
+    filename: PP NO 10 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_10_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2bbdfa177d06e266df0c7b08e203fe64fb41b5f1cd822aa0e4720637bd87c6b
+    bytes: 55795
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: pp_18_1985
+akn: /akn/id/act/pp/1985/18
+type: pp
+number: '18'
+year: 1985
+title: Peraturan Pemerintah Nomor 18 Tahun 1985 tentang Penetapan Pensiun Pokok Pensiunan
+  Pegawai Negeri Sipil dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-03-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64570/pp-no-18-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54785/PP%20NO%2018%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1985_1985-03-08
+  kind: asli
+  source: official
+  date: '1985-03-08'
+  date_basis: tanggal_penetapan
+  text: pp_18_1985_1985-03-08.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b2a174176a4c6075aeef55233284ac427238c1f9a83d939dfb4cbbab6e7c41a
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9944
+tanggal_pengundangan: '1985-03-08'
+tanggal_berlaku: '1985-04-01'
+lembaran_negara: 'LN. 1985 No. 24, LL Setkab : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54785/PP%20NO%2018%20TH%201985.pdf
+    bpk_file_id: 54785
+    filename: PP NO 18 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_18_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b2a174176a4c6075aeef55233284ac427238c1f9a83d939dfb4cbbab6e7c41a
+    bytes: 27559
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

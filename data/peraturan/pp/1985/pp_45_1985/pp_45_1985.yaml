@@ -1,0 +1,55 @@
+id: pp_45_1985
+akn: /akn/id/act/pp/1985/45
+type: pp
+number: '45'
+year: 1985
+title: Peraturan Pemerintah Nomor 45 Tahun 1985 tentang Barang yang Digunakan Untuk
+  Operasi Pertambangan Minyak dan Gas Bumi
+tentang: Barang yang Digunakan Untuk Operasi Pertambangan Minyak dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64684/pp-no-45-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54899/PP%20NO%2045%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1985_1985-12-02
+  kind: asli
+  source: official
+  date: '1985-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_45_1985_1985-12-02.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e840d884a40d688fc070265f2667ee5551c1aeab30fbd23d5d87fae5e791188d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1985-12-02'
+tanggal_berlaku: '1985-12-02'
+lembaran_negara: 'LN. 1985/No.67, TLN. No. 3311, LL Setkab : 3 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 64684
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54899/PP%20NO%2045%20TH%201985.pdf
+    bpk_file_id: 54899
+    filename: PP NO 45 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_45_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e840d884a40d688fc070265f2667ee5551c1aeab30fbd23d5d87fae5e791188d
+    bytes: 76474
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_24_1985
+akn: /akn/id/act/pp/1985/24
+type: pp
+number: '24'
+year: 1985
+title: Peraturan Pemerintah Nomor 24 Tahun 1985 tentang Perubahan Peraturan Pemerintah
+  Nomor 1 Tahun 1982 Tentang Pelaksanaan Ekspor, Impor, dan Lalu Lintas Devisa
+tentang: Perubahan Peraturan Pemerintah Nomor 1 Tahun 1982 Tentang Pelaksanaan Ekspor,
+  Impor, dan Lalu Lintas Devisa
+short_name: null
+status: berlaku
+tanggal_penetapan: '1985-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64588/pp-no-24-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54803/PP%20NO%2024%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1985_1985-04-11
+  kind: asli
+  source: official
+  date: '1985-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_24_1985_1985-04-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5eae6a21d21410902712d059a586ff0a446bf8e80e8762085a1ce3a743058280
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.992
+tanggal_pengundangan: '1985-04-11'
+tanggal_berlaku: '1985-04-11'
+lembaran_negara: 'LN. 1985 No. 32, TLN. No. 3291, LL Setkab : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 64588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54803/PP%20NO%2024%20TH%201985.pdf
+    bpk_file_id: 54803
+    filename: PP NO 24 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_24_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5eae6a21d21410902712d059a586ff0a446bf8e80e8762085a1ce3a743058280
+    bytes: 53474
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_1_1982
+      citation: PP No. 1 Tahun 1982
+      tentang: Pelaksanaan Ekspor, Impor, Dan Lalu Lintas Devisa
+      url: https://peraturan.bpk.go.id/Details/64964/pp-no-1-tahun-1982
+      note: null
+uji_materi: null

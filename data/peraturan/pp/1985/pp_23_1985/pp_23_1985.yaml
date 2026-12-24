@@ -1,0 +1,67 @@
+id: pp_23_1985
+akn: /akn/id/act/pp/1985/23
+type: pp
+number: '23'
+year: 1985
+title: Peraturan Pemerintah Nomor 23 Tahun 1985 tentang Perubahan Peraturan Pemerintah
+  Nomor 11 Tahun 1983 Tentang Pembinaan Kepelabuhanan
+tentang: Perubahan Peraturan Pemerintah Nomor 11 Tahun 1983 Tentang Pembinaan Kepelabuhanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64584/pp-no-23-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54799/PP%20NO%2023%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1985_1985-04-11
+  kind: asli
+  source: official
+  date: '1985-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_23_1985_1985-04-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9684d807b4ad3fdb6c38f61506983a895d431368d3e7ac2ad8ea4ebb8c28aacb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1985-04-11'
+tanggal_berlaku: '1985-04-11'
+lembaran_negara: 'LN. 1985 No. 31, TLN. No. 3290, LL Setkab : 9 HLM'
+subjek: BUMN
+bpk:
+  id: 64584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54799/PP%20NO%2023%20TH%201985.pdf
+    bpk_file_id: 54799
+    filename: PP NO 23 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_23_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9684d807b4ad3fdb6c38f61506983a895d431368d3e7ac2ad8ea4ebb8c28aacb
+    bytes: 95237
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_70_1996
+      citation: PP No. 70 Tahun 1996
+      tentang: Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/56789/pp-no-70-tahun-1996
+      note: null
+    Mengubah:
+    - id: pp_11_1983
+      citation: PP No. 11 Tahun 1983
+      tentang: Pembinaan Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/64903/pp-no-11-tahun-1983
+      note: null
+uji_materi: null

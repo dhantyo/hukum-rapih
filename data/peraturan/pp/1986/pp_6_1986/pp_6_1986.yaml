@@ -1,0 +1,56 @@
+id: pp_6_1986
+akn: /akn/id/act/pp/1986/6
+type: pp
+number: '6'
+year: 1986
+title: Peraturan Pemerintah Nomor 6 Tahun 1986 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Jambi dan Kabupaten Daerah Tingkat II Batanghari
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Jambi dan Kabupaten Daerah
+  Tingkat II Batanghari
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64345/pp-no-6-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/244283/PP%20Nomor%206%20Tahun%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1986_1986-02-04
+  kind: asli
+  source: official
+  date: '1986-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_6_1986_1986-02-04.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afaf1fb96288c31afae1db54189e102600db7521d53ed81669b9dd1ebf4c902f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-02-04'
+tanggal_berlaku: '1986-02-04'
+lembaran_negara: 'LN.1986/NO.7, TLN NO.3320, LL DITJEN PP : 6 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64345
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244283/PP%20Nomor%206%20Tahun%201986.pdf
+    bpk_file_id: 244283
+    filename: PP Nomor 6 Tahun 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_6_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afaf1fb96288c31afae1db54189e102600db7521d53ed81669b9dd1ebf4c902f
+    bytes: 42518
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

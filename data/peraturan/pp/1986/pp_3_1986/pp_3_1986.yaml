@@ -1,0 +1,70 @@
+id: pp_3_1986
+akn: /akn/id/act/pp/1986/3
+type: pp
+number: '3'
+year: 1986
+title: Peraturan Pemerintah Nomor 3 Tahun 1986 tentang Penyertaan Modal Negara Republik
+  Indonesaia Untuk pendirian perusahaan Perseroan (Persero) Dalam Bidang Usaha Kawasan
+  Industri Cilacap
+tentang: Penyertaan Modal Negara Republik Indonesaia Untuk pendirian perusahaan Perseroan
+  (Persero) Dalam Bidang Usaha Kawasan Industri Cilacap
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1986-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64332/pp-no-3-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/261154/PP%20NO%203%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1986_1986-01-16
+  kind: asli
+  source: official
+  date: '1986-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_3_1986_1986-01-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b7da23307ae784d0a2c33cb68c117dba72eb39b849f13e7cc7e87c2c5e4685c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0182
+tanggal_pengundangan: '1986-01-16'
+tanggal_berlaku: '1986-01-16'
+lembaran_negara: 'LN. 1986, No. 3, LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64332
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261154/PP%20NO%203%20TH%201986.pdf
+    bpk_file_id: 261154
+    filename: PP NO 3 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_3_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2b7da23307ae784d0a2c33cb68c117dba72eb39b849f13e7cc7e87c2c5e4685c
+    bytes: 1427324
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+uji_materi: null

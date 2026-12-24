@@ -1,0 +1,56 @@
+id: pp_7_1986
+akn: /akn/id/act/pp/1986/7
+type: pp
+number: '7'
+year: 1986
+title: Peraturan Pemerintah Nomor 7 Tahun 1986 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Tegal Dan Kabupaten Daerah Tingkat II Tegal
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Tegal Dan Kabupaten Daerah
+  Tingkat II Tegal
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64348/pp-no-7-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/244284/PP%20Nomor%207%20Tahun%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1986_1986-02-04
+  kind: asli
+  source: official
+  date: '1986-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_7_1986_1986-02-04.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d40166b3128898af81fa45b5cc422a3a17dbb4a5580bcf139fdd64a456056c6a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1986-02-04'
+tanggal_berlaku: '1986-02-04'
+lembaran_negara: 'LN. 1986, No. 8, TLN No 3321, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64348
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244284/PP%20Nomor%207%20Tahun%201986.pdf
+    bpk_file_id: 244284
+    filename: PP Nomor 7 Tahun 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_7_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d40166b3128898af81fa45b5cc422a3a17dbb4a5580bcf139fdd64a456056c6a
+    bytes: 40447
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

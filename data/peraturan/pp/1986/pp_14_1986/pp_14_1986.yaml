@@ -1,0 +1,61 @@
+id: pp_14_1986
+akn: /akn/id/act/pp/1986/14
+type: pp
+number: '14'
+year: 1986
+title: Peraturan Pemerintah Nomor 14 Tahun 1986 tentang Dewan Hak Cipta
+tentang: Dewan Hak Cipta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-03-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64377/pp-no-14-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/54592/PP%20NO%2014%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1986_1986-03-06
+  kind: asli
+  source: official
+  date: '1986-03-06'
+  date_basis: tanggal_penetapan
+  text: pp_14_1986_1986-03-06.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03360f62bbab1ec9cee8a338d991bf540b8f55b282eb1d77d63f0e54ed66c557
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1986-03-06'
+tanggal_berlaku: '1986-03-06'
+lembaran_negara: 'LN. 1986, No. 18, TLN No 3325, LL Setkab : 5 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 64377
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54592/PP%20NO%2014%20TH%201986.pdf
+    bpk_file_id: 54592
+    filename: PP NO 14 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_14_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03360f62bbab1ec9cee8a338d991bf540b8f55b282eb1d77d63f0e54ed66c557
+    bytes: 47874
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_7_1989
+      citation: PP No. 7 Tahun 1989
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 1986 Tentang Dewan
+        Hak Cipta
+      url: https://peraturan.bpk.go.id/Details/63620/pp-no-7-tahun-1989
+      note: null
+uji_materi: null

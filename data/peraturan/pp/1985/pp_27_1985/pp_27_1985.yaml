@@ -1,0 +1,67 @@
+id: pp_27_1985
+akn: /akn/id/act/pp/1985/27
+type: pp
+number: '27'
+year: 1985
+title: Peraturan Pemerintah Nomor 27 Tahun 1985 tentang Perusahaan Umum (Perum) Pengembangan
+  Keuangan Koperasi
+tentang: Perusahaan Umum (Perum) Pengembangan Keuangan Koperasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1985-05-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64599/pp-no-27-tahun-1985
+source_pdf_url: https://peraturan.bpk.go.id/Download/54814/PP%20NO%2027%20TH%201985.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1985_1985-05-31
+  kind: asli
+  source: official
+  date: '1985-05-31'
+  date_basis: tanggal_penetapan
+  text: pp_27_1985_1985-05-31.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 247dbbe578a16e012ebfb69ff0d55d160efba1603d1a947d78e16ba8864f5fea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1985-05-31'
+tanggal_berlaku: '1985-05-31'
+lembaran_negara: 'LN. 1985 No. 38, LL Setkab : 31 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64599
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54814/PP%20NO%2027%20TH%201985.pdf
+    bpk_file_id: 54814
+    filename: PP NO 27 TH 1985.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1985/pp_27_1985.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 247dbbe578a16e012ebfb69ff0d55d160efba1603d1a947d78e16ba8864f5fea
+    bytes: 140461
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_95_2000
+      citation: PP No. 95 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Sarana Pengembangan Usaha
+      url: https://peraturan.bpk.go.id/Details/53658/pp-no-95-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_51_1981
+      citation: PP No. 51 Tahun 1981
+      tentang: Pendirian Perusahaan Umum Pengembangan Keuangan Koperasi
+      url: https://peraturan.bpk.go.id/Details/66447/pp-no-51-tahun-1981
+      note: null
+uji_materi: null

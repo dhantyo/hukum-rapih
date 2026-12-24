@@ -1,0 +1,58 @@
+id: pp_1_1986
+akn: /akn/id/act/pp/1986/1
+type: pp
+number: '1'
+year: 1986
+title: Peraturan Pemerintah Nomor 1 Tahun 1986 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  LEPPIN
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. LEPPIN
+short_name: null
+status: berlaku
+tanggal_penetapan: '1986-01-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64326/pp-no-1-tahun-1986
+source_pdf_url: https://peraturan.bpk.go.id/Download/54542/PP%20NO%201%20TH%201986.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1986_1986-01-14
+  kind: asli
+  source: official
+  date: '1986-01-14'
+  date_basis: tanggal_penetapan
+  text: pp_1_1986_1986-01-14.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c23b8a099af3e3a4d7e68976ea67e4fc69891db7185524a8fdb1b396900017f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1986-01-14'
+tanggal_berlaku: '1986-01-14'
+lembaran_negara: 'LN. 1986, No. 1, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64326
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54542/PP%20NO%201%20TH%201986.pdf
+    bpk_file_id: 54542
+    filename: PP NO 1 TH 1986.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1986/pp_1_1986.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c23b8a099af3e3a4d7e68976ea67e4fc69891db7185524a8fdb1b396900017f2
+    bytes: 25196
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
