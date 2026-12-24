@@ -21,9 +21,24 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_20_1956_1956-09-08
+  kind: asli
+  source: official
+  date: '1956-09-08'
+  date_basis: tanggal_penetapan
+  text: uu_20_1956_1956-09-08.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ee04799cc104559d22fbb0cf96a399bf2fb8f1ecb1f721130fbe743892544ef
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 2
+    word_coverage: 0.9905
 pdf_sha256: 7b903d10ad86decbcb998efab1d27d7b45a11c94b1fa414116b1ded3ebc746dc
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1956-10-09'
 tanggal_berlaku: '1956-10-09'
 lembaran_negara: 'LN.1956/NO.47, LL SETNEG : 3 HLM.'

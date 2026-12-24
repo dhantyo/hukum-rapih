@@ -21,9 +21,24 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_19_1956_1956-09-08
+  kind: asli
+  source: official
+  date: '1956-09-08'
+  date_basis: tanggal_penetapan
+  text: uu_19_1956_1956-09-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39ac65d0b5d13a80554f803930058a7d6431e18c4b3670c4f9d37b3901e551c0
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 120, penjelasan 5
+    word_coverage: 0.9998
 pdf_sha256: ca7b3353574860c885a7b68c2bc8609d0258d6e14df5eb8021b5034119633337
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1956-09-24'
 tanggal_berlaku: '1956-09-24'
 lembaran_negara: 'LN.1956/NO.44, TLN NO.1072, LL SETNEG : 67 HLM.'
