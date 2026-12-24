@@ -1,0 +1,62 @@
+id: pp_2_2023
+akn: /akn/id/act/pp/2023/2
+type: pp
+number: '2'
+year: 2023
+title: Peraturan Pemerintah Nomor 2 Tahun 2023 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Perusahaan Umum (Perum) Pengangkutan Penumpang
+  Djakarta
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Perusahaan
+  Umum (Perum) Pengangkutan Penumpang Djakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-01-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/240600/pp-no-2-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/295736/PP%20Nomor%202%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2023_2023-01-18
+  kind: asli
+  source: official
+  date: '2023-01-18'
+  date_basis: tanggal_penetapan
+  text: pp_2_2023_2023-01-18.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c6edec50b34ae16a6427bb5d26697218436dab9e7dd14aa2e7d89698569b9a20
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0156
+tanggal_pengundangan: '2023-01-18'
+tanggal_berlaku: '2023-01-18'
+lembaran_negara: 'LN.2023/No.10, jdih.setneg.go.id: 4 hlm.'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 240600
+  files:
+  - url: https://peraturan.bpk.go.id/Download/295736/PP%20Nomor%202%20Tahun%202023.pdf
+    bpk_file_id: 295736
+    filename: PP Nomor 2 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_2_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c6edec50b34ae16a6427bb5d26697218436dab9e7dd14aa2e7d89698569b9a20
+    bytes: 761878
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

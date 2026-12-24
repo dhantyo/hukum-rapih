@@ -1,0 +1,60 @@
+id: pp_5_2023
+akn: /akn/id/act/pp/2023/5
+type: pp
+number: '5'
+year: 2023
+title: Peraturan Pemerintah Nomor 5 Tahun 2023 tentang Penyidikan Tindak Pidana di
+  Sektor Jasa Keuangan
+tentang: Penyidikan Tindak Pidana di Sektor Jasa Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-01-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/241809/pp-no-5-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/297079/PP%20Nomor%205%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2023_2023-01-30
+  kind: asli
+  source: official
+  date: '2023-01-30'
+  date_basis: tanggal_penetapan
+  text: pp_5_2023_2023-01-30.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 08be9374bae5cee6942a841bec1861024529e13e8c74d1c77b9944935478616c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2023-01-30'
+tanggal_berlaku: '2023-01-30'
+lembaran_negara: 'LN.2023/No.23, TLN No.6849 , jdih.setneg.go.id: 14 hlm.'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG - TINDAK PIDANA
+bpk:
+  id: 241809
+  files:
+  - url: https://peraturan.bpk.go.id/Download/297079/PP%20Nomor%205%20Tahun%202023.pdf
+    bpk_file_id: 297079
+    filename: PP Nomor 5 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_5_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 08be9374bae5cee6942a841bec1861024529e13e8c74d1c77b9944935478616c
+    bytes: 1218337
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_35_2023
+akn: /akn/id/act/pp/2023/35
+type: pp
+number: '35'
+year: 2023
+title: Peraturan Pemerintah Nomor 35 Tahun 2023 tentang Ketentuan Umum Pajak Daerah
+  dan Retribusi Daerah
+tentang: Ketentuan Umum Pajak Daerah dan Retribusi Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/252130/pp-no-35-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/308745/PP%20Nomor%2035%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2023_2023-06-16
+  kind: asli
+  source: official
+  date: '2023-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_35_2023_2023-06-16.txt
+  pasal_count: 140
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0bb3db5c9c44ba30eead05d7263540413f54f60633d89168c3c51a0c154756d8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 297
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0102
+tanggal_pengundangan: '2023-06-16'
+tanggal_berlaku: '2023-06-16'
+lembaran_negara: 'LN.2023/No.85, TLN No.6881 , jdih.setneg.go.id: 116 hlm.'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 252130
+  files:
+  - url: https://peraturan.bpk.go.id/Download/308745/PP%20Nomor%2035%20Tahun%202023.pdf
+    bpk_file_id: 308745
+    filename: PP Nomor 35 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_35_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0bb3db5c9c44ba30eead05d7263540413f54f60633d89168c3c51a0c154756d8
+    bytes: 9922565
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_10_2021
+      citation: PP No. 10 Tahun 2021
+      tentang: Pajak Daerah dan Retribusi Daerah Dalam Rangka Mendukung Kemudahan
+        Berusaha dan Layanan Daerah
+      url: https://peraturan.bpk.go.id/Details/161840/pp-no-10-tahun-2021
+      note: null
+    - id: pp_55_2016
+      citation: PP No. 55 Tahun 2016
+      tentang: Ketentuan Umum Dan Tata Cara Pemungutan Pajak Daerah
+      url: https://peraturan.bpk.go.id/Details/5776/pp-no-55-tahun-2016
+      note: null
+    - id: pp_97_2012
+      citation: PP No. 97 Tahun 2012
+      tentang: Retribusi Pengendalian Lalu Lintas Dan Retribusi Perpanjangan Izin
+        Mempekerjakan Tenaga Kerja Asing
+      url: https://peraturan.bpk.go.id/Details/5312/pp-no-97-tahun-2012
+      note: null
+uji_materi: null

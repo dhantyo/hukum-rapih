@@ -1,0 +1,67 @@
+id: pp_6_2023
+akn: /akn/id/act/pp/2023/6
+type: pp
+number: '6'
+year: 2023
+title: Peraturan Pemerintah Nomor 6 Tahun 2023 tentang Penyusunan Rencana Kerja dan
+  Anggaran
+tentang: Penyusunan Rencana Kerja dan Anggaran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-02-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/243696/pp-no-6-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/299538/PP%20Nomor%206%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2023_2023-02-16
+  kind: asli
+  source: official
+  date: '2023-02-16'
+  date_basis: tanggal_penetapan
+  text: pp_6_2023_2023-02-16.txt
+  pasal_count: 53
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0fd80694a3d971405878e120eb28d40d2a8012739e01bea2f0d9268d903e38b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2023-02-16'
+tanggal_berlaku: '2023-02-16'
+lembaran_negara: 'LN.2023/No.25, TLN No.6850, jdih.setneg.go.id: 36 hlm.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH - PROGRAM, RENCANA PEMBANGUNAN
+  DAN RENCANA KERJA
+bpk:
+  id: 243696
+  files:
+  - url: https://peraturan.bpk.go.id/Download/299538/PP%20Nomor%206%20Tahun%202023.pdf
+    bpk_file_id: 299538
+    filename: PP Nomor 6 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_6_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0fd80694a3d971405878e120eb28d40d2a8012739e01bea2f0d9268d903e38b
+    bytes: 5119595
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_90_2010
+      citation: PP No. 90 Tahun 2010
+      tentang: Penyusunan Rencana Kerja Dan Anggaran Kementerian Negara / Lembaga
+      url: https://peraturan.bpk.go.id/Details/5115/pp-no-90-tahun-2010
+      note: null
+uji_materi: null

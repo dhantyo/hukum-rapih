@@ -1,0 +1,82 @@
+id: pp_37_2023
+akn: /akn/id/act/pp/2023/37
+type: pp
+number: '37'
+year: 2023
+title: Peraturan Pemerintah Nomor 37 Tahun 2023 tentang Pengelolaan Transfer ke Daerah
+tentang: Pengelolaan Transfer ke Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-07-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/256399/pp-no-37-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/313156/PP%20Nomor%2037%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2023_2023-07-24
+  kind: asli
+  source: official
+  date: '2023-07-24'
+  date_basis: tanggal_penetapan
+  text: pp_37_2023_2023-07-24.txt
+  pasal_count: 82
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5b84bbb73ad70fbfbbacb7b6da3de0c42017f8ad0cdfecd3e8c9cb2ce53ebd4e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 45
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2023-07-24'
+tanggal_berlaku: '2023-07-24'
+lembaran_negara: 'LN 2023 (100), TLN (6883): 57 hlm.; jdih.setneg.go.id'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 256399
+  files:
+  - url: https://peraturan.bpk.go.id/Download/313156/PP%20Nomor%2037%20Tahun%202023.pdf
+    bpk_file_id: 313156
+    filename: PP Nomor 37 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_37_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5b84bbb73ad70fbfbbacb7b6da3de0c42017f8ad0cdfecd3e8c9cb2ce53ebd4e
+    bytes: 4724434
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_8_2016
+      citation: PP No. 8 Tahun 2016
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 60 Tahun 2014 tentang
+        Dana Desa yang Bersumber dari Anggaran Pendapatan dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/5729/pp-no-8-tahun-2016
+      note: null
+    - id: pp_22_2015
+      citation: PP No. 22 Tahun 2015
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 60 Tahun 2014 tentang Dana
+        Desa yang Bersumber dari Anggaran Pendapatan dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/5586/pp-no-22-tahun-2015
+      note: null
+    - id: pp_60_2014
+      citation: PP No. 60 Tahun 2014
+      tentang: Dana Desa yang Bersumber dari Anggaran Pendapatan dan Belanja Negara
+      url: https://peraturan.bpk.go.id/Details/5501/pp-no-60-tahun-2014
+      note: null
+    - id: pp_55_2005
+      citation: PP No. 55 Tahun 2005
+      tentang: Dana Perimbangan
+      url: https://peraturan.bpk.go.id/Details/49713/pp-no-55-tahun-2005
+      note: null
+uji_materi: null

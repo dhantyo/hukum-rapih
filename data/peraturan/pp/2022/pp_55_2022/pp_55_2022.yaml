@@ -1,0 +1,110 @@
+id: pp_55_2022
+akn: /akn/id/act/pp/2022/55
+type: pp
+number: '55'
+year: 2022
+title: Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di
+  Bidang Pajak Penghasilan
+tentang: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-12-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/284096/PP%20Nomor%2055%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2022_2022-12-20
+  kind: asli
+  source: official
+  date: '2022-12-20'
+  date_basis: tanggal_penetapan
+  text: pp_55_2022_2022-12-20.txt
+  pasal_count: 74
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 110443f869e4ef2314a2752dd0f57744c9d1f3c07bce233c62ac9d6151a0aaf6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 40
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0016
+tanggal_pengundangan: '2022-12-20'
+tanggal_berlaku: '2022-12-20'
+lembaran_negara: 'LN.2022/No.231, TLN No.6836, jdih.setneg.go.id: 69 hlm.'
+subjek: PERPAJAKAN
+bpk:
+  id: 233488
+  files:
+  - url: https://peraturan.bpk.go.id/Download/284096/PP%20Nomor%2055%20Tahun%202022.pdf
+    bpk_file_id: 284096
+    filename: PP Nomor 55 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_55_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 110443f869e4ef2314a2752dd0f57744c9d1f3c07bce233c62ac9d6151a0aaf6
+    bytes: 13014729
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_20_2026
+      citation: PP No. 20 Tahun 2026
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian
+        Pengaturan di Bidang Pajak Penghasilan
+      url: https://peraturan.bpk.go.id/Details/349415/pp-no-20-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_30_2020
+      citation: PP No. 30 Tahun 2020
+      tentang: Penurunan Tarif Pajak Penghasilan bagi Wajib Pajak Badan Dalam Negeri
+        yang Berbentuk Perseroan Terbuka
+      url: https://peraturan.bpk.go.id/Details/139577/pp-no-30-tahun-2020
+      note: null
+    - id: pp_23_2018
+      citation: PP No. 23 Tahun 2018
+      tentang: Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh
+        Wajib Pajak yang Memiliki Peredaran Bruto Tertentu
+      url: https://peraturan.bpk.go.id/Details/82680/pp-no-23-tahun-2018
+      note: null
+    - id: pp_18_2009
+      citation: PP No. 18 Tahun 2009
+      tentang: Bantuan Atau Sumbangan Termasuk Zakat Atau Sumbangan Keagamaan Yang
+        Sifatnya Wajib Yang Dikecualikan Dari Objek Pajak Penghasilan
+      url: https://peraturan.bpk.go.id/Details/4932/pp-no-18-tahun-2009
+      note: null
+    Mencabut sebagian:
+    - id: pp_9_2021
+      citation: PP No. 9 Tahun 2021
+      tentang: Perlakuan Perpajakan Untuk Mendukung Kemudahan Berusaha
+      url: https://peraturan.bpk.go.id/Details/161839/pp-no-9-tahun-2021
+      note: Mencabut ketentuan Pasal 2A PP Nomor 94 Tahun 2010
+    - id: pp_29_2020
+      citation: PP No. 29 Tahun 2020
+      tentang: Fasilitas Pajak Penghasilan Dalam Rangka Penanganan Corona Virus Disease
+        (Covid-19)
+      url: https://peraturan.bpk.go.id/Details/138977/pp-no-29-tahun-2020
+      note: Mencabut ketentuan Pasal 10 PP Nomor 29 Tahun 2020
+    - id: pp_45_2019
+      citation: PP No. 45 Tahun 2019
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 94 Tahun 2010 tentang Penghitungan
+        Penghasilan Kena Pajak dan Pelunasan Pajak Penghasilan dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/110284/pp-no-45-tahun-2019
+      note: Mencabut ketentuan Pasal 2A PP Nomor 94 Tahun 2010
+    - id: pp_94_2010
+      citation: PP No. 94 Tahun 2010
+      tentang: Penghitungan Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan
+        Dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/5119/pp-no-94-tahun-2010
+      note: Mencabut ketentuan Pasal 2A PP Nomor 94 Tahun 2010
+uji_materi: null

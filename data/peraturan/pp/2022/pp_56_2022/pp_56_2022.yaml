@@ -1,0 +1,59 @@
+id: pp_56_2022
+akn: /akn/id/act/pp/2022/56
+type: pp
+number: '56'
+year: 2022
+title: Peraturan Pemerintah Nomor 56 Tahun 2022 tentang Kekayaan Intelektual Komunal
+tentang: Kekayaan Intelektual Komunal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-12-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/233504/pp-no-56-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/284126/PP%20Nomor%2056%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2022_2022-12-20
+  kind: asli
+  source: official
+  date: '2022-12-20'
+  date_basis: tanggal_penetapan
+  text: pp_56_2022_2022-12-20.txt
+  pasal_count: 36
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1e784f47efd9639d6e794c236fb25cff2c940545cde0b4ee171c7e753b9fe9e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 16
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2022-12-20'
+tanggal_berlaku: '2022-12-20'
+lembaran_negara: 'LN.2022/No.232, TLN No.6837, jdih.setneg.go.id: 18 hlm.'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 233504
+  files:
+  - url: https://peraturan.bpk.go.id/Download/284126/PP%20Nomor%2056%20Tahun%202022.pdf
+    bpk_file_id: 284126
+    filename: PP Nomor 56 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2022/pp_56_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1e784f47efd9639d6e794c236fb25cff2c940545cde0b4ee171c7e753b9fe9e
+    bytes: 2151366
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

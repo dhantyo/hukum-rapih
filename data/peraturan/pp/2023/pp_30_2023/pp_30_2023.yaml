@@ -1,0 +1,67 @@
+id: pp_30_2023
+akn: /akn/id/act/pp/2023/30
+type: pp
+number: '30'
+year: 2023
+title: Peraturan Pemerintah Nomor 30 Tahun 2023 tentang Penggabungan Perusahaan Umum
+  (Perum) Pengangkutan Penumpang Djakarta ke dalam Perusahaan Umum (Perum) DAMRI
+tentang: Penggabungan Perusahaan Umum (Perum) Pengangkutan Penumpang Djakarta ke dalam
+  Perusahaan Umum (Perum) DAMRI
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/250097/pp-no-30-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/306544/PP%20Nomor%2030%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2023_2023-06-06
+  kind: asli
+  source: official
+  date: '2023-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_30_2023_2023-06-06.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fadde1650cbde323e5a18ee45004b50c873beb4c1d3417f9cee83336fb3aebad
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0066
+tanggal_pengundangan: '2023-06-06'
+tanggal_berlaku: '2023-06-06'
+lembaran_negara: 'LN.2023/No.76, jdih.setneg.go.id: 4 hlm.'
+subjek: BUMN
+bpk:
+  id: 250097
+  files:
+  - url: https://peraturan.bpk.go.id/Download/306544/PP%20Nomor%2030%20Tahun%202023.pdf
+    bpk_file_id: 306544
+    filename: PP Nomor 30 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_30_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fadde1650cbde323e5a18ee45004b50c873beb4c1d3417f9cee83336fb3aebad
+    bytes: 353847
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_91_2000
+      citation: PP No. 91 Tahun 2000
+      tentang: Perusahaan Umum (Perum) Pengangkutan Penumpang Djakarta
+      url: https://peraturan.bpk.go.id/Details/53645/pp-no-91-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: pp_33_2023
+akn: /akn/id/act/pp/2023/33
+type: pp
+number: '33'
+year: 2023
+title: Peraturan Pemerintah Nomor 33 Tahun 2023 tentang Konservasi Energi
+tentang: Konservasi Energi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/252083/pp-no-33-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/308697/PP%20Nomor%2033%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2023_2023-06-16
+  kind: asli
+  source: official
+  date: '2023-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_33_2023_2023-06-16.txt
+  pasal_count: 66
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f1ab2ae71585a1946362f0ef6d2b6b14510a17e79ac6b8e0510d3bfc4674d9c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0014
+tanggal_pengundangan: '2023-06-16'
+tanggal_berlaku: '2023-06-16'
+lembaran_negara: 'LN.2023/No.83, TLN No.6879 , jdih.setneg.go.id: 28 hlm.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 252083
+  files:
+  - url: https://peraturan.bpk.go.id/Download/308697/PP%20Nomor%2033%20Tahun%202023.pdf
+    bpk_file_id: 308697
+    filename: PP Nomor 33 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2023/pp_33_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3f1ab2ae71585a1946362f0ef6d2b6b14510a17e79ac6b8e0510d3bfc4674d9c
+    bytes: 2313985
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_70_2009
+      citation: PP No. 70 Tahun 2009
+      tentang: Konservasi Energi
+      url: https://peraturan.bpk.go.id/Details/4996/pp-no-70-tahun-2009
+      note: null
+uji_materi: null
