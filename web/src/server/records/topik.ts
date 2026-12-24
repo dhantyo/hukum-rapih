@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { lawPath, slug } from "../../lib/schemas.ts";
+import { lawPath, mkRuling, slug } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { lawRow } from "./listings.ts";
 
@@ -28,13 +28,6 @@ const revision = v.object({
   enacted: v.nullable(point),
 });
 
-const ruling = v.object({
-  putusan: v.string(),
-  url: v.pipe(v.string(), v.url()),
-  date: isoDate,
-  dateLabel: v.string(),
-});
-
 const lineageEntry = v.object({
   ...point.entries,
   title: v.string(),
@@ -45,8 +38,11 @@ const lineageEntry = v.object({
   replaces: v.array(lawPath),
   enactedAs: v.nullable(point),
   end: v.nullable(point),
-  struck: v.optional(v.nullable(ruling), null),
-  revived: v.optional(v.nullable(v.object({ by: point, ruling })), null),
+  struck: v.optional(v.nullable(mkRuling), null),
+  revived: v.optional(
+    v.nullable(v.object({ by: point, ruling: mkRuling })),
+    null
+  ),
   revisions: v.array(revision),
 });
 
@@ -73,7 +69,7 @@ export type LineagePoint = v.InferOutput<typeof point>;
 export type LineageRevision = v.InferOutput<typeof revision>;
 
 /** An MK ruling that the whole of a law does not bind (decision 0068). */
-export type LineageRuling = v.InferOutput<typeof ruling>;
+export type LineageRuling = v.InferOutput<typeof mkRuling>;
 
 /** The top topics (decision 0064); a release made before topics has none. */
 export const readTopicIndex = async () => {

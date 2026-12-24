@@ -103,6 +103,14 @@ export const internalLink = matching(
 
 export const webLink = v.pipe(v.string(), v.url(), v.regex(/^https?:\/\//u));
 
+/** An MK ruling that the whole of a law does not bind, read out on `date` (decision 0068): its PDF on BPK. */
+export const mkRuling = v.object({
+  putusan: v.string(),
+  url: webLink,
+  date: v.pipe(v.string(), v.isoDate()),
+  dateLabel: v.string(),
+});
+
 export const searchHitLink = matching(
   `/(?:${JENIS_PATTERN}|koleksi|ruu)/[a-z0-9./_-]+(?:#[a-z0-9_.:%-]+)?`,
   "iu"

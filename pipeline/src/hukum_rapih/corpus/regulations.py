@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 
 from ..records import load_record
 from .jstext import judul
+from .titles import tanggal
 
 # type -> (name, short name), as ``JENIS`` in peraturan.ts
 JENIS = {
@@ -37,6 +38,8 @@ STATUS_LABEL = {
     "dicabut": "Dicabut",
     "tidak_berlaku": "Tidak berlaku",
 }
+# the status a law shows once a dated MK ruling struck all of it, whatever BPK's says (decision 0079)
+STRUCK = "tidak_berlaku"
 # status key of a law -> the ``status`` search filter; a bill has "ruu" (see ``search_status``)
 _SEARCH_STATUS = {"berlaku": "berlaku", "diubah": "diubah", "dicabut": "tidak_berlaku",
                   "tidak_berlaku": "tidak_berlaku"}
@@ -138,6 +141,11 @@ class Ruling:
     date: str
     revives: tuple[str, ...]
 
+    def record(self) -> dict[str, Any]:
+        """The ruling as the site shows it: its number, its PDF and the day it was read out."""
+        return {"putusan": self.putusan, "url": self.url, "date": self.date,
+                "dateLabel": tanggal(self.date)}
+
 
 @dataclass(frozen=True)
 class Repeal:
@@ -196,12 +204,13 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
     number = None if rec["number"] is None else str(rec["number"])
     title = rec["title"] if rec["type"] in _TITLED else \
         f"{name} Nomor {str(number).upper()} Tahun {rec['year']}"
+    struck = _struck(rec.get("uji_materi"))
     return Regulation(
         id=rec["id"], akn=rec["akn"], type=rec["type"], number=number, year=rec["year"],
         title=title,
         subject=judul(_CITATION.sub("", rec["tentang"])) if rec["tentang"] else "",
         subjek=_subjects(rec.get("subjek")),
-        status=_status(rec["status"]),
+        status=STRUCK if struck else _status(rec["status"]),
         tanggal_penetapan=rec["tanggal_penetapan"], tempat_penetapan=rec["tempat_penetapan"],
         pejabat_penetapan=judul(rec["pejabat_penetapan"]) if rec["pejabat_penetapan"] else None,
         pemrakarsa=judul(rec["pemrakarsa"]) if rec["pemrakarsa"] else None,
@@ -211,7 +220,7 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
         repeals=_repeals(rec.get("relations")),
-        struck=_struck(rec.get("uji_materi")),
+        struck=struck,
     )
 
 
