@@ -68,6 +68,11 @@ CASES = [
     ("Perppu 1/1963", "Mengetahui: Menteri/Pejabat Sekretaris Negara", Kind.ATTESTATION, ()),
     ("UU 1/1945", "Fatsal pertama. Komite Nasional Daerah diadakan", Kind.FATSAL,
      ("pertama", "Komite Nasional Daerah diadakan")),
+    ("UU 9/1949", "Satu-satunya pasal.", Kind.NAMED_PASAL, ("Satu-satunya pasal.",)),
+    ("PP 8/1946", "Pasal satu-satunya", Kind.NAMED_PASAL, ("Pasal satu-satunya",)),
+    ("PP 13/1958", "Pertama:", Kind.DIKTUM, ("Pertama", "")),
+    ("Perpres 26/1964", "Kedua : Peraturan Presiden ini mulai berlaku", Kind.DIKTUM,
+     ("Kedua", "Peraturan Presiden ini mulai berlaku")),
     ("UU 14/1969", "Kutipan : LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN", Kind.NOTE, ("opens",)),
     ("UU 5/1968", "Sumber: LN 1968/32; TLN NO. 2852", Kind.NOTE, ("opens",)),
     ("UU 5/1968", "--------------------------------", Kind.NOTE, ("head",)),
@@ -97,6 +102,9 @@ def test_a_line_is_of_its_class_with_its_fields(law, line, kind, fields):
     ("Mengetahui bahwa hal itu", Kind.ATTESTATION),
     ("Fatsal 2 dimaksudkan untuk memberi tempat", Kind.FATSAL),       # UU 1/1945: a reference
     ("Fatsal ke-tiga.", Kind.FATSAL),                                 # no explanation run in
+    ("Pasal penutup ini berlaku", Kind.NAMED_PASAL),                  # a sentence, not a heading
+    ("pertama: bahwa", Kind.DIKTUM),                                  # a word in small letters
+    ("Pertama kali diadakan.", Kind.DIKTUM),
 ])
 def test_a_line_that_only_looks_like_a_class_is_not_of_it(line, kind):
     assert kind not in classify(line)
@@ -117,7 +125,7 @@ def test_every_line_class_has_a_case():
 
 def test_every_rule_of_the_inventory_is_in_the_registry_once():
     ids = [i for entry in (JOIN_PASAL, *REPAIRS, *RULES) for i in entry.ids]
-    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 29)]
+    assert sorted(ids, key=lambda i: int(i[1:])) == [f"L{n}" for n in range(1, 31)]
 
 
 def test_every_registry_entry_names_a_test_that_exists():

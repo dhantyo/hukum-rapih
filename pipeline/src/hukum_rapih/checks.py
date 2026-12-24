@@ -46,11 +46,12 @@ LEAKS = {
 # a note about the copy left in the law text; older texts glued it to the line before:
 # "Cukup jelas. -------------------------------- CATATAN Di dalam dokumen ini …" (UU 5/1968)
 COPY_NOTE = re.compile(rf"{alternatives(NOTE_OPENS)}|-{{20,}}\s*CATATAN|CATATAN\s*:?\s+(?:{alternatives(NOTE_FOLLOWS)})")
-ART = re.compile(r"^ *ART ([0-9]+[A-Z]?|[IVXLC]+) -", re.MULTILINE)
+# a pasal named by words ("Pasal tunggal") has no number: "" (rule S49)
+ART = re.compile(r"^ *ART (?:([0-9]+[A-Z]?|[IVXLC]+) )?-", re.MULTILINE)
 # a heading the parser missed shows as "Pasal N" glued into the text after a sentence:
 # "… Cukup jelas. Pasal 5: Cukup jelas." (UU 147/2024), "… perundang-undangan. ' Pasal 8 Pada"
 GLUED = re.compile(r"[.;:]\W{0,3}\s+Pasal \d+[A-Z]?\s*[:.]?\s+(?:Cukup jelas|[A-Z(])")
-AYAT_OR_ART = re.compile(r"^ *(?:ART (?P<pasal>\S+) -|PARA \((?P<ayat>\d+)\)$)", re.MULTILINE)
+AYAT_OR_ART = re.compile(r"^ *(?:ART (?:(?P<pasal>\S+) )?-(?P<heading>.*)|PARA \((?P<ayat>\d+)\)$)", re.MULTILINE)
 LETTER = re.compile(r"(?:POINT|ITEM) ([a-z])\.")
 # Bluebell headings that stand for a printed word ("ART 5 -" is "Pasal 5" in the PDF)
 PRINTED = {"ART": "Pasal", "CHAPTER": "BAB", "PART": "Bagian", "SUBPART": "Paragraf"}
@@ -143,8 +144,8 @@ def _invalid_akn(t: Text) -> str | None:
 def _pasal_gap(t: Text) -> str | None:
     if not t.arts:
         return "no pasal"
-    nums = [int(a) if a.isdigit() else None for a in t.arts]
-    if None in nums:                                 # Roman, or an inserted 5A: not checked
+    nums = [int(a) if a.isdigit() else None for a in t.arts if a]
+    if None in nums or not nums:                     # Roman, an inserted 5A, or named only: not checked
         return None
     start = [f"starts {nums[0]}"] if nums[0] != 1 else []
     gaps = [f"{a}->{b}" for a, b in pairwise(nums) if b != a + 1]
@@ -189,8 +190,8 @@ def _ayat_order(t: Text) -> str | None:
         return None
     wrong, pasal, last = [], "", 0
     for m in AYAT_OR_ART.finditer(t.body):
-        if m["pasal"]:
-            pasal, last = m["pasal"], 0
+        if m["ayat"] is None:
+            pasal, last = m["pasal"] or m["heading"].strip(), 0
             continue
         n = int(m["ayat"])
         if n != last + 1:
