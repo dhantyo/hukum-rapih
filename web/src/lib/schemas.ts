@@ -12,6 +12,7 @@ export const SITE_JENIS = [
   "uu",
   "perppu",
   "pp",
+  "perpres",
 ] as const;
 
 export type SiteJenis = (typeof SITE_JENIS)[number];

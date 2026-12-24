@@ -114,7 +114,7 @@ describe("the /peraturan/ search params", () => {
   it("falls back to the defaults for invalid values", () => {
     expect(
       v.parse(regulationsSearch, {
-        jenis: "perpres",
+        jenis: "keppres",
         tahun: "26",
         status: "invalid",
         halaman: "abc",
@@ -152,9 +152,9 @@ describe(buildCatalogItems, () => {
           y: 2022,
         }),
         entry({
-          id: "perpres_1_2022",
-          c: "Perpres 1/2022",
-          u: "/perpres/1/2022/",
+          id: "keppres_1_2022",
+          c: "Keppres 1/2022",
+          u: "/keppres/1/2022/",
           y: 2022,
         }),
         entry({ id: "ruu_x", c: "RUU", st: "ruu", u: "/ruu/x/", y: 0 }),
