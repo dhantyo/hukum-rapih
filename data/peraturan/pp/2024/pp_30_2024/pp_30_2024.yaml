@@ -1,0 +1,75 @@
+id: pp_30_2024
+akn: /akn/id/act/pp/2024/30
+type: pp
+number: '30'
+year: 2024
+title: Peraturan Pemerintah Nomor 30 Tahun 2024 tentang Pengelolaan Sumber Daya Air
+tentang: Pengelolaan Sumber Daya Air
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/295844/pp-no-30-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/355231/PP%20Nomor%2030%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2024_2024-08-14
+  kind: asli
+  source: official
+  date: '2024-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_30_2024_2024-08-14.txt
+  pasal_count: 151
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d4539b377a8f1e92f1f99553db675865375752cfafb149662368abee43d8df08
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 120
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0033
+tanggal_pengundangan: '2024-08-14'
+tanggal_berlaku: '2024-08-14'
+lembaran_negara: 'LN 2024 (167), TLN (6981): 98 hlm.; jdih.setneg.go.id'
+subjek: SUMBER DAYA ALAM - AIR, SISTEM PENYEDIAAN AIR MINUM - CIPTA KERJA
+bpk:
+  id: 295844
+  files:
+  - url: https://peraturan.bpk.go.id/Download/355231/PP%20Nomor%2030%20Tahun%202024.pdf
+    bpk_file_id: 355231
+    filename: PP Nomor 30 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_30_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d4539b377a8f1e92f1f99553db675865375752cfafb149662368abee43d8df08
+    bytes: 18210332
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_121_2015
+      citation: PP No. 121 Tahun 2015
+      tentang: Pengusahaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/5700/pp-no-121-tahun-2015
+      note: null
+    - id: pp_22_1982
+      citation: PP No. 22 Tahun 1982
+      tentang: Tata Pengaturan Air
+      url: https://peraturan.bpk.go.id/Details/65183/pp-no-22-tahun-1982
+      note: null
+    - id: pp_6_1981
+      citation: PP No. 6 Tahun 1981
+      tentang: Iuran Pembayaran Eksploitasi Dan Pemeliharaan Prasarana Pengairan
+      url: https://peraturan.bpk.go.id/Details/65298/pp-no-6-tahun-1981
+      note: null
+uji_materi: null

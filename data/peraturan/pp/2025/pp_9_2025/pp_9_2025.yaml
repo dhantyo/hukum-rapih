@@ -1,0 +1,83 @@
+id: pp_9_2025
+akn: /akn/id/act/pp/2025/9
+type: pp
+number: '9'
+year: 2025
+title: Peraturan Pemerintah Nomor 9 Tahun 2025 tentang Besaran dan Penggunaan Iuran
+  Badan Usaha dalam Kegiatan Usaha Minyak dan Gas Bumi pada Badan Pengatur Hilir Minyak
+  dan Gas Bumi
+tentang: Besaran dan Penggunaan Iuran Badan Usaha dalam Kegiatan Usaha Minyak dan
+  Gas Bumi pada Badan Pengatur Hilir Minyak dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/314626/pp-no-9-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/375606/PP%20Nomor%209%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2025_2025-02-20
+  kind: asli
+  source: official
+  date: '2025-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_9_2025_2025-02-20.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f95da68649cb5e1b8c332e1491f31f72df6b9ac6f2f79a51f07be343f72d1ed5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2025-02-20'
+tanggal_berlaku: '2025-03-22'
+lembaran_negara: 'LN 2025 (24), TLN (7096) : 19 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 314626
+  files:
+  - url: https://peraturan.bpk.go.id/Download/375606/PP%20Nomor%209%20Tahun%202025.pdf
+    bpk_file_id: 375606
+    filename: PP Nomor 9 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_9_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f95da68649cb5e1b8c332e1491f31f72df6b9ac6f2f79a51f07be343f72d1ed5
+    bytes: 1893505
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_48_2019
+      citation: PP No. 48 Tahun 2019
+      tentang: Besaran dan Penggunaan Iuran Badan Usaha Dalam Kegiatan Usaha Penyediaan
+        dan Pendistribusian Bahan Bakar Minyak dan Pengangkutan Gas Bumi Melalui Pipa
+      url: https://peraturan.bpk.go.id/Details/111899/pp-no-48-tahun-2019
+      note: null
+    Mencabut sebagian:
+    - id: pp_49_2012
+      citation: PP No. 49 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 67 Tahun 2002 Tentang Badan
+        Pengatur Penyediaan Dan Pendistribusian Bahan Bakar Minyak Dan Kegiatan Usaha
+        Pengangkutan Gas Bumi Melalui Pipa
+      url: https://peraturan.bpk.go.id/Details/5262/pp-no-49-tahun-2012
+      note: Ketentuan Pasal 33 ayat (6) dicabut.
+    - id: pp_67_2002
+      citation: PP No. 67 Tahun 2002
+      tentang: Badan Pengatur Penyediaan Dan Pendistribusian Bahan Bakar Minyak Dan
+        Kegiatan Usaha Pengangkutan Gas Bumi Melalui Pipa
+      url: https://peraturan.bpk.go.id/Details/52618/pp-no-67-tahun-2002
+      note: Ketentuan Pasal 33 ayat (6) dicabut.
+uji_materi: null

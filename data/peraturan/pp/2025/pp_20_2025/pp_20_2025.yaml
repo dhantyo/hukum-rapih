@@ -1,0 +1,70 @@
+id: pp_20_2025
+akn: /akn/id/act/pp/2025/20
+type: pp
+number: '20'
+year: 2025
+title: Peraturan Pemerintah Nomor 20 Tahun 2025 tentang Pencabutan Peraturan Pemerintah
+  Nomor 34 Tahun 2022 tentang Penambahan Penyertaan Modal Negara Republik Indonesia
+  ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT Waskita Karya Tbk
+tentang: Pencabutan Peraturan Pemerintah Nomor 34 Tahun 2022 tentang Penambahan Penyertaan
+  Modal Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero)
+  PT Waskita Karya Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/320119/pp-no-20-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/381752/PP%20Nomor%2020%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_2025_2025-05-06
+  kind: asli
+  source: official
+  date: '2025-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_20_2025_2025-05-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d0f1d47f8ba62a5d47b0bbfe5368633bc3577fae7a1e61ca01346fc8d33d2df
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0167
+tanggal_pengundangan: '2025-05-06'
+tanggal_berlaku: '2025-05-06'
+lembaran_negara: 'LN 2025 (69) : 3 hlm.; jdih.setneg.go.id'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 320119
+  files:
+  - url: https://peraturan.bpk.go.id/Download/381752/PP%20Nomor%2020%20Tahun%202025.pdf
+    bpk_file_id: 381752
+    filename: PP Nomor 20 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_20_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d0f1d47f8ba62a5d47b0bbfe5368633bc3577fae7a1e61ca01346fc8d33d2df
+    bytes: 143989
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_34_2022
+      citation: PP No. 34 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Waskita Karya Tbk
+      url: https://peraturan.bpk.go.id/Details/228911/pp-no-34-tahun-2022
+      note: null
+uji_materi: null

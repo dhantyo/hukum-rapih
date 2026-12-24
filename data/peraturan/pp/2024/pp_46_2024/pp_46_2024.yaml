@@ -1,0 +1,65 @@
+id: pp_46_2024
+akn: /akn/id/act/pp/2024/46
+type: pp
+number: '46'
+year: 2024
+title: Peraturan Pemerintah Nomor 46 Tahun 2024 tentang Penyelenggaraan Keolahragaan
+tentang: Penyelenggaraan Keolahragaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/305295/pp-no-46-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/365419/PP%20Nomor%2046%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2024_2024-10-18
+  kind: asli
+  source: official
+  date: '2024-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_46_2024_2024-10-18.txt
+  pasal_count: 130
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4f653d5582e4a9fd8690f2c0ada89344d6b129db3c13cc8039a48e26fd7d5a4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2024-10-18'
+tanggal_berlaku: '2024-10-18'
+lembaran_negara: 'LN 2024 (241), TLN (7001) : 89 hlm.; jdih.setneg.go.id'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 305295
+  files:
+  - url: https://peraturan.bpk.go.id/Download/365419/PP%20Nomor%2046%20Tahun%202024.pdf
+    bpk_file_id: 365419
+    filename: PP Nomor 46 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_46_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4f653d5582e4a9fd8690f2c0ada89344d6b129db3c13cc8039a48e26fd7d5a4
+    bytes: 7715588
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_16_2007
+      citation: PP No. 16 Tahun 2007
+      tentang: Penyelenggaraan Keolahragaan
+      url: https://peraturan.bpk.go.id/Details/4737/pp-no-16-tahun-2007
+      note: null
+uji_materi: null

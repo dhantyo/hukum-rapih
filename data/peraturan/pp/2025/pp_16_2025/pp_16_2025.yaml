@@ -1,0 +1,61 @@
+id: pp_16_2025
+akn: /akn/id/act/pp/2025/16
+type: pp
+number: '16'
+year: 2025
+title: Peraturan Pemerintah Nomor 16 Tahun 2025 tentang Penyertaan Modal Negara Republik
+  Indonesia pada Badan Pengelola Investasi Daya Anagata Nusantara
+tentang: Penyertaan Modal Negara Republik Indonesia pada Badan Pengelola Investasi
+  Daya Anagata Nusantara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-03-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/316692/pp-no-16-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/377988/PP%20Nomor%2016%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2025_2025-03-21
+  kind: asli
+  source: official
+  date: '2025-03-21'
+  date_basis: tanggal_penetapan
+  text: pp_16_2025_2025-03-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 577a2acd470e847bd2f7efe4cfc03eb6d58431236d7571e5e72c5071a7f7660a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0232
+tanggal_pengundangan: '2025-03-21'
+tanggal_berlaku: '2025-03-21'
+lembaran_negara: 'LN 2025 (34) : 4 hlm.; jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 316692
+  files:
+  - url: https://peraturan.bpk.go.id/Download/377988/PP%20Nomor%2016%20Tahun%202025.pdf
+    bpk_file_id: 377988
+    filename: PP Nomor 16 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_16_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 577a2acd470e847bd2f7efe4cfc03eb6d58431236d7571e5e72c5071a7f7660a
+    bytes: 1724918
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

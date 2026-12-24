@@ -1,0 +1,66 @@
+id: pp_35_2024
+akn: /akn/id/act/pp/2024/35
+type: pp
+number: '35'
+year: 2024
+title: Peraturan Pemerintah Nomor 35 Tahun 2024 tentang Waralaba
+tentang: Waralaba
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-09-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/297489/pp-no-35-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/357030/PP%20Nomor%2035%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2024_2024-09-02
+  kind: asli
+  source: official
+  date: '2024-09-02'
+  date_basis: tanggal_penetapan
+  text: pp_35_2024_2024-09-02.txt
+  pasal_count: 42
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 17a1a1f42b41ae0f3178609bbba528377dd412dc18ca06b5a2dd99dd95e7e0bc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 79
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.011
+tanggal_pengundangan: '2024-09-02'
+tanggal_berlaku: '2024-09-02'
+lembaran_negara: 'LN 2024 (188), TLN (6986): 31 hlm.; jdih.setneg.go.id'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 297489
+  files:
+  - url: https://peraturan.bpk.go.id/Download/357030/PP%20Nomor%2035%20Tahun%202024.pdf
+    bpk_file_id: 357030
+    filename: PP Nomor 35 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_35_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 17a1a1f42b41ae0f3178609bbba528377dd412dc18ca06b5a2dd99dd95e7e0bc
+    bytes: 3953476
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_42_2007
+      citation: PP No. 42 Tahun 2007
+      tentang: Waralaba
+      url: https://peraturan.bpk.go.id/Details/4764/pp-no-42-tahun-2007
+      note: null
+uji_materi: null

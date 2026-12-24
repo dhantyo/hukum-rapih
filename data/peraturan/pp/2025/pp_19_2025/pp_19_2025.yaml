@@ -1,0 +1,69 @@
+id: pp_19_2025
+akn: /akn/id/act/pp/2025/19
+type: pp
+number: '19'
+year: 2025
+title: Peraturan Pemerintah Nomor 19 Tahun 2025 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya
+  Mineral
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Energi dan Sumber Daya Mineral
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/320049/pp-no-19-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/381682/PP%20Nomor%2019%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2025_2025-04-11
+  kind: asli
+  source: official
+  date: '2025-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_19_2025_2025-04-11.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b833728401a973ac2d4f13b5c68de5b1e885d3f9795c0ea5ba3aaf6adf9ae83
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 250
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0182
+tanggal_pengundangan: '2025-04-11'
+tanggal_berlaku: '2025-04-26'
+lembaran_negara: 'LN 2025 (43), TLN (7107) : 56 hlm.; jdih.setneg.go.id'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 320049
+  files:
+  - url: https://peraturan.bpk.go.id/Download/381682/PP%20Nomor%2019%20Tahun%202025.pdf
+    bpk_file_id: 381682
+    filename: PP Nomor 19 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_19_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b833728401a973ac2d4f13b5c68de5b1e885d3f9795c0ea5ba3aaf6adf9ae83
+    bytes: 4321002
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_26_2022
+      citation: PP No. 26 Tahun 2022
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Energi dan Sumber Daya Manusia
+      url: https://peraturan.bpk.go.id/Details/220075/pp-no-26-tahun-2022
+      note: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: pp_25_2024
+akn: /akn/id/act/pp/2024/25
+type: pp
+number: '25'
+year: 2024
+title: Peraturan Pemerintah Nomor 25 Tahun 2024 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 96 Tahun 2021 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan
+  Batubara
+tentang: Perubahan atas Peraturan Pemerintah Nomor 96 Tahun 2021 tentang Pelaksanaan
+  Kegiatan Usaha Pertambangan Mineral dan Batubara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/286980/pp-no-25-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/346125/PP%20Nomor%2025%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2024_2024-05-30
+  kind: asli
+  source: official
+  date: '2024-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_25_2024_2024-05-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eea448c6fe9a17dd39481ccc9691b8d2e986465318cd8cec9411eb3b29fed78b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 122
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0199
+tanggal_pengundangan: '2024-05-30'
+tanggal_berlaku: '2024-05-30'
+lembaran_negara: 'LN 2024 (89), TLN (6921): 25 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 286980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/346125/PP%20Nomor%2025%20Tahun%202024.pdf
+    bpk_file_id: 346125
+    filename: PP Nomor 25 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_25_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eea448c6fe9a17dd39481ccc9691b8d2e986465318cd8cec9411eb3b29fed78b
+    bytes: 3194745
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_39_2025
+      citation: PP No. 39 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 96 Tahun 2021 tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/331105/pp-no-39-tahun-2025
+      note: null
+    Mengubah:
+    - id: pp_96_2021
+      citation: PP No. 96 Tahun 2021
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/177410/pp-no-96-tahun-2021
+      note: null
+uji_materi: null

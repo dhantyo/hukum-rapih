@@ -1,0 +1,60 @@
+id: pp_29_2025
+akn: /akn/id/act/pp/2025/29
+type: pp
+number: '29'
+year: 2025
+title: Peraturan Pemerintah Nomor 29 Tahun 2025 tentang Dana Bantuan Korban Tindak
+  Pidana Kekerasan Seksual
+tentang: Dana Bantuan Korban Tindak Pidana Kekerasan Seksual
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/338375/pp-no-29-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/401440/PP%20Nomor%2029%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_2025_2025-06-18
+  kind: asli
+  source: official
+  date: '2025-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_29_2025_2025-06-18.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1f0bc4297f4e8e0dc9884080d18b13777b06673ad0c9a557f745b2edfc3aa675
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0043
+tanggal_pengundangan: '2025-06-18'
+tanggal_berlaku: '2025-06-18'
+lembaran_negara: 'LN 2025 (103), TLN (7116) : 9 hlm.; https://jdih.lpsk.go.id'
+subjek: HAK ASASI MANUSIA - TINDAK PIDANA
+bpk:
+  id: 338375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/401440/PP%20Nomor%2029%20Tahun%202025.pdf
+    bpk_file_id: 401440
+    filename: PP Nomor 29 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_29_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1f0bc4297f4e8e0dc9884080d18b13777b06673ad0c9a557f745b2edfc3aa675
+    bytes: 6859854
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

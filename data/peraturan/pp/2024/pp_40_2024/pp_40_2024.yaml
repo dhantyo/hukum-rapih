@@ -1,0 +1,62 @@
+id: pp_40_2024
+akn: /akn/id/act/pp/2024/40
+type: pp
+number: '40'
+year: 2024
+title: Peraturan Pemerintah Nomor 40 Tahun 2024 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pertamina
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pertamina
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/304094/pp-no-40-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/364099/PP%20Nomor%2040%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2024_2024-10-10
+  kind: asli
+  source: official
+  date: '2024-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_40_2024_2024-10-10.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bbee808eec43b17bf826ebc785cc5410db929815fbfe297f07185519fe1c8089
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0129
+tanggal_pengundangan: '2024-10-10'
+tanggal_berlaku: '2024-10-10'
+lembaran_negara: 'LN 2024 (209) : 4 hlm., jdih.setneg.go.id'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 304094
+  files:
+  - url: https://peraturan.bpk.go.id/Download/364099/PP%20Nomor%2040%20Tahun%202024.pdf
+    bpk_file_id: 364099
+    filename: PP Nomor 40 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_40_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bbee808eec43b17bf826ebc785cc5410db929815fbfe297f07185519fe1c8089
+    bytes: 649707
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

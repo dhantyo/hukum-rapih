@@ -1,0 +1,90 @@
+id: pp_36_2024
+akn: /akn/id/act/pp/2024/36
+type: pp
+number: '36'
+year: 2024
+title: Peraturan Pemerintah Nomor 36 Tahun 2024 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Lingkungan Hidup dan
+  Kehutanan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Lingkungan Hidup dan Kehutanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-09-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/302948/pp-no-36-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/362880/PP%20Nomor%2036%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2024_2024-09-30
+  kind: asli
+  source: official
+  date: '2024-09-30'
+  date_basis: tanggal_penetapan
+  text: pp_36_2024_2024-09-30.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4458ae8b37402cce92e11bda8afade9a726038a6e7b34bbe863fa52d27ef4871
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 57
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0091
+tanggal_pengundangan: '2024-09-30'
+tanggal_berlaku: '2024-10-30'
+lembaran_negara: 'LN 2024 (197), TLN (6989) : 13 hlm.; jdih.setneg.go.id'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 302948
+  files:
+  - url: https://peraturan.bpk.go.id/Download/362880/PP%20Nomor%2036%20Tahun%202024.pdf
+    bpk_file_id: 362880
+    filename: PP Nomor 36 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_36_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4458ae8b37402cce92e11bda8afade9a726038a6e7b34bbe863fa52d27ef4871
+    bytes: 1862928
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/396340/PP%20Nomor%2036%20Tahun%202024%20-%20Lampiran.pdf
+    bpk_file_id: 396340
+    filename: PP Nomor 36 Tahun 2024 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_36_2024_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80c4226f71aa9e4238359f72559627eb688a42595b165edf98979e40f1cf86e0
+    bytes: 7316394
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_44_2014
+      citation: PP No. 44 Tahun 2014
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/5483/pp-no-44-tahun-2014
+      note: null
+    - id: pp_33_2014
+      citation: PP No. 33 Tahun 2014
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berasal
+        Dari Penggunaan Kawasan Hutan Untuk Kepentingan Pembangunan Di Luar Kegiatan
+        Kehutanan Yang Berlaku Pada Kementerian Kehutanan
+      url: https://peraturan.bpk.go.id/Details/5471/pp-no-33-tahun-2014
+      note: null
+    - id: pp_12_2014
+      citation: PP No. 12 Tahun 2014
+      tentang: Jenis Dan Tarif Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian
+        Kehutanan
+      url: https://peraturan.bpk.go.id/Details/5449/pp-no-12-tahun-2014
+      note: null
+uji_materi: null

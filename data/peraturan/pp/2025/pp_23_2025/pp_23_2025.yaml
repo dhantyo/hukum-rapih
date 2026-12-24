@@ -1,0 +1,61 @@
+id: pp_23_2025
+akn: /akn/id/act/pp/2025/23
+type: pp
+number: '23'
+year: 2025
+title: Peraturan Pemerintah Nomor 23 Tahun 2025 tentang Pembentukan Pengadilan Militer
+  I-03 Pekanbaru, Pengadilan Militer V-18 Kendari, dan Pengadilan Militer V-21 Manokwari
+tentang: Pembentukan Pengadilan Militer I-03 Pekanbaru, Pengadilan Militer V-18 Kendari,
+  dan Pengadilan Militer V-21 Manokwari
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/320178/pp-no-23-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/381812/PP%20Nomor%2023%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2025_2025-05-06
+  kind: asli
+  source: official
+  date: '2025-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_23_2025_2025-05-06.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53b9c8c159f3797505f99b008a3084b03ed1a2ada0ab8ee3e83024e69163c414
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0059
+tanggal_pengundangan: '2025-05-06'
+tanggal_berlaku: '2025-05-06'
+lembaran_negara: 'LN 2025 (72) TLN (7110) : 10 hlm.; jdih.setneg.go.id'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 320178
+  files:
+  - url: https://peraturan.bpk.go.id/Download/381812/PP%20Nomor%2023%20Tahun%202025.pdf
+    bpk_file_id: 381812
+    filename: PP Nomor 23 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_23_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53b9c8c159f3797505f99b008a3084b03ed1a2ada0ab8ee3e83024e69163c414
+    bytes: 730601
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

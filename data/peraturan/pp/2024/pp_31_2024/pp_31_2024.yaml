@@ -1,0 +1,71 @@
+id: pp_31_2024
+akn: /akn/id/act/pp/2024/31
+type: pp
+number: '31'
+year: 2024
+title: Peraturan Pemerintah Nomor 31 Tahun 2024 tentang Perguruan Tinggi Negeri Badan
+  Hukum Universitas Negeri Jakarta
+tentang: Perguruan Tinggi Negeri Badan Hukum Universitas Negeri Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/296643/pp-no-31-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/356068/PP%20Nomor%2031%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2024_2024-08-14
+  kind: asli
+  source: official
+  date: '2024-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_31_2024_2024-08-14.txt
+  pasal_count: 106
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e4fadcf42569bc0d531e61538f4174b6459e5395b1092b506d9389a9268a464
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0064
+tanggal_pengundangan: '2024-08-14'
+tanggal_berlaku: '2024-08-14'
+lembaran_negara: 'LN 2024 (168), TLN (6982): 45 hlm.; jdih.setneg.go.id'
+subjek: PENDIDIKAN
+bpk:
+  id: 296643
+  files:
+  - url: https://peraturan.bpk.go.id/Download/356068/PP%20Nomor%2031%20Tahun%202024.pdf
+    bpk_file_id: 356068
+    filename: PP Nomor 31 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2024/pp_31_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e4fadcf42569bc0d531e61538f4174b6459e5395b1092b506d9389a9268a464
+    bytes: 6088688
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Permen Ristekdikti No. 42 Tahun 2018
+      tentang: Statuta Universitas Negeri Jakarta
+      url: https://peraturan.bpk.go.id/Details/140533/permen-ristekdikti-no-42-tahun-2018
+      note: null
+    - id: null
+      citation: Permen Ristekdikti No. 44 Tahun 2016
+      tentang: Organisasi Dan Tata Kerja Universitas Negeri Jakarta
+      url: https://peraturan.bpk.go.id/Details/141282/permen-ristekdikti-no-44-tahun-2016
+      note: null
+uji_materi: null
