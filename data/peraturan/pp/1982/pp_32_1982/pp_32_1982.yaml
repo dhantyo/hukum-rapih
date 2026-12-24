@@ -1,0 +1,61 @@
+id: pp_32_1982
+akn: /akn/id/act/pp/1982/32
+type: pp
+number: '32'
+year: 1982
+title: Peraturan Pemerintah Nomor 32 Tahun 1982 tentang Pembentukan Kota Administratif
+  Padang Sidempuan
+tentang: Pembentukan Kota Administratif Padang Sidempuan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65196/pp-no-32-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55493/PP%20NO%2032%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1982_1982-11-30
+  kind: asli
+  source: official
+  date: '1982-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_32_1982_1982-11-30.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 530ceeb98f2e00de75eb14b558b2f035e9a6c13d63767a8cae66d293fce9ab75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1982-11-30'
+tanggal_berlaku: '1982-11-30'
+lembaran_negara: 'LN. 1982/No 57, LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65196
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55493/PP%20NO%2032%20TH%201982.pdf
+    bpk_file_id: 55493
+    filename: PP NO 32 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_32_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 530ceeb98f2e00de75eb14b558b2f035e9a6c13d63767a8cae66d293fce9ab75
+    bytes: 39657
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Staatsblad Tahun 1937 Nomor 563.
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_14_1982
+akn: /akn/id/act/pp/1982/14
+type: pp
+number: '14'
+year: 1982
+title: Peraturan Pemerintah Nomor 14 Tahun 1982 tentang Pengalihan Bentuk Perushaan
+  Negara Kertas Leces Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perushaan Negara Kertas Leces Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65021/pp-no-14-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55316/PP%20NO%2014%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1982_1982-05-19
+  kind: asli
+  source: official
+  date: '1982-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_14_1982_1982-05-19.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1011e6b20455a5659173934e45d958162465acf5b852d80643eb4e62ae4ffb72
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1982-05-19'
+tanggal_berlaku: '1982-05-19'
+lembaran_negara: 'LN. 1982/No 23, LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65021
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55316/PP%20NO%2014%20TH%201982.pdf
+    bpk_file_id: 55316
+    filename: PP NO 14 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_14_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1011e6b20455a5659173934e45d958162465acf5b852d80643eb4e62ae4ffb72
+    bytes: 31049
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_137_1961
+      citation: PP No. 137 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Leces
+      url: https://peraturan.bpk.go.id/Details/74552/pp-no-137-tahun-1961
+      note: null
+uji_materi: null

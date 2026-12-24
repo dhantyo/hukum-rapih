@@ -1,0 +1,69 @@
+id: pp_25_1982
+akn: /akn/id/act/pp/1982/25
+type: pp
+number: '25'
+year: 1982
+title: Peraturan Pemerintah Nomor 25 Tahun 1982 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 60 Tahun 1971 Tentang Pendirian Perusahaan Umum Percetakan Uang Republik Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 60 Tahun 1971 Tentang Pendirian
+  Perusahaan Umum Percetakan Uang Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65187/pp-no-25-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55484/PP%20NO%2025%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1982_1982-09-01
+  kind: asli
+  source: official
+  date: '1982-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_25_1982_1982-09-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0e7c49dacdc100fce071f3b1f23013472c484a9074375065b2c190178d6f0d6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1982-09-01'
+tanggal_berlaku: '1982-09-01'
+lembaran_negara: 'LN. 1982/No 47, LL Setkab : 9 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 65187
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55484/PP%20NO%2025%20TH%201982.pdf
+    bpk_file_id: 55484
+    filename: PP NO 25 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_25_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0e7c49dacdc100fce071f3b1f23013472c484a9074375065b2c190178d6f0d6
+    bytes: 43783
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1985
+      citation: PP No. 30 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Percetakan Uang Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/64612/pp-no-30-tahun-1985
+      note: null
+    Mengubah:
+    - id: pp_60_1971
+      citation: PP No. 60 Tahun 1971
+      tentang: Pendirian Perusahaan Umum Percetakan Uang Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/69551/pp-no-60-tahun-1971
+      note: null
+uji_materi: null

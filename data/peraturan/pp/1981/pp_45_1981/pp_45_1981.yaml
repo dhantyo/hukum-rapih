@@ -1,0 +1,55 @@
+id: pp_45_1981
+akn: /akn/id/act/pp/1981/45
+type: pp
+number: '45'
+year: 1981
+title: Peraturan Pemerintah Nomor 45 Tahun 1981 tentang Pembentukan Kota Administratif
+  Ternate
+tentang: Pembentukan Kota Administratif Ternate
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66432/pp-no-45-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56765/PP%20NO%2045%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1981_1981-12-03
+  kind: asli
+  source: official
+  date: '1981-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_45_1981_1981-12-03.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78bf25f7d6426027113c05903277751167e9bb33831c28fb2148b2b0a8ab1b7c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '1981-12-03'
+tanggal_berlaku: '1981-12-03'
+lembaran_negara: 'LN. 1981/ No. 64 , LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66432
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56765/PP%20NO%2045%20TH%201981.pdf
+    bpk_file_id: 56765
+    filename: PP NO 45 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_45_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78bf25f7d6426027113c05903277751167e9bb33831c28fb2148b2b0a8ab1b7c
+    bytes: 77973
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

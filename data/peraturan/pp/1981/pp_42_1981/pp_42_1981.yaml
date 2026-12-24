@@ -1,0 +1,55 @@
+id: pp_42_1981
+akn: /akn/id/act/pp/1981/42
+type: pp
+number: '42'
+year: 1981
+title: Peraturan Pemerintah Nomor 42 Tahun 1981 tentang Pelayanan Kesejahteraan Sosial
+  Bagi Fakir Miskin
+tentang: Pelayanan Kesejahteraan Sosial Bagi Fakir Miskin
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-11-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66426/pp-no-42-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56759/PP%20NO%2042%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1981_1981-11-19
+  kind: asli
+  source: official
+  date: '1981-11-19'
+  date_basis: tanggal_penetapan
+  text: pp_42_1981_1981-11-19.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4c925bcba73f36f591f773f6a64b99dd53faad2c0c1432dd1adb822f5b76f0f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1981-11-19'
+tanggal_berlaku: '1981-11-19'
+lembaran_negara: 'LN. 1981/ No. 59 , TLN No. 3106, LL Setkab : 9 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 66426
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56759/PP%20NO%2042%20TH%201981.pdf
+    bpk_file_id: 56759
+    filename: PP NO 42 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_42_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4c925bcba73f36f591f773f6a64b99dd53faad2c0c1432dd1adb822f5b76f0f8
+    bytes: 88046
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_30_1982
+akn: /akn/id/act/pp/1982/30
+type: pp
+number: '30'
+year: 1982
+title: Peraturan Pemerintah Nomor 30 Tahun 1982 tentang Pengalihan Bentuk Perusahaan
+  Negara Angkutan Motor "Damri" Menjadi Perusahaan Umum (Perum)
+tentang: Pengalihan Bentuk Perusahaan Negara Angkutan Motor "Damri" Menjadi Perusahaan
+  Umum (Perum)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-09-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65193/pp-no-30-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55490/PP%20NO%2030%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1982_1982-09-29
+  kind: asli
+  source: official
+  date: '1982-09-29'
+  date_basis: tanggal_penetapan
+  text: pp_30_1982_1982-09-29.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b89c2e032385676bb1bce7cb58a6e10fcd06500da32b622ed035432ebd46ebf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1982-09-29'
+tanggal_berlaku: '1982-09-29'
+lembaran_negara: 'LN. 1982/No 54, LL Setkab : 12 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 65193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55490/PP%20NO%2030%20TH%201982.pdf
+    bpk_file_id: 55490
+    filename: PP NO 30 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_30_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b89c2e032385676bb1bce7cb58a6e10fcd06500da32b622ed035432ebd46ebf
+    bytes: 51714
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_1984
+      citation: PP No. 31 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Damri
+      url: https://peraturan.bpk.go.id/Details/71388/pp-no-31-tahun-1984
+      note: null
+    Mencabut:
+    - id: pp_233_1961
+      citation: PP No. 233 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Perusahaan Negara Angkutan Motor Damri
+      url: https://peraturan.bpk.go.id/Details/76755/pp-no-233-tahun-1961
+      note: null
+uji_materi: null

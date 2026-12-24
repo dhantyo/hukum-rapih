@@ -1,0 +1,55 @@
+id: pp_47_1981
+akn: /akn/id/act/pp/1981/47
+type: pp
+number: '47'
+year: 1981
+title: Peraturan Pemerintah Nomor 47 Tahun 1981 tentang Pembentukan Kota Administratif
+  Tarakan
+tentang: Pembentukan Kota Administratif Tarakan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66436/pp-no-47-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56769/PP%20NO%2047%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1981_1981-12-12
+  kind: asli
+  source: official
+  date: '1981-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_47_1981_1981-12-12.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ca32133c7a735ffd86dabf47cf4cf828763deffd34c685549e58982a461af13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1981-12-12'
+tanggal_berlaku: '1981-12-12'
+lembaran_negara: 'LN. 1981/ No. 67 , LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66436
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56769/PP%20NO%2047%20TH%201981.pdf
+    bpk_file_id: 56769
+    filename: PP NO 47 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_47_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ca32133c7a735ffd86dabf47cf4cf828763deffd34c685549e58982a461af13
+    bytes: 74463
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

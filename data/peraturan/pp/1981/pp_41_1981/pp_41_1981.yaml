@@ -1,0 +1,61 @@
+id: pp_41_1981
+akn: /akn/id/act/pp/1981/41
+type: pp
+number: '41'
+year: 1981
+title: Peraturan Pemerintah Nomor 41 Tahun 1981 tentang Pembentukan Kota Administratif
+  Dili
+tentang: Pembentukan Kota Administratif Dili
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-11-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66423/pp-no-41-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56756/PP%20NO%2041%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1981_1981-11-19
+  kind: asli
+  source: official
+  date: '1981-11-19'
+  date_basis: tanggal_penetapan
+  text: pp_41_1981_1981-11-19.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3d38deb29f5eb38f400e4926a448d4fefba9e6ada4836fa3a312f810e68535ba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1981-11-19'
+tanggal_berlaku: '1981-11-19'
+lembaran_negara: 'LN. 1981/ No. 58, LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66423
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56756/PP%20NO%2041%20TH%201981.pdf
+    bpk_file_id: 56756
+    filename: PP NO 41 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_41_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3d38deb29f5eb38f400e4926a448d4fefba9e6ada4836fa3a312f810e68535ba
+    bytes: 77137
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: ''
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

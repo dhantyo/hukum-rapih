@@ -1,0 +1,55 @@
+id: pp_48_1981
+akn: /akn/id/act/pp/1981/48
+type: pp
+number: '48'
+year: 1981
+title: Peraturan Pemerintah Nomor 48 Tahun 1981 tentang Pembentukan Kota Administratif
+  Bekasi
+tentang: Pembentukan Kota Administratif Bekasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66437/pp-no-48-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56770/PP%20NO%2048%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_1981_1981-12-12
+  kind: asli
+  source: official
+  date: '1981-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_48_1981_1981-12-12.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06a941c7362626d436622ecc9bbad4431c1ac9789343886a44076164f5412e36
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1981-12-12'
+tanggal_berlaku: '1981-12-12'
+lembaran_negara: 'LN. 1981/ No. 68 , LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66437
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56770/PP%20NO%2048%20TH%201981.pdf
+    bpk_file_id: 56770
+    filename: PP NO 48 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_48_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06a941c7362626d436622ecc9bbad4431c1ac9789343886a44076164f5412e36
+    bytes: 77354
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

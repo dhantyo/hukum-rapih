@@ -1,0 +1,64 @@
+id: pp_17_1982
+akn: /akn/id/act/pp/1982/17
+type: pp
+number: '17'
+year: 1982
+title: Peraturan Pemerintah Nomor 17 Tahun 1982 tentang Pembentukan Kota Administratif
+  Kisaran
+tentang: Pembentukan Kota Administratif Kisaran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-06-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65024/pp-no-17-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55319/PP%20NO%2017%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1982_1982-06-09
+  kind: asli
+  source: official
+  date: '1982-06-09'
+  date_basis: tanggal_penetapan
+  text: pp_17_1982_1982-06-09.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e32bdaa8f409afac64275ea0958f503aaf916a53c3e8e55c4bd2fcd456020578
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1982-06-09'
+tanggal_berlaku: '1982-06-09'
+lembaran_negara: 'LN. 1982/No 26, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55319/PP%20NO%2017%20TH%201982.pdf
+    bpk_file_id: 55319
+    filename: PP NO 17 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_17_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e32bdaa8f409afac64275ea0958f503aaf916a53c3e8e55c4bd2fcd456020578
+    bytes: 32451
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_2003
+      citation: PP No. 33 Tahun 2003
+      tentang: Penghapusan Kota Administratif Kisaran, Kota Administratif Rantau Prapat,
+        Kota Administratif Batu Raja, Kota Administratif Cilacap, Kota Administratif
+        Purwokerto, Kota Administratif Klaten, Kota Administratif Jember, dan Kota
+        Administratif Watampone
+      url: https://peraturan.bpk.go.id/Details/52313/pp-no-33-tahun-2003
+      note: null
+uji_materi: null

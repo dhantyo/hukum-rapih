@@ -1,0 +1,68 @@
+id: pp_23_1982
+akn: /akn/id/act/pp/1982/23
+type: pp
+number: '23'
+year: 1982
+title: Peraturan Pemerintah Nomor 23 Tahun 1982 tentang Irigasi
+tentang: Irigasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65185/pp-no-23-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55482/PP%20NO%2023%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1982_1982-08-12
+  kind: asli
+  source: official
+  date: '1982-08-12'
+  date_basis: tanggal_penetapan
+  text: pp_23_1982_1982-08-12.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63f0696cb10851187dcfa547adf8cf4734d7ea47e6d1bf9cab88a8f5d957159c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1982-08-12'
+tanggal_berlaku: '1982-08-12'
+lembaran_negara: 'LN. 1982/ No. 38 , TLN No. 3226, LL Setkab : 17 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - OTONOMI DAERAH DAN
+  PEMERINTAH DAERAH
+bpk:
+  id: 65185
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55482/PP%20NO%2023%20TH%201982.pdf
+    bpk_file_id: 55482
+    filename: PP NO 23 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_23_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63f0696cb10851187dcfa547adf8cf4734d7ea47e6d1bf9cab88a8f5d957159c
+    bytes: 89335
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_77_2001
+      citation: PP No. 77 Tahun 2001
+      tentang: Irigasi
+      url: https://peraturan.bpk.go.id/Details/53090/pp-no-77-tahun-2001
+      note: null
+    Mencabut:
+    - id: null
+      citation: BAB III Algemeen Waterreglement 1936 (Staatsblad Tahun 1936 Nomor
+        489) dan Algemeen Water Beheersverordening (Staatsblad Tahun 1937 Nomor 559)
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

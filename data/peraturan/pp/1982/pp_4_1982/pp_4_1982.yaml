@@ -1,0 +1,56 @@
+id: pp_4_1982
+akn: /akn/id/act/pp/1982/4
+type: pp
+number: '4'
+year: 1982
+title: Peraturan Pemerintah Nomor 4 Tahun 1982 tentang Pemberian Uang Duka Wafat Bagi
+  Keluarga Penerima Pensiun
+tentang: Pemberian Uang Duka Wafat Bagi Keluarga Penerima Pensiun
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-02-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64976/pp-no-4-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55272/PP%20NO%204%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1982_1982-02-11
+  kind: asli
+  source: official
+  date: '1982-02-11'
+  date_basis: tanggal_penetapan
+  text: pp_4_1982_1982-02-11.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c78f5dcb32286fbdfdd9acae8a7a90630257a35e9283f0d5a3216dd2e8673144
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1982-02-11'
+tanggal_berlaku: '1982-02-11'
+lembaran_negara: 'LN. 1982/No 8, LL Setkab : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64976
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55272/PP%20NO%204%20TH%201982.pdf
+    bpk_file_id: 55272
+    filename: PP NO 4 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_4_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c78f5dcb32286fbdfdd9acae8a7a90630257a35e9283f0d5a3216dd2e8673144
+    bytes: 29175
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

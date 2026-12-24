@@ -1,0 +1,56 @@
+id: pp_20_1982
+akn: /akn/id/act/pp/1982/20
+type: pp
+number: '20'
+year: 1982
+title: Peraturan Pemerintah Nomor 20 Tahun 1982 tentang Pemindahan Sisa Anggaran Pembangunan
+  Tahun Anggaran 1981/1982 Kepada Tahun Anggaran 1982/1983
+tentang: Pemindahan Sisa Anggaran Pembangunan Tahun Anggaran 1981/1982 Kepada Tahun
+  Anggaran 1982/1983
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65029/pp-no-20-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55324/PP%20NO%2020%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1982_1982-06-30
+  kind: asli
+  source: official
+  date: '1982-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_20_1982_1982-06-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1d0cba6d46867c47682e961bfb14d35dd205cbb81944656f0d6892e64a6e3c60
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1982-06-30'
+tanggal_berlaku: '1982-04-01'
+lembaran_negara: 'LN. 1982/ No. 350 , TLN No. 3224, LL Setkab : 2 HLM'
+subjek: APBN
+bpk:
+  id: 65029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55324/PP%20NO%2020%20TH%201982.pdf
+    bpk_file_id: 55324
+    filename: PP NO 20 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_20_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1d0cba6d46867c47682e961bfb14d35dd205cbb81944656f0d6892e64a6e3c60
+    bytes: 28451
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

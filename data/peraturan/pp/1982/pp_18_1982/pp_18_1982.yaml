@@ -1,0 +1,55 @@
+id: pp_18_1982
+akn: /akn/id/act/pp/1982/18
+type: pp
+number: '18'
+year: 1982
+title: Peraturan Pemerintah Nomor 18 Tahun 1982 tentang Pembentukan Kota Administratif
+  Prabumulih
+tentang: Pembentukan Kota Administratif Prabumulih
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65026/pp-no-18-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55321/PP%20NO%2018%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1982_1982-06-22
+  kind: asli
+  source: official
+  date: '1982-06-22'
+  date_basis: tanggal_penetapan
+  text: pp_18_1982_1982-06-22.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d4fb3bb189355bed8c12729271baca28dd470eb0fbc8ecd2509795829e4c0f91
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '1982-06-22'
+tanggal_berlaku: '1982-06-22'
+lembaran_negara: 'LN. 1982/No 27, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65026
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55321/PP%20NO%2018%20TH%201982.pdf
+    bpk_file_id: 55321
+    filename: PP NO 18 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_18_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d4fb3bb189355bed8c12729271baca28dd470eb0fbc8ecd2509795829e4c0f91
+    bytes: 34116
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
