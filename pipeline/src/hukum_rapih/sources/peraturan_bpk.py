@@ -662,8 +662,6 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
     are all downloaded (no BPK, no Cloudflare): from the text store when it holds every file's
     text (decision 0033: nothing is downloaded), else from the copies on archive.org, each
     download checked against the hash recorded at import."""
-    from ..textstore import stored_pdf
-
     for path in sorted((data_dir / "peraturan").glob("*/*/*/*.yaml")):
         rec = load_record(path)
         if only and rec["id"] not in only:
@@ -671,7 +669,7 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
         wanted = files_to_read(rec.get("bpk") or {})
         if not wanted or not files_done(rec) or text_current(rec):
             continue
-        stored = [stored_pdf(f.get("sha256")) or stored_pdf(f.get("archived_sha256")) for f in wanted]
+        stored = [_stored(f) for f in wanted]
         if all(stored):
             note = "from the text store, " + retext(stored[0], rec, path.parent, stored[1:])
         elif all(f.get("archive_url") for f in wanted):
@@ -687,6 +685,15 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
             continue
         save_record(path, rec)
         yield f"ok   {rec['id']}: reparsed, {note}"
+
+
+def _stored(f: dict) -> StoredPdf | None:
+    """The BPK file ``f`` of a record as the text store holds it, by whichever bytes it read."""
+    from ..textstore import stored_original, stored_pdf
+    from .dharmasastra import copied_from
+
+    return (stored_pdf(f.get("sha256")) or stored_pdf(f.get("archived_sha256"))
+            or stored_original(copied_from(f)))
 
 
 def download_archived(wanted: list[dict], folder: Path) -> list[Path]:

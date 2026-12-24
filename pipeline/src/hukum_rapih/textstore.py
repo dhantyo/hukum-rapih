@@ -218,6 +218,13 @@ def _repaired(root: Path) -> dict[str, str]:
     return {s.bpk_sha256: s.sha256 for s, _ in _current_texts(root) if s.original == "missing"}
 
 
+@functools.cache
+def _originals(root: Path) -> dict[str, str]:
+    """archive.org URL of a repaired copy -> the sha256 of BPK's own file, read in its place
+    (``original: mirror``)."""
+    return {s.archive_url: s.sha256 for s, _ in _current_texts(root) if s.original == "mirror" and s.archive_url}
+
+
 class StoredPdf(NamedTuple):
     """A PDF known only by its sha256, whose current text the store holds (``stored_pdf``): the
     parser reads its pages from the store, so it is converted without its bytes."""
@@ -241,6 +248,17 @@ def stored_pdf(sha256: str | None) -> StoredPdf | None:
         return StoredPdf(sha256)
     copy = _repaired(root).get(sha256)
     return StoredPdf(copy) if copy else None
+
+
+def stored_original(copy_url: str | None) -> StoredPdf | None:
+    """BPK's own file, when the store holds its text and a record holds the bytes of the
+    archive's repaired copy at ``copy_url``: the same document in other bytes (2026-12-24:
+    PP 28/1949, one of 336 laws the reparse skipped)."""
+    root = store_dir()
+    if not copy_url or not root or not root.is_dir():
+        return None
+    own = _originals(root).get(copy_url)
+    return StoredPdf(own) if own else None
 
 
 def sha256_of(pdf: Path | StoredPdf) -> str:

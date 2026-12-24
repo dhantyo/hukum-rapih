@@ -10,6 +10,7 @@ from __future__ import annotations
 import functools
 import hashlib
 import io
+import re
 import sys
 import tarfile
 from typing import NamedTuple
@@ -105,3 +106,9 @@ def fetch(f: dict) -> tuple[bytes, str] | None:
     if hashlib.sha256(r.content).hexdigest() != copy.sha256:
         return None
     return r.content, f"bytes from {copy.archive_url} ({REPO}), sha256 checked"
+
+
+def copied_from(f: dict) -> str | None:
+    """The archive.org URL in the note ``fetch`` left on a record's file (``fetched_from``)."""
+    note = re.fullmatch(rf"bytes from (\S+) \({re.escape(REPO)}\), sha256 checked", f.get("fetched_from") or "")
+    return note[1] if note else None

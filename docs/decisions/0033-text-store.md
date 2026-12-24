@@ -19,7 +19,9 @@ Date: 2026-12-10 · Decided by: the operator; change by Claude
   Hugging Face mirror when it holds it with that hash (`original: mirror`), since our records
   hold BPK's bytes and the parser looks texts up by sha256; otherwise the repaired copy is read
   (`original: missing`). `reparse-bpk` takes that copy's text for BPK's file (`stored_pdf`),
-  and its version records the copy's hash.
+  and its version records the copy's hash. The other way round, a record imported from the
+  repaired copy (`fetched_from` names its archive.org URL) takes the stored text of BPK's own
+  file (`stored_original`; 2026-12-24).
 - The `.txt` holds every printed line of every page, one per line, each page closed by a line
   holding only a form feed (pdftotext's page break). Header and footer rows that `edges.py`
   finds on scanned pages stay in the text; the `.yaml` lists them, so `textstore.lines_of` gives the
