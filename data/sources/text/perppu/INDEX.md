@@ -1,11 +1,11 @@
 # PERPPU: stored texts
 
-170 of 170 files read: ✅ 169 · 🟡 0 · 🔴 0 · 🗺️ 0 · ⛔ 1.
+170 of 170 files read: ✅ 170 · 🟡 0 · 🔴 0 · 🗺️ 0 · ⛔ 0.
 Written by `text-store.yml` (decision 0033).
 
-## To read again (1)
+## To read again (0)
 
-- ⛔ [perppu_1_1968](1968/perppu_1_1968.yaml) · not read: RuntimeError: pymupdf.FileDataError: Failed to open file '/tmp/tmphs6nh2dl/perppu_1_1968.pdf' as type pdf.
+None.
 
 ## 2022 (2)
 
@@ -121,7 +121,7 @@ Written by `text-store.yml` (decision 0033).
 
 ## 1968 (1)
 
-- ⛔ [perppu_1_1968](1968/perppu_1_1968.yaml) · not read
+- ✅ [perppu_1_1968](1968/perppu_1_1968.txt) · 13 pages · 99.1%
 
 ## 1965 (2)
 
