@@ -1,0 +1,61 @@
+id: pp_47_2014
+akn: /akn/id/act/pp/2014/47
+type: pp
+number: '47'
+year: 2014
+title: Peraturan Pemerintah Nomor 47 Tahun 2014 tentang Pengendalian Dan Penanggulangan
+  Penyakit Hewan
+tentang: Pengendalian Dan Penanggulangan Penyakit Hewan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5486/pp-no-47-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30425/PP%20Nomor%2047%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2014_2014-06-12
+  kind: asli
+  source: official
+  date: '2014-06-12'
+  date_basis: tanggal_penetapan
+  text: pp_47_2014_2014-06-12.txt
+  pasal_count: 92
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79cd06bd9a6b8295bb84c932fb7fa8024c9965530b2accd6cd60e986e2f55155
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-12'
+tanggal_berlaku: '2015-06-12'
+lembaran_negara: 'LN. 2014 No. 130, TLN No. 5543, LL SETNEG : 43 HLM'
+subjek: KESEHATAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5486
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30425/PP%20Nomor%2047%20Tahun%202014.pdf
+    bpk_file_id: 30425
+    filename: PP Nomor 47 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_47_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79cd06bd9a6b8295bb84c932fb7fa8024c9965530b2accd6cd60e986e2f55155
+    bytes: 413280
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_15_1977
+      citation: PP No. 15 Tahun 1977
+      tentang: Penolakan, Pencegahan, Pemberantasan, Dan Pengobatan Penyakit Hewan
+      url: https://peraturan.bpk.go.id/Details/67344/pp-no-15-tahun-1977
+      note: null
+uji_materi: null

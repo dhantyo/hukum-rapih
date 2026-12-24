@@ -1,0 +1,55 @@
+id: pp_25_2014
+akn: /akn/id/act/pp/2014/25
+type: pp
+number: '25'
+year: 2014
+title: Peraturan Pemerintah Nomor 25 Tahun 2014 tentang Pemberian Fasilitas Dan Insentif
+  Usaha Hortikultura
+tentang: Pemberian Fasilitas Dan Insentif Usaha Hortikultura
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5462/pp-no-25-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30113/PP%20Nomor%2025%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_25_2014_2014-04-21.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 866c2134a9ee52b36b5ae033086b7b6c9b4c239eccf154cfaf09a5ba3ff58602
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-04-21'
+tanggal_berlaku: '2014-04-21'
+lembaran_negara: 'LN. 2014 No. 83 TLN No. 5532, LL SETNEG : 24 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5462
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30113/PP%20Nomor%2025%20Tahun%202014.pdf
+    bpk_file_id: 30113
+    filename: PP Nomor 25 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_25_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 866c2134a9ee52b36b5ae033086b7b6c9b4c239eccf154cfaf09a5ba3ff58602
+    bytes: 334399
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_24_2014
+akn: /akn/id/act/pp/2014/24
+type: pp
+number: '24'
+year: 2014
+title: Peraturan Pemerintah Nomor 24 Tahun 2014 tentang Pelaksanaan Undang-undang
+  Nomor 43 Tahun 2007 tentang Perpustakaan
+tentang: Pelaksanaan Undang-undang Nomor 43 Tahun 2007 tentang Perpustakaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-04-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5461/pp-no-24-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30112/PP%20Nomor%2024%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2014_2015-04-14
+  kind: asli
+  source: official
+  date: '2015-04-14'
+  date_basis: tanggal_penetapan
+  text: pp_24_2014_2015-04-14.txt
+  pasal_count: 89
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5711e5195cd0988ae5347d3a8fffd3fc3cdcea5f50ae0f628d4c678a8a8ba879
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-04-14'
+tanggal_berlaku: '2014-04-14'
+lembaran_negara: 'LN. 2014 No. 76 TLN No. 5531, LL SETNEG : 44 HLM'
+subjek: ARSIP
+bpk:
+  id: 5461
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30112/PP%20Nomor%2024%20Tahun%202014.pdf
+    bpk_file_id: 30112
+    filename: PP Nomor 24 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_24_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5711e5195cd0988ae5347d3a8fffd3fc3cdcea5f50ae0f628d4c678a8a8ba879
+    bytes: 390188
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2015-04-14'
+uji_materi: null

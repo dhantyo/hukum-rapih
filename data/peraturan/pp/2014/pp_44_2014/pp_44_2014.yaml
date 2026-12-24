@@ -1,0 +1,70 @@
+id: pp_44_2014
+akn: /akn/id/act/pp/2014/44
+type: pp
+number: '44'
+year: 2014
+title: Peraturan Pemerintah Nomor 44 Tahun 2014 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Lingkungan Hidup
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Lingkungan Hidup
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5483/pp-no-44-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30411/PP%20Nomor%2044%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2014_2014-05-30
+  kind: asli
+  source: official
+  date: '2014-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_44_2014_2014-05-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 863f35a97ebf703652524666f7b34dc9f6335e679c3bcacacf8a1a8751d0abd9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-03'
+tanggal_berlaku: '2014-06-03'
+lembaran_negara: 'LN. 2014 No. 124, TLN No. 5540,LL SETNEG : 6 HLM'
+subjek: LINGKUNGAN HIDUP - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5483
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30411/PP%20Nomor%2044%20Tahun%202014.pdf
+    bpk_file_id: 30411
+    filename: PP Nomor 44 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_44_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 863f35a97ebf703652524666f7b34dc9f6335e679c3bcacacf8a1a8751d0abd9
+    bytes: 403540
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_2024
+      citation: PP No. 36 Tahun 2024
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Lingkungan Hidup dan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/302948/pp-no-36-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_52_2008
+      citation: PP No. 52 Tahun 2008
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Negara Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/4867/pp-no-52-tahun-2008
+      note: null
+uji_materi: null

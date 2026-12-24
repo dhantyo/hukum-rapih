@@ -1,0 +1,60 @@
+id: pp_18_2014
+akn: /akn/id/act/pp/2014/18
+type: pp
+number: '18'
+year: 2014
+title: Peraturan Pemerintah Nomor 18 Tahun 2014 tentang Lembaga Sensor Film
+tentang: Lembaga Sensor Film
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-03-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5455/pp-no-18-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30035/PP%20Nomor%2018%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2014_2014-03-11
+  kind: asli
+  source: official
+  date: '2014-03-11'
+  date_basis: tanggal_penetapan
+  text: pp_18_2014_2014-03-11.txt
+  pasal_count: 49
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72c09d1f9949272e4e08f92775a8085b634bb5d14f9ce80a6e286c723b6c6fde
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-03-11'
+tanggal_berlaku: '2014-03-11'
+lembaran_negara: 'LN. 2014 No.48, TLN No. 5515, LL SETNEG : 27 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 5455
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30035/PP%20Nomor%2018%20Tahun%202014.pdf
+    bpk_file_id: 30035
+    filename: PP Nomor 18 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_18_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72c09d1f9949272e4e08f92775a8085b634bb5d14f9ce80a6e286c723b6c6fde
+    bytes: 302637
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_7_1994
+      citation: PP No. 7 Tahun 1994
+      tentang: Lembaga Sensor Film
+      url: https://peraturan.bpk.go.id/Details/57181/pp-no-7-tahun-1994
+      note: null
+uji_materi: null

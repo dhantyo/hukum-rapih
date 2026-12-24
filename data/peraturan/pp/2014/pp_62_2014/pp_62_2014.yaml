@@ -1,0 +1,55 @@
+id: pp_62_2014
+akn: /akn/id/act/pp/2014/62
+type: pp
+number: '62'
+year: 2014
+title: Peraturan Pemerintah Nomor 62 Tahun 2014 tentang Penyelenggaraan Pendidikan
+  Pelatihan Dan Penyuluhan Perikanan
+tentang: Penyelenggaraan Pendidikan Pelatihan Dan Penyuluhan Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5503/pp-no-62-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/32216/PP%20Nomor%2062%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2014_2014-07-23
+  kind: asli
+  source: official
+  date: '2014-07-23'
+  date_basis: tanggal_penetapan
+  text: pp_62_2014_2014-07-23.txt
+  pasal_count: 72
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dacccdf08238a92f9745b6b10a7adc8ce3103969f14bcfd4cf79e33f7ddb4d45
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-07-23'
+tanggal_berlaku: '2014-07-23'
+lembaran_negara: 'LN. 2014 No. 174, TLN No. 5564, LL SETNEG : 35 HLM'
+subjek: PENDIDIKAN - PERIKANAN DAN KELAUTAN
+bpk:
+  id: 5503
+  files:
+  - url: https://peraturan.bpk.go.id/Download/32216/PP%20Nomor%2062%20Tahun%202014.pdf
+    bpk_file_id: 32216
+    filename: PP Nomor 62 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_62_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dacccdf08238a92f9745b6b10a7adc8ce3103969f14bcfd4cf79e33f7ddb4d45
+    bytes: 310530
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

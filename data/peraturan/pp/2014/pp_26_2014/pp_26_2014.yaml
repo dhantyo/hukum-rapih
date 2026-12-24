@@ -1,0 +1,63 @@
+id: pp_26_2014
+akn: /akn/id/act/pp/2014/26
+type: pp
+number: '26'
+year: 2014
+title: Peraturan Pemerintah Nomor 26 Tahun 2014 tentang Penetapan PT Indonesia Asahan
+  Aluminium Sebagai Perusahaan Perseroan Persero PT Indonesia Asahan Aluminium
+tentang: Penetapan PT Indonesia Asahan Aluminium Sebagai Perusahaan Perseroan Persero
+  PT Indonesia Asahan Aluminium
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5463/pp-no-26-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30115/PP%20Nomor%2026%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: pp_26_2014_2014-04-21.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa98ca2a7f6bc8ca6f44985361b7e4a7e808e92f0da668befeb5671c88d59a32
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-04-21'
+tanggal_berlaku: '2013-12-19'
+lembaran_negara: 'LN. 2015 No.84, LL SETNEG : 4 HLM'
+subjek: BUMN
+bpk:
+  id: 5463
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30115/PP%20Nomor%2026%20Tahun%202014.pdf
+    bpk_file_id: 30115
+    filename: PP Nomor 26 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_26_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa98ca2a7f6bc8ca6f44985361b7e4a7e808e92f0da668befeb5671c88d59a32
+    bytes: 112766
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_46_2022
+      citation: PP No. 46 Tahun 2022
+      tentang: Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan
+        Perseroan (Persero) di Bidang Pertambangan
+      url: https://peraturan.bpk.go.id/Details/232704/pp-no-46-tahun-2022
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_28_2014
+akn: /akn/id/act/pp/2014/28
+type: pp
+number: '28'
+year: 2014
+title: Peraturan Pemerintah Nomor 28 Tahun 2014 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 67 Tahun 2008 Tentang Pendirian Perusahaan Penerbit Surat Berharga Syariah
+  Negara Indonesia I
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 67 Tahun 2008 Tentang Pendirian
+  Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia I
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-05-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5465/pp-no-28-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30117/PP%20Nomor%2028%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2014_2014-05-09
+  kind: asli
+  source: official
+  date: '2014-05-09'
+  date_basis: tanggal_penetapan
+  text: pp_28_2014_2014-05-09.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03c704a377e9ffdb960a14a3b810feeaee42185a9398ddeb9bf9fe2f8ca3cde0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-05-09'
+tanggal_berlaku: '2014-05-09'
+lembaran_negara: 'LN. 2014 No. 96, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5465
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30117/PP%20Nomor%2028%20Tahun%202014.pdf
+    bpk_file_id: 30117
+    filename: PP Nomor 28 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_28_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03c704a377e9ffdb960a14a3b810feeaee42185a9398ddeb9bf9fe2f8ca3cde0
+    bytes: 232288
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_67_2008
+      citation: PP No. 67 Tahun 2008
+      tentang: Pendirian Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia
+      url: https://peraturan.bpk.go.id/Details/4884/pp-no-67-tahun-2008
+      note: null
+uji_materi: null

@@ -1,0 +1,86 @@
+id: pp_45_2014
+akn: /akn/id/act/pp/2014/45
+type: pp
+number: '45'
+year: 2014
+title: Peraturan Pemerintah Nomor 45 Tahun 2014 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Hukum Dan Hak Asasi
+  Manusia
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Hukum Dan Hak Asasi Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5484/pp-no-45-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30414/PP%20Nomor%2045%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2014_2014-05-30
+  kind: asli
+  source: official
+  date: '2014-05-30'
+  date_basis: tanggal_penetapan
+  text: pp_45_2014_2014-05-30.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e5f69f4201ff29f1b1c9b844979b47c5543abbaf5872221c51472b3f544685e7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-03'
+tanggal_berlaku: '2014-07-02'
+lembaran_negara: 'LN. 2014 No. 125, TLN No. 5541, LL SETNEG : 8 HLM'
+subjek: HAK ASASI MANUSIA - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5484
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30414/PP%20Nomor%2045%20Tahun%202014.pdf
+    bpk_file_id: 30414
+    filename: PP Nomor 45 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_45_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5f69f4201ff29f1b1c9b844979b47c5543abbaf5872221c51472b3f544685e7
+    bytes: 190827
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2019
+      citation: PP No. 28 Tahun 2019
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Hukum dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/106025/pp-no-28-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: pp_45_2016
+      citation: PP No. 45 Tahun 2016
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 45 Tahun 2014 Tentang
+        Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+        Kementerian Hukum Dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/5766/pp-no-45-tahun-2016
+      note: null
+    - id: pp_10_2015
+      citation: PP No. 10 Tahun 2015
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 45 Tahun 2014 Tentang Jenis
+        Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian
+        Hukum Dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/5571/pp-no-10-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_38_2009
+      citation: PP No. 38 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Departemen Hukum Dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/4958/pp-no-38-tahun-2009
+      note: null
+uji_materi: null

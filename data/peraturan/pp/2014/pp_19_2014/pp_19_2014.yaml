@@ -1,0 +1,73 @@
+id: pp_19_2014
+akn: /akn/id/act/pp/2014/19
+type: pp
+number: '19'
+year: 2014
+title: Peraturan Pemerintah Nomor 19 Tahun 2014 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 4 Tahun 2012 Tentang Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak
+  Yang Berlaku Pada Badan Meteorologi Klimatologi Dan Geofisika
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 4 Tahun 2012 Tentang Jenis Dan
+  Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Meteorologi
+  Klimatologi Dan Geofisika
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5456/pp-no-19-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30040/PP%20Nomor%2019%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2014_2014-03-19
+  kind: asli
+  source: official
+  date: '2014-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_19_2014_2014-03-19.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c14075eae1381e5e60645d42469b343f863a21019e98c25440c1b62a4b13055f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-03-19'
+tanggal_berlaku: '2014-03-19'
+lembaran_negara: 'LN. 2014 No. 56, TLN No. 5516, LL SETNEG : 5 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 5456
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30040/PP%20Nomor%2019%20Tahun%202014.pdf
+    bpk_file_id: 30040
+    filename: PP Nomor 19 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_19_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c14075eae1381e5e60645d42469b343f863a21019e98c25440c1b62a4b13055f
+    bytes: 175734
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2018
+      citation: PP No. 47 Tahun 2018
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Meteorologi, Klimatologi, dan Geofisika
+      url: https://peraturan.bpk.go.id/Details/94829/pp-no-47-tahun-2018
+      note: null
+    Mengubah:
+    - id: pp_4_2012
+      citation: PP No. 4 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Meteorologi Klimatologi Dan Geofisika
+      url: https://peraturan.bpk.go.id/Details/5216/pp-no-4-tahun-2012
+      note: null
+uji_materi: null

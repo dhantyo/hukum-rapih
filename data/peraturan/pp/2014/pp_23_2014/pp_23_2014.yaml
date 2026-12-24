@@ -1,0 +1,62 @@
+id: pp_23_2014
+akn: /akn/id/act/pp/2014/23
+type: pp
+number: '23'
+year: 2014
+title: Peraturan Pemerintah Nomor 23 Tahun 2014 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 14 Tahun 2012 Tentang Kegiatan Usaha Penyediaan Tenaga Listrik
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 2012 Tentang Kegiatan
+  Usaha Penyediaan Tenaga Listrik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5460/pp-no-23-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30110/PP%20Nomor%2023%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2014_2014-04-14
+  kind: asli
+  source: official
+  date: '2014-04-14'
+  date_basis: tanggal_penetapan
+  text: pp_23_2014_2014-04-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ee021ed25aba1aece8113f0fe82d3a514bd21905a3a525399f8eb798ae923b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-04-14'
+tanggal_berlaku: '2014-04-14'
+lembaran_negara: 'LN. 2014 No. 75 TLN No. 5530, LL SETNEG : 5 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 5460
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30110/PP%20Nomor%2023%20Tahun%202014.pdf
+    bpk_file_id: 30110
+    filename: PP Nomor 23 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_23_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ee021ed25aba1aece8113f0fe82d3a514bd21905a3a525399f8eb798ae923b3
+    bytes: 112815
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_2012
+      citation: PP No. 14 Tahun 2012
+      tentang: Kegiatan Usaha Penyediaan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/5226/pp-no-14-tahun-2012
+      note: null
+uji_materi: null

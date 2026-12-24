@@ -1,0 +1,60 @@
+id: pp_66_2014
+akn: /akn/id/act/pp/2014/66
+type: pp
+number: '66'
+year: 2014
+title: Peraturan Pemerintah Nomor 66 Tahun 2014 tentang Kesehatan Lingkungan
+tentang: Kesehatan Lingkungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-08-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5507/pp-no-66-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/32220/PP%20Nomor%2066%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2014_2014-08-06
+  kind: asli
+  source: official
+  date: '2014-08-06'
+  date_basis: tanggal_penetapan
+  text: pp_66_2014_2014-08-06.txt
+  pasal_count: 65
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4344a5408a277724d1b261586c021c9eec4c59fa617226134f14975da234c0dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-08-06'
+tanggal_berlaku: '2014-08-06'
+lembaran_negara: 'LN. 2014 No. 184, TLN No. 5570, LL SETNEG : 36 HLM'
+subjek: KESEHATAN - LINGKUNGAN HIDUP
+bpk:
+  id: 5507
+  files:
+  - url: https://peraturan.bpk.go.id/Download/32220/PP%20Nomor%2066%20Tahun%202014.pdf
+    bpk_file_id: 32220
+    filename: PP Nomor 66 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_66_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4344a5408a277724d1b261586c021c9eec4c59fa617226134f14975da234c0dc
+    bytes: 492100
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

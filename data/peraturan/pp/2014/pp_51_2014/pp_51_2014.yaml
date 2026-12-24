@@ -1,0 +1,62 @@
+id: pp_51_2014
+akn: /akn/id/act/pp/2014/51
+type: pp
+number: '51'
+year: 2014
+title: Peraturan Pemerintah Nomor 51 Tahun 2014 tentang Kawasan Ekonomi Khusus Tanjung
+  Apiapi
+tentang: Kawasan Ekonomi Khusus Tanjung Apiapi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5490/pp-no-51-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30584/PP%20Nomor%2051%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2014_2014-06-30
+  kind: asli
+  source: official
+  date: '2014-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_51_2014_2014-06-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da60a3297a90dfc7c5e65a639ad6c87030dbf86ee119993abc433c7e3f5feaed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-07-01'
+tanggal_berlaku: '2014-07-01'
+lembaran_negara: 'LN. 2014 No. 145, TLN No. 5539, LL SETNEG : 4 HLM'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 5490
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30584/PP%20Nomor%2051%20Tahun%202014.pdf
+    bpk_file_id: 30584
+    filename: PP Nomor 51 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_51_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da60a3297a90dfc7c5e65a639ad6c87030dbf86ee119993abc433c7e3f5feaed
+    bytes: 357893
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2022
+      citation: PP No. 2 Tahun 2022
+      tentang: Pencabutan Peraturan Pemerintah Nomor 51 Tahun 2014 Tentang Kawasan
+        Ekonomi Khusus Tanjung Api-Api
+      url: https://peraturan.bpk.go.id/Details/195874/pp-no-2-tahun-2022
+      note: null
+uji_materi: null

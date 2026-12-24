@@ -1,0 +1,54 @@
+id: pp_31_2014
+akn: /akn/id/act/pp/2014/31
+type: pp
+number: '31'
+year: 2014
+title: Peraturan Pemerintah Nomor 31 Tahun 2014 tentang Kawasan Ekonomi Khusus Palu
+tentang: Kawasan Ekonomi Khusus Palu
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-05-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5469/pp-no-31-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30183/PP%20Nomor%2031%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2014_2014-05-16
+  kind: asli
+  source: official
+  date: '2014-05-16'
+  date_basis: tanggal_penetapan
+  text: pp_31_2014_2014-05-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 86441f9d153f8a5e9bc768c809ef444ee445dcf5e3f4602f8d914977b689afad
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-05-20'
+tanggal_berlaku: '2014-05-20'
+lembaran_negara: 'LN. 2014 No. 105, TLN No. 5536, LL SETNEG : 4 HLM'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 5469
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30183/PP%20Nomor%2031%20Tahun%202014.pdf
+    bpk_file_id: 30183
+    filename: PP Nomor 31 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_31_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 86441f9d153f8a5e9bc768c809ef444ee445dcf5e3f4602f8d914977b689afad
+    bytes: 493310
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
