@@ -1,0 +1,57 @@
+id: pp_8_1980
+akn: /akn/id/act/pp/1980/8
+type: pp
+number: '8'
+year: 1980
+title: Peraturan Pemerintah Nomor 8 Tahun 1980 tentang Pensiun Bagi Bekas Ketua Dan
+  Bekas Wakil Ketua Majelis Permusyawaratan Rakyat Sementara Serta Jandanya
+tentang: Pensiun Bagi Bekas Ketua Dan Bekas Wakil Ketua Majelis Permusyawaratan Rakyat
+  Sementara Serta Jandanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66540/pp-no-8-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56873/PP%20NO%208%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1980_1980-03-13
+  kind: asli
+  source: official
+  date: '1980-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_8_1980_1980-03-13.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 014814612a913fcc41a1eeb0fb4bbae5f934753fb143e6e70866463eadd8621f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1980-03-13'
+tanggal_berlaku: '1980-04-01'
+lembaran_negara: 'LN. 1980/ LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PARTAI POLITIK DAN PEMILU - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 66540
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56873/PP%20NO%208%20TH%201980.pdf
+    bpk_file_id: 56873
+    filename: PP NO 8 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_8_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 014814612a913fcc41a1eeb0fb4bbae5f934753fb143e6e70866463eadd8621f
+    bytes: 57165
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

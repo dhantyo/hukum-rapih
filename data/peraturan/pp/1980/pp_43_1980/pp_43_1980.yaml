@@ -1,0 +1,61 @@
+id: pp_43_1980
+akn: /akn/id/act/pp/1980/43
+type: pp
+number: '43'
+year: 1980
+title: Peraturan Pemerintah Nomor 43 Tahun 1980 tentang Pedoman Pemberian Gelar Doktor
+  Kehormatan (Doctor Honoris Causa)
+tentang: Pedoman Pemberian Gelar Doktor Kehormatan (Doctor Honoris Causa)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66646/pp-no-43-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56976/PP%20NO%2043%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1980_1980-12-26
+  kind: asli
+  source: official
+  date: '1980-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_43_1980_1980-12-26.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81a807d52fb424d68058d733dc44e45f901dca009e0053f019f527d31c08f890
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1980-12-26'
+tanggal_berlaku: '1980-12-26'
+lembaran_negara: 'LN. 1980/ LL Setkab : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 66646
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56976/PP%20NO%2043%20TH%201980.pdf
+    bpk_file_id: 56976
+    filename: PP NO 43 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_43_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81a807d52fb424d68058d733dc44e45f901dca009e0053f019f527d31c08f890
+    bytes: 58040
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1990
+      citation: PP No. 30 Tahun 1990
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+      note: null
+uji_materi: null

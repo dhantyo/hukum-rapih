@@ -1,0 +1,67 @@
+id: pp_7_1980
+akn: /akn/id/act/pp/1980/7
+type: pp
+number: '7'
+year: 1980
+title: Peraturan Pemerintah Nomor 7 Tahun 1980 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Taman Wisata Candi Borobudur
+  Dan Prambanan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Taman Wisata Candi Borobudur Dan Prambanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66535/pp-no-7-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56868/PP%20NO%207%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1980_1980-03-03
+  kind: asli
+  source: official
+  date: '1980-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_7_1980_1980-03-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f3afc16146bf69cb3e07534356e5d466b0ba9fcc4b571d0561d692a1eff57f5
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.996
+tanggal_pengundangan: '1980-03-03'
+tanggal_berlaku: '1980-03-03'
+lembaran_negara: 'LN. 1980/ LL Setkab : 3 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA,
+  PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66535
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56868/PP%20NO%207%20TH%201980.pdf
+    bpk_file_id: 56868
+    filename: PP NO 7 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_7_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f3afc16146bf69cb3e07534356e5d466b0ba9fcc4b571d0561d692a1eff57f5
+    bytes: 54737
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_104_2021
+      citation: PP No. 104 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Aviasi Pariwisata Indonesia
+      url: https://peraturan.bpk.go.id/Details/180085/pp-no-104-tahun-2021
+      note: null
+uji_materi: null

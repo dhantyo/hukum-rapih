@@ -1,0 +1,58 @@
+id: pp_2_1980
+akn: /akn/id/act/pp/1980/2
+type: pp
+number: '2'
+year: 1980
+title: Peraturan Pemerintah Nomor 2 Tahun 1980 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perseroan Terbatas "Unelec Indonesia
+  PT" ("Unindo PT")
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perseroan Terbatas "Unelec Indonesia PT" ("Unindo PT")
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66524/pp-no-2-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56857/PP%20NO%202%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1980_1980-01-16
+  kind: asli
+  source: official
+  date: '1980-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_2_1980_1980-01-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c20007dae0ea66425988874daa4d98b37dd57ef4a3d9fbf95e87a6634c54e54f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1980-01-16'
+tanggal_berlaku: '1980-01-16'
+lembaran_negara: 'LN. 1980/ LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66524
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56857/PP%20NO%202%20TH%201980.pdf
+    bpk_file_id: 56857
+    filename: PP NO 2 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_2_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c20007dae0ea66425988874daa4d98b37dd57ef4a3d9fbf95e87a6634c54e54f
+    bytes: 53595
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

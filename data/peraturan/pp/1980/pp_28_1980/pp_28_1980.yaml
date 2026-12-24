@@ -1,0 +1,56 @@
+id: pp_28_1980
+akn: /akn/id/act/pp/1980/28
+type: pp
+number: '28'
+year: 1980
+title: Peraturan Pemerintah Nomor 28 Tahun 1980 tentang Pemberian Tambahan Kelonggaran
+  Perpajakan Kepada PT. Indonesia Asahan Aluminium ( PT.Inalum )
+tentang: Pemberian Tambahan Kelonggaran Perpajakan Kepada PT. Indonesia Asahan Aluminium
+  ( PT.Inalum )
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-08-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66623/pp-no-28-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56953/PP%20NO%2028%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1980_1980-08-25
+  kind: asli
+  source: official
+  date: '1980-08-25'
+  date_basis: tanggal_penetapan
+  text: pp_28_1980_1980-08-25.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2c28575af6863823ba2cb87e655de29f6ef2809feba24824b6bfa4fb3a2d5cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '1980-08-25'
+tanggal_berlaku: '1980-08-25'
+lembaran_negara: 'LN. 1980/ No. 48, , LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERPAJAKAN
+bpk:
+  id: 66623
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56953/PP%20NO%2028%20TH%201980.pdf
+    bpk_file_id: 56953
+    filename: PP NO 28 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_28_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2c28575af6863823ba2cb87e655de29f6ef2809feba24824b6bfa4fb3a2d5cf
+    bytes: 54488
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

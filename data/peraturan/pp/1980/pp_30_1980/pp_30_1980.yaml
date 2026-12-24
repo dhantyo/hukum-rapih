@@ -1,0 +1,75 @@
+id: pp_30_1980
+akn: /akn/id/act/pp/1980/30
+type: pp
+number: '30'
+year: 1980
+title: Peraturan Pemerintah Nomor 30 Tahun 1980 tentang Peraturan Disiplin Pegawai
+  Negeri Sipil
+tentang: Peraturan Disiplin Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66626/pp-no-30-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56956/PP%20NO%2030%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1980_1980-08-30
+  kind: asli
+  source: official
+  date: '1980-08-30'
+  date_basis: tanggal_penetapan
+  text: pp_30_1980_1980-08-30.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 216aec1947e551a196f7293112252555aae92912bfee80880bd3496f7a9dca6a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1980-08-30'
+tanggal_berlaku: '1980-08-30'
+lembaran_negara: 'LN. 1980/ No. 50 , TLN No. 3176, LL Setkab : 11 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66626
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56956/PP%20NO%2030%20TH%201980.pdf
+    bpk_file_id: 56956
+    filename: PP NO 30 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_30_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 216aec1947e551a196f7293112252555aae92912bfee80880bd3496f7a9dca6a
+    bytes: 105299
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_53_2010
+      citation: PP No. 53 Tahun 2010
+      tentang: Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5074/pp-no-53-tahun-2010
+      note: null
+    Diubah sebagian dengan:
+    - id: pp_26_1991
+      citation: PP No. 26 Tahun 1991
+      tentang: Tata Cara Pemberhentian Dengan Hormat, Pemberhentian Tidak Dengan Hormat,
+        Dan Pemberhentian Sementara Serta Hak-Hak Hakim Agung Dan Hakim Yang Dikenakan
+        Pemberhentian
+      url: https://peraturan.bpk.go.id/Details/58164/pp-no-26-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_11_1952
+      citation: PP No. 11 Tahun 1952
+      tentang: Hukuman Jabatan
+      url: https://peraturan.bpk.go.id/Details/77524/pp-no-11-tahun-1952
+      note: null
+uji_materi: null

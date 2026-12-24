@@ -1,0 +1,54 @@
+id: pp_29_1980
+akn: /akn/id/act/pp/1980/29
+type: pp
+number: '29'
+year: 1980
+title: Peraturan Pemerintah Nomor 29 Tahun 1980 tentang Pelaksanaan Pengumpulan Sumbangan
+tentang: Pelaksanaan Pengumpulan Sumbangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66625/pp-no-29-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56955/PP%20NO%2029%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1980_1980-08-28
+  kind: asli
+  source: official
+  date: '1980-08-28'
+  date_basis: tanggal_penetapan
+  text: pp_29_1980_1980-08-28.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 063b24261e5fb51357ba850f5ac429a1021147f194d4f8a17b37d1c212d8099f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1980-08-28'
+tanggal_berlaku: '1980-08-28'
+lembaran_negara: 'LN. 1980/ LL Setkab : 7 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 66625
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56955/PP%20NO%2029%20TH%201980.pdf
+    bpk_file_id: 56955
+    filename: PP NO 29 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_29_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 063b24261e5fb51357ba850f5ac429a1021147f194d4f8a17b37d1c212d8099f
+    bytes: 87036
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

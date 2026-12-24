@@ -1,0 +1,65 @@
+id: pp_42_1980
+akn: /akn/id/act/pp/1980/42
+type: pp
+number: '42'
+year: 1980
+title: Peraturan Pemerintah Nomor 42 Tahun 1980 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Tambang Batubara Bukit
+  Asam.
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Tambang Batubara Bukit Asam.
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66644/pp-no-42-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56974/PP%20NO%2042%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1980_1980-12-15
+  kind: asli
+  source: official
+  date: '1980-12-15'
+  date_basis: tanggal_penetapan
+  text: pp_42_1980_1980-12-15.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f83462fe90f80c7960b308657a53ba8a3c59b63c90ea66efd6bf909c8b2092e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1980-12-15'
+tanggal_berlaku: '1980-12-15'
+lembaran_negara: 'LN. 1980/ No. 68, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66644
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56974/PP%20NO%2042%20TH%201980.pdf
+    bpk_file_id: 56974
+    filename: PP NO 42 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_42_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f83462fe90f80c7960b308657a53ba8a3c59b63c90ea66efd6bf909c8b2092e6
+    bytes: 54169
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2017
+      citation: PP No. 47 Tahun 2017
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Indonesia Asahan Aluminium
+      url: https://peraturan.bpk.go.id/Details/64703/pp-no-47-tahun-2017
+      note: null
+uji_materi: null

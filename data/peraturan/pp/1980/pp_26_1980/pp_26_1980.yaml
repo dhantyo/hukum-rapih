@@ -1,0 +1,64 @@
+id: pp_26_1980
+akn: /akn/id/act/pp/1980/26
+type: pp
+number: '26'
+year: 1980
+title: Peraturan Pemerintah Nomor 26 Tahun 1980 tentang Pemisahan Dan Pengalihan Kekayaan
+  Negara Pada Pelabuhan Udara Ngurah Rai, Denpasar Untuk Dijadikan Tambahan Penyertaan
+  Modal Negara Dalam Perusahaan Umum Angkasa Pura
+tentang: Pemisahan Dan Pengalihan Kekayaan Negara Pada Pelabuhan Udara Ngurah Rai,
+  Denpasar Untuk Dijadikan Tambahan Penyertaan Modal Negara Dalam Perusahaan Umum
+  Angkasa Pura
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66602/pp-no-26-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56932/PP%20NO%2026%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1980_1980-07-17
+  kind: asli
+  source: official
+  date: '1980-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_26_1980_1980-07-17.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6c2f34379b86442e849c4a5bf5922c57fd72ccfe17c41055731426e4ec1c8d12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9927
+tanggal_pengundangan: '1980-07-17'
+tanggal_berlaku: '1980-07-17'
+lembaran_negara: 'LN. 1980/ No. 41 , LL Setkab : 2 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 66602
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56932/PP%20NO%2026%20TH%201980.pdf
+    bpk_file_id: 56932
+    filename: PP NO 26 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_26_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6c2f34379b86442e849c4a5bf5922c57fd72ccfe17c41055731426e4ec1c8d12
+    bytes: 49833
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_1985
+      citation: PP No. 3 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Angkasa Pura
+      url: https://peraturan.bpk.go.id/Details/64427/pp-no-3-tahun-1985
+      note: null
+uji_materi: null

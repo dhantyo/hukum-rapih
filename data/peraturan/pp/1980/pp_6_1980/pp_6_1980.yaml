@@ -1,0 +1,66 @@
+id: pp_6_1980
+akn: /akn/id/act/pp/1980/6
+type: pp
+number: '6'
+year: 1980
+title: Peraturan Pemerintah Nomor 6 Tahun 1980 tentang Organisasi Biro Pusat Statistik
+tentang: Organisasi Biro Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-02-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66539/pp-no-6-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56872/PP%20NO%206%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1980_1980-02-20
+  kind: asli
+  source: official
+  date: '1980-02-20'
+  date_basis: tanggal_penetapan
+  text: pp_6_1980_1980-02-20.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 060c71b1594b8fe2d13328d0bb470c3204ad71c800b4fd7c8713f36d5c14e82b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1980-02-20'
+tanggal_berlaku: '1980-02-20'
+lembaran_negara: 'LN. 1980/ LL Setkab : 6 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 66539
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56872/PP%20NO%206%20TH%201980.pdf
+    bpk_file_id: 56872
+    filename: PP NO 6 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_6_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 060c71b1594b8fe2d13328d0bb470c3204ad71c800b4fd7c8713f36d5c14e82b
+    bytes: 83454
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1992
+      citation: PP No. 2 Tahun 1992
+      tentang: Organisasi Biro Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/57653/pp-no-2-tahun-1992
+      note: null
+    Mencabut:
+    - id: pp_16_1968
+      citation: PP No. 16 Tahun 1968
+      tentang: Status Dan Organisasi Biro Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/70469/pp-no-16-tahun-1968
+      note: null
+uji_materi: null

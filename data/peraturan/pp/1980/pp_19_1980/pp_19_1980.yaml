@@ -1,0 +1,57 @@
+id: pp_19_1980
+akn: /akn/id/act/pp/1980/19
+type: pp
+number: '19'
+year: 1980
+title: Peraturan Pemerintah Nomor 19 Tahun 1980 tentang Pemindahan Ibukota Kabupaten
+  Daerah Tingkat II Asahan Dari Wilayah Kootamdya Daerah Tingkat II Tanjung Balai
+  Ke Kota Kisaran
+tentang: Pemindahan Ibukota Kabupaten Daerah Tingkat II Asahan Dari Wilayah Kootamdya
+  Daerah Tingkat II Tanjung Balai Ke Kota Kisaran
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66582/pp-no-19-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56912/PP%20NO%2019%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1980_1980-04-30
+  kind: asli
+  source: official
+  date: '1980-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_1980_1980-04-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 836e370d433dd9522fa9d6f7aa53aadd20b20de3e54d1d0c1ebcc84ac1ee5684
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '1980-04-30'
+tanggal_berlaku: '1980-04-30'
+lembaran_negara: 'LN. 1980/ No. 28 , TLN No. 3166, LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - TERITORIAL INDONESIA
+bpk:
+  id: 66582
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56912/PP%20NO%2019%20TH%201980.pdf
+    bpk_file_id: 56912
+    filename: PP NO 19 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_19_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 836e370d433dd9522fa9d6f7aa53aadd20b20de3e54d1d0c1ebcc84ac1ee5684
+    bytes: 60886
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

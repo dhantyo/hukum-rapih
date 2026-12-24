@@ -1,0 +1,55 @@
+id: pp_31_1980
+akn: /akn/id/act/pp/1980/31
+type: pp
+number: '31'
+year: 1980
+title: Peraturan Pemerintah Nomor 31 Tahun 1980 tentang Penanggulangan Gelandangan
+  Dan Pengemis
+tentang: Penanggulangan Gelandangan Dan Pengemis
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66630/pp-no-31-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56960/PP%20NO%2031%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1980_1980-09-10
+  kind: asli
+  source: official
+  date: '1980-09-10'
+  date_basis: tanggal_penetapan
+  text: pp_31_1980_1980-09-10.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7a682e817b57869fa0793ab0a81050ff2a86465055b147249fa9f5a19d1c510
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1980-09-10'
+tanggal_berlaku: '1980-09-10'
+lembaran_negara: 'LN. 1980/ No. 51 , TLN No. 3177, LL Setkab : 7 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 66630
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56960/PP%20NO%2031%20TH%201980.pdf
+    bpk_file_id: 56960
+    filename: PP NO 31 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_31_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7a682e817b57869fa0793ab0a81050ff2a86465055b147249fa9f5a19d1c510
+    bytes: 79696
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

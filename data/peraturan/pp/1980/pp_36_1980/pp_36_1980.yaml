@@ -1,0 +1,63 @@
+id: pp_36_1980
+akn: /akn/id/act/pp/1980/36
+type: pp
+number: '36'
+year: 1980
+title: Peraturan Pemerintah Nomor 36 Tahun 1980 tentang Usaha Kesejahteraan Sosial
+  Bagi Penderita Cacat
+tentang: Usaha Kesejahteraan Sosial Bagi Penderita Cacat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-10-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66638/pp-no-36-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56968/PP%20NO%2036%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1980_1980-10-29
+  kind: asli
+  source: official
+  date: '1980-10-29'
+  date_basis: tanggal_penetapan
+  text: pp_36_1980_1980-10-29.txt
+  pasal_count: 29
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1cf4f6bbebf8f756903a5d6c547c5597032c747ba0d78f9a52eb1d3d6be80c30
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 26
+    word_coverage: 0.999
+tanggal_pengundangan: '1980-10-29'
+tanggal_berlaku: '1980-10-29'
+lembaran_negara: 'LN. 1980/ No. 59 , TLN No. 3179, LL Setkab : 8 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 66638
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56968/PP%20NO%2036%20TH%201980.pdf
+    bpk_file_id: 56968
+    filename: PP NO 36 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_36_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1cf4f6bbebf8f756903a5d6c547c5597032c747ba0d78f9a52eb1d3d6be80c30
+    bytes: 81800
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_43_1998
+      citation: PP No. 43 Tahun 1998
+      tentang: Upaya Peningkatan Kesejahteraan Sosial Penyandang Cacat
+      url: https://peraturan.bpk.go.id/Details/55074/pp-no-43-tahun-1998
+      note: null
+uji_materi: null

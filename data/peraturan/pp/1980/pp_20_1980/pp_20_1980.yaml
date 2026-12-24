@@ -1,0 +1,68 @@
+id: pp_20_1980
+akn: /akn/id/act/pp/1980/20
+type: pp
+number: '20'
+year: 1980
+title: Peraturan Pemerintah Nomor 20 Tahun 1980 tentang Perubahan Dan Tambahan Atas
+  Peraturan Pemerintah Nomor 21 Tahun 1967 Tentang Radio Amaratisme Di Indonesia
+tentang: Perubahan Dan Tambahan Atas Peraturan Pemerintah Nomor 21 Tahun 1967 Tentang
+  Radio Amaratisme Di Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66584/pp-no-20-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56914/PP%20NO%2020%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1980_1980-06-23
+  kind: asli
+  source: official
+  date: '1980-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_20_1980_1980-06-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ede31870c3df0820ee335be4b067e09cea4eb9e8fbba3de88b0af3469331219
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '1980-06-23'
+tanggal_berlaku: '1980-06-23'
+lembaran_negara: 'LN. 1980/ No. 30 , LL Setkab : 3 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 66584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56914/PP%20NO%2020%20TH%201980.pdf
+    bpk_file_id: 56914
+    filename: PP NO 20 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_20_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ede31870c3df0820ee335be4b067e09cea4eb9e8fbba3de88b0af3469331219
+    bytes: 53412
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_52_2000
+      citation: PP No. 52 Tahun 2000
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/53323/pp-no-52-tahun-2000
+      note: null
+    Mengubah:
+    - id: pp_21_1967
+      citation: PP No. 21 Tahun 1967
+      tentang: Radio Amatirisme Di Indonesia
+      url: https://peraturan.bpk.go.id/Details/70801/pp-no-21-tahun-1967
+      note: null
+uji_materi: null

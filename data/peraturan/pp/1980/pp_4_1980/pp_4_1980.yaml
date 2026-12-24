@@ -1,0 +1,69 @@
+id: pp_4_1980
+akn: /akn/id/act/pp/1980/4
+type: pp
+number: '4'
+year: 1980
+title: Peraturan Pemerintah Nomor 4 Tahun 1980 tentang Pengalihan Bentuk Perusahaan
+  Umum Dok Dan Galangan Kapal Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum Dok Dan Galangan Kapal Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66528/pp-no-4-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56861/PP%20NO%204%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1980_1980-01-28
+  kind: asli
+  source: official
+  date: '1980-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_4_1980_1980-01-28.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3fefd21786d2187c5a30b83c9b2eb90a15c379bf89335e1712c29705ba25013
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1980-01-28'
+tanggal_berlaku: '1980-01-28'
+lembaran_negara: 'LN. 1980/ LL Setkab : 3 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66528
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56861/PP%20NO%204%20TH%201980.pdf
+    bpk_file_id: 56861
+    filename: PP NO 4 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_4_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a3fefd21786d2187c5a30b83c9b2eb90a15c379bf89335e1712c29705ba25013
+    bytes: 54393
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_2022
+      citation: PP No. 5 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT LEN Industri
+      url: https://peraturan.bpk.go.id/Details/195875/pp-no-5-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_14_1978
+      citation: PP No. 14 Tahun 1978
+      tentang: Perusahaan Umum Dak Dan Galangan Kapal
+      url: https://peraturan.bpk.go.id/Details/66923/pp-no-14-tahun-1978
+      note: null
+uji_materi: null

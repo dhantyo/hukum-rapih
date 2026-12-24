@@ -1,0 +1,60 @@
+id: pp_36_1979
+akn: /akn/id/act/pp/1979/36
+type: pp
+number: '36'
+year: 1979
+title: Peraturan Pemerintah Nomor 36 Tahun 1979 tentang Pengusahaan Kelistrikan
+tentang: Pengusahaan Kelistrikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66841/pp-no-36-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57172/PP%20NO%2036%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1979_1979-12-17
+  kind: asli
+  source: official
+  date: '1979-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_36_1979_1979-12-17.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5a85dcd719e7b54c587af8b0ca9ba24f431b9b1a76d174c75a59c242426e9d43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1979-12-17'
+tanggal_berlaku: '1979-12-17'
+lembaran_negara: 'LN. 1979/ No. 58 , TLN No. 3154, LL Setkab : 7 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 66841
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57172/PP%20NO%2036%20TH%201979.pdf
+    bpk_file_id: 57172
+    filename: PP NO 36 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_36_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5a85dcd719e7b54c587af8b0ca9ba24f431b9b1a76d174c75a59c242426e9d43
+    bytes: 43481
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_1989
+      citation: PP No. 10 Tahun 1989
+      tentang: Penyediaan Dan Pemanfaatan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/63623/pp-no-10-tahun-1989
+      note: null
+uji_materi: null
