@@ -1,0 +1,66 @@
+id: pp_39_1964
+akn: /akn/id/act/pp/1964/39
+type: pp
+number: '39'
+year: 1964
+title: Peraturan Pemerintah Nomor 39 Tahun 1964 tentang Pencabutan Peraturan Pemerintah
+  No. 23 Tahun 1962 Tentang Penyerahan Tugas dan Wewenang Serta Penyerahan Perusahaan
+  Tertentu Departemen Perindustrian Rakyat Kepada Daerah Tingkat I (Lembaran-Negara
+  Tahun 1962 No. 74)
+tentang: Pencabutan Peraturan Pemerintah No. 23 Tahun 1962 Tentang Penyerahan Tugas
+  dan Wewenang Serta Penyerahan Perusahaan Tertentu Departemen Perindustrian Rakyat
+  Kepada Daerah Tingkat I (Lembaran-Negara Tahun 1962 No. 74)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72062/pp-no-39-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62516/pp%20no%20039%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1964_1964-10-31
+  kind: asli
+  source: official
+  date: '1964-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_39_1964_1964-10-31.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9b38309771b496b812e3f86815eac500a56357f51b0fac8a67ae3e53cd709df8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-10-31'
+tanggal_berlaku: '1964-10-31'
+lembaran_negara: 'LN. 1964/No. 105, LL BPHN : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62516/pp%20no%20039%20tahun%201964.pdf
+    bpk_file_id: 62516
+    filename: pp no 039 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_39_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b38309771b496b812e3f86815eac500a56357f51b0fac8a67ae3e53cd709df8
+    bytes: 66312
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_1962
+      citation: PP No. 23 Tahun 1962
+      tentang: Penyerahan Tugas dan Wewenang Serta Penyerahan Perusahaan Tertentu
+        Departemen Perindustrian Rakyat Kepada Daerah Tingkat I
+      url: https://peraturan.bpk.go.id/Details/72476/pp-no-23-tahun-1962
+      note: null
+uji_materi: null

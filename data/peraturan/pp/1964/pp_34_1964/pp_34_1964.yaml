@@ -1,0 +1,72 @@
+id: pp_34_1964
+akn: /akn/id/act/pp/1964/34
+type: pp
+number: '34'
+year: 1964
+title: Peraturan Pemerintah Nomor 34 Tahun 1964 tentang Pemberian Tunjangan Jabatan
+  Kepada Pegawai Negeri yang Memangku Jabatan Tertentu
+tentang: Pemberian Tunjangan Jabatan Kepada Pegawai Negeri yang Memangku Jabatan Tertentu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72006/pp-no-34-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62460/pp%20no%20034%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1964_1964-09-08
+  kind: asli
+  source: official
+  date: '1964-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_34_1964_1964-09-08.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9c751aba65a297d70b0f55a484e824bf30f9a90ca374b54b740e9e59e68807d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-09-08'
+tanggal_berlaku: '1964-09-08'
+lembaran_negara: 'LN. 1964/No. 87, TLN. No. 2675, LL BPHN : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 72006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62460/pp%20no%20034%20tahun%201964.pdf
+    bpk_file_id: 62460
+    filename: pp no 034 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_34_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9c751aba65a297d70b0f55a484e824bf30f9a90ca374b54b740e9e59e68807d
+    bytes: 73633
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_12_1956
+      citation: PP No. 12 Tahun 1956
+      tentang: Pemberian Tunjangan Khusus Kepada Para Jaksa Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/76966/pp-no-12-tahun-1956
+      note: null
+    - id: pp_10_1956
+      citation: PP No. 10 Tahun 1956
+      tentang: Pemberian Tunjangan Jabatan kepada Para Hakim Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/76961/pp-no-10-tahun-1956
+      note: null
+    - id: pp_22_1951
+      citation: PP No. 22 Tahun 1951
+      tentang: Pemberian Tunjangan Jabatan
+      url: https://peraturan.bpk.go.id/Details/77434/pp-no-22-tahun-1951
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_17_1965
+akn: /akn/id/act/pp/1965/17
+type: pp
+number: '17'
+year: 1965
+title: Peraturan Pemerintah Nomor 17 Tahun 1965 tentang Ketentuan - Ketentuan Pelaksanaan
+  Dana Pertanggungan Wajib Kecelakaan Penumpang
+tentang: Ketentuan - Ketentuan Pelaksanaan Dana Pertanggungan Wajib Kecelakaan Penumpang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-04-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71305/pp-no-17-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/61778/pp%20no%20017%20tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1965_1965-04-10
+  kind: asli
+  source: official
+  date: '1965-04-10'
+  date_basis: tanggal_penetapan
+  text: pp_17_1965_1965-04-10.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68a4beedea43e16c0c8dc453070edf9cc6aa4df2738e9f468538f239a55e0d49
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1965-04-10'
+tanggal_berlaku: '1965-04-10'
+lembaran_negara: 'LN. 1965/ 28, LL BPHN: 12 HLM'
+subjek: ASURANSI - KESEHATAN - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 71305
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61778/pp%20no%20017%20tahun%201965.pdf
+    bpk_file_id: 61778
+    filename: pp no 017 tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1965/pp_17_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68a4beedea43e16c0c8dc453070edf9cc6aa4df2738e9f468538f239a55e0d49
+    bytes: 31439
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

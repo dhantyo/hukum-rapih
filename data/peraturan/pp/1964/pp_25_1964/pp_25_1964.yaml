@@ -1,0 +1,66 @@
+id: pp_25_1964
+akn: /akn/id/act/pp/1964/25
+type: pp
+number: '25'
+year: 1964
+title: Peraturan Pemerintah Nomor 25 Tahun 1964 tentang Penggolongan Bahan-Bahan Galian
+tentang: Penggolongan Bahan-Bahan Galian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1964-06-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71464/pp-no-25-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/61895/pp%20no%20025%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1964_1964-06-01
+  kind: asli
+  source: official
+  date: '1964-06-01'
+  date_basis: tanggal_penetapan
+  text: pp_25_1964_1964-06-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06e49671237ac860d86fe05fcfe9ece9f849ccb36f23a6c7d723a1a354a9db66
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1964-06-01'
+tanggal_berlaku: '1964-06-01'
+lembaran_negara: 'LN. 1964/ 57, TLN No 2656, LL SETKEB : 4 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - SUMBER DAYA ALAM
+bpk:
+  id: 71464
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61895/pp%20no%20025%20tahun%201964.pdf
+    bpk_file_id: 61895
+    filename: pp no 025 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_25_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06e49671237ac860d86fe05fcfe9ece9f849ccb36f23a6c7d723a1a354a9db66
+    bytes: 69804
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_1980
+      citation: PP No. 27 Tahun 1980
+      tentang: Penggolongan Bahan-Bahan Galian
+      url: https://peraturan.bpk.go.id/Details/66620/pp-no-27-tahun-1980
+      note: null
+    Mencabut:
+    - id: pp_39_1960
+      citation: PP No. 39 Tahun 1960
+      tentang: Penggolongan Bahan-Bahan Galian
+      url: https://peraturan.bpk.go.id/Details/74989/pp-no-39-tahun-1960
+      note: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: pp_24_1964
+akn: /akn/id/act/pp/1964/24
+type: pp
+number: '24'
+year: 1964
+title: Peraturan Pemerintah Nomor 24 Tahun 1964 tentang Perubahan dan Tambahan Peraturan
+  Pemerintah No. 39 Tahun 1963 Tentang Mengubah Peraturan Pemerintah No. 7 Tahun 1954
+  Tentang Mengubah Peraturan Pemerintah No. 26 Tahun 1951 Tentang Mengubah Peraturan
+  Film 1940 (Filmorderning 1940 Stbl. 1940 No. 539) (Lembaran Negara Tahun 1963 No.
+  64)
+tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 39 Tahun 1963 Tentang Mengubah
+  Peraturan Pemerintah No. 7 Tahun 1954 Tentang Mengubah Peraturan Pemerintah No.
+  26 Tahun 1951 Tentang Mengubah Peraturan Film 1940 (Filmorderning 1940 Stbl. 1940
+  No. 539) (Lembaran Negara Tahun 1963 No. 64)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71969/pp-no-24-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62421/pp%20no%20024%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1964_1964-05-26
+  kind: asli
+  source: official
+  date: '1964-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_24_1964_1964-05-26.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 56e61a8de7c35e19f8e5b418cbc05f7aca82c331d0f54c9bd1af16a394eb1ac3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-05-26'
+tanggal_berlaku: '1964-01-01'
+lembaran_negara: 'LN. 1964/No. 55, TLN. No. 2654, LL BPHN : 2 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 71969
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62421/pp%20no%20024%20tahun%201964.pdf
+    bpk_file_id: 62421
+    filename: pp no 024 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_24_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 56e61a8de7c35e19f8e5b418cbc05f7aca82c331d0f54c9bd1af16a394eb1ac3
+    bytes: 71771
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_39_1963
+      citation: PP No. 39 Tahun 1963
+      tentang: Mengubah Peraturan Pemerintah No. 7 Tahun 1954 Tentang Mengubah Peraturan
+        Pemerintah No. 26 Tahun 1951 (Lembaran Negara Tahun 1951 No. 38)
+      url: https://peraturan.bpk.go.id/Details/72286/pp-no-39-tahun-1963
+      note: null
+    - id: pp_7_1954
+      citation: PP No. 7 Tahun 1954
+      tentang: Mengubah Peraturan Pemerintah No. 26 Tahun 1951 (Lembaran-Negara No.
+        38 Tahun 1951) Tentang Mengubah Peraturan Film Tahun 1940 (Filmverordening
+        1940. Staatsblad 1940 No. 539)
+      url: https://peraturan.bpk.go.id/Details/77293/pp-no-7-tahun-1954
+      note: null
+uji_materi: null

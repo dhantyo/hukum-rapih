@@ -1,0 +1,56 @@
+id: pp_43_1964
+akn: /akn/id/act/pp/1964/43
+type: pp
+number: '43'
+year: 1964
+title: Peraturan Pemerintah Nomor 43 Tahun 1964 tentang Pensiun Pegawai Perusahaan
+  Negara/Janda Dan Tunjangan Anak Yatim Piatu
+tentang: Pensiun Pegawai Perusahaan Negara/Janda Dan Tunjangan Anak Yatim Piatu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72073/pp-no-43-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62541/pp%20no%20043%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1964_1964-12-17
+  kind: asli
+  source: official
+  date: '1964-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_43_1964_1964-12-17.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4d61b7acb26c521002cde7b7c5d6f97d79242df001ea530588653c804b568c76
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-12-17'
+tanggal_berlaku: '1962-07-01'
+lembaran_negara: 'LN. 1964/No. 130, TLN. No. 2716, LL BPHN : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 72073
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62541/pp%20no%20043%20tahun%201964.pdf
+    bpk_file_id: 62541
+    filename: pp no 043 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_43_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d61b7acb26c521002cde7b7c5d6f97d79242df001ea530588653c804b568c76
+    bytes: 79883
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

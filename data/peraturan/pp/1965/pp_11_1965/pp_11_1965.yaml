@@ -1,0 +1,56 @@
+id: pp_11_1965
+akn: /akn/id/act/pp/1965/11
+type: pp
+number: '11'
+year: 1965
+title: Peraturan Pemerintah Nomor 11 Tahun 1965 tentang Satya Lancana Yuda Tama Angkatan
+  laut Republik Indonesia
+tentang: Satya Lancana Yuda Tama Angkatan laut Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1965-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71295/pp-no-11-tahun-1965
+source_pdf_url: https://peraturan.bpk.go.id/Download/61772/pp%20no%20011%20tahun%201965.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1965_1965-02-06
+  kind: asli
+  source: official
+  date: '1965-02-06'
+  date_basis: tanggal_penetapan
+  text: pp_11_1965_1965-02-06.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e4949dce049ce4a9228302e7426a1359b0d34ec7af8196f4368e630d8cf7964
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1965-02-06'
+tanggal_berlaku: '1965-02-06'
+lembaran_negara: 'LN. 1965/ No 17, LL Bphn : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 71295
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61772/pp%20no%20011%20tahun%201965.pdf
+    bpk_file_id: 61772
+    filename: pp no 011 tahun 1965.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1965/pp_11_1965.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e4949dce049ce4a9228302e7426a1359b0d34ec7af8196f4368e630d8cf7964
+    bytes: 11232
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

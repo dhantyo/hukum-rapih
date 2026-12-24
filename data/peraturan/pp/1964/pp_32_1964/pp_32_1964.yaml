@@ -1,0 +1,64 @@
+id: pp_32_1964
+akn: /akn/id/act/pp/1964/32
+type: pp
+number: '32'
+year: 1964
+title: Peraturan Pemerintah Nomor 32 Tahun 1964 tentang Pemberian Tunjangan Pengabdian
+  Pegawai Negeri/Pejabat Negara
+tentang: Pemberian Tunjangan Pengabdian Pegawai Negeri/Pejabat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1964-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72003/pp-no-32-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62457/pp%20no%20032%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1964_1964-09-08
+  kind: asli
+  source: official
+  date: '1964-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_32_1964_1964-09-08.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aaa6d80ab657e4530831f5f1756a23fa3e80f1f214f51378b6a0cdbb88db7d22
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-09-08'
+tanggal_berlaku: '1964-07-01'
+lembaran_negara: 'LN. 1964/No. 85, TLN. No. 2673, LL BPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 72003
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62457/pp%20no%20032%20tahun%201964.pdf
+    bpk_file_id: 62457
+    filename: pp no 032 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_32_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aaa6d80ab657e4530831f5f1756a23fa3e80f1f214f51378b6a0cdbb88db7d22
+    bytes: 72076
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_1967
+      citation: PP No. 13 Tahun 1967
+      tentang: Pembatalan Dan Perubahan Beberapa Peraturan Tentang Pemberian Tunjangan,
+        Potongan Wajib Dan Tentang Penghargaan Pengalaman Bekerja Bagi Pegawai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/70790/pp-no-13-tahun-1967
+      note: null
+uji_materi: null

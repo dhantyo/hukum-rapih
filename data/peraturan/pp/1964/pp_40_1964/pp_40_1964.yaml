@@ -1,0 +1,55 @@
+id: pp_40_1964
+akn: /akn/id/act/pp/1964/40
+type: pp
+number: '40'
+year: 1964
+title: Peraturan Pemerintah Nomor 40 Tahun 1964 tentang Pendirian Perusahaan Negara
+  "Koja"
+tentang: Pendirian Perusahaan Negara "Koja"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-11-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72066/pp-no-40-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62534/pp%20no%20040%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1964_1964-11-04
+  kind: asli
+  source: official
+  date: '1964-11-04'
+  date_basis: tanggal_penetapan
+  text: pp_40_1964_1964-11-04.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e11291faf63cd6a1c405d6213cbe23458b489d523ca52de72ceb492369c81a26
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-11-04'
+tanggal_berlaku: '1964-02-01'
+lembaran_negara: 'LN. 1964/No. 110, LL BPHN : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72066
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62534/pp%20no%20040%20tahun%201964.pdf
+    bpk_file_id: 62534
+    filename: pp no 040 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_40_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e11291faf63cd6a1c405d6213cbe23458b489d523ca52de72ceb492369c81a26
+    bytes: 87634
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_44_1964
+akn: /akn/id/act/pp/1964/44
+type: pp
+number: '44'
+year: 1964
+title: Peraturan Pemerintah Nomor 44 Tahun 1964 tentang Pernyataan Berlakunya Peraturan
+  Pemerintah No. 10 Tahun 1964 Tentang Penetapan Persentasi dari Beberapa Penerimaan
+  Negara untuk Daerah dalam Tahun 1962 (Lembaran-Negara Tahun 1964 No. 21) untuk Tahun
+  1964
+tentang: Pernyataan Berlakunya Peraturan Pemerintah No. 10 Tahun 1964 Tentang Penetapan
+  Persentasi dari Beberapa Penerimaan Negara untuk Daerah dalam Tahun 1962 (Lembaran-Negara
+  Tahun 1964 No. 21) untuk Tahun 1964
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72078/pp-no-44-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62548/pp%20no%20044%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1964_1964-12-31
+  kind: asli
+  source: official
+  date: '1964-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_44_1964_1964-12-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d876d0de3b788a06f9b1af65214329dfb632b180428e8f7702d142d771940cbf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-12-31'
+tanggal_berlaku: '1964-01-01'
+lembaran_negara: 'LN. 1964/No. 139, LL BPHN : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERPAJAKAN
+bpk:
+  id: 72078
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62548/pp%20no%20044%20tahun%201964.pdf
+    bpk_file_id: 62548
+    filename: pp no 044 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_44_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d876d0de3b788a06f9b1af65214329dfb632b180428e8f7702d142d771940cbf
+    bytes: 50487
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

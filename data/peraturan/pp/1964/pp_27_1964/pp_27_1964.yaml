@@ -1,0 +1,63 @@
+id: pp_27_1964
+akn: /akn/id/act/pp/1964/27
+type: pp
+number: '27'
+year: 1964
+title: Peraturan Pemerintah Nomor 27 Tahun 1964 tentang Perubahan dan Tambahan Peraturan
+  Pemerintah No. 28 Tahun 1961 Tentang Pendirian Perusahaan Kehutanan Negara Kalimantan
+  Timur (Perhutani Kalimantan Timur)
+tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 28 Tahun 1961 Tentang Pendirian
+  Perusahaan Kehutanan Negara Kalimantan Timur (Perhutani Kalimantan Timur)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-08-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71974/pp-no-27-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62428/pp%20no%20027%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1964_1964-08-04
+  kind: asli
+  source: official
+  date: '1964-08-04'
+  date_basis: tanggal_penetapan
+  text: pp_27_1964_1964-08-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: df5a7e1e32329bacfd0633f318eeb100d613940811f4b3f398c50e2f0bd53aef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-08-04'
+tanggal_berlaku: '1964-08-04'
+lembaran_negara: 'LN. 1964/No. 70, LL BPHN : 2 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 71974
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62428/pp%20no%20027%20tahun%201964.pdf
+    bpk_file_id: 62428
+    filename: pp no 027 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_27_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: df5a7e1e32329bacfd0633f318eeb100d613940811f4b3f398c50e2f0bd53aef
+    bytes: 66255
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_28_1961
+      citation: PP No. 28 Tahun 1961
+      tentang: Perusahaan Kehutanan Negara Kalimantan Timur
+      url: https://peraturan.bpk.go.id/Details/72744/pp-no-28-tahun-1961
+      note: null
+uji_materi: null

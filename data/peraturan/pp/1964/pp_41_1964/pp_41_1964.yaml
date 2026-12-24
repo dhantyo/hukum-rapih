@@ -1,0 +1,63 @@
+id: pp_41_1964
+akn: /akn/id/act/pp/1964/41
+type: pp
+number: '41'
+year: 1964
+title: Peraturan Pemerintah Nomor 41 Tahun 1964 tentang Perubahan dan Tambahan Peraturan
+  Pemerintah No. 224 Tahun 1961 Tentang Pelaksanaan Pembagian Tanah dan Pemberian
+  Ganti Kerugian
+tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 224 Tahun 1961 Tentang Pelaksanaan
+  Pembagian Tanah dan Pemberian Ganti Kerugian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-11-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72068/pp-no-41-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/62536/pp%20no%20041%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1964_1964-11-23
+  kind: asli
+  source: official
+  date: '1964-11-23'
+  date_basis: tanggal_penetapan
+  text: pp_41_1964_1964-11-23.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6720df38d7fe68fa642dd1053438b2084a9892e90ea600edd82cb44243c99b63
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-11-23'
+tanggal_berlaku: '1964-11-23'
+lembaran_negara: 'LN. 1964/No. 112, TLN. 2702, LL BPHN : 3 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 72068
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62536/pp%20no%20041%20tahun%201964.pdf
+    bpk_file_id: 62536
+    filename: pp no 041 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_41_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6720df38d7fe68fa642dd1053438b2084a9892e90ea600edd82cb44243c99b63
+    bytes: 78432
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_224_1961
+      citation: PP No. 224 Tahun 1961
+      tentang: Pelaksanaan Pembagian Tanah Dan Pemberian Ganti Kerugian
+      url: https://peraturan.bpk.go.id/Details/76714/pp-no-224-tahun-1961
+      note: null
+uji_materi: null
