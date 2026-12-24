@@ -1,0 +1,56 @@
+id: pp_95_2013
+akn: /akn/id/act/pp/2013/95
+type: pp
+number: '95'
+year: 2013
+title: Peraturan Pemerintah Nomor 95 Tahun 2013 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Pada International Fund For Agricultural Development
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Pada International
+  Fund For Agricultural Development
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5431/pp-no-95-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33940/PP%20Nomor%2095%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_95_2013_2013-12-24
+  kind: asli
+  source: official
+  date: '2013-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_95_2013_2013-12-24.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dc7fae8dbe1d9cec62fc4686a56a5e156c89a44b320f0f265da9f231ca34dbf7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-24'
+tanggal_berlaku: '2013-12-24'
+lembaran_negara: 'LN. 2013 No.247, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5431
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33940/PP%20Nomor%2095%20Tahun%202013.pdf
+    bpk_file_id: 33940
+    filename: PP Nomor 95 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_95_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dc7fae8dbe1d9cec62fc4686a56a5e156c89a44b320f0f265da9f231ca34dbf7
+    bytes: 184194
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

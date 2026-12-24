@@ -1,0 +1,70 @@
+id: pp_13_2014
+akn: /akn/id/act/pp/2014/13
+type: pp
+number: '13'
+year: 2014
+title: Peraturan Pemerintah Nomor 13 Tahun 2014 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Riset Dan Teknologi
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Riset Dan Teknologi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5450/pp-no-13-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/30007/PP%20Nomor%2013%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_2014_2014-02-14
+  kind: asli
+  source: official
+  date: '2014-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_13_2014_2014-02-14.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b633bb7c35dfbc1251336c239c99a2b11beb9710365056633427e6f5dd309775
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-02-14'
+tanggal_berlaku: '2014-03-15'
+lembaran_negara: 'LN. 2014 No. 37, TLN No. 5507, LL SETNEG : 58 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5450
+  files:
+  - url: https://peraturan.bpk.go.id/Download/30007/PP%20Nomor%2013%20Tahun%202014.pdf
+    bpk_file_id: 30007
+    filename: PP Nomor 13 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_13_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b633bb7c35dfbc1251336c239c99a2b11beb9710365056633427e6f5dd309775
+    bytes: 391045
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2026
+      citation: PP No. 13 Tahun 2026
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/349363/pp-no-13-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_47_2009
+      citation: PP No. 47 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Negara Riset Dan Teknologi
+      url: https://peraturan.bpk.go.id/Details/4970/pp-no-47-tahun-2009
+      note: null
+uji_materi: null

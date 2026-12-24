@@ -1,0 +1,99 @@
+id: pp_1_2014
+akn: /akn/id/act/pp/2014/1
+type: pp
+number: '1'
+year: 2014
+title: Peraturan Pemerintah Nomor 1 Tahun 2014 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 23 Tahun 2010 Tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral
+  dan Batubara
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang Pelaksanaan
+  Kegiatan Usaha Pertambangan Mineral dan Batubara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5438/pp-no-1-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/244273/PP%20Nomor%2001%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2014_2014-01-11
+  kind: asli
+  source: official
+  date: '2014-01-11'
+  date_basis: tanggal_penetapan
+  text: pp_1_2014_2014-01-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7625cc9441853366a9298090eb20ee52a12d4f79459d5ab85e4ab686ace85b1d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2014-01-11'
+tanggal_berlaku: '2014-01-11'
+lembaran_negara: 'LN. 2014 No. 1, TLN No. 5489, LL SETNEG : 6 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 5438
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244273/PP%20Nomor%2001%20Tahun%202014.pdf
+    bpk_file_id: 244273
+    filename: PP Nomor 01 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_1_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7625cc9441853366a9298090eb20ee52a12d4f79459d5ab85e4ab686ace85b1d
+    bytes: 2089590
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_96_2021
+      citation: PP No. 96 Tahun 2021
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/177410/pp-no-96-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: pp_8_2018
+      citation: PP No. 8 Tahun 2018
+      tentang: Perubahan Kelima atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/72810/pp-no-8-tahun-2018
+      note: null
+    - id: pp_1_2017
+      citation: PP No. 1 Tahun 2017
+      tentang: Perubahan Keempat atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/51377/pp-no-1-tahun-2017
+      note: null
+    - id: pp_77_2014
+      citation: PP No. 77 Tahun 2014
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral Dan Batubara
+      url: https://peraturan.bpk.go.id/Details/5520/pp-no-77-tahun-2014
+      note: null
+    Mengubah:
+    - id: pp_24_2012
+      citation: PP No. 24 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 23 Tahun 2010 Tentang Pelaksanaan
+        Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/5236/pp-no-24-tahun-2012
+      note: null
+    - id: pp_23_2010
+      citation: PP No. 23 Tahun 2010
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batu Bara
+      url: https://peraturan.bpk.go.id/Details/5031/pp-no-23-tahun-2010
+      note: null
+uji_materi: null

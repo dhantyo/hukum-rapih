@@ -1,0 +1,57 @@
+id: pp_82_2013
+akn: /akn/id/act/pp/2013/82
+type: pp
+number: '82'
+year: 2013
+title: Peraturan Pemerintah Nomor 82 Tahun 2013 tentang Modal Awal Untuk Badan Penyelenggara
+  Jaminan Sosial Kesehatan
+tentang: Modal Awal Untuk Badan Penyelenggara Jaminan Sosial Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5417/pp-no-82-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33785/PP%20Nomor%2082%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_2013_2013-12-12
+  kind: asli
+  source: official
+  date: '2013-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_82_2013_2013-12-12.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9784ec5dd689c7414e5dbd61e40b47420e81b1f690cd770fab8dfc7b1581cf92
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-12'
+tanggal_berlaku: '2013-12-12'
+lembaran_negara: 'LN. 2013 No. 225, TLN No. 5470, LL SETNEG : 4 HLM'
+subjek: KESEHATAN - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN
+  / DEWAN / STAF KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 5417
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33785/PP%20Nomor%2082%20Tahun%202013.pdf
+    bpk_file_id: 33785
+    filename: PP Nomor 82 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_82_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9784ec5dd689c7414e5dbd61e40b47420e81b1f690cd770fab8dfc7b1581cf92
+    bytes: 158273
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_77_2013
+akn: /akn/id/act/pp/2013/77
+type: pp
+number: '77'
+year: 2013
+title: Peraturan Pemerintah Nomor 77 Tahun 2013 tentang Penurunan Tarif Pajak Penghasilan
+  Bagi Wajib Pajak Badan Dalam Negeri Yang Berbentuk Perseroan Terbuka
+tentang: Penurunan Tarif Pajak Penghasilan Bagi Wajib Pajak Badan Dalam Negeri Yang
+  Berbentuk Perseroan Terbuka
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-11-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5412/pp-no-77-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33761/PP%20Nomor%2077%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2013_2013-11-21
+  kind: asli
+  source: official
+  date: '2013-11-21'
+  date_basis: tanggal_penetapan
+  text: pp_77_2013_2013-11-21.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d153d2cddc660d396323cf6563f68e130ccd7328a9339d26572fc522cde94d14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-11-21'
+tanggal_berlaku: '2013-11-21'
+lembaran_negara: 'LN. 2013 No. 186, TLN No. 5465, LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 5412
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33761/PP%20Nomor%2077%20Tahun%202013.pdf
+    bpk_file_id: 33761
+    filename: PP Nomor 77 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_77_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d153d2cddc660d396323cf6563f68e130ccd7328a9339d26572fc522cde94d14
+    bytes: 153410
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2020
+      citation: PP No. 30 Tahun 2020
+      tentang: Penurunan Tarif Pajak Penghasilan bagi Wajib Pajak Badan Dalam Negeri
+        yang Berbentuk Perseroan Terbuka
+      url: https://peraturan.bpk.go.id/Details/139577/pp-no-30-tahun-2020
+      note: null
+    Diubah dengan:
+    - id: pp_56_2015
+      citation: PP No. 56 Tahun 2015
+      tentang: Perubahan Atas Peratuan Pemerintah Nomor 77 Tahun 2013 Tentang Penurunan
+        Tarif Pajak Penghasilan Bagi Wajib Pajak Badan Dalam Negeri Yang Berbentuk
+        Perseroan Terbuka
+      url: https://peraturan.bpk.go.id/Details/5629/pp-no-56-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_81_2007
+      citation: PP No. 81 Tahun 2007
+      tentang: Penurunan Tarif Pajak Penghasilan Bagi Wajib Pajak Badan Dalam Negeri
+        Yang Berbentuk Perseroan Terbuka
+      url: https://peraturan.bpk.go.id/Details/4809/pp-no-81-tahun-2007
+      note: null
+uji_materi: null

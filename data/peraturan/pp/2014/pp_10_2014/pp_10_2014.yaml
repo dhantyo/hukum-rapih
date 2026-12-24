@@ -1,0 +1,68 @@
+id: pp_10_2014
+akn: /akn/id/act/pp/2014/10
+type: pp
+number: '10'
+year: 2014
+title: Peraturan Pemerintah Nomor 10 Tahun 2014 tentang Persyaratan dan Tata Cara
+  Penetapan Lembaga Pelaksana Penjaminan Resi Gudang
+tentang: Persyaratan dan Tata Cara Penetapan Lembaga Pelaksana Penjaminan Resi Gudang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5447/pp-no-10-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/244274/PP%20Nomor%2010%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2014_2014-02-12
+  kind: asli
+  source: official
+  date: '2014-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_10_2014_2014-02-12.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9bf850a6b1ef7ad4ae6257aa5592714ef9545b21ca8665558b368a4d9dc12ca6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2014-02-12'
+tanggal_berlaku: '2014-02-12'
+lembaran_negara: 'LN. 2014 No. 32, TLN NO.5503, LL SETNEG : 4 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 5447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244274/PP%20Nomor%2010%20Tahun%202014.pdf
+    bpk_file_id: 244274
+    filename: PP Nomor 10 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_10_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bf850a6b1ef7ad4ae6257aa5592714ef9545b21ca8665558b368a4d9dc12ca6
+    bytes: 971190
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_29_2022
+      citation: PP No. 29 Tahun 2022
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 2014 tentang Persyaratan
+        dan Tata Cara Penetapan Lembaga Pelaksana Penjaminan Resi Gudang
+      url: https://peraturan.bpk.go.id/Details/224436/pp-no-29-tahun-2022
+      note: null
+uji_materi: null

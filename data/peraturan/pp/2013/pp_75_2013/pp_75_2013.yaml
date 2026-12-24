@@ -1,0 +1,63 @@
+id: pp_75_2013
+akn: /akn/id/act/pp/2013/75
+type: pp
+number: '75'
+year: 2013
+title: Peraturan Pemerintah Nomor 75 Tahun 2013 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Perpustakaan Nasional
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Perpustakaan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5410/pp-no-75-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33754/PP%20Nomor%2075%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_75_2013_2013-11-21
+  kind: asli
+  source: official
+  date: '2013-11-21'
+  date_basis: tanggal_penetapan
+  text: pp_75_2013_2013-11-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c048e207c0e69003d710424918b70d90c5883cd618ef93e1b53a3fcfbeef25e3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-11-21'
+tanggal_berlaku: '2013-11-21'
+lembaran_negara: 'LN. 2013 No. 184, TLN No. 5463, LL SETNEG : 4 HLM'
+subjek: ARSIP
+bpk:
+  id: 5410
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33754/PP%20Nomor%2075%20Tahun%202013.pdf
+    bpk_file_id: 33754
+    filename: PP Nomor 75 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_75_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c048e207c0e69003d710424918b70d90c5883cd618ef93e1b53a3fcfbeef25e3
+    bytes: 172086
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_2009
+      citation: PP No. 53 Tahun 2009
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Perpustakaan Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/4977/pp-no-53-tahun-2009
+      note: null
+uji_materi: null

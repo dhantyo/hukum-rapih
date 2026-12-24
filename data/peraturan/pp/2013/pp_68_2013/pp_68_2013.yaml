@@ -1,0 +1,66 @@
+id: pp_68_2013
+akn: /akn/id/act/pp/2013/68
+type: pp
+number: '68'
+year: 2013
+title: Peraturan Pemerintah Nomor 68 Tahun 2013 tentang Statuta Universitas Indonesia
+tentang: Statuta Universitas Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5403/pp-no-68-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33698/PP%20Nomor%2068%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_68_2013_2013-10-14
+  kind: asli
+  source: official
+  date: '2013-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_68_2013_2013-10-14.txt
+  pasal_count: 88
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bdf1e619cf8940551808f835118cb73943c0572b925da3d2d951f59275d1e2d3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-10-14'
+tanggal_berlaku: '2013-10-14'
+lembaran_negara: 'LN. 2013 No. 166, TLN No. 5455, LL SETNEG : 55 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5403
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33698/PP%20Nomor%2068%20Tahun%202013.pdf
+    bpk_file_id: 33698
+    filename: PP Nomor 68 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_68_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bdf1e619cf8940551808f835118cb73943c0572b925da3d2d951f59275d1e2d3
+    bytes: 602153
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_2021
+      citation: PP No. 75 Tahun 2021
+      tentang: Statuta Universitas Indonesia
+      url: https://peraturan.bpk.go.id/Details/354532/pp-no-75-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_152_2000
+      citation: PP No. 152 Tahun 2000
+      tentang: Penetapan Universitas Indonesia Sebagai Badan Hukum Milik Negara
+      url: https://peraturan.bpk.go.id/Details/54045/pp-no-152-tahun-2000
+      note: null
+uji_materi: null

@@ -17,6 +17,7 @@ relationships:
   amends: []
   amended_by:
   - uu_29_2009
+  - pp_3_2014
   - pp_19_2024
   - pp_37_2025
   revokes:
@@ -112,13 +113,32 @@ history:
       header: BAB IX dihapus.
       affects_wording: true
     complete: false
+  - id: uu_15_1997_2014-01-16
+    kind: gabungan
+    date: '2014-01-16'
+    date_basis: tanggal_berlaku
+    after:
+    - pp_3_2014
+    order: 2
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: pp_3_2014
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
+    complete: false
   - id: uu_15_1997_2024-04-25
     kind: gabungan
     date: '2024-04-25'
     date_basis: tanggal_berlaku
     after:
     - pp_19_2024
-    order: 2
+    order: 3
     counts:
       diubah: 0
       disisipkan: 0
@@ -137,7 +157,7 @@ history:
     date_basis: tanggal_berlaku
     after:
     - pp_37_2025
-    order: 3
+    order: 4
     counts:
       diubah: 15
       disisipkan: 4

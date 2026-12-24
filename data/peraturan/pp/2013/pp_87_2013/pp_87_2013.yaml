@@ -1,0 +1,68 @@
+id: pp_87_2013
+akn: /akn/id/act/pp/2013/87
+type: pp
+number: '87'
+year: 2013
+title: Peraturan Pemerintah Nomor 87 Tahun 2013 tentang Pengelolaan Aset Jaminan Sosial
+  Kesehatan
+tentang: Pengelolaan Aset Jaminan Sosial Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5423/pp-no-87-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33911/PP%20Nomor%2087%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2013_2013-12-24
+  kind: asli
+  source: official
+  date: '2013-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_87_2013_2013-12-24.txt
+  pasal_count: 49
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8a4decd69237aa4848d8e5e5f47341788b3c237691f3c8ee32e64551f6157915
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-24'
+tanggal_berlaku: '2014-01-01'
+lembaran_negara: 'LN. 2013 No. 239, TLN No. 5482, LL SETNEG : 27 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 5423
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33911/PP%20Nomor%2087%20Tahun%202013.pdf
+    bpk_file_id: 33911
+    filename: PP Nomor 87 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_87_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8a4decd69237aa4848d8e5e5f47341788b3c237691f3c8ee32e64551f6157915
+    bytes: 310028
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_53_2018
+      citation: PP No. 53 Tahun 2018
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 87 Tahun 2013 tentang
+        Pengelolaan Aset Jaminan Sosial Kesehatan
+      url: https://peraturan.bpk.go.id/Details/99187/pp-no-53-tahun-2018
+      note: null
+    - id: pp_84_2015
+      citation: PP No. 84 Tahun 2015
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 87 Tahun 2013 tentang Pengelolaan
+        Aset Jaminan Sosial Kesehatan
+      url: https://peraturan.bpk.go.id/Details/65352/pp-no-84-tahun-2015
+      note: null
+uji_materi: null

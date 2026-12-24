@@ -1,0 +1,66 @@
+id: pp_16_2014
+akn: /akn/id/act/pp/2014/16
+type: pp
+number: '16'
+year: 2014
+title: Peraturan Pemerintah Nomor 16 Tahun 2014 tentang Statuta Universitas Sumatera
+  Utara
+tentang: Statuta Universitas Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5453/pp-no-16-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/244277/PP%20Nomor%2016%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2014_2014-02-28
+  kind: asli
+  source: official
+  date: '2014-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_16_2014_2014-02-28.txt
+  pasal_count: 82
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 471e78a8d15a2501e73ff91612c92ac9d00e1d3b7f60010c7794ce4bb7854322
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 66
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2014-02-28'
+tanggal_berlaku: '2014-02-28'
+lembaran_negara: 'LN. 2014 No. 42, TLN No. 5510, LL SETNEG : 53 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 5453
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244277/PP%20Nomor%2016%20Tahun%202014.pdf
+    bpk_file_id: 244277
+    filename: PP Nomor 16 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_16_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 471e78a8d15a2501e73ff91612c92ac9d00e1d3b7f60010c7794ce4bb7854322
+    bytes: 14908910
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_56_2003
+      citation: PP No. 56 Tahun 2003
+      tentang: Penetapan Universitas Sumatera Utara Sebagai Badan Hukum Milik Negara
+      url: https://peraturan.bpk.go.id/Details/52276/pp-no-56-tahun-2003
+      note: null
+uji_materi: null

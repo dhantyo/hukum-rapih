@@ -1,0 +1,67 @@
+id: pp_79_2013
+akn: /akn/id/act/pp/2013/79
+type: pp
+number: '79'
+year: 2013
+title: Peraturan Pemerintah Nomor 79 Tahun 2013 tentang Jaringan Lalu Lintas Dan Angkutan
+  Jalan
+tentang: Jaringan Lalu Lintas Dan Angkutan Jalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5414/pp-no-79-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33768/PP%20Nomor%2079%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2013_2013-12-10
+  kind: asli
+  source: official
+  date: '2013-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_79_2013_2013-12-10.txt
+  pasal_count: 126
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fdab3da6ee185395e344e7169eba0398072e2b3131e0650560713af3d7f0077d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-10'
+tanggal_berlaku: '2013-12-10'
+lembaran_negara: 'LN. 2013 No. 193, TLN No. 5468, LL SETNEG : 62 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 5414
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33768/PP%20Nomor%2079%20Tahun%202013.pdf
+    bpk_file_id: 33768
+    filename: PP Nomor 79 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_79_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fdab3da6ee185395e344e7169eba0398072e2b3131e0650560713af3d7f0077d
+    bytes: 583102
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_30_2021
+      citation: PP No. 30 Tahun 2021
+      tentang: Penyelenggaraan Bidang Lalu Lintas dan Angkutan Jalan
+      url: https://peraturan.bpk.go.id/Details/161874/pp-no-30-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_43_1993
+      citation: PP No. 43 Tahun 1993
+      tentang: Prasarana Dan Lalu Lintas Jalan
+      url: https://peraturan.bpk.go.id/Details/57551/pp-no-43-tahun-1993
+      note: null
+uji_materi: null

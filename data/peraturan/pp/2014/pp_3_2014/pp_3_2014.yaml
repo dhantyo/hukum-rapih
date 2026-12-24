@@ -1,0 +1,74 @@
+id: pp_3_2014
+akn: /akn/id/act/pp/2014/3
+type: pp
+number: '3'
+year: 2014
+title: Peraturan Pemerintah Nomor 3 Tahun 2014 tentang Pelaksanaan Undang-undang Nomor
+  15 Tahun 1997 tentang Ketransmigrasian Sebagaimana Telah Diubah dengan Undang-undang
+  Nomor 29 Tahun 2009 tentang Perubahan atas Undang-undang Nomor 15 Tahun 1997 tentang
+  Ketransmigrasian
+tentang: Pelaksanaan Undang-undang Nomor 15 Tahun 1997 tentang Ketransmigrasian Sebagaimana
+  Telah Diubah dengan Undang-undang Nomor 29 Tahun 2009 tentang Perubahan atas Undang-undang
+  Nomor 15 Tahun 1997 tentang Ketransmigrasian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65475/pp-no-3-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/55782/PP%20Nomor%2003%20Tahun%202014.pdf
+relationships:
+  amends:
+  - id: uu_15_1997
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2014_2014-01-16
+  kind: asli
+  source: official
+  date: '2014-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_3_2014_2014-01-16.txt
+  pasal_count: 148
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7fdd103c43ea07990ebcfe125aa7a9d04eaac5781de59ce74991f4ebc9e6051
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-01-16'
+tanggal_berlaku: '2014-01-16'
+lembaran_negara: 'LN.2014/NO.9, TLN NO.5497, LL SETKAB : 97 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 65475
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55782/PP%20Nomor%2003%20Tahun%202014.pdf
+    bpk_file_id: 55782
+    filename: PP Nomor 03 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_3_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7fdd103c43ea07990ebcfe125aa7a9d04eaac5781de59ce74991f4ebc9e6051
+    bytes: 639627
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_2024
+      citation: PP No. 19 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+        sebagaimana telah diubah dengan Undang-Undang Nomor 29 Tahun 2009 tentang
+        Perubahan atas Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+      url: https://peraturan.bpk.go.id/Details/283615/pp-no-19-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_2_1999
+      citation: PP No. 2 Tahun 1999
+      tentang: Penyelenggaraan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/54127/pp-no-2-tahun-1999
+      note: null
+uji_materi: null

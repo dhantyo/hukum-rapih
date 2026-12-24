@@ -1,0 +1,79 @@
+id: pp_11_2014
+akn: /akn/id/act/pp/2014/11
+type: pp
+number: '11'
+year: 2014
+title: Peraturan Pemerintah Nomor 11 Tahun 2014 tentang Pungutan Oleh Otoritas Jasa
+  Keuangan
+tentang: Pungutan Oleh Otoritas Jasa Keuangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5448/pp-no-11-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/244275/PP%20Nomor%2011%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2014_2014-02-12
+  kind: asli
+  source: official
+  date: '2014-02-12'
+  date_basis: tanggal_penetapan
+  text: pp_11_2014_2014-02-12.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f98d2041ce477029d63d275c29b3351e0d3ab89735a0565124253ef6615197ce
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2014-02-12'
+tanggal_berlaku: '2014-02-12'
+lembaran_negara: 'LN. 2014 No. 33, TLN No. 5504, LL SETNEG : 13 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 5448
+  files:
+  - url: https://peraturan.bpk.go.id/Download/244275/PP%20Nomor%2011%20Tahun%202014.pdf
+    bpk_file_id: 244275
+    filename: PP Nomor 11 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_11_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f98d2041ce477029d63d275c29b3351e0d3ab89735a0565124253ef6615197ce
+    bytes: 4093339
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/244276/PP%20Nomor%2011%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 244276
+    filename: PP Nomor 11 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2014/pp_11_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23e83501a060ad02060e14c05ce79ec260a7dfe403aede7ef2e0b12136eecb97
+    bytes: 844603
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_2024
+      citation: PP No. 41 Tahun 2024
+      tentang: Rencana Kerja dan Anggaran Otoritas Jasa Keuangan dan Pungutan di Sektor
+        Jasa Keuangan
+      url: https://peraturan.bpk.go.id/Details/304105/pp-no-41-tahun-2024
+      note: Terhitung sejak tanggal 1 Januari 2025, Peraturan Pemerintah Nomor 11
+        Tahun 2014 tentang Pungutan oleh Otoritas Jasa Keuangan (Lembaran Negara Republik
+        Indonesia Tahun 2014 Nomor 33, Tambahan Lembaran Negara Republik Indonesia
+        Nomor 5504), dicabut dan dinyatakan tidak berlaku.
+uji_materi: null

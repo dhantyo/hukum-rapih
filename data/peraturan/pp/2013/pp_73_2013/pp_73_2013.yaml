@@ -1,0 +1,60 @@
+id: pp_73_2013
+akn: /akn/id/act/pp/2013/73
+type: pp
+number: '73'
+year: 2013
+title: Peraturan Pemerintah Nomor 73 Tahun 2013 tentang Rawa
+tentang: Rawa
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5408/pp-no-73-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/33750/PP%20Nomor%2073%20Tahun%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2013_2013-11-14
+  kind: asli
+  source: official
+  date: '2013-11-14'
+  date_basis: tanggal_penetapan
+  text: pp_73_2013_2013-11-14.txt
+  pasal_count: 74
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6bdfbcfe4a3fdbfa7f674e3bb3f04d7f1cde5efe65b9236c0ea6ea0c7423d8db
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-11-14'
+tanggal_berlaku: '2013-11-14'
+lembaran_negara: 'LN. 2013 No. 180, TLN No. 5460, LL SETNEG : 30 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 5408
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33750/PP%20Nomor%2073%20Tahun%202013.pdf
+    bpk_file_id: 33750
+    filename: PP Nomor 73 Tahun 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2013/pp_73_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6bdfbcfe4a3fdbfa7f674e3bb3f04d7f1cde5efe65b9236c0ea6ea0c7423d8db
+    bytes: 734795
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_27_1991
+      citation: PP No. 27 Tahun 1991
+      tentang: Rawa
+      url: https://peraturan.bpk.go.id/Details/58167/pp-no-27-tahun-1991
+      note: null
+uji_materi: null
