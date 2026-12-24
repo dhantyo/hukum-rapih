@@ -1,0 +1,94 @@
+id: perpres_26_2015
+akn: /akn/id/act/perpres/2015/26
+type: perpres
+number: '26'
+year: 2015
+title: Peraturan Presiden Nomor 26 Tahun 2015 tentang Kantor Staf Presiden
+tentang: Kantor Staf Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41754/perpres-no-26-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/257645/Perpres%20Nomor%2026%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_2015_2015-02-23
+  kind: asli
+  source: official
+  date: '2015-02-23'
+  date_basis: tanggal_penetapan
+  text: perpres_26_2015_2015-02-23.txt
+  pasal_count: 41
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3f3e6d9237bbd2c66fa77b4a87c0e767ada3e61c4bade6039c07f64d1d6565d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-02-24'
+lembaran_negara: 'LN.2015/NO.34, LL SETKAB : 15 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41754
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257645/Perpres%20Nomor%2026%20Tahun%202015.pdf
+    bpk_file_id: 257645
+    filename: Perpres Nomor 26 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_26_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a3f3e6d9237bbd2c66fa77b4a87c0e767ada3e61c4bade6039c07f64d1d6565d
+    bytes: 4032898
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_83_2019
+      citation: PERPRES No. 83 Tahun 2019
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/127676/perpres-no-83-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_84_2014
+      citation: PERPRES No. 84 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2009 tentang
+        Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41578/perpres-no-84-tahun-2014
+      note: null
+    - id: perpres_190_2014
+      citation: PERPRES No. 190 Tahun 2014
+      tentang: Unit Staf Kepresidenan
+      url: https://peraturan.bpk.go.id/Details/41709/perpres-no-190-tahun-2014
+      note: null
+    - id: perpres_10_2012
+      citation: PERPRES No. 10 Tahun 2012
+      tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2009 tentang Unit
+        Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41253/perpres-no-10-tahun-2012
+      note: null
+    - id: perpres_54_2009
+      citation: Perpres No. 54 Tahun 2009
+      tentang: Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/42323/perpres-no-54-tahun-2009-unit-kerja-presiden-bidang-pengawasan-dan-pengendalian
+      note: null
+    Mengubah sebagian:
+    - id: perpres_165_2014
+      citation: PERPRES No. 165 Tahun 2014
+      tentang: Penataan Tugas dan Fungsi Kabinet Kerja
+      url: https://peraturan.bpk.go.id/Details/41683/perpres-no-165-tahun-2014
+      note: null
+uji_materi: null

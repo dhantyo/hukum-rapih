@@ -1,0 +1,96 @@
+id: perpres_34_2015
+akn: /akn/id/act/perpres/2015/34
+type: perpres
+number: '34'
+year: 2015
+title: Peraturan Presiden Nomor 34 Tahun 2015 tentang Rencana Tata Ruang Kawasan Perbatasan
+  Negara di Provinsi Maluku Utara dan Provinsi Papua Barat
+tentang: Rencana Tata Ruang Kawasan Perbatasan Negara di Provinsi Maluku Utara dan
+  Provinsi Papua Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41772/perpres-no-34-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70464/Perpres%20Nomor%2034%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_34_2015_2015-03-17
+  kind: asli
+  source: official
+  date: '2015-03-17'
+  date_basis: tanggal_penetapan
+  text: perpres_34_2015_2015-03-17.txt
+  pasal_count: 129
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 521540eb655920588da6ced16b2ab319c416d29ab5bbbea12a9e3541a5b7a762
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-03-24'
+tanggal_berlaku: '2015-03-24'
+lembaran_negara: 'LN.2015/NO.67, LL SETKAB : 140 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70464/Perpres%20Nomor%2034%20Tahun%202015.pdf
+    bpk_file_id: 70464
+    filename: Perpres Nomor 34 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 521540eb655920588da6ced16b2ab319c416d29ab5bbbea12a9e3541a5b7a762
+    bytes: 559371
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/70470/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%203.pdf
+    bpk_file_id: 70470
+    filename: Perpres Nomor 34 Tahun 2015 - Lampiran 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ec31b7214859badc21a3d9e5c9838998b23b5ef7ab3e60d55f00ef3efd3248a
+    bytes: 607569
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258208/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%201%20-%201.pdf
+    bpk_file_id: 258208
+    filename: Perpres Nomor 34 Tahun 2015 - Lampiran 1 - 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db5ef8cbce80a4fbfd64d6d2f1a7244e2c7aedd02890573a40dcfda4769c96f8
+    bytes: 11359640
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258211/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%201%20-%202.pdf
+    bpk_file_id: 258211
+    filename: Perpres Nomor 34 Tahun 2015 - Lampiran 1 - 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b895d53b9977e0c5e95c0804aec8621c8b47d1bdd02d5e10e887ca7389c5074e
+    bytes: 10575126
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258212/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%202%20-%201.pdf
+    bpk_file_id: 258212
+    filename: Perpres Nomor 34 Tahun 2015 - Lampiran 2 - 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dfcf8baf2f191703879dd872cfcb382cebf2ae9f9a34beecfa282c8c213cd3fb
+    bytes: 9475989
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258217/Perpres%20Nomor%2034%20Tahun%202015%20-%20Lampiran%202%20-%202.pdf
+    bpk_file_id: 258217
+    filename: Perpres Nomor 34 Tahun 2015 - Lampiran 2 - 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_34_2015_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5939c39bc3b2e94901568185368f667d5e7f85bf6a583906be4eef23971ef3a
+    bytes: 3917883
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

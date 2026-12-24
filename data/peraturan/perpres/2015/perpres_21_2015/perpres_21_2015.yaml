@@ -1,0 +1,64 @@
+id: perpres_21_2015
+akn: /akn/id/act/perpres/2015/21
+type: perpres
+number: '21'
+year: 2015
+title: Peraturan Presiden Nomor 21 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kepaniteraan dan Sekretariat Jenderal
+  Mahkamah Konstitusi Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41745/perpres-no-21-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35161/Perpres%20Nomor%2021%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_2015_2015-02-02
+  kind: asli
+  source: official
+  date: '2015-02-02'
+  date_basis: tanggal_penetapan
+  text: perpres_21_2015_2015-02-02.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0378b86b56c4b3ff64a5412b955825d9f722ee34ea870268c7e533af3f4cac68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-02-03'
+tanggal_berlaku: '2015-02-03'
+lembaran_negara: 'LN.2015/NO.26, LL SETKAB : 10 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41745
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35161/Perpres%20Nomor%2021%20Tahun%202015.pdf
+    bpk_file_id: 35161
+    filename: Perpres Nomor 21 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_21_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0378b86b56c4b3ff64a5412b955825d9f722ee34ea870268c7e533af3f4cac68
+    bytes: 209742
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_163_2015
+      citation: PERPRES No. 163 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Mahkamah
+        Konstitusi
+      url: https://peraturan.bpk.go.id/Details/41922/perpres-no-163-tahun-2015
+      note: null
+uji_materi: null

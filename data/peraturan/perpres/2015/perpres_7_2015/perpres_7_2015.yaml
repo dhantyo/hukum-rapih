@@ -1,0 +1,63 @@
+id: perpres_7_2015
+akn: /akn/id/act/perpres/2015/7
+type: perpres
+number: '7'
+year: 2015
+title: Peraturan Presiden Nomor 7 Tahun 2015 tentang Organisasi Kementerian Negara
+tentang: Organisasi Kementerian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41727/perpres-no-7-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/63418/Perpres_07_2015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2015_2015-01-21
+  kind: asli
+  source: official
+  date: '2015-01-21'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2015_2015-01-21.txt
+  pasal_count: 105
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 795374d44b286684bd6714090af1b77c0e7cc2f7537aa5f47d1df756c03fbba6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-23'
+tanggal_berlaku: '2015-01-21'
+lembaran_negara: LN.2015 No. 8
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA - PEMBENTUKAN,
+  PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM /
+  PANITIA - KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 41727
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63418/Perpres_07_2015.pdf
+    bpk_file_id: 63418
+    filename: Perpres_07_2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_7_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 795374d44b286684bd6714090af1b77c0e7cc2f7537aa5f47d1df756c03fbba6
+    bytes: 131057
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_68_2019
+      citation: PERPRES No. 68 Tahun 2019
+      tentang: Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/122754/perpres-no-68-tahun-2019
+      note: null
+  tanggal_pengundangan: '2015-01-21'
+uji_materi: null

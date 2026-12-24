@@ -1,0 +1,67 @@
+id: perpres_186_2014
+akn: /akn/id/act/perpres/2014/186
+type: perpres
+number: '186'
+year: 2014
+title: Peraturan Presiden Nomor 186 Tahun 2014 tentang Pemberdayaan Sosial Terhadap
+  Komunitas Adat Terpencil
+tentang: Pemberdayaan Sosial Terhadap Komunitas Adat Terpencil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41705/perpres-no-186-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/257309/Perpres%20Nomor%20186%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_186_2014_2014-12-23
+  kind: asli
+  source: official
+  date: '2014-12-23'
+  date_basis: tanggal_penetapan
+  text: perpres_186_2014_2014-12-23.txt
+  pasal_count: 28
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c54472c96b05252294de7e5933c700b11a1eafc37b356f4552a04dcd1bdeedee
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2014-12-24'
+tanggal_berlaku: '2014-12-24'
+lembaran_negara: 'LN.2014/NO.390, LL SETKAB : 14 HLM.'
+subjek: PARIWISATA DAN KEBUDAYAAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN
+  PENANGGULANGAN BENCANA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41705
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257309/Perpres%20Nomor%20186%20Tahun%202014.pdf
+    bpk_file_id: 257309
+    filename: Perpres Nomor 186 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_186_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c54472c96b05252294de7e5933c700b11a1eafc37b356f4552a04dcd1bdeedee
+    bytes: 1688968
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 111 Tahun 1999
+      tentang: Pembinaan Kesejahteraan Sosial Komunitas Adat Terpencil
+      url: https://peraturan.bpk.go.id/Details/58524/keppres-no-111-tahun-1999-pembinaan-kesejahteraan-sosial-komunitas-adat-terpenci
+      note: null
+uji_materi: null

@@ -1,0 +1,73 @@
+id: perpres_6_2015
+akn: /akn/id/act/perpres/2015/6
+type: perpres
+number: '6'
+year: 2015
+title: Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan Ekonomi Kreatif
+tentang: Badan Ekonomi Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41725/perpres-no-6-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/63417/Perpres_06_2015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2015_2015-01-20
+  kind: asli
+  source: official
+  date: '2015-01-20'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2015_2015-01-20.txt
+  pasal_count: 48
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c4c0c0ecf67b3b177b4f5828fb548ad8410a9fb97a7095d7363c87f34710e349
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-20'
+tanggal_berlaku: '2015-01-20'
+lembaran_negara: LN.2015 No. 7
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - PARIWISATA DAN KEBUDAYAAN - PERLINDUNGAN USAHA,
+  PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 41725
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63417/Perpres_06_2015.pdf
+    bpk_file_id: 63417
+    filename: Perpres_06_2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_6_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c4c0c0ecf67b3b177b4f5828fb548ad8410a9fb97a7095d7363c87f34710e349
+    bytes: 92066
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_70_2019
+      citation: PERPRES No. 70 Tahun 2019
+      tentang: Badan Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/123690/perpres-no-70-tahun-2019
+      note: null
+    - id: perpres_69_2019
+      citation: PERPRES No. 69 Tahun 2019
+      tentang: Kementerian Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/123689/perpres-no-69-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: perpres_72_2015
+      citation: PERPRES No. 72 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan
+        Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/41815/perpres-no-72-tahun-2015
+      note: null
+uji_materi: null

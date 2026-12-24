@@ -1,0 +1,73 @@
+id: perpres_39_2015
+akn: /akn/id/act/perpres/2015/39
+type: perpres
+number: '39'
+year: 2015
+title: Peraturan Presiden Nomor 39 Tahun 2015 tentang Perubahan atas Peraturan Presiden
+  Nomor 68 Tahun 2010 tentang Pemberian Fasilitas Uang Muka bagi Pejabat Negara pada
+  Lembaga Negara untuk Pembelian Kendaraan Perorangan
+tentang: Perubahan atas Peraturan Presiden Nomor 68 Tahun 2010 tentang Pemberian Fasilitas
+  Uang Muka bagi Pejabat Negara pada Lembaga Negara untuk Pembelian Kendaraan Perorangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-03-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41765/perpres-no-39-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/70521/Perpres%20Nomor%2039%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2015_2015-03-20
+  kind: asli
+  source: official
+  date: '2015-03-20'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2015_2015-03-20.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b17638841d0befa8982b22a836c4e3475ab57c62bf95cfcc63a880ef2dae8806
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-03-23'
+tanggal_berlaku: '2015-03-23'
+lembaran_negara: 'LN.2015/NO.63, LL SETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41765
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70521/Perpres%20Nomor%2039%20Tahun%202015.pdf
+    bpk_file_id: 70521
+    filename: Perpres Nomor 39 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_39_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b17638841d0befa8982b22a836c4e3475ab57c62bf95cfcc63a880ef2dae8806
+    bytes: 177289
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_42_2015
+      citation: PERPRES No. 42 Tahun 2015
+      tentang: Pencabutan Peraturan Presiden Nomor 39 Tahun 2015 tentang Perubahan
+        atas Peraturan Presiden Nomor 68 Tahun 2010 tentang Pemberian Fasilitas Uang
+        Muka bagi Pejabat Negara pada Lembaga Negara untuk Pembelian Kendaraan Perorangan
+      url: https://peraturan.bpk.go.id/Details/41776/perpres-no-42-tahun-2015
+      note: null
+    Mengubah:
+    - id: perpres_68_2010
+      citation: PERPRES No. 68 Tahun 2010
+      tentang: Pemberian Fasilitas Uang Muka bagi Pejabat Negara pada Lembaga Negara
+        untuk Pembelian Kendaraan Perorangan
+      url: https://peraturan.bpk.go.id/Details/41072/perpres-no-68-tahun-2010
+      note: null
+uji_materi: null

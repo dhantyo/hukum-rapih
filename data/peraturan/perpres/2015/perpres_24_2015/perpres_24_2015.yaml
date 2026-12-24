@@ -1,0 +1,77 @@
+id: perpres_24_2015
+akn: /akn/id/act/perpres/2015/24
+type: perpres
+number: '24'
+year: 2015
+title: Peraturan Presiden Nomor 24 Tahun 2015 tentang Kementerian Sekretariat Negara
+tentang: Kementerian Sekretariat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41751/perpres-no-24-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/257643/Perpres%20Nomor%2024%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_24_2015_2015-02-23
+  kind: asli
+  source: official
+  date: '2015-02-23'
+  date_basis: tanggal_penetapan
+  text: perpres_24_2015_2015-02-23.txt
+  pasal_count: 94
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: de6f1cf63dc38795d731209aeb3fc75e266cdc73306f11ff64940ba278be9c0f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 28
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-02-24'
+lembaran_negara: 'LN.2015/NO.32, LL SETKAB : 48 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41751
+  files:
+  - url: https://peraturan.bpk.go.id/Download/257643/Perpres%20Nomor%2024%20Tahun%202015.pdf
+    bpk_file_id: 257643
+    filename: Perpres Nomor 24 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_24_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: de6f1cf63dc38795d731209aeb3fc75e266cdc73306f11ff64940ba278be9c0f
+    bytes: 13820551
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_31_2020
+      citation: PERPRES No. 31 Tahun 2020
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/132209/perpres-no-31-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_80_2010
+      citation: PERPRES No. 80 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 58 Tahun 2010 tentang Kementerian
+        Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41083/perpres-no-80-tahun-2010
+      note: null
+    - id: perpres_58_2010
+      citation: PERPRES No. 58 Tahun 2010
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41065/perpres-no-58-tahun-2010
+      note: null
+uji_materi: null

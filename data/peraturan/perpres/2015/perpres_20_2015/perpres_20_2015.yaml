@@ -1,0 +1,66 @@
+id: perpres_20_2015
+akn: /akn/id/act/perpres/2015/20
+type: perpres
+number: '20'
+year: 2015
+title: Peraturan Presiden Nomor 20 Tahun 2015 tentang Badan Pertanahan Nasional
+tentang: Badan Pertanahan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41743/perpres-no-20-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35156/Perpres%20Nomor%2020%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2015_2015-01-21
+  kind: asli
+  source: official
+  date: '2015-01-21'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2015_2015-01-21.txt
+  pasal_count: 23
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80d7c2b05abfee543a6cd38cddc2986619f386c5930a5f90fd6fb09275e90cdc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-23'
+tanggal_berlaku: '2015-01-23'
+lembaran_negara: 'LN.2015/NO.21, LL SETKAB : 10 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41743
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35156/Perpres%20Nomor%2020%20Tahun%202015.pdf
+    bpk_file_id: 35156
+    filename: Perpres Nomor 20 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_20_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80d7c2b05abfee543a6cd38cddc2986619f386c5930a5f90fd6fb09275e90cdc
+    bytes: 71363
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_48_2020
+      citation: PERPRES No. 48 Tahun 2020
+      tentang: Badan Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/135448/perpres-no-48-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_63_2013
+      citation: PERPRES No. 63 Tahun 2013
+      tentang: Badan Pertanahan Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41433/perpres-no-63-tahun-2013
+      note: null
+uji_materi: null

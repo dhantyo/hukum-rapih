@@ -1,0 +1,71 @@
+id: perpres_25_2015
+akn: /akn/id/act/perpres/2015/25
+type: perpres
+number: '25'
+year: 2015
+title: Peraturan Presiden Nomor 25 Tahun 2015 tentang Sekretariat Kabinet
+tentang: Sekretariat Kabinet
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41753/perpres-no-25-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258142/Perpres%20Nomor%2025%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_25_2015_2015-02-23
+  kind: asli
+  source: official
+  date: '2015-02-23'
+  date_basis: tanggal_penetapan
+  text: perpres_25_2015_2015-02-23.txt
+  pasal_count: 62
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94f6ed780959733010cc34641b2ef903bd5f5d165e0e6cd62565f085d61e19b6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0003
+tanggal_pengundangan: '2015-02-24'
+tanggal_berlaku: '2015-02-24'
+lembaran_negara: 'LN.2015/NO.33, LL SETKAB : 26 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41753
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258142/Perpres%20Nomor%2025%20Tahun%202015.pdf
+    bpk_file_id: 258142
+    filename: Perpres Nomor 25 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_25_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94f6ed780959733010cc34641b2ef903bd5f5d165e0e6cd62565f085d61e19b6
+    bytes: 7798739
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_55_2020
+      citation: PERPRES No. 55 Tahun 2020
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/135921/perpres-no-55-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_82_2010
+      citation: PERPRES No. 82 Tahun 2010
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/41085/perpres-no-82-tahun-2010
+      note: null
+uji_materi: null

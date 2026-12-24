@@ -1,0 +1,136 @@
+id: perpres_16_2015
+akn: /akn/id/act/perpres/2015/16
+type: perpres
+number: '16'
+year: 2015
+title: Peraturan Presiden Nomor 16 Tahun 2015 tentang Kementerian Lingkungan Hidup
+  Dan Kehutanan
+tentang: Kementerian Lingkungan Hidup Dan Kehutanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41738/perpres-no-16-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35081/Perpres%20Nomor%2016%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2015_2015-01-21
+  kind: asli
+  source: official
+  date: '2015-01-21'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2015_2015-01-21.txt
+  pasal_count: 63
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: efa63bd0cdd364841b120c63af03d134cbd0af8702de5f5569130c99043d800e
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 29->31
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-23'
+tanggal_berlaku: '2015-01-23'
+lembaran_negara: LN 2015/No. 17
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41738
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35081/Perpres%20Nomor%2016%20Tahun%202015.pdf
+    bpk_file_id: 35081
+    filename: Perpres Nomor 16 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_16_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: efa63bd0cdd364841b120c63af03d134cbd0af8702de5f5569130c99043d800e
+    bytes: 111111
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_92_2020
+      citation: PERPRES No. 92 Tahun 2020
+      tentang: Kementerian Lingkungan Hidup dan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/146510/perpres-no-92-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_80_2014
+      citation: PERPRES No. 80 Tahun 2014
+      tentang: Perubahan Keenam atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan Tugas dan Fungsi Kementerian Negara Serta Susunan Organisasi Tugas
+        dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41574/perpres-no-80-tahun-2014
+      note: null
+    - id: perpres_165_2014
+      citation: PERPRES No. 165 Tahun 2014
+      tentang: Penataan Tugas dan Fungsi Kabinet Kerja
+      url: https://peraturan.bpk.go.id/Details/41683/perpres-no-165-tahun-2014
+      note: null
+    - id: perpres_14_2014
+      citation: PERPRES No. 14 Tahun 2014
+      tentang: Perubahan Kelima atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan Tugas dan Fungsi Kementerian Negara Serta Susunan Organisasi Tugas
+        dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41495/perpres-no-14-tahun-2014
+      note: null
+    - id: perpres_135_2014
+      citation: PERPRES No. 135 Tahun 2014
+      tentang: Perubahan Ketujuh atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41636/perpres-no-135-tahun-2014
+      note: null
+    - id: perpres_62_2013
+      citation: PERPRES No. 62 Tahun 2013
+      tentang: Badan Pengelola Penurunan Emisi Gas Rumah Kaca dari Deforestasi, Degradasi
+        Hutan dan Lahan Gambut
+      url: https://peraturan.bpk.go.id/Details/41432/perpres-no-62-tahun-2013
+      note: null
+    - id: perpres_56_2013
+      citation: PERPRES No. 56 Tahun 2013
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan Tugas dan Fungsi Kementerian Negara Serta Susunan Organisasi Tugas
+        dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41426/perpres-no-56-tahun-2013
+      note: null
+    - id: perpres_38_2013
+      citation: PERPRES No. 38 Tahun 2013
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41408/perpres-no-38-tahun-2013
+      note: null
+    - id: perpres_92_2011
+      citation: PERPRES No. 92 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 24 Tahun 2010 tentang
+        Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41239/perpres-no-92-tahun-2011
+      note: null
+    - id: perpres_67_2010
+      citation: PERPRES No. 67 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan,
+        Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan
+        Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41071/perpres-no-67-tahun-2010
+      note: null
+    - id: perpres_24_2010
+      citation: PERPRES No. 24 Tahun 2010
+      tentang: Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi,
+        Tugas, dan Fungsi Eselon I Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41043/perpres-no-24-tahun-2010
+      note: null
+    - id: perpres_46_2008
+      citation: PERPRES No. 46 Tahun 2008
+      tentang: Dewan Nasional Perubahan Iklim
+      url: https://peraturan.bpk.go.id/Details/42223/perpres-no-46-tahun-2008
+      note: null
+uji_materi: null

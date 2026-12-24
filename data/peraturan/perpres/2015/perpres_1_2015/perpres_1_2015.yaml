@@ -1,0 +1,55 @@
+id: perpres_1_2015
+akn: /akn/id/act/perpres/2015/1
+type: perpres
+number: '1'
+year: 2015
+title: Peraturan Presiden Nomor 1 Tahun 2015 tentang Penanganan Dampak Sosial Kemasyarakatan
+  Pembangunan Waduk Jatigede
+tentang: Penanganan Dampak Sosial Kemasyarakatan Pembangunan Waduk Jatigede
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41716/perpres-no-1-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/33242/Perpres%20Nomor%201%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2015_2015-01-02
+  kind: asli
+  source: official
+  date: '2015-01-02'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2015_2015-01-02.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 359f56ffad2a2f104d67196f4965d5c9bd4679285636bbdbe5deb49361fd09bc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-05'
+tanggal_berlaku: '2015-01-05'
+lembaran_negara: LN.2015/No.2
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 41716
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33242/Perpres%20Nomor%201%20Tahun%202015.pdf
+    bpk_file_id: 33242
+    filename: Perpres Nomor 1 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_1_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 359f56ffad2a2f104d67196f4965d5c9bd4679285636bbdbe5deb49361fd09bc
+    bytes: 67298
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: perpres_3_2015
+akn: /akn/id/act/perpres/2015/3
+type: perpres
+number: '3'
+year: 2015
+title: Peraturan Presiden Nomor 3 Tahun 2015 tentang Perubahan Atas Peraturan Presiden
+  Nomor 43 Tahun 2014 Tentang Rencana Kerja Pemerintah Tahun 2015
+tentang: Perubahan Atas Peraturan Presiden Nomor 43 Tahun 2014 Tentang Rencana Kerja
+  Pemerintah Tahun 2015
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-01-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41720/perpres-no-3-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/63382/Perpres_03_2015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2015_2015-01-08
+  kind: asli
+  source: official
+  date: '2015-01-08'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2015_2015-01-08.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 02a82ccece3fd55e384d6a499495a4e024045a4684840351f8f10273a6012276
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-01-08'
+tanggal_berlaku: '2015-01-08'
+lembaran_negara: LN.2015/No. 4
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41720
+  files:
+  - url: https://peraturan.bpk.go.id/Download/63382/Perpres_03_2015.pdf
+    bpk_file_id: 63382
+    filename: Perpres_03_2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_3_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 02a82ccece3fd55e384d6a499495a4e024045a4684840351f8f10273a6012276
+    bytes: 69881
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
