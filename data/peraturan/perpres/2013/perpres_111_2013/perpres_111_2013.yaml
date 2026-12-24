@@ -1,0 +1,74 @@
+id: perpres_111_2013
+akn: /akn/id/act/perpres/2013/111
+type: perpres
+number: '111'
+year: 2013
+title: Peraturan Presiden Nomor 111 Tahun 2013 tentang Perubahan atas Peraturan Presiden
+  Nomor 12 Tahun 2013 tentang Jaminan Kesehatan
+tentang: Perubahan atas Peraturan Presiden Nomor 12 Tahun 2013 tentang Jaminan Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41481/perpres-no-111-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68737/Perpres%20111%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_111_2013_2013-12-27
+  kind: asli
+  source: official
+  date: '2013-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_111_2013_2013-12-27.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94e8a81b492e7e0bd5ef57dd16de6a2d1da12542185261c49780bad811fa4c96
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2013-12-27'
+tanggal_berlaku: '2014-01-01'
+lembaran_negara: 'LN.2013/NO.255, LL SETKAB : 34 HLM'
+subjek: ASURANSI - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 41481
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68737/Perpres%20111%202013.pdf
+    bpk_file_id: 68737
+    filename: Perpres 111 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_111_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94e8a81b492e7e0bd5ef57dd16de6a2d1da12542185261c49780bad811fa4c96
+    bytes: 268008
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2018
+      citation: PERPRES No. 82 Tahun 2018
+      tentang: Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/94711/perpres-no-82-tahun-2018
+      note: null
+    Diubah dengan:
+    - id: perpres_28_2016
+      citation: PERPRES No. 28 Tahun 2016
+      tentang: Perubahan Ketiga Atas Peraturan Presiden Nomor 12 Tahun 2013 Tentang
+        Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/40124/perpres-no-28-tahun-2016
+      note: null
+    Mengubah:
+    - id: perpres_12_2013
+      citation: PERPRES No. 12 Tahun 2013
+      tentang: Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/40156/perpres-no-12-tahun-2013
+      note: null
+uji_materi: null

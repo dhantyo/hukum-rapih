@@ -1,0 +1,68 @@
+id: perpres_1_2014
+akn: /akn/id/act/perpres/2014/1
+type: perpres
+number: '1'
+year: 2014
+title: Peraturan Presiden Nomor 1 Tahun 2014 tentang Pedoman Penyusunan Rencana Umum
+  Energi Nasional
+tentang: Pedoman Penyusunan Rencana Umum Energi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-01-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41483/perpres-no-1-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/251183/Perpres%20Nomor%2001%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2014_2014-01-02
+  kind: asli
+  source: official
+  date: '2014-01-02'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2014_2014-01-02.txt
+  pasal_count: 23
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9bd3afd43caced4550d2858267418180ce07f90661c77e2ba1bba4578c1a84b8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 79
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0259
+tanggal_pengundangan: '2014-01-22'
+tanggal_berlaku: '2014-01-22'
+lembaran_negara: 'LN.2014/NO.11, LL SETKAB : 13 HLM.'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI - PROGRAM, RENCANA PEMBANGUNAN DAN
+  RENCANA KERJA
+bpk:
+  id: 41483
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251183/Perpres%20Nomor%2001%20Tahun%202014.pdf
+    bpk_file_id: 251183
+    filename: Perpres Nomor 01 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_1_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bd3afd43caced4550d2858267418180ce07f90661c77e2ba1bba4578c1a84b8
+    bytes: 5461389
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_73_2023
+      citation: PERPRES No. 73 Tahun 2023
+      tentang: Tata Cara Penyusunan Rencana Umum Energi Nasional dan Rencana Umum
+        Energi Daerah
+      url: https://peraturan.bpk.go.id/Details/270831/perpres-no-73-tahun-2023
+      note: null
+uji_materi: null

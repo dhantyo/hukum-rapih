@@ -1,0 +1,90 @@
+id: perpres_15_2014
+akn: /akn/id/act/perpres/2014/15
+type: perpres
+number: '15'
+year: 2014
+title: Peraturan Presiden Nomor 15 Tahun 2014 tentang Gaji Asisten Ombudsman Republik
+  Indonesia
+tentang: Gaji Asisten Ombudsman Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41498/perpres-no-15-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252290/Perpres%20Nomor%2015%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2014_2014-02-12
+  kind: asli
+  source: official
+  date: '2014-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2014_2014-02-12.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f4a4577610f8088f16febfae20402476f7bcc0650f09e1187c4e4a39e801eeb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2014-02-14'
+tanggal_berlaku: '2014-02-14'
+lembaran_negara: 'LN.2014/NO.34, LL SETKAB : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41498
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252290/Perpres%20Nomor%2015%20Tahun%202014.pdf
+    bpk_file_id: 252290
+    filename: Perpres Nomor 15 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_15_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f4a4577610f8088f16febfae20402476f7bcc0650f09e1187c4e4a39e801eeb
+    bytes: 920504
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252291/Perpres%20Nomor%2015%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 252291
+    filename: Perpres Nomor 15 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_15_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 965ec5b26d7290eaedc4c81b41909710e8265003c3b609e962dced54ab3bd424
+    bytes: 168119
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_70_2024
+      citation: Perpres No. 70 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 15 Tahun 2014 tentang Gaji
+        Asisten Ombudsman Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/290307/perpres-no-70-tahun-2024
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 66 Tahun 2002
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, Anggota, Tenaga Tim Asistensi,
+        Dan Staf Administrasi Kesekretariatan Komisi Ombudsman Nasional
+      url: https://peraturan.bpk.go.id/Details/56731/keppres-no-66-tahun-2002-honorarium-bagi-ketua-wakil-ketua-anggota-tenaga-tim-as
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 66 Tahun 2002
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, Anggota, Tenaga Tim Asistensi,
+        Dan Staf Administrasi Kesekretariatan Komisi Ombudsman Nasional
+      url: https://peraturan.bpk.go.id/Details/56731/keppres-no-66-tahun-2002-honorarium-bagi-ketua-wakil-ketua-anggota-tenaga-tim-as
+      note: null
+uji_materi: null

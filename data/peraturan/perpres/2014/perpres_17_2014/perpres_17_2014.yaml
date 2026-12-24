@@ -1,0 +1,69 @@
+id: perpres_17_2014
+akn: /akn/id/act/perpres/2014/17
+type: perpres
+number: '17'
+year: 2014
+title: Peraturan Presiden Nomor 17 Tahun 2014 tentang Pencabutan Peraturan Presiden
+  Nomor 106 Tahun 2013 tentang Jaminan Pemeliharaan Kesehatan Ketua, Wakil Ketua,
+  dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan,
+  Komisi Yudisial, Hakim Mahkamah Konstitusi, dan Hakim Agung Mahkamah Agung
+tentang: Pencabutan Peraturan Presiden Nomor 106 Tahun 2013 tentang Jaminan Pemeliharaan
+  Kesehatan Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan
+  Daerah, Badan Pemeriksa Keuangan, Komisi Yudisial, Hakim Mahkamah Konstitusi, dan
+  Hakim Agung Mahkamah Agung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41500/perpres-no-17-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/65966/Perpres%20Nomor%2017%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2014_2014-02-18
+  kind: asli
+  source: official
+  date: '2014-02-18'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2014_2014-02-18.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2a69f71b6bfce0896f55285f20ab7839957b5eff6b46e2e6aeaac6387960cd1e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-02-21'
+tanggal_berlaku: '2014-01-01'
+lembaran_negara: 'LN.2014/NO.40, LL SETKAB : 4 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41500
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65966/Perpres%20Nomor%2017%20Tahun%202014.pdf
+    bpk_file_id: 65966
+    filename: Perpres Nomor 17 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_17_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2a69f71b6bfce0896f55285f20ab7839957b5eff6b46e2e6aeaac6387960cd1e
+    bytes: 182430
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_106_2013
+      citation: PERPRES No. 106 Tahun 2013
+      tentang: Jaminan Pemeliharaan Kesehatan Ketua, Wakil Ketua, dan Anggota Dewan
+        Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan, Komisi
+        Yudisial, Hakim Mahkamah Konstitusi dan Hakim Agung Mahkamah Agung
+      url: https://peraturan.bpk.go.id/Details/41476/perpres-no-106-tahun-2013
+      note: null
+uji_materi: null

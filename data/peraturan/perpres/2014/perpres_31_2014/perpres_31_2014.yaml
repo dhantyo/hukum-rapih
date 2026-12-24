@@ -1,0 +1,75 @@
+id: perpres_31_2014
+akn: /akn/id/act/perpres/2014/31
+type: perpres
+number: '31'
+year: 2014
+title: Peraturan Presiden Nomor 31 Tahun 2014 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia Dan Pemerintah Republik Demokratik Timor-Leste Mengenai
+  Pembebasan Visa Bagi Pemegang Paspor Diplomatik Dan Dinas (Agreement Between The
+  Government Of The Republic Of Indonesia and The Government Of The Democratic Republic
+  Of Timor-Leste On Visa Exemption For Holders Of Diplomatic And Service Passports)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia Dan Pemerintah
+  Republik Demokratik Timor-Leste Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik
+  Dan Dinas (Agreement Between The Government Of The Republic Of Indonesia and The
+  Government Of The Democratic Republic Of Timor-Leste On Visa Exemption For Holders
+  Of Diplomatic And Service Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41519/perpres-no-31-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252361/Perpres%20Nomor%2031%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_31_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: perpres_31_2014_2014-04-21.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2fba38aaae32d66efa6f6c2927432fa091c7842719f2a02d961dd981b48d454a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+    ocr_unknown_rate: 0.0081
+tanggal_pengundangan: '2014-04-23'
+tanggal_berlaku: '2014-04-23'
+lembaran_negara: 'LN.2014/NO.86, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41519
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252361/Perpres%20Nomor%2031%20Tahun%202014.pdf
+    bpk_file_id: 252361
+    filename: Perpres Nomor 31 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_31_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2fba38aaae32d66efa6f6c2927432fa091c7842719f2a02d961dd981b48d454a
+    bytes: 772413
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252362/Perpres%20Nomor%2031%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 252362
+    filename: Perpres Nomor 31 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_31_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 692396514842805e46f8d05b62eb52c1a843f0772ac3b9a5891c0b66c1eca403
+    bytes: 2600122
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

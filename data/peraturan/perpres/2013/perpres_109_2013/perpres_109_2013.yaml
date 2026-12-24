@@ -1,0 +1,56 @@
+id: perpres_109_2013
+akn: /akn/id/act/perpres/2013/109
+type: perpres
+number: '109'
+year: 2013
+title: Peraturan Presiden Nomor 109 Tahun 2013 tentang Penahapan Kepesertaan Program
+  Jaminan Sosial
+tentang: Penahapan Kepesertaan Program Jaminan Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41479/perpres-no-109-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68734/Perpres%20109%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_109_2013_2013-12-27
+  kind: asli
+  source: official
+  date: '2013-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_109_2013_2013-12-27.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8cc9d4229c2f6a47b25837a06ae539becb4d4fa429d5103b20538ec8c409d398
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-27'
+tanggal_berlaku: '2013-12-27'
+lembaran_negara: 'LN.2013/NO.253, LL SETKAB : 12 HLM'
+subjek: ASURANSI - BUMN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 41479
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68734/Perpres%20109%202013.pdf
+    bpk_file_id: 68734
+    filename: Perpres 109 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_109_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8cc9d4229c2f6a47b25837a06ae539becb4d4fa429d5103b20538ec8c409d398
+    bytes: 199675
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

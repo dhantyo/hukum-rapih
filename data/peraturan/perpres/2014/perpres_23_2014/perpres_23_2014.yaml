@@ -1,0 +1,54 @@
+id: perpres_23_2014
+akn: /akn/id/act/perpres/2014/23
+type: perpres
+number: '23'
+year: 2014
+title: Peraturan Presiden Nomor 23 Tahun 2014 tentang Pendirian Universitas Tidar
+tentang: Pendirian Universitas Tidar
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41508/perpres-no-23-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/65993/Perpres%20Nomor%2023%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_23_2014_2014-04-01
+  kind: asli
+  source: official
+  date: '2014-04-01'
+  date_basis: tanggal_penetapan
+  text: perpres_23_2014_2014-04-01.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bb1d144030d1eba03d69da8f09b53b72ebe9e0d288ce0670a33eb8df0cd24d8d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-04-01'
+tanggal_berlaku: '2014-04-01'
+lembaran_negara: 'LN.2014/NO.63, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41508
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65993/Perpres%20Nomor%2023%20Tahun%202014.pdf
+    bpk_file_id: 65993
+    filename: Perpres Nomor 23 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_23_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bb1d144030d1eba03d69da8f09b53b72ebe9e0d288ce0670a33eb8df0cd24d8d
+    bytes: 82268
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

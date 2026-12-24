@@ -1,0 +1,67 @@
+id: perpres_27_2014
+akn: /akn/id/act/perpres/2014/27
+type: perpres
+number: '27'
+year: 2014
+title: Peraturan Presiden Nomor 27 Tahun 2014 tentang Jaringan Informasi Geospasial
+  Nasional
+tentang: Jaringan Informasi Geospasial Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41513/perpres-no-27-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/262277/Perpres%20Nomor%2027%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_27_2014_2014-04-17
+  kind: asli
+  source: official
+  date: '2014-04-17'
+  date_basis: tanggal_penetapan
+  text: perpres_27_2014_2014-04-17.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3cac3de232aedb5a50764de82586036237daaa6735181688429c4a3d60f98d5c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+    ocr_unknown_rate: 0.0044
+tanggal_pengundangan: '2014-04-21'
+tanggal_berlaku: '2014-04-21'
+lembaran_negara: 'LN.2014/NO.78, LL SETKAB : 13 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA
+  KERJA - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 41513
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262277/Perpres%20Nomor%2027%20Tahun%202014.pdf
+    bpk_file_id: 262277
+    filename: Perpres Nomor 27 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_27_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3cac3de232aedb5a50764de82586036237daaa6735181688429c4a3d60f98d5c
+    bytes: 2340263
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_85_2007
+      citation: PERPRES No. 85 Tahun 2007
+      tentang: Jaringan Data Spasial Nasional
+      url: https://peraturan.bpk.go.id/Details/42137/perpres-no-85-tahun-2007
+      note: null
+uji_materi: null

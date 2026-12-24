@@ -1,0 +1,64 @@
+id: perpres_6_2014
+akn: /akn/id/act/perpres/2014/6
+type: perpres
+number: '6'
+year: 2014
+title: Peraturan Presiden Nomor 6 Tahun 2014 tentang Tunjangan Jabatan Fungsional
+  Analis Pasar Hasil Pertanian
+tentang: Tunjangan Jabatan Fungsional Analis Pasar Hasil Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41497/perpres-no-6-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/65918/Perpres%20Nomor%2006%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2014_2014-02-06
+  kind: asli
+  source: official
+  date: '2014-02-06'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2014_2014-02-06.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f2df0a817b327a8489c52caf98bef1d05c62132ba68dae794c701ddfe5f799c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-02-10'
+tanggal_berlaku: '2014-02-10'
+lembaran_negara: 'LN.2014/NO.27, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 41497
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65918/Perpres%20Nomor%2006%20Tahun%202014.pdf
+    bpk_file_id: 65918
+    filename: Perpres Nomor 06 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_6_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f2df0a817b327a8489c52caf98bef1d05c62132ba68dae794c701ddfe5f799c
+    bytes: 187027
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/65919/Perpres%20Nomor%2006%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 65919
+    filename: Perpres Nomor 06 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_6_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0983b6438ea250b446d67ba3935abf1c2f6d1bc67686c1bd85918bbdbca5e05
+    bytes: 173272
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

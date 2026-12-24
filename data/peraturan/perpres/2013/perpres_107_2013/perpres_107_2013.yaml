@@ -1,0 +1,57 @@
+id: perpres_107_2013
+akn: /akn/id/act/perpres/2013/107
+type: perpres
+number: '107'
+year: 2013
+title: Peraturan Presiden Nomor 107 Tahun 2013 tentang Pelayanan Kesehatan Tertentu
+  Berkaitan dengan Kegiatan Operasional Kementerian Pertahanan, Tentara Nasional Indonesia,
+  dan Kepolisian Negara Republik Indonesia
+tentang: Pelayanan Kesehatan Tertentu Berkaitan dengan Kegiatan Operasional Kementerian
+  Pertahanan, Tentara Nasional Indonesia, dan Kepolisian Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41477/perpres-no-107-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/68731/Perpres%20107%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2013_2013-12-27
+  kind: asli
+  source: official
+  date: '2013-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2013_2013-12-27.txt
+  pasal_count: 30
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1df3abe28c6fb683398b3358401c90bc085fe2c6ff0753de1445dde771ac9317
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2013-12-27'
+tanggal_berlaku: '2013-12-27'
+lembaran_negara: 'LN.2013/NO.251, LL SETKAB : 24 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 41477
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68731/Perpres%20107%202013.pdf
+    bpk_file_id: 68731
+    filename: Perpres 107 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_107_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1df3abe28c6fb683398b3358401c90bc085fe2c6ff0753de1445dde771ac9317
+    bytes: 258011
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

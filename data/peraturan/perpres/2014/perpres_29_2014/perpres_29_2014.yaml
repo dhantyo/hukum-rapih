@@ -1,0 +1,67 @@
+id: perpres_29_2014
+akn: /akn/id/act/perpres/2014/29
+type: perpres
+number: '29'
+year: 2014
+title: Peraturan Presiden Nomor 29 Tahun 2014 tentang Sistem Akuntabilitas Kinerja
+  Instansi Pemerintah
+tentang: Sistem Akuntabilitas Kinerja Instansi Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41515/perpres-no-29-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/262284/Perpres%20Nomor%2029%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_29_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: perpres_29_2014_2014-04-21.txt
+  pasal_count: 36
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c796e53dc27322e3c31a5ac95119c99cb85e4205aafd85b82267b851f0067bde
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 27
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0084
+tanggal_pengundangan: '2014-04-21'
+tanggal_berlaku: '2014-04-21'
+lembaran_negara: 'LN.2014/NO.80, LL SETKAB : 18 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA - KETATANEGARAAN,
+  KENEGARAAN
+bpk:
+  id: 41515
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262284/Perpres%20Nomor%2029%20Tahun%202014.pdf
+    bpk_file_id: 262284
+    filename: Perpres Nomor 29 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_29_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c796e53dc27322e3c31a5ac95119c99cb85e4205aafd85b82267b851f0067bde
+    bytes: 4222664
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Inpres No. 7 Tahun 1999
+      tentang: Akuntabilitas Kinerja Instansi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/285531/inpres-no-7-tahun-1999-akuntabilitas-kinerja-instansi-pemerintah
+      note: null
+uji_materi: null

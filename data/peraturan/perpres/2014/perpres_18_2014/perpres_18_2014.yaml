@@ -1,0 +1,60 @@
+id: perpres_18_2014
+akn: /akn/id/act/perpres/2014/18
+type: perpres
+number: '18'
+year: 2014
+title: Peraturan Presiden Nomor 18 Tahun 2014 tentang Perlindungan dan Pemberdayaan
+  Perempuan dan Anak Dalam Konflik Sosial
+tentang: Perlindungan dan Pemberdayaan Perempuan dan Anak Dalam Konflik Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-03-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41501/perpres-no-18-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/262270/Perpres%20Nomor%2018%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2014_2014-03-07
+  kind: asli
+  source: official
+  date: '2014-03-07'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2014_2014-03-07.txt
+  pasal_count: 29
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62b566b8016854b804afe320d99ad8517df19f2f5dfcca60d6cc15fa3f9775bc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2014-03-11'
+tanggal_berlaku: '2014-03-11'
+lembaran_negara: 'LN.2014/NO.44, LL SETKAB : 18 HLM.'
+subjek: HAK ASASI MANUSIA
+bpk:
+  id: 41501
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262270/Perpres%20Nomor%2018%20Tahun%202014.pdf
+    bpk_file_id: 262270
+    filename: Perpres Nomor 18 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_18_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62b566b8016854b804afe320d99ad8517df19f2f5dfcca60d6cc15fa3f9775bc
+    bytes: 3230048
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

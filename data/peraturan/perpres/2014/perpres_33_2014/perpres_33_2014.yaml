@@ -1,0 +1,72 @@
+id: perpres_33_2014
+akn: /akn/id/act/perpres/2014/33
+type: perpres
+number: '33'
+year: 2014
+title: Peraturan Presiden Nomor 33 Tahun 2014 tentang Pendirian Sekolah Tinggi Multi
+  Media
+tentang: Pendirian Sekolah Tinggi Multi Media
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-04-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41517/perpres-no-33-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252335/Perpres%20Nomor%2033%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_33_2014_2014-04-21
+  kind: asli
+  source: official
+  date: '2014-04-21'
+  date_basis: tanggal_penetapan
+  text: perpres_33_2014_2014-04-21.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b0405cf276dd2c9c3c4aac16b7509718b206ab3626d4734a0d873c6d5119c62
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+    ocr_unknown_rate: 0.0123
+tanggal_pengundangan: '2014-04-21'
+tanggal_berlaku: '2014-04-21'
+lembaran_negara: 'LN.2014/NO.82, LL SETKAB : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41517
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252335/Perpres%20Nomor%2033%20Tahun%202014.pdf
+    bpk_file_id: 252335
+    filename: Perpres Nomor 33 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_33_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2b0405cf276dd2c9c3c4aac16b7509718b206ab3626d4734a0d873c6d5119c62
+    bytes: 890675
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 17 Tahun 2003
+      tentang: Perubahan Atas Keputusan Presiden Nomor 59 Tahun 1985 Tentang Pendidikan
+        Dan Latihan Ahli Multi Media
+      url: https://peraturan.bpk.go.id/Details/56091/keppres-no-17-tahun-2003-perubahan-atas-keputusan-presiden-nomor-59-tahun-1985-t
+      note: null
+    - id: null
+      citation: Keppres No. 59 Tahun 1985
+      tentang: Pendidikan Dan Latihan Ahli Multi Media
+      url: https://peraturan.bpk.go.id/Details/65034/keppres-no-59-tahun-1985-pendidikan-dan-latihan-ahli-multi-media
+      note: null
+uji_materi: null

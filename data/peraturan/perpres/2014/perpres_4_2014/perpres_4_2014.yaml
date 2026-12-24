@@ -1,0 +1,75 @@
+id: perpres_4_2014
+akn: /akn/id/act/perpres/2014/4
+type: perpres
+number: '4'
+year: 2014
+title: Peraturan Presiden Nomor 4 Tahun 2014 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Republik Kolombia Mengenai Pembebasan
+  Visa Bagi Pemegang Paspor Diplomatik Dan Dinas (Agreement Between The Government
+  Of The Republic Of Indonesia And The Government Of The Republic Of Colombia On Visa
+  Exemption For Holders Of Diplomatic And Official Or Service Passports)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik Kolombia Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik Dan Dinas
+  (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of The Republic Of Colombia On Visa Exemption For Holders Of Diplomatic And Official
+  Or Service Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41487/perpres-no-4-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/251195/Perpres%20Nomor%2004%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2014_2014-01-22
+  kind: asli
+  source: official
+  date: '2014-01-22'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2014_2014-01-22.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea0f9e5c54793e9f012abb890ebe6d05d19705b1b4d073c8d9a28bcb98036ffd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2014-01-27'
+tanggal_berlaku: '2014-01-27'
+lembaran_negara: 'LN.2014/NO.15, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41487
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251195/Perpres%20Nomor%2004%20Tahun%202014.pdf
+    bpk_file_id: 251195
+    filename: Perpres Nomor 04 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_4_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea0f9e5c54793e9f012abb890ebe6d05d19705b1b4d073c8d9a28bcb98036ffd
+    bytes: 553113
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/251196/Perpres%20Nomor%2004%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 251196
+    filename: Perpres Nomor 04 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_4_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2452264573a54ada331bd6499046262ebba9ecaad9f31c2b780588eff878f776
+    bytes: 1992717
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: perpres_9_2014
+akn: /akn/id/act/perpres/2014/9
+type: perpres
+number: '9'
+year: 2014
+title: Peraturan Presiden Nomor 9 Tahun 2014 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia Dan Pemerintah Republik Polandia Mengenai Pembebasan
+  Visa Bagi Pemegang Paspor Diplomatik Dan Dinas (Agreement Between The Government
+  Of The Republic Of Indonesia And The Government Of The Republic Of Poland On Visa
+  Exemption For Holders Of Diplomatic And Service Passports)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia Dan Pemerintah
+  Republik Polandia Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik Dan Dinas
+  (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of The Republic Of Poland On Visa Exemption For Holders Of Diplomatic And Service
+  Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41490/perpres-no-9-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252265/Perpres%20Nomor%2009%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2014_2014-02-06
+  kind: asli
+  source: official
+  date: '2014-02-06'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2014_2014-02-06.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2397131e5e985826713c797e9b56e9b2bcced4a3a2f44d27273a0a4900133e6d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9934
+    ocr_unknown_rate: 0.0083
+tanggal_pengundangan: '2014-02-10'
+tanggal_berlaku: '2014-02-10'
+lembaran_negara: 'LN.2014/NO.20, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41490
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252265/Perpres%20Nomor%2009%20Tahun%202014.pdf
+    bpk_file_id: 252265
+    filename: Perpres Nomor 09 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_9_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2397131e5e985826713c797e9b56e9b2bcced4a3a2f44d27273a0a4900133e6d
+    bytes: 431176
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252266/Perpres%20Nomor%2009%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 252266
+    filename: Perpres Nomor 09 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_9_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1a47b48ca1cab3ef6e363f7cdbe7458daf6c7fb366ed6f5900435e49bceb1b2c
+    bytes: 1504002
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

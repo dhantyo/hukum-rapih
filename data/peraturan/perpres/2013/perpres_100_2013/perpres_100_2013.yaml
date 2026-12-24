@@ -1,0 +1,67 @@
+id: perpres_100_2013
+akn: /akn/id/act/perpres/2013/100
+type: perpres
+number: '100'
+year: 2013
+title: Peraturan Presiden Nomor 100 Tahun 2013 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Standardisasi Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Standardisasi Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2013-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41470/perpres-no-100-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251170/Perpres%20100%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2013_2013-12-11
+  kind: asli
+  source: official
+  date: '2013-12-11'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2013_2013-12-11.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a100ae59552c9f3b7b2bad5c3565d330eeea81cb991773e7f9c1847896edd84d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0054
+tanggal_pengundangan: '2013-12-11'
+tanggal_berlaku: '2013-12-11'
+lembaran_negara: 'LN.2013/NO.219, LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41470
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251170/Perpres%20100%202013.pdf
+    bpk_file_id: 251170
+    filename: Perpres 100 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_100_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a100ae59552c9f3b7b2bad5c3565d330eeea81cb991773e7f9c1847896edd84d
+    bytes: 3589288
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_166_2015
+      citation: PERPRES No. 166 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Standardisasi Nasional
+      url: https://peraturan.bpk.go.id/Details/41925/perpres-no-166-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,92 @@
+id: perpres_13_2014
+akn: /akn/id/act/perpres/2014/13
+type: perpres
+number: '13'
+year: 2014
+title: Peraturan Presiden Nomor 13 Tahun 2014 tentang Perubahan Kelima atas Peraturan
+  Presiden Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara
+tentang: Perubahan Kelima atas Peraturan Presiden Nomor 47 Tahun 2009 tentang Pembentukan
+  dan Organisasi Kementerian Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41494/perpres-no-13-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252277/Perpres%20Nomor%2013%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2014_2014-02-10
+  kind: asli
+  source: official
+  date: '2014-02-10'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2014_2014-02-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ab82d93aea8b6cb1cdca7e3a3037a93b1e454eb9dd0e36522e1667c03d8f49c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+    ocr_unknown_rate: 0.0033
+tanggal_pengundangan: '2014-02-10'
+tanggal_berlaku: '2014-02-10'
+lembaran_negara: 'LN.2014/NO.24, LL SETKAB : 5 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - STRUKTUR ORGANISASI
+bpk:
+  id: 41494
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252277/Perpres%20Nomor%2013%20Tahun%202014.pdf
+    bpk_file_id: 252277
+    filename: Perpres Nomor 13 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_13_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ab82d93aea8b6cb1cdca7e3a3037a93b1e454eb9dd0e36522e1667c03d8f49c
+    bytes: 566320
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_55_2013
+      citation: PERPRES No. 55 Tahun 2013
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 47 Tahun 2009 tentang
+        Pembentukan dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41425/perpres-no-55-tahun-2013
+      note: null
+    - id: perpres_91_2011
+      citation: PERPRES No. 91 Tahun 2011
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 47 Tahun 2009 tentang
+        Pembentukan dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41238/perpres-no-91-tahun-2011
+      note: null
+    - id: perpres_77_2011
+      citation: PERPRES No. 77 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 47 Tahun 2009 tentang
+        Pembentukan dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41227/perpres-no-77-tahun-2011
+      note: null
+    - id: perpres_76_2011
+      citation: PERPRES No. 76 Tahun 2011
+      tentang: Perubahan atas Peraturan Presiden Nomor 47 Tahun 2009 tentang Pembentukan
+        dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41225/perpres-no-76-tahun-2011
+      note: null
+    - id: perpres_47_2009
+      citation: PERPRES No. 47 Tahun 2009
+      tentang: Pembentukan dan Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/42320/perpres-no-47-tahun-2009
+      note: null
+uji_materi: null

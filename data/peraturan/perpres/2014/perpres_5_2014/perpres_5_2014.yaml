@@ -1,0 +1,70 @@
+id: perpres_5_2014
+akn: /akn/id/act/perpres/2014/5
+type: perpres
+number: '5'
+year: 2014
+title: Peraturan Presiden Nomor 5 Tahun 2014 tentang Tunjangan Jabatan Fungsional
+  Auditor
+tentang: Tunjangan Jabatan Fungsional Auditor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41496/perpres-no-5-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/65915/Perpres%20Nomor%2005%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2014_2014-02-06
+  kind: asli
+  source: official
+  date: '2014-02-06'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2014_2014-02-06.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d5cb5fa08cf5d400db056cc2f0896a018d31ecaf1ebeba29ce24edd4387ade68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-02-10'
+tanggal_berlaku: '2014-02-10'
+lembaran_negara: 'LN.2014/NO.26, LL SETKAB : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 41496
+  files:
+  - url: https://peraturan.bpk.go.id/Download/65915/Perpres%20Nomor%2005%20Tahun%202014.pdf
+    bpk_file_id: 65915
+    filename: Perpres Nomor 05 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_5_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5cb5fa08cf5d400db056cc2f0896a018d31ecaf1ebeba29ce24edd4387ade68
+    bytes: 185329
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/65916/Perpres%20Nomor%2005%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 65916
+    filename: Perpres Nomor 05 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_5_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf08965b415cd86cc3d79f26a7ca9bb8e71a637d54c5be234169182823143234
+    bytes: 172449
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_66_2007
+      citation: PERPRES No. 66 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Auditor
+      url: https://peraturan.bpk.go.id/Details/42122/perpres-no-66-tahun-2007
+      note: null
+uji_materi: null

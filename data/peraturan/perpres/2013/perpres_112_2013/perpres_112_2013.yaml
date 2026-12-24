@@ -1,0 +1,87 @@
+id: perpres_112_2013
+akn: /akn/id/act/perpres/2013/112
+type: perpres
+number: '112'
+year: 2013
+title: Peraturan Presiden Nomor 112 Tahun 2013 tentang Perubahan Keempat atas Peraturan
+  Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor
+  Induk Kependudukan Secara Nasional
+tentang: Perubahan Keempat atas Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan
+  Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2013-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41482/perpres-no-112-tahun-2013
+source_pdf_url: https://peraturan.bpk.go.id/Download/251180/Perpres%20112%202013.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_112_2013_2013-12-27
+  kind: asli
+  source: official
+  date: '2013-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_112_2013_2013-12-27.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59581416c49f5e6dd73c9f6b7efc4b59cdb848d38c139c9652f0a425f2d1f65d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2013-12-27'
+tanggal_berlaku: '2013-12-27'
+lembaran_negara: 'LN.2013/NO.257, LL SETKAB : 7 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 41482
+  files:
+  - url: https://peraturan.bpk.go.id/Download/251180/Perpres%20112%202013.pdf
+    bpk_file_id: 251180
+    filename: Perpres 112 2013.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2013/perpres_112_2013.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59581416c49f5e6dd73c9f6b7efc4b59cdb848d38c139c9652f0a425f2d1f65d
+    bytes: 882886
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_126_2012
+      citation: PERPRES No. 126 Tahun 2012
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 26 Tahun 2009 tentang
+        Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional
+      url: https://peraturan.bpk.go.id/Details/41371/perpres-no-126-tahun-2012
+      note: null
+    - id: perpres_67_2011
+      citation: PERPRES No. 67 Tahun 2011
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 26 Tahun 2009 tentang
+        Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional
+      url: https://peraturan.bpk.go.id/Details/41185/perpres-no-67-tahun-2011
+      note: null
+    - id: perpres_35_2010
+      citation: PERPRES No. 35 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan
+        Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional
+      url: https://peraturan.bpk.go.id/Details/41105/perpres-no-35-tahun-2010
+      note: null
+    - id: perpres_26_2009
+      citation: PERPRES No. 26 Tahun 2009
+      tentang: Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara
+        Nasional
+      url: https://peraturan.bpk.go.id/Details/42330/perpres-no-26-tahun-2009
+      note: null
+uji_materi: null
