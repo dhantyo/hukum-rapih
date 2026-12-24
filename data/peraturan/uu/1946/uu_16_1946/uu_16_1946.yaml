@@ -21,9 +21,22 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_16_1946_1946-09-27
+  kind: asli
+  source: official
+  date: '1946-09-27'
+  date_basis: tanggal_penetapan
+  text: uu_16_1946_1946-09-27.txt
+  pasal_count: 1
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8daa15f5553f664a7257fdbae9e3b1126f56952d3ee0b0cbdbd3bbb369b2c4a5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9811
 pdf_sha256: f574981779cc937aa3a757a3c4f930b0c8cbf707edf97d1584d8e973c83a4568
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1946-09-27'
 subjek: PERTAHANAN DAN KEAMANAN, MILITER
 other_sources:

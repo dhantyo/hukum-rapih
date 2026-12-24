@@ -22,9 +22,22 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_6_1953_1953-03-11
+  kind: asli
+  source: official
+  date: '1953-03-11'
+  date_basis: tanggal_penetapan
+  text: uu_6_1953_1953-03-11.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d24843902fd47eb93c6cb47ac0b6fd98c30dac8cdcce87fdc815b9b039f78980
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
 pdf_sha256: f813e2a95dada5b142bd4946f6968d8f0fd20429065a5325c0b35fa3c353a775
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1953-03-23'
 tanggal_berlaku: '1953-03-23'
 lembaran_negara: 'LN.1953/NO.27, TLN NO.380, LL SETNEG : 2 HLM.'

@@ -21,9 +21,22 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_7_1949_1949-12-05
+  kind: asli
+  source: official
+  date: '1949-12-05'
+  date_basis: tanggal_penetapan
+  text: uu_7_1949_1949-12-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ff0817b6d1a72d6ccd3ad8ffdfcdf86216b2e069a86afb109c2654af14315b5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 pdf_sha256: 5ff0817b6d1a72d6ccd3ad8ffdfcdf86216b2e069a86afb109c2654af14315b5
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1949-12-05'
 tanggal_berlaku: '1949-12-05'
 lembaran_negara: 'LL SETNEG: 1 Hlm.'

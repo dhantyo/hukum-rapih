@@ -21,9 +21,22 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_30_1948_1948-09-20
+  kind: asli
+  source: official
+  date: '1948-09-20'
+  date_basis: tanggal_penetapan
+  text: uu_30_1948_1948-09-20.txt
+  pasal_count: 1
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 46bb4429f0f465db370ec4b62910469d29292a9a8fea13e51a944d1e8c9877cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9845
 pdf_sha256: 46bb4429f0f465db370ec4b62910469d29292a9a8fea13e51a944d1e8c9877cd
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1948-09-20'
 subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN - PERTAHANAN
   DAN KEAMANAN, MILITER

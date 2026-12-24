@@ -21,9 +21,22 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: uu_8_1949_1949-12-05
+  kind: asli
+  source: official
+  date: '1949-12-05'
+  date_basis: tanggal_penetapan
+  text: uu_8_1949_1949-12-05.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9e60945e52b8383c9d6a3bc5fa9107625a374881118ad2f56fc1966253657fd1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 pdf_sha256: 9e60945e52b8383c9d6a3bc5fa9107625a374881118ad2f56fc1966253657fd1
-pdf_quality: image_only_or_unparsed
 tanggal_pengundangan: '1949-12-05'
 lembaran_negara: 'LL SETNEG: 2 Hlm.'
 subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF

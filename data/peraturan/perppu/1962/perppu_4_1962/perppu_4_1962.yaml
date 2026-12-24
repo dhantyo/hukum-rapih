@@ -24,7 +24,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perppu_4_1962_1962-06-18
+  kind: asli
+  source: official
+  date: '1962-06-18'
+  date_basis: tanggal_penetapan
+  text: perppu_4_1962_1962-06-18.txt
+  pasal_count: 1
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d6aacfc277f5392b19949e170bb130775a25592acb0a706651a46dac1898bad3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.992
 tanggal_pengundangan: '1962-06-18'
 tanggal_berlaku: '1962-06-18'
 lembaran_negara: 'LN. 1962 No. 24, LL SETNEG : 3 HLM'
@@ -40,5 +54,4 @@ bpk:
     archive_url: null
   status_peraturan: null
 uji_materi: null
-pdf_quality: image_only_or_unparsed
 parser_version_tried: 29
