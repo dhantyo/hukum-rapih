@@ -6,6 +6,7 @@ from hukum_rapih.checks import (
     OCR_UNKNOWN_MAX,
     TITLE_WORDS_MAX,
     WORD_COVERAGE_MIN,
+    read_words,
     run_checks,
     words,
 )
@@ -172,6 +173,18 @@ def test_word_coverage_fails_below_its_minimum(found, fails):
     checks = run_checks(REC, words_text(found + 3), words("kata " * 1000))
     assert checks.word_coverage == found / 1000
     assert ("word_coverage" in checks.failed) is fails
+
+
+def test_the_copys_certification_the_parser_leaves_out_is_not_a_lost_word():
+    # 2026-12-23: PP 104/2012 lost 3% of its words to "Salinan sesuai dengan aslinya …" (rule S25)
+    from hukum_rapih.pdf.structure import parse_lines
+
+    certification = ["Salinan sesuai dengan aslinya", "KEMENTERIAN SEKRETARIAT NEGARA RI",
+                     "Asisten Deputi Bidang Perundang-undangan"]
+    lines = ["Menimbang : a. bahwa x;", "Pasal 1", "Satu.", "Disahkan di Jakarta", *certification]
+    doc = parse_lines(lines)
+    assert doc.left_out == certification
+    assert read_words(lines, doc.left_out) == words("Menimbang : a. bahwa x; Pasal 1 Satu. Disahkan di Jakarta")
 
 
 def test_word_coverage_is_not_run_without_the_pdf():

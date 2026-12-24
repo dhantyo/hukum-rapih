@@ -69,6 +69,15 @@ def words(text: str) -> Counter[str]:
     return Counter(re.findall(r"\w+", text.lower()))
 
 
+def read_words(lines: list[str], left_out: list[str]) -> Counter[str]:
+    """The words of the lines the parser read (``printed`` as the PDF shows them), less those of
+    the lines it leaves out on purpose (``Document.left_out``: a copy's certification, S25),
+    which a short regulation's text would otherwise seem to lose (2026-12-23: PP 104/2012's 18
+    words of "Salinan sesuai dengan aslinya …" were 3% of it)."""
+    from .pdf.tables import printed
+    return words("\n".join(map(printed, lines))) - words("\n".join(left_out))
+
+
 def word_coverage(text: str, pdf_words: Counter[str]) -> float:
     """The share of the PDF's words found in ``text``, each counted at most as often as the PDF
     has it (a multiset intersection), so the order of the parts does not matter."""

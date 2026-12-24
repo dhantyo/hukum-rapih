@@ -71,6 +71,13 @@ def test_page_numbers_and_serials_on_a_text_line():               # UU 20/2023, 
         "Rp 1.000.000,- (satu juta rupiah)."
 
 
+def test_a_serial_or_watermark_before_the_page_turn_words_goes_with_them():
+    # 2026-12-23: PP 108/2021 kept "SK No 081129 A" in Pasal 71's text; PP 10/2011 "depkumham.go.id"
+    page = ["teks", "fungsional pegawai negeri sipil.", "SK No 081129 A Pasal 72 . .."]
+    assert _clean_page(page, first_page=False) == ["teks", "fungsional pegawai negeri sipil."]
+    assert _clean_page(["teks", "depkumham.go.id Pasal 3", "isi"], first_page=False) == ["teks", "Pasal 3", "isi"]
+
+
 def test_ocr_serials_and_bars():                                      # UU 2/2021, UU 24/2022
     page = ["teks", "SK Na 103881 A", "| Pasal 1", "SK No 1039N5 A", "SK Ng 103884 A", "isi"]
     assert _clean_page(page, first_page=False) == ["teks", "Pasal 1", "isi"]
@@ -110,6 +117,8 @@ def test_peraturan_go_id_banner_is_dropped():                       # old UU fro
                                   "ditjen Peraturan Perundang-undangan", "file:///C:/UU/2003/19.htm",
                                   # 2026-11-28: UU 8/1981, UU 9/1976 ("Cukup jelas. www.djpp…" in the Penjelasan)
                                   "www.djpp.kemenkumham.go.id",
-                                  "www.djpp.depkumham.go.id ditjen Peraturan Perundang-undangan"])
+                                  "www.djpp.depkumham.go.id ditjen Peraturan Perundang-undangan",
+                                  # 2026-12-23: PP 10/2011's bare watermark, UU 79/1958's footer, a JDIH stamp
+                                  "depkumham.go.id", "www.bphn.go.id www.djpp.depkumham.go.id", "jdih.Ikpp.go.id"])
 def test_print_and_site_marks_are_dropped_anywhere_on_a_page(junk):
     assert _clean_page(["teks", junk, "isi"], first_page=False) == ["teks", "isi"]

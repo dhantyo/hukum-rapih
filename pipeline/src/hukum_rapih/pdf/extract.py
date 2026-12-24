@@ -27,6 +27,10 @@ PAGE_NO_RE = re.compile(r"^-?\s*\d{1,4}\s*-?$")                 # "- 2 -", "-2-"
 NOISE_RE = re.compile(
     r"^Teks tidak dalam format asli\.?\s*Kembali:?\s*tekan backspace\s*\S*\s*", re.IGNORECASE
 )
+# Government sites printed as a page's header, footer or watermark: the ministry's (bare, as
+# 2011 PP print it: "depkumham.go.id"), BPHN's (11 UU of 1958) and a ministry's JDIH stamp
+# ("jdih.lkpp.go.id", OCR "jdih.Ikpp.go.id"); 2026-12-23: PP 10/2011 kept 40.
+SITE = r"(?:www\.)?(?:(?:djpp\.)?(?:dep|kemen)kumham|bphn|jdih\.[a-z]+)\.go\.id"
 # Lines that are never content, wherever they appear on a page (after Pasal.id).
 NEVER_CONTENT_RE = re.compile(
     r"^(?:"
@@ -37,7 +41,7 @@ NEVER_CONTENT_RE = re.compile(
     r"|(?:www\.)?peraturan\.go\.id"
     r"|(?:www\.)?dpr\.go\.id"
     # the ministry's site, alone or with its name on the same line (2026-11-28: UU 9/1976, UU 8/1981)
-    r"|(?:www\.)?djpp\.(?:dep|kemen)kumham\.go\.id(?:\s+ditjen\s+Peraturan\s+Perundang-undangan)?"
+    rf"|{SITE}(?:\s+{SITE})*(?:\s+ditjen\s+Peraturan\s+Perundang-undangan)?\.?"
     r"|ditjen\s+Peraturan\s+Perundang-undangan"
     r"|file:///\S+"
     # a web page printed from a browser (BPK's UU 19/2003): header "4/3/24, 9:34 AM <page title>",
@@ -338,7 +342,10 @@ def row_boxes(words: list[tuple]) -> list[Row]:
 # A page number or the "SK No" serial printed level with a line of text ends up on that line
 # ("PPPK. | -7-", "…Nomor 6516), SK No 095251 A '"); OCR adds stray marks ("- 33 - '").
 EDGE_NOISE_RE = re.compile(r"(?:\s*\|?\s*(?:-\s*\d{1,4}\s*-|SK\s*No\.?\s*[\d\s]{5,9}\s*[A-Z]?(?:\s*[A-Za-z]{1,2}\b)?)\s*['|.,]*)+$")
-LEAD_NOISE_RE = re.compile(r"^(?:-\s*\d{1,4}\s*-\s*['|]*\s*)+(?=\S)")
+# … and before it: a page number, the serial with the page-turn words after it ("SK No 081129 A
+# Pasal 72 . ..", PP 108/2021), a site's watermark ("depkumham.go.id Pasal 3")
+LEAD_NOISE_RE = re.compile(rf"^(?:(?:-\s*\d{{1,4}}\s*-|SK\s*No\.?\s*\d[\d\s]{{4,8}}(?:[A-Z]\b)?|{SITE}(?=\s))\s*['|]*\s*)+(?=\S)",
+                           re.IGNORECASE)
 
 
 def _strip_edges(ln: str) -> str:
