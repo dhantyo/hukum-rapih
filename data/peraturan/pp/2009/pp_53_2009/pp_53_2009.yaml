@@ -1,0 +1,68 @@
+id: pp_53_2009
+akn: /akn/id/act/pp/2009/53
+type: pp
+number: '53'
+year: 2009
+title: Peraturan Pemerintah Nomor 53 Tahun 2009 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Perpustakaan Nasional Republik Indonesia
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Perpustakaan Nasional Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4977/pp-no-53-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36613/PP_No_53_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2009_2009-09-01
+  kind: asli
+  source: official
+  date: '2009-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_53_2009_2009-09-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 333348f72a4b12e1335cfc6526bee6dc855d7e445cbe8fd96fa8460c6d6b08bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2009-09-01'
+tanggal_berlaku: '2009-09-01'
+lembaran_negara: 'LN. 2009 No. 126, TLN No. 5045, LL SETNEG : 4 HLM'
+subjek: ARSIP - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4977
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36613/PP_No_53_2009.pdf
+    bpk_file_id: 36613
+    filename: PP_No_53_2009.pdf
+    sha256: 333348f72a4b12e1335cfc6526bee6dc855d7e445cbe8fd96fa8460c6d6b08bf
+    bytes: 73024
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_2013
+      citation: PP No. 75 Tahun 2013
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Perpustakaan Nasional
+      url: https://peraturan.bpk.go.id/Details/5410/pp-no-75-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_44_2002
+      citation: PP No. 44 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Perpustakaan
+        Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/52470/pp-no-44-tahun-2002
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_71_2009
+akn: /akn/id/act/pp/2009/71
+type: pp
+number: '71'
+year: 2009
+title: Peraturan Pemerintah Nomor 71 Tahun 2009 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Dalam Negeri
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Departemen Dalam Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4997/pp-no-71-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36696/PP_No_71_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_2009_2009-11-16
+  kind: asli
+  source: official
+  date: '2009-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_71_2009_2009-11-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1f673216992a2cd367c86b202984bb10714222855e0570714e79e7f55abf6aa0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2009-11-16'
+tanggal_berlaku: '2009-11-16'
+lembaran_negara: 'LN. 2009 No. 172, TLN No. 5084, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4997
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36696/PP_No_71_2009.pdf
+    bpk_file_id: 36696
+    filename: PP_No_71_2009.pdf
+    sha256: 1f673216992a2cd367c86b202984bb10714222855e0570714e79e7f55abf6aa0
+    bytes: 112662
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_64_2013
+      citation: PP No. 64 Tahun 2013
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/5399/pp-no-64-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_68_2001
+      citation: PP No. 68 Tahun 2001
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Dalam Negeri
+      url: https://peraturan.bpk.go.id/Details/53065/pp-no-68-tahun-2001
+      note: null
+uji_materi: null

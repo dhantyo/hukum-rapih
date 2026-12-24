@@ -1,0 +1,60 @@
+id: pp_57_2009
+akn: /akn/id/act/pp/2009/57
+type: pp
+number: '57'
+year: 2009
+title: Peraturan Pemerintah Nomor 57 Tahun 2009 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 27 Tahun 1994 Tentang Pengelolaan Perkembangan Kependudukan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 27 Tahun 1994 Tentang Pengelolaan
+  Perkembangan Kependudukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4983/pp-no-57-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36658/PP_No_57_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2009_2009-09-23
+  kind: asli
+  source: official
+  date: '2009-09-23'
+  date_basis: tanggal_penetapan
+  text: pp_57_2009_2009-09-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73b8319e7d12a651fa5eebf7da9a7b4a9921038ea08d870d59f4d9c98e0af229
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2009-09-23'
+tanggal_berlaku: '2009-09-23'
+lembaran_negara: 'LN. 2009 No. 134, TLN No. 5488, LL SETNEG : 14 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 4983
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36658/PP_No_57_2009.pdf
+    bpk_file_id: 36658
+    filename: PP_No_57_2009.pdf
+    sha256: 73b8319e7d12a651fa5eebf7da9a7b4a9921038ea08d870d59f4d9c98e0af229
+    bytes: 68319
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_27_1994
+      citation: PP No. 27 Tahun 1994
+      tentang: Pengelolaan Perkembangan Kependudukan
+      url: https://peraturan.bpk.go.id/Details/57220/pp-no-27-tahun-1994
+      note: null
+uji_materi: null

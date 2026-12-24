@@ -1,0 +1,66 @@
+id: pp_55_2009
+akn: /akn/id/act/pp/2009/55
+type: pp
+number: '55'
+year: 2009
+title: Peraturan Pemerintah Nomor 55 Tahun 2009 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 35 Tahun 2004 Tentang Kegiatan Usaha Hulu Minyak Dan Gas Bumi
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 35 Tahun 2004 Tentang Kegiatan
+  Usaha Hulu Minyak Dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4980/pp-no-55-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36624/PP_No_55_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2009_2009-09-01
+  kind: asli
+  source: official
+  date: '2009-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_55_2009_2009-09-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 995fb1cdeca51b3f82b9a09eb474908b1357ef5da43d70cc6746329cbe222eba
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '2009-09-01'
+tanggal_berlaku: '2009-09-01'
+lembaran_negara: 'LN. 2009 No. 128, TLN No. 5047, LL SETNEG : 6 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 4980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36624/PP_No_55_2009.pdf
+    bpk_file_id: 36624
+    filename: PP_No_55_2009.pdf
+    sha256: 995fb1cdeca51b3f82b9a09eb474908b1357ef5da43d70cc6746329cbe222eba
+    bytes: 68698
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_34_2005
+      citation: PP No. 34 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2004 Tentang Kegiatan
+        Usaha Hulu Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/49482/pp-no-34-tahun-2005
+      note: null
+    - id: pp_35_2004
+      citation: PP No. 35 Tahun 2004
+      tentang: Kegiatan Usaha Hulu Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/65695/pp-no-35-tahun-2004
+      note: null
+uji_materi: null

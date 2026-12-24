@@ -1,0 +1,68 @@
+id: pp_54_2009
+akn: /akn/id/act/pp/2009/54
+type: pp
+number: '54'
+year: 2009
+title: Peraturan Pemerintah Nomor 54 Tahun 2009 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pusat Statistik
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pusat Statistik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4979/pp-no-54-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36617/PP_No_54_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2009_2009-09-01
+  kind: asli
+  source: official
+  date: '2009-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_54_2009_2009-09-01.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be7e0988d9b969c23b986171b233c821bf469ab887390216e25910a4502d47f8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2009-09-01'
+tanggal_berlaku: '2009-09-01'
+lembaran_negara: 'LN. 2009 No. 127, TLN No. 5046, LL SETNEG : 5 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4979
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36617/PP_No_54_2009.pdf
+    bpk_file_id: 36617
+    filename: PP_No_54_2009.pdf
+    sha256: be7e0988d9b969c23b986171b233c821bf469ab887390216e25910a4502d47f8
+    bytes: 231401
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2015
+      citation: PP No. 7 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/5567/pp-no-7-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_62_2005
+      citation: PP No. 62 Tahun 2005
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pusat Statistik
+      url: https://peraturan.bpk.go.id/Details/49842/pp-no-62-tahun-2005
+      note: null
+uji_materi: null

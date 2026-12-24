@@ -1,0 +1,56 @@
+id: pp_1_2010
+akn: /akn/id/act/pp/2010/1
+type: pp
+number: '1'
+year: 2010
+title: Peraturan Pemerintah Nomor 1 Tahun 2010 tentang Dewan Gelar Tanda Jasa Dan
+  Tanda Kehormatan
+tentang: Dewan Gelar Tanda Jasa Dan Tanda Kehormatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5006/pp-no-1-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35831/PP%201%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2010_2010-01-05
+  kind: asli
+  source: official
+  date: '2010-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_2010_2010-01-05.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48b386caf52f86857264071eb7b5c310da95039c8c4e6138d0a060495cdfa28e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-01-05'
+tanggal_berlaku: '2010-01-05'
+lembaran_negara: 'LN. 2010 No. 4, TLN No. 5089, LL SETNEG : 11 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 5006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35831/PP%201%20Tahun%202010.pdf
+    bpk_file_id: 35831
+    filename: PP 1 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_1_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48b386caf52f86857264071eb7b5c310da95039c8c4e6138d0a060495cdfa28e
+    bytes: 118358
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

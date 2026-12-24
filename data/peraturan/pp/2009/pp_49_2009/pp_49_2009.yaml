@@ -1,0 +1,59 @@
+id: pp_49_2009
+akn: /akn/id/act/pp/2009/49
+type: pp
+number: '49'
+year: 2009
+title: Peraturan Pemerintah Nomor 49 Tahun 2009 tentang Tata Cara Penindakan Di Bidang
+  Cukai
+tentang: Tata Cara Penindakan Di Bidang Cukai
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-07-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4972/pp-no-49-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36598/PP_No_49_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2009_2009-07-18
+  kind: asli
+  source: official
+  date: '2009-07-18'
+  date_basis: tanggal_penetapan
+  text: pp_49_2009_2009-07-18.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d2162f6f733ce97a21c4067d1b7ab1d0d54d715c5227f5f1421b9a2919c1cf3e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2009-07-18'
+tanggal_berlaku: '2009-09-15'
+lembaran_negara: 'LN. 2009 No. 114, TLN No. 5040, LL SETNEG : 19 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 4972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36598/PP_No_49_2009.pdf
+    bpk_file_id: 36598
+    filename: PP_No_49_2009.pdf
+    sha256: d2162f6f733ce97a21c4067d1b7ab1d0d54d715c5227f5f1421b9a2919c1cf3e
+    bytes: 125518
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_23_1996
+      citation: PP No. 23 Tahun 1996
+      tentang: Penindakan Di Bidang Cukai
+      url: https://peraturan.bpk.go.id/Details/56561/pp-no-23-tahun-1996
+      note: null
+uji_materi: null

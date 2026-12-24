@@ -1,0 +1,84 @@
+id: pp_44_2009
+akn: /akn/id/act/pp/2009/44
+type: pp
+number: '44'
+year: 2009
+title: Peraturan Pemerintah Nomor 44 Tahun 2009 tentang Perubahan Peraturan Pemerintah
+  Nomor 15 Tahun 2005 Tentang Jalan Tol
+tentang: Perubahan Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang Jalan Tol
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4965/pp-no-44-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36536/PP_No_44_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2009_2009-06-08
+  kind: asli
+  source: official
+  date: '2009-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_44_2009_2009-06-08.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8264d59f512bcf04b1430db7c5e2ed8a10f249252c8a5c0e193db4966a4c7906
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_pengundangan: '2009-06-08'
+tanggal_berlaku: '2009-06-08'
+lembaran_negara: 'LN. 2009 No. 88, TLN No.5019, LL SETNEG : 3 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 4965
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36536/PP_No_44_2009.pdf
+    bpk_file_id: 36536
+    filename: PP_No_44_2009.pdf
+    sha256: 8264d59f512bcf04b1430db7c5e2ed8a10f249252c8a5c0e193db4966a4c7906
+    bytes: 30530
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2024
+      citation: PP No. 23 Tahun 2024
+      tentang: Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/286315/pp-no-23-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: pp_17_2021
+      citation: PP No. 17 Tahun 2021
+      tentang: Perubahan Keempat atas Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/161847/pp-no-17-tahun-2021
+      note: null
+    - id: pp_30_2017
+      citation: PP No. 30 Tahun 2017
+      tentang: Perubahan Ketiga atas Peraturan Pemerintah Nomor 15 Tahun 2005 tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/51596/pp-no-30-tahun-2017
+      note: null
+    - id: pp_43_2013
+      citation: PP No. 43 Tahun 2013
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/5375/pp-no-43-tahun-2013
+      note: null
+    Mengubah:
+    - id: pp_15_2005
+      citation: PP No. 15 Tahun 2005
+      tentang: Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/49351/pp-no-15-tahun-2005
+      note: null
+uji_materi: null

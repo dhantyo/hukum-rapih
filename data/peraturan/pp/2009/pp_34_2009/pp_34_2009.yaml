@@ -1,0 +1,59 @@
+id: pp_34_2009
+akn: /akn/id/act/pp/2009/34
+type: pp
+number: '34'
+year: 2009
+title: Peraturan Pemerintah Nomor 34 Tahun 2009 tentang Pedoman Pengelolaan Kawasan
+  Perkotaan
+tentang: Pedoman Pengelolaan Kawasan Perkotaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4952/pp-no-34-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36501/PP_No_34_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2009_2009-04-22
+  kind: asli
+  source: official
+  date: '2009-04-22'
+  date_basis: tanggal_penetapan
+  text: pp_34_2009_2009-04-22.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f05ab3ed51a3f7a96db61b08901e74effeba4da879294cd6bd02b18f31765392
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2009-04-22'
+tanggal_berlaku: '2009-04-22'
+lembaran_negara: 'LN. 2009 No. 68, TLN No. 5004, LL SETNEG : 12 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 4952
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36501/PP_No_34_2009.pdf
+    bpk_file_id: 36501
+    filename: PP_No_34_2009.pdf
+    sha256: f05ab3ed51a3f7a96db61b08901e74effeba4da879294cd6bd02b18f31765392
+    bytes: 96828
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_2022
+      citation: PP No. 59 Tahun 2022
+      tentang: Perkotaan
+      url: https://peraturan.bpk.go.id/Details/234930/pp-no-59-tahun-2022
+      note: null
+uji_materi: null

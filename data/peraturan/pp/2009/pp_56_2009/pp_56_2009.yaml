@@ -1,0 +1,70 @@
+id: pp_56_2009
+akn: /akn/id/act/pp/2009/56
+type: pp
+number: '56'
+year: 2009
+title: Peraturan Pemerintah Nomor 56 Tahun 2009 tentang Penyelenggaraan Perkeretaapian
+tentang: Penyelenggaraan Perkeretaapian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4982/pp-no-56-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36628/PP_No_56_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_56_2009_2009-09-08
+  kind: asli
+  source: official
+  date: '2009-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_56_2009_2009-09-08.txt
+  pasal_count: 406
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5af78079a775758ee82dca4774f54a39a66bab7f372b36ca5e0acf0e947b1219
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2009-09-08'
+tanggal_berlaku: '2009-09-08'
+lembaran_negara: 'LN. 2009 No. 129, TLN No. 5048, LL SETNEG : 138 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 4982
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36628/PP_No_56_2009.pdf
+    bpk_file_id: 36628
+    filename: PP_No_56_2009.pdf
+    sha256: 5af78079a775758ee82dca4774f54a39a66bab7f372b36ca5e0acf0e947b1219
+    bytes: 405798
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_33_2021
+      citation: PP No. 33 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perkeretaapian
+      url: https://peraturan.bpk.go.id/Details/161889/pp-no-33-tahun-2021
+      note: null
+    - id: pp_6_2017
+      citation: PP No. 6 Tahun 2017
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 56 Tahun 2009 tentang Penyelenggaraan
+        Perkeretaapian
+      url: https://peraturan.bpk.go.id/Details/5826/pp-no-6-tahun-2017
+      note: null
+    Mencabut:
+    - id: pp_69_1998
+      citation: PP No. 69 Tahun 1998
+      tentang: Prasarana Dan Sarana Kereta Api
+      url: https://peraturan.bpk.go.id/Details/55364/pp-no-69-tahun-1998
+      note: null
+uji_materi: null

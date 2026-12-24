@@ -1,0 +1,66 @@
+id: pp_72_2009
+akn: /akn/id/act/pp/2009/72
+type: pp
+number: '72'
+year: 2009
+title: Peraturan Pemerintah Nomor 72 Tahun 2009 tentang Lalu Lintas Dan Angkutan Kereta
+  Api
+tentang: Lalu Lintas Dan Angkutan Kereta Api
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-12-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4998/pp-no-72-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36697/PP_No_72_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2009_2009-12-11
+  kind: asli
+  source: official
+  date: '2009-12-11'
+  date_basis: tanggal_penetapan
+  text: pp_72_2009_2009-12-11.txt
+  pasal_count: 188
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8f29c6bec53af969ad9cc674138cf8e476ecfef29297b0add49ffa3929c8038
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2009-12-11'
+tanggal_berlaku: '2009-12-11'
+lembaran_negara: 'LN. 2009 No. 176, TLN No. 5086, LL SETNEG : 61 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - LALU LINTAS, JALAN
+bpk:
+  id: 4998
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36697/PP_No_72_2009.pdf
+    bpk_file_id: 36697
+    filename: PP_No_72_2009.pdf
+    sha256: c8f29c6bec53af969ad9cc674138cf8e476ecfef29297b0add49ffa3929c8038
+    bytes: 226752
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_61_2016
+      citation: PP No. 61 Tahun 2016
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 72 Tahun 2009 Tentang Lalu
+        Lintas Dan Angkutan Kereta Api
+      url: https://peraturan.bpk.go.id/Details/5782/pp-no-61-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_81_1998
+      citation: PP No. 81 Tahun 1998
+      tentang: Lalu Lintas Dan Angkutan Kereta Api
+      url: https://peraturan.bpk.go.id/Details/56042/pp-no-81-tahun-1998
+      note: null
+uji_materi: null

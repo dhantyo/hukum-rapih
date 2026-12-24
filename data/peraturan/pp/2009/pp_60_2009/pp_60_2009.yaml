@@ -1,0 +1,66 @@
+id: pp_60_2009
+akn: /akn/id/act/pp/2009/60
+type: pp
+number: '60'
+year: 2009
+title: Peraturan Pemerintah Nomor 60 Tahun 2009 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 45 Tahun 2004 Tentang Tata Cara Perlindungan Hutan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 45 Tahun 2004 Tentang Tata Cara
+  Perlindungan Hutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4986/pp-no-60-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36662/PP_No_60_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2009_2009-09-23
+  kind: asli
+  source: official
+  date: '2009-09-23'
+  date_basis: tanggal_penetapan
+  text: pp_60_2009_2009-09-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c514acc9195d0b881569d244aaf04ed2bd95b2c0ed3eb32ca767efa3f1f90a1f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2009-09-23'
+tanggal_berlaku: '2009-09-23'
+lembaran_negara: 'LN. 2009 No. 137, TLN No. 5056, LL SETNEG : 4 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 4986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36662/PP_No_60_2009.pdf
+    bpk_file_id: 36662
+    filename: PP_No_60_2009.pdf
+    sha256: c514acc9195d0b881569d244aaf04ed2bd95b2c0ed3eb32ca767efa3f1f90a1f
+    bytes: 49703
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_45_2004
+      citation: PP No. 45 Tahun 2004
+      tentang: Perlindungan Hutan
+      url: https://peraturan.bpk.go.id/Details/66257/pp-no-45-tahun-2004
+      note: null
+uji_materi: null

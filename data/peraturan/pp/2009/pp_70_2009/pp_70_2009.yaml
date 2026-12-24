@@ -1,0 +1,58 @@
+id: pp_70_2009
+akn: /akn/id/act/pp/2009/70
+type: pp
+number: '70'
+year: 2009
+title: Peraturan Pemerintah Nomor 70 Tahun 2009 tentang Konservasi Energi
+tentang: Konservasi Energi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4996/pp-no-70-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36695/PP_No_70_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2009_2009-11-16
+  kind: asli
+  source: official
+  date: '2009-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_70_2009_2009-11-16.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db3676006c4518542a43b596cf3d8d1c6519bb2753b44fc471f9c65f95a8ea83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '2009-11-16'
+tanggal_berlaku: '2009-11-16'
+lembaran_negara: 'LN. 2009 No. 171, TLN No. 5083, LL SETNEG : 17 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 4996
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36695/PP_No_70_2009.pdf
+    bpk_file_id: 36695
+    filename: PP_No_70_2009.pdf
+    sha256: db3676006c4518542a43b596cf3d8d1c6519bb2753b44fc471f9c65f95a8ea83
+    bytes: 119699
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_2023
+      citation: PP No. 33 Tahun 2023
+      tentang: Konservasi Energi
+      url: https://peraturan.bpk.go.id/Details/252083/pp-no-33-tahun-2023
+      note: null
+uji_materi: null

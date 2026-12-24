@@ -1,0 +1,74 @@
+id: pp_51_2009
+akn: /akn/id/act/pp/2009/51
+type: pp
+number: '51'
+year: 2009
+title: Peraturan Pemerintah Nomor 51 Tahun 2009 tentang Pekerjaan Kefarmasian
+tentang: Pekerjaan Kefarmasian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4975/pp-no-51-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36608/PP_No_51_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2009_2009-09-01
+  kind: asli
+  source: official
+  date: '2009-09-01'
+  date_basis: tanggal_penetapan
+  text: pp_51_2009_2009-09-01.txt
+  pasal_count: 64
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3e97a6f783bec63caa0d0605f3fe22ad5a5926cb638d5dd2f79bac30f891b15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2009-09-01'
+tanggal_berlaku: '2009-09-01'
+lembaran_negara: 'LN. 2009 No.125, TLN No. 5044, LL SETNEG : 29 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 4975
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36608/PP_No_51_2009.pdf
+    bpk_file_id: 36608
+    filename: PP_No_51_2009.pdf
+    sha256: a3e97a6f783bec63caa0d0605f3fe22ad5a5926cb638d5dd2f79bac30f891b15
+    bytes: 121235
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_41_1990
+      citation: PP No. 41 Tahun 1990
+      tentang: Masa Bakti Dan Izin Kerja Apoteker
+      url: https://peraturan.bpk.go.id/Details/60951/pp-no-41-tahun-1990
+      note: null
+    - id: pp_25_1980
+      citation: PP No. 25 Tahun 1980
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 26 Tahun 1965 Tentang Apotik
+      url: https://peraturan.bpk.go.id/Details/66597/pp-no-25-tahun-1980
+      note: null
+    - id: pp_26_1965
+      citation: PP No. 26 Tahun 1965
+      tentang: Apotik
+      url: https://peraturan.bpk.go.id/Details/71419/pp-no-26-tahun-1965
+      note: null
+uji_materi: null

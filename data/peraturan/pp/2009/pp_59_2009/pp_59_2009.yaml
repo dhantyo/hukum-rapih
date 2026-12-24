@@ -1,0 +1,60 @@
+id: pp_59_2009
+akn: /akn/id/act/pp/2009/59
+type: pp
+number: '59'
+year: 2009
+title: Peraturan Pemerintah Nomor 59 Tahun 2009 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 33 Tahun 2005 Tentang Tata Cara Privatisasi Perusahaan Perseroan Persero
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 33 Tahun 2005 Tentang Tata Cara
+  Privatisasi Perusahaan Perseroan Persero
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4985/pp-no-59-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36660/PP_No_59_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2009_2009-09-23
+  kind: asli
+  source: official
+  date: '2009-09-23'
+  date_basis: tanggal_penetapan
+  text: pp_59_2009_2009-09-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d7988fef9d81aa5107a95207189ba84f1caaa169facab0ed2e8df12c18714322
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '2009-09-23'
+tanggal_berlaku: '2009-09-23'
+lembaran_negara: 'LN. 2009 No. 136, TLN No. 5055, LL SETNEG : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 4985
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36660/PP_No_59_2009.pdf
+    bpk_file_id: 36660
+    filename: PP_No_59_2009.pdf
+    sha256: d7988fef9d81aa5107a95207189ba84f1caaa169facab0ed2e8df12c18714322
+    bytes: 94327
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_33_2005
+      citation: PP No. 33 Tahun 2005
+      tentang: Tata Cara Privatisasi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/49478/pp-no-33-tahun-2005
+      note: null
+uji_materi: null

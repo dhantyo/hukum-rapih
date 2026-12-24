@@ -1,0 +1,69 @@
+id: pp_61_2009
+akn: /akn/id/act/pp/2009/61
+type: pp
+number: '61'
+year: 2009
+title: Peraturan Pemerintah Nomor 61 Tahun 2009 tentang Kepelabuhan
+tentang: Kepelabuhan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4987/pp-no-61-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36665/PP_No_61_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2009_2009-10-20
+  kind: asli
+  source: official
+  date: '2009-10-20'
+  date_basis: tanggal_penetapan
+  text: pp_61_2009_2009-10-20.txt
+  pasal_count: 168
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2583f940f4ac815552c03125c33213fbc157a39490450a1edfdfc4ef9be7f32c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2009-10-22'
+tanggal_berlaku: '2009-10-22'
+lembaran_negara: 'LN. 2009 No. 151, TLN No. 5070, LL SETNEG : 72 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 4987
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36665/PP_No_61_2009.pdf
+    bpk_file_id: 36665
+    filename: PP_No_61_2009.pdf
+    sha256: 2583f940f4ac815552c03125c33213fbc157a39490450a1edfdfc4ef9be7f32c
+    bytes: 243021
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_31_2021
+      citation: PP No. 31 Tahun 2021
+      tentang: Penyelenggaraan Bidang Pelayaran
+      url: https://peraturan.bpk.go.id/Details/161880/pp-no-31-tahun-2021
+      note: null
+    - id: pp_64_2015
+      citation: PP No. 64 Tahun 2015
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 61 Tahun 2009 Tentang Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/5639/pp-no-64-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_69_2001
+      citation: PP No. 69 Tahun 2001
+      tentang: Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/53067/pp-no-69-tahun-2001
+      note: null
+uji_materi: null

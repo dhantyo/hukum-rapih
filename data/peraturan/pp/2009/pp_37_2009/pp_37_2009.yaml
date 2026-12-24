@@ -1,0 +1,52 @@
+id: pp_37_2009
+akn: /akn/id/act/pp/2009/37
+type: pp
+number: '37'
+year: 2009
+title: Peraturan Pemerintah Nomor 37 Tahun 2009 tentang Dosen
+tentang: Dosen
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-05-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4956/pp-no-37-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36507/PP_No_37_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2009_2009-05-26
+  kind: asli
+  source: official
+  date: '2009-05-26'
+  date_basis: tanggal_penetapan
+  text: pp_37_2009_2009-05-26.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6711d2cc2b5409db09f731744daeb1f0297d5ed7d364927e27091c29e9d84391
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2009-05-26'
+tanggal_berlaku: '2009-05-26'
+lembaran_negara: 'LN. 2009 No. 76, TLN No. 5007, LL SETNEG : 36 HLM'
+subjek: PENDIDIKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 4956
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36507/PP_No_37_2009.pdf
+    bpk_file_id: 36507
+    filename: PP_No_37_2009.pdf
+    sha256: 6711d2cc2b5409db09f731744daeb1f0297d5ed7d364927e27091c29e9d84391
+    bytes: 156648
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
