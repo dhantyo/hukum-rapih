@@ -1,0 +1,67 @@
+id: perpres_64_2010
+akn: /akn/id/act/perpres/2010/64
+type: perpres
+number: '64'
+year: 2010
+title: Peraturan Presiden Nomor 64 Tahun 2010 tentang Perubahan atas Peraturan Presiden
+  Nomor 45 Tahun 2008 tentang Perpanjangan Batas Usia Pensiun bagi Pegawai Negeri
+  Sipil yang Menduduki Jabatan Fungsional Teknik Pengairan, Teknik Jalan dan Jembatan,
+  Teknik Tata Bangunan dan Perumahan, dan Teknik Penyehatan Lingkungan
+tentang: Perubahan atas Peraturan Presiden Nomor 45 Tahun 2008 tentang Perpanjangan
+  Batas Usia Pensiun bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Teknik
+  Pengairan, Teknik Jalan dan Jembatan, Teknik Tata Bangunan dan Perumahan, dan Teknik
+  Penyehatan Lingkungan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41069/perpres-no-64-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69870/Perpres%20No.64%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_64_2010_2010-11-10
+  kind: asli
+  source: official
+  date: '2010-11-10'
+  date_basis: tanggal_penetapan
+  text: perpres_64_2010_2010-11-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 008fa11d3638eb54a0870aa3914c947399e8095a75f4f8dda4448aca7b0b8249
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_berlaku: '2011-11-10'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 41069
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69870/Perpres%20No.64%20Tahun%202010.pdf
+    bpk_file_id: 69870
+    filename: Perpres No.64 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_64_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 008fa11d3638eb54a0870aa3914c947399e8095a75f4f8dda4448aca7b0b8249
+    bytes: 98624
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_45_2008
+      citation: PERPRES No. 45 Tahun 2008
+      tentang: Perpanjangan Batas Usia Pensiun Bagi Pegawai Negeri Sipil yang Menduduki
+        Jabatan Fungsional Teknik Pengairan, Teknik Jalan dan Jembatan, Teknik Tata
+        Bangunan dan Perumahan, dan Teknik Penyehatan Lingkungan
+      url: https://peraturan.bpk.go.id/Details/42222/perpres-no-45-tahun-2008
+      note: null
+uji_materi: null

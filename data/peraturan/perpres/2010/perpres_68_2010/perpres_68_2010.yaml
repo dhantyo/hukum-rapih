@@ -1,0 +1,71 @@
+id: perpres_68_2010
+akn: /akn/id/act/perpres/2010/68
+type: perpres
+number: '68'
+year: 2010
+title: Peraturan Presiden Nomor 68 Tahun 2010 tentang Pemberian Fasilitas Uang Muka
+  bagi Pejabat Negara pada Lembaga Negara untuk Pembelian Kendaraan Perorangan
+tentang: Pemberian Fasilitas Uang Muka bagi Pejabat Negara pada Lembaga Negara untuk
+  Pembelian Kendaraan Perorangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41072/perpres-no-68-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69875/Perpres%20No.68%20TH%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_68_2010_2010-12-05
+  kind: asli
+  source: official
+  date: '2010-12-05'
+  date_basis: tanggal_penetapan
+  text: perpres_68_2010_2010-12-05.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6558d24dc8d67bf37cc1a8a7c7341074217215a9a7de939fb33d6ffd89010078
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_berlaku: '2010-12-05'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41072
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69875/Perpres%20No.68%20TH%202010.pdf
+    bpk_file_id: 69875
+    filename: Perpres No.68 TH 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_68_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6558d24dc8d67bf37cc1a8a7c7341074217215a9a7de939fb33d6ffd89010078
+    bytes: 71577
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_39_2015
+      citation: PERPRES No. 39 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 68 Tahun 2010 tentang Pemberian
+        Fasilitas Uang Muka bagi Pejabat Negara pada Lembaga Negara untuk Pembelian
+        Kendaraan Perorangan
+      url: https://peraturan.bpk.go.id/Details/41765/perpres-no-39-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_92_2006
+      citation: PERPRES No. 92 Tahun 2006
+      tentang: Pemberian Fasilitas Kredit bagi Pejabat Negara pada Lembaga Negara
+        untuk Pembelian Kendaraan Perorangan
+      url: https://peraturan.bpk.go.id/Details/42026/perpres-no-92-tahun-2006
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: perpres_8_2011
+akn: /akn/id/act/perpres/2011/8
+type: perpres
+number: '8'
+year: 2011
+title: Peraturan Presiden Nomor 8 Tahun 2011 tentang Tarif Tenaga Listrik yang Disediakan
+  oleh Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+tentang: Tarif Tenaga Listrik yang Disediakan oleh Perusahaan Perseroan (Persero)
+  PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41201/perpres-no-8-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69301/Perpres_no_8_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2011_2011-02-07
+  kind: asli
+  source: official
+  date: '2011-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2011_2011-02-07.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 173e8e5935d80a4cbd47aff05de9f3bb4e5cc3c4b038a00061d4da1ba3e669c5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_berlaku: '2010-07-01'
+lembaran_negara: 'LL : 7 HLM.'
+subjek: BUMN - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 41201
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69301/Perpres_no_8_2011.pdf
+    bpk_file_id: 69301
+    filename: Perpres_no_8_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_8_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 173e8e5935d80a4cbd47aff05de9f3bb4e5cc3c4b038a00061d4da1ba3e669c5
+    bytes: 105221
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69302/Perpres_no_8_2011%20-%20Lamp.pdf
+    bpk_file_id: 69302
+    filename: Perpres_no_8_2011 - Lamp.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_8_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b296443126ad511e2d197c430074ad781553bbc0560b7e81491c385bc830b76
+    bytes: 169242
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 104 Tahun 2003
+      tentang: Harga Jual Tenaga Listrik Tahun 2004 Yang Disediakan Oleh Perusahaan
+        Perseroan (Persero) PT Perusahaan Listrik Negara
+      url: https://peraturan.bpk.go.id/Details/56452/keppres-no-104-tahun-2003
+      note: null
+uji_materi: null

@@ -1,0 +1,97 @@
+id: perpres_3_2011
+akn: /akn/id/act/perpres/2011/3
+type: perpres
+number: '3'
+year: 2011
+title: Peraturan Presiden Nomor 3 Tahun 2011 tentang Staf Khusus Presiden dan Staf
+  Khusus Wakil Presiden
+tentang: Staf Khusus Presiden dan Staf Khusus Wakil Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41139/perpres-no-3-tahun-2011-staf-khusus-presiden-dan-staf-khusus-wakil-presiden
+source_pdf_url: https://peraturan.bpk.go.id/Download/69289/Perpres%203%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2011_2011-01-05
+  kind: asli
+  source: official
+  date: '2011-01-05'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2011_2011-01-05.txt
+  pasal_count: 36
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 245f3c868443b60b79332360a87a5fdbc4e054f51702edc1f80d15d68c77bb2d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_berlaku: '2011-01-05'
+lembaran_negara: 'LL SETKAB : 14 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41139
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69289/Perpres%203%20Tahun%202011.pdf
+    bpk_file_id: 69289
+    filename: Perpres 3 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_3_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 245f3c868443b60b79332360a87a5fdbc4e054f51702edc1f80d15d68c77bb2d
+    bytes: 54201
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_17_2012
+      citation: PERPRES No. 17 Tahun 2012
+      tentang: Utusan Khusus Presiden, Staf Khusus Presiden, dan Staf Khusus Wakil
+        Presiden
+      url: https://peraturan.bpk.go.id/Details/41260/perpres-no-17-tahun-2012
+      note: null
+    Mencabut:
+    - id: perpres_56_2008
+      citation: PERPRES No. 56 Tahun 2008
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 40 Tahun 2005 tentang
+        Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42231/perpres-no-56-tahun-2008
+      note: null
+    - id: perpres_97_2007
+      citation: PERPRES No. 97 Tahun 2007
+      tentang: Perubahan Peraturan Presiden Nomor 40 Tahun 2005 Tentang Staf Khusus
+        Presiden
+      url: https://peraturan.bpk.go.id/Details/42147/perpres-no-97-tahun-2007
+      note: null
+    - id: perpres_40_2005
+      citation: PERPRES No. 40 Tahun 2005
+      tentang: Staf Khusus Presiden
+      url: https://peraturan.bpk.go.id/Details/42572/perpres-no-40-tahun-2005
+      note: null
+    - id: null
+      citation: Keppres No. 29 Tahun 2002
+      tentang: Staf Khusus Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/56623/keppres-no-29-tahun-2002-staf-khusus-wakil-presiden
+      note: null
+    Mengubah sebagian:
+    - id: perpres_19_2007
+      citation: PERPRES No. 19 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat
+        Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/68825/perpres-no-19-tahun-2007
+      note: null
+    - id: perpres_31_2005
+      citation: Perpres No. 31 Tahun 2005
+      tentang: Sekretariat Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/42565/perpres-no-31-tahun-2005-sekretariat-negara-dan-sekretariat-kabinet
+      note: null
+uji_materi: null

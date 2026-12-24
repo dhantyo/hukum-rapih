@@ -1,0 +1,55 @@
+id: perpres_5_2011
+akn: /akn/id/act/perpres/2011/5
+type: perpres
+number: '5'
+year: 2011
+title: Peraturan Presiden Nomor 5 Tahun 2011 tentang Universitas Pertahanan Sebagai
+  Perguruan Tinggi yang Diselenggarakan oleh Pemerintah
+tentang: Universitas Pertahanan Sebagai Perguruan Tinggi yang Diselenggarakan oleh
+  Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41140/perpres-no-5-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69293/Perpres_no_5_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2011_2011-02-07
+  kind: asli
+  source: official
+  date: '2011-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2011_2011-02-07.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 728ec2554a2f16ed6805ac968caeeb28bcb9e6cb29dae513789cfb34b4d00222
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-02-07'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41140
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69293/Perpres_no_5_2011.pdf
+    bpk_file_id: 69293
+    filename: Perpres_no_5_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_5_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 728ec2554a2f16ed6805ac968caeeb28bcb9e6cb29dae513789cfb34b4d00222
+    bytes: 54937
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

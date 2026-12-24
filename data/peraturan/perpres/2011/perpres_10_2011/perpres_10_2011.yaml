@@ -1,0 +1,61 @@
+id: perpres_10_2011
+akn: /akn/id/act/perpres/2011/10
+type: perpres
+number: '10'
+year: 2011
+title: Peraturan Presiden Nomor 10 Tahun 2011 tentang Badan Koordinasi Nasional Penyuluhan
+  Pertanian, Perikanan, dan Kehutanan
+tentang: Badan Koordinasi Nasional Penyuluhan Pertanian, Perikanan, dan Kehutanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-02-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41145/perpres-no-10-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69306/Perpres_no_10_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2011_2011-02-17
+  kind: asli
+  source: official
+  date: '2011-02-17'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2011_2011-02-17.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3635df4f7d382276ff21e3526e6c98907b7bc7c86eeb14ffd039dc78d32f3554
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_berlaku: '2011-02-17'
+lembaran_negara: 'LL : 8 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41145
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69306/Perpres_no_10_2011.pdf
+    bpk_file_id: 69306
+    filename: Perpres_no_10_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_10_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3635df4f7d382276ff21e3526e6c98907b7bc7c86eeb14ffd039dc78d32f3554
+    bytes: 87161
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2020
+      citation: PERPRES No. 82 Tahun 2020
+      tentang: Komite Penanganan Corona Virus Disease 2019 (COVID-19) dan Pemulihan
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
+      note: null
+uji_materi: null

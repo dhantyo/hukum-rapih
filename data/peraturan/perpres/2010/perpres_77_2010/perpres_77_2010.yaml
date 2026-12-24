@@ -1,0 +1,63 @@
+id: perpres_77_2010
+akn: /akn/id/act/perpres/2010/77
+type: perpres
+number: '77'
+year: 2010
+title: Peraturan Presiden Nomor 77 Tahun 2010 tentang Tunjangan Kinerja Pegawai Negeri
+  di Lingkungan Badan Pengawasan Keuangan dan Pembangunan
+tentang: Tunjangan Kinerja Pegawai Negeri di Lingkungan Badan Pengawasan Keuangan
+  dan Pembangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41081/perpres-no-77-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69885/Perpres%20No.77%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2010_2010-12-15
+  kind: asli
+  source: official
+  date: '2010-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2010_2010-12-15.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 663a8fc21294eaeddd605a374f29aa0fd7cfa5e7d2c1cbf84f2917ffe929f042
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_berlaku: '2010-12-15'
+lembaran_negara: 'LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41081
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69885/Perpres%20No.77%20Tahun%202010.pdf
+    bpk_file_id: 69885
+    filename: Perpres No.77 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_77_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 663a8fc21294eaeddd605a374f29aa0fd7cfa5e7d2c1cbf84f2917ffe929f042
+    bytes: 137636
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_106_2014
+      citation: PERPRES No. 106 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawasan Keuangan dan
+        Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41601/perpres-no-106-tahun-2014
+      note: null
+uji_materi: null

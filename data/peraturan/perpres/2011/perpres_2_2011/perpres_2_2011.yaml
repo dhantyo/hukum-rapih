@@ -1,0 +1,70 @@
+id: perpres_2_2011
+akn: /akn/id/act/perpres/2011/2
+type: perpres
+number: '2'
+year: 2011
+title: Peraturan Presiden Nomor 2 Tahun 2011 tentang Honorarium bagi Anggota dan Badan
+  Pekerja Komisi Nasional Anti Kekerasan Terhadap Perempuan
+tentang: Honorarium bagi Anggota dan Badan Pekerja Komisi Nasional Anti Kekerasan
+  Terhadap Perempuan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-01-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41138/perpres-no-2-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69288/Perpres%202%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2011_2011-01-03
+  kind: asli
+  source: official
+  date: '2011-01-03'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2011_2011-01-03.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 556fca02505ffc264e1a786a38a786d383a2d4dee88361bda59f837a34ea5cc1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+tanggal_berlaku: '2011-01-03'
+lembaran_negara: 'LL SETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41138
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69288/Perpres%202%20Tahun%202011.pdf
+    bpk_file_id: 69288
+    filename: Perpres 2 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_2_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 556fca02505ffc264e1a786a38a786d383a2d4dee88361bda59f837a34ea5cc1
+    bytes: 45349
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_132_2017
+      citation: PERPRES No. 132 Tahun 2017
+      tentang: Honorarium Bagi Anggota dan Badan Pekerja Komisi Nasional Anti Kekerasan
+        Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/73521/perpres-no-132-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_66_2005
+      citation: PERPRES No. 66 Tahun 2005
+      tentang: Honorarium Bagi Anggota Dan Badan Pekerja Komisi Nasional Anti Kekerasan
+        Terhadap Perempuan
+      url: https://peraturan.bpk.go.id/Details/42593/perpres-no-66-tahun-2005
+      note: null
+uji_materi: null

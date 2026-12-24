@@ -1,0 +1,71 @@
+id: perpres_82_2010
+akn: /akn/id/act/perpres/2010/82
+type: perpres
+number: '82'
+year: 2010
+title: Peraturan Presiden Nomor 82 Tahun 2010 tentang Sekretariat Kabinet
+tentang: Sekretariat Kabinet
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41085/perpres-no-82-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69893/Perpres%20No.82%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2010_2010-12-28
+  kind: asli
+  source: official
+  date: '2010-12-28'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2010_2010-12-28.txt
+  pasal_count: 55
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: acaad0d86ea9521b27fc50bbfe990db5519bddeb6305e0fcc9e47d2fc3d91a9e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_berlaku: '2010-12-28'
+lembaran_negara: 'LL SETKAB : 24 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41085
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69893/Perpres%20No.82%20Tahun%202010.pdf
+    bpk_file_id: 69893
+    filename: Perpres No.82 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_82_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: acaad0d86ea9521b27fc50bbfe990db5519bddeb6305e0fcc9e47d2fc3d91a9e
+    bytes: 108220
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_25_2015
+      citation: PERPRES No. 25 Tahun 2015
+      tentang: Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/41753/perpres-no-25-tahun-2015
+      note: null
+    Mengubah sebagian:
+    - id: perpres_19_2007
+      citation: PERPRES No. 19 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat
+        Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/68825/perpres-no-19-tahun-2007
+      note: null
+    - id: perpres_31_2005
+      citation: Perpres No. 31 Tahun 2005
+      tentang: Sekretariat Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/42565/perpres-no-31-tahun-2005-sekretariat-negara-dan-sekretariat-kabinet
+      note: null
+uji_materi: null

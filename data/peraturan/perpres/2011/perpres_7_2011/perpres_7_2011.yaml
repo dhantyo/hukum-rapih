@@ -1,0 +1,54 @@
+id: perpres_7_2011
+akn: /akn/id/act/perpres/2011/7
+type: perpres
+number: '7'
+year: 2011
+title: Peraturan Presiden Nomor 7 Tahun 2011 tentang Rencana Kebutuhan Pinjaman Luar
+  Negeri Tahun 2010-2014
+tentang: Rencana Kebutuhan Pinjaman Luar Negeri Tahun 2010-2014
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41142/perpres-no-7-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69299/Perpres_no_7_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2011_2011-02-07
+  kind: asli
+  source: official
+  date: '2011-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2011_2011-02-07.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63acd5f2f43c00b7c982928c9185d203eb7283e847e5124e9c47c730aef62d20
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_berlaku: '2011-02-07'
+lembaran_negara: 'LL : 5 HLM.'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 41142
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69299/Perpres_no_7_2011.pdf
+    bpk_file_id: 69299
+    filename: Perpres_no_7_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_7_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63acd5f2f43c00b7c982928c9185d203eb7283e847e5124e9c47c730aef62d20
+    bytes: 114342
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

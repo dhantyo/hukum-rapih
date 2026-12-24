@@ -1,0 +1,68 @@
+id: perpres_1_2011
+akn: /akn/id/act/perpres/2011/1
+type: perpres
+number: '1'
+year: 2011
+title: Peraturan Presiden Nomor 1 Tahun 2011 tentang Perubahan Sekolah Tinggi Agama
+  Islam Negeri Surakarta Menjadi Institut Agama Islam Negeri Surakarta
+tentang: Perubahan Sekolah Tinggi Agama Islam Negeri Surakarta Menjadi Institut Agama
+  Islam Negeri Surakarta
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-01-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41137/perpres-no-1-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69287/Perpres%201%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2011_2011-01-03
+  kind: asli
+  source: official
+  date: '2011-01-03'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2011_2011-01-03.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 84e0e65a11856eced9ad0d17da59093004f96ea9f3c9715a55a8f5d109051da3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9932
+tanggal_pengundangan: '2011-01-03'
+tanggal_berlaku: '2011-01-03'
+lembaran_negara: 'LN.2011, LL SETKAB : 4 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41137
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69287/Perpres%201%20Tahun%202011.pdf
+    bpk_file_id: 69287
+    filename: Perpres 1 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_1_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 84e0e65a11856eced9ad0d17da59093004f96ea9f3c9715a55a8f5d109051da3
+    bytes: 28442
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_42_2021
+      citation: PERPRES No. 42 Tahun 2021
+      tentang: Universitas Islam Negeri Raden Mas Said Surakarta
+      url: https://peraturan.bpk.go.id/Details/167773/perpres-no-42-tahun-2021
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 11 Tahun 1997
+      tentang: Pendirian Sekolah Tinggi Agama Islam Negeri
+      url: https://peraturan.bpk.go.id/Details/59561/keppres-no-11-tahun-1997-pendirian-sekolah-tinggi-agama-islam-negeri
+      note: null
+uji_materi: null

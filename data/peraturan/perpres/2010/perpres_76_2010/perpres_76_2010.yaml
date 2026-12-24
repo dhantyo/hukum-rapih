@@ -1,0 +1,64 @@
+id: perpres_76_2010
+akn: /akn/id/act/perpres/2010/76
+type: perpres
+number: '76'
+year: 2010
+title: Peraturan Presiden Nomor 76 Tahun 2010 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Perencanaan Pembangunan Nasional / Badan Perencanaan Pembangunan
+  Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perencanaan Pembangunan
+  Nasional / Badan Perencanaan Pembangunan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41080/perpres-no-76-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69883/Perpres%20No.76%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2010_2010-12-15
+  kind: asli
+  source: official
+  date: '2010-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2010_2010-12-15.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6b125d811e652e14a409dd32b5439e86670948b8712b08ee77cdb64035d82bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_berlaku: '2010-12-15'
+lembaran_negara: 'LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41080
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69883/Perpres%20No.76%20Tahun%202010.pdf
+    bpk_file_id: 69883
+    filename: Perpres No.76 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_76_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6b125d811e652e14a409dd32b5439e86670948b8712b08ee77cdb64035d82bf
+    bytes: 163614
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_103_2014
+      citation: PERPRES No. 103 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Perencanaan Pembangunan
+        Nasional/Badan Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/41597/perpres-no-103-tahun-2014
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: perpres_55_2010
+akn: /akn/id/act/perpres/2010/55
+type: perpres
+number: '55'
+year: 2010
+title: Peraturan Presiden Nomor 55 Tahun 2010 tentang Perpanjangan Batas Usia Pensiun
+  bagi Pegawai Negeri Sipil yang Menduduki Jabatan Fungsional Penyuluh Pertanian,
+  Penyuluh Perikanan, dan Penyuluh Kehutanan
+tentang: Perpanjangan Batas Usia Pensiun bagi Pegawai Negeri Sipil yang Menduduki
+  Jabatan Fungsional Penyuluh Pertanian, Penyuluh Perikanan, dan Penyuluh Kehutanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41064/perpres-no-55-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69856/Perpres%20No.55%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2010_2010-08-27
+  kind: asli
+  source: official
+  date: '2010-08-27'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2010_2010-08-27.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ffd691d4609951831018666a3469cd1ac903bdcdb5b424e1b3e56a44e34c97b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_berlaku: '2010-08-27'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41064
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69856/Perpres%20No.55%20Tahun%202010.pdf
+    bpk_file_id: 69856
+    filename: Perpres No.55 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_55_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ffd691d4609951831018666a3469cd1ac903bdcdb5b424e1b3e56a44e34c97b
+    bytes: 65002
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

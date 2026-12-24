@@ -1,0 +1,68 @@
+id: perpres_12_2011
+akn: /akn/id/act/perpres/2011/12
+type: perpres
+number: '12'
+year: 2011
+title: Peraturan Presiden Nomor 12 Tahun 2011 tentang Perubahan atas Peraturan Presiden
+  Nomor 42 Tahun 2005 tentang Komite Kebijakan Percepatan Penyediaan Infrastruktur
+tentang: Perubahan atas Peraturan Presiden Nomor 42 Tahun 2005 tentang Komite Kebijakan
+  Percepatan Penyediaan Infrastruktur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41147/perpres-no-12-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69333/Perpres_no_12_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2011_2011-02-24
+  kind: asli
+  source: official
+  date: '2011-02-24'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2011_2011-02-24.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93de66050c21b7d970e534e7a4728d5a7e231a6dfcf679fe3454f7d68f4c672a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+tanggal_berlaku: '2011-02-24'
+lembaran_negara: 'LL : 5 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41147
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69333/Perpres_no_12_2011.pdf
+    bpk_file_id: 69333
+    filename: Perpres_no_12_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_12_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93de66050c21b7d970e534e7a4728d5a7e231a6dfcf679fe3454f7d68f4c672a
+    bytes: 91052
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_75_2014
+      citation: PERPRES No. 75 Tahun 2014
+      tentang: Percepatan Penyediaan Infrastruktur Prioritas
+      url: https://peraturan.bpk.go.id/Details/41567/perpres-no-75-tahun-2014
+      note: null
+    Mengubah:
+    - id: perpres_42_2005
+      citation: PERPRES No. 42 Tahun 2005
+      tentang: Komite Kebijakan Percepatan Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/42574/perpres-no-42-tahun-2005
+      note: null
+uji_materi: null

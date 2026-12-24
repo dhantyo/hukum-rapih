@@ -1,0 +1,69 @@
+id: perpres_57_2010
+akn: /akn/id/act/perpres/2010/57
+type: perpres
+number: '57'
+year: 2010
+title: Peraturan Presiden Nomor 57 Tahun 2010 tentang Pengesahan Agreement On Investment
+  Of The Framework Agreement On Comprehensive Economic Co-Operation Between The Association
+  Of Southeast Asian Nations And The People's Republic Of China (Persetujuan Mengenai
+  Penanaman Modal Berdasarkan Persetujuan Kerangka Kerja Mengenai Kerja Sama Ekonomi
+  Menyeluruh antara Perhimpunan Bangsa-Bangsa Asia Tenggara dan Republik Rakyat China)
+tentang: Pengesahan Agreement On Investment Of The Framework Agreement On Comprehensive
+  Economic Co-Operation Between The Association Of Southeast Asian Nations And The
+  People's Republic Of China (Persetujuan Mengenai Penanaman Modal Berdasarkan Persetujuan
+  Kerangka Kerja Mengenai Kerja Sama Ekonomi Menyeluruh antara Perhimpunan Bangsa-Bangsa
+  Asia Tenggara dan Republik Rakyat China)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-08-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41131/perpres-no-57-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69859/Perpres%20No.57%20TAHUN%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2010_2010-08-30
+  kind: asli
+  source: official
+  date: '2010-08-30'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2010_2010-08-30.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 671edd0c81493e89f9da84c6baf4b0e0764275d45ca15d3a5aa8ad1c06b16a12
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 73
+  ocr_unknown: 583
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 27
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0394
+tanggal_pengundangan: '2010-08-30'
+tanggal_berlaku: '2010-08-30'
+lembaran_negara: 'LN.2010/NO.105, LL SETKAB : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41131
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69859/Perpres%20No.57%20TAHUN%202010.pdf
+    bpk_file_id: 69859
+    filename: Perpres No.57 TAHUN 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_57_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 671edd0c81493e89f9da84c6baf4b0e0764275d45ca15d3a5aa8ad1c06b16a12
+    bytes: 8399557
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

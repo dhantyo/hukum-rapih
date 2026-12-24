@@ -1,0 +1,84 @@
+id: perpres_58_2010
+akn: /akn/id/act/perpres/2010/58
+type: perpres
+number: '58'
+year: 2010
+title: Peraturan Presiden Nomor 58 Tahun 2010 tentang Kementerian Sekretariat Negara
+tentang: Kementerian Sekretariat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41065/perpres-no-58-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69861/Perpres%20No.58%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_58_2010_2010-09-17
+  kind: asli
+  source: official
+  date: '2010-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_58_2010_2010-09-17.txt
+  pasal_count: 94
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9c3a8797575da73a5dc5e60a3f8b872f4910b938dda74a9a950e1eff80e8770
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_berlaku: '2010-09-17'
+lembaran_negara: 'LL SETKAB : 45 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41065
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69861/Perpres%20No.58%20Tahun%202010.pdf
+    bpk_file_id: 69861
+    filename: Perpres No.58 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_58_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9c3a8797575da73a5dc5e60a3f8b872f4910b938dda74a9a950e1eff80e8770
+    bytes: 150863
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_24_2015
+      citation: PERPRES No. 24 Tahun 2015
+      tentang: Kementerian Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41751/perpres-no-24-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_80_2010
+      citation: PERPRES No. 80 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 58 Tahun 2010 tentang Kementerian
+        Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41083/perpres-no-80-tahun-2010
+      note: null
+    - id: perpres_80_2010
+      citation: PERPRES No. 80 Tahun 2010
+      tentang: Perubahan atas Peraturan Presiden Nomor 58 Tahun 2010 tentang Kementerian
+        Sekretariat Negara
+      url: https://peraturan.bpk.go.id/Details/41083/perpres-no-80-tahun-2010
+      note: null
+    Mengubah sebagian:
+    - id: perpres_19_2007
+      citation: PERPRES No. 19 Tahun 2007
+      tentang: Perubahan atas Peraturan Presiden Nomor 31 Tahun 2005 tentang Sekretariat
+        Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/68825/perpres-no-19-tahun-2007
+      note: null
+    - id: perpres_31_2005
+      citation: Perpres No. 31 Tahun 2005
+      tentang: Sekretariat Negara dan Sekretariat Kabinet
+      url: https://peraturan.bpk.go.id/Details/42565/perpres-no-31-tahun-2005-sekretariat-negara-dan-sekretariat-kabinet
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_72_2010
+akn: /akn/id/act/perpres/2010/72
+type: perpres
+number: '72'
+year: 2010
+title: Peraturan Presiden Nomor 72 Tahun 2010 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Tentara Nasional Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Tentara Nasional Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-12-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41076/perpres-no-72-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69879/Perpres%20No.72%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2010_2010-12-15
+  kind: asli
+  source: official
+  date: '2010-12-15'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2010_2010-12-15.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b8b36981d92a619604b6fd28ce60a805aab4c9679c384838231063df8dd75fe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_berlaku: '2010-12-15'
+lembaran_negara: 'LL SETKAB : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41076
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69879/Perpres%20No.72%20Tahun%202010.pdf
+    bpk_file_id: 69879
+    filename: Perpres No.72 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_72_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b8b36981d92a619604b6fd28ce60a805aab4c9679c384838231063df8dd75fe
+    bytes: 158709
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_87_2015
+      citation: PERPRES No. 87 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/41833/perpres-no-87-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: perpres_11_2011
+akn: /akn/id/act/perpres/2011/11
+type: perpres
+number: '11'
+year: 2011
+title: Peraturan Presiden Nomor 11 Tahun 2011 tentang Pendirian Sekolah Tinggi Agama
+  Buddha Negeri Raden Wijaya Wonogiri, Jawa Tengah
+tentang: Pendirian Sekolah Tinggi Agama Buddha Negeri Raden Wijaya Wonogiri, Jawa
+  Tengah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41146/perpres-no-11-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69332/Perpres_no_11_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_2011_2011-02-24
+  kind: asli
+  source: official
+  date: '2011-02-24'
+  date_basis: tanggal_penetapan
+  text: perpres_11_2011_2011-02-24.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e997c9eb8e500c34ff0dcd5a70bd678c270f424561dedbebeee460a9e50a2f76
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_berlaku: '2011-02-24'
+lembaran_negara: 'LL : 5 HLM.'
+subjek: PENDIDIKAN
+bpk:
+  id: 41146
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69332/Perpres_no_11_2011.pdf
+    bpk_file_id: 69332
+    filename: Perpres_no_11_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_11_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e997c9eb8e500c34ff0dcd5a70bd678c270f424561dedbebeee460a9e50a2f76
+    bytes: 51948
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

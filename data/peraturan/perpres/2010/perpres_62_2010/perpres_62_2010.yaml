@@ -1,0 +1,74 @@
+id: perpres_62_2010
+akn: /akn/id/act/perpres/2010/62
+type: perpres
+number: '62'
+year: 2010
+title: Peraturan Presiden Nomor 62 Tahun 2010 tentang Badan Kependudukan dan Keluarga
+  Berencana Nasional
+tentang: Badan Kependudukan dan Keluarga Berencana Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41067/perpres-no-62-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/69867/Perpres%20No.62%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_62_2010_2010-10-13
+  kind: asli
+  source: official
+  date: '2010-10-13'
+  date_basis: tanggal_penetapan
+  text: perpres_62_2010_2010-10-13.txt
+  pasal_count: 59
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5746fcb2a25ab30283c6ba16a2f78ac4142a6f8316525aa55e1af9c1411f486b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_berlaku: '2010-10-13'
+lembaran_negara: 'LL SETKAB : 25 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 41067
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69867/Perpres%20No.62%20Tahun%202010.pdf
+    bpk_file_id: 69867
+    filename: Perpres No.62 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2010/perpres_62_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5746fcb2a25ab30283c6ba16a2f78ac4142a6f8316525aa55e1af9c1411f486b
+    bytes: 152268
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_3_2013
+      citation: PERPRES No. 3 Tahun 2013
+      tentang: Perubahan Ketujuh atas Keputusan Presiden Nomor 103 Tahun 2001 tentang
+        Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga
+        Pemerintah Non Kementerian
+      url: https://peraturan.bpk.go.id/Details/41373/perpres-no-3-tahun-2013
+      note: null
+    Mengubah sebagian:
+    - id: null
+      citation: Keppres No. 110 Tahun 2001
+      tentang: Unit Organisasi Dan Tugas Eselon I Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57352/keppres-no-110-tahun-2001-unit-organisasi-dan-tugas-eselon-i-lembaga-pemerintah
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2001
+      tentang: Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata
+        Kerja Lembaga Pemerintah Non Departemen
+      url: https://peraturan.bpk.go.id/Details/57340/keppres-no-103-tahun-2001-kedudukan-tugas-fungsi-kewenangan-susunan-organisasi-d
+      note: null
+uji_materi: null

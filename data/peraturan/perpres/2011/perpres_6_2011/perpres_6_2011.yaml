@@ -1,0 +1,54 @@
+id: perpres_6_2011
+akn: /akn/id/act/perpres/2011/6
+type: perpres
+number: '6'
+year: 2011
+title: Peraturan Presiden Nomor 6 Tahun 2011 tentang Dana Alokasi Umum Daerah Provinsi
+  dan Kabupaten/Kota Tahun Anggaran 2011
+tentang: Dana Alokasi Umum Daerah Provinsi dan Kabupaten/Kota Tahun Anggaran 2011
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41191/perpres-no-6-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69296/Perpres%206%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2011_2011-02-07
+  kind: asli
+  source: official
+  date: '2011-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2011_2011-02-07.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4017d6b0364e4053141b6ca629eeb9f4f8aa91f3bb0a821844bee69bf0f5a299
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_berlaku: '2011-01-01'
+lembaran_negara: 'LL : 25 HLM.'
+subjek: APBN
+bpk:
+  id: 41191
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69296/Perpres%206%20Tahun%202011.pdf
+    bpk_file_id: 69296
+    filename: Perpres 6 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_6_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4017d6b0364e4053141b6ca629eeb9f4f8aa91f3bb0a821844bee69bf0f5a299
+    bytes: 677543
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
