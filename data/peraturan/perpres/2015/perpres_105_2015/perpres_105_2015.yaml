@@ -1,0 +1,75 @@
+id: perpres_105_2015
+akn: /akn/id/act/perpres/2015/105
+type: perpres
+number: '105'
+year: 2015
+title: Peraturan Presiden Nomor 105 Tahun 2015 tentang Kunjungan Kapal Wisata (Yacht)
+  Asing ke Indonesia
+tentang: Kunjungan Kapal Wisata (Yacht) Asing ke Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-09-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41854/perpres-no-105-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/262316/Perpres%20Nomor%20105%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2015_2015-09-22
+  kind: asli
+  source: official
+  date: '2015-09-22'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2015_2015-09-22.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1988dec45508695652d7f1e5b27b9cad00fbe4bb1bbe24f7fab394c0d288a8b0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0097
+tanggal_pengundangan: '2015-09-30'
+tanggal_berlaku: '2015-09-30'
+lembaran_negara: 'LN.2015/NO.218, LL SETKAB : 10 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI - PARIWISATA DAN KEBUDAYAAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 41854
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262316/Perpres%20Nomor%20105%20Tahun%202015.pdf
+    bpk_file_id: 262316
+    filename: Perpres Nomor 105 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_105_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1988dec45508695652d7f1e5b27b9cad00fbe4bb1bbe24f7fab394c0d288a8b0
+    bytes: 3520317
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_180_2014
+      citation: PERPRES No. 180 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 79 Tahun 2011 tentang Kunjungan
+        Kapal Wisata (Yacht) Asing ke Indonesia
+      url: https://peraturan.bpk.go.id/Details/41699/perpres-no-180-tahun-2014
+      note: null
+    - id: perpres_79_2011
+      citation: PERPRES No. 79 Tahun 2011
+      tentang: Kunjungan Kapal Wisata (Yacht) Asing ke Indonesia
+      url: https://peraturan.bpk.go.id/Details/41195/perpres-no-79-tahun-2011
+      note: null
+uji_materi: null

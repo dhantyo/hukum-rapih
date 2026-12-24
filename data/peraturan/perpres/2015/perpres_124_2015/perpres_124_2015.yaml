@@ -1,0 +1,90 @@
+id: perpres_124_2015
+akn: /akn/id/act/perpres/2015/124
+type: perpres
+number: '124'
+year: 2015
+title: Peraturan Presiden Nomor 124 Tahun 2015 tentang Perubahan atas Peraturan Presiden
+  Nomor 53 Tahun 2012 tentang Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis
+  Bidang Perkeretaapian, Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, Serta
+  Perawatan dan Pengoperasian Prasarana Perkeretaapian Milik Negara
+tentang: Perubahan atas Peraturan Presiden Nomor 53 Tahun 2012 tentang Kewajiban Pelayanan
+  Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian, Biaya Penggunaan Prasarana
+  Perkeretaapian Milik Negara, Serta Perawatan dan Pengoperasian Prasarana Perkeretaapian
+  Milik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-10-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41880/perpres-no-124-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258296/Perpres%20Nomor%20124%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_124_2015_2015-10-30
+  kind: asli
+  source: official
+  date: '2015-10-30'
+  date_basis: tanggal_penetapan
+  text: perpres_124_2015_2015-10-30.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1544f639f072a8b8850eaf912bcd7c590ee93323d2b2616cd97044e39e47fe2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0
+tanggal_pengundangan: '2015-11-09'
+tanggal_berlaku: '2015-11-09'
+lembaran_negara: 'LN.2015/NO.252, LL SETKAB : 8 HLM'
+subjek: BUMN - TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 41880
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258296/Perpres%20Nomor%20124%20Tahun%202015.pdf
+    bpk_file_id: 258296
+    filename: Perpres Nomor 124 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_124_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1544f639f072a8b8850eaf912bcd7c590ee93323d2b2616cd97044e39e47fe2
+    bytes: 1216183
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_33_2024
+      citation: PERPRES No. 33 Tahun 2024
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 53 Tahun 2012 tentang
+        Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian,
+        Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, serta Perawatan dan
+        Pengoperasian Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/278464/perpres-no-33-tahun-2024
+      note: null
+    - id: perpres_73_2021
+      citation: PERPRES No. 73 Tahun 2021
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 53 Tahun 2012 tentang
+        Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian,
+        Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, Serta Perawatan dan
+        Pengoperasian Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/175137/perpres-no-73-tahun-2021
+      note: null
+    Mengubah:
+    - id: perpres_53_2012
+      citation: PERPRES No. 53 Tahun 2012
+      tentang: Kewajiban Pelayanan Publik dan Subsidi Angkutan Perintis Bidang Perkeretaapian,
+        Biaya Penggunaan Prasarana Perkeretaapian Milik Negara, Serta Perawatan dan
+        Pengoperasian Prasarana Perkeretaapian Milik Negara
+      url: https://peraturan.bpk.go.id/Details/41297/perpres-no-53-tahun-2012
+      note: null
+uji_materi: null

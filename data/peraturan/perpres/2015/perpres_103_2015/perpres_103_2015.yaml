@@ -1,0 +1,67 @@
+id: perpres_103_2015
+akn: /akn/id/act/perpres/2015/103
+type: perpres
+number: '103'
+year: 2015
+title: Peraturan Presiden Nomor 103 Tahun 2015 tentang Badan Pengelola Transportasi
+  Jakarta, Bogor, Depok, Tangerang, dan Bekasi
+tentang: Badan Pengelola Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-09-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41852/perpres-no-103-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/34786/Perpres%20Nomor%20103%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_103_2015_2015-09-18
+  kind: asli
+  source: official
+  date: '2015-09-18'
+  date_basis: tanggal_penetapan
+  text: perpres_103_2015_2015-09-18.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4e380aadb46c3cc79d55c3c33e567feab941a2c5eb9dab1c19c8b27a883e6a3e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2015-09-22'
+tanggal_berlaku: '2015-09-22'
+lembaran_negara: 'LN.2015/NO.216, LL SETKAB : 10 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 41852
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34786/Perpres%20Nomor%20103%20Tahun%202015.pdf
+    bpk_file_id: 34786
+    filename: Perpres Nomor 103 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_103_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4e380aadb46c3cc79d55c3c33e567feab941a2c5eb9dab1c19c8b27a883e6a3e
+    bytes: 1408303
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_173_2024
+      citation: Perpres No. 173 Tahun 2024
+      tentang: Kementerian Perhubungan
+      url: https://peraturan.bpk.go.id/Details/306856/perpres-no-173-tahun-2024
+      note: null
+uji_materi: null

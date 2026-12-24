@@ -1,0 +1,70 @@
+id: perpres_116_2015
+akn: /akn/id/act/perpres/2015/116
+type: perpres
+number: '116'
+year: 2015
+title: Peraturan Presiden Nomor 116 Tahun 2015 tentang Percepatan Penyelenggaraan
+  Kereta Api Ringan/Light Rail Transit di Provinsi Sumatera Selatan
+tentang: Percepatan Penyelenggaraan Kereta Api Ringan/Light Rail Transit di Provinsi
+  Sumatera Selatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41867/perpres-no-116-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258290/Perpres%20Nomor%20116%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_116_2015_2015-10-20
+  kind: asli
+  source: official
+  date: '2015-10-20'
+  date_basis: tanggal_penetapan
+  text: perpres_116_2015_2015-10-20.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 093c20d429a93e6fb38478daed20247c86711ba545d649746807894d65067813
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2015-10-21'
+tanggal_berlaku: '2015-10-21'
+lembaran_negara: 'LN.2015/NO.236, LL SETKAB : 12 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 41867
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258290/Perpres%20Nomor%20116%20Tahun%202015.pdf
+    bpk_file_id: 258290
+    filename: Perpres Nomor 116 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_116_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 093c20d429a93e6fb38478daed20247c86711ba545d649746807894d65067813
+    bytes: 5872704
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_55_2016
+      citation: PERPRES No. 55 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 116 Tahun 2015 Tentang Percepatan
+        Penyelenggaraan Kereta Api Ringan/Light Rail Transit Di Provinsi Sumatera
+        Selatan
+      url: https://peraturan.bpk.go.id/Details/40512/perpres-no-55-tahun-2016
+      note: null
+uji_materi: null

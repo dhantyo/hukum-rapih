@@ -1,0 +1,69 @@
+id: perpres_126_2015
+akn: /akn/id/act/perpres/2015/126
+type: perpres
+number: '126'
+year: 2015
+title: Peraturan Presiden Nomor 126 Tahun 2015 tentang Penyediaan, Pendistribusian,
+  dan Penetapan Harga Liquified Petroleum Gas untuk Kapal Perikanan bagi Nelayan Kecil
+tentang: Penyediaan, Pendistribusian, dan Penetapan Harga Liquified Petroleum Gas
+  untuk Kapal Perikanan bagi Nelayan Kecil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-11-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41882/perpres-no-126-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258301/Perpres%20Nomor%20126%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_126_2015_2015-11-02
+  kind: asli
+  source: official
+  date: '2015-11-02'
+  date_basis: tanggal_penetapan
+  text: perpres_126_2015_2015-11-02.txt
+  pasal_count: 16
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 55a2c3e2176a01ac47b3a8d1057892fa96ee9c1f8323d9689c84080fa365bfdc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2015-11-09'
+tanggal_berlaku: '2015-11-09'
+lembaran_negara: 'LN.2015/NO.254, LL SETKAB : 10 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 41882
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258301/Perpres%20Nomor%20126%20Tahun%202015.pdf
+    bpk_file_id: 258301
+    filename: Perpres Nomor 126 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_126_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 55a2c3e2176a01ac47b3a8d1057892fa96ee9c1f8323d9689c84080fa365bfdc
+    bytes: 4787256
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_38_2019
+      citation: PERPRES No. 38 Tahun 2019
+      tentang: Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied Petroleum
+        Gas untuk Kapal Penangkap Ikan Bagi Nelayan Sasaran dan Mesin Pompa Air Bagi
+        Petani Sasaran
+      url: https://peraturan.bpk.go.id/Details/108811/perpres-no-38-tahun-2019
+      note: null
+uji_materi: null

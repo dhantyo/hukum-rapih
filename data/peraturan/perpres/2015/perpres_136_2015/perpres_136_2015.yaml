@@ -1,0 +1,68 @@
+id: perpres_136_2015
+akn: /akn/id/act/perpres/2015/136
+type: perpres
+number: '136'
+year: 2015
+title: Peraturan Presiden Nomor 136 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Kalautan dan Perikanan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kalautan dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-11-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41889/perpres-no-136-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/35059/Perpres%20Nomor%20136%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_136_2015_2015-11-06
+  kind: asli
+  source: official
+  date: '2015-11-06'
+  date_basis: tanggal_penetapan
+  text: perpres_136_2015_2015-11-06.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ba550fed256edc30cd8a416a523e7bca111e6b840497d3309397e97b58c7b3e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-11-09'
+tanggal_berlaku: '2015-11-09'
+lembaran_negara: 'LN.2015/NO.263, LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41889
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35059/Perpres%20Nomor%20136%20Tahun%202015.pdf
+    bpk_file_id: 35059
+    filename: Perpres Nomor 136 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_136_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba550fed256edc30cd8a416a523e7bca111e6b840497d3309397e97b58c7b3e4
+    bytes: 132398
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_131_2017
+      citation: PERPRES No. 131 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/73520/perpres-no-131-tahun-2017
+      note: null
+    Mencabut:
+    - id: perpres_80_2013
+      citation: PERPRES No. 80 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kelautan dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/41450/perpres-no-80-tahun-2013
+      note: null
+uji_materi: null

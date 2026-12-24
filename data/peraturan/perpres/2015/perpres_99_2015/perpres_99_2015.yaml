@@ -1,0 +1,69 @@
+id: perpres_99_2015
+akn: /akn/id/act/perpres/2015/99
+type: perpres
+number: '99'
+year: 2015
+title: Peraturan Presiden Nomor 99 Tahun 2015 tentang Percepatan Penyelenggaraan Perkeretaapian
+  Umum di Wilayah Provinsi Daerah Khusus Ibukota Jakarta
+tentang: Percepatan Penyelenggaraan Perkeretaapian Umum di Wilayah Provinsi Daerah
+  Khusus Ibukota Jakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-09-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41847/perpres-no-99-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/262313/Perpres%20Nomor%2099%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2015_2015-09-02
+  kind: asli
+  source: official
+  date: '2015-09-02'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2015_2015-09-02.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fa8c83cb01187cb430d7cae6e622662e557fc25605f54e9a01a525c5f312f98a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2015-09-02'
+tanggal_berlaku: '2015-09-02'
+lembaran_negara: 'LN.2015/NO.206, LL SETKAB : 8 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 41847
+  files:
+  - url: https://peraturan.bpk.go.id/Download/262313/Perpres%20Nomor%2099%20Tahun%202015.pdf
+    bpk_file_id: 262313
+    filename: Perpres Nomor 99 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_99_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fa8c83cb01187cb430d7cae6e622662e557fc25605f54e9a01a525c5f312f98a
+    bytes: 2149268
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_79_2016
+      citation: PERPRES No. 79 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 99 Tahun 2015 Tentang Percepatan
+        Penyelenggaraan Perkereta Apian Umum Di Wilayah Provinsi Daerah Khusus Ibukota
+        Jakarta
+      url: https://peraturan.bpk.go.id/Details/40983/perpres-no-79-tahun-2016
+      note: null
+uji_materi: null

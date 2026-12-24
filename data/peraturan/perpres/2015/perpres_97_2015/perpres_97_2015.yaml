@@ -1,0 +1,74 @@
+id: perpres_97_2015
+akn: /akn/id/act/perpres/2015/97
+type: perpres
+number: '97'
+year: 2015
+title: Peraturan Presiden Nomor 97 Tahun 2015 tentang Kebijakan Umum Pertahanan Negara
+  Tahun 2015-2019
+tentang: Kebijakan Umum Pertahanan Negara Tahun 2015-2019
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-08-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41842/perpres-no-97-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258271/Perpres%20Nomor%2097%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2015_2015-08-21
+  kind: asli
+  source: official
+  date: '2015-08-21'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2015_2015-08-21.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a04c052fc022e576516f54ae35859c6561b4b5f83f42147e7b28f1311a0dfb32
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2015-08-25'
+tanggal_berlaku: '2015-08-25'
+lembaran_negara: 'LN.2015/NO.200, LL SETKAB : 4 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 41842
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258271/Perpres%20Nomor%2097%20Tahun%202015.pdf
+    bpk_file_id: 258271
+    filename: Perpres Nomor 97 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_97_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a04c052fc022e576516f54ae35859c6561b4b5f83f42147e7b28f1311a0dfb32
+    bytes: 661236
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258272/Perpres%20Nomor%2097%20Tahun%202015%20-%20Lampiran.pdf
+    bpk_file_id: 258272
+    filename: Perpres Nomor 97 Tahun 2015 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_97_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 107859a03219189840ab07e40b4d13e09d4b6676d46be535e69714a76ed24c3e
+    bytes: 3329301
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_2021
+      citation: PERPRES No. 8 Tahun 2021
+      tentang: Kebijakan Umum Pertahanan Negara Tahun 2020-2024
+      url: https://peraturan.bpk.go.id/Details/157950/perpres-no-8-tahun-2021
+      note: null
+uji_materi: null

@@ -1,0 +1,85 @@
+id: perpres_98_2015
+akn: /akn/id/act/perpres/2015/98
+type: perpres
+number: '98'
+year: 2015
+title: Peraturan Presiden Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta
+  Api Ringan/Light Rail Transit Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan
+  Bekasi
+tentang: Percepatan Penyelenggaraan Kereta Api Ringan/Light Rail Transit Terintegrasi
+  di Wilayah Jakarta, Bogor, Depok, dan Bekasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2015-09-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41845/perpres-no-98-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258276/Perpres%20Nomor%2098%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_98_2015_2015-09-02
+  kind: asli
+  source: official
+  date: '2015-09-02'
+  date_basis: tanggal_penetapan
+  text: perpres_98_2015_2015-09-02.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a4a273cd7ad161058b5be8ab4d8fd0590dd7a4284e65d87809279d6f14df2a1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 25
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+    ocr_unknown_rate: 0.0154
+tanggal_pengundangan: '2015-09-02'
+tanggal_berlaku: '2015-09-02'
+lembaran_negara: 'LN.2015/NO.205, LL SETKAB : 11 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 41845
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258276/Perpres%20Nomor%2098%20Tahun%202015.pdf
+    bpk_file_id: 258276
+    filename: Perpres Nomor 98 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_98_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a4a273cd7ad161058b5be8ab4d8fd0590dd7a4284e65d87809279d6f14df2a1
+    bytes: 2757378
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/258277/Perpres%20Nomor%2098%20Tahun%202015%20-%20Lampiran.pdf
+    bpk_file_id: 258277
+    filename: Perpres Nomor 98 Tahun 2015 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_98_2015_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 47e9a45fabbf4d014f511c7f02d56713bf4d3b6808dc027aca4b5e6055c9666c
+    bytes: 282867
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_49_2017
+      citation: PERPRES No. 49 Tahun 2017
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 98 Tahun 2015 tentang
+        Percepatan Penyelenggaraan Kereta Api Ringan/Light Rail Transit Terintegrasi
+        di Wilayah Jakarta, Bogor, Depok, dan Bekasi
+      url: https://peraturan.bpk.go.id/Details/72909/perpres-no-49-tahun-2017
+      note: null
+    - id: perpres_65_2016
+      citation: PERPRES No. 65 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 98 Tahun 2015 Tentang Percepatan
+        Penyelenggaraan Kereta Api Ringan light Rail Transit Terintegrasi Di Wilayah
+        Jakarta Bogor Depok Dan Bekasi
+      url: https://peraturan.bpk.go.id/Details/40970/perpres-no-65-tahun-2016
+      note: null
+uji_materi: null

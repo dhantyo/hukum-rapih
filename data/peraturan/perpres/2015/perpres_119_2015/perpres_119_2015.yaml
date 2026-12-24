@@ -1,0 +1,62 @@
+id: perpres_119_2015
+akn: /akn/id/act/perpres/2015/119
+type: perpres
+number: '119'
+year: 2015
+title: Peraturan Presiden Nomor 119 Tahun 2015 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Nasional Pengelolaan Perbatasan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelolaan Perbatasan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41870/perpres-no-119-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/34812/Perpres%20Nomor%20119%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_119_2015_2015-10-23
+  kind: asli
+  source: official
+  date: '2015-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_119_2015_2015-10-23.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: efe6b7ed83fdff4aa2b1fa1ff700fb944cc90a22f93a4f18fc1a4c0e3185eb11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2015-10-26'
+tanggal_berlaku: '2015-10-26'
+lembaran_negara: 'LN.2015/NO.239, LL SETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41870
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34812/Perpres%20Nomor%20119%20Tahun%202015.pdf
+    bpk_file_id: 34812
+    filename: Perpres Nomor 119 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_119_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: efe6b7ed83fdff4aa2b1fa1ff700fb944cc90a22f93a4f18fc1a4c0e3185eb11
+    bytes: 131394
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_124_2017
+      citation: PERPRES No. 124 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan
+      url: https://peraturan.bpk.go.id/Details/73513/perpres-no-124-tahun-2017
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_106_2015
+akn: /akn/id/act/perpres/2015/106
+type: perpres
+number: '106'
+year: 2015
+title: Peraturan Presiden Nomor 106 Tahun 2015 tentang Penyelenggaraan Kewajiban Pelayanan
+  Publik untuk Angkutan Barang di Laut
+tentang: Penyelenggaraan Kewajiban Pelayanan Publik untuk Angkutan Barang di Laut
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2015-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41855/perpres-no-106-tahun-2015
+source_pdf_url: https://peraturan.bpk.go.id/Download/258281/Perpres%20Nomor%20106%20Tahun%202015.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_106_2015_2015-10-01
+  kind: asli
+  source: official
+  date: '2015-10-01'
+  date_basis: tanggal_penetapan
+  text: perpres_106_2015_2015-10-01.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a863e85508f1bcc389ad03375dc918037687b6ac95b0722def2c68eddaa9ee5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2015-10-02'
+tanggal_berlaku: '2015-10-02'
+lembaran_negara: 'LN.2015/NO.221, LL SETKAB : 8 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 41855
+  files:
+  - url: https://peraturan.bpk.go.id/Download/258281/Perpres%20Nomor%20106%20Tahun%202015.pdf
+    bpk_file_id: 258281
+    filename: Perpres Nomor 106 Tahun 2015.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2015/perpres_106_2015.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a863e85508f1bcc389ad03375dc918037687b6ac95b0722def2c68eddaa9ee5
+    bytes: 3332206
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_70_2017
+      citation: PERPRES No. 70 Tahun 2017
+      tentang: Penyelenggaraan Kewajiban Pelayanan Publik untuk Angkutan Barang dari
+        dan ke Daerah Tertinggal, Terpencil, Terluar, dan Perbatasan
+      url: https://peraturan.bpk.go.id/Details/73090/perpres-no-70-tahun-2017
+      note: null
+uji_materi: null
