@@ -1,0 +1,68 @@
+id: pp_13_1988
+akn: /akn/id/act/pp/1988/13
+type: pp
+number: '13'
+year: 1988
+title: Peraturan Pemerintah Nomor 13 Tahun 1988 tentang Pajak Atas Bunga Deposito
+  Berjangka Sertifikat Deposito Dan Tabungan
+tentang: Pajak Atas Bunga Deposito Berjangka Sertifikat Deposito Dan Tabungan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-10-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63871/pp-no-13-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54080/PP%20NO%2013%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1988_1988-10-26
+  kind: asli
+  source: official
+  date: '1988-10-26'
+  date_basis: tanggal_penetapan
+  text: pp_13_1988_1988-10-26.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cfd5804f8b2aa055524cef3670ab9bf7323d213e91df76b868a500666b06c64
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1988-10-26'
+tanggal_berlaku: '1988-10-26'
+lembaran_negara: 'LN. 1988, No. 26, TLN No. 3377, LL Setkab : 2 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERPAJAKAN
+bpk:
+  id: 63871
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54080/PP%20NO%2013%20TH%201988.pdf
+    bpk_file_id: 54080
+    filename: PP NO 13 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_13_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cfd5804f8b2aa055524cef3670ab9bf7323d213e91df76b868a500666b06c64
+    bytes: 56062
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_1989
+      citation: PP No. 21 Tahun 1989
+      tentang: Pajak Penghasilan Atas Bunga Deposito Berjangka, Sertifikat Deposito
+        Dan Tabungan
+      url: https://peraturan.bpk.go.id/Details/63644/pp-no-21-tahun-1989
+      note: null
+    Mencabut:
+    - id: pp_37_1983
+      citation: PP No. 37 Tahun 1983
+      tentang: Pajak atas Bunga Deposito Berjangka dan Tabungan-Tabungan Lainnya
+      url: https://peraturan.bpk.go.id/Details/71911/pp-no-37-tahun-1983
+      note: null
+uji_materi: null

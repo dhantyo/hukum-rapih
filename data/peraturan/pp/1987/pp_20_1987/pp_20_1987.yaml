@@ -1,0 +1,56 @@
+id: pp_20_1987
+akn: /akn/id/act/pp/1987/20
+type: pp
+number: '20'
+year: 1987
+title: Peraturan Pemerintah Nomor 20 Tahun 1987 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Tanjungbalai Dan Kabupaten Daerah Tingkat II Asahan
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Tanjungbalai Dan Kabupaten
+  Daerah Tingkat II Asahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64195/pp-no-20-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54406/PP%20NO%2020%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1987_1987-09-14
+  kind: asli
+  source: official
+  date: '1987-09-14'
+  date_basis: tanggal_penetapan
+  text: pp_20_1987_1987-09-14.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 837c47834ce8bf67fe38c1d3ca78957f2a7361819ba260c82bae9a95bf3721bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1987-09-14'
+tanggal_berlaku: '1987-09-14'
+lembaran_negara: 'LN. 1987, No. 41, TLN No. 3361, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64195
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54406/PP%20NO%2020%20TH%201987.pdf
+    bpk_file_id: 54406
+    filename: PP NO 20 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_20_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 837c47834ce8bf67fe38c1d3ca78957f2a7361819ba260c82bae9a95bf3721bf
+    bytes: 50979
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

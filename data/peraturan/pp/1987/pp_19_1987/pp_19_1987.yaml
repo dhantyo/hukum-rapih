@@ -1,0 +1,56 @@
+id: pp_19_1987
+akn: /akn/id/act/pp/1987/19
+type: pp
+number: '19'
+year: 1987
+title: Peraturan Pemerintah Nomor 19 Tahun 1987 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Pekanbaru Dan Kabupaten Daerah Tingkat II Kampar
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Pekanbaru Dan Kabupaten
+  Daerah Tingkat II Kampar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-09-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64193/pp-no-19-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54404/PP%20NO%2019%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1987_1987-09-07
+  kind: asli
+  source: official
+  date: '1987-09-07'
+  date_basis: tanggal_penetapan
+  text: pp_19_1987_1987-09-07.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 043bacb333a9011045004c12edf99f18643326130e71c8eeb1ab5de178c6ecc5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1987-09-07'
+tanggal_berlaku: '1987-09-07'
+lembaran_negara: 'LN. 1987, No. 40, TLN No. 3360, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54404/PP%20NO%2019%20TH%201987.pdf
+    bpk_file_id: 54404
+    filename: PP NO 19 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_19_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 043bacb333a9011045004c12edf99f18643326130e71c8eeb1ab5de178c6ecc5
+    bytes: 49681
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

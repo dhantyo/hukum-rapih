@@ -1,0 +1,55 @@
+id: pp_2_1989
+akn: /akn/id/act/pp/1989/2
+type: pp
+number: '2'
+year: 1989
+title: Peraturan Pemerintah Nomor 2 Tahun 1989 tentang Standar Nasional Untuk Satuan
+  Ukuran
+tentang: Standar Nasional Untuk Satuan Ukuran
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-01-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63606/pp-no-2-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53808/PP%20NO%202%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1989_1989-01-30
+  kind: asli
+  source: official
+  date: '1989-01-30'
+  date_basis: tanggal_penetapan
+  text: pp_2_1989_1989-01-30.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da3bda66a9138bcc773a6f3a84c6ff4e3012d73eacab97817f367674f3a8d4fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1989-01-30'
+tanggal_berlaku: '1989-01-30'
+lembaran_negara: 'LN. 1989, LL Setkab : 5 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 63606
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53808/PP%20NO%202%20TH%201989.pdf
+    bpk_file_id: 53808
+    filename: PP NO 2 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_2_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da3bda66a9138bcc773a6f3a84c6ff4e3012d73eacab97817f367674f3a8d4fd
+    bytes: 39245
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

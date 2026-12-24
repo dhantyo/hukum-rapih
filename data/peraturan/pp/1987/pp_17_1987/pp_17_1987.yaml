@@ -1,0 +1,56 @@
+id: pp_17_1987
+akn: /akn/id/act/pp/1987/17
+type: pp
+number: '17'
+year: 1987
+title: Peraturan Pemerintah Nomor 17 Tahun 1987 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1986/1987 Ke Tahun Anggaran 1987/1988
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1986/1987 Ke Tahun
+  Anggaran 1987/1988
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-08-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64188/pp-no-17-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54399/PP%20NO%2017%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1987_1987-08-11
+  kind: asli
+  source: official
+  date: '1987-08-11'
+  date_basis: tanggal_penetapan
+  text: pp_17_1987_1987-08-11.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1402b34eb97cd07b9d02caebe826de6b07dd0491baf70ae9c61a72877a0255c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9952
+tanggal_pengundangan: '1987-08-11'
+tanggal_berlaku: '1987-04-01'
+lembaran_negara: 'LN. 1987, No. 36, TLN No. 3359, LL Setkab : 2 HLM'
+subjek: APBN
+bpk:
+  id: 64188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54399/PP%20NO%2017%20TH%201987.pdf
+    bpk_file_id: 54399
+    filename: PP NO 17 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_17_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1402b34eb97cd07b9d02caebe826de6b07dd0491baf70ae9c61a72877a0255c1
+    bytes: 27718
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

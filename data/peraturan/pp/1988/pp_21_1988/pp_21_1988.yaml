@@ -1,0 +1,57 @@
+id: pp_21_1988
+akn: /akn/id/act/pp/1988/21
+type: pp
+number: '21'
+year: 1988
+title: Peraturan Pemerintah Nomor 21 Tahun 1988 tentang Perubahan Batas Wilayah Kabupaten
+  Daerah Tingkat II Pekalongan Dan Kabupaten Daerah Tingkat II Pekalongan Dan Kabupaten
+  Daerah Tingkat II Batang
+tentang: Perubahan Batas Wilayah Kabupaten Daerah Tingkat II Pekalongan Dan Kabupaten
+  Daerah Tingkat II Pekalongan Dan Kabupaten Daerah Tingkat II Batang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63894/pp-no-21-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54103/PP%20NO%2021%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1988_1988-12-05
+  kind: asli
+  source: official
+  date: '1988-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_21_1988_1988-12-05.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a56891ae182e04cd150c2e0798b4b2b5ca601ac12c065b89ca3946f27e24cdcd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1988-12-05'
+tanggal_berlaku: '1988-12-05'
+lembaran_negara: 'LN. 1988, No. 42, TLN No. 3381, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63894
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54103/PP%20NO%2021%20TH%201988.pdf
+    bpk_file_id: 54103
+    filename: PP NO 21 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_21_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a56891ae182e04cd150c2e0798b4b2b5ca601ac12c065b89ca3946f27e24cdcd
+    bytes: 81203
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

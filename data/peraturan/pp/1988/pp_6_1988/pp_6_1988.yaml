@@ -1,0 +1,61 @@
+id: pp_6_1988
+akn: /akn/id/act/pp/1988/6
+type: pp
+number: '6'
+year: 1988
+title: Peraturan Pemerintah Nomor 6 Tahun 1988 tentang Koordinasi Kegiatan Instansi
+  Vertikal Di Daerah
+tentang: Koordinasi Kegiatan Instansi Vertikal Di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-06-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63850/pp-no-6-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54059/PP%20NO%206%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1988_1988-06-03
+  kind: asli
+  source: official
+  date: '1988-06-03'
+  date_basis: tanggal_penetapan
+  text: pp_6_1988_1988-06-03.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f8677c7e19ca512fbcf49bd0874630756f747e42fe100013d80f933b717a5a3c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1988-06-03'
+tanggal_berlaku: '1988-06-03'
+lembaran_negara: 'LN. 1988, No. 10, TLN No. 3373, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63850
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54059/PP%20NO%206%20TH%201988.pdf
+    bpk_file_id: 54059
+    filename: PP NO 6 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_6_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f8677c7e19ca512fbcf49bd0874630756f747e42fe100013d80f933b717a5a3c
+    bytes: 67435
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_27_1956
+      citation: PP No. 27 Tahun 1956
+      tentang: Pembentukan Koordinasi Pemerintahan Sipil
+      url: https://peraturan.bpk.go.id/Details/77003/pp-no-27-tahun-1956
+      note: null
+uji_materi: null

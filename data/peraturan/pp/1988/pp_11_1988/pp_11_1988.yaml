@@ -1,0 +1,57 @@
+id: pp_11_1988
+akn: /akn/id/act/pp/1988/11
+type: pp
+number: '11'
+year: 1988
+title: Peraturan Pemerintah Nomor 11 Tahun 1988 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63867/pp-no-11-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54076/PP%20NO%2011%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1988_1988-10-25
+  kind: asli
+  source: official
+  date: '1988-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_11_1988_1988-10-25.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6650deb0c0cbf568aff130ba07262945d306ee05ef601c0e7867d7f96bc04ad4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1988-10-25'
+tanggal_berlaku: '1988-10-25'
+lembaran_negara: 'LN. 1988, No. 24, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63867
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54076/PP%20NO%2011%20TH%201988.pdf
+    bpk_file_id: 54076
+    filename: PP NO 11 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_11_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6650deb0c0cbf568aff130ba07262945d306ee05ef601c0e7867d7f96bc04ad4
+    bytes: 49824
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

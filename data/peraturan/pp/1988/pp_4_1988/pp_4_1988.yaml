@@ -1,0 +1,62 @@
+id: pp_4_1988
+akn: /akn/id/act/pp/1988/4
+type: pp
+number: '4'
+year: 1988
+title: Peraturan Pemerintah Nomor 4 Tahun 1988 tentang Rumah Susun
+tentang: Rumah Susun
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63845/pp-no-4-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54054/PP%20NO%204%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1988_1988-04-26
+  kind: asli
+  source: official
+  date: '1988-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_4_1988_1988-04-26.txt
+  pasal_count: 81
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0d670aa72d835d6eb754139ec589293e9c84d13ee93255897bfff4d90a7fe82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '1988-04-26'
+tanggal_berlaku: '1988-04-26'
+lembaran_negara: 'LN. 1988, No. 7, TLN No. 3372, LL Setkab : 20 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 63845
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54054/PP%20NO%204%20TH%201988.pdf
+    bpk_file_id: 54054
+    filename: PP NO 4 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_4_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0d670aa72d835d6eb754139ec589293e9c84d13ee93255897bfff4d90a7fe82
+    bytes: 153653
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2021
+      citation: PP No. 13 Tahun 2021
+      tentang: Penyelenggaraan Rumah Susun
+      url: https://peraturan.bpk.go.id/Details/161843/pp-no-13-tahun-2021
+      note: null
+uji_materi: null

@@ -1,0 +1,82 @@
+id: pp_10_1989
+akn: /akn/id/act/pp/1989/10
+type: pp
+number: '10'
+year: 1989
+title: Peraturan Pemerintah Nomor 10 Tahun 1989 tentang Penyediaan Dan Pemanfaatan
+  Tenaga Listrik
+tentang: Penyediaan Dan Pemanfaatan Tenaga Listrik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1989-07-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63623/pp-no-10-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53825/PP%20NO%2010%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1989_1989-07-25
+  kind: asli
+  source: official
+  date: '1989-07-25'
+  date_basis: tanggal_penetapan
+  text: pp_10_1989_1989-07-25.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a8ccb7b0de60adc5d6fd2743ef2b32e2b54ffb60cae244395fa8ff01793b6f4
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9993
+tanggal_pengundangan: '1989-07-25'
+tanggal_berlaku: '1989-07-25'
+lembaran_negara: 'LN. 1989, LL Setkab : 18 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - SUMBER DAYA ALAM
+bpk:
+  id: 63623
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53825/PP%20NO%2010%20TH%201989.pdf
+    bpk_file_id: 53825
+    filename: PP NO 10 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_10_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a8ccb7b0de60adc5d6fd2743ef2b32e2b54ffb60cae244395fa8ff01793b6f4
+    bytes: 91349
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2012
+      citation: PP No. 14 Tahun 2012
+      tentang: Kegiatan Usaha Penyediaan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/5226/pp-no-14-tahun-2012
+      note: null
+    Diubah dengan:
+    - id: pp_26_2006
+      citation: PP No. 26 Tahun 2006
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 10 Tahun 1989 Tentang
+        Penyediaan Dan Pemanfaatan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/49098/pp-no-26-tahun-2006
+      note: null
+    - id: pp_3_2005
+      citation: PP No. 3 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 1989 Tentang Penyediaan
+        Dan Pemanfaatan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/49265/pp-no-3-tahun-2005
+      note: null
+    Mencabut:
+    - id: pp_36_1979
+      citation: PP No. 36 Tahun 1979
+      tentang: Pengusahaan Kelistrikan
+      url: https://peraturan.bpk.go.id/Details/66841/pp-no-36-tahun-1979
+      note: null
+uji_materi: null

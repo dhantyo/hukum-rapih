@@ -1,0 +1,63 @@
+id: pp_24_1987
+akn: /akn/id/act/pp/1987/24
+type: pp
+number: '24'
+year: 1987
+title: Peraturan Pemerintah Nomor 24 Tahun 1987 tentang Kegiatan Penanaman Modal Asing
+  di Bidang Perdagangan Ekspor
+tentang: Kegiatan Penanaman Modal Asing di Bidang Perdagangan Ekspor
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1987-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64200/pp-no-24-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54411/PP%20NO%2024%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1987_1987-12-22
+  kind: asli
+  source: official
+  date: '1987-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_24_1987_1987-12-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4d85970254d4d4ef16f8a42a049a1c3a3387b80764f0ae50ac83472762211f53
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_pengundangan: '1987-12-22'
+tanggal_berlaku: '1987-12-22'
+lembaran_negara: 'LN. 1987/No. 53, TLN No.3365 LL Setkab : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN
+  USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54411/PP%20NO%2024%20TH%201987.pdf
+    bpk_file_id: 54411
+    filename: PP NO 24 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_24_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d85970254d4d4ef16f8a42a049a1c3a3387b80764f0ae50ac83472762211f53
+    bytes: 28419
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1996
+      citation: PP No. 2 Tahun 1996
+      tentang: Kegiatan Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing
+        Di Bidang Ekspor Dan Impor
+      url: https://peraturan.bpk.go.id/Details/56417/pp-no-2-tahun-1996
+      note: null
+uji_materi: null

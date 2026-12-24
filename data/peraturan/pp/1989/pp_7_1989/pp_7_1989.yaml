@@ -1,0 +1,62 @@
+id: pp_7_1989
+akn: /akn/id/act/pp/1989/7
+type: pp
+number: '7'
+year: 1989
+title: Peraturan Pemerintah Nomor 7 Tahun 1989 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 14 Tahun 1986 Tentang Dewan Hak Cipta
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 14 Tahun 1986 Tentang Dewan Hak
+  Cipta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63620/pp-no-7-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53822/PP%20NO%207%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1989_1989-04-05
+  kind: asli
+  source: official
+  date: '1989-04-05'
+  date_basis: tanggal_penetapan
+  text: pp_7_1989_1989-04-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5f5d9e8fcbcbe39cd3381fcb038cd8c0db3496b2152b169e4b1e30b8b4d7beaf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9921
+tanggal_pengundangan: '1989-04-05'
+tanggal_berlaku: '1989-04-05'
+lembaran_negara: 'LN. 1989, LL Setkab : 3 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 63620
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53822/PP%20NO%207%20TH%201989.pdf
+    bpk_file_id: 53822
+    filename: PP NO 7 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_7_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5f5d9e8fcbcbe39cd3381fcb038cd8c0db3496b2152b169e4b1e30b8b4d7beaf
+    bytes: 23033
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_14_1986
+      citation: PP No. 14 Tahun 1986
+      tentang: Dewan Hak Cipta
+      url: https://peraturan.bpk.go.id/Details/64377/pp-no-14-tahun-1986
+      note: null
+uji_materi: null

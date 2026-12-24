@@ -1,0 +1,56 @@
+id: pp_2_1988
+akn: /akn/id/act/pp/1988/2
+type: pp
+number: '2'
+year: 1988
+title: Peraturan Pemerintah Nomor 2 Tahun 1988 tentang Usaha Kesejahteran Anak Bagi
+  Anak Yang Mempunyai Masalah
+tentang: Usaha Kesejahteran Anak Bagi Anak Yang Mempunyai Masalah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-02-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63839/pp-no-2-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54048/PP%20NO%202%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1988_1988-02-29
+  kind: asli
+  source: official
+  date: '1988-02-29'
+  date_basis: tanggal_penetapan
+  text: pp_2_1988_1988-02-29.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6135d9a89fb77c1e33e4d6834741e9c84e2673366edc89c1df8b0eed4feda02a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1988-02-29'
+tanggal_berlaku: '1988-02-29'
+lembaran_negara: 'LN. 1988, No. 2, TLN No. 3367, LL Setkab : 5 HLM'
+subjek: KEPENDUDUKAN DAN PERKAWINAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN
+  PENANGGULANGAN BENCANA
+bpk:
+  id: 63839
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54048/PP%20NO%202%20TH%201988.pdf
+    bpk_file_id: 54048
+    filename: PP NO 2 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_2_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6135d9a89fb77c1e33e4d6834741e9c84e2673366edc89c1df8b0eed4feda02a
+    bytes: 55003
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

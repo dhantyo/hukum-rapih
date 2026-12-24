@@ -1,0 +1,56 @@
+id: pp_15_1987
+akn: /akn/id/act/pp/1987/15
+type: pp
+number: '15'
+year: 1987
+title: Peraturan Pemerintah Nomor 15 Tahun 1987 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Malang dan Kabupaten Daerah Tingkat II Malang
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Malang dan Kabupaten
+  Daerah Tingkat II Malang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64141/pp-no-15-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54353/PP%20NO%2015%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1987_1987-07-20
+  kind: asli
+  source: official
+  date: '1987-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_15_1987_1987-07-20.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 986545c2c73d8ba0cabf29c30054866fe369506afe2dfa7a049c0485212fed74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1987-07-20'
+tanggal_berlaku: '1987-07-20'
+lembaran_negara: 'LN. 1987, No. 29, TLN No. 3354, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64141
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54353/PP%20NO%2015%20TH%201987.pdf
+    bpk_file_id: 54353
+    filename: PP NO 15 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_15_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 986545c2c73d8ba0cabf29c30054866fe369506afe2dfa7a049c0485212fed74
+    bytes: 50652
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

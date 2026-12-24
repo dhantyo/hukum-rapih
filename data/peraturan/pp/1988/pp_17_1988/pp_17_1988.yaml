@@ -1,0 +1,67 @@
+id: pp_17_1988
+akn: /akn/id/act/pp/1988/17
+type: pp
+number: '17'
+year: 1988
+title: Peraturan Pemerintah Nomor 17 Tahun 1988 tentang Penyelenggaraan Dan Pengusahaan
+  Angkutan Laut
+tentang: Penyelenggaraan Dan Pengusahaan Angkutan Laut
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-11-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63881/pp-no-17-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54090/PP%20NO%2017%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1988_1988-11-21
+  kind: asli
+  source: official
+  date: '1988-11-21'
+  date_basis: tanggal_penetapan
+  text: pp_17_1988_1988-11-21.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 23b344756930bc1ca9cc414c7fadcc1789a5687485ef7b9baccc38dc47ae12fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1988-11-21'
+tanggal_berlaku: '1988-11-21'
+lembaran_negara: 'LN. 1988, No. 37, TLN No. 3378, LL Setkab : 8 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 63881
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54090/PP%20NO%2017%20TH%201988.pdf
+    bpk_file_id: 54090
+    filename: PP NO 17 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_17_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 23b344756930bc1ca9cc414c7fadcc1789a5687485ef7b9baccc38dc47ae12fd
+    bytes: 90433
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_82_1999
+      citation: PP No. 82 Tahun 1999
+      tentang: Angkutan Di Perairan
+      url: https://peraturan.bpk.go.id/Details/54581/pp-no-82-tahun-1999
+      note: null
+    Mencabut:
+    - id: pp_2_1969
+      citation: PP No. 2 Tahun 1969
+      tentang: Penyelenggaraan Dan Pengusahaan Angkutan Laut
+      url: https://peraturan.bpk.go.id/Details/70190/pp-no-2-tahun-1969
+      note: null
+uji_materi: null

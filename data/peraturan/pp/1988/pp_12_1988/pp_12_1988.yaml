@@ -1,0 +1,67 @@
+id: pp_12_1988
+akn: /akn/id/act/pp/1988/12
+type: pp
+number: '12'
+year: 1988
+title: Peraturan Pemerintah Nomor 12 Tahun 1988 tentang Perusahaan Umum (Perum) Pembangunan
+  Perumahan Nasional
+tentang: Perusahaan Umum (Perum) Pembangunan Perumahan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63869/pp-no-12-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54078/PP%20NO%2012%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1988_1988-10-25
+  kind: asli
+  source: official
+  date: '1988-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_12_1988_1988-10-25.txt
+  pasal_count: 58
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a9b8421ed3cbfd802fe18dfa3cadc7c3f6a921992ce51379cd5782b7f4baaab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1988-10-25'
+tanggal_berlaku: '1988-10-25'
+lembaran_negara: 'LN. 1988, No. 25, LL Setkab : 16 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63869
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54078/PP%20NO%2012%20TH%201988.pdf
+    bpk_file_id: 54078
+    filename: PP NO 12 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_12_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a9b8421ed3cbfd802fe18dfa3cadc7c3f6a921992ce51379cd5782b7f4baaab
+    bytes: 110211
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_2004
+      citation: PP No. 15 Tahun 2004
+      tentang: Perusahaan Umum (Perum) Pembangunan Perumahan Nasional
+      url: https://peraturan.bpk.go.id/Details/51837/pp-no-15-tahun-2004
+      note: null
+    Mencabut:
+    - id: pp_29_1974
+      citation: PP No. 29 Tahun 1974
+      tentang: Perusahaan Umum "Pembangunan Perumahan Nasional"
+      url: https://peraturan.bpk.go.id/Details/67937/pp-no-29-tahun-1974
+      note: null
+uji_materi: null

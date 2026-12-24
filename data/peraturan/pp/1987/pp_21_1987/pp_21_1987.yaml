@@ -1,0 +1,58 @@
+id: pp_21_1987
+akn: /akn/id/act/pp/1987/21
+type: pp
+number: '21'
+year: 1987
+title: Peraturan Pemerintah Nomor 21 Tahun 1987 tentang Penetapan Batas Wilayah Kotamadya
+  Daerah Tingkat II Samarinda, Kotamadya Daerah Tingkat II Balikpapan, Kabupaten Daerah
+  Tingkat II Kutai Dan Kabupaten Daerah Tingkat II Pasir
+tentang: Penetapan Batas Wilayah Kotamadya Daerah Tingkat II Samarinda, Kotamadya
+  Daerah Tingkat II Balikpapan, Kabupaten Daerah Tingkat II Kutai Dan Kabupaten Daerah
+  Tingkat II Pasir
+short_name: null
+status: berlaku
+tanggal_penetapan: '1987-10-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64196/pp-no-21-tahun-1987
+source_pdf_url: https://peraturan.bpk.go.id/Download/54407/PP%20NO%2021%20TH%201987.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_1987_1987-10-13
+  kind: asli
+  source: official
+  date: '1987-10-13'
+  date_basis: tanggal_penetapan
+  text: pp_21_1987_1987-10-13.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b1d1ea7fe36f69b9ee9413b9546de4bf933e124ad165bb6cdb11c2d6358bc5f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1987-10-13'
+tanggal_berlaku: '1987-10-13'
+lembaran_negara: 'LN. 1987, No. 45, TLN No. 3364, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64196
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54407/PP%20NO%2021%20TH%201987.pdf
+    bpk_file_id: 54407
+    filename: PP NO 21 TH 1987.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1987/pp_21_1987.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b1d1ea7fe36f69b9ee9413b9546de4bf933e124ad165bb6cdb11c2d6358bc5f
+    bytes: 61389
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

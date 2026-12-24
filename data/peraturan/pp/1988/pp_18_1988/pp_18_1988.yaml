@@ -1,0 +1,57 @@
+id: pp_18_1988
+akn: /akn/id/act/pp/1988/18
+type: pp
+number: '18'
+year: 1988
+title: Peraturan Pemerintah Nomor 18 Tahun 1988 tentang Penetapan Badan Pelaksanan
+  Bursa Komoditi Sebagai Penyelenggara Kegiatan Penyediaan Informasi Muatan Dan Ruang
+  Kapal
+tentang: Penetapan Badan Pelaksanan Bursa Komoditi Sebagai Penyelenggara Kegiatan
+  Penyediaan Informasi Muatan Dan Ruang Kapal
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-11-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63884/pp-no-18-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54093/PP%20NO%2018%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1988_1988-11-21
+  kind: asli
+  source: official
+  date: '1988-11-21'
+  date_basis: tanggal_penetapan
+  text: pp_18_1988_1988-11-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e97a3fb6051abd3d21109ab9cd158e05add811b18d725a2bb1236595f2e6e23e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1988-11-21'
+tanggal_berlaku: '1988-11-21'
+lembaran_negara: 'LN. 1988, No. 38, TLN No. 3379, LL Setkab : 2 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 63884
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54093/PP%20NO%2018%20TH%201988.pdf
+    bpk_file_id: 54093
+    filename: PP NO 18 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_18_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e97a3fb6051abd3d21109ab9cd158e05add811b18d725a2bb1236595f2e6e23e
+    bytes: 51060
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

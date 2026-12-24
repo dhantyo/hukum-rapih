@@ -1,0 +1,56 @@
+id: pp_20_1988
+akn: /akn/id/act/pp/1988/20
+type: pp
+number: '20'
+year: 1988
+title: Peraturan Pemerintah Nomor 20 Tahun 1988 tentang Perubahan Batas Wilayah Kabupaten
+  Daerah Tingkat II Ainaro Dan Kabupaten Daerah Tingkat II Kovalima
+tentang: Perubahan Batas Wilayah Kabupaten Daerah Tingkat II Ainaro Dan Kabupaten
+  Daerah Tingkat II Kovalima
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63890/pp-no-20-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54099/PP%20NO%2020%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1988_1988-12-05
+  kind: asli
+  source: official
+  date: '1988-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_20_1988_1988-12-05.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2a1cdf39a6d2cca2f1b01f1fc2f6cf36d4d99b1db4b914fc5a58d4953ae12ea0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1988-12-05'
+tanggal_berlaku: '1988-12-05'
+lembaran_negara: 'LN. 1988, No. 41, LL Setkab : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63890
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54099/PP%20NO%2020%20TH%201988.pdf
+    bpk_file_id: 54099
+    filename: PP NO 20 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_20_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2a1cdf39a6d2cca2f1b01f1fc2f6cf36d4d99b1db4b914fc5a58d4953ae12ea0
+    bytes: 54740
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_1_1989
+akn: /akn/id/act/pp/1989/1
+type: pp
+number: '1'
+year: 1989
+title: Peraturan Pemerintah Nomor 1 Tahun 1989 tentang Tentang Penerjemahan Dan/Atau
+  Perbanyakan Ciptaan Untuk Kepentingan Pendidikan, Ilmu Pengetahuan, Penelitian Dan
+  Pengembangan
+tentang: Tentang Penerjemahan Dan/Atau Perbanyakan Ciptaan Untuk Kepentingan Pendidikan,
+  Ilmu Pengetahuan, Penelitian Dan Pengembangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-01-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63604/pp-no-1-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53806/PP%20NO%201%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1989_1989-01-14
+  kind: asli
+  source: official
+  date: '1989-01-14'
+  date_basis: tanggal_penetapan
+  text: pp_1_1989_1989-01-14.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8af05861bb03f23161893c430ce6594a20736f829c1d07a3adf1d12435f1b249
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '1989-01-14'
+tanggal_berlaku: '1989-01-14'
+lembaran_negara: 'LN. 1989, LL Setkab : 12 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PENDIDIKAN
+bpk:
+  id: 63604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53806/PP%20NO%201%20TH%201989.pdf
+    bpk_file_id: 53806
+    filename: PP NO 1 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_1_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8af05861bb03f23161893c430ce6594a20736f829c1d07a3adf1d12435f1b249
+    bytes: 82162
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

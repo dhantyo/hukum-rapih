@@ -1,0 +1,57 @@
+id: pp_23_1988
+akn: /akn/id/act/pp/1988/23
+type: pp
+number: '23'
+year: 1988
+title: Peraturan Pemerintah Nomor 23 Tahun 1988 tentang Perubahan Batas Wilayah Kabupaten
+  Daerah Tingkat II Palembang, Dan Kabupaten Daerah Tingkat II Musi Banyuasin Dan
+  Kabupaten Daerah Tingkat II Ogan Komering Ilir
+tentang: Perubahan Batas Wilayah Kabupaten Daerah Tingkat II Palembang, Dan Kabupaten
+  Daerah Tingkat II Musi Banyuasin Dan Kabupaten Daerah Tingkat II Ogan Komering Ilir
+short_name: null
+status: berlaku
+tanggal_penetapan: '1988-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63903/pp-no-23-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54112/PP%20NO%2023%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1988_1988-12-06
+  kind: asli
+  source: official
+  date: '1988-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_23_1988_1988-12-06.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06f38c9b858c444a6e50bc4ae74d11b10154f1087c41810b28a7045269348721
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1988-12-06'
+tanggal_berlaku: '1988-12-06'
+lembaran_negara: 'LN. 1988, No. 44, TLN No. 3383, LL Setkab : 7 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 63903
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54112/PP%20NO%2023%20TH%201988.pdf
+    bpk_file_id: 54112
+    filename: PP NO 23 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_23_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06f38c9b858c444a6e50bc4ae74d11b10154f1087c41810b28a7045269348721
+    bytes: 87525
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

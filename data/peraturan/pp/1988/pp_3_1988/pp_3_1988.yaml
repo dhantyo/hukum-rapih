@@ -1,0 +1,61 @@
+id: pp_3_1988
+akn: /akn/id/act/pp/1988/3
+type: pp
+number: '3'
+year: 1988
+title: Peraturan Pemerintah Nomor 3 Tahun 1988 tentang Pokok-Pokok Organisasi Sekolah
+  Tinggi Dan Akademi
+tentang: Pokok-Pokok Organisasi Sekolah Tinggi Dan Akademi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63842/pp-no-3-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54051/PP%20NO%203%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1988_1988-03-10
+  kind: asli
+  source: official
+  date: '1988-03-10'
+  date_basis: tanggal_penetapan
+  text: pp_3_1988_1988-03-10.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 98589f952e18e7166046d1a5420923dc0db33100b8c6111ac1fca7ba9d18f8b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1988-03-10'
+tanggal_berlaku: '1988-03-10'
+lembaran_negara: 'LN. 1988, No. 6, TLN No. 3371, LL Setkab : 9 HLM'
+subjek: PENDIDIKAN - STRUKTUR ORGANISASI
+bpk:
+  id: 63842
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54051/PP%20NO%203%20TH%201988.pdf
+    bpk_file_id: 54051
+    filename: PP NO 3 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_3_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 98589f952e18e7166046d1a5420923dc0db33100b8c6111ac1fca7ba9d18f8b1
+    bytes: 68925
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1990
+      citation: PP No. 30 Tahun 1990
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+      note: null
+uji_materi: null

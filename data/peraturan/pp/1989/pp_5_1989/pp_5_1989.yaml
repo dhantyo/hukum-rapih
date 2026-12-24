@@ -1,0 +1,58 @@
+id: pp_5_1989
+akn: /akn/id/act/pp/1989/5
+type: pp
+number: '5'
+year: 1989
+title: Peraturan Pemerintah Nomor 5 Tahun 1989 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT.
+  Pupuk Sriwijaya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT. Pupuk Sriwijaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1989-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63615/pp-no-5-tahun-1989
+source_pdf_url: https://peraturan.bpk.go.id/Download/53817/PP%20NO%205%20TH%201989.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1989_1989-04-01
+  kind: asli
+  source: official
+  date: '1989-04-01'
+  date_basis: tanggal_penetapan
+  text: pp_5_1989_1989-04-01.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f9f9cbd84e23d413bea2429e586d2388ee2ff0747276cce7a6d151d27e670a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '1989-04-01'
+tanggal_berlaku: '1989-04-01'
+lembaran_negara: 'LN. 1989, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 63615
+  files:
+  - url: https://peraturan.bpk.go.id/Download/53817/PP%20NO%205%20TH%201989.pdf
+    bpk_file_id: 53817
+    filename: PP NO 5 TH 1989.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1989/pp_5_1989.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f9f9cbd84e23d413bea2429e586d2388ee2ff0747276cce7a6d151d27e670a6
+    bytes: 27324
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_5_1988
+akn: /akn/id/act/pp/1988/5
+type: pp
+number: '5'
+year: 1988
+title: Peraturan Pemerintah Nomor 5 Tahun 1988 tentang Pengalihan Bentuk Pusat Produksi
+  Film Negara Menjadi Perusahaan Umum (Perum) Produksi Film Negara
+tentang: Pengalihan Bentuk Pusat Produksi Film Negara Menjadi Perusahaan Umum (Perum)
+  Produksi Film Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63847/pp-no-5-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54056/PP%20NO%205%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1988_1988-05-07
+  kind: asli
+  source: official
+  date: '1988-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_5_1988_1988-05-07.txt
+  pasal_count: 54
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b686918be7f8e357543d46f4ff1432e169e79370e7257ce91a0a51a574e6e558
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1988-05-07'
+tanggal_berlaku: '1988-05-07'
+lembaran_negara: 'LN. 1988, No. 8, LL Setkab : 16 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 63847
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54056/PP%20NO%205%20TH%201988.pdf
+    bpk_file_id: 54056
+    filename: PP NO 5 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_5_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b686918be7f8e357543d46f4ff1432e169e79370e7257ce91a0a51a574e6e558
+    bytes: 81317
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_42_2023
+      citation: PP No. 42 Tahun 2023
+      tentang: Perubahan Bentuk Badan Hukum Perusahaan Umum (Perum) Produksi Film
+        Negara menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/258471/pp-no-42-tahun-2023
+      note: null
+uji_materi: null

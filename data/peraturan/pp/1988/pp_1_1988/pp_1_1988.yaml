@@ -1,0 +1,67 @@
+id: pp_1_1988
+akn: /akn/id/act/pp/1988/1
+type: pp
+number: '1'
+year: 1988
+title: Peraturan Pemerintah Nomor 1 Tahun 1988 tentang Masa Bakti Dan Praktek Dokter
+  Dan Dokter Gigi
+tentang: Masa Bakti Dan Praktek Dokter Dan Dokter Gigi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1988-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63834/pp-no-1-tahun-1988
+source_pdf_url: https://peraturan.bpk.go.id/Download/54043/PP%20NO%201%20TH%201988.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1988_1988-02-15
+  kind: asli
+  source: official
+  date: '1988-02-15'
+  date_basis: tanggal_penetapan
+  text: pp_1_1988_1988-02-15.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4d53fe9c6a8046c9dcc1061cb298be9e9e8907e8ad42c9b9c51e3af72f96359
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1988-02-15'
+tanggal_berlaku: '1988-06-01'
+lembaran_negara: 'LN. 1988, No. 1, TLN No. 3366, LL Setkab : 6 HLM'
+subjek: KESEHATAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 63834
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54043/PP%20NO%201%20TH%201988.pdf
+    bpk_file_id: 54043
+    filename: PP NO 1 TH 1988.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1988/pp_1_1988.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4d53fe9c6a8046c9dcc1061cb298be9e9e8907e8ad42c9b9c51e3af72f96359
+    bytes: 65725
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+    Mencabut:
+    - id: pp_36_1964
+      citation: PP No. 36 Tahun 1964
+      tentang: Pendaftaran Ijazah dan Pemberian Izin Menjalankan Pekerjaan Dokter/Dokter-Gigi/Apoteker
+      url: https://peraturan.bpk.go.id/Details/72042/pp-no-36-tahun-1964
+      note: null
+uji_materi: null
