@@ -1,0 +1,56 @@
+id: pp_39_2002
+akn: /akn/id/act/pp/2002/39
+type: pp
+number: '39'
+year: 2002
+title: Peraturan Pemerintah Nomor 39 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Lembaga Ilmu Pengetahuan Indonesia
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+  Ilmu Pengetahuan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52454/pp-no-39-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41797/PP%20No.39%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2002_2002-07-01
+  kind: asli
+  source: official
+  date: '2002-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_39_2002_2002-07-01.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c2b651669dff3f2b518fb74960afabb7db109b5b5949e35521e1ebcab139316f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '2002-07-01'
+tanggal_berlaku: '2002-07-01'
+lembaran_negara: LN. 2002 No. 75, TLN No. 4231, LL 3 HLM
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52454
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41797/PP%20No.39%20TH%202002.pdf
+    bpk_file_id: 41797
+    filename: PP No.39 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_39_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c2b651669dff3f2b518fb74960afabb7db109b5b5949e35521e1ebcab139316f
+    bytes: 32536
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,59 @@
+id: pp_37_2002
+akn: /akn/id/act/pp/2002/37
+type: pp
+number: '37'
+year: 2002
+title: Peraturan Pemerintah Nomor 37 Tahun 2002 tentang Hak Dan Kewajiban Kapal Dan
+  Pesawat Udara Asing Dalam Melaksanakan Hak Lintas Alur Laut Kepulauan Melalui Alur
+  Laut Kepulauan Yang Ditetapkan
+tentang: Hak Dan Kewajiban Kapal Dan Pesawat Udara Asing Dalam Melaksanakan Hak Lintas
+  Alur Laut Kepulauan Melalui Alur Laut Kepulauan Yang Ditetapkan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52448/pp-no-37-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41791/PP%20No.37%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2002_2002-06-28
+  kind: asli
+  source: official
+  date: '2002-06-28'
+  date_basis: tanggal_penetapan
+  text: pp_37_2002_2002-06-28.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1fa6a177e969269d7ab9f05d5f3d97739b7bcd6f4f6037079c9718b57a0271cb
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 1
+    word_coverage: 0.9995
+tanggal_pengundangan: '2002-06-28'
+tanggal_berlaku: '2002-06-28'
+lembaran_negara: LN. 2002 No. 71, TLN No. 4210, LL 10 HLM
+subjek: PERIKANAN DAN KELAUTAN - TERITORIAL INDONESIA
+bpk:
+  id: 52448
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41791/PP%20No.37%20TH%202002.pdf
+    bpk_file_id: 41791
+    filename: PP No.37 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_37_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1fa6a177e969269d7ab9f05d5f3d97739b7bcd6f4f6037079c9718b57a0271cb
+    bytes: 80657
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_51_2002
+akn: /akn/id/act/pp/2002/51
+type: pp
+number: '51'
+year: 2002
+title: Peraturan Pemerintah Nomor 51 Tahun 2002 tentang Perkapalan
+tentang: Perkapalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-09-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52541/pp-no-51-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41902/PP%20No.51%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2002_2002-09-23
+  kind: asli
+  source: official
+  date: '2002-09-23'
+  date_basis: tanggal_penetapan
+  text: pp_51_2002_2002-09-23.txt
+  pasal_count: 128
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eef0396ac2e9305041c3488f07e0638614f291cad8b838c8397cd5151a148f54
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 64->66
+    word_coverage: 0.9998
+tanggal_pengundangan: '2002-09-23'
+tanggal_berlaku: '2002-09-23'
+lembaran_negara: LN. 2002 No. 95 , TLN No. 4227, LL 50 HLM
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 52541
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41902/PP%20No.51%20TH%202002.pdf
+    bpk_file_id: 41902
+    filename: PP No.51 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_51_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eef0396ac2e9305041c3488f07e0638614f291cad8b838c8397cd5151a148f54
+    bytes: 183154
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_31_2021
+      citation: PP No. 31 Tahun 2021
+      tentang: Penyelenggaraan Bidang Pelayaran
+      url: https://peraturan.bpk.go.id/Details/161880/pp-no-31-tahun-2021
+      note: null
+uji_materi: null

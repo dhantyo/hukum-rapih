@@ -1,0 +1,55 @@
+id: pp_41_2002
+akn: /akn/id/act/pp/2002/41
+type: pp
+number: '41'
+year: 2002
+title: Peraturan Pemerintah Nomor 41 Tahun 2002 tentang Kenaikan Jabatan Dan Pangkat
+  Hakim
+tentang: Kenaikan Jabatan Dan Pangkat Hakim
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52458/pp-no-41-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41803/PP%20No.41%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2002_2002-07-09
+  kind: asli
+  source: official
+  date: '2002-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_41_2002_2002-07-09.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 48aa46c836dca6c5458cff2732cc9ed95588a7eaba12cd136d62c2564ef9bd93
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '2002-07-09'
+tanggal_berlaku: '2002-07-09'
+lembaran_negara: LN. 2002 No. 78, TLN No. 4215, LL 11 HLM
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 52458
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41803/PP%20No.41%20TH%202002.pdf
+    bpk_file_id: 41803
+    filename: PP No.41 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_41_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 48aa46c836dca6c5458cff2732cc9ed95588a7eaba12cd136d62c2564ef9bd93
+    bytes: 59833
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

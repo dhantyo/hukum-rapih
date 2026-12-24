@@ -1,0 +1,62 @@
+id: pp_36_2002
+akn: /akn/id/act/pp/2002/36
+type: pp
+number: '36'
+year: 2002
+title: Peraturan Pemerintah Nomor 36 Tahun 2002 tentang Hak Dan Kewajiban Kapal Asing
+  Dalam Melaksanakan Lintas Damai Melalui Perairan Indonesia
+tentang: Hak Dan Kewajiban Kapal Asing Dalam Melaksanakan Lintas Damai Melalui Perairan
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-06-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52445/pp-no-36-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41788/PP%20No.36%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2002_2002-06-28
+  kind: asli
+  source: official
+  date: '2002-06-28'
+  date_basis: tanggal_penetapan
+  text: pp_36_2002_2002-06-28.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef5ada6729bc1581fe2122b8be74f300922be21de79ada92f29b5a307e1da406
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2002-06-28'
+tanggal_berlaku: '2002-06-28'
+lembaran_negara: LN. 2002 No. 70, TLN No. 4209, LL 8 HLM
+subjek: PERIKANAN DAN KELAUTAN - TERITORIAL INDONESIA
+bpk:
+  id: 52445
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41788/PP%20No.36%20TH%202002.pdf
+    bpk_file_id: 41788
+    filename: PP No.36 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_36_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef5ada6729bc1581fe2122b8be74f300922be21de79ada92f29b5a307e1da406
+    bytes: 53205
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_8_1962
+      citation: PP No. 8 Tahun 1962
+      tentang: Lalu Lintas Laut Damai Kendaraan Air Asing Dalam Perairan Indonesia
+      url: https://peraturan.bpk.go.id/Details/72353/pp-no-8-tahun-1962
+      note: null
+uji_materi: null

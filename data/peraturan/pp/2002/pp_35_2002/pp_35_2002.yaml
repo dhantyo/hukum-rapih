@@ -1,0 +1,67 @@
+id: pp_35_2002
+akn: /akn/id/act/pp/2002/35
+type: pp
+number: '35'
+year: 2002
+title: Peraturan Pemerintah Nomor 35 Tahun 2002 tentang Dana Reboisasi
+tentang: Dana Reboisasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52443/pp-no-35-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41786/PP%20No.35%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2002_2002-06-08
+  kind: asli
+  source: official
+  date: '2002-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_35_2002_2002-06-08.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62a5a7fd51a9fb90be732bef468561aa1d2868e99d0947edd50e05358104b683
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2002-06-08'
+tanggal_berlaku: '2002-06-08'
+lembaran_negara: LN. 2002 No. 67, TLN No. 4207, LL 14 HLM
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 52443
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41786/PP%20No.35%20TH%202002.pdf
+    bpk_file_id: 41786
+    filename: PP No.35 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_35_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62a5a7fd51a9fb90be732bef468561aa1d2868e99d0947edd50e05358104b683
+    bytes: 72060
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: pp_58_2007
+      citation: PP No. 58 Tahun 2007
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2002 Tentang Dana
+        Reboisasi
+      url: https://peraturan.bpk.go.id/Details/4781/pp-no-58-tahun-2007
+      note: null
+uji_materi: null

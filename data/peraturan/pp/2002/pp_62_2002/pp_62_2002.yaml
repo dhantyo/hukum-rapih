@@ -1,0 +1,90 @@
+id: pp_62_2002
+akn: /akn/id/act/pp/2002/62
+type: pp
+number: '62'
+year: 2002
+title: Peraturan Pemerintah Nomor 62 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kelautan Dan Perikanan
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kelautan Dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52598/pp-no-62-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41961/PP%20No.62%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2002_2002-11-12
+  kind: asli
+  source: official
+  date: '2002-11-12'
+  date_basis: tanggal_penetapan
+  text: pp_62_2002_2002-11-12.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52009b31020e69b8a24fdd73ced89ac19f75029cba1d26fe4c163a338f09ee8b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '2002-11-12'
+tanggal_berlaku: '2002-11-12'
+lembaran_negara: LN. 2002 No. 118 , TLN No. 4241, LL 9 HLM
+subjek: PERIKANAN DAN KELAUTAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52598
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41961/PP%20No.62%20TH%202002.pdf
+    bpk_file_id: 41961
+    filename: PP No.62 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_62_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52009b31020e69b8a24fdd73ced89ac19f75029cba1d26fe4c163a338f09ee8b
+    bytes: 48263
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_2015
+      citation: PP No. 75 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/5652/pp-no-75-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: pp_19_2006
+      citation: PP No. 19 Tahun 2006
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 62 Tahun 2002 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kelautan
+        Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/49066/pp-no-19-tahun-2006
+      note: null
+    Mencabut:
+    - id: pp_142_2000
+      citation: PP No. 142 Tahun 2000
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/54024/pp-no-142-tahun-2000
+      note: null
+    Mengubah sebagian:
+    - id: pp_52_1998
+      citation: PP No. 52 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1997 Tentang Jenis
+        Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/55157/pp-no-52-tahun-1998
+      note: null
+    - id: pp_22_1997
+      citation: PP No. 22 Tahun 1997
+      tentang: Jenis Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/56265/pp-no-22-tahun-1997
+      note: null
+uji_materi: null

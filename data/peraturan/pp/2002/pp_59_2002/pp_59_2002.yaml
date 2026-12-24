@@ -1,0 +1,55 @@
+id: pp_59_2002
+akn: /akn/id/act/pp/2002/59
+type: pp
+number: '59'
+year: 2002
+title: Peraturan Pemerintah Nomor 59 Tahun 2002 tentang Obligasi Perusahaan Umum (Perum)
+  Pegadaian
+tentang: Obligasi Perusahaan Umum (Perum) Pegadaian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52588/pp-no-59-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41951/PP%20No.59%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2002_2002-11-12
+  kind: asli
+  source: official
+  date: '2002-11-12'
+  date_basis: tanggal_penetapan
+  text: pp_59_2002_2002-11-12.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed596bc483a14da7d67e549a339258c277d1cbf67d4b5bb3368783e73c31fcc2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '2002-11-12'
+tanggal_berlaku: '2002-11-12'
+lembaran_negara: LN. 2002 No. 115 , LL 4 HLM
+subjek: BUMN - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 52588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41951/PP%20No.59%20TH%202002.pdf
+    bpk_file_id: 41951
+    filename: PP No.59 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_59_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed596bc483a14da7d67e549a339258c277d1cbf67d4b5bb3368783e73c31fcc2
+    bytes: 30275
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

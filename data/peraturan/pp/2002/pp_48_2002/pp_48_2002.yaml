@@ -1,0 +1,66 @@
+id: pp_48_2002
+akn: /akn/id/act/pp/2002/48
+type: pp
+number: '48'
+year: 2002
+title: Peraturan Pemerintah Nomor 48 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 34 Tahun 2001 Tentang Pemberian Tunjangan Veteran Kepada Veteran Republik
+  Indonesia Sebagaimana Telah Diubah Dengan Peraturan Pemerintah Nomor 34 Tahun 2001
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 34 Tahun 2001 Tentang Pemberian
+  Tunjangan Veteran Kepada Veteran Republik Indonesia Sebagaimana Telah Diubah Dengan
+  Peraturan Pemerintah Nomor 34 Tahun 2001
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52534/pp-no-48-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41893/PP%20No.48%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2002_2002-08-28
+  kind: asli
+  source: official
+  date: '2002-08-28'
+  date_basis: tanggal_penetapan
+  text: pp_48_2002_2002-08-28.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b3497e44ece47795f95524e8bf82182f29ca408d63eb5ad684c3a4e04a75220c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '2002-08-28'
+tanggal_berlaku: '2002-08-28'
+lembaran_negara: LN. 2002 No. 90, LL 4 HLM
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 52534
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41893/PP%20No.48%20TH%202002.pdf
+    bpk_file_id: 41893
+    filename: PP No.48 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_48_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b3497e44ece47795f95524e8bf82182f29ca408d63eb5ad684c3a4e04a75220c
+    bytes: 30929
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_34_2001
+      citation: PP No. 34 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 34 Tahun 1985 Tentang Pemberian
+        Tunjangan Veteran Kepada Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/52830/pp-no-34-tahun-2001
+      note: null
+uji_materi: null

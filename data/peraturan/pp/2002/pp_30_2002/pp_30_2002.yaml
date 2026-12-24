@@ -1,0 +1,57 @@
+id: pp_30_2002
+akn: /akn/id/act/pp/2002/30
+type: pp
+number: '30'
+year: 2002
+title: Peraturan Pemerintah Nomor 30 Tahun 2002 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada Perusahaan Perseroan (Persero) PT Indosat Tbk.
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada Perusahaan Perseroan
+  (Persero) PT Indosat Tbk.
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-05-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52429/pp-no-30-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41770/PP%20No.30%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2002_2002-05-16
+  kind: asli
+  source: official
+  date: '2002-05-16'
+  date_basis: tanggal_penetapan
+  text: pp_30_2002_2002-05-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 468ddabc90dfe3a67dae3fae48f52bf3aa89edbb7f03fb84d350dcebc99e77ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '2002-05-16'
+tanggal_berlaku: '2002-05-16'
+lembaran_negara: LN. 2002 No. 55, LL 4 HLM
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - TELEKOMUNIKASI, INFORMATIKA, SIBER,
+  DAN INTERNET
+bpk:
+  id: 52429
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41770/PP%20No.30%20TH%202002.pdf
+    bpk_file_id: 41770
+    filename: PP No.30 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_30_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 468ddabc90dfe3a67dae3fae48f52bf3aa89edbb7f03fb84d350dcebc99e77ac
+    bytes: 31311
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

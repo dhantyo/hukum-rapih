@@ -1,0 +1,54 @@
+id: pp_27_2002
+akn: /akn/id/act/pp/2002/27
+type: pp
+number: '27'
+year: 2002
+title: Peraturan Pemerintah Nomor 27 Tahun 2002 tentang Pengelolaan Limbah Radioaktif
+tentang: Pengelolaan Limbah Radioaktif
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-05-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52425/pp-no-27-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41766/PP%20No.27%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2002_2002-05-13
+  kind: asli
+  source: official
+  date: '2002-05-13'
+  date_basis: tanggal_penetapan
+  text: pp_27_2002_2002-05-13.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eeade965701c613aff74a79724e8d329518b7eee11328ca0cf3712d36796e583
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2002-05-13'
+tanggal_berlaku: '2002-05-13'
+lembaran_negara: LN. 2002 No. 52, TLN No. 4202, LL 17 HLM
+subjek: KESEHATAN - LINGKUNGAN HIDUP
+bpk:
+  id: 52425
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41766/PP%20No.27%20TH%202002.pdf
+    bpk_file_id: 41766
+    filename: PP No.27 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_27_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eeade965701c613aff74a79724e8d329518b7eee11328ca0cf3712d36796e583
+    bytes: 95021
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

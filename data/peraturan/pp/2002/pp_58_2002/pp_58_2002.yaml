@@ -1,0 +1,64 @@
+id: pp_58_2002
+akn: /akn/id/act/pp/2002/58
+type: pp
+number: '58'
+year: 2002
+title: Peraturan Pemerintah Nomor 58 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kelautan Dan Perikanan Di Bidang
+  Jasa Riset Kelautan Dan Perikanan
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kelautan Dan Perikanan Di Bidang Jasa Riset Kelautan Dan Perikanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52586/pp-no-58-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41949/PP%20No.58%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2002_2002-11-05
+  kind: asli
+  source: official
+  date: '2002-11-05'
+  date_basis: tanggal_penetapan
+  text: pp_58_2002_2002-11-05.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afa57e416dc0c183b50c302e985e4e9c74037340dee98859ccf6c4fcb6374bd3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2002-11-05'
+tanggal_berlaku: '2002-11-05'
+lembaran_negara: LN. 2002 No. 114 , TLN No. 4238, LL 4 HLM
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52586
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41949/PP%20No.58%20TH%202002.pdf
+    bpk_file_id: 41949
+    filename: PP No.58 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_58_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afa57e416dc0c183b50c302e985e4e9c74037340dee98859ccf6c4fcb6374bd3
+    bytes: 53518
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_75_2015
+      citation: PP No. 75 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/5652/pp-no-75-tahun-2015
+      note: null
+uji_materi: null

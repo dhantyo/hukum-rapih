@@ -1,0 +1,63 @@
+id: pp_46_2002
+akn: /akn/id/act/pp/2002/46
+type: pp
+number: '46'
+year: 2002
+title: Peraturan Pemerintah Nomor 46 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Badan Pertanahan Nasional
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pertanahan
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-08-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52529/pp-no-46-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41888/PP%20No.46%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2002_2002-08-27
+  kind: asli
+  source: official
+  date: '2002-08-27'
+  date_basis: tanggal_penetapan
+  text: pp_46_2002_2002-08-27.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 802be3bd462133eb0fcc6b5e3aceae4ab5254d7721a2e2128290a37e1c84e1b2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2002-08-27'
+tanggal_berlaku: '2002-08-27'
+lembaran_negara: LN. 2002 No. 88 , TLN No. 4221, LL 21 HLM
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52529
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41888/PP%20No.46%20TH%202002.pdf
+    bpk_file_id: 41888
+    filename: PP No.46 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_46_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 802be3bd462133eb0fcc6b5e3aceae4ab5254d7721a2e2128290a37e1c84e1b2
+    bytes: 78952
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2010
+      citation: PP No. 13 Tahun 2010
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/5021/pp-no-13-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_54_2002
+akn: /akn/id/act/pp/2002/54
+type: pp
+number: '54'
+year: 2002
+title: Peraturan Pemerintah Nomor 54 Tahun 2002 tentang Usaha Perikanan
+tentang: Usaha Perikanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52577/pp-no-54-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41939/PP%20No.54%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2002_2002-10-07
+  kind: asli
+  source: official
+  date: '2002-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_54_2002_2002-10-07.txt
+  pasal_count: 28
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 827d5a7d828f433473c7cc9749b2f0f6520f7a7bdfc53b4f7fd8c5e90a7e6e12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2002-10-07'
+tanggal_berlaku: '2002-10-07'
+lembaran_negara: LN. 2002 No. 100 , TLN No. 4230, LL 16 HLM
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 52577
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41939/PP%20No.54%20TH%202002.pdf
+    bpk_file_id: 41939
+    filename: PP No.54 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_54_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 827d5a7d828f433473c7cc9749b2f0f6520f7a7bdfc53b4f7fd8c5e90a7e6e12
+    bytes: 70339
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

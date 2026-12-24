@@ -1,0 +1,57 @@
+id: pp_65_2002
+akn: /akn/id/act/pp/2002/65
+type: pp
+number: '65'
+year: 2002
+title: Peraturan Pemerintah Nomor 65 Tahun 2002 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Varuna Tirta Prakasya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Varuna Tirta Prakasya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52611/pp-no-65-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41975/PP%20No.65%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2002_2002-12-16
+  kind: asli
+  source: official
+  date: '2002-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_65_2002_2002-12-16.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: af9fca1a70a4b72db690bcb390952516bf268affae776a75b8e127647e70fa51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '2002-12-16'
+tanggal_berlaku: '2002-12-12'
+lembaran_negara: LN. 2002 No. 132 , LL 4 HLM
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52611
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41975/PP%20No.65%20TH%202002.pdf
+    bpk_file_id: 41975
+    filename: PP No.65 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_65_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af9fca1a70a4b72db690bcb390952516bf268affae776a75b8e127647e70fa51
+    bytes: 31124
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

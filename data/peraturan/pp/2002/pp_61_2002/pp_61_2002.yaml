@@ -1,0 +1,63 @@
+id: pp_61_2002
+akn: /akn/id/act/pp/2002/61
+type: pp
+number: '61'
+year: 2002
+title: Peraturan Pemerintah Nomor 61 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Permukiman Dan Prasarana Wilayah
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Permukiman Dan Prasarana Wilayah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52595/pp-no-61-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41958/PP%20No.61%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2002_2002-11-12
+  kind: asli
+  source: official
+  date: '2002-11-12'
+  date_basis: tanggal_penetapan
+  text: pp_61_2002_2002-11-12.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 41faa783eee4aaa67a0e8264dc47b3bcefd9db7f7cb3b9b0f38f99e91e4ac766
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '2002-11-12'
+tanggal_berlaku: '2002-11-12'
+lembaran_negara: LN. 2002 No. 117 , TLN No. 4240, LL 4 HLM
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52595
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41958/PP%20No.61%20TH%202002.pdf
+    bpk_file_id: 41958
+    filename: PP No.61 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_61_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 41faa783eee4aaa67a0e8264dc47b3bcefd9db7f7cb3b9b0f38f99e91e4ac766
+    bytes: 35101
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_38_2012
+      citation: PP No. 38 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Pekerjaan Umum
+      url: https://peraturan.bpk.go.id/Details/5250/pp-no-38-tahun-2012
+      note: null
+uji_materi: null

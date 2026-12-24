@@ -1,0 +1,55 @@
+id: pp_63_2002
+akn: /akn/id/act/pp/2002/63
+type: pp
+number: '63'
+year: 2002
+title: Peraturan Pemerintah Nomor 63 Tahun 2002 tentang Hutan Kota
+tentang: Hutan Kota
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52604/pp-no-63-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41968/PP%20No.63%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2002_2002-11-12
+  kind: asli
+  source: official
+  date: '2002-11-12'
+  date_basis: tanggal_penetapan
+  text: pp_63_2002_2002-11-12.txt
+  pasal_count: 40
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d2eb1b7a76a8ef25ad47b150f16ecd3da5e97cad787d1101e91a1406502631e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2002-11-12'
+tanggal_berlaku: '2002-11-12'
+lembaran_negara: LN. 2002 No. 119 , TLN No. 4242, LL 16 HLM
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KEHUTANAN DAN PERKEBUNAN - KEPENDUDUKAN
+  DAN PERKAWINAN - LINGKUNGAN HIDUP
+bpk:
+  id: 52604
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41968/PP%20No.63%20TH%202002.pdf
+    bpk_file_id: 41968
+    filename: PP No.63 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_63_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d2eb1b7a76a8ef25ad47b150f16ecd3da5e97cad787d1101e91a1406502631e
+    bytes: 77945
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

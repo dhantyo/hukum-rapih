@@ -1,0 +1,57 @@
+id: pp_57_2002
+akn: /akn/id/act/pp/2002/57
+type: pp
+number: '57'
+year: 2002
+title: Peraturan Pemerintah Nomor 57 Tahun 2002 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada Perusahaan Perseroan (Persero) PT Tambang Batubara Bukit
+  Asam.
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada Perusahaan Perseroan
+  (Persero) PT Tambang Batubara Bukit Asam.
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52584/pp-no-57-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41946/PP%20No.57%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2002_2002-10-10
+  kind: asli
+  source: official
+  date: '2002-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_57_2002_2002-10-10.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 92e194e56f1d8e43b79ff232705a4df1bcdd73d5455cdaaa5fba44b2e7f4f0a2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9951
+tanggal_pengundangan: '2002-10-10'
+tanggal_berlaku: '2002-10-10'
+lembaran_negara: LN. 2002 , LL 4 HLM
+subjek: BUMN - PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 52584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41946/PP%20No.57%20TH%202002.pdf
+    bpk_file_id: 41946
+    filename: PP No.57 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_57_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 92e194e56f1d8e43b79ff232705a4df1bcdd73d5455cdaaa5fba44b2e7f4f0a2
+    bytes: 31036
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

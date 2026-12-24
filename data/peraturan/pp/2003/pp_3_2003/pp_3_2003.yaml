@@ -1,0 +1,56 @@
+id: pp_3_2003
+akn: /akn/id/act/pp/2003/3
+type: pp
+number: '3'
+year: 2003
+title: Peraturan Pemerintah Nomor 3 Tahun 2003 tentang Pelaksanaan Teknis Institusional
+  Peradilan Umum Bagi Anggota Kepolisian Negara Republik Indonesia
+tentang: Pelaksanaan Teknis Institusional Peradilan Umum Bagi Anggota Kepolisian Negara
+  Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-01-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52103/pp-no-3-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41396/PP%20No.3%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2003_2003-01-01
+  kind: asli
+  source: official
+  date: '2003-01-01'
+  date_basis: tanggal_penetapan
+  text: pp_3_2003_2003-01-01.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad6ab95e70a19542a07c79485bfbf5071b3ab94159a4e5bf603d272ae640fbc6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-01-01'
+tanggal_berlaku: '2003-01-01'
+lembaran_negara: 'LN. 2003/No. 3, TLN No. 4257, LL SETNEG : 6 HLM'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 52103
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41396/PP%20No.3%20TH%202003.pdf
+    bpk_file_id: 41396
+    filename: PP No.3 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_3_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad6ab95e70a19542a07c79485bfbf5071b3ab94159a4e5bf603d272ae640fbc6
+    bytes: 74266
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
