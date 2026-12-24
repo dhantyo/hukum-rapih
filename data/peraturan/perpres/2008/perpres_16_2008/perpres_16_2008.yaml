@@ -1,0 +1,80 @@
+id: perpres_16_2008
+akn: /akn/id/act/perpres/2008/16
+type: perpres
+number: '16'
+year: 2008
+title: Peraturan Presiden Nomor 16 Tahun 2008 tentang Perubahan Kedua atas Keputusan
+  Presiden Nomor 18 Tahun 2003 Tentang Bebas Visa Kunjungan Singkat
+tentang: Perubahan Kedua atas Keputusan Presiden Nomor 18 Tahun 2003 Tentang Bebas
+  Visa Kunjungan Singkat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42203/perpres-no-16-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70670/PERPRES%20NO%2016%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2008_2008-02-26
+  kind: asli
+  source: official
+  date: '2008-02-26'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2008_2008-02-26.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1114e9194f08ba282b8dde5f6f53f3a1446b08ba6c918faae7de41c8c728e257
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9914
+tanggal_berlaku: '2008-02-26'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 42203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70670/PERPRES%20NO%2016%20TH%202008.pdf
+    bpk_file_id: 70670
+    filename: PERPRES NO 16 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_16_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1114e9194f08ba282b8dde5f6f53f3a1446b08ba6c918faae7de41c8c728e257
+    bytes: 30589
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_69_2015
+      citation: PERPRES No. 69 Tahun 2015
+      tentang: Bebas Visa Kunjungan
+      url: https://peraturan.bpk.go.id/Details/41808/perpres-no-69-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_43_2011
+      citation: PERPRES No. 43 Tahun 2011
+      tentang: Perubahan Ketiga atas Keputusan Presiden Nomor 18 Tahun 2003 tentang
+        Bebas Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/41165/perpres-no-43-tahun-2011
+      note: null
+    Mengubah:
+    - id: null
+      citation: Keppres No. 18 Tahun 2003
+      tentang: Bebas Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/56093/keppres-no-18-tahun-2003-bebas-visa-kunjungan-singkat
+      note: null
+    - id: null
+      citation: Keppres No. 103 Tahun 2003
+      tentang: Perubahan Atas Keputusan Presiden Nomor 18 Tahun 2003 Tentang Bebas
+        Visa Kunjungan Singkat
+      url: https://peraturan.bpk.go.id/Details/56450/keppres-no-103-tahun-2003-perubahan-atas-keputusan-presiden-nomor-18-tahun-2003
+      note: null
+uji_materi: null

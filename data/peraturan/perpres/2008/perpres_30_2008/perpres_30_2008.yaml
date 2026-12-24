@@ -1,0 +1,66 @@
+id: perpres_30_2008
+akn: /akn/id/act/perpres/2008/30
+type: perpres
+number: '30'
+year: 2008
+title: Peraturan Presiden Nomor 30 Tahun 2008 tentang Dewan Nasional Kawasan Perdagangan
+  Bebas dan Pelabuhan Bebas
+tentang: Dewan Nasional Kawasan Perdagangan Bebas dan Pelabuhan Bebas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42214/perpres-no-30-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70689/PERPRES%20NO%2030%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_30_2008_2008-05-07
+  kind: asli
+  source: official
+  date: '2008-05-07'
+  date_basis: tanggal_penetapan
+  text: perpres_30_2008_2008-05-07.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39d59d178ea7ef88f470cc71fbd1071b60b09999fd301109bb66e23b6fec1f17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_berlaku: '2008-05-07'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42214
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70689/PERPRES%20NO%2030%20TH%202008.pdf
+    bpk_file_id: 70689
+    filename: PERPRES NO 30 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_30_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39d59d178ea7ef88f470cc71fbd1071b60b09999fd301109bb66e23b6fec1f17
+    bytes: 55554
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_116_2016
+      citation: PERPRES No. 116 Tahun 2016
+      tentang: Pembubaran Badan Benih Nasional, Badan Pengendalian Bimbingan Massal,
+        Dewan Pemantapan Ketahanan Ekonomi Dan Keuangan, Komite Pengarah Pengembangan
+        Kawasan Ekonomi Khusus Di Pulau Batam, Pulau Bintan, Dan Pulau Karimun, Tim
+        Nasional Pembakuan Nama Rupabumi, Dewan Kelautan Indonesia, Dewan Nasional
+        Kawasan Perdagangan Bebas Dan Pelabuhan Bebas, Badan Koordinasi Penataan Ruang
+        Nasional, Dan Komisi Nasional Pengendalian Zoonosis
+      url: https://peraturan.bpk.go.id/Details/41020/perpres-no-116-tahun-2016
+      note: null
+uji_materi: null

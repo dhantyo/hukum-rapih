@@ -1,0 +1,59 @@
+id: perpres_7_2008
+akn: /akn/id/act/perpres/2008/7
+type: perpres
+number: '7'
+year: 2008
+title: Peraturan Presiden Nomor 7 Tahun 2008 tentang Kebijakan Umum Pertahanan Negara
+tentang: Kebijakan Umum Pertahanan Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42194/perpres-no-7-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70658/PERPRES%20NO%207%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2008_2008-01-26
+  kind: asli
+  source: official
+  date: '2008-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2008_2008-01-26.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2798616a7ba0ec1eefdf32d3c78ce5387dafbdfd65fd43e262965f9c4d443945
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_berlaku: '2008-01-26'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: KEBIJAKAN PEMERINTAH
+bpk:
+  id: 42194
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70658/PERPRES%20NO%207%20TH%202008.pdf
+    bpk_file_id: 70658
+    filename: PERPRES NO 7 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_7_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2798616a7ba0ec1eefdf32d3c78ce5387dafbdfd65fd43e262965f9c4d443945
+    bytes: 135343
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_41_2010
+      citation: PERPRES No. 41 Tahun 2010
+      tentang: Kebijakan Umum Pertahanan Negara Tahun 2010-2014
+      url: https://peraturan.bpk.go.id/Details/41089/perpres-no-41-tahun-2010
+      note: null
+uji_materi: null

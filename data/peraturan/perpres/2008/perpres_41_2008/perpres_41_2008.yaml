@@ -1,0 +1,56 @@
+id: perpres_41_2008
+akn: /akn/id/act/perpres/2008/41
+type: perpres
+number: '41'
+year: 2008
+title: Peraturan Presiden Nomor 41 Tahun 2008 tentang Pengesahan Postal Payment Services
+  Agreement (Persetujuan Layanan Pembayaran Pos)
+tentang: Pengesahan Postal Payment Services Agreement (Persetujuan Layanan Pembayaran
+  Pos)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-06-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42270/perpres-no-41-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70700/PERPRES%20NO%2041%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_41_2008_2008-06-19
+  kind: asli
+  source: official
+  date: '2008-06-19'
+  date_basis: tanggal_penetapan
+  text: perpres_41_2008_2008-06-19.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 312ef3aaece7ecb739d4009ddd1f3ac287b20d04a7d328b3e01b617e13c8165a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9901
+tanggal_pengundangan: '2008-06-19'
+tanggal_berlaku: '2008-06-19'
+lembaran_negara: 'LN. 2008/No. 87, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42270
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70700/PERPRES%20NO%2041%20TH%202008.pdf
+    bpk_file_id: 70700
+    filename: PERPRES NO 41 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_41_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 312ef3aaece7ecb739d4009ddd1f3ac287b20d04a7d328b3e01b617e13c8165a
+    bytes: 33032
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

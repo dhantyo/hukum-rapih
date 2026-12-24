@@ -1,0 +1,53 @@
+id: perpres_2_2008
+akn: /akn/id/act/perpres/2008/2
+type: perpres
+number: '2'
+year: 2008
+title: Peraturan Presiden Nomor 2 Tahun 2008 tentang Lembaga Penjaminan
+tentang: Lembaga Penjaminan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42190/perpres-no-2-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70651/PERPRES%20NO%202%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2008_2008-01-26
+  kind: asli
+  source: official
+  date: '2008-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2008_2008-01-26.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2d1a0d8e7a7a46f89996379508c2f615ff732ae9f773d747e0cb47a77536f795
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_berlaku: '2008-01-26'
+lembaran_negara: 'LLSETKAB : 10 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42190
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70651/PERPRES%20NO%202%20TH%202008.pdf
+    bpk_file_id: 70651
+    filename: PERPRES NO 2 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_2_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2d1a0d8e7a7a46f89996379508c2f615ff732ae9f773d747e0cb47a77536f795
+    bytes: 71552
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

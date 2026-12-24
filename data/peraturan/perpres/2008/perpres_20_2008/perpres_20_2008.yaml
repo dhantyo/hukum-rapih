@@ -1,0 +1,71 @@
+id: perpres_20_2008
+akn: /akn/id/act/perpres/2008/20
+type: perpres
+number: '20'
+year: 2008
+title: Peraturan Presiden Nomor 20 Tahun 2008 tentang Perubahan Keempat Peraturan
+  Presiden Nomor 9 Tahun 2005 Tentang Kedudukan, Tugas, Fungsi, Susunan Organisasi,
+  dan Tata Kerja Kementerian Negara Republik Indonesia
+tentang: Perubahan Keempat Peraturan Presiden Nomor 9 Tahun 2005 Tentang Kedudukan,
+  Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42205/perpres-no-20-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70674/PERPRES%20NO%2020%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_20_2008_2008-03-10
+  kind: asli
+  source: official
+  date: '2008-03-10'
+  date_basis: tanggal_penetapan
+  text: perpres_20_2008_2008-03-10.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fba5cdb7a1e2944e46eb71974a29666999fa95179bdf85a4a98d9bb13cca53dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_berlaku: '2008-03-10'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70674/PERPRES%20NO%2020%20TH%202008.pdf
+    bpk_file_id: 70674
+    filename: PERPRES NO 20 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_20_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fba5cdb7a1e2944e46eb71974a29666999fa95179bdf85a4a98d9bb13cca53dc
+    bytes: 55014
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_94_2006
+      citation: PERPRES No. 94 Tahun 2006
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 9 Tahun 2005 Tentang
+        Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42028/perpres-no-94-tahun-2006
+      note: null
+    - id: perpres_90_2006
+      citation: PERPRES No. 90 Tahun 2006
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 9 Tahun 2005 Tentang
+        Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Kementerian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42024/perpres-no-90-tahun-2006
+      note: null
+uji_materi: null

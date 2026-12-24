@@ -1,0 +1,66 @@
+id: perpres_108_2007
+akn: /akn/id/act/perpres/2007/108
+type: perpres
+number: '108'
+year: 2007
+title: Peraturan Presiden Nomor 108 Tahun 2007 tentang Tunjangan Tenaga Kependidikan
+tentang: Tunjangan Tenaga Kependidikan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42154/perpres-no-108-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70922/PERPRES%20NO%20108%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_108_2007_2007-12-06
+  kind: asli
+  source: official
+  date: '2007-12-06'
+  date_basis: tanggal_penetapan
+  text: perpres_108_2007_2007-12-06.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eaa4d3bffeb690cf14fb935d642cbcbad5ddbb41d2c3244de5061f7bad465d7c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_berlaku: '2007-12-06'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42154
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70922/PERPRES%20NO%20108%20TH%202007.pdf
+    bpk_file_id: 70922
+    filename: PERPRES NO 108 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_108_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eaa4d3bffeb690cf14fb935d642cbcbad5ddbb41d2c3244de5061f7bad465d7c
+    bytes: 54320
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_72_2013
+      citation: PERPRES No. 72 Tahun 2013
+      tentang: Tunjangan Jabatan Fungsional Pamong Belajar dan Penilik
+      url: https://peraturan.bpk.go.id/Details/41442/perpres-no-72-tahun-2013
+      note: null
+    Mencabut:
+    - id: perpres_58_2006
+      citation: PERPRES No. 58 Tahun 2006
+      tentang: Tunjangan Tenaga Kependidikan
+      url: https://peraturan.bpk.go.id/Details/41994/perpres-no-58-tahun-2006
+      note: null
+uji_materi: null

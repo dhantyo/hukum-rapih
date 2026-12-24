@@ -1,0 +1,71 @@
+id: perpres_111_2007
+akn: /akn/id/act/perpres/2007/111
+type: perpres
+number: '111'
+year: 2007
+title: Peraturan Presiden Nomor 111 Tahun 2007 tentang Perubahan atas Peraturan Presiden
+  Nomor 77 Tahun 2007 tentang Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang
+  Terbuka dengan Persyaratan di Bidang Penanaman Modal
+tentang: Perubahan atas Peraturan Presiden Nomor 77 Tahun 2007 tentang Daftar Bidang
+  Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan Persyaratan di Bidang Penanaman
+  Modal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42156/perpres-no-111-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70925/PERPRES%20NO%20111%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_111_2007_2007-12-27
+  kind: asli
+  source: official
+  date: '2007-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_111_2007_2007-12-27.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4323e118ed956899aafa9660a07ebd74eb4da0d4d5dd56080658cc0a990d8a24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_berlaku: '2007-12-27'
+lembaran_negara: 'LLSETKAB : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 42156
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70925/PERPRES%20NO%20111%20TH%202007.pdf
+    bpk_file_id: 70925
+    filename: PERPRES NO 111 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_111_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4323e118ed956899aafa9660a07ebd74eb4da0d4d5dd56080658cc0a990d8a24
+    bytes: 356206
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2010
+      citation: PERPRES No. 36 Tahun 2010
+      tentang: Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan
+        Persyaratan di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/40390/perpres-no-36-tahun-2010
+      note: null
+    Mengubah:
+    - id: perpres_77_2007
+      citation: PERPRES No. 77 Tahun 2007
+      tentang: Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan
+        Persyaratan di Bidang Penanaman Modal
+      url: https://peraturan.bpk.go.id/Details/42133/perpres-no-77-tahun-2007
+      note: null
+uji_materi: null

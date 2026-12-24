@@ -1,0 +1,58 @@
+id: perpres_15_2008
+akn: /akn/id/act/perpres/2008/15
+type: perpres
+number: '15'
+year: 2008
+title: Peraturan Presiden Nomor 15 Tahun 2008 tentang Penyesuaian Gaji Pokok Hakim
+  Menurut Peraturan Pemerintah Nomor 10 Tahun 2007 ke Dalam Gaji Pokok Hakim Menurut
+  Peraturan Pemerintah Nomor 11 Tahun 2008
+tentang: Penyesuaian Gaji Pokok Hakim Menurut Peraturan Pemerintah Nomor 10 Tahun
+  2007 ke Dalam Gaji Pokok Hakim Menurut Peraturan Pemerintah Nomor 11 Tahun 2008
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42202/perpres-no-15-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70668/PERPRES%20NO%2015%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2008_2008
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_15_2008_2008.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3aa70c1555796190efc207b750a07758175e9bb9eeebec121ce7dbc016b112ac
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9948
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42202
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70668/PERPRES%20NO%2015%20TH%202008.pdf
+    bpk_file_id: 70668
+    filename: PERPRES NO 15 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_15_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3aa70c1555796190efc207b750a07758175e9bb9eeebec121ce7dbc016b112ac
+    bytes: 41692
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

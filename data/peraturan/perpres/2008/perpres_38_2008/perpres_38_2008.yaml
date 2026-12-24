@@ -1,0 +1,54 @@
+id: perpres_38_2008
+akn: /akn/id/act/perpres/2008/38
+type: perpres
+number: '38'
+year: 2008
+title: Peraturan Presiden Nomor 38 Tahun 2008 tentang Rencana Kerja Pemerintah Tahun
+  2009
+tentang: Rencana Kerja Pemerintah Tahun 2009
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-05-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42218/perpres-no-38-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70697/PERPRES%20NO%2038%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_38_2008_2008-05-28
+  kind: asli
+  source: official
+  date: '2008-05-28'
+  date_basis: tanggal_penetapan
+  text: perpres_38_2008_2008-05-28.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a0bd3e6525cc35765d88b927e3bb5b451a53178741e3b0def3596d1b8e504106
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_berlaku: '2008-05-28'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42218
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70697/PERPRES%20NO%2038%20TH%202008.pdf
+    bpk_file_id: 70697
+    filename: PERPRES NO 38 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_38_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0bd3e6525cc35765d88b927e3bb5b451a53178741e3b0def3596d1b8e504106
+    bytes: 62367
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

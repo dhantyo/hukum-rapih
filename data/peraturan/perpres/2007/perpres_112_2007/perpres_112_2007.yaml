@@ -1,0 +1,66 @@
+id: perpres_112_2007
+akn: /akn/id/act/perpres/2007/112
+type: perpres
+number: '112'
+year: 2007
+title: Peraturan Presiden Nomor 112 Tahun 2007 tentang Penataan dan Pembinaan Pasar
+  Tradisional, Pusat Perbelanjaan dan Toko Modern
+tentang: Penataan dan Pembinaan Pasar Tradisional, Pusat Perbelanjaan dan Toko Modern
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42157/perpres-no-112-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/70926/PERPRES%20NO%20112%20TH%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_112_2007_2007-12-27
+  kind: asli
+  source: official
+  date: '2007-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_112_2007_2007-12-27.txt
+  pasal_count: 20
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 846c09cc5be3692fb9736c0a12f47832ed9d73b2675c82df164dce5f1201fdde
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_berlaku: '2007-12-27'
+lembaran_negara: 'LLSETKAB : 22 HLM'
+subjek: KEBIJAKAN PEMERINTAH
+bpk:
+  id: 42157
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70926/PERPRES%20NO%20112%20TH%202007.pdf
+    bpk_file_id: 70926
+    filename: PERPRES NO 112 TH 2007.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2007/perpres_112_2007.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 846c09cc5be3692fb9736c0a12f47832ed9d73b2675c82df164dce5f1201fdde
+    bytes: 147665
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2026
+      citation: PP No. 3 Tahun 2026
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 29 Tahun 2021 tentang Penyelenggaraan
+        Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/343972/pp-no-3-tahun-2026
+      note: null
+    - id: pp_29_2021
+      citation: PP No. 29 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/161870/pp-no-29-tahun-2021
+      note: null
+uji_materi: null

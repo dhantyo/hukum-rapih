@@ -1,0 +1,56 @@
+id: perpres_40_2008
+akn: /akn/id/act/perpres/2008/40
+type: perpres
+number: '40'
+year: 2008
+title: Peraturan Presiden Nomor 40 Tahun 2008 tentang Pengesahan General Regulations
+  Of The Universal Postal Union (Peraturan Umum Perhimpunan Pos Sedunia)
+tentang: Pengesahan General Regulations Of The Universal Postal Union (Peraturan Umum
+  Perhimpunan Pos Sedunia)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-06-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42269/perpres-no-40-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70699/PERPRES%20NO%2040%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2008_2008-06-19
+  kind: asli
+  source: official
+  date: '2008-06-19'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2008_2008-06-19.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bdc0c0216835128919e1f0d77b9dcb211877eaf1b19e8d6d12261c7ad4a31c87
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9907
+tanggal_pengundangan: '2008-06-19'
+tanggal_berlaku: '2008-06-19'
+lembaran_negara: 'LN. 2008/No. 86, LLSETKAB : 3 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 42269
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70699/PERPRES%20NO%2040%20TH%202008.pdf
+    bpk_file_id: 70699
+    filename: PERPRES NO 40 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_40_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bdc0c0216835128919e1f0d77b9dcb211877eaf1b19e8d6d12261c7ad4a31c87
+    bytes: 33296
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

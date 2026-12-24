@@ -1,0 +1,60 @@
+id: perpres_8_2008
+akn: /akn/id/act/perpres/2008/8
+type: perpres
+number: '8'
+year: 2008
+title: Peraturan Presiden Nomor 8 Tahun 2008 tentang Badan Nasional Penanggulangan
+  Bencana
+tentang: Badan Nasional Penanggulangan Bencana
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42195/perpres-no-8-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70660/PERPRES%20NO%208%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2008_2008-01-26
+  kind: asli
+  source: official
+  date: '2008-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2008_2008-01-26.txt
+  pasal_count: 70
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39bd01fdacb85a54ce795056c80f5df477f459ae2aec62ced5a304ac1fffd91f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_berlaku: '2008-01-26'
+lembaran_negara: 'LLSETKAB : 24 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42195
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70660/PERPRES%20NO%208%20TH%202008.pdf
+    bpk_file_id: 70660
+    filename: PERPRES NO 8 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_8_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39bd01fdacb85a54ce795056c80f5df477f459ae2aec62ced5a304ac1fffd91f
+    bytes: 122955
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_1_2019
+      citation: PERPRES No. 1 Tahun 2019
+      tentang: Badan Nasional Penanggulangan Bencana
+      url: https://peraturan.bpk.go.id/Details/100440/perpres-no-1-tahun-2019
+      note: null
+uji_materi: null

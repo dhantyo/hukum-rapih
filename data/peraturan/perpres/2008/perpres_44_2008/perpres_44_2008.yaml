@@ -1,0 +1,63 @@
+id: perpres_44_2008
+akn: /akn/id/act/perpres/2008/44
+type: perpres
+number: '44'
+year: 2008
+title: Peraturan Presiden Nomor 44 Tahun 2008 tentang Susunan Organisasi dan Tata
+  Kerja, Tata Cara Pengangkatan, Penggantian dan Pemberhentian Anggota Dewan Jaminan
+  Sosial Nasional
+tentang: Susunan Organisasi dan Tata Kerja, Tata Cara Pengangkatan, Penggantian dan
+  Pemberhentian Anggota Dewan Jaminan Sosial Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42221/perpres-no-44-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70703/PERPRES%20NO%2044%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2008_2008-06-24
+  kind: asli
+  source: official
+  date: '2008-06-24'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2008_2008-06-24.txt
+  pasal_count: 32
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 263865e92c9bbc1061898ca7bc443377ccff3b0076ef4743e73e350fb08affe4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_berlaku: '2008-06-24'
+lembaran_negara: 'LLSETKAB : 16 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 42221
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70703/PERPRES%20NO%2044%20TH%202008.pdf
+    bpk_file_id: 70703
+    filename: PERPRES NO 44 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_44_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 263865e92c9bbc1061898ca7bc443377ccff3b0076ef4743e73e350fb08affe4
+    bytes: 92985
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_46_2014
+      citation: PERPRES No. 46 Tahun 2014
+      tentang: Susunan Organisasi dan Tata Kerja Tata Cara Pengangkatan Penggantian
+        dan Pemberhentian Anggota Dewan Jaminan Sosial Nasional
+      url: https://peraturan.bpk.go.id/Details/41534/perpres-no-46-tahun-2014
+      note: null
+uji_materi: null

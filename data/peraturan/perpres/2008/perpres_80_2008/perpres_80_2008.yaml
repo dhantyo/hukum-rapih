@@ -1,0 +1,68 @@
+id: perpres_80_2008
+akn: /akn/id/act/perpres/2008/80
+type: perpres
+number: '80'
+year: 2008
+title: Peraturan Presiden Nomor 80 Tahun 2008 tentang Perubahan Atas Keputusan Presiden
+  Nomor 75 Tahun 1999 Tentang Komisi Pengawas Persaingan Usaha
+tentang: Perubahan Atas Keputusan Presiden Nomor 75 Tahun 1999 Tentang Komisi Pengawas
+  Persaingan Usaha
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42257/perpres-no-80-tahun-2008-perubahan-atas-keputusan-presiden-nomor-75-tahun-1999-t
+source_pdf_url: https://peraturan.bpk.go.id/Download/70752/PERPRES%20NO%2080%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2008_2008-12-30
+  kind: asli
+  source: official
+  date: '2008-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2008_2008-12-30.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d606d25093525bafa5e887c117d159cc78431191a4d4637e1e797daac471783d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9932
+tanggal_berlaku: '2008-12-30'
+lembaran_negara: 'LLSETKAB : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42257
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70752/PERPRES%20NO%2080%20TH%202008.pdf
+    bpk_file_id: 70752
+    filename: PERPRES NO 80 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_80_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d606d25093525bafa5e887c117d159cc78431191a4d4637e1e797daac471783d
+    bytes: 30290
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_100_2024
+      citation: Perpres No. 100 Tahun 2024
+      tentang: Komisi Pengawas Persaingan Usaha
+      url: https://peraturan.bpk.go.id/Details/298849/perpres-no-100-tahun-2024
+      note: null
+    Mengubah:
+    - id: null
+      citation: Keppres No. 75 Tahun 1999
+      tentang: Komisi Pengawas Persaingan Usaha
+      url: https://peraturan.bpk.go.id/Details/58433/keppres-no-75-tahun-1999-komisi-pengawas-persaingan-usaha
+      note: null
+uji_materi: null

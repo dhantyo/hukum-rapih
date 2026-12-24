@@ -1,0 +1,60 @@
+id: perpres_4_2008
+akn: /akn/id/act/perpres/2008/4
+type: perpres
+number: '4'
+year: 2008
+title: Peraturan Presiden Nomor 4 Tahun 2008 tentang Badan Pengelola Dana Abadi Umat
+tentang: Badan Pengelola Dana Abadi Umat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42192/perpres-no-4-tahun-2008-badan-pengelola-dana-abadi-umat
+source_pdf_url: https://peraturan.bpk.go.id/Download/70654/PERPRES%20NO%204%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2008_2008-01-26
+  kind: asli
+  source: official
+  date: '2008-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2008_2008-01-26.txt
+  pasal_count: 31
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f369cedd965e0bc561c2526d0aaa2c973e71fd5603e76133600e68316abadd4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_berlaku: '2008-01-26'
+lembaran_negara: 'LLSETKAB : 14 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42192
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70654/PERPRES%20NO%204%20TH%202008.pdf
+    bpk_file_id: 70654
+    filename: PERPRES NO 4 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_4_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f369cedd965e0bc561c2526d0aaa2c973e71fd5603e76133600e68316abadd4
+    bytes: 79119
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 22 Tahun 2001
+      tentang: Badan Pengelola Dana Abadi Umat
+      url: https://peraturan.bpk.go.id/Details/57075/keppres-no-22-tahun-2001-badan-pengelola-dana-abadi-umat
+      note: null
+uji_materi: null

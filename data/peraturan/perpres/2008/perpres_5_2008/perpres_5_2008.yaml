@@ -1,0 +1,63 @@
+id: perpres_5_2008
+akn: /akn/id/act/perpres/2008/5
+type: perpres
+number: '5'
+year: 2008
+title: Peraturan Presiden Nomor 5 Tahun 2008 tentang Honorarium Bagi Ketua, Wakil
+  Ketua, Sekretaris, dan Anggota Komisi Kepolisian Nasional
+tentang: Honorarium Bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komisi Kepolisian
+  Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42193/perpres-no-5-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70655/PERPRES%20NO%205%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2008_2008-01-26
+  kind: asli
+  source: official
+  date: '2008-01-26'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2008_2008-01-26.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a0d01a633d118550269d8e4945f35f197f181990be94065909c29f58b7b7a55
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.99
+tanggal_berlaku: '2008-01-26'
+lembaran_negara: 'LLSETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42193
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70655/PERPRES%20NO%205%20TH%202008.pdf
+    bpk_file_id: 70655
+    filename: PERPRES NO 5 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_5_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a0d01a633d118550269d8e4945f35f197f181990be94065909c29f58b7b7a55
+    bytes: 40601
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_20_2019
+      citation: PERPRES No. 20 Tahun 2019
+      tentang: Hak Keuangan Bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komisi
+        Kepolisian Nasional
+      url: https://peraturan.bpk.go.id/Details/106018/perpres-no-20-tahun-2019
+      note: null
+uji_materi: null

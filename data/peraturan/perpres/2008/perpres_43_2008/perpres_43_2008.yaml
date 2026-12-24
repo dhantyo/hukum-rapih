@@ -1,0 +1,97 @@
+id: perpres_43_2008
+akn: /akn/id/act/perpres/2008/43
+type: perpres
+number: '43'
+year: 2008
+title: Peraturan Presiden Nomor 43 Tahun 2008 tentang Pembubaran Badan Pengelola Komplek
+  Kemayoran dan Direksi Pelaksana Pengendalian Pembangunan Komplek Kemayoran
+tentang: Pembubaran Badan Pengelola Komplek Kemayoran dan Direksi Pelaksana Pengendalian
+  Pembangunan Komplek Kemayoran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42220/perpres-no-43-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70702/PERPRES%20NO%2043%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2008_2008-06-24
+  kind: asli
+  source: official
+  date: '2008-06-24'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2008_2008-06-24.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9434bf13f74f43ea706ea53dabb7f49fb5fcc5d16c9bac8cf56c5c4fe90642c
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 3->5
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9958
+tanggal_berlaku: '2008-06-24'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42220
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70702/PERPRES%20NO%2043%20TH%202008.pdf
+    bpk_file_id: 70702
+    filename: PERPRES NO 43 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_43_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9434bf13f74f43ea706ea53dabb7f49fb5fcc5d16c9bac8cf56c5c4fe90642c
+    bytes: 54323
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 73 Tahun 1999
+      tentang: Perubahan Atas Keputusan Presiden Nomor 53 Tahun 1985 Tentang Badan
+        Pengelola Komplek Kemayoran Sebagaimana Telah Beberapa Kali Diubah, Terakhir
+        Dengan Keputusan Presiden Nomor 3 Tahun 1991
+      url: https://peraturan.bpk.go.id/Details/58426/keppres-no-73-tahun-1999-perubahan-atas-keputusan-presiden-nomor-53-tahun-1985-t
+      note: null
+    - id: null
+      citation: Keppres No. 3 Tahun 1991
+      tentang: Perubahan Keputusan Presiden Nomor 53 Tahun 1985 Tentang Badan Pengelola
+        Komplek Kemayoran
+      url: https://peraturan.bpk.go.id/Details/63277/keppres-no-3-tahun-1991-perubahan-keputusan-presiden-nomor-53-tahun-1985-tentang
+      note: null
+    - id: null
+      citation: Keppres No. 13 Tahun 1988
+      tentang: Perubahan Keputusan Presiden Nomor 53 Tahun 1985 Tentang Badan Pengelola
+        Komplek Kemayoran
+      url: https://peraturan.bpk.go.id/Details/64283/keppres-no-13-tahun-1988-perubahan-keputusan-presiden-nomor-53-tahun-1985-tentan
+      note: null
+    - id: null
+      citation: Keppres No. 17 Tahun 1987
+      tentang: Penggunaan Langsung Dana Pendapatan Dari Pengusahaan Komplek Kemayoran
+        Oleh Badan Pengelola Komplek Kemayoran
+      url: https://peraturan.bpk.go.id/Details/64438/keppres-no-17-tahun-1987-penggunaan-langsung-dana-pendapatan-dari-pengusahaan-ko
+      note: null
+    - id: null
+      citation: Keppres No. 55 Tahun 1986
+      tentang: Perubahan Keputusan Presiden Nomor 53 Tahun 1985 Tentang Badan Pengelola
+        Komplek Kemayoran
+      url: https://peraturan.bpk.go.id/Details/64802/keppres-no-55-tahun-1986-perubahan-keputusan-presiden-nomor-53-tahun-1985-tentan
+      note: null
+    - id: null
+      citation: Keppres No. 53 Tahun 1985
+      tentang: Badan Pengelola Komplek Kemayoran
+      url: https://peraturan.bpk.go.id/Details/64994/keppres-no-53-tahun-1985-badan-pengelola-komplek-kemayoran
+      note: null
+uji_materi: null

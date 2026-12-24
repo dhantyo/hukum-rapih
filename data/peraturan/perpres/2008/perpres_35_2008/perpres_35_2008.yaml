@@ -1,0 +1,60 @@
+id: perpres_35_2008
+akn: /akn/id/act/perpres/2008/35
+type: perpres
+number: '35'
+year: 2008
+title: Peraturan Presiden Nomor 35 Tahun 2008 tentang Tata Cara Pengangkatan dan Pemberhentian
+  Keanggotaan Konsil Kedokteran Indonesia
+tentang: Tata Cara Pengangkatan dan Pemberhentian Keanggotaan Konsil Kedokteran Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-05-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42217/perpres-no-35-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70694/PERPRES%20NO%2035%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2008_2008-05-15
+  kind: asli
+  source: official
+  date: '2008-05-15'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2008_2008-05-15.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3acd2cbece74d6d8c7478ca4c0f51e0b623172d424d5b4497ab1ed1591b0e0fe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_berlaku: '2008-05-15'
+lembaran_negara: 'LLSETKAB : 12 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 42217
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70694/PERPRES%20NO%2035%20TH%202008.pdf
+    bpk_file_id: 70694
+    filename: PERPRES NO 35 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_35_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3acd2cbece74d6d8c7478ca4c0f51e0b623172d424d5b4497ab1ed1591b0e0fe
+    bytes: 84111
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

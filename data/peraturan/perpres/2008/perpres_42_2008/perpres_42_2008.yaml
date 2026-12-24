@@ -1,0 +1,62 @@
+id: perpres_42_2008
+akn: /akn/id/act/perpres/2008/42
+type: perpres
+number: '42'
+year: 2008
+title: Peraturan Presiden Nomor 42 Tahun 2008 tentang Pembubaran Badan Pengelola Gelanggang
+  Olahraga Bung Karno dan Direksi Pelaksana Pengelolaan Gelanggang Olahraga Bung Karno
+tentang: Pembubaran Badan Pengelola Gelanggang Olahraga Bung Karno dan Direksi Pelaksana
+  Pengelolaan Gelanggang Olahraga Bung Karno
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-06-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42219/perpres-no-42-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70701/PERPRES%20NO%2042%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2008_2008-06-24
+  kind: asli
+  source: official
+  date: '2008-06-24'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2008_2008-06-24.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b42c6b2dad914aab1d0bef1f741c27bec48325b7d5dea24292eeea2004dda54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_berlaku: '2008-06-24'
+lembaran_negara: 'LLSETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42219
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70701/PERPRES%20NO%2042%20TH%202008.pdf
+    bpk_file_id: 70701
+    filename: PERPRES NO 42 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_42_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b42c6b2dad914aab1d0bef1f741c27bec48325b7d5dea24292eeea2004dda54
+    bytes: 68361
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 94 Tahun 2004
+      tentang: Pengelolaan Kompleks Gelanggang Olahraga Bung Karno
+      url: https://peraturan.bpk.go.id/Details/55950/keppres-no-94-tahun-2004-pengelolaan-kompleks-gelanggang-olahraga-bung-karno
+      note: null
+uji_materi: null

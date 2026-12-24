@@ -1,0 +1,64 @@
+id: perpres_19_2008
+akn: /akn/id/act/perpres/2008/19
+type: perpres
+number: '19'
+year: 2008
+title: Peraturan Presiden Nomor 19 Tahun 2008 tentang Tunjangan Khusus Kinerja Hakim
+  dan Pegawai Negeri di Lingkungan Mahkamah Agung dan Badan Peradilan yang Berada
+  di Bawahnya
+tentang: Tunjangan Khusus Kinerja Hakim dan Pegawai Negeri di Lingkungan Mahkamah
+  Agung dan Badan Peradilan yang Berada di Bawahnya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-03-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42204/perpres-no-19-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70673/PERPRES%20NO%2019%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2008_2008-03-10
+  kind: asli
+  source: official
+  date: '2008-03-10'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2008_2008-03-10.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ecb57d8d637098cc1f153dd446e6524d2b9466560adde67af10acfe6ac5dd54
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_berlaku: '2008-03-10'
+lembaran_negara: 'LLSETKAB : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42204
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70673/PERPRES%20NO%2019%20TH%202008.pdf
+    bpk_file_id: 70673
+    filename: PERPRES NO 19 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_19_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ecb57d8d637098cc1f153dd446e6524d2b9466560adde67af10acfe6ac5dd54
+    bytes: 60611
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_8_2020
+      citation: PERPRES No. 8 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Mahkamah Agung dan Badan Peradilan
+        yang Berada di Bawahnya
+      url: https://peraturan.bpk.go.id/Details/131367/perpres-no-8-tahun-2020
+      note: null
+uji_materi: null

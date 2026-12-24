@@ -1,0 +1,61 @@
+id: perpres_12_2008
+akn: /akn/id/act/perpres/2008/12
+type: perpres
+number: '12'
+year: 2008
+title: Peraturan Presiden Nomor 12 Tahun 2008 tentang Dewan Sumber Daya Air
+tentang: Dewan Sumber Daya Air
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42199/perpres-no-12-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/70664/PERPRES%20NO%2012%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2008_2008-02-26
+  kind: asli
+  source: official
+  date: '2008-02-26'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2008_2008-02-26.txt
+  pasal_count: 47
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef3b73b79b93ea1e64473f88a7259d9a9555ba04ef27cfa42090a86783b7938a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_berlaku: '2008-02-26'
+lembaran_negara: 'LLSETKAB : 32 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42199
+  files:
+  - url: https://peraturan.bpk.go.id/Download/70664/PERPRES%20NO%2012%20TH%202008.pdf
+    bpk_file_id: 70664
+    filename: PERPRES NO 12 TH 2008.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2008/perpres_12_2008.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef3b73b79b93ea1e64473f88a7259d9a9555ba04ef27cfa42090a86783b7938a
+    bytes: 184712
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_149_2014
+      citation: PERPRES No. 149 Tahun 2014
+      tentang: Perubahan atas Peraturan Presiden Nomor 12 Tahun 2008 tentang Dewan
+        Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/41640/perpres-no-149-tahun-2014
+      note: null
+uji_materi: null
