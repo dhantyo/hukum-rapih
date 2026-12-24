@@ -105,6 +105,14 @@ export default defineConfig({
       concurrency: 4,
       filter: (path) => v.is(staticPagePath, slashed(path)),
       failOnError: false,
+      // WARNING: prerender-crawler 0.3.0 keeps every page until the crawl ends, and a page's Response holds its whole render (decision 0076).
+      onRendered: (page) => {
+        page.html = "";
+        page.response = new Response(null, {
+          status: page.response.status,
+          headers: page.response.headers,
+        });
+      },
       integrations: [
         serverFunctions(),
         everyLinkedPageRenders,
