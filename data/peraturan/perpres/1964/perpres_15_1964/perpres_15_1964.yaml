@@ -1,0 +1,62 @@
+id: perpres_15_1964
+akn: /akn/id/act/perpres/1964/15
+type: perpres
+number: '15'
+year: 1964
+title: Peraturan Presiden Nomor 15 Tahun 1964 tentang Penetapan Peraturan Perjalanan
+  Dinas Dalam Negeri Bagi Pegawai Negeri
+tentang: Penetapan Peraturan Perjalanan Dinas Dalam Negeri Bagi Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-05-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42489/perpres-no-15-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73361/Perpres%20No.15%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_1964_1964-05-11
+  kind: asli
+  source: official
+  date: '1964-05-11'
+  date_basis: tanggal_penetapan
+  text: perpres_15_1964_1964-05-11.txt
+  pasal_count: 18
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2660222937e194af8259823c5bc23f4082c4fc932dcc9cc6434eecd2ad21e01
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-05-11'
+tanggal_berlaku: '1964-05-11'
+lembaran_negara: 'LN. 1964/No. 46, TLN. No. 2648, LLSETKAB : 10 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 42489
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73361/Perpres%20No.15%20Tahun%201964.pdf
+    bpk_file_id: 73361
+    filename: Perpres No.15 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_15_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2660222937e194af8259823c5bc23f4082c4fc932dcc9cc6434eecd2ad21e01
+    bytes: 76384
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_33_1955
+      citation: PP No. 33 Tahun 1955
+      tentang: Penetapan Peraturan Perjalanan Dinas Dalam Negeri Bagi Pegawai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/77168/pp-no-33-tahun-1955
+      note: null
+uji_materi: null

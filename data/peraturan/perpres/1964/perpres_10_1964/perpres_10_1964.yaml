@@ -1,0 +1,56 @@
+id: perpres_10_1964
+akn: /akn/id/act/perpres/1964/10
+type: perpres
+number: '10'
+year: 1964
+title: Peraturan Presiden Nomor 10 Tahun 1964 tentang Panitia Negara BAPPENAS Urusan
+  Sumber-Sumber Pembiayaan
+tentang: Panitia Negara BAPPENAS Urusan Sumber-Sumber Pembiayaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-03-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42479/perpres-no-10-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73356/Perpres%20No.10%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_1964_1964-03-26
+  kind: asli
+  source: official
+  date: '1964-03-26'
+  date_basis: tanggal_penetapan
+  text: perpres_10_1964_1964-03-26.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 16cc57ef6558b37652b8308d70978d001eaf6a907be1a52b0fdffbbc9a6009f5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-03-26'
+tanggal_berlaku: '1964-03-26'
+lembaran_negara: 'LN. 1964/No. 26, LLSETKAB : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42479
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73356/Perpres%20No.10%20Tahun%201964.pdf
+    bpk_file_id: 73356
+    filename: Perpres No.10 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_10_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 16cc57ef6558b37652b8308d70978d001eaf6a907be1a52b0fdffbbc9a6009f5
+    bytes: 31488
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

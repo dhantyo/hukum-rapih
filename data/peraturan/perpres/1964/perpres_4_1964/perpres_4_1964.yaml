@@ -1,0 +1,63 @@
+id: perpres_4_1964
+akn: /akn/id/act/perpres/1964/4
+type: perpres
+number: '4'
+year: 1964
+title: Peraturan Presiden Nomor 4 Tahun 1964 tentang Dewan Produksi Nasional untuk
+  Bahan Makanan dan Bahan-Bahan Ekspor Pertanian
+tentang: Dewan Produksi Nasional untuk Bahan Makanan dan Bahan-Bahan Ekspor Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42466/perpres-no-4-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73347/Perpres%20No.4%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_1964_1964-03-14
+  kind: asli
+  source: official
+  date: '1964-03-14'
+  date_basis: tanggal_penetapan
+  text: perpres_4_1964_1964-03-14.txt
+  pasal_count: 17
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2268cf1390e737493e692a11ac2b95012d6c7aff5ae0cc476d20d82710154549
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-03-14'
+tanggal_berlaku: '1964-03-14'
+lembaran_negara: 'LN. 1964/No. 16, TLN. No. 2630, LLSETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 42466
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73347/Perpres%20No.4%20Tahun%201964.pdf
+    bpk_file_id: 73347
+    filename: Perpres No.4 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_4_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2268cf1390e737493e692a11ac2b95012d6c7aff5ae0cc476d20d82710154549
+    bytes: 49218
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_27_1964
+      citation: PERPRES No. 27 Tahun 1964
+      tentang: Perubahan/Tambahan Peraturan Presiden Nomor 4 Tahun 1964 Tentang Dewan
+        Produksi Nasional Untuk Bahan Makanan dan Bahan-Bahan Ekspor Pertanian
+      url: https://peraturan.bpk.go.id/Details/42509/perpres-no-27-tahun-1964
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_18_1964
+akn: /akn/id/act/perpres/1964/18
+type: perpres
+number: '18'
+year: 1964
+title: Peraturan Presiden Nomor 18 Tahun 1964 tentang Pembinaan Organisasi dan Tata
+  Kerja Pelabuhan dan Daerah Pelayaran
+tentang: Pembinaan Organisasi dan Tata Kerja Pelabuhan dan Daerah Pelayaran
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1964-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42508/perpres-no-18-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73364/Perpres%20No.18%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_1964_1964-05-19
+  kind: asli
+  source: official
+  date: '1964-05-19'
+  date_basis: tanggal_penetapan
+  text: perpres_18_1964_1964-05-19.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b201644e2a2d13ccf400cdbb05be617c5b09cf974f421c3635568027eb18c70e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-05-19'
+tanggal_berlaku: '1964-05-19'
+lembaran_negara: 'LN. 1964/No. 49, LLSETKAB : 4 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 42508
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73364/Perpres%20No.18%20Tahun%201964.pdf
+    bpk_file_id: 73364
+    filename: Perpres No.18 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_18_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b201644e2a2d13ccf400cdbb05be617c5b09cf974f421c3635568027eb18c70e
+    bytes: 11159
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_1969
+      citation: PP No. 1 Tahun 1969
+      tentang: Susunan Dan Tata Kerja Kepelabuhanan Dan Daerah Pelayaran
+      url: https://peraturan.bpk.go.id/Details/70188/pp-no-1-tahun-1969
+      note: null
+uji_materi: null

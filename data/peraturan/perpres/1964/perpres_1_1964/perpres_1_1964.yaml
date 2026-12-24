@@ -1,0 +1,55 @@
+id: perpres_1_1964
+akn: /akn/id/act/perpres/1964/1
+type: perpres
+number: '1'
+year: 1964
+title: Peraturan Presiden Nomor 1 Tahun 1964 tentang Musyawarah Pembantu Perencanaan
+  Pembangunan Nasional (Disempurnakan)
+tentang: Musyawarah Pembantu Perencanaan Pembangunan Nasional (Disempurnakan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-02-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42472/perpres-no-1-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73344/Perpres%20No.1%20Tahun%201964%20(disempurnakan).pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_1964_1964-02-03
+  kind: asli
+  source: official
+  date: '1964-02-03'
+  date_basis: tanggal_penetapan
+  text: perpres_1_1964_1964-02-03.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 72f32f0e0ecaa2f86e62e5aa40bc268abc0594668de3103e627a5822dabc0cd3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_pengundangan: '1964-02-03'
+tanggal_berlaku: '1964-02-03'
+lembaran_negara: 'LN. 1964/No. 4, LLSETKAB : 4 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42472
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73344/Perpres%20No.1%20Tahun%201964%20(disempurnakan).pdf
+    bpk_file_id: 73344
+    filename: Perpres No.1 Tahun 1964 (disempurnakan).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_1_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 72f32f0e0ecaa2f86e62e5aa40bc268abc0594668de3103e627a5822dabc0cd3
+    bytes: 609705
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: perpres_21_1963
+akn: /akn/id/act/perpres/1963/21
+type: perpres
+number: '21'
+year: 1963
+title: Peraturan Presiden Nomor 21 Tahun 1963 tentang Peraturan Pembayaran Gaji Pegawai
+  Negeri Sipil, Anggota Kepolisian, Anggota Angkatan Perang Republik Indonesia dan
+  Penjabat-Penjabat Negeri Lainnya di Daerah Kepulauan Riau yang Meliputi Kewedanaan
+  Tanjung Pinang, Lingga, Karimun dan Pulau Tujuh
+tentang: Peraturan Pembayaran Gaji Pegawai Negeri Sipil, Anggota Kepolisian, Anggota
+  Angkatan Perang Republik Indonesia dan Penjabat-Penjabat Negeri Lainnya di Daerah
+  Kepulauan Riau yang Meliputi Kewedanaan Tanjung Pinang, Lingga, Karimun dan Pulau
+  Tujuh
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42458/perpres-no-21-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73417/Perpres%20No.21%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_21_1963_1963-10-10
+  kind: asli
+  source: official
+  date: '1963-10-10'
+  date_basis: tanggal_penetapan
+  text: perpres_21_1963_1963-10-10.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39c6b479632646d7e6510fac2f252d713348e90601caebdb8e907e1be57c8e7e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-10-15'
+tanggal_berlaku: '1963-10-15'
+lembaran_negara: 'LN. 1963/No. 99, TLN. No. 2593, LLSETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 42458
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73417/Perpres%20No.21%20Tahun%201963.pdf
+    bpk_file_id: 73417
+    filename: Perpres No.21 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_21_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39c6b479632646d7e6510fac2f252d713348e90601caebdb8e907e1be57c8e7e
+    bytes: 10872
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

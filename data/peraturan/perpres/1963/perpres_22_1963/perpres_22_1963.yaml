@@ -1,0 +1,55 @@
+id: perpres_22_1963
+akn: /akn/id/act/perpres/1963/22
+type: perpres
+number: '22'
+year: 1963
+title: Peraturan Presiden Nomor 22 Tahun 1963 tentang Penghapusan Keresidenan dan
+  Kewedanaan
+tentang: Penghapusan Keresidenan dan Kewedanaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42456/perpres-no-22-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/73418/Perpres%20No.22%20Tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_22_1963_1963-10-25
+  kind: asli
+  source: official
+  date: '1963-10-25'
+  date_basis: tanggal_penetapan
+  text: perpres_22_1963_1963-10-25.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40c808e35bdeff21a2e9731e0d7277a636889be0e2f6c6a0d905f5cf76f198cc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-10-25'
+tanggal_berlaku: '1963-10-25'
+lembaran_negara: 'LN. 1963/No. 104, TLN. No. 2596, LLSETKAB : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 42456
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73418/Perpres%20No.22%20Tahun%201963.pdf
+    bpk_file_id: 73418
+    filename: Perpres No.22 Tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1963/perpres_22_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40c808e35bdeff21a2e9731e0d7277a636889be0e2f6c6a0d905f5cf76f198cc
+    bytes: 9989
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

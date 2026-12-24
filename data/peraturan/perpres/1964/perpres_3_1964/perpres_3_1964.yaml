@@ -1,0 +1,61 @@
+id: perpres_3_1964
+akn: /akn/id/act/perpres/1964/3
+type: perpres
+number: '3'
+year: 1964
+title: Peraturan Presiden Nomor 3 Tahun 1964 tentang Penyesuaian Tugas dan Organisasi
+  Dewan Bahan Makanan
+tentang: Penyesuaian Tugas dan Organisasi Dewan Bahan Makanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42496/perpres-no-3-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73346/Perpres%20No.3%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_1964_1964-03-09
+  kind: asli
+  source: official
+  date: '1964-03-09'
+  date_basis: tanggal_penetapan
+  text: perpres_3_1964_1964-03-09.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 846b7bbf396d814cbef755e9426c11745fe31d69733f19649a6fba745e96d303
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-03-09'
+tanggal_berlaku: '1964-03-09'
+lembaran_negara: 'LN. 1964/No. 12, LLSETKAB : 2 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 42496
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73346/Perpres%20No.3%20Tahun%201964.pdf
+    bpk_file_id: 73346
+    filename: Perpres No.3 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_3_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 846b7bbf396d814cbef755e9426c11745fe31d69733f19649a6fba745e96d303
+    bytes: 28414
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_8_1960
+      citation: PERPRES No. 8 Tahun 1960
+      tentang: Dewan Bahan Makanan
+      url: https://peraturan.bpk.go.id/Details/69342/perpres-no-8-tahun-1960
+      note: null
+uji_materi: null

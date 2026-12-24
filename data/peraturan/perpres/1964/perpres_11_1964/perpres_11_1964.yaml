@@ -1,0 +1,56 @@
+id: perpres_11_1964
+akn: /akn/id/act/perpres/1964/11
+type: perpres
+number: '11'
+year: 1964
+title: Peraturan Presiden Nomor 11 Tahun 1964 tentang Panitia Negara BAPPENAS Urusan
+  Perencanaan Tenaga Pembangunan
+tentang: Panitia Negara BAPPENAS Urusan Perencanaan Tenaga Pembangunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-03-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/42475/perpres-no-11-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/73357/Perpres%20No.11%20Tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_11_1964_1964-03-26
+  kind: asli
+  source: official
+  date: '1964-03-26'
+  date_basis: tanggal_penetapan
+  text: perpres_11_1964_1964-03-26.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8be953196c4402bce0ac94247c1a0ed54ddd6587284a13b75c0d70bfb587b4be
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-03-26'
+tanggal_berlaku: '1964-03-26'
+lembaran_negara: 'LN. 1964/No. 27, LLSETKAB : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 42475
+  files:
+  - url: https://peraturan.bpk.go.id/Download/73357/Perpres%20No.11%20Tahun%201964.pdf
+    bpk_file_id: 73357
+    filename: Perpres No.11 Tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-1964/perpres_11_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8be953196c4402bce0ac94247c1a0ed54ddd6587284a13b75c0d70bfb587b4be
+    bytes: 30739
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
