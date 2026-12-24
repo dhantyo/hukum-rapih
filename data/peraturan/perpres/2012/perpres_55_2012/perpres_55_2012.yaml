@@ -1,0 +1,72 @@
+id: perpres_55_2012
+akn: /akn/id/act/perpres/2012/55
+type: perpres
+number: '55'
+year: 2012
+title: Peraturan Presiden Nomor 55 Tahun 2012 tentang Strategi Nasional Pencegahan
+  dan Pemberantasan Korupsi Jangka Panjang Tahun 2012-2025 dan Jangka Menengah Tahun
+  2012-2014
+tentang: Strategi Nasional Pencegahan dan Pemberantasan Korupsi Jangka Panjang Tahun
+  2012-2025 dan Jangka Menengah Tahun 2012-2014
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41299/perpres-no-55-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69166/Peraturan%20Presiden%20No%2055%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2012_2012-05-23
+  kind: asli
+  source: official
+  date: '2012-05-23'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2012_2012-05-23.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 930fba4f6ade49f8282c96c285ee9ad36b32b207d6a71e2f852c856925952f59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-05-23'
+tanggal_berlaku: '2012-05-23'
+lembaran_negara: 'LN.2012/NO.122, LL SETKAB : 7 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - TINDAK PIDANA KORUPSI, PENCEGAHAN
+  KORUPSI
+bpk:
+  id: 41299
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69166/Peraturan%20Presiden%20No%2055%20Tahun%202012.pdf
+    bpk_file_id: 69166
+    filename: Peraturan Presiden No 55 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_55_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 930fba4f6ade49f8282c96c285ee9ad36b32b207d6a71e2f852c856925952f59
+    bytes: 69538
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69167/Peraturan%20Presiden%20No%2055%20Tahun%202012%20-%20Lampiran.pdf
+    bpk_file_id: 69167
+    filename: Peraturan Presiden No 55 Tahun 2012 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_55_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34373006aa541a1d44a787705bc81ecdbf0e58b804d846446e286de5a10126dd
+    bytes: 305355
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_54_2018
+      citation: PERPRES No. 54 Tahun 2018
+      tentang: Strategi Nasional Pencegahan Korupsi
+      url: https://peraturan.bpk.go.id/Details/85918/perpres-no-54-tahun-2018
+      note: null
+uji_materi: null

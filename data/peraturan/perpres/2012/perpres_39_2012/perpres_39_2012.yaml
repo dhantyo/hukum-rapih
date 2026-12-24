@@ -1,0 +1,64 @@
+id: perpres_39_2012
+akn: /akn/id/act/perpres/2012/39
+type: perpres
+number: '39'
+year: 2012
+title: Peraturan Presiden Nomor 39 Tahun 2012 tentang Pemberian Penghargaan dan Pengenaan
+  Sanksi atas Pelaksanaan Anggaran Belanja Kementerian/Lembaga
+tentang: Pemberian Penghargaan dan Pengenaan Sanksi atas Pelaksanaan Anggaran Belanja
+  Kementerian/Lembaga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41283/perpres-no-39-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69106/Peraturan%20Presiden%20No%2039%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_39_2012_2012-04-12
+  kind: asli
+  source: official
+  date: '2012-04-12'
+  date_basis: tanggal_penetapan
+  text: perpres_39_2012_2012-04-12.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ace59aa300e7ba712064f0e383816ecbd13f2722adb0d8139a5550fbdb7af805
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-04-12'
+tanggal_berlaku: '2012-04-12'
+lembaran_negara: 'LN.2012/NO.96, LL SETKAB : 5 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41283
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69106/Peraturan%20Presiden%20No%2039%20Tahun%202012.pdf
+    bpk_file_id: 69106
+    filename: Peraturan Presiden No 39 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_39_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ace59aa300e7ba712064f0e383816ecbd13f2722adb0d8139a5550fbdb7af805
+    bytes: 55239
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_42_2020
+      citation: PERPRES No. 42 Tahun 2020
+      tentang: Pemberian Penghargaan dan/atau Pengenaan Sanksi Kepada Kementerian
+        Negara/Lembaga dan Pemerintah Daerah
+      url: https://peraturan.bpk.go.id/Details/134859/perpres-no-42-tahun-2020
+      note: null
+uji_materi: null

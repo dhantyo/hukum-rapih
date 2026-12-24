@@ -1,0 +1,70 @@
+id: perpres_35_2012
+akn: /akn/id/act/perpres/2012/35
+type: perpres
+number: '35'
+year: 2012
+title: Peraturan Presiden Nomor 35 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 10 Tahun 2008 tentang Penggunaan Sistem Elektronik dalam Kerangka Indonesia
+  National Single Window
+tentang: Perubahan atas Peraturan Presiden Nomor 10 Tahun 2008 tentang Penggunaan
+  Sistem Elektronik dalam Kerangka Indonesia National Single Window
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-03-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41279/perpres-no-35-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69085/Peraturan%20Presiden%20No%2035%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_35_2012_2012-03-20
+  kind: asli
+  source: official
+  date: '2012-03-20'
+  date_basis: tanggal_penetapan
+  text: perpres_35_2012_2012-03-20.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5a04a8e6fabd3a0eff9ee1b9e6e068dfec2cc5320e31388324a8f060ddeacf4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-20'
+tanggal_berlaku: '2012-03-20'
+lembaran_negara: 'LN.2012/NO.84, LL SETKAB : 11 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 41279
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69085/Peraturan%20Presiden%20No%2035%20Tahun%202012.pdf
+    bpk_file_id: 69085
+    filename: Peraturan Presiden No 35 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_35_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5a04a8e6fabd3a0eff9ee1b9e6e068dfec2cc5320e31388324a8f060ddeacf4
+    bytes: 139072
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_44_2018
+      citation: PERPRES No. 44 Tahun 2018
+      tentang: Indonesia National Single Window
+      url: https://peraturan.bpk.go.id/Details/82674/perpres-no-44-tahun-2018
+      note: null
+    Mengubah:
+    - id: perpres_10_2008
+      citation: PERPRES No. 10 Tahun 2008
+      tentang: Penggunaan Sistem Elektronik dalam Kerangka Indonesia National Single
+        Window
+      url: https://peraturan.bpk.go.id/Details/42197/perpres-no-10-tahun-2008
+      note: null
+uji_materi: null

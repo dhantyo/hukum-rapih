@@ -1,0 +1,55 @@
+id: perpres_26_2012
+akn: /akn/id/act/perpres/2012/26
+type: perpres
+number: '26'
+year: 2012
+title: Peraturan Presiden Nomor 26 Tahun 2012 tentang Cetak Biru Pengembangan Sistem
+  Logistik Nasional
+tentang: Cetak Biru Pengembangan Sistem Logistik Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41270/perpres-no-26-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68898/Peraturan%20Presiden%20No%2026%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_26_2012_2012-03-05
+  kind: asli
+  source: official
+  date: '2012-03-05'
+  date_basis: tanggal_penetapan
+  text: perpres_26_2012_2012-03-05.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8fcd728598bbeac4250403dfebe5ad18f9618b59671b29eb0792f626414f1cc9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-03-05'
+tanggal_berlaku: '2012-03-05'
+lembaran_negara: 'LN.2012/NO.69, LL SETKAB : 4 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN
+bpk:
+  id: 41270
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68898/Peraturan%20Presiden%20No%2026%20Tahun%202012.pdf
+    bpk_file_id: 68898
+    filename: Peraturan Presiden No 26 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_26_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8fcd728598bbeac4250403dfebe5ad18f9618b59671b29eb0792f626414f1cc9
+    bytes: 59473
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

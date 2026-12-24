@@ -1,0 +1,62 @@
+id: perpres_50_2012
+akn: /akn/id/act/perpres/2012/50
+type: perpres
+number: '50'
+year: 2012
+title: Peraturan Presiden Nomor 50 Tahun 2012 tentang Pendirian Sekolah Tinggi Agama
+  Islam Negeri Gajah Putih Takengon, Aceh Tengah, Aceh
+tentang: Pendirian Sekolah Tinggi Agama Islam Negeri Gajah Putih Takengon, Aceh Tengah,
+  Aceh
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-04-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41294/perpres-no-50-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/69155/Peraturan%20Presiden%20No%2050%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2012_2012-04-25
+  kind: asli
+  source: official
+  date: '2012-04-25'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2012_2012-04-25.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6ab36935b98c9dd658c5dd2a5e575c617542161994f12e556a25aeb5ba6cd6e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-04-25'
+tanggal_berlaku: '2012-04-25'
+lembaran_negara: 'LN.2012/NO.112, LL SETKAB : 6 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41294
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69155/Peraturan%20Presiden%20No%2050%20Tahun%202012.pdf
+    bpk_file_id: 69155
+    filename: Peraturan Presiden No 50 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_50_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6ab36935b98c9dd658c5dd2a5e575c617542161994f12e556a25aeb5ba6cd6e
+    bytes: 48102
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_41_2020
+      citation: PERPRES No. 41 Tahun 2020
+      tentang: Institut Agama Islam Negeri Takengon
+      url: https://peraturan.bpk.go.id/Details/133302/perpres-no-41-tahun-2020
+      note: null
+uji_materi: null
