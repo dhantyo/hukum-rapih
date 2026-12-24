@@ -1,0 +1,71 @@
+id: pp_1_2008
+akn: /akn/id/act/pp/2008/1
+type: pp
+number: '1'
+year: 2008
+title: Peraturan Pemerintah Nomor 1 Tahun 2008 tentang Investasi Pemerintah
+tentang: Investasi Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4812/pp-no-1-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/36738/PP%20NO%201%20TH%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2008_2008-02-04
+  kind: asli
+  source: official
+  date: '2008-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_1_2008_2008-02-04.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7da1099fde234ee5ff47ae70ae798b39daa780e15dfb8b8885391b7cf6cd9052
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2008-02-04'
+tanggal_berlaku: '2008-02-04'
+lembaran_negara: 'LN. 2008 No. 14, TLN No. 4812, LL SETNEG : 18 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 4812
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36738/PP%20NO%201%20TH%202008.pdf
+    bpk_file_id: 36738
+    filename: PP NO 1 TH 2008.pdf
+    sha256: 7da1099fde234ee5ff47ae70ae798b39daa780e15dfb8b8885391b7cf6cd9052
+    bytes: 128473
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_63_2019
+      citation: PP No. 63 Tahun 2019
+      tentang: Investasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/121675/pp-no-63-tahun-2019
+      note: null
+    Diubah dengan:
+    - id: pp_49_2011
+      citation: PP No. 49 Tahun 2011
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2008 Tentang Investasi
+        Pemerintah
+      url: https://peraturan.bpk.go.id/Details/5182/pp-no-49-tahun-2011
+      note: null
+    Mencabut:
+    - id: pp_8_2007
+      citation: PP No. 8 Tahun 2007
+      tentang: Investasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/4729/pp-no-8-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: pp_61_2007
+akn: /akn/id/act/pp/2007/61
+type: pp
+number: '61'
+year: 2007
+title: Peraturan Pemerintah Nomor 61 Tahun 2007 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Di Departemen Sosial
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Di
+  Departemen Sosial
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4785/pp-no-61-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37945/PP%2061%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2007_2007-11-16
+  kind: asli
+  source: official
+  date: '2007-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_61_2007_2007-11-16.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b917861efed34472a9a92e3822c250ceec13f2b6fa9ca065819f70c275a955e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2007-11-16'
+tanggal_berlaku: '2007-11-16'
+lembaran_negara: 'LN. 2007 No. 135, TLN No. 4780, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37945/PP%2061%20Tahun%202007.pdf
+    bpk_file_id: 37945
+    filename: PP 61 Tahun 2007.pdf
+    sha256: 2b917861efed34472a9a92e3822c250ceec13f2b6fa9ca065819f70c275a955e
+    bytes: 182061
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2012
+      citation: PP No. 3 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Sosial
+      url: https://peraturan.bpk.go.id/Details/5215/pp-no-3-tahun-2012
+      note: null
+    Mencabut:
+    - id: pp_47_2002
+      citation: PP No. 47 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Sosial
+      url: https://peraturan.bpk.go.id/Details/52530/pp-no-47-tahun-2002
+      note: null
+uji_materi: null

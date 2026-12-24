@@ -1,0 +1,61 @@
+id: pp_75_2007
+akn: /akn/id/act/pp/2007/75
+type: pp
+number: '75'
+year: 2007
+title: Peraturan Pemerintah Nomor 75 Tahun 2007 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga Ilmu Pengetahuan Indonesia
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Lembaga Ilmu Pengetahuan Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4802/pp-no-75-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/38045/PP%2075%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_75_2007_2007-12-10
+  kind: asli
+  source: official
+  date: '2007-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_75_2007_2007-12-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1d7a078b7b9ead2e55fe4e95f2fca3b5113cc2d33dac12f3e85953d517c85e2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2007-12-10'
+tanggal_berlaku: '2007-12-10'
+lembaran_negara: 'LN. 2007 No. 159, TLN No. 4788, LL SETNEG : 5 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4802
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38045/PP%2075%20Tahun%202007.pdf
+    bpk_file_id: 38045
+    filename: PP 75 Tahun 2007.pdf
+    sha256: c1d7a078b7b9ead2e55fe4e95f2fca3b5113cc2d33dac12f3e85953d517c85e2
+    bytes: 567888
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_2004
+      citation: PP No. 5 Tahun 2004
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+        Ilmu Pengetahuan Indonesia
+      url: https://peraturan.bpk.go.id/Details/51762/pp-no-5-tahun-2004
+      note: null
+uji_materi: null

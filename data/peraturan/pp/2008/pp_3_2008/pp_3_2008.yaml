@@ -1,0 +1,68 @@
+id: pp_3_2008
+akn: /akn/id/act/pp/2008/3
+type: pp
+number: '3'
+year: 2008
+title: Peraturan Pemerintah Nomor 3 Tahun 2008 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 6 Tahun 2007 Tentang Tata Hutan Dan Penyusunan Rencana Pengelolaan Hutan Serta
+  Pemanfaatan Hutan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 2007 Tentang Tata Hutan
+  Dan Penyusunan Rencana Pengelolaan Hutan Serta Pemanfaatan Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4815/pp-no-3-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37123/PP%203%20Tahun%20%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2008_2008-02-04
+  kind: asli
+  source: official
+  date: '2008-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_3_2008_2008-02-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 908aa7f239ab4d4af1b2a69a155b63f4f7131509a1e3fca4ffc81cd41cf89465
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2008-02-04'
+tanggal_berlaku: '2008-02-04'
+lembaran_negara: 'LN. 2008 No. 16, TLN No. 4814, LL SETNEG : 30 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 4815
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37123/PP%203%20Tahun%20%202008.pdf
+    bpk_file_id: 37123
+    filename: PP 3 Tahun  2008.pdf
+    sha256: 908aa7f239ab4d4af1b2a69a155b63f4f7131509a1e3fca4ffc81cd41cf89465
+    bytes: 242350
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_6_2007
+      citation: PP No. 6 Tahun 2007
+      tentang: Tata Hutan Dan Penyusunan Rencana Pengelolaan Hutan Serta Pemanfaatan
+        Hutan
+      url: https://peraturan.bpk.go.id/Details/4727/pp-no-6-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: pp_59_2007
+akn: /akn/id/act/pp/2007/59
+type: pp
+number: '59'
+year: 2007
+title: Peraturan Pemerintah Nomor 59 Tahun 2007 tentang Kegiatan Usaha Panas Bumi
+tentang: Kegiatan Usaha Panas Bumi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4782/pp-no-59-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37925/PP%2059%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2007_2007-11-05
+  kind: asli
+  source: official
+  date: '2007-11-05'
+  date_basis: tanggal_penetapan
+  text: pp_59_2007_2007-11-05.txt
+  pasal_count: 88
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2be5753dc659f23aae5e35222490063b15d8e83c4ad96d5c29bf284ae56be18e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2007-11-05'
+tanggal_berlaku: '2007-11-05'
+lembaran_negara: 'LN. 2007 No. 132, TLN No. 4777, LL SETNEG : 45 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 4782
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37925/PP%2059%20Tahun%202007.pdf
+    bpk_file_id: 37925
+    filename: PP 59 Tahun 2007.pdf
+    sha256: 2be5753dc659f23aae5e35222490063b15d8e83c4ad96d5c29bf284ae56be18e
+    bytes: 190249
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2017
+      citation: PP No. 7 Tahun 2017
+      tentang: Panas Bumi untuk Pemanfaatan Tidak Langsung
+      url: https://peraturan.bpk.go.id/Details/5827/pp-no-7-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_75_2014
+      citation: PP No. 75 Tahun 2014
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 59 Tahun 2007 Tentang
+        Kegiatan Usaha Panas Bumi
+      url: https://peraturan.bpk.go.id/Details/5517/pp-no-75-tahun-2014
+      note: null
+    - id: pp_70_2010
+      citation: PP No. 70 Tahun 2010
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 59 Tahun 2007 Tentang Kegiatan
+        Usaha Panas Bumi
+      url: https://peraturan.bpk.go.id/Details/5094/pp-no-70-tahun-2010
+      note: null
+uji_materi: null

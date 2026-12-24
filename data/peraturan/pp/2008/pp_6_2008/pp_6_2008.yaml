@@ -1,0 +1,59 @@
+id: pp_6_2008
+akn: /akn/id/act/pp/2008/6
+type: pp
+number: '6'
+year: 2008
+title: Peraturan Pemerintah Nomor 6 Tahun 2008 tentang Pedoman Evaluasi Penyelenggaraan
+  Pemerintahan Daerah
+tentang: Pedoman Evaluasi Penyelenggaraan Pemerintahan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4818/pp-no-6-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37324/PP%206%20Tahun%20%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2008_2008-02-04
+  kind: asli
+  source: official
+  date: '2008-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_6_2008_2008-02-04.txt
+  pasal_count: 61
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed853603f3cdab4879d7a50b3da773bb27758429fcc54f9e167822cd175f91c8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2008-02-04'
+tanggal_berlaku: '2008-02-04'
+lembaran_negara: 'LN. 2008 No. 19, TLN No. 4815, LL SETNEG : 27 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 4818
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37324/PP%206%20Tahun%20%202008.pdf
+    bpk_file_id: 37324
+    filename: PP 6 Tahun  2008.pdf
+    sha256: ed853603f3cdab4879d7a50b3da773bb27758429fcc54f9e167822cd175f91c8
+    bytes: 171212
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2019
+      citation: PP No. 13 Tahun 2019
+      tentang: Laporan dan Evaluasi Penyelenggaraan Pemerintah Daerah
+      url: https://peraturan.bpk.go.id/Details/103890/pp-no-13-tahun-2019
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_5_2008
+akn: /akn/id/act/pp/2008/5
+type: pp
+number: '5'
+year: 2008
+title: Peraturan Pemerintah Nomor 5 Tahun 2008 tentang Perubahan Struktur Kepememilikan
+  Saham Negara Republik Indonesia Pada PT Kertas Blabak
+tentang: Perubahan Struktur Kepememilikan Saham Negara Republik Indonesia Pada PT
+  Kertas Blabak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4817/pp-no-5-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37244/PP%205%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2008_2008-02-04
+  kind: asli
+  source: official
+  date: '2008-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_5_2008_2008-02-04.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3d66e772d0bdc39cccf1bebc283b372fcb1382a1907045760fd14620f0100dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '2008-02-04'
+tanggal_berlaku: '2008-05-04'
+lembaran_negara: 'LN. 2008 No. 18, LL SETNEG : 4 HLM'
+subjek: BUMN - STRUKTUR ORGANISASI
+bpk:
+  id: 4817
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37244/PP%205%20Tahun%202008.pdf
+    bpk_file_id: 37244
+    filename: PP 5 Tahun 2008.pdf
+    sha256: a3d66e772d0bdc39cccf1bebc283b372fcb1382a1907045760fd14620f0100dd
+    bytes: 83433
+    archive_url: null
+  status_peraturan: null
+  tanggal_pengundangan: '2008-05-04'
+uji_materi: null

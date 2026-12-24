@@ -1,0 +1,52 @@
+id: pp_77_2007
+akn: /akn/id/act/pp/2007/77
+type: pp
+number: '77'
+year: 2007
+title: Peraturan Pemerintah Nomor 77 Tahun 2007 tentang Lambang Daerah
+tentang: Lambang Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2007-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4805/pp-no-77-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/38047/PP%2077%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2007_2007-12-10
+  kind: asli
+  source: official
+  date: '2007-12-10'
+  date_basis: tanggal_penetapan
+  text: pp_77_2007_2007-12-10.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b7710881bdfc0a5b69b4c8d879f67382671bc5008c00c37db086390206a4859a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2007-12-10'
+tanggal_berlaku: '2007-12-10'
+lembaran_negara: 'LN. 2007 No. 161, TLN No. 4790, LL SETNEG : 12 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 4805
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38047/PP%2077%20Tahun%202007.pdf
+    bpk_file_id: 38047
+    filename: PP 77 Tahun 2007.pdf
+    sha256: b7710881bdfc0a5b69b4c8d879f67382671bc5008c00c37db086390206a4859a
+    bytes: 115930
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

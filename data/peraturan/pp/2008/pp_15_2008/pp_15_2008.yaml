@@ -1,0 +1,67 @@
+id: pp_15_2008
+akn: /akn/id/act/pp/2008/15
+type: pp
+number: '15'
+year: 2008
+title: Peraturan Pemerintah Nomor 15 Tahun 2008 tentang Penetapan Pokok Pensiunan
+  Hakim Peradilan Umum Peradilan Tata Usaha Negara Dan Peradilan Agama Dan Janda Dudanya
+tentang: Penetapan Pokok Pensiunan Hakim Peradilan Umum Peradilan Tata Usaha Negara
+  Dan Peradilan Agama Dan Janda Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4827/pp-no-15-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/357639/PP%20Nomor%2015%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2008_2008-02-04
+  kind: asli
+  source: official
+  date: '2008-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_15_2008_2008-02-04.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b37cb7d26d78d4584232bf27afe5ae1aed813e56a8ec5a1c78585466f6aa88f0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2008-02-04'
+tanggal_berlaku: '2008-02-04'
+lembaran_negara: 'LN. 2008 No. 28, LL SETNEG : 6 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 4827
+  files:
+  - url: https://peraturan.bpk.go.id/Download/357639/PP%20Nomor%2015%20Tahun%202008.pdf
+    bpk_file_id: 357639
+    filename: PP Nomor 15 Tahun 2008.pdf
+    sha256: b37cb7d26d78d4584232bf27afe5ae1aed813e56a8ec5a1c78585466f6aa88f0
+    bytes: 3749881
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_14_2007
+      citation: PP No. 14 Tahun 2007
+      tentang: Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum Peradilan Tata
+        Usaha Negara Dan Peradilan Agama Serta Janda Dudanya
+      url: https://peraturan.bpk.go.id/Details/4735/pp-no-14-tahun-2007
+      note: null
+uji_materi: null

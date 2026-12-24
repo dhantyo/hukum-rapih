@@ -1,0 +1,68 @@
+id: pp_63_2007
+akn: /akn/id/act/pp/2007/63
+type: pp
+number: '63'
+year: 2007
+title: Peraturan Pemerintah Nomor 63 Tahun 2007 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Di Departemen Perindustrian
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Di
+  Departemen Perindustrian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4789/pp-no-63-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37960/PP%2063%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2007_2007-11-16
+  kind: asli
+  source: official
+  date: '2007-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_63_2007_2007-11-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed9648eea4799d34343b8b717945d10349f794aeee1023ceafecfe68f4089b2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2007-11-16'
+tanggal_berlaku: '2007-11-16'
+lembaran_negara: 'LN. 2007 No. 137, TLN No. 4782, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4789
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37960/PP%2063%20Tahun%202007.pdf
+    bpk_file_id: 37960
+    filename: PP 63 Tahun 2007.pdf
+    sha256: ed9648eea4799d34343b8b717945d10349f794aeee1023ceafecfe68f4089b2a
+    bytes: 550212
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2011
+      citation: PP No. 47 Tahun 2011
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Perindustrian
+      url: https://peraturan.bpk.go.id/Details/5180/pp-no-47-tahun-2011
+      note: null
+    Mencabut:
+    - id: pp_39_2003
+      citation: PP No. 39 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Perindustrian Dan Perdagangan
+      url: https://peraturan.bpk.go.id/Details/52256/pp-no-39-tahun-2003
+      note: null
+uji_materi: null

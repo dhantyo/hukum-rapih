@@ -1,0 +1,66 @@
+id: pp_58_2007
+akn: /akn/id/act/pp/2007/58
+type: pp
+number: '58'
+year: 2007
+title: Peraturan Pemerintah Nomor 58 Tahun 2007 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 35 Tahun 2002 Tentang Dana Reboisasi
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2002 Tentang Dana Reboisasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2007-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4781/pp-no-58-tahun-2007
+source_pdf_url: https://peraturan.bpk.go.id/Download/37923/PP%2058%20Tahun%202007.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2007_2007-11-05
+  kind: asli
+  source: official
+  date: '2007-11-05'
+  date_basis: tanggal_penetapan
+  text: pp_58_2007_2007-11-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b6b2c34c29bca407be7f291919ed7d71ee56d113704436e67cdf6d2ca773a686
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '2007-11-05'
+tanggal_berlaku: '2007-10-05'
+lembaran_negara: 'LN. 2007 No. 131, TLN No. 4776, LL SETNEG : 3 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 4781
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37923/PP%2058%20Tahun%202007.pdf
+    bpk_file_id: 37923
+    filename: PP 58 Tahun 2007.pdf
+    sha256: b6b2c34c29bca407be7f291919ed7d71ee56d113704436e67cdf6d2ca773a686
+    bytes: 55294
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_35_2002
+      citation: PP No. 35 Tahun 2002
+      tentang: Dana Reboisasi
+      url: https://peraturan.bpk.go.id/Details/52443/pp-no-35-tahun-2002
+      note: null
+  tanggal_pengundangan: '2007-10-05'
+uji_materi: null
