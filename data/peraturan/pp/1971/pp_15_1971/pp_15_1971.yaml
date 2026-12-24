@@ -1,0 +1,63 @@
+id: pp_15_1971
+akn: /akn/id/act/pp/1971/15
+type: pp
+number: '15'
+year: 1971
+title: Peraturan Pemerintah Nomor 15 Tahun 1971 tentang Perubahan Peraturan Pemerintah
+  Republik Indonesia No. 110 Tahun 1961 Tentang Pendirian P.N. Menunda Kapal Tundabara
+  (L.N. Tahun 1961 No. 134)
+tentang: Perubahan Peraturan Pemerintah Republik Indonesia No. 110 Tahun 1961 Tentang
+  Pendirian P.N. Menunda Kapal Tundabara (L.N. Tahun 1961 No. 134)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69208/pp-no-15-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59635/PP%20NO%2015%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1971_1971-03-17
+  kind: asli
+  source: official
+  date: '1971-03-17'
+  date_basis: tanggal_penetapan
+  text: pp_15_1971_1971-03-17.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68daa01fdbe13bee89e28b4f6ee8c183800cb5997baa159fb020078713d92358
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1971-03-17'
+tanggal_berlaku: '1966-01-01'
+lembaran_negara: 'LN. 1971/ , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69208
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59635/PP%20NO%2015%20TH%201971.pdf
+    bpk_file_id: 59635
+    filename: PP NO 15 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_15_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68daa01fdbe13bee89e28b4f6ee8c183800cb5997baa159fb020078713d92358
+    bytes: 35776
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_110_1961
+      citation: PP No. 110 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Menunda Kapal Tundabara
+      url: https://peraturan.bpk.go.id/Details/73070/pp-no-110-tahun-1961
+      note: null
+uji_materi: null

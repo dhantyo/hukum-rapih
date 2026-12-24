@@ -1,0 +1,61 @@
+id: pp_46_1971
+akn: /akn/id/act/pp/1971/46
+type: pp
+number: '46'
+year: 1971
+title: Peraturan Pemerintah Nomor 46 Tahun 1971 tentang Penjualan Kendaraan Perorangan
+  Dinas Milik Negara
+tentang: Penjualan Kendaraan Perorangan Dinas Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-08-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69501/pp-no-46-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/87964/PP%20NO.%2046%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1971_1971-08-03
+  kind: asli
+  source: official
+  date: '1971-08-03'
+  date_basis: tanggal_penetapan
+  text: pp_46_1971_1971-08-03.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ef35021f95b2df7038440de0b67a8558a4e8b8afdce604276824a6bf78668be5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1971-08-04'
+tanggal_berlaku: '1971-08-04'
+lembaran_negara: 'LN. 1971 No. 59/ , LL Bphn : 12 HLM'
+subjek: APBN - PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 69501
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87964/PP%20NO.%2046%20TH%201971.pdf
+    bpk_file_id: 87964
+    filename: PP NO. 46 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_46_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ef35021f95b2df7038440de0b67a8558a4e8b8afdce604276824a6bf78668be5
+    bytes: 51818
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_84_2014
+      citation: PP No. 84 Tahun 2014
+      tentang: Penjualan Barang Milik Negara Daerah Berupa Kendaraan Perorangan Dinas
+      url: https://peraturan.bpk.go.id/Details/5528/pp-no-84-tahun-2014
+      note: null
+uji_materi: null

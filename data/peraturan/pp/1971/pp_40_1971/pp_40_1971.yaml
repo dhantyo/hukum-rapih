@@ -1,0 +1,62 @@
+id: pp_40_1971
+akn: /akn/id/act/pp/1971/40
+type: pp
+number: '40'
+year: 1971
+title: Peraturan Pemerintah Nomor 40 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Bangunan Negara Wijaya Karya Menjadi Perusahaan Perseroan (PERSERO)
+tentang: Pengalihan Bentuk Perusahaan Bangunan Negara Wijaya Karya Menjadi Perusahaan
+  Perseroan (PERSERO)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97367/pp-no-40-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/87969/PP%20NO%2040%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1971_1971-07-22
+  kind: asli
+  source: official
+  date: '1971-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_40_1971_1971-07-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 65b0318f1dbec1dca870ebc65d7f5309dc325482a44926ee3fd9afe48438d54d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1971-07-22'
+tanggal_berlaku: '1971-07-22'
+lembaran_negara: 'LN. 1971/LL Setneg : 5 Hlm'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 97367
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87969/PP%20NO%2040%20TH%201971.pdf
+    bpk_file_id: 87969
+    filename: PP NO 40 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_40_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 65b0318f1dbec1dca870ebc65d7f5309dc325482a44926ee3fd9afe48438d54d
+    bytes: 36001
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_64_1961
+      citation: PP No. 64 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Wijaya Karya"
+      url: https://peraturan.bpk.go.id/Details/72837/pp-no-64-tahun-1961
+      note: null
+uji_materi: null

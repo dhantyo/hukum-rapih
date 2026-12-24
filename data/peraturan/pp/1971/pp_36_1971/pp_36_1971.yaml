@@ -1,0 +1,63 @@
+id: pp_36_1971
+akn: /akn/id/act/pp/1971/36
+type: pp
+number: '36'
+year: 1971
+title: Peraturan Pemerintah Nomor 36 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N) Dirga Niaga Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N) Dirga Niaga Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69491/pp-no-36-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59932/PP%20NO%2036%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1971_1971-07-09
+  kind: asli
+  source: official
+  date: '1971-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_36_1971_1971-07-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 435d559c1ed34aaf69413193babbb6fd1cf9ea2c6c32699f3d62c7b0a6be1280
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-07-09'
+tanggal_berlaku: '1971-07-09'
+lembaran_negara: 'LN. 1971/ No 46 , LL Bphn : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69491
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59932/PP%20NO%2036%20TH%201971.pdf
+    bpk_file_id: 59932
+    filename: PP NO 36 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_36_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 435d559c1ed34aaf69413193babbb6fd1cf9ea2c6c32699f3d62c7b0a6be1280
+    bytes: 71980
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_7_1966
+      citation: PP No. 7 Tahun 1966
+      tentang: Pendirian Perusahaan-Perusahaan Negara Dirga Niaga, Cipta Niaga Dan
+        Kerta Niaga
+      url: https://peraturan.bpk.go.id/Details/70865/pp-no-7-tahun-1966
+      note: null
+uji_materi: null

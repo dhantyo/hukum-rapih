@@ -1,0 +1,71 @@
+id: pp_16_1971
+akn: /akn/id/act/pp/1971/16
+type: pp
+number: '16'
+year: 1971
+title: Peraturan Pemerintah Nomor 16 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara Farmasi Dan Alat Kesehatan "Bhinneka Kimia Farma"Menjadi Perusahaan Perseroan
+  (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Farmasi Dan Alat Kesehatan "Bhinneka
+  Kimia Farma"Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69402/pp-no-16-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59840/PP%20NO%2016%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1971_1971-03-19
+  kind: asli
+  source: official
+  date: '1971-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_16_1971_1971-03-19.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 210299a68b09e373565b969dee31501a48a5122b1f074e4a829a4ac026173e51
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-03-19'
+tanggal_berlaku: '1971-03-19'
+lembaran_negara: 'LN. 1971/ No 18 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69402
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59840/PP%20NO%2016%20TH%201971.pdf
+    bpk_file_id: 59840
+    filename: PP NO 16 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_16_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 210299a68b09e373565b969dee31501a48a5122b1f074e4a829a4ac026173e51
+    bytes: 72405
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_76_2019
+      citation: PP No. 76 Tahun 2019
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Bio Farma
+      url: https://peraturan.bpk.go.id/Details/122031/pp-no-76-tahun-2019
+      note: null
+    Mencabut:
+    - id: pp_3_1969
+      citation: PP No. 3 Tahun 1969
+      tentang: Pendirian Perusahaan Negara Farmasi dan Alat Kesehatan "Bhinneka Kimia
+        Farma"
+      url: https://peraturan.bpk.go.id/Details/70246/pp-no-3-tahun-1969
+      note: null
+uji_materi: null

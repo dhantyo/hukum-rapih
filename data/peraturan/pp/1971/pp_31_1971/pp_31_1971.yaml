@@ -1,0 +1,63 @@
+id: pp_31_1971
+akn: /akn/id/act/pp/1971/31
+type: pp
+number: '31'
+year: 1971
+title: Peraturan Pemerintah Nomor 31 Tahun 1971 tentang Perubahan Peraturan Pemerintah
+  No. 80 Tahun 1961 Tentang Pendirian Perusahaan Negara, "Bio Farma" (Lembaran-Negara
+  Republik Indonesia Tahun 1971, No. 101)
+tentang: Perubahan Peraturan Pemerintah No. 80 Tahun 1961 Tentang Pendirian Perusahaan
+  Negara, "Bio Farma" (Lembaran-Negara Republik Indonesia Tahun 1971, No. 101)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-06-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69211/pp-no-31-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59638/PP%20NO%2031%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1971_1971-06-29
+  kind: asli
+  source: official
+  date: '1971-06-29'
+  date_basis: tanggal_penetapan
+  text: pp_31_1971_1971-06-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30bf1de25446fcad57afd1a509639b36b2dcca771f1395167d5b2ad08082ab32
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1971-06-29'
+tanggal_berlaku: '1971-06-29'
+lembaran_negara: 'LN. 1971/ No. 101, LL Setkab : 6 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69211
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59638/PP%20NO%2031%20TH%201971.pdf
+    bpk_file_id: 59638
+    filename: PP NO 31 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_31_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30bf1de25446fcad57afd1a509639b36b2dcca771f1395167d5b2ad08082ab32
+    bytes: 35892
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_80_1961
+      citation: PP No. 80 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Bio Farma"
+      url: https://peraturan.bpk.go.id/Details/72894/pp-no-80-tahun-1961
+      note: null
+uji_materi: null

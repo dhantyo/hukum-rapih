@@ -1,0 +1,62 @@
+id: pp_55_1971
+akn: /akn/id/act/pp/1971/55
+type: pp
+number: '55'
+year: 1971
+title: Peraturan Pemerintah Nomor 55 Tahun 1971 tentang Pendirian Perusahaan Umum
+  Kertas Basuki Rachmat
+tentang: Pendirian Perusahaan Umum Kertas Basuki Rachmat
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69512/pp-no-55-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59954/PP%20NO%2055%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1971_1971-09-08
+  kind: asli
+  source: official
+  date: '1971-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_55_1971_1971-09-08.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c04dede9d789f8d61063d31b7ea868d606083bc0a59ad5d21bb73d94eb5b416
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-09-08'
+tanggal_berlaku: '1971-04-01'
+lembaran_negara: 'LN. 1971/ No 69, LL Bphn : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69512
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59954/PP%20NO%2055%20TH%201971.pdf
+    bpk_file_id: 59954
+    filename: PP NO 55 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_55_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c04dede9d789f8d61063d31b7ea868d606083bc0a59ad5d21bb73d94eb5b416
+    bytes: 30316
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_35_1974
+      citation: PP No. 35 Tahun 1974
+      tentang: Pengalihan Bentuk Perusahaan Umum Petro Kimia Gresik Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67952/pp-no-35-tahun-1974
+      note: null
+uji_materi: null

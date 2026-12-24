@@ -1,0 +1,65 @@
+id: pp_50_1971
+akn: /akn/id/act/pp/1971/50
+type: pp
+number: '50'
+year: 1971
+title: Peraturan Pemerintah Nomor 50 Tahun 1971 tentang Pemberian Tambahan Kelonggaran
+  Perpajakan Termasuk Pembebasan Bea Masuk Kepada P.T. "Indonesian Satellite Corporation"
+  (P.T. "Indosat")
+tentang: Pemberian Tambahan Kelonggaran Perpajakan Termasuk Pembebasan Bea Masuk Kepada
+  P.T. "Indonesian Satellite Corporation" (P.T. "Indosat")
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69505/pp-no-50-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59946/PP%20NO%2050%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1971_1971-08-31
+  kind: asli
+  source: official
+  date: '1971-08-31'
+  date_basis: tanggal_penetapan
+  text: pp_50_1971_1971-08-31.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 205b3d7b5e27ec83b8f5c40ce31a8b615ee8320b026a2a667ffaf223529a1b33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-08-31'
+tanggal_berlaku: '1967-11-10'
+lembaran_negara: 'LN. 1971/ No 64, TLN No 2969 , LL Bphn : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 69505
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59946/PP%20NO%2050%20TH%201971.pdf
+    bpk_file_id: 59946
+    filename: PP NO 50 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_50_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 205b3d7b5e27ec83b8f5c40ce31a8b615ee8320b026a2a667ffaf223529a1b33
+    bytes: 84012
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_26_1982
+      citation: PP No. 26 Tahun 1982
+      tentang: Pencabutan Peraturan Pemerintah Nomor 50 Tahun 1971 Tentang Pemberian
+        Tambahan Kelonggaran Perpajakan Termasuk Pembebasan Bea Masuk Kepada PT. Indonesian
+        Satelitte Corporation (PT. Indosat)
+      url: https://peraturan.bpk.go.id/Details/65188/pp-no-26-tahun-1982
+      note: null
+uji_materi: null

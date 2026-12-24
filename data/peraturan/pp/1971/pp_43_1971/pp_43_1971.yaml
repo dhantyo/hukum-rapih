@@ -1,0 +1,72 @@
+id: pp_43_1971
+akn: /akn/id/act/pp/1971/43
+type: pp
+number: '43'
+year: 1971
+title: Peraturan Pemerintah Nomor 43 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara Industri Urusan mekanisme (P.N.R.Daya Yasa) Menjadi Perusahaan Perseroan
+  (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Industri Urusan mekanisme (P.N.R.Daya
+  Yasa) Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69496/pp-no-43-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59937/PP%20NO%2043%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1971_1971-07-22
+  kind: asli
+  source: official
+  date: '1971-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_43_1971_1971-07-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 31944463e2d7fe08a6f6ceb61496b4d15755ff800cda23d46890ec4ff69300ec
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1971-07-22'
+tanggal_berlaku: '1971-07-22'
+lembaran_negara: 'LN. 1971/ , LL Bphn : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69496
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59937/PP%20NO%2043%20TH%201971.pdf
+    bpk_file_id: 59937
+    filename: PP NO 43 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_43_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31944463e2d7fe08a6f6ceb61496b4d15755ff800cda23d46890ec4ff69300ec
+    bytes: 530919
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_1987
+      citation: PP No. 22 Tahun 1987
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Dayaza Dan Penambahan
+        Penyertaan Modal Yang Berasal Dari Kekayaan Negara Hasil Likuidasi Perusahaan
+        Perseroan (Persero) PT. Dayaza Ke Dalam Perusahaan Perseroan (Persero) PT.
+        Petrokimia Gresik
+      url: https://peraturan.bpk.go.id/Details/64198/pp-no-22-tahun-1987
+      note: null
+    Mencabut:
+    - id: pp_193_1961
+      citation: PP No. 193 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Industri Urusan Mekanisasi
+      url: https://peraturan.bpk.go.id/Details/75437/pp-no-193-tahun-1961
+      note: null
+uji_materi: null

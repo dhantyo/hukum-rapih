@@ -1,0 +1,74 @@
+id: pp_47_1971
+akn: /akn/id/act/pp/1971/47
+type: pp
+number: '47'
+year: 1971
+title: Peraturan Pemerintah Nomor 47 Tahun 1971 tentang Perobahan Ayat (5) Pasal 3
+  Peraturan Pemerintah No. 209 Tahun 1961 Lembaran-Negara Republik Indonesia Tahun
+  1961 No. 250; Tambahan Lembaran-Negara Republik Indonesia No. 2294)
+tentang: Perobahan Ayat (5) Pasal 3 Peraturan Pemerintah No. 209 Tahun 1961 Lembaran-Negara
+  Republik Indonesia Tahun 1961 No. 250; Tambahan Lembaran-Negara Republik Indonesia
+  No. 2294)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69213/pp-no-47-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59640/PP%20NO%2047%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1971_1971-08-14
+  kind: asli
+  source: official
+  date: '1971-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_47_1971_1971-08-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96829d313f9b976d7e0222b73c7ef612827fb8de02a354b1da25305e226edd62
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '1971-08-14'
+tanggal_berlaku: '1971-08-14'
+lembaran_negara: 'LN. 1971/ No. 61, LL Setkab : 2 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 69213
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59640/PP%20NO%2047%20TH%201971.pdf
+    bpk_file_id: 59640
+    filename: PP NO 47 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_47_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96829d313f9b976d7e0222b73c7ef612827fb8de02a354b1da25305e226edd62
+    bytes: 29042
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_7_1968
+      citation: PP No. 7 Tahun 1968
+      tentang: Perobahan Dan Tambahan Atas Peraturan Pemerintah Tentang Kedudukan
+        Keuangan Ketua, Wakil Ketua Dan Anggota D.P.R.G.R. Sebagaimana Diatur Dengan
+        Peraturan Pemerintah No.209 Tahun 1961 Dan Yang Telah Dirobah Dan Ditambah
+        Terakhir Dengan Peraturan Pemerintah No 15 Tahun 1967 (Lembaran-Negara Tahun
+        1967 Nomor 27, Tambahan Lembaran Negara Nomor 2835)
+      url: https://peraturan.bpk.go.id/Details/70292/pp-no-7-tahun-1968
+      note: null
+    - id: pp_209_1961
+      citation: PP No. 209 Tahun 1961
+      tentang: Kedudukan Keuangan Ketua, Wakil Ketua Dan Anggota Dewan Perwakilan
+        Rakyat Gotong-Royong
+      url: https://peraturan.bpk.go.id/Details/75740/pp-no-209-tahun-1961
+      note: null
+uji_materi: null

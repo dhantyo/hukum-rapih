@@ -1,0 +1,61 @@
+id: pp_22_1971
+akn: /akn/id/act/pp/1971/22
+type: pp
+number: '22'
+year: 1971
+title: Peraturan Pemerintah Nomor 22 Tahun 1971 tentang Pendirian Perusahaan Umum
+  (Perum) Sang Hyang seri
+tentang: Pendirian Perusahaan Umum (Perum) Sang Hyang seri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-05-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69447/pp-no-22-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59887/PP%20NO%2022%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1971_1971-05-05
+  kind: asli
+  source: official
+  date: '1971-05-05'
+  date_basis: tanggal_penetapan
+  text: pp_22_1971_1971-05-05.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3036a93d228e6d4fa071a5cc2d4c036ca98192225ee9b1a8ff710d3d9acbffa5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-05-05'
+tanggal_berlaku: '1971-05-05'
+lembaran_negara: 'LN. 1971/ No 27 , LL Bphn : 8 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59887/PP%20NO%2022%20TH%201971.pdf
+    bpk_file_id: 59887
+    filename: PP NO 22 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_22_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3036a93d228e6d4fa071a5cc2d4c036ca98192225ee9b1a8ff710d3d9acbffa5
+    bytes: 93051
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_44_1985
+      citation: PP No. 44 Tahun 1985
+      tentang: Perusahaan Umum (Perum) Sang Hyang Seri
+      url: https://peraturan.bpk.go.id/Details/64683/pp-no-44-tahun-1985
+      note: null
+uji_materi: null

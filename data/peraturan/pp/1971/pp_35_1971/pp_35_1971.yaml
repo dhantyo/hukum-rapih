@@ -1,0 +1,62 @@
+id: pp_35_1971
+akn: /akn/id/act/pp/1971/35
+type: pp
+number: '35'
+year: 1971
+title: Peraturan Pemerintah Nomor 35 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara Bahtera Adhiguna Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Bahtera Adhiguna Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69489/pp-no-35-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59930/PP%20NO%2035%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1971_1971-07-09
+  kind: asli
+  source: official
+  date: '1971-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_35_1971_1971-07-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f359af552c48c284e7369ef15456c3c58d67acdb51006053855092af4635da67
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-07-09'
+tanggal_berlaku: '1971-07-09'
+lembaran_negara: 'LN. 1971/ No 45 , LL Bphn : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69489
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59930/PP%20NO%2035%20TH%201971.pdf
+    bpk_file_id: 59930
+    filename: PP NO 35 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_35_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f359af552c48c284e7369ef15456c3c58d67acdb51006053855092af4635da67
+    bytes: 72324
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_110_1961
+      citation: PP No. 110 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Menunda Kapal Tundabara
+      url: https://peraturan.bpk.go.id/Details/73070/pp-no-110-tahun-1961
+      note: null
+uji_materi: null

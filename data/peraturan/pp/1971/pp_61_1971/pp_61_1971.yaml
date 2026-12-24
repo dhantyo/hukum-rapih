@@ -1,0 +1,63 @@
+id: pp_61_1971
+akn: /akn/id/act/pp/1971/61
+type: pp
+number: '61'
+year: 1971
+title: Peraturan Pemerintah Nomor 61 Tahun 1971 tentang Pengalihan Bentuk Usaha Perusahaan
+  Negara Kereta Api Menjadi Perusahaan Jawatan (Perjan)
+tentang: Pengalihan Bentuk Usaha Perusahaan Negara Kereta Api Menjadi Perusahaan Jawatan
+  (Perjan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69552/pp-no-61-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/60004/PP%20NO%2061%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_1971_1971-09-15
+  kind: asli
+  source: official
+  date: '1971-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_61_1971_1971-09-15.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8bc515ad258d112749bc54497ae659bbe43e9f65adefb219fb2a0b003a96649
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-09-15'
+tanggal_berlaku: '1971-09-15'
+lembaran_negara: 'LN. 1971/No 75 , LL Setkab : 3 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI
+  DARAT / LAUT / UDARA
+bpk:
+  id: 69552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60004/PP%20NO%2061%20TH%201971.pdf
+    bpk_file_id: 60004
+    filename: PP NO 61 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_61_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8bc515ad258d112749bc54497ae659bbe43e9f65adefb219fb2a0b003a96649
+    bytes: 70470
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_22_1963
+      citation: PP No. 22 Tahun 1963
+      tentang: PENDIRIAN PERUSAHAAN NEGARA KERETA API
+      url: https://peraturan.bpk.go.id/Details/72151/pp-no-22-tahun-1963
+      note: null
+uji_materi: null

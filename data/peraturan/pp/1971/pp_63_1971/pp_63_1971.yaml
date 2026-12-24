@@ -1,0 +1,60 @@
+id: pp_63_1971
+akn: /akn/id/act/pp/1971/63
+type: pp
+number: '63'
+year: 1971
+title: Peraturan Pemerintah Nomor 63 Tahun 1971 tentang Olahraga Professional
+tentang: Olahraga Professional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69555/pp-no-63-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/60007/PP%20NO%2063%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_1971_1971-10-02
+  kind: asli
+  source: official
+  date: '1971-10-02'
+  date_basis: tanggal_penetapan
+  text: pp_63_1971_1971-10-02.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3de16a798e7e73073940c55d918556a83288b0a979e73575d3f6b846059eccfe
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-10-02'
+tanggal_berlaku: '1971-10-02'
+lembaran_negara: 'LN. 1971/ No 81, LL Bphn : 5 HLM'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 69555
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60007/PP%20NO%2063%20TH%201971.pdf
+    bpk_file_id: 60007
+    filename: PP NO 63 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_63_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3de16a798e7e73073940c55d918556a83288b0a979e73575d3f6b846059eccfe
+    bytes: 79572
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_18_1984
+      citation: PP No. 18 Tahun 1984
+      tentang: Olahraga Profesional
+      url: https://peraturan.bpk.go.id/Details/71367/pp-no-18-tahun-1984
+      note: null
+uji_materi: null

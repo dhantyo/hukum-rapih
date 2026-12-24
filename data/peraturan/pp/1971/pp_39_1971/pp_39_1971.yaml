@@ -1,0 +1,62 @@
+id: pp_39_1971
+akn: /akn/id/act/pp/1971/39
+type: pp
+number: '39'
+year: 1971
+title: Peraturan Pemerintah Nomor 39 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara Pembangunan Perumahan Menjadi Perusahaan Perseroan (PERSERO)
+tentang: Pengalihan Bentuk Perusahaan Negara Pembangunan Perumahan Menjadi Perusahaan
+  Perseroan (PERSERO)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97369/pp-no-39-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/87971/PP%20NO%2039%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1971_1971-07-22
+  kind: asli
+  source: official
+  date: '1971-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_39_1971_1971-07-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d93012487f586f54490246fe610246de5b2044b0d1544cdb231cd2c7c0d429d3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1971-07-22'
+tanggal_berlaku: '1971-07-22'
+lembaran_negara: 'LN. 1871/ LL Setneg : 5 Hlm'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 97369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87971/PP%20NO%2039%20TH%201971.pdf
+    bpk_file_id: 87971
+    filename: PP NO 39 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_39_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d93012487f586f54490246fe610246de5b2044b0d1544cdb231cd2c7c0d429d3
+    bytes: 36287
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_63_1961
+      citation: PP No. 63 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Pembangunan Perumahan"
+      url: https://peraturan.bpk.go.id/Details/72836/pp-no-63-tahun-1961
+      note: null
+uji_materi: null

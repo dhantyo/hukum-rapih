@@ -1,0 +1,62 @@
+id: pp_57_1971
+akn: /akn/id/act/pp/1971/57
+type: pp
+number: '57'
+year: 1971
+title: Peraturan Pemerintah Nomor 57 Tahun 1971 tentang Pendirian Perusahaan Umum
+  Kertas Gowa
+tentang: Pendirian Perusahaan Umum Kertas Gowa
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69514/pp-no-57-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59956/PP%20NO%2057%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1971_1971-09-08
+  kind: asli
+  source: official
+  date: '1971-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_57_1971_1971-09-08.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d37f208c709748a7d4a15f614fc67fff211b3dacbfd2146e6d946c6e442bd3c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-09-08'
+tanggal_berlaku: '1971-04-01'
+lembaran_negara: 'LN. 1971/ No 71 , LL Bphn : 9 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 69514
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59956/PP%20NO%2057%20TH%201971.pdf
+    bpk_file_id: 59956
+    filename: PP NO 57 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_57_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d37f208c709748a7d4a15f614fc67fff211b3dacbfd2146e6d946c6e442bd3c
+    bytes: 96442
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_1982
+      citation: PP No. 15 Tahun 1982
+      tentang: Pengalihan Bentuk Perusahaan Umum Kertas Gowa Menjadi Perusahaan Perseroan
+        (Persero)
+      url: https://peraturan.bpk.go.id/Details/65022/pp-no-15-tahun-1982
+      note: null
+uji_materi: null

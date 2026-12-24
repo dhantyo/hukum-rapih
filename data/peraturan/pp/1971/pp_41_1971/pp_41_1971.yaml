@@ -1,0 +1,62 @@
+id: pp_41_1971
+akn: /akn/id/act/pp/1971/41
+type: pp
+number: '41'
+year: 1971
+title: Peraturan Pemerintah Nomor 41 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Bangunan Negara Adhi Karya Menjadi Perusahaan Perseroan (PERSERO)
+tentang: Pengalihan Bentuk Perusahaan Bangunan Negara Adhi Karya Menjadi Perusahaan
+  Perseroan (PERSERO)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97365/pp-no-41-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/87966/PP%20NO%2041%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_1971_1971-07-22
+  kind: asli
+  source: official
+  date: '1971-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_41_1971_1971-07-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 500627607f66b2dc874d5d4e33ce44f7ecb845f29f1110e4f57de53fcfdd49bc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1971-07-22'
+tanggal_berlaku: '1971-07-22'
+lembaran_negara: 'LN. 1971/ LL.Setneg : 5 Hlm'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 97365
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87966/PP%20NO%2041%20TH%201971.pdf
+    bpk_file_id: 87966
+    filename: PP NO 41 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_41_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 500627607f66b2dc874d5d4e33ce44f7ecb845f29f1110e4f57de53fcfdd49bc
+    bytes: 36161
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_65_1961
+      citation: PP No. 65 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Adhi Karya"
+      url: https://peraturan.bpk.go.id/Details/72842/pp-no-65-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: pp_45_1971
+akn: /akn/id/act/pp/1971/45
+type: pp
+number: '45'
+year: 1971
+title: Peraturan Pemerintah Nomor 45 Tahun 1971 tentang Pendirian Perusahaan Umum
+  Asuransi Sosial A.B.R.I
+tentang: Pendirian Perusahaan Umum Asuransi Sosial A.B.R.I
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69500/pp-no-45-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59941/PP%20NO%2045%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_1971_1971-07-31
+  kind: asli
+  source: official
+  date: '1971-07-31'
+  date_basis: tanggal_penetapan
+  text: pp_45_1971_1971-07-31.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f78d72824946b1680d7debc90fe1bf0ff95666bc2df4003eb99de760786d3c6
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-07-31'
+tanggal_berlaku: '1971-07-31'
+lembaran_negara: 'LN. 1971/ No 57 , LL Setkab : 9 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAHANAN
+  DAN KEAMANAN, MILITER
+bpk:
+  id: 69500
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59941/PP%20NO%2045%20TH%201971.pdf
+    bpk_file_id: 59941
+    filename: PP NO 45 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_45_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f78d72824946b1680d7debc90fe1bf0ff95666bc2df4003eb99de760786d3c6
+    bytes: 93345
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_68_1991
+      citation: PP No. 68 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Asuransi Sosial Angkatan
+        Bersenjata Republik Indonesia Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58405/pp-no-68-tahun-1991
+      note: null
+uji_materi: null

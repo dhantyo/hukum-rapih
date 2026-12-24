@@ -1,0 +1,66 @@
+id: pp_44_1971
+akn: /akn/id/act/pp/1971/44
+type: pp
+number: '44'
+year: 1971
+title: Peraturan Pemerintah Nomor 44 Tahun 1971 tentang Asuransi Sosial Angkatan Bersenjata
+tentang: Asuransi Sosial Angkatan Bersenjata
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-07-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69497/pp-no-44-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59938/PP%20NO%2044%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1971_1971-07-31
+  kind: asli
+  source: official
+  date: '1971-07-31'
+  date_basis: tanggal_penetapan
+  text: pp_44_1971_1971-07-31.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8923cc03a04984074fc4f3d293045112b7018423fa8d2135214a37c6ef81d998
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+tanggal_pengundangan: '1971-07-31'
+tanggal_berlaku: '1971-07-31'
+lembaran_negara: 'LN. 1971/ , LL Bphn : 11 HLM'
+subjek: ASURANSI - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 69497
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59938/PP%20NO%2044%20TH%201971.pdf
+    bpk_file_id: 59938
+    filename: PP NO 44 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_44_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8923cc03a04984074fc4f3d293045112b7018423fa8d2135214a37c6ef81d998
+    bytes: 44465
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_67_1991
+      citation: PP No. 67 Tahun 1991
+      tentang: Asuransi Sosial Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/58402/pp-no-67-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_10_1963
+      citation: PP No. 10 Tahun 1963
+      tentang: Tabungan dan Asuransi Pegawai Negeri
+      url: https://peraturan.bpk.go.id/Details/72107/pp-no-10-tahun-1963
+      note: null
+uji_materi: null
