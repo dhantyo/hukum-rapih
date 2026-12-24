@@ -1,0 +1,72 @@
+id: pp_70_1996
+akn: /akn/id/act/pp/1996/70
+type: pp
+number: '70'
+year: 1996
+title: Peraturan Pemerintah Nomor 70 Tahun 1996 tentang Kepelabuhanan
+tentang: Kepelabuhanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56789/pp-no-70-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46269/PP%20No.%2070%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_1996_1996-12-04
+  kind: asli
+  source: official
+  date: '1996-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_70_1996_1996-12-04.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c136515e093c9530a373c8f49bb485bef5df490fbd0a37555f4233f17965792e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1996-12-04'
+tanggal_berlaku: '1996-12-04'
+lembaran_negara: 'LN. 1996, LL Setkab : 44 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 56789
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46269/PP%20No.%2070%20Th%201996.pdf
+    bpk_file_id: 46269
+    filename: PP No. 70 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_70_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c136515e093c9530a373c8f49bb485bef5df490fbd0a37555f4233f17965792e
+    bytes: 134825
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_69_2001
+      citation: PP No. 69 Tahun 2001
+      tentang: Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/53067/pp-no-69-tahun-2001
+      note: null
+    Mencabut:
+    - id: pp_23_1985
+      citation: PP No. 23 Tahun 1985
+      tentang: Perubahan Peraturan Pemerintah Nomor 11 Tahun 1983 Tentang Pembinaan
+        Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/64584/pp-no-23-tahun-1985
+      note: null
+    - id: pp_11_1983
+      citation: PP No. 11 Tahun 1983
+      tentang: Pembinaan Kepelabuhanan
+      url: https://peraturan.bpk.go.id/Details/64903/pp-no-11-tahun-1983
+      note: null
+uji_materi: null

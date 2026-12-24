@@ -1,0 +1,64 @@
+id: pp_14_1997
+akn: /akn/id/act/pp/1997/14
+type: pp
+number: '14'
+year: 1997
+title: Peraturan Pemerintah Nomor 14 Tahun 1997 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 41 Tahun 1994 Tentang Pajak Penghasilan Atas Penghasilan Dari Transaksi Penjualan
+  Saham Di Bursa Efek
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 41 Tahun 1994 Tentang Pajak Penghasilan
+  Atas Penghasilan Dari Transaksi Penjualan Saham Di Bursa Efek
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-05-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56237/pp-no-14-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1997_1997-05-29
+  kind: asli
+  source: official
+  date: '1997-05-29'
+  date_basis: tanggal_penetapan
+  text: pp_14_1997_1997-05-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c97d344d0308c2ff8d843111bb3d13b90114c5b65c4fcd1b9ec7c18de86538c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+tanggal_pengundangan: '1997-05-29'
+tanggal_berlaku: '1997-05-29'
+lembaran_negara: 'LN. 1997/No.45, LL Setkab : 4 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 56237
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf
+    bpk_file_id: 45728
+    filename: PP No. 14 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_14_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c97d344d0308c2ff8d843111bb3d13b90114c5b65c4fcd1b9ec7c18de86538c
+    bytes: 39682
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_41_1994
+      citation: PP No. 41 Tahun 1994
+      tentang: Pajak Penghasilan Atas Penghasilan Dari Transaksi Penjualan Saham Di
+        Bursa Efek
+      url: https://peraturan.bpk.go.id/Details/57263/pp-no-41-tahun-1994
+      note: null
+uji_materi: null

@@ -1,0 +1,87 @@
+id: pp_22_1997
+akn: /akn/id/act/pp/1997/22
+type: pp
+number: '22'
+year: 1997
+title: Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis Dan Penyetoran Penerimaan
+  Negara Bukan Pajak
+tentang: Jenis Dan Penyetoran Penerimaan Negara Bukan Pajak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-07-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56265/pp-no-22-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45763/PP%20No.%2022%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1997_1997-07-07
+  kind: asli
+  source: official
+  date: '1997-07-07'
+  date_basis: tanggal_penetapan
+  text: pp_22_1997_1997-07-07.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7da850bded3eacfdedd1fb486d931411ed73c8eac1e6ae09b1d3ee95a23d497c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1997-07-07'
+tanggal_berlaku: '1997-07-07'
+lembaran_negara: 'LN. 1997 No. 57, TLN No. 3694, LL Setkab : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 56265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45763/PP%20No.%2022%20Th%201997.pdf
+    bpk_file_id: 45763
+    filename: PP No. 22 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_22_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7da850bded3eacfdedd1fb486d931411ed73c8eac1e6ae09b1d3ee95a23d497c
+    bytes: 53646
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2023
+      citation: PP No. 47 Tahun 2023
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Semua Instansi Pengelola Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/265415/pp-no-47-tahun-2023
+      note: null
+    Diubah dengan:
+    - id: pp_52_1998
+      citation: PP No. 52 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1997 Tentang Jenis
+        Dan Penyetoran Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/55157/pp-no-52-tahun-1998
+      note: null
+    Diubah sebagian dengan:
+    - id: pp_55_2008
+      citation: PP No. 55 Tahun 2008
+      tentang: Pengenaan Bea Keluar Terhadap Barang Ekspor
+      url: https://peraturan.bpk.go.id/Details/4871/pp-no-55-tahun-2008
+      note: null
+    - id: pp_62_2002
+      citation: PP No. 62 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kelautan Dan Perikanan
+      url: https://peraturan.bpk.go.id/Details/52598/pp-no-62-tahun-2002
+      note: null
+    - id: pp_17_2001
+      citation: PP No. 17 Tahun 2001
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan
+        Pengawas Obat Dan Makanan
+      url: https://peraturan.bpk.go.id/Details/52756/pp-no-17-tahun-2001
+      note: null
+uji_materi: null

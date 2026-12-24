@@ -1,0 +1,65 @@
+id: pp_10_1997
+akn: /akn/id/act/pp/1997/10
+type: pp
+number: '10'
+year: 1997
+title: Peraturan Pemerintah Nomor 10 Tahun 1997 tentang Penyertaan Modal Negara Republik
+  Indonesia Dalam Rangka Pengalihan Bentuk PT. Merpati Nusantara Airlines Menjadi
+  Perusahaan Perseroan (Persero)
+tentang: Penyertaan Modal Negara Republik Indonesia Dalam Rangka Pengalihan Bentuk
+  PT. Merpati Nusantara Airlines Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56074/pp-no-10-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45553/PP%20No.%2010%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1997_1997-04-29
+  kind: asli
+  source: official
+  date: '1997-04-29'
+  date_basis: tanggal_penetapan
+  text: pp_10_1997_1997-04-29.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: be49daabaf44f313bbd14f91d4d66ead36906ef00c8baacc8de0981974d11878
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1997-04-29'
+tanggal_berlaku: '1997-04-29'
+lembaran_negara: 'LN. 1997 No. 25, LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56074
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45553/PP%20No.%2010%20Th%201997.pdf
+    bpk_file_id: 45553
+    filename: PP No. 10 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_10_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be49daabaf44f313bbd14f91d4d66ead36906ef00c8baacc8de0981974d11878
+    bytes: 34128
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_30_1978
+      citation: PP No. 30 Tahun 1978
+      tentang: Pengalihan Penguasaan Modal Negara Republik Indonesia Dalam Perusahaan
+        Perseroan (Persero) P.T. Merpati Nusantara Airlines Kepada Perusahaan Perseroan
+        (Persero) P.T. Garuda Indonesia Airways
+      url: https://peraturan.bpk.go.id/Details/67015/pp-no-30-tahun-1978
+      note: null
+uji_materi: null

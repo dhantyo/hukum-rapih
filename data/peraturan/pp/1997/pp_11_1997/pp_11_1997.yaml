@@ -1,0 +1,57 @@
+id: pp_11_1997
+akn: /akn/id/act/pp/1997/11
+type: pp
+number: '11'
+year: 1997
+title: Peraturan Pemerintah Nomor 11 Tahun 1997 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pelabuhan Indonesia III
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pelabuhan Indonesia III
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56077/pp-no-11-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45556/PP%20No.%2011%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1997_1997-04-29
+  kind: asli
+  source: official
+  date: '1997-04-29'
+  date_basis: tanggal_penetapan
+  text: pp_11_1997_1997-04-29.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 35a586ea764177668bb4f1bf77616d51c45a577f92b045aad4130a6f210b8fa3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1997-04-29'
+tanggal_berlaku: '1997-04-29'
+lembaran_negara: 'LN. 1997 No. 26, LL Setkab : 4HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56077
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45556/PP%20No.%2011%20Th%201997.pdf
+    bpk_file_id: 45556
+    filename: PP No. 11 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_11_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35a586ea764177668bb4f1bf77616d51c45a577f92b045aad4130a6f210b8fa3
+    bytes: 38395
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

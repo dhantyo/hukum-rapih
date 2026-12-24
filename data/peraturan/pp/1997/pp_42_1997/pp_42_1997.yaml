@@ -1,0 +1,81 @@
+id: pp_42_1997
+akn: /akn/id/act/pp/1997/42
+type: pp
+number: '42'
+year: 1997
+title: Peraturan Pemerintah Nomor 42 Tahun 1997 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 2 Tahun 1996 Tentang Kegiatan Perusahaan Yang Didirikan Dalam Rangka Penanaman
+  Modal Asing Di Bidang Ekspor Dan Impor
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 2 Tahun 1996 Tentang Kegiatan Perusahaan
+  Yang Didirikan Dalam Rangka Penanaman Modal Asing Di Bidang Ekspor Dan Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56378/pp-no-42-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45879/PP%20No.%2042%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_1997_1997
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: pp_42_1997_1997.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cd3b85599f2ae370b9cf7a0404f086a71ca1526b9127a0baae48db3f36e5ea2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9946
+tanggal_pengundangan: '1997-11-01'
+tanggal_berlaku: '1997-11-01'
+lembaran_negara: 'LN. 1997 No. 89, TLN No. 3716, LL Setkab : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 56378
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45879/PP%20No.%2042%20Th%201997.pdf
+    bpk_file_id: 45879
+    filename: PP No. 42 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_42_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cd3b85599f2ae370b9cf7a0404f086a71ca1526b9127a0baae48db3f36e5ea2
+    bytes: 30349
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_46_1998
+      citation: PP No. 46 Tahun 1998
+      tentang: Perubahan Atas Peraturaan Pemerintah Nomor 2 Tahun 1996 Tentang Kegiatan
+        Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing Di Bidang Ekspor
+        Dan Impor, Sebagaimana Telah Beberapa Kali Diubah Terakhir Dengan Peraturan
+        Pemerintah Nomor 16 Tahun 1998
+      url: https://peraturan.bpk.go.id/Details/55092/pp-no-46-tahun-1998
+      note: null
+    - id: pp_16_1998
+      citation: PP No. 16 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 2 Tahun 1996 Tentang Kegiatan
+        Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing Di Bidang Ekspor
+        Dan Impor, Sebagaimana Telah Diubah Dengan Peraturan Pemerintah Nomor 42 Tahun
+        1997 Presiden Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/54783/pp-no-16-tahun-1998
+      note: null
+    Mengubah:
+    - id: pp_2_1996
+      citation: PP No. 2 Tahun 1996
+      tentang: Kegiatan Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing
+        Di Bidang Ekspor Dan Impor
+      url: https://peraturan.bpk.go.id/Details/56417/pp-no-2-tahun-1996
+      note: null
+uji_materi: null

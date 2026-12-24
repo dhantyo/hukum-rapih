@@ -1,0 +1,63 @@
+id: pp_36_1997
+akn: /akn/id/act/pp/1997/36
+type: pp
+number: '36'
+year: 1997
+title: Peraturan Pemerintah Nomor 36 Tahun 1997 tentang Pengenaan Bea Perolehan Hak
+  Atas Tanah Dan Bangunan Karena Pemberian Hak Pengelolaan
+tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Pemberian Hak
+  Pengelolaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56357/pp-no-36-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45859/PP%20No.%2036%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1997_1997-10-07
+  kind: asli
+  source: official
+  date: '1997-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_36_1997_1997-10-07.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1b88d85ad0b7d8898edd0aa3fe16fbe747c8017e12d61cb22a69461361f28c6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1997-10-07'
+tanggal_berlaku: '1997-10-07'
+lembaran_negara: 'LN. 1997 No. 79, TLN No. 3708, LL Setkab : 3 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 56357
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45859/PP%20No.%2036%20Th%201997.pdf
+    bpk_file_id: 45859
+    filename: PP No. 36 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_36_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1b88d85ad0b7d8898edd0aa3fe16fbe747c8017e12d61cb22a69461361f28c6
+    bytes: 34579
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_112_2000
+      citation: PP No. 112 Tahun 2000
+      tentang: Pengenaan Bea Perolehan Hak Atas Tanah Dan Bangunan Karena Pemberian
+        Hak Pengelolaan
+      url: https://peraturan.bpk.go.id/Details/53863/pp-no-112-tahun-2000
+      note: null
+uji_materi: null

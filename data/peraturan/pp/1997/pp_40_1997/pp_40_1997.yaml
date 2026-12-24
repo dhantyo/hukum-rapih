@@ -1,0 +1,70 @@
+id: pp_40_1997
+akn: /akn/id/act/pp/1997/40
+type: pp
+number: '40'
+year: 1997
+title: Peraturan Pemerintah Nomor 40 Tahun 1997 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 68 Tahun 1996 Tentang Ketentuan Dan Tata Cara Pencabutan Izin Usaha, Pembubaran
+  Dan Likuidasi Bank
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 68 Tahun 1996 Tentang Ketentuan
+  Dan Tata Cara Pencabutan Izin Usaha, Pembubaran Dan Likuidasi Bank
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56376/pp-no-40-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45877/PP%20No.%2040%20th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1997_1997-10-31
+  kind: asli
+  source: official
+  date: '1997-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_40_1997_1997-10-31.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bee8cc26d76e3e4987db5742daf6b0f8075bc24fe79dc7929e36c6cbe523c524
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1997-10-31'
+tanggal_berlaku: '1997-10-31'
+lembaran_negara: 'LN. 1997 No. 87, TLN No. 3714, LL Setkab : 3 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 56376
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45877/PP%20No.%2040%20th%201997.pdf
+    bpk_file_id: 45877
+    filename: PP No. 40 th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_40_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bee8cc26d76e3e4987db5742daf6b0f8075bc24fe79dc7929e36c6cbe523c524
+    bytes: 34935
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_25_1999
+      citation: PP No. 25 Tahun 1999
+      tentang: Pencabutan Izin Usaha, Pembubaran Dan Likuidasi Bank
+      url: https://peraturan.bpk.go.id/Details/54273/pp-no-25-tahun-1999
+      note: null
+    Mengubah:
+    - id: pp_68_1996
+      citation: PP No. 68 Tahun 1996
+      tentang: Ketentuan Dan Tata Cara Pencabutan Izin Usaha, Pembubaran Dan Likuidasi
+        Bank
+      url: https://peraturan.bpk.go.id/Details/56781/pp-no-68-tahun-1996
+      note: null
+uji_materi: null

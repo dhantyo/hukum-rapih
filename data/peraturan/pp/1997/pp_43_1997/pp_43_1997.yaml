@@ -1,0 +1,63 @@
+id: pp_43_1997
+akn: /akn/id/act/pp/1997/43
+type: pp
+number: '43'
+year: 1997
+title: Peraturan Pemerintah Nomor 43 Tahun 1997 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 33 Tahun 1996 Tentang Tempat Penimbunan Berikat
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 33 Tahun 1996 Tentang Tempat Penimbunan
+  Berikat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56379/pp-no-43-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45880/PP%20No.%2043%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1997_1997-11-01
+  kind: asli
+  source: official
+  date: '1997-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_43_1997_1997-11-01.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c9a3bdc3e3b081902a851df44a317f937deedbec882d3bc3a0d045f10d813fa
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9915
+tanggal_pengundangan: '1997-11-01'
+tanggal_berlaku: '1997-11-01'
+lembaran_negara: 'LN. 1997 No.90, TLN No. 3717, LL Setkab : 2 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 56379
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45880/PP%20No.%2043%20Th%201997.pdf
+    bpk_file_id: 45880
+    filename: PP No. 43 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_43_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c9a3bdc3e3b081902a851df44a317f937deedbec882d3bc3a0d045f10d813fa
+    bytes: 28661
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_33_1996
+      citation: PP No. 33 Tahun 1996
+      tentang: Tempat Penimbunan Berikat
+      url: https://peraturan.bpk.go.id/Details/56589/pp-no-33-tahun-1996
+      note: null
+uji_materi: null

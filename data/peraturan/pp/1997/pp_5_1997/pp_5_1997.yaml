@@ -1,0 +1,66 @@
+id: pp_5_1997
+akn: /akn/id/act/pp/1997/5
+type: pp
+number: '5'
+year: 1997
+title: Peraturan Pemerintah Nomor 5 Tahun 1997 tentang Pengawasan Barang Kena Cukai
+tentang: Pengawasan Barang Kena Cukai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-01-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56062/pp-no-5-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45541/PP%20No.%205%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1997_1997-01-29
+  kind: asli
+  source: official
+  date: '1997-01-29'
+  date_basis: tanggal_penetapan
+  text: pp_5_1997_1997-01-29.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d323b1226f9ec097b0487e930ea468ccd3203329426459322e0744fd979e2b4e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1997-01-29'
+tanggal_berlaku: '1997-01-29'
+lembaran_negara: 'LN. 1997 No. 8, TLN No. 3669 LL Setkab : 8 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 56062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45541/PP%20No.%205%20Th%201997.pdf
+    bpk_file_id: 45541
+    filename: PP No. 5 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_5_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d323b1226f9ec097b0487e930ea468ccd3203329426459322e0744fd979e2b4e
+    bytes: 49531
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_72_2008
+      citation: PP No. 72 Tahun 2008
+      tentang: Nomor Pokok Pengusaha Barang Kena Cukai
+      url: https://peraturan.bpk.go.id/Details/4889/pp-no-72-tahun-2008
+      note: null
+    Mencabut:
+    - id: pp_25_1996
+      citation: PP No. 25 Tahun 1996
+      tentang: Izin Pengusaha Barang Kena Cukai
+      url: https://peraturan.bpk.go.id/Details/56566/pp-no-25-tahun-1996
+      note: null
+uji_materi: null

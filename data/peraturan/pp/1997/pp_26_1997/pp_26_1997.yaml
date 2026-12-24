@@ -1,0 +1,64 @@
+id: pp_26_1997
+akn: /akn/id/act/pp/1997/26
+type: pp
+number: '26'
+year: 1997
+title: Peraturan Pemerintah Nomor 26 Tahun 1997 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Rajawali Nusantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-07-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56277/pp-no-26-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45776/PP%20No.%2026%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1997_1997-07-16
+  kind: asli
+  source: official
+  date: '1997-07-16'
+  date_basis: tanggal_penetapan
+  text: pp_26_1997_1997-07-16.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 21e49500eb7af01b2306c226975c26112f50c70cd2220819c1ce8c4cedcfd36d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1997-07-16'
+tanggal_berlaku: '2007-07-16'
+lembaran_negara: 'LN. 1997 No. 61, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56277
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45776/PP%20No.%2026%20Th%201997.pdf
+    bpk_file_id: 45776
+    filename: PP No. 26 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_26_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 21e49500eb7af01b2306c226975c26112f50c70cd2220819c1ce8c4cedcfd36d
+    bytes: 31585
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_47_1992
+      citation: PP No. 47 Tahun 1992
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT. Perhotelan Dan Perkantoran Indonesia
+      url: https://peraturan.bpk.go.id/Details/57833/pp-no-47-tahun-1992
+      note: null
+uji_materi: null

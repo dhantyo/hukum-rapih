@@ -1,0 +1,56 @@
+id: pp_30_1997
+akn: /akn/id/act/pp/1997/30
+type: pp
+number: '30'
+year: 1997
+title: Peraturan Pemerintah Nomor 30 Tahun 1997 tentang Penetapan Pensiun Pokok Pensiunan
+  Pegawai Negeri Sipil Dan Janda/Dudanya
+tentang: Penetapan Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-09-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56289/pp-no-30-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45788/PP%20No.%2030%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1997_1997-09-22
+  kind: asli
+  source: official
+  date: '1997-09-22'
+  date_basis: tanggal_penetapan
+  text: pp_30_1997_1997-09-22.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f49ec2eefe44db3b1e25b2e61270bbc73b2f74b47dcb6f5ff64d926102b1d8a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9946
+tanggal_pengundangan: '1997-09-22'
+tanggal_berlaku: '1997-09-22'
+lembaran_negara: 'LN. 1997 No. 69, LL Setkab : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 56289
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45788/PP%20No.%2030%20Th%201997.pdf
+    bpk_file_id: 45788
+    filename: PP No. 30 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_30_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f49ec2eefe44db3b1e25b2e61270bbc73b2f74b47dcb6f5ff64d926102b1d8a
+    bytes: 30373
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

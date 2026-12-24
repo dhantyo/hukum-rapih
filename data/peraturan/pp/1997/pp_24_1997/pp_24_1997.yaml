@@ -1,0 +1,67 @@
+id: pp_24_1997
+akn: /akn/id/act/pp/1997/24
+type: pp
+number: '24'
+year: 1997
+title: Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah
+tentang: Pendaftaran Tanah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-07-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56273/pp-no-24-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45772/PP%20No.%2024%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1997_1997-07-08
+  kind: asli
+  source: official
+  date: '1997-07-08'
+  date_basis: tanggal_penetapan
+  text: pp_24_1997_1997-07-08.txt
+  pasal_count: 66
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40bbce56f5047cebec2524592c7252168ce91625731d7cf0ba4cffb898c9817b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '1997-07-08'
+tanggal_berlaku: '1997-07-08'
+lembaran_negara: 'LN. 1997 No. 59, LL Setkab : 36 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 56273
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45772/PP%20No.%2024%20Th%201997.pdf
+    bpk_file_id: 45772
+    filename: PP No. 24 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_24_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40bbce56f5047cebec2524592c7252168ce91625731d7cf0ba4cffb898c9817b
+    bytes: 177908
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_18_2021
+      citation: PP No. 18 Tahun 2021
+      tentang: Hak Pengelolaan, Hak Atas Tanah, Satuan Rumah Susun, dan Pendaftaran
+        Tanah
+      url: https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_10_1961
+      citation: PP No. 10 Tahun 1961
+      tentang: Pendaftaran Tanah
+      url: https://peraturan.bpk.go.id/Details/72692/pp-no-10-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,56 @@
+id: pp_23_1997
+akn: /akn/id/act/pp/1997/23
+type: pp
+number: '23'
+year: 1997
+title: Peraturan Pemerintah Nomor 23 Tahun 1997 tentang Pemindahan Sisa Kredit Anggaran
+  Pembangunan Tahun Anggaran 1996/1997 Ke Tahun Anggaran 1997/1998
+tentang: Pemindahan Sisa Kredit Anggaran Pembangunan Tahun Anggaran 1996/1997 Ke Tahun
+  Anggaran 1997/1998
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-07-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56270/pp-no-23-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45769/PP%20No.%2023%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1997_1997-07-07
+  kind: asli
+  source: official
+  date: '1997-07-07'
+  date_basis: tanggal_penetapan
+  text: pp_23_1997_1997-07-07.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6183989d894e707f693ceea36e827ceafcb3180289f791f2ab789a5035756cc1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1997-07-07'
+tanggal_berlaku: '1997-07-07'
+lembaran_negara: 'LN. 1997 , LL Setkab : 3 HLM'
+subjek: APBN
+bpk:
+  id: 56270
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45769/PP%20No.%2023%20Th%201997.pdf
+    bpk_file_id: 45769
+    filename: PP No. 23 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_23_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6183989d894e707f693ceea36e827ceafcb3180289f791f2ab789a5035756cc1
+    bytes: 60040
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

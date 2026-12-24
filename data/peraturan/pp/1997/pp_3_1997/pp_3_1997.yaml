@@ -1,0 +1,57 @@
+id: pp_3_1997
+akn: /akn/id/act/pp/1997/3
+type: pp
+number: '3'
+year: 1997
+title: Peraturan Pemerintah Nomor 3 Tahun 1997 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Saham Perusahaan Perseroan (Persero) PT Adhi
+  Karya
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Saham Perusahaan
+  Perseroan (Persero) PT Adhi Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56055/pp-no-3-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45534/PP%20No.%203%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1997_1997-01-21
+  kind: asli
+  source: official
+  date: '1997-01-21'
+  date_basis: tanggal_penetapan
+  text: pp_3_1997_1997-01-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 159a635ccdb5d37174b82205328d93422d6ccb1db1e37c5934d2f567a798aca3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_pengundangan: '1997-01-21'
+tanggal_berlaku: '1997-01-21'
+lembaran_negara: 'LN. 1997 No. 6, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56055
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45534/PP%20No.%203%20Th%201997.pdf
+    bpk_file_id: 45534
+    filename: PP No. 3 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_3_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 159a635ccdb5d37174b82205328d93422d6ccb1db1e37c5934d2f567a798aca3
+    bytes: 30902
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

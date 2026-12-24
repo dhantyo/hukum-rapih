@@ -1,0 +1,57 @@
+id: pp_2_1997
+akn: /akn/id/act/pp/1997/2
+type: pp
+number: '2'
+year: 1997
+title: Peraturan Pemerintah Nomor 2 Tahun 1997 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Angkasa Pura I
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Angkasa Pura I
+short_name: null
+status: berlaku
+tanggal_penetapan: '1997-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56053/pp-no-2-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45532/PP%20No.%202%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1997_1997-01-21
+  kind: asli
+  source: official
+  date: '1997-01-21'
+  date_basis: tanggal_penetapan
+  text: pp_2_1997_1997-01-21.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 34b00fe9d1167d05ccde7bafdc1943cb2d977675e09e8fac7796e650bf0fed9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1997-01-21'
+tanggal_berlaku: '1997-01-21'
+lembaran_negara: 'LN. 1997 No. 5, LL Setkab : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 56053
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45532/PP%20No.%202%20Th%201997.pdf
+    bpk_file_id: 45532
+    filename: PP No. 2 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_2_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 34b00fe9d1167d05ccde7bafdc1943cb2d977675e09e8fac7796e650bf0fed9a
+    bytes: 45749
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

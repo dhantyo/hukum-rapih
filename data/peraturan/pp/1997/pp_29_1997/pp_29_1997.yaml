@@ -1,0 +1,66 @@
+id: pp_29_1997
+akn: /akn/id/act/pp/1997/29
+type: pp
+number: '29'
+year: 1997
+title: Peraturan Pemerintah Nomor 29 Tahun 1997 tentang Pegawai Negeri Sipil Yang
+  Menduduki Jabatan Rangkap
+tentang: Pegawai Negeri Sipil Yang Menduduki Jabatan Rangkap
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-08-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56287/pp-no-29-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45786/PP%20No.%2029%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1997_1997-08-06
+  kind: asli
+  source: official
+  date: '1997-08-06'
+  date_basis: tanggal_penetapan
+  text: pp_29_1997_1997-08-06.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: effdc23346f5e0e125667e4568de9a95d9cb9e9264f006cf0281143de7dc8381
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+lembaran_negara: 'LN. 1997/No.65, TLN No. 3697, LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 56287
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45786/PP%20No.%2029%20Th%201997.pdf
+    bpk_file_id: 45786
+    filename: PP No. 29 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_29_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: effdc23346f5e0e125667e4568de9a95d9cb9e9264f006cf0281143de7dc8381
+    bytes: 33187
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_47_2005
+      citation: PP No. 47 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 29 Tahun 1997 Tentang Pegawai
+        Negeri Sipil Yang Menduduki Jabatan Rangkap
+      url: https://peraturan.bpk.go.id/Details/49665/pp-no-47-tahun-2005
+      note: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: pp_33_1997
+akn: /akn/id/act/pp/1997/33
+type: pp
+number: '33'
+year: 1997
+title: Peraturan Pemerintah Nomor 33 Tahun 1997 tentang Pembagian Hasil Penerimaan
+  Bea Perolehan Hak Atas Tanah Dan Bangunan Antara Pemerintah Pusat Dan Pemerintah
+  Daerah
+tentang: Pembagian Hasil Penerimaan Bea Perolehan Hak Atas Tanah Dan Bangunan Antara
+  Pemerintah Pusat Dan Pemerintah Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1997-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56302/pp-no-33-tahun-1997
+source_pdf_url: https://peraturan.bpk.go.id/Download/45801/PP%20No.%2033%20Th%201997.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1997_1997-10-07
+  kind: asli
+  source: official
+  date: '1997-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_33_1997_1997-10-07.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c0c6ea561f42dfdcc4dec9913f170cae294dd5ab2cc72cde3956ffcc8a583faf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1997-10-07'
+tanggal_berlaku: '1997-10-07'
+lembaran_negara: 'LN. 1997 No. 76, TLN No. 3705, LL Setkab : 3 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 56302
+  files:
+  - url: https://peraturan.bpk.go.id/Download/45801/PP%20No.%2033%20Th%201997.pdf
+    bpk_file_id: 45801
+    filename: PP No. 33 Th 1997.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1997/pp_33_1997.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c0c6ea561f42dfdcc4dec9913f170cae294dd5ab2cc72cde3956ffcc8a583faf
+    bytes: 32039
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_114_2000
+      citation: PP No. 114 Tahun 2000
+      tentang: Pencabutan Peraturan Pemerintah No. 33 Tahun 1997 Tentang Pembagian
+        Hasil Penerimaan Bea Perolehan Hak Atas Tanah Dan Bangunan Antara Pemerintah
+        Pusat Dan Daerah
+      url: https://peraturan.bpk.go.id/Details/53898/pp-no-114-tahun-2000
+      note: null
+uji_materi: null

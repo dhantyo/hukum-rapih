@@ -1,0 +1,62 @@
+id: pp_71_1996
+akn: /akn/id/act/pp/1996/71
+type: pp
+number: '71'
+year: 1996
+title: Peraturan Pemerintah Nomor 71 Tahun 1996 tentang Kebandarudaraan
+tentang: Kebandarudaraan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1996-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/56791/pp-no-71-tahun-1996
+source_pdf_url: https://peraturan.bpk.go.id/Download/46271/PP%20No.%2071%20Th%201996.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_1996_1996-12-04
+  kind: asli
+  source: official
+  date: '1996-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_71_1996_1996-12-04.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a1a896d28491d5aa37a9c528e1e151a0359e34d157773e6edfa24f51526aab1
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 30
+    word_coverage: 0.9996
+tanggal_pengundangan: '1996-12-04'
+tanggal_berlaku: '1996-12-04'
+lembaran_negara: 'LN. 1996, LL Setkab : 36 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 56791
+  files:
+  - url: https://peraturan.bpk.go.id/Download/46271/PP%20No.%2071%20Th%201996.pdf
+    bpk_file_id: 46271
+    filename: PP No. 71 Th 1996.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1996/pp_71_1996.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a1a896d28491d5aa37a9c528e1e151a0359e34d157773e6edfa24f51526aab1
+    bytes: 122257
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_70_2001
+      citation: PP No. 70 Tahun 2001
+      tentang: Kebandarudaraan
+      url: https://peraturan.bpk.go.id/Details/53071/pp-no-70-tahun-2001
+      note: null
+uji_materi: null
