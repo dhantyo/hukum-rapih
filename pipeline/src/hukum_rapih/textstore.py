@@ -39,6 +39,7 @@ import time
 from collections.abc import Iterator
 from pathlib import Path
 from typing import Literal, NamedTuple
+from urllib.parse import unquote
 
 import httpx
 import yaml
@@ -56,6 +57,7 @@ from .yamlio import load_yaml
 JENIS = ("uu", "perppu", "pp", "perpres")   # decision 0032; Perda belong to phase 3
 PAGE_END = "\f"
 FILE_MINUTES = 30
+OPENING_CHARS = 4000   # of a text, in which a law prints its number and its Menimbang
 MIN_WORDS = 20        # a page with fewer words is not judged (a signature page, a cover)
 PAGE_KNOWN = 0.7      # a page below this is listed in ``low_pages``
 POOR = 0.9            # a file below this is poor
@@ -261,6 +263,21 @@ def stored_original(copy_url: str | None) -> StoredPdf | None:
     return StoredPdf(own) if own else None
 
 
+def stored_body(bundle_url: str, number: str, year: int) -> StoredPdf | None:
+    """The law's own text among the files of the zip BPK lists at ``bundle_url``: the one whose
+    text opens with the law's number and goes on to its Menimbang (2026-12-24: Perpres 54/2010,
+    one of 55 files). None when no file or several do."""
+    root = store_dir()
+    if not root or not root.is_dir():
+        return None
+    opens = re.compile(rf"\A(?:(?!^\s*LAMPIRAN).)*?NOMOR\s+{re.escape(number)}\s+TAHUN\s+{year}\b.*?^\s*Menimbang",
+                       re.DOTALL | re.MULTILINE)
+    bodies = [s for s, meta in _current_texts(root)
+              if unquote(s.bpk_url) == unquote(bundle_url) and s.verdict != "failed"
+              and opens.search(meta.with_suffix(".txt").read_text()[:OPENING_CHARS])]
+    return StoredPdf(bodies[0].sha256) if len(bodies) == 1 else None
+
+
 def sha256_of(pdf: Path | StoredPdf) -> str:
     return pdf.sha256 if isinstance(pdf, StoredPdf) else file_sha256(pdf)
 
@@ -407,9 +424,14 @@ def in_languages(pages: dict[int, list[str]], known: set[str]) -> dict[int, tupl
 # ---- reading one file ---------------------------------------------------------------------
 
 def _child(pdf: str, out: str) -> None:
-    """``python -m hukum_rapih.textstore <pdf> <out.json>``: read the PDF, write a ``Read``."""
+    """``python -m hukum_rapih.textstore <pdf> <out.json>``: read the PDF, or the PDF of a Word
+    file, and write a ``Read``."""
     import pymupdf
 
+    from .pdf.word import is_word, to_pdf
+
+    if is_word(Path(pdf)):
+        pdf = str(to_pdf(Path(pdf), Path(out).parent))
     stats: dict = {}
     pages = read_pages(Path(pdf), stats)
     with pymupdf.open(pdf) as doc:

@@ -74,6 +74,7 @@ in the law named where there is one, in `test_line_classes::test_a_line_is_of_it
 | L3 | OCR specks around a Pasal heading dropped, but `Pasal 5,` and `Pasal 5;` stay: a reference broken onto its own line | yes | UU 135/2024, 29/2024, 11/2022 (v10-12) | `REPAIRS` L3 | `test_headings::test_ocr_speck_before_a_pasal_heading` |
 | L4 | A heading's full stop dropped: `Pasal 1.`, `BAB I.`, `BAGIAN II.` | | UU 25/1956, 6/1964 (v5) | `REPAIRS` L4 | `test_headings::test_headings_with_a_full_stop_and_old_numbering` |
 | L5 | `PasalI`, `PASAL 3`, `Pasal12` read as `Pasal N` | | OCR, UU 18/2025 (v7) | `REPAIRS` L5 | **new** `test_headings::test_ocr_glued_or_capital_pasal_heading_is_read_as_pasal_n` |
+| L31 | A heading word the OCR misread, alone on the line with its number: `Pasai 385`, `Pasa! 502`, `Fasal 521`, `Psal 3` | | 2026-12-24: PP 22/2021 (v40): two such headings near each other made Pasal 385 to 534 text of Pasal 384 | `REPAIRS` L31, applied first; `MISREAD_PASAL_RE` | `test_headings::test_a_misread_pasal_heading_does_not_swallow_the_pasal_after_it` |
 | L6 | `BAB` + Roman number | | all | `Kind.BAB` | `test_headings::test_headings_with_a_full_stop_and_old_numbering` |
 | L7 | `Bab Pertama`, `Bab Kedua` … (ordinal in words) | | 1950s (v5) | `Kind.BAB`; `structure.ORDINAL` | **new** `test_headings::test_bab_numbered_in_words` |
 | L8 | `Bagian Kesatu`, `BAGIAN II` | | all; Roman in the 1950s (v5) | `Kind.BAGIAN` | **new** `test_headings::test_bagian_and_paragraf_have_one_title_line_and_need_a_bab` |

@@ -37,7 +37,7 @@ def to_akn_tree(text: str, frbr_uri: str, root: str = "act", expression_date: st
     if expression_date:
         uri.expression_date = f"@{expression_date}"
     xml = etree.fromstring(parse_to_xml_bytes(text, root, uri.expression_uri()))
-    _check_no_leaked_markup(xml, _lampiran_eids(text))
+    _check_no_leaked_markup(xml, _escaped_lines(text))
     shape(xml)
     mark_title(xml)
     if work_date and len(work_date) == 10:
@@ -63,32 +63,27 @@ def _xml_bytes(xml) -> bytes:
     return etree.tostring(xml, encoding="utf-8", pretty_print=True, xml_declaration=True)
 
 
-def _lampiran_eids(text: str) -> tuple[str, ...]:
-    """The eId prefixes ("att_2__") of the text's Lampiran attachments: attachments are
-    numbered in the order of their ``ATTACHMENT`` lines."""
-    import re
-
-    heads = re.findall(r"^ATTACHMENT (.*)$", text, re.MULTILINE)
-    return tuple(f"att_{n}__" for n, head in enumerate(heads, start=1)
-                 if head.lower().startswith("lampiran"))
+def _escaped_lines(text: str) -> frozenset[str]:
+    """The lines ``bluebell.escape`` marked as printed text because they open with a keyword
+    ("\\ARTICLE 1" of a treaty), as they read without the marks."""
+    lines = (line.strip() for line in text.splitlines())
+    return frozenset(line.replace("\\", "") for line in lines if line.startswith("\\"))
 
 
-def _check_no_leaked_markup(xml, lampiran: tuple[str, ...] = ()) -> None:
+def _check_no_leaked_markup(xml, printed: frozenset[str]) -> None:
     import re
 
     from .bluebell import KEYWORDS
 
     # markup shows as a keyword then a space or the end ("ART 1 -", "POINT (a)", "BODY"); a
-    # keyword-like word in the law's own text is not ("TR: Tegangan Rendah", UU 59/2024).
-    # "PARA" before a word in capitals is the Indonesian plural, while markup's PARA comes
-    # before its number ("PARA (1)", "PARA Ayat (1)") (2026-11-28: UU 2/2023, "PARA PEJABAT
-    # BERWENANG"). A Lampiran keeps its printed lines (rule S23), so a treaty's own "ARTICLE 9"
-    # or "PART I" there is text (2026-11-28: UU 15/2009 kept its old text over it)
+    # keyword-like word in the law's own text is not ("TR: Tegangan Rendah", UU 59/2024), nor is
+    # a line the writer escaped: a treaty's "ARTICLE 9" (2026-11-28: UU 15/2009; 2026-12-24:
+    # Perpres 4/2004, after the closing), "PARA PEJABAT BERWENANG" (2026-11-28: UU 2/2023)
     keywords = "|".join(sorted(KEYWORDS, key=len, reverse=True))
-    leaked = re.compile(rf"^(?!PARA [A-Z]{{2,}}\b)(?:{keywords})(?:\s|$)")
+    leaked = re.compile(rf"^(?:{keywords})(?:\s|$)")
     for p in xml.iter("{*}p"):
         text = "".join(p.itertext()).strip()
-        if leaked.match(text) and not (p.get("eId") or "").startswith(lampiran):
+        if leaked.match(text) and text.replace("\\", "") not in printed:
             raise LeakedMarkupError(f"{p.get('eId')}: markup in text: {text[:80]!r}")
 
 

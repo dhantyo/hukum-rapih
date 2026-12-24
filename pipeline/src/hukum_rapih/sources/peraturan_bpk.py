@@ -282,9 +282,21 @@ def date_printed(rec: dict, folder: Path) -> list[str]:
 
 
 def files_done(rec: dict) -> bool:
-    """Every BPK file of the record is downloaded and its hash recorded."""
-    files = (rec.get("bpk") or {}).get("files") or []
+    """Every BPK file the text is read from (``files_to_read``) is downloaded and its hash
+    recorded; an attachment that could not be fetched keeps no law waiting."""
+    files = files_to_read(rec.get("bpk") or {})
     return bool(files) and all(f.get("sha256") for f in files)
+
+
+def of_an_attachment(version: dict, bpk: dict) -> bool:
+    """The text was read from a BPK file of the law that is not (now) one of ``files_to_read``:
+    a Lampiran or a translation taken for the law (2026-12-24: Perpres 173/2014). Laws whose
+    files the routine ordered are left to the order."""
+    if current_order(bpk):
+        return False
+    read = {f.get("sha256") for f in files_to_read(bpk)}
+    unread = {f.get("sha256") for f in bpk.get("files") or []} - read - {None}
+    return version.get("pdf_sha256") in unread
 
 
 def text_current(rec: dict) -> bool:
@@ -308,6 +320,8 @@ def text_current(rec: dict) -> bool:
     # the earlier peraturan.go.id import has no `typed_pdf` and goes to BPK's PDF as before.
     typed_by_us = bool(rec.get("typed_pdf"))
     texts = [v for v in rec.get("versions") or [] if v.get("text")]
+    if any(of_an_attachment(v, rec.get("bpk") or {}) for v in texts):
+        return False
     return bool(texts) and all(
         (typed_by_us and v.get("pdf_source") == GO_ID and not v.get("ocr"))
         or ((v.get("parser_version") or 0) >= (OCR_REDO_BELOW if v.get("ocr") else PARSER_REDO_BELOW)
@@ -340,15 +354,24 @@ def current_order(bpk: dict) -> dict | None:
     return order if order and not order_problems(order, bpk.get("files") or []) else None
 
 
+# A file named by the law's citation alone ("Salinan PP Nomor 22 Tahun 2021.pdf", "PERPRES 07
+# 2013.pdf"): the law itself, not a Lampiran, a translation or a treaty text.
+OWN_FILE = re.compile(r"(?:salinan\s+)?(?:uu|perp?pu|pp|perpres)[\s._-]*(?:no(?:mor)?)?[\s._-]*\d+[\s._-]*"
+                      r"(?:th|tahun)?[\s._-]*\d{4}\W*\.(?:pdf|docx?)", re.IGNORECASE)
+BUNDLE = (".zip", ".rar", ".7z")
+
+
 def files_to_read(bpk: dict) -> list[dict]:
     """The BPK files of a law that are joined into its text, in reading order (decision 0023):
-    those of ``current_order``, the skipped ones left out; without one, the first file not
-    named a Penjelasan, then the Penjelasan files."""
+    those of ``current_order``, the skipped ones left out; without one, the first file named by
+    the law's citation alone (``OWN_FILE``; 2026-12-24: BPK lists the Lampiran of Perpres 30/2014
+    first), else the first not named a Penjelasan, then the Penjelasan files."""
     files = bpk.get("files") or []
     if order := current_order(bpk):
         by_id = {f["bpk_file_id"]: f for f in files}
         return [by_id[i] for i in order["order"]]
-    main = [f for f in files if not is_penjelasan(f)][:1] or files[:1]
+    own = [f for f in files if OWN_FILE.fullmatch(f.get("filename") or "")]
+    main = (own or [f for f in files if not is_penjelasan(f)] or files)[:1]
     return main + [f for f in files if is_penjelasan(f) and f is not main[0]]
 
 
@@ -379,6 +402,9 @@ def retext(pdf: Path | StoredPdf, rec: dict, folder: Path, extra: list[Path | St
 
     if text_current(rec):
         return "text current"
+    for v in [v for v in rec.get("versions") or [] if of_an_attachment(v, rec.get("bpk") or {})]:
+        rec["versions"].remove(v)                          # not the law's text: nothing to keep
+        (folder / v["text"]).unlink(missing_ok=True)
     note = convert_pdf(pdf, rec, folder, source=SOURCE, extra=extra)
     if not any(v.get("text") for v in rec.get("versions") or []):
         rec["parser_version_tried"] = PARSER_VERSION
@@ -404,6 +430,10 @@ def archive_urls(data_dir: Path) -> dict[str, str]:
 MIRROR = "https://huggingface.co/datasets/Azzindani/ID_REG/resolve/main/"
 
 
+class NotDownloadable(RuntimeError):
+    """Neither the archive, BPK nor the mirror gave the file as a PDF."""
+
+
 def download(session, f: dict, data_dir: Path) -> tuple[bytes, str | None]:
     """A BPK file's bytes: its archive.org copy when the dharmasastra archive lists one with the
     right sha256 (decision 0029), else from BPK, or when that fails, the file of the same name in
@@ -426,7 +456,7 @@ def download(session, f: dict, data_dir: Path) -> tuple[bytes, str | None]:
         problem = f"{type(e).__name__}: {str(e)[:120]}"
     got = from_mirror(f["filename"], data_dir)
     if got is None:
-        raise RuntimeError(f"{f['url']}: {problem}; not in the mirror either")
+        raise NotDownloadable(f"{f['url']}: {problem}; not in the mirror either")
     content, where = got
     return content, f"BPK download failed ({problem}); bytes from Hugging Face mirror {where}"
 
@@ -515,9 +545,16 @@ def import_one(session, item: Listing, jenis: str, data_dir: Path, known: dict[i
     version = texts[0]["id"] if texts else f"{work}_{rec.get('tanggal_penetapan') or rec['year']}"
     with tempfile.TemporaryDirectory() as tmp:
         pdfs: dict[int, Path] = {}                  # bpk_file_id -> the downloaded copy
+        wanted = files_to_read(rec["bpk"])
         for n, f in enumerate(rec["bpk"]["files"], start=1):
             pdf = Path(tmp) / f"{n}.pdf"
-            content, mirror_note = download(session, f, data_dir)
+            try:
+                content, mirror_note = download(session, f, data_dir)
+            except NotDownloadable as e:            # a .rar beside the law's PDF (Perpres 32/2011)
+                if f in wanted:
+                    raise
+                notes.append(f"attachment left out: {f['filename']}: {e}")
+                continue
             pdf.write_bytes(content)
             entry = entry_for_file(pdf, f["url"], None, None, f["filename"])
             archive_url = by_sha.get(entry.sha256)   # a copy archived before 2026-11-24
@@ -533,13 +570,13 @@ def import_one(session, item: Listing, jenis: str, data_dir: Path, known: dict[i
                 fh.write(json.dumps(entry.to_dict(), ensure_ascii=False) + "\n")
             f.update(sha256=entry.sha256, bytes=entry.bytes, archive_url=archive_url)
             pdfs[f["bpk_file_id"]] = pdf
-        read = [pdfs[f["bpk_file_id"]] for f in files_to_read(rec["bpk"])]
+        read = [pdfs[f["bpk_file_id"]] for f in wanted]
         note = "PDFs only (no text step)" if no_text else retext(read[0], rec, path.parent, read[1:])
         notes += check_dates(rec, path.parent)
         if jenis in ONE_OFF:
             notes += date_printed(rec, path.parent)
     save_record(path, rec)
-    return (f"ok   {work}: {len(rec['bpk']['files'])} PDF recorded; {note}"
+    return (f"ok   {work}: {len(pdfs)} PDF recorded; {note}"
             + "".join(f"; {n}" for n in notes))
 
 
@@ -669,7 +706,7 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
         wanted = files_to_read(rec.get("bpk") or {})
         if not wanted or not files_done(rec) or text_current(rec):
             continue
-        stored = [_stored(f) for f in wanted]
+        stored = [_stored(f, rec) for f in wanted]
         if all(stored):
             note = "from the text store, " + retext(stored[0], rec, path.parent, stored[1:])
         elif all(f.get("archive_url") for f in wanted):
@@ -687,11 +724,14 @@ def reparse(data_dir: Path, only: set[str] | None = None) -> Iterator[str]:
         yield f"ok   {rec['id']}: reparsed, {note}"
 
 
-def _stored(f: dict) -> StoredPdf | None:
-    """The BPK file ``f`` of a record as the text store holds it, by whichever bytes it read."""
-    from ..textstore import stored_original, stored_pdf
+def _stored(f: dict, rec: dict) -> StoredPdf | None:
+    """The BPK file ``f`` of ``rec`` as the text store holds it, by whichever bytes it read. The
+    archive unpacks a zip, and the record holds the hash of any one of its files."""
+    from ..textstore import stored_body, stored_original, stored_pdf
     from .dharmasastra import copied_from
 
+    if f["filename"].lower().endswith(BUNDLE):
+        return stored_body(f["url"], rec["number"], rec["year"])
     return (stored_pdf(f.get("sha256")) or stored_pdf(f.get("archived_sha256"))
             or stored_original(copied_from(f)))
 
