@@ -1,0 +1,75 @@
+id: perpres_82_2016
+akn: /akn/id/act/perpres/2016/82
+type: perpres
+number: '82'
+year: 2016
+title: Peraturan Presiden Nomor 82 Tahun 2016 tentang Strategi Nasional Keuangan Inklusif
+tentang: Strategi Nasional Keuangan Inklusif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40986/perpres-no-82-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/247208/Perpres%20Nomor%2082%20Tahun%202016-.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2016_2016-09-01
+  kind: asli
+  source: official
+  date: '2016-09-01'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2016_2016-09-01.txt
+  pasal_count: 9
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79edff83b9d4b7d9cca3f5b71bc9ec45a711754d514193c7bd4e64c32f296cdf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+    ocr_unknown_rate: 0.0162
+tanggal_pengundangan: '2016-09-07'
+tanggal_berlaku: '2016-09-07'
+lembaran_negara: LN No. 185/2016
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PENGELOLAAN KEUANGAN NEGARA / DAERAH - PERLINDUNGAN KONSUMEN
+  - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 40986
+  files:
+  - url: https://peraturan.bpk.go.id/Download/247208/Perpres%20Nomor%2082%20Tahun%202016-.pdf
+    bpk_file_id: 247208
+    filename: Perpres Nomor 82 Tahun 2016-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_82_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79edff83b9d4b7d9cca3f5b71bc9ec45a711754d514193c7bd4e64c32f296cdf
+    bytes: 2894561
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/247212/Perpres%20Nomor%2082%20Tahun%202016%20-%20Lampiran-.pdf
+    bpk_file_id: 247212
+    filename: Perpres Nomor 82 Tahun 2016 - Lampiran-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_82_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80f93a8aeccb86e4782442a7cd8f05801670b1c1d6d9b5c9a41b9459a9b36e7f
+    bytes: 14911116
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_114_2020
+      citation: PERPRES No. 114 Tahun 2020
+      tentang: Strategi Nasional Keuangan Inklusif
+      url: https://peraturan.bpk.go.id/Details/154566/perpres-no-114-tahun-2020
+      note: null
+uji_materi: null

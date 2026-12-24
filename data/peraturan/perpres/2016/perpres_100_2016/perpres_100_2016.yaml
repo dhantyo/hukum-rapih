@@ -1,0 +1,63 @@
+id: perpres_100_2016
+akn: /akn/id/act/perpres/2016/100
+type: perpres
+number: '100'
+year: 2016
+title: Peraturan Presiden Nomor 100 Tahun 2016 tentang Penanganan Pengujian Undang-Undang
+  Di Mahkamah Konstitusi Dan Peraturan Perundang-Undangan Di Bawah Undang-Undang Di
+  Mahkamah Agung Oleh Pemerintah
+tentang: Penanganan Pengujian Undang-Undang Di Mahkamah Konstitusi Dan Peraturan Perundang-Undangan
+  Di Bawah Undang-Undang Di Mahkamah Agung Oleh Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41004/perpres-no-100-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33116/Perpres%20Nomor%20100%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_100_2016_2016-11-30
+  kind: asli
+  source: official
+  date: '2016-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_100_2016_2016-11-30.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: adf59962a6ef5166f75af429fcca1e564647803f307abb36ce47c9e068014d49
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0015
+tanggal_pengundangan: '2016-11-30'
+tanggal_berlaku: '2016-11-30'
+lembaran_negara: LN No.256/2016
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT
+  NEGARA / PENUGASAN BUMN
+bpk:
+  id: 41004
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33116/Perpres%20Nomor%20100%20Tahun%202016.pdf
+    bpk_file_id: 33116
+    filename: Perpres Nomor 100 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_100_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: adf59962a6ef5166f75af429fcca1e564647803f307abb36ce47c9e068014d49
+    bytes: 811264
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

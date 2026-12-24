@@ -1,0 +1,61 @@
+id: perpres_119_2016
+akn: /akn/id/act/perpres/2016/119
+type: perpres
+number: '119'
+year: 2016
+title: Peraturan Presiden Nomor 119 Tahun 2016 tentang Tunjangan Jabatan Fungsional
+  Pranata Laboratorium Kemetrologian
+tentang: Tunjangan Jabatan Fungsional Pranata Laboratorium Kemetrologian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41023/perpres-no-119-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33135/Perpres%20Nomor%20119%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_119_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_119_2016_2016-12-30.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 618952125160ab18fe89b70d8090d25341629c42952bbf6742e68a14974d684a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+    ocr_unknown_rate: 0.0333
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: LN No. 345/2016
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41023
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33135/Perpres%20Nomor%20119%20Tahun%202016.pdf
+    bpk_file_id: 33135
+    filename: Perpres Nomor 119 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_119_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 618952125160ab18fe89b70d8090d25341629c42952bbf6742e68a14974d684a
+    bytes: 371600
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

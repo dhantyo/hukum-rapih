@@ -1,0 +1,68 @@
+id: perpres_105_2016
+akn: /akn/id/act/perpres/2016/105
+type: perpres
+number: '105'
+year: 2016
+title: Peraturan Presiden Nomor 105 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 68 Tahun 2015 Tentang Kementerian Energi Dan Sumber Daya Mineral
+tentang: Perubahan Atas Peraturan Presiden Nomor 68 Tahun 2015 Tentang Kementerian
+  Energi Dan Sumber Daya Mineral
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41009/perpres-no-105-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261873/Perpres%20Nomor%20105%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_105_2016_2016-12-16
+  kind: asli
+  source: official
+  date: '2016-12-16'
+  date_basis: tanggal_penetapan
+  text: perpres_105_2016_2016-12-16.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 076628e57be548c4d4a105dc316c45833aea9a4f20f11a9e053c265399bb3e5e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-12-16'
+tanggal_berlaku: '2016-12-16'
+lembaran_negara: LN No. 289/2016
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41009
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261873/Perpres%20Nomor%20105%20Tahun%202016.pdf
+    bpk_file_id: 261873
+    filename: Perpres Nomor 105 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_105_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 076628e57be548c4d4a105dc316c45833aea9a4f20f11a9e053c265399bb3e5e
+    bytes: 20788
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_97_2021
+      citation: PERPRES No. 97 Tahun 2021
+      tentang: Kementerian Energi dan Sumber Daya Mineral
+      url: https://peraturan.bpk.go.id/Details/187119/perpres-no-97-tahun-2021
+      note: null
+    Mengubah:
+    - id: perpres_68_2015
+      citation: PERPRES No. 68 Tahun 2015
+      tentang: Kementerian Energi dan Sumber Daya Mineral
+      url: https://peraturan.bpk.go.id/Details/41807/perpres-no-68-tahun-2015
+      note: null
+uji_materi: null

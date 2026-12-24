@@ -1,0 +1,66 @@
+id: perpres_98_2016
+akn: /akn/id/act/perpres/2016/98
+type: perpres
+number: '98'
+year: 2016
+title: Peraturan Presiden Nomor 98 Tahun 2016 tentang Lembaga Ketahanan Nasional Republik
+  Indonesia
+tentang: Lembaga Ketahanan Nasional Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41002/perpres-no-98-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33149/Perpres%20Nomor%2098%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_98_2016_2016-11-30
+  kind: asli
+  source: official
+  date: '2016-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_98_2016_2016-11-30.txt
+  pasal_count: 59
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ead6bfa22c6673b1ea14054971acfa2a8d013155004cc059cc68c16b0685f042
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 114
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0277
+tanggal_pengundangan: '2016-11-30'
+tanggal_berlaku: '2016-11-30'
+lembaran_negara: LN No. 254/2016
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 41002
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33149/Perpres%20Nomor%2098%20Tahun%202016.pdf
+    bpk_file_id: 33149
+    filename: Perpres Nomor 98 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_98_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ead6bfa22c6673b1ea14054971acfa2a8d013155004cc059cc68c16b0685f042
+    bytes: 2268325
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_67_2006
+      citation: PERPRES No. 67 Tahun 2006
+      tentang: Lembaga Ketahanan Nasional Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42003/perpres-no-67-tahun-2006
+      note: null
+uji_materi: null

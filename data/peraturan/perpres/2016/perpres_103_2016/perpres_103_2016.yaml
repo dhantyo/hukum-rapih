@@ -1,0 +1,75 @@
+id: perpres_103_2016
+akn: /akn/id/act/perpres/2016/103
+type: perpres
+number: '103'
+year: 2016
+title: Peraturan Presiden Nomor 103 Tahun 2016 tentang Perubahan atas Peraturan Presiden
+  Nomor 48 Tahun 2012 Tentang Organisasi dan Tata Kerja Pusat Pelaporan dan Analisis
+  Transaksi Keuangan
+tentang: Perubahan atas Peraturan Presiden Nomor 48 Tahun 2012 Tentang Organisasi
+  dan Tata Kerja Pusat Pelaporan dan Analisis Transaksi Keuangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41007/perpres-no-103-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33119/Perpres%20Nomor%20103%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_103_2016_2016-12-07
+  kind: asli
+  source: official
+  date: '2016-12-07'
+  date_basis: tanggal_penetapan
+  text: perpres_103_2016_2016-12-07.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e445233b866c4d6a8691481d8144e4c573a1302828e7a7995283cb6dece7fd03
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+    ocr_unknown_rate: 0.0055
+tanggal_pengundangan: '2016-12-09'
+tanggal_berlaku: '2016-12-09'
+lembaran_negara: LN No. 284/2016
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 41007
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33119/Perpres%20Nomor%20103%20Tahun%202016.pdf
+    bpk_file_id: 33119
+    filename: Perpres Nomor 103 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_103_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e445233b866c4d6a8691481d8144e4c573a1302828e7a7995283cb6dece7fd03
+    bytes: 407587
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_10_2022
+      citation: PERPRES No. 10 Tahun 2022
+      tentang: Organisasi dan Tata Kerja Pusat Pelaporan dan Analisis Transaksi Keuangan
+      url: https://peraturan.bpk.go.id/Details/196455/perpres-no-10-tahun-2022
+      note: null
+    Mengubah:
+    - id: perpres_48_2012
+      citation: PERPRES No. 48 Tahun 2012
+      tentang: Organisasi dan Tata Kerja Pusat Pelaporan dan Analisis Transaksi Keuangan
+      url: https://peraturan.bpk.go.id/Details/41292/perpres-no-48-tahun-2012
+      note: null
+uji_materi: null

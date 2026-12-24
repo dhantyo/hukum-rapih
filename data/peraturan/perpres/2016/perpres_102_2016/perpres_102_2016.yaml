@@ -1,0 +1,70 @@
+id: perpres_102_2016
+akn: /akn/id/act/perpres/2016/102
+type: perpres
+number: '102'
+year: 2016
+title: Peraturan Presiden Nomor 102 Tahun 2016 tentang Pendanaan Pengadaan Tanah Bagi
+  Pembangunan Untuk Kepentingan Umum Dalam Rangka Pelaksanaan Proyek Strategis Nasional
+tentang: Pendanaan Pengadaan Tanah Bagi Pembangunan Untuk Kepentingan Umum Dalam Rangka
+  Pelaksanaan Proyek Strategis Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41006/perpres-no-102-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33118/Perpres%20Nomor%20102%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_102_2016_2016-12-02
+  kind: asli
+  source: official
+  date: '2016-12-02'
+  date_basis: tanggal_penetapan
+  text: perpres_102_2016_2016-12-02.txt
+  pasal_count: 27
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 84c2ef67d2d816d18cc824ea466b1503a5a20368d713495659f852e00f4257a6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2016-12-06'
+tanggal_berlaku: '2016-12-06'
+lembaran_negara: LN No. 267/2016
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN
+  INFRASTRUKTUR - PENGADAAN BARANG / JASA - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA
+  KERJA
+bpk:
+  id: 41006
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33118/Perpres%20Nomor%20102%20Tahun%202016.pdf
+    bpk_file_id: 33118
+    filename: Perpres Nomor 102 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_102_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 84c2ef67d2d816d18cc824ea466b1503a5a20368d713495659f852e00f4257a6
+    bytes: 1680310
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_66_2020
+      citation: PERPRES No. 66 Tahun 2020
+      tentang: Pendanaan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum dalam
+        Rangka Pelaksanaan Proyek Strategis Nasional
+      url: https://peraturan.bpk.go.id/Details/137563/perpres-no-66-tahun-2020
+      note: null
+uji_materi: null

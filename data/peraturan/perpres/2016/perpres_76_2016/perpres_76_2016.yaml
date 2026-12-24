@@ -1,0 +1,65 @@
+id: perpres_76_2016
+akn: /akn/id/act/perpres/2016/76
+type: perpres
+number: '76'
+year: 2016
+title: Peraturan Presiden Nomor 76 Tahun 2016 tentang Tata Cara Pemilihan Pengusulan
+  Dan Penetapan Anggota Badan Pelaksana Dan Anggota Dewan Pengawas Serta Calon Anggota
+  Pengganti Antarwaktu Anggota Badan Pelaksana Dan Anggota Dewan Pengawas Badan Pengelola
+  Keuangan Haji
+tentang: Tata Cara Pemilihan Pengusulan Dan Penetapan Anggota Badan Pelaksana Dan
+  Anggota Dewan Pengawas Serta Calon Anggota Pengganti Antarwaktu Anggota Badan Pelaksana
+  Dan Anggota Dewan Pengawas Badan Pengelola Keuangan Haji
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40980/perpres-no-76-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33174/Perpres%20Nomor%2076%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2016_2016-08-01
+  kind: asli
+  source: official
+  date: '2016-08-01'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2016_2016-08-01.txt
+  pasal_count: 41
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b9dd49c20dccc5429d89446afea766782523261ce7eeb22cbde3d15b32c94b14
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0019
+tanggal_pengundangan: '2016-08-03'
+tanggal_berlaku: '2016-08-03'
+lembaran_negara: 'LN 2016/ No. 164, LL Setneg : 23 Hlm'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - DASAR PEMBENTUKAN KEMENTERIAN
+  / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 40980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33174/Perpres%20Nomor%2076%20Tahun%202016.pdf
+    bpk_file_id: 33174
+    filename: Perpres Nomor 76 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_76_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b9dd49c20dccc5429d89446afea766782523261ce7eeb22cbde3d15b32c94b14
+    bytes: 1374797
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

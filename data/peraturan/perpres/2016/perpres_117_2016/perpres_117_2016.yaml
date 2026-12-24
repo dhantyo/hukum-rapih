@@ -1,0 +1,78 @@
+id: perpres_117_2016
+akn: /akn/id/act/perpres/2016/117
+type: perpres
+number: '117'
+year: 2016
+title: Peraturan Presiden Nomor 117 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 6 Tahun 2012 Tentang Komite Koordinasi Nasional Pencegahan Dan Pemberantasan
+  Tindak Pidana Pencucian Uang
+tentang: Perubahan Atas Peraturan Presiden Nomor 6 Tahun 2012 Tentang Komite Koordinasi
+  Nasional Pencegahan Dan Pemberantasan Tindak Pidana Pencucian Uang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41021/perpres-no-117-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33133/Perpres%20Nomor%20117%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_117_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_117_2016_2016-12-30.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 68274ff1568b230b215c034b25e0e18c5759570536fd6cbfe74b676828acae02
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+    ocr_unknown_rate: 0.0042
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: LN No. 343/2016
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41021
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33133/Perpres%20Nomor%20117%20Tahun%202016.pdf
+    bpk_file_id: 33133
+    filename: Perpres Nomor 117 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_117_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 68274ff1568b230b215c034b25e0e18c5759570536fd6cbfe74b676828acae02
+    bytes: 462835
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_88_2025
+      citation: Perpres No. 88 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 6 Tahun 2012 tentang
+        Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana Pencucian
+        Uang
+      url: https://peraturan.bpk.go.id/Details/327888/perpres-no-88-tahun-2025
+      note: null
+    Mengubah:
+    - id: perpres_6_2012
+      citation: PERPRES No. 6 Tahun 2012
+      tentang: Komite Koordinasi Nasional Pencegahan dan Pemberantasan Tindak Pidana
+        Pencucian Uang
+      url: https://peraturan.bpk.go.id/Details/41249/perpres-no-6-tahun-2012
+      note: null
+uji_materi: null

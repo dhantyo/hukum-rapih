@@ -1,0 +1,61 @@
+id: perpres_91_2016
+akn: /akn/id/act/perpres/2016/91
+type: perpres
+number: '91'
+year: 2016
+title: Peraturan Presiden Nomor 91 Tahun 2016 tentang Komite Nasional Keuangan Syariah
+tentang: Komite Nasional Keuangan Syariah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-11-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40995/perpres-no-91-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261843/Perpres%20Nomor%2091%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_91_2016_2016-11-03
+  kind: asli
+  source: official
+  date: '2016-11-03'
+  date_basis: tanggal_penetapan
+  text: perpres_91_2016_2016-11-03.txt
+  pasal_count: 27
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4447f981aaa2071a671d742c4bab8d1d8bc4ce41d98303c70b55ea9a8ed73ffc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-11-08'
+tanggal_berlaku: '2016-11-08'
+lembaran_negara: LN No. 235/2016
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 40995
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261843/Perpres%20Nomor%2091%20Tahun%202016.pdf
+    bpk_file_id: 261843
+    filename: Perpres Nomor 91 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_91_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4447f981aaa2071a671d742c4bab8d1d8bc4ce41d98303c70b55ea9a8ed73ffc
+    bytes: 186921
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_28_2020
+      citation: PERPRES No. 28 Tahun 2020
+      tentang: Komite Nasional Ekonomi dan Keuangan Syariah
+      url: https://peraturan.bpk.go.id/Details/132021/perpres-no-28-tahun-2020
+      note: null
+uji_materi: null

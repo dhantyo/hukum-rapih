@@ -1,0 +1,66 @@
+id: perpres_83_2016
+akn: /akn/id/act/perpres/2016/83
+type: perpres
+number: '83'
+year: 2016
+title: Peraturan Presiden Nomor 83 Tahun 2016 tentang Badan Nasional Pencarian Dan
+  Pertolongan
+tentang: Badan Nasional Pencarian Dan Pertolongan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40987/perpres-no-83-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33165/Perpres%20Nomor%2083%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2016_2016-09-06
+  kind: asli
+  source: official
+  date: '2016-09-06'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2016_2016-09-06.txt
+  pasal_count: 50
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d707dc4c2024dba6352138920cccf432beca6ce287508150646ea8057a90009d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2016-09-07'
+tanggal_berlaku: '2016-09-07'
+lembaran_negara: LN No. 186/2016
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 40987
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33165/Perpres%20Nomor%2083%20Tahun%202016.pdf
+    bpk_file_id: 33165
+    filename: Perpres Nomor 83 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_83_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d707dc4c2024dba6352138920cccf432beca6ce287508150646ea8057a90009d
+    bytes: 700592
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_99_2007
+      citation: PERPRES No. 99 Tahun 2007
+      tentang: Badan SAR Nasional
+      url: https://peraturan.bpk.go.id/Details/42149/perpres-no-99-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: perpres_78_2016
+akn: /akn/id/act/perpres/2016/78
+type: perpres
+number: '78'
+year: 2016
+title: Peraturan Presiden Nomor 78 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Sekretariat Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Sekretariat Jenderal Majelis Permusyawaratan
+  Rakyat Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2017-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40982/perpres-no-78-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33171/Perpres%20Nomor%2078%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_78_2016_2017-10-18
+  kind: asli
+  source: official
+  date: '2017-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_78_2016_2017-10-18.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1d208c598f2b3eca0bf8d918181c3b15cf4a628a6e352a529c72f7891e6ffc74
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2016-08-22'
+tanggal_berlaku: '2016-08-22'
+lembaran_negara: 'LN. 2016 No. 175, LL Setneg : 8 Hlm'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40982
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33171/Perpres%20Nomor%2078%20Tahun%202016.pdf
+    bpk_file_id: 33171
+    filename: Perpres Nomor 78 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_78_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1d208c598f2b3eca0bf8d918181c3b15cf4a628a6e352a529c72f7891e6ffc74
+    bytes: 441743
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_14_2020
+      citation: PERPRES No. 14 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Majelis
+        Permusyawaratan Rakyat
+      url: https://peraturan.bpk.go.id/Details/131382/perpres-no-14-tahun-2020
+      note: null
+uji_materi: null

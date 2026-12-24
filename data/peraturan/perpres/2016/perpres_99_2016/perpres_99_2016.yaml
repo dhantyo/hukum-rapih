@@ -1,0 +1,77 @@
+id: perpres_99_2016
+akn: /akn/id/act/perpres/2016/99
+type: perpres
+number: '99'
+year: 2016
+title: Peraturan Presiden Nomor 99 Tahun 2016 tentang Perubahan Atas Peraturan Presiden
+  Nomor 27 Tahun 2010 Tentang Hak Keuangan Dan Fasilitas Bagi Ketua Harian Dan Anggota
+  Dewan Energi Nasional
+tentang: Perubahan Atas Peraturan Presiden Nomor 27 Tahun 2010 Tentang Hak Keuangan
+  Dan Fasilitas Bagi Ketua Harian Dan Anggota Dewan Energi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41003/perpres-no-99-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33148/Perpres%20Nomor%2099%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2016_2016-11-30
+  kind: asli
+  source: official
+  date: '2016-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2016_2016-11-30.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a681415bc519d11f14912a9818936f012c1f42ed25ff71acc1ae61d82c0eb5b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.993
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2016-11-30'
+tanggal_berlaku: '2016-11-30'
+lembaran_negara: LN No. 255/2016
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41003
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33148/Perpres%20Nomor%2099%20Tahun%202016.pdf
+    bpk_file_id: 33148
+    filename: Perpres Nomor 99 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_99_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a681415bc519d11f14912a9818936f012c1f42ed25ff71acc1ae61d82c0eb5b
+    bytes: 263607
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_77_2023
+      citation: PERPRES No. 77 Tahun 2023
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 27 Tahun 2010 tentang
+        Hak Keuangan dan Fasilitas Bagi Ketua Harian dan Anggota Dewan Energi Nasional
+      url: https://peraturan.bpk.go.id/Details/272898/perpres-no-77-tahun-2023
+      note: null
+    Mengubah:
+    - id: perpres_27_2010
+      citation: PERPRES No. 27 Tahun 2010
+      tentang: Hak Keuangan dan Fasilitas bagi Ketua Harian dan Anggota Dewan Energi
+        Nasional
+      url: https://peraturan.bpk.go.id/Details/41046/perpres-no-27-tahun-2010
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: perpres_87_2016
+akn: /akn/id/act/perpres/2016/87
+type: perpres
+number: '87'
+year: 2016
+title: Peraturan Presiden Nomor 87 Tahun 2016 tentang Satuan Tugas Sapu Bersih Pungutan
+  Liar
+tentang: Satuan Tugas Sapu Bersih Pungutan Liar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-10-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40991/perpres-no-87-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/261840/Perpres%20Nomor%2087%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2016_2016-10-20
+  kind: asli
+  source: official
+  date: '2016-10-20'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2016_2016-10-20.txt
+  pasal_count: 14
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ecb53b310181dd8a5e617e2defd8f38356dc1dd40eb7d15b3f3cccf1c8d9611
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-10-21'
+tanggal_berlaku: '2016-10-21'
+lembaran_negara: LN No. 202/2016
+subjek: TINDAK PIDANA KORUPSI, PENCEGAHAN KORUPSI - DASAR PEMBENTUKAN KEMENTERIAN
+  / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 40991
+  files:
+  - url: https://peraturan.bpk.go.id/Download/261840/Perpres%20Nomor%2087%20Tahun%202016.pdf
+    bpk_file_id: 261840
+    filename: Perpres Nomor 87 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_87_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ecb53b310181dd8a5e617e2defd8f38356dc1dd40eb7d15b3f3cccf1c8d9611
+    bytes: 30097
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_49_2025
+      citation: Perpres No. 49 Tahun 2025
+      tentang: Pencabutan Peraturan Presiden Nomor 87 Tahun 2016 tentang Satuan Tugas
+        Sapu Bersih Pungutan Liar
+      url: https://peraturan.bpk.go.id/Details/320204/perpres-no-49-tahun-2025
+      note: null
+uji_materi: null

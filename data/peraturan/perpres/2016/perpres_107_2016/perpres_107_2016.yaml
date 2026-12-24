@@ -1,0 +1,82 @@
+id: perpres_107_2016
+akn: /akn/id/act/perpres/2016/107
+type: perpres
+number: '107'
+year: 2016
+title: Peraturan Presiden Nomor 107 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Kementerian Komunikasi Dan Informatika
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Kementerian Komunikasi Dan Informatika
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41011/perpres-no-107-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33123/Perpres%20Nomor%20107%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2016_2016-12-16
+  kind: asli
+  source: official
+  date: '2016-12-16'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2016_2016-12-16.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2b675ba347be555c0c74d66ce1ca57d814cf374be98b1b1f6297845bd466071b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+    ocr_unknown_rate: 0.0051
+tanggal_pengundangan: '2016-12-16'
+tanggal_berlaku: '2016-12-16'
+lembaran_negara: LN No. 291/2016
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41011
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33123/Perpres%20Nomor%20107%20Tahun%202016.pdf
+    bpk_file_id: 33123
+    filename: Perpres Nomor 107 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_107_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2b675ba347be555c0c74d66ce1ca57d814cf374be98b1b1f6297845bd466071b
+    bytes: 621225
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_3_2020
+      citation: PERPRES No. 3 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Komunikasi dan
+        Informatika
+      url: https://peraturan.bpk.go.id/Details/131352/perpres-no-3-tahun-2020
+      note: null
+    Diubah dengan:
+    - id: perpres_90_2018
+      citation: PERPRES No. 90 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 107 Tahun 2016 tentang Tunjangan
+        Kinerja Pegawai di Lingkungan Kementerian Komunikasi dan Informatika
+      url: https://peraturan.bpk.go.id/Details/94731/perpres-no-90-tahun-2018
+      note: null
+    Mencabut:
+    - id: perpres_82_2013
+      citation: PERPRES No. 82 Tahun 2013
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Komunikasi dan
+        Informatika
+      url: https://peraturan.bpk.go.id/Details/41452/perpres-no-82-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: perpres_74_2016
+akn: /akn/id/act/perpres/2016/74
+type: perpres
+number: '74'
+year: 2016
+title: Peraturan Presiden Nomor 74 Tahun 2016 tentang Institut Agama Islam Negeri
+  Kerinci
+tentang: Institut Agama Islam Negeri Kerinci
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40978/perpres-no-74-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33176/Perpres%20Nomor%2074%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2016_2016-08-01
+  kind: asli
+  source: official
+  date: '2016-08-01'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2016_2016-08-01.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27683b5c5c81586341d3009dfd59301cf9b11f3f33c1241bf96362516cb4d2b3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9928
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2016-08-03'
+tanggal_berlaku: '2016-08-03'
+lembaran_negara: 'LN. 2016 /No. 162, LL Setneg : 4 Hlm'
+subjek: PENDIDIKAN
+bpk:
+  id: 40978
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33176/Perpres%20Nomor%2074%20Tahun%202016.pdf
+    bpk_file_id: 33176
+    filename: Perpres Nomor 74 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_74_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27683b5c5c81586341d3009dfd59301cf9b11f3f33c1241bf96362516cb4d2b3
+    bytes: 201014
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,71 @@
+id: perpres_115_2016
+akn: /akn/id/act/perpres/2016/115
+type: perpres
+number: '115'
+year: 2016
+title: Peraturan Presiden Nomor 115 Tahun 2016 tentang Tunjangan Jabatan Fungsional
+  Radiografer
+tentang: Tunjangan Jabatan Fungsional Radiografer
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41019/perpres-no-115-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33131/Perpres%20Nomor%20115%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_115_2016_2016-12-30
+  kind: asli
+  source: official
+  date: '2016-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_115_2016_2016-12-30.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb5ced07f5714ee469d88a1631df070c1fa80958cdbc11fcff55f75c5e59cbfc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+    ocr_unknown_rate: 0.0438
+tanggal_pengundangan: '2016-12-30'
+tanggal_berlaku: '2016-12-30'
+lembaran_negara: LN No. 341/2016
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41019
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33131/Perpres%20Nomor%20115%20Tahun%202016.pdf
+    bpk_file_id: 33131
+    filename: Perpres Nomor 115 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_115_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb5ced07f5714ee469d88a1631df070c1fa80958cdbc11fcff55f75c5e59cbfc
+    bytes: 350990
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_54_2007
+      citation: PERPRES No. 54 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional, Dokter, Dokter Gigi, Apoteker, Asisten
+        Apoteker, Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog
+        Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat,
+        Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer, Perekam Medis, dan
+        Teknisi Elektromedis
+      url: https://peraturan.bpk.go.id/Details/42110/perpres-no-54-tahun-2007
+      note: null
+uji_materi: null

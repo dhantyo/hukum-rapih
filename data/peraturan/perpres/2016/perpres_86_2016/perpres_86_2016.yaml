@@ -1,0 +1,75 @@
+id: perpres_86_2016
+akn: /akn/id/act/perpres/2016/86
+type: perpres
+number: '86'
+year: 2016
+title: Peraturan Presiden Nomor 86 Tahun 2016 tentang Tunjangan Kinerja Pegawai Di
+  Lingkungan Badan Nasional Penanggulangan Bencana
+tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Nasional Penanggulangan Bencana
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40990/perpres-no-86-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33162/Perpres%20Nomor%2086%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2016_2016-10-12
+  kind: asli
+  source: official
+  date: '2016-10-12'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2016_2016-10-12.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8714344ae806e830245eb29059ae71f1f22622466dad1df6c7927a47d965e93
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2016-10-13'
+tanggal_berlaku: '2016-10-13'
+lembaran_negara: LN No. 189/2016
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 40990
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33162/Perpres%20Nomor%2086%20Tahun%202016.pdf
+    bpk_file_id: 33162
+    filename: Perpres Nomor 86 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_86_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8714344ae806e830245eb29059ae71f1f22622466dad1df6c7927a47d965e93
+    bytes: 328414
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_4_2020
+      citation: PERPRES No. 4 Tahun 2020
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan
+        Bencana
+      url: https://peraturan.bpk.go.id/Details/131355/perpres-no-4-tahun-2020
+      note: null
+    Mencabut:
+    - id: perpres_112_2014
+      citation: PERPRES No. 112 Tahun 2014
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan
+        Bencana
+      url: https://peraturan.bpk.go.id/Details/41608/perpres-no-112-tahun-2014
+      note: null
+uji_materi: null

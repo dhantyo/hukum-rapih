@@ -1,0 +1,66 @@
+id: perpres_73_2016
+akn: /akn/id/act/perpres/2016/73
+type: perpres
+number: '73'
+year: 2016
+title: Peraturan Presiden Nomor 73 Tahun 2016 tentang Institut Agama Islam Negeri
+  Pekalongan
+tentang: Institut Agama Islam Negeri Pekalongan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40977/perpres-no-73-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33177/Perpres%20Nomor%2073%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2016_2016-08-01
+  kind: asli
+  source: official
+  date: '2016-08-01'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2016_2016-08-01.txt
+  pasal_count: 6
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f8136a941dcd8d34aeb35012a8635e17d5be99047ea95fbc551a507f8e1f0a6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9927
+    ocr_unknown_rate: 0.0069
+tanggal_pengundangan: '2016-08-03'
+tanggal_berlaku: '2016-08-03'
+lembaran_negara: 'LN. 2016/No. 161, LL Setneg : 4 Hlm'
+subjek: PENDIDIKAN
+bpk:
+  id: 40977
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33177/Perpres%20Nomor%2073%20Tahun%202016.pdf
+    bpk_file_id: 33177
+    filename: Perpres Nomor 73 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_73_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f8136a941dcd8d34aeb35012a8635e17d5be99047ea95fbc551a507f8e1f0a6
+    bytes: 202936
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_86_2022
+      citation: PERPRES No. 86 Tahun 2022
+      tentang: Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan
+      url: https://peraturan.bpk.go.id/Details/211900/perpres-no-86-tahun-2022
+      note: null
+uji_materi: null

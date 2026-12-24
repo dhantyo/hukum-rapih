@@ -1,0 +1,65 @@
+id: perpres_81_2016
+akn: /akn/id/act/perpres/2016/81
+type: perpres
+number: '81'
+year: 2016
+title: Peraturan Presiden Nomor 81 Tahun 2016 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Rumania Mengenai Pembebasan Paspor
+  Dinas (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of Romania On Visa Exemption For Holders Of Diplomatic And Servive Passports)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Rumania Mengenai Pembebasan Paspor Dinas (Agreement Between The Government Of The
+  Republic Of Indonesia And The Government Of Romania On Visa Exemption For Holders
+  Of Diplomatic And Servive Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-09-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/40985/perpres-no-81-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/33168/Perpres%20Nomor%2081%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2016_2016-09-01
+  kind: asli
+  source: official
+  date: '2016-09-01'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2016_2016-09-01.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c3ba17e1ff59aa9e4a7ebca1e7b15de3965889576946dd55f756a02c23ef52b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9937
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2016-09-02'
+tanggal_berlaku: '2016-09-02'
+lembaran_negara: LN No. 182/2016
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 40985
+  files:
+  - url: https://peraturan.bpk.go.id/Download/33168/Perpres%20Nomor%2081%20Tahun%202016.pdf
+    bpk_file_id: 33168
+    filename: Perpres Nomor 81 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2016/perpres_81_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c3ba17e1ff59aa9e4a7ebca1e7b15de3965889576946dd55f756a02c23ef52b
+    bytes: 126827
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
