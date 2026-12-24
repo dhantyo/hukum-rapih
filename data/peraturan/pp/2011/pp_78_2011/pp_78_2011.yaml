@@ -1,0 +1,57 @@
+id: pp_78_2011
+akn: /akn/id/act/pp/2011/78
+type: pp
+number: '78'
+year: 2011
+title: Peraturan Pemerintah Nomor 78 Tahun 2011 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Pelabuhan
+  Indonesia IV
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Pelabuhan Indonesia IV
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5211/pp-no-78-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35812/PP%2078%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_78_2011_2011-12-29
+  kind: asli
+  source: official
+  date: '2011-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_78_2011_2011-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 14ea246c36d96b872ad19667f7bdf471b10fd0b21adc9da2eca64f981752eb64
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-29'
+tanggal_berlaku: '2011-12-29'
+lembaran_negara: 'LN. 2011 No.166, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5211
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35812/PP%2078%20Tahun%202011.pdf
+    bpk_file_id: 35812
+    filename: PP 78 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_78_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14ea246c36d96b872ad19667f7bdf471b10fd0b21adc9da2eca64f981752eb64
+    bytes: 173942
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

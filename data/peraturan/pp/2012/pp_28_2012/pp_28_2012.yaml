@@ -1,0 +1,61 @@
+id: pp_28_2012
+akn: /akn/id/act/pp/2012/28
+type: pp
+number: '28'
+year: 2012
+title: Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang Undang
+  Nomor 43 Tahun 2009 Tentang Kearsipan
+tentang: Pelaksanaan Undang Undang Nomor 43 Tahun 2009 Tentang Kearsipan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5240/pp-no-28-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34946/PP%20Nomor%2028%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2012_2012-02-27
+  kind: asli
+  source: official
+  date: '2012-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_28_2012_2012-02-27.txt
+  pasal_count: 167
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 27abd3df8d83a04c6c6e141bb45c73b52ad49f68c4b5056f16d310e6dbbf9836
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-27'
+tanggal_berlaku: '2012-02-27'
+lembaran_negara: 'LN. 2012 No. 53, TLN No. 5286, LL SETNEG : 84 HLM'
+subjek: ARSIP
+bpk:
+  id: 5240
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34946/PP%20Nomor%2028%20Tahun%202012.pdf
+    bpk_file_id: 34946
+    filename: PP Nomor 28 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_28_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27abd3df8d83a04c6c6e141bb45c73b52ad49f68c4b5056f16d310e6dbbf9836
+    bytes: 588213
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_34_1979
+      citation: PP No. 34 Tahun 1979
+      tentang: Penyusutan Arsip
+      url: https://peraturan.bpk.go.id/Details/66838/pp-no-34-tahun-1979
+      note: null
+uji_materi: null

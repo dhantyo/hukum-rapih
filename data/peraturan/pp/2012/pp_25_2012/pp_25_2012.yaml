@@ -1,0 +1,55 @@
+id: pp_25_2012
+akn: /akn/id/act/pp/2012/25
+type: pp
+number: '25'
+year: 2012
+title: Peraturan Pemerintah Nomor 25 Tahun 2012 tentang Sistem Informasi Lahan Pertanian
+  Pangan Berkelanjutan
+tentang: Sistem Informasi Lahan Pertanian Pangan Berkelanjutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5237/pp-no-25-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34935/PP%20Nomor%2025%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2012_2012-02-23
+  kind: asli
+  source: official
+  date: '2012-02-23'
+  date_basis: tanggal_penetapan
+  text: pp_25_2012_2012-02-23.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fd96c6391bcf38bae0d3f134684a2f3ddeab956990a2b69d439a190016ace771
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-23'
+tanggal_berlaku: '2013-02-23'
+lembaran_negara: 'LN. 2012 No. 46, TLN No. 5283, LL SETNEG : 20 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5237
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34935/PP%20Nomor%2025%20Tahun%202012.pdf
+    bpk_file_id: 34935
+    filename: PP Nomor 25 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_25_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fd96c6391bcf38bae0d3f134684a2f3ddeab956990a2b69d439a190016ace771
+    bytes: 190836
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

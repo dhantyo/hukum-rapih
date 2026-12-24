@@ -1,0 +1,57 @@
+id: pp_73_2011
+akn: /akn/id/act/pp/2011/73
+type: pp
+number: '73'
+year: 2011
+title: Peraturan Pemerintah Nomor 73 Tahun 2011 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Dirgantara
+  Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Dirgantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5206/pp-no-73-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35800/PP%2073%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2011_2011-12-29
+  kind: asli
+  source: official
+  date: '2011-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_73_2011_2011-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a719631ea3e3d35852964d173566f85719cccd54ca81ea1cd26990d8e6c22d58
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-29'
+tanggal_berlaku: '2011-12-29'
+lembaran_negara: 'LN. 2011 No. 161, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5206
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35800/PP%2073%20Tahun%202011.pdf
+    bpk_file_id: 35800
+    filename: PP 73 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_73_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a719631ea3e3d35852964d173566f85719cccd54ca81ea1cd26990d8e6c22d58
+    bytes: 82630
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

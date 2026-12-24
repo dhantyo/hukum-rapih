@@ -1,0 +1,74 @@
+id: pp_10_2012
+akn: /akn/id/act/pp/2012/10
+type: pp
+number: '10'
+year: 2012
+title: Peraturan Pemerintah Nomor 10 Tahun 2012 tentang Perlakuan Kepabeanan Perpajakan
+  Dan Cukai Serta Tata Laksana Pemasukan Dan Pengeluaran Barang Ke Dan Dari Serta
+  Berada Di Kawasan Yang Telah Ditetapkan Sebagai Kawasan Perdagangan Bebas Dan Pelabuhan
+  Bebas
+tentang: Perlakuan Kepabeanan Perpajakan Dan Cukai Serta Tata Laksana Pemasukan Dan
+  Pengeluaran Barang Ke Dan Dari Serta Berada Di Kawasan Yang Telah Ditetapkan Sebagai
+  Kawasan Perdagangan Bebas Dan Pelabuhan Bebas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5222/pp-no-10-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34249/PP%20No.10%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2012_2012-01-09
+  kind: asli
+  source: official
+  date: '2012-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_10_2012_2012-01-09.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f66f513c6377c8934bcb40a1363e9260dd676c1db635ace832aa09f752cc7612
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '2002-04-17'
+tanggal_berlaku: '2012-03-07'
+lembaran_negara: 'LN. 2012 No. 17, TLN No. 5277, LL SETNEG : 39 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERPAJAKAN
+bpk:
+  id: 5222
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34249/PP%20No.10%20TH%202002.pdf
+    bpk_file_id: 34249
+    filename: PP No.10 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_10_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f66f513c6377c8934bcb40a1363e9260dd676c1db635ace832aa09f752cc7612
+    bytes: 54011
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_2021
+      citation: PP No. 41 Tahun 2021
+      tentang: Penyelenggaraan Kawasan Perdagangan Bebas dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/161958/pp-no-41-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_2_2009
+      citation: PP No. 2 Tahun 2009
+      tentang: Perlakuan Kepabeanan Perpajakan Dan Cukai Serta Pengawasan Atas Pemasukan
+        Dan Pengeluaran Barang Ke Dan Dari Serta Berada Di Kawasan Yang Telah Ditunjuk
+        Sebagai Kawasan Perdagangan Bebas Dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/4912/pp-no-2-tahun-2009
+      note: null
+  tanggal_pengundangan: '2012-01-09'
+uji_materi: null

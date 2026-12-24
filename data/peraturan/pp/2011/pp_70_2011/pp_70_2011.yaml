@@ -1,0 +1,57 @@
+id: pp_70_2011
+akn: /akn/id/act/pp/2011/70
+type: pp
+number: '70'
+year: 2011
+title: Peraturan Pemerintah Nomor 70 Tahun 2011 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Pada Islamic Corporation For The Development Of The Private
+  Sector
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Pada Islamic Corporation
+  For The Development Of The Private Sector
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5203/pp-no-70-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35794/PP%2070%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2011_2011-12-29
+  kind: asli
+  source: official
+  date: '2011-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_70_2011_2011-12-29.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2be58ebae1440453ede3fcfa4c856a0282c909cedc23ffc982ad7599f47757f9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-29'
+tanggal_berlaku: '2011-12-29'
+lembaran_negara: 'LN. 2011 No. 158, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5203
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35794/PP%2070%20Tahun%202011.pdf
+    bpk_file_id: 35794
+    filename: PP 70 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_70_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2be58ebae1440453ede3fcfa4c856a0282c909cedc23ffc982ad7599f47757f9
+    bytes: 103330
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,83 @@
+id: pp_20_2012
+akn: /akn/id/act/pp/2012/20
+type: pp
+number: '20'
+year: 2012
+title: Peraturan Pemerintah Nomor 20 Tahun 2012 tentang Penetapan Pensiun Pokok Purnawirawan
+  Warakawuri Duda Tunjangan Anak Yatim Piatu Anak Yatim Piatu Dan Tunjangan Orang
+  Tua Anggota Kepolisian Negara Republik Indonesia
+tentang: Penetapan Pensiun Pokok Purnawirawan Warakawuri Duda Tunjangan Anak Yatim
+  Piatu Anak Yatim Piatu Dan Tunjangan Orang Tua Anggota Kepolisian Negara Republik
+  Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-02-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5232/pp-no-20-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34408/PP%20Nomor%2020%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_2012_2012-02-06
+  kind: asli
+  source: official
+  date: '2012-02-06'
+  date_basis: tanggal_penetapan
+  text: pp_20_2012_2012-02-06.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0d4e29ab29eb850b9e17236c4853efe362811ad0f6fb13fde9caee5819245b20
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-06'
+tanggal_berlaku: '2012-02-06'
+lembaran_negara: 'LN. 2012 No. 37, LL SETNEG : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 5232
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34408/PP%20Nomor%2020%20Tahun%202012.pdf
+    bpk_file_id: 34408
+    filename: PP Nomor 20 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_20_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0d4e29ab29eb850b9e17236c4853efe362811ad0f6fb13fde9caee5819245b20
+    bytes: 99514
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/34961/Lampiran%20PP%20020%202012.pdf
+    bpk_file_id: 34961
+    filename: Lampiran PP 020 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_20_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 328bcc30de8c34a5a88a888f917788b1f0d5fb924711caceab76833b6db628c2
+    bytes: 31785
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_27_2013
+      citation: PP No. 27 Tahun 2013
+      tentang: Penetapan Pensiun Pokok Purnawirawan Warakawuri Duda Tunjangan Anak
+        Yatim Piatu Anak Yatim Piatu Dan Tunjangan Orang Tua Anggota Kepolisian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5359/pp-no-27-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_16_2011
+      citation: PP No. 16 Tahun 2011
+      tentang: Penetapan Pensiun Pokok Purnawirawan, Warakawuri/Duda, Tunjangan Anak
+        Yatim/Piatu, Anak Yatim Piatu Dan Tunjangan Orang Tua Anggota Kepolisian Negara
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5144/pp-no-16-tahun-2011
+      note: null
+uji_materi: null

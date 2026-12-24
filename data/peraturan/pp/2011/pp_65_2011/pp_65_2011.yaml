@@ -1,0 +1,56 @@
+id: pp_65_2011
+akn: /akn/id/act/pp/2011/65
+type: pp
+number: '65'
+year: 2011
+title: Peraturan Pemerintah Nomor 65 Tahun 2011 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Pada International Bank For Reconstruction And Development
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Pada International
+  Bank For Reconstruction And Development
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5198/pp-no-65-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/35779/PP%2065%20Tahun%202011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2011_2011-12-29
+  kind: asli
+  source: official
+  date: '2011-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_65_2011_2011-12-29.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e70fa8bee8cd3c83583fab64d34029d6826570f0ee5d750009d57e03e048e15f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-29'
+tanggal_berlaku: '2011-12-29'
+lembaran_negara: 'LN. 2011 No. 153, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5198
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35779/PP%2065%20Tahun%202011.pdf
+    bpk_file_id: 35779
+    filename: PP 65 Tahun 2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2011/pp_65_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e70fa8bee8cd3c83583fab64d34029d6826570f0ee5d750009d57e03e048e15f
+    bytes: 133652
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

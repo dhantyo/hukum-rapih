@@ -1,0 +1,55 @@
+id: pp_30_2012
+akn: /akn/id/act/pp/2012/30
+type: pp
+number: '30'
+year: 2012
+title: Peraturan Pemerintah Nomor 30 Tahun 2012 tentang Pembiayaan Perlindungan Lahan
+  Pertanian Pangan Berkelanjutan
+tentang: Pembiayaan Perlindungan Lahan Pertanian Pangan Berkelanjutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5242/pp-no-30-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34971/PP%20Nomor%2030%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2012_2012-02-27
+  kind: asli
+  source: official
+  date: '2012-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_30_2012_2012-02-27.txt
+  pasal_count: 39
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 18a1f5ab6f810d69d2180184f2789fc4f85ee2718c6d16089c48828cc672941f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-27'
+tanggal_berlaku: '2012-02-27'
+lembaran_negara: 'LN. 2012 No. 55, TLN No. 5288, LL SETNEG : 15 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5242
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34971/PP%20Nomor%2030%20Tahun%202012.pdf
+    bpk_file_id: 34971
+    filename: PP Nomor 30 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_30_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 18a1f5ab6f810d69d2180184f2789fc4f85ee2718c6d16089c48828cc672941f
+    bytes: 159615
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

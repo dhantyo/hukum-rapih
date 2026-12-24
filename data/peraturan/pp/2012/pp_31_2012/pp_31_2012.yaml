@@ -1,0 +1,55 @@
+id: pp_31_2012
+akn: /akn/id/act/pp/2012/31
+type: pp
+number: '31'
+year: 2012
+title: Peraturan Pemerintah Nomor 31 Tahun 2012 tentang Pemberian dan Penghimpunan
+  Data dan Informasi yang Berkaitan dengan Perpajakan
+tentang: Pemberian dan Penghimpunan Data dan Informasi yang Berkaitan dengan Perpajakan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5243/pp-no-31-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34975/PP%20Nomor%2031%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2012_2012-02-27
+  kind: asli
+  source: official
+  date: '2012-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_31_2012_2012-02-27.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0165434038f7b79c4a6e8e9362b77d89e80aedb5dff8955710d5da4c549f307d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-27'
+tanggal_berlaku: '2012-02-27'
+lembaran_negara: 'LN. 2012/No. 56, TLN No. 5289, LL SETNEG : 4 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 5243
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34975/PP%20Nomor%2031%20Tahun%202012.pdf
+    bpk_file_id: 34975
+    filename: PP Nomor 31 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_31_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0165434038f7b79c4a6e8e9362b77d89e80aedb5dff8955710d5da4c549f307d
+    bytes: 70262
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

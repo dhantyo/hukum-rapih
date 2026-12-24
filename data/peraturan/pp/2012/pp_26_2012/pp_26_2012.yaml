@@ -1,0 +1,63 @@
+id: pp_26_2012
+akn: /akn/id/act/pp/2012/26
+type: pp
+number: '26'
+year: 2012
+title: Peraturan Pemerintah Nomor 26 Tahun 2012 tentang Kawasan Ekonomi Khusus Tanjung
+  Lesung
+tentang: Kawasan Ekonomi Khusus Tanjung Lesung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5238/pp-no-26-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/34938/PP%20Nomor%2026%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2012_2012-02-23
+  kind: asli
+  source: official
+  date: '2012-02-23'
+  date_basis: tanggal_penetapan
+  text: pp_26_2012_2012-02-23.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b59ec807d8633c3765a09f897cd46c2fb44c67981fa65f86938e56babdbf6edc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2012-02-23'
+tanggal_berlaku: '2012-02-23'
+lembaran_negara: 'LN. 2012 No. 47, TLN No. 5284, LL SETNEG : 3 HLM'
+subjek: PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 5238
+  files:
+  - url: https://peraturan.bpk.go.id/Download/34938/PP%20Nomor%2026%20Tahun%202012.pdf
+    bpk_file_id: 34938
+    filename: PP Nomor 26 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_26_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b59ec807d8633c3765a09f897cd46c2fb44c67981fa65f86938e56babdbf6edc
+    bytes: 448671
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/34959/Lampiran%20PP%20026%202012.pdf
+    bpk_file_id: 34959
+    filename: Lampiran PP 026 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2012/pp_26_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37df036613a3c958dd1166b113390e0b8bfc7121f6bb76688a0ca1a1ef04a5a5
+    bytes: 385800
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
