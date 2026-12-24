@@ -1,0 +1,66 @@
+id: pp_30_2019
+akn: /akn/id/act/pp/2019/30
+type: pp
+number: '30'
+year: 2019
+title: Peraturan Pemerintah Nomor 30 Tahun 2019 tentang Penilaian Kinerja Pegawai
+  Negeri Sipil
+tentang: Penilaian Kinerja Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/107573/pp-no-30-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/98539/PP%20Nomor%2030%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2019_2019-04-26
+  kind: asli
+  source: official
+  date: '2019-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_30_2019_2019-04-26.txt
+  pasal_count: 65
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b7c4185e5bcaaea7608077befff64817b4b35545da26bcf27c2101acb2f9152a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2019-04-29'
+tanggal_berlaku: '2019-04-29'
+lembaran_negara: 'LN.2019/No.77, TLN/No.6340, LL SETNEG : 34 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 107573
+  files:
+  - url: https://peraturan.bpk.go.id/Download/98539/PP%20Nomor%2030%20Tahun%202019.pdf
+    bpk_file_id: 98539
+    filename: PP Nomor 30 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_30_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b7c4185e5bcaaea7608077befff64817b4b35545da26bcf27c2101acb2f9152a
+    bytes: 2327176
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_46_2011
+      citation: PP No. 46 Tahun 2011
+      tentang: Penilaian Prestasi Kerja Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5179/pp-no-46-tahun-2011
+      note: null
+uji_materi: null

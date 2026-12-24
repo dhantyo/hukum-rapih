@@ -1,0 +1,60 @@
+id: pp_25_2019
+akn: /akn/id/act/pp/2019/25
+type: pp
+number: '25'
+year: 2019
+title: Peraturan Pemerintah Nomor 25 Tahun 2019 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 11 Tahun 2014 tentang Keinsinyuran
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 11 Tahun 2014 tentang Keinsinyuran
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-04-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/105550/pp-no-25-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96459/PP%20Nomor%2025%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2019_2019-04-12
+  kind: asli
+  source: official
+  date: '2019-04-12'
+  date_basis: tanggal_penetapan
+  text: pp_25_2019_2019-04-12.txt
+  pasal_count: 38
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c447b98eed4a3e5c08fd426273f570eacf9967366a310e99769321ab23b9408a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 89
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0215
+tanggal_pengundangan: '2019-04-18'
+tanggal_berlaku: '2019-04-18'
+lembaran_negara: 'LN.2019/NO.66, TLN NO.6332, LL SETKAB : 23 HLM.'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 105550
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96459/PP%20Nomor%2025%20Tahun%202019.pdf
+    bpk_file_id: 96459
+    filename: PP Nomor 25 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_25_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c447b98eed4a3e5c08fd426273f570eacf9967366a310e99769321ab23b9408a
+    bytes: 1060705
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

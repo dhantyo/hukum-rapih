@@ -17,6 +17,7 @@ relationships:
   amends: []
   amended_by:
   - uu_24_2013
+  - pp_40_2019
   revokes:
   - uu_4_1961
   revoked_by: []
@@ -161,6 +162,26 @@ history:
     unreadable:
     - '64'
     not_applied: []
+    complete: false
+  - id: uu_23_2006_2019-05-24
+    kind: gabungan
+    date: '2019-05-24'
+    date_basis: tanggal_berlaku
+    after:
+    - pp_40_2019
+    order: 2
+    counts:
+      diubah: 0
+      disisipkan: 0
+      dihapus: 0
+    missing_before: 0
+    unreadable:
+    - '64'
+    not_applied:
+    - by: pp_40_2019
+      instruction: null
+      header: teks perubahan belum dapat dibaca
+      affects_wording: true
     complete: false
   changes:
   - pasal: '1'

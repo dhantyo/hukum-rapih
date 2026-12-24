@@ -1,0 +1,81 @@
+id: pp_45_2019
+akn: /akn/id/act/pp/2019/45
+type: pp
+number: '45'
+year: 2019
+title: Peraturan Pemerintah Nomor 45 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 94 Tahun 2010 tentang Penghitungan Penghasilan Kena Pajak dan Pelunasan Pajak
+  Penghasilan dalam Tahun Berjalan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 94 Tahun 2010 tentang Penghitungan
+  Penghasilan Kena Pajak dan Pelunasan Pajak Penghasilan dalam Tahun Berjalan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110284/pp-no-45-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101295/PP%20Nomor%2045%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2019_2019-06-25
+  kind: asli
+  source: official
+  date: '2019-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_45_2019_2019-06-25.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 292b70692e9387203e3771cca1b63b5509f98b78adc9ceedd410d26c5bafc4df
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2019-06-26'
+tanggal_berlaku: '2019-06-26'
+lembaran_negara: 'LN.2019/NO.119, TLN NO.6361, LL SETNEG : 6 HLM.'
+subjek: PERPAJAKAN
+bpk:
+  id: 110284
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101295/PP%20Nomor%2045%20Tahun%202019.pdf
+    bpk_file_id: 101295
+    filename: PP Nomor 45 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_45_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 292b70692e9387203e3771cca1b63b5509f98b78adc9ceedd410d26c5bafc4df
+    bytes: 492944
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_55_2022
+      citation: PP No. 55 Tahun 2022
+      tentang: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
+      url: https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022
+      note: Mencabut ketentuan Pasal 2A PP Nomor 94 Tahun 2010
+    Diubah dengan:
+    - id: pp_9_2021
+      citation: PP No. 9 Tahun 2021
+      tentang: Perlakuan Perpajakan Untuk Mendukung Kemudahan Berusaha
+      url: https://peraturan.bpk.go.id/Details/161839/pp-no-9-tahun-2021
+      note: null
+    Mengubah:
+    - id: pp_94_2010
+      citation: PP No. 94 Tahun 2010
+      tentang: Penghitungan Penghasilan Kena Pajak Dan Pelunasan Pajak Penghasilan
+        Dalam Tahun Berjalan
+      url: https://peraturan.bpk.go.id/Details/5119/pp-no-94-tahun-2010
+      note: null
+uji_materi: null

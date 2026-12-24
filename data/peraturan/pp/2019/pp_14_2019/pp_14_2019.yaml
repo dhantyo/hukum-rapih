@@ -1,0 +1,76 @@
+id: pp_14_2019
+akn: /akn/id/act/pp/2019/14
+type: pp
+number: '14'
+year: 2019
+title: Peraturan Pemerintah Nomor 14 Tahun 2019 tentang Jenis dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Penerbangan dan Antariksa
+  Nasional
+tentang: Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Lembaga Penerbangan dan Antariksa Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/103891/pp-no-14-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/94592/PP%20Nomor%2014%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2019_2019-03-13
+  kind: asli
+  source: official
+  date: '2019-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_14_2019_2019-03-13.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dee638c44cea57a055507ea16c38009a375359bb4305052a5274d5721e0d9330
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2019-03-13'
+tanggal_berlaku: '2019-04-12'
+lembaran_negara: 'LN.2019/NO.53, TLN NO.6324, LL SETKAB : 7 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 103891
+  files:
+  - url: https://peraturan.bpk.go.id/Download/94592/PP%20Nomor%2014%20Tahun%202019.pdf
+    bpk_file_id: 94592
+    filename: PP Nomor 14 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_14_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dee638c44cea57a055507ea16c38009a375359bb4305052a5274d5721e0d9330
+    bytes: 1098373
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2026
+      citation: PP No. 13 Tahun 2026
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/349363/pp-no-13-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_21_2003
+      citation: PP No. 21 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+        Penerbangan Dan Antariksa Nasional
+      url: https://peraturan.bpk.go.id/Details/52182/pp-no-21-tahun-2003
+      note: null
+uji_materi: null

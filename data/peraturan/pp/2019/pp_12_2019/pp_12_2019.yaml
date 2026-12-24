@@ -1,0 +1,65 @@
+id: pp_12_2019
+akn: /akn/id/act/pp/2019/12
+type: pp
+number: '12'
+year: 2019
+title: Peraturan Pemerintah Nomor 12 Tahun 2019 tentang Pengelolaan Keuangan Daerah
+tentang: Pengelolaan Keuangan Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-03-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/103888/pp-no-12-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/94590/PP%20Nomor%2012%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2019_2019-03-06
+  kind: asli
+  source: official
+  date: '2019-03-06'
+  date_basis: tanggal_penetapan
+  text: pp_12_2019_2019-03-06.txt
+  pasal_count: 225
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 17c74a5724943a39763eb2ff4735feb61a1ab16d9b0b9c70039e452abd13f7bb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 368
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0122
+tanggal_pengundangan: '2019-03-12'
+tanggal_berlaku: '2019-03-12'
+lembaran_negara: 'LN.2019/NO.42, TLN NO.6322, LL SETKAB : 144 HLM.'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 103888
+  files:
+  - url: https://peraturan.bpk.go.id/Download/94590/PP%20Nomor%2012%20Tahun%202019.pdf
+    bpk_file_id: 94590
+    filename: PP Nomor 12 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_12_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 17c74a5724943a39763eb2ff4735feb61a1ab16d9b0b9c70039e452abd13f7bb
+    bytes: 8267712
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_58_2005
+      citation: PP No. 58 Tahun 2005
+      tentang: Pengelolaan Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/49730/pp-no-58-tahun-2005
+      note: null
+uji_materi: null

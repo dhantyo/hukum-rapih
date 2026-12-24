@@ -1,0 +1,67 @@
+id: pp_31_2019
+akn: /akn/id/act/pp/2019/31
+type: pp
+number: '31'
+year: 2019
+title: Peraturan Pemerintah Nomor 31 Tahun 2019 tentang Peraturan Pelaksanaan Undang-undang
+  Nomor 33 Tahun 2014 tentang Jaminan Produk Halal
+tentang: Peraturan Pelaksanaan Undang-undang Nomor 33 Tahun 2014 tentang Jaminan Produk
+  Halal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-04-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161941/pp-no-31-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/154619/PP%20Nomor%2031%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2019_2019-04-29
+  kind: asli
+  source: official
+  date: '2019-04-29'
+  date_basis: tanggal_penetapan
+  text: pp_31_2019_2019-04-29.txt
+  pasal_count: 84
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: aa622abcaa4ab5ada67d34c69d35b31a1a9fd73daadf3e05cc8caaa13588a0b4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 75
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0084
+tanggal_pengundangan: '2019-05-03'
+tanggal_berlaku: '2019-05-03'
+lembaran_negara: 'LN.2019/No.88, TLN No.6344, jdih.setkab.go.id : 43 hlm.'
+subjek: PERLINDUNGAN KONSUMEN
+bpk:
+  id: 161941
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154619/PP%20Nomor%2031%20Tahun%202019.pdf
+    bpk_file_id: 154619
+    filename: PP Nomor 31 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_31_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aa622abcaa4ab5ada67d34c69d35b31a1a9fd73daadf3e05cc8caaa13588a0b4
+    bytes: 2479069
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_39_2021
+      citation: PP No. 39 Tahun 2021
+      tentang: Penyelenggaraan Bidang Jaminan Produk Halal
+      url: https://peraturan.bpk.go.id/Details/161927/pp-no-39-tahun-2021
+      note: null
+uji_materi: null

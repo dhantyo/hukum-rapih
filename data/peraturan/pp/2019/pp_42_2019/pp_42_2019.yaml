@@ -1,0 +1,67 @@
+id: pp_42_2019
+akn: /akn/id/act/pp/2019/42
+type: pp
+number: '42'
+year: 2019
+title: Peraturan Pemerintah Nomor 42 Tahun 2019 tentang Pencabutan Peraturan Pemerintah
+  Nomor 46 Tahun 1995 tentang Tata Cara Pemeriksaan di Bidang Pasar Modal
+tentang: Pencabutan Peraturan Pemerintah Nomor 46 Tahun 1995 tentang Tata Cara Pemeriksaan
+  di Bidang Pasar Modal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110267/pp-no-42-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101278/PP%20Nomor%2042%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2019_2019-06-18
+  kind: asli
+  source: official
+  date: '2019-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_42_2019_2019-06-18.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dfb9388a8b9567c28e1412f237c7656348b60bf4db3ddb402fba9376134ded0a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2019-06-25'
+tanggal_berlaku: '2019-06-25'
+lembaran_negara: 'LN.2019/NO.116, TLN NO.6359, LL SETNEG : 3 HLM.'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 110267
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101278/PP%20Nomor%2042%20Tahun%202019.pdf
+    bpk_file_id: 101278
+    filename: PP Nomor 42 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_42_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dfb9388a8b9567c28e1412f237c7656348b60bf4db3ddb402fba9376134ded0a
+    bytes: 357955
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_46_1995
+      citation: PP No. 46 Tahun 1995
+      tentang: Tata Cara Pemeriksaan Di Bidang Pasar Modal
+      url: https://peraturan.bpk.go.id/Details/57118/pp-no-46-tahun-1995
+      note: null
+uji_materi: null

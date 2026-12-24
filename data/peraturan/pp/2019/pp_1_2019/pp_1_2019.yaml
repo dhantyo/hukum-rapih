@@ -1,0 +1,68 @@
+id: pp_1_2019
+akn: /akn/id/act/pp/2019/1
+type: pp
+number: '1'
+year: 2019
+title: Peraturan Pemerintah Nomor 1 Tahun 2019 tentang Devisa Hasil Ekspor dari Kegiatan
+  Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam
+tentang: Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan
+  Sumber Daya Alam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-01-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/100443/pp-no-1-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91063/PP%20Nomor%201%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2019_2019-01-10
+  kind: asli
+  source: official
+  date: '2019-01-10'
+  date_basis: tanggal_penetapan
+  text: pp_1_2019_2019-01-10.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f95ffdada861eadad276d752bfb9978ca51c4ad61a8eede5418c8fd749d9184a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.0005
+tanggal_pengundangan: '2019-01-10'
+tanggal_berlaku: '2019-01-10'
+lembaran_negara: 'LN.2019/NO.7, TLN NO.6302, LL SETKAB : 7 HLM.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - SUMBER DAYA ALAM
+bpk:
+  id: 100443
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91063/PP%20Nomor%201%20Tahun%202019.pdf
+    bpk_file_id: 91063
+    filename: PP Nomor 1 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_1_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f95ffdada861eadad276d752bfb9978ca51c4ad61a8eede5418c8fd749d9184a
+    bytes: 674853
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_2023
+      citation: PP No. 36 Tahun 2023
+      tentang: Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau
+        Pengolahan Sumber Daya Alam
+      url: https://peraturan.bpk.go.id/Details/255125/pp-no-36-tahun-2023
+      note: null
+uji_materi: null

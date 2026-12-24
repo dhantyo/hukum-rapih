@@ -1,0 +1,71 @@
+id: pp_5_2019
+akn: /akn/id/act/pp/2019/5
+type: pp
+number: '5'
+year: 2019
+title: Peraturan Pemerintah Nomor 5 Tahun 2019 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Mahkamah Agung dan Badan Peradilan
+  yang Berada di Bawahnya
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Mahkamah Agung dan Badan Peradilan yang Berada di Bawahnya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101011/pp-no-5-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2019_2019-01-23
+  kind: asli
+  source: official
+  date: '2019-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_5_2019_2019-01-23.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 685ac90d4db0ef92bc29c4aecfa8372749e85fa62b7eb980348c788f3ce5cf6f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 306
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.0535 > 0.05
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0535
+tanggal_pengundangan: '2019-01-28'
+tanggal_berlaku: '2019-03-29'
+lembaran_negara: 'LN.2019/NO.13, TLN NO.6307, LL SETKAB : 5 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 101011
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf
+    bpk_file_id: 91626
+    filename: PP Nomor 5 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_5_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 685ac90d4db0ef92bc29c4aecfa8372749e85fa62b7eb980348c788f3ce5cf6f
+    bytes: 1608657
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_2008
+      citation: PP No. 53 Tahun 2008
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Mahkamah Agung Dan Badan Peradilan Yang Berada Di Bawahnya
+      url: https://peraturan.bpk.go.id/Details/4869/pp-no-53-tahun-2008
+      note: null
+uji_materi: null

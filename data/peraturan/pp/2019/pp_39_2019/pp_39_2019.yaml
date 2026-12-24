@@ -1,0 +1,68 @@
+id: pp_39_2019
+akn: /akn/id/act/pp/2019/39
+type: pp
+number: '39'
+year: 2019
+title: Peraturan Pemerintah Nomor 39 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 28 Tahun 2008 tentang Pengenaan Sanksi Administrasi Berupa Denda di Bidang
+  Kepabeanan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 28 Tahun 2008 tentang Pengenaan
+  Sanksi Administrasi Berupa Denda di Bidang Kepabeanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-05-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/107867/pp-no-39-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/98839/PP%20Nomor%2039%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2019_2019-05-14
+  kind: asli
+  source: official
+  date: '2019-05-14'
+  date_basis: tanggal_penetapan
+  text: pp_39_2019_2019-05-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5dd82fbf726944f01d3e02227e260c1e0135e99abafaf2ce362a61a75b130fab
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2019-05-16'
+tanggal_berlaku: '2019-07-15'
+lembaran_negara: 'LN.2019/NO.100, TLN NO.6352, LL SETNEG : 6 HLM.'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PEREKONOMIAN
+bpk:
+  id: 107867
+  files:
+  - url: https://peraturan.bpk.go.id/Download/98839/PP%20Nomor%2039%20Tahun%202019.pdf
+    bpk_file_id: 98839
+    filename: PP Nomor 39 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_39_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5dd82fbf726944f01d3e02227e260c1e0135e99abafaf2ce362a61a75b130fab
+    bytes: 398665
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_28_2008
+      citation: PP No. 28 Tahun 2008
+      tentang: Pengenaan Sanksi Administrasi Berupa Denda Di Bidang Kepabeanan
+      url: https://peraturan.bpk.go.id/Details/4841/pp-no-28-tahun-2008
+      note: null
+uji_materi: null

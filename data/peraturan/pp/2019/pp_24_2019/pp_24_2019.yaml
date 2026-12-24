@@ -1,0 +1,67 @@
+id: pp_24_2019
+akn: /akn/id/act/pp/2019/24
+type: pp
+number: '24'
+year: 2019
+title: Peraturan Pemerintah Nomor 24 Tahun 2019 tentang Pemberian Insentif dan Kemudahan
+  Investasi di Daerah
+tentang: Pemberian Insentif dan Kemudahan Investasi di Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/104998/pp-no-24-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/95810/PP%20Nomor%2024%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2019_2019-04-01
+  kind: asli
+  source: official
+  date: '2019-04-01'
+  date_basis: tanggal_penetapan
+  text: pp_24_2019_2019-04-01.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7f798428f423c32b1eeb47e890f66ead0a9870e3307e1644affb7afa876cf032
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2019-04-02'
+tanggal_berlaku: '2019-04-02'
+lembaran_negara: 'LN.2019/NO.63, TLN NO.6330, LL SETKAB : 11 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 104998
+  files:
+  - url: https://peraturan.bpk.go.id/Download/95810/PP%20Nomor%2024%20Tahun%202019.pdf
+    bpk_file_id: 95810
+    filename: PP Nomor 24 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_24_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7f798428f423c32b1eeb47e890f66ead0a9870e3307e1644affb7afa876cf032
+    bytes: 740802
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_45_2008
+      citation: PP No. 45 Tahun 2008
+      tentang: Pedoman Pemberian Insentif Dan Pemberian Kemudahan Penanaman Modal
+        Di Daerah
+      url: https://peraturan.bpk.go.id/Details/4859/pp-no-45-tahun-2008
+      note: null
+uji_materi: null

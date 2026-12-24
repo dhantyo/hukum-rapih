@@ -1,0 +1,70 @@
+id: pp_26_2019
+akn: /akn/id/act/pp/2019/26
+type: pp
+number: '26'
+year: 2019
+title: Peraturan Pemerintah Nomor 26 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 41 Tahun 2004 tentang Tata Cara Pengangkatan dan Pemberhentian Hakim Ad-Hoc
+  Pengadilan Hubungan Industrial dan Hakim Ad-Hoc pada Mahlamah Agung
+tentang: Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 2004 tentang Tata Cara
+  Pengangkatan dan Pemberhentian Hakim Ad-Hoc Pengadilan Hubungan Industrial dan Hakim
+  Ad-Hoc pada Mahlamah Agung
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-04-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/105682/pp-no-26-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96592/PP%20Nomor%2026%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2019_2019-04-18
+  kind: asli
+  source: official
+  date: '2019-04-18'
+  date_basis: tanggal_penetapan
+  text: pp_26_2019_2019-04-18.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a383f71c0850bd96df124417e5879c6b98c83d66200eb2c02c3880bb518ec1fb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2019-04-18'
+tanggal_berlaku: '2019-04-18'
+lembaran_negara: 'LN.2019/NO.69, TLN NO.6333, LL SETNEG : 7 HLM.'
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 105682
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96592/PP%20Nomor%2026%20Tahun%202019.pdf
+    bpk_file_id: 96592
+    filename: PP Nomor 26 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_26_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a383f71c0850bd96df124417e5879c6b98c83d66200eb2c02c3880bb518ec1fb
+    bytes: 440904
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_41_2004
+      citation: PP No. 41 Tahun 2004
+      tentang: Tata Cara Pengangkatan dan Pemberhentian Hakim Ad Hoc Pengadilan Hubungan
+        Industrial dan Hakim Ad Hoc Pada Mahkamah Agung
+      url: https://peraturan.bpk.go.id/Details/66180/pp-no-41-tahun-2004
+      note: null
+uji_materi: null

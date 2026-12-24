@@ -1,0 +1,64 @@
+id: pp_41_2019
+akn: /akn/id/act/pp/2019/41
+type: pp
+number: '41'
+year: 2019
+title: Peraturan Pemerintah Nomor 41 Tahun 2019 tentang Pemindahan Ibu Kota Kabupaten
+  Maybrat dari Distrik Ayamaru ke Kumurkek Distrik Aifat Kabupaten Maybrat Provinsi
+  Papua Barat
+tentang: Pemindahan Ibu Kota Kabupaten Maybrat dari Distrik Ayamaru ke Kumurkek Distrik
+  Aifat Kabupaten Maybrat Provinsi Papua Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110265/pp-no-41-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101277/PP%20Nomor%2041%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_41_2019_2019-06-18
+  kind: asli
+  source: official
+  date: '2019-06-18'
+  date_basis: tanggal_penetapan
+  text: pp_41_2019_2019-06-18.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ffc07687db9edac4b6f3e0a8a1dbd637f146e3ef26ab04f72cdd368745a16de0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 61
+  checks:
+    version: 3
+    failed:
+    - name: ocr_unknown
+      detail: 0.0603 > 0.05
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0603
+tanggal_pengundangan: '2019-06-25'
+tanggal_berlaku: '2019-06-25'
+lembaran_negara: 'LN.2019/NO.115, TLN NO.6358, LL SETNEG : 5 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 110265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101277/PP%20Nomor%2041%20Tahun%202019.pdf
+    bpk_file_id: 101277
+    filename: PP Nomor 41 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_41_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ffc07687db9edac4b6f3e0a8a1dbd637f146e3ef26ab04f72cdd368745a16de0
+    bytes: 521386
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

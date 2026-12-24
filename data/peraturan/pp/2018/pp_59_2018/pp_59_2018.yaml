@@ -1,0 +1,68 @@
+id: pp_59_2018
+akn: /akn/id/act/pp/2018/59
+type: pp
+number: '59'
+year: 2018
+title: Peraturan Pemerintah Nomor 59 Tahun 2018 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Agama
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Kementerian Agama
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99855/pp-no-59-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90565/PP%20Nomor%2059%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2018_2018-12-28
+  kind: asli
+  source: official
+  date: '2018-12-28'
+  date_basis: tanggal_penetapan
+  text: pp_59_2018_2018-12-28.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ab86eac0572ca867fcde76b4bc2d56e26fbc1dca54cc9ff135ce0fa0be194b5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2018-12-31'
+tanggal_berlaku: '2019-01-30'
+lembaran_negara: 'LN.2018/NO.268, TLN NO.6292, LL SETNEG : 8 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 99855
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90565/PP%20Nomor%2059%20Tahun%202018.pdf
+    bpk_file_id: 90565
+    filename: PP Nomor 59 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_59_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ab86eac0572ca867fcde76b4bc2d56e26fbc1dca54cc9ff135ce0fa0be194b5
+    bytes: 1583919
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_2015
+      citation: PP No. 19 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/5583/pp-no-19-tahun-2015
+      note: null
+uji_materi: null

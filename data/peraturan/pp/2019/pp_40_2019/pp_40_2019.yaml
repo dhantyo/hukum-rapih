@@ -1,0 +1,78 @@
+id: pp_40_2019
+akn: /akn/id/act/pp/2019/40
+type: pp
+number: '40'
+year: 2019
+title: Peraturan Pemerintah Nomor 40 Tahun 2019 tentang Pelaksanaan Undang-undang
+  Nomor 23 Tahun 2006 tentang Administrasi Kependudukan Sebagaimana Telah Diubah dengan
+  Undang-undang Nomor 24 Tahun 2013 tentang Perubahan atas Undang-undang Nomor 23
+  Tahun 2006 tentang Administrasi Kependudukan
+tentang: Pelaksanaan Undang-undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan
+  Sebagaimana Telah Diubah dengan Undang-undang Nomor 24 Tahun 2013 tentang Perubahan
+  atas Undang-undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-05-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/108801/pp-no-40-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/99816/PP%20Nomor%2040%20Tahun%202019.pdf
+relationships:
+  amends:
+  - id: uu_23_2006
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2019_2019-05-23
+  kind: asli
+  source: official
+  date: '2019-05-23'
+  date_basis: tanggal_penetapan
+  text: pp_40_2019_2019-05-23.txt
+  pasal_count: 70
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c6d4ca7644093a0ec642fec143f5eaad43312e78426fc7f4662929c6334211f5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2019-05-24'
+tanggal_berlaku: '2019-05-24'
+lembaran_negara: 'LN.2019/NO.102, TLN NO.6354, LL SETKAB : 51 HLM.'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 108801
+  files:
+  - url: https://peraturan.bpk.go.id/Download/99816/PP%20Nomor%2040%20Tahun%202019.pdf
+    bpk_file_id: 99816
+    filename: PP Nomor 40 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_40_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c6d4ca7644093a0ec642fec143f5eaad43312e78426fc7f4662929c6334211f5
+    bytes: 2457839
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_102_2012
+      citation: PP No. 102 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 37 Tahun 2007 Tentang Pelaksanaan
+        Undang Undang Nomor 23 Tahun 2006 Tentang Administrasi Kependudukan
+      url: https://peraturan.bpk.go.id/Details/5317/pp-no-102-tahun-2012
+      note: null
+    - id: pp_37_2007
+      citation: PP No. 37 Tahun 2007
+      tentang: Pelaksanaan Undang Undang Nomor 23 Tahun 2006 Tentang Administrasi
+        Kependudukan
+      url: https://peraturan.bpk.go.id/Details/4759/pp-no-37-tahun-2007
+      note: null
+uji_materi: null

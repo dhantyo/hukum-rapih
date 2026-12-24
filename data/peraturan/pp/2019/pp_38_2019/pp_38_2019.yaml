@@ -1,0 +1,80 @@
+id: pp_38_2019
+akn: /akn/id/act/pp/2019/38
+type: pp
+number: '38'
+year: 2019
+title: Peraturan Pemerintah Nomor 38 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 24 Tahun 2017 tentang Pemberian Penghasilan Ketiga Belas Kepada Pimpinan dan
+  Pegawai Nonpegawai Negeri Sipil pada Lembaga Nonstruktural
+tentang: Perubahan atas Peraturan Pemerintah Nomor 24 Tahun 2017 tentang Pemberian
+  Penghasilan Ketiga Belas Kepada Pimpinan dan Pegawai Nonpegawai Negeri Sipil pada
+  Lembaga Nonstruktural
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106034/pp-no-38-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96995/PP%20Nomor%2038%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2019_2019-05-06
+  kind: asli
+  source: official
+  date: '2019-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_38_2019_2019-05-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a51bc15d1513208ec46b018e5c41a64ede04e7237f580c1406beee752ab5a90a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2019-05-06'
+tanggal_berlaku: '2019-05-06'
+lembaran_negara: 'LN.2019/NO.95, TLN NO.6351, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 106034
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96995/PP%20Nomor%2038%20Tahun%202019.pdf
+    bpk_file_id: 96995
+    filename: PP Nomor 38 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_38_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a51bc15d1513208ec46b018e5c41a64ede04e7237f580c1406beee752ab5a90a
+    bytes: 505723
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_44_2020
+      citation: PP No. 44 Tahun 2020
+      tentang: Pemberian Gaji, Pensiun, Tunjangan, atau Penghasilan Ketiga Belas Tahun
+        2020 Kepada Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, Anggota
+        Kepolisian Negara Republik Indonesia, Pegawai Nonpegawai Negeri Sipil, dan
+        Penerima Pensiun atau Tunjangan
+      url: https://peraturan.bpk.go.id/Details/142974/pp-no-44-tahun-2020
+      note: null
+    Mengubah:
+    - id: pp_24_2017
+      citation: PP No. 24 Tahun 2017
+      tentang: Pemberian Penghasilan Ketiga Belas Kepada Pimpinan dan Pegawai Nonpegawai
+        Negeri Sipil pada Lembaga Nonstruktural
+      url: https://peraturan.bpk.go.id/Details/51502/pp-no-24-tahun-2017
+      note: null
+uji_materi: null

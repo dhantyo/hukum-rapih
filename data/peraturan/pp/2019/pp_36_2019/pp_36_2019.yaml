@@ -1,0 +1,72 @@
+id: pp_36_2019
+akn: /akn/id/act/pp/2019/36
+type: pp
+number: '36'
+year: 2019
+title: Peraturan Pemerintah Nomor 36 Tahun 2019 tentang Pemberian Tunjangan Hari Raya
+  kepada Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, Anggota Kepolisian
+  Negara Republik Indonesia, Pejabat Negara, Penerima Pensiun, dan Penerima Tunjangan
+tentang: Pemberian Tunjangan Hari Raya kepada Pegawai Negeri Sipil, Prajurit Tentara
+  Nasional Indonesia, Anggota Kepolisian Negara Republik Indonesia, Pejabat Negara,
+  Penerima Pensiun, dan Penerima Tunjangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/106031/pp-no-36-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/96992/PP%20Nomor%2036%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2019_2019-05-06
+  kind: asli
+  source: official
+  date: '2019-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_36_2019_2019-05-06.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 83a34323613946220f4007b12722709e4142337ba9a5eca754d3909ed8b7fab9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0007
+tanggal_pengundangan: '2019-05-06'
+tanggal_berlaku: '2019-05-06'
+lembaran_negara: 'LN.2019/NO.93, TLN NO.6349, LL SETKAB : 10 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 106031
+  files:
+  - url: https://peraturan.bpk.go.id/Download/96992/PP%20Nomor%2036%20Tahun%202019.pdf
+    bpk_file_id: 96992
+    filename: PP Nomor 36 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_36_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 83a34323613946220f4007b12722709e4142337ba9a5eca754d3909ed8b7fab9
+    bytes: 900521
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_2020
+      citation: PP No. 24 Tahun 2020
+      tentang: Pemberian Tunjangan Hari Raya Tahun 2020 kepada Pegawai Negeri Sipil,
+        Prajurit Tentara Nasional Indonesia, Anggota Kepolisian Negara Republik Indonesia,
+        Pegawai Nonpegawai Negeri Sipil, dan Penerima Pensiun atau Tunjangan
+      url: https://peraturan.bpk.go.id/Details/136649/pp-no-24-tahun-2020
+      note: null
+uji_materi: null

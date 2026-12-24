@@ -1,0 +1,70 @@
+id: pp_3_2019
+akn: /akn/id/act/pp/2019/3
+type: pp
+number: '3'
+year: 2019
+title: Peraturan Pemerintah Nomor 3 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 52 Tahun 2010 tentang Pemindahan Ibu Kota Kabupaten Madiun dari Wilayah Kota
+  Madiun ke Wilayah Kecamatan Mejayan Kabupaten Madiun Provinsi Jawa Timur
+tentang: Perubahan atas Peraturan Pemerintah Nomor 52 Tahun 2010 tentang Pemindahan
+  Ibu Kota Kabupaten Madiun dari Wilayah Kota Madiun ke Wilayah Kecamatan Mejayan
+  Kabupaten Madiun Provinsi Jawa Timur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101009/pp-no-3-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91624/PP%20Nomor%203%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2019_2019-01-23
+  kind: asli
+  source: official
+  date: '2019-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_3_2019_2019-01-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b18eb03177e2a6b37d6edc9c61e49d29b2dda267f96b322a7df094741e11c3f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 44
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+    ocr_unknown_rate: 0.043
+tanggal_pengundangan: '2019-01-28'
+tanggal_berlaku: '2019-01-28'
+lembaran_negara: 'LN.2019/NO.11, TLN NO.6305, LL SETKAB : 4 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 101009
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91624/PP%20Nomor%203%20Tahun%202019.pdf
+    bpk_file_id: 91624
+    filename: PP Nomor 3 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_3_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b18eb03177e2a6b37d6edc9c61e49d29b2dda267f96b322a7df094741e11c3f
+    bytes: 286112
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_52_2010
+      citation: PP No. 52 Tahun 2010
+      tentang: Pemindahan Ibukota Kabupaten Madiun Dari Wilayah Kota Madiun Ke Wilayah
+        Kecamatan Mejayan Kabupaten Madiun Provinsi Jawa Timur
+      url: https://peraturan.bpk.go.id/Details/5072/pp-no-52-tahun-2010
+      note: null
+uji_materi: null

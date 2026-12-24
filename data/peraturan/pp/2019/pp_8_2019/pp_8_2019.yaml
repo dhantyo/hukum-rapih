@@ -1,0 +1,77 @@
+id: pp_8_2019
+akn: /akn/id/act/pp/2019/8
+type: pp
+number: '8'
+year: 2019
+title: Peraturan Pemerintah Nomor 8 Tahun 2019 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Tenaga Nuklir Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/102673/pp-no-8-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/93322/PP%20Nomor%208%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2019_2019-02-22
+  kind: asli
+  source: official
+  date: '2019-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_8_2019_2019-02-22.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 26df6c4a709023303362826b3eae06b005b70263bfc260716ad3a646b3ed7698
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 186
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0184
+tanggal_pengundangan: '2019-02-26'
+tanggal_berlaku: '2019-03-28'
+lembaran_negara: 'LN.2019/NO.36, TLN NO.6318, LL SETKAB : 7 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 102673
+  files:
+  - url: https://peraturan.bpk.go.id/Download/93322/PP%20Nomor%208%20Tahun%202019.pdf
+    bpk_file_id: 93322
+    filename: PP Nomor 8 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_8_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 26df6c4a709023303362826b3eae06b005b70263bfc260716ad3a646b3ed7698
+    bytes: 3334167
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2026
+      citation: PP No. 13 Tahun 2026
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/349363/pp-no-13-tahun-2026
+      note: null
+    Mencabut:
+    - id: pp_29_2011
+      citation: PP No. 29 Tahun 2011
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Badan Tenaga Nuklir Nasional
+      url: https://peraturan.bpk.go.id/Details/5159/pp-no-29-tahun-2011
+      note: null
+uji_materi: null

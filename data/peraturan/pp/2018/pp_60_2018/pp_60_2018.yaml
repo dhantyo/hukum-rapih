@@ -1,0 +1,60 @@
+id: pp_60_2018
+akn: /akn/id/act/pp/2018/60
+type: pp
+number: '60'
+year: 2018
+title: Peraturan Pemerintah Nomor 60 Tahun 2018 tentang Perjalanan Dinas Presiden
+  dan Wakil Presiden Republik Indonesia
+tentang: Perjalanan Dinas Presiden dan Wakil Presiden Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/99856/pp-no-60-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/90566/PP%20Nomor%2060%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2018_2018-12-31
+  kind: asli
+  source: official
+  date: '2018-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_60_2018_2018-12-31.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2fa76a2ffdbfb0b031acb0bce4acae872f110681c590a4d1621ecaca56820ce6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9976
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2018-12-31'
+tanggal_berlaku: '2018-12-31'
+lembaran_negara: 'LN.2018/NO.269, TLN NO.6293, LL SETNEG : 6 HLM.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 99856
+  files:
+  - url: https://peraturan.bpk.go.id/Download/90566/PP%20Nomor%2060%20Tahun%202018.pdf
+    bpk_file_id: 90566
+    filename: PP Nomor 60 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2018/pp_60_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2fa76a2ffdbfb0b031acb0bce4acae872f110681c590a4d1621ecaca56820ce6
+    bytes: 795276
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

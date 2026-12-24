@@ -1,0 +1,60 @@
+id: pp_7_2019
+akn: /akn/id/act/pp/2019/7
+type: pp
+number: '7'
+year: 2019
+title: Peraturan Pemerintah Nomor 7 Tahun 2019 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 1 Tahun 2018 tentang Kepalangmerahan
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 1 Tahun 2018 tentang Kepalangmerahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/103321/pp-no-7-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/93994/PP%20Nomor%207%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2019_2019-02-22
+  kind: asli
+  source: official
+  date: '2019-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_7_2019_2019-02-22.txt
+  pasal_count: 46
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6fd773d18c0ae69772817aa002c970602d2ba02011742c8a833767ed9488aa94
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 77
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0204
+tanggal_pengundangan: '2019-02-26'
+tanggal_berlaku: '2019-02-26'
+lembaran_negara: 'LN.2019/NO.35, TLN NO.6317, LL SETKAB : 21 HLM'
+subjek: BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 103321
+  files:
+  - url: https://peraturan.bpk.go.id/Download/93994/PP%20Nomor%207%20Tahun%202019.pdf
+    bpk_file_id: 93994
+    filename: PP Nomor 7 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_7_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6fd773d18c0ae69772817aa002c970602d2ba02011742c8a833767ed9488aa94
+    bytes: 1187988
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

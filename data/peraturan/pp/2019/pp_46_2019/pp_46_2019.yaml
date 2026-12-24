@@ -1,0 +1,59 @@
+id: pp_46_2019
+akn: /akn/id/act/pp/2019/46
+type: pp
+number: '46'
+year: 2019
+title: Peraturan Pemerintah Nomor 46 Tahun 2019 tentang Pendidikan Tinggi Keagamaan
+tentang: Pendidikan Tinggi Keagamaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/111894/pp-no-46-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/102844/PP%20Nomor%2046%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2019_2019-07-03
+  kind: asli
+  source: official
+  date: '2019-07-03'
+  date_basis: tanggal_penetapan
+  text: pp_46_2019_2019-07-03.txt
+  pasal_count: 67
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3ad5963171fe2242d68d5ec5f53157da20c25dcdaf063a68c3e37cafe70c6a6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 136
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0222
+tanggal_pengundangan: '2019-07-08'
+tanggal_berlaku: '2019-07-08'
+lembaran_negara: 'LN.2019/NO.120, TLN NO.6362, LL SETNEG : 35 HLM.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PENDIDIKAN
+bpk:
+  id: 111894
+  files:
+  - url: https://peraturan.bpk.go.id/Download/102844/PP%20Nomor%2046%20Tahun%202019.pdf
+    bpk_file_id: 102844
+    filename: PP Nomor 46 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_46_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3ad5963171fe2242d68d5ec5f53157da20c25dcdaf063a68c3e37cafe70c6a6
+    bytes: 1648576
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

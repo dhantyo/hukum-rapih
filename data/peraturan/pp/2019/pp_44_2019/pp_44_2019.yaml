@@ -1,0 +1,61 @@
+id: pp_44_2019
+akn: /akn/id/act/pp/2019/44
+type: pp
+number: '44'
+year: 2019
+title: Peraturan Pemerintah Nomor 44 Tahun 2019 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Lembaga Pembiayaan Ekspor Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Lembaga
+  Pembiayaan Ekspor Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110282/pp-no-44-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101293/PP%20Nomor%2044%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2019_2019-06-25
+  kind: asli
+  source: official
+  date: '2019-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_44_2019_2019-06-25.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0cb23b5611a7108e797660162426ec51b8ec21d10c32f95790b4e0bc3bd83652
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0065
+tanggal_pengundangan: '2019-06-26'
+tanggal_berlaku: '2019-06-26'
+lembaran_negara: 'LN.2019/NO.118, LL SETNEG : 3 HLM.'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 110282
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101293/PP%20Nomor%2044%20Tahun%202019.pdf
+    bpk_file_id: 101293
+    filename: PP Nomor 44 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_44_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0cb23b5611a7108e797660162426ec51b8ec21d10c32f95790b4e0bc3bd83652
+    bytes: 251505
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

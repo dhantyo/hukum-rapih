@@ -1,0 +1,61 @@
+id: pp_2_2019
+akn: /akn/id/act/pp/2019/2
+type: pp
+number: '2'
+year: 2019
+title: Peraturan Pemerintah Nomor 2 Tahun 2019 tentang Perubahan Nama Kabupaten Maluku
+  Tenggara Barat Menjadi Kabupaten Kepulauan Tanimbar di Provinsi Maluku
+tentang: Perubahan Nama Kabupaten Maluku Tenggara Barat Menjadi Kabupaten Kepulauan
+  Tanimbar di Provinsi Maluku
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-01-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/101007/pp-no-2-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/91622/PP%20Nomor%202%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_2019_2019-01-23
+  kind: asli
+  source: official
+  date: '2019-01-23'
+  date_basis: tanggal_penetapan
+  text: pp_2_2019_2019-01-23.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7055fd3a6636838fd59594f5708a8ecb21011d1b1470be9321bf8834a9ab4b99
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0404
+tanggal_pengundangan: '2019-01-28'
+tanggal_berlaku: '2019-01-28'
+lembaran_negara: 'LN.2019/NO.10, TLN NO.6304, LL SETKAB : 5 HLM.'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 101007
+  files:
+  - url: https://peraturan.bpk.go.id/Download/91622/PP%20Nomor%202%20Tahun%202019.pdf
+    bpk_file_id: 91622
+    filename: PP Nomor 2 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_2_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7055fd3a6636838fd59594f5708a8ecb21011d1b1470be9321bf8834a9ab4b99
+    bytes: 322374
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

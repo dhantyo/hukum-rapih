@@ -1,0 +1,66 @@
+id: pp_6_2019
+akn: /akn/id/act/pp/2019/6
+type: pp
+number: '6'
+year: 2019
+title: Peraturan Pemerintah Nomor 6 Tahun 2019 tentang Perusahaan Umum (Perum) Percetakan
+  Uang Republik Indonesia
+tentang: Perusahaan Umum (Perum) Percetakan Uang Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/102672/pp-no-6-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/93321/PP%20Nomor%206%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2019_2019-02-15
+  kind: asli
+  source: official
+  date: '2019-02-15'
+  date_basis: tanggal_penetapan
+  text: pp_6_2019_2019-02-15.txt
+  pasal_count: 106
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fe87b9343b234a8c8c8907072b484f0ef09ba1c17aa5f4fcb30df0dd2e0a3242
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 21
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0017
+tanggal_pengundangan: '2019-02-19'
+tanggal_berlaku: '2019-02-19'
+lembaran_negara: 'LN.2019/NO.31, LL SETKAB : 59 HLM'
+subjek: BUMN - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 102672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/93321/PP%20Nomor%206%20Tahun%202019.pdf
+    bpk_file_id: 93321
+    filename: PP Nomor 6 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_6_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fe87b9343b234a8c8c8907072b484f0ef09ba1c17aa5f4fcb30df0dd2e0a3242
+    bytes: 3397683
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_32_2006
+      citation: PP No. 32 Tahun 2006
+      tentang: Perusahaan Umum Percetakan Uang Republik Indonesia (Perum Peruri)
+      url: https://peraturan.bpk.go.id/Details/49126/pp-no-32-tahun-2006
+      note: null
+uji_materi: null

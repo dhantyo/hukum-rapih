@@ -1,0 +1,59 @@
+id: pp_32_2019
+akn: /akn/id/act/pp/2019/32
+type: pp
+number: '32'
+year: 2019
+title: Peraturan Pemerintah Nomor 32 Tahun 2019 tentang Rencana Tata Ruang Laut
+tentang: Rencana Tata Ruang Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-05-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/110263/pp-no-32-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/101275/PP%20Nomor%2032%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2019_2019-05-06
+  kind: asli
+  source: official
+  date: '2019-05-06'
+  date_basis: tanggal_penetapan
+  text: pp_32_2019_2019-05-06.txt
+  pasal_count: 125
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 59ab7d77c175ac76327bb8579178cfea823f109f4f79a349230b2f293ec1c2f0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 111
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2019-05-06'
+tanggal_berlaku: '2019-05-06'
+lembaran_negara: 'LN.2019/NO.89, LL SETNEG : 79 HLM.'
+subjek: PERIKANAN DAN KELAUTAN - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 110263
+  files:
+  - url: https://peraturan.bpk.go.id/Download/101275/PP%20Nomor%2032%20Tahun%202019.pdf
+    bpk_file_id: 101275
+    filename: PP Nomor 32 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2019/pp_32_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 59ab7d77c175ac76327bb8579178cfea823f109f4f79a349230b2f293ec1c2f0
+    bytes: 4568911
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
