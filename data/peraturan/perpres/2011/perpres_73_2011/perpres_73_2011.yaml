@@ -1,0 +1,63 @@
+id: perpres_73_2011
+akn: /akn/id/act/perpres/2011/73
+type: perpres
+number: '73'
+year: 2011
+title: Peraturan Presiden Nomor 73 Tahun 2011 tentang Pembangunan Bangunan Gedung
+  Negara
+tentang: Pembangunan Bangunan Gedung Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-10-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41189/perpres-no-73-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69589/Perpres_no_73_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2011_2011-10-11
+  kind: asli
+  source: official
+  date: '2011-10-11'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2011_2011-10-11.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0dcc9814461c404d3f9dfaa8bc5d8661ac2942c6d2f6199a852eaeb483efff42
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_berlaku: '2011-10-11'
+lembaran_negara: 'LL SETKAB : 18 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENGELOLAAN BARANG
+  MILIK NEGARA / DAERAH
+bpk:
+  id: 41189
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69589/Perpres_no_73_2011.pdf
+    bpk_file_id: 69589
+    filename: Perpres_no_73_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_73_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0dcc9814461c404d3f9dfaa8bc5d8661ac2942c6d2f6199a852eaeb483efff42
+    bytes: 127905
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/69590/Perpres_no_73_2011%20-%20Lampiran.pdf
+    bpk_file_id: 69590
+    filename: Perpres_no_73_2011 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_73_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 387ecda2ed9c9567567270cb56d4d79bcd1c4920d7a120aace4cace1d966663a
+    bytes: 163706
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

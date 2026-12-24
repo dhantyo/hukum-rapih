@@ -1,0 +1,77 @@
+id: perpres_10_2012
+akn: /akn/id/act/perpres/2012/10
+type: perpres
+number: '10'
+year: 2012
+title: Peraturan Presiden Nomor 10 Tahun 2012 tentang Perubahan atas Peraturan Presiden
+  Nomor 54 Tahun 2009 tentang Unit Kerja Presiden Bidang Pengawasan dan Pengendalian
+  Pembangunan
+tentang: Perubahan atas Peraturan Presiden Nomor 54 Tahun 2009 tentang Unit Kerja
+  Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2012-01-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41253/perpres-no-10-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68833/Peraturan%20Presiden%20No%2010%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_10_2012_2012-01-25
+  kind: asli
+  source: official
+  date: '2012-01-25'
+  date_basis: tanggal_penetapan
+  text: perpres_10_2012_2012-01-25.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f37cc2886cc4237c53d7e712f1418548ebb713c1e7ca69b3faf510c6b41e0b63
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '2012-01-25'
+tanggal_berlaku: '2012-01-25'
+lembaran_negara: 'LN.2012/NO.26, LL SETKAB : 6 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41253
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68833/Peraturan%20Presiden%20No%2010%20Tahun%202012.pdf
+    bpk_file_id: 68833
+    filename: Peraturan Presiden No 10 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_10_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f37cc2886cc4237c53d7e712f1418548ebb713c1e7ca69b3faf510c6b41e0b63
+    bytes: 62911
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_26_2015
+      citation: PERPRES No. 26 Tahun 2015
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/41754/perpres-no-26-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: perpres_84_2014
+      citation: PERPRES No. 84 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2009 tentang
+        Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/41578/perpres-no-84-tahun-2014
+      note: null
+    Mengubah:
+    - id: perpres_54_2009
+      citation: Perpres No. 54 Tahun 2009
+      tentang: Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+      url: https://peraturan.bpk.go.id/Details/42323/perpres-no-54-tahun-2009-unit-kerja-presiden-bidang-pengawasan-dan-pengendalian
+      note: null
+uji_materi: null

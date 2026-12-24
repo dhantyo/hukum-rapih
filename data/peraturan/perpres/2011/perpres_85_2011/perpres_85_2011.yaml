@@ -1,0 +1,55 @@
+id: perpres_85_2011
+akn: /akn/id/act/perpres/2011/85
+type: perpres
+number: '85'
+year: 2011
+title: Peraturan Presiden Nomor 85 Tahun 2011 tentang Tim Koordinasi Misi Pemeliharaan
+  Perdamaian
+tentang: Tim Koordinasi Misi Pemeliharaan Perdamaian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-11-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41202/perpres-no-85-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69643/Perpres_no_85_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2011_2011-11-29
+  kind: asli
+  source: official
+  date: '2011-11-29'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2011_2011-11-29.txt
+  pasal_count: 11
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 43b84793830c0b3a464e3e1e674a159630c81a5ea46bb9569b141fb8761b2601
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_berlaku: '2011-11-29'
+lembaran_negara: 'LL SETKAB : 7 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 41202
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69643/Perpres_no_85_2011.pdf
+    bpk_file_id: 69643
+    filename: Perpres_no_85_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_85_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 43b84793830c0b3a464e3e1e674a159630c81a5ea46bb9569b141fb8761b2601
+    bytes: 39226
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

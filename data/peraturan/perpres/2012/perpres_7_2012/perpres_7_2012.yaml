@@ -1,0 +1,62 @@
+id: perpres_7_2012
+akn: /akn/id/act/perpres/2012/7
+type: perpres
+number: '7'
+year: 2012
+title: Peraturan Presiden Nomor 7 Tahun 2012 tentang Pengelolaan Gedung Pusat Kehutanan
+  dan Taman Hutan
+tentang: Pengelolaan Gedung Pusat Kehutanan dan Taman Hutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41250/perpres-no-7-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68828/Peraturan%20Presiden%20No%207%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2012_2012-01-16
+  kind: asli
+  source: official
+  date: '2012-01-16'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2012_2012-01-16.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c2a60b65cf582db177f20f2d2f9a76083f19c4786287de1da47e7a825f33e12f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.991
+tanggal_pengundangan: '2012-01-16'
+tanggal_berlaku: '2012-01-16'
+lembaran_negara: 'LN.2012/NO.23, BPHN.GO.ID: 3 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 41250
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68828/Peraturan%20Presiden%20No%207%20Tahun%202012.pdf
+    bpk_file_id: 68828
+    filename: Peraturan Presiden No 7 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_7_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c2a60b65cf582db177f20f2d2f9a76083f19c4786287de1da47e7a825f33e12f
+    bytes: 304036
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 6 Tahun 1983
+      tentang: Pembangunan Gedung Pusat Kehutanan/Taman Hutan Di Jalan Gatot Subroto,
+        Jakarta Diserahkan Kepada Yayasan Sarana Wana Jaya
+      url: https://peraturan.bpk.go.id/Details/65491/keppres-no-6-tahun-1983-pembangunan-gedung-pusat-kehutanantaman-hutan-di-jalan-g
+      note: null
+uji_materi: null

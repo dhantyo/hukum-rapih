@@ -1,0 +1,70 @@
+id: perpres_19_2012
+akn: /akn/id/act/perpres/2012/19
+type: perpres
+number: '19'
+year: 2012
+title: Peraturan Presiden Nomor 19 Tahun 2012 tentang Pengesahan Persetujuan antara
+  Pemerintah Republik Indonesia dan Pemerintah Republik Kroasia tentang Penghindaran
+  Pajak Berganda yang Berkenaan dengan Pajak atas Penghasilan (Agreement Between The
+  Government Of The Republic Of Indonesia And The Government Of The Republic Of Croatia
+  For The Avoidance Of Double Taxation With Respect To Taxes On Income)
+tentang: Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah
+  Republik Kroasia tentang Penghindaran Pajak Berganda yang Berkenaan dengan Pajak
+  atas Penghasilan (Agreement Between The Government Of The Republic Of Indonesia
+  And The Government Of The Republic Of Croatia For The Avoidance Of Double Taxation
+  With Respect To Taxes On Income)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41262/perpres-no-19-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68865/Peraturan%20Presiden%20No%2019%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_19_2012_2012-02-24
+  kind: asli
+  source: official
+  date: '2012-02-24'
+  date_basis: tanggal_penetapan
+  text: perpres_19_2012_2012-02-24.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1aa09b2e4fee3439c952cca4f90b731d723cb9f8a1743227963762fe2f9c50a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9939
+tanggal_pengundangan: '2012-02-24'
+tanggal_berlaku: '2012-02-24'
+lembaran_negara: 'LN.2012/NO.50, LL SETKAB : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41262
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68865/Peraturan%20Presiden%20No%2019%20Tahun%202012.pdf
+    bpk_file_id: 68865
+    filename: Peraturan Presiden No 19 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_19_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1aa09b2e4fee3439c952cca4f90b731d723cb9f8a1743227963762fe2f9c50a6
+    bytes: 73183
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249765/Peraturan%20Presiden%20No%2019%20Tahun%202012%20-%20Lampiran.pdf
+    bpk_file_id: 249765
+    filename: Peraturan Presiden No 19 Tahun 2012 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_19_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f36895e4201ee92ed5f9426542a915da1630e7bf53241305f3aee9690a73b70e
+    bytes: 10044042
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

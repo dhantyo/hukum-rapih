@@ -1,0 +1,175 @@
+id: perpres_88_2011
+akn: /akn/id/act/perpres/2011/88
+type: perpres
+number: '88'
+year: 2011
+title: Peraturan Presiden Nomor 88 Tahun 2011 tentang Rencana Tata Ruang Pulau Sulawesi
+tentang: Rencana Tata Ruang Pulau Sulawesi
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41236/perpres-no-88-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69656/Perpres_no_88_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2011_2011
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: perpres_88_2011_2011.txt
+  pasal_count: 145
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 85b70d50bb20bf7ba768dc4ec8fcaabc0ae8b16e8c4b8aa05ad454c07749651d
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+lembaran_negara: 'LN.2011/NO.128, LL SETKAB : 152 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41236
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69656/Perpres_no_88_2011.PDF
+    bpk_file_id: 69656
+    filename: Perpres_no_88_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 85b70d50bb20bf7ba768dc4ec8fcaabc0ae8b16e8c4b8aa05ad454c07749651d
+    bytes: 607391
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248706/Perpres_no_88_2011%20-%20Lampiran%201.pdf
+    bpk_file_id: 248706
+    filename: Perpres_no_88_2011 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b053cdf402899e0b54b0da1258e9316f16bd8c4aa106863501dfad8e1102d1eb
+    bytes: 12405513
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248721/Perpres_no_88_2011%20-%20Lampiran%202.pdf
+    bpk_file_id: 248721
+    filename: Perpres_no_88_2011 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 963494155c5a0231b5b24adb18288be27243b338485af7f9d47bc36734ccc590
+    bytes: 13292603
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248784/Perpres_no_88_2011%20-%20Lampiran%203.pdf
+    bpk_file_id: 248784
+    filename: Perpres_no_88_2011 - Lampiran 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6ffcf5378f9b0e3ef3365ce9bf6802b5f05375febc8e8b4297da148dc8aa7bbc
+    bytes: 3810381
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248803/Perpres_no_88_2011%20-%20Lampiran%204.pdf
+    bpk_file_id: 248803
+    filename: Perpres_no_88_2011 - Lampiran 4.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 678dc84808a3898318329436c7049669ceff15d6fab65c3d64020bb08ab91e11
+    bytes: 4060979
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248822/Perpres_no_88_2011%20-%20Lampiran%206.pdf
+    bpk_file_id: 248822
+    filename: Perpres_no_88_2011 - Lampiran 6.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ad67615a14eee06675a82024bf4a1ee723103f0885aa099ae1e57b0f3432fa5
+    bytes: 1319519
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248825/Perpres_no_88_2011%20-%20Lampiran%205.pdf
+    bpk_file_id: 248825
+    filename: Perpres_no_88_2011 - Lampiran 5.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 33b6b8d61fb24e68cb4d18c4aa0a8f57068885e91cb944cc253ae2b8ff19a230
+    bytes: 484341
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248837/Perpres_no_88_2011%20-%20Lampiran%207.pdf
+    bpk_file_id: 248837
+    filename: Perpres_no_88_2011 - Lampiran 7.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1a198812324d2cbd253f85651285debe473a3e6f2bf89291855ee8cee19efc36
+    bytes: 643030
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248845/Perpres_no_88_2011%20-%20Lampiran%208.pdf
+    bpk_file_id: 248845
+    filename: Perpres_no_88_2011 - Lampiran 8.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4dd3827f7a61b9e1564c9effbd5f5096ae354d6029f420b42db9d351a788f211
+    bytes: 398390
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248846/Perpres_no_88_2011%20-%20Lampiran%209.pdf
+    bpk_file_id: 248846
+    filename: Perpres_no_88_2011 - Lampiran 9.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_10.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf8a21365ee1bde2da64e282ea756c061bc2b66f1d160e6c939f55d66aa7f1c2
+    bytes: 537626
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248849/Perpres_no_88_2011%20-%20Lampiran%2010.pdf
+    bpk_file_id: 248849
+    filename: Perpres_no_88_2011 - Lampiran 10.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_11.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6255c56e20d19ed0253f56bc7bc5f623904e41a3aa881150ced5f136da235c4
+    bytes: 279711
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248857/Perpres_no_88_2011%20-%20Lampiran%2011.pdf
+    bpk_file_id: 248857
+    filename: Perpres_no_88_2011 - Lampiran 11.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_12.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b88f808d561ad9d7fc32487ae3f79d1be404a2bb180e76b753654f8f6d2bd87
+    bytes: 913881
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248861/Perpres_no_88_2011%20-%20Lampiran%2012.pdf
+    bpk_file_id: 248861
+    filename: Perpres_no_88_2011 - Lampiran 12.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_13.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d48fc9e31823218c140acd5afc243e2376cc4945ca764d5b06930a2ab875db02
+    bytes: 9146518
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248864/Perpres_no_88_2011%20-%20Lampiran%2013.pdf
+    bpk_file_id: 248864
+    filename: Perpres_no_88_2011 - Lampiran 13.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_14.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b481e592d46943d89a14b647a58fb2736a6b579d6024b3e54c8b1def88026869
+    bytes: 899255
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248876/Perpres_no_88_2011%20-%20Lampiran%2014.pdf
+    bpk_file_id: 248876
+    filename: Perpres_no_88_2011 - Lampiran 14.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_15.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5965cb11f2ca319b47d9ff1eb44a56515db1dd65191cd032634c97b62a90ec87
+    bytes: 1996820
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248882/Perpres_no_88_2011%20-%20Lampiran%2015.pdf
+    bpk_file_id: 248882
+    filename: Perpres_no_88_2011 - Lampiran 15.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_88_2011_16.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ea769ab4d889bd720ce2b9e424ea579eecc2162ce92ecc0908f41403de67dd6
+    bytes: 16849295
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

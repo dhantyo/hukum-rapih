@@ -1,0 +1,57 @@
+id: perpres_14_2012
+akn: /akn/id/act/perpres/2012/14
+type: perpres
+number: '14'
+year: 2012
+title: Peraturan Presiden Nomor 14 Tahun 2012 tentang Hak Keuangan Bagi Ketua, Wakil
+  Ketua, Sekretaris, dan Anggota Komite Inovasi Nasional
+tentang: Hak Keuangan Bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komite Inovasi
+  Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41259/perpres-no-14-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68856/Peraturan%20Presiden%20No%2014%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_14_2012_2012-02-07
+  kind: asli
+  source: official
+  date: '2012-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_14_2012_2012-02-07.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 57d638851216e7a5f90142e2a1ac5ff0cbbc610158332099cb335fc61f24f3d6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9908
+tanggal_pengundangan: '2012-02-07'
+tanggal_berlaku: '2012-02-07'
+lembaran_negara: 'LN.2012/NO.43, LL SETKAB : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41259
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68856/Peraturan%20Presiden%20No%2014%20Tahun%202012.pdf
+    bpk_file_id: 68856
+    filename: Peraturan Presiden No 14 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_14_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 57d638851216e7a5f90142e2a1ac5ff0cbbc610158332099cb335fc61f24f3d6
+    bytes: 46165
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

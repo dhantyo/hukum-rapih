@@ -1,0 +1,73 @@
+id: perpres_5_2012
+akn: /akn/id/act/perpres/2012/5
+type: perpres
+number: '5'
+year: 2012
+title: Peraturan Presiden Nomor 5 Tahun 2012 tentang Pengesahan Final Acts Of The
+  Plenipotentiary Conference, Guadalajara, 2010 (Akta-akta Akhir Konferensi yang Berkuasa
+  Penuh, Guadajara, 2010)
+tentang: Pengesahan Final Acts Of The Plenipotentiary Conference, Guadalajara, 2010
+  (Akta-akta Akhir Konferensi yang Berkuasa Penuh, Guadajara, 2010)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41248/perpres-no-5-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68821/Peraturan%20Presiden%20No%205%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_5_2012_2012-01-11
+  kind: asli
+  source: official
+  date: '2012-01-11'
+  date_basis: tanggal_penetapan
+  text: perpres_5_2012_2012-01-11.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb995ee5fbcaea57cb39071030bab95688f4eb38e80acce58689b3487dc149cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '2012-01-11'
+tanggal_berlaku: '2012-01-11'
+lembaran_negara: 'LN.2012/NO.3, LL SETKAB : 6 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41248
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68821/Peraturan%20Presiden%20No%205%20Tahun%202012.pdf
+    bpk_file_id: 68821
+    filename: Peraturan Presiden No 5 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_5_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb995ee5fbcaea57cb39071030bab95688f4eb38e80acce58689b3487dc149cf
+    bytes: 80694
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/68822/Peraturan%20Presiden%20No%205%20Tahun%202012%20-%20Lampiran%20Eng.pdf
+    bpk_file_id: 68822
+    filename: Peraturan Presiden No 5 Tahun 2012 - Lampiran Eng.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_5_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 976829d6ceab645b63acb7a921f3349430d207d5b6955e560edab1cfee9d1875
+    bytes: 1252160
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/68823/Peraturan%20Presiden%20No%205%20Tahun%202012%20-%20Lampiran%20Ina.pdf
+    bpk_file_id: 68823
+    filename: Peraturan Presiden No 5 Tahun 2012 - Lampiran Ina.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_5_2012_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 86c4f3f549ae850e6486e35f71a544fa6df19a42accfbefbaad09040f7505898
+    bytes: 2153698
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

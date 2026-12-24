@@ -1,0 +1,79 @@
+id: perpres_87_2011
+akn: /akn/id/act/perpres/2011/87
+type: perpres
+number: '87'
+year: 2011
+title: Peraturan Presiden Nomor 87 Tahun 2011 tentang Rencana Tata Ruang Kawasan Batam,
+  Bintan, dan Karimun
+tentang: Rencana Tata Ruang Kawasan Batam, Bintan, dan Karimun
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41235/perpres-no-87-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69650/Perpres_no_87_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2011_2011-12-02
+  kind: asli
+  source: official
+  date: '2011-12-02'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2011_2011-12-02.txt
+  pasal_count: 140
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cf997ecd1701f7359435d8825ba7ab38c245d9b4496d8286f0b3c12d01d91109
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+tanggal_berlaku: '2011-12-02'
+lembaran_negara: 'LN.2011/NO.127, LL SETKAB : 139 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41235
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69650/Perpres_no_87_2011.PDF
+    bpk_file_id: 69650
+    filename: Perpres_no_87_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_87_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf997ecd1701f7359435d8825ba7ab38c245d9b4496d8286f0b3c12d01d91109
+    bytes: 611597
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248616/Perpres_no_87_2011%20-%20LAMP1.pdf
+    bpk_file_id: 248616
+    filename: Perpres_no_87_2011 - LAMP1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_87_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b70e043948790639add17f38f9eb070187a9c57928c5a6dcdf7165a0f2859fc2
+    bytes: 11448214
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248650/Perpres_no_87_2011%20-%20LAMP2.pdf
+    bpk_file_id: 248650
+    filename: Perpres_no_87_2011 - LAMP2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_87_2011_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f297f32810feda41856cdaf008da22e042ad40e736b09075e924f9d43298718
+    bytes: 16407320
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248669/Perpres_no_87_2011%20-%20LAMP3.pdf
+    bpk_file_id: 248669
+    filename: Perpres_no_87_2011 - LAMP3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_87_2011_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 12d769297ba4e465ca2ea74bf4bc3d33219ea8c96d59b3d3d9a941f9a8d4b98b
+    bytes: 11699739
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

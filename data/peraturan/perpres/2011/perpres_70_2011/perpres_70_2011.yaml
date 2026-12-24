@@ -1,0 +1,65 @@
+id: perpres_70_2011
+akn: /akn/id/act/perpres/2011/70
+type: perpres
+number: '70'
+year: 2011
+title: Peraturan Presiden Nomor 70 Tahun 2011 tentang Pengesahan Protocol 1 Designation
+  Of Transit Transport Routes And Facilities (Protokol 1 Penetapan Rute-rute dan Fasilitas
+  Angkutan Transit)
+tentang: Pengesahan Protocol 1 Designation Of Transit Transport Routes And Facilities
+  (Protokol 1 Penetapan Rute-rute dan Fasilitas Angkutan Transit)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41223/perpres-no-70-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69581/Perpres_no_70_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2011_2011-10-05
+  kind: asli
+  source: official
+  date: '2011-10-05'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2011_2011-10-05.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc9742de23591624ed82efdcb9994bdd5d9348329acc334b23453fb6886934dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-10-05'
+tanggal_berlaku: '2011-10-05'
+lembaran_negara: 'LN.2011/NO.97, LL SETKAB : 4 HLM'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41223
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69581/Perpres_no_70_2011.pdf
+    bpk_file_id: 69581
+    filename: Perpres_no_70_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_70_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc9742de23591624ed82efdcb9994bdd5d9348329acc334b23453fb6886934dd
+    bytes: 36375
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/248113/Perpres_no_70_2011%20-%20Lampiran.pdf
+    bpk_file_id: 248113
+    filename: Perpres_no_70_2011 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_70_2011_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31dd8c1485786f8dff10c99081383bb1ab4b6d8462c300a8af7b40aa65d606ae
+    bytes: 929094
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

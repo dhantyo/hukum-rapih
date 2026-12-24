@@ -1,0 +1,60 @@
+id: perpres_93_2011
+akn: /akn/id/act/perpres/2011/93
+type: perpres
+number: '93'
+year: 2011
+title: Peraturan Presiden Nomor 93 Tahun 2011 tentang Kebun Raya
+tentang: Kebun Raya
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41240/perpres-no-93-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69685/Perpres_no_93_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_93_2011_2011-12-27
+  kind: asli
+  source: official
+  date: '2011-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_93_2011_2011-12-27.txt
+  pasal_count: 22
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7ef17be8d35b60277929d7cf1021056323bc15bed9c41c75d33eea804e04285c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-27'
+tanggal_berlaku: '2011-12-27'
+lembaran_negara: 'LN.2011/NO.143, LL SETKAB : 12 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 41240
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69685/Perpres_no_93_2011.PDF
+    bpk_file_id: 69685
+    filename: Perpres_no_93_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_93_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ef17be8d35b60277929d7cf1021056323bc15bed9c41c75d33eea804e04285c
+    bytes: 83702
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_83_2023
+      citation: PERPRES No. 83 Tahun 2023
+      tentang: Penyelenggaraan Kebun Raya
+      url: https://peraturan.bpk.go.id/Details/274235/perpres-no-83-tahun-2023
+      note: null
+uji_materi: null

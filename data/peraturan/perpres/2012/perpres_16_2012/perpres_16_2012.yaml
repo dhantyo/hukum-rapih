@@ -1,0 +1,54 @@
+id: perpres_16_2012
+akn: /akn/id/act/perpres/2012/16
+type: perpres
+number: '16'
+year: 2012
+title: Peraturan Presiden Nomor 16 Tahun 2012 tentang Rencana Umum Penanaman Modal
+tentang: Rencana Umum Penanaman Modal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-02-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41258/perpres-no-16-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68858/Peraturan%20Presiden%20No%2016%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2012_2012-02-07
+  kind: asli
+  source: official
+  date: '2012-02-07'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2012_2012-02-07.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10ad68645209796280457b01cf609cde081f0a4ac39473e95e1e7cedfa4f177a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '2012-02-07'
+tanggal_berlaku: '2012-02-07'
+lembaran_negara: 'LN.2012/NO.42, LL SETKAB : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 41258
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68858/Peraturan%20Presiden%20No%2016%20Tahun%202012.pdf
+    bpk_file_id: 68858
+    filename: Peraturan Presiden No 16 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_16_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10ad68645209796280457b01cf609cde081f0a4ac39473e95e1e7cedfa4f177a
+    bytes: 71875
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

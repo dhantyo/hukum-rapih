@@ -1,0 +1,54 @@
+id: perpres_80_2011
+akn: /akn/id/act/perpres/2011/80
+type: perpres
+number: '80'
+year: 2011
+title: Peraturan Presiden Nomor 80 Tahun 2011 tentang Dana Perwalian
+tentang: Dana Perwalian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41229/perpres-no-80-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69608/Perpres_no_80_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_80_2011_2011-11-10
+  kind: asli
+  source: official
+  date: '2011-11-10'
+  date_basis: tanggal_penetapan
+  text: perpres_80_2011_2011-11-10.txt
+  pasal_count: 27
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbf48a9eee84fcd76ae29202d6308bcffcda99dbaae4c37a6a74769917640bc6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '2011-11-10'
+tanggal_berlaku: '2011-11-10'
+lembaran_negara: 'LN.2011/NO.109, LL SETKAB : 15 HLM'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 41229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69608/Perpres_no_80_2011.PDF
+    bpk_file_id: 69608
+    filename: Perpres_no_80_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_80_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbf48a9eee84fcd76ae29202d6308bcffcda99dbaae4c37a6a74769917640bc6
+    bytes: 105833
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

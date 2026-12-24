@@ -1,0 +1,71 @@
+id: perpres_84_2011
+akn: /akn/id/act/perpres/2011/84
+type: perpres
+number: '84'
+year: 2011
+title: Peraturan Presiden Nomor 84 Tahun 2011 tentang Perubahan atas Peraturan Presiden
+  Nomor 66 Tahun 2011 tentang Unit Percepatan Pembangunan Provinsi Papua dan Provinsi
+  Papua Barat
+tentang: Perubahan atas Peraturan Presiden Nomor 66 Tahun 2011 tentang Unit Percepatan
+  Pembangunan Provinsi Papua dan Provinsi Papua Barat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2011-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41233/perpres-no-84-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69641/Perpres_no_84_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2011_2011-11-25
+  kind: asli
+  source: official
+  date: '2011-11-25'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2011_2011-11-25.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d53af4b66998792e41c4bc0520f48a3bf4cf167a18b50911e197c0b2a5e2c8e2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-11-25'
+tanggal_berlaku: '2011-11-25'
+lembaran_negara: 'LN.2011/NO.117, LL SETKAB : 4 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PEMBENTUKAN, PERUBAHAN,
+  DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 41233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69641/Perpres_no_84_2011.PDF
+    bpk_file_id: 69641
+    filename: Perpres_no_84_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_84_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d53af4b66998792e41c4bc0520f48a3bf4cf167a18b50911e197c0b2a5e2c8e2
+    bytes: 52746
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_25_2013
+      citation: PERPRES No. 25 Tahun 2013
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 66 Tahun 2011 tentang
+        Unit Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat
+      url: https://peraturan.bpk.go.id/Details/41395/perpres-no-25-tahun-2013
+      note: null
+    Mengubah:
+    - id: perpres_66_2011
+      citation: PERPRES No. 66 Tahun 2011
+      tentang: Unit Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat
+      url: https://peraturan.bpk.go.id/Details/41184/perpres-no-66-tahun-2011
+      note: null
+uji_materi: null

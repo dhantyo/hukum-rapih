@@ -1,0 +1,69 @@
+id: perpres_86_2011
+akn: /akn/id/act/perpres/2011/86
+type: perpres
+number: '86'
+year: 2011
+title: Peraturan Presiden Nomor 86 Tahun 2011 tentang Pengembangan Kawasan Strategis
+  dan Infrastruktur Selat Sunda
+tentang: Pengembangan Kawasan Strategis dan Infrastruktur Selat Sunda
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41234/perpres-no-86-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69645/Perpres_no_86_2011.PDF
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2011_2011-12-02
+  kind: asli
+  source: official
+  date: '2011-12-02'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2011_2011-12-02.txt
+  pasal_count: 33
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8927cc857c0545524b2e3f0c616a0f97c6d3861574c24d95beb8b618c22daf34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2011-12-02'
+tanggal_berlaku: '2011-12-02'
+lembaran_negara: 'LN.2011/NO.126, LL SETKAB : 19 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 41234
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69645/Perpres_no_86_2011.PDF
+    bpk_file_id: 69645
+    filename: Perpres_no_86_2011.PDF
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_86_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8927cc857c0545524b2e3f0c616a0f97c6d3861574c24d95beb8b618c22daf34
+    bytes: 96630
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2020
+      citation: PERPRES No. 82 Tahun 2020
+      tentang: Komite Penanganan Corona Virus Disease 2019 (COVID-19) dan Pemulihan
+        Ekonomi Nasional
+      url: https://peraturan.bpk.go.id/Details/141403/perpres-no-82-tahun-2020
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 36 Tahun 2009
+      tentang: Tim Nasional Persiapan Pembangunan Jembatan Selat Sunda
+      url: https://peraturan.bpk.go.id/Details/55433/keppres-no-36-tahun-2009-tim-nasional-persiapan-pembangunan-jembatan-selat-sunda
+      note: null
+uji_materi: null

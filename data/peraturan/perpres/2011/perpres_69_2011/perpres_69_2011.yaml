@@ -1,0 +1,60 @@
+id: perpres_69_2011
+akn: /akn/id/act/perpres/2011/69
+type: perpres
+number: '69'
+year: 2011
+title: Peraturan Presiden Nomor 69 Tahun 2011 tentang Pendirian Sekolah Tinggi Agama
+  Kristen Negeri Kupang, Nusa Tenggara Timur
+tentang: Pendirian Sekolah Tinggi Agama Kristen Negeri Kupang, Nusa Tenggara Timur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2011-10-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41186/perpres-no-69-tahun-2011
+source_pdf_url: https://peraturan.bpk.go.id/Download/69580/Perpres_no_69_2011.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_69_2011_2011-10-03
+  kind: asli
+  source: official
+  date: '2011-10-03'
+  date_basis: tanggal_penetapan
+  text: perpres_69_2011_2011-10-03.txt
+  pasal_count: 8
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7d63ce22416ec0dce010e5bae9eab376c0ccc7f4c4b4f22c723e488abe81b87c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+tanggal_berlaku: '2011-10-03'
+lembaran_negara: 'LL SETKAB : 5 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 41186
+  files:
+  - url: https://peraturan.bpk.go.id/Download/69580/Perpres_no_69_2011.pdf
+    bpk_file_id: 69580
+    filename: Perpres_no_69_2011.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2011/perpres_69_2011.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7d63ce22416ec0dce010e5bae9eab376c0ccc7f4c4b4f22c723e488abe81b87c
+    bytes: 42333
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_19_2020
+      citation: PERPRES No. 19 Tahun 2020
+      tentang: Institut Agama Kristen Negeri Kupang
+      url: https://peraturan.bpk.go.id/Details/131388/perpres-no-19-tahun-2020
+      note: null
+uji_materi: null

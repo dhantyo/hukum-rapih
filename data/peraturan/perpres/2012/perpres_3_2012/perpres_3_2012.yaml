@@ -1,0 +1,174 @@
+id: perpres_3_2012
+akn: /akn/id/act/perpres/2012/3
+type: perpres
+number: '3'
+year: 2012
+title: Peraturan Presiden Nomor 3 Tahun 2012 tentang Rencana Tata Ruang Pulau Kalimantan
+tentang: Rencana Tata Ruang Pulau Kalimantan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2012-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41247/perpres-no-3-tahun-2012
+source_pdf_url: https://peraturan.bpk.go.id/Download/68783/Peraturan%20Presiden%20No%203%20Tahun%202012.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_3_2012_2012-01-05
+  kind: asli
+  source: official
+  date: '2012-01-05'
+  date_basis: tanggal_penetapan
+  text: perpres_3_2012_2012-01-05.txt
+  pasal_count: 143
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b95fe68617e8b99dbcd21355d18e8b70e18ecf1afcef26366b59203fd0538a5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2012-01-05'
+tanggal_berlaku: '2012-01-05'
+lembaran_negara: 'LN.2012/NO.10, LL SETKAB : 181 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41247
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68783/Peraturan%20Presiden%20No%203%20Tahun%202012.pdf
+    bpk_file_id: 68783
+    filename: Peraturan Presiden No 3 Tahun 2012.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b95fe68617e8b99dbcd21355d18e8b70e18ecf1afcef26366b59203fd0538a5
+    bytes: 781118
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249136/PERPRES%203-2012%20LAMP4.pdf
+    bpk_file_id: 249136
+    filename: PERPRES 3-2012 LAMP4.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ae8e3e061872b54d6a8fefc28b6bc19838fd3658f4d9ede12c072fdf741adc2
+    bytes: 14731438
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249143/PERPRES%20032012-LAMP1.pdf
+    bpk_file_id: 249143
+    filename: PERPRES 032012-LAMP1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2d5e2d8e17f4a7e0d7d4a084306db099dcb109127c411b2f73bd22b9fc3c4d9e
+    bytes: 8580340
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249151/PERPRES%20032012-LAMP2.pdf
+    bpk_file_id: 249151
+    filename: PERPRES 032012-LAMP2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e98fcce012f6ac448e6869ebe3bd71af53593f0bbaee5a8b2993ab67510dc61b
+    bytes: 8369288
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249194/PERPRES%20032012-LAMP%203.pdf
+    bpk_file_id: 249194
+    filename: PERPRES 032012-LAMP 3.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f59bbc3208856a3a655510c21dec632f56cd0fadd8f164be8ece38d938e2963
+    bytes: 16179666
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249205/PERPRES%203-2012%20LAMP5.pdf
+    bpk_file_id: 249205
+    filename: PERPRES 3-2012 LAMP5.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95ebbea4d087a7f83aa99092977d22c8bb0e9dc1970aceaf4d8b1d8ff81ae545
+    bytes: 5216301
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249222/PERPRES%203-2012%20LAMP6.pdf
+    bpk_file_id: 249222
+    filename: PERPRES 3-2012 LAMP6.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0208af3b53c5f1c5b1486f78529b8473e21e79826143b46ef42cc3f9d0c5117
+    bytes: 15309412
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249226/PERPRES%203-2012%20LAMP7.pdf
+    bpk_file_id: 249226
+    filename: PERPRES 3-2012 LAMP7.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5eaa85f3fcc050ace30da6dd13dbe8c841fe8831b4e0a45a94bbb1c9b0b3f6e6
+    bytes: 5225559
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249243/PERPRES%203-2012%20LAMP9.pdf
+    bpk_file_id: 249243
+    filename: PERPRES 3-2012 LAMP9.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c67a8c57738ef3ec900d025611eb9a1c536de7396af569a278ea2e03df28e2aa
+    bytes: 3531181
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249245/PERPRES%203-2012%20LAMP10.pdf
+    bpk_file_id: 249245
+    filename: PERPRES 3-2012 LAMP10.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_10.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fa296772bbf9e6425c27f966b47824584acd93c9770b635bd98a984238345d83
+    bytes: 930238
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249251/PERPRES%203-2012%20LAMP11.pdf
+    bpk_file_id: 249251
+    filename: PERPRES 3-2012 LAMP11.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_11.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c9243497e8e085b43bc5fe69bb447bd4a9d9a1e22b1cc0c9f83e660a348324a
+    bytes: 3985718
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249260/PERPRES%203-2012%20LAMP12.pdf
+    bpk_file_id: 249260
+    filename: PERPRES 3-2012 LAMP12.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_12.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 65f88b4d66235ba5aad94d397daf48197085ae1875d1bb1337ee9316847f939e
+    bytes: 15394583
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249278/PERPRES%203-2012%20LAMP13.pdf
+    bpk_file_id: 249278
+    filename: PERPRES 3-2012 LAMP13.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_13.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 92e28242d617a781c6082336111842e695e7bf535a8da0da3bfa8fcadf175d2e
+    bytes: 8494917
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249300/PERPRES%203-2012%20LAMP14.pdf
+    bpk_file_id: 249300
+    filename: PERPRES 3-2012 LAMP14.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_14.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8676aa060926219c2ebe69692cabc97311c84b4d8d37b0fc57ef86004b74ff85
+    bytes: 13229250
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/249403/PERPRES%20032012-LAMP15.pdf
+    bpk_file_id: 249403
+    filename: PERPRES 032012-LAMP15.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_15.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3a1f233545a943eec821dddaa036b129543a632222a2638563edc1a92aa8905
+    bytes: 16516992
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/273470/PERPRES%203-2012%20LAMP8.pdf
+    bpk_file_id: 273470
+    filename: PERPRES 3-2012 LAMP8.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2012/perpres_3_2012_16.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 90c880529e70698b9c262db36615c7c7939c1d7b877098e7300871740b412e97
+    bytes: 4335407
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
