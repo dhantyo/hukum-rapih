@@ -1,0 +1,56 @@
+id: pp_4_1977
+akn: /akn/id/act/pp/1977/4
+type: pp
+number: '4'
+year: 1977
+title: Peraturan Pemerintah Nomor 4 Tahun 1977 tentang Pemilikan Tanah Pertanian Secara
+  Guntai (Absentee) Bagi Para Pensiunan Pegawai Negeri
+tentang: Pemilikan Tanah Pertanian Secara Guntai (Absentee) Bagi Para Pensiunan Pegawai
+  Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1977-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67306/pp-no-4-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57645/PP%20NO%204%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1977_1977-02-02
+  kind: asli
+  source: official
+  date: '1977-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_4_1977_1977-02-02.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f8f4746dc1f236cb40639b29f9d673b690abe151d2ad7aad1ee3611ffa9b3cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1977-02-02'
+tanggal_berlaku: '1977-02-02'
+lembaran_negara: 'LN. 1977/ No. 5, TLN No. 3094, LL Setkab : 6 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 67306
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57645/PP%20NO%204%20TH%201977.pdf
+    bpk_file_id: 57645
+    filename: PP NO 4 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_4_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f8f4746dc1f236cb40639b29f9d673b690abe151d2ad7aad1ee3611ffa9b3cf
+    bytes: 44300
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

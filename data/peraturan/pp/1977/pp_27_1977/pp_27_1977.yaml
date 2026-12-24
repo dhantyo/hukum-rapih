@@ -1,0 +1,72 @@
+id: pp_27_1977
+akn: /akn/id/act/pp/1977/27
+type: pp
+number: '27'
+year: 1977
+title: Peraturan Pemerintah Nomor 27 Tahun 1977 tentang Perubahan Peraturan Pemerintah
+  Nomor 1 Tahun 1976 Tentang Pelaksanaan Undang-Undang Nomor 15 Tahun 1969 Sebagaimana
+  Diubah Dengan Undang-Undang Nomor 4 Tahun 1975
+tentang: Perubahan Peraturan Pemerintah Nomor 1 Tahun 1976 Tentang Pelaksanaan Undang-Undang
+  Nomor 15 Tahun 1969 Sebagaimana Diubah Dengan Undang-Undang Nomor 4 Tahun 1975
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-05-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67369/pp-no-27-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57708/PP%20NO%2027%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1977_1977-05-05
+  kind: asli
+  source: official
+  date: '1977-05-05'
+  date_basis: tanggal_penetapan
+  text: pp_27_1977_1977-05-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9a8e1fb842e2b77facc88b9d066f98fa96d0d7d9cad56f743021f38913a8d1ee
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1977-05-05'
+tanggal_berlaku: '1977-05-05'
+lembaran_negara: 'LN. 1977/ No. 37, TLN No. 3106, LL Setkab : 5 HLM'
+subjek: PARTAI POLITIK DAN PEMILU - PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA
+  DAERAH
+bpk:
+  id: 67369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57708/PP%20NO%2027%20TH%201977.pdf
+    bpk_file_id: 57708
+    filename: PP NO 27 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_27_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a8e1fb842e2b77facc88b9d066f98fa96d0d7d9cad56f743021f38913a8d1ee
+    bytes: 35721
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_1980
+      citation: PP No. 41 Tahun 1980
+      tentang: Pelaksanaan Undang-Undang Pemilihan Umum
+      url: https://peraturan.bpk.go.id/Details/66645/pp-no-41-tahun-1980
+      note: null
+    Mengubah:
+    - id: pp_1_1976
+      citation: PP No. 1 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 15 Tahun 1969 Tentang Pemilihan Umum
+        Anggota-Anggota Badan Permusyawaratan/Perwakilan Rakyat Sebagaimana Diubah
+        Dengan Undang-Undang Nomor 4 Tahun 1975
+      url: https://peraturan.bpk.go.id/Details/67399/pp-no-1-tahun-1976
+      note: null
+uji_materi: null

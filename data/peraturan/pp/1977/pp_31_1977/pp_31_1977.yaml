@@ -1,0 +1,74 @@
+id: pp_31_1977
+akn: /akn/id/act/pp/1977/31
+type: pp
+number: '31'
+year: 1977
+title: Peraturan Pemerintah Nomor 31 Tahun 1977 tentang Perubahan Peraturan Pemerintah
+  Nomor 20 Tahun 1972 Tentang Bonded Werehouse
+tentang: Perubahan Peraturan Pemerintah Nomor 20 Tahun 1972 Tentang Bonded Werehouse
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-07-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67375/pp-no-31-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57714/PP%20NO%2031%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1977_1977-07-23
+  kind: asli
+  source: official
+  date: '1977-07-23'
+  date_basis: tanggal_penetapan
+  text: pp_31_1977_1977-07-23.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c1b91653335c9c96dece0b28d628ce912409ea444913e468ce9715b8b0e21236
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1977-07-23'
+tanggal_berlaku: '1977-07-23'
+lembaran_negara: 'LN. 1977/ No. 46, TLN No. 3110, LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57714/PP%20NO%2031%20TH%201977.pdf
+    bpk_file_id: 57714
+    filename: PP NO 31 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_31_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c1b91653335c9c96dece0b28d628ce912409ea444913e468ce9715b8b0e21236
+    bytes: 59254
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1986
+      citation: PP No. 23 Tahun 1986
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT Bonded Warehouses Indonesia
+        dan Perusahaan Perseroan (Persero) PT Sasana Bhanda serta Pendirian Perusahaan
+        Perseroan (Persero) dalam Bidang Pengusahaan Kawasan Berikat (Bonded Zone)
+      url: https://peraturan.bpk.go.id/Details/71108/pp-no-23-tahun-1986
+      note: null
+    - id: pp_22_1986
+      citation: PP No. 22 Tahun 1986
+      tentang: Kawasan Berikat Bonded Zone
+      url: https://peraturan.bpk.go.id/Details/71107/pp-no-22-tahun-1986
+      note: null
+    Mengubah:
+    - id: pp_20_1972
+      citation: PP No. 20 Tahun 1972
+      tentang: Bonded Warehouse
+      url: https://peraturan.bpk.go.id/Details/68589/pp-no-20-tahun-1972
+      note: null
+uji_materi: null

@@ -1,0 +1,63 @@
+id: pp_14_1978
+akn: /akn/id/act/pp/1978/14
+type: pp
+number: '14'
+year: 1978
+title: Peraturan Pemerintah Nomor 14 Tahun 1978 tentang Perusahaan Umum Dak Dan Galangan
+  Kapal
+tentang: Perusahaan Umum Dak Dan Galangan Kapal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66923/pp-no-14-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57254/PP%20NO%2014%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1978_1978-03-29
+  kind: asli
+  source: official
+  date: '1978-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_14_1978_1978-03-29.txt
+  pasal_count: 25
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bceb7e0d216b2144782b7201c11ef57c9947bdd31bb340ae27accc36596784cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1978-03-29'
+tanggal_berlaku: '1978-03-29'
+lembaran_negara: 'LN. 1978/ No. 16, LL Setkab : 20 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 66923
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57254/PP%20NO%2014%20TH%201978.pdf
+    bpk_file_id: 57254
+    filename: PP NO 14 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_14_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bceb7e0d216b2144782b7201c11ef57c9947bdd31bb340ae27accc36596784cd
+    bytes: 60512
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_4_1980
+      citation: PP No. 4 Tahun 1980
+      tentang: Pengalihan Bentuk Perusahaan Umum Dok Dan Galangan Kapal Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/66528/pp-no-4-tahun-1980
+      note: null
+uji_materi: null

@@ -1,0 +1,73 @@
+id: pp_3_1977
+akn: /akn/id/act/pp/1977/3
+type: pp
+number: '3'
+year: 1977
+title: Peraturan Pemerintah Nomor 3 Tahun 1977 tentang Penyertaan Modal Negara Republik
+  Indonesia Dalam Perseroan Terbatas Pelita Bahari
+tentang: Penyertaan Modal Negara Republik Indonesia Dalam Perseroan Terbatas Pelita
+  Bahari
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-02-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67300/pp-no-3-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57639/PP%20NO%203%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1977_1977-02-02
+  kind: asli
+  source: official
+  date: '1977-02-02'
+  date_basis: tanggal_penetapan
+  text: pp_3_1977_1977-02-02.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1a4b868714125020d755c14f12cb6600a0aae5ebbdc5e2cc3204959475fbf65
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9932
+tanggal_pengundangan: '1977-02-02'
+tanggal_berlaku: '1977-02-02'
+lembaran_negara: 'LN. 1977/ No. 4, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67300
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57639/PP%20NO%203%20TH%201977.pdf
+    bpk_file_id: 57639
+    filename: PP NO 3 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_3_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1a4b868714125020d755c14f12cb6600a0aae5ebbdc5e2cc3204959475fbf65
+    bytes: 28928
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/315519/PP%20Nomor%203%20Tahun%201977%20-%20Lamp..pdf
+    bpk_file_id: 315519
+    filename: PP Nomor 3 Tahun 1977 - Lamp..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_3_1977_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3891ed41cd561baeaa195aff7183d89918bc810c4b04da69998b7b93732c960a
+    bytes: 56248
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_1990
+      citation: PP No. 59 Tahun 1990
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Dok Dan Perkapalan
+        Tanjung Priok, Perusahaan Perseroan (Persero) PT. Pelita Bahari, Dan Perusahaan
+        Perseroan (Persero) PT. Kodja.
+      url: https://peraturan.bpk.go.id/Details/63580/pp-no-59-tahun-1990
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_28_1977
+akn: /akn/id/act/pp/1977/28
+type: pp
+number: '28'
+year: 1977
+title: Peraturan Pemerintah Nomor 28 Tahun 1977 tentang Perwakafan Tanah Milik
+tentang: Perwakafan Tanah Milik
+short_name: null
+status: berlaku
+tanggal_penetapan: '1977-05-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67370/pp-no-28-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57709/PP%20NO%2028%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1977_1977-05-17
+  kind: asli
+  source: official
+  date: '1977-05-17'
+  date_basis: tanggal_penetapan
+  text: pp_28_1977_1977-05-17.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 38b1dba517c74bfdd9256fcf6c910c072fe8ef523d9eae6aedd7804262b5e11b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1977-05-17'
+tanggal_berlaku: '1977-05-17'
+lembaran_negara: 'LN. 1977/ No. 38, TLN No. 3107, LL Setkab : 12 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 67370
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57709/PP%20NO%2028%20TH%201977.pdf
+    bpk_file_id: 57709
+    filename: PP NO 28 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_28_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 38b1dba517c74bfdd9256fcf6c910c072fe8ef523d9eae6aedd7804262b5e11b
+    bytes: 59664
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

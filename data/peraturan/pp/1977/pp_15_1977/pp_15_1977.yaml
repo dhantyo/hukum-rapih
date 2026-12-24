@@ -1,0 +1,68 @@
+id: pp_15_1977
+akn: /akn/id/act/pp/1977/15
+type: pp
+number: '15'
+year: 1977
+title: Peraturan Pemerintah Nomor 15 Tahun 1977 tentang Penolakan, Pencegahan, Pemberantasan,
+  Dan Pengobatan Penyakit Hewan
+tentang: Penolakan, Pencegahan, Pemberantasan, Dan Pengobatan Penyakit Hewan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67344/pp-no-15-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57683/PP%20NO%2015%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1977_1977-03-16
+  kind: asli
+  source: official
+  date: '1977-03-16'
+  date_basis: tanggal_penetapan
+  text: pp_15_1977_1977-03-16.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94b3c357d2f3eb657f307bbd86bb7f5222e821f85c7fcb1a3d85805aa35aea75
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 8->10
+    word_coverage: 0.9983
+tanggal_pengundangan: '1977-03-16'
+tanggal_berlaku: '1977-03-16'
+lembaran_negara: 'LN. 1977/ No. 20, LL Setkab : 9 HLM'
+subjek: KESEHATAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 67344
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57683/PP%20NO%2015%20TH%201977.pdf
+    bpk_file_id: 57683
+    filename: PP NO 15 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_15_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94b3c357d2f3eb657f307bbd86bb7f5222e821f85c7fcb1a3d85805aa35aea75
+    bytes: 45792
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_47_2014
+      citation: PP No. 47 Tahun 2014
+      tentang: Pengendalian Dan Penanggulangan Penyakit Hewan
+      url: https://peraturan.bpk.go.id/Details/5486/pp-no-47-tahun-2014
+      note: null
+    - id: pp_82_2000
+      citation: PP No. 82 Tahun 2000
+      tentang: Karantina Hewan
+      url: https://peraturan.bpk.go.id/Details/53442/pp-no-82-tahun-2000
+      note: null
+uji_materi: null

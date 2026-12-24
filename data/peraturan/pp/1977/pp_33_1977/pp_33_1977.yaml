@@ -1,0 +1,81 @@
+id: pp_33_1977
+akn: /akn/id/act/pp/1977/33
+type: pp
+number: '33'
+year: 1977
+title: Peraturan Pemerintah Nomor 33 Tahun 1977 tentang Asuransi Sosial Tenaga Kerja
+tentang: Asuransi Sosial Tenaga Kerja
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-11-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67389/pp-no-33-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57728/PP%20NO%2033%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1977_1977-11-25
+  kind: asli
+  source: official
+  date: '1977-11-25'
+  date_basis: tanggal_penetapan
+  text: pp_33_1977_1977-11-25.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ae3d40a0303b65bf256f167fee89576e03772c7f7ff22ca399037856c3fa2180
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '1977-11-26'
+tanggal_berlaku: '1977-11-26'
+lembaran_negara: 'LN. 1977/ No. 54, TLN No. 3112, LL Setkab : 15 HLM'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 67389
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57728/PP%20NO%2033%20TH%201977.pdf
+    bpk_file_id: 57728
+    filename: PP NO 33 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_33_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ae3d40a0303b65bf256f167fee89576e03772c7f7ff22ca399037856c3fa2180
+    bytes: 64708
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/315529/PP%20Nomor%2033%20Tahun%201977%20-%20Lamp..pdf
+    bpk_file_id: 315529
+    filename: PP Nomor 33 Tahun 1977 - Lamp..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_33_1977_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1bc39e2e5c02c646370c1fa90904db655eff582a56a75c84b0395337d8145acf
+    bytes: 322971
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1993
+      citation: PP No. 14 Tahun 1993
+      tentang: Penyelenggaraan Program Jaminan Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/57464/pp-no-14-tahun-1993
+      note: null
+    Diubah dengan:
+    - id: pp_18_1990
+      citation: PP No. 18 Tahun 1990
+      tentang: Perubahan Peraturan Pemerintah Nomor 33 Tahun 1977 Tentang Asuransi
+        Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/60490/pp-no-18-tahun-1990
+      note: null
+    - id: pp_30_1983
+      citation: PP No. 30 Tahun 1983
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 33 Tahun 1977 Tentang Asuransi
+        Sosial Tenaga Kerja
+      url: https://peraturan.bpk.go.id/Details/71894/pp-no-30-tahun-1983
+      note: null
+uji_materi: null
