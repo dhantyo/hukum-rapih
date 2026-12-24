@@ -1,0 +1,62 @@
+id: pp_23_2005
+akn: /akn/id/act/pp/2005/23
+type: pp
+number: '23'
+year: 2005
+title: Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengelolaan Keuangan Badan
+  Layanan Umum
+tentang: Pengelolaan Keuangan Badan Layanan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-06-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49441/pp-no-23-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38720/PP%20NO%2023%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2005_2005-06-13
+  kind: asli
+  source: official
+  date: '2005-06-13'
+  date_basis: tanggal_penetapan
+  text: pp_23_2005_2005-06-13.txt
+  pasal_count: 41
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc87e8ce2a8a2645c32af2580270f8b553c70af8066a30e37085422af73f646e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2005-06-13'
+tanggal_berlaku: '2005-06-13'
+lembaran_negara: 'LN. 2005 No. 48, TLN No. 4502 LL SETNEG : 26 HLM'
+subjek: BADAN LAYANAN UMUM
+bpk:
+  id: 49441
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38720/PP%20NO%2023%20TH%202005.pdf
+    bpk_file_id: 38720
+    filename: PP NO 23 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_23_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc87e8ce2a8a2645c32af2580270f8b553c70af8066a30e37085422af73f646e
+    bytes: 156135
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_74_2012
+      citation: PP No. 74 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 23 Tahun 2005 Tentang Pengelolaan
+        Keuangan Badan Layanan Umum
+      url: https://peraturan.bpk.go.id/Details/5288/pp-no-74-tahun-2012
+      note: null
+uji_materi: null

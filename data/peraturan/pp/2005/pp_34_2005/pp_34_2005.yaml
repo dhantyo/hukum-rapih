@@ -1,0 +1,69 @@
+id: pp_34_2005
+akn: /akn/id/act/pp/2005/34
+type: pp
+number: '34'
+year: 2005
+title: Peraturan Pemerintah Nomor 34 Tahun 2005 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 35 Tahun 2004 Tentang Kegiatan Usaha Hulu Minyak Dan Gas Bumi
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2004 Tentang Kegiatan
+  Usaha Hulu Minyak Dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49482/pp-no-34-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38761/PP%20NO%2034%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2005_2005-09-10
+  kind: asli
+  source: official
+  date: '2005-09-10'
+  date_basis: tanggal_penetapan
+  text: pp_34_2005_2005-09-10.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95bbc0c222f4dbedeb3e70749284cd8efe804653609bf86f29f23eb33b75e009
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '2005-09-10'
+tanggal_berlaku: '2005-09-10'
+lembaran_negara: 'LN. 2005 No. 81, TLN No. 4530, LL SETNEG : 4 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 49482
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38761/PP%20NO%2034%20TH%202005.pdf
+    bpk_file_id: 38761
+    filename: PP NO 34 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_34_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95bbc0c222f4dbedeb3e70749284cd8efe804653609bf86f29f23eb33b75e009
+    bytes: 73308
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_55_2009
+      citation: PP No. 55 Tahun 2009
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 35 Tahun 2004 Tentang
+        Kegiatan Usaha Hulu Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/4980/pp-no-55-tahun-2009
+      note: null
+    Mengubah:
+    - id: pp_35_2004
+      citation: PP No. 35 Tahun 2004
+      tentang: Kegiatan Usaha Hulu Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/65695/pp-no-35-tahun-2004
+      note: null
+uji_materi: null

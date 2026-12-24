@@ -1,0 +1,56 @@
+id: pp_26_2005
+akn: /akn/id/act/pp/2005/26
+type: pp
+number: '26'
+year: 2005
+title: Peraturan Pemerintah Nomor 26 Tahun 2005 tentang Perlakuan Pajak Pertambahan
+  Nilai Atas Penyerahan Avtur Untuk Keperluan Penerbangan Internasional
+tentang: Perlakuan Pajak Pertambahan Nilai Atas Penyerahan Avtur Untuk Keperluan Penerbangan
+  Internasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49454/pp-no-26-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38733/PP%20NO%2026%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2005_2005-06-30
+  kind: asli
+  source: official
+  date: '2005-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_26_2005_2005-06-30.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0a87f035737f3409f157a68eb27b01054357c461460c9621723d28cbb9994728
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '2005-06-30'
+tanggal_berlaku: '2005-01-01'
+lembaran_negara: 'LN. 2005 No. 52, TLN No. 4506, LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 49454
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38733/PP%20NO%2026%20TH%202005.pdf
+    bpk_file_id: 38733
+    filename: PP NO 26 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_26_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0a87f035737f3409f157a68eb27b01054357c461460c9621723d28cbb9994728
+    bytes: 61369
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

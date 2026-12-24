@@ -1,0 +1,63 @@
+id: pp_36_2005
+akn: /akn/id/act/pp/2005/36
+type: pp
+number: '36'
+year: 2005
+title: Peraturan Pemerintah Nomor 36 Tahun 2005 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 28 Tahun 2002 Tentang Bangunan Gedung
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 28 Tahun 2002 Tentang Bangunan
+  Gedung
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49491/pp-no-36-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38770/PP%20NO%2036%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2005_2005-09-10
+  kind: asli
+  source: official
+  date: '2005-09-10'
+  date_basis: tanggal_penetapan
+  text: pp_36_2005_2005-09-10.txt
+  pasal_count: 120
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39a3033cb14ea86fc3e00d70ddf0eeb93326d0670a17357d57fb64f6dae13aa4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+tanggal_pengundangan: '2005-09-10'
+tanggal_berlaku: '2005-09-10'
+lembaran_negara: 'LN. 2005 No. 83, TLN No. 4532 LL SETNEG : 81 HLM'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 49491
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38770/PP%20NO%2036%20TH%202005.pdf
+    bpk_file_id: 38770
+    filename: PP NO 36 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_36_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39a3033cb14ea86fc3e00d70ddf0eeb93326d0670a17357d57fb64f6dae13aa4
+    bytes: 555331
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_16_2021
+      citation: PP No. 16 Tahun 2021
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 28 Tahun 2002 tentang Bangunan
+        Gedung
+      url: https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021
+      note: null
+uji_materi: null

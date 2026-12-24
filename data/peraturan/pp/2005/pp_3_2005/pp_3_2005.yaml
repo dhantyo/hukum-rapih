@@ -1,0 +1,75 @@
+id: pp_3_2005
+akn: /akn/id/act/pp/2005/3
+type: pp
+number: '3'
+year: 2005
+title: Peraturan Pemerintah Nomor 3 Tahun 2005 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 10 Tahun 1989 Tentang Penyediaan Dan Pemanfaatan Tenaga Listrik
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 1989 Tentang Penyediaan
+  Dan Pemanfaatan Tenaga Listrik
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-01-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49265/pp-no-3-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38549/PP%20NO%203%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2005_2005-01-16
+  kind: asli
+  source: official
+  date: '2005-01-16'
+  date_basis: tanggal_penetapan
+  text: pp_3_2005_2005-01-16.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f17f0f0d1820bf81419319183640361c9feb72f4d362274ebb238a272aba3d66
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2005-01-16'
+tanggal_berlaku: '2005-01-16'
+lembaran_negara: 'LN. 2005 No. 5, TLN No. 4469, LL SETNEG : 19 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 49265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38549/PP%20NO%203%20TH%202005.pdf
+    bpk_file_id: 38549
+    filename: PP NO 3 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_3_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f17f0f0d1820bf81419319183640361c9feb72f4d362274ebb238a272aba3d66
+    bytes: 157539
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2012
+      citation: PP No. 14 Tahun 2012
+      tentang: Kegiatan Usaha Penyediaan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/5226/pp-no-14-tahun-2012
+      note: null
+    Diubah dengan:
+    - id: pp_26_2006
+      citation: PP No. 26 Tahun 2006
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 10 Tahun 1989 Tentang
+        Penyediaan Dan Pemanfaatan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/49098/pp-no-26-tahun-2006
+      note: null
+    Mengubah:
+    - id: pp_10_1989
+      citation: PP No. 10 Tahun 1989
+      tentang: Penyediaan Dan Pemanfaatan Tenaga Listrik
+      url: https://peraturan.bpk.go.id/Details/63623/pp-no-10-tahun-1989
+      note: null
+uji_materi: null

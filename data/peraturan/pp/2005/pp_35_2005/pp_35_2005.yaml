@@ -1,0 +1,61 @@
+id: pp_35_2005
+akn: /akn/id/act/pp/2005/35
+type: pp
+number: '35'
+year: 2005
+title: Peraturan Pemerintah Nomor 35 Tahun 2005 tentang Pungutan Ekspor Atas Barang
+  Ekspor Tertentu
+tentang: Pungutan Ekspor Atas Barang Ekspor Tertentu
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-09-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49486/pp-no-35-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38765/PP%20NO%2035%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2005_2005-09-10
+  kind: asli
+  source: official
+  date: '2005-09-10'
+  date_basis: tanggal_penetapan
+  text: pp_35_2005_2005-09-10.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: abf2bb4c08a5b89f8507df3bf56d7ec4701281ce9252ac97f93b80b50576b906
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2005-09-10'
+tanggal_berlaku: '2005-09-10'
+lembaran_negara: 'LN. 2005 No. 82, TLN No. 4531 LL SETNEG : 8 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 49486
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38765/PP%20NO%2035%20TH%202005.pdf
+    bpk_file_id: 38765
+    filename: PP NO 35 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_35_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: abf2bb4c08a5b89f8507df3bf56d7ec4701281ce9252ac97f93b80b50576b906
+    bytes: 111591
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_55_2008
+      citation: PP No. 55 Tahun 2008
+      tentang: Pengenaan Bea Keluar Terhadap Barang Ekspor
+      url: https://peraturan.bpk.go.id/Details/4871/pp-no-55-tahun-2008
+      note: null
+uji_materi: null

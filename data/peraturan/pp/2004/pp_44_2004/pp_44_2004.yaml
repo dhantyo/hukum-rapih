@@ -1,0 +1,66 @@
+id: pp_44_2004
+akn: /akn/id/act/pp/2004/44
+type: pp
+number: '44'
+year: 2004
+title: Peraturan Pemerintah Nomor 44 Tahun 2004 tentang Perencanaan Kehutanan
+tentang: Perencanaan Kehutanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66191/pp-no-44-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56527/PP%20No.44%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2004_2004-10-18
+  kind: asli
+  source: official
+  date: '2004-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_44_2004_2004-10-18.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b53724baa03c3aa5a0896c1d7daabe185ecd6248a11176d2401441f8505c9dc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2004-10-18'
+tanggal_berlaku: '2004-10-18'
+lembaran_negara: 'LN. 2004 /No. 146, TLN No.4452, LL SETNEG : 20 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 66191
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56527/PP%20No.44%20TH%202004.pdf
+    bpk_file_id: 56527
+    filename: PP No.44 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_44_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b53724baa03c3aa5a0896c1d7daabe185ecd6248a11176d2401441f8505c9dc
+    bytes: 168883
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_33_1970
+      citation: PP No. 33 Tahun 1970
+      tentang: Perencanaan Hutan
+      url: https://peraturan.bpk.go.id/Details/70105/pp-no-33-tahun-1970
+      note: null
+uji_materi: null

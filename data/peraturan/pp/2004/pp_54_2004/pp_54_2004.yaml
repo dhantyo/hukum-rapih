@@ -1,0 +1,61 @@
+id: pp_54_2004
+akn: /akn/id/act/pp/2004/54
+type: pp
+number: '54'
+year: 2004
+title: Peraturan Pemerintah Nomor 54 Tahun 2004 tentang Majelis Rakyat Papua
+tentang: Majelis Rakyat Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66296/pp-no-54-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56631/PP%20No.54%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2004_2004-12-23
+  kind: asli
+  source: official
+  date: '2004-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_54_2004_2004-12-23.txt
+  pasal_count: 76
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4409ef67c21740612d98230894cd978cf755c50bbdacca1dd9acb8bba8b6f8cd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2004-12-23'
+tanggal_berlaku: '2004-12-23'
+lembaran_negara: 'LN. 2004 /No. 165, TLN No .4461, LL SETNEG : 27 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66296
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56631/PP%20No.54%20TH%202004.pdf
+    bpk_file_id: 56631
+    filename: PP No.54 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_54_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4409ef67c21740612d98230894cd978cf755c50bbdacca1dd9acb8bba8b6f8cd
+    bytes: 129292
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_64_2008
+      citation: PP No. 64 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 54 Tahun 2004 Tentang Majelis
+        Rakyat Papua
+      url: https://peraturan.bpk.go.id/Details/4881/pp-no-64-tahun-2008
+      note: null
+uji_materi: null

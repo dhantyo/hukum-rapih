@@ -1,0 +1,61 @@
+id: pp_31_2005
+akn: /akn/id/act/pp/2005/31
+type: pp
+number: '31'
+year: 2005
+title: Peraturan Pemerintah Nomor 31 Tahun 2005 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 40 Tahun 1994 Tentang Rumah Negara
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 40 Tahun 1994 Tentang Rumah Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-07-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49471/pp-no-31-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38750/PP%20NO%2031%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2005_2005-07-20
+  kind: asli
+  source: official
+  date: '2005-07-20'
+  date_basis: tanggal_penetapan
+  text: pp_31_2005_2005-07-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b36832949629659a8210faf679e1324bb9f816200fdbc694b04312ff19570011
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2005-07-20'
+tanggal_berlaku: '2005-07-20'
+lembaran_negara: 'LN. 2005 No. 64, TLN No. 4515, LL SETNEG : 10 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 49471
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38750/PP%20NO%2031%20TH%202005.pdf
+    bpk_file_id: 38750
+    filename: PP NO 31 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_31_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b36832949629659a8210faf679e1324bb9f816200fdbc694b04312ff19570011
+    bytes: 94107
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_40_1994
+      citation: PP No. 40 Tahun 1994
+      tentang: Rumah Negara
+      url: https://peraturan.bpk.go.id/Details/57260/pp-no-40-tahun-1994
+      note: null
+uji_materi: null

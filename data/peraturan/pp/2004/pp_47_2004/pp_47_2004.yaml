@@ -1,0 +1,77 @@
+id: pp_47_2004
+akn: /akn/id/act/pp/2004/47
+type: pp
+number: '47'
+year: 2004
+title: Peraturan Pemerintah Nomor 47 Tahun 2004 tentang Tarif atas Jenis Penerimaan
+  Negara Bukan Pajak yang Berlaku pada Departemen Agama
+tentang: Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen
+  Agama
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65667/pp-no-47-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/55977/PP%20No.47%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2004_2004-10-18
+  kind: asli
+  source: official
+  date: '2004-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_47_2004_2004-10-18.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed4574a54f65a007bdf410abdebd0854d8bd30fc18a73eefa468d06e1cbb9611
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2004-10-18'
+tanggal_berlaku: '2004-10-18'
+lembaran_negara: 'LN.2004/NO.149, TLN NO.4455, LL SETNEG : 5 HLM.'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 65667
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55977/PP%20No.47%20TH%202004.pdf
+    bpk_file_id: 55977
+    filename: PP No.47 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_47_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed4574a54f65a007bdf410abdebd0854d8bd30fc18a73eefa468d06e1cbb9611
+    bytes: 66726
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_2015
+      citation: PP No. 19 Tahun 2015
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Agama
+      url: https://peraturan.bpk.go.id/Details/5583/pp-no-19-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: pp_48_2014
+      citation: PP No. 48 Tahun 2014
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 47 Tahun 2004 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Agama
+      url: https://peraturan.bpk.go.id/Details/5487/pp-no-48-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_51_2000
+      citation: PP No. 51 Tahun 2000
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Agama
+      url: https://peraturan.bpk.go.id/Details/53321/pp-no-51-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,86 @@
+id: pp_17_2005
+akn: /akn/id/act/pp/2005/17
+type: pp
+number: '17'
+year: 2005
+title: Peraturan Pemerintah Nomor 17 Tahun 2005 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 6 Tahun 2005 Tentang Pemilihan, Pengesahan Pengangkatan, Dan Pemberhentian
+  Kepala Daerah Dan Wakil Kepala Daerah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 2005 Tentang Pemilihan,
+  Pengesahan Pengangkatan, Dan Pemberhentian Kepala Daerah Dan Wakil Kepala Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-04-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49359/pp-no-17-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38638/PP%20NO%2017%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_2005_2005-04-27
+  kind: asli
+  source: official
+  date: '2005-04-27'
+  date_basis: tanggal_penetapan
+  text: pp_17_2005_2005-04-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2e161a18facb3062add4fb4b29c3fb50047ec655fc2ed6decd36b9f38020032
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '2005-04-27'
+tanggal_berlaku: '2005-04-27'
+lembaran_negara: 'LN. 2005 No. 39, TLN No.4494, LL SETNEG : 11 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 49359
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38638/PP%20NO%2017%20TH%202005.pdf
+    bpk_file_id: 38638
+    filename: PP NO 17 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_17_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2e161a18facb3062add4fb4b29c3fb50047ec655fc2ed6decd36b9f38020032
+    bytes: 95164
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_78_2012
+      citation: PP No. 78 Tahun 2012
+      tentang: Perubahan Keempat Atas Peraturan Pemerintah Nomor 6 Tahun 2005 Tentang
+        Pemilihan Pengesahan Pengangkatan Dan Pemberhentian Kepala Daerah Dan Wakil
+        Kepala Daerah
+      url: https://peraturan.bpk.go.id/Details/5292/pp-no-78-tahun-2012
+      note: null
+    - id: pp_49_2008
+      citation: PP No. 49 Tahun 2008
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 6 Tahun 2005 Tentang
+        Pemilihan Pengesahan Pengangkatan Dan Pemberhentian Kepala Daerah Dan Wakil
+        Kepala Daerah
+      url: https://peraturan.bpk.go.id/Details/4863/pp-no-49-tahun-2008
+      note: null
+    - id: pp_25_2007
+      citation: PP No. 25 Tahun 2007
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 6 Tahun 2005 Tentang
+        Pemilihan Pengesahan Pengangkatan Dan Pemberhentian Kepala Daerah Dan Wakil
+        Kepala Daerah
+      url: https://peraturan.bpk.go.id/Details/4747/pp-no-25-tahun-2007
+      note: null
+    Mengubah:
+    - id: pp_6_2005
+      citation: PP No. 6 Tahun 2005
+      tentang: Pemilihan, Pengesahan Pengangkatan, Dan Pemberhentian Kepala Daerah
+        Dan Wakil Kepala Daerah
+      url: https://peraturan.bpk.go.id/Details/49309/pp-no-6-tahun-2005
+      note: null
+uji_materi: null

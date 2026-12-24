@@ -1,0 +1,55 @@
+id: pp_16_2005
+akn: /akn/id/act/pp/2005/16
+type: pp
+number: '16'
+year: 2005
+title: Peraturan Pemerintah Nomor 16 Tahun 2005 tentang Pengembangan Sistem Penyediaan
+  Air Minum
+tentang: Pengembangan Sistem Penyediaan Air Minum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-03-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49357/pp-no-16-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38636/PP%20NO%2016%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2005_2005-03-21
+  kind: asli
+  source: official
+  date: '2005-03-21'
+  date_basis: tanggal_penetapan
+  text: pp_16_2005_2005-03-21.txt
+  pasal_count: 79
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc66e41610fb5df2ffa83116f685f323c2b0aeaca3a933d7b3a1a462d089ab1d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '2005-03-21'
+tanggal_berlaku: '2005-03-21'
+lembaran_negara: 'LN. 2005 No. 33, TLN No. 4490 LL SETNEG : 43 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 49357
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38636/PP%20NO%2016%20TH%202005.pdf
+    bpk_file_id: 38636
+    filename: PP NO 16 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_16_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc66e41610fb5df2ffa83116f685f323c2b0aeaca3a933d7b3a1a462d089ab1d
+    bytes: 288894
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

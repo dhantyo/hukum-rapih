@@ -1,0 +1,62 @@
+id: pp_12_2005
+akn: /akn/id/act/pp/2005/12
+type: pp
+number: '12'
+year: 2005
+title: Peraturan Pemerintah Nomor 12 Tahun 2005 tentang Lembaga Penyiaran Publik Radio
+  Republik Indonesia
+tentang: Lembaga Penyiaran Publik Radio Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49342/pp-no-12-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38621/PP%20NO%2012%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2005_2005-03-18
+  kind: asli
+  source: official
+  date: '2005-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_12_2005_2005-03-18.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8169da957aa0efd185da23240fc5a769a286281ad6e8cd1c9cd26fdb979888ae
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2005-03-18'
+tanggal_berlaku: '2005-03-18'
+lembaran_negara: 'LN. 2005 No. 29, TLN No. 4486, LL SETNEG : 23 HLM'
+subjek: PERS, POS, DAN PERIKLANAN - PENDIDIKAN
+bpk:
+  id: 49342
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38621/PP%20NO%2012%20TH%202005.pdf
+    bpk_file_id: 38621
+    filename: PP NO 12 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_12_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8169da957aa0efd185da23240fc5a769a286281ad6e8cd1c9cd26fdb979888ae
+    bytes: 145095
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_3_2024
+      citation: PP No. 3 Tahun 2024
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 12 Tahun 2005 tentang Lembaga
+        Penyiaran Publik Radio Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/276420/pp-no-3-tahun-2024
+      note: null
+uji_materi: null

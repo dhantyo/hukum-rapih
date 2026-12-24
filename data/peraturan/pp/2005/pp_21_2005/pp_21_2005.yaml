@@ -1,0 +1,56 @@
+id: pp_21_2005
+akn: /akn/id/act/pp/2005/21
+type: pp
+number: '21'
+year: 2005
+title: Peraturan Pemerintah Nomor 21 Tahun 2005 tentang Keamanan Hayati Produk Rekayasa
+  Genetik
+tentang: Keamanan Hayati Produk Rekayasa Genetik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49379/pp-no-21-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38659/PP%20NO%2021%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2005_2005-05-19
+  kind: asli
+  source: official
+  date: '2005-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_21_2005_2005-05-19.txt
+  pasal_count: 37
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7da3cd740c626f06d7c402fedd9158164e5f02bfc76d26ea116ad8a26c3ee840
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2005-05-19'
+tanggal_berlaku: '2005-05-19'
+lembaran_negara: 'LN. 2005 No. 44, TLN No. 4498 LL SETNEG : 25 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - KESEHATAN - LINGKUNGAN HIDUP - PERIKANAN DAN KELAUTAN
+  - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN BENCANA
+bpk:
+  id: 49379
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38659/PP%20NO%2021%20TH%202005.pdf
+    bpk_file_id: 38659
+    filename: PP NO 21 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_21_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7da3cd740c626f06d7c402fedd9158164e5f02bfc76d26ea116ad8a26c3ee840
+    bytes: 193523
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

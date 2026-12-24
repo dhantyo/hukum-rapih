@@ -1,0 +1,63 @@
+id: pp_28_2005
+akn: /akn/id/act/pp/2005/28
+type: pp
+number: '28'
+year: 2005
+title: Peraturan Pemerintah Nomor 28 Tahun 2005 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Komunikasi Dan Informatika
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Komunikasi Dan Informatika
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-07-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49461/pp-no-28-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38740/PP%20NO%2028%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2005_2005-07-05
+  kind: asli
+  source: official
+  date: '2005-07-05'
+  date_basis: tanggal_penetapan
+  text: pp_28_2005_2005-07-05.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4666e163eb96d27f6d5dd97290e0a75b54c7bcb20a624207424bcce5e696cc3d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2005-07-05'
+tanggal_berlaku: '2005-07-05'
+lembaran_negara: 'LN. 2005 No. 57, TLN No. 4511, LL SETNEG : 6 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49461
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38740/PP%20NO%2028%20TH%202005.pdf
+    bpk_file_id: 38740
+    filename: PP NO 28 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_28_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4666e163eb96d27f6d5dd97290e0a75b54c7bcb20a624207424bcce5e696cc3d
+    bytes: 255946
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2009
+      citation: PP No. 7 Tahun 2009
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Departemen Komunikasi dan Informatika
+      url: https://peraturan.bpk.go.id/Details/4919/pp-no-7-tahun-2009
+      note: null
+uji_materi: null

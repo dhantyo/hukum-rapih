@@ -1,0 +1,55 @@
+id: pp_22_2005
+akn: /akn/id/act/pp/2005/22
+type: pp
+number: '22'
+year: 2005
+title: Peraturan Pemerintah Nomor 22 Tahun 2005 tentang Pemeriksaan Penerimaan Negara
+  Bukan Pajak
+tentang: Pemeriksaan Penerimaan Negara Bukan Pajak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-06-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49439/pp-no-22-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38718/PP%20NO%2022%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_2005_2005-06-10
+  kind: asli
+  source: official
+  date: '2005-06-10'
+  date_basis: tanggal_penetapan
+  text: pp_22_2005_2005-06-10.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6b93da0f4e9a899aea3059414dec3cdb7fd7e9b3749244c003dfe7c05f95f805
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2005-06-10'
+tanggal_berlaku: '2005-06-10'
+lembaran_negara: 'LN. 2005 No. 46, TLN No. 4500 LL SETNEG : 15 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49439
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38718/PP%20NO%2022%20TH%202005.pdf
+    bpk_file_id: 38718
+    filename: PP NO 22 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_22_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6b93da0f4e9a899aea3059414dec3cdb7fd7e9b3749244c003dfe7c05f95f805
+    bytes: 134185
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

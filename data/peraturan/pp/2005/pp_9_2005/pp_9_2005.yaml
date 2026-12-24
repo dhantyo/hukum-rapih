@@ -1,0 +1,57 @@
+id: pp_9_2005
+akn: /akn/id/act/pp/2005/9
+type: pp
+number: '9'
+year: 2005
+title: Peraturan Pemerintah Nomor 9 Tahun 2005 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Pengangkutan Penumpang
+  Djakarta
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Pengangkutan Penumpang Djakarta
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49328/pp-no-9-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38609/PP%20NO%209%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2005_2005-03-18
+  kind: asli
+  source: official
+  date: '2005-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_9_2005_2005-03-18.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c13a66f5f8ded8361b77a4dd91d52f58b9efb0b8b53f5cc93506b3519302576b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '2005-03-18'
+tanggal_berlaku: '2005-03-18'
+lembaran_negara: 'LN. 2005 No. 26, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 49328
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38609/PP%20NO%209%20TH%202005.pdf
+    bpk_file_id: 38609
+    filename: PP NO 9 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_9_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c13a66f5f8ded8361b77a4dd91d52f58b9efb0b8b53f5cc93506b3519302576b
+    bytes: 31593
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

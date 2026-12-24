@@ -1,0 +1,84 @@
+id: pp_15_2005
+akn: /akn/id/act/pp/2005/15
+type: pp
+number: '15'
+year: 2005
+title: Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tol
+tentang: Jalan Tol
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-03-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49351/pp-no-15-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38630/PP%20NO%2015%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2005_2005-03-21
+  kind: asli
+  source: official
+  date: '2005-03-21'
+  date_basis: tanggal_penetapan
+  text: pp_15_2005_2005-03-21.txt
+  pasal_count: 95
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 62b608b83c37db4bd40202e963fa82dbda7d896205ff03a54d3b5be33073d7c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2005-03-21'
+tanggal_berlaku: '2005-03-21'
+lembaran_negara: 'LN. 2005 No. 32, TLN No. 4489 LL SETNEG : 41 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 49351
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38630/PP%20NO%2015%20TH%202005.pdf
+    bpk_file_id: 38630
+    filename: PP NO 15 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_15_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 62b608b83c37db4bd40202e963fa82dbda7d896205ff03a54d3b5be33073d7c9
+    bytes: 270181
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2024
+      citation: PP No. 23 Tahun 2024
+      tentang: Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/286315/pp-no-23-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: pp_17_2021
+      citation: PP No. 17 Tahun 2021
+      tentang: Perubahan Keempat atas Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/161847/pp-no-17-tahun-2021
+      note: null
+    - id: pp_30_2017
+      citation: PP No. 30 Tahun 2017
+      tentang: Perubahan Ketiga atas Peraturan Pemerintah Nomor 15 Tahun 2005 tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/51596/pp-no-30-tahun-2017
+      note: null
+    - id: pp_43_2013
+      citation: PP No. 43 Tahun 2013
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang
+        Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/5375/pp-no-43-tahun-2013
+      note: null
+    - id: pp_44_2009
+      citation: PP No. 44 Tahun 2009
+      tentang: Perubahan Peraturan Pemerintah Nomor 15 Tahun 2005 Tentang Jalan Tol
+      url: https://peraturan.bpk.go.id/Details/4965/pp-no-44-tahun-2009
+      note: null
+uji_materi: null

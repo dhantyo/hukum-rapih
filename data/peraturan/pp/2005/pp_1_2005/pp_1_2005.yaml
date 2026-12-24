@@ -1,0 +1,56 @@
+id: pp_1_2005
+akn: /akn/id/act/pp/2005/1
+type: pp
+number: '1'
+year: 2005
+title: Peraturan Pemerintah Nomor 1 Tahun 2005 tentang Pelaksanaan Undang-Undang Nomor
+  31 Tahun 2000 Tentang Desain Industri
+tentang: Pelaksanaan Undang-Undang Nomor 31 Tahun 2000 Tentang Desain Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-01-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49253/pp-no-1-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38537/PP%20NO%201%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2005_2005-01-04
+  kind: asli
+  source: official
+  date: '2005-01-04'
+  date_basis: tanggal_penetapan
+  text: pp_1_2005_2005-01-04.txt
+  pasal_count: 54
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f62e0782cd110c0245fa9534674f8c711bc3f455f2f4d0f43218e9364ca32a5b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2005-01-04'
+tanggal_berlaku: '2005-01-04'
+lembaran_negara: 'LN. 2005 No. 1, TLN No. 4465 LL SETNEG : 29 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL - KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN
+  INFRASTRUKTUR
+bpk:
+  id: 49253
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38537/PP%20NO%201%20TH%202005.pdf
+    bpk_file_id: 38537
+    filename: PP NO 1 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_1_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f62e0782cd110c0245fa9534674f8c711bc3f455f2f4d0f43218e9364ca32a5b
+    bytes: 204566
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

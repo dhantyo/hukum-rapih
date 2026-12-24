@@ -1,0 +1,67 @@
+id: pp_11_2005
+akn: /akn/id/act/pp/2005/11
+type: pp
+number: '11'
+year: 2005
+title: Peraturan Pemerintah Nomor 11 Tahun 2005 tentang Penyelenggaraan Penyiaran
+  Lembaga Penyiaran Publik
+tentang: Penyelenggaraan Penyiaran Lembaga Penyiaran Publik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2005-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49339/pp-no-11-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38618/PP%20NO%2011%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2005_2005-03-18
+  kind: asli
+  source: official
+  date: '2005-03-18'
+  date_basis: tanggal_penetapan
+  text: pp_11_2005_2005-03-18.txt
+  pasal_count: 56
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a79f547c0ad0c05045102efb9839b8576d96f7182cde0f9790bfef9f15e51bc0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2005-03-18'
+tanggal_berlaku: '2005-03-18'
+lembaran_negara: 'LN. 2005 No. 28, TLN No. 4485, LL SETNEG : 36 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 49339
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38618/PP%20NO%2011%20TH%202005.pdf
+    bpk_file_id: 38618
+    filename: PP NO 11 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_11_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a79f547c0ad0c05045102efb9839b8576d96f7182cde0f9790bfef9f15e51bc0
+    bytes: 181215
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_17_2024
+      citation: PP No. 17 Tahun 2024
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 11 Tahun 2005 tentang Penyelenggaraan
+        Penyiaran Lembaga Penyiaran Publik
+      url: https://peraturan.bpk.go.id/Details/282654/pp-no-17-tahun-2024
+      note: null
+    - id: pp_46_2021
+      citation: PP No. 46 Tahun 2021
+      tentang: Pos, Telekomunikasi, dan Penyiaran
+      url: https://peraturan.bpk.go.id/Details/161970/pp-no-46-tahun-2021
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: pp_4_2005
+akn: /akn/id/act/pp/2005/4
+type: pp
+number: '4'
+year: 2005
+title: Peraturan Pemerintah Nomor 4 Tahun 2005 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Departemen Kebudayaan Dan Pariwisata
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+  Kebudayaan Dan Pariwisata
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-01-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49289/pp-no-4-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38573/PP%20NO%204%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2005_2005-01-18
+  kind: asli
+  source: official
+  date: '2005-01-18'
+  date_basis: tanggal_penetapan
+  text: pp_4_2005_2005-01-18.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8d09481b66582170726dc4a1dc7ebd4b9482ed43a5ecbb1a6ffd5481ce4072bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '2005-01-18'
+tanggal_berlaku: '2005-01-18'
+lembaran_negara: 'LN. 2005 No. 10, TLN No. 4470 LL SETNEG : 5 HLM'
+subjek: PARIWISATA DAN KEBUDAYAAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 49289
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38573/PP%20NO%204%20TH%202005.pdf
+    bpk_file_id: 38573
+    filename: PP NO 4 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_4_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8d09481b66582170726dc4a1dc7ebd4b9482ed43a5ecbb1a6ffd5481ce4072bd
+    bytes: 81017
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_2010
+      citation: PP No. 41 Tahun 2010
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kebudayaan Dan Pariwisata
+      url: https://peraturan.bpk.go.id/Details/5056/pp-no-41-tahun-2010
+      note: null
+    Mencabut:
+    - id: pp_44_2001
+      citation: PP No. 44 Tahun 2001
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kebudayaan Dan Pariwisata
+      url: https://peraturan.bpk.go.id/Details/52850/pp-no-44-tahun-2001
+      note: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_45_2004
+akn: /akn/id/act/pp/2004/45
+type: pp
+number: '45'
+year: 2004
+title: Peraturan Pemerintah Nomor 45 Tahun 2004 tentang Perlindungan Hutan
+tentang: Perlindungan Hutan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66257/pp-no-45-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56591/PP%20No.45%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_45_2004_2004-10-18
+  kind: asli
+  source: official
+  date: '2004-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_45_2004_2004-10-18.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 002f79ea954076b36ca226a54142ece014c4e4e6157d06447e68d1baebb3e19c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2004-10-18'
+tanggal_berlaku: '2004-10-18'
+lembaran_negara: 'LN. 2004 /No. 147, TLN No. 4453, LL SETNEG : 21 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 66257
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56591/PP%20No.45%20TH%202004.pdf
+    bpk_file_id: 56591
+    filename: PP No.45 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_45_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 002f79ea954076b36ca226a54142ece014c4e4e6157d06447e68d1baebb3e19c
+    bytes: 182814
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_2021
+      citation: PP No. 23 Tahun 2021
+      tentang: Penyelenggaraan Kehutanan
+      url: https://peraturan.bpk.go.id/Details/161853/pp-no-23-tahun-2021
+      note: null
+    - id: pp_60_2009
+      citation: PP No. 60 Tahun 2009
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 45 Tahun 2004 Tentang Tata
+        Cara Perlindungan Hutan
+      url: https://peraturan.bpk.go.id/Details/4986/pp-no-60-tahun-2009
+      note: null
+    Mencabut:
+    - id: pp_28_1985
+      citation: PP No. 28 Tahun 1985
+      tentang: Perlindungan Hutan
+      url: https://peraturan.bpk.go.id/Details/64604/pp-no-28-tahun-1985
+      note: null
+    Mengubah:
+    - id: pp_28_1985
+      citation: PP No. 28 Tahun 1985
+      tentang: Perlindungan Hutan
+      url: https://peraturan.bpk.go.id/Details/64604/pp-no-28-tahun-1985
+      note: null
+uji_materi: null

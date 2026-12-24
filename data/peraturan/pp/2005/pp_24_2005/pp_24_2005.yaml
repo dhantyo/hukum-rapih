@@ -1,0 +1,60 @@
+id: pp_24_2005
+akn: /akn/id/act/pp/2005/24
+type: pp
+number: '24'
+year: 2005
+title: Peraturan Pemerintah Nomor 24 Tahun 2005 tentang Standar Akuntansi Pemerintahan
+tentang: Standar Akuntansi Pemerintahan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2005-06-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/49447/pp-no-24-tahun-2005
+source_pdf_url: https://peraturan.bpk.go.id/Download/38726/PP%20NO%2024%20TH%202005.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2005_2005-06-13
+  kind: asli
+  source: official
+  date: '2005-06-13'
+  date_basis: tanggal_penetapan
+  text: pp_24_2005_2005-06-13.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0c93358269a9aa004bf7b1630e5a1de75400c6f7a4f16bfd83723eba54d79787
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '2005-06-13'
+tanggal_berlaku: '2005-06-13'
+lembaran_negara: 'LN. 2005 No. 49, TLN No. 4503 LL SETNEG : 6 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH - KEBIJAKAN AKUNTANSI
+bpk:
+  id: 49447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/38726/PP%20NO%2024%20TH%202005.pdf
+    bpk_file_id: 38726
+    filename: PP NO 24 TH 2005.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2005/pp_24_2005.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0c93358269a9aa004bf7b1630e5a1de75400c6f7a4f16bfd83723eba54d79787
+    bytes: 42369
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_71_2010
+      citation: PP No. 71 Tahun 2010
+      tentang: Standar Akuntansi Pemerintahan
+      url: https://peraturan.bpk.go.id/Details/5095/pp-no-71-tahun-2010
+      note: null
+uji_materi: null
