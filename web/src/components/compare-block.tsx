@@ -1,5 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { For, Match, Show, Switch } from "solid-js";
+import { Show } from "solid-js";
 import MinusSquare from "~icons/ph/minus-square";
 import NotePencil from "~icons/ph/note-pencil";
 import PlusSquare from "~icons/ph/plus-square";
@@ -9,6 +9,7 @@ import type {
   CompareCell,
   CompareLine,
   ComparedPasal,
+  LineRef,
   Mark,
   Piece,
 } from "../lib/compared-pasal.ts";
@@ -155,36 +156,24 @@ const styles = stylex.create({
   },
 });
 
-const markLabels = { ins: "disisipkan", del: "dihapus", mod: "diubah" };
+const MARKS = {
+  ins: { icon: PlusSquare, style: styles.ins, label: "disisipkan" },
+  del: { icon: MinusSquare, style: styles.del, label: "dihapus" },
+  mod: { icon: NotePencil, style: styles.mod, label: "diubah" },
+} as const;
 
+const markIcon = (kind: Mark) => {
+  const { icon: Icon, label } = MARKS[kind];
+  const iconClass = css(MARKS[kind].style);
+
+  return <Icon class={iconClass} width="14" height="14" aria-label={label} />;
+};
+
+/** The mark of an inserted, deleted or reworded pasal (the contents, the legend). */
 export const MarkIcon = (props: { kind: Mark }) => (
-  <Switch
-    fallback={
-      <NotePencil
-        class={css(styles.mod)}
-        width="14"
-        height="14"
-        aria-label={markLabels.mod}
-      />
-    }
-  >
-    <Match when={props.kind === "ins"}>
-      <PlusSquare
-        class={css(styles.ins)}
-        width="14"
-        height="14"
-        aria-label={markLabels.ins}
-      />
-    </Match>
-    <Match when={props.kind === "del"}>
-      <MinusSquare
-        class={css(styles.del)}
-        width="14"
-        height="14"
-        aria-label={markLabels.del}
-      />
-    </Match>
-  </Switch>
+  <Show when={props.kind} keyed>
+    {(kind) => markIcon(kind)}
+  </Show>
 );
 
 /** What the marks in a comparison mean: each kind once, with its mark in the contents and its tint in the text. */
@@ -208,36 +197,38 @@ export const Legend = () => (
   </p>
 );
 
-const PieceText = (props: { piece: Piece }) => (
-  <Switch
-    fallback={
-      <mark
-        class={css(
-          styles.modText,
-          props.piece.kind === "mod" &&
-            props.piece.side === "old" &&
-            styles.oldSide
-        )}
-      >
-        {props.piece.value}
-      </mark>
-    }
-  >
-    <Match when={props.piece.kind === "same"}>{props.piece.value}</Match>
-    <Match when={props.piece.kind === "ins"}>
-      <ins class={css(changes.ins)}>{props.piece.value}</ins>
-    </Match>
-    <Match when={props.piece.kind === "del"}>
-      <del class={css(changes.del)}>{props.piece.value}</del>
-    </Match>
-    <Match when={props.piece.kind === "repealed"}>
-      <span class={css(styles.repealed)}>{props.piece.value}</span>
-    </Match>
-    <Match when={props.piece.kind === "gap"}>
-      <span class={css(styles.gap)}>tidak ada padanan</span>
-    </Match>
-  </Switch>
-);
+// WARNING: a comparison holds thousands of rows, lines and pieces and none changes once built, so they are plain elements with every value read before the JSX: a <Show> or <Switch> per piece, and a property read in JSX, which the compiler wraps in its own computation, took most of the first render (UU 4/2009 and perampasan-aset at 4x CPU).
+const INS = css(changes.ins);
+const DEL = css(changes.del);
+const REPEALED = css(styles.repealed);
+const GAP = css(styles.gap);
+const NUMBER = css(styles.number);
+const REF = css(styles.ref);
+const REF_LINK = css(linkStyles.base, styles.refLink);
+const HEAD = css(styles.head);
+const TAG = css(styles.tag);
+const NOTE = css(styles.note);
+const PAIR = css(styles.pair);
+const BLOCK = css(styles.block, reading.law);
+
+const plainPiece = {
+  same: (value: string) => value,
+  ins: (value: string) => <ins class={INS}>{value}</ins>,
+  del: (value: string) => <del class={DEL}>{value}</del>,
+  repealed: (value: string) => <span class={REPEALED}>{value}</span>,
+  gap: () => <span class={GAP}>tidak ada padanan</span>,
+};
+
+const modPiece = (value: string, old: boolean) => {
+  const modClass = css(styles.modText, old && styles.oldSide);
+
+  return <mark class={modClass}>{value}</mark>;
+};
+
+const pieceText = (piece: Piece) =>
+  piece.kind === "mod"
+    ? modPiece(piece.value, piece.side === "old")
+    : plainPiece[piece.kind](piece.value);
 
 const indentStyle = (indent: number) => {
   if (indent <= 0) {
@@ -249,128 +240,130 @@ const indentStyle = (indent: number) => {
   ];
 };
 
-const Line = (props: {
-  line: CompareLine;
-  column?: 0 | 1;
-  side: "left" | "right";
-}) => (
-  <p
-    class={css(
-      styles.cell,
-      props.column === 0 && styles.firstColumn,
-      props.column === 1 && styles.secondColumn,
-      indentStyle(props.line.indent)
-    )}
-    data-side={props.side}
-    data-kind={props.line.kind}
-  >
-    <span class={css(styles.number)}>
-      <Show when={props.line.renumbered === true} fallback={props.line.num}>
-        <del class={css(changes.del)}>{props.line.num}</del>
-      </Show>
+const lineRef = (ref: LineRef) => {
+  const { anchor, label, version } = ref;
+  const href = `#pasal-${anchor}`;
+
+  return (
+    <span class={REF}>
+      ≈{" "}
+      <a class={REF_LINK} href={href} target="_self">
+        {label}
+      </a>{" "}
+      ({version})
     </span>
-    <span>
-      <For each={props.line.pieces}>
-        {(piece) => <PieceText piece={piece} />}
-      </For>
-      <Show when={props.line.ref} keyed>
-        {(ref) => (
-          <span class={css(styles.ref)}>
-            ≈{" "}
-            <a
-              class={css(linkStyles.base, styles.refLink)}
-              href={`#pasal-${ref.anchor}`}
-              target="_self"
-            >
-              {ref.label}
-            </a>{" "}
-            ({ref.version})
-          </span>
-        )}
-      </Show>
-    </span>
-  </p>
-);
+  );
+};
+
+const struck = (text: string | undefined, renumbered: boolean | undefined) =>
+  renumbered === true ? <del class={DEL}>{text}</del> : text;
+
+const lineText = (line: CompareLine, column: 0 | 1) => {
+  const cellClass = css(
+    styles.cell,
+    column === 0 ? styles.firstColumn : styles.secondColumn,
+    indentStyle(line.indent)
+  );
+
+  const side = column === 0 ? "left" : "right";
+  const { kind } = line;
+  const num = struck(line.num, line.renumbered);
+  const pieces = line.pieces.map(pieceText);
+  const ref = line.ref === undefined ? undefined : lineRef(line.ref);
+
+  return (
+    <p class={cellClass} data-side={side} data-kind={kind}>
+      <span class={NUMBER}>{num}</span>
+      <span>
+        {pieces}
+        {ref}
+      </span>
+    </p>
+  );
+};
 
 export const isLabelled = (row: ComparedPasal) =>
   row.cells.some((cell) => cell.label !== undefined);
 
-const RowHead = (props: { row: ComparedPasal }) => (
-  <p class={css(styles.head)}>
-    <Show when={markOf(props.row.status)}>
-      {(kind) => <MarkIcon kind={kind()} />}
-    </Show>
-    <span class={css(props.row.status === "same" && styles.statusPlain)}>
-      {STATUS[props.row.status]}
+const tagOf = (tag: { label: string; hint?: string }) => {
+  const { label, hint } = tag;
+
+  return (
+    <span class={TAG} title={hint}>
+      {label}
     </span>
-    <Show when={props.row.renumbered === true}>
-      <span class={css(styles.tag)}>{TAGS.renumbered.label}</span>
-    </Show>
-    <Show when={props.row.moved === true}>
-      <span class={css(styles.tag)}>{TAGS.moved.label}</span>
-    </Show>
-    <Show when={props.row.weak === true}>
-      <span class={css(styles.tag)} title={TAGS.weak.hint}>
-        {TAGS.weak.label}
-      </span>
-    </Show>
-  </p>
-);
+  );
+};
 
-const CellHeading = (props: { cell: CompareCell; column: 0 | 1 }) => (
-  <Show when={props.cell.label} keyed>
-    {(label) => (
-      <h4
-        class={css(
-          styles.heading,
-          props.column === 0 ? styles.firstColumn : styles.secondColumn
-        )}
-      >
-        <Show when={props.cell.renumbered === true} fallback={label}>
-          <del class={css(changes.del)}>{label}</del>
-        </Show>
-      </h4>
-    )}
-  </Show>
-);
+const rowHead = (row: ComparedPasal) => {
+  const kind = markOf(row.status);
+  const icon = kind === undefined ? undefined : markIcon(kind);
+  const statusClass = css(row.status === "same" && styles.statusPlain);
+  const status = STATUS[row.status];
 
-const Pair = (props: { row: ComparedPasal }) => (
-  <div class={css(styles.pair)}>
-    <CellHeading cell={props.row.cells[0]} column={0} />
-    <CellHeading cell={props.row.cells[1]} column={1} />
-    <For each={props.row.cells[0].lines}>
-      {(line, index) => (
-        <>
-          <Line line={line} column={0} side="left" />
-          <Show when={props.row.cells[1].lines[index()]}>
-            {(other) => <Line line={other()} column={1} side="right" />}
-          </Show>
-        </>
-      )}
-    </For>
-  </div>
-);
+  const tags = [
+    row.renumbered === true ? tagOf(TAGS.renumbered) : undefined,
+    row.moved === true ? tagOf(TAGS.moved) : undefined,
+    row.weak === true ? tagOf(TAGS.weak) : undefined,
+  ];
+
+  return (
+    <p class={HEAD}>
+      {icon}
+      <span class={statusClass}>{status}</span>
+      {tags}
+    </p>
+  );
+};
+
+const headingText = (cell: CompareCell, label: string, column: 0 | 1) => {
+  const headingClass = css(
+    styles.heading,
+    column === 0 ? styles.firstColumn : styles.secondColumn
+  );
+
+  const text = struck(label, cell.renumbered);
+
+  return <h4 class={headingClass}>{text}</h4>;
+};
+
+const cellHeading = (cell: CompareCell, column: 0 | 1) =>
+  cell.label === undefined ? undefined : headingText(cell, cell.label, column);
+
+const pairedLines = (row: ComparedPasal) =>
+  row.cells[0].lines.flatMap((line, index) => {
+    const other = row.cells[1].lines[index];
+
+    return other === undefined
+      ? [lineText(line, 0)]
+      : [lineText(line, 0), lineText(other, 1)];
+  });
 
 /**
  * One pasal across the two compared versions: side by side with their lines level (paired by
  * number), in a row of columns that scrolls sideways. A pasal the record names (a bill's) also
- * shows what happened to it, its tags and what each version calls it.
+ * shows what happened to it, its tags and what each version calls it. Built once, as plain
+ * elements: a row is drawn again only as a new row.
  */
-export const PasalBlock = (props: { row: ComparedPasal }) => (
-  <div
-    class={css(styles.block, reading.law)}
-    data-cmp-block
-    data-mark={props.row.status}
-  >
-    <Show when={isLabelled(props.row)}>
-      <RowHead row={props.row} />
-    </Show>
-    <Show when={isPresent(props.row.note)}>
-      <p class={css(styles.note)}>{props.row.note}</p>
-    </Show>
-    <Pair row={props.row} />
-  </div>
-);
+export const pasalBlock = (row: ComparedPasal) => {
+  const mark = row.status;
+  const head = isLabelled(row) ? rowHead(row) : undefined;
+  const noteText = row.note;
+  const note = isPresent(noteText) ? <p class={NOTE}>{noteText}</p> : undefined;
+  const headings = [cellHeading(row.cells[0], 0), cellHeading(row.cells[1], 1)];
+  const lines = pairedLines(row);
+
+  return (
+    <div class={BLOCK} data-cmp-block data-mark={mark}>
+      {head}
+      {note}
+      <div class={PAIR}>
+        {headings}
+        {lines}
+      </div>
+    </div>
+  );
+};
 
 /** The BAB the pasal after it opens, as a divider in the list of pasal; the contents link to its `id`. */
 export const ChapterDivider = (props: {

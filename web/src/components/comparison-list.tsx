@@ -15,7 +15,7 @@ import { pairColumns } from "../styles/pair-columns.stylex.ts";
 import { color, size, space } from "../styles/tokens.stylex.ts";
 import { ColumnSelect } from "./column-select.tsx";
 import { CompareBar } from "./compare-bar.tsx";
-import { ChapterDivider, isLabelled, PasalBlock } from "./compare-block.tsx";
+import { ChapterDivider, isLabelled, pasalBlock } from "./compare-block.tsx";
 import { ComparisonFailure } from "./comparison-failure.tsx";
 import { MissingAmendments } from "./merged-notes.tsx";
 import { ScrollRow } from "./scroll-row.tsx";
@@ -45,51 +45,54 @@ const styles = stylex.create({
   title: { marginBlock: `0 ${space.s2}`, fontSize: size.base },
 });
 
-const changedRow = (entry: SpanEntry) =>
-  entry.kind === "changed" ? entry.row : undefined;
+const ROW = css(styles.row);
+const TITLE = css(styles.title);
 
-const sameRun = (entry: SpanEntry) =>
-  entry.kind === "same" ? entry.pasal : undefined;
+const changedRow = (row: ComparedPasal) => {
+  const id = `pasal-${row.key}`;
+  const { num } = row;
+  const label = row.label ?? `Pasal ${num}`;
 
-const chapterOf = (entry: SpanEntry) =>
-  entry.kind === "chapter" ? entry : undefined;
+  const title = isLabelled(row) ? undefined : (
+    <h3 class={TITLE} aria-hidden="true">
+      Pasal {num}
+    </h3>
+  );
 
-const ChangedRow = (props: { row: ComparedPasal }) => (
-  <section
-    id={`pasal-${props.row.key}`}
-    {...{ [SKIPPED_BOX]: "" }}
-    class={css(styles.row)}
-    aria-label={props.row.label ?? `Pasal ${props.row.num}`}
-  >
-    <Show when={!isLabelled(props.row)}>
-      <h3 class={css(styles.title)} aria-hidden="true">
-        Pasal {props.row.num}
-      </h3>
-    </Show>
-    <PasalBlock row={props.row} />
-  </section>
-);
+  const block = pasalBlock(row);
 
-const GridEntry = (props: { entry: SpanEntry; skipSame: boolean }) => (
-  <>
-    <Show when={chapterOf(props.entry)}>
-      {(chapter) => (
-        <ChapterDivider
-          id={chapter().id}
-          title={chapter().title}
-          heading={chapter().heading}
-          quiet={chapter().quiet}
-        />
-      )}
+  return (
+    <section id={id} {...{ [SKIPPED_BOX]: "" }} class={ROW} aria-label={label}>
+      {title}
+      {block}
+    </section>
+  );
+};
+
+const gridEntry = (entry: SpanEntry, skipSame: () => boolean) => {
+  if (entry.kind === "chapter") {
+    return (
+      <ChapterDivider
+        id={entry.id}
+        title={entry.title}
+        heading={entry.heading}
+        quiet={entry.quiet}
+      />
+    );
+  }
+
+  if (entry.kind === "changed") {
+    return changedRow(entry.row);
+  }
+
+  const { pasal } = entry;
+
+  return (
+    <Show when={!skipSame()}>
+      <UnchangedRun pasal={pasal} />
     </Show>
-    <Show when={changedRow(props.entry)}>
-      {(row) => <ChangedRow row={row()} />}
-    </Show>
-    <Show when={!props.skipSame && sameRun(props.entry)}>
-      {(pasal) => <UnchangedRun pasal={pasal()} />}
-    </Show>
-  </>
-);
+  );
+};
 
 const Grid = (props: {
   comparison: Comparison;
@@ -136,7 +139,7 @@ const Grid = (props: {
         )}
       >
         <For each={props.entries}>
-          {(entry) => <GridEntry entry={entry} skipSame={props.skipSame} />}
+          {(entry) => gridEntry(entry, () => props.skipSame)}
         </For>
       </ScrollRow>
     </>
