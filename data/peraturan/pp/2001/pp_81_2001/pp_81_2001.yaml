@@ -1,0 +1,61 @@
+id: pp_81_2001
+akn: /akn/id/act/pp/2001/81
+type: pp
+number: '81'
+year: 2001
+title: Peraturan Pemerintah Nomor 81 Tahun 2001 tentang Alat Dan Mesin Budidaya Tanaman
+tentang: Alat Dan Mesin Budidaya Tanaman
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53101/pp-no-81-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42479/PP%20NO%2081%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_81_2001_2001-12-07
+  kind: asli
+  source: official
+  date: '2001-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_81_2001_2001-12-07.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5c875da0374535555c548dc473b6918a7fe3c5b1c9d9e8c9a7f8839087109b5f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '2001-12-07'
+tanggal_berlaku: '2001-12-07'
+lembaran_negara: 'LN. 2001 No. 147, TLN No. 4157, LL SETNEG : 13 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 53101
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42479/PP%20NO%2081%20TH%202001.pdf
+    bpk_file_id: 42479
+    filename: PP NO 81 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_81_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c875da0374535555c548dc473b6918a7fe3c5b1c9d9e8c9a7f8839087109b5f
+    bytes: 106813
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

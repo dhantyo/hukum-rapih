@@ -1,0 +1,75 @@
+id: pp_11_2002
+akn: /akn/id/act/pp/2002/11
+type: pp
+number: '11'
+year: 2002
+title: Peraturan Pemerintah Nomor 11 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 98 Tahun 2000 Tentang Pengadaan Pegawai Negeri Sipil
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 98 Tahun 2000 Tentang Pengadaan
+  Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52378/pp-no-11-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41710/PP%20No.11%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2002_2002-04-17
+  kind: asli
+  source: official
+  date: '2002-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_11_2002_2002-04-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bedf2c21c11bdf711ffea516177f3595d632c99eb58f0464b7dd585a12b4a24c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '2002-04-17'
+tanggal_berlaku: '2002-04-17'
+lembaran_negara: LN. 2002 No. 31, TLN No. 4192, LL 7 HLM
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 52378
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41710/PP%20No.11%20TH%202002.pdf
+    bpk_file_id: 41710
+    filename: PP No.11 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_11_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bedf2c21c11bdf711ffea516177f3595d632c99eb58f0464b7dd585a12b4a24c
+    bytes: 46111
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_78_2013
+      citation: PP No. 78 Tahun 2013
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 98 Tahun 2000 tentang
+        Pengadaan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5413/pp-no-78-tahun-2013
+      note: null
+    Mengubah:
+    - id: pp_98_2000
+      citation: PP No. 98 Tahun 2000
+      tentang: Pengadaan Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53664/pp-no-98-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: pp_24_2002
+akn: /akn/id/act/pp/2002/24
+type: pp
+number: '24'
+year: 2002
+title: Peraturan Pemerintah Nomor 24 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 143 Tahun 2000 Tentang Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang
+  Pajak Pertambahan Nilai Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana
+  Telah Beberapa Kali Diubah Terakhir Dengan Undang-Undang Nomor 18 Tahun 2000
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 143 Tahun 2000 Tentang Pelaksanaan
+  Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan Nilai Barang Dan Jasa
+  Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah Beberapa Kali Diubah Terakhir
+  Dengan Undang-Undang Nomor 18 Tahun 2000
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-05-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52420/pp-no-24-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41760/PP%20No.24%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2002_2002-05-13
+  kind: asli
+  source: official
+  date: '2002-05-13'
+  date_basis: tanggal_penetapan
+  text: pp_24_2002_2002-05-13.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf0acb6484c679f0eb1d54121287fd6f20c8ccdfae207e025594d845a697865a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2002-05-13'
+tanggal_berlaku: '2002-05-13'
+lembaran_negara: LN. 2002 No. 49, TLN No. 4199, LL 7 HLM
+subjek: PERPAJAKAN
+bpk:
+  id: 52420
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41760/PP%20No.24%20TH%202002.pdf
+    bpk_file_id: 41760
+    filename: PP No.24 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_24_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf0acb6484c679f0eb1d54121287fd6f20c8ccdfae207e025594d845a697865a
+    bytes: 55761
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_1_2012
+      citation: PP No. 1 Tahun 2012
+      tentang: Pelaksanaan Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah Sebagaimana Telah
+        Beberapa Kali Diubah Terakhir dengan Undang-undang Nomor 42 Tahun 2009 tentang
+        Perubahan Ketiga atas Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan
+        Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah
+      url: https://peraturan.bpk.go.id/Details/5213/pp-no-1-tahun-2012
+      note: null
+    Mengubah:
+    - id: pp_143_2000
+      citation: PP No. 143 Tahun 2000
+      tentang: Pelaksanaan Undang-Undang Nomor 8 Tahun 1983 Tentang Pajak Pertambahan
+        Nilai Barang Dan Jasa Dan Pajak Penjualan Atas Barang Mewah Sebagaimana Telah
+        Beberapa Kali Diubah Terakhir Dengan Undang-Undang Nomor 18 Tahun 2000
+      url: https://peraturan.bpk.go.id/Details/54025/pp-no-143-tahun-2000
+      note: null
+uji_materi: null

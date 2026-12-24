@@ -1,0 +1,55 @@
+id: pp_80_2001
+akn: /akn/id/act/pp/2001/80
+type: pp
+number: '80'
+year: 2001
+title: Peraturan Pemerintah Nomor 80 Tahun 2001 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada PT Wisma Nusantara International
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Wisma Nusantara International
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53098/pp-no-80-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42476/PP%20NO%2080%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2001_2001-12-07
+  kind: asli
+  source: official
+  date: '2001-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_80_2001_2001-12-07.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9b2e129aad674a906544d4125ba7160823ec76c99d41432f6dd066b3697d3b12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '2001-12-07'
+tanggal_berlaku: '2001-12-07'
+lembaran_negara: 'LN. 2001 No. 146, LL SETNEG : 4 HLM'
+subjek: BUMN - PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 53098
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42476/PP%20NO%2080%20TH%202001.pdf
+    bpk_file_id: 42476
+    filename: PP NO 80 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_80_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b2e129aad674a906544d4125ba7160823ec76c99d41432f6dd066b3697d3b12
+    bytes: 71415
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

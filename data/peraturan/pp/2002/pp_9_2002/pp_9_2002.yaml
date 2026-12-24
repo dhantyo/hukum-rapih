@@ -1,0 +1,56 @@
+id: pp_9_2002
+akn: /akn/id/act/pp/2002/9
+type: pp
+number: '9'
+year: 2002
+title: Peraturan Pemerintah Nomor 9 Tahun 2002 tentang Pengalihan Bentuk Perusahaan
+  Jawatan (Perjan) Televisi Republik Indonesia Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Jawatan (Perjan) Televisi Republik Indonesia
+  Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52376/pp-no-9-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41708/PP%20No.9%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2002_2002-04-17
+  kind: asli
+  source: official
+  date: '2002-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_9_2002_2002-04-17.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 811d86f37a4eefbd128e2092d1be32c9d4d2fdbf44321b80728f91368fa7d59a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '2002-04-17'
+tanggal_berlaku: '2002-04-17'
+lembaran_negara: LN. 2002 No. 28, LL 5 HLM
+subjek: BUMN
+bpk:
+  id: 52376
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41708/PP%20No.9%20TH%202002.pdf
+    bpk_file_id: 41708
+    filename: PP No.9 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_9_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 811d86f37a4eefbd128e2092d1be32c9d4d2fdbf44321b80728f91368fa7d59a
+    bytes: 33716
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

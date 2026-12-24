@@ -1,0 +1,67 @@
+id: pp_82_2001
+akn: /akn/id/act/pp/2001/82
+type: pp
+number: '82'
+year: 2001
+title: Peraturan Pemerintah Nomor 82 Tahun 2001 tentang Pengelolaan Kualitas Air Dan
+  Pengendalian Pencemaran Air
+tentang: Pengelolaan Kualitas Air Dan Pengendalian Pencemaran Air
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-12-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53103/pp-no-82-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42481/PP%20NO%2082%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_82_2001_2001-12-14
+  kind: asli
+  source: official
+  date: '2001-12-14'
+  date_basis: tanggal_penetapan
+  text: pp_82_2001_2001-12-14.txt
+  pasal_count: 60
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79f41062b4fcb26329cceea1ef675038e08b872746142e759a5366d1ae3e8cb7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2001-12-14'
+tanggal_berlaku: '2001-12-14'
+lembaran_negara: 'LN. 2001 No. 153, TLN No. 4161, LL SETNEG : 22 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 53103
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42481/PP%20NO%2082%20TH%202001.pdf
+    bpk_file_id: 42481
+    filename: PP NO 82 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_82_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79f41062b4fcb26329cceea1ef675038e08b872746142e759a5366d1ae3e8cb7
+    bytes: 149742
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_22_2021
+      citation: PP No. 22 Tahun 2021
+      tentang: Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_20_1990
+      citation: PP No. 20 Tahun 1990
+      tentang: Pengendalian Pencemaran Air
+      url: https://peraturan.bpk.go.id/Details/60494/pp-no-20-tahun-1990
+      note: null
+uji_materi: null

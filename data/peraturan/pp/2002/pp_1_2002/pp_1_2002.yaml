@@ -1,0 +1,64 @@
+id: pp_1_2002
+akn: /akn/id/act/pp/2002/1
+type: pp
+number: '1'
+year: 2002
+title: Peraturan Pemerintah Nomor 1 Tahun 2002 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Lembaga Sensor Film Di Lingkungan Departemen
+  Pendidikan Nasional
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Lembaga
+  Sensor Film Di Lingkungan Departemen Pendidikan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-01-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52363/pp-no-1-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41695/PP%20No.1%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2002_2002-01-11
+  kind: asli
+  source: official
+  date: '2002-01-11'
+  date_basis: tanggal_penetapan
+  text: pp_1_2002_2002-01-11.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fed623b57c4c7b0ed4e4fd4d86bcdb23d2d7c60d2a4206c81db64d62bbce68de
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '2002-01-11'
+tanggal_berlaku: '2002-01-11'
+lembaran_negara: LN. 2002 No. 4, TLN No. 4170, LL 3 HLM
+subjek: PENDIDIKAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 52363
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41695/PP%20No.1%20TH%202002.pdf
+    bpk_file_id: 41695
+    filename: PP No.1 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_1_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fed623b57c4c7b0ed4e4fd4d86bcdb23d2d7c60d2a4206c81db64d62bbce68de
+    bytes: 98545
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_41_2010
+      citation: PP No. 41 Tahun 2010
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Kebudayaan Dan Pariwisata
+      url: https://peraturan.bpk.go.id/Details/5056/pp-no-41-tahun-2010
+      note: null
+uji_materi: null

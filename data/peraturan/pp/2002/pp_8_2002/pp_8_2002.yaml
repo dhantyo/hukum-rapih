@@ -1,0 +1,55 @@
+id: pp_8_2002
+akn: /akn/id/act/pp/2002/8
+type: pp
+number: '8'
+year: 2002
+title: Peraturan Pemerintah Nomor 8 Tahun 2002 tentang Perubahan Nama Kabupaten Kutai
+  Menjadi Kabupaten Kutai Kartanegara
+tentang: Perubahan Nama Kabupaten Kutai Menjadi Kabupaten Kutai Kartanegara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52375/pp-no-8-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41707/PP%20No.8%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2002_2002-03-23
+  kind: asli
+  source: official
+  date: '2002-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_8_2002_2002-03-23.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8aa6d9179f2515b2cc43533cbc883369bf8d09012a12be049322d076b212248
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+tanggal_pengundangan: '2002-03-23'
+tanggal_berlaku: '2002-03-23'
+lembaran_negara: LN. 2002 No. 13, LL 4 HLM
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 52375
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41707/PP%20No.8%20TH%202002.pdf
+    bpk_file_id: 41707
+    filename: PP No.8 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_8_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8aa6d9179f2515b2cc43533cbc883369bf8d09012a12be049322d076b212248
+    bytes: 30420
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

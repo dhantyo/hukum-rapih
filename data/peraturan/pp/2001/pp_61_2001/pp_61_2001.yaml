@@ -1,0 +1,57 @@
+id: pp_61_2001
+akn: /akn/id/act/pp/2001/61
+type: pp
+number: '61'
+year: 2001
+title: Peraturan Pemerintah Nomor 61 Tahun 2001 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Perusahaan Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52964/pp-no-61-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42341/PP%20NO%2061%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2001_2001-08-01
+  kind: asli
+  source: official
+  date: '2001-08-01'
+  date_basis: tanggal_penetapan
+  text: pp_61_2001_2001-08-01.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 22b43ba5cd8973aed8d243c56df8a68b384578ca5366081a6bef8af221a26504
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '2001-08-01'
+tanggal_berlaku: '2001-08-01'
+lembaran_negara: 'LN. 2001 No. 107, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52964
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42341/PP%20NO%2061%20TH%202001.pdf
+    bpk_file_id: 42341
+    filename: PP NO 61 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_61_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 22b43ba5cd8973aed8d243c56df8a68b384578ca5366081a6bef8af221a26504
+    bytes: 71950
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

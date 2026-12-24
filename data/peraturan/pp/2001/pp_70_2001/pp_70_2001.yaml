@@ -1,0 +1,60 @@
+id: pp_70_2001
+akn: /akn/id/act/pp/2001/70
+type: pp
+number: '70'
+year: 2001
+title: Peraturan Pemerintah Nomor 70 Tahun 2001 tentang Kebandarudaraan
+tentang: Kebandarudaraan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53071/pp-no-70-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42449/PP%20NO%2070%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_2001_2001-10-17
+  kind: asli
+  source: official
+  date: '2001-10-17'
+  date_basis: tanggal_penetapan
+  text: pp_70_2001_2001-10-17.txt
+  pasal_count: 62
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db8a1aacab68d7c67ab82cab55749bf1f506cc0c4dbf6ba43dc0c56a0f4c3025
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2001-10-17'
+tanggal_berlaku: '2001-10-17'
+lembaran_negara: 'LN. 2001 No. 128, TLN No. 4146, LL SETNEG : 31 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA - PERIZINAN, PELAYANAN PUBLIK - PEREKONOMIAN
+bpk:
+  id: 53071
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42449/PP%20NO%2070%20TH%202001.pdf
+    bpk_file_id: 42449
+    filename: PP NO 70 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_70_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db8a1aacab68d7c67ab82cab55749bf1f506cc0c4dbf6ba43dc0c56a0f4c3025
+    bytes: 175768
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_71_1996
+      citation: PP No. 71 Tahun 1996
+      tentang: Kebandarudaraan
+      url: https://peraturan.bpk.go.id/Details/56791/pp-no-71-tahun-1996
+      note: null
+uji_materi: null

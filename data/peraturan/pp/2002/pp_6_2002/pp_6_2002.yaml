@@ -1,0 +1,63 @@
+id: pp_6_2002
+akn: /akn/id/act/pp/2002/6
+type: pp
+number: '6'
+year: 2002
+title: Peraturan Pemerintah Nomor 6 Tahun 2002 tentang Pajak Penghasilan Atas Bunga
+  Dan Diskonto Obligasi Yang Diperdagangkan Dan/Atau Dilaporkan Perdagangannya Di
+  Bursa Efek
+tentang: Pajak Penghasilan Atas Bunga Dan Diskonto Obligasi Yang Diperdagangkan Dan/Atau
+  Dilaporkan Perdagangannya Di Bursa Efek
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52371/pp-no-6-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41703/PP%20No.6%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2002_2002-03-23
+  kind: asli
+  source: official
+  date: '2002-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_6_2002_2002-03-23.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e1c4937bb72d71ffe94793be0e1cb9dc4599e9cd2b1fd5a2c8b1b8d0cee1ddf5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+tanggal_pengundangan: '2002-03-23'
+tanggal_berlaku: '2002-03-23'
+lembaran_negara: LN. 2002 No. 11, TLN No. 4175, LL 4 HLM
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PERPAJAKAN
+bpk:
+  id: 52371
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41703/PP%20No.6%20TH%202002.pdf
+    bpk_file_id: 41703
+    filename: PP No.6 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_6_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e1c4937bb72d71ffe94793be0e1cb9dc4599e9cd2b1fd5a2c8b1b8d0cee1ddf5
+    bytes: 35967
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_16_2009
+      citation: PP No. 16 Tahun 2009
+      tentang: Pajak Penghasilan Atas Penghasilan Berupa Bunga Obligasi
+      url: https://peraturan.bpk.go.id/Details/4930/pp-no-16-tahun-2009
+      note: null
+uji_materi: null

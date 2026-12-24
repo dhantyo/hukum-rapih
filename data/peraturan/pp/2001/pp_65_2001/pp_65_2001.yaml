@@ -1,0 +1,71 @@
+id: pp_65_2001
+akn: /akn/id/act/pp/2001/65
+type: pp
+number: '65'
+year: 2001
+title: Peraturan Pemerintah Nomor 65 Tahun 2001 tentang Pajak Daerah
+tentang: Pajak Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-09-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53062/pp-no-65-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42440/PP%20NO%2065%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_65_2001_2001-09-13
+  kind: asli
+  source: official
+  date: '2001-09-13'
+  date_basis: tanggal_penetapan
+  text: pp_65_2001_2001-09-13.txt
+  pasal_count: 83
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1f12a6c5d2b22e57fc67615da952fbb750e1454ee5fecc0efb813c005fc9b5cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2001-09-13'
+tanggal_berlaku: '2001-09-13'
+lembaran_negara: 'LN. 2001 No. 118, TLN No. 4138, LL SETNEG : 29 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 53062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42440/PP%20NO%2065%20TH%202001.pdf
+    bpk_file_id: 42440
+    filename: PP NO 65 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_65_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1f12a6c5d2b22e57fc67615da952fbb750e1454ee5fecc0efb813c005fc9b5cf
+    bytes: 159984
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_64_1998
+      citation: PP No. 64 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 19 Tahun 1997 Tentang Pajak
+        Daerah
+      url: https://peraturan.bpk.go.id/Details/55353/pp-no-64-tahun-1998
+      note: null
+    - id: pp_21_1997
+      citation: PP No. 21 Tahun 1997
+      tentang: Pajak Bahan Bakar Kendaraan Bermotor
+      url: https://peraturan.bpk.go.id/Details/56261/pp-no-21-tahun-1997
+      note: null
+    - id: pp_19_1997
+      citation: PP No. 19 Tahun 1997
+      tentang: Pajak Daerah
+      url: https://peraturan.bpk.go.id/Details/56255/pp-no-19-tahun-1997
+      note: null
+uji_materi: null

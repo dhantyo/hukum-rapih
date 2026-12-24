@@ -1,0 +1,71 @@
+id: pp_72_2001
+akn: /akn/id/act/pp/2001/72
+type: pp
+number: '72'
+year: 2001
+title: Peraturan Pemerintah Nomor 72 Tahun 2001 tentang Pajak Penghasilan Atas Penghasilan
+  Yang Diterima Oleh Pekerja Sampai Dengan Sebesar Upah Minimum Propinsi Atau Upah
+  Minimum Kabupaten/Kota
+tentang: Pajak Penghasilan Atas Penghasilan Yang Diterima Oleh Pekerja Sampai Dengan
+  Sebesar Upah Minimum Propinsi Atau Upah Minimum Kabupaten/Kota
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-11-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53076/pp-no-72-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42454/PP%20NO%2072%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_2001_2001-11-14
+  kind: asli
+  source: official
+  date: '2001-11-14'
+  date_basis: tanggal_penetapan
+  text: pp_72_2001_2001-11-14.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 41b459dbd01675828d883a5af980bd96ef115c93dad4743c94c34bd786c2d811
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '2001-11-14'
+tanggal_berlaku: '2001-11-14'
+lembaran_negara: 'LN. 2001 No. 133, TLN No. 4148, LL SETNEG : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERPAJAKAN
+bpk:
+  id: 53076
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42454/PP%20NO%2072%20TH%202001.pdf
+    bpk_file_id: 42454
+    filename: PP NO 72 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_72_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 41b459dbd01675828d883a5af980bd96ef115c93dad4743c94c34bd786c2d811
+    bytes: 72815
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_2003
+      citation: PP No. 5 Tahun 2003
+      tentang: Pajak Penghasilan Atas Penghasilan Yang Diterima Oleh Pekerja Sampai
+        Dengan Sebesar Upah Minimum Propinsi Atau Upah Minimum Kabupaten/Kota
+      url: https://peraturan.bpk.go.id/Details/52105/pp-no-5-tahun-2003
+      note: null
+    Mencabut:
+    - id: pp_12_1997
+      citation: PP No. 12 Tahun 1997
+      tentang: Pajak Penghasilan Atas Penghasilan Yang Diterima Oleh Pekerja Sampai
+        Dengan Sebesar Upah Minimum Regional
+      url: https://peraturan.bpk.go.id/Details/56080/pp-no-12-tahun-1997
+      note: null
+uji_materi: null

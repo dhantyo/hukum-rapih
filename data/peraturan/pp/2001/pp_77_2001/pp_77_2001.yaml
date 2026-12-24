@@ -1,0 +1,66 @@
+id: pp_77_2001
+akn: /akn/id/act/pp/2001/77
+type: pp
+number: '77'
+year: 2001
+title: Peraturan Pemerintah Nomor 77 Tahun 2001 tentang Irigasi
+tentang: Irigasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53090/pp-no-77-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42468/PP%20NO%2077%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_77_2001_2001-12-05
+  kind: asli
+  source: official
+  date: '2001-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_77_2001_2001-12-05.txt
+  pasal_count: 50
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea261d1b422c560cb2d2bb53e526918879759861099b57f18a0245e0b81d3ee4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2001-12-05'
+tanggal_berlaku: '2001-12-05'
+lembaran_negara: 'LN. 2001 No. 143, TLN No. 4156, LL SETNEG : 22 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 53090
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42468/PP%20NO%2077%20TH%202001.pdf
+    bpk_file_id: 42468
+    filename: PP NO 77 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_77_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea261d1b422c560cb2d2bb53e526918879759861099b57f18a0245e0b81d3ee4
+    bytes: 163690
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_2006
+      citation: PP No. 20 Tahun 2006
+      tentang: Irigasi
+      url: https://peraturan.bpk.go.id/Details/49088/pp-no-20-tahun-2006
+      note: null
+    Mencabut:
+    - id: pp_23_1982
+      citation: PP No. 23 Tahun 1982
+      tentang: Irigasi
+      url: https://peraturan.bpk.go.id/Details/65185/pp-no-23-tahun-1982
+      note: null
+uji_materi: null

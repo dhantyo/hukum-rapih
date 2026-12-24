@@ -1,0 +1,59 @@
+id: pp_85_2001
+akn: /akn/id/act/pp/2001/85
+type: pp
+number: '85'
+year: 2001
+title: Peraturan Pemerintah Nomor 85 Tahun 2001 tentang Penundaan Ketiga Berlakunya
+  Peraturan Pemerintah Nomor 39 Tahun 1998 Tentang Perlakuan Pajak Pertambahan Nilai
+  Dan Pajak Penjualan Atas Barang Mewah Di Kawasan Berikat (Bonded Zone) Daerah Industri
+  Pulau Batam,
+tentang: Penundaan Ketiga Berlakunya Peraturan Pemerintah Nomor 39 Tahun 1998 Tentang
+  Perlakuan Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Di Kawasan
+  Berikat (Bonded Zone) Daerah Industri Pulau Batam,
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53112/pp-no-85-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42490/PP%20NO%2085%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_85_2001_2001-12-31
+  kind: asli
+  source: official
+  date: '2001-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_85_2001_2001-12-31.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 876739024ae0db83a2bd0bc4d68a20eb4686ecddf95f8229fbcf2814a7a593e0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9966
+tanggal_pengundangan: '2001-12-31'
+tanggal_berlaku: '2001-12-31'
+lembaran_negara: 'LN. 2001 No. 158, TLN No. 4166, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 53112
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42490/PP%20NO%2085%20TH%202001.pdf
+    bpk_file_id: 42490
+    filename: PP NO 85 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_85_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 876739024ae0db83a2bd0bc4d68a20eb4686ecddf95f8229fbcf2814a7a593e0
+    bytes: 75921
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

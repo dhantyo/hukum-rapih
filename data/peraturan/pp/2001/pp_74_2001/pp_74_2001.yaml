@@ -1,0 +1,55 @@
+id: pp_74_2001
+akn: /akn/id/act/pp/2001/74
+type: pp
+number: '74'
+year: 2001
+title: Peraturan Pemerintah Nomor 74 Tahun 2001 tentang Pengelolaan Bahan Berbahaya
+  Dan Beracun
+tentang: Pengelolaan Bahan Berbahaya Dan Beracun
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-11-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53080/pp-no-74-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42458/PP%20NO%2074%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_74_2001_2001-11-26
+  kind: asli
+  source: official
+  date: '2001-11-26'
+  date_basis: tanggal_penetapan
+  text: pp_74_2001_2001-11-26.txt
+  pasal_count: 43
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30774ee7d4f1dab13f696d00ec07bd873865984e7b25aa6cd3df9a0f2c8eea59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2001-11-26'
+tanggal_berlaku: '2001-11-26'
+lembaran_negara: 'LN. 2001 No. 138, TLN No. 4153, LL SETNEG : 17 HLM'
+subjek: LINGKUNGAN HIDUP
+bpk:
+  id: 53080
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42458/PP%20NO%2074%20TH%202001.pdf
+    bpk_file_id: 42458
+    filename: PP NO 74 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_74_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30774ee7d4f1dab13f696d00ec07bd873865984e7b25aa6cd3df9a0f2c8eea59
+    bytes: 132482
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,91 @@
+id: pp_21_2002
+akn: /akn/id/act/pp/2002/21
+type: pp
+number: '21'
+year: 2002
+title: Peraturan Pemerintah Nomor 21 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 15 Tahun 2001 Tentang Pengalihan Status Anggota Tentara Nasional Indonesia
+  Dan Anggota Kepolisian Negara Republik Indonesia Menjadi Pegawai Negeri Sipil Untuk
+  Menduduki Jabatan Struktural Sebagaimana Telah Diubah Dengan Peraturan Pemerintah
+  Nomor 4 Tahun 2002
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 2001 Tentang Pengalihan
+  Status Anggota Tentara Nasional Indonesia Dan Anggota Kepolisian Negara Republik
+  Indonesia Menjadi Pegawai Negeri Sipil Untuk Menduduki Jabatan Struktural Sebagaimana
+  Telah Diubah Dengan Peraturan Pemerintah Nomor 4 Tahun 2002
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52413/pp-no-21-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41751/PP%20No.21%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2002_2002-04-30
+  kind: asli
+  source: official
+  date: '2002-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_21_2002_2002-04-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2d405e51fc32682fb8e89a4e2a131b031077d2818113c0b87f0f2c5b64fec65
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '2002-04-30'
+tanggal_berlaku: '2002-04-30'
+lembaran_negara: LN. 2002 No. 43, TLN No. 4198, LL 4 HLM
+subjek: KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 52413
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41751/PP%20No.21%20TH%202002.pdf
+    bpk_file_id: 41751
+    filename: PP No.21 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_21_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2d405e51fc32682fb8e89a4e2a131b031077d2818113c0b87f0f2c5b64fec65
+    bytes: 34855
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_8_2010
+      citation: PP No. 8 Tahun 2010
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 15 Tahun 2001 Tetang
+        Pengalihan Status Anggota Tentara Nasional Indonesia Dan Anggota Kepolisian
+        Negara Republik Indonesia Menjadi Pegawai Negeri Sipil Untuk Menduduki Jabatan
+        Struktural
+      url: https://peraturan.bpk.go.id/Details/5015/pp-no-8-tahun-2010
+      note: null
+    Mengubah:
+    - id: pp_4_2002
+      citation: PP No. 4 Tahun 2002
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 15 Tahun 2001 Tentang Pengalihan
+        Status Anggota Tentara Nasional Indonesia Dan Anggota Kepolisian Negara Republik
+        Indonesia Menjadi Pegawai Negeri Sipil Untuk Menduduki Jabatan Struktural
+      url: https://peraturan.bpk.go.id/Details/52368/pp-no-4-tahun-2002
+      note: null
+    - id: pp_15_2001
+      citation: PP No. 15 Tahun 2001
+      tentang: Pengalihan Status Anggota Tentara Nasional Indonesia Dan Anggota Kepolisian
+        Negara Republik Indonesia Menjadi Pegawai Negeri Sipil Untuk Menduduki Jabatan
+        Struktural
+      url: https://peraturan.bpk.go.id/Details/52750/pp-no-15-tahun-2001
+      note: null
+uji_materi: null

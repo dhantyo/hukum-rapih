@@ -1,0 +1,55 @@
+id: pp_79_2001
+akn: /akn/id/act/pp/2001/79
+type: pp
+number: '79'
+year: 2001
+title: Peraturan Pemerintah Nomor 79 Tahun 2001 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada PT Socfin Indonesia
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Socfin Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-12-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53096/pp-no-79-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42474/PP%20NO%2079%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_79_2001_2001-12-07
+  kind: asli
+  source: official
+  date: '2001-12-07'
+  date_basis: tanggal_penetapan
+  text: pp_79_2001_2001-12-07.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5243cb23174d4366f7898baa30ada8328f51cb2363bed060fbc75a048e652a79
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9948
+tanggal_pengundangan: '2001-12-07'
+tanggal_berlaku: '2001-12-07'
+lembaran_negara: 'LN. 2001 No. 145, LL SETNEG : 4 HLM'
+subjek: BUMN - KEHUTANAN DAN PERKEBUNAN - PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 53096
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42474/PP%20NO%2079%20TH%202001.pdf
+    bpk_file_id: 42474
+    filename: PP NO 79 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_79_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5243cb23174d4366f7898baa30ada8328f51cb2363bed060fbc75a048e652a79
+    bytes: 71710
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

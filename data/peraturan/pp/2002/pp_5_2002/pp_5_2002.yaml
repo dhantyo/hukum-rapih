@@ -1,0 +1,72 @@
+id: pp_5_2002
+akn: /akn/id/act/pp/2002/5
+type: pp
+number: '5'
+year: 2002
+title: Peraturan Pemerintah Nomor 5 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 29 Tahun 1996 Tentang Pembayaran Pajak Penghasilan Atas Penghasilan Dari Persewaan
+  Tanah Dan/Atau Bangunan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 29 Tahun 1996 Tentang Pembayaran
+  Pajak Penghasilan Atas Penghasilan Dari Persewaan Tanah Dan/Atau Bangunan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-03-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52369/pp-no-5-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41701/PP%20No.5%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_2002_2002-03-23
+  kind: asli
+  source: official
+  date: '2002-03-23'
+  date_basis: tanggal_penetapan
+  text: pp_5_2002_2002-03-23.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a5afe6704b223170805b3e59650973d52ee40574f75918252e505fb00de05fc1
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9951
+tanggal_pengundangan: '2002-03-23'
+tanggal_berlaku: '2002-03-23'
+lembaran_negara: LN. 2002 No. 10, TLN No. 4174, LL 3 HLM
+subjek: PERPAJAKAN
+bpk:
+  id: 52369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41701/PP%20No.5%20TH%202002.pdf
+    bpk_file_id: 41701
+    filename: PP No.5 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_5_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a5afe6704b223170805b3e59650973d52ee40574f75918252e505fb00de05fc1
+    bytes: 30691
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2017
+      citation: PP No. 34 Tahun 2017
+      tentang: Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017
+      note: null
+    Mengubah:
+    - id: pp_29_1996
+      citation: PP No. 29 Tahun 1996
+      tentang: Pembayaran Pajak Penghasilan Atas Penghasilan Dari Persewaan Tanah
+        Dan/Atau Bangunan
+      url: https://peraturan.bpk.go.id/Details/56580/pp-no-29-tahun-1996
+      note: null
+uji_materi: null

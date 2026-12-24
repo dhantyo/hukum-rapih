@@ -1,0 +1,64 @@
+id: pp_83_2001
+akn: /akn/id/act/pp/2001/83
+type: pp
+number: '83'
+year: 2001
+title: Peraturan Pemerintah Nomor 83 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 20 Tahun 1994 Tentang Pemilikan Saham Dalam Perusahaan Yang Didirikan Dalam
+  Rangka Penanaman Modal Asing
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1994 Tentang Pemilikan
+  Saham Dalam Perusahaan Yang Didirikan Dalam Rangka Penanaman Modal Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-12-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53108/pp-no-83-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42486/PP%20NO%2083%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_83_2001_2001-12-19
+  kind: asli
+  source: official
+  date: '2001-12-19'
+  date_basis: tanggal_penetapan
+  text: pp_83_2001_2001-12-19.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 02ceea1bfc478b5f756efc1384abfacaef36aa4324fb406aa55a1e758cfc15e9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '2001-12-19'
+tanggal_berlaku: '2001-12-19'
+lembaran_negara: 'LN. 2001, TLN No. 4162 LL SETNEG : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 53108
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42486/PP%20NO%2083%20TH%202001.pdf
+    bpk_file_id: 42486
+    filename: PP NO 83 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_83_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 02ceea1bfc478b5f756efc1384abfacaef36aa4324fb406aa55a1e758cfc15e9
+    bytes: 74920
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_20_1994
+      citation: PP No. 20 Tahun 1994
+      tentang: Pemilikan Saham Dalam Perusahaan Yang Didirikan Dalam Rangka Penanaman
+        Modal Asing
+      url: https://peraturan.bpk.go.id/Details/57205/pp-no-20-tahun-1994
+      note: null
+uji_materi: null

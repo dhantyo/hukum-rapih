@@ -1,0 +1,66 @@
+id: pp_66_2001
+akn: /akn/id/act/pp/2001/66
+type: pp
+number: '66'
+year: 2001
+title: Peraturan Pemerintah Nomor 66 Tahun 2001 tentang Retribusi Daerah
+tentang: Retribusi Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-09-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53063/pp-no-66-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42441/PP%20NO%2066%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2001_2001-09-13
+  kind: asli
+  source: official
+  date: '2001-09-13'
+  date_basis: tanggal_penetapan
+  text: pp_66_2001_2001-09-13.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9c1347b413ea65a54075a998702428a5818df110d29b2c2ef4e9f853bc4caef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+tanggal_pengundangan: '2001-09-13'
+tanggal_berlaku: '2001-09-13'
+lembaran_negara: 'LN. 2001 No. 119, TLN No. 4139, LL SETNEG : 9 HLM'
+subjek: PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 53063
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42441/PP%20NO%2066%20TH%202001.pdf
+    bpk_file_id: 42441
+    filename: PP NO 66 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_66_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9c1347b413ea65a54075a998702428a5818df110d29b2c2ef4e9f853bc4caef
+    bytes: 102396
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_45_1998
+      citation: PP No. 45 Tahun 1998
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1997 Tentang Retribusi
+        Daerah
+      url: https://peraturan.bpk.go.id/Details/55087/pp-no-45-tahun-1998
+      note: null
+    - id: pp_20_1997
+      citation: PP No. 20 Tahun 1997
+      tentang: Retribusi Daerah
+      url: https://peraturan.bpk.go.id/Details/56258/pp-no-20-tahun-1997
+      note: null
+uji_materi: null

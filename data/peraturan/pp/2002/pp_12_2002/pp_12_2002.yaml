@@ -1,0 +1,68 @@
+id: pp_12_2002
+akn: /akn/id/act/pp/2002/12
+type: pp
+number: '12'
+year: 2002
+title: Peraturan Pemerintah Nomor 12 Tahun 2002 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 99 Tahun 2000 Tentang Kenaikan Pangkat Pegawai Negeri Sipil
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 99 Tahun 2000 Tentang Kenaikan
+  Pangkat Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2002-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52380/pp-no-12-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41712/PP%20No.12%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2002_2002-04-17
+  kind: asli
+  source: official
+  date: '2002-04-17'
+  date_basis: tanggal_penetapan
+  text: pp_12_2002_2002-04-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c598f6779ee11bc6758c6e0e40323cf9b392b49726e4399b3610bd8d26789321
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '2002-04-17'
+tanggal_berlaku: '2002-04-17'
+lembaran_negara: LN. 2002 No. 32, TLN No. 4193, LL 9 HLM
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 52380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41712/PP%20No.12%20TH%202002.pdf
+    bpk_file_id: 41712
+    filename: PP No.12 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_12_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c598f6779ee11bc6758c6e0e40323cf9b392b49726e4399b3610bd8d26789321
+    bytes: 47577
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Mengubah:
+    - id: pp_99_2000
+      citation: PP No. 99 Tahun 2000
+      tentang: Kenaikan Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53666/pp-no-99-tahun-2000
+      note: null
+uji_materi: null

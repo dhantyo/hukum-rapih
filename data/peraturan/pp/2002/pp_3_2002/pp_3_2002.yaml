@@ -1,0 +1,58 @@
+id: pp_3_2002
+akn: /akn/id/act/pp/2002/3
+type: pp
+number: '3'
+year: 2002
+title: Peraturan Pemerintah Nomor 3 Tahun 2002 tentang Kompensasi, Restitusi, Dan
+  Rehabilitasi Terhadap Korban Pelanggaran Hak Asasi Manusia Yang Berat
+tentang: Kompensasi, Restitusi, Dan Rehabilitasi Terhadap Korban Pelanggaran Hak Asasi
+  Manusia Yang Berat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2002-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52366/pp-no-3-tahun-2002
+source_pdf_url: https://peraturan.bpk.go.id/Download/41698/PP%20No.3%20TH%202002.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2002_2002-03-13
+  kind: asli
+  source: official
+  date: '2002-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_3_2002_2002-03-13.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b3c9d614f11533cfe8e2b9d37851e0c1f861ecd00859daa7b2d18282f93a1ef5
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 8->10
+    word_coverage: 0.9979
+tanggal_pengundangan: '2002-03-13'
+tanggal_berlaku: '2002-03-13'
+lembaran_negara: LN. 2002 No. 7, TLN No. 4172, LL 5 HLM
+subjek: HAK ASASI MANUSIA
+bpk:
+  id: 52366
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41698/PP%20No.3%20TH%202002.pdf
+    bpk_file_id: 41698
+    filename: PP No.3 TH 2002.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2002/pp_3_2002.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b3c9d614f11533cfe8e2b9d37851e0c1f861ecd00859daa7b2d18282f93a1ef5
+    bytes: 39495
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

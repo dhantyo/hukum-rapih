@@ -1,0 +1,66 @@
+id: pp_73_2001
+akn: /akn/id/act/pp/2001/73
+type: pp
+number: '73'
+year: 2001
+title: Peraturan Pemerintah Nomor 73 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 18 Tahun 1987 Tentang Penetapan Dan Penggunaan Laba Serta Cara Pengurusan
+  Dan Penggunaan Cadangan Umum Perusahaan Pertambangan Minyak Dan Gas Bumi Negara
+  (Pertamina)
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1987 Tentang Penetapan
+  Dan Penggunaan Laba Serta Cara Pengurusan Dan Penggunaan Cadangan Umum Perusahaan
+  Pertambangan Minyak Dan Gas Bumi Negara (Pertamina)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2001-11-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53078/pp-no-73-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42456/PP%20NO%2073%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2001_2001-11-26
+  kind: asli
+  source: official
+  date: '2001-11-26'
+  date_basis: tanggal_penetapan
+  text: pp_73_2001_2001-11-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 882dec538af64c54f680f989ee8664effac14a6ab4f65eb1c6ab52838db32c9e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9923
+tanggal_pengundangan: '2001-11-26'
+tanggal_berlaku: '2001-11-26'
+lembaran_negara: 'LN. 2001 No. 137, LL SETNEG : 2 HLM'
+subjek: BUMN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 53078
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42456/PP%20NO%2073%20TH%202001.pdf
+    bpk_file_id: 42456
+    filename: PP NO 73 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_73_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 882dec538af64c54f680f989ee8664effac14a6ab4f65eb1c6ab52838db32c9e
+    bytes: 69449
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_18_1987
+      citation: PP No. 18 Tahun 1987
+      tentang: Penetapan Dan Penggunaan Laba Serta Cara Pengurusan Dan Penggunaan
+        Cadangan Umum Perusahaan Pertambangan Minyak Dan Gas Bumi Negara (Pertamina)
+      url: https://peraturan.bpk.go.id/Details/64191/pp-no-18-tahun-1987
+      note: null
+uji_materi: null

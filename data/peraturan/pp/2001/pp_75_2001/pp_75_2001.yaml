@@ -1,0 +1,79 @@
+id: pp_75_2001
+akn: /akn/id/act/pp/2001/75
+type: pp
+number: '75'
+year: 2001
+title: Peraturan Pemerintah Nomor 75 Tahun 2001 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 32 Tahun 1969 Tentang Pelaksanaan Undang-Undang Nomor 11 Tahun
+  1967 Tentang Ketentuan-Ketentuan Pokok Pertambangan
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1969 Tentang Pelaksanaan
+  Undang-Undang Nomor 11 Tahun 1967 Tentang Ketentuan-Ketentuan Pokok Pertambangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2001-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/53083/pp-no-75-tahun-2001
+source_pdf_url: https://peraturan.bpk.go.id/Download/42461/PP%20NO%2075%20TH%202001.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_75_2001_2001-11-30
+  kind: asli
+  source: official
+  date: '2001-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_75_2001_2001-11-30.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0bd5b162b018e4678fb0791052ad0586aa6c7af3ad1c95b15b35564b734e72a4
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9995
+tanggal_pengundangan: '2001-11-30'
+tanggal_berlaku: '2001-11-30'
+lembaran_negara: 'LN. 2001 No. 141, TLN No. 4154, LL SETNEG : 23 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 53083
+  files:
+  - url: https://peraturan.bpk.go.id/Download/42461/PP%20NO%2075%20TH%202001.pdf
+    bpk_file_id: 42461
+    filename: PP NO 75 TH 2001.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2001/pp_75_2001.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0bd5b162b018e4678fb0791052ad0586aa6c7af3ad1c95b15b35564b734e72a4
+    bytes: 134588
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_2010
+      citation: PP No. 23 Tahun 2010
+      tentang: Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batu Bara
+      url: https://peraturan.bpk.go.id/Details/5031/pp-no-23-tahun-2010
+      note: null
+    Mengubah:
+    - id: pp_79_1992
+      citation: PP No. 79 Tahun 1992
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 32 Tahun 1969 Tentang Pelaksanaan
+        Undang-Undang Nomor 11 Tahun 1967 Tentang Ketentuan-Ketentuan Pokok Pertambangan
+      url: https://peraturan.bpk.go.id/Details/57949/pp-no-79-tahun-1992
+      note: null
+    - id: pp_32_1969
+      citation: PP No. 32 Tahun 1969
+      tentang: Tentang Pelaksanaan Undang-Undang No. 11 Tahun 1969 Tentang Ketentuan-Ketentuan
+        Pokok Pertambangan (Lembaran Negara Tahun 1967 No 22, Tambahan Lembaran Negara
+        No. 2831)
+      url: https://peraturan.bpk.go.id/Details/70243/pp-no-32-tahun-1969
+      note: null
+uji_materi: null
