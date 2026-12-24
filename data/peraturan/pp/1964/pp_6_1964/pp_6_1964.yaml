@@ -1,0 +1,68 @@
+id: pp_6_1964
+akn: /akn/id/act/pp/1964/6
+type: pp
+number: '6'
+year: 1964
+title: Peraturan Pemerintah Nomor 6 Tahun 1964 tentang Tarip Uang Tera
+tentang: Tarip Uang Tera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-03-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71477/pp-no-6-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/61910/pp%20no%20006%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1964_1964-03-13
+  kind: asli
+  source: official
+  date: '1964-03-13'
+  date_basis: tanggal_penetapan
+  text: pp_6_1964_1964-03-13.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2f51e5bdb5f22829f11cab719778e297670a7472ceb8aa1980a6e76adc6263cb
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-03-13'
+tanggal_berlaku: '1964-03-13'
+lembaran_negara: 'LN. 1964/ 15, TLN No 2629, LL BPHN: 3 HLM'
+subjek: PEREKONOMIAN
+bpk:
+  id: 71477
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61910/pp%20no%20006%20tahun%201964.pdf
+    bpk_file_id: 61910
+    filename: pp no 006 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_6_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2f51e5bdb5f22829f11cab719778e297670a7472ceb8aa1980a6e76adc6263cb
+    bytes: 20936
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_6_1962
+      citation: PP No. 6 Tahun 1962
+      tentang: Perubahan Dan Tambahan Ketentuan Penyelenggaraan Aturan Bea Meterai
+        1921
+      url: https://peraturan.bpk.go.id/Details/72350/pp-no-6-tahun-1962
+      note: null
+    - id: pp_5_1962
+      citation: PP No. 5 Tahun 1962
+      tentang: Tarip Uang Tera
+      url: https://peraturan.bpk.go.id/Details/72349/pp-no-5-tahun-1962
+      note: null
+uji_materi: null

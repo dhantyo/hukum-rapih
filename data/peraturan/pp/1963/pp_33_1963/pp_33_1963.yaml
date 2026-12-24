@@ -1,0 +1,61 @@
+id: pp_33_1963
+akn: /akn/id/act/pp/1963/33
+type: pp
+number: '33'
+year: 1963
+title: Peraturan Pemerintah Nomor 33 Tahun 1963 tentang Lafal Sumpah/Janji Dokter
+  Gigi
+tentang: Lafal Sumpah/Janji Dokter Gigi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72275/pp-no-33-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62755/pp%20no%20033%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1963_1963-05-22
+  kind: asli
+  source: official
+  date: '1963-05-22'
+  date_basis: tanggal_penetapan
+  text: pp_33_1963_1963-05-22.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9ace43e0a16e15293c76c8848285fe2f9125d346ceeb5919858e25762206e508
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-22'
+tanggal_berlaku: '1963-05-22'
+lembaran_negara: 'LN. 1963/No. 54, LL : 2 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 72275
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62755/pp%20no%20033%20tahun%201963.pdf
+    bpk_file_id: 62755
+    filename: pp no 033 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_33_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9ace43e0a16e15293c76c8848285fe2f9125d346ceeb5919858e25762206e508
+    bytes: 10197
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

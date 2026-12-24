@@ -1,0 +1,55 @@
+id: pp_35_1963
+akn: /akn/id/act/pp/1963/35
+type: pp
+number: '35'
+year: 1963
+title: Peraturan Pemerintah Nomor 35 Tahun 1963 tentang Penyerahan Pengusahaan Tertentu
+  Kepada Perusahaan-Perusahaan Kehutanan Negara
+tentang: Penyerahan Pengusahaan Tertentu Kepada Perusahaan-Perusahaan Kehutanan Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-06-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72279/pp-no-35-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62759/pp%20no%20035%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1963_1963-06-03
+  kind: asli
+  source: official
+  date: '1963-06-03'
+  date_basis: tanggal_penetapan
+  text: pp_35_1963_1963-06-03.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bad55aedf7b6fc4afdfcc2b42daaa7fa8315a326c961485e08dfcf44a2a14639
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-06-12'
+tanggal_berlaku: '1963-06-12'
+lembaran_negara: 'LN. 1963/No. 57, TLN. 2551, LL : 3 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72279
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62759/pp%20no%20035%20tahun%201963.pdf
+    bpk_file_id: 62759
+    filename: pp no 035 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_35_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bad55aedf7b6fc4afdfcc2b42daaa7fa8315a326c961485e08dfcf44a2a14639
+    bytes: 18078
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

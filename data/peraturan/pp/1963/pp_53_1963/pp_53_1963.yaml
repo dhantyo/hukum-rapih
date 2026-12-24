@@ -1,0 +1,75 @@
+id: pp_53_1963
+akn: /akn/id/act/pp/1963/53
+type: pp
+number: '53'
+year: 1963
+title: Peraturan Pemerintah Nomor 53 Tahun 1963 tentang Pembubaran Badan Pimpinan
+  Umum Pelabuhan, Badan Pimpinan Umum Maritim dan Badan Pimpinan Umum Pelayaran Niaga,
+  Termaksud dalam Peraturan Pemerintah No. 104, No. 105, dan No. 106 Tahun 1961
+tentang: Pembubaran Badan Pimpinan Umum Pelabuhan, Badan Pimpinan Umum Maritim dan
+  Badan Pimpinan Umum Pelayaran Niaga, Termaksud dalam Peraturan Pemerintah No. 104,
+  No. 105, dan No. 106 Tahun 1961
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72328/pp-no-53-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62808/pp%20no%20053%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_1963_1963-12-26
+  kind: asli
+  source: official
+  date: '1963-12-26'
+  date_basis: tanggal_penetapan
+  text: pp_53_1963_1963-12-26.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8c6a87bebf84cbd32685f505e9ab02e7cf84331870457563451319b363d91a94
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-12-26'
+tanggal_berlaku: '1964-01-01'
+lembaran_negara: 'LN. 1963/No. 120, LL : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72328
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62808/pp%20no%20053%20tahun%201963.pdf
+    bpk_file_id: 62808
+    filename: pp no 053 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_53_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8c6a87bebf84cbd32685f505e9ab02e7cf84331870457563451319b363d91a94
+    bytes: 10546
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_106_1961
+      citation: PP No. 106 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Bisma
+      url: https://peraturan.bpk.go.id/Details/74542/pp-no-106-tahun-1961
+      note: null
+    - id: pp_105_1961
+      citation: PP No. 105 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Maritim
+      url: https://peraturan.bpk.go.id/Details/73034/pp-no-105-tahun-1961
+      note: null
+    - id: pp_104_1961
+      citation: PP No. 104 Tahun 1961
+      tentang: Pendirian Badan Pimpinan Umum Pelabuhan
+      url: https://peraturan.bpk.go.id/Details/73031/pp-no-104-tahun-1961
+      note: null
+uji_materi: null

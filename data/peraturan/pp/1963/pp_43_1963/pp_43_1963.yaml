@@ -1,0 +1,70 @@
+id: pp_43_1963
+akn: /akn/id/act/pp/1963/43
+type: pp
+number: '43'
+year: 1963
+title: Peraturan Pemerintah Nomor 43 Tahun 1963 tentang Perubahan dan Tambahan Peraturan
+  Pemerintah No. 34 Tahun 1962 Tentang Pendirian Perusahaan Negara Tambang Batubara
+  Sebuku
+tentang: Perubahan dan Tambahan Peraturan Pemerintah No. 34 Tahun 1962 Tentang Pendirian
+  Perusahaan Negara Tambang Batubara Sebuku
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-06-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72304/pp-no-43-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62784/pp%20no%20043%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1963_1963-06-27
+  kind: asli
+  source: official
+  date: '1963-06-27'
+  date_basis: tanggal_penetapan
+  text: pp_43_1963_1963-06-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cec73916caa40e22223562db9c3415efc9a535887f9a26026098a724a2e0cc1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-06-27'
+tanggal_berlaku: '1961-11-23'
+lembaran_negara: 'LN. 1963/No. 75, LL : 2 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 72304
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62784/pp%20no%20043%20tahun%201963.pdf
+    bpk_file_id: 62784
+    filename: pp no 043 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_43_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cec73916caa40e22223562db9c3415efc9a535887f9a26026098a724a2e0cc1
+    bytes: 10680
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1968
+      citation: PP No. 23 Tahun 1968
+      tentang: Pendirian Perusahaan Negara Tambang Batu Bara
+      url: https://peraturan.bpk.go.id/Details/70493/pp-no-23-tahun-1968
+      note: null
+    Mengubah:
+    - id: pp_34_1962
+      citation: PP No. 34 Tahun 1962
+      tentang: Pendirian Perusahaan Negara Tambang Batubara Sebuku/Loakulu
+      url: https://peraturan.bpk.go.id/Details/72526/pp-no-34-tahun-1962
+      note: null
+uji_materi: null

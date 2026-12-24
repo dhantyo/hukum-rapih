@@ -1,0 +1,61 @@
+id: pp_51_1963
+akn: /akn/id/act/pp/1963/51
+type: pp
+number: '51'
+year: 1963
+title: Peraturan Pemerintah Nomor 51 Tahun 1963 tentang Cadangan Nasional
+tentang: Cadangan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72327/pp-no-51-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62807/pp%20no%20051%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_1963_1963-11-30
+  kind: asli
+  source: official
+  date: '1963-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_51_1963_1963-11-30.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 764d10d25b085789df33742c4b497ed94e2a9d95dc3ff3a81501c678cf8ff4a7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-11-30'
+tanggal_berlaku: '1963-11-30'
+lembaran_negara: 'LN. 1963/No. 113, TLN : 2600, LL : 3 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 72327
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62807/pp%20no%20051%20tahun%201963.pdf
+    bpk_file_id: 62807
+    filename: pp no 051 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_51_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 764d10d25b085789df33742c4b497ed94e2a9d95dc3ff3a81501c678cf8ff4a7
+    bytes: 20809
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_1981
+      citation: PP No. 31 Tahun 1981
+      tentang: Pengangkatan Anggota Tentara Nasional Indonesia Yang Telah Selesai
+        Menunaikan Masa Dinasnya Menjadi Anggota Cadangan Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/66381/pp-no-31-tahun-1981
+      note: null
+uji_materi: null

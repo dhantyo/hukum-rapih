@@ -1,0 +1,64 @@
+id: pp_2_1964
+akn: /akn/id/act/pp/1964/2
+type: pp
+number: '2'
+year: 1964
+title: Peraturan Pemerintah Nomor 2 Tahun 1964 tentang Perubahan Dan Tambahan Peraturan
+  Lalu-Lintas Jalan (Stbl. 1936 No. 451) Sebagaimana Telah Diubah Dan Ditambah Terakhir
+  Dengan Peraturan Pemerintah No. 44 Tahun 1954 (Lembaran Negara Tahun 1954 No. 76)
+tentang: Perubahan Dan Tambahan Peraturan Lalu-Lintas Jalan (Stbl. 1936 No. 451) Sebagaimana
+  Telah Diubah Dan Ditambah Terakhir Dengan Peraturan Pemerintah No. 44 Tahun 1954
+  (Lembaran Negara Tahun 1954 No. 76)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-02-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71462/pp-no-2-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/61892/pp%20no%20002%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1964_1964-02-03
+  kind: asli
+  source: official
+  date: '1964-02-03'
+  date_basis: tanggal_penetapan
+  text: pp_2_1964_1964-02-03.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf4af0a387bf2ed935130ceadc620d1f39cc42f0358022801ac5a3cda0613825
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-02-03'
+tanggal_berlaku: '1964-02-03'
+lembaran_negara: 'LN. 1964/ 5, TLN No 2617, LL BPHN : 2 HLM'
+subjek: LALU LINTAS, JALAN
+bpk:
+  id: 71462
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61892/pp%20no%20002%20tahun%201964.pdf
+    bpk_file_id: 61892
+    filename: pp no 002 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_2_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf4af0a387bf2ed935130ceadc620d1f39cc42f0358022801ac5a3cda0613825
+    bytes: 13054
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_44_1954
+      citation: PP No. 44 Tahun 1954
+      tentang: Pengubahan Peraturan Lalu Lintas Jalan
+      url: https://peraturan.bpk.go.id/Details/77600/pp-no-44-tahun-1954
+      note: null
+uji_materi: null

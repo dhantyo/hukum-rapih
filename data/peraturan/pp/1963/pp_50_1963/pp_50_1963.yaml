@@ -1,0 +1,56 @@
+id: pp_50_1963
+akn: /akn/id/act/pp/1963/50
+type: pp
+number: '50'
+year: 1963
+title: Peraturan Pemerintah Nomor 50 Tahun 1963 tentang Pernyataan mulai berlakunya
+  dan pelaksanaan undang-undang Penyerahan pemerintahan umum
+tentang: Pernyataan mulai berlakunya dan pelaksanaan undang-undang Penyerahan pemerintahan
+  umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-09-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72324/pp-no-50-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62804/pp%20no%20050%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_1963_1963-09-25
+  kind: asli
+  source: official
+  date: '1963-09-25'
+  date_basis: tanggal_penetapan
+  text: pp_50_1963_1963-09-25.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52a07727365f699249796c559484b9861ee76a4e2629b34f2cb531d8b2a5fc45
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-09-25'
+tanggal_berlaku: '1963-09-25'
+lembaran_negara: 'LN. 1963/No. 96, TLN. No. 2591, LL : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 72324
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62804/pp%20no%20050%20tahun%201963.pdf
+    bpk_file_id: 62804
+    filename: pp no 050 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_50_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52a07727365f699249796c559484b9861ee76a4e2629b34f2cb531d8b2a5fc45
+    bytes: 38999
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

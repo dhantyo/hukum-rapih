@@ -1,0 +1,61 @@
+id: pp_28_1963
+akn: /akn/id/act/pp/1963/28
+type: pp
+number: '28'
+year: 1963
+title: Peraturan Pemerintah Nomor 28 Tahun 1963 tentang Pendirian Perusahaan Perkebunan
+  Serat Negara
+tentang: Pendirian Perusahaan Perkebunan Serat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1963-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72265/pp-no-28-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62745/pp%20no%20028%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1963_1963-05-22
+  kind: asli
+  source: official
+  date: '1963-05-22'
+  date_basis: tanggal_penetapan
+  text: pp_28_1963_1963-05-22.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ced4fe776911b3f571ff5187eda4f9d1e7d4e15b8d19ab9b707f591b8fda19bd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-05-22'
+tanggal_berlaku: '1963-01-01'
+lembaran_negara: 'LN. 1963/No. 49, LL : 7 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62745/pp%20no%20028%20tahun%201963.pdf
+    bpk_file_id: 62745
+    filename: pp no 028 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_28_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ced4fe776911b3f571ff5187eda4f9d1e7d4e15b8d19ab9b707f591b8fda19bd
+    bytes: 29208
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1968
+      citation: PP No. 14 Tahun 1968
+      tentang: Pendirian Perusahaan Negara Perkebunan (Aneka Tanaman Negara)
+      url: https://peraturan.bpk.go.id/Details/70301/pp-no-14-tahun-1968
+      note: null
+uji_materi: null

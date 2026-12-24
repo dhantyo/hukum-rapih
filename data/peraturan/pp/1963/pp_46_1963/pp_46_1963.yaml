@@ -1,0 +1,54 @@
+id: pp_46_1963
+akn: /akn/id/act/pp/1963/46
+type: pp
+number: '46'
+year: 1963
+title: Peraturan Pemerintah Nomor 46 Tahun 1963 tentang Penyelenggaraan Sensus Pertanian
+tentang: Penyelenggaraan Sensus Pertanian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72314/pp-no-46-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62794/pp%20no%20046%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1963_1963-08-05
+  kind: asli
+  source: official
+  date: '1963-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_46_1963_1963-08-05.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9ec0254437126fec4ca5b3302490738e87a13e56ae428d0d5a5b7a57ef63ec0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-08-05'
+tanggal_berlaku: '1963-08-05'
+lembaran_negara: 'LN. 1963/No. 86, TLN. No. 2585, LL : 5 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 72314
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62794/pp%20no%20046%20tahun%201963.pdf
+    bpk_file_id: 62794
+    filename: pp no 046 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_46_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9ec0254437126fec4ca5b3302490738e87a13e56ae428d0d5a5b7a57ef63ec0
+    bytes: 31262
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

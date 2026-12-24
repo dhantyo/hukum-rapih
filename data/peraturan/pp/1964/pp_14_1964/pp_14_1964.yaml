@@ -1,0 +1,55 @@
+id: pp_14_1964
+akn: /akn/id/act/pp/1964/14
+type: pp
+number: '14'
+year: 1964
+title: Peraturan Pemerintah Nomor 14 Tahun 1964 tentang Penetapan Restribusi Untuk
+  Izin Ekspor Kapok Untuk Tahun Lisensi 1962/1963
+tentang: Penetapan Restribusi Untuk Izin Ekspor Kapok Untuk Tahun Lisensi 1962/1963
+short_name: null
+status: berlaku
+tanggal_penetapan: '1964-04-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/71530/pp-no-14-tahun-1964
+source_pdf_url: https://peraturan.bpk.go.id/Download/61974/pp%20no%20014%20tahun%201964.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1964_1964-04-20
+  kind: asli
+  source: official
+  date: '1964-04-20'
+  date_basis: tanggal_penetapan
+  text: pp_14_1964_1964-04-20.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9588ffaea287e60bdd61575b44183bbf65834709d56c1dba1282a124d17d963a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1964-04-20'
+tanggal_berlaku: '1962-09-01'
+lembaran_negara: 'LN. 1964/ 35, LL BPHN: 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PAJAK DAN RETRIBUSI DAERAH
+bpk:
+  id: 71530
+  files:
+  - url: https://peraturan.bpk.go.id/Download/61974/pp%20no%20014%20tahun%201964.pdf
+    bpk_file_id: 61974
+    filename: pp no 014 tahun 1964.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1964/pp_14_1964.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9588ffaea287e60bdd61575b44183bbf65834709d56c1dba1282a124d17d963a
+    bytes: 9415
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

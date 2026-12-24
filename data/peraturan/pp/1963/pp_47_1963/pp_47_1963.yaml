@@ -1,0 +1,55 @@
+id: pp_47_1963
+akn: /akn/id/act/pp/1963/47
+type: pp
+number: '47'
+year: 1963
+title: Peraturan Pemerintah Nomor 47 Tahun 1963 tentang Pembentukan Gabungan Perusahaan
+  Sejenis Asuransi Kerugian
+tentang: Pembentukan Gabungan Perusahaan Sejenis Asuransi Kerugian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1963-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/72315/pp-no-47-tahun-1963
+source_pdf_url: https://peraturan.bpk.go.id/Download/62795/pp%20no%20047%20tahun%201963.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_1963_1963-08-05
+  kind: asli
+  source: official
+  date: '1963-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_47_1963_1963-08-05.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a61cecb171ad92592f3a82400a3e924e02256cfb61efe1cb3f12551c9ec9d06a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1963-08-05'
+tanggal_berlaku: '1963-08-05'
+lembaran_negara: 'LN. 1963/No. 87, LL : 7 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 72315
+  files:
+  - url: https://peraturan.bpk.go.id/Download/62795/pp%20no%20047%20tahun%201963.pdf
+    bpk_file_id: 62795
+    filename: pp no 047 tahun 1963.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1963/pp_47_1963.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a61cecb171ad92592f3a82400a3e924e02256cfb61efe1cb3f12551c9ec9d06a
+    bytes: 25176
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
