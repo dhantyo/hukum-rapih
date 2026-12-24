@@ -1,0 +1,70 @@
+id: pp_8_1972
+akn: /akn/id/act/pp/1972/8
+type: pp
+number: '8'
+year: 1972
+title: Peraturan Pemerintah Nomor 8 Tahun 1972 tentang Pengalihan Bentuk Perusahaan
+  Negara Dok Kapal Tanjung Priok Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Dok Kapal Tanjung Priok Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68567/pp-no-8-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58960/PP%20NO%208%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1972_1972-02-22
+  kind: asli
+  source: official
+  date: '1972-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_8_1972_1972-02-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 097fd5e5aa1cf567d765d8724b7c57174947c6b8e4fac2194ebf6a7cc9a141c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '1972-02-22'
+tanggal_berlaku: '1972-02-22'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68567
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58960/PP%20NO%208%20TH%201972.pdf
+    bpk_file_id: 58960
+    filename: PP NO 8 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_8_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 097fd5e5aa1cf567d765d8724b7c57174947c6b8e4fac2194ebf6a7cc9a141c1
+    bytes: 34212
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_59_1990
+      citation: PP No. 59 Tahun 1990
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT. Dok Dan Perkapalan
+        Tanjung Priok, Perusahaan Perseroan (Persero) PT. Pelita Bahari, Dan Perusahaan
+        Perseroan (Persero) PT. Kodja.
+      url: https://peraturan.bpk.go.id/Details/63580/pp-no-59-tahun-1990
+      note: null
+    Mencabut:
+    - id: pp_114_1961
+      citation: PP No. 114 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Dok Kapal Tanjung Priok
+      url: https://peraturan.bpk.go.id/Details/73089/pp-no-114-tahun-1961
+      note: null
+uji_materi: null

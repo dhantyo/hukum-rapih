@@ -1,0 +1,76 @@
+id: pp_2_1973
+akn: /akn/id/act/pp/1973/2
+type: pp
+number: '2'
+year: 1973
+title: Peraturan Pemerintah Nomor 2 Tahun 1973 tentang Perobahan Dan Tambahan Atas
+  Peraturan Pemerintah No. 6 Tahun 1969 Tentang Pembebanan Atas Impor
+tentang: Perobahan Dan Tambahan Atas Peraturan Pemerintah No. 6 Tahun 1969 Tentang
+  Pembebanan Atas Impor
+short_name: null
+status: berlaku
+tanggal_penetapan: '1973-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68067/pp-no-2-tahun-1973
+source_pdf_url: https://peraturan.bpk.go.id/Download/58435/PP%20NO%202%20TH%201973.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1973_1973-01-20
+  kind: asli
+  source: official
+  date: '1973-01-20'
+  date_basis: tanggal_penetapan
+  text: pp_2_1973_1973-01-20.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0bd62d0126d5957386ad1089c6eef53c835474084a45b5b609f9498064358b5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1973-01-20'
+tanggal_berlaku: '1973-01-31'
+lembaran_negara: 'LN. 1973/, LL Setkab : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 68067
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58435/PP%20NO%202%20TH%201973.pdf
+    bpk_file_id: 58435
+    filename: PP NO 2 TH 1973.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1973/pp_2_1973.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0bd62d0126d5957386ad1089c6eef53c835474084a45b5b609f9498064358b5
+    bytes: 36133
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_26_1988
+      citation: PP No. 26 Tahun 1988
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 1969 Tentang Pembebanan
+        Atas Impor Sebagaimana Telah Beberapa Kali Diubah, Terakhir Dengan Peraturan
+        Pemerintah Nomor 35 Tahun 1977
+      url: https://peraturan.bpk.go.id/Details/63916/pp-no-26-tahun-1988
+      note: null
+    - id: pp_35_1977
+      citation: PP No. 35 Tahun 1977
+      tentang: Tambahan Atas Peraturan Pemerintah Nomor 6 Tahun 1969 Tentang Pembebanan
+        Atas Impor
+      url: https://peraturan.bpk.go.id/Details/67394/pp-no-35-tahun-1977
+      note: null
+    Mengubah:
+    - id: pp_6_1969
+      citation: PP No. 6 Tahun 1969
+      tentang: Pembebasan Atas Impor
+      url: https://peraturan.bpk.go.id/Details/70196/pp-no-6-tahun-1969
+      note: null
+uji_materi: null

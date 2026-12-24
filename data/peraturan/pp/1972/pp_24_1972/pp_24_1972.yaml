@@ -1,0 +1,71 @@
+id: pp_24_1972
+akn: /akn/id/act/pp/1972/24
+type: pp
+number: '24'
+year: 1972
+title: Peraturan Pemerintah Nomor 24 Tahun 1972 tentang Perubahan Atas Ketentuan Pasal
+  7 Peraturan Pemerintah Republik Indonesia Nomor 12 Tahun 1969 Tentang Perusahaan
+  Perseroan (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran
+  Negara Republik Indonesia Nomor 2894
+tentang: Perubahan Atas Ketentuan Pasal 7 Peraturan Pemerintah Republik Indonesia
+  Nomor 12 Tahun 1969 Tentang Perusahaan Perseroan (Lembaran Negara Republik Indonesia
+  Tahun 1969 Nomor 21; Tambahan Lembaran Negara Republik Indonesia Nomor 2894
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68595/pp-no-24-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58988/PP%20NO%2024%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1972_1972-07-17
+  kind: asli
+  source: official
+  date: '1972-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_24_1972_1972-07-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 954e6c4597135fb2f98856e264da64eeabfe11cb56ce41d1d43acf6736690723
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9962
+tanggal_pengundangan: '1972-07-17'
+tanggal_berlaku: '1972-07-17'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68595
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58988/PP%20NO%2024%20TH%201972.pdf
+    bpk_file_id: 58988
+    filename: PP NO 24 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_24_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 954e6c4597135fb2f98856e264da64eeabfe11cb56ce41d1d43acf6736690723
+    bytes: 33294
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1998
+      citation: PP No. 12 Tahun 1998
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/54766/pp-no-12-tahun-1998
+      note: null
+    Mengubah:
+    - id: pp_12_1969
+      citation: PP No. 12 Tahun 1969
+      tentang: Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/70210/pp-no-12-tahun-1969
+      note: null
+uji_materi: null

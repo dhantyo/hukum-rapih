@@ -1,0 +1,72 @@
+id: pp_70_1971
+akn: /akn/id/act/pp/1971/70
+type: pp
+number: '70'
+year: 1971
+title: Peraturan Pemerintah Nomor 70 Tahun 1971 tentang Pengalihan Bentuk Perusahaan
+  Negara (P.N.) Perhubungan Udara Daerah Dan Penerbangan Serbaguna "Merpati Nusantara"
+  Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara (P.N.) Perhubungan Udara Daerah Dan Penerbangan
+  Serbaguna "Merpati Nusantara" Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1971-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69562/pp-no-70-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/60014/PP%20NO%2070%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_70_1971_1971-12-03
+  kind: asli
+  source: official
+  date: '1971-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_70_1971_1971-12-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: abd830f62656137ddb90906a8bcfd020807ca89cae059f7ab10342690c071b29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1971-12-03'
+tanggal_berlaku: '1971-12-03'
+lembaran_negara: 'LN. 1971/ No 91 , LL Bphn : 4 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI
+  DARAT / LAUT / UDARA
+bpk:
+  id: 69562
+  files:
+  - url: https://peraturan.bpk.go.id/Download/60014/PP%20NO%2070%20TH%201971.pdf
+    bpk_file_id: 60014
+    filename: PP NO 70 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_70_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: abd830f62656137ddb90906a8bcfd020807ca89cae059f7ab10342690c071b29
+    bytes: 73788
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_20_1965
+      citation: PP No. 20 Tahun 1965
+      tentang: Perubahan Dan Tambahan Peraturan Pemerintah No 19 Tahun 1962, Tentang
+        Pendirian Perusahaan Negara Perhubungan Udara Daerah Dan Penerbangan Serba
+        Guna "Merpati Nusantara" (Lembaran-Negara Tahun 1962 No. 66)
+      url: https://peraturan.bpk.go.id/Details/71334/pp-no-20-tahun-1965
+      note: null
+    - id: pp_19_1962
+      citation: PP No. 19 Tahun 1962
+      tentang: Pendirian Perusahaan Negara Perhubungan Udara Daerah Dan Penerbangan
+        Serba Guna "Merpati Nusantara
+      url: https://peraturan.bpk.go.id/Details/72439/pp-no-19-tahun-1962
+      note: null
+uji_materi: null

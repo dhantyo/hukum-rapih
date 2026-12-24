@@ -1,0 +1,75 @@
+id: pp_71_1971
+akn: /akn/id/act/pp/1971/71
+type: pp
+number: '71'
+year: 1971
+title: Peraturan Pemerintah Nomor 71 Tahun 1971 tentang Perubahan Dan Tambahan Atas
+  Peraturan Pemerintah No. 2 Tahun 1970 Tentang Pelaksanaan Undang-Undang No. 16 Tahun
+  1969 Tentang Susunan Dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan
+  Rakyat, Dewan Perwakilan Rakyat Daerah
+tentang: Perubahan Dan Tambahan Atas Peraturan Pemerintah No. 2 Tahun 1970 Tentang
+  Pelaksanaan Undang-Undang No. 16 Tahun 1969 Tentang Susunan Dan Kedudukan Majelis
+  Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1971-12-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/69214/pp-no-71-tahun-1971
+source_pdf_url: https://peraturan.bpk.go.id/Download/59641/PP%20NO%2071%20TH%201971.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_1971_1971-12-03
+  kind: asli
+  source: official
+  date: '1971-12-03'
+  date_basis: tanggal_penetapan
+  text: pp_71_1971_1971-12-03.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f8aed85e87b7a68424ff313aeb85c659596d74cbc6e9d72150b177e64e27e1f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1971-12-03'
+tanggal_berlaku: '1971-12-03'
+lembaran_negara: 'LN. 1971/ No. 92 , LL Setkab : 3 HLM'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 69214
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59641/PP%20NO%2071%20TH%201971.pdf
+    bpk_file_id: 59641
+    filename: PP NO 71 TH 1971.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1971/pp_71_1971.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f8aed85e87b7a68424ff313aeb85c659596d74cbc6e9d72150b177e64e27e1f
+    bytes: 31685
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_1976
+      citation: PP No. 2 Tahun 1976
+      tentang: Pelaksanaan Undang-Undang Nomor 16 Tahun 1969 Tentang Susunan Dan Kedudukan
+        Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat Dan Dewan Perwakilan
+        Rakyat Daerah Sebagaimana Diubah Dengan Undang-Undang Nomor 5 Tahun 1975
+      url: https://peraturan.bpk.go.id/Details/67400/pp-no-2-tahun-1976
+      note: null
+    Mengubah:
+    - id: pp_2_1970
+      citation: PP No. 2 Tahun 1970
+      tentang: Pelaksanaan Undang-Undang Nomor 16 Tahun 1969, Tentang Susunan Dan
+        Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat Dan Dewan
+        Perwakilan Rakyat Daerah
+      url: https://peraturan.bpk.go.id/Details/69606/pp-no-2-tahun-1970
+      note: null
+uji_materi: null

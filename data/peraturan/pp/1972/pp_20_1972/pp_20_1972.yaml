@@ -1,0 +1,74 @@
+id: pp_20_1972
+akn: /akn/id/act/pp/1972/20
+type: pp
+number: '20'
+year: 1972
+title: Peraturan Pemerintah Nomor 20 Tahun 1972 tentang Bonded Warehouse
+tentang: Bonded Warehouse
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-06-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68589/pp-no-20-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58982/PP%20NO%2020%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1972_1972-06-13
+  kind: asli
+  source: official
+  date: '1972-06-13'
+  date_basis: tanggal_penetapan
+  text: pp_20_1972_1972-06-13.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b34d094375c894f9ee380336bada027377b3f40c983b0f2ef833765e695b7f6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1972-06-13'
+tanggal_berlaku: '1972-06-13'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 17 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 68589
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58982/PP%20NO%2020%20TH%201972.pdf
+    bpk_file_id: 58982
+    filename: PP NO 20 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_20_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b34d094375c894f9ee380336bada027377b3f40c983b0f2ef833765e695b7f6
+    bytes: 99802
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_23_1986
+      citation: PP No. 23 Tahun 1986
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT Bonded Warehouses Indonesia
+        dan Perusahaan Perseroan (Persero) PT Sasana Bhanda serta Pendirian Perusahaan
+        Perseroan (Persero) dalam Bidang Pengusahaan Kawasan Berikat (Bonded Zone)
+      url: https://peraturan.bpk.go.id/Details/71108/pp-no-23-tahun-1986
+      note: null
+    - id: pp_22_1986
+      citation: PP No. 22 Tahun 1986
+      tentang: Kawasan Berikat Bonded Zone
+      url: https://peraturan.bpk.go.id/Details/71107/pp-no-22-tahun-1986
+      note: null
+    Diubah dengan:
+    - id: pp_31_1977
+      citation: PP No. 31 Tahun 1977
+      tentang: Perubahan Peraturan Pemerintah Nomor 20 Tahun 1972 Tentang Bonded Werehouse
+      url: https://peraturan.bpk.go.id/Details/67375/pp-no-31-tahun-1977
+      note: null
+uji_materi: null

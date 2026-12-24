@@ -1,0 +1,57 @@
+id: pp_26_1972
+akn: /akn/id/act/pp/1972/26
+type: pp
+number: '26'
+year: 1972
+title: Peraturan Pemerintah Nomor 26 Tahun 1972 tentang Pemisahan Kekayaan Negara
+  Republik Indonesia Sebagai Penyetoran Atas Saham-Saham PT. Barata Metalworks & Engineering
+tentang: Pemisahan Kekayaan Negara Republik Indonesia Sebagai Penyetoran Atas Saham-Saham
+  PT. Barata Metalworks & Engineering
+short_name: null
+status: berlaku
+tanggal_penetapan: '1972-08-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68599/pp-no-26-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58992/PP%20NO%2026%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1972_1972-08-09
+  kind: asli
+  source: official
+  date: '1972-08-09'
+  date_basis: tanggal_penetapan
+  text: pp_26_1972_1972-08-09.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0a39bee61d17d85cb4c4fd72cb650c5c7969897833b0ee26b03e6c216dd4c83
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+tanggal_pengundangan: '1972-08-09'
+tanggal_berlaku: '1972-08-09'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 4 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PERLINDUNGAN USAHA, PERUSAHAAN,
+  BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68599
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58992/PP%20NO%2026%20TH%201972.pdf
+    bpk_file_id: 58992
+    filename: PP NO 26 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_26_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0a39bee61d17d85cb4c4fd72cb650c5c7969897833b0ee26b03e6c216dd4c83
+    bytes: 29784
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

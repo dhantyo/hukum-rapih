@@ -1,0 +1,70 @@
+id: pp_33_1972
+akn: /akn/id/act/pp/1972/33
+type: pp
+number: '33'
+year: 1972
+title: Peraturan Pemerintah Nomor 33 Tahun 1972 tentang Pengalihan Bentuk Perusahaan
+  Negara Asuransi Jiwasraya Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Asuransi Jiwasraya Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1972-12-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68615/pp-no-33-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/59007/PP%20NO%2033%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1972_1972-12-08
+  kind: asli
+  source: official
+  date: '1972-12-08'
+  date_basis: tanggal_penetapan
+  text: pp_33_1972_1972-12-08.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 11b56de72ab2c457c671f52938f72717b376df91186207b79c6f80bb88ee1eab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1972-12-08'
+tanggal_berlaku: '1972-12-08'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 6 HLM'
+subjek: ASURANSI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68615
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59007/PP%20NO%2033%20TH%201972.pdf
+    bpk_file_id: 59007
+    filename: PP NO 33 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_33_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 11b56de72ab2c457c671f52938f72717b376df91186207b79c6f80bb88ee1eab
+    bytes: 34213
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_21_1969
+      citation: PP No. 21 Tahun 1969
+      tentang: Perubahan Dan Penambahan Atas Peraturan Pemerintah No. 40 Tahun 1965
+        (Lembaran Negara Tahun 1965 No. 113) Tentang Pendirian Perusahaan Asuransi
+        Jiwasraya Dan Peraturan Pemerintah No. 41 Tahun 1965 (Lembaran Negara Tahun
+        1965 No. 114) Tentang Pendirian Perusahaan Asuransi Bendasraya
+      url: https://peraturan.bpk.go.id/Details/70226/pp-no-21-tahun-1969
+      note: null
+    - id: pp_40_1965
+      citation: PP No. 40 Tahun 1965
+      tentang: Pendirian Perusahaan Negara Asuransi Jiwasraya
+      url: https://peraturan.bpk.go.id/Details/71439/pp-no-40-tahun-1965
+      note: null
+uji_materi: null

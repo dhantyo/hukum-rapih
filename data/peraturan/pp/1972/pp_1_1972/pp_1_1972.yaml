@@ -1,0 +1,65 @@
+id: pp_1_1972
+akn: /akn/id/act/pp/1972/1
+type: pp
+number: '1'
+year: 1972
+title: Peraturan Pemerintah Nomor 1 Tahun 1972 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Dalam Bidang Penerbitan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Dalam Bidang Penerbitan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-01-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68541/pp-no-1-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58934/PP%20NO%201%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1972_1972-01-07
+  kind: asli
+  source: official
+  date: '1972-01-07'
+  date_basis: tanggal_penetapan
+  text: pp_1_1972_1972-01-07.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 69988421f3d94de45f3491b976fbebb54a2ba294ee21f5f905f3722df57022d5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1972-01-07'
+tanggal_berlaku: '1972-01-07'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 7 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 68541
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58934/PP%20NO%201%20TH%201972.pdf
+    bpk_file_id: 58934
+    filename: PP NO 1 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_1_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 69988421f3d94de45f3491b976fbebb54a2ba294ee21f5f905f3722df57022d5
+    bytes: 36665
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2004
+      citation: PP No. 34 Tahun 2004
+      tentang: Penggabungan Perusahaan Perseroan (Persero) PT Penerbit Dan Toko Buku
+        Pradnya Paramita Ke Dalam Perusahaan Perseroan (Persero), PT Penerbitan Dan
+        Percetakan Balai Pustaka
+      url: https://peraturan.bpk.go.id/Details/65692/pp-no-34-tahun-2004
+      note: null
+uji_materi: null

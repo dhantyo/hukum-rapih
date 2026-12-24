@@ -1,0 +1,56 @@
+id: pp_22_1972
+akn: /akn/id/act/pp/1972/22
+type: pp
+number: '22'
+year: 1972
+title: Peraturan Pemerintah Nomor 22 Tahun 1972 tentang Pemindahan Sisa Anggaran Pembangunan
+  Tahun Anggaran 1971/1972 Kepada Tahun Anggaran 1972/1973
+tentang: Pemindahan Sisa Anggaran Pembangunan Tahun Anggaran 1971/1972 Kepada Tahun
+  Anggaran 1972/1973
+short_name: null
+status: berlaku
+tanggal_penetapan: '1972-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68593/pp-no-22-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58986/PP%20NO%2022%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1972_1972-06-30
+  kind: asli
+  source: official
+  date: '1972-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_22_1972_1972-06-30.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 53184a2ebed7f6a0e19d54d58b21e44b2d42f25671e03b9c32e221f033c4a3a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1972-06-30'
+tanggal_berlaku: '1972-04-01'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 3 HLM'
+subjek: APBN
+bpk:
+  id: 68593
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58986/PP%20NO%2022%20TH%201972.pdf
+    bpk_file_id: 58986
+    filename: PP NO 22 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_22_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 53184a2ebed7f6a0e19d54d58b21e44b2d42f25671e03b9c32e221f033c4a3a4
+    bytes: 31677
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,65 @@
+id: pp_37_1972
+akn: /akn/id/act/pp/1972/37
+type: pp
+number: '37'
+year: 1972
+title: Peraturan Pemerintah Nomor 37 Tahun 1972 tentang Pendirian Perusahaan Umum
+  Perkebunan Kapas Indonesia
+tentang: Pendirian Perusahaan Umum Perkebunan Kapas Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68622/pp-no-37-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/59015/PP%20NO%2037%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1972_1972-12-30
+  kind: asli
+  source: official
+  date: '1972-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_37_1972_1972-12-30.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 877560cdc7573f3c1ec5893e2658a96e124f539199a3d554ddea1adec556528b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1972-12-30'
+tanggal_berlaku: '1972-12-30'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 15 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68622
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59015/PP%20NO%2037%20TH%201972.pdf
+    bpk_file_id: 59015
+    filename: PP NO 37 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_37_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 877560cdc7573f3c1ec5893e2658a96e124f539199a3d554ddea1adec556528b
+    bytes: 54420
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_1987
+      citation: PP No. 11 Tahun 1987
+      tentang: Pembubaran Perusahaan Umum (Perum) Perkebunan Kapas Indonesia Dan Penambahan
+        Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan
+        Perseroan (Persero) PT. Perkebunan XVIII, Perusahaan Perseroan (Persero) PT.
+        Perkebunan XXIII, Perusahaan Perseroan (Persero) PT. Perkebunan XXVI, Dan
+        Perusahaan Perseroan (Persero) PT. Perkebunan XXVII
+      url: https://peraturan.bpk.go.id/Details/64052/pp-no-11-tahun-1987
+      note: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_19_1972
+akn: /akn/id/act/pp/1972/19
+type: pp
+number: '19'
+year: 1972
+title: Peraturan Pemerintah Nomor 19 Tahun 1972 tentang Penyelesaian Hak Pemilikan
+  Atas N.V. Voorheen Machinefabriek En Ingenieursbureau L.T.H.G. Gout
+tentang: Penyelesaian Hak Pemilikan Atas N.V. Voorheen Machinefabriek En Ingenieursbureau
+  L.T.H.G. Gout
+short_name: null
+status: berlaku
+tanggal_penetapan: '1972-06-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68588/pp-no-19-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58981/PP%20NO%2019%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1972_1972-06-08
+  kind: asli
+  source: official
+  date: '1972-06-08'
+  date_basis: tanggal_penetapan
+  text: pp_19_1972_1972-06-08.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b4beab25f60576766fbd44330769c0c2a1158b5447c6e9e291ce2f5965ff13dd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9928
+tanggal_pengundangan: '1972-06-08'
+tanggal_berlaku: '1972-06-08'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 3 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI - PERLINDUNGAN USAHA, PERUSAHAAN,
+  BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68588
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58981/PP%20NO%2019%20TH%201972.pdf
+    bpk_file_id: 58981
+    filename: PP NO 19 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_19_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b4beab25f60576766fbd44330769c0c2a1158b5447c6e9e291ce2f5965ff13dd
+    bytes: 28269
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

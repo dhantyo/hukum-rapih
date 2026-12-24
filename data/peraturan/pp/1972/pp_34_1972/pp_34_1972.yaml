@@ -1,0 +1,68 @@
+id: pp_34_1972
+akn: /akn/id/act/pp/1972/34
+type: pp
+number: '34'
+year: 1972
+title: Peraturan Pemerintah Nomor 34 Tahun 1972 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan Di Bidang Peternakan
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  Di Bidang Peternakan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68617/pp-no-34-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/59009/PP%20NO%2034%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1972_1972-12-16
+  kind: asli
+  source: official
+  date: '1972-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_34_1972_1972-12-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2851e3922e844de446aeaed9f2d24b51aec8c2ae226b0dfacf130cbe55bad91
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 1
+    word_coverage: 0.9959
+tanggal_pengundangan: '1972-12-16'
+tanggal_berlaku: '1972-12-16'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 68617
+  files:
+  - url: https://peraturan.bpk.go.id/Download/59009/PP%20NO%2034%20TH%201972.pdf
+    bpk_file_id: 59009
+    filename: PP NO 34 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_34_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2851e3922e844de446aeaed9f2d24b51aec8c2ae226b0dfacf130cbe55bad91
+    bytes: 32644
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_1996
+      citation: PP No. 19 Tahun 1996
+      tentang: Peleburan Perusahaan Perseroan (Persero) PT. Perkebunan XXVIII, Perusahaan
+        Perseroan (Persero) PT Perkebunan XXXII Dan Perusahaan Perseroan (Persero)
+        Pt Bina Mulya Ternak Menjadi Perusahaan Perseroan(Persero) PT Perkebunan Nusantara
+        XIV
+      url: https://peraturan.bpk.go.id/Details/56507/pp-no-19-tahun-1996
+      note: null
+uji_materi: null

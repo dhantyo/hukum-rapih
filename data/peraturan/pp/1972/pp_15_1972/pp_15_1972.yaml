@@ -1,0 +1,72 @@
+id: pp_15_1972
+akn: /akn/id/act/pp/1972/15
+type: pp
+number: '15'
+year: 1972
+title: Peraturan Pemerintah Nomor 15 Tahun 1972 tentang Pendirian Perusahaan Umum
+  Kehutanan Negara
+tentang: Pendirian Perusahaan Umum Kehutanan Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-03-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68578/pp-no-15-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58971/PP%20NO%2015%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1972_1972-03-29
+  kind: asli
+  source: official
+  date: '1972-03-29'
+  date_basis: tanggal_penetapan
+  text: pp_15_1972_1972-03-29.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cae59d103d5461203c22d222c2cf2220125a4ef4c36bfb177626be4d59653469
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1972-03-29'
+tanggal_berlaku: '1972-03-29'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 16 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68578
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58971/PP%20NO%2015%20TH%201972.pdf
+    bpk_file_id: 58971
+    filename: PP NO 15 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_15_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cae59d103d5461203c22d222c2cf2220125a4ef4c36bfb177626be4d59653469
+    bytes: 55983
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_36_1986
+      citation: PP No. 36 Tahun 1986
+      tentang: Perusahaan Umum Kehutanan Negara (Perum Perhutani)
+      url: https://peraturan.bpk.go.id/Details/71138/pp-no-36-tahun-1986
+      note: null
+    Mencabut:
+    - id: pp_19_1961
+      citation: PP No. 19 Tahun 1961
+      tentang: Pendirian Perusahaan Kehutanan Negara Jawa Tengah
+      url: https://peraturan.bpk.go.id/Details/72724/pp-no-19-tahun-1961
+      note: null
+    - id: pp_18_1961
+      citation: PP No. 18 Tahun 1961
+      tentang: Pendirian Perusahaan Kehutanan Negara Jawa Timur
+      url: https://peraturan.bpk.go.id/Details/78260/pp-no-18-tahun-1961
+      note: null
+uji_materi: null

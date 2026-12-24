@@ -1,0 +1,57 @@
+id: pp_2_1972
+akn: /akn/id/act/pp/1972/2
+type: pp
+number: '2'
+year: 1972
+title: Peraturan Pemerintah Nomor 2 Tahun 1972 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perseroan Terbatas Atelier Mechanic Indonesia ("P.T. Atmindo")
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perseroan Terbatas
+  Atelier Mechanic Indonesia ("P.T. Atmindo")
+short_name: null
+status: berlaku
+tanggal_penetapan: '1972-02-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68544/pp-no-2-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58937/PP%20NO%202%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1972_1972-02-05
+  kind: asli
+  source: official
+  date: '1972-02-05'
+  date_basis: tanggal_penetapan
+  text: pp_2_1972_1972-02-05.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b88b73659ce0d543548db0cc1433d3f1afb64adabe361dd7f578055ffdd7b1ed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1972-02-05'
+tanggal_berlaku: '1972-02-05'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 6 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 68544
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58937/PP%20NO%202%20TH%201972.pdf
+    bpk_file_id: 58937
+    filename: PP NO 2 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_2_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b88b73659ce0d543548db0cc1433d3f1afb64adabe361dd7f578055ffdd7b1ed
+    bytes: 34996
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

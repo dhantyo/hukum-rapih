@@ -1,0 +1,69 @@
+id: pp_11_1972
+akn: /akn/id/act/pp/1972/11
+type: pp
+number: '11'
+year: 1972
+title: Peraturan Pemerintah Nomor 11 Tahun 1972 tentang Pengalihan Bentuk Perusahaan
+  Bangunan Negara Nindya Karya Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Bangunan Negara Nindya Karya Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68570/pp-no-11-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58963/PP%20NO%2011%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1972_1972-02-22
+  kind: asli
+  source: official
+  date: '1972-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_11_1972_1972-02-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4303fd8e7ebfa037eb28b3333aeb3c93985fc0ffed624fdebc4f3e82af792c7e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1972-02-22'
+tanggal_berlaku: '1972-02-22'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 68570
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58963/PP%20NO%2011%20TH%201972.pdf
+    bpk_file_id: 58963
+    filename: PP NO 11 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_11_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4303fd8e7ebfa037eb28b3333aeb3c93985fc0ffed624fdebc4f3e82af792c7e
+    bytes: 34258
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+    Mencabut:
+    - id: pp_59_1961
+      citation: PP No. 59 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Nindya Karya"
+      url: https://peraturan.bpk.go.id/Details/72824/pp-no-59-tahun-1961
+      note: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: pp_12_1972
+akn: /akn/id/act/pp/1972/12
+type: pp
+number: '12'
+year: 1972
+title: Peraturan Pemerintah Nomor 12 Tahun 1972 tentang Pencabutan Peraturan Pemerintah
+  Nomor 54 Tahun 1951 Tentang Dinas Pencari Pemberi Pertolongan Untuk Kapalkapal Laut
+  Dan Udara Yang Mendapat Kecelakaan
+tentang: Pencabutan Peraturan Pemerintah Nomor 54 Tahun 1951 Tentang Dinas Pencari
+  Pemberi Pertolongan Untuk Kapalkapal Laut Dan Udara Yang Mendapat Kecelakaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1972-02-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/68571/pp-no-12-tahun-1972
+source_pdf_url: https://peraturan.bpk.go.id/Download/58964/PP%20NO%2012%20TH%201972.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1972_1972-02-28
+  kind: asli
+  source: official
+  date: '1972-02-28'
+  date_basis: tanggal_penetapan
+  text: pp_12_1972_1972-02-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cc03aa875987c20f462b86d48274138957d1726d76f2ae0e562945e1c31b0e6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9891
+tanggal_pengundangan: '1972-02-28'
+tanggal_berlaku: '1972-02-28'
+lembaran_negara: 'LN. 1972/ , LL Setkab : 3 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 68571
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58964/PP%20NO%2012%20TH%201972.pdf
+    bpk_file_id: 58964
+    filename: PP NO 12 TH 1972.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1972/pp_12_1972.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cc03aa875987c20f462b86d48274138957d1726d76f2ae0e562945e1c31b0e6
+    bytes: 27033
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_64_2000
+      citation: PP No. 64 Tahun 2000
+      tentang: Perizinan Pemanfaatan Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/53349/pp-no-64-tahun-2000
+      note: null
+    - id: pp_12_2000
+      citation: PP No. 12 Tahun 2000
+      tentang: Pencarian Dan Pertolongan
+      url: https://peraturan.bpk.go.id/Details/53163/pp-no-12-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_54_1951
+      citation: PP No. 54 Tahun 1951
+      tentang: Dinas Pencahari Dan Pemberi Pertolongan Untuk Kepentingan Kapal-Kapal
+        Laut Dan Udara Yang Mendapat Kecelakaan
+      url: https://peraturan.bpk.go.id/Details/77665/pp-no-54-tahun-1951
+      note: null
+uji_materi: null
