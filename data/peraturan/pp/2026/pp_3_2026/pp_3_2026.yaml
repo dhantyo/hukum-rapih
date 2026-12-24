@@ -1,0 +1,86 @@
+id: pp_3_2026
+akn: /akn/id/act/pp/2026/3
+type: pp
+number: '3'
+year: 2026
+title: Peraturan Pemerintah Nomor 3 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 29 Tahun 2021 tentang Penyelenggaraan Bidang Perdagangan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 29 Tahun 2021 tentang Penyelenggaraan
+  Bidang Perdagangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-01-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/343972/pp-no-3-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/407212/PP%20Nomor%203%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2026_2026-01-15
+  kind: asli
+  source: official
+  date: '2026-01-15'
+  date_basis: tanggal_penetapan
+  text: pp_3_2026_2026-01-15.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2fbeeb901132702e20f3d059e7c7892a13cad833e7f5ae3d3066885f1d576461
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0028
+tanggal_pengundangan: '2026-01-15'
+tanggal_berlaku: '2026-01-15'
+lembaran_negara: 'LN 2026 (5), TLN (7156): 50 hlm.; jdih.setneg.go.id'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 343972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/407212/PP%20Nomor%203%20Tahun%202026.pdf
+    bpk_file_id: 407212
+    filename: PP Nomor 3 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_3_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2fbeeb901132702e20f3d059e7c7892a13cad833e7f5ae3d3066885f1d576461
+    bytes: 3848770
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_33_2019
+      citation: PP No. 33 Tahun 2019
+      tentang: Pengenaan Sanksi Administratif kepada Pemilik Gudang yang Tidak Melakukan
+        Pendaftaran Gudang
+      url: https://peraturan.bpk.go.id/Details/106343/pp-no-33-tahun-2019
+      note: null
+    - id: perpres_63_2018
+      citation: PERPRES No. 63 Tahun 2018
+      tentang: Penetapan dan Pendaftaran Barang Terkait Dengan Keamanan, Keselamatan,
+        Kesehatan dan Lingkungan Hidup
+      url: https://peraturan.bpk.go.id/Details/90062/perpres-no-63-tahun-2018
+      note: null
+    - id: perpres_112_2007
+      citation: PERPRES No. 112 Tahun 2007
+      tentang: Penataan dan Pembinaan Pasar Tradisional, Pusat Perbelanjaan dan Toko
+        Modern
+      url: https://peraturan.bpk.go.id/Details/42157/perpres-no-112-tahun-2007
+      note: null
+    Mengubah:
+    - id: pp_29_2021
+      citation: PP No. 29 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/161870/pp-no-29-tahun-2021
+      note: null
+uji_materi: null

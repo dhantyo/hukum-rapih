@@ -1,0 +1,60 @@
+id: pp_31_2026
+akn: /akn/id/act/pp/2026/31
+type: pp
+number: '31'
+year: 2026
+title: Peraturan Pemerintah Nomor 31 Tahun 2026 tentang Konsesi bagi Penyandang Disabilitas
+  dan Insentif bagi Perusahaan
+tentang: Konsesi bagi Penyandang Disabilitas dan Insentif bagi Perusahaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351389/pp-no-31-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415170/PP%20Nomor%2031%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2026_2026-07-02
+  kind: asli
+  source: official
+  date: '2026-07-02'
+  date_basis: tanggal_penetapan
+  text: pp_31_2026_2026-07-02.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7670d6b79aa3fe57919f93b41110bda648fe84bcd7aa69295fd9229e0b18bab3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2026-07-02'
+tanggal_berlaku: '2026-07-02'
+lembaran_negara: 'LN 2026 (73), TLN (7188) : 14 hlm.; jdih.setneg.go.id'
+subjek: HAK ASASI MANUSIA
+bpk:
+  id: 351389
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415170/PP%20Nomor%2031%20Tahun%202026.pdf
+    bpk_file_id: 415170
+    filename: PP Nomor 31 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_31_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7670d6b79aa3fe57919f93b41110bda648fe84bcd7aa69295fd9229e0b18bab3
+    bytes: 1411329
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_55_2025
+akn: /akn/id/act/pp/2025/55
+type: pp
+number: '55'
+year: 2025
+title: Peraturan Pemerintah Nomor 55 Tahun 2025 tentang Tata Cara dan Kriteria Penetapan
+  Hukum yang Hidup dalam Masyarakat
+tentang: Tata Cara dan Kriteria Penetapan Hukum yang Hidup dalam Masyarakat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/343971/pp-no-55-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/407211/PP%20Nomor%2055%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_2025_2025-12-31
+  kind: asli
+  source: official
+  date: '2025-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_55_2025_2025-12-31.txt
+  pasal_count: 23
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ccd736c6c72757459ec8497c3a38ee2769b086493bd922cfe6ec781a03868c3d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2025-12-31'
+tanggal_berlaku: '2026-01-03'
+lembaran_negara: 'LN 2025 (197), TLN (7152): 11 hlm.; jdih.setneg.go.id'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 343971
+  files:
+  - url: https://peraturan.bpk.go.id/Download/407211/PP%20Nomor%2055%20Tahun%202025.pdf
+    bpk_file_id: 407211
+    filename: PP Nomor 55 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_55_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ccd736c6c72757459ec8497c3a38ee2769b086493bd922cfe6ec781a03868c3d
+    bytes: 868784
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

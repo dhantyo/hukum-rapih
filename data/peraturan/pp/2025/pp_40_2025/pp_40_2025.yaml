@@ -1,0 +1,65 @@
+id: pp_40_2025
+akn: /akn/id/act/pp/2025/40
+type: pp
+number: '40'
+year: 2025
+title: Peraturan Pemerintah Nomor 40 Tahun 2025 tentang Kebijakan Energi Nasional
+tentang: Kebijakan Energi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-09-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/328789/pp-no-40-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/393113/PP%20Nomor%2040%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2025_2025-09-15
+  kind: asli
+  source: official
+  date: '2025-09-15'
+  date_basis: tanggal_penetapan
+  text: pp_40_2025_2025-09-15.txt
+  pasal_count: 93
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 293d13c4732d58fc0fef53254322427729ecd4a1da84d6e25dbf253f2435d9d1
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2025-09-15'
+tanggal_berlaku: '2025-09-15'
+lembaran_negara: 'LN 2025 (149), TLN (7136) : 69 hlm.; jdih.setneg.go.id'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 328789
+  files:
+  - url: https://peraturan.bpk.go.id/Download/393113/PP%20Nomor%2040%20Tahun%202025.pdf
+    bpk_file_id: 393113
+    filename: PP Nomor 40 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_40_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 293d13c4732d58fc0fef53254322427729ecd4a1da84d6e25dbf253f2435d9d1
+    bytes: 6972328
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_79_2014
+      citation: PP No. 79 Tahun 2014
+      tentang: Kebijakan Energi Nasional
+      url: https://peraturan.bpk.go.id/Details/5523/pp-no-79-tahun-2014
+      note: null
+uji_materi: null

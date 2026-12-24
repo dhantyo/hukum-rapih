@@ -1,0 +1,70 @@
+id: pp_33_2025
+akn: /akn/id/act/pp/2025/33
+type: pp
+number: '33'
+year: 2025
+title: Peraturan Pemerintah Nomor 33 Tahun 2025 tentang Pencabutan Peraturan Pemerintah
+  Nomor 9 Tahun 2018 tentang Tata Cara Pengendalian Impor Komoditas Perikanan dan
+  Komoditas Pergaraman sebagai Bahan Baku dan Bahan Penolong Industri
+tentang: Pencabutan Peraturan Pemerintah Nomor 9 Tahun 2018 tentang Tata Cara Pengendalian
+  Impor Komoditas Perikanan dan Komoditas Pergaraman sebagai Bahan Baku dan Bahan
+  Penolong Industri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-07-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/328619/pp-no-33-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/390486/PP%20Nomor%2033%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2025_2025-07-29
+  kind: asli
+  source: official
+  date: '2025-07-29'
+  date_basis: tanggal_penetapan
+  text: pp_33_2025_2025-07-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 80891e6ee920a3e776b36c6f6551edc5af0d6fc48026d062499a37094c6a0667
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0261
+tanggal_pengundangan: '2025-07-29'
+tanggal_berlaku: '2025-07-29'
+lembaran_negara: 'LN 2025 (117) : 4 hlm.; jdih.setneg.go.id'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 328619
+  files:
+  - url: https://peraturan.bpk.go.id/Download/390486/PP%20Nomor%2033%20Tahun%202025.pdf
+    bpk_file_id: 390486
+    filename: PP Nomor 33 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_33_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 80891e6ee920a3e776b36c6f6551edc5af0d6fc48026d062499a37094c6a0667
+    bytes: 255736
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_2018
+      citation: PP No. 9 Tahun 2018
+      tentang: Tata Cara Pengendalian Impor Komoditas Perikanan dan Komoditas Pergaraman
+        sebagai Bahan Baku dan Bahan Penolong Industri
+      url: https://peraturan.bpk.go.id/Details/72811/pp-no-9-tahun-2018
+      note: null
+uji_materi: null

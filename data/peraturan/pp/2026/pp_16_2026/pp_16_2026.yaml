@@ -1,0 +1,78 @@
+id: pp_16_2026
+akn: /akn/id/act/pp/2026/16
+type: pp
+number: '16'
+year: 2026
+title: Peraturan Pemerintah Nomor 16 Tahun 2026 tentang Peraturan Pelaksanaan Undang-Undang
+  Nomor 6 Tahun 2014 tentang Desa
+tentang: Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349409/pp-no-16-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413094/PP%20Nomor%2016%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2026_2026-03-27
+  kind: asli
+  source: official
+  date: '2026-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_16_2026_2026-03-27.txt
+  pasal_count: 188
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c7481eb9a8b1e6d0e9bf112b5ff944a4d6f692698b80a759dba5445af09892ae
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 68
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.003
+tanggal_pengundangan: '2026-03-27'
+tanggal_berlaku: '2026-03-27'
+lembaran_negara: 'LN 2026 (36), TLN (7169) : 99 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - DESA
+bpk:
+  id: 349409
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413094/PP%20Nomor%2016%20Tahun%202026.pdf
+    bpk_file_id: 413094
+    filename: PP Nomor 16 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_16_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c7481eb9a8b1e6d0e9bf112b5ff944a4d6f692698b80a759dba5445af09892ae
+    bytes: 11588562
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_11_2019
+      citation: PP No. 11 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 43 Tahun 2014 tentang
+        Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/102675/pp-no-11-tahun-2019
+      note: null
+    - id: pp_47_2015
+      citation: PP No. 47 Tahun 2015
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 43 Tahun 2014 Tentang Peraturan
+        Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 Tentang Desa
+      url: https://peraturan.bpk.go.id/Details/5617/pp-no-47-tahun-2015
+      note: null
+    - id: pp_43_2014
+      citation: PP No. 43 Tahun 2014
+      tentang: Peraturan Pelaksanaan Undang-undang Nomor 6 Tahun 2014 tentang Desa
+      url: https://peraturan.bpk.go.id/Details/5482/pp-no-43-tahun-2014
+      note: null
+uji_materi: null

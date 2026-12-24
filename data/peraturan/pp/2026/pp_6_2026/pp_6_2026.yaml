@@ -1,0 +1,62 @@
+id: pp_6_2026
+akn: /akn/id/act/pp/2026/6
+type: pp
+number: '6'
+year: 2026
+title: Peraturan Pemerintah Nomor 6 Tahun 2026 tentang Pembinaan dan Pengawasan Lembaga
+  Keuangan Mikro Inkubasi dan Lembaga Keuangan Mikro Skala Usaha Kecil oleh Pemerintah
+  Daerah
+tentang: Pembinaan dan Pengawasan Lembaga Keuangan Mikro Inkubasi dan Lembaga Keuangan
+  Mikro Skala Usaha Kecil oleh Pemerintah Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-02-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/347925/pp-no-6-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/411500/PP%20Nomor%206%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2026_2026-02-04
+  kind: asli
+  source: official
+  date: '2026-02-04'
+  date_basis: tanggal_penetapan
+  text: pp_6_2026_2026-02-04.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32b6fa0479a47f715e5fdd586ca9911a8108a755f33a90d763459a9adb20c088
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 74
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0078
+tanggal_pengundangan: '2026-02-04'
+tanggal_berlaku: '2026-02-04'
+lembaran_negara: 'LN 2026 (10), TLN (7159): 34 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 347925
+  files:
+  - url: https://peraturan.bpk.go.id/Download/411500/PP%20Nomor%206%20Tahun%202026.pdf
+    bpk_file_id: 411500
+    filename: PP Nomor 6 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_6_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32b6fa0479a47f715e5fdd586ca9911a8108a755f33a90d763459a9adb20c088
+    bytes: 3609734
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

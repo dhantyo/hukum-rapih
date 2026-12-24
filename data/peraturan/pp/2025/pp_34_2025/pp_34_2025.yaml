@@ -1,0 +1,60 @@
+id: pp_34_2025
+akn: /akn/id/act/pp/2025/34
+type: pp
+number: '34'
+year: 2025
+title: Peraturan Pemerintah Nomor 34 Tahun 2025 tentang Tata Cara Pengelolaan Aset
+  Badan Pengelola Investasi Daya Anagata Nusantara
+tentang: Tata Cara Pengelolaan Aset Badan Pengelola Investasi Daya Anagata Nusantara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/328621/pp-no-34-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/390488/PP%20Nomor%2034%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2025_2025-08-05
+  kind: asli
+  source: official
+  date: '2025-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_34_2025_2025-08-05.txt
+  pasal_count: 38
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a48146bdb801ecc084f265179793ea6962dcce46bd5a89bd4a46c687ef875a63
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 32
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0083
+tanggal_pengundangan: '2025-08-05'
+tanggal_berlaku: '2025-08-05'
+lembaran_negara: 'LN 2025 (123), TLN (7119) : 16 hlm.; jdih.setneg.go.id'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 328621
+  files:
+  - url: https://peraturan.bpk.go.id/Download/390488/PP%20Nomor%2034%20Tahun%202025.pdf
+    bpk_file_id: 390488
+    filename: PP Nomor 34 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_34_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a48146bdb801ecc084f265179793ea6962dcce46bd5a89bd4a46c687ef875a63
+    bytes: 1403697
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

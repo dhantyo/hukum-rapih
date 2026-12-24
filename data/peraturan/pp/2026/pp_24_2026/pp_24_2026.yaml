@@ -1,0 +1,60 @@
+id: pp_24_2026
+akn: /akn/id/act/pp/2026/24
+type: pp
+number: '24'
+year: 2026
+title: Peraturan Pemerintah Nomor 24 Tahun 2026 tentang Tata Kelola Ekspor Komoditas
+  Sumber Daya Alam Strategis
+tentang: Tata Kelola Ekspor Komoditas Sumber Daya Alam Strategis
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349945/pp-no-24-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413645/PP%20Nomor%2024%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2026_2026-05-20
+  kind: asli
+  source: official
+  date: '2026-05-20'
+  date_basis: tanggal_penetapan
+  text: pp_24_2026_2026-05-20.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4f94003acf7097873b4beda1ea86fdb93d9f9d92aa0f6a24a660975cba5ec6e4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0063
+tanggal_pengundangan: '2026-05-20'
+tanggal_berlaku: '2026-06-01'
+lembaran_negara: 'LN 2026 (58), TLN (7178) : 7 hlm.; jdih.setneg.go.id'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 349945
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413645/PP%20Nomor%2024%20Tahun%202026.pdf
+    bpk_file_id: 413645
+    filename: PP Nomor 24 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_24_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4f94003acf7097873b4beda1ea86fdb93d9f9d92aa0f6a24a660975cba5ec6e4
+    bytes: 749486
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

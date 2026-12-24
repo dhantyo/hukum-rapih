@@ -1,0 +1,63 @@
+id: pp_34_2026
+akn: /akn/id/act/pp/2026/34
+type: pp
+number: '34'
+year: 2026
+title: Peraturan Pemerintah Nomor 34 Tahun 2026 tentang Penyelenggaraan Penataan Ruang
+tentang: Penyelenggaraan Penataan Ruang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-07-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361779/pp-no-34-tahun-2026-penyelenggaraan-penataan-ruang
+source_pdf_url: https://peraturan.bpk.go.id/Download/427687/PP%20Nomor%2034%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_2026_2026-07-28
+  kind: asli
+  source: official
+  date: '2026-07-28'
+  date_basis: tanggal_penetapan
+  text: pp_34_2026_2026-07-28.txt
+  pasal_count: 291
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f590d65b5c4635fa5a6f38f59c2211f8ae93e42bdf5b32cc7011d71cba1bf806
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 517
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0103
+tanggal_pengundangan: '2026-07-28'
+tanggal_berlaku: '2026-07-28'
+lembaran_negara: 'LN 2026 (93), TLN (7191) : 166 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 361779
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427687/PP%20Nomor%2034%20Tahun%202026.pdf
+    bpk_file_id: 427687
+    filename: PP Nomor 34 Tahun 2026.pdf
+    sha256: f590d65b5c4635fa5a6f38f59c2211f8ae93e42bdf5b32cc7011d71cba1bf806
+    bytes: 16075971
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_21_2021
+      citation: PP No. 21 Tahun 2021
+      tentang: Penyelenggaraan Penataan Ruang
+      url: https://peraturan.bpk.go.id/Details/161851/pp-no-21-tahun-2021
+      note: null
+uji_materi: null

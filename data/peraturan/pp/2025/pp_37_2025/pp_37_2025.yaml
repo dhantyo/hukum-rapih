@@ -1,0 +1,87 @@
+id: pp_37_2025
+akn: /akn/id/act/pp/2025/37
+type: pp
+number: '37'
+year: 2025
+title: Peraturan Pemerintah Nomor 37 Tahun 2025 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 19 Tahun 2024 tentang Peraturan Pelaksanaan Undang-Undang Nomor 15 Tahun 1997
+  tentang Ketransmigrasian sebagaimana telah diubah dengan Undang-Undang Nomor 29
+  Tahun 2009 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 1997 tentang Keimigrasian
+tentang: Perubahan atas Peraturan Pemerintah Nomor 19 Tahun 2024 tentang Peraturan
+  Pelaksanaan Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian sebagaimana
+  telah diubah dengan Undang-Undang Nomor 29 Tahun 2009 tentang Perubahan atas Undang-Undang
+  Nomor 15 Tahun 1997 tentang Keimigrasian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-09-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/331095/pp-no-37-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/393121/PP%20Nomor%2037%20Tahun%202025.pdf
+relationships:
+  amends:
+  - id: uu_15_1997
+    changes:
+      diubah:
+      - '1'
+      - '2'
+      - '7'
+      - '8'
+      - '19'
+      - '30'
+      disisipkan:
+      - 14A
+      - 14B
+      - 23A
+      - 148A
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2025_2025-09-08
+  kind: asli
+  source: official
+  date: '2025-09-08'
+  date_basis: tanggal_penetapan
+  text: pp_37_2025_2025-09-08.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 445fddca01bd6d84769b64dfdadbd33f37ebbd1a527a51fa8e6b80f4a362dae9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.007
+tanggal_pengundangan: '2025-09-08'
+tanggal_berlaku: '2025-09-08'
+lembaran_negara: 'LN 2025 (140), TLN (7133) : 18 hlm.; jdih.setneg.go.id'
+subjek: TRANSMIGRASI, DAERAH TERTINGGAL
+bpk:
+  id: 331095
+  files:
+  - url: https://peraturan.bpk.go.id/Download/393121/PP%20Nomor%2037%20Tahun%202025.pdf
+    bpk_file_id: 393121
+    filename: PP Nomor 37 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_37_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 445fddca01bd6d84769b64dfdadbd33f37ebbd1a527a51fa8e6b80f4a362dae9
+    bytes: 1814702
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_19_2024
+      citation: PP No. 19 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+        sebagaimana telah diubah dengan Undang-Undang Nomor 29 Tahun 2009 tentang
+        Perubahan atas Undang-Undang Nomor 15 Tahun 1997 tentang Ketransmigrasian
+      url: https://peraturan.bpk.go.id/Details/283615/pp-no-19-tahun-2024
+      note: null
+uji_materi: null

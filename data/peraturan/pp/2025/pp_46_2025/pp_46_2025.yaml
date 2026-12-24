@@ -1,0 +1,69 @@
+id: pp_46_2025
+akn: /akn/id/act/pp/2025/46
+type: pp
+number: '46'
+year: 2025
+title: Peraturan Pemerintah Nomor 46 Tahun 2025 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 106 Tahun 2021 tentang Kewenangan dan Kelembagaan Pelaksanaan Kebijakan Otonomi
+  Khusus Provinsi Papua
+tentang: Perubahan atas Peraturan Pemerintah Nomor 106 Tahun 2021 tentang Kewenangan
+  dan Kelembagaan Pelaksanaan Kebijakan Otonomi Khusus Provinsi Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-10-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/330888/pp-no-46-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/392901/PP%20Nomor%2046%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2025_2025-10-07
+  kind: asli
+  source: official
+  date: '2025-10-07'
+  date_basis: tanggal_penetapan
+  text: pp_46_2025_2025-10-07.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f2a94abe6b5f67f8220431c83ef99465096b5d871e0b03731a9ef90051597be
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0091
+tanggal_pengundangan: '2025-10-07'
+tanggal_berlaku: '2025-10-07'
+lembaran_negara: 'LN 2025 (163) : 4 hlm.; jdih.setneg.go.id'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 330888
+  files:
+  - url: https://peraturan.bpk.go.id/Download/392901/PP%20Nomor%2046%20Tahun%202025.pdf
+    bpk_file_id: 392901
+    filename: PP Nomor 46 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_46_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f2a94abe6b5f67f8220431c83ef99465096b5d871e0b03731a9ef90051597be
+    bytes: 248216
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_106_2021
+      citation: PP No. 106 Tahun 2021
+      tentang: Kewenangan dan Kelembagaan Pelaksanaan Kebijakan Otonomi Khusus Provinsi
+        Papua
+      url: https://peraturan.bpk.go.id/Details/184671/pp-no-106-tahun-2021
+      note: null
+uji_materi: null

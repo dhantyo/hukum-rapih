@@ -1,0 +1,65 @@
+id: pp_40_2026
+akn: /akn/id/act/pp/2026/40
+type: pp
+number: '40'
+year: 2026
+title: Peraturan Pemerintah Nomor 40 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 42 Tahun 2024 tentang Penyelenggaraan Bidang Jaminan Produk Halal
+tentang: Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2024 tentang Penyelenggaraan
+  Bidang Jaminan Produk Halal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/361782/pp-no-40-tahun-2026-perubahan-atas-peraturan-pemerintah-nomor-42-tahun-2024-tent
+source_pdf_url: https://peraturan.bpk.go.id/Download/427689/PP%20Nomor%2040%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_2026_2026-10-14
+  kind: asli
+  source: official
+  date: '2026-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_40_2026_2026-10-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ec322af5364b4e980919b184f3824d2933bb66a47f9e9ced9c6b3d21c6797b2f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0077
+tanggal_pengundangan: '2026-10-14'
+tanggal_berlaku: '2026-10-14'
+lembaran_negara: 'LN 2026 (156), TLN (7202) : 5 hlm.; jdih.setneg.go.id'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PERLINDUNGAN KONSUMEN
+bpk:
+  id: 361782
+  files:
+  - url: https://peraturan.bpk.go.id/Download/427689/PP%20Nomor%2040%20Tahun%202026.pdf
+    bpk_file_id: 427689
+    filename: PP Nomor 40 Tahun 2026.pdf
+    sha256: ec322af5364b4e980919b184f3824d2933bb66a47f9e9ced9c6b3d21c6797b2f
+    bytes: 498308
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_42_2024
+      citation: PP No. 42 Tahun 2024
+      tentang: Penyelenggaraan Bidang Jaminan Produk Halal
+      url: https://peraturan.bpk.go.id/Details/304896/pp-no-42-tahun-2024
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_1_2026
+akn: /akn/id/act/pp/2026/1
+type: pp
+number: '1'
+year: 2026
+title: Peraturan Pemerintah Nomor 1 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 86 Tahun 2019 tentang Keamanan Pangan
+tentang: Perubahan atas Peraturan Pemerintah Nomor 86 Tahun 2019 tentang Keamanan
+  Pangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348700/pp-no-1-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/412361/PP%20Nomor%201%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2026_2026-01-05
+  kind: asli
+  source: official
+  date: '2026-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_2026_2026-01-05.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a7a6387ab8a78979e251e31630b5ffc6a4108497c78b2f58015602e19b800179
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 35
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2026-01-05'
+tanggal_berlaku: '2026-01-05'
+lembaran_negara: 'LN 2026 (2), TLN (7154) : 39 hlm.; jdih.setneg.go.id'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 348700
+  files:
+  - url: https://peraturan.bpk.go.id/Download/412361/PP%20Nomor%201%20Tahun%202026.pdf
+    bpk_file_id: 412361
+    filename: PP Nomor 1 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_1_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a7a6387ab8a78979e251e31630b5ffc6a4108497c78b2f58015602e19b800179
+    bytes: 3838237
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_86_2019
+      citation: PP No. 86 Tahun 2019
+      tentang: Keamanan Pangan
+      url: https://peraturan.bpk.go.id/Details/129230/pp-no-86-tahun-2019
+      note: null
+uji_materi: null

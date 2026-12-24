@@ -1,0 +1,62 @@
+id: pp_26_2026
+akn: /akn/id/act/pp/2026/26
+type: pp
+number: '26'
+year: 2026
+title: Peraturan Pemerintah Nomor 26 Tahun 2026 tentang Pengadaan Khusus Pegawai Negeri
+  Sipil Dosen dari Pegawai Pemerintah dengan Perjanjian Kerja Dosen di Lingkungan
+  Instansi Pemerintah
+tentang: Pengadaan Khusus Pegawai Negeri Sipil Dosen dari Pegawai Pemerintah dengan
+  Perjanjian Kerja Dosen di Lingkungan Instansi Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-06-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/359584/pp-no-26-tahun-2026-pengadaan-khusus-pegawai-negeri-sipil-dosen-dari-pegawai-pem
+source_pdf_url: https://peraturan.bpk.go.id/Download/425124/PP%20Nomor%2026%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_2026_2026-06-25
+  kind: asli
+  source: official
+  date: '2026-06-25'
+  date_basis: tanggal_penetapan
+  text: pp_26_2026_2026-06-25.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 65f183eaea571e5dc95e928aca5655ec59b0791b86267a2b68850e9942e04f99
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 4
+  ocr_unknown: 60
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0153
+tanggal_pengundangan: '2026-06-25'
+tanggal_berlaku: '2026-06-25'
+lembaran_negara: 'LN 2026 (65), TLN (7183) : 20 hlm.; jdih.setneg.go.id'
+subjek: PENDIDIKAN - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 359584
+  files:
+  - url: https://peraturan.bpk.go.id/Download/425124/PP%20Nomor%2026%20Tahun%202026.pdf
+    bpk_file_id: 425124
+    filename: PP Nomor 26 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_26_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 65f183eaea571e5dc95e928aca5655ec59b0791b86267a2b68850e9942e04f99
+    bytes: 1329330
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

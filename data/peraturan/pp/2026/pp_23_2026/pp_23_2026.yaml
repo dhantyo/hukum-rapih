@@ -1,0 +1,74 @@
+id: pp_23_2026
+akn: /akn/id/act/pp/2026/23
+type: pp
+number: '23'
+year: 2026
+title: Peraturan Pemerintah Nomor 23 Tahun 2026 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 41 Tahun 2021 tentang Penyelenggaraan Kawasan Perdagangan Bebas
+  dan Pelabuhan Bebas
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 41 Tahun 2021 tentang Penyelenggaraan
+  Kawasan Perdagangan Bebas dan Pelabuhan Bebas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-05-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351378/pp-no-23-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415158/PP%20Nomor%2023%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2026_2026-05-12
+  kind: asli
+  source: official
+  date: '2026-05-12'
+  date_basis: tanggal_penetapan
+  text: pp_23_2026_2026-05-12.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4bc09d60cb1c0178de624624701976f21230675159d2a8f1cae473bac4011527
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0209
+tanggal_pengundangan: '2026-05-12'
+tanggal_berlaku: '2026-05-12'
+lembaran_negara: 'LN 2026 (53), TLN (7177) : 5 hlm.; jdih.setneg.go.id'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 351378
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415158/PP%20Nomor%2023%20Tahun%202026.pdf
+    bpk_file_id: 415158
+    filename: PP Nomor 23 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_23_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4bc09d60cb1c0178de624624701976f21230675159d2a8f1cae473bac4011527
+    bytes: 814673
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_25_2025
+      citation: PP No. 25 Tahun 2025
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 2021 tentang Penyelenggaraan
+        Kawasan Perdagangan Bebas dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/319772/pp-no-25-tahun-2025
+      note: null
+    - id: pp_41_2021
+      citation: PP No. 41 Tahun 2021
+      tentang: Penyelenggaraan Kawasan Perdagangan Bebas dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/161958/pp-no-41-tahun-2021
+      note: null
+uji_materi: null

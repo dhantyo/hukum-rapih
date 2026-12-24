@@ -1,0 +1,71 @@
+id: pp_49_2025
+akn: /akn/id/act/pp/2025/49
+type: pp
+number: '49'
+year: 2025
+title: Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua Atas Peraturan
+  Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan
+tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/339037/pp-no-49-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/402111/PP%20Nomor%2049%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2025_2025-12-17
+  kind: asli
+  source: official
+  date: '2025-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_49_2025_2025-12-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9170d0e027d70fa516b522c766681cf1e2d45bda06aa4552e738a5573378c300
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2025-12-17'
+tanggal_berlaku: '2025-12-17'
+lembaran_negara: 'LN 2025 (187), TLN (7148) : 15 hlm.; jdih.kemnaker.go.id'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 339037
+  files:
+  - url: https://peraturan.bpk.go.id/Download/402111/PP%20Nomor%2049%20Tahun%202025.pdf
+    bpk_file_id: 402111
+    filename: PP Nomor 49 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_49_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9170d0e027d70fa516b522c766681cf1e2d45bda06aa4552e738a5573378c300
+    bytes: 1503137
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_51_2023
+      citation: PP No. 51 Tahun 2023
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan
+      url: https://peraturan.bpk.go.id/Details/270269/pp-no-51-tahun-2023
+      note: null
+    - id: pp_36_2021
+      citation: PP No. 36 Tahun 2021
+      tentang: Pengupahan
+      url: https://peraturan.bpk.go.id/Details/161909/pp-no-36-tahun-2021
+      note: null
+uji_materi: null

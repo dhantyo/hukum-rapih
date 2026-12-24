@@ -1,0 +1,68 @@
+id: pp_4_2026
+akn: /akn/id/act/pp/2026/4
+type: pp
+number: '4'
+year: 2026
+title: Peraturan Pemerintah Nomor 4 Tahun 2026 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 28 Tahun 2022 tentang Pengurusan Piutang Negara oleh Panitia Urusan Piutang
+  Negara
+tentang: Perubahan atas Peraturan Pemerintah Nomor 28 Tahun 2022 tentang Pengurusan
+  Piutang Negara oleh Panitia Urusan Piutang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/348701/pp-no-4-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/412362/PP%20Nomor%204%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2026_2026-01-26
+  kind: asli
+  source: official
+  date: '2026-01-26'
+  date_basis: tanggal_penetapan
+  text: pp_4_2026_2026-01-26.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6d6accc2afe55bd3df9383c336db30e85813b1b33ecd3f046dafda9de9c4701e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 32
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0144
+tanggal_pengundangan: '2026-01-26'
+tanggal_berlaku: '2026-01-26'
+lembaran_negara: 'LN 2026 (7), TLN (7157) : 9 hlm.; jdih.setneg.go.id'
+subjek: PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 348701
+  files:
+  - url: https://peraturan.bpk.go.id/Download/412362/PP%20Nomor%204%20Tahun%202026.pdf
+    bpk_file_id: 412362
+    filename: PP Nomor 4 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_4_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6d6accc2afe55bd3df9383c336db30e85813b1b33ecd3f046dafda9de9c4701e
+    bytes: 976328
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_28_2022
+      citation: PP No. 28 Tahun 2022
+      tentang: Pengurusan Piutang Negara oleh Panitia Urusan Piutang Negara
+      url: https://peraturan.bpk.go.id/Details/222113/pp-no-28-tahun-2022
+      note: null
+uji_materi: null

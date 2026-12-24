@@ -1,0 +1,68 @@
+id: pp_15_2026
+akn: /akn/id/act/pp/2026/15
+type: pp
+number: '15'
+year: 2026
+title: Peraturan Pemerintah Nomor 15 Tahun 2026 tentang Jenis dan Tarif atas Jenis
+  Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan
+tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada
+  Badan Pengawas Obat dan Makanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/349408/pp-no-15-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/413093/PP%20Nomor%2015%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2026_2026-03-27
+  kind: asli
+  source: official
+  date: '2026-03-27'
+  date_basis: tanggal_penetapan
+  text: pp_15_2026_2026-03-27.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 05c96c005fcef45c71125d2abee085dc8638f2dfb2519945c430401ef5c74607
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 48
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0087
+tanggal_pengundangan: '2026-03-27'
+tanggal_berlaku: '2026-05-26'
+lembaran_negara: 'LN 2026 (35), TLN (7168) : 5 hlm.; jdih.setneg.go.id'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 349408
+  files:
+  - url: https://peraturan.bpk.go.id/Download/413093/PP%20Nomor%2015%20Tahun%202026.pdf
+    bpk_file_id: 413093
+    filename: PP Nomor 15 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_15_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 05c96c005fcef45c71125d2abee085dc8638f2dfb2519945c430401ef5c74607
+    bytes: 3583999
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_32_2017
+      citation: PP No. 32 Tahun 2017
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pengawas Obat dan Makanan
+      url: https://peraturan.bpk.go.id/Details/51610/pp-no-32-tahun-2017
+      note: null
+uji_materi: null

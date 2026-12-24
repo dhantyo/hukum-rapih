@@ -1,0 +1,61 @@
+id: pp_50_2025
+akn: /akn/id/act/pp/2025/50
+type: pp
+number: '50'
+year: 2025
+title: Peraturan Pemerintah Nomor 50 Tahun 2025 tentang Penyesuaian Iuran Jaminan
+  Kecelakaan Kerja dan Jaminan Kematian bagi Peserta Bukan Penerima Upah
+tentang: Penyesuaian Iuran Jaminan Kecelakaan Kerja dan Jaminan Kematian bagi Peserta
+  Bukan Penerima Upah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-12-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/339151/pp-no-50-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/402226/PP%20Nomor%2050%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2025_2025-12-22
+  kind: asli
+  source: official
+  date: '2025-12-22'
+  date_basis: tanggal_penetapan
+  text: pp_50_2025_2025-12-22.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 359587645ccca1491635c4ea49911291215c8971199c2cd7539e76c2202a606e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2025-12-22'
+tanggal_berlaku: '2025-12-22'
+lembaran_negara: 'LN 2025 (191), TLN (7150) : 6 hlm.; jdih.kemnaker.go.id'
+subjek: ASURANSI - KETENAGAKERJAAN
+bpk:
+  id: 339151
+  files:
+  - url: https://peraturan.bpk.go.id/Download/402226/PP%20Nomor%2050%20Tahun%202025.pdf
+    bpk_file_id: 402226
+    filename: PP Nomor 50 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_50_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 359587645ccca1491635c4ea49911291215c8971199c2cd7539e76c2202a606e
+    bytes: 9199972
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

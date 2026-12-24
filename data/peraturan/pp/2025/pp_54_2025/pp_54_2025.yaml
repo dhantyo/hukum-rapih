@@ -1,0 +1,63 @@
+id: pp_54_2025
+akn: /akn/id/act/pp/2025/54
+type: pp
+number: '54'
+year: 2025
+title: Peraturan Pemerintah Nomor 54 Tahun 2025 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Sarana Multigriya Finansial Dalam Rangka Pelaksanaan Penugasan
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Sarana Multigriya Finansial Dalam Rangka Pelaksanaan
+  Penugasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/343970/pp-no-54-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/407210/PP%20Nomor%2054%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_2025_2025-12-30
+  kind: asli
+  source: official
+  date: '2025-12-30'
+  date_basis: tanggal_penetapan
+  text: pp_54_2025_2025-12-30.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e93b8d39302f53fcbfeb84d2328860703d35dda3d0e7d3e2000dc29d7f97c5f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0098
+tanggal_pengundangan: '2025-12-30'
+tanggal_berlaku: '2025-12-30'
+lembaran_negara: 'LN 2025 (196): 4 hlm.; jdih.setneg.go.id'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 343970
+  files:
+  - url: https://peraturan.bpk.go.id/Download/407210/PP%20Nomor%2054%20Tahun%202025.pdf
+    bpk_file_id: 407210
+    filename: PP Nomor 54 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_54_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e93b8d39302f53fcbfeb84d2328860703d35dda3d0e7d3e2000dc29d7f97c5f
+    bytes: 353939
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

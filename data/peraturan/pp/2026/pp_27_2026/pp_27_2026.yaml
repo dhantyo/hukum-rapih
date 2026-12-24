@@ -1,0 +1,73 @@
+id: pp_27_2026
+akn: /akn/id/act/pp/2026/27
+type: pp
+number: '27'
+year: 2026
+title: Peraturan Pemerintah Nomor 27 Tahun 2026 tentang Perubahan Kedua atas Peraturan
+  Pemerintah Nomor 99 Tahun 2013 tentang Pengelolaan Aset Jaminan Sosial Ketenagakerjaan
+tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 99 Tahun 2013 tentang Pengelolaan
+  Aset Jaminan Sosial Ketenagakerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2026-06-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/351383/pp-no-27-tahun-2026
+source_pdf_url: https://peraturan.bpk.go.id/Download/415163/PP%20Nomor%2027%20Tahun%202026.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2026_2026-06-29
+  kind: asli
+  source: official
+  date: '2026-06-29'
+  date_basis: tanggal_penetapan
+  text: pp_27_2026_2026-06-29.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a6df2c88c4d3f407b5a186c1f0918b6f50926a9d2f28cb5bedbfcb518fe4493d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 34
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2026-06-29'
+tanggal_berlaku: '2026-06-29'
+lembaran_negara: 'LN 2026 (67), TLN (7184) : 33 hlm.; jdih.setneg.go.id'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 351383
+  files:
+  - url: https://peraturan.bpk.go.id/Download/415163/PP%20Nomor%2027%20Tahun%202026.pdf
+    bpk_file_id: 415163
+    filename: PP Nomor 27 Tahun 2026.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2026/pp_27_2026.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a6df2c88c4d3f407b5a186c1f0918b6f50926a9d2f28cb5bedbfcb518fe4493d
+    bytes: 3225700
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_55_2015
+      citation: PP No. 55 Tahun 2015
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 99 Tahun 2013 Tentang Pengelolaan
+        Aset Jaminan Sosial Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/5627/pp-no-55-tahun-2015
+      note: null
+    - id: pp_99_2013
+      citation: PP No. 99 Tahun 2013
+      tentang: Pengelolaan Aset Jaminan Sosial Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/5436/pp-no-99-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,70 @@
+id: pp_36_2025
+akn: /akn/id/act/pp/2025/36
+type: pp
+number: '36'
+year: 2025
+title: Peraturan Pemerintah Nomor 36 Tahun 2025 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 7 Tahun 2025 tentang Penyesuaian Iuran Jaminan Kecelakaan Kerja bagi Perusahaan
+  Industri Padat Karya Tertentu Tahun 2025
+tentang: Perubahan atas Peraturan Pemerintah Nomor 7 Tahun 2025 tentang Penyesuaian
+  Iuran Jaminan Kecelakaan Kerja bagi Perusahaan Industri Padat Karya Tertentu Tahun
+  2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-09-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/327872/pp-no-36-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/389669/Peraturan%20Pemerintah%20Nomor%2036%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2025_2025-09-04
+  kind: asli
+  source: official
+  date: '2025-09-04'
+  date_basis: tanggal_penetapan
+  text: pp_36_2025_2025-09-04.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a94ac923ff1e93c8c61da9f1e2bb5b7f1fee3f348dde74cbbc1b446571651f44
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2025-09-04'
+tanggal_berlaku: '2025-09-04'
+lembaran_negara: 'LN 2025 (138), TLN (7131) : 5 hlm.; jdih.setneg.go.id'
+subjek: ASURANSI - KESEHATAN - KETENAGAKERJAAN
+bpk:
+  id: 327872
+  files:
+  - url: https://peraturan.bpk.go.id/Download/389669/Peraturan%20Pemerintah%20Nomor%2036%20Tahun%202025.pdf
+    bpk_file_id: 389669
+    filename: Peraturan Pemerintah Nomor 36 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2025/pp_36_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a94ac923ff1e93c8c61da9f1e2bb5b7f1fee3f348dde74cbbc1b446571651f44
+    bytes: 455357
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_7_2025
+      citation: PP No. 7 Tahun 2025
+      tentang: Penyesuaian Iuran Jaminan Kecelakaan Kerja bagi Perusahaan Industri
+        Padat Karya Tertentu Tahun 2025
+      url: https://peraturan.bpk.go.id/Details/314624/pp-no-7-tahun-2025
+      note: null
+uji_materi: null
