@@ -1,0 +1,87 @@
+id: pp_14_1955
+akn: /akn/id/act/pp/1955/14
+type: pp
+number: '14'
+year: 1955
+title: Peraturan Pemerintah Nomor 14 Tahun 1955 tentang Dewan Keamanan
+tentang: Dewan Keamanan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-03-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77112/pp-no-14-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68115/PP%20No.%2014%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1955_1955-03-28
+  kind: asli
+  source: official
+  date: '1955-03-28'
+  date_basis: tanggal_penetapan
+  text: pp_14_1955_1955-03-28.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e9df69d7d6d5891d14d24db46af24251a98b21396c7529619f33acbab17fe2b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-04-07'
+tanggal_berlaku: '1955-03-01'
+lembaran_negara: 'LN. 1955/No. 23, TLN. No. 788, LLBPHN : 5 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 77112
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68115/PP%20No.%2014%20Tahun%201955.pdf
+    bpk_file_id: 68115
+    filename: PP No. 14 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_14_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e9df69d7d6d5891d14d24db46af24251a98b21396c7529619f33acbab17fe2b1
+    bytes: 41275
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_23_1957
+      citation: PP No. 23 Tahun 1957
+      tentang: Pembekuan Badan-Badan Koordinasi Keamanan Daerah dan Koordinasi Keamanan
+        Kabupaten sebagai yang dimaksud dalam Peraturan Pemerintah No. 14 Tahun 1955
+        (Lembaran-Negara Tahun 1955 No. 23) Tentang Dewan Keamanan
+      url: https://peraturan.bpk.go.id/Details/76711/pp-no-23-tahun-1957
+      note: null
+    - id: pp_18_1957
+      citation: PP No. 18 Tahun 1957
+      tentang: Pengubahan Peraturan Pemerintah No. 14 Tahun 1955 (Lembaran-Negara
+        No. 23 Tahun 1955) Tentang Dewan Keamanan
+      url: https://peraturan.bpk.go.id/Details/76702/pp-no-18-tahun-1957
+      note: null
+    - id: pp_28_1956
+      citation: PP No. 28 Tahun 1956
+      tentang: Pengubahan dan Tambahan Peraturan Pemerintah No.14 Tahun 1955 (Lembaran-Negara
+        No. 23 Tahun 1955) tentang Dewan Keamanan
+      url: https://peraturan.bpk.go.id/Details/77004/pp-no-28-tahun-1956
+      note: null
+    - id: pp_25_1956
+      citation: PP No. 25 Tahun 1956
+      tentang: Pengubahan Peraturan Pemerintah No. 55 Tahun 1954 (Lembaran-Negara
+        No. 96 Tahun 1954) Tentang Penunjukan Penguasa-Penguasa Militer
+      url: https://peraturan.bpk.go.id/Details/77000/pp-no-25-tahun-1956
+      note: null
+    Mencabut:
+    - id: pp_17_1954
+      citation: PP No. 17 Tahun 1954
+      tentang: Dewan Keamanan Nasional
+      url: https://peraturan.bpk.go.id/Details/77400/pp-no-17-tahun-1954
+      note: null
+uji_materi: null

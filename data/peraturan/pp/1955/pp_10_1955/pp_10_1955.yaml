@@ -1,0 +1,63 @@
+id: pp_10_1955
+akn: /akn/id/act/pp/1955/10
+type: pp
+number: '10'
+year: 1955
+title: Peraturan Pemerintah Nomor 10 Tahun 1955 tentang Pengubahan Peraturan Pemerintah
+  No. 17 Tahun 1954 (Lembaran-Negara No. 30 Tahun 1954) Tentang Dewan Keamanan Nasional
+tentang: Pengubahan Peraturan Pemerintah No. 17 Tahun 1954 (Lembaran-Negara No. 30
+  Tahun 1954) Tentang Dewan Keamanan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77099/pp-no-10-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68102/PP%20No.%2010%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1955_1955-02-25
+  kind: asli
+  source: official
+  date: '1955-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_10_1955_1955-02-25.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6f8abc78813224b189e46faf53536581b130bdfb5476b8ff08f170a7a98916a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-03-15'
+tanggal_berlaku: '1955-03-15'
+lembaran_negara: 'LN. 1955/No. 13, LLBPHN : 2 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 77099
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68102/PP%20No.%2010%20Tahun%201955.pdf
+    bpk_file_id: 68102
+    filename: PP No. 10 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_10_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f8abc78813224b189e46faf53536581b130bdfb5476b8ff08f170a7a98916a6
+    bytes: 21913
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_17_1954
+      citation: PP No. 17 Tahun 1954
+      tentang: Dewan Keamanan Nasional
+      url: https://peraturan.bpk.go.id/Details/77400/pp-no-17-tahun-1954
+      note: null
+uji_materi: null

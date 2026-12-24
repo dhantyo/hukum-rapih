@@ -1,0 +1,62 @@
+id: pp_57_1954
+akn: /akn/id/act/pp/1954/57
+type: pp
+number: '57'
+year: 1954
+title: Peraturan Pemerintah Nomor 57 Tahun 1954 tentang Pendirian Universitas Airlangga
+  di Surabaya
+tentang: Pendirian Universitas Airlangga di Surabaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77672/pp-no-57-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68906/PP%20No.%20057%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_1954_1954-11-01
+  kind: asli
+  source: official
+  date: '1954-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_57_1954_1954-11-01.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f71e7da6e32b5c91507e853726f76b411d945e74aaa9ed6635301bf4b923e5d4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-11-06'
+tanggal_berlaku: '1954-11-10'
+lembaran_negara: 'LN. 1954/No. 99, TLN. No. 695, LLBPHN : 3 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 77672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68906/PP%20No.%20057%20Tahun%201954.pdf
+    bpk_file_id: 68906
+    filename: PP No. 057 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_57_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f71e7da6e32b5c91507e853726f76b411d945e74aaa9ed6635301bf4b923e5d4
+    bytes: 27448
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_3_1955
+      citation: PP No. 3 Tahun 1955
+      tentang: Pengubahan Peraturan Pemerintah No. 57 Tahun 1954 (Lembaran-Negara
+        No. 99 Tahun 1954) Tentang Pendirian Universitas Airlangga di Surabaya
+      url: https://peraturan.bpk.go.id/Details/77041/pp-no-3-tahun-1955
+      note: null
+uji_materi: null

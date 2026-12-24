@@ -1,0 +1,61 @@
+id: pp_5_1955
+akn: /akn/id/act/pp/1955/5
+type: pp
+number: '5'
+year: 1955
+title: Peraturan Pemerintah Nomor 5 Tahun 1955 tentang Dewan Penerbangan
+tentang: Dewan Penerbangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1955-02-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77083/pp-no-5-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68086/PP%20No.%205%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1955_1955-02-03
+  kind: asli
+  source: official
+  date: '1955-02-03'
+  date_basis: tanggal_penetapan
+  text: pp_5_1955_1955-02-03.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2cb5772ee514cd247ee8ea0df5b3e17afd7efe87d55da99d30f9778a8238e02e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-02-14'
+tanggal_berlaku: '1955-02-14'
+lembaran_negara: 'LN. 1955/No. 7, TLN. No. 751, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 77083
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68086/PP%20No.%205%20Tahun%201955.pdf
+    bpk_file_id: 68086
+    filename: PP No. 5 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_5_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2cb5772ee514cd247ee8ea0df5b3e17afd7efe87d55da99d30f9778a8238e02e
+    bytes: 29464
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_1960
+      citation: PP No. 15 Tahun 1960
+      tentang: Dewan Penerbangan
+      url: https://peraturan.bpk.go.id/Details/74566/pp-no-15-tahun-1960
+      note: null
+uji_materi: null

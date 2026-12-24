@@ -1,0 +1,62 @@
+id: pp_1_1955
+akn: /akn/id/act/pp/1955/1
+type: pp
+number: '1'
+year: 1955
+title: Peraturan Pemerintah Nomor 1 Tahun 1955 tentang Pengawasan Terhadap Urusan
+  Kredit
+tentang: Pengawasan Terhadap Urusan Kredit
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-01-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77036/pp-no-1-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68038/PP%20No.%201%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1955_1955-01-15
+  kind: asli
+  source: official
+  date: '1955-01-15'
+  date_basis: tanggal_penetapan
+  text: pp_1_1955_1955-01-15.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e05a28fd62fe487e285fb463c91d1a346cf8356267af0900244f165de6ec092
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-02-04'
+tanggal_berlaku: '1955-02-04'
+lembaran_negara: 'LN. 1955/No. 2, TLN. No. 746, LLBPHN : 6 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 77036
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68038/PP%20No.%201%20Tahun%201955.pdf
+    bpk_file_id: 68038
+    filename: PP No. 1 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_1_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e05a28fd62fe487e285fb463c91d1a346cf8356267af0900244f165de6ec092
+    bytes: 43007
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_19_1964
+      citation: PP No. 19 Tahun 1964
+      tentang: Perubahan Dan Tambahan Peraturan Pemerintah No. 1 Tahun 1955 Tentang
+        Pengawasan Terhadap Urusan Kredit
+      url: https://peraturan.bpk.go.id/Details/71542/pp-no-19-tahun-1964
+      note: null
+uji_materi: null

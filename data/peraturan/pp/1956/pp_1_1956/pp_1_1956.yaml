@@ -1,0 +1,56 @@
+id: pp_1_1956
+akn: /akn/id/act/pp/1956/1
+type: pp
+number: '1'
+year: 1956
+title: Peraturan Pemerintah Nomor 1 Tahun 1956 tentang Mengadakan Jabatan Sekretaris
+  di Kementerian Pekerjaan Umum & Tenaga dan Kementerian Perburuhan
+tentang: Mengadakan Jabatan Sekretaris di Kementerian Pekerjaan Umum & Tenaga dan
+  Kementerian Perburuhan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1956-01-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76923/pp-no-1-tahun-1956
+source_pdf_url: https://peraturan.bpk.go.id/Download/67914/PP%20No.%201%20Tahun%201956.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1956_1956-01-21
+  kind: asli
+  source: official
+  date: '1956-01-21'
+  date_basis: tanggal_penetapan
+  text: pp_1_1956_1956-01-21.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c2036d611c14dc0b30b661f16be59e3fab7a56a1cac0676b08320979b8e1c0f5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1956-01-26'
+tanggal_berlaku: '1956-01-01'
+lembaran_negara: LN. 1956/No. 1
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN
+bpk:
+  id: 76923
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67914/PP%20No.%201%20Tahun%201956.pdf
+    bpk_file_id: 67914
+    filename: PP No. 1 Tahun 1956.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1956/pp_1_1956.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c2036d611c14dc0b30b661f16be59e3fab7a56a1cac0676b08320979b8e1c0f5
+    bytes: 22386
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

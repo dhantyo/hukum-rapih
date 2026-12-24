@@ -1,0 +1,55 @@
+id: pp_37_1955
+akn: /akn/id/act/pp/1955/37
+type: pp
+number: '37'
+year: 1955
+title: Peraturan Pemerintah Nomor 37 Tahun 1955 tentang Penyerahan Urusan Hubungan
+  Ekonomi Luar Negeri Kepada Kementerian Luar Negeri
+tentang: Penyerahan Urusan Hubungan Ekonomi Luar Negeri Kepada Kementerian Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-12-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77180/pp-no-37-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68183/PP%20No.%2037%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1955_1955-12-12
+  kind: asli
+  source: official
+  date: '1955-12-12'
+  date_basis: tanggal_penetapan
+  text: pp_37_1955_1955-12-12.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d12503e6bb8652260851e2e56bac441c9533cb91e3464bfabc89ed5494fb4cb2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-12-31'
+tanggal_berlaku: '1955-11-01'
+lembaran_negara: 'LN. 1955/No. 82, LLBPHN : 2 HLM'
+subjek: HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 77180
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68183/PP%20No.%2037%20Tahun%201955.pdf
+    bpk_file_id: 68183
+    filename: PP No. 37 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_37_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d12503e6bb8652260851e2e56bac441c9533cb91e3464bfabc89ed5494fb4cb2
+    bytes: 23426
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

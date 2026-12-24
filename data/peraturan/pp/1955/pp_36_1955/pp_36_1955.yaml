@@ -1,0 +1,65 @@
+id: pp_36_1955
+akn: /akn/id/act/pp/1955/36
+type: pp
+number: '36'
+year: 1955
+title: Peraturan Pemerintah Nomor 36 Tahun 1955 tentang Pengubahan Lebih Lanjut "Algemene
+  Bepalingen Ter Uitvoering Van De Postordonnantie 1935" (Postverordening 1935, Staatsblad
+  1934 No. 721)
+tentang: Pengubahan Lebih Lanjut "Algemene Bepalingen Ter Uitvoering Van De Postordonnantie
+  1935" (Postverordening 1935, Staatsblad 1934 No. 721)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77178/pp-no-36-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68181/PP%20No.%2036%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1955_1955-12-24
+  kind: asli
+  source: official
+  date: '1955-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_36_1955_1955-12-24.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7164edfee45d8c4d55c40d3ea7a6b5b1d95581ab4f67c54fe2c3d75ffef518b3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-12-31'
+tanggal_berlaku: '1953-04-01'
+lembaran_negara: 'LN. 1955/No. 81, TLN. No. 933, LLBPHN : 3 HLM'
+subjek: PERS, POS, DAN PERIKLANAN
+bpk:
+  id: 77178
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68181/PP%20No.%2036%20Tahun%201955.pdf
+    bpk_file_id: 68181
+    filename: PP No. 36 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_36_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7164edfee45d8c4d55c40d3ea7a6b5b1d95581ab4f67c54fe2c3d75ffef518b3
+    bytes: 27483
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_11_1957
+      citation: PP No. 11 Tahun 1957
+      tentang: Penurunan Porto Bagi Pengiriman Surat Kabar dan Lampiran dan Pengubahan
+        Lebih Lanjut "Algemene Bepalingen Ter Uitvoering Van De Postordonnantie 1935"
+        (Postverordening 1935, Lembaran-Negara 1934 No. 721)
+      url: https://peraturan.bpk.go.id/Details/76666/pp-no-11-tahun-1957
+      note: null
+uji_materi: null

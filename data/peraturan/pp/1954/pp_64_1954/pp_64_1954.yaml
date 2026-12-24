@@ -1,0 +1,64 @@
+id: pp_64_1954
+akn: /akn/id/act/pp/1954/64
+type: pp
+number: '64'
+year: 1954
+title: Peraturan Pemerintah Nomor 64 Tahun 1954 tentang Pelaksanaan Pasal 2, Ayat
+  (2) Undang-Undang No. 20 Tahun 1952 (Lembaran-Negara No. 47 Tahun 1952)
+tentang: Pelaksanaan Pasal 2, Ayat (2) Undang-Undang No. 20 Tahun 1952 (Lembaran-Negara
+  No. 47 Tahun 1952)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-12-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77687/pp-no-64-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68938/PP%20No.%20064%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_1954_1954-12-21
+  kind: asli
+  source: official
+  date: '1954-12-21'
+  date_basis: tanggal_penetapan
+  text: pp_64_1954_1954-12-21.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ed7bdf6236f3dfa51e67256ff1aea270b3f46a9efb7c2acd611e600062640ef8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1959-12-31'
+lembaran_negara: 'LN. 1954/No. 152, TLN. No. 741, LLBPHN : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 77687
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68938/PP%20No.%20064%20Tahun%201954.pdf
+    bpk_file_id: 68938
+    filename: PP No. 064 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_64_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ed7bdf6236f3dfa51e67256ff1aea270b3f46a9efb7c2acd611e600062640ef8
+    bytes: 34042
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_1960
+      citation: PP No. 20 Tahun 1960
+      tentang: Masa Kerja yang Dihitung untuk Pensiun, Seperti dimaksud dalam Pasal
+        2 Ayat (2) Undang-Undang No. 20 Tahun 1952
+      url: https://peraturan.bpk.go.id/Details/74589/pp-no-20-tahun-1960
+      note: null
+  tanggal_pengundangan: '1954-12-31'
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_19_1955
+akn: /akn/id/act/pp/1955/19
+type: pp
+number: '19'
+year: 1955
+title: Peraturan Pemerintah Nomor 19 Tahun 1955 tentang Peraturan Pembebasan dari
+  Bea-Masuk dan Bea-Keluar Umum untuk Keperluan Golongan-Golongan Pejabat dan Ahli
+  Bangsa Asing yang Tertentu
+tentang: Peraturan Pembebasan dari Bea-Masuk dan Bea-Keluar Umum untuk Keperluan Golongan-Golongan
+  Pejabat dan Ahli Bangsa Asing yang Tertentu
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-06-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77124/pp-no-19-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68127/PP%20No.%2019%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1955_1955-06-01
+  kind: asli
+  source: official
+  date: '1955-06-01'
+  date_basis: tanggal_penetapan
+  text: pp_19_1955_1955-06-01.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 884387353c4efa07b4d8206435c591857775e61d13d3ba931cc8f263c750c40f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-06-15'
+tanggal_berlaku: '1955-06-15'
+lembaran_negara: 'LN. 1955/No. 40, TLN. No. 821, LLBPHN : 3 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 77124
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68127/PP%20No.%2019%20Tahun%201955.pdf
+    bpk_file_id: 68127
+    filename: PP No. 19 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_19_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 884387353c4efa07b4d8206435c591857775e61d13d3ba931cc8f263c750c40f
+    bytes: 30796
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

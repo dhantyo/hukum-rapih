@@ -1,0 +1,65 @@
+id: pp_26_1955
+akn: /akn/id/act/pp/1955/26
+type: pp
+number: '26'
+year: 1955
+title: Peraturan Pemerintah Nomor 26 Tahun 1955 tentang Pengubahan Pasal 1 Ayat (2)
+  Sub A Peraturan Pemerintah No. 6 Tahun 1954 (Lembaran-Negara Tahun 1954 No. 14)
+  dan Penyerahan Tugas Menjalankan Kebijaksanaan Mengenai Biro Penampungan Anggota
+  Tentara (B.P.B.A.T.) Kepada Menteri Negara
+tentang: Pengubahan Pasal 1 Ayat (2) Sub A Peraturan Pemerintah No. 6 Tahun 1954 (Lembaran-Negara
+  Tahun 1954 No. 14) dan Penyerahan Tugas Menjalankan Kebijaksanaan Mengenai Biro
+  Penampungan Anggota Tentara (B.P.B.A.T.) Kepada Menteri Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1955-10-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77141/pp-no-26-tahun-1955
+source_pdf_url: https://peraturan.bpk.go.id/Download/68144/PP%20No.%2026%20Tahun%201955.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1955_1955-10-10
+  kind: asli
+  source: official
+  date: '1955-10-10'
+  date_basis: tanggal_penetapan
+  text: pp_26_1955_1955-10-10.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bee091de967aa4505b3145c6a7abd75748f2d81098858bd70d8806d2c7505a4f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1955-10-26'
+lembaran_negara: 'LN. 1955/No. 57, TLN. No. 997, LLBPHN : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77141
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68144/PP%20No.%2026%20Tahun%201955.pdf
+    bpk_file_id: 68144
+    filename: PP No. 26 Tahun 1955.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1955/pp_26_1955.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bee091de967aa4505b3145c6a7abd75748f2d81098858bd70d8806d2c7505a4f
+    bytes: 27065
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_6_1954
+      citation: PP No. 6 Tahun 1954
+      tentang: Penampungan Bekas Anggota Angkatan Perang dan Pemulihan Mereka ke dalam
+        Masyarakat
+      url: https://peraturan.bpk.go.id/Details/77280/pp-no-6-tahun-1954
+      note: null
+uji_materi: null

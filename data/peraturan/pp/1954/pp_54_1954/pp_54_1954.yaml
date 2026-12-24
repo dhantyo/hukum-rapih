@@ -1,0 +1,63 @@
+id: pp_54_1954
+akn: /akn/id/act/pp/1954/54
+type: pp
+number: '54'
+year: 1954
+title: Peraturan Pemerintah Nomor 54 Tahun 1954 tentang Pengubahan Peraturan Pemerintah
+  No. 32 Tahun 1954 (Lembaran-Negara No. 52 Tahun 1954) Tentang Pendaftaran Orang
+  Asing
+tentang: Pengubahan Peraturan Pemerintah No. 32 Tahun 1954 (Lembaran-Negara No. 52
+  Tahun 1954) Tentang Pendaftaran Orang Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1954-10-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77663/pp-no-54-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68889/PP%20No.%20054%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1954_1954-10-25
+  kind: asli
+  source: official
+  date: '1954-10-25'
+  date_basis: tanggal_penetapan
+  text: pp_54_1954_1954-10-25.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3beb4efd209306a9f7990db921020fd8f643efdee0b5bd2fbe588acf064688c7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-10-25'
+tanggal_berlaku: '1954-10-24'
+lembaran_negara: 'LN. 1954/No. 95, TLN. No. 682, LLBPHN : 2 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 77663
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68889/PP%20No.%20054%20Tahun%201954.pdf
+    bpk_file_id: 68889
+    filename: PP No. 054 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_54_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3beb4efd209306a9f7990db921020fd8f643efdee0b5bd2fbe588acf064688c7
+    bytes: 23024
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_32_1954
+      citation: PP No. 32 Tahun 1954
+      tentang: Pendaftaran Orang Asing
+      url: https://peraturan.bpk.go.id/Details/77546/pp-no-32-tahun-1954
+      note: null
+uji_materi: null

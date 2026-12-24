@@ -1,0 +1,95 @@
+id: pp_55_1954
+akn: /akn/id/act/pp/1954/55
+type: pp
+number: '55'
+year: 1954
+title: Peraturan Pemerintah Nomor 55 Tahun 1954 tentang Penunjukan Penguasa-Penguasa
+  Militer
+tentang: Penunjukan Penguasa-Penguasa Militer
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1954-10-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77666/pp-no-55-tahun-1954
+source_pdf_url: https://peraturan.bpk.go.id/Download/68895/PP%20No.%20055%20Tahun%201954.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1954_1954-10-22
+  kind: asli
+  source: official
+  date: '1954-10-22'
+  date_basis: tanggal_penetapan
+  text: pp_55_1954_1954-10-22.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1ecc83ec12686a187023f1be3d34e96b51aea81d0fe8c3a4197b38fbbd1007a4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1954-11-02'
+tanggal_berlaku: '1954-11-02'
+lembaran_negara: 'LN. 1954/No. 96, TLN. No. 692, LLBPHN : 3 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 77666
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68895/PP%20No.%20055%20Tahun%201954.pdf
+    bpk_file_id: 68895
+    filename: PP No. 055 Tahun 1954.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1954/pp_55_1954.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1ecc83ec12686a187023f1be3d34e96b51aea81d0fe8c3a4197b38fbbd1007a4
+    bytes: 31540
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_1957
+      citation: PP No. 60 Tahun 1957
+      tentang: Pencabutan Peraturan Pemerintah No. 55 Tahun 1954 (Lembaran Negara
+        Tahun 1954 Nomor 96), Keputusan-Keputusan Presiden dan Keputusan-Keputusan
+        Menteri Pertahanan Tentang Penunjukan/Pengangkatan Penguasa-Penguasa Militer
+      url: https://peraturan.bpk.go.id/Details/76902/pp-no-60-tahun-1957
+      note: null
+    Diubah dengan:
+    - id: pp_17_1957
+      citation: PP No. 17 Tahun 1957
+      tentang: Pengubahan dan Penambahan Peraturan Pemerintah Mengenai Penunjukan
+        Penguasa-Penguasa Militer Sebagaimana diubah Terakhir dengan Peraturan Pemerintah
+        No. 13 Tahun 1957 (Lembaran-Negara No. 22 Tahun 1957)
+      url: https://peraturan.bpk.go.id/Details/76699/pp-no-17-tahun-1957
+      note: null
+    - id: pp_13_1957
+      citation: PP No. 13 Tahun 1957
+      tentang: Pengubahan Peraturan Pemerintah Tentang Penunjukan Penguasa-Penguasa
+        Militer
+      url: https://peraturan.bpk.go.id/Details/76673/pp-no-13-tahun-1957
+      note: null
+    - id: pp_25_1956
+      citation: PP No. 25 Tahun 1956
+      tentang: Pengubahan Peraturan Pemerintah No. 55 Tahun 1954 (Lembaran-Negara
+        No. 96 Tahun 1954) Tentang Penunjukan Penguasa-Penguasa Militer
+      url: https://peraturan.bpk.go.id/Details/77000/pp-no-25-tahun-1956
+      note: null
+    - id: pp_25_1956
+      citation: PP No. 25 Tahun 1956
+      tentang: Pengubahan Peraturan Pemerintah No. 55 Tahun 1954 (Lembaran-Negara
+        No. 96 Tahun 1954) Tentang Penunjukan Penguasa-Penguasa Militer
+      url: https://peraturan.bpk.go.id/Details/77000/pp-no-25-tahun-1956
+      note: null
+    Mencabut:
+    - id: pp_7_1950
+      citation: PP No. 7 Tahun 1950
+      tentang: Pelaksanaan "Regeling Op De Staat Van Oorlog En Van Beleg"
+      url: https://peraturan.bpk.go.id/Details/77130/pp-no-7-tahun-1950
+      note: null
+uji_materi: null
