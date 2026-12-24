@@ -1,0 +1,57 @@
+id: pp_37_1958
+akn: /akn/id/act/pp/1958/37
+type: pp
+number: '37'
+year: 1958
+title: Peraturan Pemerintah Nomor 37 Tahun 1958 tentang Kedudukan Keuangan Ketua,
+  Wakil Ketua dan Anggota Dewan Perwakilan Rakyat Daerah Serta Wakil Ketua dan Anggota
+  Dewan Pemerintah Daerah
+tentang: Kedudukan Keuangan Ketua, Wakil Ketua dan Anggota Dewan Perwakilan Rakyat
+  Daerah Serta Wakil Ketua dan Anggota Dewan Pemerintah Daerah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-05-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76326/pp-no-37-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67177/PP%20No.%20037%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1958_1958-05-14
+  kind: asli
+  source: official
+  date: '1958-05-14'
+  date_basis: tanggal_penetapan
+  text: pp_37_1958_1958-05-14.txt
+  pasal_count: 16
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9acf3effcd722ec0c6e2ad570e67e0e9819dbb5a5ce314a0c9620327560a0de
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-06-07'
+tanggal_berlaku: '1958-06-07'
+lembaran_negara: 'LN. 1958/No. 57, TLN. No. 1592, LLBPHN : 7 HLM'
+subjek: KEBIJAKAN PEMERINTAH
+bpk:
+  id: 76326
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67177/PP%20No.%20037%20Tahun%201958.pdf
+    bpk_file_id: 67177
+    filename: PP No. 037 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_37_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9acf3effcd722ec0c6e2ad570e67e0e9819dbb5a5ce314a0c9620327560a0de
+    bytes: 35062
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,57 @@
+id: pp_34_1958
+akn: /akn/id/act/pp/1958/34
+type: pp
+number: '34'
+year: 1958
+title: Peraturan Pemerintah Nomor 34 Tahun 1958 tentang Badan Koordinasi Penerangan
+tentang: Badan Koordinasi Penerangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76318/pp-no-34-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67167/PP%20No.%20034%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1958_1958-05-19
+  kind: asli
+  source: official
+  date: '1958-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_34_1958_1958-05-19.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9bd2bafbc1a822238d7ac2105ee6ba54dd7cfea9bff167b6ccfddd8471953724
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-05-30'
+tanggal_berlaku: '1958-05-19'
+lembaran_negara: 'LN. 1958/No. 54, LLBPHN : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76318
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67167/PP%20No.%20034%20Tahun%201958.pdf
+    bpk_file_id: 67167
+    filename: PP No. 034 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_34_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bd2bafbc1a822238d7ac2105ee6ba54dd7cfea9bff167b6ccfddd8471953724
+    bytes: 17032
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

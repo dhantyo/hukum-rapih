@@ -1,0 +1,81 @@
+id: pp_38_1958
+akn: /akn/id/act/pp/1958/38
+type: pp
+number: '38'
+year: 1958
+title: Peraturan Pemerintah Nomor 38 Tahun 1958 tentang Pendaftaran Penyaringan dan
+  Pengakuan Veteran Pejuang Kementerian Republik Indonesia
+tentang: Pendaftaran Penyaringan dan Pengakuan Veteran Pejuang Kementerian Republik
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76328/pp-no-38-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67179/PP%20No.%20038%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1958_1958-06-17
+  kind: asli
+  source: official
+  date: '1958-06-17'
+  date_basis: tanggal_penetapan
+  text: pp_38_1958_1958-06-17.txt
+  pasal_count: 17
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 37103d2ef1241db5a10e59418c8a7d1a1c8dca48c4313aca7ed2798a1e9dca03
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-04'
+tanggal_berlaku: '1958-07-04'
+lembaran_negara: 'LN. 1958/No. 65, TLN. No. 1629, LLBPHN : 7 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76328
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67179/PP%20No.%20038%20Tahun%201958.pdf
+    bpk_file_id: 67179
+    filename: PP No. 038 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_38_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 37103d2ef1241db5a10e59418c8a7d1a1c8dca48c4313aca7ed2798a1e9dca03
+    bytes: 41688
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_27_1960
+      citation: PP No. 27 Tahun 1960
+      tentang: Perubahan Peraturan Pemerintah No. 27 Tahun 1960, Tentang Perubahan
+        Peraturan Pemerintah No. 38 Tahun 1958 Setelah Diubah dan Ditambah dengan
+        Peraturan Pemerintah No. 15 Tahun 1959 Tentang Pendaftaran, Penyaringan dan
+        Pengakuan Veteran Pejuang Kemerdekaan Republik Indoensia
+      url: https://peraturan.bpk.go.id/Details/74892/pp-no-27-tahun-1960
+      note: null
+    - id: pp_12_1960
+      citation: PP No. 12 Tahun 1960
+      tentang: Perubahan Peraturan Pemerintah No. 38 Tahun 1958 Setelah diubah dan
+        ditambah dengan Peraturan Pemerintah No. 15 Tahun 1959
+      url: https://peraturan.bpk.go.id/Details/74559/pp-no-12-tahun-1960
+      note: null
+    - id: pp_15_1959
+      citation: PP No. 15 Tahun 1959
+      tentang: Pengubahan dan Penambahan Peraturan Pemerintah No. 38 Tahun 1958 Tentang
+        Pendaftaran, Penyaringan dan Pengakuan Veteran Pejuang Kemerdekaan Republik
+        Indonesia
+      url: https://peraturan.bpk.go.id/Details/75733/pp-no-15-tahun-1959
+      note: null
+uji_materi: null

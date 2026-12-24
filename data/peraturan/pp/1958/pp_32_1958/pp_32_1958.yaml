@@ -1,0 +1,77 @@
+id: pp_32_1958
+akn: /akn/id/act/pp/1958/32
+type: pp
+number: '32'
+year: 1958
+title: Peraturan Pemerintah Nomor 32 Tahun 1958 tentang Pemberian Sokongan kepada
+  Sekolah Nasional Partikelir
+tentang: Pemberian Sokongan kepada Sekolah Nasional Partikelir
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-05-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76313/pp-no-32-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67162/PP%20No.%20032%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1958_1958-05-14
+  kind: asli
+  source: official
+  date: '1958-05-14'
+  date_basis: tanggal_penetapan
+  text: pp_32_1958_1958-05-14.txt
+  pasal_count: 30
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc426af544a40811cc29a27dfc4d07f1a7ae3156ebbac2254cf8ee08ac13f65b
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 2->4
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-05-24'
+tanggal_berlaku: '1958-05-24'
+lembaran_negara: 'LN. 1958/No. 52, TLN. No. 1589, LLBPHN : 11 HLM'
+subjek: PENDIDIKAN - BANTUAN, SUMBANGAN, BENCANA / KEBENCANAAN, DAN PENANGGULANGAN
+  BENCANA
+bpk:
+  id: 76313
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67162/PP%20No.%20032%20Tahun%201958.pdf
+    bpk_file_id: 67162
+    filename: PP No. 032 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_32_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc426af544a40811cc29a27dfc4d07f1a7ae3156ebbac2254cf8ee08ac13f65b
+    bytes: 77766
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_1981
+      citation: PP No. 28 Tahun 1981
+      tentang: Pemberian Bantuan Kepada Sekolah Swasta
+      url: https://peraturan.bpk.go.id/Details/66341/pp-no-28-tahun-1981
+      note: null
+    - id: pp_13_1978
+      citation: PP No. 13 Tahun 1978
+      tentang: Pengangkatan Pegawai/Guru Sekolah Swasta Bersubsidi Menjadi Pegawai
+        Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66920/pp-no-13-tahun-1978
+      note: null
+    Diubah dengan:
+    - id: pp_22_1959
+      citation: PP No. 22 Tahun 1959
+      tentang: Perubahan Peraturan Pemerintah No. 32 Tahun 1958 Tentang Pemberian
+        Sokongan Kepada Sekolah Nasional Partikeli
+      url: https://peraturan.bpk.go.id/Details/75772/pp-no-22-tahun-1959
+      note: null
+uji_materi: null

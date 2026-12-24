@@ -1,0 +1,55 @@
+id: pp_40_1958
+akn: /akn/id/act/pp/1958/40
+type: pp
+number: '40'
+year: 1958
+title: Peraturan Pemerintah Nomor 40 Tahun 1958 tentang Bendera Kebangsaan Republik
+  Indonesia
+tentang: Bendera Kebangsaan Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76331/pp-no-40-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67183/PP%20No.%20040%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_40_1958_1958-06-26
+  kind: asli
+  source: official
+  date: '1958-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_40_1958_1958-06-26.txt
+  pasal_count: 38
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4e17bd100c2bc3cc9de2ce036f03e4f00bc0c316e20e5b0a85cedbb7b2a1ceab
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-10'
+tanggal_berlaku: '1958-07-10'
+lembaran_negara: 'LN. 1958/No. 68, TLN. No. 1633, LLBPHN : 12 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 76331
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67183/PP%20No.%20040%20Tahun%201958.pdf
+    bpk_file_id: 67183
+    filename: PP No. 040 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_40_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4e17bd100c2bc3cc9de2ce036f03e4f00bc0c316e20e5b0a85cedbb7b2a1ceab
+    bytes: 96853
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

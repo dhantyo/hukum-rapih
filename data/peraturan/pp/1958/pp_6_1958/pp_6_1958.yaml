@@ -1,0 +1,65 @@
+id: pp_6_1958
+akn: /akn/id/act/pp/1958/6
+type: pp
+number: '6'
+year: 1958
+title: Peraturan Pemerintah Nomor 6 Tahun 1958 tentang Penyerahan Tugas Urusan Perumahan
+  kepada Daerah Tingkat ke-I
+tentang: Penyerahan Tugas Urusan Perumahan kepada Daerah Tingkat ke-I
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76188/pp-no-6-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67023/PP%20No.%20006%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1958_1958-01-28
+  kind: asli
+  source: official
+  date: '1958-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_6_1958_1958-01-28.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bd8baff255e708615f9bd43ff1275cf3ebbdaa44fc513ce943491fc5a2a3308a
+  checks:
+    version: 3
+    failed:
+    - name: pasal_gap
+      detail: 1->3
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-02-03'
+tanggal_berlaku: '1958-02-03'
+lembaran_negara: 'LN. 1958/No. 10, LLBPHN : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 76188
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67023/PP%20No.%20006%20Tahun%201958.pdf
+    bpk_file_id: 67023
+    filename: PP No. 006 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_6_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bd8baff255e708615f9bd43ff1275cf3ebbdaa44fc513ce943491fc5a2a3308a
+    bytes: 14358
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_19_1953
+      citation: PP No. 19 Tahun 1953
+      tentang: Pengubahan Beberapa Pasal dari Reglemen Dewan-Dewan Perumahan yang
+        Tercantum dalam Staatsblad 1948 Nomor 33, Sebagaimana Telah diubah dan ditambah
+        Yang Terakhir dengan Keputusan di dalam Staatsblad 1948 Nomor 217
+      url: https://peraturan.bpk.go.id/Details/77754/pp-no-19-tahun-1953
+      note: null
+uji_materi: null

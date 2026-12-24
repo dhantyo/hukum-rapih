@@ -1,0 +1,64 @@
+id: pp_10_1958
+akn: /akn/id/act/pp/1958/10
+type: pp
+number: '10'
+year: 1958
+title: Peraturan Pemerintah Nomor 10 Tahun 1958 tentang Pembentukan Badan Pusat Penguasa
+  Perusahaan-Perusahaan Industri dan Tambang Belanda
+tentang: Pembentukan Badan Pusat Penguasa Perusahaan-Perusahaan Industri dan Tambang
+  Belanda
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76191/pp-no-10-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67030/PP%20No.%20010%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1958_1958-02-26
+  kind: asli
+  source: official
+  date: '1958-02-26'
+  date_basis: tanggal_penetapan
+  text: pp_10_1958_1958-02-26.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f267d2fe67866a0861b05ec635d2ae3b71605ecba525d39f1b07131bef7a1bbb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-03-04'
+tanggal_berlaku: '1958-03-04'
+lembaran_negara: 'LN.1958/No. 19, TLN. No. 1549, LLBPHN : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76191
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67030/PP%20No.%20010%20Tahun%201958.pdf
+    bpk_file_id: 67030
+    filename: PP No. 010 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_10_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f267d2fe67866a0861b05ec635d2ae3b71605ecba525d39f1b07131bef7a1bbb
+    bytes: 13797
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_37_1968
+      citation: PP No. 37 Tahun 1968
+      tentang: Pembubaran Badan Pusat Penjelengaraan Perusahaan-Perusahaan Industri
+        Dan Tambang
+      url: https://peraturan.bpk.go.id/Details/70615/pp-no-37-tahun-1968
+      note: null
+uji_materi: null

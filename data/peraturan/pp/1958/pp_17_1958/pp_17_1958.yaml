@@ -1,0 +1,56 @@
+id: pp_17_1958
+akn: /akn/id/act/pp/1958/17
+type: pp
+number: '17'
+year: 1958
+title: Peraturan Pemerintah Nomor 17 Tahun 1958 tentang Penambahan Jumlah Anggota
+  Dewan Pemerintah Daerah Kotapraja Jakarta Raya
+tentang: Penambahan Jumlah Anggota Dewan Pemerintah Daerah Kotapraja Jakarta Raya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-03-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76259/pp-no-17-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67102/PP%20No.%20017%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1958_1958-03-25
+  kind: asli
+  source: official
+  date: '1958-03-25'
+  date_basis: tanggal_penetapan
+  text: pp_17_1958_1958-03-25.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b305cf4bb0cec5b45f4bec28209f8e492ee26851aa99788d1e3b285747144bf4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1958-03-27'
+tanggal_berlaku: '1958-03-27'
+lembaran_negara: 'LN. 1958/No. 30, TLN. No. 1559, LLBPHN : 2 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN
+  KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 76259
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67102/PP%20No.%20017%20Tahun%201958.pdf
+    bpk_file_id: 67102
+    filename: PP No. 017 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_17_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b305cf4bb0cec5b45f4bec28209f8e492ee26851aa99788d1e3b285747144bf4
+    bytes: 11625
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_4_1958
+akn: /akn/id/act/pp/1958/4
+type: pp
+number: '4'
+year: 1958
+title: Peraturan Pemerintah Nomor 4 Tahun 1958 tentang Gaji, Biaya Perjalanan, Biaya
+  Penginapan dan Lain-Lain Tunjangan Bagi Pejabat yang Menjalankan Pekerjaan Jabatan
+  Presiden sebagai yang dimaksud dalam Undang-Undang No. 29 Tahun 1957 (Lembaran-Negara
+  1957 No. 1)
+tentang: Gaji, Biaya Perjalanan, Biaya Penginapan dan Lain-Lain Tunjangan Bagi Pejabat
+  yang Menjalankan Pekerjaan Jabatan Presiden sebagai yang dimaksud dalam Undang-Undang
+  No. 29 Tahun 1957 (Lembaran-Negara 1957 No. 1)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1958-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76185/pp-no-4-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67018/PP%20No.%20004%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1958_1958-01-28
+  kind: asli
+  source: official
+  date: '1958-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_4_1958_1958-01-28.txt
+  pasal_count: 3
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d95c7cfecf581f9416739e174b9dae717ac8ffe8f1c0048d04f56bc16006b9a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-01-28'
+tanggal_berlaku: '1958-01-06'
+lembaran_negara: 'LN. 1958/No. 7, TLN. No. 1529, LLBPHN : 2 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76185
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67018/PP%20No.%20004%20Tahun%201958.pdf
+    bpk_file_id: 67018
+    filename: PP No. 004 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_4_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d95c7cfecf581f9416739e174b9dae717ac8ffe8f1c0048d04f56bc16006b9a6
+    bytes: 13502
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_11_1959
+      citation: UU No. 11 Tahun 1959
+      tentang: Kedudukan Keuangan Presiden, Wakil Presiden dan Pejabat Yang Menjalankan
+        Pekerjaan Jabatan Presiden Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/51409/uu-no-11-tahun-1959
+      note: null
+uji_materi: null

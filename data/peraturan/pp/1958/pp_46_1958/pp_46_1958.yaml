@@ -1,0 +1,61 @@
+id: pp_46_1958
+akn: /akn/id/act/pp/1958/46
+type: pp
+number: '46'
+year: 1958
+title: Peraturan Pemerintah Nomor 46 Tahun 1958 tentang Pengubahan dan Penambahan
+  "Scheepvaartverordening 1936"
+tentang: Pengubahan dan Penambahan "Scheepvaartverordening 1936"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76501/pp-no-46-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67389/PP%20No.%20046%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1958_1958-06-26
+  kind: asli
+  source: official
+  date: '1958-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_46_1958_1958-06-26.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9526e979f61f2457b91990a978f60ee586b93d4ed9c96854c72e058a0afa2e6b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-17'
+tanggal_berlaku: '1958-07-17'
+lembaran_negara: 'LN. 1958/No. 74, TLN. No. 1639, LLBPHN : 2 HLM'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 76501
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67389/PP%20No.%20046%20Tahun%201958.pdf
+    bpk_file_id: 67389
+    filename: PP No. 046 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_46_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9526e979f61f2457b91990a978f60ee586b93d4ed9c96854c72e058a0afa2e6b
+    bytes: 30086
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_17_1956
+      citation: PP No. 17 Tahun 1956
+      tentang: Pengubahan dan Penambahan "Scheepvaartverordening 1936"
+      url: https://peraturan.bpk.go.id/Details/76982/pp-no-17-tahun-1956
+      note: null
+uji_materi: null

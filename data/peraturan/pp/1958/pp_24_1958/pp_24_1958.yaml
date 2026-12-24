@@ -1,0 +1,59 @@
+id: pp_24_1958
+akn: /akn/id/act/pp/1958/24
+type: pp
+number: '24'
+year: 1958
+title: Peraturan Pemerintah Nomor 24 Tahun 1958 tentang Penempatan Semua Perusahaan-Perusahaan
+  Perkebunan/Pertanian Milik Belanda di Bawah Penguasaan Pemerintah Republik Indonesia
+tentang: Penempatan Semua Perusahaan-Perusahaan Perkebunan/Pertanian Milik Belanda
+  di Bawah Penguasaan Pemerintah Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76282/pp-no-24-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67131/PP%20No.%20024%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1958_1958-04-16
+  kind: asli
+  source: official
+  date: '1958-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_24_1958_1958-04-16.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 404b86123da5cdd5eb9f29fa0083c194ec830785b46b642e659e6ad9c75bb6d6
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-04-16'
+tanggal_berlaku: '1958-04-17'
+lembaran_negara: 'LN. 1958/No. 40, TLN. No. 1566, LLBPHN : 3 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+  - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 76282
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67131/PP%20No.%20024%20Tahun%201958.pdf
+    bpk_file_id: 67131
+    filename: PP No. 024 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_24_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 404b86123da5cdd5eb9f29fa0083c194ec830785b46b642e659e6ad9c75bb6d6
+    bytes: 16754
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

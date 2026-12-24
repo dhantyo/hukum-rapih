@@ -1,0 +1,63 @@
+id: pp_30_1958
+akn: /akn/id/act/pp/1958/30
+type: pp
+number: '30'
+year: 1958
+title: Peraturan Pemerintah Nomor 30 Tahun 1958 tentang Dewan Pertimbangan Tenaga
+  Asing
+tentang: Dewan Pertimbangan Tenaga Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-05-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76309/pp-no-30-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67158/PP%20No.%20030%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_1958_1958-05-07
+  kind: asli
+  source: official
+  date: '1958-05-07'
+  date_basis: tanggal_penetapan
+  text: pp_30_1958_1958-05-07.txt
+  pasal_count: 13
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: abb12964a3ccf090538821c8ea821797f6e157232f552a802bc53f62bf545bcc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-05-10'
+tanggal_berlaku: '1958-01-19'
+lembaran_negara: 'LN. 1958/No. 50, LLBPHN : 4 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76309
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67158/PP%20No.%20030%20Tahun%201958.pdf
+    bpk_file_id: 67158
+    filename: PP No. 030 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_30_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: abb12964a3ccf090538821c8ea821797f6e157232f552a802bc53f62bf545bcc
+    bytes: 16501
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_231_1961
+      citation: PP No. 231 Tahun 1961
+      tentang: Mengubah Dan Menambah Peraturan Pemerintah Nomor 30 Tahun 1958 Tentang
+        Dewan Pertimbangan Penempatan Tenaga Asing
+      url: https://peraturan.bpk.go.id/Details/76751/pp-no-231-tahun-1961
+      note: null
+uji_materi: null

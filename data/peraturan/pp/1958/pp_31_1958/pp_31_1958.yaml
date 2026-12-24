@@ -1,0 +1,62 @@
+id: pp_31_1958
+akn: /akn/id/act/pp/1958/31
+type: pp
+number: '31'
+year: 1958
+title: Peraturan Pemerintah Nomor 31 Tahun 1958 tentang Satyalancana Saptamarga
+tentang: Satyalancana Saptamarga
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76310/pp-no-31-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67159/PP%20No.%20031%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1958_1958-05-19
+  kind: asli
+  source: official
+  date: '1958-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_31_1958_1958-05-19.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d28f9b149ec337f55d1d04aa2ace45a993bfc49e17b0b1cd31e30bf386352c43
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-05-24'
+tanggal_berlaku: '1958-05-24'
+lembaran_negara: 'LN. 1958/No. 51, TLN. No. 1588, LLBPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76310
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67159/PP%20No.%20031%20Tahun%201958.pdf
+    bpk_file_id: 67159
+    filename: PP No. 031 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_31_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d28f9b149ec337f55d1d04aa2ace45a993bfc49e17b0b1cd31e30bf386352c43
+    bytes: 16809
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_60_1958
+      citation: PP No. 60 Tahun 1958
+      tentang: Pengubahan Peraturan Pemerintah No. 31 Tahun 1958 Tentang Satyalencana
+        Saptamarga
+      url: https://peraturan.bpk.go.id/Details/76625/pp-no-60-tahun-1958
+      note: null
+uji_materi: null

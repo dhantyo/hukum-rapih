@@ -1,0 +1,54 @@
+id: pp_43_1958
+akn: /akn/id/act/pp/1958/43
+type: pp
+number: '43'
+year: 1958
+title: Peraturan Pemerintah Nomor 43 Tahun 1958 tentang Penggunaan Lambang Negara
+tentang: Penggunaan Lambang Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-06-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76343/pp-no-43-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67195/PP%20No.%20043%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1958_1958-06-26
+  kind: asli
+  source: official
+  date: '1958-06-26'
+  date_basis: tanggal_penetapan
+  text: pp_43_1958_1958-06-26.txt
+  pasal_count: 16
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0345dad068cb23c1c02c4c264bd7bb5610ed00a8e9abfa731cb97046dfaba74c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-10'
+tanggal_berlaku: '1958-07-10'
+lembaran_negara: 'LN. 1958/No. 71, TLN. No. 1636, LLBPHN : 4 HLM'
+subjek: KETATANEGARAAN, KENEGARAAN
+bpk:
+  id: 76343
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67195/PP%20No.%20043%20Tahun%201958.pdf
+    bpk_file_id: 67195
+    filename: PP No. 043 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_43_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0345dad068cb23c1c02c4c264bd7bb5610ed00a8e9abfa731cb97046dfaba74c
+    bytes: 46088
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

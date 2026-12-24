@@ -1,0 +1,69 @@
+id: pp_26_1958
+akn: /akn/id/act/pp/1958/26
+type: pp
+number: '26'
+year: 1958
+title: Peraturan Pemerintah Nomor 26 Tahun 1958 tentang Prosedur Pembelian Barang-Barang
+  Pemerintah
+tentang: Prosedur Pembelian Barang-Barang Pemerintah
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76288/pp-no-26-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67137/PP%20No.%20026%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1958_1958-04-11
+  kind: asli
+  source: official
+  date: '1958-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_26_1958_1958-04-11.txt
+  pasal_count: 41
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 19284e0519cf7ceefaa990d897ec6fd9ad97032368e23e3a03c442526d55abd0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '1958-04-30'
+tanggal_berlaku: '1958-04-30'
+lembaran_negara: 'LN. 1958/No. 45, TLN. No. 1571, LLBPHN : 12 HLM'
+subjek: PENGADAAN BARANG / JASA - PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 76288
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67137/PP%20No.%20026%20Tahun%201958.pdf
+    bpk_file_id: 67137
+    filename: PP No. 026 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_26_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 19284e0519cf7ceefaa990d897ec6fd9ad97032368e23e3a03c442526d55abd0
+    bytes: 75533
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_55_1957
+      citation: PP No. 55 Tahun 1957
+      tentang: Perubahan Peraturan Pemerintah No. 7 Tahun 1952 (Lembaran-Negara Tahun
+        1952 No. 11) Tentang Pembelian Barang-Barang Untuk Perlengkapan Jawatan-Jawatan
+        dan Organisasi-Organisasi Pemerintah
+      url: https://peraturan.bpk.go.id/Details/76893/pp-no-55-tahun-1957
+      note: null
+    - id: pp_7_1952
+      citation: PP No. 7 Tahun 1952
+      tentang: Pembelian Barang-Barang Untuk Perlengkapan Jawatan-Jawatan Dan Organisasi-Organisasi
+        Pemerintah
+      url: https://peraturan.bpk.go.id/Details/77519/pp-no-7-tahun-1952
+      note: null
+uji_materi: null

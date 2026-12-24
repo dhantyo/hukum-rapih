@@ -1,0 +1,66 @@
+id: pp_35_1958
+akn: /akn/id/act/pp/1958/35
+type: pp
+number: '35'
+year: 1958
+title: Peraturan Pemerintah Nomor 35 Tahun 1958 tentang Pengubahan Peraturan Pemerintah
+  No. 11 Tahun 1958 (Lembaran Negara Tahun 1958 No. 21) Tentang Pembentukan Badan
+  Urusan Dagang
+tentang: Pengubahan Peraturan Pemerintah No. 11 Tahun 1958 (Lembaran Negara Tahun
+  1958 No. 21) Tentang Pembentukan Badan Urusan Dagang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-05-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76320/pp-no-35-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67169/PP%20No.%20035%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1958_1958-05-22
+  kind: asli
+  source: official
+  date: '1958-05-22'
+  date_basis: tanggal_penetapan
+  text: pp_35_1958_1958-05-22.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 24438be2443e3906effb395244238735c9dbd1fc95233a8e5228c9957391c709
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-05-31'
+tanggal_berlaku: '1958-03-04'
+lembaran_negara: 'LN. 1958/No. 55, LLBPHN : 3 HLM'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 76320
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67169/PP%20No.%20035%20Tahun%201958.pdf
+    bpk_file_id: 67169
+    filename: PP No. 035 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_35_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 24438be2443e3906effb395244238735c9dbd1fc95233a8e5228c9957391c709
+    bytes: 36754
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_11_1958
+      citation: PP No. 11 Tahun 1958
+      tentang: Pembentukan Badan Urusan Dagang
+      url: https://peraturan.bpk.go.id/Details/76244/pp-no-11-tahun-1958
+      note: null
+uji_materi: null

@@ -1,0 +1,58 @@
+id: pp_39_1958
+akn: /akn/id/act/pp/1958/39
+type: pp
+number: '39'
+year: 1958
+title: Peraturan Pemerintah Nomor 39 Tahun 1958 tentang Pemberian Penghargaan Tunjangan
+  kepada Perintis Pergerakan Kebangsaan Kemerdekaan
+tentang: Pemberian Penghargaan Tunjangan kepada Perintis Pergerakan Kebangsaan Kemerdekaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1958-07-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/76330/pp-no-39-tahun-1958
+source_pdf_url: https://peraturan.bpk.go.id/Download/67181/PP%20No.%20039%20Tahun%201958.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_1958_1958-07-09
+  kind: asli
+  source: official
+  date: '1958-07-09'
+  date_basis: tanggal_penetapan
+  text: pp_39_1958_1958-07-09.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 20bdddfad2c8f5d6db16607120dbc74b333e6371b4eeda8ace34e9d7c1c04e32
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 1.0
+tanggal_pengundangan: '1958-07-10'
+tanggal_berlaku: '1958-05-20'
+lembaran_negara: 'LN. 1958/No. 67, TLN. No. 1631, LLBPHN : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 76330
+  files:
+  - url: https://peraturan.bpk.go.id/Download/67181/PP%20No.%20039%20Tahun%201958.pdf
+    bpk_file_id: 67181
+    filename: PP No. 039 Tahun 1958.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1958/pp_39_1958.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 20bdddfad2c8f5d6db16607120dbc74b333e6371b4eeda8ace34e9d7c1c04e32
+    bytes: 35105
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
