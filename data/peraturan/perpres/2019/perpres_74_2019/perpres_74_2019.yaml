@@ -1,0 +1,68 @@
+id: perpres_74_2019
+akn: /akn/id/act/perpres/2019/74
+type: perpres
+number: '74'
+year: 2019
+title: Peraturan Presiden Nomor 74 Tahun 2019 tentang Badan Riset dan Inovasi Nasional
+tentang: Badan Riset dan Inovasi Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122785/perpres-no-74-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/113566/Perpres%20Nomor%2074%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2019_2019-10-24
+  kind: asli
+  source: official
+  date: '2019-10-24'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2019_2019-10-24.txt
+  pasal_count: 39
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7533cea63ac1ef7280a2698aee48e5dca148fa46adff1148fac84174c202c74b
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0184
+tanggal_pengundangan: '2019-10-24'
+tanggal_berlaku: '2019-10-24'
+lembaran_negara: 'LN.2019/NO.209, JDIH.SETKAB.GO.ID : 16 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 122785
+  files:
+  - url: https://peraturan.bpk.go.id/Download/113566/Perpres%20Nomor%2074%20Tahun%202019.pdf
+    bpk_file_id: 113566
+    filename: Perpres Nomor 74 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_74_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7533cea63ac1ef7280a2698aee48e5dca148fa46adff1148fac84174c202c74b
+    bytes: 680444
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_95_2019
+      citation: PERPRES No. 95 Tahun 2019
+      tentang: Perubahan atas Peraturan Presiden Nomor 74 Tahun 2019 Tentang Badan
+        Riset dan Inovasi Nasional
+      url: https://peraturan.bpk.go.id/Details/129203/perpres-no-95-tahun-2019
+      note: null
+uji_materi: null

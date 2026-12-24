@@ -1,0 +1,83 @@
+id: perpres_4_2020
+akn: /akn/id/act/perpres/2020/4
+type: perpres
+number: '4'
+year: 2020
+title: Peraturan Presiden Nomor 4 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Nasional Penanggulangan Bencana
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan Bencana
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131355/perpres-no-4-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122165/Perpres%20Nomor%204%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_4_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_4_2020_2020-01-17.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a9f0f3c2eb7a6cd74f3678ba7afb95cfc8fcca08831b798597a4dc05523fde69
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.12, JDIH.SETKAB.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131355
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122165/Perpres%20Nomor%204%20Tahun%202020.pdf
+    bpk_file_id: 122165
+    filename: Perpres Nomor 4 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_4_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9f0f3c2eb7a6cd74f3678ba7afb95cfc8fcca08831b798597a4dc05523fde69
+    bytes: 410607
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/122166/Perpres%20Nomor%204%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 122166
+    filename: Perpres Nomor 4 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_4_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4cdfa2c6581dfca9670077b0d1c8bf888bc2065f411873df1f0849db1390fafd
+    bytes: 46474
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_204_2024
+      citation: Perpres No. 204 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan
+        Bencana
+      url: https://peraturan.bpk.go.id/Details/310474/perpres-no-204-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_86_2016
+      citation: PERPRES No. 86 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Badan Nasional Penanggulangan
+        Bencana
+      url: https://peraturan.bpk.go.id/Details/40990/perpres-no-86-tahun-2016
+      note: null
+uji_materi: null

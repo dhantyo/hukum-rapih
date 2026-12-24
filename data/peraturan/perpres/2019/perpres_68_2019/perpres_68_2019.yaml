@@ -1,0 +1,80 @@
+id: perpres_68_2019
+akn: /akn/id/act/perpres/2019/68
+type: perpres
+number: '68'
+year: 2019
+title: Peraturan Presiden Nomor 68 Tahun 2019 tentang Organisasi Kementerian Negara
+tentang: Organisasi Kementerian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122754/perpres-no-68-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/113539/Perpres%20Nomor%2068%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_68_2019_2019-10-23
+  kind: asli
+  source: official
+  date: '2019-10-23'
+  date_basis: tanggal_penetapan
+  text: perpres_68_2019_2019-10-23.txt
+  pasal_count: 98
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5c2d1a84aa3998d269ddf3010aa0c4292fd112ee6f8877f2b5aa0f90cd36468
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2019-10-24'
+tanggal_berlaku: '2019-10-24'
+lembaran_negara: 'LN.2019/NO.203, JDIH.SETKAB.GO.ID : 46 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 122754
+  files:
+  - url: https://peraturan.bpk.go.id/Download/113539/Perpres%20Nomor%2068%20Tahun%202019.pdf
+    bpk_file_id: 113539
+    filename: Perpres Nomor 68 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_68_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5c2d1a84aa3998d269ddf3010aa0c4292fd112ee6f8877f2b5aa0f90cd36468
+    bytes: 3864604
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_140_2024
+      citation: Perpres No. 140 Tahun 2024
+      tentang: Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/305099/perpres-no-140-tahun-2024
+      note: null
+    Diubah dengan:
+    - id: perpres_32_2021
+      citation: PERPRES No. 32 Tahun 2021
+      tentang: Perubahan atas Peraturan Presiden Nomor 68 Tahun 2019 tentang Organisasi
+        Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/166281/perpres-no-32-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_7_2015
+      citation: PERPRES No. 7 Tahun 2015
+      tentang: Organisasi Kementerian Negara
+      url: https://peraturan.bpk.go.id/Details/41727/perpres-no-7-tahun-2015
+      note: null
+uji_materi: null

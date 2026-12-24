@@ -1,0 +1,67 @@
+id: perpres_12_2020
+akn: /akn/id/act/perpres/2020/12
+type: perpres
+number: '12'
+year: 2020
+title: Peraturan Presiden Nomor 12 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Siber dan Sandi Negara
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Siber dan Sandi Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131373/perpres-no-12-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122186/Perpres%20Nomor%2012%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_12_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_12_2020_2020-01-17.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b396157dc54d84320667c0cd7809a5841d59829a34a4eed57493d99c7071525
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0059
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.20, JDIH.SETNEG.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131373
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122186/Perpres%20Nomor%2012%20Tahun%202020.pdf
+    bpk_file_id: 122186
+    filename: Perpres Nomor 12 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_12_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b396157dc54d84320667c0cd7809a5841d59829a34a4eed57493d99c7071525
+    bytes: 487911
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_87_2018
+      citation: PERPRES No. 87 Tahun 2018
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Siber dan Sandi Negara
+      url: https://peraturan.bpk.go.id/Details/94722/perpres-no-87-tahun-2018
+      note: null
+uji_materi: null

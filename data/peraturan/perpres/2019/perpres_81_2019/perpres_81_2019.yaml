@@ -1,0 +1,80 @@
+id: perpres_81_2019
+akn: /akn/id/act/perpres/2019/81
+type: perpres
+number: '81'
+year: 2019
+title: Peraturan Presiden Nomor 81 Tahun 2019 tentang Kementerian Badan Usaha Milik
+  Negara
+tentang: Kementerian Badan Usaha Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127672/perpres-no-81-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118676/Perpres%20Nomor%2081%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_81_2019_2019-12-10
+  kind: asli
+  source: official
+  date: '2019-12-10'
+  date_basis: tanggal_penetapan
+  text: perpres_81_2019_2019-12-10.txt
+  pasal_count: 41
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e6afee8309e615173972d2368bb26597769d484805c2e3dbd5e09e4bbd638a0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2019-12-10'
+tanggal_berlaku: '2019-12-10'
+lembaran_negara: 'LN.2019/NO.235, JDIH.SETKAB.GO.ID : 17 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 127672
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118676/Perpres%20Nomor%2081%20Tahun%202019.pdf
+    bpk_file_id: 118676
+    filename: Perpres Nomor 81 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_81_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e6afee8309e615173972d2368bb26597769d484805c2e3dbd5e09e4bbd638a0
+    bytes: 798920
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_179_2024
+      citation: Perpres No. 179 Tahun 2024
+      tentang: Kementerian Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/306863/perpres-no-179-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_41_2017
+      citation: PERPRES No. 41 Tahun 2017
+      tentang: Perubahan Atas Peraturan Presiden No 41 Tahun 2015 Tentang Kementerian
+        Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/62228/perpres-no-41-tahun-2017
+      note: null
+    - id: perpres_41_2015
+      citation: PERPRES No. 41 Tahun 2015
+      tentang: Kementerian Badan Usaha Milik Negara
+      url: https://peraturan.bpk.go.id/Details/41774/perpres-no-41-tahun-2015
+      note: null
+uji_materi: null

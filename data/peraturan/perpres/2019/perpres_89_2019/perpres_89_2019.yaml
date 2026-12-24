@@ -1,0 +1,69 @@
+id: perpres_89_2019
+akn: /akn/id/act/perpres/2019/89
+type: perpres
+number: '89'
+year: 2019
+title: Peraturan Presiden Nomor 89 Tahun 2019 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Penyiaran Publik Televisi Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Televisi
+  Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/129191/perpres-no-89-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/120107/Perpres%20Nomor%2089%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_89_2019_2019-12-30
+  kind: asli
+  source: official
+  date: '2019-12-30'
+  date_basis: tanggal_penetapan
+  text: perpres_89_2019_2019-12-30.txt
+  pasal_count: 10
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 675b780f0acff2f16f03f2810faf4de1117ccfb42843d617000e08b5cfeada15
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0075
+tanggal_pengundangan: '2019-12-31'
+tanggal_berlaku: '2019-12-31'
+lembaran_negara: 'LN.2019/NO.262, JDIH.SETNEG.GO.ID : 6 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 129191
+  files:
+  - url: https://peraturan.bpk.go.id/Download/120107/Perpres%20Nomor%2089%20Tahun%202019.pdf
+    bpk_file_id: 120107
+    filename: Perpres Nomor 89 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_89_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 675b780f0acff2f16f03f2810faf4de1117ccfb42843d617000e08b5cfeada15
+    bytes: 346790
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_62_2024
+      citation: Perpres No. 62 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Televisi
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/288542/perpres-no-62-tahun-2024
+      note: null
+uji_materi: null

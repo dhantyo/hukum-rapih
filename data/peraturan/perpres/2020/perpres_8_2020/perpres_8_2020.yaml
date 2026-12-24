@@ -1,0 +1,69 @@
+id: perpres_8_2020
+akn: /akn/id/act/perpres/2020/8
+type: perpres
+number: '8'
+year: 2020
+title: Peraturan Presiden Nomor 8 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Mahkamah Agung dan Badan Peradilan yang Berada di Bawahnya
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Mahkamah Agung dan Badan Peradilan
+  yang Berada di Bawahnya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131367/perpres-no-8-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122180/Perpres%20Nomor%208%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2020_2020-01-17.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 555760d93bd7f66149110d4705e888826dc51d0c40bc07d0e5809df7f0c2f5db
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.16, JDIH.SETNEG.GO.ID : 9 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131367
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122180/Perpres%20Nomor%208%20Tahun%202020.pdf
+    bpk_file_id: 122180
+    filename: Perpres Nomor 8 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_8_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 555760d93bd7f66149110d4705e888826dc51d0c40bc07d0e5809df7f0c2f5db
+    bytes: 613537
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_19_2008
+      citation: PERPRES No. 19 Tahun 2008
+      tentang: Tunjangan Khusus Kinerja Hakim dan Pegawai Negeri di Lingkungan Mahkamah
+        Agung dan Badan Peradilan yang Berada di Bawahnya
+      url: https://peraturan.bpk.go.id/Details/42204/perpres-no-19-tahun-2008
+      note: null
+uji_materi: null

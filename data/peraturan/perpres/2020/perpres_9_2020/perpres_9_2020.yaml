@@ -1,0 +1,77 @@
+id: perpres_9_2020
+akn: /akn/id/act/perpres/2020/9
+type: perpres
+number: '9'
+year: 2020
+title: Peraturan Presiden Nomor 9 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata Ruang/Badan
+  Pertanahan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131369/perpres-no-9-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122182/Perpres%20Nomor%209%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2020_2020-01-17.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5bad6021c25ef71c24aa5583afee9e243f64418e550ef4bd9e832e80f3b0bc32
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0069
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.17, JDIH.SETNEG.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131369
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122182/Perpres%20Nomor%209%20Tahun%202020.pdf
+    bpk_file_id: 122182
+    filename: Perpres Nomor 9 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_9_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5bad6021c25ef71c24aa5583afee9e243f64418e550ef4bd9e832e80f3b0bc32
+    bytes: 460201
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_6_2024
+      citation: PERPRES No. 6 Tahun 2024
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata
+        Ruang/Badan Pertanahan Nasional
+      url: https://peraturan.bpk.go.id/Details/276375/perpres-no-6-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_91_2018
+      citation: PERPRES No. 91 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 120 Tahun 2016 tentang Tunjangan
+        Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan
+        Nasional
+      url: https://peraturan.bpk.go.id/Details/94734/perpres-no-91-tahun-2018
+      note: null
+uji_materi: null

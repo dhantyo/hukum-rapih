@@ -1,0 +1,79 @@
+id: perpres_97_2019
+akn: /akn/id/act/perpres/2019/97
+type: perpres
+number: '97'
+year: 2019
+title: Peraturan Presiden Nomor 97 Tahun 2019 tentang Badan Pariwisata dan Ekonomi
+  Kreatif
+tentang: Badan Pariwisata dan Ekonomi Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/129220/perpres-no-97-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/120136/Perpres%20Nomor%2097%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2019_2019-12-31
+  kind: asli
+  source: official
+  date: '2019-12-31'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2019_2019-12-31.txt
+  pasal_count: 62
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f6236b10b23ee46a19eb8793aae7cb3e41fb6d4deb2dede27151975eb8abcc4f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2019-12-31'
+tanggal_berlaku: '2019-12-31'
+lembaran_negara: 'LN.2019/NO.270, JDIH.SETNEG.GO.ID : 25 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 129220
+  files:
+  - url: https://peraturan.bpk.go.id/Download/120136/Perpres%20Nomor%2097%20Tahun%202019.pdf
+    bpk_file_id: 120136
+    filename: Perpres Nomor 97 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_97_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f6236b10b23ee46a19eb8793aae7cb3e41fb6d4deb2dede27151975eb8abcc4f
+    bytes: 2085939
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_200_2024
+      citation: Perpres No. 200 Tahun 2024
+      tentang: Badan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/306954/perpres-no-200-tahun-2024
+      note: sepanjang berkaitan dengan tugas pemerintahan di bidang ekonomi kreatif
+        dicabut dan dinyatakan tidak berlaku
+    - id: perpres_198_2024
+      citation: Perpres No. 198 Tahun 2024
+      tentang: Kementerian Pariwisata
+      url: https://peraturan.bpk.go.id/Details/306951/perpres-no-198-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_70_2019
+      citation: PERPRES No. 70 Tahun 2019
+      tentang: Badan Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/123690/perpres-no-70-tahun-2019
+      note: null
+uji_materi: null

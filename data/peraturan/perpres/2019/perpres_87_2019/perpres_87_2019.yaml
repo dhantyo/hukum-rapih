@@ -1,0 +1,69 @@
+id: perpres_87_2019
+akn: /akn/id/act/perpres/2019/87
+type: perpres
+number: '87'
+year: 2019
+title: Peraturan Presiden Nomor 87 Tahun 2019 tentang Perubahan atas Peraturan Presiden
+  Nomor 60 Tahun 2016 tentang Sekretariat Jenderal Lembaga Perlindungan Saksi dan
+  Korban
+tentang: Perubahan atas Peraturan Presiden Nomor 60 Tahun 2016 tentang Sekretariat
+  Jenderal Lembaga Perlindungan Saksi dan Korban
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/128315/perpres-no-87-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/119300/Perpres%20Nomor%2087%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_87_2019_2019-12-26
+  kind: asli
+  source: official
+  date: '2019-12-26'
+  date_basis: tanggal_penetapan
+  text: perpres_87_2019_2019-12-26.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 477d8ad05bb12a5f5ca02c74af3c9cdf94ddc153b0d07f4070d84aaeac17ff40
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2019-12-26'
+tanggal_berlaku: '2019-12-26'
+lembaran_negara: 'LN.2019/NO.255, JDIH.SETNEG.GO.ID : 6 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 128315
+  files:
+  - url: https://peraturan.bpk.go.id/Download/119300/Perpres%20Nomor%2087%20Tahun%202019.pdf
+    bpk_file_id: 119300
+    filename: Perpres Nomor 87 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_87_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 477d8ad05bb12a5f5ca02c74af3c9cdf94ddc153b0d07f4070d84aaeac17ff40
+    bytes: 267992
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_60_2016
+      citation: PERPRES No. 60 Tahun 2016
+      tentang: Sekretariat Jenderal Lembaga Perlindungan Saksi Dan Korban
+      url: https://peraturan.bpk.go.id/Details/40964/perpres-no-60-tahun-2016
+      note: null
+uji_materi: null

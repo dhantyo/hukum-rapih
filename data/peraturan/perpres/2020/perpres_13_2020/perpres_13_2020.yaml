@@ -1,0 +1,69 @@
+id: perpres_13_2020
+akn: /akn/id/act/perpres/2020/13
+type: perpres
+number: '13'
+year: 2020
+title: Peraturan Presiden Nomor 13 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Lembaga Penyiaran Publik Radio Republik Indonesia
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Radio Republik
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131380/perpres-no-13-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122189/Perpres%20Nomor%2013%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_13_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_13_2020_2020-01-17.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 65d38cdad6b63cc93c4fc1ef7e16ad9432d3d93317d46573128920f8b0bce053
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0053
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.21, JDIH.SETNEG.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131380
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122189/Perpres%20Nomor%2013%20Tahun%202020.pdf
+    bpk_file_id: 122189
+    filename: Perpres Nomor 13 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_13_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 65d38cdad6b63cc93c4fc1ef7e16ad9432d3d93317d46573128920f8b0bce053
+    bytes: 410180
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_118_2015
+      citation: PERPRES No. 118 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Radio
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/41869/perpres-no-118-tahun-2015
+      note: null
+uji_materi: null

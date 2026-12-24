@@ -1,0 +1,89 @@
+id: perpres_70_2019
+akn: /akn/id/act/perpres/2019/70
+type: perpres
+number: '70'
+year: 2019
+title: Peraturan Presiden Nomor 70 Tahun 2019 tentang Badan Pariwisata dan Ekonomi
+  Kreatif
+tentang: Badan Pariwisata dan Ekonomi Kreatif
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/123690/perpres-no-70-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/114489/Perpres%20Nomor%2070%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2019_2019-10-24
+  kind: asli
+  source: official
+  date: '2019-10-24'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2019_2019-10-24.txt
+  pasal_count: 72
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03ced859853f94e286fae817a85810464b441c19d000721045c7f25f3e47890a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2019-10-24'
+tanggal_berlaku: '2019-10-24'
+lembaran_negara: 'LN. 2019 No. 205, LL SETNEG : 35 HLM'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 123690
+  files:
+  - url: https://peraturan.bpk.go.id/Download/114489/Perpres%20Nomor%2070%20Tahun%202019.pdf
+    bpk_file_id: 114489
+    filename: Perpres Nomor 70 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_70_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03ced859853f94e286fae817a85810464b441c19d000721045c7f25f3e47890a
+    bytes: 1361974
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_97_2019
+      citation: PERPRES No. 97 Tahun 2019
+      tentang: Badan Pariwisata dan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/129220/perpres-no-97-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_93_2017
+      citation: PERPRES No. 93 Tahun 2017
+      tentang: Perubahan atas Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian
+        Pariwisata
+      url: https://peraturan.bpk.go.id/Details/73191/perpres-no-93-tahun-2017
+      note: null
+    - id: perpres_72_2015
+      citation: PERPRES No. 72 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan
+        Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/41815/perpres-no-72-tahun-2015
+      note: null
+    - id: perpres_6_2015
+      citation: PERPRES No. 6 Tahun 2015
+      tentang: Badan Ekonomi Kreatif
+      url: https://peraturan.bpk.go.id/Details/41725/perpres-no-6-tahun-2015
+      note: null
+    - id: perpres_19_2015
+      citation: PERPRES No. 19 Tahun 2015
+      tentang: Kementerian Pariwisata
+      url: https://peraturan.bpk.go.id/Details/41742/perpres-no-19-tahun-2015
+      note: null
+uji_materi: null

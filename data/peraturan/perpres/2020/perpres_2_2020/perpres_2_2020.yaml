@@ -1,0 +1,61 @@
+id: perpres_2_2020
+akn: /akn/id/act/perpres/2020/2
+type: perpres
+number: '2'
+year: 2020
+title: Peraturan Presiden Nomor 2 Tahun 2020 tentang Pengesahan Beijing Treaty on
+  Audiovisual Performances (Traktat Beijing Mengenai Pertunjukan Audiovisual)
+tentang: Pengesahan Beijing Treaty on Audiovisual Performances (Traktat Beijing Mengenai
+  Pertunjukan Audiovisual)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/132205/perpres-no-2-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122997/Perpres%20Nomor%202%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_2_2020_2020-01-06
+  kind: asli
+  source: official
+  date: '2020-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_2_2020_2020-01-06.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d502ffc174dcd2e98d4a8994db7c20009ca5369c57ff99d29c4df205d257ca58
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.013
+tanggal_pengundangan: '2020-01-08'
+tanggal_berlaku: '2020-01-08'
+lembaran_negara: 'LN.2020/NO.5, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 132205
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122997/Perpres%20Nomor%202%20Tahun%202020.pdf
+    bpk_file_id: 122997
+    filename: Perpres Nomor 2 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_2_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d502ffc174dcd2e98d4a8994db7c20009ca5369c57ff99d29c4df205d257ca58
+    bytes: 127114
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: perpres_85_2019
+akn: /akn/id/act/perpres/2019/85
+type: perpres
+number: '85'
+year: 2019
+title: Peraturan Presiden Nomor 85 Tahun 2019 tentang Hak Keuangan bagi Ketua, Wakil
+  Ketua, dan Anggota Komisi Perlindungan Anak Indonesia
+tentang: Hak Keuangan bagi Ketua, Wakil Ketua, dan Anggota Komisi Perlindungan Anak
+  Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/128089/perpres-no-85-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/119087/Perpres%20Nomor%2085%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2019_2019-12-26
+  kind: asli
+  source: official
+  date: '2019-12-26'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2019_2019-12-26.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 16b4ef0fda475f101bcd7631cd330cd660efa8fa1ff0ca1d9ee0f6d5f60473e6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0022
+tanggal_pengundangan: '2019-12-26'
+tanggal_berlaku: '2019-12-26'
+lembaran_negara: 'LN.2019/NO.253, JDIH.SETNEG.GO.ID : 3 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 128089
+  files:
+  - url: https://peraturan.bpk.go.id/Download/119087/Perpres%20Nomor%2085%20Tahun%202019.pdf
+    bpk_file_id: 119087
+    filename: Perpres Nomor 85 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_85_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 16b4ef0fda475f101bcd7631cd330cd660efa8fa1ff0ca1d9ee0f6d5f60473e6
+    bytes: 137492
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_37_2005
+      citation: PERPRES No. 37 Tahun 2005
+      tentang: Honorarium Bagi Ketua, Wakil Ketua, Sekretaris, dan Anggota Komisi
+        Perlindungan Anak Indonesia
+      url: https://peraturan.bpk.go.id/Details/42570/perpres-no-37-tahun-2005
+      note: null
+uji_materi: null

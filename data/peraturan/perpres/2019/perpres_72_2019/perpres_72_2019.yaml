@@ -1,0 +1,82 @@
+id: perpres_72_2019
+akn: /akn/id/act/perpres/2019/72
+type: perpres
+number: '72'
+year: 2019
+title: Peraturan Presiden Nomor 72 Tahun 2019 tentang Kementerian Pendidikan dan Kebudayaan
+tentang: Kementerian Pendidikan dan Kebudayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-10-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/122756/perpres-no-72-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/113542/Perpres%20Nomor%2072%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_72_2019_2019-10-24
+  kind: asli
+  source: official
+  date: '2019-10-24'
+  date_basis: tanggal_penetapan
+  text: perpres_72_2019_2019-10-24.txt
+  pasal_count: 61
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8afb9272610c65ae74a5b6d789c8e6d92bead40f105704a0b1ed89d9ffa6d019
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0016
+tanggal_pengundangan: '2019-10-24'
+tanggal_berlaku: '2019-10-24'
+lembaran_negara: 'LN.2019/NO.207, JDIH.SETKAB.GO.ID : 28 HLM.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 122756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/113542/Perpres%20Nomor%2072%20Tahun%202019.pdf
+    bpk_file_id: 113542
+    filename: Perpres Nomor 72 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_72_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8afb9272610c65ae74a5b6d789c8e6d92bead40f105704a0b1ed89d9ffa6d019
+    bytes: 1343455
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_82_2019
+      citation: PERPRES No. 82 Tahun 2019
+      tentang: Kementerian Pendidikan dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/127675/perpres-no-82-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_101_2018
+      citation: PERPRES No. 101 Tahun 2018
+      tentang: Perubahan Atas Peraturan Presiden Nomor 14 Tahun 2015 Tentang Kementerian
+        Pendidikan dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/97808/perpres-no-101-tahun-2018
+      note: null
+    - id: perpres_14_2015
+      citation: PERPRES No. 14 Tahun 2015
+      tentang: Kementerian Pendidikan Dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/41736/perpres-no-14-tahun-2015
+      note: null
+    - id: perpres_13_2015
+      citation: PERPRES No. 13 Tahun 2015
+      tentang: Kementerian Riset Teknologi Dan Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/41735/perpres-no-13-tahun-2015
+      note: null
+uji_materi: null

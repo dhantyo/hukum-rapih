@@ -1,0 +1,84 @@
+id: perpres_7_2020
+akn: /akn/id/act/perpres/2020/7
+type: perpres
+number: '7'
+year: 2020
+title: Peraturan Presiden Nomor 7 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Koordinator Bidang Kemaritiman dan Investasi
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Kemaritiman
+  dan Investasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131365/perpres-no-7-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122178/Perpres%20Nomor%207%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_7_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_7_2020_2020-01-17.txt
+  pasal_count: 14
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a1517cfbea27a6961054dc232111c1ce230095466ab91df52c34a263c1376a85
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0057
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.15, JDIH.SETKAB.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131365
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122178/Perpres%20Nomor%207%20Tahun%202020.pdf
+    bpk_file_id: 122178
+    filename: Perpres Nomor 7 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_7_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a1517cfbea27a6961054dc232111c1ce230095466ab91df52c34a263c1376a85
+    bytes: 393121
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/122179/Perpres%20Nomor%207%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 122179
+    filename: Perpres Nomor 7 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_7_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 91cd6b6b6bb4e045e56ab46c0e647fb3c45d6747b20ab3a13c2d17eb9ad007c5
+    bytes: 46132
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_74_2023
+      citation: PERPRES No. 74 Tahun 2023
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang
+        Kemaritiman dan Investasi
+      url: https://peraturan.bpk.go.id/Details/270127/perpres-no-74-tahun-2023
+      note: null
+    Mencabut:
+    - id: perpres_113_2017
+      citation: PERPRES No. 113 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang
+        Kemaritiman
+      url: https://peraturan.bpk.go.id/Details/73457/perpres-no-113-tahun-2017
+      note: null
+uji_materi: null

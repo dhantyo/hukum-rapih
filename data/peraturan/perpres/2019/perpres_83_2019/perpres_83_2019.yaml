@@ -1,0 +1,81 @@
+id: perpres_83_2019
+akn: /akn/id/act/perpres/2019/83
+type: perpres
+number: '83'
+year: 2019
+title: Peraturan Presiden Nomor 83 Tahun 2019 tentang Kantor Staf Presiden
+tentang: Kantor Staf Presiden
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127676/perpres-no-83-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118679/Perpres%20Nomor%2083%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2019_2019-12-18
+  kind: asli
+  source: official
+  date: '2019-12-18'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2019_2019-12-18.txt
+  pasal_count: 43
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 17d4d9a62698f8b44679775cb72f55fd2ac10f1d6ac5513bd6e28fabd52b667c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0011
+tanggal_pengundangan: '2019-12-18'
+tanggal_berlaku: '2019-12-18'
+lembaran_negara: 'LN.2019/NO.244, JDIH.SETKAB.GO.ID : 14 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 127676
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118679/Perpres%20Nomor%2083%20Tahun%202019.pdf
+    bpk_file_id: 118679
+    filename: Perpres Nomor 83 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_83_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 17d4d9a62698f8b44679775cb72f55fd2ac10f1d6ac5513bd6e28fabd52b667c
+    bytes: 561231
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_17_2026
+      citation: Perpres No. 17 Tahun 2026
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/349418/perpres-no-17-tahun-2026
+      note: null
+    Dicabut sebagian dengan:
+    - id: perpres_82_2024
+      citation: Perpres No. 82 Tahun 2024
+      tentang: Kantor Komunikasi Kepresidenan
+      url: https://peraturan.bpk.go.id/Details/295853/perpres-no-82-tahun-2024
+      note: Ketentuan yang mengatur mengenai fungsi pengelolaan strategi komunikasi
+        di lingkungan lembaga kepresidenan, serta pengelolaan strategi komunikasi
+        politik dan diseminasi informasi dalam Peraturan Presiden Nomor 83 Tahun 2019,
+        dicabut dan dinyatakan tidak berlaku.
+    Mencabut:
+    - id: perpres_26_2015
+      citation: PERPRES No. 26 Tahun 2015
+      tentang: Kantor Staf Presiden
+      url: https://peraturan.bpk.go.id/Details/41754/perpres-no-26-tahun-2015
+      note: null
+uji_materi: null

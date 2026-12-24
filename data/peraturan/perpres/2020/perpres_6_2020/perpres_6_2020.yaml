@@ -1,0 +1,77 @@
+id: perpres_6_2020
+akn: /akn/id/act/perpres/2020/6
+type: perpres
+number: '6'
+year: 2020
+title: Peraturan Presiden Nomor 6 Tahun 2020 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Sekretariat Jenderal Dewan Ketahanan Nasional
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Dewan Ketahanan
+  Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131362/perpres-no-6-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122174/Perpres%20Nomor%206%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_6_2020_2020-01-17
+  kind: asli
+  source: official
+  date: '2020-01-17'
+  date_basis: tanggal_penetapan
+  text: perpres_6_2020_2020-01-17.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10c8d37997a916439251aed1d3c1c5d53995bf5d41e9176e5b7e860882ac6267
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2020-01-22'
+tanggal_berlaku: '2020-01-22'
+lembaran_negara: 'LN.2020/NO.14, JDIH.SETKAB.GO.ID : 8 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 131362
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122174/Perpres%20Nomor%206%20Tahun%202020.pdf
+    bpk_file_id: 122174
+    filename: Perpres Nomor 6 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_6_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10c8d37997a916439251aed1d3c1c5d53995bf5d41e9176e5b7e860882ac6267
+    bytes: 415795
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/122175/Perpres%20Nomor%206%20Tahun%202020%20-%20Lampiran.pdf
+    bpk_file_id: 122175
+    filename: Perpres Nomor 6 Tahun 2020 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_6_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6f36056dad329beda6eff6f959858e1f7684b776cc3bf807e4e819329e07445a
+    bytes: 46957
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_36_2016
+      citation: PERPRES No. 36 Tahun 2016
+      tentang: Tunjangan Kinerja Pegawai Di Lingkungan Sekretariat Jenderal Dewan
+        Ketahanan Nasional
+      url: https://peraturan.bpk.go.id/Details/40270/perpres-no-36-tahun-2016
+      note: null
+uji_materi: null

@@ -1,0 +1,83 @@
+id: perpres_1_2020
+akn: /akn/id/act/perpres/2020/1
+type: perpres
+number: '1'
+year: 2020
+title: Peraturan Presiden Nomor 1 Tahun 2020 tentang Pengesahan Marrakesh Treaty to
+  Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired,
+  or Otherwise Print Disabled (Traktat Marrakesh Untuk Fasilitasi Akses atas Ciptaan
+  yang Dipublikasi Bagi Penyandang Disabilitas Netra, Gangguan Penglihatan, atau Disabilitas
+  dalam Membaca Karya Cetak)
+tentang: Pengesahan Marrakesh Treaty to Facilitate Access to Published Works for Persons
+  Who Are Blind, Visually Impaired, or Otherwise Print Disabled (Traktat Marrakesh
+  Untuk Fasilitasi Akses atas Ciptaan yang Dipublikasi Bagi Penyandang Disabilitas
+  Netra, Gangguan Penglihatan, atau Disabilitas dalam Membaca Karya Cetak)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2020-01-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/131845/perpres-no-1-tahun-2020
+source_pdf_url: https://peraturan.bpk.go.id/Download/122637/Perpres%20Nomor%201%20Tahun%202020.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_1_2020_2020-01-06
+  kind: asli
+  source: official
+  date: '2020-01-06'
+  date_basis: tanggal_penetapan
+  text: perpres_1_2020_2020-01-06.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1efde7c6a9f941c3686ab100f4d298fee980de2d42e87b9cc7108b6b01ee807
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.017
+tanggal_pengundangan: '2020-01-08'
+tanggal_berlaku: '2020-01-08'
+lembaran_negara: 'LN.2020/NO.4, JDIH.SETKAB.GO.ID : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+  - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 131845
+  files:
+  - url: https://peraturan.bpk.go.id/Download/122637/Perpres%20Nomor%201%20Tahun%202020.pdf
+    bpk_file_id: 122637
+    filename: Perpres Nomor 1 Tahun 2020.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_1_2020.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1efde7c6a9f941c3686ab100f4d298fee980de2d42e87b9cc7108b6b01ee807
+    bytes: 181286
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/122638/Perpres%20Nomor%201%20Tahun%202020%20-%20Salinan%20Naskah%20Resmi.pdf
+    bpk_file_id: 122638
+    filename: Perpres Nomor 1 Tahun 2020 - Salinan Naskah Resmi.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_1_2020_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bd71ac03d571c78d51f6366a7fff98f2e91d1001b05e2924b08da19a7f6ff493
+    bytes: 1818048
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/122639/Perpres%20Nomor%201%20Tahun%202020%20-%20Terjemahan%20Bhs%20Indonesia.pdf
+    bpk_file_id: 122639
+    filename: Perpres Nomor 1 Tahun 2020 - Terjemahan Bhs Indonesia.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2020/perpres_1_2020_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9223d1d3a0426cc383aba5be1461049dce2b15938eab7851ed6f2b6fba6bc89d
+    bytes: 236098
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

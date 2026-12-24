@@ -1,0 +1,73 @@
+id: perpres_82_2019
+akn: /akn/id/act/perpres/2019/82
+type: perpres
+number: '82'
+year: 2019
+title: Peraturan Presiden Nomor 82 Tahun 2019 tentang Kementerian Pendidikan dan Kebudayaan
+tentang: Kementerian Pendidikan dan Kebudayaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2019-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/127675/perpres-no-82-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/118678/Perpres%20Nomor%2082%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2019_2019-12-16
+  kind: asli
+  source: official
+  date: '2019-12-16'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2019_2019-12-16.txt
+  pasal_count: 54
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 94386fae65fa99710a0f9c0ae01f904c0940c1b912118043c16417ce2b662f53
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 12
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0035
+tanggal_pengundangan: '2019-12-18'
+tanggal_berlaku: '2019-12-18'
+lembaran_negara: 'LN.2019/NO.242, JDIH.SETKAB.GO.ID : 22 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - STRUKTUR ORGANISASI
+bpk:
+  id: 127675
+  files:
+  - url: https://peraturan.bpk.go.id/Download/118678/Perpres%20Nomor%2082%20Tahun%202019.pdf
+    bpk_file_id: 118678
+    filename: Perpres Nomor 82 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_82_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 94386fae65fa99710a0f9c0ae01f904c0940c1b912118043c16417ce2b662f53
+    bytes: 974054
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_62_2021
+      citation: PERPRES No. 62 Tahun 2021
+      tentang: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi
+      url: https://peraturan.bpk.go.id/Details/173504/perpres-no-62-tahun-2021
+      note: null
+    Mencabut:
+    - id: perpres_72_2019
+      citation: PERPRES No. 72 Tahun 2019
+      tentang: Kementerian Pendidikan dan Kebudayaan
+      url: https://peraturan.bpk.go.id/Details/122756/perpres-no-72-tahun-2019
+      note: null
+uji_materi: null

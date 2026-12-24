@@ -1,0 +1,63 @@
+id: perpres_79_2019
+akn: /akn/id/act/perpres/2019/79
+type: perpres
+number: '79'
+year: 2019
+title: Peraturan Presiden Nomor 79 Tahun 2019 tentang Percepatan Pembangunan Ekonomi
+  Kawasan Kendal - Semarang - Salatiga - Demak - Grobongan, Kawasan Purworejo - Wonosobo
+  - Magelang - Temanggung, dan Kawasan Brebes - Tegal - Pemalang
+tentang: Percepatan Pembangunan Ekonomi Kawasan Kendal - Semarang - Salatiga - Demak
+  - Grobongan, Kawasan Purworejo - Wonosobo - Magelang - Temanggung, dan Kawasan Brebes
+  - Tegal - Pemalang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-11-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/126139/perpres-no-79-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/117167/Perpres%20Nomor%2079%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_79_2019_2019-11-20
+  kind: asli
+  source: official
+  date: '2019-11-20'
+  date_basis: tanggal_penetapan
+  text: perpres_79_2019_2019-11-20.txt
+  pasal_count: 12
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3c14b52cacddc115ea704d201a3b927c83dc006a54c4efee412bdc6c89934680
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 41
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+    ocr_unknown_rate: 0.0423
+tanggal_pengundangan: '2019-11-25'
+tanggal_berlaku: '2019-11-25'
+lembaran_negara: 'LN.2019/NO.224, JDIH.SETKAB.GO.ID : 7 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - PEREKONOMIAN
+bpk:
+  id: 126139
+  files:
+  - url: https://peraturan.bpk.go.id/Download/117167/Perpres%20Nomor%2079%20Tahun%202019.pdf
+    bpk_file_id: 117167
+    filename: Perpres Nomor 79 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_79_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3c14b52cacddc115ea704d201a3b927c83dc006a54c4efee412bdc6c89934680
+    bytes: 715088
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

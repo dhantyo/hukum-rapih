@@ -1,0 +1,61 @@
+id: perpres_88_2019
+akn: /akn/id/act/perpres/2019/88
+type: perpres
+number: '88'
+year: 2019
+title: Peraturan Presiden Nomor 88 Tahun 2019 tentang Petunjuk Teknis Dana Alokasi
+  Khusus Fisik Tahun Anggaran 2020
+tentang: Petunjuk Teknis Dana Alokasi Khusus Fisik Tahun Anggaran 2020
+short_name: null
+status: berlaku
+tanggal_penetapan: '2019-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/129189/perpres-no-88-tahun-2019
+source_pdf_url: https://peraturan.bpk.go.id/Download/120105/Perpres%20Nomor%2088%20Tahun%202019.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2019_2019-12-27
+  kind: asli
+  source: official
+  date: '2019-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2019_2019-12-27.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e0a01790f987efd1f7f493cb0af7d0b8de6d78d1dd2fdd10d28550be83c73dc
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2019-12-30'
+tanggal_berlaku: '2019-12-30'
+lembaran_negara: 'LN.2019/NO.257, JDIH.SETNEG.GO.ID : 15 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PENGELOLAAN KEUANGAN
+  NEGARA / DAERAH
+bpk:
+  id: 129189
+  files:
+  - url: https://peraturan.bpk.go.id/Download/120105/Perpres%20Nomor%2088%20Tahun%202019.pdf
+    bpk_file_id: 120105
+    filename: Perpres Nomor 88 Tahun 2019.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2019/perpres_88_2019.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e0a01790f987efd1f7f493cb0af7d0b8de6d78d1dd2fdd10d28550be83c73dc
+    bytes: 722190
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
