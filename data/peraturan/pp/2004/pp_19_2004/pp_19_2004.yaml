@@ -1,0 +1,62 @@
+id: pp_19_2004
+akn: /akn/id/act/pp/2004/19
+type: pp
+number: '19'
+year: 2004
+title: Peraturan Pemerintah Nomor 19 Tahun 2004 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 11 Tahun 1962 Tentang Perdagangan Barang-Barang Dalam Pengawasan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 11 Tahun 1962 Tentang Perdagangan
+  Barang-Barang Dalam Pengawasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-07-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51855/pp-no-19-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41145/PP%20No.19%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_2004_2004-07-26
+  kind: asli
+  source: official
+  date: '2004-07-26'
+  date_basis: tanggal_penetapan
+  text: pp_19_2004_2004-07-26.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 67d90ad032139a75efdcd0661607df45e2ee6e5cb06e1b0db9d07df93b663f29
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '2004-07-26'
+tanggal_berlaku: '2004-07-26'
+lembaran_negara: 'LN. 2004 No. 68, TLN No .4402, LL SETNEG : 3 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH
+bpk:
+  id: 51855
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41145/PP%20No.19%20TH%202004.pdf
+    bpk_file_id: 41145
+    filename: PP No.19 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_19_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 67d90ad032139a75efdcd0661607df45e2ee6e5cb06e1b0db9d07df93b663f29
+    bytes: 55820
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_11_1962
+      citation: PP No. 11 Tahun 1962
+      tentang: Perdagangan Barang-Barang dalam Pengawasan
+      url: https://peraturan.bpk.go.id/Details/72360/pp-no-11-tahun-1962
+      note: null
+uji_materi: null

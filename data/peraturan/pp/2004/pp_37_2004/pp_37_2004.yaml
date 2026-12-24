@@ -1,0 +1,67 @@
+id: pp_37_2004
+akn: /akn/id/act/pp/2004/37
+type: pp
+number: '37'
+year: 2004
+title: Peraturan Pemerintah Nomor 37 Tahun 2004 tentang Larangan Pegawai Negeri Sipil
+  Menjadi Anggota Partai Politik
+tentang: Larangan Pegawai Negeri Sipil Menjadi Anggota Partai Politik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65701/pp-no-37-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56012/PP%20No.37%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_2004_2004-10-16
+  kind: asli
+  source: official
+  date: '2004-10-16'
+  date_basis: tanggal_penetapan
+  text: pp_37_2004_2004-10-16.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 30e3d1e647081e1d058a004bd7787e564e1e89873aa581447646e791c182495b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '2004-10-16'
+tanggal_berlaku: '2004-10-16'
+lembaran_negara: 'LN. 2004 No. 128, TLN No.4440, LL SETNEG : 7 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 65701
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56012/PP%20No.37%20TH%202004.pdf
+    bpk_file_id: 56012
+    filename: PP No.37 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_37_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30e3d1e647081e1d058a004bd7787e564e1e89873aa581447646e791c182495b
+    bytes: 94099
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_5_1999
+      citation: PP No. 5 Tahun 1999
+      tentang: Pegawai Negeri Sipil Yang Menjadi Anggota Partai Politik
+      url: https://peraturan.bpk.go.id/Details/54133/pp-no-5-tahun-1999
+      note: null
+    - id: pp_12_1999
+      citation: PP No. 12 Tahun 1999
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 5 Tahun 1999 Tentang Pegawai
+        Negeri Sipil Yang Menjadi Anggota Partai Politik
+      url: https://peraturan.bpk.go.id/Details/54225/pp-no-12-tahun-1999
+      note: null
+uji_materi: null

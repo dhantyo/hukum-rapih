@@ -1,0 +1,63 @@
+id: pp_9_2004
+akn: /akn/id/act/pp/2004/9
+type: pp
+number: '9'
+year: 2004
+title: Peraturan Pemerintah Nomor 9 Tahun 2004 tentang Kampanye Pemilihan Umum Oleh
+  Pejabat Negara
+tentang: Kampanye Pemilihan Umum Oleh Pejabat Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51772/pp-no-9-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41063/PP%20No.9%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_2004_2004-02-25
+  kind: asli
+  source: official
+  date: '2004-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_9_2004_2004-02-25.txt
+  pasal_count: 24
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db1b00e732457a5011f20ba95736115fdcafff71fb051ad1dd69211d9ce4187c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '2004-02-25'
+tanggal_berlaku: '2004-02-25'
+lembaran_negara: 'LN. 2004 No. 22, TLN No.4370, LL SETNEG : 13 HLM'
+subjek: PARTAI POLITIK DAN PEMILU - PEMILIHAN UMUM DAERAH, DPRD, PEMILIHAN KEPALA
+  DAERAH
+bpk:
+  id: 51772
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41063/PP%20No.9%20TH%202004.pdf
+    bpk_file_id: 41063
+    filename: PP No.9 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_9_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db1b00e732457a5011f20ba95736115fdcafff71fb051ad1dd69211d9ce4187c
+    bytes: 62580
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_2009
+      citation: PP No. 14 Tahun 2009
+      tentang: Tata Cara Bagi Pejabat Negara Dalam Melaksanakan Kampanye Pemilihan
+        Umum
+      url: https://peraturan.bpk.go.id/Details/4928/pp-no-14-tahun-2009
+      note: null
+uji_materi: null

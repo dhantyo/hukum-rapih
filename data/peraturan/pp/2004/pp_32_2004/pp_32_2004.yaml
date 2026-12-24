@@ -1,0 +1,67 @@
+id: pp_32_2004
+akn: /akn/id/act/pp/2004/32
+type: pp
+number: '32'
+year: 2004
+title: Peraturan Pemerintah Nomor 32 Tahun 2004 tentang Pedoman Satuan Polisi Pamong
+  Praja
+tentang: Pedoman Satuan Polisi Pamong Praja
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65684/pp-no-32-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/55997/PP%20No.32%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_2004_2004-10-05
+  kind: asli
+  source: official
+  date: '2004-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_32_2004_2004-10-05.txt
+  pasal_count: 32
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a01ed82c78dd5094d18e20d67406977ac1646f9519e54719987e88c98e6d2fe9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '2004-10-05'
+tanggal_berlaku: '2004-10-05'
+lembaran_negara: 'LN. 2004 No. 112, TLN No.4428, LL SETNEG : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 65684
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55997/PP%20No.32%20TH%202004.pdf
+    bpk_file_id: 55997
+    filename: PP No.32 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_32_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a01ed82c78dd5094d18e20d67406977ac1646f9519e54719987e88c98e6d2fe9
+    bytes: 80759
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_6_2010
+      citation: PP No. 6 Tahun 2010
+      tentang: Satuan Polisi Pamong Praja
+      url: https://peraturan.bpk.go.id/Details/5012/pp-no-6-tahun-2010
+      note: null
+    Mencabut:
+    - id: pp_6_1998
+      citation: PP No. 6 Tahun 1998
+      tentang: Polisi Pamong Praja
+      url: https://peraturan.bpk.go.id/Details/54748/pp-no-6-tahun-1998
+      note: null
+uji_materi: null

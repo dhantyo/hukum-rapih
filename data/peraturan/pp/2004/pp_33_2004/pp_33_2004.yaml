@@ -1,0 +1,59 @@
+id: pp_33_2004
+akn: /akn/id/act/pp/2004/33
+type: pp
+number: '33'
+year: 2004
+title: Peraturan Pemerintah Nomor 33 Tahun 2004 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada PT Bank Permata Tbk, PT Bank Central Asia Tbk, PT Bank Internasional
+  Indonesia Tbk, PT Bank Niaga Tbk, Dan PT Bank Danamon Indonesia Tbk
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Bank Permata Tbk,
+  PT Bank Central Asia Tbk, PT Bank Internasional Indonesia Tbk, PT Bank Niaga Tbk,
+  Dan PT Bank Danamon Indonesia Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-10-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65689/pp-no-33-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56000/PP%20No.33%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2004_2004-10-06
+  kind: asli
+  source: official
+  date: '2004-10-06'
+  date_basis: tanggal_penetapan
+  text: pp_33_2004_2004-10-06.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9218ae7d96db05adac66e9d54a970e8ca331a03270f34a39bd2b90e64c63296c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+tanggal_pengundangan: '2004-10-06'
+tanggal_berlaku: '2004-10-06'
+lembaran_negara: 'LN. 2004 No. 113, LL SETNEG : 3 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 65689
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56000/PP%20No.33%20TH%202004.pdf
+    bpk_file_id: 56000
+    filename: PP No.33 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_33_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9218ae7d96db05adac66e9d54a970e8ca331a03270f34a39bd2b90e64c63296c
+    bytes: 54669
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

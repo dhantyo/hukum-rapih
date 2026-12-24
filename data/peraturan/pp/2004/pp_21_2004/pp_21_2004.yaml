@@ -1,0 +1,61 @@
+id: pp_21_2004
+akn: /akn/id/act/pp/2004/21
+type: pp
+number: '21'
+year: 2004
+title: Peraturan Pemerintah Nomor 21 Tahun 2004 tentang Penyusunan Rencana Kerja Dan
+  Anggaran Kementerian Negara/Lembaga
+tentang: Penyusunan Rencana Kerja Dan Anggaran Kementerian Negara/Lembaga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51860/pp-no-21-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41150/PP%20No.21%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_21_2004_2004-08-05
+  kind: asli
+  source: official
+  date: '2004-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_21_2004_2004-08-05.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 853747cace7d749727c2cf69fce7649f7919f97fde575b9822e27c5da62e117b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2004-08-05'
+tanggal_berlaku: '2004-08-05'
+lembaran_negara: 'LN. 2004 No. 75, TLN No.4406, LL SETNEG : 13 HLM'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 51860
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41150/PP%20No.21%20TH%202004.pdf
+    bpk_file_id: 41150
+    filename: PP No.21 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_21_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 853747cace7d749727c2cf69fce7649f7919f97fde575b9822e27c5da62e117b
+    bytes: 265923
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_90_2010
+      citation: PP No. 90 Tahun 2010
+      tentang: Penyusunan Rencana Kerja Dan Anggaran Kementerian Negara / Lembaga
+      url: https://peraturan.bpk.go.id/Details/5115/pp-no-90-tahun-2010
+      note: null
+uji_materi: null

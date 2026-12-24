@@ -1,0 +1,68 @@
+id: pp_8_2004
+akn: /akn/id/act/pp/2004/8
+type: pp
+number: '8'
+year: 2004
+title: Peraturan Pemerintah Nomor 8 Tahun 2004 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 1 Tahun 1998 Tentang Pemeriksaan Kecelakaan Kapal
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 1998 Tentang Pemeriksaan
+  Kecelakaan Kapal
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-01-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51769/pp-no-8-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41060/PP%20No.8%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_2004_2004-01-17
+  kind: asli
+  source: official
+  date: '2004-01-17'
+  date_basis: tanggal_penetapan
+  text: pp_8_2004_2004-01-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8b0fd2ee16aeb09396b2911a2b703d7ea7f4d956c6ad7b2a8366fb3321be2333
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '2004-01-17'
+tanggal_berlaku: '2004-01-17'
+lembaran_negara: 'LN. 2004 No. 21, TLN No.4369, LL SETNEG : 5 HLM'
+subjek: TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 51769
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41060/PP%20No.8%20TH%202004.pdf
+    bpk_file_id: 41060
+    filename: PP No.8 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_8_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8b0fd2ee16aeb09396b2911a2b703d7ea7f4d956c6ad7b2a8366fb3321be2333
+    bytes: 39610
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_9_2019
+      citation: PP No. 9 Tahun 2019
+      tentang: Pemeriksaan Kecelakaan Kapal
+      url: https://peraturan.bpk.go.id/Details/103048/pp-no-9-tahun-2019
+      note: null
+    Mengubah:
+    - id: pp_1_1998
+      citation: PP No. 1 Tahun 1998
+      tentang: Pemeriksaan Kecelakaan Kapal
+      url: https://peraturan.bpk.go.id/Details/54699/pp-no-1-tahun-1998
+      note: null
+uji_materi: null

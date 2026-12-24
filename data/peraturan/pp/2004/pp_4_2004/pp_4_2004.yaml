@@ -1,0 +1,77 @@
+id: pp_4_2004
+akn: /akn/id/act/pp/2004/4
+type: pp
+number: '4'
+year: 2004
+title: Peraturan Pemerintah Nomor 4 Tahun 2004 tentang Perubahan Ketiga Atas Peraturan
+  Pemerintah Nomor 26 Tahun 1999 Tentang Tarif Atas Jenis Penerimaan Negara Bukan
+  Pajak Yang Berlaku Pada Departemen Kehakiman
+tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 26 Tahun 1999 Tentang Tarif
+  Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51755/pp-no-4-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41042/PP%20No.4%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_2004_2004-01-19
+  kind: asli
+  source: official
+  date: '2004-01-19'
+  date_basis: tanggal_penetapan
+  text: pp_4_2004_2004-01-19.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b6f26dbad5cb80d219d9e8c819cf268117f41dec71386143fac4f734513dacb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '2004-01-19'
+tanggal_berlaku: '2004-01-19'
+lembaran_negara: 'LN. 2004 No. 10, TLN No.4360, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 51755
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41042/PP%20No.4%20TH%202004.pdf
+    bpk_file_id: 41042
+    filename: PP No.4 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_4_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b6f26dbad5cb80d219d9e8c819cf268117f41dec71386143fac4f734513dacb
+    bytes: 43170
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_50_2001
+      citation: PP No. 50 Tahun 2001
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 26 Tahun 1999 Tentang
+        Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kehakiman
+      url: https://peraturan.bpk.go.id/Details/52861/pp-no-50-tahun-2001
+      note: null
+    - id: pp_87_2000
+      citation: PP No. 87 Tahun 2000
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 26 Tahun 1999 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman
+      url: https://peraturan.bpk.go.id/Details/53546/pp-no-87-tahun-2000
+      note: null
+    - id: pp_26_1999
+      citation: PP No. 26 Tahun 1999
+      tentang: Tarif Atas Jenis Penerimaaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Kehakiman
+      url: https://peraturan.bpk.go.id/Details/54277/pp-no-26-tahun-1999
+      note: null
+uji_materi: null

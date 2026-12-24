@@ -1,0 +1,63 @@
+id: pp_36_2004
+akn: /akn/id/act/pp/2004/36
+type: pp
+number: '36'
+year: 2004
+title: Peraturan Pemerintah Nomor 36 Tahun 2004 tentang Kegiatan Usaha Hilir Minyak
+  dan Gas Bumi
+tentang: Kegiatan Usaha Hilir Minyak dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-10-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65698/pp-no-36-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56009/PP%20No.36%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2004_2004-10-14
+  kind: asli
+  source: official
+  date: '2004-10-14'
+  date_basis: tanggal_penetapan
+  text: pp_36_2004_2004-10-14.txt
+  pasal_count: 100
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 64a273b5ffb25faee40682c3127b5cbc775d15eddc39ad8213cf87ae19afc133
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2004-10-14'
+tanggal_berlaku: '2004-10-14'
+lembaran_negara: 'LN. 2004/No.124 TLN No.4436, LL SETNEG : 26 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PERTAMBANGAN MIGAS,
+  MINERAL DAN ENERGI
+bpk:
+  id: 65698
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56009/PP%20No.36%20TH%202004.pdf
+    bpk_file_id: 56009
+    filename: PP No.36 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_36_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64a273b5ffb25faee40682c3127b5cbc775d15eddc39ad8213cf87ae19afc133
+    bytes: 196384
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_30_2009
+      citation: PP No. 30 Tahun 2009
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 36 Tahun 2004 Tentang Kegiatan
+        Usaha Hilir Minyak Dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/4948/pp-no-30-tahun-2009
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_27_2004
+akn: /akn/id/act/pp/2004/27
+type: pp
+number: '27'
+year: 2004
+title: Peraturan Pemerintah Nomor 27 Tahun 2004 tentang Tata Cara Pelaksanaan Paten
+  oleh Pemerintah
+tentang: Tata Cara Pelaksanaan Paten oleh Pemerintah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51996/pp-no-27-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41288/PP%20No.27%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2004_2004-10-05
+  kind: asli
+  source: official
+  date: '2004-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_27_2004_2004-10-05.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9e033745c4e50128ca5a29f8b12fdd0dec23d6a603bc88ed0cc4c1c419cf4d7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '2004-10-05'
+tanggal_berlaku: '2004-10-05'
+lembaran_negara: 'LN.2004/No.106, TLN No. 4423, LL SETNEG : 7 HLM'
+subjek: HAK ATAS KEKAYAAN INTELEKTUAL
+bpk:
+  id: 51996
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41288/PP%20No.27%20TH%202004.pdf
+    bpk_file_id: 41288
+    filename: PP No.27 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_27_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9e033745c4e50128ca5a29f8b12fdd0dec23d6a603bc88ed0cc4c1c419cf4d7d
+    bytes: 98073
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_2020
+      citation: PP No. 34 Tahun 2020
+      tentang: Pencabutan Peraturan Pemerintah Nomor 27 Tahun 2004 Tentang Tata Cara
+        Pelaksanaan Paten oleh Pemerintah
+      url: https://peraturan.bpk.go.id/Details/141038/pp-no-34-tahun-2020
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_23_2004
+akn: /akn/id/act/pp/2004/23
+type: pp
+number: '23'
+year: 2004
+title: Peraturan Pemerintah Nomor 23 Tahun 2004 tentang Badan Nasional Sertifikasi
+  Profesi
+tentang: Badan Nasional Sertifikasi Profesi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51863/pp-no-23-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41153/PP%20No.23%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_2004_2004-08-05
+  kind: asli
+  source: official
+  date: '2004-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_23_2004_2004-08-05.txt
+  pasal_count: 19
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7b17581869c7e50cb7cd6f91b5c8b4442fab797850fa8aacd29b4f3d9330ae5f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2004-08-05'
+tanggal_berlaku: '2004-08-05'
+lembaran_negara: 'LN. 2004 No. 78, TLN No.4408, LL SETNEG : 10 HLM'
+subjek: JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 51863
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41153/PP%20No.23%20TH%202004.pdf
+    bpk_file_id: 41153
+    filename: PP No.23 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_23_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7b17581869c7e50cb7cd6f91b5c8b4442fab797850fa8aacd29b4f3d9330ae5f
+    bytes: 62246
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_10_2018
+      citation: PP No. 10 Tahun 2018
+      tentang: Badan Nasional Sertifikasi Profesi
+      url: https://peraturan.bpk.go.id/Details/72812/pp-no-10-tahun-2018
+      note: null
+uji_materi: null

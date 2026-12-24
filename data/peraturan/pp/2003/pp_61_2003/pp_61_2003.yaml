@@ -1,0 +1,68 @@
+id: pp_61_2003
+akn: /akn/id/act/pp/2003/61
+type: pp
+number: '61'
+year: 2003
+title: Peraturan Pemerintah Nomor 61 Tahun 2003 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 7 Tahun 2003 Tentang Pendirian Perusahaan Umum (Perum) Bulog
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 7 Tahun 2003 Tentang Pendirian
+  Perusahaan Umum (Perum) Bulog
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52335/pp-no-61-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41666/PP%20No.61%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_61_2003_2003-12-17
+  kind: asli
+  source: official
+  date: '2003-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_61_2003_2003-12-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cbbb73fff9f15be353008466940aa9f2660f9f787dbd4367a88b4f59fcd895cf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-12-17'
+tanggal_berlaku: '2003-12-17'
+lembaran_negara: 'LN. 2003 No. 142 , LL SETNEG : 4 HLM'
+subjek: BUMN
+bpk:
+  id: 52335
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41666/PP%20No.61%20TH%202003.pdf
+    bpk_file_id: 41666
+    filename: PP No.61 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_61_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cbbb73fff9f15be353008466940aa9f2660f9f787dbd4367a88b4f59fcd895cf
+    bytes: 28561
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_2016
+      citation: PP No. 13 Tahun 2016
+      tentang: Perusahaan Umum Perum Bulog
+      url: https://peraturan.bpk.go.id/Details/5734/pp-no-13-tahun-2016
+      note: null
+    Mengubah:
+    - id: pp_7_2003
+      citation: PP No. 7 Tahun 2003
+      tentang: Pendirian Perusahaan Umum (Perum) Bulog
+      url: https://peraturan.bpk.go.id/Details/52107/pp-no-7-tahun-2003
+      note: null
+uji_materi: null

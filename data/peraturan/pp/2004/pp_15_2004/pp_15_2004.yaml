@@ -1,0 +1,67 @@
+id: pp_15_2004
+akn: /akn/id/act/pp/2004/15
+type: pp
+number: '15'
+year: 2004
+title: Peraturan Pemerintah Nomor 15 Tahun 2004 tentang Perusahaan Umum (Perum) Pembangunan
+  Perumahan Nasional
+tentang: Perusahaan Umum (Perum) Pembangunan Perumahan Nasional
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-05-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51837/pp-no-15-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41127/PP%20No.15%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_2004_2004-05-10
+  kind: asli
+  source: official
+  date: '2004-05-10'
+  date_basis: tanggal_penetapan
+  text: pp_15_2004_2004-05-10.txt
+  pasal_count: 75
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e343626e83568748d190b831eb22e1ed1f57a15e11d0aadd7fa6feb9d29beb6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '2004-05-10'
+tanggal_berlaku: '2004-05-10'
+lembaran_negara: 'LN. 2004 No. 44, LL SETNEG : 22 HLM'
+subjek: BUMN
+bpk:
+  id: 51837
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41127/PP%20No.15%20TH%202004.pdf
+    bpk_file_id: 41127
+    filename: PP No.15 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_15_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e343626e83568748d190b831eb22e1ed1f57a15e11d0aadd7fa6feb9d29beb6
+    bytes: 131553
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_83_2015
+      citation: PP No. 83 Tahun 2015
+      tentang: Perusahaan Umum Perum Pembangunan Perumahan Nasional
+      url: https://peraturan.bpk.go.id/Details/5662/pp-no-83-tahun-2015
+      note: null
+    Mencabut:
+    - id: pp_12_1988
+      citation: PP No. 12 Tahun 1988
+      tentang: Perusahaan Umum (Perum) Pembangunan Perumahan Nasional
+      url: https://peraturan.bpk.go.id/Details/63869/pp-no-12-tahun-1988
+      note: null
+uji_materi: null

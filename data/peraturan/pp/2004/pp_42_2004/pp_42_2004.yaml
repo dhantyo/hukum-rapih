@@ -1,0 +1,55 @@
+id: pp_42_2004
+akn: /akn/id/act/pp/2004/42
+type: pp
+number: '42'
+year: 2004
+title: Peraturan Pemerintah Nomor 42 Tahun 2004 tentang Pembinaan Jiwa Korps dan Kode
+  Etik Pegawai Negeri Sipil
+tentang: Pembinaan Jiwa Korps dan Kode Etik Pegawai Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66185/pp-no-42-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/56521/PP%20No.42%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_42_2004_2004-10-18
+  kind: asli
+  source: official
+  date: '2004-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_42_2004_2004-10-18.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 853153231245dd098e435eb8b03ad77e1616bf1790f838597a29e9a0a0fa3e9a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '2004-10-18'
+tanggal_berlaku: '2004-10-18'
+lembaran_negara: 'LN.2004/NO.142 , TLN NO.4450, LL SETNEG : 6 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - KODE ETIK
+bpk:
+  id: 66185
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56521/PP%20No.42%20TH%202004.pdf
+    bpk_file_id: 56521
+    filename: PP No.42 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_42_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 853153231245dd098e435eb8b03ad77e1616bf1790f838597a29e9a0a0fa3e9a
+    bytes: 73492
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

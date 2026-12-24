@@ -1,0 +1,56 @@
+id: pp_60_2003
+akn: /akn/id/act/pp/2003/60
+type: pp
+number: '60'
+year: 2003
+title: Peraturan Pemerintah Nomor 60 Tahun 2003 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Perusahaan Umum (Perum) Damri
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Perusahaan
+  Umum (Perum) Damri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-12-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52334/pp-no-60-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41665/PP%20No.60%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_60_2003_2003-12-17
+  kind: asli
+  source: official
+  date: '2003-12-17'
+  date_basis: tanggal_penetapan
+  text: pp_60_2003_2003-12-17.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ab8ecea09d8f5cee112d618e9dbaad2eb5d74419f1cdef274742329a1df072ff
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-12-17'
+tanggal_berlaku: '2003-12-17'
+lembaran_negara: 'LN. 2003 No. 141, LL SETNEG : 2 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 52334
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41665/PP%20No.60%20TH%202003.pdf
+    bpk_file_id: 41665
+    filename: PP No.60 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_60_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ab8ecea09d8f5cee112d618e9dbaad2eb5d74419f1cdef274742329a1df072ff
+    bytes: 25092
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

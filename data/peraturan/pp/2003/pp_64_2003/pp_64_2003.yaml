@@ -1,0 +1,56 @@
+id: pp_64_2003
+akn: /akn/id/act/pp/2003/64
+type: pp
+number: '64'
+year: 2003
+title: Peraturan Pemerintah Nomor 64 Tahun 2003 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada Perusahaan Perseroan (Persero) PT. Pembangunan Perumahan
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada Perusahaan Perseroan
+  (Persero) PT. Pembangunan Perumahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2003-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52344/pp-no-64-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41675/PP%20No.64%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_64_2003_2003-12-31
+  kind: asli
+  source: official
+  date: '2003-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_64_2003_2003-12-31.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7a5dd4d81bec7a539b6590ba46c1ee8d81847cccc6942521b64fad7629a9e353
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-12-31'
+tanggal_berlaku: '2003-12-31'
+lembaran_negara: 'LN. 2003 No. 159, LL SETNEG : 3 HLM'
+subjek: BUMN
+bpk:
+  id: 52344
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41675/PP%20No.64%20TH%202003.pdf
+    bpk_file_id: 41675
+    filename: PP No.64 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_64_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7a5dd4d81bec7a539b6590ba46c1ee8d81847cccc6942521b64fad7629a9e353
+    bytes: 26085
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

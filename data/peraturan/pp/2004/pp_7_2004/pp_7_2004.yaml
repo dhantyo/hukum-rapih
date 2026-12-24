@@ -1,0 +1,71 @@
+id: pp_7_2004
+akn: /akn/id/act/pp/2004/7
+type: pp
+number: '7'
+year: 2004
+title: Peraturan Pemerintah Nomor 7 Tahun 2004 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 49 Tahun 2002 Tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang
+  Berlaku Pada Departemen Pertanian
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 49 Tahun 2002 Tentang Tarif Atas
+  Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Pertanian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-02-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51766/pp-no-7-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41055/PP%20No.7%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_2004_2004-02-11
+  kind: asli
+  source: official
+  date: '2004-02-11'
+  date_basis: tanggal_penetapan
+  text: pp_7_2004_2004-02-11.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c600b871badb8954007985cf897a6a89faeddc8b474443874043646e381e3acf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2004-02-11'
+tanggal_berlaku: '2004-02-11'
+lembaran_negara: 'LN. 2004 No. 3624, TLN No. 4362, LL SETNEG : 31 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 51766
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41055/PP%20No.7%20TH%202004.pdf
+    bpk_file_id: 41055
+    filename: PP No.7 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_7_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c600b871badb8954007985cf897a6a89faeddc8b474443874043646e381e3acf
+    bytes: 209753
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_48_2012
+      citation: PP No. 48 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Pertanian
+      url: https://peraturan.bpk.go.id/Details/5261/pp-no-48-tahun-2012
+      note: null
+    Mengubah:
+    - id: pp_49_2002
+      citation: PP No. 49 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Pertanian
+      url: https://peraturan.bpk.go.id/Details/52537/pp-no-49-tahun-2002
+      note: null
+uji_materi: null

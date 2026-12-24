@@ -1,0 +1,61 @@
+id: pp_22_2004
+akn: /akn/id/act/pp/2004/22
+type: pp
+number: '22'
+year: 2004
+title: Peraturan Pemerintah Nomor 22 Tahun 2004 tentang Pengelolaan Dan Investasi
+  Dana Program Jaminan Sosial Tenaga Kerja
+tentang: Pengelolaan Dan Investasi Dana Program Jaminan Sosial Tenaga Kerja
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-08-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51862/pp-no-22-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41152/PP%20No.22%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_2004_2004-08-05
+  kind: asli
+  source: official
+  date: '2004-08-05'
+  date_basis: tanggal_penetapan
+  text: pp_22_2004_2004-08-05.txt
+  pasal_count: 38
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c2e5089c47830cabb7949ce4c7e995e9f8afe9df16082543cbb579a4d9071071
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+tanggal_pengundangan: '2004-08-05'
+tanggal_berlaku: '2004-08-05'
+lembaran_negara: 'LN. 2004 No. 76, TLN No. 4407, LL SETNEG : 18 HLM'
+subjek: KETENAGAKERJAAN
+bpk:
+  id: 51862
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41152/PP%20No.22%20TH%202004.pdf
+    bpk_file_id: 41152
+    filename: PP No.22 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_22_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c2e5089c47830cabb7949ce4c7e995e9f8afe9df16082543cbb579a4d9071071
+    bytes: 208003
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_99_2013
+      citation: PP No. 99 Tahun 2013
+      tentang: Pengelolaan Aset Jaminan Sosial Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/5436/pp-no-99-tahun-2013
+      note: null
+uji_materi: null

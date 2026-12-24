@@ -1,0 +1,60 @@
+id: pp_28_2004
+akn: /akn/id/act/pp/2004/28
+type: pp
+number: '28'
+year: 2004
+title: Peraturan Pemerintah Nomor 28 Tahun 2004 tentang Keamanan, Mutu Dan Gizi Pangan
+tentang: Keamanan, Mutu Dan Gizi Pangan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65674/pp-no-28-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/55984/PP%20No.28%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2004_2004-10-05
+  kind: asli
+  source: official
+  date: '2004-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_28_2004_2004-10-05.txt
+  pasal_count: 54
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c891a1f55410b6899e7c1451788bdf1898a1c051988bf8ca87df9bea3852d773
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+tanggal_pengundangan: '2004-10-05'
+tanggal_berlaku: '2004-10-05'
+lembaran_negara: 'LN. 2004 No. 107, TLN No.4424, LL SETNEG : 20 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 65674
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55984/PP%20No.28%20TH%202004.pdf
+    bpk_file_id: 55984
+    filename: PP No.28 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_28_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c891a1f55410b6899e7c1451788bdf1898a1c051988bf8ca87df9bea3852d773
+    bytes: 178554
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_86_2019
+      citation: PP No. 86 Tahun 2019
+      tentang: Keamanan Pangan
+      url: https://peraturan.bpk.go.id/Details/129230/pp-no-86-tahun-2019
+      note: null
+uji_materi: null

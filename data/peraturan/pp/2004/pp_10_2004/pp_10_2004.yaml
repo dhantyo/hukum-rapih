@@ -1,0 +1,77 @@
+id: pp_10_2004
+akn: /akn/id/act/pp/2004/10
+type: pp
+number: '10'
+year: 2004
+title: Peraturan Pemerintah Nomor 10 Tahun 2004 tentang Pendirian Perusahaan Perseroan
+  (Persero) Di Bidang Pengelolaan Aset
+tentang: Pendirian Perusahaan Perseroan (Persero) Di Bidang Pengelolaan Aset
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-02-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51779/pp-no-10-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41069/PP%20No.10%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2004_2004-02-27
+  kind: asli
+  source: official
+  date: '2004-02-27'
+  date_basis: tanggal_penetapan
+  text: pp_10_2004_2004-02-27.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d8f6cdfb23f9b0a104e57c0b3f2788c140d75fef93b4cac9ffd12cea8088aef6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9964
+tanggal_pengundangan: '2004-01-27'
+tanggal_berlaku: '2004-02-27'
+lembaran_negara: 'LN. 2004 No. 23, LL SETNEG : 6 HLM'
+subjek: BUMN - PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PERBANKAN, LEMBAGA KEUANGAN
+  - PIUTANG, UTANG, DAN HIBAH NEGARA / DAERAH
+bpk:
+  id: 51779
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41069/PP%20No.10%20TH%202004.pdf
+    bpk_file_id: 41069
+    filename: PP No.10 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_10_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8f6cdfb23f9b0a104e57c0b3f2788c140d75fef93b4cac9ffd12cea8088aef6
+    bytes: 57232
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2022
+      citation: PP No. 7 Tahun 2022
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Danareksa
+      url: https://peraturan.bpk.go.id/Details/196918/pp-no-7-tahun-2022
+      note: null
+    Diubah dengan:
+    - id: pp_61_2008
+      citation: PP No. 61 Tahun 2008
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 2004 Tentang Pendirian
+        Perusahaan Perseroan Persero Di Bidang Pengelolaan Asset
+      url: https://peraturan.bpk.go.id/Details/4877/pp-no-61-tahun-2008
+      note: null
+    Mencabut:
+    - id: pp_47_1998
+      citation: PP No. 47 Tahun 1998
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) Di Bidang Pengelolaan Kekayaan
+      url: https://peraturan.bpk.go.id/Details/55096/pp-no-47-tahun-1998
+      note: null
+uji_materi: null

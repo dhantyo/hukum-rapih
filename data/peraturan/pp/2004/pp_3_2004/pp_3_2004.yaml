@@ -1,0 +1,57 @@
+id: pp_3_2004
+akn: /akn/id/act/pp/2004/3
+type: pp
+number: '3'
+year: 2004
+title: Peraturan Pemerintah Nomor 3 Tahun 2004 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Rajawali Nusantara Indonesia
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2004-01-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51749/pp-no-3-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41036/PP%20No.3%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_2004_2004-01-14
+  kind: asli
+  source: official
+  date: '2004-01-14'
+  date_basis: tanggal_penetapan
+  text: pp_3_2004_2004-01-14.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d77327464907e53cb63ab4a5d956cf5991d00473405f287b260503244764b255
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '2004-01-14'
+tanggal_berlaku: '2004-01-14'
+lembaran_negara: 'LN. 2004 No. 4, LL SETNEG : 5 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 51749
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41036/PP%20No.3%20TH%202004.pdf
+    bpk_file_id: 41036
+    filename: PP No.3 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_3_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d77327464907e53cb63ab4a5d956cf5991d00473405f287b260503244764b255
+    bytes: 55937
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

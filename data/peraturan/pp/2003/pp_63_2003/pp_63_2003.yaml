@@ -1,0 +1,80 @@
+id: pp_63_2003
+akn: /akn/id/act/pp/2003/63
+type: pp
+number: '63'
+year: 2003
+title: Peraturan Pemerintah Nomor 63 Tahun 2003 tentang Perlakuan Pajak Pertambahan
+  Nilai Dan Pajak Penjualan Atas Barang Mewah Di Kawasan Berikat (Bonded Zone) Daerah
+  Industri Pulau Batam
+tentang: Perlakuan Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Di
+  Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2003-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/52342/pp-no-63-tahun-2003
+source_pdf_url: https://peraturan.bpk.go.id/Download/41673/PP%20No.63%20TH%202003.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2003_2003-12-31
+  kind: asli
+  source: official
+  date: '2003-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_63_2003_2003-12-31.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 282ce0151984e252babd032cce823841244217c9e13dbb8e35c05053ae9f6e9b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2003-12-31'
+tanggal_berlaku: '2003-12-31'
+lembaran_negara: 'LN. 2003 No. 158, TLN No. 4352, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 52342
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41673/PP%20No.63%20TH%202003.pdf
+    bpk_file_id: 41673
+    filename: PP No.63 TH 2003.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2003/pp_63_2003.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 282ce0151984e252babd032cce823841244217c9e13dbb8e35c05053ae9f6e9b
+    bytes: 31555
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2009
+      citation: PP No. 2 Tahun 2009
+      tentang: Perlakuan Kepabeanan Perpajakan Dan Cukai Serta Pengawasan Atas Pemasukan
+        Dan Pengeluaran Barang Ke Dan Dari Serta Berada Di Kawasan Yang Telah Ditunjuk
+        Sebagai Kawasan Perdagangan Bebas Dan Pelabuhan Bebas
+      url: https://peraturan.bpk.go.id/Details/4912/pp-no-2-tahun-2009
+      note: null
+    Diubah dengan:
+    - id: pp_30_2005
+      citation: PP No. 30 Tahun 2005
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 63 Tahun 2003 Tentang Perlakuan
+        Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Di Kawasan Berikat
+        (Bonded Zone) Daerah Industri Pulau Batam
+      url: https://peraturan.bpk.go.id/Details/49466/pp-no-30-tahun-2005
+      note: null
+    Mencabut:
+    - id: pp_39_1998
+      citation: PP No. 39 Tahun 1998
+      tentang: Perlakuan Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah
+        Di Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam
+      url: https://peraturan.bpk.go.id/Details/55065/pp-no-39-tahun-1998
+      note: null
+uji_materi: null

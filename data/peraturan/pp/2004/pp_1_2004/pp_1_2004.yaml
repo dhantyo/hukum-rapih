@@ -1,0 +1,62 @@
+id: pp_1_2004
+akn: /akn/id/act/pp/2004/1
+type: pp
+number: '1'
+year: 2004
+title: Peraturan Pemerintah Nomor 1 Tahun 2004 tentang Tata Cara Penyampaian Rencana
+  Dan Laporan Realisasi Penerimaan Negara Bukan Pajak
+tentang: Tata Cara Penyampaian Rencana Dan Laporan Realisasi Penerimaan Negara Bukan
+  Pajak
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-01-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51742/pp-no-1-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41029/PP%20No.1%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_2004_2004-01-05
+  kind: asli
+  source: official
+  date: '2004-01-05'
+  date_basis: tanggal_penetapan
+  text: pp_1_2004_2004-01-05.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 09eb668d84a281c7be2cd773ddee768d9d05b6adc1118c785856f6eab12e37ed
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '2004-01-05'
+tanggal_berlaku: '2004-01-05'
+lembaran_negara: 'LN. 2004 No. 1, TLN No.4353, LL SETNEG : 5 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 51742
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41029/PP%20No.1%20TH%202004.pdf
+    bpk_file_id: 41029
+    filename: PP No.1 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_1_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 09eb668d84a281c7be2cd773ddee768d9d05b6adc1118c785856f6eab12e37ed
+    bytes: 71529
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_58_2020
+      citation: PP No. 58 Tahun 2020
+      tentang: Pengelolaan Penerimaan Negara Bukan Pajak
+      url: https://peraturan.bpk.go.id/Details/149347/pp-no-58-tahun-2020
+      note: null
+uji_materi: null

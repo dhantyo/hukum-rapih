@@ -1,0 +1,63 @@
+id: pp_31_2004
+akn: /akn/id/act/pp/2004/31
+type: pp
+number: '31'
+year: 2004
+title: Peraturan Pemerintah Nomor 31 Tahun 2004 tentang Tarif Atas Jenis Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Kepolisian Negara Republik Indonesia
+tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kepolisian
+  Negara Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65681/pp-no-31-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/55994/PP%20No.31%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2004_2004-10-05
+  kind: asli
+  source: official
+  date: '2004-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_31_2004_2004-10-05.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 96cebbeaf08fc13fa6abad6bcfd0dee0208ce000055bc68852d930d3bfcd79d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2004-10-05'
+tanggal_berlaku: '2004-10-05'
+lembaran_negara: 'LN. 2004 No. 111, TLN No.4427, LL SETNEG : 3 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 65681
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55994/PP%20No.31%20TH%202004.pdf
+    bpk_file_id: 55994
+    filename: PP No.31 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_31_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 96cebbeaf08fc13fa6abad6bcfd0dee0208ce000055bc68852d930d3bfcd79d2
+    bytes: 67455
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_50_2010
+      citation: PP No. 50 Tahun 2010
+      tentang: Jenis Dan Taraf Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kepolisian
+        Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5070/pp-no-50-tahun-2010
+      note: null
+uji_materi: null

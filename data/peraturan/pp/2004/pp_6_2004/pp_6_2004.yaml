@@ -1,0 +1,61 @@
+id: pp_6_2004
+akn: /akn/id/act/pp/2004/6
+type: pp
+number: '6'
+year: 2004
+title: Peraturan Pemerintah Nomor 6 Tahun 2004 tentang Penetapan Universitas Pendidikan
+  Indonesia Sebagai Badan Hukum Milik Negara
+tentang: Penetapan Universitas Pendidikan Indonesia Sebagai Badan Hukum Milik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-01-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51765/pp-no-6-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41054/PP%20No.6%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_2004_2004-01-30
+  kind: asli
+  source: official
+  date: '2004-01-30'
+  date_basis: tanggal_penetapan
+  text: pp_6_2004_2004-01-30.txt
+  pasal_count: 43
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e66938f6120ca5f2f8e1648e4c4cb8db628303b34428cb17bcd1462b366acef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '2004-01-30'
+tanggal_berlaku: '2004-01-30'
+lembaran_negara: 'LN. 2004 No. 13 ,LL SETNEG : 30 HLM'
+subjek: BUMN - PENDIDIKAN
+bpk:
+  id: 51765
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41054/PP%20No.6%20TH%202004.pdf
+    bpk_file_id: 41054
+    filename: PP No.6 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_6_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e66938f6120ca5f2f8e1648e4c4cb8db628303b34428cb17bcd1462b366acef
+    bytes: 113768
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_2014
+      citation: PP No. 15 Tahun 2014
+      tentang: Statuta Universitas Pendidikan Indonesia
+      url: https://peraturan.bpk.go.id/Details/5452/pp-no-15-tahun-2014
+      note: null
+uji_materi: null

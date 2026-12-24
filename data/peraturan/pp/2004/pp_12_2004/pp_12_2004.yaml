@@ -1,0 +1,68 @@
+id: pp_12_2004
+akn: /akn/id/act/pp/2004/12
+type: pp
+number: '12'
+year: 2004
+title: Peraturan Pemerintah Nomor 12 Tahun 2004 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 45 Tahun 1995 Tentang Penyelenggaraan Kegiatan Di Bidang Pasar Modal,
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 45 Tahun 1995 Tentang Penyelenggaraan
+  Kegiatan Di Bidang Pasar Modal,
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2004-03-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/51830/pp-no-12-tahun-2004
+source_pdf_url: https://peraturan.bpk.go.id/Download/41120/PP%20No.12%20TH%202004.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_2004_2004-03-02
+  kind: asli
+  source: official
+  date: '2004-03-02'
+  date_basis: tanggal_penetapan
+  text: pp_12_2004_2004-03-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b2c55e38a09a0289ccb318ce714f009ec7e21da202e5f6c25077d52c298f357d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9956
+tanggal_pengundangan: '2004-03-02'
+tanggal_berlaku: '2004-03-02'
+lembaran_negara: 'LN. 2004 No. 27, TLN No.4372, LL SETNEG : 4 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 51830
+  files:
+  - url: https://peraturan.bpk.go.id/Download/41120/PP%20No.12%20TH%202004.pdf
+    bpk_file_id: 41120
+    filename: PP No.12 TH 2004.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2004/pp_12_2004.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b2c55e38a09a0289ccb318ce714f009ec7e21da202e5f6c25077d52c298f357d
+    bytes: 57173
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_31_2022
+      citation: PP No. 31 Tahun 2022
+      tentang: Kepemilikan Modal Asing pada Perusahaan Efek
+      url: https://peraturan.bpk.go.id/Details/225498/pp-no-31-tahun-2022
+      note: null
+    Mengubah:
+    - id: pp_45_1995
+      citation: PP No. 45 Tahun 1995
+      tentang: Penyelenggaraan Kegiatan Di Bidang Pasar Modal
+      url: https://peraturan.bpk.go.id/Details/57114/pp-no-45-tahun-1995
+      note: null
+uji_materi: null
