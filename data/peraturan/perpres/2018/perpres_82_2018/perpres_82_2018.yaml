@@ -1,0 +1,102 @@
+id: perpres_82_2018
+akn: /akn/id/act/perpres/2018/82
+type: perpres
+number: '82'
+year: 2018
+title: Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan Kesehatan
+tentang: Jaminan Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94711/perpres-no-82-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/254897/Perpres%20Nomor%2082%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_82_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_82_2018_2018-09-17.txt
+  pasal_count: 108
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e94fa29e2ad375595d8a7dd6e28ee3d4c0bed34eb88b557518dbc173b57b2d8f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 115
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0096
+tanggal_pengundangan: '2018-09-18'
+tanggal_berlaku: '2018-09-18'
+lembaran_negara: 'LN.2018/NO.165, LL SETKAB : 74 HLM.'
+subjek: ASURANSI - KESEHATAN - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 94711
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254897/Perpres%20Nomor%2082%20Tahun%202018.pdf
+    bpk_file_id: 254897
+    filename: Perpres Nomor 82 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_82_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e94fa29e2ad375595d8a7dd6e28ee3d4c0bed34eb88b557518dbc173b57b2d8f
+    bytes: 13561266
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_59_2024
+      citation: Perpres No. 59 Tahun 2024
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 82 Tahun 2018 tentang
+        Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/285181/perpres-no-59-tahun-2024
+      note: null
+    - id: perpres_64_2020
+      citation: PERPRES No. 64 Tahun 2020
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 82 Tahun 2018 tentang
+        Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/136650/perpres-no-64-tahun-2020
+      note: null
+    - id: perpres_75_2019
+      citation: PERPRES No. 75 Tahun 2019
+      tentang: Perubahan atas Peraturan Presiden Nomor 82 Tahun 2018 tentang Jaminan
+        Kesehatan
+      url: https://peraturan.bpk.go.id/Details/122788/perpres-no-75-tahun-2019
+      note: null
+    Mencabut:
+    - id: perpres_28_2016
+      citation: PERPRES No. 28 Tahun 2016
+      tentang: Perubahan Ketiga Atas Peraturan Presiden Nomor 12 Tahun 2013 Tentang
+        Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/40124/perpres-no-28-tahun-2016
+      note: null
+    - id: perpres_19_2016
+      citation: PERPRES No. 19 Tahun 2016
+      tentang: Perubahan Kedua Atas Peraturan Presiden Nomor 12 Tahun 2013 Tentang
+        Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/39833/perpres-no-19-tahun-2016
+      note: null
+    - id: perpres_12_2013
+      citation: PERPRES No. 12 Tahun 2013
+      tentang: Jaminan Kesehatan
+      url: https://peraturan.bpk.go.id/Details/40156/perpres-no-12-tahun-2013
+      note: null
+    - id: perpres_111_2013
+      citation: PERPRES No. 111 Tahun 2013
+      tentang: Perubahan atas Peraturan Presiden Nomor 12 Tahun 2013 tentang Jaminan
+        Kesehatan
+      url: https://peraturan.bpk.go.id/Details/41481/perpres-no-111-tahun-2013
+      note: null
+uji_materi: null

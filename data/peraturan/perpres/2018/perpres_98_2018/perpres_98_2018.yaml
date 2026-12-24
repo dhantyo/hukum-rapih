@@ -1,0 +1,74 @@
+id: perpres_98_2018
+akn: /akn/id/act/perpres/2018/98
+type: perpres
+number: '98'
+year: 2018
+title: Peraturan Presiden Nomor 98 Tahun 2018 tentang Jembatan Surabaya-Madura
+tentang: Jembatan Surabaya-Madura
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-10-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97806/perpres-no-98-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88467/Perpres%20Nomor%2098%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_98_2018_2018-10-26
+  kind: asli
+  source: official
+  date: '2018-10-26'
+  date_basis: tanggal_penetapan
+  text: perpres_98_2018_2018-10-26.txt
+  pasal_count: 4
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c110f42b9704e07542b694c20e77cb14c01891bdeed913c6aaed35ef04347dd6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.992
+    ocr_unknown_rate: 0.0099
+tanggal_pengundangan: '2018-10-26'
+tanggal_berlaku: '2018-10-26'
+lembaran_negara: LN.2018 Nomor 187
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR
+bpk:
+  id: 97806
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88467/Perpres%20Nomor%2098%20Tahun%202018.pdf
+    bpk_file_id: 88467
+    filename: Perpres Nomor 98 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_98_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c110f42b9704e07542b694c20e77cb14c01891bdeed913c6aaed35ef04347dd6
+    bytes: 206345
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 79 Tahun 2003
+      tentang: Pembangunan Jembatan Surabaya-Madura
+      url: https://peraturan.bpk.go.id/Details/56331/keppres-no-79-tahun-2003-pembangunan-jembatan-surabaya-madura
+      note: null
+    - id: null
+      citation: Ketentuan Pasal 12 huruf b Peraturan Presiden Nomor 27 Tahun 2008
+        tentang Badan Pengembangan Wilayah Surabaya - Madura sebagaimana telah diubah
+        dengan Peraturan Presiden Nomor 23 Tahun 2OO9 tentang Perubahan Atas Peraturan
+        Presiden Nomor 27 Tahun 2008 tentang Badan Pengembangan Wilayah Surabaya -
+        Madura,
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

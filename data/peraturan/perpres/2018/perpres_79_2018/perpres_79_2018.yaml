@@ -1,0 +1,72 @@
+id: perpres_79_2018
+akn: /akn/id/act/perpres/2018/79
+type: perpres
+number: '79'
+year: 2018
+title: Peraturan Presiden Nomor 79 Tahun 2018 tentang Lembaga Administrasi Negara
+tentang: Lembaga Administrasi Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/92818/perpres-no-79-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/83622/Perpres%20Nomor%2079%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_79_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_79_2018_2018-09-17.txt
+  pasal_count: 56
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 97cbdd7ce550b2fd67668708a7c01ff82cf9e302bcff213aae616c24d25f210d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0003
+tanggal_pengundangan: '2018-09-18'
+tanggal_berlaku: '2018-09-18'
+lembaran_negara: 'LN.2018/NO.162, LL SETKAB : 22 HLM.'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 92818
+  files:
+  - url: https://peraturan.bpk.go.id/Download/83622/Perpres%20Nomor%2079%20Tahun%202018.pdf
+    bpk_file_id: 83622
+    filename: Perpres Nomor 79 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_79_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 97cbdd7ce550b2fd67668708a7c01ff82cf9e302bcff213aae616c24d25f210d
+    bytes: 923407
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_93_2024
+      citation: Perpres No. 93 Tahun 2024
+      tentang: Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/296609/perpres-no-93-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_57_2013
+      citation: PERPRES No. 57 Tahun 2013
+      tentang: Lembaga Administrasi Negara
+      url: https://peraturan.bpk.go.id/Details/41427/perpres-no-57-tahun-2013
+      note: null
+uji_materi: null

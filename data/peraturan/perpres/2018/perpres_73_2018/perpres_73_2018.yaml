@@ -1,0 +1,69 @@
+id: perpres_73_2018
+akn: /akn/id/act/perpres/2018/73
+type: perpres
+number: '73'
+year: 2018
+title: Peraturan Presiden Nomor 73 Tahun 2018 tentang Pengakhiran Tugas dan Pembubaran
+  Badan Pembina Proyek Asahan dan Otorita Pengembangan Proyek Asahan
+tentang: Pengakhiran Tugas dan Pembubaran Badan Pembina Proyek Asahan dan Otorita
+  Pengembangan Proyek Asahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/161453/perpres-no-73-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/154112/Perpres%20Nomor%2073%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2018_2018-08-31
+  kind: asli
+  source: official
+  date: '2018-08-31'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2018_2018-08-31.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2a08832c755228512967a122f3b9044ce739f04134e0b86692e95c22aa89172d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9944
+    ocr_unknown_rate: 0.0018
+tanggal_pengundangan: '2018-09-03'
+tanggal_berlaku: '2018-09-03'
+lembaran_negara: 'LN.2018/NO.149, LL SETNEG : 5 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 161453
+  files:
+  - url: https://peraturan.bpk.go.id/Download/154112/Perpres%20Nomor%2073%20Tahun%202018.pdf
+    bpk_file_id: 154112
+    filename: Perpres Nomor 73 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_73_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2a08832c755228512967a122f3b9044ce739f04134e0b86692e95c22aa89172d
+    bytes: 2003843
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 5 Tahun 1976
+      tentang: Pembentukan Otorita Pengembangan Serta Badan Pembina Pusat Listrik
+        Tenaga Air dan Peleburan Aluminium Asahan
+      url: https://peraturan.bpk.go.id/Details/78563/keppres-no-5-tahun-1976
+      note: null
+uji_materi: null

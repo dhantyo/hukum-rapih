@@ -1,0 +1,69 @@
+id: perpres_84_2018
+akn: /akn/id/act/perpres/2018/84
+type: perpres
+number: '84'
+year: 2018
+title: Peraturan Presiden Nomor 84 Tahun 2018 tentang Tunjangan Jabatan bagi Pejabat
+  Tertentu yang Ditugaskan pada Badan Pemeriksa Keuangan
+tentang: Tunjangan Jabatan bagi Pejabat Tertentu yang Ditugaskan pada Badan Pemeriksa
+  Keuangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/304432/perpres-no-84-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/364446/Perpres%20Nomor%2084%20Tahun%202018-.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2018_2018-09-19
+  kind: asli
+  source: official
+  date: '2018-09-19'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2018_2018-09-19.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f0cd9980b1aec7e61a4eccec713f6cb5a0aa845678defba790fb1b03ced9bb70
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+    ocr_unknown_rate: 0.0055
+tanggal_pengundangan: '2018-09-21'
+tanggal_berlaku: '2018-09-21'
+lembaran_negara: 'LN 2018 (169) : 5 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 304432
+  files:
+  - url: https://peraturan.bpk.go.id/Download/364446/Perpres%20Nomor%2084%20Tahun%202018-.pdf
+    bpk_file_id: 364446
+    filename: Perpres Nomor 84 Tahun 2018-.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_84_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f0cd9980b1aec7e61a4eccec713f6cb5a0aa845678defba790fb1b03ced9bb70
+    bytes: 286685
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 16 Tahun 1985
+      tentang: Tunjangan Jabatan Bagi Pejabat Tertentu Yang Ditugaskan Pada Badan
+        Pemeriksa Keuangan (BEPEKA)
+      url: https://peraturan.bpk.go.id/Details/64932/keppres-no-16-tahun-1985-tunjangan-jabatan-bagi-pejabat-tertentu-yang-ditugaskan
+      note: null
+uji_materi: null

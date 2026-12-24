@@ -1,0 +1,61 @@
+id: perpres_77_2018
+akn: /akn/id/act/perpres/2018/77
+type: perpres
+number: '77'
+year: 2018
+title: Peraturan Presiden Nomor 77 Tahun 2018 tentang Pengelolaan Dana Lingkungan
+  Hidup
+tentang: Pengelolaan Dana Lingkungan Hidup
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94707/perpres-no-77-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/85192/Perpres%20Nomor%2077%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_77_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_77_2018_2018-09-17.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 581a0dd9a66499df3c0f2fa48f0c54b58ea69faa6142bc9355c4b17acb70e1b9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+    ocr_unknown_rate: 0.0027
+tanggal_pengundangan: '2018-09-18'
+tanggal_berlaku: '2018-09-18'
+lembaran_negara: 'LN.2018/NO.160, LL SETKAB : 7 HLM.'
+subjek: LINGKUNGAN HIDUP - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE
+  / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 94707
+  files:
+  - url: https://peraturan.bpk.go.id/Download/85192/Perpres%20Nomor%2077%20Tahun%202018.pdf
+    bpk_file_id: 85192
+    filename: Perpres Nomor 77 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_77_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 581a0dd9a66499df3c0f2fa48f0c54b58ea69faa6142bc9355c4b17acb70e1b9
+    bytes: 577771
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,68 @@
+id: perpres_85_2018
+akn: /akn/id/act/perpres/2018/85
+type: perpres
+number: '85'
+year: 2018
+title: Peraturan Presiden Nomor 85 Tahun 2018 tentang Pengamanan dan Pengawalan Calon
+  Presiden dan Calon Wakil Presiden dalam Penyelenggaraan Pemilihan Umum
+tentang: Pengamanan dan Pengawalan Calon Presiden dan Calon Wakil Presiden dalam Penyelenggaraan
+  Pemilihan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94718/perpres-no-85-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/254969/Perpres%20Nomor%2085%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2018_2018-09-19
+  kind: asli
+  source: official
+  date: '2018-09-19'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2018_2018-09-19.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b75296920ab111529f88e75c0a04811480c7f7e571c5b5e7d9da0d232044e4b0
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9961
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2018-09-19'
+tanggal_berlaku: '2018-09-19'
+lembaran_negara: 'LN.2018/NO.166, LL SETKAB : 5 HLM.'
+subjek: PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 94718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254969/Perpres%20Nomor%2085%20Tahun%202018.pdf
+    bpk_file_id: 254969
+    filename: Perpres Nomor 85 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_85_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b75296920ab111529f88e75c0a04811480c7f7e571c5b5e7d9da0d232044e4b0
+    bytes: 741978
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: KEPPRES No. 31 Tahun 2004
+      tentang: Pengamanan Dan Pengawalan Calon Presiden Dan Calon Wakil Presiden Dalam
+        Pemilihan Umum Presiden Dan Wakil Presiden
+      url: https://peraturan.bpk.go.id/Details/55586/keppres-no-31-tahun-2004
+      note: null
+uji_materi: null

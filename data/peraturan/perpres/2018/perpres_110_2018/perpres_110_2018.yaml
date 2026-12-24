@@ -1,0 +1,61 @@
+id: perpres_110_2018
+akn: /akn/id/act/perpres/2018/110
+type: perpres
+number: '110'
+year: 2018
+title: Peraturan Presiden Nomor 110 Tahun 2018 tentang Pengesahan ASEAN Agreement
+  On Medical Device Directive (Persetujuan ASEAN Untuk Pengaturan Peralatan Kesehatan)
+tentang: Pengesahan ASEAN Agreement On Medical Device Directive (Persetujuan ASEAN
+  Untuk Pengaturan Peralatan Kesehatan)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-11-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97835/perpres-no-110-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88496/Perpres%20Nomor%20110%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_110_2018_2018-11-12
+  kind: asli
+  source: official
+  date: '2018-11-12'
+  date_basis: tanggal_penetapan
+  text: perpres_110_2018_2018-11-12.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cc5d4a2cbc5b8a727247b3d8fba09e62a2c8714f225d8c1610e04ee0fdf16ac8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9929
+    ocr_unknown_rate: 0.0067
+tanggal_pengundangan: '2018-11-14'
+tanggal_berlaku: '2018-11-14'
+lembaran_negara: 'LN. 2018/No. 204, LL Setkab : 4 Hlm'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 97835
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88496/Perpres%20Nomor%20110%20Tahun%202018.pdf
+    bpk_file_id: 88496
+    filename: Perpres Nomor 110 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_110_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cc5d4a2cbc5b8a727247b3d8fba09e62a2c8714f225d8c1610e04ee0fdf16ac8
+    bytes: 159971
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

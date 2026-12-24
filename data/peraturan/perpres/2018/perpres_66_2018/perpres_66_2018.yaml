@@ -1,0 +1,91 @@
+id: perpres_66_2018
+akn: /akn/id/act/perpres/2018/66
+type: perpres
+number: '66'
+year: 2018
+title: Peraturan Presiden Nomor 66 Tahun 2018 tentang Perubahan Kedua atas Peraturan
+  Presiden Nomor 61 Tahun 2015 tentang Penghimpunan dan Penggunaan Dana Perkebunan
+  Kelapa Sawit
+tentang: Perubahan Kedua atas Peraturan Presiden Nomor 61 Tahun 2015 tentang Penghimpunan
+  dan Penggunaan Dana Perkebunan Kelapa Sawit
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-08-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/89957/perpres-no-66-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/80837/Perpres%20Nomor%2066%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2018_2018-08-15
+  kind: asli
+  source: official
+  date: '2018-08-15'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2018_2018-08-15.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0338b4c78a7ff9eab67adf3c6ad71d4e2e484267cd212c2791ea7b1f7dd083e8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2018-08-15'
+tanggal_berlaku: '2018-08-15'
+lembaran_negara: 'LN.2018/NO.134, LL SETKAB : 9 HLM.'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 89957
+  files:
+  - url: https://peraturan.bpk.go.id/Download/80837/Perpres%20Nomor%2066%20Tahun%202018.pdf
+    bpk_file_id: 80837
+    filename: Perpres Nomor 66 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_66_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0338b4c78a7ff9eab67adf3c6ad71d4e2e484267cd212c2791ea7b1f7dd083e8
+    bytes: 511052
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_132_2024
+      citation: Perpres No. 132 Tahun 2024
+      tentang: Pengelolaan Dana Perkebunan
+      url: https://peraturan.bpk.go.id/Details/305311/perpres-no-132-tahun-2024
+      note: null
+    Mengubah:
+    - id: perpres_43_2018
+      citation: PERPRES No. 43 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan,
+        Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/82671/perpres-no-43-tahun-2018
+      note: null
+    - id: perpres_24_2016
+      citation: PERPRES No. 24 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 61 Tahun 2015 Tentang Penghimpunan
+        Dan Penggunaan Dana Perkebunan Kelapa Sawit
+      url: https://peraturan.bpk.go.id/Details/39920/perpres-no-24-tahun-2016
+      note: null
+    - id: perpres_61_2015
+      citation: PERPRES No. 61 Tahun 2015
+      tentang: Penghimpunan dan Penggunaan Dana Perkebunan Kelapa Sawit
+      url: https://peraturan.bpk.go.id/Details/41800/perpres-no-61-tahun-2015
+      note: null
+    - id: perpres_191_2014
+      citation: PERPRES No. 191 Tahun 2014
+      tentang: Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak
+      url: https://peraturan.bpk.go.id/Details/41710/perpres-no-191-tahun-2014
+      note: null
+uji_materi: null

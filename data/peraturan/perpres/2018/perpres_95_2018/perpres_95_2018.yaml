@@ -1,0 +1,61 @@
+id: perpres_95_2018
+akn: /akn/id/act/perpres/2018/95
+type: perpres
+number: '95'
+year: 2018
+title: Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis
+  Elektronik
+tentang: Sistem Pemerintahan Berbasis Elektronik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/96913/perpres-no-95-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/87472/Perpres%20Nomor%2095%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_95_2018_2018-10-02
+  kind: asli
+  source: official
+  date: '2018-10-02'
+  date_basis: tanggal_penetapan
+  text: perpres_95_2018_2018-10-02.txt
+  pasal_count: 77
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 988e284746b196560b518de3b73a545e39d30655d31507a505d6d6a4c2ee3ff8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 844
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.0468
+tanggal_pengundangan: '2018-10-05'
+tanggal_berlaku: '2018-10-05'
+lembaran_negara: LN.2018/NO.182, LL Setkab :110 HLM.
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - SISTEM PEMERINTAHAN BERBASIS
+  ELEKTRONIK (SPBE)
+bpk:
+  id: 96913
+  files:
+  - url: https://peraturan.bpk.go.id/Download/87472/Perpres%20Nomor%2095%20Tahun%202018.pdf
+    bpk_file_id: 87472
+    filename: Perpres Nomor 95 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_95_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 988e284746b196560b518de3b73a545e39d30655d31507a505d6d6a4c2ee3ff8
+    bytes: 5129598
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

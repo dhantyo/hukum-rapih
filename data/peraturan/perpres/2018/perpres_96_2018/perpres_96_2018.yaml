@@ -1,0 +1,66 @@
+id: perpres_96_2018
+akn: /akn/id/act/perpres/2018/96
+type: perpres
+number: '96'
+year: 2018
+title: Peraturan Presiden Nomor 96 Tahun 2018 tentang Persyaratan dan Tata Cara Pendaftaran
+  Penduduk dan Pencatatan Sipil
+tentang: Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-10-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/97804/perpres-no-96-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/88465/Perpres%20Nomor%2096%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_96_2018_2018-10-16
+  kind: asli
+  source: official
+  date: '2018-10-16'
+  date_basis: tanggal_penetapan
+  text: perpres_96_2018_2018-10-16.txt
+  pasal_count: 83
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 60f5d5ba41e3ce5fc1b31b38d865ad8540ae9c011557712850a6bbe0d6009516
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0076
+tanggal_pengundangan: '2018-10-18'
+tanggal_berlaku: '2018-10-18'
+lembaran_negara: LN.2018 Nomor 184
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPENDUDUKAN DAN PERKAWINAN
+bpk:
+  id: 97804
+  files:
+  - url: https://peraturan.bpk.go.id/Download/88465/Perpres%20Nomor%2096%20Tahun%202018.pdf
+    bpk_file_id: 88465
+    filename: Perpres Nomor 96 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_96_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 60f5d5ba41e3ce5fc1b31b38d865ad8540ae9c011557712850a6bbe0d6009516
+    bytes: 2335493
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_25_2008
+      citation: PERPRES No. 25 Tahun 2008
+      tentang: Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil
+      url: https://peraturan.bpk.go.id/Details/42210/perpres-no-25-tahun-2008
+      note: null
+uji_materi: null

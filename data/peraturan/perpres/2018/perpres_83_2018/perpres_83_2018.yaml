@@ -1,0 +1,68 @@
+id: perpres_83_2018
+akn: /akn/id/act/perpres/2018/83
+type: perpres
+number: '83'
+year: 2018
+title: Peraturan Presiden Nomor 83 Tahun 2018 tentang Penanganan Sampah Laut
+tentang: Penanganan Sampah Laut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2018-09-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94716/perpres-no-83-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/254905/Perpres%20Nomor%2083%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2018_2018-09-17
+  kind: asli
+  source: official
+  date: '2018-09-17'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2018_2018-09-17.txt
+  pasal_count: 12
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3e4da0bda66c01508a97bc1a189a2177f6e1eb2c68936724f6909a3727e94ef9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9979
+    ocr_unknown_rate: 0.004
+tanggal_pengundangan: '2018-09-21'
+tanggal_berlaku: '2018-09-21'
+lembaran_negara: 'LN.2018/NO.168, LL SETKAB : 10 HLM.'
+subjek: LINGKUNGAN HIDUP - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE
+  / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 94716
+  files:
+  - url: https://peraturan.bpk.go.id/Download/254905/Perpres%20Nomor%2083%20Tahun%202018.pdf
+    bpk_file_id: 254905
+    filename: Perpres Nomor 83 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_83_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3e4da0bda66c01508a97bc1a189a2177f6e1eb2c68936724f6909a3727e94ef9
+    bytes: 2455694
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/254906/Perpres%20Nomor%2083%20Tahun%202018%20-%20Lampiran.pdf
+    bpk_file_id: 254906
+    filename: Perpres Nomor 83 Tahun 2018 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_83_2018_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 61896c16f42d03536a2b25681e3fc2a89fa021b51ef64584ec50b29522fc19f7
+    bytes: 7900195
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

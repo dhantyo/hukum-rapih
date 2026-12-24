@@ -1,0 +1,72 @@
+id: perpres_63_2018
+akn: /akn/id/act/perpres/2018/63
+type: perpres
+number: '63'
+year: 2018
+title: Peraturan Presiden Nomor 63 Tahun 2018 tentang Penetapan dan Pendaftaran Barang
+  Terkait Dengan Keamanan, Keselamatan, Kesehatan dan Lingkungan Hidup
+tentang: Penetapan dan Pendaftaran Barang Terkait Dengan Keamanan, Keselamatan, Kesehatan
+  dan Lingkungan Hidup
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-08-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/90062/perpres-no-63-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/80941/Perpres%20Nomor%2063%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_63_2018_2018-08-13
+  kind: asli
+  source: official
+  date: '2018-08-13'
+  date_basis: tanggal_penetapan
+  text: perpres_63_2018_2018-08-13.txt
+  pasal_count: 13
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b8dbc8ed0d91d16dbf0b4ab1fc2b191985066c405bc9e8d450e34b5bbee2254f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 188
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0335
+tanggal_pengundangan: '2018-08-14'
+lembaran_negara: 'LN.2018/NO.131, LL SETKAB : 7 HLM.'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 90062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/80941/Perpres%20Nomor%2063%20Tahun%202018.pdf
+    bpk_file_id: 80941
+    filename: Perpres Nomor 63 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_63_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b8dbc8ed0d91d16dbf0b4ab1fc2b191985066c405bc9e8d450e34b5bbee2254f
+    bytes: 1728336
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_3_2026
+      citation: PP No. 3 Tahun 2026
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 29 Tahun 2021 tentang Penyelenggaraan
+        Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/343972/pp-no-3-tahun-2026
+      note: null
+    - id: pp_29_2021
+      citation: PP No. 29 Tahun 2021
+      tentang: Penyelenggaraan Bidang Perdagangan
+      url: https://peraturan.bpk.go.id/Details/161870/pp-no-29-tahun-2021
+      note: null
+uji_materi: null

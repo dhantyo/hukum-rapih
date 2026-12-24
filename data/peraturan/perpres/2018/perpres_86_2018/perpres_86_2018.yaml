@@ -1,0 +1,66 @@
+id: perpres_86_2018
+akn: /akn/id/act/perpres/2018/86
+type: perpres
+number: '86'
+year: 2018
+title: Peraturan Presiden Nomor 86 Tahun 2018 tentang Reforma Agraria
+tentang: Reforma Agraria
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2018-09-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/94721/perpres-no-86-tahun-2018
+source_pdf_url: https://peraturan.bpk.go.id/Download/85207/Perpres%20Nomor%2086%20Tahun%202018.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_86_2018_2018-09-24
+  kind: asli
+  source: official
+  date: '2018-09-24'
+  date_basis: tanggal_penetapan
+  text: perpres_86_2018_2018-09-24.txt
+  pasal_count: 33
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a10b352ec63b31d6767ac65a118a6e3ed4ea53dc3248f729c29811984a342f2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 150
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.028
+tanggal_pengundangan: '2018-09-27'
+tanggal_berlaku: '2018-09-27'
+lembaran_negara: 'LN.2018/NO.172, LL SETKAB : 28 HLM.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI
+  / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - KEBIJAKAN PEMERINTAH
+bpk:
+  id: 94721
+  files:
+  - url: https://peraturan.bpk.go.id/Download/85207/Perpres%20Nomor%2086%20Tahun%202018.pdf
+    bpk_file_id: 85207
+    filename: Perpres Nomor 86 Tahun 2018.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2018/perpres_86_2018.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a10b352ec63b31d6767ac65a118a6e3ed4ea53dc3248f729c29811984a342f2
+    bytes: 1452978
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_62_2023
+      citation: PERPRES No. 62 Tahun 2023
+      tentang: Percepatan Pelaksanaan Reforma Agraria
+      url: https://peraturan.bpk.go.id/Details/265755/perpres-no-62-tahun-2023
+      note: null
+uji_materi: null
