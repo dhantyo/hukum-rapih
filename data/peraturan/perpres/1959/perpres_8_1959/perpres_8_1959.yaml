@@ -20,7 +20,21 @@ relationships:
   revoked_by: []
   enacts: []
   enacted_by: []
-versions: []
+versions:
+- id: perpres_8_1959_1959-11-10
+  kind: asli
+  source: official
+  date: '1959-11-10'
+  date_basis: tanggal_penetapan
+  text: perpres_8_1959_1959-11-10.txt
+  pasal_count: 11
+  parser_version: 40
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ac04039e8843b66e9cb37f06f89e2264034cdfcdc019f1b97f382283cc99172
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
 tanggal_pengundangan: '1959-11-11'
 tanggal_berlaku: '1959-11-11'
 lembaran_negara: 'LN.1959/125, LL PERATURAN.GO.ID : 4 HLM'
@@ -45,6 +59,4 @@ bpk:
       url: https://peraturan.bpk.go.id/Details/76637/pp-no-64-tahun-1958
       note: null
 uji_materi: null
-parse_error: 'FileDataError: Failed to open file ''/tmp/tmp4uncz7te/1.pdf'' as type
-  pdf.'
 parser_version_tried: 39
