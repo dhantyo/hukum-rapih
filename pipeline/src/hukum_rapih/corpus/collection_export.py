@@ -66,6 +66,8 @@ def _merged_record(laws: Laws, koleksi: Koleksi, merged: Merged,
              "by": _citation(laws, entry["by"])}
             for entry in point.get("not_applied") or [] if entry.get("affects_wording")],
         "notes": js_object(merged.notes.items()),
+        "unread": laws.unread_changes(
+            base, None if point is base.history["points"][-1] else point["date"]) or UNDEFINED,
         "text": resolve_text_links(reader_text_of(merged.document), laws.regulations.page_of_work),
     }
 
@@ -78,7 +80,7 @@ def _version_records(laws: Laws, koleksi: Koleksi, original: Document) -> dict[s
     records: dict[str, dict] = {}
     for point in points:
         is_latest = point is points[-1]
-        if point["kind"] != "gabungan" or not has_page(point, points[-1]):
+        if point["kind"] == "asli" or not has_page(point, points[-1]):
             continue
         merged = merged_doc(laws, koleksi, point["id"], original)
         if merged is None:

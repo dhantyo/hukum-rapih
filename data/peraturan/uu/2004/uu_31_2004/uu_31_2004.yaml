@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/40763/uu-no-31-tahun-2004
 source_pdf_url: https://peraturan.bpk.go.id/Download/30499/UU%20Nomor%2031%20Tahun%202004.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_45_2009
   revokes:
   - uu_9_1985
   revoked_by: []
@@ -104,3 +105,362 @@ relations:
   evidence:
   - body
   confidence: clean
+history:
+  points:
+  - id: uu_31_2004_2004-10-06
+    kind: asli
+    date: '2004-10-06'
+    date_basis: tanggal_berlaku
+    text: uu_31_2004_2004-10-06.txt
+  - id: uu_31_2004_2009-10-29
+    kind: gabungan
+    date: '2009-10-29'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_45_2009
+    order: 1
+    counts:
+      diubah: 30
+      disisipkan: 25
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied: []
+    complete: true
+  changes:
+  - pasal: '1'
+    type: diubah
+    by: uu_45_2009
+    instruction: 1
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '2'
+    type: diubah
+    by: uu_45_2009
+    instruction: 2
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '7'
+    type: diubah
+    by: uu_45_2009
+    instruction: 3
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '9'
+    type: diubah
+    by: uu_45_2009
+    instruction: 4
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '14'
+    type: diubah
+    by: uu_45_2009
+    instruction: 5
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 15A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 6
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '18'
+    type: diubah
+    by: uu_45_2009
+    instruction: 7
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '23'
+    type: diubah
+    by: uu_45_2009
+    instruction: 8
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_45_2009
+    instruction: 9
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 25A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 10
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 25B
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 10
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 25C
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 10
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '27'
+    type: diubah
+    by: uu_45_2009
+    instruction: 11
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '28'
+    type: diubah
+    by: uu_45_2009
+    instruction: 12
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 28A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 13
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '32'
+    type: diubah
+    by: uu_45_2009
+    instruction: 14
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 35A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 15
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '36'
+    type: diubah
+    by: uu_45_2009
+    instruction: 16
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '41'
+    type: diubah
+    by: uu_45_2009
+    instruction: 17
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 41A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 18
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '42'
+    type: diubah
+    by: uu_45_2009
+    instruction: 19
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '43'
+    type: diubah
+    by: uu_45_2009
+    instruction: 20
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '44'
+    type: diubah
+    by: uu_45_2009
+    instruction: 21
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '46'
+    type: diubah
+    by: uu_45_2009
+    instruction: 22
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 46A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 23
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '48'
+    type: diubah
+    by: uu_45_2009
+    instruction: 24
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '50'
+    type: diubah
+    by: uu_45_2009
+    instruction: 25
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '65'
+    type: diubah
+    by: uu_45_2009
+    instruction: 26
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '66'
+    type: diubah
+    by: uu_45_2009
+    instruction: 27
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 66A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 28
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 66B
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 28
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 66C
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 28
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '69'
+    type: diubah
+    by: uu_45_2009
+    instruction: 29
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '71'
+    type: diubah
+    by: uu_45_2009
+    instruction: 30
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 71A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 31
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '73'
+    type: diubah
+    by: uu_45_2009
+    instruction: 32
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 73A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 33
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 73B
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 33
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '75'
+    type: diubah
+    by: uu_45_2009
+    instruction: 34
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '76'
+    type: diubah
+    by: uu_45_2009
+    instruction: 35
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 76A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 36
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 76B
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 36
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 76C
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 36
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 78A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 37
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 83A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 38
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '85'
+    type: diubah
+    by: uu_45_2009
+    instruction: 39
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '93'
+    type: diubah
+    by: uu_45_2009
+    instruction: 40
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 94A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 41
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '98'
+    type: diubah
+    by: uu_45_2009
+    instruction: 42
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 100A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 43
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 100B
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 43
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 100C
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 43
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 100D
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 43
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: '105'
+    type: dihapus
+    by: uu_45_2009
+    instruction: 44
+    point: uu_31_2004_2009-10-29
+    wording: none
+  - pasal: '110'
+    type: diubah
+    by: uu_45_2009
+    instruction: 45
+    point: uu_31_2004_2009-10-29
+    wording: read
+  - pasal: 110A
+    type: disisipkan
+    by: uu_45_2009
+    instruction: 46
+    point: uu_31_2004_2009-10-29
+    wording: read

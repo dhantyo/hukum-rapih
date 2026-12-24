@@ -286,6 +286,26 @@ describe(lawView, () => {
     });
   });
 
+  it("warns that the text lacks what an omnibus law changed, with a link to where it did", () => {
+    const change = {
+      label: "Perppu 2/2022",
+      subject: "Cipta Kerja",
+      pasal: "109",
+      enactedBy: "UU 6/2023",
+      href: "/perppu/2/2022/#pasal-109",
+    };
+
+    expect(lawView({ ...law, unread: [change] }).warning).toStrictEqual({
+      kind: "unread-changes",
+      text: "Teks ini belum memuat perubahan oleh Perppu 2/2022 tentang Cipta Kerja (ditetapkan dengan UU 6/2023).",
+      links: [{ href: change.href, label: "Lihat Pasal 109 Perppu 2/2022" }],
+    });
+    expect(lawView(law).warning).toBeUndefined();
+    expect(
+      lawView({ ...law, text: null, unread: [change] }).warning
+    ).toBeUndefined();
+  });
+
   it("names the amending law on each point of the strip, and the original by its own label", () => {
     const view = lawView({
       ...law,

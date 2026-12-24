@@ -125,13 +125,15 @@ export interface NoticeLink {
  * The bar above a law's text that says which text is being read and where else to go (decision
  * 0060): `older-version` (a merged text that is not the newest), `latest-version` (the newest one), `amending-law` (a law that
  * changed another, with the text it made) and `original-text` (the base law's own text, where a
- * merged text exists). `text` is page chrome, never part of a law's text.
+ * merged text exists); or that the text is out of date: `unread-changes` (an omnibus law changed
+ * it and the change is not in it, decision 0083). `text` is page chrome, never part of a law's text.
  */
 export type NoticeView =
   | { kind: "older-version"; text: string; links: NoticeLink[]; note: string }
   | { kind: "latest-version"; text: string; links: NoticeLink[]; note: string }
   | { kind: "amending-law"; text: string; links: NoticeLink[] }
-  | { kind: "original-text"; text: string; links: NoticeLink[] };
+  | { kind: "original-text"; text: string; links: NoticeLink[] }
+  | { kind: "unread-changes"; text: string; links: NoticeLink[] };
 
 /** A law's path and the names of its Lampiran, each on a page of its own. */
 export interface LawLampiran {
@@ -241,6 +243,8 @@ export interface DocumentView {
   body: DocumentBody;
   /** Which text this is and where else to go; none when the page needs no explaining, and none on a comparison. */
   notice?: NoticeView;
+  /** What the newest text of a law lacks, above the notice. */
+  warning?: NoticeView;
   /** The page is a comparison's: the text spans the rail's column, and the panel moves into the drawer below 1344px. */
   comparing: boolean;
 }

@@ -705,3 +705,35 @@ relations:
   evidence:
   - body
   confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_6_1983
+  citation: Undang-Undang Nomor 6 Tahun 1983
+  at: Pasal 2
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_7_1983
+  citation: Undang-Undang Nomor 7 Tahun 1983
+  at: Pasal 3
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_8_1983
+  citation: Undang-Undang Nomor 8 Tahun 1983
+  at: Pasal 4
+  evidence:
+  - body
+  confidence: clean
+- mod: textualMod
+  type: substitution
+  target: uu_11_1995
+  citation: Undang-Undang Nomor 11 Tahun 1995
+  at: Pasal 14
+  evidence:
+  - body
+  confidence: clean

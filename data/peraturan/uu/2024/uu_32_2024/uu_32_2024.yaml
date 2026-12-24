@@ -16,7 +16,38 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/295135/uu-no-32-tahun-2024
 source_pdf_url: https://peraturan.bpk.go.id/Download/354517/UU%20Nomor%2032%20Tahun%202024.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_5_1990
+    changes:
+      diubah:
+      - '1'
+      - '4'
+      - '8'
+      - '9'
+      - '11'
+      - '13'
+      - '18'
+      - '19'
+      - '21'
+      - '23'
+      - '26'
+      - '31'
+      - '33'
+      - '34'
+      - '37'
+      - '39'
+      - '40'
+      - '41'
+      disisipkan:
+      - 5A
+      - 36A
+      - 39A
+      - 39B
+      - 40A
+      - 40B
+      - 40C
+      - 43A
+      - 43B
   amended_by: []
   revokes: []
   revoked_by: []

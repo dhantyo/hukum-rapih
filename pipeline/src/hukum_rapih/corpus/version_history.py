@@ -6,14 +6,16 @@ not part of this data.
 
 from __future__ import annotations
 
+from functools import reduce
 from typing import Any
 
 from ..amendments import Line, merged_lines
 from .jstext import locale_key
-from .laws import Laws
+from .laws import Amendment, Laws
 from .pasal import PASAL_NUMBER, collect_pasal
 from .reader_text import Document
 from .regulations import Regulation, cite_id
+from .versions import ruling_names
 
 # a pasal in one version: its lines as [number, text, indent], "d" (deleted) or "u" (its new
 # wording is not readable)
@@ -33,35 +35,64 @@ def _line(num: str | None, text: str, indent: int) -> list:
     return [num, text, indent]
 
 
+def _amended(state: dict[str, Slot], amendment: Amendment) -> dict[str, Slot]:
+    """How each pasal reads once ``amendment`` is applied to ``state``."""
+    state = dict(state)
+    for p in _touched(amendment):
+        if p["kind"] == "dihapus":
+            state[p["num"]] = "d"
+        elif p["text"]:
+            new = [Line(line["num"], line["text"], line["indent"]) for line in p["lines"]]
+            before = state.get(p["num"])
+            if p["ayat"] and isinstance(before, list):     # some ayat only
+                new = merged_lines([Line(*line) for line in before], new, p["ayat"])
+            state[p["num"]] = [_line(line.num, line.text, line.indent) for line in new]
+        else:
+            state[p["num"]] = "u"
+    return state
+
+
+def _touched(amendment: Amendment) -> list[dict]:
+    return [p for instruction in amendment.data["instructions"] for p in instruction["pasal"]]
+
+
 def compare_data(laws: Laws, base: Regulation, original: Document) -> dict[str, Any]:
-    """The versions of ``base`` (as enacted, then one per readable amendment) and, per pasal an
-    amendment touched, how it reads in the original and after each version that changed it."""
-    amendments = laws.readable_amendments(base)
+    """The versions of ``base`` (as enacted, then one per readable amendment and per MK ruling that
+    undid some) and, per pasal one of them touched, how it reads in the original and after each
+    version that changed it."""
     versions = [{"id": base.id, "label": f"Teks asli ({base.year})", "cite": cite_id(base.id),
                  "date": base.tanggal_penetapan, "gap": 0}]
     states: list[dict[str, Slot]] = [
         {p.num: [_line(line.num, line.text, line.indent) for line in p.lines]
          for p in collect_pasal(original.body)}]
     changed_in: dict[str, list[int]] = {}
-    for k, amendment in enumerate(amendments):
-        state = dict(states[k])
-        for instruction in amendment.data["instructions"]:
-            for p in instruction["pasal"]:
-                if p["kind"] == "dihapus":
-                    state[p["num"]] = "d"
-                elif p["text"]:
-                    new = [Line(line["num"], line["text"], line["indent"]) for line in p["lines"]]
-                    before = state.get(p["num"])
-                    if p["ayat"] and isinstance(before, list):     # some ayat only
-                        new = merged_lines([Line(*line) for line in before], new, p["ayat"])
-                    state[p["num"]] = [_line(line.num, line.text, line.indent) for line in new]
-                else:
-                    state[p["num"]] = "u"
-                changed_in.setdefault(p["num"], []).append(k + 1)
-        versions.append({"id": amendment.by, "label": cite_id(amendment.by),
-                         "cite": cite_id(amendment.by), "date": amendment.date,
-                         "gap": amendment.gap})
+
+    def add(version: dict[str, Any], state: dict[str, Slot], touched: list[dict]) -> None:
+        for p in touched:
+            changed_in.setdefault(p["num"], []).append(len(versions))
+        versions.append(version)
         states.append(state)
+
+    applied: list[Amendment] = []
+
+    def undo(point: dict) -> None:
+        nonlocal applied
+        undone = [a for a in applied if a.by in point["undoes"]]
+        applied = [a for a in applied if a.by not in point["undoes"]]
+        name = ruling_names(point)
+        add({"id": point["id"], "label": name, "cite": name, "date": point["date"], "gap": 0},
+            reduce(_amended, applied, states[0]), [p for a in undone for p in _touched(a)])
+
+    rulings = [p for p in (base.history or {}).get("points", []) if p["kind"] == "putusan"]
+    for amendment in laws.readable_amendments(base):
+        while rulings and amendment.date and rulings[0]["date"] < amendment.date:
+            undo(rulings.pop(0))
+        applied.append(amendment)
+        add({"id": amendment.by, "label": cite_id(amendment.by), "cite": cite_id(amendment.by),
+             "date": amendment.date, "gap": amendment.gap},
+            _amended(states[-1], amendment), _touched(amendment))
+    for point in rulings:
+        undo(point)
     return {
         "versions": versions,
         "pasal": [[num, [[k, states[k].get(num)] for k in [0, *changed_in[num]]]]

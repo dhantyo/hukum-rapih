@@ -15,7 +15,46 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/38795/uu-no-50-tahun-2009
 source_pdf_url: https://peraturan.bpk.go.id/Download/28124/UU%20Nomor%2050%20Tahun%202009.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_7_1989
+    order: 2
+    changes:
+      diubah:
+      - '1'
+      - '13'
+      - '14'
+      - '15'
+      - '18'
+      - '19'
+      - '20'
+      - '21'
+      - '24'
+      - '27'
+      - '30'
+      - '35'
+      - '39'
+      - '45'
+      - '46'
+      - '53'
+      disisipkan:
+      - 12A
+      - 12B
+      - 12C
+      - 12D
+      - 12E
+      - 12F
+      - 13A
+      - 13B
+      - 38A
+      - 38B
+      - 60A
+      - 60B
+      - 60C
+      - 64A
+      - 91A
+      - 91B
+      dihapus:
+      - '44'
   amended_by: []
   revokes: []
   revoked_by: []

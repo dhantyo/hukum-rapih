@@ -260,6 +260,20 @@ class GabunganPoint(_Model):
     complete: bool             # every pasal's wording is known at this point
 
 
+class PutusanPoint(_Model):
+    """A point an MK ruling made: it struck down the amending laws in ``undoes`` and says the law
+    applies again as before them (decision 0082). Never stored as text, as a GabunganPoint."""
+    id: str
+    kind: Literal["putusan"]
+    date: Date
+    date_basis: Literal["putusan"]
+    putusan: list[str]
+    undoes: list[str]
+    missing_before: int
+    unreadable: list[str]
+    complete: bool
+
+
 class Change(_Model):
     """One change to one pasal by one instruction of an amending law."""
     pasal: str
@@ -272,7 +286,7 @@ class Change(_Model):
 
 class History(_Model):
     """The versions of an amended law and every change to it (``history.py``, decision 0010)."""
-    points: list[Annotated[AsliPoint | GabunganPoint, Field(discriminator="kind")]]
+    points: list[Annotated[AsliPoint | GabunganPoint | PutusanPoint, Field(discriminator="kind")]]
     changes: list[Change]
 
 

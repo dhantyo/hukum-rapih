@@ -15,7 +15,8 @@ source_url: https://peraturan.bpk.go.id/Details/39719/uu-no-39-tahun-2008
 source_pdf_url: https://peraturan.bpk.go.id/Download/29301/UU%20Nomor%2039%20Tahun%202008.pdf
 relationships:
   amends: []
-  amended_by: []
+  amended_by:
+  - uu_61_2024
   revokes: []
   revoked_by: []
   enacts: []
@@ -390,3 +391,60 @@ uji_materi:
     hukum mengikat; • Memerintahkan pemuatan putusan ini dalam Berita Negara Republik
     Indonesia sebagaimana mestinya; • Menolak permohonan Pemohon untuk selain dan
     selebihnya.'
+history:
+  points:
+  - id: uu_39_2008_2008-11-06
+    kind: asli
+    date: '2008-11-06'
+    date_basis: tanggal_berlaku
+    text: uu_39_2008_2008-11-06.txt
+  - id: uu_39_2008_2024-10-15
+    kind: gabungan
+    date: '2024-10-15'
+    date_basis: tanggal_berlaku
+    after:
+    - uu_61_2024
+    order: 1
+    counts:
+      diubah: 2
+      disisipkan: 2
+      dihapus: 1
+    missing_before: 0
+    unreadable: []
+    not_applied:
+    - by: uu_61_2024
+      instruction: 5
+      header: 'Judul BAB VI diubah sehingga BAB VI berbunyi sebagai berikut:'
+      affects_wording: false
+    complete: true
+  changes:
+  - pasal: 6A
+    type: disisipkan
+    by: uu_61_2024
+    instruction: 1
+    point: uu_39_2008_2024-10-15
+    wording: read
+  - pasal: 9A
+    type: disisipkan
+    by: uu_61_2024
+    instruction: 2
+    point: uu_39_2008_2024-10-15
+    wording: read
+  - pasal: '10'
+    type: dihapus
+    by: uu_61_2024
+    instruction: 3
+    point: uu_39_2008_2024-10-15
+    wording: none
+  - pasal: '15'
+    type: diubah
+    by: uu_61_2024
+    instruction: 4
+    point: uu_39_2008_2024-10-15
+    wording: read
+  - pasal: '25'
+    type: diubah
+    by: uu_61_2024
+    instruction: 6
+    point: uu_39_2008_2024-10-15
+    wording: read

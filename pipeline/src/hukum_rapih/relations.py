@@ -12,6 +12,8 @@ Three sources, all already in data/ (no download needed):
    ("Undang-Undang Nomor 5 Tahun 1962 … dicabut dan dinyatakan tidak berlaku"); read by
    ``revocations.py`` into the record's ``relations`` (decision 0031), each marked ``clean`` or
    ``reported``. A clean revocation of a whole law is also a ``revokes`` below.
+4. An omnibus law's lead-ins, which name each law it amends (``omnibus.py``, decision 0083), into
+   ``relations`` only: their changes are not read yet, so they are no ``amends``.
 
 Written into each record's ``relationships``: the amending law gets ``amends`` (with the pasal it
 changes), ``revokes`` and ``enacts``; the target gets ``amended_by`` / ``revoked_by`` /
@@ -111,12 +113,20 @@ def from_title(tentang: str) -> dict:
     t = re.sub(r"\s+", " ", (tentang or "").upper())
     t = SHORT_CITE_RE.sub(lambda m: f"{SHORT_KIND[m[1]]} NOMOR {m[2]} TAHUN {m[3]}", t)
     t = re.sub(r"\bMENJADI UU\b", "MENJADI UNDANG-UNDANG", t)
+    # "ATAS UU NOMOR 5 TAHUN 1986", "UNDANG.UNDANG NOMOR 5 TAHUN I99O", "TAHUN 2OO8" (2026-12-24:
+    # UU 51/2009, UU 32/2024, UU 61/2024 and three more amended no law we knew of)
+    t = re.sub(r"\bUU (?=NOMOR\b|NO\b)", "UNDANG-UNDANG ", t)
+    t = re.sub(r"\bUNDANG\s?\.\s?UNDANG\b", "UNDANG-UNDANG", t)
+    t = re.sub(r"\b(NOMOR|NO\.|TAHUN) ([0-9IO]*[0-9][0-9IO]*)\b",
+               lambda m: f"{m[1]} {m[2].replace('I', '1').replace('O', '0')}", t)
     out: dict = {"amends": [], "revokes": [], "enacts": []}
     seen = set()
     if (m := ENACT_RE.search(t)):
         out["enacts"].append(cite_id(m))
         seen.add(cite_id(m))
-    for m in AMEND_RE.finditer(t):
+    # "PENCABUTAN PERPPU 4-2009 TENTANG PERUBAHAN ATAS UU NOMOR 30 TAHUN 2002" (UU 3/2010): the
+    # amendment is the revoked Perppu's, in its title
+    for m in () if re.match(r"\W*(?:PENCABUTAN|MENCABUT)\b", t) else AMEND_RE.finditer(t):
         target = cite_id(m)
         if target in seen:
             continue
@@ -207,7 +217,7 @@ def build(data_dir: Path) -> dict[str, int]:
     recs = {k: load_record(p) for k, p in paths.items()}
     rel = {k: {"amends": [], "amended_by": [], "revokes": [], "revoked_by": [],
                "enacts": [], "enacted_by": [], **{key: [] for key in FORCE_KEYS}} for k in recs}
-    from . import revocations
+    from . import omnibus, revocations
 
     pasal: dict[str, set[str]] = {}
 
@@ -227,7 +237,11 @@ def build(data_dir: Path) -> dict[str, int]:
                     text = (paths[k].parent / v["text"]).read_text()
         if rec["type"] in ("uu", "perppu") and text:
             stated[k] = revocations.relations(rec, text, recs, pasal_of)
+            if not (found["amends"] or found["enacts"]):
+                stated[k] += omnibus.relations(rec, text, recs)
             for r in stated[k]:                 # a clean revocation of the whole law
+                if r["type"] != "repeal":
+                    continue
                 if r["confidence"] == "clean" and r.get("subtype") in (None, "ditarik_kembali"):
                     found["revokes"].append(r["target"])
         if rec["type"] == "keppres" and text:

@@ -6,7 +6,7 @@ import yaml
 from recfactory import make_record, make_version
 from test_amendments import AMENDING
 
-from hukum_rapih.history import build, history_of
+from hukum_rapih.history import build, history_of, took_effect, undone_by
 
 BASE_TEXT = """BODY
   ART 4 -
@@ -116,3 +116,40 @@ def test_what_changes_or_adds_inserts_a_pasal_the_text_does_not_have(tmp_path): 
 
 def test_history_of_unamended_is_none():
     assert history_of({"id": "uu_1_2001", "relationships": {"amended_by": []}}, {}, {}) is None
+
+
+def _struck(law_id: str, *revives: str, date: str | None = "2014-02-13") -> dict:
+    return {"putusan": "1/PUU-XII/2014", "url": "https://example.org/p.pdf", "amar": None, "date": date,
+            "parts": [{"kind": "whole_law", "target": law_id}, *({"kind": "revives", "target": t} for t in revives)]}
+
+
+def _struck_family(root: Path, **ruling) -> dict:
+    """As UU 24/2003: Perppu 1/2013 amended it, UU 4/2014 enacted the Perppu, MK struck UU 4/2014 down
+    and said UU 24/2003 applies again as before the Perppu; UU 7/2020 then amended it."""
+    _law(root, "uu_4_2009", {"amended_by": ["perppu_1_2013", "uu_4_2014", "uu_7_2020"]}, BASE_TEXT)
+    _law(root, "perppu_1_2013", {"amends": [{"id": "uu_4_2009"}]}, AMENDING, tanggal_penetapan="2013-10-17")
+    _law(root, "uu_4_2014", {"amends": [{"id": "uu_4_2009"}], "enacts": ["perppu_1_2013"]}, PENETAPAN,
+         tanggal_penetapan="2014-01-15", uji_materi=[_struck("uu_4_2014", "uu_4_2009", **ruling)])
+    _law(root, "uu_7_2020", {"amends": [{"id": "uu_4_2009"}]}, AMENDING, tanggal_penetapan="2020-09-29")
+    return _history(root)
+
+
+def test_a_ruling_that_undoes_an_amendment_is_a_point_of_its_own(tmp_path):
+    points = _struck_family(tmp_path)["points"]
+    assert [(p["kind"], p["date"]) for p in points[1:]] == [
+        ("gabungan", "2013-10-17"), ("putusan", "2014-02-13"), ("gabungan", "2020-09-29")]
+    assert (points[2]["putusan"], points[2]["undoes"]) == (["1/PUU-XII/2014"], ["perppu_1_2013", "uu_4_2014"])
+    assert undone_by(points[:2]) == set() and undone_by(points) == {"perppu_1_2013", "uu_4_2014"}
+
+
+def test_an_undated_ruling_undoes_nothing(tmp_path):
+    assert [p["kind"] for p in _struck_family(tmp_path, date=None)["points"]] == ["asli", "gabungan", "gabungan"]
+
+
+def test_a_date_of_force_years_after_the_promulgation_the_text_names_is_a_typing_error():   # UU 51/2009
+    rec = {"tanggal_berlaku": "2017-10-29", "tanggal_pengundangan": "2009-10-29"}
+    on_promulgation = "Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+    assert took_effect(rec, on_promulgation) == ("2009-10-29", "tanggal_pengundangan")
+    assert took_effect(rec, "mulai berlaku pada tanggal 29 Oktober 2017") == ("2017-10-29", "tanggal_berlaku")
+    backdated = {**rec, "tanggal_berlaku": "2009-01-01"}         # in force with retroactive effect
+    assert took_effect(backdated, on_promulgation) == ("2009-01-01", "tanggal_berlaku")

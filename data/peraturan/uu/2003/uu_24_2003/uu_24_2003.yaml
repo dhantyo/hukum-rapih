@@ -213,6 +213,19 @@ history:
       header: 'Judul Bab IVA diubah sehingga berbunyi sebagai berikut:'
       affects_wording: false
     complete: true
+  - id: uu_24_2003_2014-02-13
+    kind: putusan
+    date: '2014-02-13'
+    date_basis: putusan
+    putusan:
+    - 1/PUU-XII/2014
+    - 2/PUU-XII/2014
+    undoes:
+    - perppu_1_2013
+    - uu_4_2014
+    missing_before: 0
+    unreadable: []
+    complete: true
   - id: uu_24_2003_2020-09-29
     kind: gabungan
     date: '2020-09-29'

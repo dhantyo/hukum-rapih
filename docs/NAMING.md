@@ -84,7 +84,7 @@ data/peraturan/uu/2008/uu_11_2008/
   uu_11_2008_2008-04-21.txt       text as enacted (Bluebell / Akoma Ntoso)
 ```
 
-A merged version (`kind: gabungan` in `history.points`) has an id like any dated version
+A merged version (`kind: gabungan` in `history.points`, or `putusan` where an MK ruling undid an amendment, decision 0082) has an id like any dated version
 (`uu_11_2008_2016-12-25`: dated by when the amending law it adds took effect) but no text
 file: the website builds it from the text as enacted and the amending laws (decision 0010).
 

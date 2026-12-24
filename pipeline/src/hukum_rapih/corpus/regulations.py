@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -107,6 +107,9 @@ class Regulation:
     folder: Path                    # where the record and its texts are
     archive_url: str | None
     repeals: tuple[Repeal, ...] = ()  # what its own text says it revokes (``relations``)
+    # the laws it amends as an omnibus law, whose changes are not read: law id -> its own pasal
+    # that changes it (decision 0083)
+    unread_changes: dict[str, str] = field(default_factory=dict)
     struck: Ruling | None = None    # the dated MK ruling that the whole of it does not bind
 
     @property
@@ -220,6 +223,9 @@ def _from_record(rec: dict, folder: Path, archived: dict[str, str]) -> Regulatio
         relationships={**_NO_RELATIONS, **(rec["relationships"] or {})},
         history=rec.get("history"), folder=folder, archive_url=archived.get(rec["id"]),
         repeals=_repeals(rec.get("relations")),
+        unread_changes={rel["target"]: rel["at"].removeprefix("Pasal ")
+                        for rel in rec.get("relations") or ()
+                        if rel["type"] == "substitution" and rel["confidence"] == "clean"},
         struck=struck,
     )
 

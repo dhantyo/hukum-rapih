@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { internalLink } from "../../lib/schemas.ts";
+import { internalLink, unreadChange } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerText } from "./reader-text.ts";
 
@@ -51,6 +51,7 @@ const collectionVersion = v.object({
       })
     )
   ),
+  unread: v.optional(v.array(unreadChange)),
   text: readerText,
 });
 

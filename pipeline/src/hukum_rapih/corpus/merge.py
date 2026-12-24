@@ -10,6 +10,7 @@ import re
 from dataclasses import asdict, dataclass, replace
 
 from ..amendments import Line, merged_lines
+from ..history import undone_by
 from .koleksi import Koleksi
 from .laws import Laws
 from .pasal import PASAL_NUMBER, collect_pasal
@@ -99,8 +100,8 @@ def _insert_article(body: list[Node], everything: list[tuple[Node, list[Node]]],
 
 
 def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) -> Merged | None:
-    """The merged text of ``koleksi`` at history point ``point_id`` (a "gabungan" point);
-    None when the point is not one that adds an amendment."""
+    """The merged text of ``koleksi`` at history point ``point_id``, without the changes an MK
+    ruling up to that point undid (decision 0082); None for the text as enacted."""
     history = koleksi.base.history
     points = history["points"] if history else []
     up_to = next((i for i, point in enumerate(points) if point["id"] == point_id), -1)
@@ -110,7 +111,8 @@ def merged_doc(laws: Laws, koleksi: Koleksi, point_id: str, original: Document) 
     notes: dict[str, list[dict]] = {}
     unreadable: dict[str, None] = {}
     included = {point["id"] for point in points[1:up_to + 1]}
-    for change in (c for c in history["changes"] if c["point"] in included):
+    undone = undone_by(points[:up_to + 1])
+    for change in (c for c in history["changes"] if c["point"] in included and c["by"] not in undone):
         pasal, by = change["pasal"], change["by"]
         everything = _articles(body, [])
         found = next((a[0] for a in everything if a[0].get("num") == pasal), None)

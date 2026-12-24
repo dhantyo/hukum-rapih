@@ -15,7 +15,17 @@ pemrakarsa: PEMERINTAH PUSAT
 source_url: https://peraturan.bpk.go.id/Details/304396/uu-no-61-tahun-2024
 source_pdf_url: https://peraturan.bpk.go.id/Download/364403/UU%20Nomor%2061%20Tahun%202024.pdf
 relationships:
-  amends: []
+  amends:
+  - id: uu_39_2008
+    changes:
+      diubah:
+      - '15'
+      - '25'
+      disisipkan:
+      - 6A
+      - 9A
+      dihapus:
+      - '10'
   amended_by: []
   revokes: []
   revoked_by: []

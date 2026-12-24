@@ -1,7 +1,13 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { internalLink, lawPath, mkRuling, webLink } from "../../lib/schemas.ts";
+import {
+  internalLink,
+  lawPath,
+  mkRuling,
+  unreadChange,
+  webLink,
+} from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerText } from "./reader-text.ts";
 
@@ -78,6 +84,7 @@ const law = v.object({
   ),
   struck: v.optional(mkRuling),
   revived: v.optional(mkRuling),
+  unread: v.optional(v.array(unreadChange)),
   relations: v.array(
     v.object({
       ...link.entries,
