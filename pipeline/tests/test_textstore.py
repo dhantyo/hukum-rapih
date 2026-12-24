@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import shutil
 import tarfile
 from pathlib import Path
 
@@ -43,13 +44,15 @@ def pdf_of(path: Path, *pages: list[str]) -> Path:
     return path
 
 
-def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | None = None) -> list[str]:
+def archive(monkeypatch, pdfs: dict[str, Path], originals: dict[str, Path] | None = None,
+            bpk_url: str = "") -> list[str]:
     """The archive maps each PDF (``pp/2020/<id>.yaml``) and archive.org serves it; returns the
-    ids downloaded. ``originals``: BPK's own file of a PDF the archive repaired, by id."""
+    ids downloaded. ``originals``: BPK's own file of a PDF the archive repaired, by id;
+    ``bpk_url``: the one zip at BPK that all the PDFs come from."""
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
         for id_, pdf in pdfs.items():
-            m = {"id": id_, "bpk_url": f"https://peraturan.bpk.go.id/Download/1/{id_}.pdf",
+            m = {"id": id_, "bpk_url": bpk_url or f"https://peraturan.bpk.go.id/Download/1/{id_}.pdf",
                  "bpk_filename": f"{id_}.pdf", "archive_url": f"https://archive.org/download/x/{id_}.pdf",
                  "sha256": hashlib.sha256(pdf.read_bytes()).hexdigest(), "bytes": pdf.stat().st_size}
             if id_ in (originals or {}):
@@ -175,6 +178,104 @@ def test_a_repaired_copy_whose_original_the_store_holds_is_reparsed_from_the_ori
 
     assert list(bpk.reparse(data)) == ["ok   pp_5_2020: reparsed, from the text store, 2 pasal"]
     assert load_record(path)["versions"][0]["pdf_sha256"] == hashlib.sha256(own.read_bytes()).hexdigest()
+
+
+def reparsed(monkeypatch, data: Path, files: list[dict], **over) -> tuple[list[str], dict]:
+    """The lines of a reparse of PP 5/2020 with these BPK files, and its record after it."""
+    from recfactory import make_record
+
+    from hukum_rapih.records import load_record, save_record
+    from hukum_rapih.sources import peraturan_bpk as bpk
+
+    monkeypatch.setenv("HUKUM_RAPIH_TEXT_STORE", str(data / "sources/text"))
+    rec = make_record("pp_5_2020", tanggal_penetapan="2020-05-01", bpk={"id": 1, "files": files}, **over)
+    path = bpk.record_path(data, rec["id"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    save_record(path, rec)
+    return list(bpk.reparse(data)), load_record(path)
+
+
+def test_the_law_is_found_among_the_files_of_a_zip(tmp_path, monkeypatch):
+    """2026-12-24: Perpres 54/2010 is one of 55 files in BPK's zip, and its record held the hash
+    of another one."""
+    law = ["Pasal 1", "Satu ayat.", "Pasal 2", "Dua ayat."]
+    annex = pdf_of(tmp_path / "annex.pdf", ["LAMPIRAN PERATURAN PEMERINTAH", "NOMOR 5 TAHUN 2020", "Menimbang", *law])
+    pdfs = {"pp_5_2020_1_1": annex, "pp_5_2020_1_2": pdf_of(tmp_path / "law.pdf", LAW, law)}
+    archive(monkeypatch, pdfs, bpk_url="https://peraturan.bpk.go.id/Download/1/PP%20No.5.zip")
+    data = tmp_path / "data"
+    list(textstore.run(data / "sources/text", ("pp",)))
+
+    out, rec = reparsed(monkeypatch, data, [
+        {"url": "https://peraturan.bpk.go.id/Download/1/PP No.5.zip", "bpk_file_id": 1, "filename": "PP No.5.zip",
+         "sha256": hashlib.sha256(annex.read_bytes()).hexdigest()}])
+
+    assert out == ["ok   pp_5_2020: reparsed, from the text store, 2 pasal"]
+    assert rec["versions"][0]["pdf_sha256"] == hashlib.sha256(pdfs["pp_5_2020_1_2"].read_bytes()).hexdigest()
+
+
+def test_a_lampiran_stored_as_the_laws_text_is_replaced_by_the_law(tmp_path, monkeypatch):
+    """2026-12-24: Perpres 173/2014 showed its Lampiran, which has more words than the law and
+    so would be kept as the richer text."""
+    from recfactory import make_version
+
+    from hukum_rapih.pdf.structure import PARSER_VERSION
+
+    pdfs = {"pp_5_2020": pdf_of(tmp_path / "annex.pdf", ["Pasal 1", *["Kata " * 12] * 30]),
+            "pp_5_2020_2": pdf_of(tmp_path / "law.pdf", LAW, ["Pasal 1", "Satu ayat.", "Pasal 2", "Dua ayat."])}
+    shas = {k: hashlib.sha256(p.read_bytes()).hexdigest() for k, p in pdfs.items()}
+    archive(monkeypatch, pdfs)
+    data = tmp_path / "data"
+    list(textstore.run(data / "sources/text", ("pp",)))
+    folder = data / "peraturan/pp/2020/pp_5_2020"
+    folder.mkdir(parents=True)
+    version = make_version("pp_5_2020", "2020-05-01", pdf_sha256=shas["pp_5_2020"], pdf_source="peraturan.bpk.go.id",
+                           parser_version=PARSER_VERSION)
+    (folder / version["text"]).write_text("BODY\n  ART 1 -\n    " + "Kata " * 360)
+
+    out, rec = reparsed(monkeypatch, data, [
+        {"url": "a", "bpk_file_id": 1, "filename": "PP Nomor 5 Tahun 2020 - Lampiran.pdf", "sha256": shas["pp_5_2020"]},
+        {"url": "b", "bpk_file_id": 2, "filename": "PP Nomor 5 Tahun 2020.pdf", "sha256": shas["pp_5_2020_2"]},
+    ], versions=[version])
+
+    assert out == ["ok   pp_5_2020: reparsed, from the text store, 2 pasal"]
+    assert rec["versions"][0]["pdf_sha256"] == shas["pp_5_2020_2"]
+
+
+def docx_of(path: Path, lines: list[str]) -> Path:
+    import zipfile
+
+    body = "".join(f"<w:p><w:r><w:t>{line}</w:t></w:r></w:p>" for line in lines)
+    with zipfile.ZipFile(path, "w") as z:
+        z.writestr("[Content_Types].xml", '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+                   '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+                   '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-'
+                   'officedocument.wordprocessingml.document.main+xml"/></Types>')
+        z.writestr("_rels/.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+                   '<Relationship Id="r1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/'
+                   'officeDocument" Target="word/document.xml"/></Relationships>')
+        z.writestr("word/document.xml", '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/'
+                   f'2006/main"><w:body>{body}</w:body></w:document>')
+    return path
+
+
+@pytest.mark.skipif(not shutil.which("soffice"), reason="LibreOffice is not installed")
+def test_a_word_file_is_read_as_the_pdf_of_it(tmp_path, monkeypatch):
+    """2026-12-24: BPK lists the Perpres of 1959 as .doc."""
+    archive(monkeypatch, {"pp_5_2020": docx_of(tmp_path / "law.docx", LAW)})
+    root = tmp_path / "data/sources/text"
+    out = list(textstore.run(root, ("pp",)))
+    assert out[-2].startswith("ok pp_5_2020 ok 1 pages")
+    assert "NOMOR 5 TAHUN 2020" in (root / "pp/2020/pp_5_2020.txt").read_text()
+
+
+def test_only_word_files_go_to_libreoffice(tmp_path):
+    from hukum_rapih.pdf.word import OLE, WORD_STREAM, is_word
+
+    doc, xls = tmp_path / "a.doc", tmp_path / "b.xls"
+    doc.write_bytes(OLE + b"\0" * 512 + WORD_STREAM)
+    xls.write_bytes(OLE + b"\0" * 512 + "Workbook".encode("utf-16-le"))
+    files = [doc, xls, docx_of(tmp_path / "c.docx", LAW), pdf_of(tmp_path / "d.pdf", LAW)]
+    assert [is_word(f) for f in files] == [True, False, True, False]
 
 
 def test_a_text_stored_by_an_older_extraction_is_not_used(tmp_path, monkeypatch):

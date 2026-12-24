@@ -105,7 +105,7 @@ def _first(*matchers: Callable[[str], Fields | None]) -> Callable[[str], Fields 
     return match
 
 
-# --------------------------------------------------------------------------- repairs (L1-L5)
+# --------------------------------------------------------------------------- repairs (L1-L5, L31)
 
 PASAL_NUMBER_ALONE_RE = re.compile(r"^\d+[A-Z]?\.?$")
 # "Pasal. 1": a speck after the word
@@ -118,6 +118,9 @@ LONE_L_WITHIN = 400  # lines a "Pasal l" looks ahead for the next heading
 # not "Pasal 5," or "Pasal 5;" without a space: a reference broken onto its own line
 SPECKS_RE = re.compile(r"^[^\w\s(]{0,2}\s*((?:PASAL|Pasal)\s*[0-9IVXLC]+[A-Z]?)(?:\s*[\'‘’`´.|:]{1,2}|\s+[^\w\s]{1,2})?$")
 HEAD_DOT_RE = re.compile(r"^((?:BAB|Bab|BAGIAN|Bagian|PARAGRAF|Paragraf|Pasal|PASAL)\s+\S+?)\s*\.$")
+# the misreadings the text store holds on a line of their own with a number (82 lines, 2026-12-24);
+# "Fasal" stands only in scans of 2019 to 2021 there, so it is no old spelling
+MISREAD_PASAL_RE = re.compile(r"^(?:Pasa[i1!|t]|Fasal|Psal|Pasl|Pnsal|Pasel)\s+(\d+[A-Z]?\.?)$")
 GLUED_PASAL_RE = re.compile(r"^(?:PASAL|Pasal)\s*(\d+[A-Z]?|[IVXLC]+)$")
 
 
@@ -134,12 +137,18 @@ def _head_dot(line: str) -> str:
     return m[1] if (m := HEAD_DOT_RE.match(line)) else line
 
 
+def _misread_pasal(line: str) -> str:
+    return f"Pasal {m[1]}" if (m := MISREAD_PASAL_RE.match(line)) else line
+
+
 def _glued_pasal(line: str) -> str:
     return f"Pasal {m[1]}" if (m := GLUED_PASAL_RE.match(line)) else line
 
 
 # applied in this order to every line not joined by L1
 REPAIRS = (
+    Repair(("L31",), "2026-12-24: PP 22/2021, OCR: 'Pasai 385'",
+           "test_headings::test_a_misread_pasal_heading_does_not_swallow_the_pasal_after_it", _misread_pasal),
     Repair(("L2",), "UU 12/2022 (v12): OCR's letters for digits, 'Pasal S1', 'Pasal 1lA'; "
                     "2026-12-24: 'Pasal. 1' (PP 46/1974)",
            "test_headings::test_ocr_letters_for_digits_and_spaced_marks_in_headings", _ocr_digits),

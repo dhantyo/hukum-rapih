@@ -420,6 +420,45 @@ def test_known_archive_copy_keeps_its_link(tmp_path):    # copies archived befor
     assert rec["bpk"]["files"][0]["archive_url"] == link
 
 
+@pytest.mark.parametrize(("listed", "read"), [
+    (["Perpres Nomor 30 Tahun 2014 - Lampiran 1.pdf", "Perpres Nomor 30 Tahun 2014.pdf"], [1]),
+    (["PP Nomor 22 Tahun 2021 - Lampiran.7z", "Salinan PP Nomor 22 Tahun 2021.pdf"], [1]),
+    (["Perpres Nomor 23 Tahun 2016 - Naskah Terjemahan.pdf", "Perpres Nomor 23 Tahun 2016-.pdf"], [1]),
+    (["PERPRES 07 2013.pdf", "PERPRES 07 2013 - APSA INGGRIS.pdf"], [0]),
+    (["Naskah.pdf", "PERPRES 63 TAHUN 2022.zip"], [0]),                      # a zip is no text
+    (["UU 5 2010_ penjelasan.pdf", "Lampiran.pdf", "UU 5 2010.pdf"], [2, 0]),
+    (["1. Batang Tubuh.pdf", "2. Lampiran.pdf"], [0]),                       # none named by the citation
+])
+def test_the_file_named_by_the_laws_citation_is_read_first(listed, read):
+    files = [{"bpk_file_id": n, "filename": name} for n, name in enumerate(listed)]
+    assert [f["bpk_file_id"] for f in bpk.files_to_read({"files": files})] == read
+
+
+class AttachmentRefused(FakeSession):
+    """BPK's page for UU 5/2026 with a second file, a .rar no source gives as a PDF."""
+
+    def get(self, url):
+        if url.endswith(".rar"):
+            return FakeResponse(b"Rar!", "application/x-rar")
+        answer = super().get(url)
+        if "/Download/" not in url:
+            link = next(line for line in answer.text.splitlines() if "/Download/" in line)
+            href = link.split('href="')[1].split('"')[0]
+            answer = FakeResponse(answer.text.replace(
+                link, link + "\n" + link.replace(href, "/Download/999999/Lampiran.rar")).encode(), "text/html")
+        return answer
+
+
+def test_an_attachment_that_cannot_be_downloaded_does_not_cost_the_law_its_text(tmp_path):
+    """2026-12-24: Perpres 32/2011 had no text, as its Lampiran is a .rar."""
+    s = AttachmentRefused("details_uu_5_2026.html", small_pdf())
+    line = bpk.import_one(s, bpk.Listing("/Details/350096/uu-no-5-tahun-2026", 350096), "uu", tmp_path, {})
+    rec = bpk.load_record(bpk.record_path(tmp_path, "uu_5_2026"))
+    assert "1 PDF recorded; no pasal found" in line and "attachment left out: Lampiran.rar" in line
+    assert [bool(f.get("sha256")) for f in rec["bpk"]["files"]] == [True, False]
+    assert bpk.files_done(rec)
+
+
 def test_penjelasan_files_are_recognised_by_name():
     assert bpk.is_penjelasan({"filename": "UU Nomor 19 Tahun 2003_ penjelasan.pdf"})
     assert bpk.is_penjelasan({"filename": "PENJELASAN UU 5 2010.pdf"})
