@@ -1,7 +1,7 @@
 import * as v from "valibot";
 
 import { parseRecord } from "../../lib/parse-record.ts";
-import { internalLink, lawPath, webLink } from "../../lib/schemas.ts";
+import { internalLink, lawPath, mkRuling, webLink } from "../../lib/schemas.ts";
 import { readActiveReleaseText } from "../corpus.ts";
 import { readerText } from "./reader-text.ts";
 
@@ -76,6 +76,8 @@ const law = v.object({
   revokedBy: v.array(
     v.object({ ...link.entries, date: v.nullable(v.string()) })
   ),
+  struck: v.optional(mkRuling),
+  revived: v.optional(mkRuling),
   relations: v.array(
     v.object({
       ...link.entries,

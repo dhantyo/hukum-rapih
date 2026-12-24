@@ -1,0 +1,66 @@
+id: perpres_17_2025
+akn: /akn/id/act/perpres/2025/17
+type: perpres
+number: '17'
+year: 2025
+title: Peraturan Presiden Nomor 17 Tahun 2025 tentang Percepatan Pembangunan Pergaraman
+  Nasional
+tentang: Percepatan Pembangunan Pergaraman Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/316706/perpres-no-17-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/378009/Perpres%20Nomor%2017%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_17_2025_2025-03-27
+  kind: asli
+  source: official
+  date: '2025-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_17_2025_2025-03-27.txt
+  pasal_count: 18
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d3f698055974e4183bd93cdb48fa508410ebfc331fcfd438f7cce5cdc677865e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 103
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.0132
+tanggal_pengundangan: '2025-03-27'
+tanggal_berlaku: '2025-03-27'
+lembaran_negara: 'LN 2025 (37) : 12 hlm.; jdih.setneg.go.id'
+subjek: PERIKANAN DAN KELAUTAN
+bpk:
+  id: 316706
+  files:
+  - url: https://peraturan.bpk.go.id/Download/378009/Perpres%20Nomor%2017%20Tahun%202025.pdf
+    bpk_file_id: 378009
+    filename: Perpres Nomor 17 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_17_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d3f698055974e4183bd93cdb48fa508410ebfc331fcfd438f7cce5cdc677865e
+    bytes: 7036333
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_126_2022
+      citation: PERPRES No. 126 Tahun 2022
+      tentang: Percepatan Pembangunan Pergaraman Nasional
+      url: https://peraturan.bpk.go.id/Details/230414/perpres-no-126-tahun-2022
+      note: null
+uji_materi: null

@@ -24,6 +24,7 @@ from .regulations import (
     STATUS_LABEL,
     Regulation,
     Regulations,
+    Ruling,
     cite_id,
     source_name,
 )
@@ -164,8 +165,27 @@ class Laws:
 
     def _revokers(self, law: Regulation) -> list[dict]:
         regs = self.regulations
+        undone = self._revival(law)
         return [{**self._linked(i), "date": (regs.get(i).tanggal_penetapan if regs.get(i) else None)}
-                for i in law.relationships["revoked_by"]]
+                for i in law.relationships["revoked_by"] if undone is None or i != undone[0]]
+
+    def _revived(self, law: Regulation) -> Any:
+        """The ruling a law applies again by, while no later law revoked it again: UU 15/1985,
+        revived in 2004 and revoked by UU 30/2009, says only the latter."""
+        revival = self._revival(law)
+        if revival is None or len(law.relationships["revoked_by"]) > 1:
+            return UNDEFINED
+        return revival[1].record()
+
+    def _revival(self, law: Regulation) -> tuple[str, Ruling] | None:
+        """The law that revoked this one and the MK ruling that struck it down and says this one
+        applies again (decision 0079): that revocation is undone (UU 25/1992 by ruling
+        28/PUU-XI/2013 on UU 17/2012)."""
+        for i in law.relationships["revoked_by"]:
+            revoker = self.regulations.get(i)
+            if revoker and revoker.struck and law.id in revoker.struck.revives:
+                return i, revoker.struck
+        return None
 
     def _relations(self, law: Regulation) -> list[dict]:
         related = law.relationships
@@ -258,7 +278,10 @@ class Laws:
             "pdf": law.source_pdf_url, "archive": _undefined_if_none(law.archive_url),
             "text": text, "missingText": UNDEFINED if has_text else _missing_text(law),
             "lampiran": lampiran or UNDEFINED,
-            "revokedBy": self._revokers(law), "relations": self._relations(law),
+            "revokedBy": self._revokers(law),
+            "struck": UNDEFINED if law.struck is None else law.struck.record(),
+            "revived": self._revived(law),
+            "relations": self._relations(law),
             "notes": self._notes(law, bool(family and family["comparable"]), compared),
             "family": _undefined_if_none(family),
             "topik": [{"name": t.name, "href": topic_href(t)} for t in self.topics.of(law.id)],

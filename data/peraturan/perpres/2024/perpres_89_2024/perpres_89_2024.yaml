@@ -1,0 +1,60 @@
+id: perpres_89_2024
+akn: /akn/id/act/perpres/2024/89
+type: perpres
+number: '89'
+year: 2024
+title: Peraturan Presiden Nomor 89 Tahun 2024 tentang Rencana Induk Destinasi Pariwisata
+  Nasional Danau Toba Tahun 2024 - 2044
+tentang: Rencana Induk Destinasi Pariwisata Nasional Danau Toba Tahun 2024 - 2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/297029/perpres-no-89-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/356494/Perpres%20Nomor%2089%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_89_2024_2024-08-22
+  kind: asli
+  source: official
+  date: '2024-08-22'
+  date_basis: tanggal_penetapan
+  text: perpres_89_2024_2024-08-22.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 78cd2d19e55bea8afb447a58a9da65a579e80dd03489ee11eb4201fdf0d95fc3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 1604
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0408
+tanggal_pengundangan: '2024-08-22'
+tanggal_berlaku: '2024-08-22'
+lembaran_negara: 'LN 2024 (180) : 7 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 297029
+  files:
+  - url: https://peraturan.bpk.go.id/Download/356494/Perpres%20Nomor%2089%20Tahun%202024.pdf
+    bpk_file_id: 356494
+    filename: Perpres Nomor 89 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_89_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 78cd2d19e55bea8afb447a58a9da65a579e80dd03489ee11eb4201fdf0d95fc3
+    bytes: 33061716
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

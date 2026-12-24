@@ -1,0 +1,84 @@
+id: perpres_52_2023
+akn: /akn/id/act/perpres/2023/52
+type: perpres
+number: '52'
+year: 2023
+title: Peraturan Presiden Nomor 52 Tahun 2023 tentang Rencana Kerja Pemerintah Tahun
+  2024
+tentang: Rencana Kerja Pemerintah Tahun 2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-09-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/263255/perpres-no-52-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/320349/Perpres%20Nomor%2052%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2023_2023-09-06
+  kind: asli
+  source: official
+  date: '2023-09-06'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2023_2023-09-06.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e51265892df28e7e31a4dcfec0f550ea71b62ca52f91285a14dadddac4d3d4b6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2023-09-06'
+tanggal_berlaku: '2023-09-06'
+lembaran_negara: LN 2023 (111):7 hlm., jdih.setneg.go.id
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 263255
+  files:
+  - url: https://peraturan.bpk.go.id/Download/320349/Perpres%20Nomor%2052%20Tahun%202023.pdf
+    bpk_file_id: 320349
+    filename: Perpres Nomor 52 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_52_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e51265892df28e7e31a4dcfec0f550ea71b62ca52f91285a14dadddac4d3d4b6
+    bytes: 519183
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/320351/Perpres%20Nomor%2052%20Tahun%202023%20-%20Lampiran%20I.pdf
+    bpk_file_id: 320351
+    filename: Perpres Nomor 52 Tahun 2023 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_52_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 64cfae16636a42ddc4c7d985f3e1bbe05283503ddab1b4369cf6ca6af114c940
+    bytes: 59160259
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/320354/Perpres%20Nomor%2052%20Tahun%202023%20-%20Lampiran%20II.pdf
+    bpk_file_id: 320354
+    filename: Perpres Nomor 52 Tahun 2023 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_52_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a9a8e6721ff638143565259504a4fb7376f50442e416e1821b5df0933daa43dd
+    bytes: 17961439
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/320355/Perpres%20Nomor%2052%20Tahun%202023%20-%20Lampiran%20III.pdf
+    bpk_file_id: 320355
+    filename: Perpres Nomor 52 Tahun 2023 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_52_2023_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 35d08859214d419e6c61cc711d6358b9035d697ff0185cfb440fe91889ed1e1c
+    bytes: 223859
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

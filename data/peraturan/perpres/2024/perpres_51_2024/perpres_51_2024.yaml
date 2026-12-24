@@ -1,0 +1,67 @@
+id: perpres_51_2024
+akn: /akn/id/act/perpres/2024/51
+type: perpres
+number: '51'
+year: 2024
+title: Peraturan Presiden Nomor 51 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Badan Nasional Pengelola Perbatasan
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-04-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/282702/perpres-no-51-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/341664/Perpres%20Nomor%2051%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_51_2024_2024-04-17
+  kind: asli
+  source: official
+  date: '2024-04-17'
+  date_basis: tanggal_penetapan
+  text: perpres_51_2024_2024-04-17.txt
+  pasal_count: 14
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 793807ac5f2774137d202616572724f18d9e6a64ea2767fb1e6372b5f71240b4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.009
+tanggal_pengundangan: '2024-04-17'
+tanggal_berlaku: '2024-04-17'
+lembaran_negara: 'LN 2024 (69) : 6 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 282702
+  files:
+  - url: https://peraturan.bpk.go.id/Download/341664/Perpres%20Nomor%2051%20Tahun%202024.pdf
+    bpk_file_id: 341664
+    filename: Perpres Nomor 51 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_51_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 793807ac5f2774137d202616572724f18d9e6a64ea2767fb1e6372b5f71240b4
+    bytes: 711884
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_124_2017
+      citation: PERPRES No. 124 Tahun 2017
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan
+      url: https://peraturan.bpk.go.id/Details/73513/perpres-no-124-tahun-2017
+      note: null
+uji_materi: null

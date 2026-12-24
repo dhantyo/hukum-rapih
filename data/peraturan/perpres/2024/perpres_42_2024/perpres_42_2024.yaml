@@ -1,0 +1,79 @@
+id: perpres_42_2024
+akn: /akn/id/act/perpres/2024/42
+type: perpres
+number: '42'
+year: 2024
+title: Peraturan Presiden Nomor 42 Tahun 2024 tentang Perubahan Ketiga atas Peraturan
+  Presiden Nomor 100 Tahun 2014 tentang Percepatan Pembangunan Jalan Tol di Sumatera
+tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 100 Tahun 2014 tentang Percepatan
+  Pembangunan Jalan Tol di Sumatera
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-03-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/281848/perpres-no-42-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/340777/Perpres%20Nomor%2042%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2024_2024-03-25
+  kind: asli
+  source: official
+  date: '2024-03-25'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2024_2024-03-25.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a3555d84dfdb39de1fc4acc5563e9bbd3e987a0aa254fbd522d660de5fc602eb
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0128
+tanggal_pengundangan: '2024-03-25'
+tanggal_berlaku: '2024-03-25'
+lembaran_negara: 'LN 2024 (57) : 20 hlm.; jdih.setneg.go.id'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA - LALU LINTAS, JALAN
+bpk:
+  id: 281848
+  files:
+  - url: https://peraturan.bpk.go.id/Download/340777/Perpres%20Nomor%2042%20Tahun%202024.pdf
+    bpk_file_id: 340777
+    filename: Perpres Nomor 42 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_42_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a3555d84dfdb39de1fc4acc5563e9bbd3e987a0aa254fbd522d660de5fc602eb
+    bytes: 2300684
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_117_2015
+      citation: PERPRES No. 117 Tahun 2015
+      tentang: Perubahan atas Peraturan Presiden Nomor 100 Tahun 2014 tentang Percepatan
+        Pembangunan Jalan Tol di Sumatera
+      url: https://peraturan.bpk.go.id/Details/41876/perpres-no-117-tahun-2015
+      note: null
+    - id: perpres_100_2014
+      citation: PERPRES No. 100 Tahun 2014
+      tentang: Percepatan Pembangunan Jalan Tol di Sumatera
+      url: https://peraturan.bpk.go.id/Details/41530/perpres-no-100-tahun-2014
+      note: null
+    - id: perpres_100_2014
+      citation: PERPRES No. 100 Tahun 2014
+      tentang: Percepatan Pembangunan Jalan Tol di Sumatera
+      url: https://peraturan.bpk.go.id/Details/41530/perpres-no-100-tahun-2014
+      note: null
+uji_materi: null

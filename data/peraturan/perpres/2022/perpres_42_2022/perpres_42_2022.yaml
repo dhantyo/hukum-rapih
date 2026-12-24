@@ -1,0 +1,61 @@
+id: perpres_42_2022
+akn: /akn/id/act/perpres/2022/42
+type: perpres
+number: '42'
+year: 2022
+title: Peraturan Presiden Nomor 42 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Penata Kehakiman
+tentang: Tunjangan Jabatan Fungsional Penata Kehakiman
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-03-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/203152/perpres-no-42-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/197121/Perpres%20Nomor%2042%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_42_2022_2022-03-17
+  kind: asli
+  source: official
+  date: '2022-03-17'
+  date_basis: tanggal_penetapan
+  text: perpres_42_2022_2022-03-17.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f6298d24095d673f97a1454232d273248cd910325c40f2873a9b2db891bcb60
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0091
+tanggal_pengundangan: '2022-03-17'
+tanggal_berlaku: '2022-03-17'
+lembaran_negara: 'LN.2022/No.74, jdih.setneg.go.id : 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 203152
+  files:
+  - url: https://peraturan.bpk.go.id/Download/197121/Perpres%20Nomor%2042%20Tahun%202022.pdf
+    bpk_file_id: 197121
+    filename: Perpres Nomor 42 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_42_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f6298d24095d673f97a1454232d273248cd910325c40f2873a9b2db891bcb60
+    bytes: 278465
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

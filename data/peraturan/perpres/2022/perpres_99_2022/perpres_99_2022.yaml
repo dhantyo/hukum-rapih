@@ -1,0 +1,61 @@
+id: perpres_99_2022
+akn: /akn/id/act/perpres/2022/99
+type: perpres
+number: '99'
+year: 2022
+title: Peraturan Presiden Nomor 99 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Penata Kelola Pemilihan Umum
+tentang: Tunjangan Jabatan Fungsional Penata Kelola Pemilihan Umum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-07-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/216639/perpres-no-99-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/210964/Perpres%20Nomor%2099%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_99_2022_2022-07-12
+  kind: asli
+  source: official
+  date: '2022-07-12'
+  date_basis: tanggal_penetapan
+  text: perpres_99_2022_2022-07-12.txt
+  pasal_count: 7
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40c61ac9ed5801a181fbbf7743cd2beabf25b0a81e0846e14e15cf457cc99844
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0116
+tanggal_pengundangan: '2022-07-12'
+tanggal_berlaku: '2022-07-12'
+lembaran_negara: 'LN.2022/No.150, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 216639
+  files:
+  - url: https://peraturan.bpk.go.id/Download/210964/Perpres%20Nomor%2099%20Tahun%202022.pdf
+    bpk_file_id: 210964
+    filename: Perpres Nomor 99 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_99_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40c61ac9ed5801a181fbbf7743cd2beabf25b0a81e0846e14e15cf457cc99844
+    bytes: 514541
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

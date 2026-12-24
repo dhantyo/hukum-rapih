@@ -1,0 +1,70 @@
+id: perpres_101_2024
+akn: /akn/id/act/perpres/2024/101
+type: perpres
+number: '101'
+year: 2024
+title: Peraturan Presiden Nomor 101 Tahun 2024 tentang Tata Kelola Kompleks Candi
+  Borobudur
+tentang: Tata Kelola Kompleks Candi Borobudur
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-09-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/300512/perpres-no-101-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/360293/Perpres%20Nomor%20101%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_101_2024_2024-09-20
+  kind: asli
+  source: official
+  date: '2024-09-20'
+  date_basis: tanggal_penetapan
+  text: perpres_101_2024_2024-09-20.txt
+  pasal_count: 26
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b1489c88963afe3976f702dd219f4a485307bf7d6e4aa126efff325dbc4a7b32
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 117
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0128
+tanggal_pengundangan: '2024-09-20'
+tanggal_berlaku: '2024-09-20'
+lembaran_negara: 'LN 2024 (195) : 13 hlm.; jdih.setneg.go.id'
+subjek: PARIWISATA DAN KEBUDAYAAN
+bpk:
+  id: 300512
+  files:
+  - url: https://peraturan.bpk.go.id/Download/360293/Perpres%20Nomor%20101%20Tahun%202024.pdf
+    bpk_file_id: 360293
+    filename: Perpres Nomor 101 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_101_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b1489c88963afe3976f702dd219f4a485307bf7d6e4aa126efff325dbc4a7b32
+    bytes: 5495615
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: null
+      citation: Keppres No. 1 Tahun 1992
+      tentang: Pengelolaan Taman Wisata Candi Borobudur Dan Taman Wisata Candi Prambanan
+        Serta Pengendalian Lingkungan Kawasannya
+      url: https://peraturan.bpk.go.id/Details/61804/keppres-no-1-tahun-1992-pengelolaan-taman-wisata-candi-borobudur-dan-taman-wisat
+      note: Keputusan Presiden Nomor 1 Tahun 1992 tentang Pengelolaan Taman Wisata
+        Candi Borobudur dan Taman Wisata Candi Prambanan serta Pengendalian Lingkungan
+        Kawasannya, sepanjang yang mengatur tata Kelola Kompleks Candi Borobudur dicabut
+        dan dinyatakan tidak berlaku.
+uji_materi: null

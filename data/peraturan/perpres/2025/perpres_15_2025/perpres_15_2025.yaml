@@ -1,0 +1,80 @@
+id: perpres_15_2025
+akn: /akn/id/act/perpres/2025/15
+type: perpres
+number: '15'
+year: 2025
+title: Peraturan Presiden Nomor 15 Tahun 2025 tentang Pengesahan Indo-Pacific Economic
+  Framework for Prosperity Agreement Relating to a Clean Economy (Persetujuan Kerangka
+  Ekonomi Indo-Pasifik untuk Kemakmuran terkait Ekonomi Bersih)
+tentang: Pengesahan Indo-Pacific Economic Framework for Prosperity Agreement Relating
+  to a Clean Economy (Persetujuan Kerangka Ekonomi Indo-Pasifik untuk Kemakmuran terkait
+  Ekonomi Bersih)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2025-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/316700/perpres-no-15-tahun-2025
+source_pdf_url: https://peraturan.bpk.go.id/Download/377997/Perpres%20Nomor%2015%20Tahun%202025.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_15_2025_2025-02-12
+  kind: asli
+  source: official
+  date: '2025-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_15_2025_2025-02-12.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dbdb368ddedb63cdc7d73de41d00d714de0f7e1c1ca365713bc48ae4908d3cd5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0175
+tanggal_pengundangan: '2025-02-12'
+tanggal_berlaku: '2025-02-12'
+lembaran_negara: 'LN 2025 (22) : 3 hlm.; jdih.setneg.go.id'
+subjek: LINGKUNGAN HIDUP - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI
+  / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 316700
+  files:
+  - url: https://peraturan.bpk.go.id/Download/377997/Perpres%20Nomor%2015%20Tahun%202025.pdf
+    bpk_file_id: 377997
+    filename: Perpres Nomor 15 Tahun 2025.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_15_2025.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dbdb368ddedb63cdc7d73de41d00d714de0f7e1c1ca365713bc48ae4908d3cd5
+    bytes: 167811
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/377998/Perpres%20Nomor%2015%20Tahun%202025%20-%20Naskah%20Asli.pdf
+    bpk_file_id: 377998
+    filename: Perpres Nomor 15 Tahun 2025 - Naskah Asli.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_15_2025_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0be6b4d5219c1d69bca2df33c07f91c7066ad90ef9cdba354c0d060b0770cce
+    bytes: 11183242
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/377999/Perpres%20Nomor%2015%20Tahun%202025%20-%20Terjemahan.pdf
+    bpk_file_id: 377999
+    filename: Perpres Nomor 15 Tahun 2025 - Terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2025/perpres_15_2025_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e57f730416d2f11fbb43273a5b9539d6e7e993e92caeb912b36616951d03ed6f
+    bytes: 828475
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

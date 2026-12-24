@@ -1,0 +1,62 @@
+id: perpres_128_2024
+akn: /akn/id/act/perpres/2024/128
+type: perpres
+number: '128'
+year: 2024
+title: Peraturan Presiden Nomor 128 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Penata Penerbitan Ilmiah
+tentang: Tunjangan Jabatan Fungsional Penata Penerbitan Ilmiah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/304956/perpres-no-128-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/365072/Perpres%20Nomor%20128%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_128_2024_2024-10-17
+  kind: asli
+  source: official
+  date: '2024-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_128_2024_2024-10-17.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e68a44f2db96c5b80c9c369485f1610e2693458fa79519fdcb76e321c98298e9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2024-10-17'
+tanggal_berlaku: '2024-10-17'
+lembaran_negara: 'LN 2024 (235) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - ILMU PENGETAHUAN DAN TEKNOLOGI - KEPEGAWAIAN, APARATUR NEGARA - PERIZINAN,
+  PELAYANAN PUBLIK - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 304956
+  files:
+  - url: https://peraturan.bpk.go.id/Download/365072/Perpres%20Nomor%20128%20Tahun%202024.pdf
+    bpk_file_id: 365072
+    filename: Perpres Nomor 128 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_128_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e68a44f2db96c5b80c9c369485f1610e2693458fa79519fdcb76e321c98298e9
+    bytes: 284176
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

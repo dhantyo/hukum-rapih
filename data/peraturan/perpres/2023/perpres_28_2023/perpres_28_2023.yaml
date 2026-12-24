@@ -1,0 +1,70 @@
+id: perpres_28_2023
+akn: /akn/id/act/perpres/2023/28
+type: perpres
+number: '28'
+year: 2023
+title: Peraturan Presiden Nomor 28 Tahun 2023 tentang Perencanaan Terpadu Percepatan
+  Pengelolaan Perhutanan Sosial
+tentang: Perencanaan Terpadu Percepatan Pengelolaan Perhutanan Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/249826/perpres-no-28-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/306243/Perpres%20Nomor%2028%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_28_2023_2023-05-30
+  kind: asli
+  source: official
+  date: '2023-05-30'
+  date_basis: tanggal_penetapan
+  text: perpres_28_2023_2023-05-30.txt
+  pasal_count: 29
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e55a3181050d0b6bc14d3104c59ef56d314f8b6ee3d3c0551b64b47e4dde787f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 24
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+    ocr_unknown_rate: 0.009
+tanggal_pengundangan: '2023-05-30'
+tanggal_berlaku: '2023-05-30'
+lembaran_negara: 'LN.2023/No.71, jdih.setneg.go.id: 16 hlm.'
+subjek: KEHUTANAN DAN PERKEBUNAN - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI /
+  KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - PROGRAM, RENCANA PEMBANGUNAN
+  DAN RENCANA KERJA
+bpk:
+  id: 249826
+  files:
+  - url: https://peraturan.bpk.go.id/Download/306243/Perpres%20Nomor%2028%20Tahun%202023.pdf
+    bpk_file_id: 306243
+    filename: Perpres Nomor 28 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_28_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e55a3181050d0b6bc14d3104c59ef56d314f8b6ee3d3c0551b64b47e4dde787f
+    bytes: 973812
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/306244/Perpres%20Nomor%2028%20Tahun%202023%20-%20Lampiran.pdf
+    bpk_file_id: 306244
+    filename: Perpres Nomor 28 Tahun 2023 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_28_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 69d4d7a8651bc489e85751474368813402b2e6bf97f8c545bb0045a0dd4955c3
+    bytes: 2163599
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

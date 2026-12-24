@@ -1,0 +1,76 @@
+id: perpres_109_2024
+akn: /akn/id/act/perpres/2024/109
+type: perpres
+number: '109'
+year: 2024
+title: Peraturan Presiden Nomor 109 Tahun 2024 tentang Rencana Kerja Pemerintah Tahun
+  2025
+tentang: Rencana Kerja Pemerintah Tahun 2025
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/303814/perpres-no-109-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/363787/Perpres%20Nomor%20109%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_109_2024_2024-10-01
+  kind: asli
+  source: official
+  date: '2024-10-01'
+  date_basis: tanggal_penetapan
+  text: perpres_109_2024_2024-10-01.txt
+  pasal_count: 9
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5d6f235c82622d325f65bc61f57a6573fb1aa4bc4de16bbe49e3130417c3b342
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0056
+tanggal_pengundangan: '2024-10-01'
+tanggal_berlaku: '2024-10-01'
+lembaran_negara: 'LN 2024 (206) : 7 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 303814
+  files:
+  - url: https://peraturan.bpk.go.id/Download/363787/Perpres%20Nomor%20109%20Tahun%202024.pdf
+    bpk_file_id: 363787
+    filename: Perpres Nomor 109 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_109_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5d6f235c82622d325f65bc61f57a6573fb1aa4bc4de16bbe49e3130417c3b342
+    bytes: 1290104
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/363788/Perpres%20Nomor%20109%20Tahun%202024%20-%20Lampiran%20I..pdf
+    bpk_file_id: 363788
+    filename: Perpres Nomor 109 Tahun 2024 - Lampiran I..pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_109_2024_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: aba5f700868a182794e03fc074ecc1acb0c90c01ee1f99ebe32523c480f51aff
+    bytes: 47129242
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/363789/Perpres%20Nomor%20109%20Tahun%202024%20-%20Lampiran%20II.pdf
+    bpk_file_id: 363789
+    filename: Perpres Nomor 109 Tahun 2024 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_109_2024_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d1cfe35321eed51d1abea3c29d44a80ce9455b93172f8a3f7e5e687db8fa957c
+    bytes: 35470412
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

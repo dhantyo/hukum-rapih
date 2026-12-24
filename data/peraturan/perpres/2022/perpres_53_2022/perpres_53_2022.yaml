@@ -1,0 +1,67 @@
+id: perpres_53_2022
+akn: /akn/id/act/perpres/2022/53
+type: perpres
+number: '53'
+year: 2022
+title: Peraturan Presiden Nomor 53 Tahun 2022 tentang Dewan Sumber Daya Air Nasional
+tentang: Dewan Sumber Daya Air Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/205304/perpres-no-53-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/199318/Perpres%20Nomor%2053%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2022_2022-04-06
+  kind: asli
+  source: official
+  date: '2022-04-06'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2022_2022-04-06.txt
+  pasal_count: 28
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 246dd675c9401891a96bcd2c365b75e12c766b829e0b0d98caf5fdd1ffa14690
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0021
+tanggal_pengundangan: '2022-04-06'
+tanggal_berlaku: '2022-04-06'
+lembaran_negara: 'LN.2022/No. 88, jdih.setneg.go.id: 16 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+  - SUMBER DAYA ALAM
+bpk:
+  id: 205304
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199318/Perpres%20Nomor%2053%20Tahun%202022.pdf
+    bpk_file_id: 199318
+    filename: Perpres Nomor 53 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_53_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 246dd675c9401891a96bcd2c365b75e12c766b829e0b0d98caf5fdd1ffa14690
+    bytes: 830289
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_10_2017
+      citation: PERPRES No. 10 Tahun 2017
+      tentang: Dewan Sumber Daya Air Nasional
+      url: https://peraturan.bpk.go.id/Details/62156/perpres-no-10-tahun-2017
+      note: null
+uji_materi: null

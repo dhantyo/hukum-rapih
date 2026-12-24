@@ -1,0 +1,61 @@
+id: perpres_45_2024
+akn: /akn/id/act/perpres/2024/45
+type: perpres
+number: '45'
+year: 2024
+title: Peraturan Presiden Nomor 45 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Analis Perdagangan
+tentang: Tunjangan Jabatan Fungsional Analis Perdagangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/281916/perpres-no-45-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/340849/Perpres%20Nomor%2045%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_45_2024_2024-03-27
+  kind: asli
+  source: official
+  date: '2024-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_45_2024_2024-03-27.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cfad1e65516f2d99b4f3c6272d9e05ca6149f5c074014a3fdd50afc991b76367
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0134
+tanggal_pengundangan: '2024-03-27'
+tanggal_berlaku: '2024-03-27'
+lembaran_negara: 'LN 2024 (60) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 281916
+  files:
+  - url: https://peraturan.bpk.go.id/Download/340849/Perpres%20Nomor%2045%20Tahun%202024.pdf
+    bpk_file_id: 340849
+    filename: Perpres Nomor 45 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_45_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cfad1e65516f2d99b4f3c6272d9e05ca6149f5c074014a3fdd50afc991b76367
+    bytes: 608676
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

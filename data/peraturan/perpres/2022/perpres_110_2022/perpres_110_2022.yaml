@@ -1,0 +1,74 @@
+id: perpres_110_2022
+akn: /akn/id/act/perpres/2022/110
+type: perpres
+number: '110'
+year: 2022
+title: Peraturan Presiden Nomor 110 Tahun 2022 tentang Jaminan Kesehatan bagi Pimpinan
+  Perwakilan Republik Indonesia di Luar Negeri
+tentang: Jaminan Kesehatan bagi Pimpinan Perwakilan Republik Indonesia di Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-09-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/224402/perpres-no-110-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/219013/Perpres%20Nomor%20110%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_110_2022_2022-09-09
+  kind: asli
+  source: official
+  date: '2022-09-09'
+  date_basis: tanggal_penetapan
+  text: perpres_110_2022_2022-09-09.txt
+  pasal_count: 10
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a905c447a917379f7dfefe1093a24636efc916f2685e3df39bfbb6bda254709d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.005
+tanggal_pengundangan: '2022-09-09'
+tanggal_berlaku: '2022-09-09'
+lembaran_negara: 'LN.2022/No.177, jdih.setneg.go.id: 5 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KESEHATAN - PROTOKOLER
+bpk:
+  id: 224402
+  files:
+  - url: https://peraturan.bpk.go.id/Download/219013/Perpres%20Nomor%20110%20Tahun%202022.pdf
+    bpk_file_id: 219013
+    filename: Perpres Nomor 110 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_110_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a905c447a917379f7dfefe1093a24636efc916f2685e3df39bfbb6bda254709d
+    bytes: 807007
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: perpres_65_2019
+      citation: PERPRES No. 65 Tahun 2019
+      tentang: Tunjangan Penghidupan Luar Negeri dan Fasilitas Bagi Duta Besar Luar
+        Biasa dan Berkuasa Penuh, Pegawai Negeri Sipil, Prajurit Tentara Nasional
+        Indonesia, dan Anggota Kepolisian Negara Republik Indonesia pada Perwakilan
+        Republik Indonesia di Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/122751/perpres-no-65-tahun-2019
+      note: Ketentuan yang mengatur mengenai restitusi pengobatan bagi pegawai negeri
+        sipil yang termasuk dalam pimpinan Perwakilan sebagaimana dimaksud dalam Pasal
+        7 ayat (1) huruf b dan duta besar luar biasa dan berkuasa penuh sebagaimana
+        dimaksud dalam Pasal 7 ayat (2) Perpres Nomor 65 Tahun 2019, dicabut dan dinyatakan
+        tidak berlaku.
+uji_materi: null

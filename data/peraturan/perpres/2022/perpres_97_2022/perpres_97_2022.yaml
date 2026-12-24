@@ -1,0 +1,67 @@
+id: perpres_97_2022
+akn: /akn/id/act/perpres/2022/97
+type: perpres
+number: '97'
+year: 2022
+title: Peraturan Presiden Nomor 97 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Perencana
+tentang: Tunjangan Jabatan Fungsional Perencana
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/213578/perpres-no-97-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/207834/Perpres%20Nomor%2097%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_97_2022_2022-06-17
+  kind: asli
+  source: official
+  date: '2022-06-17'
+  date_basis: tanggal_penetapan
+  text: perpres_97_2022_2022-06-17.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bdb7585f403b73f15761293713094f898f4bbeee09e223fe3a200efbf1f79ec8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0113
+tanggal_pengundangan: '2022-06-17'
+tanggal_berlaku: '2022-06-17'
+lembaran_negara: 'LN.2022/No.148, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 213578
+  files:
+  - url: https://peraturan.bpk.go.id/Download/207834/Perpres%20Nomor%2097%20Tahun%202022.pdf
+    bpk_file_id: 207834
+    filename: Perpres Nomor 97 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_97_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bdb7585f403b73f15761293713094f898f4bbeee09e223fe3a200efbf1f79ec8
+    bytes: 636296
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_44_2007
+      citation: PERPRES No. 44 Tahun 2007
+      tentang: Tunjangan Jabatan Fungsional Perencana
+      url: https://peraturan.bpk.go.id/Details/68895/perpres-no-44-tahun-2007
+      note: null
+uji_materi: null

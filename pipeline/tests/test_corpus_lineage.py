@@ -7,8 +7,10 @@ import pytest
 import yaml
 from recfactory import make_record, make_version
 
+from hukum_rapih.corpus.laws import Laws
 from hukum_rapih.corpus.lineage import Lines, topic_timeline
 from hukum_rapih.corpus.regulations import Regulations
+from hukum_rapih.corpus.write import UNDEFINED
 
 
 def _repeal(target: str, **part) -> dict:
@@ -207,3 +209,33 @@ def test_a_struck_law_outside_the_topic_stands_in_its_lane_and_the_revived_law_g
 def test_a_ruling_with_no_date_ends_nothing(struck):
     entry = struck["UU 4/2008"]
     assert (entry["inForce"], entry["struck"]) == (True, None)
+
+
+def test_a_law_page_names_the_ruling_and_drops_the_revocation_it_undid(tmp_path):
+    """Decision 0079: as UU 20/2002 (BPK: "berlaku") struck down in 2004, which revived UU 15/1985
+    until UU 30/2009 revoked it; the dates here are made up."""
+    data = tmp_path / "data"
+    _law(data, "uu_1_1985", "1985-01-01", status="tidak_berlaku", revoked_by=["uu_2_2002", "uu_3_2009"])
+    _law(data, "uu_2_2002", "2002-01-01", revokes=["uu_1_1985"],
+         rulings=(_struck_down("uu_2_2002", "2004-12-15", "uu_1_1985"),))
+    _law(data, "uu_3_2009", "2009-01-01", revokes=["uu_1_1985"])
+    _law(data, "uu_4_2008", "2008-01-01", rulings=(_struck_down("uu_4_2008", None),))
+    laws = Laws(data)
+
+    def page(law_id: str) -> dict:
+        return laws.reader_law(laws.regulations.get(law_id), None, [])
+
+    struck = page("uu_2_2002")
+    assert (struck["status"], struck["statusLabel"]) == ("tidak_berlaku", "Tidak berlaku")
+    assert (struck["struck"]["putusan"], struck["struck"]["date"]) == ("1/PUU-I/2003", "2004-12-15")
+    revived = page("uu_1_1985")
+    assert [r["label"] for r in revived["revokedBy"]] == ["UU 3/2009 tentang Contoh"]
+    assert revived["revived"] is UNDEFINED          # revoked again since: it says only that
+    _law(data, "uu_5_1992", "1992-01-01", revoked_by=["uu_6_2012"])
+    _law(data, "uu_6_2012", "2012-01-01", revokes=["uu_5_1992"],
+         rulings=(_struck_down("uu_6_2012", "2014-05-28", "uu_5_1992"),))
+    laws = Laws(data)
+    again = page("uu_5_1992")                        # as UU 25/1992, revived by the ruling on UU 17/2012
+    assert (again["revokedBy"], again["revived"]["date"]) == ([], "2014-05-28")
+    undated = page("uu_4_2008")                      # binds from no known day: BPK's status stands
+    assert (undated["status"], undated["struck"]) == ("berlaku", UNDEFINED)

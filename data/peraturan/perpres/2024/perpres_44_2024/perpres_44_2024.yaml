@@ -1,0 +1,61 @@
+id: perpres_44_2024
+akn: /akn/id/act/perpres/2024/44
+type: perpres
+number: '44'
+year: 2024
+title: Peraturan Presiden Nomor 44 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Penjamin Mutu Produk
+tentang: Tunjangan Jabatan Fungsional Penjamin Mutu Produk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-03-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/281914/perpres-no-44-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/340847/Perpres%20Nomor%2044%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2024_2024-03-27
+  kind: asli
+  source: official
+  date: '2024-03-27'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2024_2024-03-27.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6905b1beac3a58be8f38331dfe6dfef2dc24dff5280715edc0608cd336c4ace2
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0104
+tanggal_pengundangan: '2024-03-27'
+tanggal_berlaku: '2024-03-27'
+lembaran_negara: 'LN 2024 (59) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 281914
+  files:
+  - url: https://peraturan.bpk.go.id/Download/340847/Perpres%20Nomor%2044%20Tahun%202024.pdf
+    bpk_file_id: 340847
+    filename: Perpres Nomor 44 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_44_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6905b1beac3a58be8f38331dfe6dfef2dc24dff5280715edc0608cd336c4ace2
+    bytes: 398549
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

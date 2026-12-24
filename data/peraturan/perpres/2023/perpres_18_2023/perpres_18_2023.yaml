@@ -1,0 +1,72 @@
+id: perpres_18_2023
+akn: /akn/id/act/perpres/2023/18
+type: perpres
+number: '18'
+year: 2023
+title: Peraturan Presiden Nomor 18 Tahun 2023 tentang Kementerian Hukum dan Hak Asasi
+  Manusia
+tentang: Kementerian Hukum dan Hak Asasi Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2023-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/243747/perpres-no-18-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/299603/Perpres%20Nomor%2018%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_18_2023_2023-02-22
+  kind: asli
+  source: official
+  date: '2023-02-22'
+  date_basis: tanggal_penetapan
+  text: perpres_18_2023_2023-02-22.txt
+  pasal_count: 80
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4a4e16d82159109cbf06ee6b7b191647a8437bfc0a3fe7f3c304365ffe57e586
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0008
+tanggal_pengundangan: '2023-02-22'
+tanggal_berlaku: '2023-02-22'
+lembaran_negara: 'LN.2023/No.33, jdih.setneg.go.id: 33 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 243747
+  files:
+  - url: https://peraturan.bpk.go.id/Download/299603/Perpres%20Nomor%2018%20Tahun%202023.pdf
+    bpk_file_id: 299603
+    filename: Perpres Nomor 18 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_18_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4a4e16d82159109cbf06ee6b7b191647a8437bfc0a3fe7f3c304365ffe57e586
+    bytes: 3412841
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_155_2024
+      citation: Perpres No. 155 Tahun 2024
+      tentang: Kementerian Hukum
+      url: https://peraturan.bpk.go.id/Details/306674/perpres-no-155-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_44_2015
+      citation: PERPRES No. 44 Tahun 2015
+      tentang: Kementerian Hukum dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/41780/perpres-no-44-tahun-2015
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_43_2022
+akn: /akn/id/act/perpres/2022/43
+type: perpres
+number: '43'
+year: 2022
+title: Peraturan Presiden Nomor 43 Tahun 2022 tentang Koordinasi Strategis Lintas
+  Sektor Penyelenggaraan Pelayanan Kepemudaan
+tentang: Koordinasi Strategis Lintas Sektor Penyelenggaraan Pelayanan Kepemudaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-03-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/204246/perpres-no-43-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/198232/Perpres%20Nomor%2043%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_43_2022_2022-03-18
+  kind: asli
+  source: official
+  date: '2022-03-18'
+  date_basis: tanggal_penetapan
+  text: perpres_43_2022_2022-03-18.txt
+  pasal_count: 31
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e81b9b8af31c7f9b4dde1aeb361b579d676baff41467dd70da8fcb34d67266dd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0012
+tanggal_pengundangan: '2022-03-18'
+tanggal_berlaku: '2022-03-18'
+lembaran_negara: 'LN.2022/No.75, jdih.setneg.go.id : 23 hlm.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - PEMUDA DAN OLAH RAGA
+bpk:
+  id: 204246
+  files:
+  - url: https://peraturan.bpk.go.id/Download/198232/Perpres%20Nomor%2043%20Tahun%202022.pdf
+    bpk_file_id: 198232
+    filename: Perpres Nomor 43 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_43_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e81b9b8af31c7f9b4dde1aeb361b579d676baff41467dd70da8fcb34d67266dd
+    bytes: 5540292
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_66_2017
+      citation: PERPRES No. 66 Tahun 2017
+      tentang: Koordinasi Strategis Lintas Sektor Penyelenggaraan Pelayanan Kepemudaan
+      url: https://peraturan.bpk.go.id/Details/73023/perpres-no-66-tahun-2017
+      note: null
+uji_materi: null

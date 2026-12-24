@@ -1,0 +1,62 @@
+id: perpres_9_2023
+akn: /akn/id/act/perpres/2023/9
+type: perpres
+number: '9'
+year: 2023
+title: Peraturan Presiden Nomor 9 Tahun 2023 tentang Honorarium, Insentif, dan Manfaat
+  Tambahan Lainnya Komite Tabungan Perumahan Rakyat
+tentang: Honorarium, Insentif, dan Manfaat Tambahan Lainnya Komite Tabungan Perumahan
+  Rakyat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-01-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/241252/perpres-no-9-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/296456/Perpres%20Nomor%209%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_9_2023_2023-01-20
+  kind: asli
+  source: official
+  date: '2023-01-20'
+  date_basis: tanggal_penetapan
+  text: perpres_9_2023_2023-01-20.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6823e17b98ea099e2c203e839ad1b4c0613d962dbc1d94b1603aa0cbd47d70d7
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.031
+tanggal_pengundangan: '2023-01-20'
+tanggal_berlaku: '2023-01-20'
+lembaran_negara: 'LN.2023/No.18, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 241252
+  files:
+  - url: https://peraturan.bpk.go.id/Download/296456/Perpres%20Nomor%209%20Tahun%202023.pdf
+    bpk_file_id: 296456
+    filename: Perpres Nomor 9 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_9_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6823e17b98ea099e2c203e839ad1b4c0613d962dbc1d94b1603aa0cbd47d70d7
+    bytes: 358366
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

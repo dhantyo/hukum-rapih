@@ -1,0 +1,72 @@
+id: perpres_155_2024
+akn: /akn/id/act/perpres/2024/155
+type: perpres
+number: '155'
+year: 2024
+title: Peraturan Presiden Nomor 155 Tahun 2024 tentang Kementerian Hukum
+tentang: Kementerian Hukum
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306674/perpres-no-155-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366951/Perpres%20Nomor%20155%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_155_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_155_2024_2024-11-05.txt
+  pasal_count: 79
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c9dfe5935506d9b5449aed53fe7951fa361693bdc3c751e3c219387db11c2b3c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (351) : 31 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306674
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366951/Perpres%20Nomor%20155%20Tahun%202024.pdf
+    bpk_file_id: 366951
+    filename: Perpres Nomor 155 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_155_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c9dfe5935506d9b5449aed53fe7951fa361693bdc3c751e3c219387db11c2b3c
+    bytes: 3404228
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_18_2023
+      citation: PERPRES No. 18 Tahun 2023
+      tentang: Kementerian Hukum dan Hak Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/243747/perpres-no-18-tahun-2023
+      note: null
+    - id: perpres_83_2012
+      citation: PERPRES No. 83 Tahun 2012
+      tentang: Organisasi dan Tata Kerja Instansi Vertikal Kementerian Hukum dan Hak
+        Asasi Manusia
+      url: https://peraturan.bpk.go.id/Details/41328/perpres-no-83-tahun-2012
+      note: null
+uji_materi: null

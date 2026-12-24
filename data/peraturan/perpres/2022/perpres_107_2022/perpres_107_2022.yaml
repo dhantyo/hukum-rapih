@@ -1,0 +1,89 @@
+id: perpres_107_2022
+akn: /akn/id/act/perpres/2022/107
+type: perpres
+number: '107'
+year: 2022
+title: Peraturan Presiden Nomor 107 Tahun 2022 tentang Pengesahan Protocol to Amend
+  the Charter of the Establishment of the Council of Palm Oil Producing Countries
+  (Protokol untuk Mengubah Piagam Pembentukan Dewan Negara-Negara Produsen Minyak
+  Sawit)
+tentang: Pengesahan Protocol to Amend the Charter of the Establishment of the Council
+  of Palm Oil Producing Countries (Protokol untuk Mengubah Piagam Pembentukan Dewan
+  Negara-Negara Produsen Minyak Sawit)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-08-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/222090/perpres-no-107-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/216643/Perpres%20Nomor%20107%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_107_2022_2022-08-31
+  kind: asli
+  source: official
+  date: '2022-08-31'
+  date_basis: tanggal_penetapan
+  text: perpres_107_2022_2022-08-31.txt
+  pasal_count: 2
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ca001abd07930cb09cb0bab6de4b4bd21065309a29c05fd0520aea42486093f3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0165
+tanggal_pengundangan: '2022-08-31'
+tanggal_berlaku: '2022-08-31'
+lembaran_negara: 'LN.2022/No.169, jdih.setneg.go.id: 4 hlm.'
+subjek: KEHUTANAN DAN PERKEBUNAN - PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN /
+  KONVENSI / PERJANJIAN INTERNASIONAL - HUBUNGAN INTERNASIONAL / KERJA SAMA INTERNASIONAL
+bpk:
+  id: 222090
+  files:
+  - url: https://peraturan.bpk.go.id/Download/216643/Perpres%20Nomor%20107%20Tahun%202022.pdf
+    bpk_file_id: 216643
+    filename: Perpres Nomor 107 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_107_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ca001abd07930cb09cb0bab6de4b4bd21065309a29c05fd0520aea42486093f3
+    bytes: 522813
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/216645/Perpres%20Nomor%20107%20Tahun%202022%20-%20Naskah%20terjemahan.pdf
+    bpk_file_id: 216645
+    filename: Perpres Nomor 107 Tahun 2022 - Naskah terjemahan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_107_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: be009c2534c5c3a33f50744aca66eb333e5679d643b432c2a79d63db80da137d
+    bytes: 119946
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252137/Perpres%20Nomor%20107%20Tahun%202022%20-%20Lampiran.pdf
+    bpk_file_id: 252137
+    filename: Perpres Nomor 107 Tahun 2022 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_107_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 480c86e1372cd73603b5a68763aec6e070694523f73c000f136aa8678b4c551f
+    bytes: 5257629
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_42_2016
+      citation: PERPRES No. 42 Tahun 2016
+      tentang: Pengesahan Charter Of The Establishment Of The Council Of Palm Oil
+        Producing Countries/Cpopc (Piagam Pembentukan Dewan Negara-Negara Produsen
+        Minyak Sawit)
+      url: https://peraturan.bpk.go.id/Details/40361/perpres-no-42-tahun-2016
+      note: null
+uji_materi: null

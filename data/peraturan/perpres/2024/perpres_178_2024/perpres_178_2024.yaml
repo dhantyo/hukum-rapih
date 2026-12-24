@@ -1,0 +1,73 @@
+id: perpres_178_2024
+akn: /akn/id/act/perpres/2024/178
+type: perpres
+number: '178'
+year: 2024
+title: Peraturan Presiden Nomor 178 Tahun 2024 tentang Kementerian Pendayagunaan Aparatur
+  Negara dan Reformasi Birokrasi
+tentang: Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306876/perpres-no-178-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367180/Perpres%20Nomor%20178%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_178_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_178_2024_2024-11-05.txt
+  pasal_count: 48
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 967a2a21685179b5fad6e213ddc7c9933a3a4e638ff2238ff5ad56e6f0e970fd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0036
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (374) : 16 hlm.;jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306876
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367180/Perpres%20Nomor%20178%20Tahun%202024.pdf
+    bpk_file_id: 367180
+    filename: Perpres Nomor 178 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_178_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 967a2a21685179b5fad6e213ddc7c9933a3a4e638ff2238ff5ad56e6f0e970fd
+    bytes: 1037942
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_91_2024
+      citation: Perpres No. 91 Tahun 2024
+      tentang: Perubahan atas Peraturan Presiden Nomor 47 Tahun 2021 tentang Kementerian
+        Pendayagunaan Aparatur Negara dan Reformasi Birokrasi
+      url: https://peraturan.bpk.go.id/Details/296607/perpres-no-91-tahun-2024
+      note: null
+    - id: perpres_47_2021
+      citation: PERPRES No. 47 Tahun 2021
+      tentang: Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi
+      url: https://peraturan.bpk.go.id/Details/168640/perpres-no-47-tahun-2021
+      note: null
+uji_materi: null

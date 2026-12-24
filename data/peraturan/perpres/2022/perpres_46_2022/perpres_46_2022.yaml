@@ -1,0 +1,68 @@
+id: perpres_46_2022
+akn: /akn/id/act/perpres/2022/46
+type: perpres
+number: '46'
+year: 2022
+title: Peraturan Presiden Nomor 46 Tahun 2022 tentang Tunjangan Jabatan Fungsional
+  Diplomat
+tentang: Tunjangan Jabatan Fungsional Diplomat
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-04-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/205207/perpres-no-46-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/199220/Perpres%20Nomor%2046%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_46_2022_2022-04-04
+  kind: asli
+  source: official
+  date: '2022-04-04'
+  date_basis: tanggal_penetapan
+  text: perpres_46_2022_2022-04-04.txt
+  pasal_count: 8
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e34bbebe17568aa79aad79911c1ae69f3e493ccf63abd85f4bd134081393b814
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.01
+tanggal_pengundangan: '2022-04-04'
+tanggal_berlaku: '2022-04-04'
+lembaran_negara: 'LN.2022/No. 80, jdih.setneg.go.id: 4 hlm.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 205207
+  files:
+  - url: https://peraturan.bpk.go.id/Download/199220/Perpres%20Nomor%2046%20Tahun%202022.pdf
+    bpk_file_id: 199220
+    filename: Perpres Nomor 46 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_46_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e34bbebe17568aa79aad79911c1ae69f3e493ccf63abd85f4bd134081393b814
+    bytes: 538053
+    archive_url: null
+  status_peraturan:
+    Mencabut sebagian:
+    - id: perpres_22_2008
+      citation: PERPRES No. 22 Tahun 2008
+      tentang: Tunjangan Jabatan Fungsional Diplomat
+      url: https://peraturan.bpk.go.id/Details/42207/perpres-no-22-tahun-2008
+      note: Peraturan Presiden Nomor 22 Tahun 2008 tentang Tunjangan Jabatan Fungsional
+        Diplomat, sepanjang mengatur mengenai Tunjangan Diplomat.
+uji_materi: null

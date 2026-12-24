@@ -256,6 +256,36 @@ describe(lawView, () => {
     });
   });
 
+  it("names the MK ruling that struck the whole law, and the one a revived law applies again by", () => {
+    const ruling = {
+      putusan: "001-021-022/PUU-I/2003",
+      url: "https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan.pdf",
+      date: "2004-12-15",
+      dateLabel: "15 Desember 2004",
+    };
+
+    const name = {
+      label: "Putusan MK 001-021-022/PUU-I/2003 (15 Desember 2004)",
+      href: ruling.url,
+    };
+
+    expect(
+      lawView({
+        ...law,
+        status: "tidak_berlaku",
+        statusLabel: "Tidak berlaku",
+        struck: ruling,
+      }).status
+    ).toMatchObject({
+      label: "Tidak berlaku",
+      notes: [{ text: "dibatalkan oleh", names: [name] }],
+    });
+    expect(lawView({ ...law, revived: ruling }).status).toMatchObject({
+      label: "Berlaku",
+      notes: [{ text: "berlaku kembali menurut", names: [name] }],
+    });
+  });
+
   it("names the amending law on each point of the strip, and the original by its own label", () => {
     const view = lawView({
       ...law,

@@ -1,0 +1,76 @@
+id: perpres_76_2024
+akn: /akn/id/act/perpres/2024/76
+type: perpres
+number: '76'
+year: 2024
+title: Peraturan Presiden Nomor 76 Tahun 2024 tentang Perubahan atas Peraturan Presiden
+  Nomor 70 Tahun 2023 tentang Pengalokasian Lahan Bagi Penataan Investasi
+tentang: Perubahan atas Peraturan Presiden Nomor 70 Tahun 2023 tentang Pengalokasian
+  Lahan Bagi Penataan Investasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/292906/perpres-no-76-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/352219/Perpres%20Nomor%2076%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2024_2024-07-22
+  kind: asli
+  source: official
+  date: '2024-07-22'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2024_2024-07-22.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1fb8488cea38d94a71cc3bb293a2731c19d231a0f5ea00e7aff0faa87cb3505f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0136
+tanggal_pengundangan: '2024-07-22'
+tanggal_berlaku: '2024-07-22'
+lembaran_negara: 'LN 2024 (134) : 8 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 292906
+  files:
+  - url: https://peraturan.bpk.go.id/Download/352219/Perpres%20Nomor%2076%20Tahun%202024.pdf
+    bpk_file_id: 352219
+    filename: Perpres Nomor 76 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_76_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1fb8488cea38d94a71cc3bb293a2731c19d231a0f5ea00e7aff0faa87cb3505f
+    bytes: 890982
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_39_2025
+      citation: PP No. 39 Tahun 2025
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 96 Tahun 2021 tentang
+        Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara
+      url: https://peraturan.bpk.go.id/Details/331105/pp-no-39-tahun-2025
+      note: Ketentuan mengenai penetapan, penawaran, dan pemberian WIUP atau WIUPK
+        secara prioritas serta penerbitan IUP atau IUPK, dicabut dan dinyatakan tidak
+        berlaku
+    Mengubah:
+    - id: perpres_70_2023
+      citation: PERPRES No. 70 Tahun 2023
+      tentang: Pengalokasian Lahan bagi Penataan Investasi
+      url: https://peraturan.bpk.go.id/Details/267151/perpres-no-70-tahun-2023
+      note: null
+uji_materi: null

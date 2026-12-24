@@ -1,0 +1,107 @@
+id: perpres_130_2022
+akn: /akn/id/act/perpres/2022/130
+type: perpres
+number: '130'
+year: 2022
+title: Peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian Anggaran Pendapatan
+  dan Belanja Negara Tahun Anggaran 2023
+tentang: Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/235265/perpres-no-130-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/288242/Perpres%20Nomor%20130%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_130_2022_2022-11-30
+  kind: asli
+  source: official
+  date: '2022-11-30'
+  date_basis: tanggal_penetapan
+  text: perpres_130_2022_2022-11-30.txt
+  pasal_count: 13
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ddd12102e65e839ab072c256d8c4c32b439466a220c101f580b9dc545f721d46
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2022-11-30'
+tanggal_berlaku: '2022-11-30'
+lembaran_negara: 'LN.2022/No.215, jdih.setneg.go.id: 11 hlm.'
+subjek: APBN - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 235265
+  files:
+  - url: https://peraturan.bpk.go.id/Download/288242/Perpres%20Nomor%20130%20Tahun%202022.pdf
+    bpk_file_id: 288242
+    filename: Perpres Nomor 130 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ddd12102e65e839ab072c256d8c4c32b439466a220c101f580b9dc545f721d46
+    bytes: 742725
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/288243/Perpres%20Nomor%20130%20Tahun%202022%20-%20Lampiran%20I-II.pdf
+    bpk_file_id: 288243
+    filename: Perpres Nomor 130 Tahun 2022 - Lampiran I-II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e197ca2c21c4eea9e79e2d051338b65563ae5553e257a06b6675a529376b448d
+    bytes: 1358760
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/288244/Perpres%20Nomor%20130%20Tahun%202022%20-%20Lampiran%20III.pdf
+    bpk_file_id: 288244
+    filename: Perpres Nomor 130 Tahun 2022 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 322f7a6235e11140c413f2f88c6a3a636ebe9ed4ddeb8669c5efdb1f9515a23a
+    bytes: 47812381
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/288245/Perpres%20Nomor%20130%20Tahun%202022%20-%20Lampiran%20IV.pdf
+    bpk_file_id: 288245
+    filename: Perpres Nomor 130 Tahun 2022 - Lampiran IV.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f8350ed6b333727ef15d46e7979e084e8ff92cad07add4e103d98a2cc180a5aa
+    bytes: 846357
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/288246/Perpres%20Nomor%20130%20Tahun%202022%20-%20Lampiran%20V.pdf
+    bpk_file_id: 288246
+    filename: Perpres Nomor 130 Tahun 2022 - Lampiran V.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 30b972f4b70304bc58fa41b743df3867705bce165bf8221463c9c04b87f1f89e
+    bytes: 80419138
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/288247/Perpres%20Nomor%20130%20Tahun%202022%20-%20Lampiran%20VI-VII.pdf
+    bpk_file_id: 288247
+    filename: Perpres Nomor 130 Tahun 2022 - Lampiran VI-VII.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_130_2022_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9c4b1be85c4f669f47e0b409b1c0ce697e6b1d209cc6f7b3db4d036eb4d7a097
+    bytes: 422989
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_75_2023
+      citation: PERPRES No. 75 Tahun 2023
+      tentang: Perubahan atas Peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian
+        Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023
+      url: https://peraturan.bpk.go.id/Details/270268/perpres-no-75-tahun-2023
+      note: null
+uji_materi: null

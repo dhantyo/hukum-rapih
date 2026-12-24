@@ -1,0 +1,61 @@
+id: perpres_131_2024
+akn: /akn/id/act/perpres/2024/131
+type: perpres
+number: '131'
+year: 2024
+title: Peraturan Presiden Nomor 131 Tahun 2024 tentang Badan Otorita Pengelola Kawasan
+  Food Estate Sumatera Utara
+tentang: Badan Otorita Pengelola Kawasan Food Estate Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/305308/perpres-no-131-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/365431/Perpres%20Nomor%20131%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_131_2024_2024-10-18
+  kind: asli
+  source: official
+  date: '2024-10-18'
+  date_basis: tanggal_penetapan
+  text: perpres_131_2024_2024-10-18.txt
+  pasal_count: 39
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0ac18525aa876a69550b5d16e2c1163e62e3a3870ade80e58de7e45723fe34fd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 14
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2024-10-18'
+tanggal_berlaku: '2024-10-18'
+lembaran_negara: 'LN 2024 (238) : 19 hlm.; jdih.setneg.go.id'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 305308
+  files:
+  - url: https://peraturan.bpk.go.id/Download/365431/Perpres%20Nomor%20131%20Tahun%202024.pdf
+    bpk_file_id: 365431
+    filename: Perpres Nomor 131 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_131_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0ac18525aa876a69550b5d16e2c1163e62e3a3870ade80e58de7e45723fe34fd
+    bytes: 3675836
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

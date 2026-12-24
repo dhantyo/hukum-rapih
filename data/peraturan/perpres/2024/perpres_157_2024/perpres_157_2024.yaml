@@ -1,0 +1,60 @@
+id: perpres_157_2024
+akn: /akn/id/act/perpres/2024/157
+type: perpres
+number: '157'
+year: 2024
+title: Peraturan Presiden Nomor 157 Tahun 2024 tentang Kementerian Imigrasi dan Pemasyarakatan
+tentang: Kementerian Imigrasi dan Pemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306689/perpres-no-157-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366971/Perpres%20Nomor%20157%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_157_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_157_2024_2024-11-05.txt
+  pasal_count: 59
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f29b5bd3a407d16e0c1f0010a5d9c83b9577cd28e99e0f779ed860efc330cc53
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 10
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0025
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (353) : 20 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306689
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366971/Perpres%20Nomor%20157%20Tahun%202024.pdf
+    bpk_file_id: 366971
+    filename: Perpres Nomor 157 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_157_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f29b5bd3a407d16e0c1f0010a5d9c83b9577cd28e99e0f779ed860efc330cc53
+    bytes: 2234943
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

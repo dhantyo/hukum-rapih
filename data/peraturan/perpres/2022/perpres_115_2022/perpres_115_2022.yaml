@@ -1,0 +1,76 @@
+id: perpres_115_2022
+akn: /akn/id/act/perpres/2022/115
+type: perpres
+number: '115'
+year: 2022
+title: Peraturan Presiden Nomor 115 Tahun 2022 tentang Kebijakan Pembinaan Kesadaran
+  Bela Negara
+tentang: Kebijakan Pembinaan Kesadaran Bela Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2022-09-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/225311/perpres-no-115-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/219950/Perpres%20Nomor%20115%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_115_2022_2022-09-14
+  kind: asli
+  source: official
+  date: '2022-09-14'
+  date_basis: tanggal_penetapan
+  text: perpres_115_2022_2022-09-14.txt
+  pasal_count: 16
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1e562415b7275a9eb71c44565d1797bfe87d8eaf6d64e7b2cbc076fa1cc8dbc8
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 52
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0378
+tanggal_pengundangan: '2022-09-14'
+tanggal_berlaku: '2022-09-14'
+lembaran_negara: 'LN.2022/No.184, jdih.setneg.go.id: 9 hlm.'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 225311
+  files:
+  - url: https://peraturan.bpk.go.id/Download/219950/Perpres%20Nomor%20115%20Tahun%202022.pdf
+    bpk_file_id: 219950
+    filename: Perpres Nomor 115 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_115_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1e562415b7275a9eb71c44565d1797bfe87d8eaf6d64e7b2cbc076fa1cc8dbc8
+    bytes: 745498
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/219951/Perpres%20Nomor%20115%20Tahun%202022%20-%20Lampiran%20I.pdf
+    bpk_file_id: 219951
+    filename: Perpres Nomor 115 Tahun 2022 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_115_2022_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e0b662cc356e1918f378b6c6e8c091a390df3c20915fc81dd72d40db239dd0ed
+    bytes: 782014
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/219952/Perpres%20Nomor%20115%20Tahun%202022%20-%20Lampiran%20II.pdf
+    bpk_file_id: 219952
+    filename: Perpres Nomor 115 Tahun 2022 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_115_2022_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0248acfe11bcf11b0684d76079ca46d3fc74daeac17ac20caefa0be1dfe47ab
+    bytes: 1982671
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

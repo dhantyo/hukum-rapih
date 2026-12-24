@@ -203,7 +203,8 @@ const SearchResult = (props: { page: SearchPage }) => (
 /**
  * The full-text hits for `query`, narrowed by the jenis, tahun and status the page has selected
  * ("" is no filter). `othersEmpty` says that nothing else on the page matched, so a search with no
- * hits shows the one "no results" message.
+ * hits shows the one "no results" message. The hits of the last search stay, dimmed, until the
+ * first of the new ones are read (a batch whose hits are all unrelated replaces nothing).
  */
 export const FullTextSearch = (props: {
   release: string;
@@ -267,21 +268,32 @@ export const FullTextSearch = (props: {
             return;
           }
 
-          setFound(result);
-          setHits([]);
-          setCursor(0);
-          setShown(PAGE_LIMIT);
+          let replaced = false;
+
+          const show = (loaded: SearchHit[], next: number) => {
+            if (!replaced) {
+              replaced = true;
+              setFound(result);
+              setShown(PAGE_LIMIT);
+            }
+
+            setHits(loaded);
+            setCursor(next);
+          };
 
           await loadHits(result, [], 0, PAGE_LIMIT, (loaded, next) => {
-            if (!cancelled) {
-              setHits(loaded);
-              setCursor(next);
+            if (!cancelled && (replaced || loaded.length > 0)) {
+              show(loaded, next);
             }
 
             return !cancelled;
           });
 
           if (!cancelled) {
+            if (!replaced) {
+              show([], 0);
+            }
+
             setFinished(searched);
           }
         } catch (error) {
@@ -343,7 +355,7 @@ export const FullTextSearch = (props: {
         </output>
       </Show>
       <Show when={pages().length > 0}>
-        <SearchGroup title="Teks lengkap">
+        <SearchGroup title="Teks lengkap" busy={state() === "loading"}>
           <Show when={found()} keyed>
             {(current) => (
               <output class={css(styles.count)}>{countText(current)}</output>

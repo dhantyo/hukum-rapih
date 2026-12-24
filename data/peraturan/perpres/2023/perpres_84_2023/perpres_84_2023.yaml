@@ -1,0 +1,84 @@
+id: perpres_84_2023
+akn: /akn/id/act/perpres/2023/84
+type: perpres
+number: '84'
+year: 2023
+title: Peraturan Presiden Nomor 84 Tahun 2023 tentang Pemutakhiran Rencana Kerja Pemerintah
+  Tahun 2024
+tentang: Pemutakhiran Rencana Kerja Pemerintah Tahun 2024
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/274751/perpres-no-84-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/333180/Perpres%20Nomor%2084%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_84_2023_2023-12-29
+  kind: asli
+  source: official
+  date: '2023-12-29'
+  date_basis: tanggal_penetapan
+  text: perpres_84_2023_2023-12-29.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5531fa4d3998e2168b0319eb7f38364a09ec1d5879280785ab8ffb86dda14f69
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0073
+tanggal_pengundangan: '2023-12-29'
+tanggal_berlaku: '2023-12-29'
+lembaran_negara: 'LN 2023 (173) : 4 hlm., jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 274751
+  files:
+  - url: https://peraturan.bpk.go.id/Download/333180/Perpres%20Nomor%2084%20Tahun%202023.pdf
+    bpk_file_id: 333180
+    filename: Perpres Nomor 84 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_84_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5531fa4d3998e2168b0319eb7f38364a09ec1d5879280785ab8ffb86dda14f69
+    bytes: 382113
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333181/Perpres%20Nomor%2084%20Tahun%202023%20-%20Lampiran%20I.pdf
+    bpk_file_id: 333181
+    filename: Perpres Nomor 84 Tahun 2023 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_84_2023_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8350a5fc40b5765244204e7ef2defdbf9b6a16f98f41ea67e8032aa5a0bd7ffc
+    bytes: 32183976
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333182/Perpres%20Nomor%2084%20Tahun%202023%20-%20Lampiran%20II.pdf
+    bpk_file_id: 333182
+    filename: Perpres Nomor 84 Tahun 2023 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_84_2023_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 14eab13bff2fb7497a3343b4bd05021bf15b44ba4c22cc201a13700650ba42a5
+    bytes: 23019239
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/333183/Perpres%20Nomor%2084%20Tahun%202023%20-%20Lampiran%20III.pdf
+    bpk_file_id: 333183
+    filename: Perpres Nomor 84 Tahun 2023 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_84_2023_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 658cb709d70a6185419f018f0a4dd528d7742fcd366af15cb0fb1bff4d18dc31
+    bytes: 17504296
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

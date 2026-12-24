@@ -1,0 +1,61 @@
+id: perpres_88_2024
+akn: /akn/id/act/perpres/2024/88
+type: perpres
+number: '88'
+year: 2024
+title: Peraturan Presiden Nomor 88 Tahun 2024 tentang Rencana Induk Destinasi Pariwisata
+  Nasional Borobudur - Yogyakarta - Prambanan Tahun 2024 - 2044
+tentang: Rencana Induk Destinasi Pariwisata Nasional Borobudur - Yogyakarta - Prambanan
+  Tahun 2024 - 2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/297024/perpres-no-88-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/356489/Perpres%20Nomor%2088%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_88_2024_2024-08-22
+  kind: asli
+  source: official
+  date: '2024-08-22'
+  date_basis: tanggal_penetapan
+  text: perpres_88_2024_2024-08-22.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e2eb145a2218893bfec51c61a7a639c28654493086769ef67f9565b13c44d001
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 1550
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0402
+tanggal_pengundangan: '2024-08-22'
+tanggal_berlaku: '2024-08-22'
+lembaran_negara: 'LN 2024 (179) : 8 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 297024
+  files:
+  - url: https://peraturan.bpk.go.id/Download/356489/Perpres%20Nomor%2088%20Tahun%202024.pdf
+    bpk_file_id: 356489
+    filename: Perpres Nomor 88 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_88_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e2eb145a2218893bfec51c61a7a639c28654493086769ef67f9565b13c44d001
+    bytes: 23751672
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

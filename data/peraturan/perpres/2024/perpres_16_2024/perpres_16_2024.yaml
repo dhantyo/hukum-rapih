@@ -1,0 +1,60 @@
+id: perpres_16_2024
+akn: /akn/id/act/perpres/2024/16
+type: perpres
+number: '16'
+year: 2024
+title: Peraturan Presiden Nomor 16 Tahun 2024 tentang Rencana Induk Destinasi Pariwisata
+  Nasional Manado-Likupang Tahun 2023-2044
+tentang: Rencana Induk Destinasi Pariwisata Nasional Manado-Likupang Tahun 2023-2044
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-02-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/277765/perpres-no-16-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/336387/Perpres%20Nomor%2016%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_16_2024_2024-02-12
+  kind: asli
+  source: official
+  date: '2024-02-12'
+  date_basis: tanggal_penetapan
+  text: perpres_16_2024_2024-02-12.txt
+  pasal_count: 12
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a49a2c5087def4d7ab1584602374603e76ee54b6431e3d41e639e9c92b25abe
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 1089
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0454
+tanggal_pengundangan: '2024-02-12'
+tanggal_berlaku: '2024-02-12'
+lembaran_negara: 'LN 2024 (29) : 7 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 277765
+  files:
+  - url: https://peraturan.bpk.go.id/Download/336387/Perpres%20Nomor%2016%20Tahun%202024.pdf
+    bpk_file_id: 336387
+    filename: Perpres Nomor 16 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_16_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a49a2c5087def4d7ab1584602374603e76ee54b6431e3d41e639e9c92b25abe
+    bytes: 12932788
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

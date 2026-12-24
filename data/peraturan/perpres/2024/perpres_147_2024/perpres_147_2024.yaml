@@ -1,0 +1,61 @@
+id: perpres_147_2024
+akn: /akn/id/act/perpres/2024/147
+type: perpres
+number: '147'
+year: 2024
+title: Peraturan Presiden Nomor 147 Tahun 2024 tentang Kementerian Koordinator Bidang
+  Pangan
+tentang: Kementerian Koordinator Bidang Pangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306509/perpres-no-147-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/366760/Perpres%20Nomor%20147%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_147_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_147_2024_2024-11-05.txt
+  pasal_count: 50
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: af34efcf6695075c4fb1b1c92fe2658188e8af26468ec98dd59e90a12a427cef
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (343) : 19 hlm.; jdih.setneg.go.id'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN
+  KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 306509
+  files:
+  - url: https://peraturan.bpk.go.id/Download/366760/Perpres%20Nomor%20147%20Tahun%202024.pdf
+    bpk_file_id: 366760
+    filename: Perpres Nomor 147 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_147_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: af34efcf6695075c4fb1b1c92fe2658188e8af26468ec98dd59e90a12a427cef
+    bytes: 2052539
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

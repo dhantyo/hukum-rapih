@@ -1,0 +1,76 @@
+id: perpres_71_2024
+akn: /akn/id/act/perpres/2024/71
+type: perpres
+number: '71'
+year: 2024
+title: Peraturan Presiden Nomor 71 Tahun 2024 tentang Tunjangan Kinerja Pegawai di
+  Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak
+tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan
+  dan Perlindungan Anak
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-07-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/290310/perpres-no-71-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/349581/Perpres%20Nomor%2071%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_71_2024_2024-07-02
+  kind: asli
+  source: official
+  date: '2024-07-02'
+  date_basis: tanggal_penetapan
+  text: perpres_71_2024_2024-07-02.txt
+  pasal_count: 15
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7ffe177278dd8619a6bdccf0e93e3ee4d82114a9a798619f5237277b2df5bbdf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0082
+tanggal_pengundangan: '2024-07-02'
+tanggal_berlaku: '2024-07-02'
+lembaran_negara: 'LN 2024 (102) : 7 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 290310
+  files:
+  - url: https://peraturan.bpk.go.id/Download/349581/Perpres%20Nomor%2071%20Tahun%202024.pdf
+    bpk_file_id: 349581
+    filename: Perpres Nomor 71 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_71_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7ffe177278dd8619a6bdccf0e93e3ee4d82114a9a798619f5237277b2df5bbdf
+    bytes: 729804
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_89_2018
+      citation: PERPRES No. 89 Tahun 2018
+      tentang: Perubahan atas Peraturan Presiden Nomor 153 Tahun 2015 tentang Tunjangan
+        Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan
+        Anak
+      url: https://peraturan.bpk.go.id/Details/94742/perpres-no-89-tahun-2018
+      note: null
+    - id: perpres_153_2015
+      citation: PERPRES No. 153 Tahun 2015
+      tentang: Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan
+        dan Perlindungan Anak
+      url: https://peraturan.bpk.go.id/Details/41912/perpres-no-153-tahun-2015
+      note: null
+uji_materi: null

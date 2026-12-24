@@ -1,0 +1,66 @@
+id: perpres_164_2024
+akn: /akn/id/act/perpres/2024/164
+type: perpres
+number: '164'
+year: 2024
+title: Peraturan Presiden Nomor 164 Tahun 2024 tentang Kementerian Ketenagakerjaan
+tentang: Kementerian Ketenagakerjaan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306728/perpres-no-164-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367014/Perpres%20Nomor%20164%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_164_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_164_2024_2024-11-05.txt
+  pasal_count: 51
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ad7b312dc303c4680f5da3361380df811e5a69bee02fb440e16a3a9984ac3174
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.002
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (360) : 18 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306728
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367014/Perpres%20Nomor%20164%20Tahun%202024.pdf
+    bpk_file_id: 367014
+    filename: Perpres Nomor 164 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_164_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ad7b312dc303c4680f5da3361380df811e5a69bee02fb440e16a3a9984ac3174
+    bytes: 1188718
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_95_2020
+      citation: PERPRES No. 95 Tahun 2020
+      tentang: Kementerian Ketenagakerjaan
+      url: https://peraturan.bpk.go.id/Details/147507/perpres-no-95-tahun-2020
+      note: null
+uji_materi: null

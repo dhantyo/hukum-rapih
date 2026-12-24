@@ -1,0 +1,67 @@
+id: perpres_171_2024
+akn: /akn/id/act/perpres/2024/171
+type: perpres
+number: '171'
+year: 2024
+title: Peraturan Presiden Nomor 171 Tahun 2024 tentang Kementerian Desa dan Pembangunan
+  Daerah Tertinggal
+tentang: Kementerian Desa dan Pembangunan Daerah Tertinggal
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306844/perpres-no-171-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367151/Perpres%20Nomor%20171%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_171_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_171_2024_2024-11-05.txt
+  pasal_count: 53
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39a5de47d7ee15d968f35c3380d1a21e080bf1e5af135366a1c308f8b7bd38f4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (367) : 18 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306844
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367151/Perpres%20Nomor%20171%20Tahun%202024.pdf
+    bpk_file_id: 367151
+    filename: Perpres Nomor 171 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_171_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 39a5de47d7ee15d968f35c3380d1a21e080bf1e5af135366a1c308f8b7bd38f4
+    bytes: 1348159
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_85_2020
+      citation: PERPRES No. 85 Tahun 2020
+      tentang: Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi
+      url: https://peraturan.bpk.go.id/Details/143594/perpres-no-85-tahun-2020
+      note: null
+uji_materi: null

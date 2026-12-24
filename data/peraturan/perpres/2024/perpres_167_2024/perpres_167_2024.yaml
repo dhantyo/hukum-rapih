@@ -1,0 +1,66 @@
+id: perpres_167_2024
+akn: /akn/id/act/perpres/2024/167
+type: perpres
+number: '167'
+year: 2024
+title: Peraturan Presiden Nomor 167 Tahun 2024 tentang Kementerian Perindustrian
+tentang: Kementerian Perindustrian
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306747/perpres-no-167-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367032/Perpres%20Nomor%20167%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_167_2024_2024-11-05
+  kind: asli
+  source: official
+  date: '2024-11-05'
+  date_basis: tanggal_penetapan
+  text: perpres_167_2024_2024-11-05.txt
+  pasal_count: 55
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6655235d15821b517f9e94eca899a44d638307146fd872a9616b850d5545c931
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 11
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0026
+tanggal_pengundangan: '2024-11-05'
+tanggal_berlaku: '2024-11-05'
+lembaran_negara: 'LN 2024 (363) : 26 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI
+bpk:
+  id: 306747
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367032/Perpres%20Nomor%20167%20Tahun%202024.pdf
+    bpk_file_id: 367032
+    filename: Perpres Nomor 167 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_167_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6655235d15821b517f9e94eca899a44d638307146fd872a9616b850d5545c931
+    bytes: 1807252
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_107_2020
+      citation: PERPRES No. 107 Tahun 2020
+      tentang: Kementerian Perindustrian
+      url: https://peraturan.bpk.go.id/Details/151605/perpres-no-107-tahun-2020
+      note: null
+uji_materi: null

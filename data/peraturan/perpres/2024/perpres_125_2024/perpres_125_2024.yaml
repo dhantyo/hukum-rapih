@@ -1,0 +1,68 @@
+id: perpres_125_2024
+akn: /akn/id/act/perpres/2024/125
+type: perpres
+number: '125'
+year: 2024
+title: Peraturan Presiden Nomor 125 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Penata Ruang
+tentang: Tunjangan Jabatan Fungsional Penata Ruang
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-10-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/304924/perpres-no-125-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/365040/Perpres%20Nomor%20125%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_125_2024_2024-10-17
+  kind: asli
+  source: official
+  date: '2024-10-17'
+  date_basis: tanggal_penetapan
+  text: perpres_125_2024_2024-10-17.txt
+  pasal_count: 8
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1c8647dc7e8132fb9f443c53c581e4f08b9551c3bfa9a34cc533859edad3a51a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0095
+tanggal_pengundangan: '2024-10-17'
+tanggal_berlaku: '2024-10-17'
+lembaran_negara: 'LN 2024 (232) : 4 hlm.; jdih.setneg.go.id'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN,
+  TUNJANGAN, PENGHARGAAN, HAK LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI
+  / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 304924
+  files:
+  - url: https://peraturan.bpk.go.id/Download/365040/Perpres%20Nomor%20125%20Tahun%202024.pdf
+    bpk_file_id: 365040
+    filename: Perpres Nomor 125 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_125_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1c8647dc7e8132fb9f443c53c581e4f08b9551c3bfa9a34cc533859edad3a51a
+    bytes: 1473350
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_20_2013
+      citation: PERPRES No. 20 Tahun 2013
+      tentang: Tunjangan Jabatan Fungsional Penata Ruang
+      url: https://peraturan.bpk.go.id/Details/41390/perpres-no-20-tahun-2013
+      note: null
+uji_materi: null

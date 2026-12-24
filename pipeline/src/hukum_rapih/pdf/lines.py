@@ -262,7 +262,7 @@ RULES = (
     # a diktum unit of a body without pasal, its text often on the same line: "Pertama: Usaha
     # pertambangan timah …", "KEDUA.", "II. Pasal 2 sub C ditambah:" (2026-12-24: PP 13/1958,
     # Perpres 14/1965; Roman: PP 28/1949, PP 38/1954, Perpres 27/1963)
-    Rule(Kind.DIKTUM, ("L30",), "2026-12-24: PP 13/1958, Perpres 14/1965 (v37); Roman PP 28/1949 (v38)",
+    Rule(Kind.DIKTUM, ("L30",), "2026-12-24: PP 13/1958, Perpres 14/1965 (v37); Roman PP 28/1949 (v39)",
          "test_headings::test_a_body_of_diktum_units_is_read_as_its_units",
          _first(_regex(rf"^({DIKTUM_WORDS}|{DIKTUM_WORDS.upper()})\s*[:.]\s*(.*)$"),
                 _regex(r"^([IVX]{1,4})\.\s*(.*)$"))),

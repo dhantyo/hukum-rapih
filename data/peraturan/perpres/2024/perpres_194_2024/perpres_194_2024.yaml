@@ -1,0 +1,67 @@
+id: perpres_194_2024
+akn: /akn/id/act/perpres/2024/194
+type: perpres
+number: '194'
+year: 2024
+title: Peraturan Presiden Nomor 194 Tahun 2024 tentang Kementerian Perencanaan Pembangunan
+  Nasional
+tentang: Kementerian Perencanaan Pembangunan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306937/perpres-no-194-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367259/Perpres%20Nomor%20194%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_194_2024_2024-11-08
+  kind: asli
+  source: official
+  date: '2024-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_194_2024_2024-11-08.txt
+  pasal_count: 30
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b065f9642440d62a286d5c056fbce0c85e168d8a69970d407e3c610688fb5f57
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0045
+tanggal_pengundangan: '2024-11-08'
+tanggal_berlaku: '2024-11-08'
+lembaran_negara: 'LN 2024 (391) : 10 hlm.; jdih.setneg.go.id'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA - KETATANEGARAAN, KENEGARAAN
+  - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 306937
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367259/Perpres%20Nomor%20194%20Tahun%202024.pdf
+    bpk_file_id: 367259
+    filename: Perpres Nomor 194 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_194_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b065f9642440d62a286d5c056fbce0c85e168d8a69970d407e3c610688fb5f57
+    bytes: 585764
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_80_2021
+      citation: PERPRES No. 80 Tahun 2021
+      tentang: Kementerian Perencanaan Pembangunan Nasional
+      url: https://peraturan.bpk.go.id/Details/176798/perpres-no-80-tahun-2021
+      note: null
+uji_materi: null

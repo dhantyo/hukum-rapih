@@ -1,0 +1,71 @@
+id: perpres_94_2022
+akn: /akn/id/act/perpres/2022/94
+type: perpres
+number: '94'
+year: 2022
+title: Peraturan Presiden Nomor 94 Tahun 2022 tentang Kementerian Pertahanan
+tentang: Kementerian Pertahanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2022-06-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/213447/perpres-no-94-tahun-2022
+source_pdf_url: https://peraturan.bpk.go.id/Download/207693/Perpres%20Nomor%2094%20Tahun%202022.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_94_2022_2022-06-17
+  kind: asli
+  source: official
+  date: '2022-06-17'
+  date_basis: tanggal_penetapan
+  text: perpres_94_2022_2022-06-17.txt
+  pasal_count: 73
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ad80447373120db0a732f8810a18b6ed5ecce3f494c9d137e77909136f41652
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0009
+tanggal_pengundangan: '2022-06-17'
+tanggal_berlaku: '2022-06-17'
+lembaran_negara: 'LN.2022/No.145, jdih.setneg.go.id: 28 hlm.'
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 213447
+  files:
+  - url: https://peraturan.bpk.go.id/Download/207693/Perpres%20Nomor%2094%20Tahun%202022.pdf
+    bpk_file_id: 207693
+    filename: Perpres Nomor 94 Tahun 2022.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2022/perpres_94_2022.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ad80447373120db0a732f8810a18b6ed5ecce3f494c9d137e77909136f41652
+    bytes: 2300843
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_151_2024
+      citation: Perpres No. 151 Tahun 2024
+      tentang: Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/306641/perpres-no-151-tahun-2024
+      note: null
+    Mencabut:
+    - id: perpres_58_2015
+      citation: PERPRES No. 58 Tahun 2015
+      tentang: Kementerian Pertahanan
+      url: https://peraturan.bpk.go.id/Details/41798/perpres-no-58-tahun-2015
+      note: null
+uji_materi: null

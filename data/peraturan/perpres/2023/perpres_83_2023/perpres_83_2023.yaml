@@ -1,0 +1,65 @@
+id: perpres_83_2023
+akn: /akn/id/act/perpres/2023/83
+type: perpres
+number: '83'
+year: 2023
+title: Peraturan Presiden Nomor 83 Tahun 2023 tentang Penyelenggaraan Kebun Raya
+tentang: Penyelenggaraan Kebun Raya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/274235/perpres-no-83-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/332597/Perpres%20Nomor%2083%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2023_2023-12-27
+  kind: asli
+  source: official
+  date: '2023-12-27'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2023_2023-12-27.txt
+  pasal_count: 45
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 79f54da7e3f10b8b7c395cc34d8024a99f79ced390955cecc43b256bc78a6a55
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 20
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0062
+tanggal_pengundangan: '2023-12-27'
+tanggal_berlaku: '2023-12-27'
+lembaran_negara: 'LN 2023 (161) : 21 hlm., jdih.setneg.go.id'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP - SUMBER DAYA ALAM
+bpk:
+  id: 274235
+  files:
+  - url: https://peraturan.bpk.go.id/Download/332597/Perpres%20Nomor%2083%20Tahun%202023.pdf
+    bpk_file_id: 332597
+    filename: Perpres Nomor 83 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_83_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 79f54da7e3f10b8b7c395cc34d8024a99f79ced390955cecc43b256bc78a6a55
+    bytes: 1274424
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_93_2011
+      citation: PERPRES No. 93 Tahun 2011
+      tentang: Kebun Raya
+      url: https://peraturan.bpk.go.id/Details/41240/perpres-no-93-tahun-2011
+      note: null
+uji_materi: null

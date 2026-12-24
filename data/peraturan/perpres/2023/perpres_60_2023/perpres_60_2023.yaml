@@ -1,0 +1,61 @@
+id: perpres_60_2023
+akn: /akn/id/act/perpres/2023/60
+type: perpres
+number: '60'
+year: 2023
+title: Peraturan Presiden Nomor 60 Tahun 2023 tentang Strategi Nasional Bisnis dan
+  Hak Asasi Manusia
+tentang: Strategi Nasional Bisnis dan Hak Asasi Manusia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-09-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/265411/perpres-no-60-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/322584/Perpres%20Nomor%2060%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_60_2023_2023-09-26
+  kind: asli
+  source: official
+  date: '2023-09-26'
+  date_basis: tanggal_penetapan
+  text: perpres_60_2023_2023-09-26.txt
+  pasal_count: 16
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 429da1201f5a5fe9ebd3ad3aaad420f9d9e384b911875fdefceb8336cdb2ef44
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 160
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0259
+tanggal_pengundangan: '2023-09-26'
+tanggal_berlaku: '2023-09-26'
+lembaran_negara: 'LN 2023 (123) : 8 hlm., jdih.setneg.go.id'
+subjek: HAK ASASI MANUSIA - PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE
+  / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA
+bpk:
+  id: 265411
+  files:
+  - url: https://peraturan.bpk.go.id/Download/322584/Perpres%20Nomor%2060%20Tahun%202023.pdf
+    bpk_file_id: 322584
+    filename: Perpres Nomor 60 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_60_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 429da1201f5a5fe9ebd3ad3aaad420f9d9e384b911875fdefceb8336cdb2ef44
+    bytes: 2746091
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,79 @@
+id: perpres_8_2023
+akn: /akn/id/act/perpres/2023/8
+type: perpres
+number: '8'
+year: 2023
+title: Peraturan Presiden Nomor 8 Tahun 2023 tentang Pengelolaan Benda Muatan Kapal
+  Tenggelam
+tentang: Pengelolaan Benda Muatan Kapal Tenggelam
+short_name: null
+status: berlaku
+tanggal_penetapan: '2023-01-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/240599/perpres-no-8-tahun-2023
+source_pdf_url: https://peraturan.bpk.go.id/Download/295735/Perpres%20Nomor%208%20Tahun%202023.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_8_2023_2023-01-19
+  kind: asli
+  source: official
+  date: '2023-01-19'
+  date_basis: tanggal_penetapan
+  text: perpres_8_2023_2023-01-19.txt
+  pasal_count: 18
+  parser_version: 38
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a8be68c91e2fe05e4ecf17d7d667c7501e580adbfca2f4e05bd0566b5161ef4
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 86
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0437
+tanggal_pengundangan: '2023-01-19'
+tanggal_berlaku: '2023-01-19'
+lembaran_negara: 'LN.2023/No.16, jdih.setneg.go.id: 13 hlm.'
+subjek: PERIKANAN DAN KELAUTAN - TERITORIAL INDONESIA
+bpk:
+  id: 240599
+  files:
+  - url: https://peraturan.bpk.go.id/Download/295735/Perpres%20Nomor%208%20Tahun%202023.pdf
+    bpk_file_id: 295735
+    filename: Perpres Nomor 8 Tahun 2023.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2023/perpres_8_2023.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a8be68c91e2fe05e4ecf17d7d667c7501e580adbfca2f4e05bd0566b5161ef4
+    bytes: 17371737
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: null
+      citation: Keppres No. 12 Tahun 2009
+      tentang: Perubahan Keputusan Presiden Nomor 19 Tahun 2007 Tentang Panitia Nasional
+        Pengangkatan Dan Pemanfaatan Benda Berharga Asal Muatan Kapal Yang Tenggelam
+      url: https://peraturan.bpk.go.id/Details/55354/keppres-no-12-tahun-2009-perubahan-keputusan-presiden-nomor-19-tahun-2007-tentan
+      note: null
+    - id: null
+      citation: Keppres No. 19 Tahun 2007
+      tentang: Panitia Nasional Pengangkatan Dan Pemanfaatan Benda Berharga Asal Muatan
+        Kapal Yang Tenggelam
+      url: https://peraturan.bpk.go.id/Details/55488/keppres-no-19-tahun-2007-panitia-nasional-pengangkatan-dan-pemanfaatan-benda-ber
+      note: null
+    - id: null
+      citation: KEPPRES No. 25 Tahun 1992
+      tentang: Pembagian Hasil Pengangkatan Benda berharga Asal Muatan Kapal Yang
+        Tenggelam antara Pemerintah dan Perusahaan
+      url: https://peraturan.bpk.go.id/Details/102309/keppres-no-25-tahun-1992
+      note: null
+uji_materi: null

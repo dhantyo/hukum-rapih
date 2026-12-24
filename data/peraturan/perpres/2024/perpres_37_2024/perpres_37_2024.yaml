@@ -1,0 +1,61 @@
+id: perpres_37_2024
+akn: /akn/id/act/perpres/2024/37
+type: perpres
+number: '37'
+year: 2024
+title: Peraturan Presiden Nomor 37 Tahun 2024 tentang Tunjangan Jabatan Fungsional
+  Penata Kadastral
+tentang: Tunjangan Jabatan Fungsional Penata Kadastral
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-03-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/281456/perpres-no-37-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/340305/Perpres%20Nomor%2037%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_37_2024_2024-03-22
+  kind: asli
+  source: official
+  date: '2024-03-22'
+  date_basis: tanggal_penetapan
+  text: perpres_37_2024_2024-03-22.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e4949e963d325ac59c7e3374fc632b7af746272e987d0dd16cf2e01d52088801
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0109
+tanggal_pengundangan: '2024-03-22'
+tanggal_berlaku: '2024-03-22'
+lembaran_negara: 'LN 2024 (52) : 4 hlm.; jdih.setneg.go.id'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 281456
+  files:
+  - url: https://peraturan.bpk.go.id/Download/340305/Perpres%20Nomor%2037%20Tahun%202024.pdf
+    bpk_file_id: 340305
+    filename: Perpres Nomor 37 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_37_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e4949e963d325ac59c7e3374fc632b7af746272e987d0dd16cf2e01d52088801
+    bytes: 654379
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

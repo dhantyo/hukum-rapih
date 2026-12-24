@@ -1,0 +1,60 @@
+id: perpres_197_2024
+akn: /akn/id/act/perpres/2024/197
+type: perpres
+number: '197'
+year: 2024
+title: Peraturan Presiden Nomor 197 Tahun 2024 tentang Kementerian Koperasi
+tentang: Kementerian Koperasi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2024-11-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/306949/perpres-no-197-tahun-2024
+source_pdf_url: https://peraturan.bpk.go.id/Download/367270/Perpres%20Nomor%20197%20Tahun%202024.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_197_2024_2024-11-08
+  kind: asli
+  source: official
+  date: '2024-11-08'
+  date_basis: tanggal_penetapan
+  text: perpres_197_2024_2024-11-08.txt
+  pasal_count: 46
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e65273275cecd5386a2f3b1c00b86803b93a379ff1514e3897b76b59e2f8d81
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0024
+tanggal_pengundangan: '2024-11-08'
+tanggal_berlaku: '2024-11-08'
+lembaran_negara: 'LN 2024 (394) : 14 hlm.; jdih.setneg.go.id'
+subjek: KETATANEGARAAN, KENEGARAAN - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN
+  / ORGANISASI - KOPERASI, UMKM
+bpk:
+  id: 306949
+  files:
+  - url: https://peraturan.bpk.go.id/Download/367270/Perpres%20Nomor%20197%20Tahun%202024.pdf
+    bpk_file_id: 367270
+    filename: Perpres Nomor 197 Tahun 2024.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2024/perpres_197_2024.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e65273275cecd5386a2f3b1c00b86803b93a379ff1514e3897b76b59e2f8d81
+    bytes: 847954
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
