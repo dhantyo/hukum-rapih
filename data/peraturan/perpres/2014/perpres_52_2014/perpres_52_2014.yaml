@@ -1,0 +1,64 @@
+id: perpres_52_2014
+akn: /akn/id/act/perpres/2014/52
+type: perpres
+number: '52'
+year: 2014
+title: Peraturan Presiden Nomor 52 Tahun 2014 tentang Pengadaan dan Standar Rumah
+  Bagi Mantan Presiden Dan/atau Mantan Wakil Presiden Republik Indonesia
+tentang: Pengadaan dan Standar Rumah Bagi Mantan Presiden Dan/atau Mantan Wakil Presiden
+  Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41542/perpres-no-52-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66183/Perpres%20Nomor%2052%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_52_2014_2014-06-02
+  kind: asli
+  source: official
+  date: '2014-06-02'
+  date_basis: tanggal_penetapan
+  text: perpres_52_2014_2014-06-02.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 925603d57be829bdd4b5e42e313b11a2f91574f4c96f73a527f1684d5b18af6e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-04'
+tanggal_berlaku: '2014-06-04'
+lembaran_negara: 'LN.2014/NO.122, LL SETKAB : 7 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - PENGADAAN BARANG / JASA
+bpk:
+  id: 41542
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66183/Perpres%20Nomor%2052%20Tahun%202014.pdf
+    bpk_file_id: 66183
+    filename: Perpres Nomor 52 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_52_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 925603d57be829bdd4b5e42e313b11a2f91574f4c96f73a527f1684d5b18af6e
+    bytes: 190420
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: perpres_88_2007
+      citation: PERPRES No. 88 Tahun 2007
+      tentang: Perubahan Keputusan Presiden Nomor 81 Tahun 2004 tentang Pengadaan
+        Rumah bagi Mantan Presiden dan/atau Mantan Wakil Presiden Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/42139/perpres-no-88-tahun-2007
+      note: null
+uji_materi: null

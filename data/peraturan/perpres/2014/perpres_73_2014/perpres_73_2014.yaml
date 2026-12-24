@@ -1,0 +1,83 @@
+id: perpres_73_2014
+akn: /akn/id/act/perpres/2014/73
+type: perpres
+number: '73'
+year: 2014
+title: Peraturan Presiden Nomor 73 Tahun 2014 tentang Penyesuaian Gaji Pokok Pegawai
+  Negeri Sipil Menurut Peraturan Pemerintah Nomor 22 Tahun 2013 ke Dalam Gaji Pokok
+  Pegawai Negeri Sipil Menurut Peraturan Pemerintah Nomor 34 Tahun 2014
+tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+  Nomor 22 Tahun 2013 ke Dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+  Nomor 34 Tahun 2014
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41562/perpres-no-73-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66390/Perpres%20Nomor%2073%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_73_2014_2014-07-10
+  kind: asli
+  source: official
+  date: '2014-07-10'
+  date_basis: tanggal_penetapan
+  text: perpres_73_2014_2014-07-10.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e5b32f1b5418a619107750e63f7f5549395da91acb7b50828a44532ef30f3de4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-07-10'
+tanggal_berlaku: '2014-07-10'
+lembaran_negara: 'LN.2014/NO.158, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 41562
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66390/Perpres%20Nomor%2073%20Tahun%202014.pdf
+    bpk_file_id: 66390
+    filename: Perpres Nomor 73 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_73_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e5b32f1b5418a619107750e63f7f5549395da91acb7b50828a44532ef30f3de4
+    bytes: 177876
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66391/Perpres%20Nomor%2073%20Tahun%202014%20-%20Lampiran.rar
+    bpk_file_id: 66391
+    filename: Perpres Nomor 73 Tahun 2014 - Lampiran.rar
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_73_2014_2.xlsx
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 92133b1c7e0fe5d9f23192adb4171f09739f73d39df70693a305eb25090b0ebf
+    bytes: 104308
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_70_2015
+      citation: PERPRES No. 70 Tahun 2015
+      tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+        Nomor 34 Tahun 2014 ke dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+        Pemerintah Nomor 30 Tahun 2015
+      url: https://peraturan.bpk.go.id/Details/41810/perpres-no-70-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_44_2013
+      citation: PERPRES No. 44 Tahun 2013
+      tentang: Penyesuaian Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan Pemerintah
+        Nomor 15 Tahun 2012 ke dalam Gaji Pokok Pegawai Negeri Sipil Menurut Peraturan
+        Pemerintah Nomor 22 Tahun 2013
+      url: https://peraturan.bpk.go.id/Details/41414/perpres-no-44-tahun-2013
+      note: null
+uji_materi: null

@@ -1,0 +1,78 @@
+id: perpres_74_2014
+akn: /akn/id/act/perpres/2014/74
+type: perpres
+number: '74'
+year: 2014
+title: Peraturan Presiden Nomor 74 Tahun 2014 tentang Pedoman Penyusunan Peta Jalan
+  Penyelenggaraan Jaminan Sosial Bidang Kesehatan dan Bidang Ketenagakerjaan
+tentang: Pedoman Penyusunan Peta Jalan Penyelenggaraan Jaminan Sosial Bidang Kesehatan
+  dan Bidang Ketenagakerjaan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-07-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41563/perpres-no-74-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66392/Perpres%20Nomor%2074%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_74_2014_2014-07-10
+  kind: asli
+  source: official
+  date: '2014-07-10'
+  date_basis: tanggal_penetapan
+  text: perpres_74_2014_2014-07-10.txt
+  pasal_count: 5
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81f4338a662c7d1f33ec32b9fca5319a23325f9c283eafe2abea42d3b14914bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-07-10'
+tanggal_berlaku: '2014-07-10'
+lembaran_negara: 'LN.2014/NO.159, LL SETKAB : 6 HLM.'
+subjek: ASURANSI - KESEHATAN - KETENAGAKERJAAN
+bpk:
+  id: 41563
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66392/Perpres%20Nomor%2074%20Tahun%202014.pdf
+    bpk_file_id: 66392
+    filename: Perpres Nomor 74 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_74_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81f4338a662c7d1f33ec32b9fca5319a23325f9c283eafe2abea42d3b14914bf
+    bytes: 213778
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66393/Perpres%20Nomor%2074%20Tahun%202014%20-%20Lampiran%201.pdf
+    bpk_file_id: 66393
+    filename: Perpres Nomor 74 Tahun 2014 - Lampiran 1.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_74_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e170ec89cdc9ea1e7494d268163c0e88bd8ac466ee75fae48d3d5e97df887f68
+    bytes: 187613
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66394/Perpres%20Nomor%2074%20Tahun%202014%20-%20Lampiran%202.pdf
+    bpk_file_id: 66394
+    filename: Perpres Nomor 74 Tahun 2014 - Lampiran 2.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_74_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 692bb47e4a4d56fa0c2e6f6fcd291e0a57470aaa14e9a8d98a2de085516db619
+    bytes: 181203
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_36_2023
+      citation: PERPRES No. 36 Tahun 2023
+      tentang: Peta Jalan Jaminan Sosial Tahun 2023-2024
+      url: https://peraturan.bpk.go.id/Details/252661/perpres-no-36-tahun-2023
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: perpres_50_2014
+akn: /akn/id/act/perpres/2014/50
+type: perpres
+number: '50'
+year: 2014
+title: Peraturan Presiden Nomor 50 Tahun 2014 tentang Organisasi dan Tata Kerja Komisi
+  Pengawas Haji Indonesia
+tentang: Organisasi dan Tata Kerja Komisi Pengawas Haji Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41540/perpres-no-50-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66180/Perpres%20Nomor%2050%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_50_2014_2014-05-30
+  kind: asli
+  source: official
+  date: '2014-05-30'
+  date_basis: tanggal_penetapan
+  text: perpres_50_2014_2014-05-30.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9bab34ae141db9422645a104e2edf33ecdf7f73635aede926d9bf3d9d3a1aec2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-03'
+tanggal_berlaku: '2014-06-03'
+lembaran_negara: 'LN.2014/NO.120, LL SETKAB : 9 HLM.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI - PEMBENTUKAN, PERUBAHAN, DAN
+  PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF KHUSUS / TIM / PANITIA - STRUKTUR
+  ORGANISASI
+bpk:
+  id: 41540
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66180/Perpres%20Nomor%2050%20Tahun%202014.pdf
+    bpk_file_id: 66180
+    filename: Perpres Nomor 50 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_50_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bab34ae141db9422645a104e2edf33ecdf7f73635aede926d9bf3d9d3a1aec2
+    bytes: 188064
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_112_2020
+      citation: PERPRES No. 112 Tahun 2020
+      tentang: Pembubaran Dewan Riset Nasional, Dewan Ketahanan Pangan, Badan Pengembangan
+        Wilayah Surabaya-Madura, Badan Standardisasi dan Akreditasi Nasional Keolahragaan,
+        Komisi Pengawas Haji Indonesia, Komite Ekonomi dan Industri Nasional, Badan
+        Pertimbangan Telekomunikasi, Komisi Nasional Lanjut Usia, Badan Olahraga Profesional
+        Indonesia, dan Badan Regulasi Telekomunikasi Indonesia
+      url: https://peraturan.bpk.go.id/Details/152721/perpres-no-112-tahun-2020
+      note: null
+uji_materi: null

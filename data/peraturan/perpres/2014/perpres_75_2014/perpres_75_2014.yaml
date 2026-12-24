@@ -1,0 +1,80 @@
+id: perpres_75_2014
+akn: /akn/id/act/perpres/2014/75
+type: perpres
+number: '75'
+year: 2014
+title: Peraturan Presiden Nomor 75 Tahun 2014 tentang Percepatan Penyediaan Infrastruktur
+  Prioritas
+tentang: Percepatan Penyediaan Infrastruktur Prioritas
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41567/perpres-no-75-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66405/Perpres%20Nomor%2075%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_75_2014_2014-07-17
+  kind: asli
+  source: official
+  date: '2014-07-17'
+  date_basis: tanggal_penetapan
+  text: perpres_75_2014_2014-07-17.txt
+  pasal_count: 32
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f2e939341efa5817280888ad788fda17b7b053ba60bc0aeb8068655bf0cae79a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 33
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+    ocr_unknown_rate: 0.0137
+tanggal_pengundangan: '2014-07-21'
+tanggal_berlaku: '2014-07-21'
+lembaran_negara: 'LN.2014/NO.164, LL SETKAB : 18 HLM.'
+subjek: KONSTRUKSI, SIPIL, ARSITEK, BANGUNAN, DAN INFRASTRUKTUR - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41567
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66405/Perpres%20Nomor%2075%20Tahun%202014.pdf
+    bpk_file_id: 66405
+    filename: Perpres Nomor 75 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_75_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f2e939341efa5817280888ad788fda17b7b053ba60bc0aeb8068655bf0cae79a
+    bytes: 612772
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: perpres_122_2016
+      citation: PERPRES No. 122 Tahun 2016
+      tentang: Perubahan Atas Peraturan Presiden Nomor 75 Tahun 2014 Tentang Percepatan
+        Penyediaan Infrastruktur Prioritas
+      url: https://peraturan.bpk.go.id/Details/41026/perpres-no-122-tahun-2016
+      note: null
+    Mencabut:
+    - id: perpres_12_2011
+      citation: PERPRES No. 12 Tahun 2011
+      tentang: Perubahan atas Peraturan Presiden Nomor 42 Tahun 2005 tentang Komite
+        Kebijakan Percepatan Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/41147/perpres-no-12-tahun-2011
+      note: null
+    - id: perpres_42_2005
+      citation: PERPRES No. 42 Tahun 2005
+      tentang: Komite Kebijakan Percepatan Penyediaan Infrastruktur
+      url: https://peraturan.bpk.go.id/Details/42574/perpres-no-42-tahun-2005
+      note: null
+uji_materi: null

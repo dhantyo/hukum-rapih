@@ -1,0 +1,84 @@
+id: perpres_58_2014
+akn: /akn/id/act/perpres/2014/58
+type: perpres
+number: '58'
+year: 2014
+title: Peraturan Presiden Nomor 58 Tahun 2014 tentang Rencana Tata Ruang Kawasan Borobudur
+  dan Sekitarnya
+tentang: Rencana Tata Ruang Kawasan Borobudur dan Sekitarnya
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41552/perpres-no-58-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/255267/Perpres%20Nomor%2058%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_58_2014_2014-06-11
+  kind: asli
+  source: official
+  date: '2014-06-11'
+  date_basis: tanggal_penetapan
+  text: perpres_58_2014_2014-06-11.txt
+  pasal_count: 50
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e51baa19a61049cca6d9c7f558b2745e34e9c7e9e455c5906e241ce4a1cb712f
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 219
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.034
+tanggal_pengundangan: '2014-06-20'
+tanggal_berlaku: '2014-06-20'
+lembaran_negara: 'LN.2014/NO.101, LL SETKAB : 38 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41552
+  files:
+  - url: https://peraturan.bpk.go.id/Download/255267/Perpres%20Nomor%2058%20Tahun%202014.pdf
+    bpk_file_id: 255267
+    filename: Perpres Nomor 58 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_58_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e51baa19a61049cca6d9c7f558b2745e34e9c7e9e455c5906e241ce4a1cb712f
+    bytes: 2592344
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255268/Perpres%20Nomor%2058%20Tahun%202014%20-%20Lampiran%20I%20Borobudur.pdf
+    bpk_file_id: 255268
+    filename: Perpres Nomor 58 Tahun 2014 - Lampiran I Borobudur.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_58_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf432b5cff3042a9c2c04864d5e7c4053c088ab92407bff068c27c81a1aa4476
+    bytes: 702701
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255269/Perpres%20Nomor%2058%20Tahun%202014%20-%20Lampiran%20II%20Borobudur.pdf
+    bpk_file_id: 255269
+    filename: Perpres Nomor 58 Tahun 2014 - Lampiran II Borobudur.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_58_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf063bb95c97cc7c55a7c30c17c846fb1d3ae4eb70ee27e0197b9dd885e01666
+    bytes: 753582
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255270/Perpres%20Nomor%2058%20Tahun%202014%20-%20Lampiran%20III%20Borobudur.pdf
+    bpk_file_id: 255270
+    filename: Perpres Nomor 58 Tahun 2014 - Lampiran III Borobudur.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_58_2014_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d5dbdfe2cb96bcfbdbaac0427c0d2f2e3db5990ba9f0ca861c49fab58bd98073
+    bytes: 1683459
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

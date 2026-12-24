@@ -1,0 +1,71 @@
+id: perpres_66_2014
+akn: /akn/id/act/perpres/2014/66
+type: perpres
+number: '66'
+year: 2014
+title: Peraturan Presiden Nomor 66 Tahun 2014 tentang Pengesahan International Convention
+  On The Control Of Harmful Antifouling System On Ship, 2001 (Konvensi Internasional
+  Tentang Pengendalian Sistem-sistem Anti Teritip Berbahaya Pada Kapal-kapal, 2001)
+tentang: Pengesahan International Convention On The Control Of Harmful Antifouling
+  System On Ship, 2001 (Konvensi Internasional Tentang Pengendalian Sistem-sistem
+  Anti Teritip Berbahaya Pada Kapal-kapal, 2001)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-07-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41557/perpres-no-66-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/255389/Perpres%20Nomor%2066%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_66_2014_2014-07-03
+  kind: asli
+  source: official
+  date: '2014-07-03'
+  date_basis: tanggal_penetapan
+  text: perpres_66_2014_2014-07-03.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: afbad713dba780e05b4dffa596195d76ff5c27b4390cd3aafb3e7404a9dd9244
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9936
+    ocr_unknown_rate: 0.0102
+tanggal_pengundangan: '2014-07-04'
+tanggal_berlaku: '2014-07-04'
+lembaran_negara: 'LN.2014/NO.149, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41557
+  files:
+  - url: https://peraturan.bpk.go.id/Download/255389/Perpres%20Nomor%2066%20Tahun%202014.pdf
+    bpk_file_id: 255389
+    filename: Perpres Nomor 66 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_66_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: afbad713dba780e05b4dffa596195d76ff5c27b4390cd3aafb3e7404a9dd9244
+    bytes: 460829
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255390/Perpres%20Nomor%2066%20Tahun%202014%20-%20anti%20fouling%20systems.pdf
+    bpk_file_id: 255390
+    filename: Perpres Nomor 66 Tahun 2014 - anti fouling systems.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_66_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a17f368de81a42be9fadcda1fd14fb46fdc1c9ce47a768dbf974dce418e2a8f5
+    bytes: 13703943
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: perpres_44_2014
+akn: /akn/id/act/perpres/2014/44
+type: perpres
+number: '44'
+year: 2014
+title: Peraturan Presiden Nomor 44 Tahun 2014 tentang Pemberian Penghargaan Olahraga
+tentang: Pemberian Penghargaan Olahraga
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41532/perpres-no-44-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66137/Perpres%20Nomor%2044%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_44_2014_2014-05-19
+  kind: asli
+  source: official
+  date: '2014-05-19'
+  date_basis: tanggal_penetapan
+  text: perpres_44_2014_2014-05-19.txt
+  pasal_count: 23
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 924c867f8d5a4536f366e69641094b342264fbf4a9fe9a8fc63a01da4a93ecd5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-05-20'
+tanggal_berlaku: '2014-05-20'
+lembaran_negara: 'LN.2014/NO.102, LL SETKAB : 18 HLM.'
+subjek: PEMUDA DAN OLAH RAGA
+bpk:
+  id: 41532
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66137/Perpres%20Nomor%2044%20Tahun%202014.pdf
+    bpk_file_id: 66137
+    filename: Perpres Nomor 44 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_44_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 924c867f8d5a4536f366e69641094b342264fbf4a9fe9a8fc63a01da4a93ecd5
+    bytes: 102564
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_12_2026
+      citation: Perpres No. 12 Tahun 2026
+      tentang: Pemberian Penghargaan Olahraga
+      url: https://peraturan.bpk.go.id/Details/348119/perpres-no-12-tahun-2026
+      note: null
+    Mencabut:
+    - id: null
+      citation: Keppres No. 52 Tahun 1984
+      tentang: Pemberian Penghargaan Di Bidang Olah Raga
+      url: https://peraturan.bpk.go.id/Details/65430/keppres-no-52-tahun-1984-pemberian-penghargaan-di-bidang-olah-raga
+      note: null
+uji_materi: null

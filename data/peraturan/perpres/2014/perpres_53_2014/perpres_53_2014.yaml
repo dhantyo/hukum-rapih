@@ -1,0 +1,63 @@
+id: perpres_53_2014
+akn: /akn/id/act/perpres/2014/53
+type: perpres
+number: '53'
+year: 2014
+title: Peraturan Presiden Nomor 53 Tahun 2014 tentang Perubahan atas Peraturan Presiden
+  Nomor 39 Tahun 2010 tentang Komisi Keamanan Hayati Produk Rekayasa Genetik
+tentang: Perubahan atas Peraturan Presiden Nomor 39 Tahun 2010 tentang Komisi Keamanan
+  Hayati Produk Rekayasa Genetik
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41543/perpres-no-53-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66185/Perpres%20Nomor%2053%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_53_2014_2014-06-02
+  kind: asli
+  source: official
+  date: '2014-06-02'
+  date_basis: tanggal_penetapan
+  text: perpres_53_2014_2014-06-02.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fc45bf7be6d8b3cbc28c8663a443aba5219afdacd218f116ab30ca7f5d1b11bf
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-04'
+tanggal_berlaku: '2014-06-04'
+lembaran_negara: 'LN.2014/NO.127, LL SETKAB : 6 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA
+bpk:
+  id: 41543
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66185/Perpres%20Nomor%2053%20Tahun%202014.pdf
+    bpk_file_id: 66185
+    filename: Perpres Nomor 53 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_53_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fc45bf7be6d8b3cbc28c8663a443aba5219afdacd218f116ab30ca7f5d1b11bf
+    bytes: 84084
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: perpres_39_2010
+      citation: PERPRES No. 39 Tahun 2010
+      tentang: Komisi Keamanan Hayati Produk Rekayasa Genetik
+      url: https://peraturan.bpk.go.id/Details/41057/perpres-no-39-tahun-2010
+      note: null
+uji_materi: null

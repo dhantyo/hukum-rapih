@@ -1,0 +1,67 @@
+id: perpres_49_2014
+akn: /akn/id/act/perpres/2014/49
+type: perpres
+number: '49'
+year: 2014
+title: Peraturan Presiden Nomor 49 Tahun 2014 tentang Biaya Penyelenggaraan Ibadah
+  Haji Tahun 1435H/2014M
+tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1435H/2014M
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-05-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41539/perpres-no-49-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66179/Perpres%20Nomor%2049%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_49_2014_2014-05-30
+  kind: asli
+  source: official
+  date: '2014-05-30'
+  date_basis: tanggal_penetapan
+  text: perpres_49_2014_2014-05-30.txt
+  pasal_count: 10
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1a5182237e301f97b4e70f6737ad25d5eccbd60700258af2966b57d81399150f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-06-03'
+tanggal_berlaku: '2014-06-03'
+lembaran_negara: 'LN.2014/NO.119, LL SETKAB : 6 HLM.'
+subjek: KEAGAMAAN, IBADAH, DAN PENYELENGGARAAN HAJI
+bpk:
+  id: 41539
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66179/Perpres%20Nomor%2049%20Tahun%202014.pdf
+    bpk_file_id: 66179
+    filename: Perpres Nomor 49 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_49_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1a5182237e301f97b4e70f6737ad25d5eccbd60700258af2966b57d81399150f
+    bytes: 195813
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_64_2015
+      citation: PERPRES No. 64 Tahun 2015
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1436H/2015M
+      url: https://peraturan.bpk.go.id/Details/41802/perpres-no-64-tahun-2015
+      note: null
+    Mencabut:
+    - id: perpres_31_2013
+      citation: PERPRES No. 31 Tahun 2013
+      tentang: Biaya Penyelenggaraan Ibadah Haji Tahun 1434H/2013M
+      url: https://peraturan.bpk.go.id/Details/41401/perpres-no-31-tahun-2013
+      note: null
+uji_materi: null

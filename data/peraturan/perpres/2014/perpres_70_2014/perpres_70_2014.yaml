@@ -1,0 +1,85 @@
+id: perpres_70_2014
+akn: /akn/id/act/perpres/2014/70
+type: perpres
+number: '70'
+year: 2014
+title: Peraturan Presiden Nomor 70 Tahun 2014 tentang Rencana Tata Ruang Kawasan Taman
+  Nasional Gunung Merapi
+tentang: Rencana Tata Ruang Kawasan Taman Nasional Gunung Merapi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-07-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41564/perpres-no-70-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/256432/Perpres%20Nomor%2070%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_70_2014_2014-07-07
+  kind: asli
+  source: official
+  date: '2014-07-07'
+  date_basis: tanggal_penetapan
+  text: perpres_70_2014_2014-07-07.txt
+  pasal_count: 88
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 785fad7c94b48732677a0a0cf78190ad91542967b4883075c4efbc1f98c08275
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 563
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+    ocr_unknown_rate: 0.039
+tanggal_pengundangan: '2014-07-11'
+tanggal_berlaku: '2014-07-11'
+lembaran_negara: 'LN.2014/NO.160, LL SETKAB : 77 HLM.'
+subjek: LINGKUNGAN HIDUP - PARIWISATA DAN KEBUDAYAAN - PROGRAM, RENCANA PEMBANGUNAN
+  DAN RENCANA KERJA
+bpk:
+  id: 41564
+  files:
+  - url: https://peraturan.bpk.go.id/Download/256432/Perpres%20Nomor%2070%20Tahun%202014.pdf
+    bpk_file_id: 256432
+    filename: Perpres Nomor 70 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_70_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 785fad7c94b48732677a0a0cf78190ad91542967b4883075c4efbc1f98c08275
+    bytes: 13862810
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256436/Perpres%20Nomor%2070%20Tahun%202014%20-%20Lampiran%20I.pdf
+    bpk_file_id: 256436
+    filename: Perpres Nomor 70 Tahun 2014 - Lampiran I.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_70_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: caff2a7d263dcc7400eeb34736512d8a895850459cc8012927c7599001ee2142
+    bytes: 15041619
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256440/Perpres%20Nomor%2070%20Tahun%202014%20-%20Lampiran%20II.pdf
+    bpk_file_id: 256440
+    filename: Perpres Nomor 70 Tahun 2014 - Lampiran II.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_70_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d8b8fb8e0ec2dcbddd843bcce0a898fbddd006aea76c99a99d9f60b54307f901
+    bytes: 12196379
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/256441/Perpres%20Nomor%2070%20Tahun%202014%20-%20Lampiran%20III.pdf
+    bpk_file_id: 256441
+    filename: Perpres Nomor 70 Tahun 2014 - Lampiran III.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_70_2014_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9a74a463dc0783da92a58d8af6df048952b379a07f7acd4aa6a541d5b8894b1f
+    bytes: 10504121
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

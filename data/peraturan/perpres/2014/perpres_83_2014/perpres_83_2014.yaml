@@ -1,0 +1,56 @@
+id: perpres_83_2014
+akn: /akn/id/act/perpres/2014/83
+type: perpres
+number: '83'
+year: 2014
+title: Peraturan Presiden Nomor 83 Tahun 2014 tentang Majelis Pertimbangan Tenaga
+  Nuklir
+tentang: Majelis Pertimbangan Tenaga Nuklir
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-08-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41577/perpres-no-83-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66490/Perpres%20Nomor%2083%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_83_2014_2014-08-22
+  kind: asli
+  source: official
+  date: '2014-08-22'
+  date_basis: tanggal_penetapan
+  text: perpres_83_2014_2014-08-22.txt
+  pasal_count: 24
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: db1177af050c3ff2fc99c10c199e6d872f9f3602985948783a989f9d5600735c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-08-25'
+tanggal_berlaku: '2014-08-25'
+lembaran_negara: 'LN.2014/NO.193, LL SETKAB : 10 HLM.'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA /
+  BADAN / ORGANISASI
+bpk:
+  id: 41577
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66490/Perpres%20Nomor%2083%20Tahun%202014.pdf
+    bpk_file_id: 66490
+    filename: Perpres Nomor 83 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_83_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: db1177af050c3ff2fc99c10c199e6d872f9f3602985948783a989f9d5600735c
+    bytes: 202643
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

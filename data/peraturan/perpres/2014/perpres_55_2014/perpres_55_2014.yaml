@@ -1,0 +1,75 @@
+id: perpres_55_2014
+akn: /akn/id/act/perpres/2014/55
+type: perpres
+number: '55'
+year: 2014
+title: Peraturan Presiden Nomor 55 Tahun 2014 tentang Pengesahan Persetujuan Antara
+  Pemerintah Republik Indonesia Dan Pemerintah Papua Nugini Mengenai Pembebasan Visa
+  Bagi Pemegang Paspor Diplomatik Dan Dinas (Agreement Between The Government Of The
+  Republic Of Indonesia And The Government Of The Independent State Of Papua New Guinea
+  On Visa Exemption For Holders Of Diplomatic And Service Passports)
+tentang: Pengesahan Persetujuan Antara Pemerintah Republik Indonesia Dan Pemerintah
+  Papua Nugini Mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik Dan Dinas
+  (Agreement Between The Government Of The Republic Of Indonesia And The Government
+  Of The Independent State Of Papua New Guinea On Visa Exemption For Holders Of Diplomatic
+  And Service Passports)
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41545/perpres-no-55-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252442/Perpres%20Nomor%2055%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_55_2014_2014-06-04
+  kind: asli
+  source: official
+  date: '2014-06-04'
+  date_basis: tanggal_penetapan
+  text: perpres_55_2014_2014-06-04.txt
+  pasal_count: 3
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e47480db26bf422b047ab1982f593892d84402d5464ba933fd1b99a38360ba10
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9935
+    ocr_unknown_rate: 0.0061
+tanggal_pengundangan: '2014-06-04'
+tanggal_berlaku: '2014-06-04'
+lembaran_negara: 'LN.2014/NO.129, LL SETKAB : 4 HLM.'
+subjek: PENGESAHAN DAN / ATAU PEMBATALAN PERSETUJUAN / KONVENSI / PERJANJIAN INTERNASIONAL
+bpk:
+  id: 41545
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252442/Perpres%20Nomor%2055%20Tahun%202014.pdf
+    bpk_file_id: 252442
+    filename: Perpres Nomor 55 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_55_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e47480db26bf422b047ab1982f593892d84402d5464ba933fd1b99a38360ba10
+    bytes: 468310
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/252444/Perpres%20Nomor%2055%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 252444
+    filename: Perpres Nomor 55 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_55_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3821c8599a539a3b05ab2b04ae1d8ee2ba819e138d42d3cdec3562a17433b689
+    bytes: 1062725
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

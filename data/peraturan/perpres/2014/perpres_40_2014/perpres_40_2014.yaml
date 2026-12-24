@@ -1,0 +1,96 @@
+id: perpres_40_2014
+akn: /akn/id/act/perpres/2014/40
+type: perpres
+number: '40'
+year: 2014
+title: Peraturan Presiden Nomor 40 Tahun 2014 tentang Perubahan atas Peraturan Presiden
+  Nomor 71 Tahun 2012 tentang Penyelenggaraan Pengadaan Tanah Bagi Pembangunan Untuk
+  Kepentingan Umum
+tentang: Perubahan atas Peraturan Presiden Nomor 71 Tahun 2012 tentang Penyelenggaraan
+  Pengadaan Tanah Bagi Pembangunan Untuk Kepentingan Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-04-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41527/perpres-no-40-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/252406/Perpres%20Nomor%2040%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_40_2014_2014-04-24
+  kind: asli
+  source: official
+  date: '2014-04-24'
+  date_basis: tanggal_penetapan
+  text: perpres_40_2014_2014-04-24.txt
+  pasal_count: 2
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5d2758fb30e63ae413523376fb13ca74e94dcc152326f7e79d003a37855d95d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+    ocr_unknown_rate: 0.0037
+tanggal_pengundangan: '2014-04-24'
+tanggal_berlaku: '2014-04-24'
+lembaran_negara: 'LN.2014/NO.94, LL SETKAB : 4 HLM.'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - PENGADAAN BARANG / JASA - PROGRAM, RENCANA
+  PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41527
+  files:
+  - url: https://peraturan.bpk.go.id/Download/252406/Perpres%20Nomor%2040%20Tahun%202014.pdf
+    bpk_file_id: 252406
+    filename: Perpres Nomor 40 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_40_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5d2758fb30e63ae413523376fb13ca74e94dcc152326f7e79d003a37855d95d
+    bytes: 2402567
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_19_2021
+      citation: PP No. 19 Tahun 2021
+      tentang: Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan
+        Umum
+      url: https://peraturan.bpk.go.id/Details/161849/pp-no-19-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: perpres_30_2015
+      citation: PERPRES No. 30 Tahun 2015
+      tentang: Perubahan Ketiga atas Peraturan Presiden Nomor 71 Tahun 2012 tentang
+        Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum
+      url: https://peraturan.bpk.go.id/Details/41760/perpres-no-30-tahun-2015
+      note: null
+    - id: perpres_148_2015
+      citation: PERPRES No. 148 Tahun 2015
+      tentang: Perubahan Keempat atas Peraturan Presiden Nomor 71 Tahun 2012 tentang
+        Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum
+      url: https://peraturan.bpk.go.id/Details/41907/perpres-no-148-tahun-2015
+      note: null
+    - id: perpres_99_2014
+      citation: PERPRES No. 99 Tahun 2014
+      tentang: Perubahan Kedua atas Peraturan Presiden Nomor 71 Tahun 2012 tentang
+        Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum
+      url: https://peraturan.bpk.go.id/Details/41593/perpres-no-99-tahun-2014
+      note: null
+    Mengubah:
+    - id: perpres_71_2012
+      citation: PERPRES No. 71 Tahun 2012
+      tentang: Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan
+        Umum
+      url: https://peraturan.bpk.go.id/Details/41315/perpres-no-71-tahun-2012
+      note: null
+uji_materi: null

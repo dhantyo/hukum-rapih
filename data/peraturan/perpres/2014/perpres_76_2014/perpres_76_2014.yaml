@@ -1,0 +1,63 @@
+id: perpres_76_2014
+akn: /akn/id/act/perpres/2014/76
+type: perpres
+number: '76'
+year: 2014
+title: Peraturan Presiden Nomor 76 Tahun 2014 tentang Pengelola Portal Indonesia National
+  Single Window
+tentang: Pengelola Portal Indonesia National Single Window
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2014-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41569/perpres-no-76-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66452/Perpres%20Nomor%2076%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_76_2014_2014-07-17
+  kind: asli
+  source: official
+  date: '2014-07-17'
+  date_basis: tanggal_penetapan
+  text: perpres_76_2014_2014-07-17.txt
+  pasal_count: 19
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 28ae8754a5c7fbb26bf8c443cd60d8b692fa95b35f83af869e5a797bb3c60059
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-07-21'
+tanggal_berlaku: '2014-07-21'
+lembaran_negara: 'LN.2014/NO.165, LL SETKAB : 9 HLM.'
+subjek: PEMBENTUKAN, PERUBAHAN, DAN PEMBUBARAN KOMISI / KOMITE / BADAN / DEWAN / STAF
+  KHUSUS / TIM / PANITIA - TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - PERIZINAN,
+  PELAYANAN PUBLIK - PERPAJAKAN
+bpk:
+  id: 41569
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66452/Perpres%20Nomor%2076%20Tahun%202014.pdf
+    bpk_file_id: 66452
+    filename: Perpres Nomor 76 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_76_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 28ae8754a5c7fbb26bf8c443cd60d8b692fa95b35f83af869e5a797bb3c60059
+    bytes: 204845
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: perpres_44_2018
+      citation: PERPRES No. 44 Tahun 2018
+      tentang: Indonesia National Single Window
+      url: https://peraturan.bpk.go.id/Details/82674/perpres-no-44-tahun-2018
+      note: null
+uji_materi: null

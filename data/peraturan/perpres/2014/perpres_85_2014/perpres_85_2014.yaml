@@ -1,0 +1,65 @@
+id: perpres_85_2014
+akn: /akn/id/act/perpres/2014/85
+type: perpres
+number: '85'
+year: 2014
+title: Peraturan Presiden Nomor 85 Tahun 2014 tentang Hak Keuangan Bagi Deputi dan
+  Tenaga Profesional pada Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan
+tentang: Hak Keuangan Bagi Deputi dan Tenaga Profesional pada Unit Kerja Presiden
+  Bidang Pengawasan dan Pengendalian Pembangunan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-08-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41579/perpres-no-85-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/66529/Perpres%20Nomor%2085%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_85_2014_2014-08-25
+  kind: asli
+  source: official
+  date: '2014-08-25'
+  date_basis: tanggal_penetapan
+  text: perpres_85_2014_2014-08-25.txt
+  pasal_count: 7
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cf8cfbac934cc3d514afa7d5850f9554b9b830a81bcc128bfc4f2a7452e8d5fb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2014-08-26'
+tanggal_berlaku: '2014-08-26'
+lembaran_negara: 'LN.2014/NO.195, LL SETKAB : 5 HLM.'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 41579
+  files:
+  - url: https://peraturan.bpk.go.id/Download/66529/Perpres%20Nomor%2085%20Tahun%202014.pdf
+    bpk_file_id: 66529
+    filename: Perpres Nomor 85 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_85_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf8cfbac934cc3d514afa7d5850f9554b9b830a81bcc128bfc4f2a7452e8d5fb
+    bytes: 90492
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/66532/Perpres%20Nomor%2085%20Tahun%202014%20-%20Lampiran.pdf
+    bpk_file_id: 66532
+    filename: Perpres Nomor 85 Tahun 2014 - Lampiran.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_85_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e27ffc7f9b3f7de7753a57db07624046cbe127d6eabf190c9eabfbcd5a9ec1b
+    bytes: 47658
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

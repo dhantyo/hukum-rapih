@@ -1,0 +1,171 @@
+id: perpres_57_2014
+akn: /akn/id/act/perpres/2014/57
+type: perpres
+number: '57'
+year: 2014
+title: Peraturan Presiden Nomor 57 Tahun 2014 tentang Rencana Tata Ruang Pulau Papua
+tentang: Rencana Tata Ruang Pulau Papua
+short_name: null
+status: berlaku
+tanggal_penetapan: '2014-06-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/41551/perpres-no-57-tahun-2014
+source_pdf_url: https://peraturan.bpk.go.id/Download/255029/Perpres%20Nomor%2057%20Tahun%202014.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: perpres_57_2014_2014-06-11
+  kind: asli
+  source: official
+  date: '2014-06-11'
+  date_basis: tanggal_penetapan
+  text: perpres_57_2014_2014-06-11.txt
+  pasal_count: 138
+  parser_version: 39
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8a303790334d5487569184b374d747e3872276bdfdc7a2712a3d7cfce07e6d0e
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 6
+  ocr_unknown: 996
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9999
+    ocr_unknown_rate: 0.0309
+tanggal_pengundangan: '2014-06-20'
+tanggal_berlaku: '2014-06-20'
+lembaran_negara: 'LN.2014/NO.136, LL SETKAB : 162 HLM.'
+subjek: PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+bpk:
+  id: 41551
+  files:
+  - url: https://peraturan.bpk.go.id/Download/255029/Perpres%20Nomor%2057%20Tahun%202014.pdf
+    bpk_file_id: 255029
+    filename: Perpres Nomor 57 Tahun 2014.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8a303790334d5487569184b374d747e3872276bdfdc7a2712a3d7cfce07e6d0e
+    bytes: 12759470
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255030/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I%20Papua.pdf
+    bpk_file_id: 255030
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 31b2c25c7d1bfbcfc3ae84b1ac2aeebb7f3196203fcf21ac25e9e614a7ff623a
+    bytes: 5142892
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255031/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.A%20Papua.pdf
+    bpk_file_id: 255031
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.A Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_3.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6efbf9bfcf734857660cdff14707a3568dcb7f81075307b620e81f44e54ae493
+    bytes: 3078731
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255032/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.1%20Papua.pdf
+    bpk_file_id: 255032
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.B.1 Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_4.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4d375bda7021e937037a786d6c20ed608a3691cf057201e5fb492a5cd35f3ddd
+    bytes: 3543503
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255033/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.2%20Papua.pdf
+    bpk_file_id: 255033
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.B.2 Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_5.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 77cf3826057ca854f876c440e91e4fd62d6715a6c1a1129a4fe10cb91ba68795
+    bytes: 372431
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255039/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.3%20Papua.pdf
+    bpk_file_id: 255039
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.B.3 Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_6.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f165d790951dfc7f8025eb3a868f915b66bcd8fcfc0198d2b16ea1b3cb5b5517
+    bytes: 2391026
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255040/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.4%20Papua.pdf
+    bpk_file_id: 255040
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.B.4 Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_7.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: adc87a67713ed39d3f4642f26c5e5f46ef02417741ef1f7184a57cd2bee15f0a
+    bytes: 893444
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255041/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.B.5%20Papua.pdf
+    bpk_file_id: 255041
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.B.5 Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_8.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c46402212e9ed4f7a5c3674dc305ec463df5c25651899205977db133dc20756f
+    bytes: 664107
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255042/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.C%20Papua.pdf
+    bpk_file_id: 255042
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.C Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_9.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e927bbe2fec0b91ed79d0f105e10d980c85fd0a90020993338653f2b350747c7
+    bytes: 529775
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255044/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.D%20Papua.pdf
+    bpk_file_id: 255044
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.D Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_10.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c54aa1f1eeaca421b5bf41b4a24575c0a58ddc2c8c93ba6bfae865a1b075e5e1
+    bytes: 367259
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255048/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20I.E%20Papua.pdf
+    bpk_file_id: 255048
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran I.E Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_11.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5c2202b5335be764a985c6c4eee41ef9c0b99adf9dad6f200073e2a251827708
+    bytes: 432011
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255049/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20II%20Papua.pdf
+    bpk_file_id: 255049
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran II Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_12.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 27a71edbc0625ebe94b9ce50ca1fc4d25413f9f1f6a30c8af06b5e34e5d203ff
+    bytes: 4408306
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255050/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20II.A%20Papua.pdf
+    bpk_file_id: 255050
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran II.A Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_13.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d91b8ab5b498a4c6d20734782376772dbc23c9529cef982b097532724c217641
+    bytes: 5407295
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255051/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20II.B%20Papua.pdf
+    bpk_file_id: 255051
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran II.B Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_14.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52ea021b8ecbccd201cf2566b1520f2083974d2612598c383df777fcd66f1b01
+    bytes: 1682613
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/255052/Perpres%20Nomor%2057%20Tahun%202014%20-%20Lampiran%20II.C%20Papua.pdf
+    bpk_file_id: 255052
+    filename: Perpres Nomor 57 Tahun 2014 - Lampiran II.C Papua.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-perpres-2014/perpres_57_2014_15.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f2463b29042dbcb0745f66ae31c82e2b4f51bc7f8b9e656ec1b35796a0d68e6
+    bytes: 1362642
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
