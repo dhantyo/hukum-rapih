@@ -1,0 +1,62 @@
+id: pp_43_2016
+akn: /akn/id/act/pp/2016/43
+type: pp
+number: '43'
+year: 2016
+title: Peraturan Pemerintah Nomor 43 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Krakatau Steel Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Krakatau Steel Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-10-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5764/pp-no-43-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27557/PP%20Nomor%2043%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_2016_2016-10-28
+  kind: asli
+  source: official
+  date: '2016-10-28'
+  date_basis: tanggal_penetapan
+  text: pp_43_2016_2016-10-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5ca4a69218a6883641db66a7dcb0243b71c81ee8d1094c201ac23529839bd386
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+    ocr_unknown_rate: 0.0097
+tanggal_pengundangan: '2016-10-28'
+tanggal_berlaku: '2016-10-28'
+lembaran_negara: 'LN. 2016 No. 225, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5764
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27557/PP%20Nomor%2043%20Tahun%202016.pdf
+    bpk_file_id: 27557
+    filename: PP Nomor 43 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_43_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5ca4a69218a6883641db66a7dcb0243b71c81ee8d1094c201ac23529839bd386
+    bytes: 346785
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

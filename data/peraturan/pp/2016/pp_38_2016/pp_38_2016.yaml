@@ -1,0 +1,66 @@
+id: pp_38_2016
+akn: /akn/id/act/pp/2016/38
+type: pp
+number: '38'
+year: 2016
+title: Peraturan Pemerintah Nomor 38 Tahun 2016 tentang Tata Cara Tuntutan Ganti Kerugian
+  Negara/Daerah Terhadap Pegawai Negeri Bukan Bendahara Atau Pejabat Lain
+tentang: Tata Cara Tuntutan Ganti Kerugian Negara/Daerah Terhadap Pegawai Negeri Bukan
+  Bendahara Atau Pejabat Lain
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-10-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5759/pp-no-38-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28210/PP%20Nomor%2038%20Tahun%202016%20(PP%20Nomor%2038%20Tahun%202016).pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_2016_2016-10-12
+  kind: asli
+  source: official
+  date: '2016-10-12'
+  date_basis: tanggal_penetapan
+  text: pp_38_2016_2016-10-12.txt
+  pasal_count: 57
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7578557f1f3e695a14f8548b180a4072765e61b312f7b45f29ed4944de402426
+  extra_pdf_sha256:
+  - 3a20842b1f15ca9b9d6f3d9b734f2e499bd46f63bc5ea8b91402debc3a91f70a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-10-13'
+tanggal_berlaku: '2016-10-13'
+lembaran_negara: 'LN. 2016 No. 196, TLN No. 5934, peraturan.go.id: 34 HLM'
+subjek: PENYELESAIAN KERUGIAN NEGARA DAN DAERAH
+bpk:
+  id: 5759
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28210/PP%20Nomor%2038%20Tahun%202016%20(PP%20Nomor%2038%20Tahun%202016).pdf
+    bpk_file_id: 28210
+    filename: PP Nomor 38 Tahun 2016 (PP Nomor 38 Tahun 2016).pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_38_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7578557f1f3e695a14f8548b180a4072765e61b312f7b45f29ed4944de402426
+    bytes: 82503
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/315790/PP%20Nomor%2038%20Tahun%202016-%20penjelasan.pdf
+    bpk_file_id: 315790
+    filename: PP Nomor 38 Tahun 2016- penjelasan.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_38_2016_2.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a20842b1f15ca9b9d6f3d9b734f2e499bd46f63bc5ea8b91402debc3a91f70a
+    bytes: 38906
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

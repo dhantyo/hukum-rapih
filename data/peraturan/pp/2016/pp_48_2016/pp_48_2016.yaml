@@ -1,0 +1,60 @@
+id: pp_48_2016
+akn: /akn/id/act/pp/2016/48
+type: pp
+number: '48'
+year: 2016
+title: Peraturan Pemerintah Nomor 48 Tahun 2016 tentang Tata Cara Pengenaan Sanksi
+  Administratif Kepada Pejabat Pemerintahan
+tentang: Tata Cara Pengenaan Sanksi Administratif Kepada Pejabat Pemerintahan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5769/pp-no-48-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27748/PP%20Nomor%2048%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2016_2016-10-31
+  kind: asli
+  source: official
+  date: '2016-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_48_2016_2016-10-31.txt
+  pasal_count: 45
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a2d3db1c4a17cb55797bf969e9f471ccf6a870c799127db8db11f29486a6e16a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 19
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+    ocr_unknown_rate: 0.0033
+tanggal_pengundangan: '2016-10-31'
+tanggal_berlaku: '2016-10-31'
+lembaran_negara: 'LN. 2016 No. 230, TLN No. 5943, LL SETNEG : 29 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 5769
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27748/PP%20Nomor%2048%20Tahun%202016.pdf
+    bpk_file_id: 27748
+    filename: PP Nomor 48 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_48_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a2d3db1c4a17cb55797bf969e9f471ccf6a870c799127db8db11f29486a6e16a
+    bytes: 1361011
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

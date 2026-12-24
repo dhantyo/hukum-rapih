@@ -1,0 +1,60 @@
+id: pp_31_2016
+akn: /akn/id/act/pp/2016/31
+type: pp
+number: '31'
+year: 2016
+title: Peraturan Pemerintah Nomor 31 Tahun 2016 tentang Kawasan Ekonomi Khusus Sorong
+tentang: Kawasan Ekonomi Khusus Sorong
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-08-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5752/pp-no-31-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27433/PP%20Nomor%2031%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_2016_2016-08-01
+  kind: asli
+  source: official
+  date: '2016-08-01'
+  date_basis: tanggal_penetapan
+  text: pp_31_2016_2016-08-01.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e8df3194fd5a380f73f4f3c6e0632f772ca90c2d523afa731e6ba424b1459b93
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 2
+  ocr_unknown: 30
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+    ocr_unknown_rate: 0.0258
+tanggal_pengundangan: '2016-08-03'
+tanggal_berlaku: '2016-08-03'
+lembaran_negara: 'LN.2016/NO.165, TLN NO.5914, LL SETNEG : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PROGRAM, RENCANA PEMBANGUNAN DAN RENCANA KERJA
+  - PEREKONOMIAN - KAWASAN EKONOMI KHUSUS / KEK
+bpk:
+  id: 5752
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27433/PP%20Nomor%2031%20Tahun%202016.pdf
+    bpk_file_id: 27433
+    filename: PP Nomor 31 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_31_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e8df3194fd5a380f73f4f3c6e0632f772ca90c2d523afa731e6ba424b1459b93
+    bytes: 608636
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,60 @@
+id: pp_28_2016
+akn: /akn/id/act/pp/2016/28
+type: pp
+number: '28'
+year: 2016
+title: Peraturan Pemerintah Nomor 28 Tahun 2016 tentang Besaran dan Tata Cara Pemberian
+  Bonus Produksi Panas Bumi
+tentang: Besaran dan Tata Cara Pemberian Bonus Produksi Panas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5749/pp-no-28-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27397/PP%20Nomor%2028%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_2016_2016-07-14
+  kind: asli
+  source: official
+  date: '2016-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_28_2016_2016-07-14.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f75a02200af2210c5e8c9303de4dc9a014b0e61e290aebbd4546fd0fb48b579
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+    ocr_unknown_rate: 0.001
+tanggal_pengundangan: '2016-07-14'
+tanggal_berlaku: '2016-07-14'
+lembaran_negara: 'LN.2016/NO.136, TLN NO.5900, LL SETNEG : 8 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 5749
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27397/PP%20Nomor%2028%20Tahun%202016.pdf
+    bpk_file_id: 27397
+    filename: PP Nomor 28 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_28_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f75a02200af2210c5e8c9303de4dc9a014b0e61e290aebbd4546fd0fb48b579
+    bytes: 819536
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

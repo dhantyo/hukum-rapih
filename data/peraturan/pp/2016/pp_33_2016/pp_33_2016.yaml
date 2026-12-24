@@ -1,0 +1,62 @@
+id: pp_33_2016
+akn: /akn/id/act/pp/2016/33
+type: pp
+number: '33'
+year: 2016
+title: Peraturan Pemerintah Nomor 33 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan Persero PT Perusahaan
+  Listrik Negara
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Perusahaan Listrik Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-08-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5754/pp-no-33-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27455/PP%20Nomor%2033%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_2016_2016-08-08
+  kind: asli
+  source: official
+  date: '2016-08-08'
+  date_basis: tanggal_penetapan
+  text: pp_33_2016_2016-08-08.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 272c1d4d5d299c5f7a05bcdc37f2dfb22357824412f492b73ffa4fa0ed9f091a
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 46
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9997
+    ocr_unknown_rate: 0.0048
+tanggal_pengundangan: '2016-08-08'
+tanggal_berlaku: '2016-08-08'
+lembaran_negara: 'LN.2016/NO.167, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5754
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27455/PP%20Nomor%2033%20Tahun%202016.pdf
+    bpk_file_id: 27455
+    filename: PP Nomor 33 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_33_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 272c1d4d5d299c5f7a05bcdc37f2dfb22357824412f492b73ffa4fa0ed9f091a
+    bytes: 5206533
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

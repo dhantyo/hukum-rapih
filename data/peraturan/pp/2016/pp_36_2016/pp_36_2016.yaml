@@ -1,0 +1,62 @@
+id: pp_36_2016
+akn: /akn/id/act/pp/2016/36
+type: pp
+number: '36'
+year: 2016
+title: Peraturan Pemerintah Nomor 36 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Garuda Indonesia Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Garuda Indonesia Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-09-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5757/pp-no-36-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27484/PP%20Nomor%2036%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_2016_2016-09-27
+  kind: asli
+  source: official
+  date: '2016-09-27'
+  date_basis: tanggal_penetapan
+  text: pp_36_2016_2016-09-27.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 81e33da2dfad00861ba3b4a6d29bcfdc68e9dbe4627dc38a16225b2cab78fa11
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.995
+    ocr_unknown_rate: 0.0032
+tanggal_pengundangan: '2016-09-30'
+tanggal_berlaku: '2016-09-30'
+lembaran_negara: 'LN. 2016 No. 190, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5757
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27484/PP%20Nomor%2036%20Tahun%202016.pdf
+    bpk_file_id: 27484
+    filename: PP Nomor 36 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_36_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 81e33da2dfad00861ba3b4a6d29bcfdc68e9dbe4627dc38a16225b2cab78fa11
+    bytes: 238531
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

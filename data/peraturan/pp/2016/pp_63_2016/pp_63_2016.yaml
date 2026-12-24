@@ -1,0 +1,68 @@
+id: pp_63_2016
+akn: /akn/id/act/pp/2016/63
+type: pp
+number: '63'
+year: 2016
+title: Peraturan Pemerintah Nomor 63 Tahun 2016 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Kepegawaian Negara
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Kepegawaian Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-12-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5784/pp-no-63-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27808/PP%20Nomor%2063%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_63_2016_2016-12-23
+  kind: asli
+  source: official
+  date: '2016-12-23'
+  date_basis: tanggal_penetapan
+  text: pp_63_2016_2016-12-23.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5626594be4d3332d99ba4b2d2a5bc2eed4b0819d13be11baefcf8f148f8782c
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 13
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+    ocr_unknown_rate: 0.0041
+tanggal_pengundangan: '2016-12-28'
+tanggal_berlaku: '2017-03-28'
+lembaran_negara: 'LN. 2016 No. 309, TLN No. 5999, LL SETNEG : 8 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5784
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27808/PP%20Nomor%2063%20Tahun%202016.pdf
+    bpk_file_id: 27808
+    filename: PP Nomor 63 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_63_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5626594be4d3332d99ba4b2d2a5bc2eed4b0819d13be11baefcf8f148f8782c
+    bytes: 1820198
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2024
+      citation: PP No. 2 Tahun 2024
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Kepegawaian Negara
+      url: https://peraturan.bpk.go.id/Details/274668/pp-no-2-tahun-2024
+      note: null
+uji_materi: null

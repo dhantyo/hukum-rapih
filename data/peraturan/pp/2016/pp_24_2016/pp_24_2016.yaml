@@ -1,0 +1,67 @@
+id: pp_24_2016
+akn: /akn/id/act/pp/2016/24
+type: pp
+number: '24'
+year: 2016
+title: Peraturan Pemerintah Nomor 24 Tahun 2016 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 37 Tahun 1998 Tentang Peraturan Jabatan Pejabat Pembuat Akta Tanah
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 37 Tahun 1998 Tentang Peraturan
+  Jabatan Pejabat Pembuat Akta Tanah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-06-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5745/pp-no-24-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27324/PP%20Nomor%2024%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_2016_2016-06-22
+  kind: asli
+  source: official
+  date: '2016-06-22'
+  date_basis: tanggal_penetapan
+  text: pp_24_2016_2016-06-22.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 21bd88d7c6161b57b6d0fe44bf69b956e9e4f276ebdd8a95e29be9fbf9e12bfd
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 8
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0023
+tanggal_pengundangan: '2016-06-27'
+tanggal_berlaku: '2016-06-27'
+lembaran_negara: 'LN.2016/NO.120, TLN NO.5893, LL SETNEG : 14 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG - JABATAN / PROFESI / KEAHLIAN / SERTIFIKASI
+bpk:
+  id: 5745
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27324/PP%20Nomor%2024%20Tahun%202016.pdf
+    bpk_file_id: 27324
+    filename: PP Nomor 24 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_24_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 21bd88d7c6161b57b6d0fe44bf69b956e9e4f276ebdd8a95e29be9fbf9e12bfd
+    bytes: 1288254
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_37_1998
+      citation: PP No. 37 Tahun 1998
+      tentang: Peraturan Jabatan Pejabat Pembuat Akta Tanah
+      url: https://peraturan.bpk.go.id/Details/55057/pp-no-37-tahun-1998
+      note: null
+uji_materi: null

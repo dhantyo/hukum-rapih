@@ -1,0 +1,67 @@
+id: pp_57_2016
+akn: /akn/id/act/pp/2016/57
+type: pp
+number: '57'
+year: 2016
+title: Peraturan Pemerintah Nomor 57 Tahun 2016 tentang Perubahan atas Peraturan Pemerintah
+  Nomor 71 Tahun 2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut
+tentang: Perubahan atas Peraturan Pemerintah Nomor 71 Tahun 2014 tentang Perlindungan
+  dan Pengelolaan Ekosistem Gambut
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5778/pp-no-57-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27762/PP%20Nomor%2057%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_57_2016_2016-12-02
+  kind: asli
+  source: official
+  date: '2016-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_57_2016_2016-12-02.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 16094ca318d2338616b1031c40d9529d4c41a532839559f6b1a19e075b1615f6
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 3
+  ocr_unknown: 31
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9991
+    ocr_unknown_rate: 0.0084
+tanggal_pengundangan: '2016-12-06'
+tanggal_berlaku: '2016-12-06'
+lembaran_negara: 'LN. 2016 No. 260, TLN No. 5957, LL SETNEG : 16 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - LINGKUNGAN HIDUP
+bpk:
+  id: 5778
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27762/PP%20Nomor%2057%20Tahun%202016.pdf
+    bpk_file_id: 27762
+    filename: PP Nomor 57 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_57_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 16094ca318d2338616b1031c40d9529d4c41a532839559f6b1a19e075b1615f6
+    bytes: 1296346
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_71_2014
+      citation: PP No. 71 Tahun 2014
+      tentang: Perlindungan Dan Pengelolaan Ekosistem Gambut
+      url: https://peraturan.bpk.go.id/Details/5513/pp-no-71-tahun-2014
+      note: null
+uji_materi: null

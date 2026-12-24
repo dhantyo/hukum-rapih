@@ -1,0 +1,75 @@
+id: pp_49_2016
+akn: /akn/id/act/pp/2016/49
+type: pp
+number: '49'
+year: 2016
+title: Peraturan Pemerintah Nomor 49 Tahun 2016 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Luar Negeri
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Luar Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-11-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5770/pp-no-49-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27749/PP%20Nomor%2049%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_49_2016_2016-11-03
+  kind: asli
+  source: official
+  date: '2016-11-03'
+  date_basis: tanggal_penetapan
+  text: pp_49_2016_2016-11-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f206e477be6483ca83c6f33d40325429439c4de2f8eee636255f7a38cb5e4d24
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9975
+    ocr_unknown_rate: 0.0031
+tanggal_pengundangan: '2016-11-07'
+tanggal_berlaku: '2017-01-05'
+lembaran_negara: 'LN. 2016 No. 233, TLN No. 5944, LL SETNEG : 6 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5770
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27749/PP%20Nomor%2049%20Tahun%202016.pdf
+    bpk_file_id: 27749
+    filename: PP Nomor 49 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_49_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f206e477be6483ca83c6f33d40325429439c4de2f8eee636255f7a38cb5e4d24
+    bytes: 307824
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_2025
+      citation: PP No. 21 Tahun 2025
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/320146/pp-no-21-tahun-2025
+      note: null
+    Mencabut:
+    - id: pp_33_2002
+      citation: PP No. 33 Tahun 2002
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/52438/pp-no-33-tahun-2002
+      note: null
+uji_materi: null

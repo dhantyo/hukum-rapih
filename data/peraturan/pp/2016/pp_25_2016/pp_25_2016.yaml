@@ -1,0 +1,57 @@
+id: pp_25_2016
+akn: /akn/id/act/pp/2016/25
+type: pp
+number: '25'
+year: 2016
+title: Peraturan Pemerintah Nomor 25 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia ke Dalam Modal Saham Perusahaan Perseroan Persero PT Angkasa
+  Pura I
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Saham
+  Perusahaan Perseroan Persero PT Angkasa Pura I
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-06-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5746/pp-no-25-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27388/PP%20Nomor%2025%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2016_2016-06-27
+  kind: asli
+  source: official
+  date: '2016-06-27'
+  date_basis: tanggal_penetapan
+  text: pp_25_2016_2016-06-27.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 837f7fbf52671d159ff9b5ac2029076a11d619872d9b0e51558f05a1fdda34a2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2016-06-28'
+tanggal_berlaku: '2016-06-28'
+lembaran_negara: 'LN.2016/NO.122, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5746
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27388/PP%20Nomor%2025%20Tahun%202016.pdf
+    bpk_file_id: 27388
+    filename: PP Nomor 25 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_25_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 837f7fbf52671d159ff9b5ac2029076a11d619872d9b0e51558f05a1fdda34a2
+    bytes: 260719
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_44_2016
+akn: /akn/id/act/pp/2016/44
+type: pp
+number: '44'
+year: 2016
+title: Peraturan Pemerintah Nomor 44 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) Pt
+  Pembangunan Perumahan Tbk
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) Pt Pembangunan Perumahan Tbk
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-10-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5765/pp-no-44-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27563/PP%20Nomor%2044%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2016_2016-10-28
+  kind: asli
+  source: official
+  date: '2016-10-28'
+  date_basis: tanggal_penetapan
+  text: pp_44_2016_2016-10-28.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1316d2c3600e7129ff80805c917ec783efd23a19750628ede3c553c1c2d78dc9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+    ocr_unknown_rate: 0.0052
+tanggal_pengundangan: '2016-10-28'
+tanggal_berlaku: '2016-10-28'
+lembaran_negara: 'LN. 2016 No. 226, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5765
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27563/PP%20Nomor%2044%20Tahun%202016.pdf
+    bpk_file_id: 27563
+    filename: PP Nomor 44 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_44_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1316d2c3600e7129ff80805c917ec783efd23a19750628ede3c553c1c2d78dc9
+    bytes: 326943
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

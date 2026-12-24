@@ -1,0 +1,60 @@
+id: pp_59_2016
+akn: /akn/id/act/pp/2016/59
+type: pp
+number: '59'
+year: 2016
+title: Peraturan Pemerintah Nomor 59 Tahun 2016 tentang Organisasi Kemasyarakatan
+  Yang Didirikan Oleh Warga Negara Asing
+tentang: Organisasi Kemasyarakatan Yang Didirikan Oleh Warga Negara Asing
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5780/pp-no-59-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27764/PP%20Nomor%2059%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_59_2016_2016-12-02
+  kind: asli
+  source: official
+  date: '2016-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_59_2016_2016-12-02.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5ce16418d5736ed2ee23ac082237f1fef7dce705d9307bb1b4eb8497b770028
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+    ocr_unknown_rate: 0.0013
+tanggal_pengundangan: '2016-12-06'
+tanggal_berlaku: '2016-12-06'
+lembaran_negara: 'LN. 2016 No. 262, TLN No. 5959, LL SETNEG : 18 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 5780
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27764/PP%20Nomor%2059%20Tahun%202016.pdf
+    bpk_file_id: 27764
+    filename: PP Nomor 59 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_59_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5ce16418d5736ed2ee23ac082237f1fef7dce705d9307bb1b4eb8497b770028
+    bytes: 2173547
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

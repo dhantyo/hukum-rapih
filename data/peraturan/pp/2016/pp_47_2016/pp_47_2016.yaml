@@ -1,0 +1,65 @@
+id: pp_47_2016
+akn: /akn/id/act/pp/2016/47
+type: pp
+number: '47'
+year: 2016
+title: Peraturan Pemerintah Nomor 47 Tahun 2016 tentang Fasilitas Pelayanan Kesehatan
+tentang: Fasilitas Pelayanan Kesehatan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5768/pp-no-47-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27747/PP%20Nomor%2047%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_47_2016_2016-10-31
+  kind: asli
+  source: official
+  date: '2016-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_47_2016_2016-10-31.txt
+  pasal_count: 30
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 777bc4fbd936da12b6068f03ecc9a7faa17067aa409c17ac39769ce40aa7c4b5
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 15
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.0044
+tanggal_pengundangan: '2016-10-31'
+tanggal_berlaku: '2016-10-31'
+lembaran_negara: 'LN. 2016 No. 229, TLN No. 5942, LL SETNEG : 18HLM'
+subjek: KESEHATAN
+bpk:
+  id: 5768
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27747/PP%20Nomor%2047%20Tahun%202016.pdf
+    bpk_file_id: 27747
+    filename: PP Nomor 47 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_47_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 777bc4fbd936da12b6068f03ecc9a7faa17067aa409c17ac39769ce40aa7c4b5
+    bytes: 1330011
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2024
+      citation: PP No. 28 Tahun 2024
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan
+      url: https://peraturan.bpk.go.id/Details/294077/pp-no-28-tahun-2024
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_66_2016
+akn: /akn/id/act/pp/2016/66
+type: pp
+number: '66'
+year: 2016
+title: Peraturan Pemerintah Nomor 66 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Kedalam Modal Perusahaan Perseroan (Persero) PT. Pertani
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam Modal Perusahaan
+  Perseroan (Persero) PT. Pertani
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5787/pp-no-66-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27829/PP%20Nomor%2066%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_66_2016_2016-12-29
+  kind: asli
+  source: official
+  date: '2016-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_66_2016_2016-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4c0e9df65c8778afaea08c04f492689d91a30f88d353b1f82f2c4d9f8f354779
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.994
+    ocr_unknown_rate: 0.0038
+tanggal_pengundangan: '2016-12-29'
+tanggal_berlaku: '2016-12-29'
+lembaran_negara: 'LN. 2016 No. 318, LL SETNEG : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 5787
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27829/PP%20Nomor%2066%20Tahun%202016.pdf
+    bpk_file_id: 27829
+    filename: PP Nomor 66 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_66_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4c0e9df65c8778afaea08c04f492689d91a30f88d353b1f82f2c4d9f8f354779
+    bytes: 214698
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

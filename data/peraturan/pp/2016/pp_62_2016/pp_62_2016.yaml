@@ -1,0 +1,62 @@
+id: pp_62_2016
+akn: /akn/id/act/pp/2016/62
+type: pp
+number: '62'
+year: 2016
+title: Peraturan Pemerintah Nomor 62 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Ke Dalam Modal Saham Perusahaan Perseroan (Persero) PT
+  Pelayaran Samudera Djakarta Lloyd
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham
+  Perusahaan Perseroan (Persero) PT Pelayaran Samudera Djakarta Lloyd
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5783/pp-no-62-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27807/PP%20Nomor%2062%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_62_2016_2016-12-16
+  kind: asli
+  source: official
+  date: '2016-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_62_2016_2016-12-16.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b826c5410406672b96cbf750eacb2708c5481c02149af8a8226606e5a17abdb3
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+    ocr_unknown_rate: 0.0076
+tanggal_pengundangan: '2016-12-16'
+tanggal_berlaku: '2016-12-16'
+lembaran_negara: 'LN. 2016 No. 292, LL SETNEG : 4 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5783
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27807/PP%20Nomor%2062%20Tahun%202016.pdf
+    bpk_file_id: 27807
+    filename: PP Nomor 62 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_62_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b826c5410406672b96cbf750eacb2708c5481c02149af8a8226606e5a17abdb3
+    bytes: 425819
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_71_2016
+akn: /akn/id/act/pp/2016/71
+type: pp
+number: '71'
+year: 2016
+title: Peraturan Pemerintah Nomor 71 Tahun 2016 tentang Penambahan Penyertaan Modal
+  Negara Republik Indonesia Kedalam Modal Badan Penyelenggaraan Jaminan Kesehatan
+  Nasional
+tentang: Penambahan Penyertaan Modal Negara Republik Indonesia Kedalam Modal Badan
+  Penyelenggaraan Jaminan Kesehatan Nasional
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5792/pp-no-71-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27843/PP%20Nomor%2071%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_2016_2016-12-29
+  kind: asli
+  source: official
+  date: '2016-12-29'
+  date_basis: tanggal_penetapan
+  text: pp_71_2016_2016-12-29.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2166bb8ec133a2702103b028e826f75692781563754873ca8be08273714af06d
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9938
+    ocr_unknown_rate: 0.0039
+tanggal_pengundangan: '2016-12-29'
+tanggal_berlaku: '2016-12-29'
+lembaran_negara: 'LN. 2016 No. 323, LL SETNEG : 3 HLM'
+subjek: KESEHATAN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 5792
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27843/PP%20Nomor%2071%20Tahun%202016.pdf
+    bpk_file_id: 27843
+    filename: PP Nomor 71 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_71_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2166bb8ec133a2702103b028e826f75692781563754873ca8be08273714af06d
+    bytes: 321530
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

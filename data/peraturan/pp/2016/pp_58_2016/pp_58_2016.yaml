@@ -1,0 +1,60 @@
+id: pp_58_2016
+akn: /akn/id/act/pp/2016/58
+type: pp
+number: '58'
+year: 2016
+title: Peraturan Pemerintah Nomor 58 Tahun 2016 tentang Pelaksanaan Undang-Undang
+  Nomor 17 Tahun 2013 Tentang Organisasi Kemasyarakatan
+tentang: Pelaksanaan Undang-Undang Nomor 17 Tahun 2013 Tentang Organisasi Kemasyarakatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2016-12-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5779/pp-no-58-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27763/PP%20Nomor%2058%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_58_2016_2016-12-02
+  kind: asli
+  source: official
+  date: '2016-12-02'
+  date_basis: tanggal_penetapan
+  text: pp_58_2016_2016-12-02.txt
+  pasal_count: 74
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 22ecd8f65033f5f0d54e80b0cdda938452e5450d3818f43bd4cf59e461866aba
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 1
+  ocr_unknown: 5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9994
+    ocr_unknown_rate: 0.0009
+tanggal_pengundangan: '2016-12-06'
+tanggal_berlaku: '2016-12-06'
+lembaran_negara: 'LN. 2016 No. 261, TLN No. 5958, LL SETNEG : 25 HLM'
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 5779
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27763/PP%20Nomor%2058%20Tahun%202016.pdf
+    bpk_file_id: 27763
+    filename: PP Nomor 58 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_58_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 22ecd8f65033f5f0d54e80b0cdda938452e5450d3818f43bd4cf59e461866aba
+    bytes: 3007483
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

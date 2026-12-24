@@ -1,0 +1,74 @@
+id: pp_29_2016
+akn: /akn/id/act/pp/2016/29
+type: pp
+number: '29'
+year: 2016
+title: Peraturan Pemerintah Nomor 29 Tahun 2016 tentang Perubahan Modal Dasar Perseroan
+  Terbatas
+tentang: Perubahan Modal Dasar Perseroan Terbatas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-07-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5750/pp-no-29-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/28188/PP%20Nomor%2029%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_2016_2016-07-14
+  kind: asli
+  source: official
+  date: '2016-07-14'
+  date_basis: tanggal_penetapan
+  text: pp_29_2016_2016-07-14.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ada4cca24e952b9d8475242ae356c36ebedc8ec77f0f081eb9a21ce567d73fa9
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 0
+  ocr_unknown: 3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+    ocr_unknown_rate: 0.0034
+tanggal_pengundangan: '2016-07-14'
+tanggal_berlaku: '2016-07-14'
+lembaran_negara: 'LN. 2016 No. 137, TLN No. 5901, LL SETNEG : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 5750
+  files:
+  - url: https://peraturan.bpk.go.id/Download/28188/PP%20Nomor%2029%20Tahun%202016.pdf
+    bpk_file_id: 28188
+    filename: PP Nomor 29 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_29_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ada4cca24e952b9d8475242ae356c36ebedc8ec77f0f081eb9a21ce567d73fa9
+    bytes: 431508
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_8_2021
+      citation: PP No. 8 Tahun 2021
+      tentang: Modal Dasar Perseroan Serta Pendaftaran Pendirian, Perubahan, dan Pembubaran
+        Perseroan yang Memenuhi Kriteria Untuk Usaha Mikro dan Kecil
+      url: https://peraturan.bpk.go.id/Details/161838/pp-no-8-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_7_2016
+      citation: PP No. 7 Tahun 2016
+      tentang: Perubahan Modal Dasar Perseroan Terbatas
+      url: https://peraturan.bpk.go.id/Details/5728/pp-no-7-tahun-2016
+      note: null
+uji_materi: null

@@ -1,0 +1,75 @@
+id: pp_35_2016
+akn: /akn/id/act/pp/2016/35
+type: pp
+number: '35'
+year: 2016
+title: Peraturan Pemerintah Nomor 35 Tahun 2016 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kementerian Pertanian
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Kementerian Pertanian
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2016-08-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5756/pp-no-35-tahun-2016
+source_pdf_url: https://peraturan.bpk.go.id/Download/27478/PP%20Nomor%2035%20Tahun%202016.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_2016_2016-08-11
+  kind: asli
+  source: official
+  date: '2016-08-11'
+  date_basis: tanggal_penetapan
+  text: pp_35_2016_2016-08-11.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ecafbda861e2c1d159a00be3327cc12322d7bb849bf0641d6bcd80cde361e7cf
+  ocr: true
+  ocr_engine: indra
+  ocr_fixed: 5
+  ocr_unknown: 1276
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+    ocr_unknown_rate: 0.025
+tanggal_pengundangan: '2016-08-12'
+tanggal_berlaku: '2016-10-10'
+lembaran_negara: 'LN. 2016 No. 171, TLN No. 5918, LL SETNEG : 9 HLM'
+subjek: PANGAN, PERTANIAN DAN PETERNAKAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/27478/PP%20Nomor%2035%20Tahun%202016.pdf
+    bpk_file_id: 27478
+    filename: PP Nomor 35 Tahun 2016.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2016/pp_35_2016.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ecafbda861e2c1d159a00be3327cc12322d7bb849bf0641d6bcd80cde361e7cf
+    bytes: 9839315
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2023
+      citation: PP No. 28 Tahun 2023
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kementerian Pertanian
+      url: https://peraturan.bpk.go.id/Details/249828/pp-no-28-tahun-2023
+      note: null
+    Mencabut:
+    - id: pp_48_2012
+      citation: PP No. 48 Tahun 2012
+      tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku
+        Pada Kementerian Pertanian
+      url: https://peraturan.bpk.go.id/Details/5261/pp-no-48-tahun-2012
+      note: null
+uji_materi: null
