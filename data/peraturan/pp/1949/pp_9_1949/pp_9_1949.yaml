@@ -1,0 +1,54 @@
+id: pp_9_1949
+akn: /akn/id/act/pp/1949/9
+type: pp
+number: '9'
+year: 1949
+title: Peraturan Pemerintah Nomor 9 Tahun 1949 tentang Kewajiban Berbakti Bagi Pelajar
+tentang: Kewajiban Berbakti Bagi Pelajar
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-09-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64074/pp-no-9-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54289/PP%20No%209%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1949_1949-09-28
+  kind: asli
+  source: official
+  date: '1949-09-28'
+  date_basis: tanggal_penetapan
+  text: pp_9_1949_1949-09-28.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e6e48542c684dd65b493072564db2baf89da3ecfd510dcd640b16dc317ff0314
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1949-09-28'
+tanggal_berlaku: '1949-09-28'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PENDIDIKAN
+bpk:
+  id: 64074
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54289/PP%20No%209%20Tahun%201949.pdf
+    bpk_file_id: 54289
+    filename: PP No 9 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_9_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e6e48542c684dd65b493072564db2baf89da3ecfd510dcd640b16dc317ff0314
+    bytes: 55635
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

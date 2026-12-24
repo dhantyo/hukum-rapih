@@ -1,0 +1,55 @@
+id: pp_19_1949
+akn: /akn/id/act/pp/1949/19
+type: pp
+number: '19'
+year: 1949
+title: Peraturan Pemerintah Nomor 19 Tahun 1949 tentang Susunan Penasehat Wakil Perdana
+  Mentri di Sumatra
+tentang: Susunan Penasehat Wakil Perdana Mentri di Sumatra
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-11-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64138/pp-no-19-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54350/PP%20No%2019%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1949_1949-11-16
+  kind: asli
+  source: official
+  date: '1949-11-16'
+  date_basis: tanggal_penetapan
+  text: pp_19_1949_1949-11-16.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc2f632703f7c5b0748863b7a2c46a5e0d088bc2264a3df6cdeaaf674837578b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9912
+tanggal_pengundangan: '1949-11-16'
+tanggal_berlaku: '1949-11-16'
+lembaran_negara: sipuu.setkab.go.id
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 64138
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54350/PP%20No%2019%20Tahun%201949.pdf
+    bpk_file_id: 54350
+    filename: PP No 19 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_19_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc2f632703f7c5b0748863b7a2c46a5e0d088bc2264a3df6cdeaaf674837578b
+    bytes: 38298
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_27_1949
+akn: /akn/id/act/pp/1949/27
+type: pp
+number: '27'
+year: 1949
+title: Peraturan Pemerintah Nomor 27 Tahun 1949 tentang Susunan dan Lapangan Pekerjaan
+  Kementerian Penerangan
+tentang: Susunan dan Lapangan Pekerjaan Kementerian Penerangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64190/pp-no-27-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54401/PP%20No%2027%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_1949_1949-12-16
+  kind: asli
+  source: official
+  date: '1949-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_27_1949_1949-12-16.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93fee11c9b77e26a3659d815900ae50bb808eb1ec10d27259759b6e6ccb6a7c3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1949-12-16'
+tanggal_berlaku: '1949-12-16'
+lembaran_negara: sipuu.setkab.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 64190
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54401/PP%20No%2027%20Tahun%201949.pdf
+    bpk_file_id: 54401
+    filename: PP No 27 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_27_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93fee11c9b77e26a3659d815900ae50bb808eb1ec10d27259759b6e6ccb6a7c3
+    bytes: 44413
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

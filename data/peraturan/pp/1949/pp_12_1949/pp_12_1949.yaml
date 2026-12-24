@@ -1,0 +1,62 @@
+id: pp_12_1949
+akn: /akn/id/act/pp/1949/12
+type: pp
+number: '12'
+year: 1949
+title: Peraturan Pemerintah Nomor 12 Tahun 1949 tentang Tera. Uang Tera. Peraturan
+  Tentang Penetapan Tarif Uang Tera
+tentang: Tera. Uang Tera. Peraturan Tentang Penetapan Tarif Uang Tera
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-10-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64092/pp-no-12-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54306/PP%20No%2012%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1949_1949-10-18
+  kind: asli
+  source: official
+  date: '1949-10-18'
+  date_basis: tanggal_penetapan
+  text: pp_12_1949_1949-10-18.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1b792614e36377a0ebfbccfab4fdfdf8f15262d0d1d996d5e3b9c25136753516
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1949-10-19'
+tanggal_berlaku: '1949-09-01'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 64092
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54306/PP%20No%2012%20Tahun%201949.pdf
+    bpk_file_id: 54306
+    filename: PP No 12 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_12_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1b792614e36377a0ebfbccfab4fdfdf8f15262d0d1d996d5e3b9c25136753516
+    bytes: 50578
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: null
+      citation: pasal 3 dari IJkverordening 1928 (Stbl. No. 256)
+      tentang: null
+      url: null
+      note: null
+  tanggal_pengundangan: '1948-10-19'
+uji_materi: null

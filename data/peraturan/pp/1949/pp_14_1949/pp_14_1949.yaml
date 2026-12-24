@@ -1,0 +1,55 @@
+id: pp_14_1949
+akn: /akn/id/act/pp/1949/14
+type: pp
+number: '14'
+year: 1949
+title: Peraturan Pemerintah Nomor 14 Tahun 1949 tentang Susunan dan Lapang Pekerjaan
+  Kementerian Perburuhan dan Sosial
+tentang: Susunan dan Lapang Pekerjaan Kementerian Perburuhan dan Sosial
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-10-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64097/pp-no-14-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54311/PP%20No%2014%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1949_1949-10-31
+  kind: asli
+  source: official
+  date: '1949-10-31'
+  date_basis: tanggal_penetapan
+  text: pp_14_1949_1949-10-31.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0f915f9f5b9938058bf317827abb8908e64fc791ed016ced334b4a23357cbb69
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1949-10-31'
+tanggal_berlaku: '1949-10-31'
+lembaran_negara: sipuu.setkab.go.id
+subjek: STRUKTUR ORGANISASI
+bpk:
+  id: 64097
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54311/PP%20No%2014%20Tahun%201949.pdf
+    bpk_file_id: 54311
+    filename: PP No 14 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_14_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0f915f9f5b9938058bf317827abb8908e64fc791ed016ced334b4a23357cbb69
+    bytes: 49580
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

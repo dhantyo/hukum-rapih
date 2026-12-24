@@ -1,0 +1,64 @@
+id: pp_22_1949
+akn: /akn/id/act/pp/1949/22
+type: pp
+number: '22'
+year: 1949
+title: Peraturan Pemerintah Nomor 22 Tahun 1949 tentang Penarikan Kembali Peraturan
+  No. 6 Tahun 1949 Tentang Pemeriksaan Pegawai Yang Telah Memberikan Tenaganya Kepada
+  Pemerintah Pendudukan
+tentang: Penarikan Kembali Peraturan No. 6 Tahun 1949 Tentang Pemeriksaan Pegawai
+  Yang Telah Memberikan Tenaganya Kepada Pemerintah Pendudukan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64149/pp-no-22-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54361/PP%20No%2022%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1949_1949-12-13
+  kind: asli
+  source: official
+  date: '1949-12-13'
+  date_basis: tanggal_penetapan
+  text: pp_22_1949_1949-12-13.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 5e0112fccaeecd402a28d086583f0c55f42094a01a7cb3b5b535d088c9fbe232
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9827
+tanggal_pengundangan: '1949-12-13'
+tanggal_berlaku: '1949-12-13'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 64149
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54361/PP%20No%2022%20Tahun%201949.pdf
+    bpk_file_id: 54361
+    filename: PP No 22 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_22_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 5e0112fccaeecd402a28d086583f0c55f42094a01a7cb3b5b535d088c9fbe232
+    bytes: 33511
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_6_1949
+      citation: PP No. 6 Tahun 1949
+      tentang: Pemeriksaan Pegawai yang Telah Memberikan Tenaganya Kepada Pemerintah
+        Pendudukan
+      url: https://peraturan.bpk.go.id/Details/64061/pp-no-6-tahun-1949
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_31_1949
+akn: /akn/id/act/pp/1949/31
+type: pp
+number: '31'
+year: 1949
+title: Peraturan Pemerintah Nomor 31 Tahun 1949 tentang Menjadi Agen Pembeli Kopra
+  di Sumatra (28-11-1949 No. 5/Ek/WKPM)
+tentang: Menjadi Agen Pembeli Kopra di Sumatra (28-11-1949 No. 5/Ek/WKPM)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64229/pp-no-31-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54440/PP%20No%2031%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1949_1949-12-20
+  kind: asli
+  source: official
+  date: '1949-12-20'
+  date_basis: tanggal_penetapan
+  text: pp_31_1949_1949-12-20.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 465d008cb421a8e7e29c961b3170c5e28eaee711fd6381810b415d82dcf0dbad
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1949-12-20'
+tanggal_berlaku: '1949-12-20'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 64229
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54440/PP%20No%2031%20Tahun%201949.pdf
+    bpk_file_id: 54440
+    filename: PP No 31 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_31_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 465d008cb421a8e7e29c961b3170c5e28eaee711fd6381810b415d82dcf0dbad
+    bytes: 41582
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

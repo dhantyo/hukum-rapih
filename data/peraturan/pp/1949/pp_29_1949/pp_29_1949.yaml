@@ -1,0 +1,63 @@
+id: pp_29_1949
+akn: /akn/id/act/pp/1949/29
+type: pp
+number: '29'
+year: 1949
+title: Peraturan Pemerintah Nomor 29 Tahun 1949 tentang Penghasilan Anggota Badan
+  Pekerja Komite Nasional Pusat
+tentang: Penghasilan Anggota Badan Pekerja Komite Nasional Pusat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64223/pp-no-29-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54434/PP%20No%2029%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1949_1949-12-19
+  kind: asli
+  source: official
+  date: '1949-12-19'
+  date_basis: tanggal_penetapan
+  text: pp_29_1949_1949-12-19.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 93044ac01736f00b1d99854b5a7b486b70055f100080b3f2d9ddb894a8772fb2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9924
+tanggal_pengundangan: '1949-12-19'
+tanggal_berlaku: '1949-12-01'
+lembaran_negara: sipuu.setkab.go.id
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 64223
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54434/PP%20No%2029%20Tahun%201949.pdf
+    bpk_file_id: 54434
+    filename: PP No 29 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_29_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 93044ac01736f00b1d99854b5a7b486b70055f100080b3f2d9ddb894a8772fb2
+    bytes: 36452
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_2_1949
+      citation: PP No. 2 Tahun 1949
+      tentang: Peraturan Sementara Tentang Penghargaan Kedudukan Anggota-Anggota Badan
+        Pekerja Komite Nasional Indonesia Pusat
+      url: https://peraturan.bpk.go.id/Details/64039/pp-no-2-tahun-1949
+      note: null
+uji_materi: null

@@ -1,0 +1,55 @@
+id: pp_16_1949
+akn: /akn/id/act/pp/1949/16
+type: pp
+number: '16'
+year: 1949
+title: Peraturan Pemerintah Nomor 16 Tahun 1949 tentang Pakaian Dinas dan Tanda-Tanda
+  Pangkat Untuk Pegawai Pamong Praja
+tentang: Pakaian Dinas dan Tanda-Tanda Pangkat Untuk Pegawai Pamong Praja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64114/pp-no-16-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54328/PP%20No%2016%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_1949_1949-11-10
+  kind: asli
+  source: official
+  date: '1949-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_16_1949_1949-11-10.txt
+  pasal_count: 4
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: feea4ad9be93ba55c813b23e4832344b3300bc9c3dfc85ee51bbb6c3f448ff06
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1949-11-10'
+tanggal_berlaku: '1949-11-10'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 64114
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54328/PP%20No%2016%20Tahun%201949.pdf
+    bpk_file_id: 54328
+    filename: PP No 16 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_16_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: feea4ad9be93ba55c813b23e4832344b3300bc9c3dfc85ee51bbb6c3f448ff06
+    bytes: 47557
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

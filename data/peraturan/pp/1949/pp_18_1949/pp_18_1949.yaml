@@ -1,0 +1,56 @@
+id: pp_18_1949
+akn: /akn/id/act/pp/1949/18
+type: pp
+number: '18'
+year: 1949
+title: Peraturan Pemerintah Nomor 18 Tahun 1949 tentang Peraturan Hak dan Penyerahan
+  Hak Mengangkat dan Memberhentikan Anggota Angkatan Perang
+tentang: Peraturan Hak dan Penyerahan Hak Mengangkat dan Memberhentikan Anggota Angkatan
+  Perang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-11-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64136/pp-no-18-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54348/PP%20No%2018%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1949_1949-11-11
+  kind: asli
+  source: official
+  date: '1949-11-11'
+  date_basis: tanggal_penetapan
+  text: pp_18_1949_1949-11-11.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: dec80d082505b22191e061bad646f7c10b6096cd0224a867e70b53c846f9774c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9902
+tanggal_pengundangan: '1949-11-11'
+tanggal_berlaku: '1949-11-11'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 64136
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54348/PP%20No%2018%20Tahun%201949.pdf
+    bpk_file_id: 54348
+    filename: PP No 18 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_18_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: dec80d082505b22191e061bad646f7c10b6096cd0224a867e70b53c846f9774c
+    bytes: 38514
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

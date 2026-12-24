@@ -1,0 +1,68 @@
+id: pp_73_1948
+akn: /akn/id/act/pp/1948/73
+type: pp
+number: '73'
+year: 1948
+title: Peraturan Pemerintah Nomor 73 Tahun 1948 tentang Mendirikan Sekolah Tinggi
+  Hukum
+tentang: Mendirikan Sekolah Tinggi Hukum
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-12-08'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63981/pp-no-73-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54195/PP%20No%2073%20Nomor%201948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_1948_1948-12-08
+  kind: asli
+  source: official
+  date: '1948-12-08'
+  date_basis: tanggal_penetapan
+  text: pp_73_1948_1948-12-08.txt
+  pasal_count: 34
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: acc90443e0d5ebbeeec460405bb74ee22d23cf1f91bcaa9535b03f06aa465125
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9992
+tanggal_pengundangan: '1948-12-08'
+tanggal_berlaku: '1948-12-08'
+lembaran_negara: kemenkumham.go.id
+subjek: PENDIDIKAN
+bpk:
+  id: 63981
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54195/PP%20No%2073%20Nomor%201948.pdf
+    bpk_file_id: 54195
+    filename: PP No 73 Nomor 1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_73_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: acc90443e0d5ebbeeec460405bb74ee22d23cf1f91bcaa9535b03f06aa465125
+    bytes: 103538
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_20_1949
+      citation: PP No. 20 Tahun 1949
+      tentang: Mengadakan Perubahan Dalam Peraturan Pemerintah No. 37 Tahun 1949,
+        Mengenai Sekolah Tinggi Hukum
+      url: https://peraturan.bpk.go.id/Details/64144/pp-no-20-tahun-1949
+      note: null
+    Mencabut:
+    - id: pp_44_1948
+      citation: PP No. 44 Tahun 1948
+      tentang: Mengadakan Balai Pendidikan Ahli Hukum
+      url: https://peraturan.bpk.go.id/Details/63852/pp-no-44-tahun-1948
+      note: null
+uji_materi: null

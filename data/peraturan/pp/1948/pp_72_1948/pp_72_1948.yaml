@@ -1,0 +1,55 @@
+id: pp_72_1948
+akn: /akn/id/act/pp/1948/72
+type: pp
+number: '72'
+year: 1948
+title: Peraturan Pemerintah Nomor 72 Tahun 1948 tentang Daerah Hukum Pengadialn Tinggi
+  Di Sumatra
+tentang: Daerah Hukum Pengadialn Tinggi Di Sumatra
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63980/pp-no-72-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54194/PP%20No%2072%20Tahun%201948-kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_72_1948_1948-12-06
+  kind: asli
+  source: official
+  date: '1948-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_72_1948_1948-12-06.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c3bd52f26b9bcc440de1873a02b45ebfaefd78d13ab599d52d73d102e0ce5903
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9831
+tanggal_pengundangan: '1948-12-06'
+tanggal_berlaku: '1948-12-06'
+lembaran_negara: kemenkumham.go.id
+subjek: HUKUM ACARA DAN PERADILAN
+bpk:
+  id: 63980
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54194/PP%20No%2072%20Tahun%201948-kumham.pdf
+    bpk_file_id: 54194
+    filename: PP No 72 Tahun 1948-kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_72_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c3bd52f26b9bcc440de1873a02b45ebfaefd78d13ab599d52d73d102e0ce5903
+    bytes: 33383
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

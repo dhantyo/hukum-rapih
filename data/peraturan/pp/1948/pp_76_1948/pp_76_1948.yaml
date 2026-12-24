@@ -1,0 +1,64 @@
+id: pp_76_1948
+akn: /akn/id/act/pp/1948/76
+type: pp
+number: '76'
+year: 1948
+title: Peraturan Pemerintah Nomor 76 Tahun 1948 tentang Surat Tanda Penerimaan Uang,
+  Perubahan Dalam Peraturan Pemerintah Tahun 1948 Nomor 19, Dari Hal, Surat Tanda
+  Penerimaan Uang
+tentang: Surat Tanda Penerimaan Uang, Perubahan Dalam Peraturan Pemerintah Tahun 1948
+  Nomor 19, Dari Hal, Surat Tanda Penerimaan Uang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63987/pp-no-76-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54203/PP%20No%2076%20Tahun%201948kumham.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_76_1948_1948-12-13
+  kind: asli
+  source: official
+  date: '1948-12-13'
+  date_basis: tanggal_penetapan
+  text: pp_76_1948_1948-12-13.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3cafd5ab4e6cbc21753a7c311389d927fd16a87e1137cf8055bf454aa9d38b1b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.988
+tanggal_pengundangan: '1948-12-13'
+tanggal_berlaku: '1948-08-26'
+lembaran_negara: kemenkumham.go.id
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 63987
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54203/PP%20No%2076%20Tahun%201948kumham.pdf
+    bpk_file_id: 54203
+    filename: PP No 76 Tahun 1948kumham.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_76_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3cafd5ab4e6cbc21753a7c311389d927fd16a87e1137cf8055bf454aa9d38b1b
+    bytes: 36432
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_19_1948
+      citation: PP No. 19 Tahun 1948
+      tentang: Pengeluaran Surat Tanda Penerima Uang Berhubungan Dengan Kurangnya
+        Uang Kecil
+      url: https://peraturan.bpk.go.id/Details/63050/pp-no-19-tahun-1948
+      note: null
+uji_materi: null

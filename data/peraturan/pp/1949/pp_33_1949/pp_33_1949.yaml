@@ -1,0 +1,53 @@
+id: pp_33_1949
+akn: /akn/id/act/pp/1949/33
+type: pp
+number: '33'
+year: 1949
+title: Peraturan Pemerintah Nomor 33 Tahun 1949 tentang Susunan dan Lapak Pekerjaan
+  Kementerian Agama
+tentang: Susunan dan Lapak Pekerjaan Kementerian Agama
+short_name: null
+status: berlaku
+tanggal_penetapan: null
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64243/pp-no-33-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54454/PP%20No%2033%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1949_1949
+  kind: asli
+  source: official
+  date: null
+  date_basis: tanggal_penetapan
+  text: pp_33_1949_1949.txt
+  pasal_count: 5
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8ea698359a605b7b207b43da19b8b7bdefd134fe342e2619f80c021d7baa8de5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+lembaran_negara: sipuu.setkab.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI - STRUKTUR ORGANISASI
+bpk:
+  id: 64243
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54454/PP%20No%2033%20Tahun%201949.pdf
+    bpk_file_id: 54454
+    filename: PP No 33 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_33_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8ea698359a605b7b207b43da19b8b7bdefd134fe342e2619f80c021d7baa8de5
+    bytes: 56034
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

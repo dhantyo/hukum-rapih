@@ -1,0 +1,55 @@
+id: pp_71_1948
+akn: /akn/id/act/pp/1948/71
+type: pp
+number: '71'
+year: 1948
+title: Peraturan Pemerintah Nomor 71 Tahun 1948 tentang Susunan Dan Lapangan Pekerjaan
+  Kementerian Kesehatan
+tentang: Susunan Dan Lapangan Pekerjaan Kementerian Kesehatan
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-12-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/63978/pp-no-71-tahun-1948
+source_pdf_url: https://peraturan.bpk.go.id/Download/54192/PP%20No%2071%20Tahun1948.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_71_1948_1948-12-04
+  kind: asli
+  source: official
+  date: '1948-12-04'
+  date_basis: tanggal_penetapan
+  text: pp_71_1948_1948-12-04.txt
+  pasal_count: 7
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 88e561cae22cb907216f842713fc85d729ea3bb1241e79522d0f86913b703f85
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9973
+tanggal_pengundangan: '1948-12-04'
+tanggal_berlaku: '1948-12-04'
+lembaran_negara: kemenkumham.go.id
+subjek: DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA / BADAN / ORGANISASI
+bpk:
+  id: 63978
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54192/PP%20No%2071%20Tahun1948.pdf
+    bpk_file_id: 54192
+    filename: PP No 71 Tahun1948.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1948/pp_71_1948.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 88e561cae22cb907216f842713fc85d729ea3bb1241e79522d0f86913b703f85
+    bytes: 56000
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

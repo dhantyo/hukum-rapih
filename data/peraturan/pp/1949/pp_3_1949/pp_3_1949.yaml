@@ -1,0 +1,55 @@
+id: pp_3_1949
+akn: /akn/id/act/pp/1949/3
+type: pp
+number: '3'
+year: 1949
+title: Peraturan Pemerintah Nomor 3 Tahun 1949 tentang Hak Mengangkat dan Memberhentikan
+  Pegawai Negeri
+tentang: Hak Mengangkat dan Memberhentikan Pegawai Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '1948-08-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64042/pp-no-3-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54257/PP%20No%203%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1949_1948-08-09
+  kind: asli
+  source: official
+  date: '1948-08-09'
+  date_basis: tanggal_penetapan
+  text: pp_3_1949_1948-08-09.txt
+  pasal_count: 6
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 330504d47efdda07e54799b1b927c766fe83f89f8deaf6ea7d4296e9cb4bd141
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9922
+tanggal_pengundangan: '1948-08-09'
+tanggal_berlaku: '1948-08-09'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 64042
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54257/PP%20No%203%20Tahun%201949.pdf
+    bpk_file_id: 54257
+    filename: PP No 3 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_3_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 330504d47efdda07e54799b1b927c766fe83f89f8deaf6ea7d4296e9cb4bd141
+    bytes: 37537
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

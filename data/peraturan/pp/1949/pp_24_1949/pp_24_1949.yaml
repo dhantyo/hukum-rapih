@@ -1,0 +1,55 @@
+id: pp_24_1949
+akn: /akn/id/act/pp/1949/24
+type: pp
+number: '24'
+year: 1949
+title: Peraturan Pemerintah Nomor 24 Tahun 1949 tentang Disiplin Tentara Untuk Seluruhnya
+  Angkatan Perang Republik Indonesia
+tentang: Disiplin Tentara Untuk Seluruhnya Angkatan Perang Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64178/pp-no-24-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/54389/PP%20No%2024%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1949_1949-12-16
+  kind: asli
+  source: official
+  date: '1949-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_24_1949_1949-12-16.txt
+  pasal_count: 33
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0944b5e91e83a509761adae3c65f22fda4218e431f1565a029e4ef08f9d92637
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1949-12-16'
+tanggal_berlaku: '1949-12-16'
+lembaran_negara: sipuu.setkab.go.id
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 64178
+  files:
+  - url: https://peraturan.bpk.go.id/Download/54389/PP%20No%2024%20Tahun%201949.pdf
+    bpk_file_id: 54389
+    filename: PP No 24 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_24_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0944b5e91e83a509761adae3c65f22fda4218e431f1565a029e4ef08f9d92637
+    bytes: 73229
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

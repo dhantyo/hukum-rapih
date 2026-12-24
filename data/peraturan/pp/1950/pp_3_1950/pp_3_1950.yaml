@@ -1,0 +1,62 @@
+id: pp_3_1950
+akn: /akn/id/act/pp/1950/3
+type: pp
+number: '3'
+year: 1950
+title: Peraturan Pemerintah Nomor 3 Tahun 1950 tentang Pengangkatan Penaikan Pangkat,
+  Pemberhentian, Pernyataan Non-Aktif Dan Sebagai Anggota Angkatan Darat R.I.S.
+tentang: Pengangkatan Penaikan Pangkat, Pemberhentian, Pernyataan Non-Aktif Dan Sebagai
+  Anggota Angkatan Darat R.I.S.
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1950-02-15'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77039/pp-no-3-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68041/PP%20No%203%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1950_1950-02-15
+  kind: asli
+  source: official
+  date: '1950-02-15'
+  date_basis: tanggal_penetapan
+  text: pp_3_1950_1950-02-15.txt
+  pasal_count: 22
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 88207dce9e3835eaab5cf7f350d002c1d14492f425146e491c195e86e5cc7076
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-02-20'
+tanggal_berlaku: '1950-02-15'
+lembaran_negara: 'LN. 1950/14 LL BPHN : 5 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 77039
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68041/PP%20No%203%20th%201950.pdf
+    bpk_file_id: 68041
+    filename: PP No 3 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_3_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 88207dce9e3835eaab5cf7f350d002c1d14492f425146e491c195e86e5cc7076
+    bytes: 82242
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_16_1953
+      citation: UU No. 16 Tahun 1953
+      tentang: Kedudukan Hukum Anggota Angkatan Perang
+      url: https://peraturan.bpk.go.id/Details/45305/uu-no-16-tahun-1953
+      note: null
+uji_materi: null

@@ -1,0 +1,77 @@
+id: pp_6_1950
+akn: /akn/id/act/pp/1950/6
+type: pp
+number: '6'
+year: 1950
+title: Peraturan Pemerintah Nomor 6 Tahun 1950 tentang Peraturan Sementara Tentang
+  Pemberian Tunjangan-Tunjangan Kepada Anggota T.N.I. yang ada Pada Waktu Penyerahan
+  Kedaulatan Tidak Masuk Angkatan Perang Republik Indonesia Serikat
+tentang: Peraturan Sementara Tentang Pemberian Tunjangan-Tunjangan Kepada Anggota
+  T.N.I. yang ada Pada Waktu Penyerahan Kedaulatan Tidak Masuk Angkatan Perang Republik
+  Indonesia Serikat
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-03-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77122/pp-no-6-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68125/PP%20No%206%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1950_1950-03-14
+  kind: asli
+  source: official
+  date: '1950-03-14'
+  date_basis: tanggal_penetapan
+  text: pp_6_1950_1950-03-14.txt
+  pasal_count: 11
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f6e42ef905f22abc31cf9b3309886107d073bbeb730bcb2594a015056ab74b1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-03-15'
+tanggal_berlaku: '1950-03-15'
+lembaran_negara: 'LN 1950. No. 18/LL. BPHN : 4 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA - KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 77122
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68125/PP%20No%206%20th%201950.pdf
+    bpk_file_id: 68125
+    filename: PP No 6 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_6_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9f6e42ef905f22abc31cf9b3309886107d073bbeb730bcb2594a015056ab74b1
+    bytes: 34344
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_19_1982
+      citation: PP No. 19 Tahun 1982
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 1950 Tentang Peraturan
+        Sementara Tentang Pemberian Tunjangan Kepada Anggota Tentara Nasional Indonesia
+        Yang Pada Waktu Penyerahan Kedaulatan Tidak Masuk Angkatan Perang Republik
+        Indonesia Serikat Sebagaimana Telah Diubah Dengan Peraturan Pemerintah Nomor
+        39 Tahun 1954
+      url: https://peraturan.bpk.go.id/Details/65028/pp-no-19-tahun-1982
+      note: null
+    - id: pp_39_1954
+      citation: PP No. 39 Tahun 1954
+      tentang: Pengubahan Peraturan Sementara Tentang Pemberian Tunjangan Kepada Anggota
+        T.N.I. yang Pada Waktu Penyerahan Kedaulatan Tidak Masuk Angkatan Perang Republik
+        Indonesia Serikat, Peraturan Pemerintah No. 6 Tahun 1950 (Lembaran-Negara
+        Tahun 1950 No. 18)
+      url: https://peraturan.bpk.go.id/Details/77591/pp-no-39-tahun-1954
+      note: null
+uji_materi: null

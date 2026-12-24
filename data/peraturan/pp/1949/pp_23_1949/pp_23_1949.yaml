@@ -1,0 +1,55 @@
+id: pp_23_1949
+akn: /akn/id/act/pp/1949/23
+type: pp
+number: '23'
+year: 1949
+title: Peraturan Pemerintah Nomor 23 Tahun 1949 tentang Penggabungan Perguruan Tinggi
+  Menjadi Universitas
+tentang: Penggabungan Perguruan Tinggi Menjadi Universitas
+short_name: null
+status: berlaku
+tanggal_penetapan: '1949-12-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77233/pp-no-23-tahun-1949
+source_pdf_url: https://peraturan.bpk.go.id/Download/68236/PP%20No%2023%20Tahun%201949.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1949_1949-12-16
+  kind: asli
+  source: official
+  date: '1949-12-16'
+  date_basis: tanggal_penetapan
+  text: pp_23_1949_1949-12-16.txt
+  pasal_count: 10
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 06a27b0150c33fe875e8cec61b23f829532c86ccc7aa9640665c7cc99e1f8bf6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9941
+tanggal_pengundangan: '1949-12-16'
+tanggal_berlaku: '1949-12-16'
+lembaran_negara: sipuu.setkab.go.id
+subjek: PENDIDIKAN
+bpk:
+  id: 77233
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68236/PP%20No%2023%20Tahun%201949.pdf
+    bpk_file_id: 68236
+    filename: PP No 23 Tahun 1949.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1949/pp_23_1949.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 06a27b0150c33fe875e8cec61b23f829532c86ccc7aa9640665c7cc99e1f8bf6
+    bytes: 41101
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

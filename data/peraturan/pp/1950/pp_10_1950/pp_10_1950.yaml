@@ -1,0 +1,55 @@
+id: pp_10_1950
+akn: /akn/id/act/pp/1950/10
+type: pp
+number: '10'
+year: 1950
+title: Peraturan Pemerintah Nomor 10 Tahun 1950 tentang Mengubah Peraturan-Devisen
+  (Staatsblad 1940 No. 291).
+tentang: Mengubah Peraturan-Devisen (Staatsblad 1940 No. 291).
+short_name: null
+status: berlaku
+tanggal_penetapan: '1950-05-20'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/77137/pp-no-10-tahun-1950
+source_pdf_url: https://peraturan.bpk.go.id/Download/68140/PP%20No%2010%20th%201950.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_1950_1950-05-20
+  kind: asli
+  source: official
+  date: '1950-05-20'
+  date_basis: tanggal_penetapan
+  text: pp_10_1950_1950-05-20.txt
+  pasal_count: 2
+  parser_version: 37
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 8f22aa26a20d4b9abe04908fab63e05f244a222efeaee183d1c53dcaca423e59
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '1950-05-25'
+tanggal_berlaku: '1950-05-25'
+lembaran_negara: 'LN.1950, No. 33, LL BPHN : 2 HLM'
+subjek: BEA CUKAI, EKSPOR-IMPOR, KEPABEANAN
+bpk:
+  id: 77137
+  files:
+  - url: https://peraturan.bpk.go.id/Download/68140/PP%20No%2010%20th%201950.pdf
+    bpk_file_id: 68140
+    filename: PP No 10 th 1950.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1950/pp_10_1950.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 8f22aa26a20d4b9abe04908fab63e05f244a222efeaee183d1c53dcaca423e59
+    bytes: 26732
+    archive_url: null
+  status_peraturan: null
+uji_materi: null
