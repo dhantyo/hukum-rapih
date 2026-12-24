@@ -1,0 +1,70 @@
+id: pp_50_2010
+akn: /akn/id/act/pp/2010/50
+type: pp
+number: '50'
+year: 2010
+title: Peraturan Pemerintah Nomor 50 Tahun 2010 tentang Jenis Dan Taraf Penerimaan
+  Negara Bukan Pajak Yang Berlaku Pada Kepolisian Negara Republik Indonesia
+tentang: Jenis Dan Taraf Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kepolisian
+  Negara Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5070/pp-no-50-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36025/PP%2050%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_50_2010_2010-05-25
+  kind: asli
+  source: official
+  date: '2010-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_50_2010_2010-05-25.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 566f9042184ffe2c72086291ee091ed211a889cb2cf2168e2152e2b9d917bdef
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-05-25'
+tanggal_berlaku: '2010-06-23'
+lembaran_negara: 'LN. 2010 No. 70, TLN No. 5133, LL SETNEG : 4 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5070
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36025/PP%2050%20Tahun%202010.pdf
+    bpk_file_id: 36025
+    filename: PP 50 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_50_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 566f9042184ffe2c72086291ee091ed211a889cb2cf2168e2152e2b9d917bdef
+    bytes: 80543
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_60_2016
+      citation: PP No. 60 Tahun 2016
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Kepolisian Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/5781/pp-no-60-tahun-2016
+      note: null
+    Mencabut:
+    - id: pp_31_2004
+      citation: PP No. 31 Tahun 2004
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Kepolisian
+        Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/65681/pp-no-31-tahun-2004
+      note: null
+uji_materi: null

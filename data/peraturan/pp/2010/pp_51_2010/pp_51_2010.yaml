@@ -1,0 +1,62 @@
+id: pp_51_2010
+akn: /akn/id/act/pp/2010/51
+type: pp
+number: '51'
+year: 2010
+title: Peraturan Pemerintah Nomor 51 Tahun 2010 tentang Pendirian Perusahaan Penerbit
+  Surat Berharga Syariah Negara Indonesia II
+tentang: Pendirian Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia II
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5071/pp-no-51-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36026/PP%2051%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_51_2010_2010-06-06
+  kind: asli
+  source: official
+  date: '2010-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_51_2010_2010-06-06.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e87dc717190ae3541cf6b8c13ef9f79798f67b94a35755faf7cc4391161baac3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '2010-06-06'
+tanggal_berlaku: '2010-06-06'
+lembaran_negara: 'LN. 2010 No. 72, LL SETNEG : 7 HLM'
+subjek: PERBANKAN, LEMBAGA KEUANGAN
+bpk:
+  id: 5071
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36026/PP%2051%20Tahun%202010.pdf
+    bpk_file_id: 36026
+    filename: PP 51 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_51_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e87dc717190ae3541cf6b8c13ef9f79798f67b94a35755faf7cc4391161baac3
+    bytes: 65346
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_10_2017
+      citation: PP No. 10 Tahun 2017
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 51 Tahun 2010 Tentang Pendirian
+        Perusahaan Penerbit Surat Berharga Syariah Negara Indonesia II
+      url: https://peraturan.bpk.go.id/Details/5830/pp-no-10-tahun-2017
+      note: null
+uji_materi: null

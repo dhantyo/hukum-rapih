@@ -1,0 +1,62 @@
+id: pp_14_2010
+akn: /akn/id/act/pp/2010/14
+type: pp
+number: '14'
+year: 2010
+title: Peraturan Pemerintah Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan
+tentang: Pendidikan Kedinasan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5022/pp-no-14-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35861/PP%2014%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_2010_2010-01-22
+  kind: asli
+  source: official
+  date: '2010-01-22'
+  date_basis: tanggal_penetapan
+  text: pp_14_2010_2010-01-22.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c470ae5eb8854c3bb606dfb11a8365a03cbfc997715248a0596948f34ae76e2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-01-22'
+tanggal_berlaku: '2010-01-22'
+lembaran_negara: 'LN. 2010 No. 19, TLN No. 5101, LL SETNEG : 16 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PENDIDIKAN
+bpk:
+  id: 5022
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35861/PP%2014%20Tahun%202010.pdf
+    bpk_file_id: 35861
+    filename: PP 14 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_14_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c470ae5eb8854c3bb606dfb11a8365a03cbfc997715248a0596948f34ae76e2a
+    bytes: 102223
+    archive_url: null
+  status_peraturan:
+    Dicabut sebagian dengan:
+    - id: pp_57_2022
+      citation: PP No. 57 Tahun 2022
+      tentang: Penyelenggaraan Perguruan Tinggi oleh Kementerian Lain dan Lembaga
+        Pemerintah Nonkementerian
+      url: https://peraturan.bpk.go.id/Details/233385/pp-no-57-tahun-2022
+      note: PP ini mencabut ketentuan Pasal 5 ayat (6), ayat (8), dan ayat (9), Pasal
+        14, dan Pasal 15 Peraturan Pemerintah Nomor 14 Tahun 2010
+uji_materi: null

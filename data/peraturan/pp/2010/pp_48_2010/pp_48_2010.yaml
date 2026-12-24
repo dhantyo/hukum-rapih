@@ -1,0 +1,70 @@
+id: pp_48_2010
+akn: /akn/id/act/pp/2010/48
+type: pp
+number: '48'
+year: 2010
+title: Peraturan Pemerintah Nomor 48 Tahun 2010 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pengawas Obat Dan Makanan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pengawas Obat Dan Makanan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5066/pp-no-48-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36013/PP%2048%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_48_2010_2010-05-25
+  kind: asli
+  source: official
+  date: '2010-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_48_2010_2010-05-25.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7cfa293b8f5b7b06e84c4df71bc7fe401d02d4b97b7efa3a46e6af2bfd953318
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-05-25'
+tanggal_berlaku: '2010-05-25'
+lembaran_negara: 'LN. 2012 No.67, TLN No. 5131, LL SETNEG : 4 HLM'
+subjek: KESEHATAN - PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 5066
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36013/PP%2048%20Tahun%202010.pdf
+    bpk_file_id: 36013
+    filename: PP 48 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_48_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7cfa293b8f5b7b06e84c4df71bc7fe401d02d4b97b7efa3a46e6af2bfd953318
+    bytes: 188698
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_2017
+      citation: PP No. 32 Tahun 2017
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pengawas Obat dan Makanan
+      url: https://peraturan.bpk.go.id/Details/51610/pp-no-32-tahun-2017
+      note: null
+    Mencabut:
+    - id: pp_17_2001
+      citation: PP No. 17 Tahun 2001
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan
+        Pengawas Obat Dan Makanan
+      url: https://peraturan.bpk.go.id/Details/52756/pp-no-17-tahun-2001
+      note: null
+uji_materi: null

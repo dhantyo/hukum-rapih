@@ -1,0 +1,67 @@
+id: pp_11_2010
+akn: /akn/id/act/pp/2010/11
+type: pp
+number: '11'
+year: 2010
+title: Peraturan Pemerintah Nomor 11 Tahun 2010 tentang Penertiban Dan Pendayagunaan
+  Tanah Terlantar
+tentang: Penertiban Dan Pendayagunaan Tanah Terlantar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5018/pp-no-11-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35847/PP%2011%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_2010_2010-01-22
+  kind: asli
+  source: official
+  date: '2010-01-22'
+  date_basis: tanggal_penetapan
+  text: pp_11_2010_2010-01-22.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40c63ed488bb97e55e0691bd4f8ff5a7b5ee0786cca6c73717e2365d74de1538
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-01-22'
+tanggal_berlaku: '2010-01-22'
+lembaran_negara: 'LN. 2010 No. 16, TLN No. 5098, LL SETNEG : 10 HLM'
+subjek: AGRARIA, PERTANAHAN, TATA RUANG
+bpk:
+  id: 5018
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35847/PP%2011%20Tahun%202010.pdf
+    bpk_file_id: 35847
+    filename: PP 11 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_11_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40c63ed488bb97e55e0691bd4f8ff5a7b5ee0786cca6c73717e2365d74de1538
+    bytes: 94354
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_20_2021
+      citation: PP No. 20 Tahun 2021
+      tentang: Penertiban Kawasan dan Tanah Terlantar
+      url: https://peraturan.bpk.go.id/Details/161850/pp-no-20-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_36_1998
+      citation: PP No. 36 Tahun 1998
+      tentang: Penertiban Dan Pendayagunaan Tanah Terlantar
+      url: https://peraturan.bpk.go.id/Details/55054/pp-no-36-tahun-1998
+      note: null
+uji_materi: null

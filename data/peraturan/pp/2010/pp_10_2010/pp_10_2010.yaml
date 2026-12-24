@@ -1,0 +1,68 @@
+id: pp_10_2010
+akn: /akn/id/act/pp/2010/10
+type: pp
+number: '10'
+year: 2010
+title: Peraturan Pemerintah Nomor 10 Tahun 2010 tentang Tata Cara Perubahan Peruntukan
+  Dan Fungsi Kawasan Hutan
+tentang: Tata Cara Perubahan Peruntukan Dan Fungsi Kawasan Hutan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5017/pp-no-10-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35834/PP%2010%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_10_2010_2010-01-22
+  kind: asli
+  source: official
+  date: '2010-01-22'
+  date_basis: tanggal_penetapan
+  text: pp_10_2010_2010-01-22.txt
+  pasal_count: 54
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 75a0e383fa66db260cc3f00b5d1ff55c7e03e15ba3d9420a701694e7932c239f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-01-22'
+tanggal_berlaku: '2010-01-22'
+lembaran_negara: 'LN. 2010 No. 15, TLN No. 5097, LL SETNEG : 23 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN
+bpk:
+  id: 5017
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35834/PP%2010%20Tahun%202010.pdf
+    bpk_file_id: 35834
+    filename: PP 10 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_10_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 75a0e383fa66db260cc3f00b5d1ff55c7e03e15ba3d9420a701694e7932c239f
+    bytes: 137096
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_104_2015
+      citation: PP No. 104 Tahun 2015
+      tentang: Tata Cara Perubahan Peruntukan Dan Fungsi Kawasan Hutan
+      url: https://peraturan.bpk.go.id/Details/5683/pp-no-104-tahun-2015
+      note: null
+    Diubah dengan:
+    - id: pp_60_2012
+      citation: PP No. 60 Tahun 2012
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 2010 Tentang Tata
+        Cara Perubahan Peruntukan Dan Fungsi Kawasan Hutan
+      url: https://peraturan.bpk.go.id/Details/5273/pp-no-60-tahun-2012
+      note: null
+uji_materi: null

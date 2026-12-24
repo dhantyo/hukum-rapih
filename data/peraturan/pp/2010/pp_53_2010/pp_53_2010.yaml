@@ -1,0 +1,80 @@
+id: pp_53_2010
+akn: /akn/id/act/pp/2010/53
+type: pp
+number: '53'
+year: 2010
+title: Peraturan Pemerintah Nomor 53 Tahun 2010 tentang Disiplin Pegawai Negeri Sipil
+tentang: Disiplin Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-06-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5074/pp-no-53-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/36030/PP%2053%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_53_2010_2010-06-06
+  kind: asli
+  source: official
+  date: '2010-06-06'
+  date_basis: tanggal_penetapan
+  text: pp_53_2010_2010-06-06.txt
+  pasal_count: 51
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 189f7b5f3494039c9cd9e1d53cbb5a9eb7817c3d6c8e2e126ad5d911d1b0e957
+  checks:
+    version: 3
+    failed:
+    - name: no_closing_date
+      detail: no date of signing
+    word_coverage: 0.9998
+tanggal_pengundangan: '2010-06-06'
+tanggal_berlaku: '2010-06-06'
+lembaran_negara: 'LN. 2010 No. 74, TLN No. 5135, LL SETNEG : 65 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 5074
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36030/PP%2053%20Tahun%202010.pdf
+    bpk_file_id: 36030
+    filename: PP 53 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_53_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 189f7b5f3494039c9cd9e1d53cbb5a9eb7817c3d6c8e2e126ad5d911d1b0e957
+    bytes: 214777
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_94_2021
+      citation: PP No. 94 Tahun 2021
+      tentang: Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_30_1980
+      citation: PP No. 30 Tahun 1980
+      tentang: Peraturan Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66626/pp-no-30-tahun-1980
+      note: null
+    Mengubah:
+    - id: pp_65_2008
+      citation: PP No. 65 Tahun 2008
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/4882/pp-no-65-tahun-2008
+      note: null
+    - id: pp_32_1979
+      citation: PP No. 32 Tahun 1979
+      tentang: Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/66832/pp-no-32-tahun-1979
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_44_2010
+akn: /akn/id/act/pp/2010/44
+type: pp
+number: '44'
+year: 2010
+title: Peraturan Pemerintah Nomor 44 Tahun 2010 tentang Prekursor
+tentang: Prekursor
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-04-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5060/pp-no-44-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35961/PP%2044%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_2010_2010-04-05
+  kind: asli
+  source: official
+  date: '2010-04-05'
+  date_basis: tanggal_penetapan
+  text: pp_44_2010_2010-04-05.txt
+  pasal_count: 22
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15c249bb817f7afe4f851ebc194912159e9cf9b67c4dcde50bd022a5e1c1119d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-04-05'
+tanggal_berlaku: '2017-04-05'
+lembaran_negara: 'LN. 2010 No. 60, TLN No. 5126, LL SETNEG : 12 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - NARKOTIKA
+bpk:
+  id: 5060
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35961/PP%2044%20Tahun%202010.pdf
+    bpk_file_id: 35961
+    filename: PP 44 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_44_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15c249bb817f7afe4f851ebc194912159e9cf9b67c4dcde50bd022a5e1c1119d
+    bytes: 94215
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

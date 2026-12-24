@@ -1,0 +1,61 @@
+id: pp_18_2010
+akn: /akn/id/act/pp/2010/18
+type: pp
+number: '18'
+year: 2010
+title: Peraturan Pemerintah Nomor 18 Tahun 2010 tentang Usaha Budidaya Tanaman
+tentang: Usaha Budidaya Tanaman
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2010-01-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5026/pp-no-18-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35875/PP%2018%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_2010_2010-01-28
+  kind: asli
+  source: official
+  date: '2010-01-28'
+  date_basis: tanggal_penetapan
+  text: pp_18_2010_2010-01-28.txt
+  pasal_count: 26
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 03b2d18d58cbb2e1bd4e2fb0c5c29c878e97de2d78c9f2d94b5cbe6c02352c1c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-01-28'
+tanggal_berlaku: '2010-01-28'
+lembaran_negara: 'LN. 2010 No. 24, TLN No. 5106, LL SETNEG : 11 HLM'
+subjek: KEHUTANAN DAN PERKEBUNAN - PANGAN, PERTANIAN DAN PETERNAKAN
+bpk:
+  id: 5026
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35875/PP%2018%20Tahun%202010.pdf
+    bpk_file_id: 35875
+    filename: PP 18 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_18_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 03b2d18d58cbb2e1bd4e2fb0c5c29c878e97de2d78c9f2d94b5cbe6c02352c1c
+    bytes: 104121
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2026
+      citation: PP No. 7 Tahun 2026
+      tentang: Peraturan Pelaksanaan Undang-Undang Nomor 22 Tahun 2019 tentang Sistem
+        Budi Daya Pertanian Berkelanjutan
+      url: https://peraturan.bpk.go.id/Details/347926/pp-no-7-tahun-2026
+      note: null
+uji_materi: null

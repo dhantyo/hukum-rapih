@@ -1,0 +1,61 @@
+id: pp_46_2010
+akn: /akn/id/act/pp/2010/46
+type: pp
+number: '46'
+year: 2010
+title: Peraturan Pemerintah Nomor 46 Tahun 2010 tentang Perusahaan Umum Perum Jasa
+  Tirta I
+tentang: Perusahaan Umum Perum Jasa Tirta I
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-05-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5062/pp-no-46-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35971/PP%2046%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_2010_2010-05-03
+  kind: asli
+  source: official
+  date: '2010-05-03'
+  date_basis: tanggal_penetapan
+  text: pp_46_2010_2010-05-03.txt
+  pasal_count: 112
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 19606965a34ed19650722fe099cc2a4dda2b98a220f2ba1ae7300ae3bc80fa1b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9998
+tanggal_pengundangan: '2010-05-03'
+tanggal_berlaku: '2010-05-03'
+lembaran_negara: 'LN. 2010 No. 64, LL SETNEG : 59 HLM'
+subjek: BUMN
+bpk:
+  id: 5062
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35971/PP%2046%20Tahun%202010.pdf
+    bpk_file_id: 35971
+    filename: PP 46 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_46_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 19606965a34ed19650722fe099cc2a4dda2b98a220f2ba1ae7300ae3bc80fa1b
+    bytes: 202454
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_93_1999
+      citation: PP No. 93 Tahun 1999
+      tentang: Perusahaan Umum (Perum) Jasa Tirta I
+      url: https://peraturan.bpk.go.id/Details/54610/pp-no-93-tahun-1999
+      note: null
+uji_materi: null

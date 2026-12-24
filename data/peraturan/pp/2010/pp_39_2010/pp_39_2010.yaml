@@ -1,0 +1,80 @@
+id: pp_39_2010
+akn: /akn/id/act/pp/2010/39
+type: pp
+number: '39'
+year: 2010
+title: Peraturan Pemerintah Nomor 39 Tahun 2010 tentang Administrasi Prajurit Tentara
+  Nasional Indonesia
+tentang: Administrasi Prajurit Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '2010-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/5052/pp-no-39-tahun-2010
+source_pdf_url: https://peraturan.bpk.go.id/Download/35938/PP%2039%20Tahun%202010.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_39_2010_2010-03-01
+  kind: asli
+  source: official
+  date: '2010-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_39_2010_2010-03-01.txt
+  pasal_count: 81
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b7e272376e41eeb8ae3cb972d713c94cd7673758e94ea927de7012f992560917
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2010-03-12'
+tanggal_berlaku: '2010-03-12'
+lembaran_negara: 'LN. 2010 No. 50, TLN No. 5120, LL SETNEG : 50 HLM'
+subjek: ADMINISTRASI DAN TATA USAHA NEGARA
+bpk:
+  id: 5052
+  files:
+  - url: https://peraturan.bpk.go.id/Download/35938/PP%2039%20Tahun%202010.pdf
+    bpk_file_id: 35938
+    filename: PP 39 Tahun 2010.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-2010/pp_39_2010.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b7e272376e41eeb8ae3cb972d713c94cd7673758e94ea927de7012f992560917
+    bytes: 247118
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_10_2026
+      citation: PP No. 10 Tahun 2026
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 39 Tahun 2010 tentang
+        Administrasi Prajurit Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/349360/pp-no-10-tahun-2026
+      note: null
+    - id: pp_35_2025
+      citation: PP No. 35 Tahun 2025
+      tentang: Perubahan atas Peraturan Pemerintah Nomor 39 Tahun 2010 tentang Administrasi
+        Prajurit Tentara Nasional Indonesia
+      url: https://peraturan.bpk.go.id/Details/327999/pp-no-35-tahun-2025
+      note: null
+    Mencabut:
+    - id: pp_32_1997
+      citation: PP No. 32 Tahun 1997
+      tentang: Perubahan Peraturan Pemerintah Nomor 6 Tahun 1990 Tentang Administrasi
+        Prajurit Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/56293/pp-no-32-tahun-1997
+      note: null
+    - id: pp_6_1990
+      citation: PP No. 6 Tahun 1990
+      tentang: Administrasi Prajurit Angkatan Bersenjata Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/58537/pp-no-6-tahun-1990
+      note: null
+uji_materi: null
