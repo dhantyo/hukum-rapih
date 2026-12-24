@@ -1,0 +1,57 @@
+id: pp_44_1981
+akn: /akn/id/act/pp/1981/44
+type: pp
+number: '44'
+year: 1981
+title: Peraturan Pemerintah Nomor 44 Tahun 1981 tentang Penambahan Modal Perusahaan
+  Umum Percetakan Uang Republik Indonesia (Perum PERURI)
+tentang: Penambahan Modal Perusahaan Umum Percetakan Uang Republik Indonesia (Perum
+  PERURI)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-11-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66431/pp-no-44-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56764/PP%20NO%2044%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1981_1981-11-24
+  kind: asli
+  source: official
+  date: '1981-11-24'
+  date_basis: tanggal_penetapan
+  text: pp_44_1981_1981-11-24.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 740124064f839054d6038545f4752b3cd66ad90a3f3e9df38fd2e1bf1d5abe07
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9942
+tanggal_pengundangan: '1981-11-24'
+tanggal_berlaku: '1981-11-24'
+lembaran_negara: 'LN. 1981/ No. 63 , LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66431
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56764/PP%20NO%2044%20TH%201981.pdf
+    bpk_file_id: 56764
+    filename: PP NO 44 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_44_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 740124064f839054d6038545f4752b3cd66ad90a3f3e9df38fd2e1bf1d5abe07
+    bytes: 65597
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

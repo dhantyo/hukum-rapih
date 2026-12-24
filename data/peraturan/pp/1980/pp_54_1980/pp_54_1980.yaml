@@ -1,0 +1,63 @@
+id: pp_54_1980
+akn: /akn/id/act/pp/1980/54
+type: pp
+number: '54'
+year: 1980
+title: Peraturan Pemerintah Nomor 54 Tahun 1980 tentang Perubahan Atas Peraturan Pemerintah
+  No 36 Tahun 1974 Tentang Perusahaan Umum Telekomunikasi
+tentang: Perubahan Atas Peraturan Pemerintah No 36 Tahun 1974 Tentang Perusahaan Umum
+  Telekomunikasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66668/pp-no-54-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56997/PP%20NO%2054%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1980_1980-12-27
+  kind: asli
+  source: official
+  date: '1980-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_54_1980_1980-12-27.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 32e69d88d5a81ed04b26cf5cba3ac3335b0eb5959e31eda0bf684af48df3f9cb
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9949
+tanggal_pengundangan: '1980-12-27'
+tanggal_berlaku: '1980-12-27'
+lembaran_negara: 'LN. 1980/ LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TELEKOMUNIKASI,
+  INFORMATIKA, SIBER, DAN INTERNET
+bpk:
+  id: 66668
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56997/PP%20NO%2054%20TH%201980.pdf
+    bpk_file_id: 56997
+    filename: PP NO 54 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_54_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 32e69d88d5a81ed04b26cf5cba3ac3335b0eb5959e31eda0bf684af48df3f9cb
+    bytes: 52859
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_21_1984
+      citation: PP No. 21 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/71373/pp-no-21-tahun-1984
+      note: null
+uji_materi: null

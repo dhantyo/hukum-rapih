@@ -1,0 +1,59 @@
+id: pp_5_1974
+akn: /akn/id/act/pp/1974/5
+type: pp
+number: '5'
+year: 1974
+title: Peraturan Pemerintah Nomor 5 Tahun 1974 tentang Penyertaan Modal Negara Republik
+  Indonesia Perseroan Terbatas Perusahaan Perkembangan Ekonomi Nasional Rajawali Nusantara
+  Indonesia("P.T.Rajawali Nusantara Indonesia")
+tentang: Penyertaan Modal Negara Republik Indonesia Perseroan Terbatas Perusahaan
+  Perkembangan Ekonomi Nasional Rajawali Nusantara Indonesia("P.T.Rajawali Nusantara
+  Indonesia")
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-03-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67784/pp-no-5-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58140/PP%20NO%205%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1974_1974-03-01
+  kind: asli
+  source: official
+  date: '1974-03-01'
+  date_basis: tanggal_penetapan
+  text: pp_5_1974_1974-03-01.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc71c6290ba1e85aaa55d12d95d07946e29f70413fa8b9247fe4116dd00fd29d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.996
+tanggal_pengundangan: '1974-03-01'
+tanggal_berlaku: '1970-09-11'
+lembaran_negara: 'LN. 1974/ No. 7, LL Setkab : 5 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67784
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58140/PP%20NO%205%20TH%201974.pdf
+    bpk_file_id: 58140
+    filename: PP NO 5 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_5_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc71c6290ba1e85aaa55d12d95d07946e29f70413fa8b9247fe4116dd00fd29d
+    bytes: 32050
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

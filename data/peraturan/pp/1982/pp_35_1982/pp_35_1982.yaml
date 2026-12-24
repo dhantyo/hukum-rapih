@@ -1,0 +1,54 @@
+id: pp_35_1982
+akn: /akn/id/act/pp/1982/35
+type: pp
+number: '35'
+year: 1982
+title: Peraturan Pemerintah Nomor 35 Tahun 1982 tentang Bursa Komoditi
+tentang: Bursa Komoditi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-11-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65200/pp-no-35-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55496/PP%20NO%2035%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_35_1982_1982-11-30
+  kind: asli
+  source: official
+  date: '1982-11-30'
+  date_basis: tanggal_penetapan
+  text: pp_35_1982_1982-11-30.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4afd62197559cd2ee1ec8ccaa959a19f0e56ab4b440334acfe3843daff53d779
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9989
+tanggal_pengundangan: '1982-11-30'
+tanggal_berlaku: '1982-11-30'
+lembaran_negara: 'LN. 1982/ No.60, TLN No. 3226, LL Setkab : 7 HLM'
+subjek: PASAR MODAL DAN PERDAGANGAN BERJANGKA KOMODITI
+bpk:
+  id: 65200
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55496/PP%20NO%2035%20TH%201982.pdf
+    bpk_file_id: 55496
+    filename: PP NO 35 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_35_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4afd62197559cd2ee1ec8ccaa959a19f0e56ab4b440334acfe3843daff53d779
+    bytes: 49515
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

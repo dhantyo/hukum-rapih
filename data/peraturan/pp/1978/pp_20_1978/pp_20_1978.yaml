@@ -1,0 +1,61 @@
+id: pp_20_1978
+akn: /akn/id/act/pp/1978/20
+type: pp
+number: '20'
+year: 1978
+title: Peraturan Pemerintah Nomor 20 Tahun 1978 tentang Pembentukan Kota Administratif
+  Denpasar
+tentang: Pembentukan Kota Administratif Denpasar
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66938/pp-no-20-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57269/PP%20NO%2020%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1978_1978-07-01
+  kind: asli
+  source: official
+  date: '1978-07-01'
+  date_basis: tanggal_penetapan
+  text: pp_20_1978_1978-07-01.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2dc5246b182492d30c3c0a129f3063f5501da3a684eb3c45e632b84f27000ea3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1978-07-01'
+tanggal_berlaku: '1978-07-01'
+lembaran_negara: 'LN. 1978/ No. 25, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66938
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57269/PP%20NO%2020%20TH%201978.pdf
+    bpk_file_id: 57269
+    filename: PP NO 20 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_20_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2dc5246b182492d30c3c0a129f3063f5501da3a684eb3c45e632b84f27000ea3
+    bytes: 37396
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_1_1992
+      citation: UU No. 1 Tahun 1992
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Denpasar
+      url: https://peraturan.bpk.go.id/Details/46590/uu-no-1-tahun-1992
+      note: null
+uji_materi: null

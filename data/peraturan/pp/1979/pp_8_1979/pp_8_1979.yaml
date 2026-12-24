@@ -1,0 +1,62 @@
+id: pp_8_1979
+akn: /akn/id/act/pp/1979/8
+type: pp
+number: '8'
+year: 1979
+title: Peraturan Pemerintah Nomor 8 Tahun 1979 tentang Pembentukan Kota Administratif
+  Dumai
+tentang: Pembentukan Kota Administratif Dumai
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66721/pp-no-8-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57052/PP%20NO%208%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_8_1979_1979-04-11
+  kind: asli
+  source: official
+  date: '1979-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_8_1979_1979-04-11.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5f16a003b2051a5d709c253f71c1c9dcfd2abf359fc6e210829a0f90137b132
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1979-04-11'
+tanggal_berlaku: '1979-04-11'
+lembaran_negara: 'LN. 1979/ No. 13, LL Setkab : 6 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - DASAR PEMBENTUKAN KEMENTERIAN / LEMBAGA
+  / BADAN / ORGANISASI
+bpk:
+  id: 66721
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57052/PP%20NO%208%20TH%201979.pdf
+    bpk_file_id: 57052
+    filename: PP NO 8 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_8_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b5f16a003b2051a5d709c253f71c1c9dcfd2abf359fc6e210829a0f90137b132
+    bytes: 32404
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_16_1999
+      citation: UU No. 16 Tahun 1999
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Dumai
+      url: https://peraturan.bpk.go.id/Details/45306/uu-no-16-tahun-1999
+      note: null
+uji_materi: null

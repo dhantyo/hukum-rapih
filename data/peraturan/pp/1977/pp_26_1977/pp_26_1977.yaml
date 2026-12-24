@@ -1,0 +1,56 @@
+id: pp_26_1977
+akn: /akn/id/act/pp/1977/26
+type: pp
+number: '26'
+year: 1977
+title: Peraturan Pemerintah Nomor 26 Tahun 1977 tentang Pengujian Kesehatan Pegawai
+  Negeri Sipil Dan Tenaga-Tenaga Lainnya Yang Bekerja Pada Negara Republik Indonesia
+tentang: Pengujian Kesehatan Pegawai Negeri Sipil Dan Tenaga-Tenaga Lainnya Yang Bekerja
+  Pada Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1977-04-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67368/pp-no-26-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57707/PP%20NO%2026%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1977_1977-04-30
+  kind: asli
+  source: official
+  date: '1977-04-30'
+  date_basis: tanggal_penetapan
+  text: pp_26_1977_1977-04-30.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6931376fdc5831aabef9f1c7fa3103977ed0b55c5282184863772bcb4299afd6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1977-04-30'
+tanggal_berlaku: '1977-04-30'
+lembaran_negara: 'LN. 1977/ No. 36, TLN No. 3105, LL Setkab : 8 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 67368
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57707/PP%20NO%2026%20TH%201977.pdf
+    bpk_file_id: 57707
+    filename: PP NO 26 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_26_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6931376fdc5831aabef9f1c7fa3103977ed0b55c5282184863772bcb4299afd6
+    bytes: 43817
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

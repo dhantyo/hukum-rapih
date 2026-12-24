@@ -1,0 +1,64 @@
+id: pp_13_1976
+akn: /akn/id/act/pp/1976/13
+type: pp
+number: '13'
+year: 1976
+title: Peraturan Pemerintah Nomor 13 Tahun 1976 tentang Pelaksanaan Undang-Undang
+  Nomor 3 Tahun 1976 Tentang Perubahan Pasal 18 Undang-Undang Nomor 62 Tahun 1958
+  Tentang Kewarganegaraan Republik Indonesia
+tentang: Pelaksanaan Undang-Undang Nomor 3 Tahun 1976 Tentang Perubahan Pasal 18 Undang-Undang
+  Nomor 62 Tahun 1958 Tentang Kewarganegaraan Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-04-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67433/pp-no-13-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57772/PP%20NO%2013%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1976_1976-04-13
+  kind: asli
+  source: official
+  date: '1976-04-13'
+  date_basis: tanggal_penetapan
+  text: pp_13_1976_1976-04-13.txt
+  pasal_count: 13
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b0ecc31f05a6c940cd6493a31dff5c95795c142f08c5e6a52879dfaa23abbf17
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1976-04-13'
+tanggal_berlaku: '1976-04-13'
+lembaran_negara: LN. 1976, LL Setkab :9 HLM
+subjek: KEWARGANEGARAAN DAN IMIGRASI
+bpk:
+  id: 67433
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57772/PP%20NO%2013%20TH%201976.pdf
+    bpk_file_id: 57772
+    filename: PP NO 13 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_13_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b0ecc31f05a6c940cd6493a31dff5c95795c142f08c5e6a52879dfaa23abbf17
+    bytes: 41458
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_2_2007
+      citation: PP No. 2 Tahun 2007
+      tentang: Tata Cara Memperoleh Kehilangan Pembatalan Dan Memperoleh Kembali Kewarganegaraan
+        Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/4722/pp-no-2-tahun-2007
+      note: null
+uji_materi: null

@@ -1,0 +1,85 @@
+id: pp_3_1980
+akn: /akn/id/act/pp/1980/3
+type: pp
+number: '3'
+year: 1980
+title: Peraturan Pemerintah Nomor 3 Tahun 1980 tentang Pengangkatan Dalam Pangkat
+  Pegawai Negeri Sipil
+tentang: Pengangkatan Dalam Pangkat Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-01-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66526/pp-no-3-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56859/PP%20NO%203%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1980_1980-01-22
+  kind: asli
+  source: official
+  date: '1980-01-22'
+  date_basis: tanggal_penetapan
+  text: pp_3_1980_1980-01-22.txt
+  pasal_count: 47
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 54b3ff9dcb86941e1ed465ce0d1e691c9548979ad6909506c7192c7bdb7e0c1b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1980-01-22'
+tanggal_berlaku: '1980-01-22'
+lembaran_negara: 'LN. 1980/ LL Setkab : 14 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66526
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56859/PP%20NO%203%20TH%201980.pdf
+    bpk_file_id: 56859
+    filename: PP NO 3 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_3_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 54b3ff9dcb86941e1ed465ce0d1e691c9548979ad6909506c7192c7bdb7e0c1b
+    bytes: 118117
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_99_2000
+      citation: PP No. 99 Tahun 2000
+      tentang: Kenaikan Pangkat Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/53666/pp-no-99-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_4_1968
+      citation: PP No. 4 Tahun 1968
+      tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah No 12 Tahun 1967
+        (Lembaran Negara Tahun 1967 No. 24, Tambahan Lembaran Negara No. 2833) Tentang
+        Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S.
+        1968) Sebagaimana Telah Dirobah Dan Ditambah Dengan Peraturan Pemerintah No.1
+        Tahun 1968 (Lembaran Negara Tahun 1968 No. 5)
+      url: https://peraturan.bpk.go.id/Details/70286/pp-no-4-tahun-1968
+      note: null
+    - id: pp_1_1968
+      citation: PP No. 1 Tahun 1968
+      tentang: Perobahan Dan Penambahan Atas Peraturan Pemerintah Nomor 12 Tahun 1967
+        (Lembaran Negara Tahun 1967 Nomor 24, Tambahan Lembaran Negara Nomor 2833)
+        Tentang Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968
+        (P.G.P.S. 1968)
+      url: https://peraturan.bpk.go.id/Details/70262/pp-no-1-tahun-1968
+      note: null
+    - id: pp_12_1967
+      citation: PP No. 12 Tahun 1967
+      tentang: Peraturan Gaji Pegawai Negeri Sipil Republik Indonesia Tahun 1968 (P.G.P.S.
+        1968)
+      url: https://peraturan.bpk.go.id/Details/70788/pp-no-12-tahun-1967
+      note: null
+uji_materi: null

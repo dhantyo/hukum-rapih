@@ -1,0 +1,61 @@
+id: pp_14_1979
+akn: /akn/id/act/pp/1979/14
+type: pp
+number: '14'
+year: 1979
+title: Peraturan Pemerintah Nomor 14 Tahun 1979 tentang Pembubaran Perusahaan Perikanan
+  Negara Sumatera Utara
+tentang: Pembubaran Perusahaan Perikanan Negara Sumatera Utara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66788/pp-no-14-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57119/PP%20NO%2014%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1979_1979-06-16
+  kind: asli
+  source: official
+  date: '1979-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_14_1979_1979-06-16.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0303d27fe81288cb93ed10b38d2951da54c07b517e4976e49c120e2628fed1fd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9933
+tanggal_pengundangan: '1979-06-16'
+tanggal_berlaku: '1979-06-16'
+lembaran_negara: 'LN. 1979/ No. 21, LL Setkab : 3 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66788
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57119/PP%20NO%2014%20TH%201979.pdf
+    bpk_file_id: 57119
+    filename: PP NO 14 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_14_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0303d27fe81288cb93ed10b38d2951da54c07b517e4976e49c120e2628fed1fd
+    bytes: 26260
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_52_1961
+      citation: PP No. 52 Tahun 1961
+      tentang: Pendirian Perusahaan Perikanan Negara Sumatera Utara
+      url: https://peraturan.bpk.go.id/Details/72805/pp-no-52-tahun-1961
+      note: null
+uji_materi: null

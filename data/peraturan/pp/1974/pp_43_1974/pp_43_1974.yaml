@@ -1,0 +1,71 @@
+id: pp_43_1974
+akn: /akn/id/act/pp/1974/43
+type: pp
+number: '43'
+year: 1974
+title: Peraturan Pemerintah Nomor 43 Tahun 1974 tentang Pembubaran Perusahaan Umum
+  Gula Bone Dan Penetapan Status Pabrik Gula Bone Sebagai Unit Produksi Perusahaan
+  Perseroan (Persero) Ex Perusahaan Negara Perkebunan XX
+tentang: Pembubaran Perusahaan Umum Gula Bone Dan Penetapan Status Pabrik Gula Bone
+  Sebagai Unit Produksi Perusahaan Perseroan (Persero) Ex Perusahaan Negara Perkebunan
+  XX
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67972/pp-no-43-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58338/PP%20NO%2043%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1974_1974-12-13
+  kind: asli
+  source: official
+  date: '1974-12-13'
+  date_basis: tanggal_penetapan
+  text: pp_43_1974_1974-12-13.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c12a8cb2dcbfdcb1ecf012cc079d86fe9df01ea8c7af5e6af992ae6029f0d097
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1974-12-13'
+tanggal_berlaku: '1974-12-13'
+lembaran_negara: 'LN. 1974/ No. 61, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58338/PP%20NO%2043%20TH%201974.pdf
+    bpk_file_id: 58338
+    filename: PP NO 43 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_43_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c12a8cb2dcbfdcb1ecf012cc079d86fe9df01ea8c7af5e6af992ae6029f0d097
+    bytes: 35023
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_5_1991
+      citation: PP No. 5 Tahun 1991
+      tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan
+        Perseroan (Persero) PT. Perkebunan XXXII
+      url: https://peraturan.bpk.go.id/Details/58056/pp-no-5-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_47_1973
+      citation: PP No. 47 Tahun 1973
+      tentang: Pendirian Perusahaan Umum Gula Bone
+      url: https://peraturan.bpk.go.id/Details/68527/pp-no-47-tahun-1973
+      note: null
+uji_materi: null

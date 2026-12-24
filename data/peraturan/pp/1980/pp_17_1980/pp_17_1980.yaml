@@ -1,0 +1,55 @@
+id: pp_17_1980
+akn: /akn/id/act/pp/1980/17
+type: pp
+number: '17'
+year: 1980
+title: Peraturan Pemerintah Nomor 17 Tahun 1980 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Padang
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Padang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-03-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66576/pp-no-17-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56906/PP%20NO%2017%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1980_1980-03-21
+  kind: asli
+  source: official
+  date: '1980-03-21'
+  date_basis: tanggal_penetapan
+  text: pp_17_1980_1980-03-21.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9bd3ed6b430f93a16780213b8972302490d7c5aeb3f56eb74fa4a62562571afc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1980-03-21'
+tanggal_berlaku: '1980-03-21'
+lembaran_negara: 'LN. 1980/ No. 25 , TLN No. 3164, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66576
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56906/PP%20NO%2017%20TH%201980.pdf
+    bpk_file_id: 56906
+    filename: PP NO 17 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_17_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9bd3ed6b430f93a16780213b8972302490d7c5aeb3f56eb74fa4a62562571afc
+    bytes: 65832
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

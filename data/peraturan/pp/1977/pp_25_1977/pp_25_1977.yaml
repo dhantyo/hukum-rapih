@@ -1,0 +1,54 @@
+id: pp_25_1977
+akn: /akn/id/act/pp/1977/25
+type: pp
+number: '25'
+year: 1977
+title: Peraturan Pemerintah Nomor 25 Tahun 1977 tentang Standar Penetapan Harga Indonesia
+tentang: Standar Penetapan Harga Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1977-04-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67366/pp-no-25-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57705/PP%20NO%2025%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1977_1977-04-26
+  kind: asli
+  source: official
+  date: '1977-04-26'
+  date_basis: tanggal_penetapan
+  text: pp_25_1977_1977-04-26.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 52fe1ffcee81824f5869a098b5a9bb2f1e3e691017fa15caa7dac0bdc0b7fd7d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1977-04-26'
+tanggal_berlaku: '1977-04-26'
+lembaran_negara: 'LN. 1977/ No. 35, TLN No. 3104, LL Setkab : 8 HLM'
+subjek: PENGELOLAAN BARANG MILIK NEGARA / DAERAH - PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 67366
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57705/PP%20NO%2025%20TH%201977.pdf
+    bpk_file_id: 57705
+    filename: PP NO 25 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_25_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 52fe1ffcee81824f5869a098b5a9bb2f1e3e691017fa15caa7dac0bdc0b7fd7d
+    bytes: 50105
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

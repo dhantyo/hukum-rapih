@@ -1,0 +1,61 @@
+id: pp_29_1974
+akn: /akn/id/act/pp/1974/29
+type: pp
+number: '29'
+year: 1974
+title: Peraturan Pemerintah Nomor 29 Tahun 1974 tentang Perusahaan Umum "Pembangunan
+  Perumahan Nasional"
+tentang: Perusahaan Umum "Pembangunan Perumahan Nasional"
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-07-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67937/pp-no-29-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58303/PP%20NO%2029%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_29_1974_1974-07-18
+  kind: asli
+  source: official
+  date: '1974-07-18'
+  date_basis: tanggal_penetapan
+  text: pp_29_1974_1974-07-18.txt
+  pasal_count: 31
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: da7a9c83884658e5f64f0d830eb7f48890c2ffe7370f17dd1a2936b2873ef517
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1974-07-18'
+tanggal_berlaku: '1974-07-18'
+lembaran_negara: 'LN. 1974/ No. 37, LL Setkab : 21 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67937
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58303/PP%20NO%2029%20TH%201974.pdf
+    bpk_file_id: 58303
+    filename: PP NO 29 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_29_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: da7a9c83884658e5f64f0d830eb7f48890c2ffe7370f17dd1a2936b2873ef517
+    bytes: 60288
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1988
+      citation: PP No. 12 Tahun 1988
+      tentang: Perusahaan Umum (Perum) Pembangunan Perumahan Nasional
+      url: https://peraturan.bpk.go.id/Details/63869/pp-no-12-tahun-1988
+      note: null
+uji_materi: null

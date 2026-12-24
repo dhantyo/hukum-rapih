@@ -1,0 +1,63 @@
+id: pp_52_1981
+akn: /akn/id/act/pp/1981/52
+type: pp
+number: '52'
+year: 1981
+title: Peraturan Pemerintah Nomor 52 Tahun 1981 tentang Pembubaran Perusahaan Negara
+  "Buwana Karya"
+tentang: Pembubaran Perusahaan Negara "Buwana Karya"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66467/pp-no-52-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56801/PP%20NO%2052%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_52_1981_1981-12-24
+  kind: asli
+  source: official
+  date: '1981-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_52_1981_1981-12-24.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: e17e959f69c266af2d085c8b4e36250c615bb0a69bf7b73e695477142a9d87e9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9925
+tanggal_pengundangan: '1981-12-24'
+tanggal_berlaku: '1981-12-24'
+lembaran_negara: 'LN. 1981/ No. 72 , LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66467
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56801/PP%20NO%2052%20TH%201981.pdf
+    bpk_file_id: 56801
+    filename: PP NO 52 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_52_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: e17e959f69c266af2d085c8b4e36250c615bb0a69bf7b73e695477142a9d87e9
+    bytes: 63283
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_7_1967
+      citation: PP No. 7 Tahun 1967
+      tentang: Pembubaran Badan Pimpinan Umum Perusahaan Bangunan Negara, (Sebagaimana
+        Termaksud Dalam P.P. No. 55 Tahun 1961, L.N. Tahun 1961, No. 76) Serta Pendirian
+        Perusahaan Bangunan Negara "Buwana Karya"
+      url: https://peraturan.bpk.go.id/Details/70756/pp-no-7-tahun-1967
+      note: null
+uji_materi: null

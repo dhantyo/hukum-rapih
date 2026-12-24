@@ -1,0 +1,66 @@
+id: pp_6_1981
+akn: /akn/id/act/pp/1981/6
+type: pp
+number: '6'
+year: 1981
+title: Peraturan Pemerintah Nomor 6 Tahun 1981 tentang Iuran Pembayaran Eksploitasi
+  Dan Pemeliharaan Prasarana Pengairan
+tentang: Iuran Pembayaran Eksploitasi Dan Pemeliharaan Prasarana Pengairan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-02-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65298/pp-no-6-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55598/PP%20NO%206%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1981_1981-02-25
+  kind: asli
+  source: official
+  date: '1981-02-25'
+  date_basis: tanggal_penetapan
+  text: pp_6_1981_1981-02-25.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a945a821860dee465eff22ce5a2ff06d2d45eb4443396cbea477b877b84ee882
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1981-02-25'
+tanggal_berlaku: '1981-02-25'
+lembaran_negara: 'LN. 1981/ No. 6 , TLN No. 3189, LL Setkab : 4 HLM'
+subjek: LINGKUNGAN HIDUP - SUMBER DAYA ALAM
+bpk:
+  id: 65298
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55598/PP%20NO%206%20TH%201981.pdf
+    bpk_file_id: 55598
+    filename: PP NO 6 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_6_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a945a821860dee465eff22ce5a2ff06d2d45eb4443396cbea477b877b84ee882
+    bytes: 73516
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2024
+      citation: PP No. 30 Tahun 2024
+      tentang: Pengelolaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/295844/pp-no-30-tahun-2024
+      note: null
+    - id: pp_42_2008
+      citation: PP No. 42 Tahun 2008
+      tentang: Pengelolaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/4856/pp-no-42-tahun-2008
+      note: null
+uji_materi: null

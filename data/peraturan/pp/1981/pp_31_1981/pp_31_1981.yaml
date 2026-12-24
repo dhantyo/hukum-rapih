@@ -1,0 +1,63 @@
+id: pp_31_1981
+akn: /akn/id/act/pp/1981/31
+type: pp
+number: '31'
+year: 1981
+title: Peraturan Pemerintah Nomor 31 Tahun 1981 tentang Pengangkatan Anggota Tentara
+  Nasional Indonesia Yang Telah Selesai Menunaikan Masa Dinasnya Menjadi Anggota Cadangan
+  Tentara Nasional Indonesia
+tentang: Pengangkatan Anggota Tentara Nasional Indonesia Yang Telah Selesai Menunaikan
+  Masa Dinasnya Menjadi Anggota Cadangan Tentara Nasional Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-10-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66381/pp-no-31-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56717/PP%20NO%2031%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_31_1981_1981-10-05
+  kind: asli
+  source: official
+  date: '1981-10-05'
+  date_basis: tanggal_penetapan
+  text: pp_31_1981_1981-10-05.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea390a83ca556648939a5c477f57c5cb363e119ec16d9deb6df210276aa34245
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1981-10-05'
+tanggal_berlaku: '1981-10-05'
+lembaran_negara: 'LN. 1981/ No. 46 , TLN No. 3204, LL Setkab : 7 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 66381
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56717/PP%20NO%2031%20TH%201981.pdf
+    bpk_file_id: 56717
+    filename: PP NO 31 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_31_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea390a83ca556648939a5c477f57c5cb363e119ec16d9deb6df210276aa34245
+    bytes: 86697
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_51_1963
+      citation: PP No. 51 Tahun 1963
+      tentang: Cadangan Nasional
+      url: https://peraturan.bpk.go.id/Details/72327/pp-no-51-tahun-1963
+      note: null
+uji_materi: null

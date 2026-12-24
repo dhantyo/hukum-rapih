@@ -1,0 +1,63 @@
+id: pp_25_1979
+akn: /akn/id/act/pp/1979/25
+type: pp
+number: '25'
+year: 1979
+title: Peraturan Pemerintah Nomor 25 Tahun 1979 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 38 Tahun 1973 Tentang Tanda Kehormatan Parasamya Purnakarya Nugraha
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 38 Tahun 1973 Tentang Tanda Kehormatan
+  Parasamya Purnakarya Nugraha
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66815/pp-no-25-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57146/PP%20NO%2025%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_1979_1979-08-14
+  kind: asli
+  source: official
+  date: '1979-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_25_1979_1979-08-14.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ba342d9c67e53e5b899d14295f42f3da6a8d863d8c481df050d073c2cbd5f5d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9955
+tanggal_pengundangan: '1979-08-14'
+tanggal_berlaku: '1979-08-14'
+lembaran_negara: 'LN. 1979/ No. 35 , TLN No. 3145, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 66815
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57146/PP%20NO%2025%20TH%201979.pdf
+    bpk_file_id: 57146
+    filename: PP NO 25 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_25_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ba342d9c67e53e5b899d14295f42f3da6a8d863d8c481df050d073c2cbd5f5d2
+    bytes: 28813
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_38_1973
+      citation: PP No. 38 Tahun 1973
+      tentang: Tanda Kehormatan Prasanya Purnakarya Nugraha
+      url: https://peraturan.bpk.go.id/Details/68510/pp-no-38-tahun-1973
+      note: null
+uji_materi: null

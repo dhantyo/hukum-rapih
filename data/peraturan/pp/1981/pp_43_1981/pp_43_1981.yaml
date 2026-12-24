@@ -1,0 +1,55 @@
+id: pp_43_1981
+akn: /akn/id/act/pp/1981/43
+type: pp
+number: '43'
+year: 1981
+title: Peraturan Pemerintah Nomor 43 Tahun 1981 tentang Pembentukan Kota Administratif
+  Depok
+tentang: Pembentukan Kota Administratif Depok
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-11-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66429/pp-no-43-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56762/PP%20NO%2043%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_43_1981_1981-11-24
+  kind: asli
+  source: official
+  date: '1981-11-24'
+  date_basis: tanggal_penetapan
+  text: pp_43_1981_1981-11-24.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 4b248b7d92df9a45088e954253846cf8f2f6947c9ed520583261ed28931779f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1981-11-24'
+tanggal_berlaku: '1981-11-24'
+lembaran_negara: 'LN. 1981/ No. 62 , LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66429
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56762/PP%20NO%2043%20TH%201981.pdf
+    bpk_file_id: 56762
+    filename: PP NO 43 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_43_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 4b248b7d92df9a45088e954253846cf8f2f6947c9ed520583261ed28931779f2
+    bytes: 75391
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

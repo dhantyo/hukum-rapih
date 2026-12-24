@@ -1,0 +1,57 @@
+id: pp_33_1979
+akn: /akn/id/act/pp/1979/33
+type: pp
+number: '33'
+year: 1979
+title: Peraturan Pemerintah Nomor 33 Tahun 1979 tentang Pemindahan Ibukota Kabupaten
+  Daerah Tingkat II Cirebon Dari Wilayah Kotamadya Daerah Tingkat II Cirebon Ke Kota
+  Sumber
+tentang: Pemindahan Ibukota Kabupaten Daerah Tingkat II Cirebon Dari Wilayah Kotamadya
+  Daerah Tingkat II Cirebon Ke Kota Sumber
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-10-02'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66836/pp-no-33-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57167/PP%20NO%2033%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_33_1979_1979-10-02
+  kind: asli
+  source: official
+  date: '1979-10-02'
+  date_basis: tanggal_penetapan
+  text: pp_33_1979_1979-10-02.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 84e17bccfda2c1e99bc959417ba52a97dc08ca1c34b98c670450a15125d145d1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1979-10-02'
+tanggal_berlaku: '1979-10-02'
+lembaran_negara: 'LN. 1979/ No. 48 , TLN No. 3150, LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66836
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57167/PP%20NO%2033%20TH%201979.pdf
+    bpk_file_id: 57167
+    filename: PP NO 33 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_33_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 84e17bccfda2c1e99bc959417ba52a97dc08ca1c34b98c670450a15125d145d1
+    bytes: 31754
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

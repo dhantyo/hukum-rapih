@@ -1,0 +1,55 @@
+id: pp_1_1980
+akn: /akn/id/act/pp/1980/1
+type: pp
+number: '1'
+year: 1980
+title: Peraturan Pemerintah Nomor 1 Tahun 1980 tentang Ketentuan Penanaman Papaver,
+  Koka, Dan Ganja
+tentang: Ketentuan Penanaman Papaver, Koka, Dan Ganja
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-01-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66522/pp-no-1-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56855/PP%20NO%201%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1980_1980-01-09
+  kind: asli
+  source: official
+  date: '1980-01-09'
+  date_basis: tanggal_penetapan
+  text: pp_1_1980_1980-01-09.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6e86fe6178ed15fab71b9434a9920f18667db0beaeb8486c3ebe1002df80f249
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1980-01-09'
+tanggal_berlaku: '1980-01-09'
+lembaran_negara: 'LN. 1980/ LL Setkab : 3 HLM'
+subjek: NARKOTIKA
+bpk:
+  id: 66522
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56855/PP%20NO%201%20TH%201980.pdf
+    bpk_file_id: 56855
+    filename: PP NO 1 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_1_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6e86fe6178ed15fab71b9434a9920f18667db0beaeb8486c3ebe1002df80f249
+    bytes: 56525
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

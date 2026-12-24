@@ -1,0 +1,56 @@
+id: pp_37_1980
+akn: /akn/id/act/pp/1980/37
+type: pp
+number: '37'
+year: 1980
+title: Peraturan Pemerintah Nomor 37 Tahun 1980 tentang Pengangkatan Pegawai Yayasan
+  Televisi Republik Indonesia Menjadi Pegawai Negeri Sipil
+tentang: Pengangkatan Pegawai Yayasan Televisi Republik Indonesia Menjadi Pegawai
+  Negeri Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66640/pp-no-37-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56970/PP%20NO%2037%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_37_1980_1980-11-01
+  kind: asli
+  source: official
+  date: '1980-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_37_1980_1980-11-01.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d68434ecbb24521e3daffad4c61a8c36abbf0f58bd2224931ac7c03a752b72d4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9963
+tanggal_pengundangan: '1980-11-01'
+tanggal_berlaku: '1980-11-01'
+lembaran_negara: 'LN. 1980/ No. 60 , TLN No. 3180, LL Setkab : 2 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66640
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56970/PP%20NO%2037%20TH%201980.pdf
+    bpk_file_id: 56970
+    filename: PP NO 37 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_37_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d68434ecbb24521e3daffad4c61a8c36abbf0f58bd2224931ac7c03a752b72d4
+    bytes: 56165
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

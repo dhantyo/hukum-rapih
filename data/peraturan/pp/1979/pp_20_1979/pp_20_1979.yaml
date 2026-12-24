@@ -1,0 +1,56 @@
+id: pp_20_1979
+akn: /akn/id/act/pp/1979/20
+type: pp
+number: '20'
+year: 1979
+title: Peraturan Pemerintah Nomor 20 Tahun 1979 tentang Pembentukan Kecamatan-Kecamatan
+  Sukakarya Dan Sukajaya Di Wilayah Kotamadya Daerah Tingkat II Sabang
+tentang: Pembentukan Kecamatan-Kecamatan Sukakarya Dan Sukajaya Di Wilayah Kotamadya
+  Daerah Tingkat II Sabang
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66802/pp-no-20-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57133/PP%20NO%2020%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1979_1979-06-30
+  kind: asli
+  source: official
+  date: '1979-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_20_1979_1979-06-30.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d9d576c0363da9025b3df4239f54ae6455df02627068fa86cdae39732ff03375
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9945
+tanggal_pengundangan: '1979-06-30'
+tanggal_berlaku: '1979-06-30'
+lembaran_negara: 'LN. 1979/ No. 28, LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66802
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57133/PP%20NO%2020%20TH%201979.pdf
+    bpk_file_id: 57133
+    filename: PP NO 20 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_20_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d9d576c0363da9025b3df4239f54ae6455df02627068fa86cdae39732ff03375
+    bytes: 26990
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_2_1982
+akn: /akn/id/act/pp/1982/2
+type: pp
+number: '2'
+year: 1982
+title: Peraturan Pemerintah Nomor 2 Tahun 1982 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Industri Kertas
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Industri Kertas
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-01-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64967/pp-no-2-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55263/PP%20NO%202%20TH%201882.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1982_1982-01-26
+  kind: asli
+  source: official
+  date: '1982-01-26'
+  date_basis: tanggal_penetapan
+  text: pp_2_1982_1982-01-26.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9b5805cf1043a81f4de4e4b7ab00b12edf0e57b4e312a9b0ccf917e864b52a82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9954
+tanggal_pengundangan: '1982-01-26'
+tanggal_berlaku: '1982-01-26'
+lembaran_negara: 'LN. 1982/No 5, LL Setkab : 3 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 64967
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55263/PP%20NO%202%20TH%201882.pdf
+    bpk_file_id: 55263
+    filename: PP NO 2 TH 1882.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_2_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9b5805cf1043a81f4de4e4b7ab00b12edf0e57b4e312a9b0ccf917e864b52a82
+    bytes: 27834
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_1991
+      citation: PP No. 28 Tahun 1991
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Kertas Kraf Cilacap Dan
+        Penambahan Penyertaan Modal Negara Yang Berasal Dari Sebagian Kekayaan Negara
+        Hasil Likuidasi Perusahaan Perseroan (Persero) PT. Kertas Kraf Cilacap Ke
+        Dalam Saham Perusahaan Perseroan (Persero) PT. Blabak
+      url: https://peraturan.bpk.go.id/Details/58168/pp-no-28-tahun-1991
+      note: null
+uji_materi: null

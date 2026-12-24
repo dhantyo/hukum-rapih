@@ -1,0 +1,83 @@
+id: pp_22_1982
+akn: /akn/id/act/pp/1982/22
+type: pp
+number: '22'
+year: 1982
+title: Peraturan Pemerintah Nomor 22 Tahun 1982 tentang Tata Pengaturan Air
+tentang: Tata Pengaturan Air
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-08-12'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65183/pp-no-22-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55480/PP%20NO%2022%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1982_1982-08-12
+  kind: asli
+  source: official
+  date: '1982-08-12'
+  date_basis: tanggal_penetapan
+  text: pp_22_1982_1982-08-12.txt
+  pasal_count: 48
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 382cfdb979c855f3ac9b184512fb5d89fce6e186cfa3ecd127a6b1da3c9077f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1982-08-12'
+tanggal_berlaku: '1982-08-12'
+lembaran_negara: 'LN. 1982/ No. 37 , TLN No. 3225, LL Setkab : 15 HLM'
+subjek: LINGKUNGAN HIDUP - PERIKANAN DAN KELAUTAN - PANGAN, PERTANIAN DAN PETERNAKAN
+  - SUMBER DAYA ALAM
+bpk:
+  id: 65183
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55480/PP%20NO%2022%20TH%201982.pdf
+    bpk_file_id: 55480
+    filename: PP NO 22 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_22_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 382cfdb979c855f3ac9b184512fb5d89fce6e186cfa3ecd127a6b1da3c9077f2
+    bytes: 88278
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_2024
+      citation: PP No. 30 Tahun 2024
+      tentang: Pengelolaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/295844/pp-no-30-tahun-2024
+      note: null
+    - id: pp_121_2015
+      citation: PP No. 121 Tahun 2015
+      tentang: Pengusahaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/5700/pp-no-121-tahun-2015
+      note: null
+    - id: pp_43_2008
+      citation: PP No. 43 Tahun 2008
+      tentang: Air Tanah
+      url: https://peraturan.bpk.go.id/Details/4857/pp-no-43-tahun-2008
+      note: null
+    - id: pp_42_2008
+      citation: PP No. 42 Tahun 2008
+      tentang: Pengelolaan Sumber Daya Air
+      url: https://peraturan.bpk.go.id/Details/4856/pp-no-42-tahun-2008
+      note: null
+    Mencabut:
+    - id: null
+      citation: BAB I, BAB II, BAB IV, BAB V, dan BAB VI Algemeen Waterreglement 1936
+        (Staatsblad 1936 Nomor 489)
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

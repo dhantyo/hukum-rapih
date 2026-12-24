@@ -1,0 +1,69 @@
+id: pp_28_1981
+akn: /akn/id/act/pp/1981/28
+type: pp
+number: '28'
+year: 1981
+title: Peraturan Pemerintah Nomor 28 Tahun 1981 tentang Pemberian Bantuan Kepada Sekolah
+  Swasta
+tentang: Pemberian Bantuan Kepada Sekolah Swasta
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-08-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66341/pp-no-28-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56677/PP%20NO%2028%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1981_1981-08-14
+  kind: asli
+  source: official
+  date: '1981-08-14'
+  date_basis: tanggal_penetapan
+  text: pp_28_1981_1981-08-14.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b405e05dd0a309dac517753792e19508f8572cf5c3c9d4d0efad18e46398b6cd
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: penjelasan 10
+    word_coverage: 0.9987
+tanggal_pengundangan: '1981-08-14'
+tanggal_berlaku: '1981-08-14'
+lembaran_negara: 'LN. 1981/ No. 42 , TLN No. 3203, LL Setkab : 10 HLM'
+subjek: PENDIDIKAN
+bpk:
+  id: 66341
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56677/PP%20NO%2028%20TH%201981.pdf
+    bpk_file_id: 56677
+    filename: PP NO 28 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_28_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: b405e05dd0a309dac517753792e19508f8572cf5c3c9d4d0efad18e46398b6cd
+    bytes: 91987
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_22_1959
+      citation: PP No. 22 Tahun 1959
+      tentang: Perubahan Peraturan Pemerintah No. 32 Tahun 1958 Tentang Pemberian
+        Sokongan Kepada Sekolah Nasional Partikeli
+      url: https://peraturan.bpk.go.id/Details/75772/pp-no-22-tahun-1959
+      note: null
+    - id: pp_32_1958
+      citation: PP No. 32 Tahun 1958
+      tentang: Pemberian Sokongan kepada Sekolah Nasional Partikelir
+      url: https://peraturan.bpk.go.id/Details/76313/pp-no-32-tahun-1958
+      note: null
+uji_materi: null

@@ -1,0 +1,72 @@
+id: pp_11_1981
+akn: /akn/id/act/pp/1981/11
+type: pp
+number: '11'
+year: 1981
+title: Peraturan Pemerintah Nomor 11 Tahun 1981 tentang Pembubaran Perusahaan Negara
+  Perkebunan XVI Dan Penggabungannya Ke Dalam Perusahaan Perseroan (Persero) PT. Perkebunan
+  XV
+tentang: Pembubaran Perusahaan Negara Perkebunan XVI Dan Penggabungannya Ke Dalam
+  Perusahaan Perseroan (Persero) PT. Perkebunan XV
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-04-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65361/pp-no-11-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55664/PP%20NO%2011%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_11_1981_1981-04-01
+  kind: asli
+  source: official
+  date: '1981-04-01'
+  date_basis: tanggal_penetapan
+  text: pp_11_1981_1981-04-01.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: f5e9ef6c0dd24cc7e5e0526ecb7cd6565776de36b0005dd0815f954ba4ae5ddc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9967
+tanggal_pengundangan: '1981-04-01'
+tanggal_berlaku: '1981-04-01'
+lembaran_negara: 'LN. 1981/ No. 13 , LL Setkab : 5 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65361
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55664/PP%20NO%2011%20TH%201981.pdf
+    bpk_file_id: 55664
+    filename: PP NO 11 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_11_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: f5e9ef6c0dd24cc7e5e0526ecb7cd6565776de36b0005dd0815f954ba4ae5ddc
+    bytes: 68074
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_14_1996
+      citation: PP No. 14 Tahun 1996
+      tentang: Peleburan Perusahaan Perseroan (Persero) PT Perkebunan XV, XVI Dan
+        Perusahaan Perseroan (Persero) PT Perkebunan XVIII Menjadi Perusahaan Perseroan
+        (Persero) PT Perkebunan Nusantara IX
+      url: https://peraturan.bpk.go.id/Details/56478/pp-no-14-tahun-1996
+      note: null
+    Mencabut:
+    - id: pp_46_1973
+      citation: PP No. 46 Tahun 1973
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XVI Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/68526/pp-no-46-tahun-1973
+      note: null
+uji_materi: null

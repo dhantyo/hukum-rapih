@@ -1,0 +1,69 @@
+id: pp_20_1975
+akn: /akn/id/act/pp/1975/20
+type: pp
+number: '20'
+year: 1975
+title: Peraturan Pemerintah Nomor 20 Tahun 1975 tentang Wewenang Pengangkatan, Pemindahan,
+  Dan Pemberhentian Pegawai Negeri Sipil
+tentang: Wewenang Pengangkatan, Pemindahan, Dan Pemberhentian Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-06-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67752/pp-no-20-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58102/PP%20NO%2020%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1975_1975-06-23
+  kind: asli
+  source: official
+  date: '1975-06-23'
+  date_basis: tanggal_penetapan
+  text: pp_20_1975_1975-06-23.txt
+  pasal_count: 18
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 40b37b6355a0ed471acf3e3d125e8ceba55fbbcb6e1413b33ecd1f932c8ee691
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1975-06-23'
+tanggal_berlaku: '1974-11-06'
+lembaran_negara: 'LN. 1975/ No. 26, TLN No. 3058, LL Setkab : 9 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 67752
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58102/PP%20NO%2020%20TH%201975.pdf
+    bpk_file_id: 58102
+    filename: PP NO 20 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_20_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 40b37b6355a0ed471acf3e3d125e8ceba55fbbcb6e1413b33ecd1f932c8ee691
+    bytes: 50599
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_96_2000
+      citation: PP No. 96 Tahun 2000
+      tentang: Wewenang Pengangkatan, Pemindahan Dan Pemberhentian Pegawai Negeri
+        Sipil
+      url: https://peraturan.bpk.go.id/Details/53660/pp-no-96-tahun-2000
+      note: null
+    Diubah dengan:
+    - id: pp_19_1991
+      citation: PP No. 19 Tahun 1991
+      tentang: Perubahan Peraturan Pemerintah Nomor 20 Tahun 1975 Tentang Wewenang
+        Pengangkatan, Pemindahan, Dan Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/58140/pp-no-19-tahun-1991
+      note: null
+uji_materi: null

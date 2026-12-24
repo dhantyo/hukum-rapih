@@ -1,0 +1,61 @@
+id: pp_4_1975
+akn: /akn/id/act/pp/1975/4
+type: pp
+number: '4'
+year: 1975
+title: Peraturan Pemerintah Nomor 4 Tahun 1975 tentang Pembentukan Kota Administratip
+  Bitung
+tentang: Pembentukan Kota Administratip Bitung
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-02-21'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67666/pp-no-4-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58008/PP%20NO%204%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1975_1975-02-21
+  kind: asli
+  source: official
+  date: '1975-02-21'
+  date_basis: tanggal_penetapan
+  text: pp_4_1975_1975-02-21.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10cf93b9fc32db33b34642a6c75735bb47572390b6214e07a7cf8e70fa62e712
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1976-02-21'
+tanggal_berlaku: '1975-02-21'
+lembaran_negara: 'LN. 1975/ No. 4, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67666
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58008/PP%20NO%204%20TH%201975.pdf
+    bpk_file_id: 58008
+    filename: PP NO 4 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_4_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10cf93b9fc32db33b34642a6c75735bb47572390b6214e07a7cf8e70fa62e712
+    bytes: 34898
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_7_1990
+      citation: UU No. 7 Tahun 1990
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Bitung
+      url: https://peraturan.bpk.go.id/Details/46712/uu-no-7-tahun-1990
+      note: null
+uji_materi: null

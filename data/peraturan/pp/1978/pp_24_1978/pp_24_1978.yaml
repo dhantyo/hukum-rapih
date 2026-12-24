@@ -1,0 +1,62 @@
+id: pp_24_1978
+akn: /akn/id/act/pp/1978/24
+type: pp
+number: '24'
+year: 1978
+title: Peraturan Pemerintah Nomor 24 Tahun 1978 tentang Kedudukan Hukum, Pengaturan
+  Pemberian Perawatan Dan Jaminan Sosial Bagi Sukarelawan/Partisan Di Timor Timur
+tentang: Kedudukan Hukum, Pengaturan Pemberian Perawatan Dan Jaminan Sosial Bagi Sukarelawan/Partisan
+  Di Timor Timur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67003/pp-no-24-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57334/PP%20NO%2024%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1978_1978-07-22
+  kind: asli
+  source: official
+  date: '1978-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_24_1978_1978-07-22.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a0c2fb2a7f82c28e8c7c04d2beb27b7d7d159351953458fb31f307447c1f3fd0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9984
+tanggal_pengundangan: '1978-07-22'
+tanggal_berlaku: '1978-07-22'
+lembaran_negara: 'LN. 1978/ No. 32, TLN No. 3122, LL Setkab : 11 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 67003
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57334/PP%20NO%2024%20TH%201978.pdf
+    bpk_file_id: 57334
+    filename: PP NO 24 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_24_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a0c2fb2a7f82c28e8c7c04d2beb27b7d7d159351953458fb31f307447c1f3fd0
+    bytes: 47490
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: tidak berlaku lagi
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

@@ -1,0 +1,67 @@
+id: pp_22_1974
+akn: /akn/id/act/pp/1974/22
+type: pp
+number: '22'
+year: 1974
+title: Peraturan Pemerintah Nomor 22 Tahun 1974 tentang Telekomunikasi Untuk Umum
+tentang: Telekomunikasi Untuk Umum
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-05-25'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67926/pp-no-22-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58292/PP%20NO%2022%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_22_1974_1974-05-25
+  kind: asli
+  source: official
+  date: '1974-05-25'
+  date_basis: tanggal_penetapan
+  text: pp_22_1974_1974-05-25.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 10c3dec8dfd99a7fada49bc28a0488d4f40757b15dee9af03c1788bac0e9097a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9982
+tanggal_pengundangan: '1974-05-15'
+tanggal_berlaku: '1974-05-15'
+lembaran_negara: 'LN. 1974/ No. 27, TLN No. 3032, LL Setkab : 9 HLM'
+subjek: TELEKOMUNIKASI, INFORMATIKA, SIBER, DAN INTERNET - PERIZINAN, PELAYANAN PUBLIK
+bpk:
+  id: 67926
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58292/PP%20NO%2022%20TH%201974.pdf
+    bpk_file_id: 58292
+    filename: PP NO 22 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_22_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 10c3dec8dfd99a7fada49bc28a0488d4f40757b15dee9af03c1788bac0e9097a
+    bytes: 46417
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1991
+      citation: PP No. 24 Tahun 1991
+      tentang: Penyelenggaraan Telekomunikasi
+      url: https://peraturan.bpk.go.id/Details/58154/pp-no-24-tahun-1991
+      note: null
+    Diubah dengan:
+    - id: pp_53_1980
+      citation: PP No. 53 Tahun 1980
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1974 Tentang Telekomunikasi
+        Untuk Umum
+      url: https://peraturan.bpk.go.id/Details/66665/pp-no-53-tahun-1980
+      note: null
+uji_materi: null

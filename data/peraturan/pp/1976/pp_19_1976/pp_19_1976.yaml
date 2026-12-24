@@ -1,0 +1,62 @@
+id: pp_19_1976
+akn: /akn/id/act/pp/1976/19
+type: pp
+number: '19'
+year: 1976
+title: Peraturan Pemerintah Nomor 19 Tahun 1976 tentang Pemerintahan Propinsi Daerah
+  Tingkat I Timor Timur Dan Kabupaten-Kabupaten Daerah Tingkat II Di Timor Timur
+tentang: Pemerintahan Propinsi Daerah Tingkat I Timor Timur Dan Kabupaten-Kabupaten
+  Daerah Tingkat II Di Timor Timur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-07-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67556/pp-no-19-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57895/PP%20NO%2019%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1976_1976-07-30
+  kind: asli
+  source: official
+  date: '1976-07-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_1976_1976-07-30.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eef601a115782ffcaedbd8c61c6d07404a9fdd68d027dfa07c7b407119342758
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1976-07-30'
+tanggal_berlaku: '1976-07-30'
+lembaran_negara: 'LN. 1976, LL Setkab : 10 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67556
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57895/PP%20NO%2019%20TH%201976.pdf
+    bpk_file_id: 57895
+    filename: PP NO 19 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_19_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eef601a115782ffcaedbd8c61c6d07404a9fdd68d027dfa07c7b407119342758
+    bytes: 54048
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: sudah tidak berlaku lagi
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

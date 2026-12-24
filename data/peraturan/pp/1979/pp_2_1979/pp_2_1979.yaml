@@ -1,0 +1,55 @@
+id: pp_2_1979
+akn: /akn/id/act/pp/1979/2
+type: pp
+number: '2'
+year: 1979
+title: Peraturan Pemerintah Nomor 2 Tahun 1979 tentang Penyesuaian Pensiun Pokok Pensiunan
+  Pegawai Negeri Sipil Dan Pensiunan Janda/Dudanya
+tentang: Penyesuaian Pensiun Pokok Pensiunan Pegawai Negeri Sipil Dan Pensiunan Janda/Dudanya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-02-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66704/pp-no-2-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57035/PP%20NO%202%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1979_1979-02-22
+  kind: asli
+  source: official
+  date: '1979-02-22'
+  date_basis: tanggal_penetapan
+  text: pp_2_1979_1979-02-22.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c948ca98aef4be99037c5aefe1ae85ae4732f723eca7fe3089f3f910f412c2d9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1979-02-22'
+tanggal_berlaku: '1979-04-01'
+lembaran_negara: 'LN. 1979/ No. 4, LL Setkab : 3 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66704
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57035/PP%20NO%202%20TH%201979.pdf
+    bpk_file_id: 57035
+    filename: PP NO 2 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_2_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c948ca98aef4be99037c5aefe1ae85ae4732f723eca7fe3089f3f910f412c2d9
+    bytes: 27767
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

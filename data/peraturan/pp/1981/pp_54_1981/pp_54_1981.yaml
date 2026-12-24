@@ -1,0 +1,68 @@
+id: pp_54_1981
+akn: /akn/id/act/pp/1981/54
+type: pp
+number: '54'
+year: 1981
+title: Peraturan Pemerintah Nomor 54 Tahun 1981 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 18 Tahun 1972 Tentang Perusahaan Umum Listrik Negara
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1972 Tentang Perusahaan
+  Umum Listrik Negara
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66470/pp-no-54-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56804/PP%20NO%2054%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_54_1981_1981-12-24
+  kind: asli
+  source: official
+  date: '1981-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_54_1981_1981-12-24.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fddae1fe3cb6243f5da200febbf7b3b08710f52b25b799b62b383e919e017f2a
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9965
+tanggal_pengundangan: '1981-12-24'
+tanggal_berlaku: '1981-12-24'
+lembaran_negara: 'LN. 1981/ No. 74 , TLN No. 3208, LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66470
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56804/PP%20NO%2054%20TH%201981.pdf
+    bpk_file_id: 56804
+    filename: PP NO 54 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_54_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fddae1fe3cb6243f5da200febbf7b3b08710f52b25b799b62b383e919e017f2a
+    bytes: 68474
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_17_1990
+      citation: PP No. 17 Tahun 1990
+      tentang: Perusahaan Umum (Perum) Listrik Negara
+      url: https://peraturan.bpk.go.id/Details/60487/pp-no-17-tahun-1990
+      note: null
+    Mengubah:
+    - id: pp_18_1972
+      citation: PP No. 18 Tahun 1972
+      tentang: Perusahaan Umum "Listrik Negara"
+      url: https://peraturan.bpk.go.id/Details/68584/pp-no-18-tahun-1972
+      note: null
+uji_materi: null

@@ -1,0 +1,54 @@
+id: pp_9_1981
+akn: /akn/id/act/pp/1981/9
+type: pp
+number: '9'
+year: 1981
+title: Peraturan Pemerintah Nomor 9 Tahun 1981 tentang Pelaksanaan Penertiban Perjudian
+tentang: Pelaksanaan Penertiban Perjudian
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-03-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65356/pp-no-9-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55659/PP%20NO%209%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1981_1981-03-28
+  kind: asli
+  source: official
+  date: '1981-03-28'
+  date_basis: tanggal_penetapan
+  text: pp_9_1981_1981-03-28.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 01a04d6c89e4a579da875209f43372487a30de9d23b2ee28dcada11eed542f5c
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9957
+tanggal_pengundangan: '1981-03-28'
+tanggal_berlaku: '1981-03-28'
+lembaran_negara: 'LN. 1981/ No. 10 , TLN No. 3192, LL Setkab : 3 HLM'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 65356
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55659/PP%20NO%209%20TH%201981.pdf
+    bpk_file_id: 55659
+    filename: PP NO 9 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_9_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 01a04d6c89e4a579da875209f43372487a30de9d23b2ee28dcada11eed542f5c
+    bytes: 78451
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

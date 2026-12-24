@@ -1,0 +1,64 @@
+id: pp_36_1981
+akn: /akn/id/act/pp/1981/36
+type: pp
+number: '36'
+year: 1981
+title: Peraturan Pemerintah Nomor 36 Tahun 1981 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Industri Semen
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Dalam Bidang Industri Semen
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-10-23'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66410/pp-no-36-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56743/PP%20NO%2036%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_36_1981_1981-10-23
+  kind: asli
+  source: official
+  date: '1981-10-23'
+  date_basis: tanggal_penetapan
+  text: pp_36_1981_1981-10-23.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: a120047e7203d1cd175d577036c0014b5dfb3b1a5f6215336e7b43f1c706adcd
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '1981-10-23'
+tanggal_berlaku: '1981-10-23'
+lembaran_negara: 'LN. 1981/ No. 52, LL Setkab : 4 HLM'
+subjek: PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66410
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56743/PP%20NO%2036%20TH%201981.pdf
+    bpk_file_id: 56743
+    filename: PP NO 36 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_36_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: a120047e7203d1cd175d577036c0014b5dfb3b1a5f6215336e7b43f1c706adcd
+    bytes: 65730
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_13_1984
+      citation: PP No. 13 Tahun 1984
+      tentang: Penjualan Seluruh Saham Milik Negara Republik Indonesia Pada Perusahaan
+        Perseroan (Persero) PT. Semen Madura
+      url: https://peraturan.bpk.go.id/Details/64861/pp-no-13-tahun-1984
+      note: null
+uji_materi: null

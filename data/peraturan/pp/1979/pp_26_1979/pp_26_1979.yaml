@@ -1,0 +1,61 @@
+id: pp_26_1979
+akn: /akn/id/act/pp/1979/26
+type: pp
+number: '26'
+year: 1979
+title: Peraturan Pemerintah Nomor 26 Tahun 1979 tentang Pembentukan Kota Adminstratif
+  Jayapura
+tentang: Pembentukan Kota Adminstratif Jayapura
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-08-28'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66821/pp-no-26-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57152/PP%20NO%2026%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_26_1979_1979-08-28
+  kind: asli
+  source: official
+  date: '1979-08-28'
+  date_basis: tanggal_penetapan
+  text: pp_26_1979_1979-08-28.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cdc5f423c0199e40f46f5d160caac2ffa0d6acce396f7e2b2bed938acfaedffc
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1979-08-28'
+tanggal_berlaku: '1979-08-28'
+lembaran_negara: 'LN. 1979/ No. 36, LL Setkab : 5 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66821
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57152/PP%20NO%2026%20TH%201979.pdf
+    bpk_file_id: 57152
+    filename: PP NO 26 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_26_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cdc5f423c0199e40f46f5d160caac2ffa0d6acce396f7e2b2bed938acfaedffc
+    bytes: 31195
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: uu_6_1993
+      citation: UU No. 6 Tahun 1993
+      tentang: Pembentukan Kotamadya Daerah Tingkat II Jayapura
+      url: https://peraturan.bpk.go.id/Details/46584/uu-no-6-tahun-1993
+      note: null
+uji_materi: null

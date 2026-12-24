@@ -1,0 +1,55 @@
+id: pp_20_1976
+akn: /akn/id/act/pp/1976/20
+type: pp
+number: '20'
+year: 1976
+title: Peraturan Pemerintah Nomor 20 Tahun 1976 tentang Keanggotaan Pegawai Negeri
+  Sipil Dalam Partai Politik Atau Golongan Karya
+tentang: Keanggotaan Pegawai Negeri Sipil Dalam Partai Politik Atau Golongan Karya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1976-08-07'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67557/pp-no-20-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57896/PP%20NO%2020%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1976_1976-08-07
+  kind: asli
+  source: official
+  date: '1976-08-07'
+  date_basis: tanggal_penetapan
+  text: pp_20_1976_1976-08-07.txt
+  pasal_count: 14
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 71970c1e4904a87e91ab1f08565423adfc67db5d6b28fb44b155f2c3268e710e
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9987
+tanggal_pengundangan: '1976-08-07'
+tanggal_berlaku: '1976-08-07'
+lembaran_negara: 'LN. 1976, LL Setkab : 6 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PARTAI POLITIK DAN PEMILU
+bpk:
+  id: 67557
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57896/PP%20NO%2020%20TH%201976.pdf
+    bpk_file_id: 57896
+    filename: PP NO 20 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_20_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 71970c1e4904a87e91ab1f08565423adfc67db5d6b28fb44b155f2c3268e710e
+    bytes: 57478
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

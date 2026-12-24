@@ -1,0 +1,56 @@
+id: pp_17_1978
+akn: /akn/id/act/pp/1978/17
+type: pp
+number: '17'
+year: 1978
+title: Peraturan Pemerintah Nomor 17 Tahun 1978 tentang Pemindahan Sisa Anggaran Pembangunan
+  Tahun Anggaran 1977/1978 Kepada Tahun Anggaran 1978/1979
+tentang: Pemindahan Sisa Anggaran Pembangunan Tahun Anggaran 1977/1978 Kepada Tahun
+  Anggaran 1978/1979
+short_name: null
+status: berlaku
+tanggal_penetapan: '1978-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66930/pp-no-17-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57261/PP%20NO%2017%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_17_1978_1978-06-30
+  kind: asli
+  source: official
+  date: '1978-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_17_1978_1978-06-30.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: d83c35b6c956b3cf13782ed0a7302daf86b21b9e25948d78a059af1dabc080ca
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1978-06-30'
+tanggal_berlaku: '1978-06-30'
+lembaran_negara: 'LN. 1978/ No. 22, TLN No. 3120, LL Setkab : 4 HLM'
+subjek: APBN
+bpk:
+  id: 66930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57261/PP%20NO%2017%20TH%201978.pdf
+    bpk_file_id: 57261
+    filename: PP NO 17 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_17_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: d83c35b6c956b3cf13782ed0a7302daf86b21b9e25948d78a059af1dabc080ca
+    bytes: 33024
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

@@ -1,0 +1,69 @@
+id: pp_2_1977
+akn: /akn/id/act/pp/1977/2
+type: pp
+number: '2'
+year: 1977
+title: Peraturan Pemerintah Nomor 2 Tahun 1977 tentang Pengalihan Bentuk Perusahaan
+  Negara Industri Sandang Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Industri Sandang Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-01-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67065/pp-no-2-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57397/PP%20NO%202%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_2_1977_1977-01-31
+  kind: asli
+  source: official
+  date: '1977-01-31'
+  date_basis: tanggal_penetapan
+  text: pp_2_1977_1977-01-31.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3a395455dabf76d9c2ae3846db65492893d5378eeebbb6d9ab6faf9b39c4e770
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9972
+tanggal_pengundangan: '1977-01-31'
+tanggal_berlaku: '1977-01-31'
+lembaran_negara: 'LN. 1977/ No. 2, LL Setkab : 7 HLM'
+subjek: BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67065
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57397/PP%20NO%202%20TH%201977.pdf
+    bpk_file_id: 57397
+    filename: PP NO 2 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_2_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3a395455dabf76d9c2ae3846db65492893d5378eeebbb6d9ab6faf9b39c4e770
+    bytes: 35719
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_90_1999
+      citation: PP No. 90 Tahun 1999
+      tentang: Pengabungan Perusahaan Perseroan (Persero) PT Industri Sandang I Ke
+        Dalam Perusahaan Perseroan (Persero) PT Industri Sandang II
+      url: https://peraturan.bpk.go.id/Details/54602/pp-no-90-tahun-1999
+      note: null
+    Mencabut:
+    - id: pp_6_1967
+      citation: PP No. 6 Tahun 1967
+      tentang: Pendirian Perusahaan Negara Industri Sandang
+      url: https://peraturan.bpk.go.id/Details/70753/pp-no-6-tahun-1967
+      note: null
+uji_materi: null

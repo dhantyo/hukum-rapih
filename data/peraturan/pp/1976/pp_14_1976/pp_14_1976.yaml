@@ -1,0 +1,64 @@
+id: pp_14_1976
+akn: /akn/id/act/pp/1976/14
+type: pp
+number: '14'
+year: 1976
+title: Peraturan Pemerintah Nomor 14 Tahun 1976 tentang Pembentukan Kota Administratif
+  Jember
+tentang: Pembentukan Kota Administratif Jember
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1976-04-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67435/pp-no-14-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57774/PP%20NO%2014%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1976_1976-04-19
+  kind: asli
+  source: official
+  date: '1976-04-19'
+  date_basis: tanggal_penetapan
+  text: pp_14_1976_1976-04-19.txt
+  pasal_count: 11
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c63239421bc51f0d4f7b070f713a7ae6e580e0f77c9c198c1b1db528599094c4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9981
+tanggal_pengundangan: '1976-04-19'
+tanggal_berlaku: '1976-04-19'
+lembaran_negara: 'LN. 1976, LL Setkab : 9 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67435
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57774/PP%20NO%2014%20TH%201976.pdf
+    bpk_file_id: 57774
+    filename: PP NO 14 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_14_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c63239421bc51f0d4f7b070f713a7ae6e580e0f77c9c198c1b1db528599094c4
+    bytes: 45699
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_33_2003
+      citation: PP No. 33 Tahun 2003
+      tentang: Penghapusan Kota Administratif Kisaran, Kota Administratif Rantau Prapat,
+        Kota Administratif Batu Raja, Kota Administratif Cilacap, Kota Administratif
+        Purwokerto, Kota Administratif Klaten, Kota Administratif Jember, dan Kota
+        Administratif Watampone
+      url: https://peraturan.bpk.go.id/Details/52313/pp-no-33-tahun-2003
+      note: null
+uji_materi: null

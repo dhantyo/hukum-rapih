@@ -1,0 +1,76 @@
+id: pp_4_1976
+akn: /akn/id/act/pp/1976/4
+type: pp
+number: '4'
+year: 1976
+title: Peraturan Pemerintah Nomor 4 Tahun 1976 tentang Pegawai Negeri Yang Menjadi
+  Pejabat Negara
+tentang: Pegawai Negeri Yang Menjadi Pejabat Negara
+short_name: null
+status: berlaku
+tanggal_penetapan: '1976-02-18'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67419/pp-no-4-tahun-1976
+source_pdf_url: https://peraturan.bpk.go.id/Download/57758/PP%20NO%204%20TH%201976.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_4_1976_1976-02-18
+  kind: asli
+  source: official
+  date: '1976-02-18'
+  date_basis: tanggal_penetapan
+  text: pp_4_1976_1976-02-18.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 494d4d0e82272507d1fb8069e06862461d60660c5533f669838a7329b891a80b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1976-02-18'
+tanggal_berlaku: '1976-02-18'
+lembaran_negara: 'LN. 1976, LL Setkab : 4HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA
+  / PENUGASAN BUMN
+bpk:
+  id: 67419
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57758/PP%20NO%204%20TH%201976.pdf
+    bpk_file_id: 57758
+    filename: PP NO 4 TH 1976.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1976/pp_4_1976.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 494d4d0e82272507d1fb8069e06862461d60660c5533f669838a7329b891a80b
+    bytes: 34657
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_18_1960
+      citation: PP No. 18 Tahun 1960
+      tentang: Perubahan Peraturan Pemerintah No. 41 Tahun 1952 (Lembaran Negara Tahun
+        1952 No. 63) Tentang Kedudukan Pegawai Negeri Selama Menjalankan Sesuatu Kewajiban
+        Negara di luar Lingkungan Jabatan yang dipangkunya
+      url: https://peraturan.bpk.go.id/Details/74580/pp-no-18-tahun-1960
+      note: null
+    - id: pp_37_1956
+      citation: PP No. 37 Tahun 1956
+      tentang: Pengubahan Peraturan Pemerintah No. 41 Tahun 1952 (Lembaran-Negara
+        No. 63 Tahun 1952)
+      url: https://peraturan.bpk.go.id/Details/77018/pp-no-37-tahun-1956
+      note: null
+    - id: pp_41_1952
+      citation: PP No. 41 Tahun 1952
+      tentang: Kedudukan Pegawai Negeri Selama Menjalankan Sesuatu Kewajiban Negera
+        Diluar Lingkungan Jabatan Yang Dipangkunya.
+      url: https://peraturan.bpk.go.id/Details/78093/pp-no-41-tahun-1952
+      note: null
+uji_materi: null

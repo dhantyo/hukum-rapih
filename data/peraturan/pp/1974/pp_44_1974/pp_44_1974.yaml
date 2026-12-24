@@ -1,0 +1,64 @@
+id: pp_44_1974
+akn: /akn/id/act/pp/1974/44
+type: pp
+number: '44'
+year: 1974
+title: Peraturan Pemerintah Nomor 44 Tahun 1974 tentang Pengalihan Bentuk Perusahaan
+  Negara Perkebunan XXIV Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XXIV Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-12-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67975/pp-no-44-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58341/PP%20NO%2044%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_44_1974_1974-12-13
+  kind: asli
+  source: official
+  date: '1974-12-13'
+  date_basis: tanggal_penetapan
+  text: pp_44_1974_1974-12-13.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 589a3ab418235e75eba7b6f47a098e527cfb5eab25d13728f00c66d7dd184b70
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1974-12-13'
+tanggal_berlaku: '1974-12-13'
+lembaran_negara: 'LN. 1974/ No. 62, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67975
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58341/PP%20NO%2044%20TH%201974.pdf
+    bpk_file_id: 58341
+    filename: PP NO 44 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_44_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 589a3ab418235e75eba7b6f47a098e527cfb5eab25d13728f00c66d7dd184b70
+    bytes: 34909
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_15_1975
+      citation: PP No. 15 Tahun 1975
+      tentang: Pengalihan Bentuk Perusahaan Negara Perkebunan XXV Menjadi Perusahaan
+        Perseroan (Persero) Dan Penggabungannya Dengan Perusahaan Negara Perkebunan
+        XXIV Yang Menjadi Perusahaan Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/67692/pp-no-15-tahun-1975
+      note: null
+uji_materi: null

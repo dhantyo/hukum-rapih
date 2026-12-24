@@ -1,0 +1,55 @@
+id: pp_7_1979
+akn: /akn/id/act/pp/1979/7
+type: pp
+number: '7'
+year: 1979
+title: Peraturan Pemerintah Nomor 7 Tahun 1979 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Tebing Tinggi
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Tebing Tinggi
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-04-11'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66718/pp-no-7-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57049/PP%20NO%207%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_7_1979_1979-04-11
+  kind: asli
+  source: official
+  date: '1979-04-11'
+  date_basis: tanggal_penetapan
+  text: pp_7_1979_1979-04-11.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7e1493ab72c404369fa88753f66098297b7de6175b4dd23a2e56d9b1a8778671
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '1979-04-11'
+tanggal_berlaku: '1979-04-11'
+lembaran_negara: 'LN. 1979/ No. 12 , TLN No. 3133, LL Setkab : 4 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - TERITORIAL INDONESIA
+bpk:
+  id: 66718
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57049/PP%20NO%207%20TH%201979.pdf
+    bpk_file_id: 57049
+    filename: PP NO 7 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_7_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7e1493ab72c404369fa88753f66098297b7de6175b4dd23a2e56d9b1a8778671
+    bytes: 33485
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

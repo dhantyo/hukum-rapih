@@ -1,0 +1,62 @@
+id: pp_18_1981
+akn: /akn/id/act/pp/1981/18
+type: pp
+number: '18'
+year: 1981
+title: Peraturan Pemerintah Nomor 18 Tahun 1981 tentang Bedah Mayat Klinis Dan Bedah
+  Mayat Anatomis Serta Transplantasi Alat Atau Jaringan Tubuh Manusia
+tentang: Bedah Mayat Klinis Dan Bedah Mayat Anatomis Serta Transplantasi Alat Atau
+  Jaringan Tubuh Manusia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-06-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65486/pp-no-18-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55794/PP%20NO%2018%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1981_1981-06-16
+  kind: asli
+  source: official
+  date: '1981-06-16'
+  date_basis: tanggal_penetapan
+  text: pp_18_1981_1981-06-16.txt
+  pasal_count: 21
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 95fa5371cfade7943f1ff513cc3edc740a76d5cfb4744b77276039f14d582940
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9988
+tanggal_pengundangan: '1981-06-16'
+tanggal_berlaku: '1981-06-16'
+lembaran_negara: 'LN. 1981/ No. 23 , TLN No. 3195, LL Setkab : 10 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 65486
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55794/PP%20NO%2018%20TH%201981.pdf
+    bpk_file_id: 55794
+    filename: PP NO 18 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_18_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 95fa5371cfade7943f1ff513cc3edc740a76d5cfb4744b77276039f14d582940
+    bytes: 92899
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_53_2021
+      citation: PP No. 53 Tahun 2021
+      tentang: Transplantasi Organ dan Jaringan Tubuh
+      url: https://peraturan.bpk.go.id/Details/163994/pp-no-53-tahun-2021
+      note: null
+uji_materi: null

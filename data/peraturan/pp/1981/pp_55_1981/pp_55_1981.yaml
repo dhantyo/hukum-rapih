@@ -1,0 +1,68 @@
+id: pp_55_1981
+akn: /akn/id/act/pp/1981/55
+type: pp
+number: '55'
+year: 1981
+title: Peraturan Pemerintah Nomor 55 Tahun 1981 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 49 Tahun 1963 Tentang Hubungan Sewa-Menyewa Perumahan
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 49 Tahun 1963 Tentang Hubungan
+  Sewa-Menyewa Perumahan
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-12-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66473/pp-no-55-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56807/PP%20NO%2055%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1981_1981-12-24
+  kind: asli
+  source: official
+  date: '1981-12-24'
+  date_basis: tanggal_penetapan
+  text: pp_55_1981_1981-12-24.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 6113cec7c91e7050c6ff91c228f6d90b929d2c81cae54cef0a647cffdcacb9a7
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1981-12-24'
+tanggal_berlaku: '1981-12-24'
+lembaran_negara: 'LN. 1981/ No. 75 , TLN No. 3208, LL Setkab : 8 HLM'
+subjek: HUKUM PIDANA, PERDATA, DAN DAGANG
+bpk:
+  id: 66473
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56807/PP%20NO%2055%20TH%201981.pdf
+    bpk_file_id: 56807
+    filename: PP NO 55 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_55_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 6113cec7c91e7050c6ff91c228f6d90b929d2c81cae54cef0a647cffdcacb9a7
+    bytes: 85964
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_44_1994
+      citation: PP No. 44 Tahun 1994
+      tentang: Penghunian Rumah Oleh Bukan Pemilik
+      url: https://peraturan.bpk.go.id/Details/57275/pp-no-44-tahun-1994
+      note: null
+    Mengubah:
+    - id: pp_49_1963
+      citation: PP No. 49 Tahun 1963
+      tentang: Hubungan Sewa Menyewa Perumahan
+      url: https://peraturan.bpk.go.id/Details/72319/pp-no-49-tahun-1963
+      note: null
+uji_materi: null

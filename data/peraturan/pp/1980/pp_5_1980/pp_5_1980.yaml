@@ -1,0 +1,61 @@
+id: pp_5_1980
+akn: /akn/id/act/pp/1980/5
+type: pp
+number: '5'
+year: 1980
+title: Peraturan Pemerintah Nomor 5 Tahun 1980 tentang Pokok-Pokok Organisasi Universitas/Institut
+  Negeri
+tentang: Pokok-Pokok Organisasi Universitas/Institut Negeri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-02-14'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66531/pp-no-5-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56864/PP%20NO%205%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1980_1980-02-14
+  kind: asli
+  source: official
+  date: '1980-02-14'
+  date_basis: tanggal_penetapan
+  text: pp_5_1980_1980-02-14.txt
+  pasal_count: 63
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 160a3c0caec58e3b5470b3c1eaef2d27e06e83aa6556201da8f4ad180bfd9535
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9995
+tanggal_pengundangan: '1980-02-14'
+tanggal_berlaku: '1980-02-14'
+lembaran_negara: 'LN. 1980/ LL Setkab : 16 HLM'
+subjek: PENDIDIKAN - STRUKTUR ORGANISASI
+bpk:
+  id: 66531
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56864/PP%20NO%205%20TH%201980.pdf
+    bpk_file_id: 56864
+    filename: PP NO 5 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_5_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 160a3c0caec58e3b5470b3c1eaef2d27e06e83aa6556201da8f4ad180bfd9535
+    bytes: 112320
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_30_1990
+      citation: PP No. 30 Tahun 1990
+      tentang: Pendidikan Tinggi
+      url: https://peraturan.bpk.go.id/Details/60869/pp-no-30-tahun-1990
+      note: null
+uji_materi: null

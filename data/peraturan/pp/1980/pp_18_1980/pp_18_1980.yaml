@@ -1,0 +1,60 @@
+id: pp_18_1980
+akn: /akn/id/act/pp/1980/18
+type: pp
+number: '18'
+year: 1980
+title: Peraturan Pemerintah Nomor 18 Tahun 1980 tentang Transfusi Darah
+tentang: Transfusi Darah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1980-04-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66579/pp-no-18-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/56909/PP%20NO%2018%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_18_1980_1980-04-19
+  kind: asli
+  source: official
+  date: '1980-04-19'
+  date_basis: tanggal_penetapan
+  text: pp_18_1980_1980-04-19.txt
+  pasal_count: 16
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: eb43ebd483a0f5b12fdc3bf4fb84e8541cbabead045439e86658f8d1a0f2336d
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1980-04-19'
+tanggal_berlaku: '1980-04-19'
+lembaran_negara: 'LN. 1980/ LL Setkab : 4 HLM'
+subjek: KESEHATAN
+bpk:
+  id: 66579
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56909/PP%20NO%2018%20TH%201980.pdf
+    bpk_file_id: 56909
+    filename: PP NO 18 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_18_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: eb43ebd483a0f5b12fdc3bf4fb84e8541cbabead045439e86658f8d1a0f2336d
+    bytes: 66775
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_2011
+      citation: PP No. 7 Tahun 2011
+      tentang: Pelayanan Darah
+      url: https://peraturan.bpk.go.id/Details/5129/pp-no-7-tahun-2011
+      note: null
+uji_materi: null

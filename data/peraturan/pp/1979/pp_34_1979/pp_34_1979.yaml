@@ -1,0 +1,60 @@
+id: pp_34_1979
+akn: /akn/id/act/pp/1979/34
+type: pp
+number: '34'
+year: 1979
+title: Peraturan Pemerintah Nomor 34 Tahun 1979 tentang Penyusutan Arsip
+tentang: Penyusutan Arsip
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-10-04'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66838/pp-no-34-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57169/PP%20NO%2034%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1979_1979-10-04
+  kind: asli
+  source: official
+  date: '1979-10-04'
+  date_basis: tanggal_penetapan
+  text: pp_34_1979_1979-10-04.txt
+  pasal_count: 20
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3b6eaa9f2f280bae9e6a7c029e6ac2f0ca2dd7a38eb7b73124520d54d4ae8f63
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9983
+tanggal_pengundangan: '1979-10-04'
+tanggal_berlaku: '1979-10-04'
+lembaran_negara: 'LN. 1979/ No. 51 , TLN No. 3151, LL Setkab : 6 HLM'
+subjek: ARSIP
+bpk:
+  id: 66838
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57169/PP%20NO%2034%20TH%201979.pdf
+    bpk_file_id: 57169
+    filename: PP NO 34 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_34_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3b6eaa9f2f280bae9e6a7c029e6ac2f0ca2dd7a38eb7b73124520d54d4ae8f63
+    bytes: 46168
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_28_2012
+      citation: PP No. 28 Tahun 2012
+      tentang: Pelaksanaan Undang Undang Nomor 43 Tahun 2009 Tentang Kearsipan
+      url: https://peraturan.bpk.go.id/Details/5240/pp-no-28-tahun-2012
+      note: null
+uji_materi: null

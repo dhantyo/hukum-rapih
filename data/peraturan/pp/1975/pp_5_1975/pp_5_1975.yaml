@@ -1,0 +1,67 @@
+id: pp_5_1975
+akn: /akn/id/act/pp/1975/5
+type: pp
+number: '5'
+year: 1975
+title: Peraturan Pemerintah Nomor 5 Tahun 1975 tentang Pengurusan, Pertanggungjawaban
+  Dan Pengawasan Keuangan Daerah
+tentang: Pengurusan, Pertanggungjawaban Dan Pengawasan Keuangan Daerah
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-02-26'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67669/pp-no-5-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58011/PP%20NO%205%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_5_1975_1975-02-26
+  kind: asli
+  source: official
+  date: '1975-02-26'
+  date_basis: tanggal_penetapan
+  text: pp_5_1975_1975-02-26.txt
+  pasal_count: 54
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: ea91820375f905d270efe27c750da162394e1c899899b75dd778d3c766759191
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1975-02-26'
+tanggal_berlaku: '1975-02-26'
+lembaran_negara: 'LN. 1975/ No. 5, LL Setkab : 29 HLM'
+subjek: PENGELOLAAN KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 67669
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58011/PP%20NO%205%20TH%201975.pdf
+    bpk_file_id: 58011
+    filename: PP NO 5 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_5_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: ea91820375f905d270efe27c750da162394e1c899899b75dd778d3c766759191
+    bytes: 73831
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_105_2000
+      citation: PP No. 105 Tahun 2000
+      tentang: Pengelolaan Dan Pertanggungjawaban Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/53729/pp-no-105-tahun-2000
+      note: null
+    Mencabut:
+    - id: pp_36_1972
+      citation: PP No. 36 Tahun 1972
+      tentang: Pengurusan, Pertanggungjawaban Dan Pengawasan Keuangan Daerah
+      url: https://peraturan.bpk.go.id/Details/68621/pp-no-36-tahun-1972
+      note: null
+uji_materi: null

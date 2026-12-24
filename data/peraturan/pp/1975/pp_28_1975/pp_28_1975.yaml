@@ -1,0 +1,71 @@
+id: pp_28_1975
+akn: /akn/id/act/pp/1975/28
+type: pp
+number: '28'
+year: 1975
+title: Peraturan Pemerintah Nomor 28 Tahun 1975 tentang Pengalihan Bentuk Dan Penggabungan
+  Perusahaan Negara Perkebunan II Dan Perusahaan Negara Perkebunan Sawit Sebrang Menjadi
+  Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Dan Penggabungan Perusahaan Negara Perkebunan II Dan Perusahaan
+  Negara Perkebunan Sawit Sebrang Menjadi Perusahaan Perseroan (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67760/pp-no-28-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58110/PP%20NO%2028%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_28_1975_1975-12-06
+  kind: asli
+  source: official
+  date: '1975-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_28_1975_1975-12-06.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 63ac4bf87d60946519de4c1658ba1b0d0f57a3d457744e21c510c003b7b5867b
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1975-12-06'
+tanggal_berlaku: '1975-12-06'
+lembaran_negara: 'LN. 1975/ No. 40, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67760
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58110/PP%20NO%2028%20TH%201975.pdf
+    bpk_file_id: 58110
+    filename: PP NO 28 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_28_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 63ac4bf87d60946519de4c1658ba1b0d0f57a3d457744e21c510c003b7b5867b
+    bytes: 33536
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_7_1996
+      citation: PP No. 7 Tahun 1996
+      tentang: Peleburan Perusahaan Perseroan (Persero) PT Perkebunan II Dan Perusahaan
+        Perseroan (Persero) PT Perkebunan IX Menjadi Perusahaan Perseroan (Persero)
+        PT Perkebunan Nusantara II
+      url: https://peraturan.bpk.go.id/Details/56440/pp-no-7-tahun-1996
+      note: null
+    Mencabut:
+    - id: pp_4_1970
+      citation: PP No. 4 Tahun 1970
+      tentang: Pendirian Perusahaan Negara Perkebunan Sawit Sebarang
+      url: https://peraturan.bpk.go.id/Details/69608/pp-no-4-tahun-1970
+      note: null
+uji_materi: null

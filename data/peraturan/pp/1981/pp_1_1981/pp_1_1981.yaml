@@ -1,0 +1,58 @@
+id: pp_1_1981
+akn: /akn/id/act/pp/1981/1
+type: pp
+number: '1'
+year: 1981
+title: Peraturan Pemerintah Nomor 1 Tahun 1981 tentang Penyertaan Modal Negara Republik
+  Indonesia Untuk Pendirian Perusahaan Perseroan (Persero) Di Bidang Industri Kereta
+  Api
+tentang: Penyertaan Modal Negara Republik Indonesia Untuk Pendirian Perusahaan Perseroan
+  (Persero) Di Bidang Industri Kereta Api
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-02-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65281/pp-no-1-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55581/PP%20NO%201%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_1_1981_1981-02-03
+  kind: asli
+  source: official
+  date: '1981-02-03'
+  date_basis: tanggal_penetapan
+  text: pp_1_1981_1981-02-03.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bf8dec63bab3d52d3f1897b99271224053702dbb2382b53611357b4f30ff3d82
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9958
+tanggal_pengundangan: '1981-02-03'
+tanggal_berlaku: '1981-02-03'
+lembaran_negara: 'LN. 1981/ No. 1 , LL Setkab : 5HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN
+bpk:
+  id: 65281
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55581/PP%20NO%201%20TH%201981.pdf
+    bpk_file_id: 55581
+    filename: PP NO 1 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_1_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bf8dec63bab3d52d3f1897b99271224053702dbb2382b53611357b4f30ff3d82
+    bytes: 67567
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

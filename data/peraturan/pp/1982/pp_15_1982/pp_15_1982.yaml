@@ -1,0 +1,68 @@
+id: pp_15_1982
+akn: /akn/id/act/pp/1982/15
+type: pp
+number: '15'
+year: 1982
+title: Peraturan Pemerintah Nomor 15 Tahun 1982 tentang Pengalihan Bentuk Perusahaan
+  Umum Kertas Gowa Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Umum Kertas Gowa Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1982-05-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65022/pp-no-15-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55317/PP%20NO%2015%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_15_1982_1982-05-19
+  kind: asli
+  source: official
+  date: '1982-05-19'
+  date_basis: tanggal_penetapan
+  text: pp_15_1982_1982-05-19.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c8704a2f258c86aa619428e10a042d59aa813d00780d87d0f7374591c69c28f3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1982-05-19'
+tanggal_berlaku: '1982-05-19'
+lembaran_negara: 'LN. 1982/No 24, LL Setkab : 4 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 65022
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55317/PP%20NO%2015%20TH%201982.pdf
+    bpk_file_id: 55317
+    filename: PP NO 15 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_15_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c8704a2f258c86aa619428e10a042d59aa813d00780d87d0f7374591c69c28f3
+    bytes: 30722
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_1995
+      citation: PP No. 11 Tahun 1995
+      tentang: Pembubaran Perusahaan Perseroan (Persero) PT. Kertas Gowa
+      url: https://peraturan.bpk.go.id/Details/57035/pp-no-11-tahun-1995
+      note: null
+    Mencabut:
+    - id: pp_57_1971
+      citation: PP No. 57 Tahun 1971
+      tentang: Pendirian Perusahaan Umum Kertas Gowa
+      url: https://peraturan.bpk.go.id/Details/69514/pp-no-57-tahun-1971
+      note: null
+uji_materi: null

@@ -1,0 +1,61 @@
+id: pp_23_1978
+akn: /akn/id/act/pp/1978/23
+type: pp
+number: '23'
+year: 1978
+title: Peraturan Pemerintah Nomor 23 Tahun 1978 tentang Penyelesaian Masalah Pasukan
+  Bersenjata Di Timor Timur
+tentang: Penyelesaian Masalah Pasukan Bersenjata Di Timor Timur
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-07-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66942/pp-no-23-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57273/PP%20NO%2023%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1978_1978-07-22
+  kind: asli
+  source: official
+  date: '1978-07-22'
+  date_basis: tanggal_penetapan
+  text: pp_23_1978_1978-07-22.txt
+  pasal_count: 12
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c465ca93447743f2d488e186a954104e9a01bf962cbd074c93ffe472d3d76778
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9978
+tanggal_pengundangan: '1978-07-22'
+tanggal_berlaku: '1978-07-22'
+lembaran_negara: 'LN. 1978/ No. 31, TLN No. 3121, LL Setkab : 7 HLM'
+subjek: PERTAHANAN DAN KEAMANAN, MILITER
+bpk:
+  id: 66942
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57273/PP%20NO%2023%20TH%201978.pdf
+    bpk_file_id: 57273
+    filename: PP NO 23 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_23_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c465ca93447743f2d488e186a954104e9a01bf962cbd074c93ffe472d3d76778
+    bytes: 41190
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: null
+      citation: Tidak berlaku lagi
+      tentang: null
+      url: null
+      note: null
+uji_materi: null

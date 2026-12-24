@@ -1,0 +1,67 @@
+id: pp_9_1978
+akn: /akn/id/act/pp/1978/9
+type: pp
+number: '9'
+year: 1978
+title: Peraturan Pemerintah Nomor 9 Tahun 1978 tentang Perusahaan Umum Pos Dan Giro
+tentang: Perusahaan Umum Pos Dan Giro
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1978-03-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66909/pp-no-9-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57240/PP%20NO%209%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_9_1978_1978-03-09
+  kind: asli
+  source: official
+  date: '1978-03-09'
+  date_basis: tanggal_penetapan
+  text: pp_9_1978_1978-03-09.txt
+  pasal_count: 33
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 7c1321041cceaec75baa524695144e5b001853f470d9e4f429715a1309d38822
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1978-03-09'
+tanggal_berlaku: '1978-03-09'
+lembaran_negara: 'LN. 1978/ No. 10 LL Setkab : 21 HLM'
+subjek: BUMN - PERS, POS, DAN PERIKLANAN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 66909
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57240/PP%20NO%209%20TH%201978.pdf
+    bpk_file_id: 57240
+    filename: PP NO 9 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_9_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 7c1321041cceaec75baa524695144e5b001853f470d9e4f429715a1309d38822
+    bytes: 61214
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_24_1984
+      citation: PP No. 24 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Pos dan Giro
+      url: https://peraturan.bpk.go.id/Details/71380/pp-no-24-tahun-1984
+      note: null
+    Mencabut:
+    - id: pp_29_1965
+      citation: PP No. 29 Tahun 1965
+      tentang: Pendirian Perusahaan Pos Dan Giro
+      url: https://peraturan.bpk.go.id/Details/71423/pp-no-29-tahun-1965
+      note: null
+uji_materi: null

@@ -1,0 +1,66 @@
+id: pp_23_1981
+akn: /akn/id/act/pp/1981/23
+type: pp
+number: '23'
+year: 1981
+title: Peraturan Pemerintah Nomor 23 Tahun 1981 tentang Pencabutan Peraturan Pemerintah
+  Nomor 229 Tahun 1961 Tentang Penyerahan Perusahaan Negara Pengangkutan Penumpang
+  Djakarta Oleh Pemerintah Pusat Kepada Daerah Khusus Ibukota Jakarta Raya
+tentang: Pencabutan Peraturan Pemerintah Nomor 229 Tahun 1961 Tentang Penyerahan Perusahaan
+  Negara Pengangkutan Penumpang Djakarta Oleh Pemerintah Pusat Kepada Daerah Khusus
+  Ibukota Jakarta Raya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66162/pp-no-23-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56497/PP%20NO%2023%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_23_1981_1981-07-17
+  kind: asli
+  source: official
+  date: '1981-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_23_1981_1981-07-17.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 152f0ab590ce324396a021c6f28494ffd77accf0e536fc12ff4f928ce5ed1e63
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9927
+tanggal_pengundangan: '1981-07-17'
+tanggal_berlaku: '1981-07-17'
+lembaran_negara: 'LN. 1981/ No. 34 , LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN
+  USAHA, PERDAGANGAN - TRANSPORTASI DARAT / LAUT / UDARA
+bpk:
+  id: 66162
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56497/PP%20NO%2023%20TH%201981.pdf
+    bpk_file_id: 56497
+    filename: PP NO 23 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_23_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 152f0ab590ce324396a021c6f28494ffd77accf0e536fc12ff4f928ce5ed1e63
+    bytes: 61948
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_229_1961
+      citation: PP No. 229 Tahun 1961
+      tentang: Penyerahan Perusahaan Negara Pengangkutan Penumpang Jakarta Oleh Pemerintah
+        Pusat Kepada Daerah Khusus Ibu-Kota Jakarta Raya
+      url: https://peraturan.bpk.go.id/Details/76748/pp-no-229-tahun-1961
+      note: null
+uji_materi: null

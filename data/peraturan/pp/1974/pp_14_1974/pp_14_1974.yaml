@@ -1,0 +1,64 @@
+id: pp_14_1974
+akn: /akn/id/act/pp/1974/14
+type: pp
+number: '14'
+year: 1974
+title: Peraturan Pemerintah Nomor 14 Tahun 1974 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 22 Tahun 1969 Tentang Kedudukan Keuangan Menteri Negara Republik Indonesia
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 22 Tahun 1969 Tentang Kedudukan
+  Keuangan Menteri Negara Republik Indonesia
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-03-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67881/pp-no-14-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58250/PP%20NO%2014%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_14_1974_1974-03-16
+  kind: asli
+  source: official
+  date: '1974-03-16'
+  date_basis: tanggal_penetapan
+  text: pp_14_1974_1974-03-16.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 684138d0a2329c8400838656b8a1cc91ed4bba19bfe69b84b3adfcc6bf3cb034
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9883
+tanggal_pengundangan: '1974-03-16'
+tanggal_berlaku: '1974-04-01'
+lembaran_negara: 'LN. 1974/No. 17 ,LL Setkab : 3 HLM'
+subjek: PELIMPAHAN KEWENANGAN / PENUGASAN PEJABAT NEGARA / PENUGASAN BUMN - PENGELOLAAN
+  KEUANGAN NEGARA / DAERAH
+bpk:
+  id: 67881
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58250/PP%20NO%2014%20TH%201974.pdf
+    bpk_file_id: 58250
+    filename: PP NO 14 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_14_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 684138d0a2329c8400838656b8a1cc91ed4bba19bfe69b84b3adfcc6bf3cb034
+    bytes: 26761
+    archive_url: null
+  status_peraturan:
+    Diubah dengan:
+    - id: pp_10_1977
+      citation: PP No. 10 Tahun 1977
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 1967 Tentang Kedudukan
+        Keuangan Menteri Negara Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67320/pp-no-10-tahun-1977
+      note: null
+uji_materi: null

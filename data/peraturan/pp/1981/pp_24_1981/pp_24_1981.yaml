@@ -1,0 +1,68 @@
+id: pp_24_1981
+akn: /akn/id/act/pp/1981/24
+type: pp
+number: '24'
+year: 1981
+title: Peraturan Pemerintah Nomor 24 Tahun 1981 tentang Perusahaan Umum Pengangkutan
+  Penumpang Djakarta
+tentang: Perusahaan Umum Pengangkutan Penumpang Djakarta
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-07-17'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66318/pp-no-24-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56654/PP%20NO%2024%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1981_1981-07-17
+  kind: asli
+  source: official
+  date: '1981-07-17'
+  date_basis: tanggal_penetapan
+  text: pp_24_1981_1981-07-17.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0b0434fcf943f667a4de85c6b515695d50beb12472df5b677d003318ee0933b4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.999
+tanggal_pengundangan: '1981-07-17'
+tanggal_berlaku: '1981-07-17'
+lembaran_negara: 'LN. 1981/ No. 35, LL Setkab : 22 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - TRANSPORTASI DARAT
+  / LAUT / UDARA
+bpk:
+  id: 66318
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56654/PP%20NO%2024%20TH%201981.pdf
+    bpk_file_id: 56654
+    filename: PP NO 24 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_24_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0b0434fcf943f667a4de85c6b515695d50beb12472df5b677d003318ee0933b4
+    bytes: 101936
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_32_1984
+      citation: PP No. 32 Tahun 1984
+      tentang: Perusahaan Umum (Perum) Pengangkutan Penumpang Jakarta
+      url: https://peraturan.bpk.go.id/Details/71390/pp-no-32-tahun-1984
+      note: null
+    Mencabut:
+    - id: pp_205_1961
+      citation: PP No. 205 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Pengangkutan Penumpang Jakarta
+      url: https://peraturan.bpk.go.id/Details/75715/pp-no-205-tahun-1961
+      note: null
+uji_materi: null

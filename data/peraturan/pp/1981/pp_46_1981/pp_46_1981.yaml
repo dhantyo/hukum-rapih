@@ -1,0 +1,70 @@
+id: pp_46_1981
+akn: /akn/id/act/pp/1981/46
+type: pp
+number: '46'
+year: 1981
+title: Peraturan Pemerintah Nomor 46 Tahun 1981 tentang Pengalihan Bentuk Perusahaan
+  Negara Garam Menjadi Perusahaan Umum (Perum)
+tentang: Pengalihan Bentuk Perusahaan Negara Garam Menjadi Perusahaan Umum (Perum)
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1981-12-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66433/pp-no-46-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/56766/PP%20NO%2046%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_46_1981_1981-12-05
+  kind: asli
+  source: official
+  date: '1981-12-05'
+  date_basis: tanggal_penetapan
+  text: pp_46_1981_1981-12-05.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9754a605c8f8f56183b96af2a264a805f5c9acd7ebf7d92e1ea45101330163f8
+  checks:
+    version: 3
+    failed:
+    - name: missed_heading
+      detail: body 12
+    word_coverage: 0.9988
+tanggal_pengundangan: '1981-12-05'
+tanggal_berlaku: '1981-12-05'
+lembaran_negara: 'LN. 1981/ No. 66 , LL Setkab : 18 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 66433
+  files:
+  - url: https://peraturan.bpk.go.id/Download/56766/PP%20NO%2046%20TH%201981.pdf
+    bpk_file_id: 56766
+    filename: PP NO 46 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_46_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 9754a605c8f8f56183b96af2a264a805f5c9acd7ebf7d92e1ea45101330163f8
+    bytes: 101248
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_12_1991
+      citation: PP No. 12 Tahun 1991
+      tentang: Pengalihan Bentuk Perusahaan Umum (Perum) Garam Menjadi Perusahaan
+        Perseroan (Persero)
+      url: https://peraturan.bpk.go.id/Details/58064/pp-no-12-tahun-1991
+      note: null
+    Mencabut:
+    - id: pp_138_1961
+      citation: PP No. 138 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Garam
+      url: https://peraturan.bpk.go.id/Details/74553/pp-no-138-tahun-1961
+      note: null
+uji_materi: null

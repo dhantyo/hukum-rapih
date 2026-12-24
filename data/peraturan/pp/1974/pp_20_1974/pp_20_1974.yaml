@@ -1,0 +1,68 @@
+id: pp_20_1974
+akn: /akn/id/act/pp/1974/20
+type: pp
+number: '20'
+year: 1974
+title: Peraturan Pemerintah Nomor 20 Tahun 1974 tentang Pengalihan Bentuk Perusahaan
+  Negara "Djakarta Lloyd" Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara "Djakarta Lloyd" Menjadi Perusahaan Perseroan
+  (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-04-22'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67921/pp-no-20-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58288/PP%20NO%2020%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_20_1974_1974-04-22
+  kind: asli
+  source: official
+  date: '1974-04-22'
+  date_basis: tanggal_penetapan
+  text: pp_20_1974_1974-04-22.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 61a5f722c51c5c911a00526a4fc04e0d916019c771f4821e01253462a1eca9c9
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9968
+tanggal_pengundangan: '1974-04-22'
+tanggal_berlaku: '1974-04-22'
+lembaran_negara: 'LN. 1974/ No. 24, LL Setkab : 6 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67921
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58288/PP%20NO%2020%20TH%201974.pdf
+    bpk_file_id: 58288
+    filename: PP NO 20 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_20_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 61a5f722c51c5c911a00526a4fc04e0d916019c771f4821e01253462a1eca9c9
+    bytes: 34233
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_53_1970
+      citation: PP No. 53 Tahun 1970
+      tentang: Pemisahaan Kekayaan Negara Untuk Penambahan Modal Perusahaan Negara
+        "Jakarta Llyod"
+      url: https://peraturan.bpk.go.id/Details/70181/pp-no-53-tahun-1970
+      note: null
+    - id: pp_108_1961
+      citation: PP No. 108 Tahun 1961
+      tentang: Pendirian Perusahaan Negara "Jakarta Lloyd"
+      url: https://peraturan.bpk.go.id/Details/73062/pp-no-108-tahun-1961
+      note: null
+uji_materi: null

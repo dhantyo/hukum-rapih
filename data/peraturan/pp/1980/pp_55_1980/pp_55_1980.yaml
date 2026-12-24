@@ -1,0 +1,56 @@
+id: pp_55_1980
+akn: /akn/id/act/pp/1980/55
+type: pp
+number: '55'
+year: 1980
+title: Peraturan Pemerintah Nomor 55 Tahun 1980 tentang Pengangkatan Kepala Kelurahan
+  Dan Perangkat Kelurahan Menjadi Pegawai Negeri Sipil
+tentang: Pengangkatan Kepala Kelurahan Dan Perangkat Kelurahan Menjadi Pegawai Negeri
+  Sipil
+short_name: null
+status: berlaku
+tanggal_penetapan: '1980-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66670/pp-no-55-tahun-1980
+source_pdf_url: https://peraturan.bpk.go.id/Download/57000/PP%20NO%2055%20TH%201980.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_55_1980_1980-12-31
+  kind: asli
+  source: official
+  date: '1980-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_55_1980_1980-12-31.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 73a0601a23de67312818adb5fcfeaa5b089589ea20b2182530da0d3915574fa0
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '1980-12-31'
+tanggal_berlaku: '1980-12-31'
+lembaran_negara: 'LN. 1980/ No. 84 , TLN No. 3187, LL Setkab : 4 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 66670
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57000/PP%20NO%2055%20TH%201980.pdf
+    bpk_file_id: 57000
+    filename: PP NO 55 TH 1980.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1980/pp_55_1980.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 73a0601a23de67312818adb5fcfeaa5b089589ea20b2182530da0d3915574fa0
+    bytes: 63362
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

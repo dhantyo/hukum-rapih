@@ -1,0 +1,55 @@
+id: pp_3_1982
+akn: /akn/id/act/pp/1982/3
+type: pp
+number: '3'
+year: 1982
+title: Peraturan Pemerintah Nomor 3 Tahun 1982 tentang Perubahan Batas Wilayah Kotamadya
+  Daerah Tingkat II Tanjungkarang-Telukbetung
+tentang: Perubahan Batas Wilayah Kotamadya Daerah Tingkat II Tanjungkarang-Telukbetung
+short_name: null
+status: berlaku
+tanggal_penetapan: '1982-01-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/64972/pp-no-3-tahun-1982
+source_pdf_url: https://peraturan.bpk.go.id/Download/55268/PP%20NO%203%20TH%201982.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_3_1982_1982-01-30
+  kind: asli
+  source: official
+  date: '1982-01-30'
+  date_basis: tanggal_penetapan
+  text: pp_3_1982_1982-01-30.txt
+  pasal_count: 9
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 89fa42cbae91efb5f33ab040b43b51172715fb1c26352a2bb04fa1f04c6ea560
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9985
+tanggal_pengundangan: '1982-01-30'
+tanggal_berlaku: '1982-01-30'
+lembaran_negara: 'LN. 1982/No 6, TLN No. 3213, LL Setkab : 8 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 64972
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55268/PP%20NO%203%20TH%201982.pdf
+    bpk_file_id: 55268
+    filename: PP NO 3 TH 1982.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1982/pp_3_1982.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 89fa42cbae91efb5f33ab040b43b51172715fb1c26352a2bb04fa1f04c6ea560
+    bytes: 42759
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

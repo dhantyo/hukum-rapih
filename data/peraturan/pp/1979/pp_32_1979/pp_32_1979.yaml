@@ -1,0 +1,98 @@
+id: pp_32_1979
+akn: /akn/id/act/pp/1979/32
+type: pp
+number: '32'
+year: 1979
+title: Peraturan Pemerintah Nomor 32 Tahun 1979 tentang Pemberhentian Pegawai Negeri
+  Sipil
+tentang: Pemberhentian Pegawai Negeri Sipil
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1979-09-29'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66832/pp-no-32-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57163/PP%20NO%2032%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_32_1979_1979-09-29
+  kind: asli
+  source: official
+  date: '1979-09-29'
+  date_basis: tanggal_penetapan
+  text: pp_32_1979_1979-09-29.txt
+  pasal_count: 34
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 2e51d922f63ce8b2ddfea868de6a6894271d9440c0facbf48a7d97d9f5f1e3ea
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9993
+tanggal_pengundangan: '1979-09-29'
+tanggal_berlaku: '1979-09-29'
+lembaran_negara: 'LN. 1979/ No. 47 , TLN No. 3149, LL Setkab : 12 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA
+bpk:
+  id: 66832
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57163/PP%20NO%2032%20TH%201979.pdf
+    bpk_file_id: 57163
+    filename: PP NO 32 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_32_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 2e51d922f63ce8b2ddfea868de6a6894271d9440c0facbf48a7d97d9f5f1e3ea
+    bytes: 67533
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_11_2017
+      citation: PP No. 11 Tahun 2017
+      tentang: Manajemen Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5831/pp-no-11-tahun-2017
+      note: null
+    Diubah dengan:
+    - id: pp_19_2013
+      citation: PP No. 19 Tahun 2013
+      tentang: Perubahan Keempat Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5351/pp-no-19-tahun-2013
+      note: null
+    - id: pp_44_2011
+      citation: PP No. 44 Tahun 2011
+      tentang: Perubahan Ketiga Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5177/pp-no-44-tahun-2011
+      note: null
+    - id: pp_53_2010
+      citation: PP No. 53 Tahun 2010
+      tentang: Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/5074/pp-no-53-tahun-2010
+      note: null
+    - id: pp_65_2008
+      citation: PP No. 65 Tahun 2008
+      tentang: Perubahan Kedua Atas Peraturan Pemerintah Nomor 32 Tahun 1979 Tentang
+        Pemberhentian Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/4882/pp-no-65-tahun-2008
+      note: null
+    - id: pp_1_1994
+      citation: PP No. 1 Tahun 1994
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor Tentang Pemberhentian Pegawai
+        Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/57158/pp-no-1-tahun-1994
+      note: null
+    Mencabut:
+    - id: pp_15_1951
+      citation: PP No. 15 Tahun 1951
+      tentang: Peraturan yang Mengatur Penghasilan Pegawai Negeri Warga Negara yang
+        Tidak Atas Kemauan Sendiri Diberhentikan Dengan Hormat dari Pekerjaanya
+      url: https://peraturan.bpk.go.id/Details/77418/pp-no-15-tahun-1951
+      note: null
+uji_materi: null

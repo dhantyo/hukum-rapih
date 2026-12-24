@@ -1,0 +1,60 @@
+id: pp_13_1975
+akn: /akn/id/act/pp/1975/13
+type: pp
+number: '13'
+year: 1975
+title: Peraturan Pemerintah Nomor 13 Tahun 1975 tentang Pengangkutan Zat Radioaktip
+tentang: Pengangkutan Zat Radioaktip
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1975-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67686/pp-no-13-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58028/PP%20NO%2013%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_13_1975_1975-04-16
+  kind: asli
+  source: official
+  date: '1975-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_13_1975_1975-04-16.txt
+  pasal_count: 27
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 1d645be39d825899a34899ee35bcb796d3884d6028a1baaeb4157004fdcff66f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '1975-04-16'
+tanggal_berlaku: '1975-04-16'
+lembaran_negara: 'LN. 1975/ No. 17, TLN No. 3053, LL Setkab : 11 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - LINGKUNGAN HIDUP
+bpk:
+  id: 67686
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58028/PP%20NO%2013%20TH%201975.pdf
+    bpk_file_id: 58028
+    filename: PP NO 13 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_13_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 1d645be39d825899a34899ee35bcb796d3884d6028a1baaeb4157004fdcff66f
+    bytes: 53379
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_26_2002
+      citation: PP No. 26 Tahun 2002
+      tentang: Keselamatan Pengangkutan Zat Radioaktif
+      url: https://peraturan.bpk.go.id/Details/52424/pp-no-26-tahun-2002
+      note: null
+uji_materi: null

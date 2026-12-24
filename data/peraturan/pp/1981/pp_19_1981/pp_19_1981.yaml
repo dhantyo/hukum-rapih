@@ -1,0 +1,56 @@
+id: pp_19_1981
+akn: /akn/id/act/pp/1981/19
+type: pp
+number: '19'
+year: 1981
+title: Peraturan Pemerintah Nomor 19 Tahun 1981 tentang Pemindahan Sisa Anggaran Pembangunan
+  Tahun Anggaran 1980/1981 Kepada Tahun 1981/1982
+tentang: Pemindahan Sisa Anggaran Pembangunan Tahun Anggaran 1980/1981 Kepada Tahun
+  1981/1982
+short_name: null
+status: berlaku
+tanggal_penetapan: '1981-06-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/65490/pp-no-19-tahun-1981
+source_pdf_url: https://peraturan.bpk.go.id/Download/55798/PP%20NO%2019%20TH%201981.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_19_1981_1981-06-30
+  kind: asli
+  source: official
+  date: '1981-06-30'
+  date_basis: tanggal_penetapan
+  text: pp_19_1981_1981-06-30.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: bc4764e03c7c2a08d88a8dbb7fac130177dffd9dfc6379ae4e662ff5d512d3e3
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9959
+tanggal_pengundangan: '1981-06-30'
+tanggal_berlaku: '1981-04-01'
+lembaran_negara: 'LN. 1981/ No. 25 , TLN No. 3197, LL Setkab : 3 HLM'
+subjek: APBN
+bpk:
+  id: 65490
+  files:
+  - url: https://peraturan.bpk.go.id/Download/55798/PP%20NO%2019%20TH%201981.pdf
+    bpk_file_id: 55798
+    filename: PP NO 19 TH 1981.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1981/pp_19_1981.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: bc4764e03c7c2a08d88a8dbb7fac130177dffd9dfc6379ae4e662ff5d512d3e3
+    bytes: 64824
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

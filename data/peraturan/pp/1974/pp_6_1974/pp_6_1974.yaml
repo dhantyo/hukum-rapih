@@ -1,0 +1,75 @@
+id: pp_6_1974
+akn: /akn/id/act/pp/1974/6
+type: pp
+number: '6'
+year: 1974
+title: Peraturan Pemerintah Nomor 6 Tahun 1974 tentang Pembatasan Kegiatan Pegawai
+  Negeri Dalam Usaha Swasta
+tentang: Pembatasan Kegiatan Pegawai Negeri Dalam Usaha Swasta
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1974-03-05'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67776/pp-no-6-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58133/PP%20NO%206%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_6_1974_1974-03-05
+  kind: asli
+  source: official
+  date: '1974-03-05'
+  date_basis: tanggal_penetapan
+  text: pp_6_1974_1974-03-05.txt
+  pasal_count: 10
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 806bf04267ca55ce709c6f139f208fd3dfcf3e8b86b7ec5dac7b124adfbe8741
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9986
+tanggal_pengundangan: '1974-03-05'
+tanggal_berlaku: '1974-03-05'
+lembaran_negara: 'LN. 1974/ No. 8, TLN No. 3021, LL Setkab : 10 HLM'
+subjek: KEPEGAWAIAN, APARATUR NEGARA - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA,
+  PERDAGANGAN
+bpk:
+  id: 67776
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58133/PP%20NO%206%20TH%201974.pdf
+    bpk_file_id: 58133
+    filename: PP NO 6 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_6_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 806bf04267ca55ce709c6f139f208fd3dfcf3e8b86b7ec5dac7b124adfbe8741
+    bytes: 49365
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_94_2021
+      citation: PP No. 94 Tahun 2021
+      tentang: Disiplin Pegawai Negeri Sipil
+      url: https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021
+      note: null
+    Mencabut:
+    - id: pp_8_1956
+      citation: PP No. 8 Tahun 1956
+      tentang: Perubahan Peraturan Pemerintah No. 12 Tahun 1952 Mengenai Penghasilan
+        dan Usaha Pegawai Negeri dalam Lapangan Partikelir (Lembaran-Negara Tahun
+        1952 No. 17)
+      url: https://peraturan.bpk.go.id/Details/76957/pp-no-8-tahun-1956
+      note: null
+    - id: pp_12_1952
+      citation: PP No. 12 Tahun 1952
+      tentang: Penghasilan Dan Usaha Pegawai Negeri Dalam Lapangan Partikelir
+      url: https://peraturan.bpk.go.id/Details/77527/pp-no-12-tahun-1952
+      note: null
+uji_materi: null

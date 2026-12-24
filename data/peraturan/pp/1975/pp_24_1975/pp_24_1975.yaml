@@ -1,0 +1,62 @@
+id: pp_24_1975
+akn: /akn/id/act/pp/1975/24
+type: pp
+number: '24'
+year: 1975
+title: Peraturan Pemerintah Nomor 24 Tahun 1975 tentang Pengalihan Bentuk Perusahaan
+  Negara Dok Dan Perkapalan Surabaya Menjadi Perusahaan Perseroan (Persero)
+tentang: Pengalihan Bentuk Perusahaan Negara Dok Dan Perkapalan Surabaya Menjadi Perusahaan
+  Perseroan (Persero)
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-09-13'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67756/pp-no-24-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58106/PP%20NO%2024%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1975_1975-09-13
+  kind: asli
+  source: official
+  date: '1975-09-13'
+  date_basis: tanggal_penetapan
+  text: pp_24_1975_1975-09-13.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3021aefa33954e7e07999626f2e7f7ab3eb420874191ebd5201b5d07285414d2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9969
+tanggal_pengundangan: '1975-09-13'
+tanggal_berlaku: '1975-09-13'
+lembaran_negara: 'LN. 1975/ No. 33, LL Setkab : 7 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67756
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58106/PP%20NO%2024%20TH%201975.pdf
+    bpk_file_id: 58106
+    filename: PP NO 24 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_24_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 3021aefa33954e7e07999626f2e7f7ab3eb420874191ebd5201b5d07285414d2
+    bytes: 33149
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_109_1961
+      citation: PP No. 109 Tahun 1961
+      tentang: Pendirian Perusahaan Negara Dok Dan Perkapalan Surabaya
+      url: https://peraturan.bpk.go.id/Details/73067/pp-no-109-tahun-1961
+      note: null
+uji_materi: null

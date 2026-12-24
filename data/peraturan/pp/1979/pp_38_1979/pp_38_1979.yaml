@@ -1,0 +1,58 @@
+id: pp_38_1979
+akn: /akn/id/act/pp/1979/38
+type: pp
+number: '38'
+year: 1979
+title: Peraturan Pemerintah Nomor 38 Tahun 1979 tentang Pemberian Pensiun Tambahan
+  Dalam Tahun Anggaran 1979/1980 Kepada Para Penerima Pensiun/Tunjangan Yang Bersifat
+  Pensiun
+tentang: Pemberian Pensiun Tambahan Dalam Tahun Anggaran 1979/1980 Kepada Para Penerima
+  Pensiun/Tunjangan Yang Bersifat Pensiun
+short_name: null
+status: berlaku
+tanggal_penetapan: '1979-12-27'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/66843/pp-no-38-tahun-1979
+source_pdf_url: https://peraturan.bpk.go.id/Download/57174/PP%20NO%2038%20TH%201979.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1979_1979-12-27
+  kind: asli
+  source: official
+  date: '1979-12-27'
+  date_basis: tanggal_penetapan
+  text: pp_38_1979_1979-12-27.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: fde6e280720c63e29abe5256da59dff3828ca05fd5d9af5028771b74379745c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9953
+tanggal_pengundangan: '1979-12-27'
+tanggal_berlaku: '1979-12-27'
+lembaran_negara: 'LN. 1979/ No. 60, LL Setkab : 3 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 66843
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57174/PP%20NO%2038%20TH%201979.pdf
+    bpk_file_id: 57174
+    filename: PP NO 38 TH 1979.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1979/pp_38_1979.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: fde6e280720c63e29abe5256da59dff3828ca05fd5d9af5028771b74379745c1
+    bytes: 27549
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

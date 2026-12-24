@@ -1,0 +1,74 @@
+id: pp_24_1977
+akn: /akn/id/act/pp/1977/24
+type: pp
+number: '24'
+year: 1977
+title: Peraturan Pemerintah Nomor 24 Tahun 1977 tentang Pemberian Tunjangan Veteran
+  Kepada Veteran Republik Indonesia
+tentang: Pemberian Tunjangan Veteran Kepada Veteran Republik Indonesia
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '1977-03-30'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67364/pp-no-24-tahun-1977
+source_pdf_url: https://peraturan.bpk.go.id/Download/57703/PP%20NO%2024%20TH%201977.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_24_1977_1977-03-30
+  kind: asli
+  source: official
+  date: '1977-03-30'
+  date_basis: tanggal_penetapan
+  text: pp_24_1977_1977-03-30.txt
+  pasal_count: 17
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: cf4ba356968aabd6bf95384bd4ee85fac55072c899e3dfaac5e6eca607e43c23
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9971
+tanggal_pengundangan: '1977-03-30'
+tanggal_berlaku: '1977-04-01'
+lembaran_negara: 'LN. 1977/ No. 29, LL Setkab : 8 HLM'
+subjek: HONORARIUM, GAJI, PENGHASILAN, UANG KEHORMATAN, TUNJANGAN, PENGHARGAAN, HAK
+  LAINNYA
+bpk:
+  id: 67364
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57703/PP%20NO%2024%20TH%201977.pdf
+    bpk_file_id: 57703
+    filename: PP NO 24 TH 1977.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1977/pp_24_1977.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: cf4ba356968aabd6bf95384bd4ee85fac55072c899e3dfaac5e6eca607e43c23
+    bytes: 37065
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_34_1985
+      citation: PP No. 34 Tahun 1985
+      tentang: Pemberian Tunjangan Veteran Kepada Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/64648/pp-no-34-tahun-1985
+      note: null
+    Mencabut:
+    - id: pp_9_1974
+      citation: PP No. 9 Tahun 1974
+      tentang: Perubahan Dan Penambahan Atas Peraturan Pemerintah Nomor 3 Tahun 1966
+        Tentang Pemberian Tunjangan Kepada Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/67781/pp-no-9-tahun-1974
+      note: null
+    - id: pp_3_1966
+      citation: PP No. 3 Tahun 1966
+      tentang: Pemberian Tunjangan Kepada Veteran Republik Indonesia
+      url: https://peraturan.bpk.go.id/Details/70880/pp-no-3-tahun-1966
+      note: null
+uji_materi: null

@@ -1,0 +1,62 @@
+id: pp_34_1978
+akn: /akn/id/act/pp/1978/34
+type: pp
+number: '34'
+year: 1978
+title: Peraturan Pemerintah Nomor 34 Tahun 1978 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 8 Tahun 1965 Tentang Pendirian Perusahaan Umum Asuransi Kerugian "Jasa Raharja"
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 8 Tahun 1965 Tentang Pendirian
+  Perusahaan Umum Asuransi Kerugian "Jasa Raharja"
+short_name: null
+status: berlaku
+tanggal_penetapan: '1978-12-06'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67023/pp-no-34-tahun-1978
+source_pdf_url: https://peraturan.bpk.go.id/Download/57354/PP%20NO%2034%20TH%201978.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_34_1978_1978-12-06
+  kind: asli
+  source: official
+  date: '1978-12-06'
+  date_basis: tanggal_penetapan
+  text: pp_34_1978_1978-12-06.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: c38f98ea956aa03e32d3bd98382d24703d529a0c446fd9781cb292c16ea076e4
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9937
+tanggal_pengundangan: '1978-12-06'
+tanggal_berlaku: '1978-12-06'
+lembaran_negara: 'LN. 1978/ No. 49, LL Setkab : 4 HLM'
+subjek: ASURANSI - BUMN - PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN
+bpk:
+  id: 67023
+  files:
+  - url: https://peraturan.bpk.go.id/Download/57354/PP%20NO%2034%20TH%201978.pdf
+    bpk_file_id: 57354
+    filename: PP NO 34 TH 1978.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1978/pp_34_1978.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: c38f98ea956aa03e32d3bd98382d24703d529a0c446fd9781cb292c16ea076e4
+    bytes: 30009
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_8_1965
+      citation: PP No. 8 Tahun 1965
+      tentang: Pendirian Perusahaan Negara Asuransi Kerugian Jasa Raharja
+      url: https://peraturan.bpk.go.id/Details/71290/pp-no-8-tahun-1965
+      note: null
+uji_materi: null

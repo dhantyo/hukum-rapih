@@ -1,0 +1,54 @@
+id: pp_38_1974
+akn: /akn/id/act/pp/1974/38
+type: pp
+number: '38'
+year: 1974
+title: Peraturan Pemerintah Nomor 38 Tahun 1974 tentang Perubahan Nama Kabupaten Surabaya
+tentang: Perubahan Nama Kabupaten Surabaya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1974-11-01'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67960/pp-no-38-tahun-1974
+source_pdf_url: https://peraturan.bpk.go.id/Download/58326/PP%20NO%2038%20TH%201974.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_38_1974_1974-11-01
+  kind: asli
+  source: official
+  date: '1974-11-01'
+  date_basis: tanggal_penetapan
+  text: pp_38_1974_1974-11-01.txt
+  pasal_count: 3
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 15228aad9853933b56dc20105d3e76fb19b4a11812cfd8af11e7c96c066612ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '1974-11-01'
+tanggal_berlaku: '1974-11-01'
+lembaran_negara: 'LN. 1974/ No. 52, TLN No. 3038, LL Setkab : 3 HLM'
+subjek: OTONOMI DAERAH DAN PEMERINTAH DAERAH
+bpk:
+  id: 67960
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58326/PP%20NO%2038%20TH%201974.pdf
+    bpk_file_id: 58326
+    filename: PP NO 38 TH 1974.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1974/pp_38_1974.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 15228aad9853933b56dc20105d3e76fb19b4a11812cfd8af11e7c96c066612ac
+    bytes: 30353
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

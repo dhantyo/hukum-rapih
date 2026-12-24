@@ -1,0 +1,61 @@
+id: pp_12_1975
+akn: /akn/id/act/pp/1975/12
+type: pp
+number: '12'
+year: 1975
+title: Peraturan Pemerintah Nomor 12 Tahun 1975 tentang Izin Pemakaian Zat Radioaktip
+  Dan Atau Sumber Radiasi Lainnya
+tentang: Izin Pemakaian Zat Radioaktip Dan Atau Sumber Radiasi Lainnya
+short_name: null
+status: berlaku
+tanggal_penetapan: '1975-04-16'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/67683/pp-no-12-tahun-1975
+source_pdf_url: https://peraturan.bpk.go.id/Download/58025/PP%20NO%2012%20TH%201975.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_12_1975_1975-04-16
+  kind: asli
+  source: official
+  date: '1975-04-16'
+  date_basis: tanggal_penetapan
+  text: pp_12_1975_1975-04-16.txt
+  pasal_count: 15
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0aa1887fe0f3a60fbf64589054649a3f6bcbeca4739a767ac570a1e946230bb5
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.997
+tanggal_pengundangan: '1975-04-16'
+tanggal_berlaku: '1975-04-16'
+lembaran_negara: 'LN. 1975/ No. 16, TLN No. 3052, LL Setkab : 7 HLM'
+subjek: ILMU PENGETAHUAN DAN TEKNOLOGI - LINGKUNGAN HIDUP
+bpk:
+  id: 67683
+  files:
+  - url: https://peraturan.bpk.go.id/Download/58025/PP%20NO%2012%20TH%201975.pdf
+    bpk_file_id: 58025
+    filename: PP NO 12 TH 1975.pdf
+    fetched_from: bytes from https://archive.org/download/peraturan-indonesia-pp-1975/pp_12_1975.pdf
+      (frenicohansen/idn-dharmasastra-archive), sha256 checked
+    sha256: 0aa1887fe0f3a60fbf64589054649a3f6bcbeca4739a767ac570a1e946230bb5
+    bytes: 41562
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_9_1969
+      citation: PP No. 9 Tahun 1969
+      tentang: Pemakaian Isotop Radioaktif Dan Radiasi
+      url: https://peraturan.bpk.go.id/Details/70200/pp-no-9-tahun-1969
+      note: null
+uji_materi: null
