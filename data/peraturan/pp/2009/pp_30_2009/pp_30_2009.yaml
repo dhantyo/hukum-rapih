@@ -1,0 +1,60 @@
+id: pp_30_2009
+akn: /akn/id/act/pp/2009/30
+type: pp
+number: '30'
+year: 2009
+title: Peraturan Pemerintah Nomor 30 Tahun 2009 tentang Perubahan Atas Peraturan Pemerintah
+  Nomor 36 Tahun 2004 Tentang Kegiatan Usaha Hilir Minyak Dan Gas Bumi
+tentang: Perubahan Atas Peraturan Pemerintah Nomor 36 Tahun 2004 Tentang Kegiatan
+  Usaha Hilir Minyak Dan Gas Bumi
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-03-24'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4948/pp-no-30-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36339/PP_No_30_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_30_2009_2009-03-24
+  kind: asli
+  source: official
+  date: '2009-03-24'
+  date_basis: tanggal_penetapan
+  text: pp_30_2009_2009-03-24.txt
+  pasal_count: 2
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 892a756be30b99649cd5adcca3b1a237159036017961918c49438e80e4149013
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9943
+tanggal_pengundangan: '2009-03-24'
+tanggal_berlaku: '2009-03-24'
+lembaran_negara: 'LN. 2009 No. 59, TLN No. 4996, LL SETNEG : 3 HLM'
+subjek: PERTAMBANGAN MIGAS, MINERAL DAN ENERGI
+bpk:
+  id: 4948
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36339/PP_No_30_2009.pdf
+    bpk_file_id: 36339
+    filename: PP_No_30_2009.pdf
+    sha256: 892a756be30b99649cd5adcca3b1a237159036017961918c49438e80e4149013
+    bytes: 54550
+    archive_url: null
+  status_peraturan:
+    Mengubah:
+    - id: pp_36_2004
+      citation: PP No. 36 Tahun 2004
+      tentang: Kegiatan Usaha Hilir Minyak dan Gas Bumi
+      url: https://peraturan.bpk.go.id/Details/65698/pp-no-36-tahun-2004
+      note: null
+uji_materi: null

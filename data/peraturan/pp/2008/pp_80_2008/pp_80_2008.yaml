@@ -1,0 +1,67 @@
+id: pp_80_2008
+akn: /akn/id/act/pp/2008/80
+type: pp
+number: '80'
+year: 2008
+title: Peraturan Pemerintah Nomor 80 Tahun 2008 tentang Pajak Penghasilan Bagi Wajib
+  Pajak Orang Pribadi Dalam Negeri Yang Bertolak Ke Luar Negeri
+tentang: Pajak Penghasilan Bagi Wajib Pajak Orang Pribadi Dalam Negeri Yang Bertolak
+  Ke Luar Negeri
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4899/pp-no-80-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37472/PP%2080%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_80_2008_2008-12-31
+  kind: asli
+  source: official
+  date: '2008-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_80_2008_2008-12-31.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: b5a82d1f8dffef58b91cc620b7cf4d59bc3d4c55ab6dec28e7ea418bd8dd67c1
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.998
+tanggal_pengundangan: '2008-12-31'
+tanggal_berlaku: '2009-01-01'
+lembaran_negara: 'LN. 2008 No. 210, TLN No. 4952, LL SETNEG : 6 HLM'
+subjek: KEWARGANEGARAAN DAN IMIGRASI - PERPAJAKAN
+bpk:
+  id: 4899
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37472/PP%2080%20Tahun%202008.pdf
+    bpk_file_id: 37472
+    filename: PP 80 Tahun 2008.pdf
+    sha256: b5a82d1f8dffef58b91cc620b7cf4d59bc3d4c55ab6dec28e7ea418bd8dd67c1
+    bytes: 77878
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_41_2001
+      citation: PP No. 41 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 42 Tahun 2000 Tentang Pembayaran
+        Pajak Penghasilan Orang Pribadi Yang Akan Bertolak Ke Luar Negeri
+      url: https://peraturan.bpk.go.id/Details/52843/pp-no-41-tahun-2001
+      note: null
+    - id: pp_42_2000
+      citation: PP No. 42 Tahun 2000
+      tentang: Pembayaran Pajak Penghasilan Orang Pribadi Yang Akan Bertolak Ke Luar
+        Negeri
+      url: https://peraturan.bpk.go.id/Details/53256/pp-no-42-tahun-2000
+      note: null
+uji_materi: null

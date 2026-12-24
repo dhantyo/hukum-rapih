@@ -1,0 +1,75 @@
+id: pp_27_2009
+akn: /akn/id/act/pp/2009/27
+type: pp
+number: '27'
+year: 2009
+title: Peraturan Pemerintah Nomor 27 Tahun 2009 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pengawas Tenaga Nuklir
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Badan Pengawas Tenaga Nuklir
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-03-19'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4944/pp-no-27-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36284/PP_No_27_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_27_2009_2009-03-19
+  kind: asli
+  source: official
+  date: '2009-03-19'
+  date_basis: tanggal_penetapan
+  text: pp_27_2009_2009-03-19.txt
+  pasal_count: 6
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9f96911a7bb1e3431c6835bfa685755b883d118eae57414f5ae51f495987f88f
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9996
+tanggal_pengundangan: '2009-03-19'
+tanggal_berlaku: '2009-03-19'
+lembaran_negara: 'LN. 2009 No. 56, TLN No. 4993, LL SETNEG : 7 HLM'
+subjek: PNBP / PENERIMAAN NEGARA BUKAN PAJAK
+bpk:
+  id: 4944
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36284/PP_No_27_2009.pdf
+    bpk_file_id: 36284
+    filename: PP_No_27_2009.pdf
+    sha256: 9f96911a7bb1e3431c6835bfa685755b883d118eae57414f5ae51f495987f88f
+    bytes: 244548
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_56_2014
+      citation: PP No. 56 Tahun 2014
+      tentang: Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku
+        pada Badan Pengawas Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/5496/pp-no-56-tahun-2014
+      note: null
+    Mencabut:
+    - id: pp_48_2001
+      citation: PP No. 48 Tahun 2001
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 134 Tahun 2000 Tentang Tarif
+        Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan Pengawas
+        Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/52858/pp-no-48-tahun-2001
+      note: null
+    - id: pp_134_2000
+      citation: PP No. 134 Tahun 2000
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Badan
+        Pengawas Tenaga Nuklir
+      url: https://peraturan.bpk.go.id/Details/53972/pp-no-134-tahun-2000
+      note: null
+uji_materi: null

@@ -1,0 +1,53 @@
+id: pp_25_2009
+akn: /akn/id/act/pp/2009/25
+type: pp
+number: '25'
+year: 2009
+title: Peraturan Pemerintah Nomor 25 Tahun 2009 tentang Pajak Penghasilan Kegiatan
+  Usaha Berbasis Syariah
+tentang: Pajak Penghasilan Kegiatan Usaha Berbasis Syariah
+short_name: null
+status: berlaku
+tanggal_penetapan: '2009-03-03'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4940/pp-no-25-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36273/PP_No_25_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_25_2009_2009-03-03
+  kind: asli
+  source: official
+  date: '2009-03-03'
+  date_basis: tanggal_penetapan
+  text: pp_25_2009_2009-03-03.txt
+  pasal_count: 5
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 9940be3eebc244f2885c1cfcc155666470662046dae06129a7c8c6b708d26148
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9977
+tanggal_pengundangan: '2009-03-03'
+tanggal_berlaku: '2009-03-03'
+lembaran_negara: 'LN. 2009 No. 48, TLN No. 4988, LL SETNEG : 3 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 4940
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36273/PP_No_25_2009.pdf
+    bpk_file_id: 36273
+    filename: PP_No_25_2009.pdf
+    sha256: 9940be3eebc244f2885c1cfcc155666470662046dae06129a7c8c6b708d26148
+    bytes: 101706
+    archive_url: null
+  status_peraturan: null
+uji_materi: null

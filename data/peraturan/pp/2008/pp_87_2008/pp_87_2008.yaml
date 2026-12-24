@@ -1,0 +1,61 @@
+id: pp_87_2008
+akn: /akn/id/act/pp/2008/87
+type: pp
+number: '87'
+year: 2008
+title: Peraturan Pemerintah Nomor 87 Tahun 2008 tentang Penjualan Saham Milik Negara
+  Republik Indonesia Pada PT Prasadah Pamunah Limbah Industri
+tentang: Penjualan Saham Milik Negara Republik Indonesia Pada PT Prasadah Pamunah
+  Limbah Industri
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2008-12-31'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4907/pp-no-87-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37483/PP%2087%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_87_2008_2008-12-31
+  kind: asli
+  source: official
+  date: '2008-12-31'
+  date_basis: tanggal_penetapan
+  text: pp_87_2008_2008-12-31.txt
+  pasal_count: 4
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 39f15453ac915dccfb914187bc45bb10ae2b1f1a84201cfe4a1824b1e60aa9f2
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-12-31'
+tanggal_berlaku: '2008-12-31'
+lembaran_negara: 'LN. 2008 No. 218, LL SETNEG : 3 HLM'
+subjek: BUMN - PENANAMAN MODAL DAN INVESTASI
+bpk:
+  id: 4907
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37483/PP%2087%20Tahun%202008.pdf
+    bpk_file_id: 37483
+    filename: PP 87 Tahun 2008.pdf
+    sha256: 39f15453ac915dccfb914187bc45bb10ae2b1f1a84201cfe4a1824b1e60aa9f2
+    bytes: 39950
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_51_2021
+      citation: PP No. 51 Tahun 2021
+      tentang: Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal
+        Saham Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset
+      url: https://peraturan.bpk.go.id/Details/162496/pp-no-51-tahun-2021
+      note: null
+uji_materi: null

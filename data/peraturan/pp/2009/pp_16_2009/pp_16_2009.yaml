@@ -1,0 +1,80 @@
+id: pp_16_2009
+akn: /akn/id/act/pp/2009/16
+type: pp
+number: '16'
+year: 2009
+title: Peraturan Pemerintah Nomor 16 Tahun 2009 tentang Pajak Penghasilan Atas Penghasilan
+  Berupa Bunga Obligasi
+tentang: Pajak Penghasilan Atas Penghasilan Berupa Bunga Obligasi
+short_name: null
+status: tidak_berlaku
+tanggal_penetapan: '2009-02-09'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4930/pp-no-16-tahun-2009
+source_pdf_url: https://peraturan.bpk.go.id/Download/36237/PP_No_16_2009.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_16_2009_2009-02-09
+  kind: asli
+  source: official
+  date: '2009-02-09'
+  date_basis: tanggal_penetapan
+  text: pp_16_2009_2009-02-09.txt
+  pasal_count: 7
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 3f55f1f88a91f7498eb5de5fe441e5fac505469343cb3267d75cdb76443b72a6
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 0.9974
+tanggal_pengundangan: '2009-02-09'
+tanggal_berlaku: '2009-01-01'
+lembaran_negara: 'LN. 2009 No. 33, TLN No. 4982, LL SETNEG : 5 HLM'
+subjek: PERPAJAKAN
+bpk:
+  id: 4930
+  files:
+  - url: https://peraturan.bpk.go.id/Download/36237/PP_No_16_2009.pdf
+    bpk_file_id: 36237
+    filename: PP_No_16_2009.pdf
+    sha256: 3f55f1f88a91f7498eb5de5fe441e5fac505469343cb3267d75cdb76443b72a6
+    bytes: 99285
+    archive_url: null
+  status_peraturan:
+    Dicabut dengan:
+    - id: pp_91_2021
+      citation: PP No. 91 Tahun 2021
+      tentang: Pajak Penghasilan atas Penghasilan Berupa Bunga Obligasi yang Diterima
+        atau Diperoleh Wajib Pajak Dalam Negeri dan Bentuk Usaha Tetap
+      url: https://peraturan.bpk.go.id/Details/176181/pp-no-91-tahun-2021
+      note: null
+    Diubah dengan:
+    - id: pp_55_2019
+      citation: PP No. 55 Tahun 2019
+      tentang: Perubahan Kedua atas Peraturan Pemerintah Nomor 16 Tahun 2009 tentang
+        Pajak Penghasilan atas Penghasilan Berupa Bunga Obligasi
+      url: https://peraturan.bpk.go.id/Details/116989/pp-no-55-tahun-2019
+      note: null
+    - id: pp_100_2013
+      citation: PP No. 100 Tahun 2013
+      tentang: Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 2009 Tentang Pajak
+        Penghasilan Dan Penghasilan Berupa Bunga Obligasi
+      url: https://peraturan.bpk.go.id/Details/5437/pp-no-100-tahun-2013
+      note: null
+    Mencabut:
+    - id: pp_6_2002
+      citation: PP No. 6 Tahun 2002
+      tentang: Pajak Penghasilan Atas Bunga Dan Diskonto Obligasi Yang Diperdagangkan
+        Dan/Atau Dilaporkan Perdagangannya Di Bursa Efek
+      url: https://peraturan.bpk.go.id/Details/52371/pp-no-6-tahun-2002
+      note: null
+uji_materi: null

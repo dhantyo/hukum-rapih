@@ -1,0 +1,68 @@
+id: pp_73_2008
+akn: /akn/id/act/pp/2008/73
+type: pp
+number: '73'
+year: 2008
+title: Peraturan Pemerintah Nomor 73 Tahun 2008 tentang Jenis Dan Tarif Atas Jenis
+  Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Perdagangan
+tentang: Jenis Dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada
+  Departemen Perdagangan
+short_name: null
+status: berlaku
+tanggal_penetapan: '2008-11-10'
+tempat_penetapan: Jakarta
+pejabat_penetapan: null
+pemrakarsa: null
+source_url: https://peraturan.bpk.go.id/Details/4891/pp-no-73-tahun-2008
+source_pdf_url: https://peraturan.bpk.go.id/Download/37446/PP%2073%20Tahun%202008.pdf
+relationships:
+  amends: []
+  amended_by: []
+  revokes: []
+  revoked_by: []
+  enacts: []
+  enacted_by: []
+versions:
+- id: pp_73_2008_2008-11-10
+  kind: asli
+  source: official
+  date: '2008-11-10'
+  date_basis: tanggal_penetapan
+  text: pp_73_2008_2008-11-10.txt
+  pasal_count: 8
+  parser_version: 36
+  pdf_source: peraturan.bpk.go.id
+  pdf_sha256: 0936b4c9adf406deaa809fac562cb70dcb979471d5be1055b201d2a6d673b3ac
+  checks:
+    version: 3
+    failed: []
+    word_coverage: 1.0
+tanggal_pengundangan: '2008-11-10'
+tanggal_berlaku: '2008-11-10'
+lembaran_negara: 'LN. 2008 No. 169, TLN No. 4918, LL SETNEG : 5 HLM'
+subjek: PERLINDUNGAN USAHA, PERUSAHAAN, BADAN USAHA, PERDAGANGAN - PNBP / PENERIMAAN
+  NEGARA BUKAN PAJAK
+bpk:
+  id: 4891
+  files:
+  - url: https://peraturan.bpk.go.id/Download/37446/PP%2073%20Tahun%202008.pdf
+    bpk_file_id: 37446
+    filename: PP 73 Tahun 2008.pdf
+    sha256: 0936b4c9adf406deaa809fac562cb70dcb979471d5be1055b201d2a6d673b3ac
+    bytes: 60365
+    archive_url: null
+  - url: https://peraturan.bpk.go.id/Download/37447/Lampiran%20PP%2073%20Tahun%202008.pdf
+    bpk_file_id: 37447
+    filename: Lampiran PP 73 Tahun 2008.pdf
+    sha256: db9e06af6492572b181492887dd418e1a413ce8da97208c922297360436c098a
+    bytes: 693267
+    archive_url: null
+  status_peraturan:
+    Mencabut:
+    - id: pp_39_2003
+      citation: PP No. 39 Tahun 2003
+      tentang: Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen
+        Perindustrian Dan Perdagangan
+      url: https://peraturan.bpk.go.id/Details/52256/pp-no-39-tahun-2003
+      note: null
+uji_materi: null
